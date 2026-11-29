@@ -100,7 +100,7 @@
 
 | # | Bài | Trạng thái | Ghi chú |
 | :---: | :--- | :---: | :---: |
-| 38 | Tăng sinh lành tính tiền liệt tuyến | ❌ | Gắn chéo series Ung thư 07 |
+| 38 | Tăng sinh lành tính tiền liệt tuyến | ✅ 30/11, 25.063 từ, citation 19/19 PASS | Gắn chéo series Ung thư 07 |
 | 39 | Bệnh lý bàng quang (viêm, u lành) | ❌ | Ung thư bàng quang xem series Ung thư 10 |
 
 **Nhóm Da & mô mềm**
