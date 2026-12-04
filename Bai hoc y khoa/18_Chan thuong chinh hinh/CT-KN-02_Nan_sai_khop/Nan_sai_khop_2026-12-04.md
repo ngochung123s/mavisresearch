@@ -181,13 +181,13 @@ Chỏm bật ra khỏi ổ khớp
   → Kéo tay khi cơ chưa giãn → Cơ đối kháng lại
   → Chỏm không về, đau tăng, cơ co cứng hơn
   → Nắn thất bại hoặc nắn mạnh gây gãy kèm
-```text
+```
 
 ```text
 Vô cảm tốt → Hết đau → Cơ giãn ra
   → Kéo nhẹ dọc trục → Chỏm trượt về ổ khớp
   → Nghe tiếng "khục" → Bệnh nhân dễ chịu ngay
-```text
+```
 
 &emsp;Ví dụ: nắn vai mà bệnh nhân còn gồng cứng vì đau, kéo tay 10 phút chỏm vẫn không nhúc nhích, nhưng chỉ cần gây tê nội khớp cho hết đau, cơ giãn ra, kéo nhẹ 1 phút là nghe tiếng "khục".
 
@@ -212,13 +212,13 @@ Chỏm bật ra sau khỏi ổ cối
   → Tế bào xương thiếu oxy, tủy xương phù nề
   → Nắn sớm trong 6 giờ → Tưới máu hồi phục, chỏm sống
   → Nắn muộn → Tế bào xương chết → Hoại tử chỏm, xẹp chỏm
-```text
+```
 
 ```text
 0–6 giờ sau chấn thương: nắn ngay → Mạch máu giải phóng → Chỏm sống
 Sau 6 giờ: vẫn nắn ngay → Chỏm có thể sống, theo dõi hoại tử
 Sau 3 tuần: nắn kín gần như không hiệu quả → Chuyển mổ
-```text
+```
 
 &emsp;Ví dụ: bệnh nhân sai khớp háng kiểu chậu được nắn trong 4 giờ thì phục hồi tốt, nhưng bệnh nhân khác đến muộn sau 3 tuần thì dù nắn được, chỏm vẫn hoại tử sau vài tháng.
 
@@ -247,12 +247,12 @@ Xương loãng, cổ xương mỏng
   → Gãy cổ xương cánh tay hoặc vỡ bờ ổ cối
   → Mảnh gãy kẹt khớp, chỏm mất điểm tựa
   → Sai khớp đơn thuần thành gãy kèm sai khớp, phải mổ
-```text
+```
 
 ```text
 Kéo dọc trục, nhẹ nhàng, kéo dài → Lực phân bố đều → Xương chịu được
 Đòn bẩy, xoắn đột ngột, giật cục → Lực tập trung 1 điểm → Gãy cổ xương
-```text
+```
 
 &emsp;Ví dụ: nắn vai bằng Kocher cho bệnh nhân lớn tuổi sai khớp lần đầu, xoay ngoài quá mức làm gãy cổ phẫu thuật xương cánh tay, và ca nắn kín biến thành ca mổ kết hợp xương.
 
@@ -276,12 +276,12 @@ Chỏm di lệch → Thần kinh bị kéo căng, chèn ép
   → Nắn sai hướng, kéo quá mạnh → Thần kinh tổn thương thêm
   → Nắn đúng, chỏm về ổ → Thần kinh được giải phóng
   → Hồi phục dần trong vài tuần, hoặc di chứng vĩnh viễn nếu đứt
-```text
+```
 
 ```text
 Trước nắn: khám mạch + thần kinh, ghi rõ → Làm mốc so sánh
 Sau nắn: khám lại mạch + thần kinh → Tê bì mới xuất hiện là do nắn
-```text
+```
 
 &emsp;Ví dụ: sai khớp vai trước–trong kèm liệt thần kinh nách, bệnh nhân không dạng được cánh tay và mất cảm giác vùng cơ delta, sau nắn đúng thì cảm giác hồi phục dần trong 6 tuần.
 
@@ -305,12 +305,12 @@ Bao khớp rách ở điểm yếu khi chỏm bật ra
   → 3 tuần đầu sẹo còn non, chưa giữ được chỏm
   → Bất động đủ 3 tuần, tư thế chùng cơ → Sẹo liền chắc
   → Tháo sớm, không bất động → Bao khớp không liền → Tái trật
-```text
+```
 
 ```text
 Bất động đủ 3 tuần, tư thế chùng cơ → Sẹo liền chắc → Chỏm vững
 Tháo bột sau 1 tuần, vận động mạnh → Sẹo chưa liền → Trật lại
-```text
+```
 
 &emsp;Ví dụ: bệnh nhân trẻ sai khớp vai lần đầu, nắn xong chỉ đeo đai 1 tuần rồi đi chơi thể thao, 1 tháng sau ngã nhẹ là trật lại, và từ đó trật đi trật lại nhiều lần.
 
@@ -1027,7 +1027,7 @@ Bệnh nhân nghi sai khớp
                       → CÓ → Đai Desault 3 tuần
   → Khám lại mạch + thần kinh sau nắn
   → Dặn dấu hiệu quay lại ngay + Hẹn tái khám 1 tuần
-```text
+```
 
 &emsp;Kế hoạch A là nắn kín thành công, chỏm đồng tâm trên X-quang sau nắn, cố định đủ thời gian, và tập phục hồi chức năng sau đó.
 
