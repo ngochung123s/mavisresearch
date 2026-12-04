@@ -1,0 +1,52 @@
+# NGUỒN ẢNH — Bài CT-25 Đa chấn thương (ATLS) (2026-12-04)
+
+Bài giảng: `Da_chan_thuong_2026-12-04.md`
+Tất cả ảnh đều là ảnh thật hoặc sơ đồ có nguồn (Wikimedia Commons).
+Không có ảnh tự vẽ, không có ảnh AI. Mọi ảnh đã được soi mắt kiểm tra nội dung trước khi chốt.
+URL nguồn từng ảnh đã đối chiếu bằng API Wikimedia Commons ngày 2026-12-04.
+
+Quy ước cờ: **CHỈ DÙNG NỘI BỘ** = giấy phép CC BY-NC hoặc CC BY-NC-ND, chỉ dùng trong bài giảng nội bộ,
+không đăng công khai lên HungMed. Ảnh không có cờ này dùng được công khai (ghi rõ nguồn + giấy phép khi đăng).
+**Bài này: KHÔNG có ảnh nào chỉ dùng nội bộ — cả 6 ảnh đều public domain / CC0 hoặc CC BY / CC BY-SA, dùng được công khai.**
+
+## Hình 01 — 01_tran_khi_chen_ep.png
+- Nội dung: X-quang ngực thẳng cho thấy tràn khí màng phổi chèn ép bên trái — phổi trái xẹp hoàn toàn, khoang màng phổi trái sáng đen rộng, trung thất và tim bị đẩy lệch sang phải, mũi tên đỏ chỉ vùng tràn khí.
+- Nguồn: Wikimedia Commons, tập tin "Tensionpneumo.png".
+- URL nguồn: https://commons.wikimedia.org/wiki/File:Tensionpneumo.png
+- Giấy phép: CC BY-SA 3.0 (dùng được công khai, ghi rõ nguồn).
+- Đã soi mắt: đúng — X-quang ngực, phổi trái xẹp, trung thất lệch sang phải, có mũi tên đỏ.
+
+## Hình 02 — 02_binder_khung_chau.jpg
+- Nội dung: Dụng cụ làm đai cố định khung chậu tạm thời — một tấm vải dài gấp lại và 2 dây rút nhựa, dùng để quấn quanh khung chậu ngang mức mấu chuyển lớn và siết chặt nhằm thu hẹp vòng khung chậu và giảm chảy máu sau phúc mạc.
+- Nguồn: Wikimedia Commons, tập tin "EquipmentforPelvicBinder.jpg".
+- URL nguồn: https://commons.wikimedia.org/wiki/File:EquipmentforPelvicBinder.jpg
+- Giấy phép: CC BY-SA 4.0 (dùng được công khai, ghi rõ nguồn).
+- Đã soi mắt: đúng — tấm vải trắng gấp gọn đặt trên nền vải xanh, bên cạnh có 2 dây rút nhựa trắng.
+
+## Hình 03 — 03_sieu_am_tim_duoi_suon.jpg
+- Nội dung: Siêu âm dưới sườn ở bệnh nhân đa chấn thương sau tai nạn giao thông tốc độ cao — cửa sổ siêu âm FAST mở rộng để đánh giá dịch màng ngoài tim và dịch tự do trong ổ bụng.
+- Nguồn: Wikimedia Commons, tập tin "UOTW 67 - Ultrasound of the Week 3.jpg" (Ultrasound of the Week, tác giả Ben Smith).
+- URL nguồn: https://commons.wikimedia.org/wiki/File:UOTW_67_-_Ultrasound_of_the_Week_3.jpg
+- Giấy phép: CC BY-SA 4.0 (dùng được công khai, ghi rõ nguồn).
+- Đã soi mắt: đúng — hình siêu âm thang xám dạng quạt, cửa sổ dưới sườn; caption chỉ mô tả cửa sổ siêu âm, không khẳng định một tổn thương cụ thể nào vì hình ảnh không đủ rõ để kết luận.
+
+## Hình 04 — 04_ong_dan_luu_nguc.jpg
+- Nội dung: Hệ thống dẫn lưu màng phổi kín nước tại giường bệnh — bình dẫn lưu có vạch chia thể tích, ống dẫn lưu nối từ ngực bệnh nhân xuống bình, dùng để thoát khí và máu ra khỏi khoang màng phổi và theo dõi lượng máu mất qua ống.
+- Nguồn: Wikimedia Commons, tập tin "Chest drain - bedside with fluids.jpg".
+- URL nguồn: https://commons.wikimedia.org/wiki/File:Chest_drain_-_bedside_with_fluids.jpg
+- Giấy phép: CC BY 2.5 (dùng được công khai, ghi rõ nguồn).
+- Đã soi mắt: đúng — bình dẫn lưu Atrium với thang đo thể tích, ống dẫn lưu trong suốt, đặt cạnh giường bệnh.
+
+## Hình 05 — 05_tui_mau.jpg
+- Nội dung: Túi máu đang được truyền cho bệnh nhân tại giường — túi máu treo trên giá truyền, dây truyền nối xuống bệnh nhân, minh họa truyền máu khối lượng lớn trong hồi sức kiểm soát tổn thương.
+- Nguồn: Wikimedia Commons, tập tin "Blood bag 2020.jpg".
+- URL nguồn: https://commons.wikimedia.org/wiki/File:Blood_bag_2020.jpg
+- Giấy phép: CC0 (dùng được công khai).
+- Đã soi mắt: đúng — túi máu đỏ treo trên giá truyền tại giường bệnh, dây truyền đỏ nối xuống dưới.
+
+## Hình 06 — 06_tho_nghich_thuong.png
+- Nội dung: Sơ đồ minh họa thở nghịch thường do gãy sườn di động — khi hít vào, mảng thành ngực bị gãy lõm vào trong thay vì nở ra; khi thở ra, mảng thành ngực phồng ra ngoài thay vì thu lại.
+- Nguồn: Wikimedia Commons, tập tin "Paradoxical-breathing.png".
+- URL nguồn: https://commons.wikimedia.org/wiki/File:Paradoxical-breathing.png
+- Giấy phép: CC0 (dùng được công khai).
+- Đã soi mắt: đúng — sơ đồ 2 panel trái/phải cho thấy thành ngực di động ngược chiều với nhịp thở, mũi tên chỉ hướng di chuyển của mảng sườn gãy và luồng khí.
