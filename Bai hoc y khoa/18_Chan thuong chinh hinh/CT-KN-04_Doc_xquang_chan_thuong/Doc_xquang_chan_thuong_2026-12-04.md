@@ -821,11 +821,16 @@ Hậu quả → ngừng phát triển xương → chân ngắn, vẹo trục khi
 
 &emsp;Báo cáo cơ sinh học trên tạp chí Neurosurgery đo lượng di lệch khối bên C1 cần thiết để làm đứt dây chằng ngang đốt đội, kiểm chứng lại rule of Spence cổ điển.
 
-&emsp;Bằng chứng cho thấy theo quy tắc cổ điển, nếu tổng di lệch khối bên vượt quá 6,9 mm thì khả năng cao dây chằng ngang đã đứt, và nếu dưới 5,7 mm thì khó có tổn thương dây chằng. [DATA VERIFIED]
+&emsp;Bằng chứng cho thấy trên xác, lực trung bình làm đứt dây chằng ngang là 242 N. [DATA VERIFIED]
 
-&emsp;Bằng chứng cho thấy trên xác, lực trung bình làm đứt dây chằng ngang là 242 N, và di lệch khối bên trung bình lúc dây chằng đứt chỉ là 3,2 mm. [DATA VERIFIED]
+&emsp;Bảng so sánh các mốc di lệch khối bên C1 cổ điển và bằng chứng mới. [DATA VERIFIED]
 
-&emsp;Bằng chứng cho thấy nếu di lệch khối bên vượt quá 3,8 mm thì khả năng cao dây chằng ngang đã đứt, thấp hơn nhiều so với mốc 6,9 mm cổ điển. [DATA VERIFIED]
+| Mốc di lệch khối bên C1 | Ý nghĩa |
+| --- | --- |
+| Trên 6,9 mm (cổ điển) | Khả năng cao dây chằng ngang đã đứt |
+| Dưới 5,7 mm (cổ điển) | Khó có tổn thương dây chằng |
+| Trên 3,8 mm (bằng chứng mới) | Khả năng cao dây chằng ngang đã đứt |
+| Trung bình 3,2 mm lúc đứt (trên xác) | Dây chằng có thể đứt ở mức di lệch thấp hơn nhiều so với mốc cổ điển |
 
 &emsp;Bằng chứng cho thấy di lệch khối bên không phải là chỉ số độc lập đáng tin cậy cho đứt dây chằng ngang, mà nên dùng như công cụ bổ trợ cho MRI. [DATA VERIFIED]
 
@@ -1083,9 +1088,7 @@ Hậu quả → ngừng phát triển xương → chân ngắn, vẹo trục khi
 
 &emsp;Trên phim miệng há, người đọc đo di lệch khối bên C1: khoảng cách từ khối bên C1 tới khối bên C2 ở mỗi bên, cộng 2 bên lại.
 
-&emsp;Theo rule of Spence cổ điển, nếu tổng di lệch vượt quá 6,9 mm thì khả năng cao dây chằng ngang đốt đội đã đứt, và nếu dưới 5,7 mm thì khó có tổn thương dây chằng.
-
-&emsp;Nhưng bằng chứng mới cho thấy dây chằng ngang có thể đứt ở mức di lệch chỉ 3,2 mm trung bình, và vượt quá 3,8 mm đã có khả năng cao đứt dây chằng. [DATA VERIFIED]
+&emsp;Tổng di lệch khối bên C1 và ý nghĩa của từng mốc xem Bảng §4.6. [DATA VERIFIED]
 
 &emsp;Vì vậy người đọc phải dạy rule of Spence 6,9 mm như quy tắc cổ điển, nhưng không dùng di lệch dưới 6,9 mm để loại trừ đứt dây chằng, mà phải chuyển MRI.
 

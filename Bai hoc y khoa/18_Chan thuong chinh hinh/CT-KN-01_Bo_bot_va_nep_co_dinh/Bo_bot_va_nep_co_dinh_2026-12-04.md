@@ -228,7 +228,7 @@
 
 &emsp;Tuy vậy, cưa cắt bột vẫn có thể gây bỏng da do ma sát sinh nhiệt, nên khi cắt bột phải làm mát lưỡi cưa và không đè lưỡi cưa lâu tại một chỗ.
 
-&emsp;Bằng chứng cho thấy lưỡi cưa nóng tới 70 độ C cần tới 114,2 giây mới nguội về 45 độ C nếu chỉ để trong không khí, nhưng chỉ cần 14,6 giây nếu vừa chạy cưa vừa bật máy hút, và chỉ cần 4,8–7,4 giây nếu làm mát bằng nước hoặc cồn 70% thấm gạc.
+&emsp;Bằng chứng cho thấy thời gian lưỡi cưa nguội phụ thuộc nhiều vào cách làm mát (xem bảng §4.4).
 
 &emsp;Thuốc giảm đau và vô cảm gồm thuốc giảm đau toàn thân và thuốc tê tại chỗ ổ gãy.
 
@@ -344,7 +344,7 @@ Bột vòng tròn kín → bột cứng không nở được → áp lực trong
 → nếu không rạch kịp → hoại tử cơ → hội chứng Volkmann → tàn tật vĩnh viễn
 ```
 
-&emsp;Bằng chứng từ mô hình thực nghiệm cho thấy rạch dọc bột làm giảm áp lực dưới bột tới 28%, và rạch cả lớp đệm bông của nẹp làm giảm áp lực tới 33%.
+&emsp;Bằng chứng từ mô hình thực nghiệm cho thấy rạch dọc bột và rạch cả lớp đệm bông của nẹp đều làm giảm áp lực dưới bột (xem bảng §4.3).
 
 &emsp;Bằng chứng khác cho thấy bột sợi thủy tinh kín tạo áp lực trong bột cao nhất khi chi sưng lên, và bột rạch dọc tạo áp lực thấp nhất, thấp hơn cả nẹp bột.
 
@@ -432,7 +432,7 @@ Tập khớp ngoài bột mỗi ngày → cơ vẫn co → protein cơ được 
 
 &emsp;**Tầng 4 — Quyết định:** vì nhiệt sinh ra do ma sát kéo dài tại một chỗ, quyết định đúng là không đè lưỡi cưa lâu tại một điểm, vừa cắt vừa nhấc lưỡi cưa lên, bật máy hút, và làm mát lưỡi cưa bằng nước hoặc cồn.
 
-&emsp;Số liệu đo được cho thấy lưỡi cưa ở 70 độ C mất tới 114,2 giây mới hạ về 45 độ C khi để yên trong không khí, nhưng chỉ mất 14,6 giây khi vừa chạy cưa vừa bật máy hút, và chỉ mất 4,8–7,4 giây khi làm mát bằng nước hoặc cồn 70% thấm gạc.
+&emsp;Số liệu đo được cho thấy thời gian lưỡi cưa nguội phụ thuộc nhiều vào cách làm mát (xem bảng §4.4).
 
 &emsp;**Tầng 5 — Phản chứng và hậu quả:** nếu cắt bột liên tục không làm mát, da bệnh nhân bị bỏng dọc theo đường cắt, vết bỏng nhiễm khuẩn, và bệnh nhân đau thêm nhiều ngày sau khi xương đã liền.
 
@@ -618,23 +618,37 @@ Vừa cắt vừa nhấc lưỡi cưa → bật máy hút → làm mát bằng n
 
 &emsp;Dạy thế nào: bột sợi thủy tinh kín là lựa chọn kém an toàn nhất cho chi đang sưng, và bột rạch dọc là lựa chọn an toàn nhất trong các loại bột kín.
 
-### 4.3 Thao tác bó bột và nẹp làm thay đổi áp lực dưới bột 2019 — rạch dọc giảm áp lực tới 28% [CỐT LÕI]
+### 4.3 Thao tác bó bột và nẹp làm thay đổi áp lực dưới bột 2019 — rạch dọc giảm áp lực [CỐT LÕI]
 
 &emsp;Báo cáo thực nghiệm của Adapa trên tạp chí Hand đo áp lực dưới lớp băng khi quấn bột sợi thủy tinh kín và nẹp thạch cao một mặt, trên mô hình ống mô phỏng cẳng tay, với túi nước muối mô phỏng sưng phù.
 
-&emsp;Bằng chứng cho thấy rạch dọc bột làm giảm áp lực tới 28%, và rạch cả lớp đệm bông của nẹp làm giảm áp lực tới 33%.
+&emsp;Bằng chứng cho thấy rạch dọc bột, rạch cả lớp đệm bông của nẹp và loại đệm lót đều làm thay đổi áp lực dưới bột, như tóm tắt trong bảng dưới đây.
+
+| Thao tác | Thay đổi áp lực dưới bột |
+|---|---|
+| Rạch dọc bột | Giảm tới 28% |
+| Rạch dọc bột và rạch cả lớp đệm bông của nẹp | Giảm tới 33% |
+| Đệm bông thật so với đệm tổng hợp dạng cuộn mềm | Cao hơn 28% |
 
 &emsp;Bằng chứng cũng cho thấy bột rạch dọc có khả năng thích ứng với sưng cao hơn bột kín tới 182%, và băng chun quấn quá chặt tạo áp lực cao gấp tới 2,76 lần so với băng quấn vừa, và gấp tới 6,44 lần so với băng quấn lỏng.
 
-&emsp;Bằng chứng cũng cho thấy đệm bông thật tạo áp lực cao hơn 28% so với đệm tổng hợp dạng cuộn mềm.
+&emsp;Bằng chứng cũng cho thấy đệm bông thật tạo áp lực cao hơn đệm tổng hợp dạng cuộn mềm.
 
 &emsp;Dạy thế nào: rạch dọc không phải là động tác tượng trưng, mà là động tác làm giảm áp lực thật, đo được bằng số; băng chun quấn chặt là lỗi kỹ thuật nguy hiểm nhất khi cố định nẹp; đệm tổng hợp tốt hơn đệm bông thật về mặt áp lực.
 
 ### 4.4 Bỏng do cưa cắt bột 2014 — làm mát lưỡi cưa bằng nước hoặc cồn [CỐT LÕI]
 
-&emsp;Báo cáo của Puddy trên tạp chí Journal of Pediatric Orthopaedics đánh giá các cách đơn giản làm giảm nguy cơ bỏng nhiệt khi cắt bột bằng cưa dao động, bằng cách đo thời gian lưỡi cưa nóng 70 độ C nguội về 45 độ C.
+&emsp;Báo cáo của Puddy trên tạp chí Journal of Pediatric Orthopaedics đánh giá các cách đơn giản làm giảm nguy cơ bỏng nhiệt khi cắt bột bằng cưa dao động, bằng cách đo thời gian lưỡi cưa nóng nguội về nhiệt độ an toàn.
 
-&emsp;Bằng chứng cho thấy để lưỡi cưa nguội trong không khí cần 114,2 giây, vừa chạy cưa vừa bật máy hút chỉ cần 14,6 giây, làm mát bằng cồn 70% với miếng gạc chỉ cần 9,0 giây, làm mát bằng gel siêu âm chỉ cần 10,2 giây, và làm mát bằng nước hoặc cồn 70% thấm gạc hoặc đệm bông chỉ cần 4,8–7,4 giây.
+&emsp;Bằng chứng cho thấy thời gian lưỡi cưa nguội phụ thuộc nhiều vào cách làm mát, như tóm tắt trong bảng dưới đây.
+
+| Cách làm mát lưỡi cưa | Thời gian nguội từ 70 độ C về 45 độ C |
+|---|---|
+| Để yên trong không khí | 114,2 giây |
+| Vừa chạy cưa vừa bật máy hút | 14,6 giây |
+| Cồn 70% với miếng gạc | 9,0 giây |
+| Gel siêu âm | 10,2 giây |
+| Nước hoặc cồn 70% thấm gạc hoặc đệm bông | 4,8–7,4 giây |
 
 &emsp;Dạy thế nào: khi cắt bột, luôn bật máy hút, nhấc lưỡi cưa lên thường xuyên, và làm mát lưỡi cưa bằng nước hoặc cồn thấm gạc; không bao giờ đè lưỡi cưa nóng lâu tại một chỗ trên da trẻ em.
 
@@ -652,7 +666,14 @@ Vừa cắt vừa nhấc lưỡi cưa → bật máy hút → làm mát bằng n
 
 &emsp;Tổng quan hệ thống và phân tích gộp trên tạp chí SICOT-J tổng hợp 45 báo cáo với 5340 trẻ gãy đầu dưới xương quay, so sánh bó bột đơn thuần với bó bột kèm găm đinh Kirschner.
 
-&emsp;Bằng chứng cho thấy ở gãy thân xương, di lệch lại sau bó bột xảy ra ở 20–35% số ca, so với 0–5% sau găm đinh, và tỉ lệ phải can thiệp lại cũng thấp hơn rõ rệt ở nhóm găm đinh.
+&emsp;Bằng chứng cho thấy ở gãy thân xương, di lệch lại sau bó bột xảy ra ở tỉ lệ cao hơn nhiều so với sau găm đinh, và tỉ lệ phải can thiệp lại cũng thấp hơn rõ rệt ở nhóm găm đinh.
+
+&emsp;Tỉ lệ di lệch lại theo cách cố định được tóm tắt trong bảng dưới đây.
+
+| Cách cố định | Tỉ lệ di lệch lại ở gãy thân xương |
+|---|---|
+| Bó bột đơn thuần | 20–35% |
+| Bó bột kèm găm đinh Kirschner | 0–5% |
 
 &emsp;Bằng chứng cũng cho thấy tỉ lệ liền xương gần 100% ở cả 2 nhóm, kết cục chức năng lâu dài tương đương nhau, và ở trẻ còn nhiều tiềm năng tăng trưởng, bó bột không nắn vẫn liền tốt nhờ khả năng tự sửa lệch khi lớn lên.
 
@@ -780,7 +801,7 @@ Vừa cắt vừa nhấc lưỡi cưa → bật máy hút → làm mát bằng n
 
 &emsp;Trong trường hợp sưng rất nhiều, hoặc chi to như đùi, có thể rạch 2 đường dọc đối diện nhau, tức là rạch đôi bột, để bột nở đều 2 phía.
 
-&emsp;Bằng chứng cho thấy rạch dọc bột làm giảm áp lực dưới bột tới 28%, và rạch cả lớp đệm bông làm giảm áp lực tới 33%, nên rạch dọc là động tác làm giảm áp lực thật, không phải động tác tượng trưng.
+&emsp;Bằng chứng cho thấy rạch dọc bột và rạch cả lớp đệm bông đều làm giảm áp lực dưới bột (xem bảng §4.3), nên rạch dọc là động tác làm giảm áp lực thật, không phải động tác tượng trưng.
 
 &emsp;Ví dụ: bệnh nhân gãy cẳng chân bó bột kín ngày thứ 1, đêm đó đau tăng, rạch dọc bột tại giường lúc 2 giờ sáng, cắt qua bột và đệm lót, tách mép bột ra, bệnh nhân đỡ đau ngay trong 30 phút, và sáng hôm sau mạch mu chân bắt lại rõ.
 
@@ -1320,7 +1341,7 @@ Bệnh nhân gãy xương tới viện
 
 &emsp;Dạy thế nào: dạy ngưỡng 30 mmHg cho sinh viên Y4 để dễ nhớ và dễ áp dụng, nhưng nhớ rằng quyết định rạch cân cuối cùng dựa vào lâm sàng kết hợp với áp lực chênh, không dựa vào một con số duy nhất.
 
-&emsp;Mục 7 là đệm bông thật so với đệm tổng hợp: bằng chứng cho thấy đệm bông thật tạo áp lực cao hơn 28% so với đệm tổng hợp, nhưng đệm bông thật rẻ hơn và sẵn có hơn tại tuyến cơ sở, nên lựa chọn đệm tùy vào điều kiện thực tế.
+&emsp;Mục 7 là đệm bông thật so với đệm tổng hợp: bằng chứng cho thấy đệm bông thật tạo áp lực cao hơn đệm tổng hợp (xem bảng §4.3), nhưng đệm bông thật rẻ hơn và sẵn có hơn tại tuyến cơ sở, nên lựa chọn đệm tùy vào điều kiện thực tế.
 
 &emsp;Dạy thế nào: khi có đệm tổng hợp thì ưu tiên dùng đệm tổng hợp, khi chỉ có đệm bông thật thì vẫn dùng được nhưng phải rạch đệm bông kỹ hơn khi rạch dọc bột.
 
@@ -1413,7 +1434,7 @@ Bệnh nhân gãy xương tới viện
 
 6. **Đau tăng sau bó bột thì kiểm tra bột trước, cho thuốc giảm đau sau.** Đau tăng dù đã dùng thuốc giảm đau là dấu hiệu cảnh báo sớm nhất của chèn ép khoang.
 
-7. **Rạch dọc bột ngay khi nghi chèn ép, không chờ đợi.** Rạch dọc bột làm giảm áp lực tới 28%, và rạch muộn vài giờ có thể làm cơ hoại tử không hồi phục.
+7. **Rạch dọc bột ngay khi nghi chèn ép, không chờ đợi.** Mức giảm áp lực của rạch dọc bột xem bảng §4.3, và rạch muộn vài giờ có thể làm cơ hoại tử không hồi phục.
 
 8. **Thay bột sau 7–10 ngày là mốc bắt buộc.** Sau 7–10 ngày sưng đã giảm, bột cũ lỏng, ổ gãy có thể lệch lại, và da dưới bột cần được kiểm tra.
 

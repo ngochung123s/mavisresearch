@@ -3,7 +3,7 @@
 
 ---
 
-## 0. TỔNG QUAN — VÌ SAO BÀI NÀY QUAN TRỌNG? [CỐT LÕI]
+## 0. TỔNG QUAN — VÌ SAO BÀI NÀY QUAN TRỌNG?
 
 &emsp;Đa chấn thương là tình trạng một người bị thương nặng ở nhiều vùng cơ thể cùng một lúc, trong đó ít nhất một thương tổn đe dọa tính mạng.
 
@@ -46,7 +46,7 @@
 >
 > **Không được chặn việc học vì thiếu prerequisite.** Nếu bài tiên quyết chưa tồn tại hoặc người học chưa nắm, tạo mục `### 0.1 Nền tảng tối thiểu cần dùng ngay` sau Overview và dạy đủ khái niệm nền để hiểu bài hiện tại; link bài tiên quyết chỉ là đường học sâu hơn.
 
-### 0.1 Nền tảng tối thiểu cần dùng ngay [CỐT LÕI]
+### 0.1 Nền tảng tối thiểu cần dùng ngay
 
 &emsp;Chấn thương là tổn thương cơ thể do một lực cơ học tác động từ bên ngoài, ví dụ tai nạn giao thông, ngã cao, bị vật nặng đè hoặc bị đâm chém.
 
@@ -102,9 +102,9 @@
 
 &emsp;FAST dương tính nghĩa là có dịch tự do, thường là máu, trong ổ bụng hoặc quanh tim, và đó là lý do để quyết định mổ cấp cứu hay theo dõi tiếp.
 
-## 1. ĐỊNH NGHĨA & GIẢI PHẪU ĐẦU VÀO [CỐT LÕI]
+## 1. ĐỊNH NGHĨA & GIẢI PHẪU ĐẦU VÀO
 
-### 1.0 Nền tảng sinh lý bình thường — cơ thể chịu được chấn thương tới mức nào [CỐT LÕI]
+### 1.0 Nền tảng sinh lý bình thường — cơ thể chịu được chấn thương tới mức nào
 
 &emsp;Cơ thể bình thường có khoảng 5 lít máu, tim bóp khoảng 70 lần mỗi phút, huyết áp tâm thu khoảng 120 mmHg, và não cần máu liên tục vì não không dự trữ được oxy quá vài phút.
 
@@ -219,7 +219,7 @@
 
 &emsp;Ví dụ: một cụ già 75 tuổi dùng thuốc chẹn beta bị vỡ lách có thể mạch chỉ 80 lần mỗi phút dù đã mất 30% lượng máu, nên nếu chỉ nhìn mạch thì sẽ bỏ sót sốc.
 
-### 1.3 Cơ chế chấn thương — tai nạn giao thông, ngã cao và chấn thương xuyên thấu [CỐT LÕI]
+### 1.3 Cơ chế chấn thương — tai nạn giao thông, ngã cao và chấn thương xuyên thấu
 
 &emsp;Cơ chế chấn thương là cách mà lực tác động vào cơ thể, và biết cơ chế giúp đoán trước được tổn thương nào có thể có, ngay cả khi chưa thấy triệu chứng.
 
@@ -253,7 +253,7 @@
 
 &emsp;Ví dụ: một bệnh nhân sau vụ nổ bình gas có thể chỉ có vài vết trầy xước ngoài da nhưng bên trong đã vỡ phổi do sóng nổ, và suy hô hấp sẽ xuất hiện dần trong vài giờ sau đó.
 
-### 1.4 Giờ vàng và 3 đỉnh tử vong sau chấn thương [CỐT LÕI]
+### 1.4 Giờ vàng và 3 đỉnh tử vong sau chấn thương
 
 &emsp;Giờ vàng là khoảng 60 phút đầu tiên sau khi bị chấn thương, trong đó xử trí đúng có thể cứu sống bệnh nhân mà nếu chậm trễ thì bệnh nhân sẽ chết hoặc để lại di chứng nặng nề.
 
@@ -286,14 +286,17 @@
 &emsp;Một bệnh nhân tai nạn giao thông có gãy xương đùi, vỡ lách và GCS 13.
 
 &emsp;Theo định nghĩa Berlin, bệnh nhân này có đủ tiêu chuẩn đa chấn thương không, và vì sao?
+&emsp;**Đáp:** Chưa đủ tiêu chuẩn Berlin đầy đủ — dù có chấn thương ở 2 vùng (chi và bụng), Berlin còn đòi ít nhất 1 trong 5 yếu tố sinh lý, mà GCS 13 không đạt ngưỡng GCS từ 8 trở xuống và không có yếu tố sinh lý nào khác được nêu; xem §1.1. Dù vậy vẫn xử trí như đa chấn thương nặng theo sinh hiệu.
 
 &emsp;Một bệnh nhân khác mất máu độ 3 theo ATLS sẽ có mạch, huyết áp và nước tiểu như thế nào?
+&emsp;**Đáp:** Mất máu độ 3 là mất 31 tới 40% lượng máu: mạch trên 120 lần mỗi phút, huyết áp tâm thu bắt đầu tụt, bệnh nhân lơ mơ, nước tiểu rất ít, da lạnh tái; xem §1.2.
 
 &emsp;Vì sao huyết áp bình thường không loại trừ được sốc mất máu?
+&emsp;**Đáp:** Vì cơ thể bù bằng tim đập nhanh và mạch máu co lại nên huyết áp giữ được tới khi mất khoảng 30% lượng máu, huyết áp chỉ tụt ở độ 3 trở lên — chờ huyết áp tụt mới chẩn đoán sốc là đã muộn; xem §1.0 và §1.2.
 
-## 2. SINH LÝ & CƠ CHẾ BỆNH SINH [CỐT LÕI]
+## 2. SINH LÝ & CƠ CHẾ BỆNH SINH
 
-### 2.0 Ai hay bị đa chấn thương và vì sao? [CỐT LÕI]
+### 2.0 Ai hay bị đa chấn thương và vì sao?
 
 &emsp;Đa chấn thương hay gặp nhất ở nam giới trẻ tuổi, từ 20 tới 40 tuổi, vì nhóm này tham gia giao thông nhiều nhất, làm việc ở môi trường nguy hiểm nhiều nhất và có hành vi rủi ro cao nhất.
 
@@ -365,7 +368,7 @@
 
 &emsp;Vì vậy mục tiêu của hồi sức không phải là đưa huyết áp về bình thường bằng mọi giá, mà là đưa đủ máu và oxy tới tế bào càng sớm càng tốt, trước khi tế bào chết hàng loạt.
 
-```
+```text
 SƠ ĐỒ 1 — Chuỗi chảy máu gây sốc mất máu (5 tầng)
 
 Mạch máu bị rách ở nhiều nơi cùng lúc
@@ -384,7 +387,7 @@ Tế bào chuyển hóa yếm khí → acid lactic tăng → toan máu
   → tim yếu thêm + đông máu kém thêm → suy đa tạng
 ```
 
-```
+```text
 SƠ ĐỒ 2 — Vì sao nhiều nguồn chảy máu cùng lúc nguy hiểm hơn từng nguồn riêng lẻ
 
 1 nguồn chảy máu (ví dụ chỉ vỡ lách)
@@ -462,7 +465,7 @@ Bài học: đếm số nguồn chảy máu, không chỉ đếm lượng máu �
 
 &emsp;Vì vậy hồi sức hiện đại phải theo dõi canxi ion hóa và bù canxi trong quá trình truyền máu khối lượng lớn, chứ không chỉ truyền máu và chờ đông máu tự hồi phục.
 
-```
+```text
 SƠ ĐỒ 3 — Bộ ba gây chết (lethal triad) và bộ bốn gây chết (lethal diamond)
 
               Chảy máu nhiều
@@ -491,7 +494,7 @@ PHÁ VỠ VÒNG XOẮN — phải làm cùng lúc, không làm từng cái một
   + bù canxi (theo dõi canxi ion hóa)
 ```
 
-```
+```text
 SƠ ĐỒ 4 — Vì sao truyền nhiều dịch tinh thể làm bộ ba nặng thêm
 
 Truyền nhiều dịch tinh thể lạnh
@@ -571,7 +574,7 @@ Bài học: dịch tinh thể là cầu nối tạm thời, không phải là đ
 
 &emsp;Vì vậy suy hô hấp và sốc mất máu cộng hưởng với nhau: thiếu oxy làm tim yếu, tim yếu làm tưới máu kém, tưới máu kém làm phổi trao đổi oxy kém hơn, và vòng xoắn này chỉ dừng lại khi đường thở được mở, phổi được nở lại và máu được truyền đủ.
 
-```
+```text
 SƠ ĐỒ 5 — Tràn khí màng phổi chèn ép giết người như thế nào
 
 Phổi hoặc thành ngực bị rách → van một chiều
@@ -588,7 +591,7 @@ Huyết áp tụt nhanh → ngừng tim trong vài phút
 XỬ TRÍ: chọc kim giải áp ngay tại giường, không chờ phim chụp.
 ```
 
-```
+```text
 SƠ ĐỒ 6 — Gãy sườn di động và thở nghịch thường
 
 Hít vào: lồng ngực nở ra, mảng sườn gãy lõm vào trong
@@ -656,7 +659,7 @@ Cộng thêm dập phổi bên dưới → suy hô hấp nặng thêm sau 24–7
 
 &emsp;Ví dụ: một bệnh nhân GCS 10 sau tai nạn giao thông, nếu được đặt nội khí quản sớm, thở oxy đủ, truyền máu giữ huyết áp 120 mmHg và chụp CT sọ não trong 1 giờ đầu thì cơ hội hồi phục tốt hơn rất nhiều so với cùng bệnh nhân đó mà để SpO2 88% và huyết áp 85 mmHg trong 2 giờ vì còn loay hoay xử trí gãy xương.
 
-```
+```text
 SƠ ĐỒ 7 — Tổn thương não thứ phát trong đa chấn thương
 
 Tổn thương nguyên phát (lúc va chạm, không sửa được)
@@ -673,7 +676,7 @@ Não phù thêm → tụt não → ngừng thở → tử vong
 NGĂN BẰNG: oxy đủ + huyết áp đủ + đầu cao 30 độ + chuyển nhanh.
 ```
 
-### 2.5 Chuỗi cơ chế 5 — Từ viêm toàn thân tới suy đa tạng [CỐT LÕI]
+### 2.5 Chuỗi cơ chế 5 — Từ viêm toàn thân tới suy đa tạng
 
 &emsp;Sau khi đã sống sót qua giờ đầu tiên nhờ cầm máu và hồi sức, bệnh nhân đa chấn thương bước vào một nguy cơ khác: phản ứng viêm toàn thân và suy đa tạng trong những ngày sau đó.
 
@@ -721,7 +724,7 @@ NGĂN BẰNG: oxy đủ + huyết áp đủ + đầu cao 30 độ + chuyển nha
 
 &emsp;Vì vậy chăm sóc bệnh nhân đa chấn thương phải bao gồm dự phòng huyết khối, vệ sinh đường thở, chăm sóc ống thông, vận động sớm khi có thể, và phục hồi chức năng ngay từ khi còn nằm viện.
 
-```
+```text
 SƠ ĐỒ 8 — Từ viêm toàn thân tới suy đa tạng
 
 Mô dập nát rộng → chất gây viêm giải phóng vào máu
@@ -738,7 +741,7 @@ NGĂN BẰNG: hồi sức sớm và đủ + mổ kiểm soát tổn thương
   + tránh truyền dịch quá nhiều + nuôi ăn sớm + vận động sớm.
 ```
 
-### 2.6 Diễn biến tự nhiên và tiên lượng [CỐT LÕI]
+### 2.6 Diễn biến tự nhiên và tiên lượng
 
 &emsp;Diễn biến tự nhiên của đa chấn thương nặng, nếu không được xử trí, là tử vong trong giờ đầu do chảy máu hoặc tắc đường thở, hoặc tử vong trong ngày đầu do sốc không hồi phục và rối loạn đông máu, hoặc tử vong trong tuần đầu do suy đa tạng và nhiễm trùng.
 
@@ -761,16 +764,20 @@ NGĂN BẰNG: hồi sức sớm và đủ + mổ kiểm soát tổn thương
 ### 🛑 DỪNG 1 PHÚT — TỰ KIỂM TRA SAU PHẦN CƠ CHẾ (Checkpoint 2)
 
 &emsp;Vì sao một bệnh nhân gãy khung chậu có thể tử vong vì chảy máu dù ngoài da không có vết thương nào chảy máu?
+&emsp;**Đáp:** Vì máu chảy vào sau phúc mạc và khoang chậu từ đám rối tĩnh mạch bị rách khi khung chậu gãy, không chảy ra ngoài da nên không nhìn thấy; gãy xương đùi cũng có thể mất 1 tới 2 lít máu vào trong đùi; xem §2.1 và §3.1 bước C.
 
 &emsp;Bộ ba gây chết gồm 3 yếu tố nào, và vì sao truyền nhiều dịch tinh thể lạnh làm cả 3 yếu tố nặng thêm?
+&emsp;**Đáp:** Bộ ba gồm hạ thân nhiệt, toan chuyển hóa và rối loạn đông máu; dịch tinh thể lạnh làm thân nhiệt giảm, làm loãng yếu tố đông máu, dịch nhiều clorid gây toan máu, và huyết áp tăng giả tạo làm bong cục máu đông; xem §2.2, Sơ đồ 4.
 
 &emsp;Vì sao tràn khí màng phổi chèn ép gây tụt huyết áp dù không mất máu?
+&emsp;**Đáp:** Vì không khí tích tụ trong khoang màng phổi chèn ép tĩnh mạch chủ, máu không về được tim nên tim không có máu để bóp, huyết áp tụt nhanh dù không mất máu; xem §2.3 tầng 3.
 
 &emsp;Một bệnh nhân vừa chảy máu vừa chấn thương sọ não nặng: giữ huyết áp tâm thu 85 mmHg có đủ không, và vì sao?
+&emsp;**Đáp:** Không đủ — khi có chấn thương sọ não thì hạ huyết áp cho phép chống chỉ định, phải giữ huyết áp tâm thu ít nhất 110 mmHg, và huyết áp động mạch trung bình từ 80 mmHg trở lên khi GCS từ 8 trở xuống; xem §11b mục 4 và §12 điểm 6.
 
-## 3. CHẨN ĐOÁN [CỐT LÕI]
+## 3. CHẨN ĐOÁN
 
-### 3.0 Hỏi bệnh — cơ chế chấn thương, AMPLE và thuốc đang dùng [CỐT LÕI]
+### 3.0 Hỏi bệnh — cơ chế chấn thương, AMPLE và thuốc đang dùng
 
 &emsp;Hỏi bệnh trong đa chấn thương phải nhanh, tập trung và làm song song với khám và xử trí, không ngồi hỏi dài trong khi bệnh nhân đang chảy máu.
 
@@ -976,7 +983,7 @@ NGĂN BẰNG: hồi sức sớm và đủ + mổ kiểm soát tổn thương
 
 &emsp;Ví dụ: một bệnh nhân vào viện hemoglobin 13 g/dL tưởng chừng bình thường, nhưng mạch 130 lần mỗi phút, lactate 6 mmol/L và kiềm dư âm 8, thì chắc chắn đang sốc mất máu nặng, dù hemoglobin chưa giảm.
 
-### 3.3 Chẩn đoán phân biệt — các bệnh dễ nhầm với đa chấn thương [CỐT LÕI]
+### 3.3 Chẩn đoán phân biệt — các bệnh dễ nhầm với đa chấn thương
 
 &emsp;Không phải mọi bệnh nhân tụt huyết áp sau chấn thương đều là sốc mất máu, và không phải mọi bệnh nhân lơ mơ sau chấn thương đều là chấn thương sọ não.
 
@@ -1030,14 +1037,17 @@ NGĂN BẰNG: hồi sức sớm và đủ + mổ kiểm soát tổn thương
 &emsp;Một bệnh nhân tai nạn giao thông vào viện khó thở, SpO2 85%, nghe phổi bên phải mất rì rào, huyết áp 80/50 mmHg.
 
 &emsp;Chẩn đoán nghĩ tới đầu tiên là gì, và xử trí ngay tại giường là gì, có cần chờ X-quang không?
+&emsp;**Đáp:** Nghĩ tới tràn khí màng phổi chèn ép bên phải — chọc kim giải áp ngay tại giường, không chờ X-quang; xem §2.3 tầng 3 và §12 điểm 8.
 
 &emsp;Một bệnh nhân khác tụt huyết áp, FAST dương tính, đã truyền 4 đơn vị máu mà huyết áp vẫn 75/45 mmHg.
 
 &emsp;Bệnh nhân này nên đưa đi chụp CT toàn thân hay đưa thẳng lên phòng mổ, và vì sao?
+&emsp;**Đáp:** Đưa thẳng lên phòng mổ, không chụp CT toàn thân — bệnh nhân không ổn định, tụt huyết áp dù đã truyền máu, FAST dương tính thì mổ cầm máu ngay; xem §12 điểm 9.
 
 &emsp;Vì sao FAST âm tính không loại trừ được chảy máu trong ổ bụng?
+&emsp;**Đáp:** Vì FAST chỉ phát hiện được khi đã có khoảng 200 mL dịch tự do trở lên, và không thấy được máu sau phúc mạc hay tổn thương tạng chưa chảy máu nhiều; xem §11b mục 7.
 
-## 4. EVIDENCE & GUIDELINES [CỐT LÕI]
+## 4. EVIDENCE & GUIDELINES
 
 &emsp;Phần này tóm tắt các nguồn bằng chứng chính mà bài giảng dựa vào, mỗi mục ghi rõ tác giả, năm, tạp chí và kết quả chính đã đối chiếu với abstract gốc.
 
@@ -1045,221 +1055,129 @@ NGĂN BẰNG: hồi sức sớm và đủ + mổ kiểm soát tổn thương
 
 &emsp;Chi tiết định lượng đầy đủ đã được dạy trong thân bài kèm nhãn verification, và tóm tắt định tính của từng nguồn nằm ở §14.
 
-### 4.0 ATLS 10th edition — khung đánh giá ABCDE và phân loại mất máu [CỐT LÕI]
+### 4.0 ATLS 10th edition — khung đánh giá ABCDE và phân loại mất máu
 
-&emsp;ATLS, viết tắt của Advanced Trauma Life Support, là chương trình đào tạo cấp cứu chấn thương của Hội Phẫu thuật Hoa Kỳ, và ấn bản thứ 10 là phiên bản hiện hành được dùng rộng rãi nhất trên thế giới.
+&emsp;ATLS là chương trình đào tạo cấp cứu chấn thương của Hội Phẫu thuật Hoa Kỳ, ấn bản thứ 10 là phiên bản hiện hành; khung ABCDE, bảng phân loại mất máu 4 độ và nguyên tắc xử trí theo thứ tự giết người trong bài này đều lấy từ ATLS.
 
-&emsp;ATLS không phải là một bài báo có PMID, mà là một sách giáo trình và chương trình đào tạo, nên bài này trích dẫn theo tên chương trình và ấn bản, không gắn PMID.
+&emsp;ATLS dạy đánh giá ban đầu theo đúng thứ tự A rồi B rồi C, mỗi bước vừa khám vừa xử trí xong mới sang bước tiếp theo, và quyết định chuyển tuyến sớm về trung tâm chấn thương đủ chuyên khoa, không chờ bệnh nhân xấu đi mới chuyển.
 
-&emsp;Khung ABCDE, bảng phân loại mất máu 4 độ, và nguyên tắc xử trí theo thứ tự giết người trong bài này đều lấy từ ATLS.
-
-&emsp;ATLS dạy rằng đánh giá ban đầu phải làm theo đúng thứ tự A rồi tới B rồi tới C, mỗi bước vừa khám vừa xử trí xong mới sang bước tiếp theo, và không bao giờ làm bước sau khi bước trước chưa xong.
-
-&emsp;ATLS cũng dạy nguyên tắc chuyển tuyến: bệnh nhân đa chấn thương nặng cần được điều trị tại trung tâm chấn thương có đủ chuyên khoa, và việc chuyển tuyến phải được quyết định sớm, không chờ tới khi bệnh nhân xấu đi mới chuyển.
+&emsp;Dạy thế nào: mọi bệnh nhân đa chấn thương đều đi qua ABCDE theo đúng thứ tự, và chuyển tuyến là một quyết định điều trị phải đưa ra sớm, không phải là việc làm sau khi đã hết cách.
 
 ### 4.1 Thử nghiệm CRASH-2 2010 — acid tranexamic giảm tử vong ở bệnh nhân chấn thương chảy máu [CỐT LÕI]
 
-&emsp;Thử nghiệm CRASH-2 là thử nghiệm ngẫu nhiên, mù đôi, có đối chứng giả dược, thực hiện tại 274 bệnh viện ở 40 quốc gia, gồm 20.211 bệnh nhân người lớn bị chấn thương có chảy máu đáng kể hoặc có nguy cơ chảy máu đáng kể.
+&emsp;Thử nghiệm ngẫu nhiên, mù đôi, có đối chứng giả dược, gồm 20.211 bệnh nhân người lớn chấn thương có chảy máu đáng kể hoặc có nguy cơ chảy máu đáng kể, dùng acid tranexamic liều nạp 1 g trong 10 phút rồi truyền 1 g trong 8 giờ.
 
-&emsp;Bệnh nhân được phân ngẫu nhiên vào nhóm dùng acid tranexamic với liều nạp 1 g truyền trong 10 phút rồi truyền tiếp 1 g trong 8 giờ, hoặc nhóm dùng giả dược.
+&emsp;Tử vong do mọi nguyên nhân giảm, 14,5% so với 16,0% ở nhóm giả dược, tỉ số nguy cơ tương đối 0,91; tử vong do chảy máu giảm, 4,9% so với 5,7%, tỉ số nguy cơ tương đối 0,85; không tăng biến cố tắc mạch [DATA VERIFIED].
 
-&emsp;Kết quả cho thấy tử vong do mọi nguyên nhân giảm ở nhóm dùng acid tranexamic, 14,5% so với 16,0% ở nhóm giả dược, với tỉ số nguy cơ tương đối 0,91 [DATA VERIFIED].
-
-&emsp;Tử vong do chảy máu cũng giảm, 4,9% so với 5,7%, với tỉ số nguy cơ tương đối 0,85 [DATA VERIFIED].
-
-&emsp;Không có tăng nguy cơ biến cố tắc mạch do dùng acid tranexamic trong thử nghiệm này.
-
-&emsp;Ý nghĩa thực hành là acid tranexamic là thuốc rẻ, an toàn và hiệu quả, nên được dùng sớm cho mọi bệnh nhân chấn thương có chảy máu đáng kể hoặc có nguy cơ chảy máu đáng kể.
+&emsp;Dạy thế nào: acid tranexamic rẻ, an toàn và hiệu quả, nên dùng sớm cho mọi bệnh nhân chấn thương có chảy máu đáng kể hoặc có nguy cơ chảy máu đáng kể.
 
 ### 4.2 Phân tích thời điểm dùng acid tranexamic 2011 — càng sớm càng tốt, sau 3 giờ có thể có hại [CỐT LÕI]
 
-&emsp;Phân tích này dùng lại dữ liệu của thử nghiệm CRASH-2 để xem hiệu quả của acid tranexamic thay đổi như thế nào theo thời gian từ lúc bị chấn thương tới lúc dùng thuốc.
+&emsp;Phân tích lại dữ liệu CRASH-2 theo thời gian từ lúc bị chấn thương tới lúc dùng thuốc: trong 1 giờ đầu giảm tử vong do chảy máu rõ rệt nhất, tỉ số nguy cơ tương đối 0,68; trong 1 tới 3 giờ vẫn có lợi, tỉ số nguy cơ tương đối 0,79 [DATA VERIFIED].
 
-&emsp;Kết quả cho thấy dùng thuốc trong 1 giờ đầu sau chấn thương giảm rõ rệt nhất nguy cơ tử vong do chảy máu, với tỉ số nguy cơ tương đối 0,68 [DATA VERIFIED].
+&emsp;Dùng thuốc sau 3 giờ thì không có lợi mà còn có vẻ làm tăng nguy cơ tử vong do chảy máu, tỉ số nguy cơ tương đối 1,44 [DATA VERIFIED].
 
-&emsp;Dùng thuốc trong khoảng 1 tới 3 giờ sau chấn thương vẫn có lợi, với tỉ số nguy cơ tương đối 0,79 [DATA VERIFIED].
-
-&emsp;Dùng thuốc sau 3 giờ sau chấn thương thì không những không có lợi mà còn có vẻ làm tăng nguy cơ tử vong do chảy máu, với tỉ số nguy cơ tương đối 1,44 [DATA VERIFIED].
-
-&emsp;Ý nghĩa thực hành là acid tranexamic phải được dùng càng sớm càng tốt, tốt nhất là ngay tại hiện trường hay trên xe cấp cứu, và tuyệt đối không dùng khi đã quá 3 giờ sau chấn thương.
-
-&emsp;Đây là cơ sở cho quy tắc 3 giờ mà bài này dạy ở §5.2: ghi rõ thời gian bị chấn thương ngay khi bệnh nhân tới viện, và tính xem còn trong cửa sổ 3 giờ hay không trước khi quyết định dùng thuốc.
+&emsp;Dạy thế nào: ghi rõ thời gian bị chấn thương ngay khi bệnh nhân tới viện, dùng acid tranexamic càng sớm càng tốt, tốt nhất ngay tại hiện trường hay trên xe cấp cứu, và tuyệt đối không dùng khi đã quá 3 giờ sau chấn thương.
 
 ### 4.3 Thử nghiệm CRASH-3 2019 — acid tranexamic ở bệnh nhân chấn thương sọ não [CỐT LÕI]
 
-&emsp;Thử nghiệm CRASH-3 là thử nghiệm ngẫu nhiên, mù đôi, có đối chứng giả dược, thực hiện tại 175 bệnh viện ở 29 quốc gia, gồm 12.737 bệnh nhân người lớn bị chấn thương sọ não.
+&emsp;Thử nghiệm ngẫu nhiên, mù đôi, có đối chứng giả dược, gồm 12.737 bệnh nhân người lớn chấn thương sọ não trong 3 giờ đầu, có GCS từ 12 trở xuống hoặc chảy máu trong sọ trên CT, không có chảy máu ngoài sọ lớn.
 
-&emsp;Bệnh nhân đủ tiêu chuẩn là người bị chấn thương sọ não trong 3 giờ đầu, có điểm GCS từ 12 trở xuống hoặc có chảy máu trong sọ trên CT, và không có chảy máu ngoài sọ lớn.
+&emsp;Ở nhóm điều trị trong 3 giờ đầu, tử vong do chấn thương đầu là 18,5% so với 19,8%, tỉ số nguy cơ tương đối 0,94; hiệu quả rõ nhất ở nhóm nhẹ tới trung bình, tỉ số nguy cơ tương đối 0,78, trong khi nhóm nặng gần như không có hiệu quả, tỉ số nguy cơ tương đối 0,99; không tăng biến cố tắc mạch hay co giật [DATA VERIFIED].
 
-&emsp;Bệnh nhân được phân ngẫu nhiên vào nhóm dùng acid tranexamic với liều nạp 1 g trong 10 phút rồi truyền tiếp 1 g trong 8 giờ, hoặc nhóm dùng giả dược.
+&emsp;Dạy thế nào: acid tranexamic an toàn và có lợi ở bệnh nhân chấn thương sọ não khi dùng trong 3 giờ đầu, đặc biệt nhóm nhẹ tới trung bình, và càng dùng sớm càng tốt.
 
-&emsp;Kết quả ở nhóm được điều trị trong 3 giờ đầu cho thấy tử vong do chấn thương đầu là 18,5% ở nhóm dùng thuốc so với 19,8% ở nhóm giả dược, với tỉ số nguy cơ tương đối 0,94 [DATA VERIFIED].
+### 4.4 Thử nghiệm PROPPR 2015 — truyền máu tỉ lệ 1:1:1 so với 1:1:2
 
-&emsp;Khi loại trừ những bệnh nhân nặng nhất, tức GCS bằng 3 hoặc đồng tử 2 bên không phản xạ, thì tử vong do chấn thương đầu là 12,5% so với 14,0%, với tỉ số nguy cơ tương đối 0,89 [DATA VERIFIED].
+&emsp;Thử nghiệm ngẫu nhiên tại 12 trung tâm chấn thương mức 1 ở Bắc Mỹ, gồm 680 bệnh nhân chấn thương nặng chảy máu lớn được dự báo cần truyền máu khối lượng lớn, phân ngẫu nhiên vào tỉ lệ huyết tương : tiểu cầu : hồng cầu 1:1:1 hoặc 1:1:2.
 
-&emsp;Hiệu quả rõ nhất ở nhóm chấn thương đầu nhẹ tới trung bình, với tỉ số nguy cơ tương đối 0,78, trong khi nhóm chấn thương đầu nặng thì gần như không có hiệu quả, với tỉ số nguy cơ tương đối 0,99 [DATA VERIFIED].
+&emsp;Tử vong sau 24 giờ là 12,7% so với 17,0% và sau 30 ngày là 22,4% so với 26,1%, cả hai đều không có ý nghĩa thống kê; nhưng tử vong do mất máu ồ ạt trong 24 giờ đầu giảm rõ rệt, 9,2% so với 14,6%, và tỉ lệ cầm máu được cao hơn, 86% so với 78% [DATA VERIFIED].
 
-&emsp;Không có tăng nguy cơ biến cố tắc mạch hay co giật ở nhóm dùng thuốc.
+&emsp;Dạy thế nào: truyền máu tỉ lệ cân bằng 1:1:1 vẫn là chuẩn trong hồi sức kiểm soát tổn thương, vì cầm máu nhanh hơn và giảm tử vong do mất máu ồ ạt là lợi ích đủ lớn dù tử vong chung không giảm có ý nghĩa thống kê.
 
-&emsp;Ý nghĩa thực hành là acid tranexamic an toàn và có lợi ở bệnh nhân chấn thương sọ não khi dùng trong 3 giờ đầu, đặc biệt là nhóm nhẹ tới trung bình, và càng dùng sớm thì càng tốt.
+### 4.5 Hướng dẫn EAST 2017 — hồi sức kiểm soát tổn thương
 
-### 4.4 Thử nghiệm PROPPR 2015 — truyền máu tỉ lệ 1:1:1 so với 1:1:2 [CỐT LÕI]
+&emsp;Hướng dẫn thực hành của Hiệp hội Phẫu thuật Chấn thương miền Đông Hoa Kỳ về hồi sức kiểm soát tổn thương, xây dựng bằng tổng hợp bằng chứng có hệ thống theo phương pháp GRADE.
 
-&emsp;Thử nghiệm PROPPR là thử nghiệm ngẫu nhiên, thực hiện tại 12 trung tâm chấn thương mức 1 ở Bắc Mỹ, gồm 680 bệnh nhân chấn thương nặng có chảy máu lớn và được dự báo cần truyền máu khối lượng lớn.
+&emsp;Dùng giao thức truyền máu khối lượng lớn và hồi sức kiểm soát tổn thương làm giảm tử vong, tỉ số odds 0,61; truyền máu với tỉ lệ huyết tương và tiểu cầu cao so với hồng cầu cũng làm giảm tử vong, tỉ số odds 0,60 cho tỉ lệ huyết tương cao và 0,44 cho tỉ lệ tiểu cầu cao; yếu tố VIIa tái tổ hợp không khác biệt nên không được khuyến cáo [DATA VERIFIED].
 
-&emsp;Bệnh nhân được phân ngẫu nhiên vào nhóm truyền huyết tương, tiểu cầu và hồng cầu theo tỉ lệ 1:1:1, tức là lượng huyết tương và tiểu cầu bằng lượng hồng cầu, hoặc nhóm truyền theo tỉ lệ 1:1:2, tức là lượng huyết tương và tiểu cầu bằng một nửa lượng hồng cầu.
+&emsp;Dạy thế nào: mọi bệnh viện tiếp nhận bệnh nhân chấn thương nặng nên có sẵn giao thức truyền máu khối lượng lớn với tỉ lệ truyền máu cân bằng và kích hoạt sớm ngay khi nghi ngờ chảy máu lớn.
 
-&emsp;Kết quả cho thấy tử vong sau 24 giờ là 12,7% ở nhóm 1:1:1 so với 17,0% ở nhóm 1:1:2, khác biệt không có ý nghĩa thống kê [DATA VERIFIED].
+### 4.6 Hướng dẫn châu Âu 2023 — quản lý chảy máu lớn và rối loạn đông máu sau chấn thương, ấn bản thứ 6
 
-&emsp;Tử vong sau 30 ngày là 22,4% so với 26,1%, khác biệt cũng không có ý nghĩa thống kê [DATA VERIFIED].
+&emsp;Hướng dẫn đa chuyên khoa của 6 hội chuyên ngành châu Âu, ấn bản thứ 6 năm 2023, gồm 39 khuyến cáo thực hành lâm sàng đi theo trình tự thời gian quản lý bệnh nhân chảy máu do chấn thương; khoảng 1 phần 3 bệnh nhân chấn thương nặng đã có rối loạn đông máu ngay khi tới viện [GUIDELINE VERIFIED].
 
-&emsp;Tuy nhiên tử vong do mất máu ồ ạt trong 24 giờ đầu giảm rõ rệt ở nhóm 1:1:1, 9,2% so với 14,6% [DATA VERIFIED].
+&emsp;Ba khuyến cáo đã xác minh từ toàn văn qua Europe PMC: acid tranexamic càng sớm càng tốt trong 3 giờ đầu, liều nạp 1 g trong 10 phút rồi truyền 1 g trong 8 giờ; canxi ion hóa duy trì 1,1 tới 1,3 mmol/L, bù bằng canxi clorid, đặc biệt khi truyền máu khối lượng lớn [FULL TEXT VERIFIED].
 
-&emsp;Tỉ lệ cầm máu được cũng cao hơn ở nhóm 1:1:1, 86% so với 78% [DATA VERIFIED].
+&emsp;Ở bệnh nhân chấn thương sọ não nặng với GCS từ 8 trở xuống, duy trì huyết áp động mạch trung bình từ 80 mmHg trở lên, và hạ huyết áp cho phép chống chỉ định ở bệnh nhân chấn thương sọ não và tổn thương tủy sống [FULL TEXT VERIFIED].
 
-&emsp;Không có khác biệt về 23 biến chứng đã định trước, gồm suy hô hấp cấp, suy đa tạng, huyết khối tĩnh mạch, nhiễm trùng và biến chứng do truyền máu.
+&emsp;Dạy thế nào: đây là nguồn chuẩn vàng cho hồi sức chấn thương chảy máu, và các khuyến cáo của nó khớp với EAST và ATLS — dùng acid tranexamic sớm, theo dõi và bù canxi, và nuôi não thay vì hạ huyết áp khi có chấn thương sọ não.
 
-&emsp;Ý nghĩa thực hành là truyền máu tỉ lệ cân bằng 1:1:1 không giảm tử vong chung một cách có ý nghĩa thống kê, nhưng giúp cầm máu nhanh hơn và giảm tử vong do mất máu ồ ạt, nên vẫn là tỉ lệ được khuyến cáo trong hồi sức kiểm soát tổn thương.
+### 4.7 Định nghĩa Berlin 2014 — định nghĩa đa chấn thương dựa trên sổ bộ và đồng thuận chuyên gia
 
-### 4.5 Hướng dẫn EAST 2017 — hồi sức kiểm soát tổn thương [CỐT LÕI]
+&emsp;Định nghĩa Berlin được xây dựng bởi hội đồng chuyên gia quốc tế qua nhiều vòng đồng thuận kết hợp phân tích sổ bộ chấn thương: đa chấn thương là tổn thương nặng với AIS từ 3 trở lên ở ít nhất 2 vùng giải phẫu khác nhau, kèm theo ít nhất một trong 5 biến số sinh lý — huyết áp tâm thu từ 90 mmHg trở xuống, GCS từ 8 trở xuống, kiềm dư từ âm 6 trở xuống, INR từ 1,4 trở lên hoặc PTT từ 40 giây trở lên, và tuổi từ 70 trở lên [DATA VERIFIED].
 
-&emsp;Hướng dẫn của Hiệp hội Phẫu thuật Chấn thương miền Đông Hoa Kỳ, viết tắt là EAST, về hồi sức kiểm soát tổn thương là hướng dẫn thực hành dựa trên tổng hợp bằng chứng có hệ thống theo phương pháp GRADE.
+&emsp;Dạy thế nào: định nghĩa Berlin giúp phân biệt đa chấn thương thật sự với bệnh nhân có nhiều vết thương nhẹ, và 5 ngưỡng sinh lý này chính là các ngưỡng phải nhớ để phân loại và tiên lượng tại giường.
 
-&emsp;Hướng dẫn này tổng hợp 37 báo cáo, trong đó 31 báo cáo đủ tiêu chuẩn đưa vào phân tích gộp, để trả lời 4 câu hỏi về truyền máu khối lượng lớn, tỉ lệ truyền máu tối ưu, vai trò của yếu tố VIIa tái tổ hợp và vai trò của acid tranexamic.
+### 4.8 Thử nghiệm Bickell 1994 — trì hoãn truyền dịch cho tới khi mổ ở bệnh nhân chấn thương xuyên thấu
 
-&emsp;Kết quả cho thấy dùng giao thức truyền máu khối lượng lớn và hồi sức kiểm soát tổn thương làm giảm tử vong, với tỉ số odds 0,61 so với không dùng giao thức [DATA VERIFIED].
+&emsp;Thử nghiệm tiền cứu, ngẫu nhiên, gồm 598 bệnh nhân người lớn chấn thương xuyên thấu vùng thân mình với huyết áp tâm thu trước viện từ 90 mmHg trở xuống, phân ngẫu nhiên vào nhóm truyền dịch ngay trước và trong lúc tới viện hoặc nhóm trì hoãn truyền dịch tới khi vào phòng mổ.
 
-&emsp;Truyền máu với tỉ lệ huyết tương và tiểu cầu cao so với hồng cầu cũng làm giảm tử vong, với tỉ số odds 0,60 cho tỉ lệ huyết tương cao và 0,44 cho tỉ lệ tiểu cầu cao [DATA VERIFIED].
+&emsp;Tỉ lệ sống sót và ra viện là 70% ở nhóm trì hoãn so với 62% ở nhóm truyền dịch ngay, khác biệt có ý nghĩa thống kê; tỉ lệ biến chứng cũng thấp hơn, 23% so với 30% [DATA VERIFIED].
 
-&emsp;Không có khác biệt về tử vong hay lượng máu truyền khi dùng yếu tố VIIa tái tổ hợp so với không dùng, nên hướng dẫn không khuyến cáo dùng hay không dùng yếu tố này.
+&emsp;Dạy thế nào: truyền dịch ồ ạt trước khi cầm máu làm tăng huyết áp, bong cục máu đông và loãng yếu tố đông máu — đây là bằng chứng nền tảng cho hạ huyết áp cho phép và hạn chế dịch tinh thể, dù thử nghiệm chỉ làm trên chấn thương xuyên thấu và không áp dụng trực tiếp cho chấn thương sọ não.
 
-&emsp;Hướng dẫn khuyến cáo có điều kiện về việc dùng acid tranexamic sớm trong bệnh viện cho bệnh nhân chấn thương nặng có chảy máu.
+### 4.9 Đoàn hệ Huber-Wagner 2009 — chụp CT toàn thân và khả năng sống sót
 
-&emsp;Ý nghĩa thực hành là mọi bệnh viện tiếp nhận bệnh nhân chấn thương nặng nên có sẵn giao thức truyền máu khối lượng lớn, với tỉ lệ truyền máu cân bằng, và kích hoạt giao thức này sớm ngay khi nghi ngờ chảy máu lớn.
+&emsp;Đoàn hệ hồi cứu, đa trung tâm, dùng dữ liệu sổ bộ chấn thương của Hội Chấn thương Đức, gồm 4.621 bệnh nhân chấn thương đụng dập được chụp CT toàn thân hoặc không chụp trong lúc hồi sức; 1.494 bệnh nhân, tức 32%, được chụp CT toàn thân [DATA VERIFIED].
 
-### 4.6 Hướng dẫn châu Âu 2023 — quản lý chảy máu lớn và rối loạn đông máu sau chấn thương, ấn bản thứ 6 [CỐT LÕI]
+&emsp;Tỉ số tử vong chuẩn hóa theo thang TRISS là 0,745 ở nhóm chụp CT toàn thân so với 1,023 ở nhóm không chụp, khác biệt có ý nghĩa thống kê; số bệnh nhân cần chụp để cứu 1 mạng người là 17 theo TRISS [DATA VERIFIED].
 
-&emsp;Hướng dẫn châu Âu về quản lý chảy máu lớn và rối loạn đông máu sau chấn thương là hướng dẫn đa chuyên khoa của 6 hội chuyên ngành châu Âu, ấn bản thứ 6 công bố năm 2023, gồm 39 khuyến cáo thực hành lâm sàng.
+&emsp;Dạy thế nào: chụp CT toàn thân giúp phát hiện tổn thương ẩn và lập kế hoạch điều trị sớm, nên là phương pháp chẩn đoán chuẩn trong hồi sức sớm ở bệnh nhân đa chấn thương, với điều kiện bệnh nhân đủ ổn định để chờ chụp.
 
-&emsp;Hướng dẫn này được xây dựng bằng phương pháp đồng thuận dựa trên bằng chứng, và các khuyến cáo đi theo trình tự thời gian quản lý bệnh nhân chảy máu do chấn thương.
+### 4.10 Thử nghiệm REACT-2 2016 — chụp CT toàn thân ngay lập tức so với chụp chọn lọc
 
-&emsp;Bằng chứng cho thấy khoảng 1 phần 3 số bệnh nhân chấn thương nặng đã có rối loạn đông máu ngay khi tới viện [GUIDELINE VERIFIED].
+&emsp;Thử nghiệm ngẫu nhiên, đa trung tâm, quốc tế, gồm 1.403 bệnh nhân chấn thương phân ngẫu nhiên vào nhóm chụp CT toàn thân ngay lập tức hoặc nhóm chụp X-quang thường quy rồi chụp CT chọn lọc.
 
-&emsp;Toàn văn hướng dẫn đã được đối chiếu trực tiếp qua Europe PMC, và 3 khuyến cáo quan trọng đã được xác minh từ toàn văn: acid tranexamic dùng càng sớm càng tốt, trong 3 giờ đầu sau chấn thương, liều nạp 1 g trong 10 phút rồi truyền 1 g trong 8 giờ [FULL TEXT VERIFIED].
+&emsp;Tử vong trong viện không khác nhau giữa 2 nhóm, 16% ở cả 2 nhóm; ở nhóm nhỏ đa chấn thương là 22% so với 25% và ở nhóm chấn thương sọ não là 38% so với 44%, đều không có ý nghĩa thống kê [DATA VERIFIED].
 
-&emsp;Canxi ion hóa phải được theo dõi và duy trì trong giới hạn bình thường, giới hạn bình thường là 1,1 tới 1,3 mmol/L, và dùng canxi clorid để sửa hạ canxi máu, đặc biệt trong quá trình truyền máu khối lượng lớn [FULL TEXT VERIFIED].
+&emsp;Dạy thế nào: CT toàn thân không phải là thuốc tiên — chụp cho mọi bệnh nhân chỉ tăng tia xạ mà không giảm tử vong, nên phải chọn đúng bệnh nhân đủ ổn định và có lợi từ CT toàn thân, và không bao giờ để chụp CT làm chậm mổ cầm máu.
 
-&emsp;Ở bệnh nhân chấn thương sọ não nặng với GCS từ 8 trở xuống, cần duy trì huyết áp động mạch trung bình từ 80 mmHg trở lên, và chiến lược hạ huyết áp cho phép chống chỉ định ở bệnh nhân chấn thương sọ não và tổn thương tủy sống [FULL TEXT VERIFIED].
+### 4.11 Tổng quan Pape 2002 — thời điểm mổ gãy xương ở bệnh nhân đa chấn thương
 
-&emsp;Ý nghĩa thực hành là hướng dẫn này là nguồn chuẩn vàng cho hồi sức chấn thương chảy máu ở châu Âu, và các khuyến cáo của nó khớp với các hướng dẫn của EAST và ATLS.
+&emsp;Bài tổng quan lịch sử về sự thay đổi trong điều trị gãy xương ở bệnh nhân đa chấn thương, từ nẹp Thomas tới mổ dứt điểm sớm và phẫu thuật kiểm soát tổn thương trong chấn thương chỉnh hình [ABSTRACT VERIFIED].
 
-### 4.7 Định nghĩa Berlin 2014 — định nghĩa đa chấn thương dựa trên sổ bộ và đồng thuận chuyên gia [CỐT LÕI]
+&emsp;Mổ dứt điểm sớm tất cả các gãy xương có lợi ở bệnh nhân ổn định, nhưng ở bệnh nhân nặng, đặc biệt có chấn thương ngực nặng và ISS rất cao, mổ dài làm tăng phản ứng viêm toàn thân và suy hô hấp nặng thêm, nên chiến lược cố định tạm thời bằng khung cố định ngoài rồi mổ dứt điểm sau vài ngày được đề xuất.
 
-&emsp;Định nghĩa Berlin được xây dựng bởi một hội đồng chuyên gia quốc tế qua nhiều vòng đồng thuận, kết hợp với phân tích sổ bộ chấn thương gồm 28.211 bệnh nhân.
+&emsp;Dạy thế nào: quyết định mổ dứt điểm hay mổ tạm thời không dựa vào xương gãy nặng tới mức nào mà dựa vào bệnh nhân ổn định tới mức nào — đây là cơ sở lý luận cho phân tầng 4 nhóm ở §1.2 và §5.3.
 
-&emsp;Sổ bộ này có tuổi trung bình 42,9, tỉ lệ nam 72%, điểm ISS trung bình 30,5 và tỉ lệ tử vong chung 18,7% [DATA VERIFIED].
+### 4.12 Hướng dẫn WSES 2017 — phân loại và quản lý chấn thương khung chậu
 
-&emsp;Qua phân tích, hội đồng xác định 5 biến số sinh lý độc lập với ngưỡng tương ứng với tỉ lệ tử vong 30%: huyết áp tâm thu từ 90 mmHg trở xuống, GCS từ 8 trở xuống, kiềm dư từ âm 6 trở xuống, INR từ 1,4 trở lên hoặc PTT từ 40 giây trở lên, và tuổi từ 70 trở lên [DATA VERIFIED].
+&emsp;Hướng dẫn của Hội Phẫu thuật Cấp cứu Thế giới về chấn thương khung chậu, trình bày phân loại WSES và các khuyến cáo quản lý [GUIDELINE VERIFIED].
 
-&emsp;Định nghĩa cuối cùng là tổn thương nặng với AIS từ 3 trở lên ở ít nhất 2 vùng giải phẫu khác nhau, kèm theo ít nhất một trong 5 biến số sinh lý trên.
+&emsp;Chiến lược điều trị tối ưu phải dựa vào cả tình trạng huyết động, mức độ tổn thương giải phẫu của vòng khung chậu và các tổn thương kèm theo, chứ không chỉ hình ảnh X-quang; mục tiêu là khôi phục cân bằng nội môi và ổn định cơ học của vòng khung chậu, quản lý đa chuyên khoa.
 
-&emsp;Ý nghĩa thực hành là định nghĩa Berlin giúp phân biệt đa chấn thương thật sự với bệnh nhân có nhiều vết thương nhẹ, và giúp so sánh kết quả điều trị giữa các trung tâm một cách công bằng hơn.
+&emsp;Dạy thế nào: gãy khung chậu chảy máu là cấp cứu hồi sức, không phải cấp cứu chỉnh hình đơn thuần — việc đầu tiên là đặt đai cố định khung chậu và truyền máu, không phải chờ chụp CT hay chờ hội chẩn chỉnh hình.
 
-### 4.8 Thử nghiệm Bickell 1994 — trì hoãn truyền dịch cho tới khi mổ ở bệnh nhân chấn thương xuyên thấu [CỐT LÕI]
+### 4.13 Tổng quan hệ thống Vasudeva 2021 — hạ canxi máu ở bệnh nhân chấn thương
 
-&emsp;Thử nghiệm Bickell là thử nghiệm tiền cứu, ngẫu nhiên, gồm 598 bệnh nhân người lớn bị chấn thương xuyên thấu vùng thân mình và có huyết áp tâm thu trước viện từ 90 mmHg trở xuống.
+&emsp;Tổng quan hệ thống về mối liên quan giữa hạ canxi ion hóa khi nhập viện với tử vong, nhu cầu truyền máu và rối loạn đông máu ở bệnh nhân chấn thương người lớn.
 
-&emsp;Bệnh nhân được phân ngẫu nhiên vào nhóm truyền dịch ngay lập tức trước và trong lúc tới viện, hoặc nhóm trì hoãn truyền dịch cho tới khi vào phòng mổ, chỉ đặt đường truyền mà không truyền dịch.
+&emsp;Hạ canxi ion hóa khi nhập viện gặp ở tới 56,2% số bệnh nhân trong các báo cáo được tổng hợp, và liên quan tới tăng tử vong trong cả 3 báo cáo, tăng nhu cầu truyền máu trong 2 báo cáo và tăng rối loạn đông máu trong 1 báo cáo [DATA VERIFIED].
 
-&emsp;Kết quả cho thấy tỉ lệ sống sót và ra viện là 70% ở nhóm trì hoãn truyền dịch so với 62% ở nhóm truyền dịch ngay, khác biệt có ý nghĩa thống kê [DATA VERIFIED].
+&emsp;Dạy thế nào: canxi không còn là xét nghiệm phụ trong hồi sức chấn thương — phải theo dõi canxi ion hóa và bù canxi trong quá trình truyền máu khối lượng lớn, như hướng dẫn châu Âu 2023 đã khuyến cáo.
 
-&emsp;Tỉ lệ biến chứng cũng thấp hơn ở nhóm trì hoãn, 23% so với 30%, và thời gian nằm viện ngắn hơn [DATA VERIFIED].
+### 4.14 Tổng quan Ditzel 2020 — có nên đổi bộ ba gây chết thành bộ bốn gây chết
 
-&emsp;Lượng máu mất trong lúc mổ tương đương nhau ở 2 nhóm.
+&emsp;Bài tổng quan đặt câu hỏi liệu có nên thêm hạ canxi máu vào bộ ba gây chết để tạo thành bộ bốn gây chết; bài này không có abstract trên PubMed nên chỉ dùng tiêu đề và phạm vi của bài báo làm cơ sở, xem giới hạn bằng chứng ở §13 [FETCHED].
 
-&emsp;Ý nghĩa thực hành là truyền dịch ồ ạt trước khi cầm máu có thể làm tăng chảy máu bằng cách làm tăng huyết áp và bong cục máu đông, và làm loãng yếu tố đông máu.
+&emsp;Lập luận chính là canxi thấp làm cho đông máu kém hơn và tim bóp yếu hơn, nên canxi thấp không chỉ là hậu quả của sốc mà còn là yếu tố làm sốc nặng thêm, xứng đáng xếp ngang hàng với hạ thân nhiệt, toan máu và rối loạn đông máu.
 
-&emsp;Đây là một trong những bằng chứng nền tảng cho chiến lược hạ huyết áp cho phép và hạn chế dịch tinh thể trong hồi sức chấn thương, dù thử nghiệm này chỉ làm trên chấn thương xuyên thấu và không áp dụng trực tiếp cho chấn thương sọ não.
+&emsp;Dạy thế nào: hồi sức kiểm soát tổn thương hiện đại phải theo dõi canxi ion hóa như một sinh hiệu thứ 4 của bộ ba gây chết, và bù canxi sớm trong quá trình truyền máu khối lượng lớn.
 
-### 4.9 Đoàn hệ Huber-Wagner 2009 — chụp CT toàn thân và khả năng sống sót [CỐT LÕI]
+## 5. ĐIỀU TRỊ, QUẢN LÝ VÀ THEO DÕI
 
-&emsp;Báo cáo Huber-Wagner là đoàn hệ hồi cứu, đa trung tâm, dùng dữ liệu sổ bộ chấn thương của Hội Chấn thương Đức, gồm 4.621 bệnh nhân chấn thương đụng dập được chụp CT toàn thân hoặc không chụp CT toàn thân trong lúc hồi sức.
-
-&emsp;Trong số này, 1.494 bệnh nhân, tức 32%, được chụp CT toàn thân, tuổi trung bình 42,6, tỉ lệ nam 73% và điểm ISS trung bình 29,7 [DATA VERIFIED].
-
-&emsp;Kết quả cho thấy tỉ số tử vong chuẩn hóa theo thang TRISS là 0,745 ở nhóm chụp CT toàn thân so với 1,023 ở nhóm không chụp, khác biệt có ý nghĩa thống kê [DATA VERIFIED].
-
-&emsp;Tỉ số tử vong chuẩn hóa theo thang RISC cũng thấp hơn ở nhóm chụp CT toàn thân, 0,865 so với 1,034 [DATA VERIFIED].
-
-&emsp;Mức giảm tử vong tương đối là 25% theo TRISS và 13% theo RISC, và số bệnh nhân cần chụp để cứu 1 mạng người là 17 theo TRISS và 32 theo RISC [DATA VERIFIED].
-
-&emsp;Ý nghĩa thực hành là chụp CT toàn thân giúp phát hiện tổn thương ẩn và lập kế hoạch điều trị sớm, nên được khuyến cáo làm phương pháp chẩn đoán chuẩn trong giai đoạn hồi sức sớm ở bệnh nhân đa chấn thương, với điều kiện bệnh nhân đủ ổn định để chờ chụp.
-
-### 4.10 Thử nghiệm REACT-2 2016 — chụp CT toàn thân ngay lập tức so với chụp chọn lọc [CỐT LÕI]
-
-&emsp;Thử nghiệm REACT-2 là thử nghiệm ngẫu nhiên, đa trung tâm, quốc tế, thực hiện tại 4 bệnh viện ở Hà Lan và 1 bệnh viện ở Thụy Sĩ, gồm 1.403 bệnh nhân chấn thương được phân ngẫu nhiên vào nhóm chụp CT toàn thân ngay lập tức hoặc nhóm chụp X-quang thường quy rồi chụp CT chọn lọc.
-
-&emsp;Kết quả cho thấy tử vong trong viện không khác nhau giữa 2 nhóm, 16% ở cả 2 nhóm [DATA VERIFIED].
-
-&emsp;Ở nhóm nhỏ bệnh nhân đa chấn thương, tử vong là 22% ở nhóm chụp CT toàn thân so với 25% ở nhóm chụp chọn lọc, khác biệt không có ý nghĩa thống kê [DATA VERIFIED].
-
-&emsp;Ở nhóm nhỏ bệnh nhân chấn thương sọ não, tử vong là 38% so với 44%, khác biệt cũng không có ý nghĩa thống kê [DATA VERIFIED].
-
-&emsp;Tác giả kết luận chụp CT toàn thân ngay lập tức không làm giảm tử vong trong viện so với chụp chọn lọc, và vì liều tia xạ cao hơn nên cần tập trung vào việc chọn đúng bệnh nhân nào sẽ có lợi từ chụp CT toàn thân.
-
-&emsp;Ý nghĩa thực hành là CT toàn thân không phải là thuốc tiên, và việc chụp CT toàn thân cho mọi bệnh nhân chấn thương sẽ làm tăng tia xạ mà không giảm tử vong, nên cần chọn lọc bệnh nhân dựa trên mức độ nặng và khả năng ổn định.
-
-### 4.11 Tổng quan Pape 2002 — thời điểm mổ gãy xương ở bệnh nhân đa chấn thương [CỐT LÕI]
-
-&emsp;Tổng quan Pape 2002 là bài tổng quan lịch sử về sự thay đổi trong điều trị gãy xương ở bệnh nhân đa chấn thương, từ thời kỳ nẹp Thomas cho tới mổ dứt điểm sớm và phẫu thuật kiểm soát tổn thương trong chấn thương chỉnh hình.
-
-&emsp;Bài tổng quan này giải thích vì sao mổ dứt điểm sớm tất cả các gãy xương, gọi là early total care, có lợi ở bệnh nhân ổn định nhưng lại gây hại ở một số nhóm bệnh nhân nặng, đặc biệt là bệnh nhân có chấn thương ngực nặng và điểm ISS rất cao [ABSTRACT VERIFIED].
-
-&emsp;Ở những bệnh nhân nặng này, mổ dài để cố định dứt điểm xương làm tăng phản ứng viêm toàn thân và làm suy hô hấp nặng thêm, nên chiến lược phẫu thuật kiểm soát tổn thương trong chấn thương chỉnh hình, gọi là damage control orthopedics, được đề xuất: cố định tạm thời nhanh bằng khung cố định ngoài, hồi sức cho bệnh nhân ổn định, rồi mới mổ dứt điểm sau vài ngày.
-
-&emsp;Bài tổng quan này là cơ sở lý luận cho phân tầng 4 nhóm ổn định, borderline, không ổn định và in extremis mà bài này dạy ở §1.2 và §5.3.
-
-&emsp;Ý nghĩa thực hành là quyết định mổ dứt điểm hay mổ tạm thời không dựa vào xương gãy nặng tới mức nào, mà dựa vào bệnh nhân ổn định tới mức nào.
-
-### 4.12 Hướng dẫn WSES 2017 — phân loại và quản lý chấn thương khung chậu [CỐT LÕI]
-
-&emsp;Hướng dẫn của Hội Phẫu thuật Cấp cứu Thế giới, viết tắt là WSES, về chấn thương khung chậu trình bày phân loại WSES của chấn thương khung chậu và các khuyến cáo quản lý.
-
-&emsp;Hướng dẫn này nhấn mạnh rằng chiến lược điều trị tối ưu phải dựa vào cả tình trạng huyết động của bệnh nhân, mức độ tổn thương giải phẫu của vòng khung chậu và các tổn thương kèm theo, chứ không chỉ dựa vào hình ảnh X-quang [GUIDELINE VERIFIED].
-
-&emsp;Mục tiêu quản lý là khôi phục cân bằng nội môi và ổn định cơ học của vòng khung chậu, và quản lý phải đa chuyên khoa, dựa vào sinh lý của bệnh nhân và giải phẫu của tổn thương.
-
-&emsp;Chi tiết về phân loại Tile và Young–Burgess, đai cố định khung chậu và cố định ngoài đã dạy đầy đủ ở CT-17, bài này chỉ dẫn chéo và nhấn mạnh nguyên tắc: gãy khung chậu chảy máu là cấp cứu hồi sức, không phải cấp cứu chỉnh hình đơn thuần.
-
-&emsp;Ý nghĩa thực hành là khi gặp bệnh nhân gãy khung chậu tụt huyết áp, việc đầu tiên là đặt đai cố định khung chậu và truyền máu, không phải là chờ chụp CT hay chờ hội chẩn chỉnh hình.
-
-### 4.13 Tổng quan hệ thống Vasudeva 2021 — hạ canxi máu ở bệnh nhân chấn thương [CỐT LÕI]
-
-&emsp;Tổng quan hệ thống Vasudeva 2021 tổng hợp các báo cáo về mối liên quan giữa hạ canxi ion hóa khi nhập viện với tử vong, nhu cầu truyền máu và rối loạn đông máu ở bệnh nhân chấn thương người lớn.
-
-&emsp;Tổng quan này sàng lọc 585 tóm tắt, đọc toàn văn 6 báo cáo và đưa 3 báo cáo vào phân tích cuối cùng.
-
-&emsp;Kết quả cho thấy hạ canxi ion hóa khi nhập viện gặp ở tới 56,2% số bệnh nhân trong các báo cáo được tổng hợp [DATA VERIFIED].
-
-&emsp;Hạ canxi ion hóa khi nhập viện liên quan tới tăng tử vong trong cả 3 báo cáo, tăng nhu cầu truyền máu trong 2 báo cáo và tăng rối loạn đông máu trong 1 báo cáo [DATA VERIFIED].
-
-&emsp;Tác giả kết luận hạ canxi máu là phát hiện hay gặp ở bệnh nhân chấn thương bị sốc, và dù mối liên quan với tử vong đã được xác định, vẫn cần thêm thử nghiệm tiền cứu để khẳng định mối liên quan này.
-
-&emsp;Ý nghĩa thực hành là canxi không còn là xét nghiệm phụ trong hồi sức chấn thương, mà phải được theo dõi và bù trong quá trình truyền máu khối lượng lớn, như hướng dẫn châu Âu 2023 đã khuyến cáo.
-
-### 4.14 Tổng quan Ditzel 2020 — có nên đổi bộ ba gây chết thành bộ bốn gây chết [CỐT LÕI]
-
-&emsp;Tổng quan Ditzel 2020 đặt câu hỏi liệu có nên thêm hạ canxi máu vào bộ ba gây chết để tạo thành bộ bốn gây chết, dựa trên tổng hợp các bằng chứng về hạ canxi máu do truyền máu và do chấn thương.
-
-&emsp;Bài tổng quan này không có abstract trên PubMed, nên bài này chỉ dùng tiêu đề và phạm vi của bài báo làm cơ sở, và ghi rõ giới hạn này trong phần giới hạn bằng chứng ở §13.
-
-&emsp;Lập luận chính của bài tổng quan là canxi thấp làm cho đông máu kém hơn và tim bóp yếu hơn, nên canxi thấp không chỉ là hậu quả của sốc mà còn là một yếu tố làm sốc nặng thêm, xứng đáng được xếp ngang hàng với hạ thân nhiệt, toan máu và rối loạn đông máu [FETCHED].
-
-&emsp;Ý nghĩa thực hành là hồi sức kiểm soát tổn thương hiện đại phải theo dõi canxi ion hóa như một sinh hiệu thứ 4 của bộ ba gây chết, và bù canxi sớm trong quá trình truyền máu khối lượng lớn.
-
-## 5. ĐIỀU TRỊ, QUẢN LÝ VÀ THEO DÕI [CỐT LÕI]
-
-### 5.0 Nguyên tắc chung — xử trí theo thứ tự giết người, làm song song và chuyển tuyến sớm [CỐT LÕI]
+### 5.0 Nguyên tắc chung — xử trí theo thứ tự giết người, làm song song và chuyển tuyến sớm
 
 &emsp;Nguyên tắc đầu tiên là xử trí theo thứ tự giết người: đường thở trước, thở sau, tuần hoàn sau nữa, thần kinh sau cùng.
 
@@ -1481,7 +1399,7 @@ NGĂN BẰNG: hồi sức sớm và đủ + mổ kiểm soát tổn thương
 
 &emsp;Bài học là trong đa chấn thương, mổ giỏi không phải là mổ nhiều, mà là mổ đúng lúc và đúng mức.
 
-### 5.4 Đánh giá lần 2 — secondary survey, AMPLE đầy đủ và chụp CT toàn thân [CỐT LÕI]
+### 5.4 Đánh giá lần 2 — secondary survey, AMPLE đầy đủ và chụp CT toàn thân
 
 &emsp;Đánh giá lần 2, tiếng Anh là secondary survey, là khám toàn thân chi tiết sau khi đánh giá ban đầu ABCDE đã xong và bệnh nhân đã ổn định tạm thời.
 
@@ -1513,7 +1431,7 @@ NGĂN BẰNG: hồi sức sớm và đủ + mổ kiểm soát tổn thương
 
 &emsp;Ví dụ: một bệnh nhân chụp CT toàn thân thấy vỡ lách độ 2, được theo dõi bảo tồn, sau 6 giờ huyết áp tụt dần và FAST dương tính trở lại, thì phải mổ ngay dù CT lúc đầu chỉ thấy vỡ lách độ nhẹ, vì lách có thể vỡ thêm sau đó.
 
-### 5.5 Tiêu chí chuyển tuyến và vận chuyển bệnh nhân [CỐT LÕI]
+### 5.5 Tiêu chí chuyển tuyến và vận chuyển bệnh nhân
 
 &emsp;Chuyển tuyến là chuyển bệnh nhân từ bệnh viện hiện tại tới trung tâm chấn thương có đủ chuyên khoa để điều trị dứt điểm.
 
@@ -1531,13 +1449,13 @@ NGĂN BẰNG: hồi sức sớm và đủ + mổ kiểm soát tổn thương
 
 &emsp;Ví dụ: một bệnh viện huyện tiếp nhận bệnh nhân GCS 7, vỡ lách, gãy khung chậu, thì vừa đặt nội khí quản, vừa truyền máu, vừa đặt đai khung chậu, vừa gọi xe chuyển tuyến, chứ không chờ chụp CT xong mới gọi chuyển.
 
-### 5.6 Phác đồ mẫu [CỐT LÕI]
+### 5.6 Phác đồ mẫu
 
 &emsp;Phác đồ mẫu dưới đây là ví dụ minh họa cách áp dụng các nguyên tắc trong bài vào 2 tình huống cụ thể, không phải là đơn thuốc cứng nhắc cho mọi bệnh nhân.
 
 &emsp;Người học phải điều chỉnh liều và quyết định theo cân nặng, tuổi, bệnh kèm theo và diễn biến thực tế của từng bệnh nhân, và theo quy định của bệnh viện nơi mình làm việc.
 
-#### Phác đồ 1: Bệnh nhân nam 28 tuổi, tai nạn giao thông, đa chấn thương không có chấn thương sọ não nặng — vỡ lách, gãy khung chậu, gãy thân xương đùi [CỐT LÕI]
+#### Phác đồ 1: Bệnh nhân nam 28 tuổi, tai nạn giao thông, đa chấn thương không có chấn thương sọ não nặng — vỡ lách, gãy khung chậu, gãy thân xương đùi
 
 &emsp;Tình huống: bệnh nhân nam 28 tuổi, tai nạn giao thông cách đây 1 giờ, vào viện tỉnh táo, GCS 14, mạch 128 lần mỗi phút, huyết áp 88/58 mmHg, SpO2 94% với oxy, bụng chướng và ấn đau, khung chậu không vững, đùi phải sưng to và biến dạng.
 
@@ -1561,7 +1479,7 @@ NGĂN BẰNG: hồi sức sớm và đủ + mổ kiểm soát tổn thương
 
 &emsp;Ví dụ về cách theo dõi: sau gói máu đầu tiên, mạch giảm từ 128 xuống 110 lần mỗi phút, huyết áp lên 100/65 mmHg, nước tiểu 40 mL mỗi giờ, lactate giảm dần, thì hồi sức đang đi đúng hướng.
 
-#### Phác đồ 2: Bệnh nhân nữ 65 tuổi, tai nạn giao thông, đa chấn thương có chấn thương sọ não — GCS 9, tràn khí màng phổi, vỡ gan [CỐT LÕI]
+#### Phác đồ 2: Bệnh nhân nữ 65 tuổi, tai nạn giao thông, đa chấn thương có chấn thương sọ não — GCS 9, tràn khí màng phổi, vỡ gan
 
 &emsp;Tình huống: bệnh nhân nữ 65 tuổi, tai nạn giao thông cách đây 2 giờ, vào viện lơ mơ, GCS 9, mạch 118 lần mỗi phút, huyết áp 100/65 mmHg, SpO2 89% với oxy, nghe phổi bên trái mất rì rào, bụng ấn đau vùng hạ sườn phải, đồng tử 2 bên đều và còn phản xạ ánh sáng.
 
@@ -1583,7 +1501,7 @@ NGĂN BẰNG: hồi sức sớm và đủ + mổ kiểm soát tổn thương
 
 &emsp;Ví dụ về cách theo dõi: sau khi giải áp tràn khí và truyền 2 đơn vị máu, SpO2 lên 97%, huyết áp 120/75 mmHg, GCS vẫn 9, thì não chưa tổn thương thêm, và cần chụp CT sọ não ngay để tìm máu tụ.
 
-### 5.7 Theo dõi, tái khám và phục hồi chức năng [CỐT LÕI]
+### 5.7 Theo dõi, tái khám và phục hồi chức năng
 
 &emsp;Theo dõi sau mổ kiểm soát tổn thương gồm có theo dõi sinh hiệu liên tục, theo dõi nước tiểu mỗi giờ, theo dõi lactate và kiềm dư để biết hồi sức có đủ không, theo dõi đông máu bằng xét nghiệm thường quy hay xét nghiệm đàn hồi nhớt tại giường, và theo dõi thân nhiệt.
 
@@ -1604,16 +1522,19 @@ NGĂN BẰNG: hồi sức sớm và đủ + mổ kiểm soát tổn thương
 &emsp;Một bệnh nhân vỡ lách, không có chấn thương sọ não, huyết áp 85/55 mmHg sau khi đã truyền 2 đơn vị máu.
 
 &emsp;Có nên truyền thêm dịch tinh thể để đưa huyết áp lên 120 mmHg không, và vì sao?
+&emsp;**Đáp:** Không — chấp nhận hạ huyết áp cho phép khoảng 80 tới 90 mmHg khi chờ cầm máu, truyền thêm dịch tinh thể chỉ làm loãng yếu tố đông máu và bong cục máu đông; truyền máu thay vì truyền dịch; xem §12 điểm 6 và §4.8.
 
 &emsp;Một bệnh nhân khác bị tai nạn lúc 13 giờ, tới viện lúc 16 giờ 30 phút, đang chảy máu.
 
 &emsp;Có dùng acid tranexamic cho bệnh nhân này không, và vì sao?
+&emsp;**Đáp:** Không dùng — từ lúc bị chấn thương tới lúc tới viện đã 3 giờ 30 phút, quá cửa sổ 3 giờ, dùng lúc này không có lợi mà có thể có hại; tập trung truyền máu và mổ cầm máu; xem §4.2 và §11b mục 3.
 
 &emsp;Một bệnh nhân gãy thân xương đùi, dập phổi, huyết áp dao động, cần truyền máu liên tục.
 
 &emsp;Nên cố định xương dứt điểm ngay hay cố định tạm thời, và vì sao?
+&emsp;**Đáp:** Cố định tạm thời — bệnh nhân thuộc nhóm borderline tới không ổn định, cần truyền máu liên tục, mổ dài dứt điểm sẽ làm tăng phản ứng viêm và suy hô hấp nặng thêm; xem §12 điểm 7 và §5.3.
 
-## 6. LƯU ĐỒ QUYẾT ĐỊNH LÂM SÀNG [CỐT LÕI]
+## 6. LƯU ĐỒ QUYẾT ĐỊNH LÂM SÀNG
 
 &emsp;Lưu đồ dưới đây tóm tắt toàn bộ quy trình xử trí đa chấn thương từ lúc bệnh nhân tới viện cho tới khi quyết định mổ hay chuyển tuyến.
 
@@ -1682,7 +1603,7 @@ BỆNH NHÂN ĐA CHẤN THƯƠNG TỚI PHÒNG CẤP CỨU
 
 &emsp;Ví dụ: một bệnh nhân gãy khung chậu chảy máu sau phúc mạc, đã đặt đai cố định và truyền 6 đơn vị máu mà huyết áp vẫn 80/50 mmHg, thì Plan B là nút mạch can thiệp hay chèn gạc sau phúc mạc, và nếu bệnh viện không có can thiệp mạch thì chuyển ngay tới trung tâm có can thiệp mạch trong lúc vẫn đang truyền máu.
 
-## 7. SAI LẦM THƯỜNG GẶP — LÂM SÀNG [CỐT LÕI]
+## 7. SAI LẦM THƯỜNG GẶP — LÂM SÀNG
 
 &emsp;Phần này liệt kê những sai lầm hay gặp nhất khi xử trí đa chấn thương, mỗi sai lầm đều là một bài học đã phải trả giá bằng tính mạng bệnh nhân trong thực tế.
 
@@ -1723,7 +1644,7 @@ BỆNH NHÂN ĐA CHẤN THƯƠNG TỚI PHÒNG CẤP CỨU
 | Morphin giảm đau | 5 tới 10 mg truyền tĩnh mạch, chỉnh theo đáp ứng và huyết áp | Giảm đau giúp bệnh nhân thở sâu hơn và đỡ sốc, nhưng thận trọng khi huyết áp thấp |
 | Uốn ván | Tiêm phòng uốn ván theo tiền sử tiêm chủng và loại vết thương | Mọi vết thương hở do chấn thương đều cần đánh giá lại tình trạng tiêm phòng uốn ván |
 
-### 8.1 Checklist kê đơn [CỐT LÕI]
+### 8.1 Checklist kê đơn
 
 &emsp;Trước khi kê bất kỳ thuốc nào trong hồi sức đa chấn thương, kiểm tra 5 điều sau.
 
@@ -1739,7 +1660,7 @@ BỆNH NHÂN ĐA CHẤN THƯƠNG TỚI PHÒNG CẤP CỨU
 
 &emsp;Ví dụ: một bệnh nhân đang dùng thuốc chống đông bị chấn thương, thì ngoài việc truyền máu còn cần dùng thuốc đối kháng thuốc chống đông theo phác đồ của bệnh viện, và cần hội chẩn huyết học.
 
-### 8.2 Điều chỉnh liều đặc biệt [CỐT LÕI]
+### 8.2 Điều chỉnh liều đặc biệt
 
 &emsp;Bệnh nhân già cần liều thuốc giảm đau thấp hơn và theo dõi sát hơn, vì người già nhạy cảm với thuốc an thần và thuốc giảm đau, dễ tụt huyết áp và dễ lơ mơ thêm.
 
@@ -1751,7 +1672,7 @@ BỆNH NHÂN ĐA CHẤN THƯƠNG TỚI PHÒNG CẤP CỨU
 
 &emsp;Trẻ em bị đa chấn thương cần tính liều theo cân nặng, cần giữ ấm tích cực hơn vì trẻ mất nhiệt nhanh, và cần chuyển tới trung tâm chấn thương nhi khi có thể.
 
-## 9. ÁP DỤNG TẠI VIỆT NAM [CỐT LÕI]
+## 9. ÁP DỤNG TẠI VIỆT NAM
 
 &emsp;Đa chấn thương ở Việt Nam chủ yếu do tai nạn giao thông, đặc biệt là tai nạn xe máy, vì xe máy là phương tiện đi lại chính và người đi xe máy không có khung xe bảo vệ như ô tô.
 
@@ -1860,7 +1781,7 @@ BỆNH NHÂN ĐA CHẤN THƯƠNG TỚI PHÒNG CẤP CỨU
 
 ## 11b. BỆNH HỌC CHUYÊN SÂU [NÂNG CAO]
 
-### Mâu thuẫn trong bằng chứng — 7 mục, mỗi mục kết bằng "dạy thế nào" [CỐT LÕI]
+### Mâu thuẫn trong bằng chứng — 7 mục, mỗi mục kết bằng "dạy thế nào"
 
 &emsp;Phần này ghi lại những điểm mà bằng chứng hiện tại chưa thống nhất, để người học biết chỗ nào còn tranh luận và không học vẹt một con số như chân lý.
 
@@ -1936,7 +1857,7 @@ BỆNH NHÂN ĐA CHẤN THƯƠNG TỚI PHÒNG CẤP CỨU
 
 &emsp;Dạy thế nào: FAST là công cụ của giờ đầu tiên ở bệnh nhân không ổn định, CT là công cụ của đánh giá lần 2 ở bệnh nhân đã ổn định, hai công cụ này bổ sung cho nhau chứ không thay thế nhau.
 
-### Cơ chế chuyên sâu — vì sao rối loạn đông máu do chấn thương khác với rối loạn đông máu do loãng máu [CỐT LÕI]
+### Cơ chế chuyên sâu — vì sao rối loạn đông máu do chấn thương khác với rối loạn đông máu do loãng máu
 
 &emsp;Rối loạn đông máu do chấn thương không đơn thuần là mất yếu tố đông máu do chảy máu và loãng máu do truyền dịch.
 
@@ -2008,7 +1929,7 @@ BỆNH NHÂN ĐA CHẤN THƯƠNG TỚI PHÒNG CẤP CỨU
 
 &emsp;Dùng sai chiến lược, tức là đưa bệnh nhân không ổn định đi chụp CT toàn thân, có thể làm bệnh nhân chết vì chảy máu tiếp tục trong lúc chụp.
 
-## 11e. DẤU HIỆU ĐÁP ỨNG ĐIỀU TRỊ [CỐT LÕI]
+## 11e. DẤU HIỆU ĐÁP ỨNG ĐIỀU TRỊ
 
 &emsp;Hồi sức có hiệu quả khi mạch chậm dần về dưới 100 lần mỗi phút, huyết áp tâm thu giữ được trên 100 mmHg mà không cần truyền máu liên tục, nước tiểu trên 0,5 mL/kg/giờ, lactate giảm dần, kiềm dư cải thiện dần về 0, thân nhiệt về 37 độ C, và bệnh nhân tỉnh táo dần.
 
@@ -2044,7 +1965,7 @@ BỆNH NHÂN ĐA CHẤN THƯƠNG TỚI PHÒNG CẤP CỨU
 
 &emsp;Đáp: Di chứng phụ thuộc vào mức độ chấn thương, đặc biệt là chấn thương sọ não. Một số bệnh nhân hồi phục hoàn toàn sau vài tháng, một số bệnh nhân có thể bị đau mạn tính, cứng khớp, giảm trí nhớ hay rối loạn giấc ngủ. Tái khám định kỳ và tập luyện đều đặn giúp giảm di chứng và phát hiện sớm biến chứng muộn.
 
-## 12. TÓM TẮT — 10 ĐIỂM CẦN NHỚ [CỐT LÕI]
+## 12. TÓM TẮT — 10 ĐIỂM CẦN NHỚ
 
 &emsp;**1. Đa chấn thương là chấn thương ở 2 vùng cơ thể trở lên, trong đó ít nhất một chấn thương đe dọa tính mạng, với ISS từ 16 trở lên được coi là nặng.**
 
@@ -2091,14 +2012,17 @@ BỆNH NHÂN ĐA CHẤN THƯƠNG TỚI PHÒNG CẤP CỨU
 &emsp;Một bệnh nhân tai nạn giao thông có gãy xương đùi, vỡ gan và GCS 12.
 
 &emsp;Kể tên 5 vị trí chảy máu cần tìm, và nói rõ nguồn chảy máu nghĩ tới nhiều nhất ở bệnh nhân này là ở đâu.
+&emsp;**Đáp:** 5 vị trí là ngoài cơ thể, ngực, bụng, sau phúc mạc và khung chậu, xương dài; nguồn nghĩ tới nhiều nhất là chảy máu trong bụng do gan vỡ; xem §3.1 bước C và §12 điểm 3.
 
 &emsp;Một bệnh nhân khác bị tai nạn lúc 15 giờ, tới viện lúc 17 giờ 30 phút, đang chảy máu.
 
 &emsp;Có dùng acid tranexamic không, và nếu không thì làm gì thay thế?
+&emsp;**Đáp:** Có dùng — mới 2 giờ 30 phút, còn trong cửa sổ 3 giờ, liều nạp 1 g trong 10 phút rồi truyền 1 g trong 8 giờ; nếu đã quá 3 giờ thì không dùng mà tập trung truyền máu và mổ cầm máu; xem §4.2 và §12 điểm 5.
 
 &emsp;Một bệnh nhân gãy khung chậu, huyết áp 75/45 mmHg dù đã truyền 4 đơn vị máu, FAST dương tính.
 
 &emsp;Bệnh nhân này nên chụp CT toàn thân hay đưa thẳng lên phòng mổ, và mổ theo chiến lược nào?
+&emsp;**Đáp:** Đưa thẳng lên phòng mổ, không chụp CT — mổ theo chiến lược phẫu thuật kiểm soát tổn thương, mổ ngắn chỉ cầm máu và cố định tạm thời, đặt đai cố định khung chậu và truyền máu trước; xem §12 điểm 7 và 9, §4.12.
 
 ## 13. TÀI LIỆU THAM KHẢO
 
@@ -2145,7 +2069,7 @@ BỆNH NHÂN ĐA CHẤN THƯƠNG TỚI PHÒNG CẤP CỨU
 
 ---
 
-## 14. TÓM TẮT PMID — BẰNG CHỨNG ĐỊNH TÍNH [CỐT LÕI]
+## 14. TÓM TẮT PMID — BẰNG CHỨNG ĐỊNH TÍNH
 
 *Các tóm tắt dưới đây viết định tính, không ghi số liệu cụ thể, để người học nắm được ý chính của từng nguồn mà không bị nhiễu bởi con số.*
 *Số liệu định lượng đầy đủ đã được dạy trong thân bài kèm nhãn verification tương ứng.*

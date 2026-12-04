@@ -3,7 +3,7 @@
 
 ---
 
-## 0. TỔNG QUAN — VÌ SAO BÀI NÀY QUAN TRỌNG? [CỐT LÕI]
+## 0. TỔNG QUAN — VÌ SAO BÀI NÀY QUAN TRỌNG?
 
 &emsp;Gãy cổ xương đùi là gãy xương ở đoạn cổ nối chỏm xương đùi với thân xương đùi, ngay dưới chỏm và nằm phần lớn trong bao khớp háng.
 &emsp;Đây là 1 trong 2 dạng gãy háng thường gặp nhất ở người cao tuổi, dạng còn lại là gãy liên mấu chuyển sẽ học ở bài CT-16.
@@ -42,7 +42,7 @@
 >
 > **Không được chặn việc học vì thiếu prerequisite.** Nếu bài tiên quyết chưa tồn tại hoặc người học chưa nắm, tạo mục `### 0.1 Nền tảng tối thiểu cần dùng ngay` sau Overview và dạy đủ khái niệm nền để hiểu bài hiện tại; link bài tiên quyết chỉ là đường học sâu hơn.
 
-### 0.1 Nền tảng tối thiểu cần dùng ngay [CỐT LÕI]
+### 0.1 Nền tảng tối thiểu cần dùng ngay
 
 &emsp;Bài này giả định người học đã biết bài CT-01 Đại cương gãy xương, vì vậy các khái niệm gãy kín, gãy hở, liền xương thì đầu tiên, liền xương thì 2, và các yếu tố làm chậm liền xương sẽ không dạy lại ở đây.
 &emsp;Người học chỉ cần nhớ 4 ý nền sau để đọc tiếp bài này.
@@ -62,9 +62,9 @@
 
 ---
 
-## 1. ĐỊNH NGHĨA & GIẢI PHẪU ĐẦU TRÊN XƯƠNG ĐÙI [CỐT LÕI]
+## 1. ĐỊNH NGHĨA & GIẢI PHẪU ĐẦU TRÊN XƯƠNG ĐÙI
 
-### 1.0 Nền tảng: Sinh lý bình thường — đủ để hiểu bài này [CỐT LÕI]
+### 1.0 Nền tảng: Sinh lý bình thường — đủ để hiểu bài này
 
 > **Phân biệt 2 loại nội dung trong bài:**
 >
@@ -147,7 +147,7 @@
 
 ---
 
-## 2. SINH LÝ & CƠ CHẾ BỆNH SINH [CỐT LÕI]
+## 2. SINH LÝ & CƠ CHẾ BỆNH SINH
 
 > **Nguồn kiến thức nền:** Sinh lý học và giải phẫu cơ bản là kiến thức consensus — trình bày tự do, không gán nhãn LLM hay tự chế PMID.
 
@@ -330,7 +330,7 @@ Mổ sớm + vận động sớm + chăm sóc lão khoa toàn diện
 Ngồi dậy sớm, tập đi sớm → các biến chứng giảm, khả năng vận động phục hồi tốt hơn
 ```
 
-### 2.6. Diễn biến tự nhiên & Biến chứng [CỐT LÕI]
+### 2.6. Diễn biến tự nhiên & Biến chứng
 
 > **Mô hình bắt buộc — Tại sao → Là gì → Thế nào → Nếu không thì sao:**
 > Mỗi giai đoạn và biến chứng phải trả lời đủ bốn câu hỏi này. Không được chỉ liệt kê tên biến chứng.
@@ -397,7 +397,7 @@ Ngồi dậy sớm, tập đi sớm → các biến chứng giảm, khả năng 
 
 ---
 
-## 3. CHẨN ĐOÁN [CỐT LÕI]
+## 3. CHẨN ĐOÁN
 
 ### 3.1. Lâm sàng [CỐT LÕI]
 
@@ -522,7 +522,7 @@ Ngồi dậy sớm, tập đi sớm → các biến chứng giảm, khả năng 
 > - **Chân sưng đau 1 bên, đau bắp chân tăng khi gập mu bàn chân → nguy cơ huyết khối tĩnh mạch sâu → hành động ngay: siêu âm Doppler tĩnh mạch chân, bắt đầu chống đông nếu không có chống chỉ định → hội chẩn chuyên khoa mạch máu khi cần.**
 > - **Huyết áp tụt, mạch nhanh, da lạnh sau ngã → nguy cơ sốc do chảy máu trong hoặc nhồi máu cơ tim gây ngã → hành động ngay: hồi sức dịch, theo dõi sinh hiệu liên tục, điện tâm đồ, xét nghiệm men tim → chuyển khoa Cấp cứu.**
 
-### 3.3. Chẩn đoán phân biệt [CỐT LÕI]
+### 3.3. Chẩn đoán phân biệt
 
 | Bệnh | Giống | Khác — điểm quyết định |
 |---|---|---|
@@ -565,127 +565,105 @@ Ngồi dậy sớm, tập đi sớm → các biến chứng giảm, khả năng 
 
 ---
 
-## 4. EVIDENCE & GUIDELINES [CỐT LÕI]
+## 4. EVIDENCE & GUIDELINES
 
 ### 4.1. Hướng dẫn NICE CG124 — Gãy háng: quản lý [CỐT LÕI]
 
-**Nguồn:** National Institute for Health and Care Excellence (NICE), Clinical Guideline CG124, "Hip fracture: management", ban hành năm 2011, cập nhật năm 2017 và 2023. *(Nhãn verification như [GUIDELINE VERIFIED] chỉ được điền sau khi gate tương ứng verify và sinh artifact)*
+**Nguồn:** National Institute for Health and Care Excellence (NICE), Clinical Guideline CG124, "Hip fracture: management", ban hành năm 2011, cập nhật năm 2017 và 2023.
 **Khuyến cáo chính:**
 
-- Mổ trong ngày nhập viện hoặc ngày hôm sau, chữ gốc của hướng dẫn là "Perform surgery on the day of, or the day after, admission" [GUIDELINE VERIFIED].
-- Lưu ý quan trọng: hướng dẫn NICE không viết "mổ trong 24–48 giờ".
-- Mốc 36 giờ là chỉ tiêu Best Practice Tariff của National Hip Fracture Database (NHFD) ở Anh, không phải chữ của NICE.
-- Dạy đúng chữ NICE, và chú thích thêm mốc 36 giờ là chỉ tiêu chất lượng của hệ thống Anh để người học không nhầm 2 mốc này với nhau.
-- Điều 1.6.2 của NICE: thay khớp, tức là thay khớp toàn phần hoặc thay khớp bán phần, cho gãy trong bao khớp di lệch [GUIDELINE VERIFIED].
-- Cân nhắc thay khớp toàn phần thay vì thay khớp bán phần nếu bệnh nhân trước gãy đi lại độc lập ngoài trời với tối đa 1 gậy, không có chống chỉ định, và kỳ vọng tự chăm sóc bản thân trên 2 năm [GUIDELINE VERIFIED].
+- Mổ trong ngày nhập viện hoặc ngày hôm sau, chữ gốc của hướng dẫn là "Perform surgery on the day of, or the day after, admission" [GUIDELINE VERIFIED]; hướng dẫn NICE không viết "mổ trong 24–48 giờ", mốc 36 giờ là chỉ tiêu Best Practice Tariff của National Hip Fracture Database (NHFD) ở Anh, không phải chữ của NICE.
+- Điều 1.6.2 của NICE: thay khớp, tức là thay khớp toàn phần hoặc thay khớp bán phần, cho gãy trong bao khớp di lệch [GUIDELINE VERIFIED]; cân nhắc thay khớp toàn phần thay vì thay khớp bán phần nếu bệnh nhân trước gãy đi lại độc lập ngoài trời với tối đa 1 gậy, không có chống chỉ định, và kỳ vọng tự chăm sóc bản thân trên 2 năm [GUIDELINE VERIFIED].
 - Hướng dẫn NICE cũng nhấn mạnh chăm sóc đa chuyên khoa, đánh giá lão khoa sớm, giảm đau đầy đủ, dự phòng huyết khối, và phục hồi chức năng sớm.
-
-**Ví dụ:** 1 cụ bà 76 tuổi, trước gãy đi chợ mỗi ngày không cần gậy, không có bệnh tim phổi nặng, gãy Garden III di lệch.
-&emsp;Theo điều 1.6.2 của NICE, cụ đủ tiêu chuẩn cân nhắc thay khớp toàn phần thay vì thay khớp bán phần, vì cụ đi lại độc lập ngoài trời, không chống chỉ định, và kỳ vọng sống tự chăm sóc trên 2 năm.
+- **Dạy thế nào:** Dạy đúng chữ NICE về thời điểm mổ (ngày nhập viện hoặc ngày hôm sau, không phải "24–48 giờ"); chọn thay khớp toàn phần hay bán phần theo điều 1.6.2, không chọn theo thói quen.
 
 ### 4.2. Hướng dẫn AAOS 2021 về quản lý gãy háng ở người cao tuổi
 
 **Nguồn:** American Academy of Orthopaedic Surgeons (AAOS), "Management of Hip Fractures in Older Adults", được AAOS thông qua năm 2021, đăng trên Journal of the American Academy of Orthopaedic Surgeons năm 2022.
 **Khuyến cáo chính:**
 
-- Hướng dẫn AAOS 2021 khuyến cáo phẫu thuật sớm, đánh giá và tối ưu bệnh đồng mắc nhanh, giảm đau đa phương thức, dự phòng huyết khối, và phục hồi chức năng sớm.
+- Hướng dẫn AAOS 2021 (đăng 2022) khuyến cáo phẫu thuật sớm, đánh giá và tối ưu bệnh đồng mắc nhanh, giảm đau đa phương thức, dự phòng huyết khối, và phục hồi chức năng sớm.
 - Hướng dẫn này đồng thuận với NICE về nguyên tắc mổ sớm và chăm sóc đa chuyên khoa, và là 1 trong 2 hướng dẫn lớn nhất thế giới về gãy háng người cao tuổi.
-- Lưu ý về năm công bố: hướng dẫn được AAOS thông qua năm 2021 nhưng đăng trên tạp chí năm 2022, vì vậy ghi đúng là "AAOS 2021 (đăng 2022)" để tránh nhầm lẫn khi tra cứu.
+- **Dạy thế nào:** Dùng NICE và AAOS làm chuẩn vàng kép — khi 2 hướng dẫn lớn đồng thuận về mổ sớm và chăm sóc đa chuyên khoa thì dạy chắc chắn, không cần tranh luận.
 
-### 4.3. Thử nghiệm FAITH — Vít trượt hông so với vít xốp [CỐT LÕI]
+### 4.3. Thử nghiệm FAITH — Vít trượt hông so với vít xốp
 
 Theo nhóm FAITH (Lancet, 2017):
 
-- Thử nghiệm FAITH là thử nghiệm ngẫu nhiên đa trung tâm quốc tế, so sánh vít trượt hông (sliding hip screw, SHS) với vít xốp (cancellous screws) trong cố định gãy cổ xương đùi [DATA VERIFIED].
-- Tổng số bệnh nhân là 1.108 người, từ 50 tuổi trở lên, gãy háng năng lượng thấp cần cố định xương [DATA VERIFIED].
-- Tỉ lệ mổ lại trong 24 tháng không khác nhau có ý nghĩa: 20% ở nhóm vít trượt hông so với 22% ở nhóm vít xốp, tỉ số nguy cơ HR 0,83 [DATA VERIFIED].
-- Hoại tử chỏm xảy ra nhiều hơn ở nhóm vít trượt hông: 9% so với 5% ở nhóm vít xốp, HR 1,91, P = 0,0319 [DATA VERIFIED].
-- Kết luận lâm sàng: xét về tỉ lệ mổ lại, vít trượt hông không ưu việt hơn vít xốp.
-- Một số nhóm nhỏ như người hút thuốc, gãy di lệch, hoặc gãy nền cổ có thể hưởng lợi nhiều hơn từ vít trượt hông, nhưng đây là phân tích nhóm nhỏ nên chỉ mang tính gợi ý.
-- **Đính chính bắt buộc:** thử nghiệm FAITH đăng trên Lancet năm 2017, không phải JAMA 2017.
-- **Ý nghĩa lâm sàng:** Khi đã quyết định giữ chỏm bằng kết hợp xương, việc chọn vít trượt hông hay vít xốp không thay đổi nhiều tỉ lệ mổ lại, vì vậy bác sĩ phẫu thuật nên chọn dụng cụ mà mình thành thạo nhất và phù hợp với hình thái gãy cụ thể.
+- Thử nghiệm FAITH là thử nghiệm ngẫu nhiên đa trung tâm quốc tế (tổng số 1.108 bệnh nhân, từ 50 tuổi trở lên, gãy háng năng lượng thấp cần cố định xương), so sánh vít trượt hông (sliding hip screw, SHS) với vít xốp (cancellous screws) trong cố định gãy cổ xương đùi [DATA VERIFIED].
+- Tỉ lệ mổ lại trong 24 tháng không khác nhau giữa 2 loại, nhưng hoại tử chỏm xảy ra nhiều hơn ở nhóm vít trượt hông (xem bảng §4.8) [DATA VERIFIED].
+- **Đính chính bắt buộc:** thử nghiệm FAITH đăng trên Lancet năm 2017, không phải JAMA 2017; 1 số nhóm nhỏ (người hút thuốc, gãy di lệch, gãy nền cổ) có thể hưởng lợi nhiều hơn từ vít trượt hông, nhưng đây là phân tích nhóm nhỏ nên chỉ mang tính gợi ý.
+- **Dạy thế nào:** Khi đã quyết định giữ chỏm bằng kết hợp xương, việc chọn vít trượt hông hay vít xốp không thay đổi nhiều tỉ lệ mổ lại, vì vậy chọn dụng cụ mà mình thành thạo nhất và phù hợp với hình thái gãy cụ thể.
 
-> ⚠️ **NHỚ**: Mọi số liệu cụ thể (RR, CI, %, n=) phải fetch abstract/full text + gắn tag `[DATA VERIFIED]` hoặc `[FULL TEXT VERIFIED]`.
-
-### 4.4. Thử nghiệm HEALTH — Thay khớp toàn phần so với thay khớp bán phần [CỐT LÕI]
+### 4.4. Thử nghiệm HEALTH — Thay khớp toàn phần so với thay khớp bán phần
 
 Theo nhóm HEALTH (New England Journal of Medicine, 2019):
 
-- Thử nghiệm HEALTH là thử nghiệm ngẫu nhiên đa trung tâm quốc tế, so sánh thay khớp háng toàn phần (total hip arthroplasty, THA) với thay khớp háng bán phần (hemiarthroplasty) ở bệnh nhân gãy cổ xương đùi di lệch [DATA VERIFIED].
-- Tổng số bệnh nhân là 1.495 người, từ 50 tuổi trở lên, gãy cổ xương đùi di lệch, và trước gãy đều đi lại được mà không cần người khác giúp đỡ [DATA VERIFIED].
-- Kết cục chính là thủ thuật thứ phát ở háng trong 24 tháng: 7,9% ở nhóm thay khớp toàn phần so với 8,3% ở nhóm thay khớp bán phần, HR 0,95, không khác nhau có ý nghĩa [DATA VERIFIED].
-- Trật khớp xảy ra nhiều hơn ở nhóm thay khớp toàn phần: 4,7% so với 2,4% ở nhóm thay khớp bán phần, HR 2,00 [DATA VERIFIED].
-- Tử vong không khác nhau: 14,3% ở nhóm thay khớp toàn phần so với 13,1% ở nhóm thay khớp bán phần [DATA VERIFIED].
-- Chức năng đo bằng thang điểm WOMAC tốt hơn 1 chút ở nhóm thay khớp toàn phần, nhưng mức tốt hơn này không quan trọng về mặt lâm sàng [DATA VERIFIED].
-- **Ý nghĩa lâm sàng:** Ở bệnh nhân đi lại độc lập trước gãy, thay khớp toàn phần không giảm thủ thuật thứ phát so với thay khớp bán phần, nhưng có nguy cơ trật khớp cao gấp đôi.
-- Vì vậy quyết định thay khớp toàn phần hay bán phần phải cân nhắc kỹ: thay khớp toàn phần cho người trẻ hơn, vận động nhiều, kỳ vọng sống lâu; thay khớp bán phần cho người cao tuổi hơn, vận động ít, nguy cơ trật khớp cao.
-- Kết quả này phù hợp với điều 1.6.2 của NICE: chỉ cân nhắc thay khớp toàn phần khi bệnh nhân đi lại độc lập ngoài trời và kỳ vọng tự chăm sóc trên 2 năm.
+- Thử nghiệm HEALTH là thử nghiệm ngẫu nhiên đa trung tâm quốc tế (tổng số 1.495 bệnh nhân, từ 50 tuổi trở lên, gãy cổ xương đùi di lệch, trước gãy đều đi lại được mà không cần người khác giúp đỡ), so sánh thay khớp háng toàn phần (total hip arthroplasty, THA) với thay khớp háng bán phần (hemiarthroplasty) [DATA VERIFIED].
+- Kết cục chính là thủ thuật thứ phát ở háng trong 24 tháng và tử vong không khác nhau giữa 2 nhóm; trật khớp xảy ra nhiều hơn ở nhóm thay khớp toàn phần, còn chức năng đo bằng thang điểm WOMAC tốt hơn 1 chút nhưng không quan trọng về mặt lâm sàng (xem bảng §4.8) [DATA VERIFIED].
+- **Dạy thế nào:** Ở bệnh nhân đi lại độc lập trước gãy, thay khớp toàn phần không giảm thủ thuật thứ phát so với thay khớp bán phần nhưng có nguy cơ trật khớp cao gấp đôi, vì vậy chỉ cân nhắc thay khớp toàn phần khi đủ tiêu chuẩn điều 1.6.2 của NICE, còn lại thay khớp bán phần an toàn hơn.
 
 ### 4.5. Thời điểm mổ — Pincus 2017 và HIP ATTACK 2020 [CỐT LÕI]
 
 **Pincus và cộng sự (JAMA, 2017):**
 
-- Đây là 1 đoàn hệ dân số lớn ở Ontario, Canada, gồm 42.230 bệnh nhân trưởng thành mổ gãy háng tại 72 bệnh viện [DATA VERIFIED].
-- Tử vong 30 ngày chung của toàn bộ đoàn hệ là 7,0% [DATA VERIFIED].
-- Nguy cơ biến chứng bắt đầu tăng khi thời gian chờ mổ vượt quá 24 giờ [DATA VERIFIED].
-- So sánh nhóm mổ sau 24 giờ với nhóm mổ trong 24 giờ, sau khi ghép điểm xu hướng: tử vong 30 ngày 6,5% so với 5,8%, chênh lệch nguy cơ tuyệt đối 0,79% [DATA VERIFIED].
-- Kết luận: mốc 24 giờ có thể là ngưỡng mà sau đó nguy cơ bắt đầu tăng.
-- **HIP ATTACK (Lancet, 2020):**
-- Thử nghiệm HIP ATTACK là thử nghiệm ngẫu nhiên quốc tế, so sánh mổ tăng tốc với mổ chuẩn ở bệnh nhân gãy háng [DATA VERIFIED].
-- Thời gian trung vị từ chẩn đoán đến mổ là 6 giờ ở nhóm mổ tăng tốc so với 24 giờ ở nhóm mổ chuẩn [DATA VERIFIED].
-- Tử vong 90 ngày là 9% ở nhóm mổ tăng tốc so với 10% ở nhóm mổ chuẩn, HR 0,91, P = 0,40, không khác nhau có ý nghĩa [DATA VERIFIED].
-- Biến cố gộp gồm tử vong và biến chứng lớn là 22% ở cả 2 nhóm [DATA VERIFIED].
-- Kết luận: mổ tăng tốc không làm giảm tử vong hay biến cố gộp so với mổ chuẩn.
-- **Dạy thế nào:** Dạy cả 2 nguồn cùng nhau để tránh dạy 1 chiều "mổ càng sớm càng tốt".
-- Pincus cho thấy trì hoãn quá 24 giờ làm tăng tử vong, HIP ATTACK cho thấy rút ngắn xuống 6 giờ không tốt hơn 24 giờ.
-- Thông điệp đúng là: mổ trong ngày nhập viện hoặc ngày hôm sau theo chữ NICE, tối ưu bệnh đồng mắc nhanh trong lúc chờ, không trì hoãn vô lý, nhưng cũng không cần mổ cấp tốc trong vài giờ bằng mọi giá nếu bệnh nhân chưa được chuẩn bị tốt.
-- **Đính chính bắt buộc:** HIP ATTACK là thử nghiệm ÂM TÍNH, mổ tăng tốc trung vị 6 giờ so với chuẩn 24 giờ không giảm tử vong 90 ngày hay biến cố gộp.
+- Đoàn hệ dân số lớn ở Ontario, Canada, gồm 42.230 bệnh nhân trưởng thành mổ gãy háng tại 72 bệnh viện; tử vong 30 ngày chung của toàn bộ đoàn hệ là 7,0%, và nguy cơ biến chứng bắt đầu tăng khi thời gian chờ mổ vượt quá 24 giờ (xem bảng §4.8) [DATA VERIFIED].
+- **HIP ATTACK (Lancet, 2020):** thử nghiệm ngẫu nhiên quốc tế so sánh mổ tăng tốc (thời gian trung vị từ chẩn đoán đến mổ là 6 giờ) với mổ chuẩn (trung vị 24 giờ); tử vong 90 ngày và biến cố gộp gồm tử vong và biến chứng lớn không khác nhau giữa 2 nhóm (xem bảng §4.8) [DATA VERIFIED].
+- **Đính chính bắt buộc:** HIP ATTACK là thử nghiệm ÂM TÍNH — mổ tăng tốc không làm giảm tử vong hay biến cố gộp so với mổ chuẩn.
+- **Dạy thế nào:** Dạy cả 2 nguồn cùng nhau để tránh dạy 1 chiều "mổ càng sớm càng tốt": mổ trong ngày nhập viện hoặc ngày hôm sau theo chữ NICE, tối ưu bệnh đồng mắc nhanh trong lúc chờ, không trì hoãn vô lý, nhưng cũng không cần mổ cấp tốc trong vài giờ bằng mọi giá nếu bệnh nhân chưa được chuẩn bị tốt.
 
 ### 4.6. Chăm sóc lão khoa toàn diện — Prestmo 2015
 
 Theo Prestmo và cộng sự (Lancet, 2015):
 
-- Thử nghiệm ngẫu nhiên ở Na Uy, so sánh chăm sóc lão khoa toàn diện trong khoa lão khoa chuyên biệt với chăm sóc chỉnh hình thông thường ở bệnh nhân gãy háng từ 70 tuổi trở lên [DATA VERIFIED].
-- Tổng số bệnh nhân được phân ngẫu nhiên là 397 người, gồm 198 người vào nhóm chăm sóc lão khoa toàn diện và 199 người vào nhóm chăm sóc thông thường [DATA VERIFIED].
-- Kết cục chính là khả năng vận động đo bằng thang điểm SPPB sau 4 tháng [DATA VERIFIED].
-- Điểm SPPB trung bình sau 4 tháng là 5,12 điểm ở nhóm chăm sóc lão khoa toàn diện so với 4,38 điểm ở nhóm chăm sóc thông thường, chênh lệch 0,74 điểm [DATA VERIFIED].
-- Kết luận: nhập viện ngay vào khoa lão khoa chuyên biệt để chăm sóc toàn diện giúp cải thiện khả năng vận động sau 4 tháng so với chăm sóc chỉnh hình thông thường.
-- **Ý nghĩa lâm sàng:** Gãy háng ở người cao tuổi không phải chỉ là bệnh của xương, mà là bệnh của toàn thân người già.
-- Chăm sóc đa chuyên khoa gồm lão khoa, gây mê, điều dưỡng, vật lý trị liệu, dinh dưỡng và dược lâm sàng cho kết quả vận động tốt hơn hẳn chỉ mổ xương rồi thôi.
+- Thử nghiệm ngẫu nhiên ở Na Uy (tổng số 397 bệnh nhân được phân ngẫu nhiên, gồm 198 người vào nhóm chăm sóc lão khoa toàn diện và 199 người vào nhóm chăm sóc thông thường), so sánh chăm sóc lão khoa toàn diện trong khoa lão khoa chuyên biệt với chăm sóc chỉnh hình thông thường ở bệnh nhân gãy háng từ 70 tuổi trở lên [DATA VERIFIED].
+- Kết cục chính là khả năng vận động đo bằng thang điểm SPPB sau 4 tháng: điểm SPPB trung bình là 5,12 điểm ở nhóm chăm sóc lão khoa toàn diện so với 4,38 điểm ở nhóm chăm sóc thông thường, chênh lệch 0,74 điểm [DATA VERIFIED].
+- **Dạy thế nào:** Gãy háng ở người cao tuổi không phải chỉ là bệnh của xương, mà là bệnh của toàn thân người già — chăm sóc đa chuyên khoa gồm lão khoa, gây mê, điều dưỡng, vật lý trị liệu, dinh dưỡng và dược lâm sàng cho kết quả vận động tốt hơn hẳn chỉ mổ xương rồi thôi.
 
 ### 4.7. Các nguồn bổ sung trong bundle
 
-- **Tổng quan Cochrane (Cochrane Database of Systematic Reviews, 2006):** So sánh kết hợp xương với thay khớp ở gãy trong bao khớp người trưởng thành, gồm 17 thử nghiệm với 2.694 người tham gia [DATA VERIFIED].
-- Kết hợp xương ít sang chấn mổ ban đầu hơn, ít mất máu và ít truyền máu hơn, nhưng tỉ lệ mổ lại cao hơn thay khớp [DATA VERIFIED].
-- Không có khác biệt rõ ràng về thời gian nằm viện, tử vong, hay khả năng trở về nơi ở cũ [DATA VERIFIED].
 - **Phân tích gộp OTA International (2020):** So sánh thay khớp với kết hợp xương ở gãy cổ xương đùi di lệch người cao tuổi, gồm 31 thử nghiệm ngẫu nhiên [DATA VERIFIED].
-- Thay khớp giảm mổ lại ngắn hạn 5,6% so với 31,5%, RR 0,19, và dài hạn 9,5% so với 45,9%, RR 0,23 [DATA VERIFIED].
-- Thay khớp cũng giảm biến chứng sau mổ và giảm đau sau mổ tốt hơn [DATA VERIFIED].
-- Tử vong ngắn hạn và dài hạn không khác nhau giữa 2 nhóm [DATA VERIFIED].
+- Thay khớp giảm mổ lại rõ rệt cả ngắn hạn và dài hạn, giảm biến chứng sau mổ và giảm đau sau mổ tốt hơn, trong khi tử vong ngắn hạn và dài hạn không khác nhau giữa 2 nhóm (xem bảng §4.8) [DATA VERIFIED].
+- **Dạy thế nào:** Ở gãy di lệch người cao tuổi, thay khớp giảm mổ lại rõ rệt so với giữ chỏm — đừng cố giữ chỏm khi nguy cơ mổ lại cao.
 - **Phân tích mạng (Journal of Orthopaedic Surgery and Research, 2023):** So sánh 4 phương pháp gồm vít xốp, vít trượt hông, thay khớp bán phần và thay khớp toàn phần, gồm 33 thử nghiệm ngẫu nhiên với 5.703 bệnh nhân [DATA VERIFIED].
-- Thay khớp toàn phần đứng đầu về điểm chức năng háng và chất lượng cuộc sống sau 2 năm, thay khớp bán phần đứng thứ 2 [DATA VERIFIED].
-- Nguy cơ mổ lại cao nhất ở vít xốp, OR 9,98 so với thay khớp toàn phần [DATA VERIFIED].
+- Thay khớp toàn phần đứng đầu về điểm chức năng háng và chất lượng cuộc sống sau 2 năm, thay khớp bán phần đứng thứ 2, và nguy cơ mổ lại cao nhất ở vít xốp (xem bảng §4.8) [DATA VERIFIED].
+- **Dạy thế nào:** Xếp hạng này củng cố lựa chọn ở §5.2 — vít xốp chỉ giữ chỏm khi bệnh nhân còn trẻ và xương tốt, còn gãy di lệch ở người cao tuổi thì thay khớp.
 - **Tổng quan hệ thống J Orthop Trauma (2020):** So sánh kết hợp xương với thay khớp ở gãy không di lệch Garden I–II ở người từ 60 tuổi trở lên, gồm 4 báo cáo với 579 bệnh nhân [DATA VERIFIED].
-- Thay khớp giảm nguy cơ mổ lại, RR 0,30, trong khi tử vong 1 năm không khác nhau giữa 2 nhóm [DATA VERIFIED].
-- Đây là nguồn quan trọng vì nó thách thức quan niệm cũ rằng gãy không di lệch thì luôn giữ chỏm: ngay cả gãy không di lệch ở người cao tuổi, thay khớp vẫn giảm mổ lại rõ rệt.
+- Thay khớp giảm nguy cơ mổ lại (xem bảng §4.8), trong khi tử vong 1 năm không khác nhau giữa 2 nhóm [DATA VERIFIED].
+- **Dạy thế nào:** Giữ chỏm vẫn là lựa chọn đầu tay ở gãy không di lệch, nhưng ở người cao tuổi xương loãng thì cân nhắc thay khớp vì giảm mổ lại rõ rệt, và quyết định này cần bàn với bệnh nhân và gia đình.
 - **Hướng dẫn CHEST 2012 về dự phòng huyết khối:** Hướng dẫn của American College of Chest Physicians về dự phòng huyết khối tĩnh mạch ở bệnh nhân mổ chỉnh hình lớn [GUIDELINE VERIFIED].
-- Ưu tiên dùng heparin trọng lượng phân tử thấp (LMWH) hơn các thuốc khác, tối thiểu 10–14 ngày, cân nhắc kéo dài tới 35 ngày [DATA VERIFIED].
-- Bổ sung bơm hơi ngắt quãng ở chân trong thời gian nằm viện [DATA VERIFIED].
+- Ưu tiên dùng heparin trọng lượng phân tử thấp (LMWH) hơn các thuốc khác, tối thiểu 10–14 ngày, cân nhắc kéo dài tới 35 ngày, kèm bơm hơi ngắt quãng ở chân trong thời gian nằm viện [DATA VERIFIED].
+- **Dạy thế nào:** Dự phòng huyết khối là 1 phần của điều trị gãy háng, không phải việc phụ — kê LMWH đủ thời gian và dùng bơm hơi ngắt quãng khi bệnh nhân còn nằm viện.
 - **Phân tích gộp về lú lẫn sau mổ (Medicine, 2026):** Gồm 13 đoàn hệ với 18.850 bệnh nhân gãy háng người cao tuổi, tỉ lệ lú lẫn sau mổ là 23% [DATA VERIFIED].
 - Các yếu tố nguy cơ gồm tuổi trên 80, sa sút trí tuệ, tiền sử lú lẫn, đái tháo đường, gây mê toàn thân và nam giới [DATA VERIFIED].
-- **Phân tích chi phí–hiệu quả WHiTE 5 (Bone and Joint Journal, 2022):** So sánh thay khớp bán phần có xi măng với không xi măng phủ hydroxyapatite ở gãy trong bao khớp di lệch người cao tuổi [DATA VERIFIED].
-- Thay khớp bán phần có xi măng tiết kiệm chi phí trung bình 961 bảng Anh và tăng 0,010 QALY so với không xi măng [DATA VERIFIED].
-- **Hướng dẫn vật lý trị liệu JOSPT (2021):** Hướng dẫn thực hành lâm sàng về quản lý vật lý trị liệu ở người cao tuổi gãy háng, nhấn mạnh vận động sớm và tập luyện có mục tiêu, không có số định lượng trong phần tóm tắt.
-- **Bài tổng quan Geriatrics (2020):** Tóm tắt các lựa chọn phẫu thuật gãy cổ xương đùi ở người cao tuổi, nhấn mạnh phân loại Garden định hướng kết hợp xương hay thay khớp, và bàn về xi măng so với không xi măng trong thay khớp bán phần.
+- **Dạy thế nào:** Lú lẫn sau mổ rất thường gặp — nhận diện sớm nhóm nguy cơ cao để dự phòng và xử trí sớm, đừng đợi lú lẫn nặng mới can thiệp.
 - **Phân tích gộp về tử vong thừa Haentjens (Annals of Internal Medicine, 2010):** Gồm 22 đoàn hệ nữ và 17 đoàn hệ nam từ 50 tuổi trở lên [DATA VERIFIED].
-- Nguy cơ tử vong tương đối trong 3 tháng đầu sau gãy háng là 5,75 ở nữ và 7,95 ở nam so với người cùng tuổi và giới không gãy [DATA VERIFIED].
-- Tử vong thừa ở 1 năm sau gãy ở tuổi 80 là 8% ở nữ và 18% ở nam [DATA VERIFIED].
-- Lưu ý: con số "tử vong 1 năm khoảng 20–30%" thường được trích dẫn không phải từ nguồn này, mà từ BOAST 1 của Hội Chấn thương chỉnh hình Anh năm 2012, trong đó ghi tử vong 30 ngày 10% và tử vong 1 năm tới 30%.
-- Khi dạy con số 20–30% thì ghi nguồn là BOAST 1, không gán cho Haentjens.
+- Nguy cơ tử vong tương đối trong 3 tháng đầu sau gãy háng là 5,75 ở nữ và 7,95 ở nam so với người cùng tuổi và giới không gãy; tử vong thừa ở 1 năm sau gãy ở tuổi 80 là 8% ở nữ và 18% ở nam [DATA VERIFIED].
+- Lưu ý: con số "tử vong 1 năm khoảng 20–30%" thường được trích dẫn không phải từ nguồn này, mà từ BOAST 1 của Hội Chấn thương chỉnh hình Anh năm 2012, trong đó ghi tử vong 30 ngày 10% và tử vong 1 năm tới 30% — khi dạy con số đó thì ghi nguồn là BOAST 1, không gán cho Haentjens.
+- **Dạy thế nào:** Gãy háng ở người cao tuổi không chỉ là gãy xương — tử vong thừa cao nhất trong vài tháng đầu và vẫn cao hơn người cùng tuổi nhiều năm sau, đặc biệt ở nam; dạy tiên lượng theo cặp tử vong 30 ngày và tử vong thừa 1 năm, đồng thời tối ưu toàn thân chứ không chỉ mổ cái háng.
+
+### 4.8. Bảng số liệu so sánh — các thử nghiệm quyết định lựa chọn phẫu thuật
+
+> Tất cả số liệu trong bảng này đã đối chiếu với abstract hoặc toàn văn gốc; các mục §4.3–§4.7, §5.2 và §11b chỉ nhắc lại định tính và trỏ về bảng này để tránh lặp số liệu nhiều nơi.
+
+| So sánh | Kết cục | Kết quả |
+|---|---|---|
+| Vít trượt hông vs vít xốp (FAITH, 2017) | Mổ lại trong 24 tháng | 20% so với 22%, HR 0,83, không khác nhau [DATA VERIFIED] |
+| Vít trượt hông vs vít xốp (FAITH, 2017) | Hoại tử chỏm trong 24 tháng | 9% so với 5%, HR 1,91 [DATA VERIFIED] |
+| Thay khớp toàn phần vs thay khớp bán phần (HEALTH, 2019) | Thủ thuật thứ phát ở háng trong 24 tháng | 7,9% so với 8,3%, HR 0,95, không khác nhau [DATA VERIFIED] |
+| Thay khớp toàn phần vs thay khớp bán phần (HEALTH, 2019) | Trật khớp | 4,7% so với 2,4%, HR 2,00 [DATA VERIFIED] |
+| Thay khớp toàn phần vs thay khớp bán phần (HEALTH, 2019) | Tử vong | 14,3% so với 13,1%, không khác nhau [DATA VERIFIED] |
+| Thay khớp vs kết hợp xương, gãy di lệch (OTA, 2020) | Mổ lại ngắn hạn | 5,6% so với 31,5%, RR 0,19 [DATA VERIFIED] |
+| Thay khớp vs kết hợp xương, gãy di lệch (OTA, 2020) | Mổ lại dài hạn | 9,5% so với 45,9%, RR 0,23 [DATA VERIFIED] |
+| Thay khớp vs kết hợp xương, gãy không di lệch (Richards, 2020) | Mổ lại | RR 0,30 [DATA VERIFIED] |
+| Vít xốp vs thay khớp toàn phần (phân tích mạng, 2023) | Mổ lại | OR 9,98, cao nhất ở vít xốp [DATA VERIFIED] |
+| Mổ sau 24 giờ vs trong 24 giờ (Pincus, 2017) | Tử vong 30 ngày | 6,5% so với 5,8%, chênh lệch tuyệt đối 0,79% [DATA VERIFIED] |
+| Mổ tăng tốc 6 giờ vs chuẩn 24 giờ (HIP ATTACK, 2020) | Tử vong 90 ngày | 9% so với 10%, HR 0,91, không khác nhau [DATA VERIFIED] |
+| Mổ tăng tốc 6 giờ vs chuẩn 24 giờ (HIP ATTACK, 2020) | Tử vong và biến chứng lớn (gộp) | 22% ở cả 2 nhóm [DATA VERIFIED] |
 
 ---
 
-## 5. ĐIỀU TRỊ, QUẢN LÝ VÀ THEO DÕI [CỐT LÕI]
+## 5. ĐIỀU TRỊ, QUẢN LÝ VÀ THEO DÕI
 
 ### 5.1. Nguyên tắc chung [CỐT LÕI]
 
@@ -711,7 +689,7 @@ Theo Prestmo và cộng sự (Lancet, 2015):
 | Tình huống | Lựa chọn 1 | Lựa chọn 2 | Ghi chú |
 |---|---|---|---|
 | Garden I–II, dưới 65 tuổi, xương tốt | Vít xốp 3 vít song song | Vít trượt hông nếu góc Pauwels lớn | Giữ chỏm, mục tiêu liền xương và dùng chỏm thật cả đời |
-| Garden I–II, trên 65 tuổi, xương loãng | Vít xốp | Thay khớp bán phần nếu nguy cơ mổ lại cao | Cân nhắc thay khớp vì thay khớp giảm mổ lại, RR 0,30 [DATA VERIFIED] |
+| Garden I–II, trên 65 tuổi, xương loãng | Vít xốp | Thay khớp bán phần nếu nguy cơ mổ lại cao | Cân nhắc thay khớp vì thay khớp giảm mổ lại (xem bảng §4.8) |
 | Garden III–IV, dưới 60 tuổi | Vít xốp hoặc vít trượt hông | Thay khớp toàn phần nếu chỏm tổn thương nặng | Ưu tiên giữ chỏm ở người trẻ, nắn chỉnh giải phẫu tốt |
 | Garden III–IV, trên 65 tuổi, đi lại độc lập, kỳ vọng sống trên 2 năm | Thay khớp toàn phần | Thay khớp bán phần nếu nguy cơ trật khớp cao | Theo điều 1.6.2 NICE [GUIDELINE VERIFIED] |
 | Garden III–IV, trên 80 tuổi, vận động ít, nhiều bệnh đồng mắc | Thay khớp bán phần có xi măng | Thay khớp bán phần không xi măng nếu xương tốt | Mổ ngắn hơn, ít trật khớp hơn thay khớp toàn phần |
@@ -734,7 +712,7 @@ Theo Prestmo và cộng sự (Lancet, 2015):
 &emsp;**Cách thực hiện:** Mổ kín dưới màn tăng sáng (C-arm), nắn chỉnh trên bàn kéo, khoan 3 lỗ từ mặt ngoài thân xương đùi qua cổ vào chỏm, bắt 3 vít song song theo hình tam giác ngược.
 &emsp;Vít phải nằm đúng vị trí: đầu vít cách mặt chỏm khoảng 5–10 mm, không xuyên qua sụn khớp, 3 vít phân bố đều trong chỏm.
 &emsp;**Ưu điểm:** Mổ nhỏ, ít mất máu, thời gian mổ ngắn, giữ được chỏm thật.
-&emsp;**Nhược điểm:** Nguy cơ mổ lại cao nhất trong 4 phương pháp, OR 9,98 so với thay khớp toàn phần trong phân tích mạng [DATA VERIFIED].
+&emsp;**Nhược điểm:** Nguy cơ mổ lại cao nhất trong 4 phương pháp (xem bảng §4.8).
 
 &emsp;**Theo dõi:** X-quang sau mổ, sau 6 tuần, sau 3 tháng, sau 6 tháng và sau 12 tháng để phát hiện không liền và hoại tử chỏm sớm.
 &emsp;**Mốc đổi điều trị:** Đau háng kéo dài, X-quang không có cầu xương sau 6 tháng, hoặc chỏm xẹp thì chuyển sang thay khớp.
@@ -753,10 +731,12 @@ Theo Prestmo và cộng sự (Lancet, 2015):
 
 &emsp;**Cách thực hiện:** Mổ hở hoặc mổ kín dưới màn tăng sáng, bắt vít trượt lớn vào trung tâm chỏm, gắn nẹp vào mặt ngoài thân xương đùi bằng 2–4 vít vỏ xương, có thể thêm 1 vít chống xoay phía trên.
 &emsp;**Ưu điểm:** Chịu lực cắt tốt hơn vít xốp, đặc biệt ở gãy có góc Pauwels lớn, thời gian liền xương nhanh hơn trong 1 phân tích gộp [DATA VERIFIED].
-&emsp;**Nhược điểm:** Mổ lớn hơn vít xốp, mất máu nhiều hơn, đường mổ dài hơn, và trong thử nghiệm FAITH thì hoại tử chỏm xảy ra ở 9% nhóm vít trượt hông so với 5% nhóm vít xốp [DATA VERIFIED].
+&emsp;**Nhược điểm:** Mổ lớn hơn vít xốp, mất máu nhiều hơn, đường mổ dài hơn, và trong thử nghiệm FAITH thì hoại tử chỏm xảy ra nhiều hơn ở nhóm vít trượt hông (xem bảng §4.8).
 
-&emsp;Tỉ lệ mổ lại trong 24 tháng không khác nhau giữa vít trượt hông và vít xốp: 20% so với 22% [DATA VERIFIED].
+&emsp;Tỉ lệ mổ lại trong 24 tháng không khác nhau giữa vít trượt hông và vít xốp (xem bảng §4.8).
 &emsp;**Theo dõi:** Giống như vít xốp, X-quang định kỳ để phát hiện không liền và hoại tử chỏm.
+
+**Ví dụ:** Gãy nền cổ, góc Pauwels lớn ở người trẻ — chọn vít trượt hông vì chịu lực cắt tốt hơn vít xốp.
 
 ![X-quang háng phải AP sau mổ: vít trượt lớn bắt vào chỏm, nẹp bên thân xương đùi cố định bằng 2 vít vỏ xương, kèm 1 vít chống xoay phía trên — cấu hình DHS điển hình. Nguồn: Wikimedia Commons. Giấy phép: CC0.](images/06_dhs.jpg)
 
@@ -773,11 +753,10 @@ Theo Prestmo và cộng sự (Lancet, 2015):
 
 &emsp;**Cách thực hiện:** Mổ hở khớp háng, cắt bỏ chỏm gãy, khoan ống tủy thân xương đùi, đặt chuôi đùi có hoặc không có xi măng, gắn chỏm nhân tạo có kích thước vừa với ổ cối.
 &emsp;**Ưu điểm:** Mổ 1 lần là xong, bệnh nhân đi lại sớm, không lo hoại tử chỏm hay không liền vì chỏm đã được thay, nguy cơ trật khớp thấp hơn thay khớp toàn phần.
-&emsp;Trật khớp xảy ra ở 2,4% trong thử nghiệm HEALTH [DATA VERIFIED].
+&emsp;Trật khớp thấp hơn thay khớp toàn phần trong thử nghiệm HEALTH (xem bảng §4.8).
 
 &emsp;**Nhược điểm:** Đau háng lâu dài do mòn ổ cối, chức năng kém hơn thay khớp toàn phần 1 chút, có thể phải mổ lại để chuyển sang thay khớp toàn phần sau nhiều năm.
-&emsp;**Xi măng hay không xi măng:** Thay khớp bán phần có xi măng tiết kiệm chi phí và tăng chất lượng cuộc sống so với không xi măng phủ hydroxyapatite, theo phân tích WHiTE 5 [DATA VERIFIED].
-&emsp;Cụ thể, có xi măng tiết kiệm trung bình 961 bảng Anh và tăng 0,010 QALY [DATA VERIFIED].
+&emsp;**Xi măng hay không xi măng:** Thay khớp bán phần có xi măng giúp chuôi vững ngay lập tức trong ống tủy xốp, bệnh nhân tỳ chân sớm — xem §5.2.5.
 
 &emsp;Trong thực hành, người cao tuổi xương loãng thường dùng chuôi có xi măng vì xi măng giúp chuôi vững ngay lập tức trong ống tủy xốp.
 
@@ -796,10 +775,10 @@ Theo Prestmo và cộng sự (Lancet, 2015):
 &emsp;**Cách thực hiện:** Mổ hở khớp háng, cắt bỏ chỏm gãy, mài ổ cối và đặt ổ cối nhân tạo, đặt chuôi đùi có hoặc không có xi măng, gắn chỏm nhân tạo và nắn khớp lại.
 &emsp;**Ưu điểm:** Chức năng tốt nhất trong 4 phương pháp, điểm chức năng háng và chất lượng cuộc sống sau 2 năm đứng đầu trong phân tích mạng [DATA VERIFIED].
 &emsp;Nguy cơ mổ lại thấp nhất trong 4 phương pháp [DATA VERIFIED].
-&emsp;**Nhược điểm:** Nguy cơ trật khớp cao gấp đôi so với thay khớp bán phần: 4,7% so với 2,4% trong thử nghiệm HEALTH, HR 2,00 [DATA VERIFIED].
+&emsp;**Nhược điểm:** Nguy cơ trật khớp cao gấp đôi so với thay khớp bán phần trong thử nghiệm HEALTH (xem bảng §4.8).
 
 &emsp;Mổ dài hơn, mất máu nhiều hơn, đòi hỏi bác sĩ phẫu thuật có kinh nghiệm thay khớp.
-&emsp;Tử vong không khác nhau so với thay khớp bán phần: 14,3% so với 13,1% [DATA VERIFIED].
+&emsp;Tử vong không khác nhau so với thay khớp bán phần (xem bảng §4.8).
 &emsp;Chức năng đo bằng thang điểm WOMAC tốt hơn 1 chút so với thay khớp bán phần, nhưng mức tốt hơn này không quan trọng về mặt lâm sàng [DATA VERIFIED].
 &emsp;**Theo dõi:** X-quang sau mổ, sau 6 tuần, sau 3 tháng và sau 12 tháng; hướng dẫn bệnh nhân tránh tư thế gây trật khớp trong 6–12 tuần đầu như gập háng quá 90 độ, khép chân quá đường giữa, xoay trong chân mổ.
 
@@ -823,7 +802,7 @@ Theo Prestmo và cộng sự (Lancet, 2015):
 &emsp;Chuôi không xi măng dựa vào bề mặt phủ hydroxyapatite để xương mọc vào sau vài tuần, phù hợp với người trẻ xương tốt.
 &emsp;Nhược điểm là bệnh nhân phải hạn chế tỳ chân trong thời gian đầu để chờ xương mọc vào chuôi.
 
-&emsp;Ở gãy cổ xương đùi người cao tuổi, đa số bác sĩ chọn chuôi có xi măng, và phân tích WHiTE 5 cho thấy có xi măng tiết kiệm chi phí hơn và tăng chất lượng cuộc sống hơn không xi măng [DATA VERIFIED].
+&emsp;Ở gãy cổ xương đùi người cao tuổi, đa số bác sĩ chọn chuôi có xi măng vì chuôi vững ngay và bệnh nhân tỳ chân sớm, phù hợp với xương loãng.
 
 ### 5.3. Phác đồ mẫu — Đơn thuốc điển hình [CỐT LÕI]
 
@@ -895,7 +874,7 @@ Theo Prestmo và cộng sự (Lancet, 2015):
 - **Theo dõi đặc biệt:** Theo dõi creatinin máu, kali máu, canxi máu, số lượng tiểu cầu, dấu hiệu chảy máu như bầm da lan rộng, tiểu máu, đi ngoài phân đen.
 - **Dặn bệnh nhân và người nhà:** Báo ngay nếu có chảy máu bất thường, tiểu ít, phù chân tăng, lú lẫn, hoặc vết mổ sưng đau.
 
-### 5.4. Hướng dẫn Theo dõi & Tái khám [CỐT LÕI]
+### 5.4. Hướng dẫn Theo dõi & Tái khám
 
 > **Nguyên tắc phân luồng:** Phân biệt rõ bệnh nhân cần nhập viện theo dõi nội trú vs. có thể quản lý ngoại trú ngay từ đầu. Tiêu chí phân luồng phải dựa trên dấu hiệu lâm sàng quan sát được, không phải ý kiến chủ quan.
 
@@ -950,11 +929,11 @@ Theo Prestmo và cộng sự (Lancet, 2015):
 > 1. Bệnh nhân 85 tuổi, gãy Garden IV di lệch, trước gãy đi lại trong nhà có gậy, nhiều bệnh đồng mắc — chọn vít xốp, thay khớp bán phần hay thay khớp toàn phần, và vì sao?
 > 2. Vì sao thay khớp bán phần có xi măng được ưu tiên ở người cao tuổi xương loãng?
 >
-> *(Đáp án: 1. Thay khớp bán phần, vì gãy di lệch ở người cao tuổi thì giữ chỏm có nguy cơ hoại tử và mổ lại cao, còn thay khớp toàn phần thì nguy cơ trật khớp cao và cuộc mổ dài hơn, trong khi bệnh nhân vận động ít và không đủ tiêu chuẩn đi lại độc lập ngoài trời của NICE. 2. Vì xi măng giúp chuôi vững ngay lập tức trong ống tủy xốp, bệnh nhân tỳ chân sớm, và phân tích WHiTE 5 cho thấy có xi măng tiết kiệm chi phí hơn và tăng chất lượng cuộc sống hơn không xi măng.)*
+> *(Đáp án: 1. Thay khớp bán phần, vì gãy di lệch ở người cao tuổi thì giữ chỏm có nguy cơ hoại tử và mổ lại cao, còn thay khớp toàn phần thì nguy cơ trật khớp cao và cuộc mổ dài hơn, trong khi bệnh nhân vận động ít và không đủ tiêu chuẩn đi lại độc lập ngoài trời của NICE. 2. Vì xi măng giúp chuôi vững ngay lập tức trong ống tủy xốp, bệnh nhân tỳ chân sớm, phù hợp với xương loãng của người cao tuổi (xem §5.2.5).)*
 
 ---
 
-## 6. LƯU ĐỒ QUYẾT ĐỊNH LÂM SÀNG [CỐT LÕI]
+## 6. LƯU ĐỒ QUYẾT ĐỊNH LÂM SÀNG
 
 > **Định dạng lựa chọn cho Lưu đồ & Sơ đồ:**
 > - **Cách 1 (Chuẩn Text ASCII/Tree - Tương thích 100% online MD viewer):** Dùng ký tự `→`, `↓`, `├──`, `└──` để vẽ cây quyết định.
@@ -1010,7 +989,7 @@ Theo Prestmo và cộng sự (Lancet, 2015):
 
 ---
 
-## 7. SAI LẦM THƯỜNG GẶP — LÂM SÀNG [CỐT LÕI]
+## 7. SAI LẦM THƯỜNG GẶP — LÂM SÀNG
 
 | # | Sai lầm | Hậu quả | Cách tránh |
 |---|---|---|---|
@@ -1097,7 +1076,7 @@ Trước khi kê morphine, xác nhận:
 
 ---
 
-## 9. ÁP DỤNG TẠI VIỆT NAM [CỐT LÕI]
+## 9. ÁP DỤNG TẠI VIỆT NAM
 
 - **Tình hình dịch tễ tại Việt Nam**: Chưa có số liệu quốc gia đầy đủ về tỉ lệ gãy cổ xương đùi, nhưng dân số Việt Nam đang già hóa nhanh, tỉ lệ loãng xương ở phụ nữ sau mãn kinh cao, và ngã trong nhà là nguyên nhân chấn thương thường gặp nhất ở người cao tuổi.
 - Các bệnh viện tuyến tỉnh và tuyến trung ương đều tiếp nhận nhiều bệnh nhân gãy háng mỗi tuần, và gãy cổ xương đùi là 1 trong các bệnh lý chấn thương chỉnh hình có số lượng lớn nhất ở người cao tuổi.
@@ -1231,11 +1210,11 @@ Trước khi kê morphine, xác nhận:
   - Đoàn hệ Pincus cho thấy mổ sau 24 giờ làm tăng tử vong 30 ngày, trong khi thử nghiệm HIP ATTACK cho thấy mổ tăng tốc trong 6 giờ không tốt hơn mổ chuẩn trong 24 giờ.
   - **Dạy thế nào:** Dạy cả 2 nguồn cùng nhau, mục tiêu là mổ trong ngày nhập viện hoặc ngày hôm sau theo chữ NICE, tối ưu bệnh đồng mắc nhanh trong lúc chờ, không trì hoãn vô lý và cũng không mổ cấp tốc bằng mọi giá.
 - **Mâu thuẫn 4: Gãy không di lệch Garden I–II ở người cao tuổi nên giữ chỏm hay thay khớp.**
-  - Quan niệm cũ cho rằng gãy không di lệch thì luôn giữ chỏm, nhưng 1 tổng quan hệ thống ở người từ 60 tuổi trở lên cho thấy thay khớp giảm nguy cơ mổ lại với RR 0,30, trong khi tử vong 1 năm không khác nhau.
+  - Quan niệm cũ cho rằng gãy không di lệch thì luôn giữ chỏm, nhưng 1 tổng quan hệ thống ở người từ 60 tuổi trở lên cho thấy thay khớp giảm nguy cơ mổ lại (xem bảng §4.8), trong khi tử vong 1 năm không khác nhau.
   - **Dạy thế nào:** Dạy rằng giữ chỏm vẫn là lựa chọn đầu tay ở gãy không di lệch, nhưng ở người cao tuổi xương loãng thì cân nhắc thay khớp vì giảm mổ lại rõ rệt, và quyết định này cần bàn với bệnh nhân và gia đình.
 - **Mâu thuẫn 5: Con số odds ratio về hoại tử chỏm trong phân tích gộp yếu tố nguy cơ.**
   - 1 phân tích gộp về yếu tố nguy cơ hoại tử chỏm có phần tóm tắt viết mâu thuẫn: con số odds ratio dưới 1 nhưng chữ lại nói nguy cơ cao hơn, vì vậy không thể dạy con số này như 1 sự thật.
-  - **Dạy thế nào:** Chỉ dạy định tính rằng gãy Garden III–IV liên quan đến hoại tử chỏm, và lấy tỉ lệ hoại tử chỏm tuyệt đối từ thử nghiệm FAITH là 9% ở nhóm vít trượt hông và 5% ở nhóm vít xốp trong 24 tháng.
+  - **Dạy thế nào:** Chỉ dạy định tính rằng gãy Garden III–IV liên quan đến hoại tử chỏm, và lấy tỉ lệ hoại tử chỏm tuyệt đối từ thử nghiệm FAITH (xem bảng §4.8).
 
 ### Sinh lý bệnh các thể đặc biệt
 
@@ -1282,7 +1261,7 @@ Trước khi kê morphine, xác nhận:
 
 ---
 
-## 11e. DẤU HIỆU ĐÁP ỨNG ĐIỀU TRỊ [CỐT LÕI]
+## 11e. DẤU HIỆU ĐÁP ỨNG ĐIỀU TRỊ
 
 > **Mục đích:** Giúp bác sĩ biết điều trị đang đi đúng hướng hay cần thay đổi — không chỉ "theo dõi xét nghiệm" mà phải biết kết quả thế nào là tốt, thế nào là thất bại.
 
@@ -1329,7 +1308,7 @@ Trước khi kê morphine, xác nhận:
 
 ---
 
-## 12. TÓM TẮT — 10 ĐIỂM CẦN NHỚ [CỐT LÕI]
+## 12. TÓM TẮT — 10 ĐIỂM CẦN NHỚ
 
 1. Gãy cổ xương đùi là gãy trong bao khớp háng, đường gãy cắt mạch dây chằng nuôi chỏm, vì vậy nguy cơ hoại tử chỏm và không liền cao hơn hẳn gãy ngoài bao khớp.
 2. Động mạch mũ đùi trong là nguồn máu chính nuôi chỏm xương đùi ở người trưởng thành, qua các mạch dây chằng chạy dọc mặt cổ xương đùi.
@@ -1370,76 +1349,63 @@ Trước khi kê morphine, xác nhận:
 
 **Format reference:**
 
-1. **Parker et al. (2006)** "Internal fixation versus arthroplasty for intracapsular proximal femoral fractures in adults." *Cochrane Database of Systematic Reviews.* Xem §14, mục 1. [DATA VERIFIED]
-2. **Haentjens et al. (2010)** "Meta-analysis: excess mortality after hip fracture among older women and men." *Annals of Internal Medicine.* Xem §14, mục 2. [DATA VERIFIED]
-3. **Falck-Ytter et al. (2012)** "Prevention of VTE in orthopedic surgery patients: Antithrombotic Therapy and Prevention of Thrombosis, 9th ed: American College of Chest Physicians Evidence-Based Clinical Practice Guidelines." *Chest.* Xem §14, mục 3. [GUIDELINE VERIFIED]
-4. **Papakostidis et al. (2015)** "Timing of internal fixation of femoral neck fractures. A systematic review and meta-analysis of the final outcome." *Injury.* Xem §14, mục 4. [DATA VERIFIED]
-5. **Prestmo et al. (2015)** "Comprehensive geriatric care for patients with hip fractures: a prospective, randomised, controlled trial." *Lancet.* Xem §14, mục 5. [DATA VERIFIED]
-6. **FAITH Investigators (2017)** "Fracture fixation in the operative management of hip fractures (FAITH): an international, multicentre, randomised controlled trial." *Lancet.* Xem §14, mục 6. [DATA VERIFIED]
-7. **Pincus et al. (2017)** "Association Between Wait Time and 30-Day Mortality in Adults Undergoing Hip Fracture Surgery." *JAMA.* Xem §14, mục 7. [DATA VERIFIED]
-8. **Ma et al. (2018)** "Sliding hip screw versus cannulated cancellous screws for fixation of femoral neck fracture in adults: A systematic review." *International Journal of Surgery.* Xem §14, mục 8. [DATA VERIFIED]
-9. **HEALTH Investigators (2019)** "Total Hip Arthroplasty or Hemiarthroplasty for Hip Fracture." *New England Journal of Medicine.* Xem §14, mục 9. [DATA VERIFIED]
-10. **Richards et al. (2020)** "Internal Fixation Versus Arthroplasty for the Treatment of Nondisplaced Femoral Neck Fractures in the Elderly: A Systematic Review and Meta-Analysis." *Journal of Orthopaedic Trauma.* Xem §14, mục 10. [DATA VERIFIED]
-11. **Xu et al. (2019)** "Risk factors associated with osteonecrosis of femoral head after internal fixation of femoral neck fracture: a systematic review and meta-analysis." *BMC Musculoskeletal Disorders.* Xem §14, mục 11. [DATA VERIFIED]
-12. **HIP ATTACK Investigators (2020)** "Accelerated surgery versus standard care in hip fracture (HIP ATTACK): an international, randomised, controlled trial." *Lancet.* Xem §14, mục 12. [DATA VERIFIED]
-13. **Lutnick et al. (2020)** "Surgical Treatment of Femoral Neck Fractures: A Brief Review." *Geriatrics.* Xem §14, mục 13. [ABSTRACT VERIFIED]
-14. **McDonough et al. (2021)** "Physical Therapy Management of Older Adults With Hip Fracture." *Journal of Orthopaedic and Sports Physical Therapy.* Xem §14, mục 14. [ABSTRACT VERIFIED]
-15. **Deng et al. (2020)** "A systematic review and meta-analysis comparing arthroplasty and internal fixation in the treatment of elderly displaced femoral neck fractures." *OTA International.* Xem §14, mục 15. [DATA VERIFIED]
-16. **Png et al. (2022)** "Cost-utility analysis of cemented hemiarthroplasty versus hydroxyapatite-coated uncemented hemiarthroplasty for the treatment of displaced intracapsular hip fractures: the World Hip Trauma Evaluation 5 (WHiTE 5) trial." *Bone and Joint Journal.* Xem §14, mục 16. [DATA VERIFIED]
-17. **Ramadanov et al. (2023)** "Cannulated screws versus dynamic hip screw versus hemiarthroplasty versus total hip arthroplasty in patients with displaced and non-displaced femoral neck fractures: a systematic review and frequentist network meta-analysis." *Journal of Orthopaedic Surgery and Research.* Xem §14, mục 17. [DATA VERIFIED]
-18. **Hu et al. (2026)** "Prevalence and risk factors for postoperative delirium after hip fracture in the elderly: A systematic review and meta-analysis." *Medicine.* Xem §14, mục 18. [DATA VERIFIED]
+1. **Falck-Ytter et al. (2012)** "Prevention of VTE in orthopedic surgery patients: Antithrombotic Therapy and Prevention of Thrombosis, 9th ed: American College of Chest Physicians Evidence-Based Clinical Practice Guidelines." *Chest.* Xem §14, mục 1. [GUIDELINE VERIFIED]
+2. **Papakostidis et al. (2015)** "Timing of internal fixation of femoral neck fractures. A systematic review and meta-analysis of the final outcome." *Injury.* Xem §14, mục 2. [DATA VERIFIED]
+3. **Prestmo et al. (2015)** "Comprehensive geriatric care for patients with hip fractures: a prospective, randomised, controlled trial." *Lancet.* Xem §14, mục 3. [DATA VERIFIED]
+4. **FAITH Investigators (2017)** "Fracture fixation in the operative management of hip fractures (FAITH): an international, multicentre, randomised controlled trial." *Lancet.* Xem §14, mục 4. [DATA VERIFIED]
+5. **Pincus et al. (2017)** "Association Between Wait Time and 30-Day Mortality in Adults Undergoing Hip Fracture Surgery." *JAMA.* Xem §14, mục 5. [DATA VERIFIED]
+6. **Ma et al. (2018)** "Sliding hip screw versus cannulated cancellous screws for fixation of femoral neck fracture in adults: A systematic review." *International Journal of Surgery.* Xem §14, mục 6. [DATA VERIFIED]
+7. **HEALTH Investigators (2019)** "Total Hip Arthroplasty or Hemiarthroplasty for Hip Fracture." *New England Journal of Medicine.* Xem §14, mục 7. [DATA VERIFIED]
+8. **Richards et al. (2020)** "Internal Fixation Versus Arthroplasty for the Treatment of Nondisplaced Femoral Neck Fractures in the Elderly: A Systematic Review and Meta-Analysis." *Journal of Orthopaedic Trauma.* Xem §14, mục 8. [DATA VERIFIED]
+9. **Xu et al. (2019)** "Risk factors associated with osteonecrosis of femoral head after internal fixation of femoral neck fracture: a systematic review and meta-analysis." *BMC Musculoskeletal Disorders.* Xem §14, mục 9. [DATA VERIFIED]
+10. **HIP ATTACK Investigators (2020)** "Accelerated surgery versus standard care in hip fracture (HIP ATTACK): an international, randomised, controlled trial." *Lancet.* Xem §14, mục 10. [DATA VERIFIED]
+11. **Deng et al. (2020)** "A systematic review and meta-analysis comparing arthroplasty and internal fixation in the treatment of elderly displaced femoral neck fractures." *OTA International.* Xem §14, mục 11. [DATA VERIFIED]
+12. **Ramadanov et al. (2023)** "Cannulated screws versus dynamic hip screw versus hemiarthroplasty versus total hip arthroplasty in patients with displaced and non-displaced femoral neck fractures: a systematic review and frequentist network meta-analysis." *Journal of Orthopaedic Surgery and Research.* Xem §14, mục 12. [DATA VERIFIED]
+13. **Hu et al. (2026)** "Prevalence and risk factors for postoperative delirium after hip fracture in the elderly: A systematic review and meta-analysis." *Medicine.* Xem §14, mục 13. [DATA VERIFIED]
 
 **Tài liệu tham khảo bổ sung không có số định danh PubMed trong bundle:**
 
-19. **National Institute for Health and Care Excellence (2011, cập nhật 2017 và 2023)** "Hip fracture: management." *Clinical Guideline CG124.* [GUIDELINE VERIFIED]
-20. **Switzer et al. (2022)** "AAOS Management of Hip Fractures in Older Adults Evidence-based Clinical Practice Guideline." *Journal of the American Academy of Orthopaedic Surgeons.* Hướng dẫn được AAOS thông qua năm 2021, đăng năm 2022.
-21. **Garden (1961)** "Low-angle fixation in fractures of the femoral neck." *Journal of Bone and Joint Surgery, British Volume.* DOI: 10.1302/0301-620X.43B4.647. Bài báo từ thời tiền-MEDLINE nên không có số định danh PubMed.
-22. **Pauwels (1935)** "Der Schenkelhalsbruch: ein mechanisches Problem." *Zeitschrift für Orthopädische Chirurgie.* Bài báo từ năm 1935 nên không có số định danh PubMed.
-23. **British Orthopaedic Association (2012)** "BOAST 1: The care of patients with fragility fracture." *British Orthopaedic Association Standards for Trauma.* Nguồn của con số tử vong 30 ngày và tử vong 1 năm thường được trích dẫn về gãy háng.
-24. **Kazley et al. (2018)** "Classifications in Brief: Garden Classification of Femoral Neck Fractures." *Clinical Orthopaedics and Related Research.* Bài tóm tắt phân loại Garden, không có tóm tắt trong hồ sơ PubMed.
+14. **National Institute for Health and Care Excellence (2011, cập nhật 2017 và 2023)** "Hip fracture: management." *Clinical Guideline CG124.* [GUIDELINE VERIFIED]
+15. **Switzer et al. (2022)** "AAOS Management of Hip Fractures in Older Adults Evidence-based Clinical Practice Guideline." *Journal of the American Academy of Orthopaedic Surgeons.* Hướng dẫn được AAOS thông qua năm 2021, đăng năm 2022.
+16. **Garden (1961)** "Low-angle fixation in fractures of the femoral neck." *Journal of Bone and Joint Surgery, British Volume.* DOI: 10.1302/0301-620X.43B4.647. Bài báo từ thời tiền-MEDLINE nên không có số định danh PubMed.
+17. **Pauwels (1935)** "Der Schenkelhalsbruch: ein mechanisches Problem." *Zeitschrift für Orthopädische Chirurgie.* Bài báo từ năm 1935 nên không có số định danh PubMed.
+18. **British Orthopaedic Association (2012)** "BOAST 1: The care of patients with fragility fracture." *British Orthopaedic Association Standards for Trauma.* Nguồn của con số tử vong 30 ngày và tử vong 1 năm thường được trích dẫn về gãy háng.
+19. **Kazley et al. (2018)** "Classifications in Brief: Garden Classification of Femoral Neck Fractures." *Clinical Orthopaedics and Related Research.* Bài tóm tắt phân loại Garden, không có tóm tắt trong hồ sơ PubMed.
+20. **Haentjens et al. (2010)** "Meta-analysis: excess mortality after hip fracture among older women and men." *Annals of Internal Medicine.* Xem §14, mục 14. [DATA VERIFIED]
 
 ---
 
-## 14. TÓM TẮT PMID — BẰNG CHỨNG ĐỊNH TÍNH [CỐT LÕI]
+## 14. TÓM TẮT PMID — BẰNG CHỨNG ĐỊNH TÍNH
 
 *Các tóm tắt dưới đây viết định tính, không ghi số liệu cụ thể, để người học nắm được ý chính của từng nguồn mà không bị nhiễu bởi con số.*
 *Số liệu định lượng đầy đủ đã được dạy trong thân bài kèm nhãn verification tương ứng.*
 
-1. **Parker et al.** "Internal fixation versus arthroplasty for intracapsular proximal femoral fractures in adults." *Cochrane Database of Systematic Reviews*, 2006. PMID: 17054139. [DATA VERIFIED]
-&emsp;Tổng quan Cochrane so sánh kết hợp xương với thay khớp ở gãy trong bao khớp người trưởng thành.
-&emsp;Kết hợp xương ít sang chấn mổ ban đầu hơn nhưng tỉ lệ mổ lại cao hơn thay khớp, trong khi thời gian nằm viện, tử vong và khả năng trở về nơi ở cũ không khác nhau rõ ràng.
-2. **Haentjens et al.** "Meta-analysis: excess mortality after hip fracture among older women and men." *Annals of Internal Medicine*, 2010. PMID: 20231569. [DATA VERIFIED]
-&emsp;Phân tích gộp về tử vong thừa sau gãy háng ở người cao tuổi, cho thấy nguy cơ tử vong tăng cao nhất trong vài tháng đầu sau gãy và vẫn cao hơn người cùng tuổi không gãy trong nhiều năm sau, đặc biệt ở nam giới.
-3. **Falck-Ytter et al.** "Prevention of VTE in orthopedic surgery patients: Antithrombotic Therapy and Prevention of Thrombosis, 9th ed: American College of Chest Physicians Evidence-Based Clinical Practice Guidelines." *Chest*, 2012. PMID: 22315265. [GUIDELINE VERIFIED]
+1. **Falck-Ytter et al.** "Prevention of VTE in orthopedic surgery patients: Antithrombotic Therapy and Prevention of Thrombosis, 9th ed: American College of Chest Physicians Evidence-Based Clinical Practice Guidelines." *Chest*, 2012. PMID: 22315265. [GUIDELINE VERIFIED]
 &emsp;Hướng dẫn CHEST về dự phòng huyết khối tĩnh mạch ở bệnh nhân mổ chỉnh hình lớn, ưu tiên heparin trọng lượng phân tử thấp dùng trong thời gian tối thiểu sau mổ và cân nhắc kéo dài thêm, kèm bơm hơi ngắt quãng ở chân trong thời gian nằm viện.
-4. **Papakostidis et al.** "Timing of internal fixation of femoral neck fractures. A systematic review and meta-analysis of the final outcome." *Injury*, 2015. PMID: 25616675. [DATA VERIFIED]
+2. **Papakostidis et al.** "Timing of internal fixation of femoral neck fractures. A systematic review and meta-analysis of the final outcome." *Injury*, 2015. PMID: 25616675. [DATA VERIFIED]
 &emsp;Tổng quan hệ thống về thời điểm kết hợp xương gãy cổ xương đùi, cho thấy thời điểm mổ không liên quan đến hoại tử chỏm, trong khi trì hoãn mổ kéo dài làm tăng odds không liền xương.
-5. **Prestmo et al.** "Comprehensive geriatric care for patients with hip fractures: a prospective, randomised, controlled trial." *Lancet*, 2015. PMID: 25662415. [DATA VERIFIED]
+3. **Prestmo et al.** "Comprehensive geriatric care for patients with hip fractures: a prospective, randomised, controlled trial." *Lancet*, 2015. PMID: 25662415. [DATA VERIFIED]
 &emsp;Thử nghiệm ngẫu nhiên ở Na Uy so sánh chăm sóc lão khoa toàn diện trong khoa lão khoa chuyên biệt với chăm sóc chỉnh hình thông thường, cho thấy chăm sóc lão khoa toàn diện cải thiện khả năng vận động sau vài tháng.
-6. **FAITH Investigators.** "Fracture fixation in the operative management of hip fractures (FAITH): an international, multicentre, randomised controlled trial." *Lancet*, 2017. PMID: 28262269. [DATA VERIFIED]
+4. **FAITH Investigators.** "Fracture fixation in the operative management of hip fractures (FAITH): an international, multicentre, randomised controlled trial." *Lancet*, 2017. PMID: 28262269. [DATA VERIFIED]
 &emsp;Thử nghiệm ngẫu nhiên quốc tế so sánh vít trượt hông với vít xốp trong cố định gãy cổ xương đùi, cho thấy tỉ lệ mổ lại không khác nhau giữa các nhóm, nhưng hoại tử chỏm xảy ra nhiều hơn ở nhóm vít trượt hông.
-7. **Pincus et al.** "Association Between Wait Time and 30-Day Mortality in Adults Undergoing Hip Fracture Surgery." *JAMA*, 2017. PMID: 29183076. [DATA VERIFIED]
+5. **Pincus et al.** "Association Between Wait Time and 30-Day Mortality in Adults Undergoing Hip Fracture Surgery." *JAMA*, 2017. PMID: 29183076. [DATA VERIFIED]
 &emsp;Đoàn hệ dân số lớn ở Canada cho thấy nguy cơ biến chứng và tử vong bắt đầu tăng khi thời gian chờ mổ kéo dài, gợi ý tồn tại ngưỡng thời gian mà sau đó nguy cơ tăng lên.
-8. **Ma et al.** "Sliding hip screw versus cannulated cancellous screws for fixation of femoral neck fracture in adults: A systematic review." *International Journal of Surgery*, 2018. PMID: 29471156. [DATA VERIFIED]
+6. **Ma et al.** "Sliding hip screw versus cannulated cancellous screws for fixation of femoral neck fracture in adults: A systematic review." *International Journal of Surgery*, 2018. PMID: 29471156. [DATA VERIFIED]
 &emsp;Tổng quan hệ thống so sánh vít trượt hông với vít xốp, cho thấy điểm chức năng háng không khác nhau, nhưng vít trượt hông ít biến chứng sau mổ hơn và liền xương nhanh hơn.
-9. **HEALTH Investigators.** "Total Hip Arthroplasty or Hemiarthroplasty for Hip Fracture." *New England Journal of Medicine*, 2019. PMID: 31557429. [DATA VERIFIED]
+7. **HEALTH Investigators.** "Total Hip Arthroplasty or Hemiarthroplasty for Hip Fracture." *New England Journal of Medicine*, 2019. PMID: 31557429. [DATA VERIFIED]
 &emsp;Thử nghiệm ngẫu nhiên quốc tế so sánh thay khớp toàn phần với thay khớp bán phần ở gãy cổ xương đùi di lệch, cho thấy thủ thuật thứ phát và tử vong không khác nhau, nhưng trật khớp cao hơn ở thay khớp toàn phần và chức năng tốt hơn đôi chút nhưng không quan trọng lâm sàng.
-10. **Richards et al.** "Internal Fixation Versus Arthroplasty for the Treatment of Nondisplaced Femoral Neck Fractures in the Elderly: A Systematic Review and Meta-Analysis." *Journal of Orthopaedic Trauma*, 2020. PMID: 31725086. [DATA VERIFIED]
+8. **Richards et al.** "Internal Fixation Versus Arthroplasty for the Treatment of Nondisplaced Femoral Neck Fractures in the Elderly: A Systematic Review and Meta-Analysis." *Journal of Orthopaedic Trauma*, 2020. PMID: 31725086. [DATA VERIFIED]
 &emsp;Tổng quan hệ thống so sánh kết hợp xương với thay khớp ở gãy không di lệch Garden I–II ở người cao tuổi, cho thấy thay khớp giảm nguy cơ mổ lại rõ rệt trong khi tử vong trong thời gian theo dõi không khác nhau.
-11. **Xu et al.** "Risk factors associated with osteonecrosis of femoral head after internal fixation of femoral neck fracture: a systematic review and meta-analysis." *BMC Musculoskeletal Disorders*, 2019. PMID: 31884960. [DATA VERIFIED]
+9. **Xu et al.** "Risk factors associated with osteonecrosis of femoral head after internal fixation of femoral neck fracture: a systematic review and meta-analysis." *BMC Musculoskeletal Disorders*, 2019. PMID: 31884960. [DATA VERIFIED]
 &emsp;Phân tích gộp về yếu tố nguy cơ hoại tử chỏm sau kết hợp xương gãy cổ xương đùi, cho thấy gãy di lệch Garden III–IV liên quan đến hoại tử chỏm, trong khi giới tính, tuổi, khoảng thời gian từ chấn thương đến mổ và phương pháp nắn chỉnh không liên quan.
 &emsp;Lưu ý: phần tóm tắt của nguồn này viết mâu thuẫn về con số odds ratio, vì vậy bài này chỉ dạy định tính về mối liên quan, không dạy con số odds ratio đó.
-12. **HIP ATTACK Investigators.** "Accelerated surgery versus standard care in hip fracture (HIP ATTACK): an international, randomised, controlled trial." *Lancet*, 2020. PMID: 32050090. [DATA VERIFIED]
+10. **HIP ATTACK Investigators.** "Accelerated surgery versus standard care in hip fracture (HIP ATTACK): an international, randomised, controlled trial." *Lancet*, 2020. PMID: 32050090. [DATA VERIFIED]
 &emsp;Thử nghiệm ngẫu nhiên quốc tế so sánh mổ tăng tốc với mổ chuẩn ở bệnh nhân gãy háng, cho thấy mổ tăng tốc không làm giảm tử vong hay biến cố gộp so với mổ chuẩn, đây là thử nghiệm âm tính.
-13. **Lutnick et al.** "Surgical Treatment of Femoral Neck Fractures: A Brief Review." *Geriatrics*, 2020. PMID: 32244621. [ABSTRACT VERIFIED]
-&emsp;Bài tổng quan tóm tắt các lựa chọn phẫu thuật gãy cổ xương đùi ở người cao tuổi, nhấn mạnh phân loại Garden định hướng kết hợp xương hay thay khớp, và bàn về xi măng so với không xi măng trong thay khớp bán phần.
-14. **McDonough et al.** "Physical Therapy Management of Older Adults With Hip Fracture." *Journal of Orthopaedic and Sports Physical Therapy*, 2021. PMID: 33522384. [ABSTRACT VERIFIED]
-&emsp;Hướng dẫn thực hành lâm sàng về quản lý vật lý trị liệu ở người cao tuổi gãy háng, nhấn mạnh vận động sớm và tập luyện có mục tiêu, phần tóm tắt không có số định lượng.
-15. **Deng et al.** "A systematic review and meta-analysis comparing arthroplasty and internal fixation in the treatment of elderly displaced femoral neck fractures." *OTA International*, 2020. PMID: 33937715. [DATA VERIFIED]
+11. **Deng et al.** "A systematic review and meta-analysis comparing arthroplasty and internal fixation in the treatment of elderly displaced femoral neck fractures." *OTA International*, 2020. PMID: 33937715. [DATA VERIFIED]
 &emsp;Phân tích gộp so sánh thay khớp với kết hợp xương ở gãy cổ xương đùi di lệch người cao tuổi, cho thấy thay khớp giảm mổ lại, giảm biến chứng và giảm đau sau mổ tốt hơn, trong khi tử vong không khác nhau.
-16. **Png et al.** "Cost-utility analysis of cemented hemiarthroplasty versus hydroxyapatite-coated uncemented hemiarthroplasty for the treatment of displaced intracapsular hip fractures: the World Hip Trauma Evaluation 5 (WHiTE 5) trial." *Bone and Joint Journal*, 2022. PMID: 35909375. [DATA VERIFIED]
-&emsp;Phân tích chi phí–hiệu quả dựa trên thử nghiệm WHiTE, cho thấy thay khớp bán phần có xi măng tiết kiệm chi phí hơn và tăng chất lượng cuộc sống hơn thay khớp bán phần không xi măng phủ hydroxyapatite.
-17. **Ramadanov et al.** "Cannulated screws versus dynamic hip screw versus hemiarthroplasty versus total hip arthroplasty in patients with displaced and non-displaced femoral neck fractures: a systematic review and frequentist network meta-analysis." *Journal of Orthopaedic Surgery and Research*, 2023. PMID: 37626370. [DATA VERIFIED]
+12. **Ramadanov et al.** "Cannulated screws versus dynamic hip screw versus hemiarthroplasty versus total hip arthroplasty in patients with displaced and non-displaced femoral neck fractures: a systematic review and frequentist network meta-analysis." *Journal of Orthopaedic Surgery and Research*, 2023. PMID: 37626370. [DATA VERIFIED]
 &emsp;Phân tích mạng so sánh các phương pháp phẫu thuật gãy cổ xương đùi, cho thấy thay khớp toàn phần đứng đầu về chức năng và chất lượng cuộc sống, thay khớp bán phần đứng ngay sau, và nguy cơ mổ lại cao nhất ở vít xốp.
-18. **Hu et al.** "Prevalence and risk factors for postoperative delirium after hip fracture in the elderly: A systematic review and meta-analysis." *Medicine*, 2026. PMID: 41578567. [DATA VERIFIED]
+13. **Hu et al.** "Prevalence and risk factors for postoperative delirium after hip fracture in the elderly: A systematic review and meta-analysis." *Medicine*, 2026. PMID: 41578567. [DATA VERIFIED]
 &emsp;Phân tích gộp về tỉ lệ và yếu tố nguy cơ lú lẫn sau mổ gãy háng ở người cao tuổi, cho thấy lú lẫn sau mổ khá thường gặp và liên quan đến tuổi cao, sa sút trí tuệ, tiền sử lú lẫn, đái tháo đường, gây mê toàn thân và nam giới.
+14. **Haentjens et al.** "Meta-analysis: excess mortality after hip fracture among older women and men." *Annals of Internal Medicine*, 2010. PMID: 20231569. [DATA VERIFIED]
+&emsp;Phân tích gộp về tử vong thừa sau gãy háng ở người cao tuổi, cho thấy nguy cơ tử vong tăng cao nhất trong vài tháng đầu sau gãy và vẫn cao hơn người cùng tuổi không gãy trong nhiều năm sau, đặc biệt ở nam giới.

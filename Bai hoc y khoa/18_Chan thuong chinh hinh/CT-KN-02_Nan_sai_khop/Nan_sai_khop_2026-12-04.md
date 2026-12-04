@@ -1,6 +1,6 @@
 # BÀI HỌC Y KHOA: NẮN SAI KHỚP — KỸ THUẬT TAY (CT-KN-02)
 
-## 0. TỔNG QUAN — VÌ SAO BÀI NÀY QUAN TRỌNG? [CỐT LÕI]
+## 0. TỔNG QUAN — VÌ SAO BÀI NÀY QUAN TRỌNG?
 
 &emsp;Sai khớp là cấp cứu chỉnh hình, và nắn là thao tác quyết định toàn bộ tiên lượng của khớp.
 
@@ -34,7 +34,7 @@
 
 &emsp;Bài này không dạy lại cách bó bột, mà chỉ nhắc tên loại bột và thời gian bất động sau nắn để người học nối 2 bài lại với nhau.
 
-### 0.1 Nền tảng tối thiểu cần dùng ngay [CỐT LÕI]
+### 0.1 Nền tảng tối thiểu cần dùng ngay
 
 &emsp;Một khớp gồm 5 thành phần: bao khớp, dây chằng, sụn khớp, cơ gân quanh khớp và mạch máu thần kinh đi qua.
 
@@ -65,9 +65,9 @@
 
 &emsp;Người học cần phân biệt nắn kín với nắn mở, nắn sớm với nắn muộn, và sai khớp đơn thuần với sai khớp kèm gãy xương kẹt khớp, vì 3 phân biệt này quyết định toàn bộ kế hoạch nắn.
 
-## 1. ĐỊNH NGHĨA & DỤNG CỤ ĐẦU VÀO [CỐT LÕI]
+## 1. ĐỊNH NGHĨA & DỤNG CỤ ĐẦU VÀO
 
-### 1.0 Nền tảng sinh lý bình thường — khớp giữ được chỏm như thế nào [CỐT LÕI]
+### 1.0 Nền tảng sinh lý bình thường — khớp giữ được chỏm như thế nào
 
 &emsp;Khớp bình thường giữ chỏm trong ổ nhờ 3 lớp: bao khớp và dây chằng giữ thụ động, cơ quanh khớp giữ chủ động, và áp lực âm trong ổ khớp hút chỏm áp sát mặt khớp.
 
@@ -81,7 +81,7 @@
 
 &emsp;Khi khớp bất động quá lâu sau nắn, dịch khớp ứ đọng, sụn thiếu dinh dưỡng, bao khớp dính lại, và khớp cứng dần, đó là lý do bất động phải đủ thời gian để bao khớp liền nhưng không được kéo dài quá mức.
 
-### 1.1 Nắn kín là gì — nắn khác mổ ở điểm nào [CỐT LÕI]
+### 1.1 Nắn kín là gì — nắn khác mổ ở điểm nào
 
 &emsp;**Nắn kín (closed reduction)** là đưa chỏm xương đã trật trở lại ổ khớp bằng tay, không rạch da, không mở khớp.
 
@@ -99,7 +99,7 @@
 
 &emsp;Nắn kín không phải là kéo mạnh cho chỏm về bằng mọi giá, mà là tạo điều kiện cho chỏm tự trượt về theo đường nó đã đi ra, ngược chiều đường sai khớp.
 
-### 1.2 Dụng cụ và nhân lực cần chuẩn bị trước khi nắn [CỐT LÕI]
+### 1.2 Dụng cụ và nhân lực cần chuẩn bị trước khi nắn
 
 &emsp;Nắn sai khớp không cần dụng cụ phức tạp, nhưng cần đủ người, đủ thuốc vô cảm, và bàn nắn vững chắc.
 
@@ -143,16 +143,24 @@
 
 &emsp;Câu hỏi 1: Vì sao cơ co thắt vừa là phản xạ bảo vệ vừa là lực cản chính khi nắn?
 
+&emsp;Đáp: xem §2.1 Tầng 2–3 — đau kích thích phản xạ co cơ bảo vệ để giữ khớp ở tư thế ít đau nhất, nhưng cơ co cứng lại kéo chỏm ép chặt vào bờ ổ khớp và đối kháng lại lực kéo của người nắn.
+
 &emsp;Câu hỏi 2: Nắn kín khác nắn mở ở điểm nào, và khi nào nắn kín không còn làm được?
+
+&emsp;Đáp: xem §1.1 — nắn kín đưa chỏm về bằng tay, không rạch da; nắn mở là mổ mở khớp, lấy dị vật kẹt và đặt lại chỏm bằng mắt; nắn kín không còn làm được khi sai khớp cũ sau 2–3 tuần, phần mềm xơ hóa, hoặc có mảnh xương hay gân kẹt giữa 2 mặt khớp.
 
 &emsp;Câu hỏi 3: Kể 3 mục bắt buộc trong checklist trước khi nắn mà nếu thiếu thì không được bắt đầu.
 
+&emsp;Đáp: xem §1.3 — vô cảm đầy đủ trước khi nắn, bố trí người phụ và phân công rõ ai kéo, ai giữ đối lực, ai đẩy chỏm, và chuẩn bị sẵn phương án B nếu nắn kín thất bại.
+
 &emsp;Câu hỏi 4: Tam giác Hunter giúp phân biệt sai khớp khuỷu với bệnh nào, và thay đổi ra sao trong sai khớp khuỷu ra sau?
 
+&emsp;Đáp: xem §0.1 và §3.3 — tam giác Hunter phân biệt sai khớp khuỷu với gãy trên lồi cầu xương cánh tay; tam giác không thay đổi trong gãy trên lồi cầu nhưng đảo ngược trong sai khớp khuỷu ra sau.
 
-## 2. SINH LÝ & CƠ CHẾ — VÌ SAO NẮN ĐƯỢC VÀ VÌ SAO NẮN HỎNG [CỐT LÕI]
 
-### 2.0 Ai cần nắn và vì sao nắn là cấp cứu [CỐT LÕI]
+## 2. SINH LÝ & CƠ CHẾ — VÌ SAO NẮN ĐƯỢC VÀ VÌ SAO NẮN HỎNG
+
+### 2.0 Ai cần nắn và vì sao nắn là cấp cứu
 
 &emsp;Mọi sai khớp mới đều cần nắn, càng sớm càng tốt, vì mỗi giờ trôi qua, chỏm càng chèn ép mạch máu và thần kinh lâu hơn, cơ càng co cứng hơn, bao khớp càng phù nề hơn.
 
@@ -258,7 +266,7 @@ Kéo dọc trục, nhẹ nhàng, kéo dài → Lực phân bố đều → Xươ
 
 &emsp;Dạy thế nào: lực nắn phải là lực kéo dọc trục, nhẹ nhàng, kéo dài, không bao giờ là lực bẩy, lực xoắn đột ngột, hay lực giật cục.
 
-### 2.4 Chuỗi cơ chế 4 — Thần kinh bị kéo và chèn ép khi di lệch và khi nắn [CỐT LÕI]
+### 2.4 Chuỗi cơ chế 4 — Thần kinh bị kéo và chèn ép khi di lệch và khi nắn
 
 &emsp;Tầng 1 là thần kinh nách chạy sát cổ xương cánh tay và mặt dưới khớp vai, thần kinh quay chạy mặt trước khuỷu, thần kinh hông to chạy sau khớp háng, thần kinh trụ chạy mặt trong khuỷu.
 
@@ -287,7 +295,7 @@ Sau nắn: khám lại mạch + thần kinh → Tê bì mới xuất hiện là 
 
 &emsp;Dạy thế nào: khám thần kinh trước nắn không phải là thủ tục giấy tờ, mà là bằng chứng để biết tổn thương thần kinh có từ trước hay do mình gây ra trong lúc nắn.
 
-### 2.5 Chuỗi cơ chế 5 — Bao khớp rách cần bất động để liền, bất động ngắn gây tái trật [CỐT LÕI]
+### 2.5 Chuỗi cơ chế 5 — Bao khớp rách cần bất động để liền, bất động ngắn gây tái trật
 
 &emsp;Tầng 1 là bao khớp và dây chằng rách ở điểm yếu khi chỏm bật ra, để lại 1 lỗ hổng trên thành bao khớp, gọi là tổn thương Bankart ở vai.
 
@@ -318,7 +326,7 @@ Tháo bột sau 1 tuần, vận động mạnh → Sẹo chưa liền → Trật
 
 &emsp;Dạy thế nào: bất động sau nắn không phải là "cho chắc ăn", mà là thời gian để bao khớp liền sẹo, và rút ngắn thời gian này là tự tay tạo ra sai khớp tái diễn.
 
-### 2.6 Diễn biến tự nhiên và tiên lượng [CỐT LÕI]
+### 2.6 Diễn biến tự nhiên và tiên lượng
 
 &emsp;Sai khớp vai nắn sớm và đúng kỹ thuật, bất động đủ 3 tuần, tập phục hồi chức năng tốt thì phục hồi sau 1–2 tháng, đa số trở lại sinh hoạt bình thường.
 
@@ -334,16 +342,24 @@ Tháo bột sau 1 tuần, vận động mạnh → Sẹo chưa liền → Trật
 
 &emsp;Câu hỏi 1: Vì sao vô cảm tốt lại quyết định nắn thành công, theo chuỗi cơ chế 1?
 
+&emsp;Đáp: xem §2.1 Tầng 4–5 — vô cảm tốt làm hết đau, cơ giãn ra, kéo nhẹ chỏm mới trượt về; kéo khi cơ chưa giãn thì cơ đối kháng lại, nắn thất bại, hoặc nắn mạnh gây gãy xương kèm.
+
 &emsp;Câu hỏi 2: Nắn háng trong 6 giờ quan trọng vì cơ chế nào, và sau 6 giờ có còn nắn không?
+
+&emsp;Đáp: xem §2.2 — chỏm chèn ép mạch nuôi, máu nuôi giảm dần theo từng giờ; sau 6 giờ vẫn phải nắn ngay, chỏm có thể sống và chỉ cần theo dõi hoại tử, còn sau 3 tuần nắn kín gần như không hiệu quả.
 
 &emsp;Câu hỏi 3: Lực nắn nào gây gãy cổ xương cánh tay, và kỹ thuật nào trong bài vai dùng lực đó?
 
+&emsp;Đáp: xem §2.3 và §5.2.2 — lực đòn bẩy và xoắn đột ngột, ví dụ Kocher xoay ngoài quá mức; Kocher dùng đòn bẩy nên cấm nắn lần đầu và cấm ở người lớn tuổi loãng xương.
+
 &emsp;Câu hỏi 4: Vì sao bất động sau nắn vai phải đủ 3 tuần, và tháo sớm gây hậu quả gì?
 
+&emsp;Đáp: xem §2.5 — 3 tuần đầu sẹo bao khớp còn non, bất động đủ 3 tuần ở tư thế chùng cơ thì sẹo liền chắc; tháo sớm thì bao khớp không liền, chỏm trật lại khi chấn thương nhẹ, thành sai khớp tái diễn.
 
-## 3. CHẨN ĐOÁN & ĐÁNH GIÁ TRƯỚC KHI NẮN [CỐT LÕI]
 
-### 3.0 Hỏi bệnh — quyết định nắn hay không nắn [CỐT LÕI]
+## 3. CHẨN ĐOÁN & ĐÁNH GIÁ TRƯỚC KHI NẮN
+
+### 3.0 Hỏi bệnh — quyết định nắn hay không nắn
 
 &emsp;Hỏi cơ chế chấn thương: ngã chống tay, tai nạn giao thông, ngã đập mông, hay chấn thương thể thao, vì cơ chế quyết định hướng di lệch và tổn thương kèm theo.
 
@@ -435,13 +451,21 @@ Tháo bột sau 1 tuần, vận động mạnh → Sẹo chưa liền → Trật
 
 &emsp;Câu hỏi 1: Vì sao X-quang trước nắn là bắt buộc, và X-quang trước nắn cần trả lời 2 câu hỏi nào?
 
+&emsp;Đáp: xem §3.2 — X-quang trước nắn xác định kiểu sai khớp và tổn thương xương kèm theo: chỏm trật hướng nào, và có gãy cổ xương, gãy mấu động lớn hay mảnh xương kèm theo hay không.
+
 &emsp;Câu hỏi 2: Khám mạch và thần kinh trước nắn gồm những gì, và ghi lại để làm gì?
+
+&emsp;Đáp: xem §3.1 — bắt mạch ngoại vi, khám cảm giác và vận động theo từng thần kinh, và ghi rõ trước nắn để biết tổn thương có từ trước hay do nắn gây ra.
 
 &emsp;Câu hỏi 3: Kể 3 trường hợp chống chỉ định nắn kín, và mỗi trường hợp xử trí ra sao?
 
+&emsp;Đáp: xem §3.3 — sai khớp kèm gãy xương kẹt khớp thì chuyển mổ lấy mảnh xương ra rồi mới nắn; sai khớp hở thì mổ cắt lọc, rửa khớp và nắn mở trong phòng mổ vô khuẩn; sai khớp cũ sau 2–3 tuần thì không nắn mạnh tay, thường phải mổ.
+
 &emsp;Câu hỏi 4: Tam giác Hunter phân biệt gãy trên lồi cầu với sai khớp khuỷu như thế nào?
 
-## 4. EVIDENCE & GUIDELINES [CỐT LÕI]
+&emsp;Đáp: xem §3.3 — tam giác Hunter không thay đổi trong gãy trên lồi cầu nhưng đảo ngược trong sai khớp khuỷu ra sau, nên khám tam giác này phân biệt được 2 bệnh dù cùng có dấu hiệu nhát rìu.
+
+## 4. EVIDENCE & GUIDELINES
 
 &emsp;Phần này tóm tắt bằng chứng cho các quyết định kỹ thuật trong bài, để người học biết mỗi kỹ thuật tay dựa trên bằng chứng nào.
 
@@ -449,107 +473,87 @@ Tháo bột sau 1 tuần, vận động mạnh → Sẹo chưa liền → Trật
 
 &emsp;Số hiệu PMID đầy đủ của từng nguồn nằm ở §14, viết dạng thường, không in đậm.
 
-### 4.0 Tổng quan ô 2025 — đánh giá và điều trị sai khớp vai trước cấp tính [CỐT LÕI]
+### 4.0 Tổng quan ô 2025 — đánh giá và điều trị sai khớp vai trước cấp tính
 
-&emsp;Tổng quan ô trên tạp chí American Journal of Emergency Medicine tổng hợp các tổng quan hệ thống và phân tích gộp về sai khớp vai trước cấp tính tại phòng cấp cứu.
-
-&emsp;Bằng chứng cho thấy siêu âm tại giường có độ chính xác chẩn đoán cao, tương đương X-quang, trong chẩn đoán sai khớp vai và gãy xương kèm theo. [DATA VERIFIED]
+&emsp;Tổng quan ô 2025 trên tạp chí American Journal of Emergency Medicine cho thấy siêu âm tại giường có độ chính xác chẩn đoán cao, tương đương X-quang, trong chẩn đoán sai khớp vai và gãy xương kèm theo. [DATA VERIFIED]
 
 &emsp;Bằng chứng cho thấy gây tê nội khớp hiệu quả tương đương an thần tĩnh mạch, nhưng ít tác dụng không mong muốn hơn và thời gian nằm cấp cứu ngắn hơn. [DATA VERIFIED]
 
 &emsp;Bằng chứng cho thấy không có khác biệt có ý nghĩa về tỉ lệ thành công giữa các kỹ thuật nắn kín, nhưng phương pháp FARES cho kiểm soát đau tốt hơn các phương pháp khác. [DATA VERIFIED]
 
-&emsp;Bằng chứng cho thấy tổn thương thần kinh hay gặp sau sai khớp vai, và thần kinh nách là thần kinh hay tổn thương nhất. [DATA VERIFIED]
-
 &emsp;Dạy thế nào: không có 1 kỹ thuật nắn vai nào vượt trội hẳn về tỉ lệ thành công, nên người học phải thành thạo ít nhất 2 kỹ thuật, và chọn kỹ thuật theo bệnh nhân, không chọn theo thói quen.
 
-### 4.1 Tự nắn có giám sát so với nắn có bác sĩ hỗ trợ 2024 — tự nắn thành công cao hơn [CỐT LÕI]
+### 4.1 Tự nắn có giám sát so với nắn có bác sĩ hỗ trợ 2024 — tự nắn thành công cao hơn
 
-&emsp;Tổng quan hệ thống và phân tích gộp trên tạp chí BMC Musculoskeletal Disorders so sánh tự nắn có giám sát với nắn có bác sĩ hỗ trợ ở sai khớp vai trước.
+&emsp;Tổng quan hệ thống và phân tích gộp 2024 trên tạp chí BMC Musculoskeletal Disorders cho thấy tỉ lệ thành công của tự nắn có giám sát cao hơn rõ rệt so với nắn có bác sĩ hỗ trợ, với tỉ số chênh là 2,71. [DATA VERIFIED]
 
-&emsp;Bằng chứng cho thấy tỉ lệ thành công của tự nắn có giám sát cao hơn rõ rệt so với nắn có bác sĩ hỗ trợ, với tỉ số chênh là 2,71. [DATA VERIFIED]
-
-&emsp;Bằng chứng cho thấy điểm đau cao nhất ở nhóm nắn có bác sĩ hỗ trợ cao hơn rõ rệt so với nhóm tự nắn, chênh lệch trung bình gần 2 điểm trên thang đau. [DATA VERIFIED]
-
-&emsp;Bằng chứng cho thấy nhóm tự nắn có thời gian nắn ngắn hơn, và không ghi nhận biến chứng nào ở nhóm tự nắn. [DATA VERIFIED]
+&emsp;Bằng chứng cho thấy điểm đau cao nhất ở nhóm nắn có bác sĩ hỗ trợ cao hơn gần 2 điểm trên thang đau, nhóm tự nắn nắn nhanh hơn, và không ghi nhận biến chứng nào ở nhóm tự nắn. [DATA VERIFIED]
 
 &emsp;Dạy thế nào: tự nắn có giám sát là lựa chọn đầu tay hợp lý cho bệnh nhân sai khớp vai tái diễn, vì ít đau hơn, nhanh hơn, và bệnh nhân chủ động kiểm soát lực kéo của chính mình.
 
 ### 4.2 Milch so với Stimson 2012 — thử nghiệm ngẫu nhiên, Milch thắng rõ [CỐT LÕI]
 
-&emsp;Thử nghiệm ngẫu nhiên trên tạp chí Journal of Shoulder and Elbow Surgery so sánh kỹ thuật Milch với kỹ thuật Stimson trong nắn sai khớp vai trước không cần an thần.
+&emsp;Thử nghiệm ngẫu nhiên 2012 trên tạp chí Journal of Shoulder and Elbow Surgery so sánh kỹ thuật Milch với kỹ thuật Stimson trong nắn sai khớp vai trước không cần an thần.
 
-&emsp;Bằng chứng cho thấy tỉ lệ thành công lần nắn đầu tiên của Milch là 82,8%, cao hơn hẳn so với 28% của Stimson. [DATA VERIFIED]
+&emsp;Bảng so sánh tỉ lệ thành công lần nắn đầu tiên và thời gian nắn: 2 hàng đầu từ thử nghiệm ngẫu nhiên Milch so với Stimson 2012, 3 hàng sau từ thử nghiệm tự nắn qua video 2021. [DATA VERIFIED]
 
-&emsp;Bằng chứng cho thấy thời gian nắn trung bình của Milch là 4,68 phút, ngắn hơn hẳn so với 8,84 phút của Stimson. [DATA VERIFIED]
+| Kỹ thuật | Thành công lần đầu | Thời gian / vô cảm |
+| --- | --- | --- |
+| Milch (nắn có hỗ trợ) | 82,8% | 4,68 phút, không cần an thần |
+| Stimson (nắn có hỗ trợ) | 28% | 8,84 phút |
+| Milch (tự nắn qua video) | 55% | — |
+| Boss-Holtzach-Matter (tự nắn qua video) | 53% | — |
+| Stimson (tự nắn qua video) | 16% | — |
 
 &emsp;Bằng chứng cho thấy tỉ lệ thành công còn phụ thuộc vào kỹ thuật nắn, khoảng thời gian từ lúc trật tới lúc nắn, và mức đau khi nhập viện. [DATA VERIFIED]
 
 &emsp;Dạy thế nào: Milch là kỹ thuật nên học đầu tiên, vì thành công cao, nhanh, ít đau, và không cần an thần, còn Stimson tuy nhẹ nhàng nhưng chậm và tỉ lệ thành công lần đầu thấp.
 
-### 4.3 Tự nắn qua video điện thoại 2021 — Milch và Boss-Holtzach thắng Stimson [CỐT LÕI]
+### 4.3 Tự nắn qua video điện thoại 2021 — Milch và Boss-Holtzach thắng Stimson
 
-&emsp;Thử nghiệm ngẫu nhiên trên tạp chí Knee Surgery, Sports Traumatology, Arthroscopy so sánh 3 phương pháp tự nắn vai qua video hướng dẫn trên điện thoại.
-
-&emsp;Bằng chứng cho thấy tỉ lệ thành công của Boss-Holtzach-Matter là 53% và Milch tự nắn là 55%, cao hơn hẳn so với 16% của Stimson tự nắn. [DATA VERIFIED]
+&emsp;Thử nghiệm ngẫu nhiên 2021 trên tạp chí Knee Surgery, Sports Traumatology, Arthroscopy so sánh 3 phương pháp tự nắn vai qua video hướng dẫn trên điện thoại, và tỉ lệ thành công của từng phương pháp xem Bảng §4.2.
 
 &emsp;Bằng chứng cho thấy điểm đau giảm từ 8,4 xuống 3,1 sau khi nắn, và không ghi nhận biến chứng nào. [DATA VERIFIED]
 
 &emsp;Dạy thế nào: bệnh nhân sai khớp vai tái diễn có thể học tự nắn qua video, nhưng phải dạy đúng kỹ thuật Milch hoặc Boss-Holtzach, không dạy Stimson vì tỉ lệ thành công thấp.
 
-### 4.4 Lidocain nội khớp so với an thần tĩnh mạch 2022 — hiệu quả tương đương, ít tác dụng phụ hơn [CỐT LÕI]
+### 4.4 Lidocain nội khớp so với an thần tĩnh mạch 2022 — hiệu quả tương đương, ít tác dụng phụ hơn
 
-&emsp;Tổng quan hệ thống và phân tích gộp trên tạp chí CJEM so sánh lidocain nội khớp với an thần tĩnh mạch trong nắn kín sai khớp vai trước cấp tính.
+&emsp;Tổng quan hệ thống và phân tích gộp 2022 trên tạp chí CJEM so sánh lidocain nội khớp với an thần tĩnh mạch trong nắn kín sai khớp vai trước cấp tính, và không thấy khác biệt về tỉ lệ nắn thành công giữa 2 phương pháp, với tỉ số nguy cơ là 0,93. [DATA VERIFIED]
 
-&emsp;Bằng chứng cho thấy không có khác biệt về tỉ lệ nắn thành công giữa lidocain nội khớp và an thần tĩnh mạch, với tỉ số nguy cơ là 0,93. [DATA VERIFIED]
-
-&emsp;Bằng chứng cho thấy tác dụng không mong muốn ở nhóm lidocain nội khớp thấp hơn rất nhiều, với tỉ số nguy cơ là 0,16. [DATA VERIFIED]
-
-&emsp;Bằng chứng cho thấy thời gian nằm cấp cứu ở nhóm lidocain nội khớp ngắn hơn trung bình 1,48 giờ, và không khác biệt về điểm đau sau giảm đau hay độ dễ nắn. [DATA VERIFIED]
+&emsp;Bằng chứng cho thấy tác dụng không mong muốn ở nhóm lidocain nội khớp thấp hơn rất nhiều, với tỉ số nguy cơ là 0,16, và thời gian nằm cấp cứu ở nhóm lidocain nội khớp ngắn hơn trung bình 1,48 giờ. [DATA VERIFIED]
 
 &emsp;Dạy thế nào: lidocain nội khớp là lựa chọn đầu tay khi an thần tĩnh mạch chống chỉ định hoặc không thực hiện được, vì hiệu quả tương đương mà an toàn hơn và ra viện nhanh hơn.
 
-### 4.5 Mạng lưới an thần và giảm đau 2022 — 3 phương pháp tương đương về thành công [CỐT LÕI]
+### 4.5 Mạng lưới an thần và giảm đau 2022 — 3 phương pháp tương đương về thành công
 
-&emsp;Phân tích gộp mạng lưới trên tạp chí Academic Emergency Medicine so sánh an thần tĩnh mạch, gây tê nội khớp và phong bế thần kinh ngoại vi trong nắn sai khớp vai trước.
+&emsp;Phân tích gộp mạng lưới 2022 trên tạp chí Academic Emergency Medicine so sánh an thần tĩnh mạch, gây tê nội khớp và phong bế thần kinh ngoại vi trong nắn sai khớp vai trước, và 3 phương pháp ít hoặc không khác nhau về tỉ lệ nắn thành công ngay và sự hài lòng của bệnh nhân. [DATA VERIFIED]
 
-&emsp;Bằng chứng cho thấy 3 phương pháp ít hoặc không khác nhau về tỉ lệ nắn thành công ngay và sự hài lòng của bệnh nhân. [DATA VERIFIED]
-
-&emsp;Bằng chứng cho thấy gây tê nội khớp rút ngắn thời gian nằm cấp cứu hơn an thần tĩnh mạch trung bình gần 108 phút. [DATA VERIFIED]
-
-&emsp;Bằng chứng cho thấy gây tê nội khớp và phong bế thần kinh ngoại vi không gây tác dụng không mong muốn về hô hấp, trong khi an thần tĩnh mạch có nguy cơ ức chế hô hấp. [DATA VERIFIED]
+&emsp;Bằng chứng cho thấy gây tê nội khớp rút ngắn thời gian nằm cấp cứu hơn an thần tĩnh mạch trung bình gần 108 phút, và gây tê nội khớp cùng phong bế thần kinh ngoại vi không gây tác dụng không mong muốn về hô hấp, trong khi an thần tĩnh mạch có nguy cơ ức chế hô hấp. [DATA VERIFIED]
 
 &emsp;Dạy thế nào: chọn phương pháp vô cảm theo bệnh nhân và theo điều kiện của cơ sở, không có phương pháp nào thắng tuyệt đối, nhưng gây tê nội khớp an toàn hơn về hô hấp.
 
-### 4.6 Điều trị sai khớp vai lần đầu 2024 — mổ Bankart giảm trật lại mạnh nhất [CỐT LÕI]
+### 4.6 Điều trị sai khớp vai lần đầu 2024 — mổ Bankart giảm trật lại mạnh nhất
 
-&emsp;Phân tích gộp mạng lưới trên tạp chí Journal of Shoulder and Elbow Surgery so sánh các điều trị cho sai khớp vai trước do chấn thương lần đầu.
+&emsp;Phân tích gộp mạng lưới 2024 trên tạp chí Journal of Shoulder and Elbow Surgery so sánh các điều trị cho sai khớp vai trước do chấn thương lần đầu, và mổ khâu bao khớp Bankart làm giảm nguy cơ trật lại rất nhiều so với bất động xoay trong, với tỉ số nguy cơ là 0,15. [DATA VERIFIED]
 
-&emsp;Bằng chứng cho thấy mổ khâu bao khớp Bankart làm giảm nguy cơ trật lại rất nhiều so với bất động xoay trong, với tỉ số nguy cơ là 0,15. [DATA VERIFIED]
-
-&emsp;Bằng chứng cho thấy bất động xoay ngoài có thể giảm nhẹ nguy cơ trật lại so với bất động xoay trong, với tỉ số nguy cơ là 0,70. [DATA VERIFIED]
-
-&emsp;Bằng chứng cho thấy bất động xoay ngoài có xu hướng gây cứng khớp vai nhiều hơn bất động xoay trong. [DATA VERIFIED]
+&emsp;Bằng chứng cho thấy bất động xoay ngoài có thể giảm nhẹ nguy cơ trật lại so với bất động xoay trong, với tỉ số nguy cơ là 0,70, nhưng có xu hướng gây cứng khớp vai nhiều hơn bất động xoay trong. [DATA VERIFIED]
 
 &emsp;Dạy thế nào: ở người trẻ sai khớp vai lần đầu, phải tư vấn mổ Bankart sau nắn, vì bất động đơn thuần dù xoay ngoài hay xoay trong cũng không giảm được bao nhiêu nguy cơ trật lại.
 
-### 4.7 Nắn sớm so với nắn muộn ở sai khớp háng kèm gãy chỏm 2021 — nắn trong 6 giờ tốt hơn [CỐT LÕI]
+### 4.7 Nắn sớm so với nắn muộn ở sai khớp háng kèm gãy chỏm 2021 — nắn trong 6 giờ tốt hơn
 
-&emsp;Báo cáo hồi cứu trên tạp chí BMC Musculoskeletal Disorders so sánh nắn sớm trong 6 giờ với nắn muộn trong khoảng 6–12 giờ ở sai khớp háng sau kèm gãy chỏm xương đùi.
+&emsp;Báo cáo hồi cứu 2021 trên tạp chí BMC Musculoskeletal Disorders so sánh nắn sớm trong 6 giờ với nắn muộn trong khoảng 6–12 giờ ở sai khớp háng sau kèm gãy chỏm xương đùi.
 
-&emsp;Bằng chứng cho thấy nhóm nắn sớm nằm viện ngắn hơn và xương liền nhanh hơn rõ rệt so với nhóm nắn muộn. [DATA VERIFIED]
-
-&emsp;Bằng chứng cho thấy tỉ lệ nhiễm khuẩn, thoái hóa khớp sau chấn thương và hoại tử chỏm xương đùi ở nhóm nắn muộn cao hơn nhóm nắn sớm. [DATA VERIFIED]
+&emsp;Bằng chứng cho thấy nhóm nắn sớm nằm viện ngắn hơn, xương liền nhanh hơn, và ít nhiễm khuẩn, thoái hóa khớp sau chấn thương và hoại tử chỏm xương đùi hơn nhóm nắn muộn. [DATA VERIFIED]
 
 &emsp;Bằng chứng cho thấy kết cục chức năng cuối cùng ở nhóm nắn sớm tốt hơn nhóm nắn muộn theo cả thang điểm Thompson-Epstein và thang điểm Merle d'Aubigné. [DATA VERIFIED]
 
 &emsp;Dạy thế nào: mốc 6 giờ là mục tiêu thực hành cho nắn háng, và mọi khâu từ sơ cứu tới chuyển tuyến đều phải chạy đua với mốc này.
 
-### 4.8 Theo dõi dài hạn sai khớp háng 2003 — thời gian tới lúc nắn quyết định tiên lượng [CỐT LÕI]
+### 4.8 Theo dõi dài hạn sai khớp háng 2003 — thời gian tới lúc nắn quyết định tiên lượng
 
-&emsp;Báo cáo hồi cứu trên tạp chí The Journal of Trauma theo dõi dài hạn bệnh nhân sai khớp háng và gãy kèm sai khớp háng trong gần 10 năm trung bình.
-
-&emsp;Bằng chứng cho thấy thời gian từ lúc chấn thương tới lúc nắn và tổn thương phối hợp là 2 yếu tố quan trọng nhất quyết định tiên lượng lâu dài. [DATA VERIFIED]
+&emsp;Báo cáo hồi cứu 2003 trên tạp chí The Journal of Trauma theo dõi dài hạn bệnh nhân sai khớp háng và gãy kèm sai khớp háng trong gần 10 năm trung bình, và thời gian từ lúc chấn thương tới lúc nắn cùng tổn thương phối hợp là 2 yếu tố quan trọng nhất quyết định tiên lượng lâu dài. [DATA VERIFIED]
 
 &emsp;Bằng chứng cho thấy hơn một nửa số khớp được nắn trong 12 giờ, và hơn 7 trên 10 bệnh nhân đạt kết cục chức năng tốt tới trung bình sau theo dõi dài hạn. [DATA VERIFIED]
 
@@ -557,31 +561,23 @@ Tháo bột sau 1 tuần, vận động mạnh → Sẹo chưa liền → Trật
 
 &emsp;Dạy thế nào: nắn háng sớm, nắn vững và nắn chính xác là 3 yếu tố quyết định tiên lượng, và sau nắn phải chụp X-quang xác nhận chỏm đồng tâm, nếu cần thì chụp CT.
 
-### 4.9 Sai khớp háng bị bỏ sót 2026 — tổng quan hệ thống, hoại tử chỏm là biến chứng hay gặp nhất [CỐT LÕI]
+### 4.9 Sai khớp háng bị bỏ sót 2026 — tổng quan hệ thống, hoại tử chỏm là biến chứng hay gặp nhất
 
-&emsp;Tổng quan hệ thống trên tạp chí European Journal of Orthopaedic Surgery and Traumatology tổng hợp các báo cáo về sai khớp háng chấn thương đến muộn sau hơn 3 tuần.
-
-&emsp;Bằng chứng cho thấy sai khớp háng bị bỏ sót gặp chủ yếu ở nước đang phát triển, do rào cản kinh tế xã hội, thiếu nhận thức, và dựa vào thầy lang nắn khớp. [DATA VERIFIED]
-
-&emsp;Bằng chứng cho thấy hoại tử chỏm là biến chứng hay gặp nhất, gặp ở tới toàn bộ bệnh nhân trong một số loạt ca mạn tính. [DATA VERIFIED]
+&emsp;Tổng quan hệ thống 2026 trên tạp chí European Journal of Orthopaedic Surgery and Traumatology tổng hợp các báo cáo về sai khớp háng chấn thương đến muộn sau hơn 3 tuần, và hoại tử chỏm là biến chứng hay gặp nhất, gặp ở tới toàn bộ bệnh nhân trong một số loạt ca mạn tính. [DATA VERIFIED]
 
 &emsp;Bằng chứng cho thấy thay khớp háng toàn phần là phương pháp đáng tin cậy nhất cho sai khớp bị bỏ sót mạn tính trên 3 tháng, với điểm chức năng háng sau mổ từ 81 tới 91. [DATA VERIFIED]
 
 &emsp;Dạy thế nào: sai khớp háng đến muộn sau 3 tuần thì nắn kín gần như không còn hiệu quả, và phải chuyển mổ, càng để lâu thì càng phải thay khớp thay vì đặt lại khớp.
 
-### 4.10 Sai khớp khuỷu đơn thuần điều trị bảo tồn 2010 — điểm chức năng rất tốt nhưng đa số chưa hồi phục hoàn toàn [CỐT LÕI]
+### 4.10 Sai khớp khuỷu đơn thuần điều trị bảo tồn 2010 — điểm chức năng rất tốt nhưng đa số chưa hồi phục hoàn toàn
 
-&emsp;Báo cáo hồi cứu trên tạp chí Acta Orthopaedica et Traumatologica Turcica đánh giá kết quả điều trị bảo tồn sai khớp khuỷu đơn thuần bằng nắn kín và bất động ngắn.
+&emsp;Báo cáo hồi cứu 2010 trên tạp chí Acta Orthopaedica et Traumatologica Turcica đánh giá kết quả điều trị bảo tồn sai khớp khuỷu đơn thuần bằng nắn kín và bất động ngắn, và điểm chức năng khuỷu trung bình là 96,9 trên thang Mayo, với hơn 95% bệnh nhân đạt kết cục rất tốt. [DATA VERIFIED]
 
-&emsp;Bằng chứng cho thấy điểm chức năng khuỷu trung bình là 96,9 trên thang Mayo, và hơn 95% bệnh nhân đạt kết cục rất tốt. [DATA VERIFIED]
-
-&emsp;Bằng chứng cho thấy hơn 8 trên 10 bệnh nhân vẫn còn than phiền về khuỷu, gồm cảm giác cứng khớp, đau khi làm việc nặng, và hạn chế vận động. [DATA VERIFIED]
-
-&emsp;Bằng chứng cho thấy cốt hóa lạc chỗ gặp ở khoảng 2 trên 3 bệnh nhân, và mất vững khớp còn lại gặp ở khoảng 1 trên 5 bệnh nhân. [DATA VERIFIED]
+&emsp;Bằng chứng cho thấy hơn 8 trên 10 bệnh nhân vẫn còn than phiền về khuỷu, gồm cảm giác cứng khớp, đau khi làm việc nặng, và hạn chế vận động, và cốt hóa lạc chỗ gặp ở khoảng 2 trên 3 bệnh nhân, còn mất vững khớp còn lại gặp ở khoảng 1 trên 5 bệnh nhân. [DATA VERIFIED]
 
 &emsp;Dạy thế nào: nắn khuỷu xong không được chủ quan vì điểm chức năng cao, mà phải tập vận động sớm và theo dõi cứng khớp, vì đa số bệnh nhân vẫn chưa thấy hồi phục hoàn toàn.
 
-### 4.11 Cochrane 2019 — bất động xoay ngoài so với xoay trong sau nắn vai [CỐT LÕI]
+### 4.11 Cochrane 2019 — bất động xoay ngoài so với xoay trong sau nắn vai
 
 &emsp;Tổng quan Cochrane trên tạp chí Cochrane Database of Systematic Reviews đánh giá các can thiệp bảo tồn sau nắn kín sai khớp vai trước do chấn thương.
 
@@ -591,7 +587,7 @@ Tháo bột sau 1 tuần, vận động mạnh → Sẹo chưa liền → Trật
 
 &emsp;Dạy thế nào: bất động xoay ngoài không phải là đáp án chắc chắn để chống tái trật, nên đừng ép bệnh nhân đeo nẹp xoay ngoài khó chịu trong nhiều tuần khi bằng chứng còn rất thấp.
 
-### 4.12 Bất động xoay ngoài so với xoay trong 2026 — phân tích gộp mới nhất, không khác biệt [CỐT LÕI]
+### 4.12 Bất động xoay ngoài so với xoay trong 2026 — phân tích gộp mới nhất, không khác biệt
 
 &emsp;Phân tích gộp trên tạp chí The Physician and Sportsmedicine so sánh bất động xoay ngoài với bất động xoay trong sau sai khớp vai trước lần đầu.
 
@@ -602,7 +598,7 @@ Tháo bột sau 1 tuần, vận động mạnh → Sẹo chưa liền → Trật
 &emsp;Dạy thế nào: khi 2 tổng quan mới nhất đều không thấy xoay ngoài hơn xoay trong, thì chọn bất động nào bệnh nhân chịu được và tuân thủ được, thay vì ép theo 1 tư thế duy nhất.
 
 
-## 5. ĐIỀU TRỊ, QUẢN LÝ VÀ THEO DÕI — KỸ THUẬT NẮN TỪNG BƯỚC TAY [CỐT LÕI]
+## 5. ĐIỀU TRỊ, QUẢN LÝ VÀ THEO DÕI — KỸ THUẬT NẮN TỪNG BƯỚC TAY
 
 ### 5.0 Nguyên tắc chung — 10 nguyên tắc vàng của nắn sai khớp [CỐT LÕI]
 
@@ -648,7 +644,7 @@ Tháo bột sau 1 tuần, vận động mạnh → Sẹo chưa liền → Trật
 
 ![Sai khớp vai trước: phim X-quang thẳng thấy chỏm xương cánh tay trật ra trước và vào trong, nằm dưới mỏm quạ, ổ khớp trống rỗng. Nguồn: Wikimedia Commons, CC BY-SA 3.0.](images/01_sai_khop_vai_truoc_xquang.jpg)
 
-### 5.2 Nắn sai khớp vai — từng kỹ thuật, từng bước tay [CỐT LÕI]
+### 5.2 Nắn sai khớp vai — từng kỹ thuật, từng bước tay
 
 &emsp;Sai khớp vai trước–trong là thể hay gặp nhất, chiếm 75%, và mọi kỹ thuật dưới đây đều dạy cho thể này, trừ khi ghi rõ khác.
 
@@ -656,7 +652,7 @@ Tháo bột sau 1 tuần, vận động mạnh → Sẹo chưa liền → Trật
 
 &emsp;Người phụ trong nắn vai có 2 nhiệm vụ: giữ đối lực ở nách hoặc khung chậu, và theo dõi mặt bệnh nhân để báo ngay khi bệnh nhân đau tăng hoặc khó thở.
 
-#### 5.2.1 Hippocrates — gót chân vào nách, kéo dọc trục [CỐT LÕI]
+#### 5.2.1 Hippocrates — gót chân vào nách, kéo dọc trục
 
 &emsp;Hippocrates là kỹ thuật cổ điển nhất, có từ thời Hippocrates, dùng gót chân làm đối lực, kéo dọc trục chi để chỏm trượt về ổ khớp.
 
@@ -692,7 +688,7 @@ Tháo bột sau 1 tuần, vận động mạnh → Sẹo chưa liền → Trật
 
 &emsp;Bẫy hay gặp: học Kocher đầu tiên vì thấy nhanh và gọn, rồi áp dụng cho mọi bệnh nhân, trong đó có bệnh nhân lớn tuổi sai khớp lần đầu, và gây gãy xương không đáng có.
 
-#### 5.2.3 Stimson — nằm sấp, treo tạ, chờ cơ giãn [CỐT LÕI]
+#### 5.2.3 Stimson — nằm sấp, treo tạ, chờ cơ giãn
 
 &emsp;Stimson là kỹ thuật nhẹ nhàng nhất, không cần người phụ kéo mạnh, mà dùng trọng lực và thời gian để cơ tự giãn rồi chỏm tự về.
 
@@ -708,7 +704,7 @@ Tháo bột sau 1 tuần, vận động mạnh → Sẹo chưa liền → Trật
 
 &emsp;Nhược điểm của Stimson là chậm, tỉ lệ thành công lần đầu thấp, và không phù hợp khi cần nắn gấp hoặc bệnh nhân không nằm sấp được.
 
-&emsp;Bằng chứng cho thấy tỉ lệ thành công lần đầu của Stimson chỉ là 28%, thấp hơn hẳn so với 82,8% của Milch, và thời gian nắn trung bình là 8,84 phút. [DATA VERIFIED]
+&emsp;Tỉ lệ thành công lần đầu và thời gian nắn của Stimson so với Milch xem Bảng §4.2. [DATA VERIFIED]
 
 &emsp;Dạy thế nào: Stimson là kỹ thuật dự phòng khi bệnh nhân không chịu được kéo mạnh hoặc khi không có người phụ, không phải là kỹ thuật đầu tay.
 
@@ -726,13 +722,13 @@ Tháo bột sau 1 tuần, vận động mạnh → Sẹo chưa liền → Trật
 
 &emsp;Ưu điểm của Milch là thành công cao, nhanh, ít đau, không cần an thần, và bệnh nhân có thể tự nắn theo hướng dẫn.
 
-&emsp;Bằng chứng cho thấy tỉ lệ thành công lần đầu của Milch là 82,8%, thời gian nắn trung bình chỉ 4,68 phút, và nắn sớm cùng với đau ít khi nhập viện là yếu tố thuận lợi cho thành công. [DATA VERIFIED]
+&emsp;Bằng chứng cho thấy nắn sớm cùng với đau ít khi nhập viện là yếu tố thuận lợi cho thành công, và tỉ lệ thành công lần đầu cùng thời gian nắn của Milch xem Bảng §4.2. [DATA VERIFIED]
 
 &emsp;Ví dụ: bệnh nhân nữ 25 tuổi, sai khớp vai trước lần đầu, đau nhiều, gây tê nội khớp xong nắn Milch 3 phút là về, bệnh nhân chỉ kêu đau nhẹ trong lúc đưa tay lên.
 
 &emsp;Bẫy hay gặp: đưa tay lên quá nhanh khi cơ chưa giãn, bệnh nhân đau tăng và gồng cứng lại, chỏm không về, và người nắn kết luận sai là Milch không hiệu quả.
 
-#### 5.2.5 FARES và Boss-Holtzach-Matter — kỹ thuật mới, tự nắn có hướng dẫn 🆕 BỔ SUNG [CỐT LÕI]
+#### 5.2.5 FARES và Boss-Holtzach-Matter — kỹ thuật mới, tự nắn có hướng dẫn 🆕 BỔ SUNG
 
 &emsp;FARES là kỹ thuật nắn vai bằng dao động nhẹ nhàng, gồm kéo dọc trục kết hợp xoay và dạng cánh tay theo nhịp, giúp cơ giãn dần và chỏm trượt về mà ít đau.
 
@@ -752,7 +748,7 @@ Tháo bột sau 1 tuần, vận động mạnh → Sẹo chưa liền → Trật
 
 &emsp;Bước 3 là chỏm tự trượt về ổ khớp khi cánh tay lên cao, bệnh nhân tự cảm nhận được tiếng "khục" và hết đau.
 
-&emsp;Bằng chứng cho thấy tỉ lệ thành công của Boss-Holtzach-Matter tự nắn là 53%, cao hơn hẳn Stimson tự nắn, và không ghi nhận biến chứng nào. [DATA VERIFIED]
+&emsp;Bằng chứng cho thấy tỉ lệ thành công tự nắn của Boss-Holtzach-Matter so với Stimson xem Bảng §4.2, và không ghi nhận biến chứng nào. [DATA VERIFIED]
 
 &emsp;Dạy thế nào: dạy bệnh nhân sai khớp vai tái diễn tự nắn bằng Milch hoặc Boss-Holtzach, không dạy Stimson, và luôn dặn bệnh nhân tới viện chụp X-quang sau khi tự nắn xong.
 
@@ -760,14 +756,22 @@ Tháo bột sau 1 tuần, vận động mạnh → Sẹo chưa liền → Trật
 
 &emsp;Câu hỏi 1: Kể 4 thì của Kocher theo đúng thứ tự, và nêu chống chỉ định tuyệt đối của Kocher.
 
+&emsp;Đáp: xem §5.2.2 — thì 1 khuỷu gấp 90° kéo dọc trục và khép cánh tay, thì 2 xoay ngoài, thì 3 khép quá mức vào trong, thì 4 đưa cánh tay lên và xoay vào trong; chống chỉ định tuyệt đối là sai khớp vai lần đầu, người lớn tuổi loãng xương, và sai khớp kèm gãy cổ xương cánh tay.
+
 &emsp;Câu hỏi 2: Vì sao Milch có tỉ lệ thành công cao hơn Stimson, và khi nào vẫn chọn Stimson?
+
+&emsp;Đáp: xem Bảng §4.2 và §5.2.3–5.2.4 — Milch thành công lần đầu cao hơn hẳn và nhanh hơn Stimson; vẫn chọn Stimson khi bệnh nhân không chịu được kéo mạnh hoặc không có người phụ, vì Stimson nhẹ nhàng, ít đau và không cần lực đòn bẩy.
 
 &emsp;Câu hỏi 3: Gót chân trong Hippocrates đặt ở đâu, và đặt sai thì hậu quả gì?
 
+&emsp;Đáp: xem §5.2.1 — gót chân đặt vào hõm nách, bàn chân ép sát thành ngực làm điểm tựa đối lực; đặt sai lên thành ngực thì lực đối lực đi sai hướng, kéo mãi chỏm không về, và gót chân ép vào xương sườn làm bệnh nhân đau tăng.
+
 &emsp;Câu hỏi 4: Bệnh nhân sai khớp vai tái diễn lần thứ 6 nên được dạy tự nắn bằng kỹ thuật nào, và sau tự nắn phải làm gì?
 
+&emsp;Đáp: xem §5.2.5 — dạy tự nắn bằng Milch hoặc Boss-Holtzach-Matter, không dạy Stimson; sau tự nắn xong luôn dặn bệnh nhân tới viện chụp X-quang.
 
-### 5.3 Nắn sai khớp khuỷu — kéo, gấp, đẩy mỏm khuỷu [CỐT LÕI]
+
+### 5.3 Nắn sai khớp khuỷu — kéo, gấp, đẩy mỏm khuỷu
 
 &emsp;Sai khớp khuỷu ra sau là thể hay gặp nhất, và mọi kỹ thuật dưới đây đều dạy cho thể ra sau, trừ khi ghi rõ thể ra trước.
 
@@ -775,7 +779,7 @@ Tháo bột sau 1 tuần, vận động mạnh → Sẹo chưa liền → Trật
 
 &emsp;Trước khi nắn khuỷu, luôn bắt mạch quay và khám thần kinh quay, trụ, giữa, vì bó mạch thần kinh trước khuỷu rất dễ bị chèn ép khi khuỷu di lệch.
 
-#### 5.3.1 Phương pháp 2 người — chuẩn nhất, an toàn nhất [CỐT LÕI]
+#### 5.3.1 Phương pháp 2 người — chuẩn nhất, an toàn nhất
 
 &emsp;Bước 1 là gây tê hoặc gây mê thật tốt, cho bệnh nhân nằm ngửa, cánh tay bên sai duỗi nhẹ, khuỷu gấp khoảng 30–40° như tư thế sai khớp.
 
@@ -793,7 +797,7 @@ Tháo bột sau 1 tuần, vận động mạnh → Sẹo chưa liền → Trật
 
 &emsp;Bẫy hay gặp: người phụ kéo không đủ lực hoặc kéo sai hướng, người nắn đẩy mỏm khuỷu quá mạnh mà không kéo, chỏm quay và mỏm khuỷu không tách ra được, nắn mãi không về.
 
-#### 5.3.2 Quàng chi qua lưng và dùng đầu gối — khi không đủ người hoặc đến muộn [CỐT LÕI]
+#### 5.3.2 Quàng chi qua lưng và dùng đầu gối — khi không đủ người hoặc đến muộn
 
 &emsp;Phương pháp quàng chi qua lưng là 1 người nắn, cho bệnh nhân ngồi, quàng cánh tay bên sai qua lưng người nắn, rồi kéo và gấp khuỷu.
 
@@ -805,7 +809,7 @@ Tháo bột sau 1 tuần, vận động mạnh → Sẹo chưa liền → Trật
 
 &emsp;Dạy thế nào: phương pháp 2 người là chuẩn, 2 phương pháp 1 người chỉ là dự phòng khi không đủ người hoặc đến muộn, không phải là lựa chọn đầu tay.
 
-#### 5.3.3 Nắn sai khớp khuỷu ra trước — hiếm gặp, làm ngược lại [CỐT LÕI]
+#### 5.3.3 Nắn sai khớp khuỷu ra trước — hiếm gặp, làm ngược lại
 
 &emsp;Sai khớp khuỷu ra trước rất ít gặp, thường phối hợp gãy mỏm khuỷu, và kỹ thuật nắn ngược với thể ra sau.
 
@@ -829,7 +833,7 @@ Tháo bột sau 1 tuần, vận động mạnh → Sẹo chưa liền → Trật
 
 &emsp;Người phụ trong nắn háng có nhiệm vụ giữ khung chậu không bị lôi theo khi kéo đùi, vì kéo đùi mà khung chậu di chuyển theo thì lực kéo không tới được chỏm.
 
-#### 5.4.1 Allis — kéo dọc trục đùi, gấp háng 90° [CỐT LÕI]
+#### 5.4.1 Allis — kéo dọc trục đùi, gấp háng 90°
 
 &emsp;Allis là kỹ thuật hay dùng nhất hiện nay, bệnh nhân nằm ngửa, háng và gối gấp 90°, kéo dọc trục đùi lên trên.
 
@@ -847,7 +851,7 @@ Tháo bột sau 1 tuần, vận động mạnh → Sẹo chưa liền → Trật
 
 &emsp;Bẫy hay gặp: kéo đùi khi háng chưa gấp đủ 90°, lực kéo đi sai hướng, chỏm không tách ra được, và kéo mãi làm tổn thương thêm sụn chỏm.
 
-#### 5.4.2 Bigelow — xoay đùi quanh dây chằng Bertin 🆕 BỔ SUNG [CỐT LÕI]
+#### 5.4.2 Bigelow — xoay đùi quanh dây chằng Bertin 🆕 BỔ SUNG
 
 &emsp;Bigelow là kỹ thuật cổ điển, dựa vào dây chằng chậu–đùi, còn gọi là dây chằng Bertin, còn nguyên hay đã đứt để quyết định cách nắn.
 
@@ -861,7 +865,7 @@ Tháo bột sau 1 tuần, vận động mạnh → Sẹo chưa liền → Trật
 
 &emsp;Dạy thế nào: biết Bigelow để hiểu phân loại Bigelow đều và không đều, nhưng thực hành đầu tay là Allis, không phải Bigelow.
 
-#### 5.4.3 Stimson cho háng — nằm sấp, treo chân, chờ chỏm về 🆕 BỔ SUNG [CỐT LÕI]
+#### 5.4.3 Stimson cho háng — nằm sấp, treo chân, chờ chỏm về 🆕 BỔ SUNG
 
 &emsp;Stimson cho háng là cho bệnh nhân nằm sấp trên bàn cao, chân bên sai buông thõng qua mép bàn, háng và gối gấp 90°, rồi kéo và ấn nhẹ.
 
@@ -873,7 +877,7 @@ Tháo bột sau 1 tuần, vận động mạnh → Sẹo chưa liền → Trật
 
 &emsp;Ưu điểm của Stimson cho háng là nhẹ nhàng, ít lực xoắn, và người nắn có thể dùng trọng lượng cơ thể để kéo thay vì dùng sức tay.
 
-#### 5.4.4 Boehler — kỹ thuật trong giáo trình, dùng đai vải và đầu gối [CỐT LÕI]
+#### 5.4.4 Boehler — kỹ thuật trong giáo trình, dùng đai vải và đầu gối
 
 &emsp;Boehler là kỹ thuật trong giáo trình CT-10, áp dụng cho mọi kiểu sai khớp háng, dùng đai vải số 8 và đầu gối của người nắn làm lực kéo.
 
@@ -889,7 +893,7 @@ Tháo bột sau 1 tuần, vận động mạnh → Sẹo chưa liền → Trật
 
 &emsp;Dạy thế nào: Boehler là kỹ thuật thi hay hỏi, nhưng thực hành hiện nay Allis thông dụng hơn, người học phải biết cả 2 và phân biệt được điểm khác nhau.
 
-#### 5.4.5 Sai khớp háng cũ và đến muộn — kéo liên tục rồi nắn thử [CỐT LÕI]
+#### 5.4.5 Sai khớp háng cũ và đến muộn — kéo liên tục rồi nắn thử
 
 &emsp;Sai khớp háng dưới 3 tuần, tức là từ 4 tới 21 ngày, thì kéo liên tục 7–10 ngày, chụp phim kiểm tra tại giường, chỏm đã xuống ngang ổ cối thì nắn thử nhẹ theo Boehler.
 
@@ -901,7 +905,7 @@ Tháo bột sau 1 tuần, vận động mạnh → Sẹo chưa liền → Trật
 
 ![Sai khớp háng: phim X-quang khung chậu thấy chỏm xương đùi trái trật lên trên khỏi ổ cối (khoanh tròn đen), ổ cối trống rỗng, chi ngắn lại. Nguồn: Wikimedia Commons, CC BY-SA 3.0.](images/03_sai_khop_hang_ra_sau_xquang.png)
 
-### 5.5 Nắn cổ tay, bàn tay và ngón tay — kéo dọc trục và ấn ngược 🆕 BỔ SUNG [CỐT LÕI]
+### 5.5 Nắn cổ tay, bàn tay và ngón tay — kéo dọc trục và ấn ngược 🆕 BỔ SUNG
 
 &emsp;Sai khớp cổ tay và bàn tay ít gặp hơn vai, khuỷu và háng, nhưng nguyên tắc nắn giống nhau: kéo dọc trục để tách mặt khớp, rồi ấn ngược chiều di lệch.
 
@@ -921,7 +925,7 @@ Tháo bột sau 1 tuần, vận động mạnh → Sẹo chưa liền → Trật
 
 ![Sai khớp ngón tay: phim X-quang thấy ngón tay út phải trật khớp, đầu xương đốt ngón giữa lệch khỏi đầu xương đốt ngón gần (mũi tên đỏ), ổ khớp trống rỗng. Nguồn: Wikimedia Commons, CC BY-SA 3.0.](images/04_sai_khop_ngon_tay_xquang.png)
 
-### 5.6 Nắn sai khớp hàm — 2 ngón cái vào răng hàm dưới 🆕 BỔ SUNG [CỐT LÕI]
+### 5.6 Nắn sai khớp hàm — 2 ngón cái vào răng hàm dưới 🆕 BỔ SUNG
 
 &emsp;Sai khớp thái dương hàm hay gặp sau khi ngáp to, cười lớn, hoặc thủ thuật nha khoa, lồi cầu hàm dưới trật ra trước khỏi hõm khớp, bệnh nhân không ngậm miệng lại được.
 
@@ -962,7 +966,7 @@ Tháo bột sau 1 tuần, vận động mạnh → Sẹo chưa liền → Trật
 
 ![Đai đeo tay đang đeo sau nắn sai khớp vai: đai vải đỡ cẳng tay, giữ khuỷu gấp 90° và cố định cánh tay vào thân, giúp bao khớp trước bị rách được chùng lại trong thời gian bất động 3 tuần. Nguồn: Wikimedia Commons, phạm vi công cộng.](images/05_dai_deo_tay_sau_nan_vai.jpg)
 
-### 5.8 Quy trình mẫu — 2 quy trình chuẩn để luyện tay [CỐT LÕI]
+### 5.8 Quy trình mẫu — 2 quy trình chuẩn để luyện tay
 
 &emsp;Quy trình mẫu 1 là nắn sai khớp vai trước–trong bằng Milch có gây tê nội khớp, dùng cho bệnh nhân sai khớp vai lần đầu tại phòng cấp cứu.
 
@@ -992,14 +996,22 @@ Tháo bột sau 1 tuần, vận động mạnh → Sẹo chưa liền → Trật
 
 &emsp;Câu hỏi 1: Nắn háng bắt buộc gây mê toàn thân vì sao, và nắn vai có bắt buộc gây mê không?
 
+&emsp;Đáp: xem §5.4 và §5.1 — nắn háng cần lực kéo lớn, cơ mông và cơ đùi rất khỏe, không gây mê thì không giãn cơ đủ để kéo chỏm về; nắn vai không bắt buộc gây mê, gây tê nội khớp hoặc an thần tĩnh mạch là đủ.
+
 &emsp;Câu hỏi 2: Kể các bước nắn khuỷu theo phương pháp 2 người, và vai trò của người phụ là gì?
+
+&emsp;Đáp: xem §5.3.1 — người phụ giữ cánh tay bằng băng vải qua nách và kéo dọc trục cẳng tay, người nắn đẩy mỏm khuỷu xuống và đầu dưới xương cánh tay ra sau rồi gấp dần khuỷu; sau tiếng 'khục' thì bắt lại mạch quay, khám cảm giác vận động và chụp X-quang.
 
 &emsp;Câu hỏi 3: Sau nắn vai, cố định bằng gì, tư thế nào, trong bao lâu, và người trên 40 tuổi khác gì?
 
+&emsp;Đáp: xem §5.7 — bột hoặc đai Desault, cánh tay dạng 20°, xoay trong, trong 3 tuần; người trên 40 tuổi chỉ bất động khoảng 2 tuần rồi tập vật lý trị liệu, vì bất động lâu gây cứng khớp vai nhiều hơn lợi ích chống tái trật.
+
 &emsp;Câu hỏi 4: Nắn hàm có bẫy gì nguy hiểm cho người nắn, và phòng bằng cách nào?
 
+&emsp;Đáp: xem §5.6 — khi lồi cầu về ổ, cơ nhai co lại đột ngột, hàm đóng sập và cắn ngón cái người nắn; phòng bằng cách quấn gạc dày quanh 2 ngón cái và trượt ngón cái ra phía ngoài ngay khi nghe tiếng 'khục'.
 
-## 6. LƯU ĐỒ QUYẾT ĐỊNH LÂM SÀNG [CỐT LÕI]
+
+## 6. LƯU ĐỒ QUYẾT ĐỊNH LÂM SÀNG
 
 &emsp;Lưu đồ này tóm tắt quyết định nắn sai khớp vai và sai khớp háng, 2 khớp hay thi nhất, từ lúc tiếp nhận tới lúc cố định sau nắn.
 
@@ -1035,7 +1047,7 @@ Bệnh nhân nghi sai khớp
 
 &emsp;Nhánh cấp cứu trong lưu đồ là mạch mất sau nắn, đau tăng dữ dội, tê bì và tím lạnh, thì tháo bột ngay, kiểm tra mạch, và hội chẩn mạch máu hoặc mổ rạch cân ngay, không chờ tới sáng hôm sau.
 
-## 7. SAI LẦM THƯỜNG GẶP — LÂM SÀNG [CỐT LÕI]
+## 7. SAI LẦM THƯỜNG GẶP — LÂM SÀNG
 
 &emsp;**Bẫy 1: Nắn khi chưa chụp X-quang trước nắn.**
 
@@ -1111,7 +1123,7 @@ Bệnh nhân nghi sai khớp
 
 &emsp;Người học tuyệt đối không tự ý dùng thuốc an thần tĩnh mạch khi chưa được đào tạo về hồi sức, vì nguy cơ ức chế hô hấp và tụt huyết áp.
 
-### 8.1 Checklist kê đơn [CỐT LÕI]
+### 8.1 Checklist kê đơn
 
 &emsp;Kiểm tra dị ứng thuốc, đặc biệt dị ứng lidocain và morphin, trước khi kê bất cứ thuốc nào cho nắn.
 
@@ -1123,7 +1135,7 @@ Bệnh nhân nghi sai khớp
 
 &emsp;Kê thuốc giảm đau sau nắn đủ liều, dặn bệnh nhân uống đúng giờ, không chờ đau nhiều mới uống, vì đau làm cơ co cứng và chỏm dễ trật lại.
 
-### 8.2 Điều chỉnh liều đặc biệt [CỐT LÕI]
+### 8.2 Điều chỉnh liều đặc biệt
 
 &emsp;Người lớn tuổi giảm liều morphin và an thần, vì người lớn tuổi nhạy cảm với thuốc ức chế hô hấp hơn người trẻ.
 
@@ -1133,7 +1145,7 @@ Bệnh nhân nghi sai khớp
 
 &emsp;Bệnh nhân suy gan, suy thận cần giảm liều thuốc giảm đau, vì thuốc chuyển hóa chậm và dễ tích lũy gây độc.
 
-## 9. ÁP DỤNG TẠI VIỆT NAM [CỐT LÕI]
+## 9. ÁP DỤNG TẠI VIỆT NAM
 
 &emsp;Tại Việt Nam, sai khớp vai và khuỷu hay gặp ở phòng cấp cứu tuyến huyện, và bác sĩ tuyến huyện phải nắn được vai và khuỷu bằng kỹ thuật đơn giản, không cần máy móc phức tạp.
 
@@ -1256,7 +1268,7 @@ Bệnh nhân nghi sai khớp
 
 ## 11b. BỆNH HỌC CHUYÊN SÂU [NÂNG CAO]
 
-### Mâu thuẫn trong bằng chứng — 7 mục, mỗi mục kết bằng "dạy thế nào" [CỐT LÕI]
+### Mâu thuẫn trong bằng chứng — 7 mục, mỗi mục kết bằng "dạy thế nào"
 
 &emsp;Mục 1 là bất động xoay ngoài hay xoay trong sau nắn vai: tổng quan Cochrane 2019 không chắc chắn xoay ngoài có giảm trật lại hay không, với độ chắc chắn rất thấp, trong khi phân tích gộp 2026 thấy 2 cách cho kết quả tương đương.
 
@@ -1286,7 +1298,7 @@ Bệnh nhân nghi sai khớp
 
 &emsp;Dạy thế nào: bất động khuỷu 3 tuần rồi tập vận động tích cực, đừng bất động quá lâu vì khớp khuỷu rất dễ cứng và cốt hóa quanh khớp.
 
-### Cơ chế chuyên sâu — vì sao chỏm vai trật ra trước dễ hơn trật ra sau [CỐT LÕI]
+### Cơ chế chuyên sâu — vì sao chỏm vai trật ra trước dễ hơn trật ra sau
 
 &emsp;Bao khớp vai phía trước mỏng, điểm yếu nằm giữa dây chằng giữa và dây chằng dưới, trong khi phía sau bao khớp dày và được cơ dưới gai che phủ.
 
@@ -1326,7 +1338,7 @@ Bệnh nhân nghi sai khớp
 
 &emsp;Boss-Holtzach-Matter: tự nắn, thành công khá, dùng cho bệnh nhân tái diễn đã được dạy kỹ, luôn chụp X-quang sau khi tự nắn xong.
 
-## 11e. DẤU HIỆU ĐÁP ỨNG ĐIỀU TRỊ [CỐT LÕI]
+## 11e. DẤU HIỆU ĐÁP ỨNG ĐIỀU TRỊ
 
 &emsp;Dấu hiệu nắn thành công ngay là nghe tiếng "khục", bệnh nhân dễ chịu ngay, khớp vận động lại được, và hết tư thế bắt buộc.
 
@@ -1360,7 +1372,7 @@ Bệnh nhân nghi sai khớp
 
 &emsp;Đáp: Chỉ bệnh nhân sai khớp vai tái diễn nhiều lần và đã được bác sĩ dạy kỹ mới tự nắn được, lần đầu tuyệt đối không tự nắn, và sau tự nắn phải tới viện chụp X-quang kiểm tra.
 
-## 12. TÓM TẮT — 10 ĐIỂM CẦN NHỚ [CỐT LÕI]
+## 12. TÓM TẮT — 10 ĐIỂM CẦN NHỚ
 
 1. **Nắn là cấp cứu, càng sớm càng dễ, và sai khớp háng phải nắn trong 6 giờ.**
 
@@ -1386,13 +1398,23 @@ Bệnh nhân nghi sai khớp
 
 &emsp;Câu hỏi 1: Kể 10 nguyên tắc vàng của nắn sai khớp, và nguyên tắc nào quan trọng nhất?
 
+&emsp;Đáp: xem §5.0 — nắn sớm, vô cảm tốt, kéo dọc trục nhẹ nhàng, có người phụ giữ đối lực, nghe tiếng 'khục', chụp X-quang sau nắn, khám lại mạch thần kinh, bất động đủ 3 tuần, nắn thất bại 2 lần thì dừng và chuyển mổ, dặn dấu hiệu quay lại ngay; quan trọng nhất là vô cảm tốt và kéo dọc trục nhẹ nhàng, vì 2 nguyên tắc này quyết định chỏm có về hay không.
+
 &emsp;Câu hỏi 2: So sánh Milch, Stimson, Hippocrates và Kocher về chỉ định, chống chỉ định và tỉ lệ thành công.
+
+&emsp;Đáp: xem Bảng §4.2, §5.2 và §11d — Milch đầu tay, thành công lần đầu cao nhất, không cần an thần; Stimson dự phòng, nhẹ nhàng nhưng chậm và thành công thấp; Hippocrates cổ điển, cần gót chân đúng hõm nách; Kocher dùng đòn bẩy, cấm tuyệt đối nắn lần đầu và người lớn tuổi loãng xương.
 
 &emsp;Câu hỏi 3: Nắn khuỷu theo phương pháp 2 người gồm những bước nào, và vai trò của người phụ là gì?
 
+&emsp;Đáp: xem §5.3.1 — 6 bước: gây tê tốt, người phụ cố định cánh tay bằng băng vải qua nách rồi kéo dọc trục cẳng tay, người nắn đẩy mỏm khuỷu xuống và đầu dưới xương cánh tay ra sau, gấp dần khuỷu tới tiếng 'khục', rồi bắt lại mạch quay và chụp X-quang kiểm tra.
+
 &emsp;Câu hỏi 4: Vì sao nắn háng phải gây mê toàn thân và nắn trong 6 giờ, và sau nắn theo dõi gì?
 
+&emsp;Đáp: xem §5.4, §2.2 và §5.7 — gây mê toàn thân vì lực kéo lớn và cơ đùi khỏe, nắn trong 6 giờ vì mạch nuôi chỏm bị chèn ép; sau nắn bột chậu–lưng–chân khoảng 3 tuần và theo dõi hoại tử chỏm trong nhiều tháng.
+
 &emsp;Câu hỏi 5: Sau nắn vai, cố định bằng gì, trong bao lâu, và vì sao không được tháo sớm?
+
+&emsp;Đáp: xem §5.7 và §2.5 — bột hoặc đai Desault, cánh tay dạng 20°, xoay trong, trong 3 tuần; không được tháo sớm vì 3 tuần đầu sẹo bao khớp còn non, tháo sớm thì bao khớp không liền và chỏm trật lại.
 
 ## 13. TÀI LIỆU THAM KHẢO
 
@@ -1428,7 +1450,7 @@ Bệnh nhân nghi sai khớp
 
 14. Bộ môn Chấn thương, Trường Đại học Y Thái Bình. Bài giảng chấn thương chỉnh hình: Đại cương sai khớp, Sai khớp vai, Sai khớp khuỷu, Sai khớp háng. Giáo trình lưu hành nội bộ.
 
-## 14. TÓM TẮT PMID — BẰNG CHỨNG ĐỊNH TÍNH [CỐT LÕI]
+## 14. TÓM TẮT PMID — BẰNG CHỨNG ĐỊNH TÍNH
 
 *Các tóm tắt dưới đây viết định tính, không ghi số liệu cụ thể, để người học nắm được ý chính của từng nguồn mà không bị nhiễu bởi con số.*
 *Số liệu định lượng đầy đủ đã được dạy trong thân bài kèm nhãn verification tương ứng.*
