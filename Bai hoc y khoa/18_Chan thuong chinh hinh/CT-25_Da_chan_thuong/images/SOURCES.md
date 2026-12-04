@@ -37,12 +37,13 @@ không đăng công khai lên HungMed. Ảnh không có cờ này dùng được
 - Giấy phép: CC BY 2.5 (dùng được công khai, ghi rõ nguồn).
 - Đã soi mắt: đúng — bình dẫn lưu Atrium với thang đo thể tích, ống dẫn lưu trong suốt, đặt cạnh giường bệnh.
 
-## Hình 05 — 05_tui_mau.jpg
-- Nội dung: Túi máu đang được truyền cho bệnh nhân tại giường — túi máu treo trên giá truyền, dây truyền nối xuống bệnh nhân, minh họa truyền máu khối lượng lớn trong hồi sức kiểm soát tổn thương.
-- Nguồn: Wikimedia Commons, tập tin "Blood bag 2020.jpg".
-- URL nguồn: https://commons.wikimedia.org/wiki/File:Blood_bag_2020.jpg
-- Giấy phép: CC0 (dùng được công khai).
-- Đã soi mắt: đúng — túi máu đỏ treo trên giá truyền tại giường bệnh, dây truyền đỏ nối xuống dưới.
+## Hình 05 — 05_truyen_mau_khoi_luong_lon_belmont.jpg
+- Nội dung: Truyền máu khối lượng lớn bằng máy truyền máu nhanh Belmont — nhiều túi máu và dịch treo cùng lúc trên giá truyền nối vào máy, kíp cấp cứu đang hồi sức bệnh nhân chấn thương tại giường.
+- Nguồn: Wikimedia Commons, tập tin "FRST trains at Ramstein (6253416).jpg" (ảnh Không quân Hoa Kỳ, Tech. Sgt. Jocelyn A. Ford; 67th Forward Resuscitative Surgical Team, Ramstein, 19/06/2020; buổi diễn tập huấn luyện).
+- URL nguồn: https://commons.wikimedia.org/wiki/File:FRST_trains_at_Ramstein_(6253416).jpg
+- Giấy phép: public domain (dùng được công khai).
+- Đã soi mắt: đúng — máy Belmont Rapid Infuser với nhãn "THE BELMONT RAPID INFUSER" thấy rõ, nhiều túi máu và dịch treo trên giá truyền phía trên máy.
+- Kiểm chứng: đối chiếu bằng API Wikimedia Commons ngày 2026-12-05; tập tin trong bài là bản thumbnail 1920 px của tập tin gốc (7167 × 4783), sha1 b2dec7c0730168cfba8e6ca7d773caf04b76c808, 440.701 byte. Thay ngày 2026-12-05, thay ảnh cũ 05_tui_mau.jpg (một túi máu chụp nghiêng lộn xộn, không cho thấy truyền máu khối lượng lớn / tỉ lệ cân bằng) theo 5 luật chọn ảnh.
 
 ## Hình 06 — 06_tho_nghich_thuong.png
 - Nội dung: Sơ đồ minh họa thở nghịch thường do gãy sườn di động — khi hít vào, mảng thành ngực bị gãy lõm vào trong thay vì nở ra; khi thở ra, mảng thành ngực phồng ra ngoài thay vì thu lại.

@@ -154,18 +154,24 @@ Quy ước giấy phép: CC0 = public domain; CC BY / CC BY-SA = dùng tự do k
 - Ghi chú: Ảnh hơi tối, độ phân giải vừa (531×594) — đủ dùng trên slide, không nên
   phóng quá lớn.
 
-## 10. Hoại tử chỏm xương đùi (biến chứng)
+## 10. Hoại tử chỏm xương đùi sau gãy cổ xương đùi (biến chứng)
 
-### 10_hoai_tu_chom_xuong_dui_avn.jpg (1151×1085, JPEG)
-- Mô tả: X-quang háng trái AP: hoại tử vô mạch chỏm xương đùi vô căn — chỏm có vùng
-  thấu quang dạng nang, bề mặt không đều, xẹp nhẹ; cổ xương đùi không gãy.
-- Nguồn (trang file): https://commons.wikimedia.org/wiki/File:X-ray_of_idiopathic_avascular_necrosis_of_the_femoral_head_-_Anteroposterior.jpg
-- File gốc: https://upload.wikimedia.org/wikipedia/commons/2/2f/X-ray_of_idiopathic_avascular_necrosis_of_the_femoral_head_-_Anteroposterior.jpg
-- Tác giả: Mikael Häggström.
-- Giấy phép: **CC0**.
-- Ghi chú: Đây là hoại tử vô căn (không phải sau gãy cổ xương đùi), dùng để minh hoạ
-  hình thái hoại tử chỏm nói chung — cần ghi chú rõ khi dạy, tránh hiểu lầm là ca
-  sau gãy.
+### 10_hoai_tu_chom_sau_gay_co_xuong_dui.jpg (760×616, JPEG)
+- Mô tả: Theo dõi X-quang 1 ca nam 30 tuổi gãy cổ xương đùi (5 ô): (a) không liền cổ
+  xương đùi kèm hoại tử chỏm (chỏm đặc toàn bộ) sau bắt 2 vít xốp; (b, c) mổ lại bằng
+  vít trượt hông DHS + vít chống xoay, cổ liền; (d) 5 năm sau chỏm xẹp dù cổ đã liền;
+  (e) sau tháo dụng cụ.
+- Nguồn (bài báo): Faisham WI, Munajat I, Salim AA. Femoral Neck Non-union Treated
+  using Compression Screw with or without Gluteus Medius Trochanteric Flap: A Case
+  Series of Ten patients. Malays Orthop J. 2021;15(3):137–142.
+  https://pmc.ncbi.nlm.nih.gov/articles/PMC8667233/ (Figure 2, case no. 5).
+- File gốc: https://cdn.ncbi.nlm.nih.gov/pmc/blobs/26e9/8667233/7aa2e96f8533/moj-15-137-f002.jpg
+- Tác giả: WI Faisham, Ismail Munajat, AA Salim.
+- Giấy phép: **CC BY 4.0**.
+- Ghi chú: Ảnh THAY THẾ ngày 05/12/2026 trong đợt rà soát lại ảnh: ảnh cũ
+  (`10_hoai_tu_chom_xuong_dui_avn.jpg`, X-quang hoại tử chỏm vô căn của Häggström,
+  CC0, cổ xương đùi không gãy) đã GỠ vì không phải hoại tử sau gãy; ảnh mới là ca
+  hoại tử sau gãy thật — chỏm xẹp sau khi cổ đã liền, đúng điểm dạy của mục 2.3.
 
 ---
 

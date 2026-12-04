@@ -14,8 +14,9 @@ cần Bot F sửa caption):**
 - **Ảnh 01:** bài ghi "Mikael Häggström, CC0" — thực tế là **Henry Vandyke Carter,
   Gray's Anatomy 1918, Public domain** (không phải Häggström). Nội dung khớp mô tả,
   chỉ sai tác giả trong caption.
-- **Ảnh 10:** bài ghi "CC BY 4.0" — thực tế là **CC0** (rawpixel). Giấy phép thoáng hơn
-  bài ghi, chỉ cần sửa caption.
+- **Ảnh 10:** ĐÃ THAY ngày 05/12/2026 trong đợt rà soát lại ảnh — file rawpixel cũ đã
+  gỡ, thay bằng ảnh Lalwani (Cureus 2022, CC BY 4.0, Figure 4); caption trong bài
+  đã sửa theo nguồn mới (xem mục 10 bên dưới).
 - **Ảnh 08:** bài ghi "Wikimedia Commons, CC BY 4.0" — thực tế nguồn là **bài báo
   Breuer et al., J Clin Med 2026 (PMC OA), CC BY 4.0** (không phải ảnh Commons).
   Giấy phép khớp (CC BY 4.0), chỉ sai nguồn ghi trong caption.
@@ -181,15 +182,22 @@ cần Bot F sửa caption):**
 
 ## 10. Tập đi với khung tập đi sau mổ
 
-### 10_tap_di_khung_tap_di.jpg (1280×884, JPEG)
-- Mô tả: Bệnh nhân cao tuổi mặc áo bệnh nhân, đeo vòng tay bệnh viện, tập đi với khung
-  tập đi (walking frame) bên cạnh giường bệnh — phục hồi chức năng sớm sau mổ gãy háng.
-- Nguồn (trang file): https://commons.wikimedia.org/wiki/File:A_woman_supporting_herself_with_a_walking_frame.jpg
-- File gốc (bản 1280 px, file gốc 7000×4836 px quá nặng nên lấy bản thumbnail 1280 px):
-  https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/A_woman_supporting_herself_with_a_walking_frame.jpg/1280px-A_woman_supporting_herself_with_a_walking_frame.jpg
-- Tác giả: rawpixel.com.
-- Giấy phép: **CC0** (⚠️ bài .md ghi CC BY 4.0 — thực tế là CC0, thoáng hơn).
-- Ghi chú: Ảnh chụp nửa người (không thấy mặt), khung tập đi kim loại 4 chân thấy rõ.
+### 10_tap_di_khung_tap_di_sau_mo_gay_lien_mau_chuyen.jpg (750×2055, JPEG)
+- Mô tả: Bệnh nhân nam 52 tuổi, gãy liên mấu chuyển bắt vít trượt hông (DHS), tập đi
+  với khung tập đi trong phòng bệnh sau mổ — phục hồi chức năng sớm sau mổ gãy háng.
+- Nguồn (bài báo): Lalwani SS, Jain DS, Phansopkar PA, Lakkadsha TM, Saifee SS.
+  Physiotherapy Rehabilitation to Recuperate a Patient From an Intertrochanteric
+  Fracture: A Case Report. Cureus. 2022;14(8):e27660.
+  https://pmc.ncbi.nlm.nih.gov/articles/PMC9440276/ (Figure 4).
+  doi: 10.7759/cureus.27660
+- File gốc: https://cdn.ncbi.nlm.nih.gov/pmc/blobs/d7c4/9440276/556a8e5d4668/cureus-0014-00000027660-i04.jpg
+- Tác giả: Shivani S. Lalwani và cộng sự.
+- Giấy phép: **CC BY 4.0**.
+- Ghi chú: Ảnh THAY THẾ ngày 05/12/2026 trong đợt rà soát lại ảnh: ảnh cũ
+  (`10_tap_di_khung_tap_di.jpg`, rawpixel, CC0 — cụ bà generic với khung tập đi,
+  không phải ca gãy háng) đã GỠ; ảnh mới là bệnh nhân gãy liên mấu chuyển thật đang
+  tập đi với khung sau mổ DHS. Ảnh dọc toàn thân; mắt bệnh nhân đã che đen trong
+  ảnh gốc.
 
 ## 11. Đinh ngắn so với đinh dài
 

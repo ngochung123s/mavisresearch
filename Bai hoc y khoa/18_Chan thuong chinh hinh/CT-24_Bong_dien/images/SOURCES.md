@@ -51,9 +51,10 @@ không đăng công khai lên HungMed. Ảnh không có cờ này dùng được
 - Giấy phép: CC BY-SA 3.0 (dùng được công khai, ghi rõ nguồn).
 - Đã soi mắt: đúng — cốc đựng nước tiểu sẫm màu nâu đỏ, giống màu nước trà đặc / nước coca.
 
-## Hình 07 — 07_duong_day_dien_cao_the.jpg
-- Nội dung: Đường dây điện cao thế — nguồn điện áp cao hay gặp nhất trong tai nạn lao động và leo trèo, cần giữ khoảng cách an toàn và cắt điện trước khi làm việc gần đường dây.
-- Nguồn: Wikimedia Commons, tập tin "High-voltage power line.jpg".
-- URL nguồn: https://commons.wikimedia.org/wiki/File:High-voltage_power_line.jpg
+## Hình 07 — 07_duong_day_dien_sat_nha_dan_ha_noi.jpg
+- Nội dung: Bó dây điện chằng chịt chạy sát ban công và cửa sổ nhà dân ở Hà Nội — đường dây đi ngay trước mặt tiền nhà dân, minh họa nguy cơ đường dây điện chạy sát mái nhà, ban công và sân thượng ở Việt Nam.
+- Nguồn: Wikimedia Commons, tập tin "Lignes électriques à Hanoi (1).jpg" (tác giả Ji-Elle, chụp 2017-11-06).
+- URL nguồn: https://commons.wikimedia.org/wiki/File:Lignes_%C3%A9lectriques_%C3%A0_Hanoi_(1).jpg
 - Giấy phép: CC BY-SA 4.0 (dùng được công khai, ghi rõ nguồn).
-- Đã soi mắt: đúng — đường dây điện cao thế trên cột, dây dẫn và cột thép thấy rõ.
+- Đã soi mắt: đúng — bó dây điện dày đặc quấn quanh cột ngay trước ban công và cửa sổ các nhà dân, phố Hà Nội thấy rõ.
+- Kiểm chứng: đối chiếu bằng API Wikimedia Commons ngày 2026-12-05; tập tin trong bài là bản thumbnail 1920 px của tập tin gốc (5472 × 3648), sha1 83946fa193a24eff28d9fe6820943d3b9c5fe377, 938.673 byte. Thay ngày 2026-12-05, thay ảnh cũ 07_duong_day_dien_cao_the.jpg (phong cảnh đường dây điện trên đồng cỏ, không có gì lâm sàng) theo 5 luật chọn ảnh.

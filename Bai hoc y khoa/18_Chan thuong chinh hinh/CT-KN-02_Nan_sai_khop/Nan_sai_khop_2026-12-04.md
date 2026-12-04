@@ -960,7 +960,7 @@ Tháo bột sau 1 tuần, vận động mạnh → Sẹo chưa liền → Trật
 
 &emsp;Bằng chứng cho thấy bất động xoay ngoài và xoay trong sau nắn vai cho kết quả tương đương về tỉ lệ trật lại, chức năng vai, và tỉ lệ trở lại thể thao, nên chọn bất động nào bệnh nhân chịu được và tuân thủ được. [DATA VERIFIED]
 
-![Đai đeo tay sau nắn sai khớp vai: đai vải đỡ cẳng tay và cố định cánh tay vào thân, giữ khuỷu gấp 90°, giúp bao khớp trước bị rách được chùng lại trong thời gian bất động 3 tuần. Nguồn: Wikimedia Commons, CC BY-SA 2.0.](images/05_dai_deo_tay_sau_nan_vai.jpg)
+![Đai đeo tay đang đeo sau nắn sai khớp vai: đai vải đỡ cẳng tay, giữ khuỷu gấp 90° và cố định cánh tay vào thân, giúp bao khớp trước bị rách được chùng lại trong thời gian bất động 3 tuần. Nguồn: Wikimedia Commons, phạm vi công cộng.](images/05_dai_deo_tay_sau_nan_vai.jpg)
 
 ### 5.8 Quy trình mẫu — 2 quy trình chuẩn để luyện tay [CỐT LÕI]
 

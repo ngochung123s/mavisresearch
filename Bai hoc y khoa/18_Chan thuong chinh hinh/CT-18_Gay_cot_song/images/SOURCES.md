@@ -30,21 +30,19 @@ không đăng công khai lên HungMed. Ảnh không có cờ này dùng được
 - Giấy phép: CC BY-SA 3.0 (dùng được công khai, ghi rõ nguồn).
 - Đã soi mắt: đúng — gãy đáy mỏm răng trên CT dọc.
 
-## Hình 04 — (BỎ SLOT, không có ảnh)
-- Lý do bỏ: phân loại AO Spine ngực–thắt lưng cần 1 sơ đồ duy nhất thể hiện đủ 3 type A (nén), B (đứt dải căng), C (di lệch).
-  Đã tìm trên Wikimedia Commons và PubMed Central OA (nhiều bài review, kể cả bài tổng quan AO Spine trên Global Spine Journal 2026):
-  chỉ tìm được các hình riêng lẻ từng type (Type A, Type B, Type C nằm ở 4 hình khác nhau), không có hình gộp 3 type nào
-  có giấy phép dùng được. Theo quy tắc, KHÔNG tự vẽ sơ đồ, KHÔNG dùng ảnh gần đúng (hình chỉ 1 type).
-- Xử lý: đã bỏ dòng ảnh + caption Hình 04 khỏi bài; §3.2.2 dạy bằng chữ + bảng trong bài.
-- Ghi chú: nếu sau này tìm được hình gộp A/B/C có giấy phép phù hợp thì bổ sung lại slot này.
-
-## Hình 05 — 05_tlics_so_do_diem.jpg
-- Nội dung: Lưu đồ thuật toán phân loại và quyết định điều trị theo TLICS/AO Spine (hình thái → thần kinh N0–N4 → yếu tố điều chỉnh M1, M2), kèm ví dụ đặt tên ca lâm sàng.
+## Hình 04 — 04_ao_spine_thuat_toan_phan_loai.jpg
+- Nội dung: Lưu đồ thuật toán phân loại hình thái AO Spine ngực–thắt lưng: di lệch/dịch chuyển → type C; đứt dải căng → type B3/B2/B1; gãy thân đốt sống → type A4/A3/A2/A1/A0; kèm thang thần kinh N0–N4 (+) và yếu tố điều chỉnh M1, M2, với ví dụ đặt tên ca lâm sàng (T8–T9: C; L1: A4).
 - Nguồn: Kweh BTS và cộng sự, "Thoracolumbar Fractures: Historical Systems and Advancements With the AO Spine Classification", Global Spine Journal 2026, Hình 5.
 - URL nguồn: https://pmc.ncbi.nlm.nih.gov/articles/PMC12391042/ (PMID 40859926, DOI 10.1177/21925682251366981)
 - Giấy phép: CC BY-NC-ND 4.0 — **CHỈ DÙNG NỘI BỘ, không đăng công khai**.
-- Đã soi mắt: đúng — lưu đồ TLICS thật. Lưu ý: ảnh thật là lưu đồ thuật toán, KHÔNG phải bảng điểm từng thành phần + ngưỡng 3/4/5 như caption gốc mô tả,
-  nên caption trong bài đã sửa cho khớp ảnh thật; bảng điểm TLICS và ngưỡng quyết định xem bảng trong bài.
+- Đã soi mắt: đúng — lưu đồ AO Spine thật, gộp đủ 3 type A/B/C trong 1 hình. Lưu ý: chú thích gốc của bài báo gọi hình này là "TLICS treatment algorithm", nhưng nội dung hình dùng mã hình thái A/B/C kèm thang thần kinh N và yếu tố điều chỉnh M của hệ AO Spine, nên hình được đặt ở §3.2.2 (AO Spine), không phải §3.2.1 (TLICS); bảng điểm TLICS và ngưỡng quyết định xem bảng trong bài.
+- SHA1: da84beb3128df18e51c4abedec4c8282232224ad (kích thước 91691 byte).
+- Slot này trước đây từng bỏ (không tìm được hình gộp A/B/C); hình này vốn là file Hình 05 cũ, chuyển sang đây ngày 2026-12-05 vì nội dung hình đúng là thuật toán AO Spine.
+
+## Hình 05 — (BỎ SLOT, không có ảnh)
+- Lý do bỏ: §3.2.1 dạy bảng điểm TLICS 3 thành phần + ngưỡng 3/4/5; hình cũ (Kweh 2026, Hình 5) thực chất là lưu đồ thuật toán AO Spine, không phải bảng điểm TLICS. Đã tìm trên Wikimedia Commons và PubMed Central OA (nhiều bài review có bảng TLICS, kể cả Shen et al. 2015 PLOS ONE và FRCS guide 2023): các bảng TLICS chỉ tồn tại dạng bảng HTML trong bài báo, không có file ảnh nào có giấy phép dùng được. Theo quy tắc, KHÔNG tự vẽ bảng điểm thành ảnh, KHÔNG dùng ảnh gần đúng (lưu đồ AO Spine) cho slot TLICS.
+- Xử lý: đã bỏ dòng ảnh + caption Hình 05 khỏi bài ngày 2026-12-05; §3.2.1 dạy bằng chữ + bảng trong bài. File ảnh cũ chuyển sang slot Hình 04 (§3.2.2, AO Spine) vì nội dung hình đúng là thuật toán AO Spine.
+- Ghi chú: nếu sau này tìm được ảnh bảng điểm TLICS có giấy phép phù hợp thì bổ sung lại slot này.
 
 ## Hình 06 — 06_thang_asia_danh_gia_tuy.jpg
 - Nội dung: 4 ca lâm sàng minh họa thang ASIA A, B, C, D kèm CT/MRI/X-quang (A: trật gãy T11–T12; B: hẹp C3–C4 + dập tủy; C: dập tủy C4–C6; D: thoát vị đĩa đệm chấn thương C3–C4).
@@ -97,19 +95,19 @@ không đăng công khai lên HungMed. Ảnh không có cờ này dùng được
   nên caption trong bài đã sửa cho khớp ảnh thật; bảng triệu chứng xem bảng trong bài.
 - Đã loại: "Brown-Sequard.svg" (Rhcastilhos, CC BY-SA 3.0) — render ra chỉ thấy 2 chân (1 chân tô xanh), không thể hiện mặt cắt tủy, không đúng nội dung placeholder.
 
-## Hình 12 — 12_phcn_tap_di_sau_ton_thuong_tuy.jpg
-- Nội dung: Tập đi bằng khung xương ngoài (exoskeleton) hỗ trợ — (A) nhìn trước và (B) nhìn bên khung Fourier X2 với các bộ phận đánh số; (C) bệnh nhân tổn thương tủy không hoàn toàn đang tập đi với khung xương ngoài và 2 nạng.
-- Nguồn: Khadour FA và cộng sự, "Walking rehabilitation in incomplete spinal cord injury: evaluating the impact of robotic exoskeleton-assisted training", Biomedical Engineering Online 2026, Hình 2.
-- URL nguồn: https://pmc.ncbi.nlm.nih.gov/articles/PMC12973721/ (PMID 41652436, DOI 10.1186/s12938-026-01532-7)
-- Giấy phép: CC BY-NC-ND 4.0 — **CHỈ DÙNG NỘI BỘ, không đăng công khai**.
-- Đã soi mắt: đúng — bệnh nhân thật đang tập đi với exoskeleton (panel C). Lưu ý: ảnh thật là tập đi bằng exoskeleton + nạng,
-  KHÔNG phải khung tập đi và thanh song song như caption gốc mô tả, nên caption trong bài đã sửa cho khớp ảnh thật.
-- Đã loại: "EXO-Robot gait trainer at Palon ReWalk.jpg" (Wikimedia Commons, CC BY-SA 4.0) — ảnh chỉ có thiết bị exoskeleton đứng giữa 2 người đàn ông tạo dáng,
-  không có bệnh nhân nào đang tập đi.
+## Hình 12 — 12_phcn_tap_di_khung_tap_di.jpg
+- Nội dung: Bệnh nhân nội trú tập đứng và tập đi với khung tập đi (walking frame) tại giường bệnh — 2 tay vịn vào khung, đứng vững rồi bước từng bước ngắn.
+- Nguồn: Wikimedia Commons, tập tin "A woman supporting herself with a walking frame".
+- URL nguồn: https://commons.wikimedia.org/wiki/File:A_woman_supporting_herself_with_a_walking_frame.jpg
+- Tác giả: rawpixel.com.
+- Giấy phép: CC0 (public domain, dùng được công khai).
+- Đã soi mắt: đúng — bệnh nhân tập đi với khung tập đi thật.
+- Đã thay ngày 2026-12-05: ảnh cũ "12_phcn_tap_di_sau_ton_thuong_tuy.jpg" (Khadour FA và cộng sự, "Walking rehabilitation in incomplete spinal cord injury", Biomedical Engineering Online 2026, Hình 2, CC BY-NC-ND 4.0) là tập đi bằng khung xương ngoài (exoskeleton), trong khi bài chỉ dạy tập đi với khung tập đi (và thanh song song), không dạy tập đi bằng exoskeleton — ảnh cũ đã xóa.
+- SHA1: 6026fa597eec6f295b25b1d24d699563df8ab5ac (kích thước 225248 byte).
 
 ## Tổng kết
-- Đã điền đủ ảnh: 11/12 slot (Hình 01, 02, 03, 05, 06, 07, 08, 09, 10, 11, 12).
-- Bỏ slot: 01 slot (Hình 04 — phân loại AO Spine, không tìm được sơ đồ gộp 3 type có giấy phép dùng được).
-- Cờ CHỈ DÙNG NỘI BỘ: 3 ảnh (Hình 05, Hình 07, Hình 12 — đều CC BY-NC-ND 4.0).
-- Dùng được công khai: 8 ảnh (Hình 01, 02, 06, 10: CC BY 4.0; Hình 03, 09: CC BY-SA 3.0; Hình 08: CC BY-SA 4.0; Hình 11: CC BY-SA 2.5).
+- Đã điền đủ ảnh: 11/12 slot (Hình 01, 02, 03, 04, 06, 07, 08, 09, 10, 11, 12).
+- Bỏ slot: 01 slot (Hình 05 — bảng điểm TLICS, không tìm được ảnh bảng điểm có giấy phép dùng được; hình cũ chuyển sang Hình 04 vì đúng là thuật toán AO Spine).
+- Cờ CHỈ DÙNG NỘI BỘ: 2 ảnh (Hình 04, Hình 07 — đều CC BY-NC-ND 4.0).
+- Dùng được công khai: 9 ảnh (Hình 01, 02, 06, 10: CC BY 4.0; Hình 03, 09: CC BY-SA 3.0; Hình 08: CC BY-SA 4.0; Hình 11: CC BY-SA 2.5; Hình 12: CC0).
 - Không còn placeholder "[để image agent điền]" nào trong bài.

@@ -478,7 +478,7 @@ Phim nghiêng không đủ 7 đốt → kết luận bình thường trên phim 
 
 &emsp;Người đọc phim trẻ em phải luôn hỏi tuổi, luôn nghĩ tới sụn tiếp hợp, và luôn chụp so sánh bên lành khi nghi ngờ.
 
-![Gãy Salter–Harris loại 2: phim X-quang bàn tay trẻ em thấy đường gãy qua sụn tiếp hợp kèm mảnh xương hình tam giác ở hành xương (mũi tên đỏ), là loại hay gặp nhất ở trẻ em. Nguồn: Wikimedia Commons, CC BY 3.0.](images/06_salter_harris_ii.jpg)
+![Gãy Salter–Harris loại 2: phim X-quang bàn tay trẻ em thấy đường gãy qua sụn tiếp hợp kèm mảnh xương hình tam giác ở hành xương (vạch đỏ), là loại hay gặp nhất ở trẻ em. Nguồn: Wikimedia Commons, CC BY 3.0.](images/06_salter_harris_ii.jpg)
 
 ```
 Sơ đồ 1 — Gãy cành tươi ở trẻ em:
@@ -585,9 +585,9 @@ Hậu quả → ngừng phát triển xương → chân ngắn, vẹo trục khi
 
 &emsp;Mô tả đầy đủ như vậy thì bác sĩ điều trị mới biết phải nắn theo hướng nào, bất động bằng gì, và tiên lượng ra sao.
 
-![Gãy đầu dưới xương quay di lệch: phim X-quang thẳng cổ tay thấy đầu dưới xương quay gãy ngang, di lệch sang bên, kèm gãy mỏm trâm trụ. Nguồn: Wikimedia Commons, phạm vi công cộng.](images/02_gay_dau_duoi_xuong_quay_di_lech.jpg)
+![Gãy đầu dưới xương quay di lệch: phim X-quang thẳng cổ tay thấy đầu dưới xương quay gãy ngang, di lệch sang bên. Nguồn: Wikimedia Commons, phạm vi công cộng.](images/02_gay_dau_duoi_xuong_quay_di_lech.jpg)
 
-&emsp;Ví dụ: một phim cổ tay thẳng thấy đầu dưới xương quay gãy ngang, di lệch ra ngoài, mỏm trâm trụ gãy kèm theo.
+&emsp;Ví dụ: một phim cổ tay thẳng thấy đầu dưới xương quay gãy ngang, di lệch ra ngoài.
 
 &emsp;Đây là gãy Pouteau–Colles đã dạy ở CT-05, và người đọc phải mô tả đủ 5 yếu tố, không chỉ ghi gãy cổ tay.
 

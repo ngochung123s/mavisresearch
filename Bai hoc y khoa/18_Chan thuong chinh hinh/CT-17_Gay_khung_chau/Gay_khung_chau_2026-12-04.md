@@ -959,11 +959,6 @@ Gãy chậu + nằm bất động → Bộ ba Virchow: tổn thương thành m�
 - Vận động sớm là nguyên tắc chung, vì vận động sớm làm giảm huyết khối, viêm phổi và loét tì đè, và phục hồi chức năng đã dạy phần chung ở bài CT-15, còn bài này dạy chịu sức nặng riêng theo độ vững vòng sau.
 - Theo dõi di chứng thần kinh đám rối thắt lưng-cùng trong nhiều tháng, vì phục hồi thần kinh chậm và có thể không hồi phục hoàn toàn, và bệnh nhân cần được giải thích rõ về tiên lượng này.
 
-![Hình 12 — Phục hồi chức năng: tập đi với khung tập đi sau gãy khung chậu](images/12_phcn_tap_di.jpg)
-
-&emsp;Hình 12 cho thấy bệnh nhân tập đi với khung tập đi sau gãy khung chậu, và người học cần nhớ mức chịu sức nặng được quyết định bởi độ vững của vòng sau.
-*Nguồn: Wikimedia Commons, File:A_woman_supporting_herself_with_a_walking_frame.jpg (rawpixel.com). Giấy phép: CC0. Ảnh minh hoạ chung, không phải ca gãy khung chậu cụ thể.*
-
 **Dấu hiệu cần tái khám sớm (trước lịch hẹn):**
 
 - Đau chậu tăng lại sau 1 thời gian đã đỡ → có thể di lệch thứ phát hoặc lỏng dụng cụ, cần chụp X-quang ngay.

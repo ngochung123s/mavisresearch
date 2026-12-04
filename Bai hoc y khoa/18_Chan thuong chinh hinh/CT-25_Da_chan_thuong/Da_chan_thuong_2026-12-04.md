@@ -1369,7 +1369,7 @@ NGĂN BẰNG: hồi sức sớm và đủ + mổ kiểm soát tổn thương
 
 &emsp;Ví dụ: một bệnh nhân vỡ lách huyết áp 80/50 mmHg, thì kích hoạt giao thức truyền máu khối lượng lớn ngay, truyền gói máu đầu tiên theo tỉ lệ 1:1:1, đồng thời chuẩn bị mổ, chứ không truyền 2 lít dịch tinh thể rồi mới nghĩ tới truyền máu.
 
-![Túi máu đang được truyền cho bệnh nhân tại giường: túi máu treo trên giá truyền, dây truyền nối xuống bệnh nhân, là hình ảnh của truyền máu khối lượng lớn trong hồi sức kiểm soát tổn thương. Nguồn: Wikimedia Commons, CC0.](images/05_tui_mau.jpg)
+![Truyền máu khối lượng lớn bằng máy truyền máu nhanh Belmont: nhiều túi máu và dịch treo cùng lúc trên giá truyền nối vào máy, để truyền nhanh khối lượng lớn trong hồi sức kiểm soát tổn thương. Nguồn: Wikimedia Commons, public domain (ảnh Quân đội Hoa Kỳ).](images/05_truyen_mau_khoi_luong_lon_belmont.jpg)
 
 &emsp;**Acid tranexamic trong 3 giờ đầu.**
 

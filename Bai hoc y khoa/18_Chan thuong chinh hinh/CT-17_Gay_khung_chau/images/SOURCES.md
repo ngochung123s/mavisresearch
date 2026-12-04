@@ -2,7 +2,7 @@
 
 Ngày tìm/tải: 04/12/2026. Tất cả ảnh đều là ảnh thật, đã đọc bằng mắt để đối chiếu nội dung với nhãn slot. Nguồn chỉ gồm Wikimedia Commons và bài báo Open Access trên PubMed Central (PMC). Không dùng Radiopaedia (chặn bot), không dùng ảnh AI, không tự vẽ.
 
-**Kết quả: 11/12 slot có ảnh. Slot 02 (phân loại Tile) KHÔNG tìm được ảnh phù hợp — xem mục cuối.**
+**Kết quả: 10/12 slot có ảnh. Slot 02 (phân loại Tile) KHÔNG tìm được ảnh phù hợp — xem mục cuối. Slot 12 (tập đi phục hồi chức năng) đã GỠ ngày 05/12/2026 trong đợt rà soát lại ảnh — xem mục 12.**
 
 Quy ước cờ: ⚠️ **CHỈ DÙNG NỘI BỘ** = giấy phép CC BY-NC (chỉ cho dùng phi thương mại) — ảnh này chỉ dùng trong bài giảng nội bộ, KHÔNG đăng công khai lên HungMed. Các ảnh còn lại là Public domain / CC0 / CC BY 4.0, dùng được cả khi đăng công khai (vẫn phải ghi nguồn/tác giả như dưới đây).
 
@@ -116,15 +116,20 @@ Quy ước cờ: ⚠️ **CHỈ DÙNG NỘI BỘ** = giấy phép CC BY-NC (ch�
 - **Kích thước file:** 750 × 758 px.
 - **Caption gợi ý:** *Hình 11. Tổn thương phối hợp đường niệu sau gãy khung chậu: chụp niệu đạo ngược dòng ở bệnh nhân gãy ngành mu — bàng quang đầy thuốc cản quang, thuốc thoát ra ngoài ở vùng cổ bàng quang/niệu đạo sau (đứt niệu đạo sau do gãy khung chậu).*
 
-## 12 — 12_phcn_tap_di.jpg
+## 12 — 12_phcn_tap_di.jpg — ❌ ĐÃ GỠ ngày 05/12/2026 (đợt rà soát lại ảnh)
 
-- **Nguồn:** https://commons.wikimedia.org/wiki/File:A_woman_supporting_herself_with_a_walking_frame.jpg
-- **Tác giả:** rawpixel.com (qua allfreephotos.net).
-- **Giấy phép:** CC0 (phạm vi công cộng).
-- **Cờ nội bộ:** Không.
-- **Nội dung thấy được:** Bệnh nhân nữ lớn tuổi mặc áo bệnh nhân, đeo vòng tay bệnh viện, đang đứng và tập đi với khung tập đi (khung nhôm 4 chân) bên cạnh giường bệnh trong phòng bệnh — chân trần trên sàn gỗ. Ảnh minh hoạ chung cho giai đoạn tập đi sau mổ: **không phải ca gãy khung chậu cụ thể**, chỉ dùng để minh hoạ bước tập đi với khung trong phục hồi chức năng.
-- **Kích thước file:** 2000 × 1381 px (đã thu nhỏ từ 7000 × 4836 px gốc để nhẹ file).
-- **Caption gợi ý:** *Hình 12. Phục hồi chức năng sau gãy khung chậu: bệnh nhân tập đứng và tập đi với khung tập đi khi vòng chậu đã đủ vững — đi lại sớm có trợ giúp giúp phòng huyết khối, teo cơ và loét do nằm lâu (ảnh minh hoạ).*
+- Ảnh cũ là ảnh generic trên Commons (cụ bà với khung tập đi của rawpixel, CC0) —
+  không phải ca gãy khung chậu; caption phải kèm chú thích "không phải ca cụ thể"
+  mới dùng được, vi phạm luật ảnh (ảnh sai thì thay hoặc gỡ, không ghi chú thích để
+  hợp thức hoá). File và caption đã gỡ khỏi bài; nội dung dạy (chịu sức nặng theo
+  độ vững vòng sau, vận động sớm) vẫn đủ bằng chữ trong bài.
+- Đã tìm ảnh thay thế trong các báo cáo ca phục hồi chức năng sau gãy khung chậu
+  trên PMC (Jaiswal 2022, PMC9527187; Dandale 2023, PMC9925037; Patil 2023) — các
+  bài này chỉ có X-quang/CT, không có ảnh bệnh nhân tập đi; không tìm được ảnh ca
+  gãy khung chậu tập đi có giấy phép mở. Ảnh tập đi sau mổ gãy háng có thật
+  (Lalwani 2022, Cureus, CC BY 4.0) đã dùng cho CT-16, không dùng lại cho CT-17
+  vì khác chấn thương.
+- Nguồn ảnh cũ (để khỏi tìm lại): https://commons.wikimedia.org/wiki/File:A_woman_supporting_herself_with_a_walking_frame.jpg — rawpixel.com, CC0.
 
 ---
 

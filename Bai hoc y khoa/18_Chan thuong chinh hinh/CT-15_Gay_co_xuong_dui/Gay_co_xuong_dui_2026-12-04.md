@@ -251,12 +251,11 @@ Xương chết giòn, không được thay mới
 Chỏm xẹp dưới tải trọng khi đi lại → đau, thoái hóa khớp háng → mổ lại thay khớp
 ```
 
-![X-quang háng trái: hoại tử vô mạch chỏm xương đùi — chỏm có vùng thấu quang dạng nang, bề mặt không đều, xẹp nhẹ; cổ xương đùi không gãy. Ảnh này minh hoạ hình thái hoại tử chỏm nói chung, KHÔNG phải ca hoại tử sau gãy cổ xương đùi. Nguồn: Mikael Häggström, Wikimedia Commons. Giấy phép: CC0.](images/10_hoai_tu_chom_xuong_dui_avn.jpg)
+![X-quang háng trái sau gãy cổ xương đùi: (a) không liền cổ xương đùi kèm hoại tử chỏm (chỏm đặc toàn bộ) sau bắt 2 vít xốp; (b, c) thay bằng vít trượt hông DHS và vít chống xoay, cổ liền; (d) 5 năm sau chỏm xẹp dù cổ đã liền; (e) sau tháo dụng cụ. Nguồn: Faisham WI, Munajat I, Salim AA, Malaysian Orthopaedic Journal 2021;15(3):137–142, PMC8667233, Figure 2. Giấy phép: CC BY 4.0.](images/10_hoai_tu_chom_sau_gay_co_xuong_dui.jpg)
 
-&emsp;*Hình 10. Hoại tử chỏm xương đùi — hình thái minh hoạ.*
-&emsp;*Chỏm có vùng thấu quang dạng nang, bề mặt không đều, xẹp nhẹ; cổ xương đùi không gãy.*
-&emsp;*Lưu ý: đây là hoại tử vô căn, không phải hoại tử sau gãy, chỉ dùng để hình dung chỏm hoại tử trông ra sao trên X-quang.*
-&emsp;*Nguồn: Mikael Häggström, Wikimedia Commons. Giấy phép: CC0. (Hình hoại tử chỏm.)*
+&emsp;*Hình 10. Hoại tử chỏm sau gãy cổ xương đùi — chỏm xẹp dù cổ đã liền.*
+&emsp;*Bệnh nhân nam 30 tuổi, gãy cổ xương đùi bắt 2 vít xốp: (a) không liền kèm hoại tử chỏm, chỏm đặc toàn bộ; (b, c) mổ lại bằng vít trượt hông DHS và vít chống xoay, cổ liền; (d) 5 năm sau chỏm xẹp dù cổ đã liền; (e) sau tháo dụng cụ.*
+&emsp;*Nguồn: Faisham WI, Munajat I, Salim AA, Malaysian Orthop J 2021, PMC8667233, Figure 2. Giấy phép: CC BY 4.0.*
 
 ### 2.4. Chuỗi cơ chế 3: Di lệch + mất vững → không liền xương [CỐT LÕI]
 

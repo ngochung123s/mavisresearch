@@ -532,12 +532,6 @@ Bệnh nhân liệt tủy, ngày 1: vận động thụ động + bơm hơi ng�
 
 &emsp;Ví dụ ngược lại: bệnh nhân gãy trật khớp 3 điểm, phức hợp dây chằng sau đứt 3 điểm, tổn thương tủy không hoàn toàn 3 điểm thì tổng 9 điểm, vượt xa ngưỡng mổ, và quyết định mổ là rõ ràng không cần tranh luận thêm.
 
-![Hình 05 — Sơ đồ điểm TLICS và ngưỡng quyết định](images/05_tlics_so_do_diem.jpg)
-
-*Hình 05 — Sơ đồ điểm TLICS và ngưỡng quyết định. Mô tả: lưu đồ thuật toán phân loại và quyết định điều trị theo TLICS/AO Spine: bắt đầu từ hình thái tổn thương (nén, đứt dải căng, di lệch), rồi đánh giá thần kinh (N0–N4, +) và yếu tố điều chỉnh (M1, M2), kèm ví dụ đặt tên ca lâm sàng; bảng điểm 3 thành phần TLICS (hình thái, phức hợp dây chằng sau, thần kinh) và ngưỡng từ 3 điểm trở xuống bảo tồn, 4 điểm vùng xám, từ 5 điểm trở lên mổ xem bảng trong bài.*
-
-*Nguồn: Kweh BTS và cộng sự, "Thoracolumbar Fractures: Historical Systems and Advancements With the AO Spine Classification", Global Spine Journal 2026, Hình 5, CC BY-NC-ND 4.0 — CHỈ DÙNG NỘI BỘ, không đăng công khai, https://pmc.ncbi.nlm.nih.gov/articles/PMC12391042/*
-
 #### 3.2.2. Phân loại AO Spine ngực thắt lưng — phân loại theo hình thái A, B, C [CỐT LÕI]
 
 &emsp;Phân loại AO Spine ngực thắt lưng chia gãy cột sống thành type A là gãy nén, type B là gãy đứt dải căng, và type C là gãy di lệch và dịch chuyển, và phân loại này cộng thêm thang thần kinh cùng yếu tố điều chỉnh theo từng bệnh nhân [ABSTRACT VERIFIED].
@@ -548,6 +542,12 @@ Bệnh nhân liệt tủy, ngày 1: vận động thụ động + bơm hơi ng�
 &emsp;Độ tin cậy giữa người chấm của phân loại AO Spine ngực thắt lưng là đáng kể, với kappa 0,72 khi xác định kiểu hình thái trong 40 ca được chấm độc lập 2 lần cách nhau 1 tháng [ABSTRACT VERIFIED].
 
 &emsp;Kappa 0,72 có nghĩa là 2 bác sĩ khác nhau xếp cùng 1 ca gãy vào cùng 1 type trong phần lớn trường hợp, nhưng vẫn có 1 phần số ca bị xếp khác nhau, vì vậy phân loại AO Spine là khung mô tả hỗ trợ quyết định, không phải chẩn đoán tuyệt đối.
+
+![Hình 04 — Thuật toán phân loại hình thái AO Spine ngực–thắt lưng](images/04_ao_spine_thuat_toan_phan_loai.jpg)
+
+*Hình 04 — Thuật toán phân loại hình thái AO Spine ngực–thắt lưng. Mô tả: lưu đồ bắt đầu từ hình thái tổn thương — di lệch/dịch chuyển xếp type C, đứt dải căng xếp type B3/B2/B1, gãy thân đốt sống xếp type A4/A3/A2/A1/A0 — rồi đánh giá thần kinh (N0–N4, +) và yếu tố điều chỉnh (M1, M2), kèm ví dụ đặt tên ca lâm sàng (T8–T9: C; L1: A4).*
+
+*Nguồn: Kweh BTS và cộng sự, "Thoracolumbar Fractures: Historical Systems and Advancements With the AO Spine Classification", Global Spine Journal 2026, Hình 5, CC BY-NC-ND 4.0 — CHỈ DÙNG NỘI BỘ, không đăng công khai, https://pmc.ncbi.nlm.nih.gov/articles/PMC12391042/*
 
 #### 3.2.3. Phân loại AO Spine cổ dưới trục — phân loại theo hình thái và facet [CỐT LÕI]
 
@@ -770,9 +770,9 @@ Bệnh nhân liệt tủy, ngày 1: vận động thụ động + bơm hơi ng�
 &emsp;Tâm lý và hòa nhập cộng đồng là phần không thể thiếu, vì bệnh nhân liệt tủy có nguy cơ trầm cảm cao, và hỗ trợ tâm lý cùng tư vấn nghề nghiệp giúp bệnh nhân chấp nhận di chứng và quay lại cuộc sống.
 &emsp;Hướng dẫn NICE NG41 khuyến cáo mọi bệnh nhân tổn thương tủy đều cần được chăm sóc cá thể hóa suốt đời dưới hướng dẫn của trung tâm tổn thương tủy, vì vậy phục hồi chức năng không kết thúc khi xuất viện mà theo dõi suốt đời [GUIDELINE VERIFIED].
 
-![Hình 12 — Phục hồi chức năng tập đi sau tổn thương tủy](images/12_phcn_tap_di_sau_ton_thuong_tuy.jpg)
+![Hình 12 — Phục hồi chức năng tập đi với khung tập đi sau tổn thương tủy](images/12_phcn_tap_di_khung_tap_di.jpg)
 
-*Hình 12 — Phục hồi chức năng tập đi sau tổn thương tủy. Mô tả: tập đi bằng khung xương ngoài (exoskeleton) hỗ trợ: (A) nhìn trước và (B) nhìn bên khung Fourier X2 với các bộ phận đánh số; (C) bệnh nhân tổn thương tủy không hoàn toàn đang tập đi với khung xương ngoài và 2 nạng; tập đi với khung tập đi và thanh song song trong phòng phục hồi chức năng xem mô tả trong bài. Nguồn: Khadour FA và cộng sự, "Walking rehabilitation in incomplete spinal cord injury: evaluating the impact of robotic exoskeleton-assisted training", Biomedical Engineering Online 2026, Hình 2, CC BY-NC-ND 4.0 — CHỈ DÙNG NỘI BỘ, không đăng công khai, https://pmc.ncbi.nlm.nih.gov/articles/PMC12973721/*
+*Hình 12 — Phục hồi chức năng tập đi với khung tập đi sau tổn thương tủy. Mô tả: bệnh nhân nội trú tập đứng và tập đi với khung tập đi (walking frame) tại giường bệnh — 2 tay vịn vào khung, đứng vững rồi bước từng bước ngắn; đây là bước tập đi đầu tiên sau khi cột sống đã cố định vững và bệnh nhân ngồi dậy được. Nguồn: Wikimedia Commons, "A woman supporting herself with a walking frame", tác giả rawpixel.com, CC0 (public domain), https://commons.wikimedia.org/wiki/File:A_woman_supporting_herself_with_a_walking_frame.jpg*
 
 ### 5.3. Phác đồ mẫu — Đơn thuốc điển hình [CỐT LÕI]
 

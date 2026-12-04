@@ -7,7 +7,7 @@ URL nguồn từng ảnh đã đối chiếu bằng API Wikimedia Commons ngày 
 
 Quy ước cờ: **CHỈ DÙNG NỘI BỘ** = giấy phép CC BY-NC hoặc CC BY-NC-ND, chỉ dùng trong bài giảng nội bộ,
 không đăng công khai lên HungMed. Ảnh không có cờ này dùng được công khai (ghi rõ nguồn + giấy phép khi đăng).
-**Bài này: KHÔNG có ảnh nào chỉ dùng nội bộ — cả 5 ảnh đều CC0, phạm vi công cộng, CC BY-SA 2.0 hoặc CC BY-SA 3.0, dùng được công khai.**
+**Bài này: KHÔNG có ảnh nào chỉ dùng nội bộ — cả 5 ảnh đều CC0, phạm vi công cộng hoặc CC BY-SA 3.0, dùng được công khai.**
 
 ## Hình 01 — 01_sai_khop_vai_truoc_xquang.jpg
 - Nội dung: Phim X-quang thẳng khớp vai trước khi nắn, chỏm xương cánh tay trật khỏi ổ khớp, nằm thấp và vào trong so với hõm khớp, ổ khớp trống rỗng.
@@ -38,8 +38,9 @@ không đăng công khai lên HungMed. Ảnh không có cờ này dùng được
 - Đã soi mắt: đúng — khớp ngón tay út trật rõ, đầu xương đốt ngón giữa lệch sang bên, mũi tên đỏ chỉ đúng vị trí.
 
 ## Hình 05 — 05_dai_deo_tay_sau_nan_vai.jpg
-- Nội dung: Đai đeo tay bằng vải dùng cố định cánh tay sau nắn sai khớp vai, đặt nằm phẳng trên sàn gỗ, gồm túi đỡ cẳng tay và dây đeo qua vai.
-- Nguồn: Wikimedia Commons, tập tin "Arm sling.jpg".
-- URL nguồn: https://commons.wikimedia.org/wiki/File:Arm_sling.jpg
-- Giấy phép: CC BY-SA 2.0 (dùng được công khai, ghi rõ nguồn).
-- Đã soi mắt: đúng — đai đeo tay màu xanh đậm, túi đỡ cẳng tay và dây đeo vai, chụp lúc chưa đeo trên người.
+- Nội dung: Người đang đeo đai đeo tay: đai vải đỡ cẳng tay, giữ khuỷu gấp 90° và cố định cánh tay vào thân sau nắn sai khớp vai.
+- Nguồn: Wikimedia Commons, tập tin "Armsling.jpg".
+- URL nguồn: https://commons.wikimedia.org/wiki/File:Armsling.jpg
+- Giấy phép: Phạm vi công cộng (dùng được công khai).
+- Đã soi mắt: đúng — đai đeo quàng qua cổ, cẳng tay đỡ ngang thân, khuỷu gấp 90°, đai đang đeo trên người.
+- Kích thước: 62.225 byte, sha1 dde0befacab6356e0f416879e0ce3336d726832e.

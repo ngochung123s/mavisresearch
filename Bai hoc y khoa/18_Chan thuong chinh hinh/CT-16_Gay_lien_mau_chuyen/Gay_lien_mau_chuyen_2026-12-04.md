@@ -1083,9 +1083,11 @@ Trước khi kê thuốc chống đông và giảm đau sau mổ gãy liên mấ
 
 - Plan B khi gia đình chưa quyết định mổ ngay là giải thích rõ nguy cơ nằm lâu, cho bệnh nhân nằm bất động đúng tư thế, giảm đau đầy đủ, dự phòng loét tì đè và huyết khối bằng bơm hơi ngắt quãng trong lúc chờ quyết định, và không để bệnh nhân chờ quá 48 giờ không lý do.
 
-![Bệnh nhân cao tuổi tập đi với khung tập đi sau mổ gãy háng — phục hồi chức năng sớm với chịu sức nặng toàn phần ngay sau mổ. Nguồn: rawpixel, Wikimedia Commons. Giấy phép: CC0.](images/10_tap_di_khung_tap_di.jpg)
+![Bệnh nhân nam 52 tuổi, gãy liên mấu chuyển bắt vít trượt hông (DHS), tập đi với khung tập đi trong quá trình phục hồi chức năng sau mổ. Nguồn: Lalwani SS, Jain DS, Phansopkar PA, Lakkadsha TM, Saifee SS, Cureus 2022;14(8):e27660, PMC9440276, Figure 4. Giấy phép: CC BY 4.0.](images/10_tap_di_khung_tap_di_sau_mo_gay_lien_mau_chuyen.jpg)
 
-*Hình 10. Tập đi với khung tập đi sau mổ gãy háng.*
+*Hình 10. Tập đi với khung tập đi sau mổ gãy liên mấu chuyển.*
+*Bệnh nhân nam 52 tuổi, gãy liên mấu chuyển bắt vít trượt hông (DHS), tập đi với khung tập đi trong quá trình phục hồi chức năng sau mổ.*
+*Nguồn: Lalwani SS và cs., Cureus 2022, PMC9440276, Figure 4. Giấy phép: CC BY 4.0.*
 *Chịu sức nặng toàn phần ngay sau mổ và vận động ngày hôm sau là mục tiêu phục hồi chức năng theo NICE và AAOS.*
 
 ---

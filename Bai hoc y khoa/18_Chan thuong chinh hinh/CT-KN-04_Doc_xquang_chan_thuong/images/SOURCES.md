@@ -17,11 +17,11 @@ không đăng công khai lên HungMed. Ảnh không có cờ này dùng được
 - Đã soi mắt: đúng — phim cổ tay, xương thuyền có đường gãy mảnh với mũi tên trắng chỉ vào.
 
 ## Hình 02 — 02_gay_dau_duoi_xuong_quay_di_lech.jpg
-- Nội dung: Phim X-quang thẳng cổ tay thấy đầu dưới xương quay gãy ngang, di lệch sang bên, kèm gãy mỏm trâm trụ.
+- Nội dung: Phim X-quang thẳng cổ tay thấy đầu dưới xương quay gãy ngang, di lệch sang bên.
 - Nguồn: Wikimedia Commons, tập tin "Displaced distal radius fracture.jpg".
 - URL nguồn: https://commons.wikimedia.org/wiki/File:Displaced_distal_radius_fracture.jpg
 - Giấy phép: Phạm vi công cộng (dùng được công khai).
-- Đã soi mắt: đúng — phim cổ tay thẳng, đầu dưới xương quay gãy ngang di lệch, mỏm trâm trụ gãy kèm.
+- Đã soi mắt: đúng — phim cổ tay thẳng, đầu dưới xương quay gãy ngang di lệch sang bên.
 
 ## Hình 03 — 03_dau_hieu_sail_sign_khuyu.png
 - Nội dung: Phim X-quang nghiêng khớp khuỷu thấy mỡ đệm trước nhô ra và mỡ đệm sau hiện rõ thành hình cánh buồm (mũi tên đỏ), gợi ý có máu trong khớp sau chấn thương.
