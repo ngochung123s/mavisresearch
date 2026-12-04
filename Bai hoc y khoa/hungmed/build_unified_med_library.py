@@ -43,6 +43,7 @@ DEFAULT_CLINICAL_ART_DIR = REPO_ROOT / "02_Ho tro sinh san ART"
 DEFAULT_CLINICAL_FUS_DIR = REPO_ROOT / "03_Sieu am thai"
 DEFAULT_FAQ_DIR = REPO_ROOT / "15_Cau_hoi_tu_hoi"
 DEFAULT_CLINICAL_NGOAI_DIR = REPO_ROOT / "16_Ngoai khoa"
+DEFAULT_CLINICAL_CHANTHUONG_DIR = REPO_ROOT / "18_Chan thuong chinh hinh"
 DATA_JS_PATH = BASE_DIR / "data.js"
 CATALOG_JSON_PATH = BASE_DIR / "CATALOG_PED_VIEWER.json"
 CHECKLIST_PATH = BASE_DIR / "checklist.html"
@@ -53,6 +54,7 @@ HOASINH_MEDIA_WEB = BASE_DIR / "hoasinh_media"  # anh Hoa sinh
 SINHLY_MEDIA_WEB = BASE_DIR / "sinhly_media"  # anh Sinh ly hoc
 GIAIPHAU_MEDIA_WEB = BASE_DIR / "giaiphau_media"  # anh Giai phau hoc
 NGOAI_MEDIA_WEB = BASE_DIR / "ngoai_khoa_media"  # anh Ngoai khoa thuc hanh
+CHANTHUONG_MEDIA_WEB = BASE_DIR / "chanthuong_media"  # anh Chan thuong chinh hinh
 ART_MEDIA_WEB = BASE_DIR / "art_media"  # anh Ho tro sinh san ART
 IMG_LINK_RE = re.compile(r"]\(media/([^)]+)\)")
 PED_BLOCKS = [
@@ -234,6 +236,20 @@ def sync_ngoai_media(ngoai_dir: Path, used: set[str], lesson_folder: str = "") -
     dst_base = NGOAI_MEDIA_WEB / lesson_folder / "images" if lesson_folder else NGOAI_MEDIA_WEB
     for rel in used:
         src, dst = ngoai_dir / rel, dst_base / rel
+        if not dst.exists() or dst.stat().st_size != src.stat().st_size:
+            dst.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(src, dst)
+    if dst_base.exists():
+        for f in dst_base.rglob("*"):
+            if f.is_file() and f.relative_to(dst_base).as_posix() not in used:
+                f.unlink()
+
+def sync_chanthuong_media(chanthuong_dir: Path, used: set[str], lesson_folder: str = "") -> None:
+    """Chep anh Chan thuong chinh hinh dang duoc dung vao web root; xoa anh khong con bai nao tro toi."""
+    # Destination includes lesson folder structure: chanthuong_media/{lesson_folder}/images/
+    dst_base = CHANTHUONG_MEDIA_WEB / lesson_folder / "images" if lesson_folder else CHANTHUONG_MEDIA_WEB
+    for rel in used:
+        src, dst = chanthuong_dir / rel, dst_base / rel
         if not dst.exists() or dst.stat().st_size != src.stat().st_size:
             dst.parent.mkdir(parents=True, exist_ok=True)
             shutil.copy2(src, dst)
@@ -1041,7 +1057,87 @@ def scan_clinical_ngoai(ngoai_dir: Path) -> list[dict]:
     return lessons
 
 
-def build_payload(san_dir: Path, hoasinh_dir: Path, clin_san_dir: Path, clin_art_dir: Path, clin_fus_dir: Path, faq_dir: Path, ngoai_dir: Path, version: str, generated_at: str, sinhly_dir: Path = DEFAULT_SINHLY_DIR, giaiphau_dir: Path = DEFAULT_GIAIPHAU_DIR) -> dict:
+def scan_clinical_chanthuong(chanthuong_dir: Path) -> list[dict]:
+    """Mon Chan thuong chinh hinh — 4 category: Y4, Cac bai mo rong, Ky thuat ky nang, Y6.
+    Folder: CT-15_Gay_co_xuong_dui / CT-KN-01_Bo_bot... ; lesson.json co the override id/chapter."""
+    if not chanthuong_dir.exists():
+        return []
+    lessons = []
+
+    def chapter_for(lid: str) -> str:
+        m_kn = re.match(r"^CT-KN-(\d+)", lid, re.IGNORECASE)
+        if m_kn:
+            return "Kỹ thuật kỹ năng"
+        m_n = re.match(r"^CT-(\d+)", lid, re.IGNORECASE)
+        if m_n:
+            n = int(m_n.group(1))
+            if 1 <= n <= 14:
+                return "Y4"
+            if 15 <= n <= 25:
+                return "Các bài mở rộng"
+            return "Y6"
+        return "Y6"
+
+    for d in sorted(chanthuong_dir.iterdir()):
+        if not d.is_dir() or d.name.startswith("_"):
+            continue
+        m = re.match(r"^(CT-KN-\d+)", d.name, re.IGNORECASE) or re.match(r"^(CT-\d+)", d.name, re.IGNORECASE)
+        lid = m.group(1).upper() if m else d.name
+        ch = chapter_for(lid)
+        content = ""
+        lesson_json = d / "lesson.json"
+        if lesson_json.exists():
+            try:
+                lj = json.loads(lesson_json.read_text(encoding="utf-8"))
+                if lj.get("id"):
+                    lid = lj.get("id")
+                    ch = lj.get("chapter") or chapter_for(lid)
+                target = lj.get("lesson")
+                if target and (d / target).exists():
+                    content = (d / target).read_text(encoding="utf-8", errors="ignore")
+            except Exception:
+                pass
+        if not content:
+            mds = [f for f in d.iterdir() if f.suffix.lower() == ".md" and not any(x in f.name.lower() for x in ["knowledge_check", "research", "audit", "brief", "verify", "cards"])]
+            if mds:
+                content = mds[0].read_text(encoding="utf-8", errors="ignore")
+        if not content.strip():
+            continue
+        fallback = d.name.split("_", 1)[1].replace("_", " ") if "_" in d.name else d.name
+        title = extract_clinical_title(content, fallback)
+        n_cards = count_clinical_cards(d)
+        # Normalize image paths for web display (nhu Ngoai khoa)
+        folder_rel = f"chanthuong_media/{d.name}"
+        norm_content = normalize_image_paths(content, folder_rel)
+        # Collect used media for sync
+        used_media = set()
+        for m in re.finditer(r'!\[.*?\]\(chanthuong_media/[^/]+/images/([^)]+)\)', norm_content):
+            used_media.add(m.group(1))
+        img_pattern = '<img\\s+[^>]*src=["\']chanthuong_media/[^/]+/images/([^"\']+)["\']'
+        for m in re.finditer(img_pattern, norm_content, re.IGNORECASE):
+            used_media.add(m.group(1))
+        # Source is the lesson's images folder
+        lesson_images_dir = d / "images"
+        if lesson_images_dir.exists():
+            sync_chanthuong_media(lesson_images_dir, used_media, d.name)
+        lessons.append({
+            "id": lid,
+            "specialty": "chanthuong",
+            "specialty_name": "Chấn thương Chỉnh hình",
+            "chapter": ch,
+            "folder": d.name,
+            "title": title,
+            "author": "Đỗ Văn Ngọc Hưng",
+            "word_count": len(norm_content.split()),
+            "cards_count": n_cards,
+            "has_cards": n_cards > 0,
+            "content": norm_content,
+            "folder_rel": folder_rel,
+        })
+    return lessons
+
+
+def build_payload(san_dir: Path, hoasinh_dir: Path, clin_san_dir: Path, clin_art_dir: Path, clin_fus_dir: Path, faq_dir: Path, ngoai_dir: Path, version: str, generated_at: str, sinhly_dir: Path = DEFAULT_SINHLY_DIR, giaiphau_dir: Path = DEFAULT_GIAIPHAU_DIR, chanthuong_dir: Path = DEFAULT_CLINICAL_CHANTHUONG_DIR) -> dict:
     curriculum = parse_ped_curriculum()
     discovered = scan_ped_files()
     ped_lessons, curriculum_summary = [], []
@@ -1082,8 +1178,10 @@ def build_payload(san_dir: Path, hoasinh_dir: Path, clin_san_dir: Path, clin_art
     faq_chapters = list(dict.fromkeys(lesson["chapter"] for lesson in faq_lessons))
     ngoai_lessons = scan_clinical_ngoai(ngoai_dir)
     ngoai_chapters = list(dict.fromkeys(lesson["chapter"] for lesson in ngoai_lessons))
+    chanthuong_lessons = scan_clinical_chanthuong(chanthuong_dir)
+    chanthuong_chapters = list(dict.fromkeys(lesson["chapter"] for lesson in chanthuong_lessons))
     
-    total_all = len(ped_lessons) + len(obgyn_lessons) + len(hoasinh_lessons) + len(san_clinical_lessons) + len(art_lessons) + len(fus_lessons) + len(faq_lessons) + len(ngoai_lessons) + len(sinhly_lessons) + len(giaiphau_lessons)
+    total_all = len(ped_lessons) + len(obgyn_lessons) + len(hoasinh_lessons) + len(san_clinical_lessons) + len(art_lessons) + len(fus_lessons) + len(faq_lessons) + len(ngoai_lessons) + len(sinhly_lessons) + len(giaiphau_lessons) + len(chanthuong_lessons)
     
     return {
         "metadata": {
@@ -1105,6 +1203,7 @@ def build_payload(san_dir: Path, hoasinh_dir: Path, clin_san_dir: Path, clin_art
             "total_fus": len(fus_lessons),
             "total_faq": len(faq_lessons),
             "total_ngoai": len(ngoai_lessons),
+            "total_chanthuong": len(chanthuong_lessons),
             "total_all": total_all,
             "blocks": PED_BLOCKS,
             "ped_blocks": PED_BLOCKS,
@@ -1117,6 +1216,7 @@ def build_payload(san_dir: Path, hoasinh_dir: Path, clin_san_dir: Path, clin_art
             "fus_chapters": fus_chapters,
             "faq_chapters": faq_chapters,
             "ngoai_chapters": ngoai_chapters,
+            "chanthuong_chapters": chanthuong_chapters,
         },
         "curriculum": curriculum_summary,
         "ped": ped_lessons,
@@ -1129,6 +1229,7 @@ def build_payload(san_dir: Path, hoasinh_dir: Path, clin_san_dir: Path, clin_art
         "fus": fus_lessons,
         "faq": faq_lessons,
         "ngoai": ngoai_lessons,
+        "chanthuong": chanthuong_lessons,
     }
 def write_outputs(payload: dict) -> None:
     version = payload["metadata"]["version"]
@@ -1139,6 +1240,7 @@ def write_outputs(payload: dict) -> None:
           "window.SAN_KHOA_DATA = window.HUNG_MED_DATA.obgyn;\n"
           "window.SINH_LY_DATA = window.HUNG_MED_DATA.sinhly;\n"
           "window.GIAI_PHAU_DATA = window.HUNG_MED_DATA.giaiphau;\n"
+          "window.CHAN_THUONG_DATA = window.HUNG_MED_DATA.chanthuong;\n"
           "/* lesson.content của bài Nhi = PED chuẩn, không có thì sách YTB — gán bằng tham chiếu, không lưu 2 lần */\n"
           "window.HUNG_MED_DATA.ped.forEach(function (l) { l.content = l.ped_content || l.pedytb_content; });\n")
     DATA_JS_PATH.write_text(js, encoding="utf-8")
@@ -1171,14 +1273,15 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--clin-fus-dir", type=Path, default=DEFAULT_CLINICAL_FUS_DIR, help="thư mục Siêu âm thai")
     ap.add_argument("--faq-dir", type=Path, default=DEFAULT_FAQ_DIR, help="thư mục Các câu hỏi tự hỏi")
     ap.add_argument("--ngoai-dir", type=Path, default=DEFAULT_CLINICAL_NGOAI_DIR, help="thư mục Ngoại khoa thực hành")
+    ap.add_argument("--chanthuong-dir", type=Path, default=DEFAULT_CLINICAL_CHANTHUONG_DIR, help="thư mục Chấn thương chỉnh hình")
     args = ap.parse_args(argv)
     now = datetime.now()
-    payload = build_payload(args.san_dir, args.hoasinh_dir, args.clin_san_dir, args.clin_art_dir, args.clin_fus_dir, args.faq_dir, args.ngoai_dir, now.strftime("%Y%m%d_%H%M%S"), now.strftime("%Y-%m-%d %H:%M:%S"), args.sinhly_dir, args.giaiphau_dir)
+    payload = build_payload(args.san_dir, args.hoasinh_dir, args.clin_san_dir, args.clin_art_dir, args.clin_fus_dir, args.faq_dir, args.ngoai_dir, now.strftime("%Y%m%d_%H%M%S"), now.strftime("%Y-%m-%d %H:%M:%S"), args.sinhly_dir, args.giaiphau_dir, args.chanthuong_dir)
     write_outputs(payload)
     m = payload["metadata"]
     print(f"[OK] data.js v{m['version']} ({DATA_JS_PATH.stat().st_size / 1e6:.2f} MB): "
           f"Tổng {m['total_all']} bài (Nhi {m['total_ped']} · Sản YTB {m['total_obgyn']} · Hóa sinh {m['total_hoasinh']} · Sinh lý {m.get('total_sinhly', 0)} · "
-          f"Sản LS {m['total_san']} · ART {m['total_art']} · Siêu âm thai {m['total_fus']} · Câu hỏi {m['total_faq']} · Ngoại {m['total_ngoai']} · Giải phẫu {m.get('total_giaiphau', 0)})")
+          f"Sản LS {m['total_san']} · ART {m['total_art']} · Siêu âm thai {m['total_fus']} · Câu hỏi {m['total_faq']} · Ngoại {m['total_ngoai']} · Giải phẫu {m.get('total_giaiphau', 0)} · Chấn thương {m.get('total_chanthuong', 0)})")
     return 0
 
 

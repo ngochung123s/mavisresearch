@@ -659,7 +659,7 @@
   </div>
 
   <!-- NẠP DỮ LIỆU ĐÃ ĐÓNG GÓI SẴN -->
-  <script src="data.js?v=20261130_060348"></script>
+  <script src="data.js?v=20261204_131042"></script>
 
   <!-- APPLICATION SCRIPT LOGIC -->
   <script>
@@ -678,7 +678,7 @@
         const savedFont = localStorage.getItem('hungmed_font');
         if (savedFont) applyFontSize(Number(savedFont));
         const savedSpec = localStorage.getItem('hungmed_specialty');
-        if (savedSpec && ['faq', 'ngoai', 'ped', 'obgyn', 'hoasinh', 'sinhly', 'giaiphau', 'san', 'art', 'fus'].includes(savedSpec)) currentSpecialty = savedSpec;
+        if (savedSpec && ['faq', 'ngoai', 'chanthuong', 'ped', 'obgyn', 'hoasinh', 'sinhly', 'giaiphau', 'san', 'art', 'fus'].includes(savedSpec)) currentSpecialty = savedSpec;
       } catch(e) {}
 
       initMobileApp();
@@ -749,6 +749,7 @@
       else if (kParam === 'art' || kParam === 'ivf') currentSpecialty = 'art';
       else if (kParam === 'fus' || kParam === 'sieuam' || kParam === 'sieu_am_thai') currentSpecialty = 'fus';
       else if (kParam === 'obgyn' || kParam === 'ytb') currentSpecialty = 'obgyn';
+      else if (kParam === 'chanthuong' || kParam === 'ct' || kParam === 'trauma') currentSpecialty = 'chanthuong';
 
       if (xemParam === 'pedytb' || xemParam === 'ytb') mobileSource = 'pedytb';
       else if (xemParam === 'ped') mobileSource = 'ped';
@@ -771,6 +772,7 @@
     const SPECIALTY_META = {
       faq: { icon: '💡', name: 'Các câu hỏi tự hỏi', desc: 'Hỏi - Đáp & Phản xạ lâm sàng thực chiến', unit: 'bài' },
       ngoai: { icon: '🔪', name: 'Ngoại khoa thực hành', desc: 'Kỹ năng chu phẫu & Bệnh học ngoại khoa lâm sàng', unit: 'bài' },
+      chanthuong: { icon: '🦴', name: 'Chấn thương chỉnh hình', desc: 'Gãy xương, sai khớp, sọ não & bỏng', unit: 'bài' },
       ped: { icon: '🩺', name: 'Nhi khoa', desc: 'Cẩm nang tiếp cận lâm sàng Nhi', unit: 'bài' },
       hoasinh: { icon: '🧪', name: 'Hóa sinh Y học', desc: 'Giáo trình ĐHYHN (GS. Tạ Thành Văn)', unit: 'chương' },
         sinhly: { icon: '🫀', name: 'Sinh lý học Y Hà Nội', desc: 'Giáo trình ĐHYHN 2025 (GS. Phạm Thị Minh Đức)', unit: 'bài' },
@@ -785,7 +787,7 @@
       const menu = document.getElementById('mobileSpecialtyMenu');
       if (!menu) return;
       const data = getUnifiedData();
-      const order = ['faq', 'ngoai', 'ped', 'hoasinh', 'sinhly', 'giaiphau', 'san', 'art', 'fus', 'obgyn'];
+      const order = ['faq', 'ngoai', 'chanthuong', 'ped', 'hoasinh', 'sinhly', 'giaiphau', 'san', 'art', 'fus', 'obgyn'];
       menu.innerHTML = order.map(s => {
         const meta = SPECIALTY_META[s];
         if (!meta) return '';
@@ -879,7 +881,7 @@
       const container = document.getElementById('mobileHomeViewContent');
       if (!container) return;
       const data = getUnifiedData();
-      const specialties = ['faq', 'ngoai', 'ped', 'hoasinh', 'sinhly', 'giaiphau', 'san', 'art', 'fus', 'obgyn'];
+      const specialties = ['faq', 'ngoai', 'chanthuong', 'ped', 'hoasinh', 'sinhly', 'giaiphau', 'san', 'art', 'fus', 'obgyn'];
 
       const cardsHtml = specialties.map(s => {
         const meta = SPECIALTY_META[s];
@@ -975,6 +977,7 @@
         let defLesson = pool.find(l => l.id.toLowerCase() === preferLessonId.toLowerCase());
         if (!defLesson) {
           if (currentSpecialty === 'ngoai') defLesson = pool.find(l => l.id === 'SURG-16') || pool[0];
+          else if (currentSpecialty === 'chanthuong') defLesson = pool.find(l => l.id === 'CT-15') || pool[0];
           else if (currentSpecialty === 'ped') defLesson = pool.find(l => l.id === 'PED-46') || pool.find(l => l.has_ped || l.has_pedytb) || pool[0];
           else if (currentSpecialty === 'hoasinh') defLesson = pool.find(l => l.id === 'HS-01') || pool[0];
         else if (currentSpecialty === 'sinhly') defLesson = pool.find(l => l.id === 'SL-01') || pool[0];
