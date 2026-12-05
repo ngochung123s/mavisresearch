@@ -1,7 +1,7 @@
 {
   "_meta": {
     "description": "Journal quartile mapping cho OB/GYN + ART + Fetal Ultrasound + Cardiology (fetal echo) + Pediatrics (neonatology). Dùng cho citation_audit.py để phân Tier 1-4.",
-    "version": "v86",
+    "version": "v87",
     "update_log": [
       "2026-06-19 v1: Initial ~50 journal sản phụ khoa + ART + ultrasound",
       "2026-06-19 v2: Add ~50 journal nữa sau khi scan_all_lessons (cardiology for fetal echo, pediatrics, OB/GYN extended, endocrinology, molecular bio)",
@@ -87,7 +87,8 @@
       "2026-12-05 v83: +3 journal cho bai Sai khop vai CT-08 (Bot F): Q1 - Current Reviews in Musculoskeletal Medicine (SJR 2024 Q1, SJR 1.68), Orthopaedic Journal of Sports Medicine (SJR 2024 Q1, SJR 1.26); Q2 - Journal of Orthopaedics and Traumatology (JCR 2024 IF 3.0, Q2 Orthopedics). Dong bo 3 ban.",
       "2026-12-05 v84: +1 journal Q3 tam thoi cho bai Sai khop khuyu CT-09 (Bot F): Shoulder & Elbow (IF 1.5 tam thoi, OpenAlex 2yr mean citedness 1.45, chua doi chieu JCR/SJR truc tiep) + 1 alias PubMed (Shoulder Elbow). Dong bo 3 ban.",
       "2026-12-05 v85: +1 alias PubMed cho bai Sai khop khuyu CT-09 (Bot F): J Orthop Traumatol -> Journal of Orthopaedics and Traumatology (Q2, IF 3.0, da co tu v83). Dong bo 3 ban.",
-      "2026-12-05 v86: +1 journal Q1 cho bai Sai khop vai CT-08 (Bot F): Arthroscopy (JCR 2024 IF 5.4, AANA/CASRAI; SJR 2024 Q1) cho Kirkley 1999, Burkhart & De Beer 2000, Shaha 2015; +2 alias PubMed (Curr Rev Musculoskelet Med -> Current Reviews in Musculoskeletal Medicine [Q1, da co tu v83]; Orthop J Sports Med -> Orthopaedic Journal of Sports Medicine [Q1, da co tu v83]). Dong bo 3 ban."
+      "2026-12-05 v86: +1 journal Q1 cho bai Sai khop vai CT-08 (Bot F): Arthroscopy (JCR 2024 IF 5.4, AANA/CASRAI; SJR 2024 Q1) cho Kirkley 1999, Burkhart & De Beer 2000, Shaha 2015; +2 alias PubMed (Curr Rev Musculoskelet Med -> Current Reviews in Musculoskeletal Medicine [Q1, da co tu v83]; Orthop J Sports Med -> Orthopaedic Journal of Sports Medicine [Q1, da co tu v83]). Dong bo 3 ban.",
+      "2026-12-05 v87: +3 journal cho bai Kham BN CTSN CT-11 (Bot F): Q1 Journal of Neurosurgery (IF ~3.7 tam thoi), Annals of Neurology (IF ~11.0 tam thoi); Q3 Neurologia medico-chirurgica (IF ~2.0 tam thoi, chua doi chieu JCR/SJR truc tiep). +7 alias PubMed (J Neurosurg, Ann Neurol, Lancet, Lancet Neurol, N Engl J Med, J Trauma, Neurol Med Chir (Tokyo))."
     ],
     "data_source": "JCR 2023/2024 categories (CARDIAC, OB/GYN, PEDIATRICS, ENDOCRINOLOGY), cross-checked với SJR 2024. Một số IF là ước lượng.",
     "tier_definitions": {
@@ -1013,6 +1014,18 @@
       "field": "Orthopedics / Sports Medicine",
       "abbr": "Arthroscopy",
       "notes": "AANA official journal. JCR 2024 IF 5.4 (AANA publications page, CASRAI); SJR 2024 Q1 (SJR 2.219); JCR Q1 Orthopedics rank 4/147 (June 2026 release). Kirkley 1999, Burkhart & De Beer 2000, Shaha 2015 (CT-08)."
+    },
+    "Journal of Neurosurgery": {
+      "if": 3.7,
+      "field": "Neurosurgery",
+      "abbr": "J Neurosurg",
+      "notes": "JCR 2024 JIF ~3.7 tam thoi, chua doi chieu JCR truc tiep. Dewan 2019 global TBI incidence (CT-11)."
+    },
+    "Annals of Neurology": {
+      "if": 11.0,
+      "field": "Clinical Neurology",
+      "abbr": "Ann Neurol",
+      "notes": "JCR 2024 JIF ~11.0 tam thoi, chua doi chieu JCR truc tiep. Gennarelli 1982 DAI; Wijdicks 2005 FOUR score (CT-11)."
     }
   },
   "Q2": {
@@ -2818,6 +2831,12 @@
       "field": "Orthopedics",
       "abbr": "Shoulder Elbow",
       "notes": "SAGE journal, Q3 tam thoi (OpenAlex 2yr mean citedness 1.45, chua doi chieu JCR/SJR truc tiep). Them 2026-12-05 cho bai Sai khop khuyu CT-09 (Bot F, Robinson 2017)."
+    },
+    "Neurologia medico-chirurgica": {
+      "if": 2.0,
+      "field": "Clinical Neurology / Neurosurgery",
+      "abbr": "Neurol Med Chir (Tokyo)",
+      "notes": "JCR IF ~2.0 tam thoi, chua doi chieu JCR/SJR truc tiep. Karibe 2023 chronic SDH (CT-11)."
     }
   },
   "Q4_AVOID": {
@@ -3601,6 +3620,13 @@
     "Am J Obstet Gynecol MFM": "American Journal of Obstetrics & Gynecology MFM",
     "Ciba Foundation Symposium": "Ciba Foundation Symposia",
     "Ciba Found Symp": "Ciba Foundation Symposia",
-    "Lancet Glob Health": "The Lancet Global Health"
+    "Lancet Glob Health": "The Lancet Global Health",
+    "J Neurosurg": "Journal of Neurosurgery",
+    "Ann Neurol": "Annals of Neurology",
+    "Lancet": "The Lancet",
+    "Lancet Neurol": "The Lancet Neurology",
+    "N Engl J Med": "New England Journal of Medicine",
+    "J Trauma": "The Journal of trauma",
+    "Neurol Med Chir (Tokyo)": "Neurologia medico-chirurgica"
   }
 }
