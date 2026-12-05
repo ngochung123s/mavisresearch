@@ -1,7 +1,7 @@
 {
  "_meta": {
   "description": "Journal quartile mapping cho OB/GYN + ART + Fetal Ultrasound + Cardiology (fetal echo) + Pediatrics (neonatology). Dùng cho citation_audit.py để phân Tier 1-4.",
-  "version": "v79",
+  "version": "v81",
   "update_log": [
    "2026-06-19 v1: Initial ~50 journal sản phụ khoa + ART + ultrasound",
    "2026-06-19 v2: Add ~50 journal nữa sau khi scan_all_lessons (cardiology for fetal echo, pediatrics, OB/GYN extended, endocrinology, molecular bio)",
@@ -80,7 +80,9 @@
    "2026-12-05 v75: +2 alias PubMed cho bai OB-22 AUB (Bot F): Pediatr Ann -> Pediatric Annals (Q3 if 0.5, da co); Res Pract Thromb Haemost -> Research and Practice in Thrombosis and Haemostasis (Q2 IF 3.0, da co tu v16). Dong bo 3 ban.",
    "2026-12-05 v77: +3 journal cho bai Dai cuong gay xuong CT-01 (Bot F): Q1 The Lancet Healthy Longevity (JCR 2024 JIF 20.5, thelancet.com); Q2 Osteoporosis International (JCR 2024 IF 3.96); Q3 British Journal of Hospital Medicine (JCR 2025 IF 1.3). +3 alias PubMed. Dong bo 3 ban.",
    "2026-12-05 v78: +1 journal Q1 cho bai Dai cuong gay xuong CT-01 (Bot F): Plastic and Reconstructive Surgery (JCR 2024 IF 3.4, Q1 Surgery). +1 alias PubMed (Plast Reconstr Surg). Dong bo 3 ban.",
-   "2026-12-05 v79: +1 journal Q1 cho bai Gay kin than 2 xuong cang chan CT-03 (Bot F): EFORT Open Reviews (JCR 2024 JIF 4.3, jrank.net; SJR 2024 Q1 Orthopedics). +1 alias PubMed (EFORT Open Rev). Dong bo 3 ban."
+   "2026-12-05 v79: +1 journal Q1 cho bai Gay kin than 2 xuong cang chan CT-03 (Bot F): EFORT Open Reviews (JCR 2024 JIF 4.3, jrank.net; SJR 2024 Q1 Orthopedics). +1 alias PubMed (EFORT Open Rev). Dong bo 3 ban.",
+   "2026-12-05 v80: +1 journal Q1 cho bai Gay Pouteau-Colles CT-05 (Bot F): Pain (JCR 2024 IF 5.9, Q1 Anesthesiology). Dong bo 3 ban.",
+   "2026-12-05 v81: +2 journal cho bai Gay than xuong dui CT-04 (Bot F): Q2 The Orthopedic clinics of North America (JCR 2024 IF 1.93, JCR Q2 Orthopedics rank 70/147; SJR 2024 Q2) cho Winquist 1980; Q4_AVOID Przeglad epidemiologiczny (SJR 2024 Q4, SJR 0.232, impact score 0.45 — tap chi hop phap nhung Q4 theo chi so; chi dung dinh tinh) cho Stachurski 2020. +2 alias PubMed. Dong bo 3 ban."
   ],
   "data_source": "JCR 2023/2024 categories (CARDIAC, OB/GYN, PEDIATRICS, ENDOCRINOLOGY), cross-checked với SJR 2024. Một số IF là ước lượng.",
   "tier_definitions": {
@@ -964,6 +966,12 @@
    "field": "Orthopedics",
    "abbr": "EFORT Open Rev",
    "notes": "JCR 2024 JIF 4.3 (jrank.net), SJR 2024 Q1 Orthopedics. Them 2026-12-05 cho bai Gay kin than 2 xuong cang chan CT-03 (Bot F)."
+  },
+  "Pain": {
+   "if": 5.9,
+   "field": "Anesthesiology / Pain Medicine",
+   "abbr": "Pain",
+   "notes": "IASP flagship. Harden 2010 Budapest Criteria validation for CRPS (CT-05)."
   }
  },
  "Q2": {
@@ -1549,6 +1557,12 @@
    "field": "Endocrinology & Metabolism / Bone",
    "abbr": "Osteoporos Int",
    "notes": "IOF/NOF official. JCR 2024 IF 3.96 (scijournal, JCR-sourced). WoS Q2 Endocrinology & Metabolism. Gullberg 1997, Johnell 2006, Kanis 2008 FRAX (CT-01). Added 2026-12-05 v77."
+  },
+  "The Orthopedic clinics of North America": {
+   "if": 1.9,
+   "field": "Orthopedics",
+   "abbr": "Orthop Clin North Am",
+   "notes": "JCR 2024 IF 1.93, JCR Q2 Orthopedics rank 70/147 (June 2026 release, journalcompass); SJR 2024 Q2 Orthopedics and Sports Medicine; publisher IF 2.0. Them 2026-12-05 cho bai Gay than xuong dui CT-04 (Bot F, Winquist 1980)."
   }
  },
  "Q3": {
@@ -2818,6 +2832,12 @@
    "field": "Q4 Pharmacology",
    "abbr": "Can J Clin Pharmacol",
    "notes": "Discontinued 2012."
+  },
+  "Przeglad epidemiologiczny": {
+   "if": 0.5,
+   "field": "Epidemiology / Public Health",
+   "abbr": "Przegl Epidemiol",
+   "notes": "Tap chi dich te hoc quoc gia Ba Lan (hop phap, MEDLINE-indexed, NLM ID 0413725), NHUNG xep hang thap: SJR 2024 Q4 Medicine (miscellaneous), SJR 0.232, impact score 0.45; best quartile Q4 (Resurchify/scimagojr). KHONG phai predatory — chi la Q4 theo chi so. Audit BLOCK neu dung so lieu cu the tu tap chi nay; chi dung dinh tinh (direction only). Them 2026-12-05 cho bai Gay than xuong dui CT-04 (Bot F, Stachurski 2020)."
   }
  },
  "ALIASES": {
@@ -3427,7 +3447,9 @@
   "Osteoporos Int": "Osteoporosis International",
   "Br J Hosp Med (Lond)": "British Journal of Hospital Medicine",
   "Plast Reconstr Surg": "Plastic and Reconstructive Surgery",
-  "EFORT Open Rev": "EFORT Open Reviews"
+  "EFORT Open Rev": "EFORT Open Reviews",
+  "Orthop Clin North Am": "The Orthopedic clinics of North America",
+  "Przegl Epidemiol": "Przeglad epidemiologiczny"
  },
  "aliases": {
   "Obstet Gynecol": "Obstetrics and Gynecology",
