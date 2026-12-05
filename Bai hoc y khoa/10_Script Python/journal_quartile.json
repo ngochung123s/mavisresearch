@@ -1,7 +1,7 @@
 {
   "_meta": {
     "description": "Journal quartile mapping cho OB/GYN + ART + Fetal Ultrasound + Cardiology (fetal echo) + Pediatrics (neonatology). Dùng cho citation_audit.py để phân Tier 1-4.",
-    "version": "2026-07-02-v20",
+    "version": "2026-12-05-v64",
     "update_log": [
       "2026-06-19 v1: Initial ~50 journal sản phụ khoa + ART + ultrasound",
       "2026-06-19 v2: Add ~50 journal nữa sau khi scan_all_lessons (cardiology for fetal echo, pediatrics, OB/GYN extended, endocrinology, molecular bio)",
@@ -27,7 +27,48 @@
       "2026-09-17 v22: Add Pediatrics, JAMA Pediatrics, American Journal of Diseases of Children, Paediatrics & Child Health, Family Practice for Croup (PED-24)",
       "2026-09-17 v23: Add JAMA, Pediatric Critical Care Medicine for Oxygen & Noninvasive Ventilation (PED-25)",
       "2026-09-17 v24: Add The Journal of Pediatrics for Neonatal Hypoglycemia & Hypothermia (PED-17)",
-      "2026-09-17 v25: Add BMJ, World Journal of Pediatrics for Pediatric Fever & FUO (PED-32)"
+      "2026-09-17 v25: Add BMJ, World Journal of Pediatrics for Pediatric Fever & FUO (PED-32)",
+      "2026-11-06 v26: Add Gut (Q1), Gastrointest Endosc (Q1), J Hepatobiliary Pancreat Sci (Q2), Mayo Clin Proc Innov Qual Outcomes (Q2) for acute cholangitis lesson (Bot F)",
+      "2026-11-06 v27: Add Lancet Child Adolesc Health (Q1, IF 16.1) for preterm birth lesson (Bot F) — ASTEROID trial",
+      "2026-11-14 v28: Add 25 Q3 entries (Tier 3 khi chua doi chieu JCR/SJR truc tiep) cho bundle Qua san noi mac tu cung (Bot F): 21 ten tap chi trong bundle + 4 ten day du sua alias treo (Facts, Views and Vision in ObGyn; Gynecologic Oncology; Journal of Obstetrics and Gynaecology Canada; PLoS Medicine); them ALIASES ten day du -> ten viet tat PubMed; sua alias treo BMC Womens Health -> BMC Women's Health (da co o Q2).",
+      "2026-11-14 v29: Add 10 Q3 tam thoi cho KN-02 (soi co tu cung): J Low Genit Tract Dis, Ann Med, J Clin Transl Pathol, J Med Virol, Cancer Med, J Family Med Prim Care, Frontiers in Medicine, Journal of Obstetrics and Gynaecology Research, Asian Pacific Journal of Cancer Prevention, Scientific Reports (4 cuoi sua alias treo). Chua doi chieu JCR/SJR truc tiep.",
+      "2026-11-14 v30: Add 18 Q3 tam thoi cho KN-01 (kham phu khoa): Acta Cytol, Am Fam Physician, BMC Health Serv Res, Cancer Epidemiol Biomarkers Prev, Contraception, Evid Rep Technol Assess (Full Rep), Int J Cancer, Int J Family Med, Int J STD AIDS, Int Urogynecol J, J Midwifery Womens Health, Menopause, NCHS Data Brief, Sex Transm Dis, Sex Transm Infect, StatPearls, Syst Rev, West J Med. Chua doi chieu JCR/SJR truc tiep; 3 muc khong phai tap chi JCR (bao cao AHRQ, ban tin NCHS, chuong sach StatPearls).",
+      "2026-11-14 v31: Add 4 Q3 tam thoi cho KN-01, sua 4 alias treo: Annals of Internal Medicine (Ann Intern Med), Lancet Oncology (Lancet Oncol), European Journal of Cancer (Eur J Cancer), Journal of Pediatric and Adolescent Gynecology (J Pediatr Adolesc Gynecol). Chua doi chieu JCR/SJR truc tiep.",
+      "2026-11-15 v32: Add 18 Q3 tam thoi cho OB-GAP-02 (tien san giat the nang/HELLP): Advances in Therapy, Balkan Medical Journal, Circulation: Cardiovascular Quality and Outcomes, Hypertension, Indian Journal of Hematology and Blood Transfusion, International Journal of Obstetric Anesthesia, Journal of the American Society of Nephrology, Journal of Cardiovascular Development and Disease, Journal of Clinical Hypertension, Journal of Clinical Investigation, Journal of Epidemiology and Community Health, Journal of Thrombosis and Haemostasis, Lancet Neurology, Microvascular Research, Pregnancy Hypertension, Reproductive Health, Seminars in Nephrology, Stroke (3 cuoi sua alias treo Adv Ther, Lancet Neurol, J Cardiovasc Dev Dis). Chua doi chieu JCR/SJR truc tiep.",
+      "2026-11-15 v33: Add Current Opinion in Obstetrics and Gynecology (Q3 tam thoi, chua doi chieu JCR/SJR truc tiep) cho bai Xet nghiem noi tiet chu ky FET (Bot F); sua alias treo Curr Opin Obstet Gynecol -> Current Opinion in Obstetrics and Gynecology.",
+      "2026-11-17 v34: +16 Q3 tam thoi (radiology/imaging, chua doi chieu JCR/SJR truc tiep) cho bai Giai phau CT bung + alias Radiographics full-string ve key Q1 Radiographics; dong bo 3 ban.",
+      "2026-11-17 v35: bo sung truong 'if' (1.5 tam thoi) + field/abbr cho 16 muc Q3 v34 — citation_audit._build_journal_map chi nhan muc co 'if' nen 16 muc v34 khong resolve duoc; dong bo 3 ban.",
+      "2026-11-17 v36: +24 journal (4 Q1, 13 Q2, 7 Q3 tam thoi, chua doi chieu JCR/SJR truc tiep) cho bai Dau hieu co ban tren CT bung (Bot F, Bai 2) + 24 alias PubMed abbreviation; dong bo 3 ban.",
+      "2026-11-18 v37: +7 journal cho bai Thoat vi ben & thoat vi dui (Bot F, Bai 26), IF doi chieu JCR 2024 truc tiep ngay 2026-11-18: Q1 — BJS Open (2.96), Annals of Surgery (7.5), Surgery (3.2), JAMA Surgery (14.9), British Journal of Surgery (8.8); Q2 — Hernia (2.4), BMC Surgery (1.8); +4 alias PubMed (Ann Surg, BMC Surg, JAMA Surg, Br J Surg). Sua European Radiology Q1 IF 5.7 -> 4.7 (JCR 2024, ESR official) va XOA muc trung lap Q3 'European radiology' (if 1.5 placeholder, them 2026-11-17). Dong bo 3 ban.",
+      "2026-11-18 v38: +5 journal cho bai Chan thuong bung kin & gan-lach SURG-36 (Bot F, Bai 28): Q1 World Journal of Emergency Surgery (JCR 2024 IF 5.8, BMC official; them key chuan, giu key cu ': WJES' de tuong thich nguoc, doi alias World J Emerg Surg ve key chuan); Q2 Open Forum Infectious Diseases (2-year impact ~3.4, tam Q2); Q3 Pediatric Emergency Care (JCR 2024 IF 1.13), JBI Evidence Synthesis (JIF 2024 1.5), Journal of the American College of Emergency Physicians Open (Q3 tam thoi, if 1.5, chua doi chieu JCR/SJR truc tiep). +5 alias PubMed. Dong bo 3 ban.",
+      "2026-11-30 v39: +4 journal cho bai BPH 38 (Bot F): Q1 European Urology (IF 25.0), Q1 The Journal of Urology (IF 6.0); Q2 The Prostate (IF 2.6), Q2 Journal of Endourology (IF 2.2); +4 alias PubMed (Eur Urol, J Urol, Prostate, J Endourol). IF uoc luong, chua doi chieu JCR/SJR truc tiep. Dong bo 3 ban.",
+      "2026-11-30 v40: +13 journal cho bai Than u nuoc & than u mu (Bot F): Q1 — American Journal of Kidney Diseases (JCR 2024 IF 8.2), BJU International (4.4), European Urology Focus (5.6), International Brazilian Journal of Urology (4.5); Q2 — Urology (JCR 2024 IF ~2.0; alias cu tu tro ve chinh no nen khong resolve), Asian Journal of Urology (JCR 2024 IF 1.9), International Journal of Urology (2.2), Journal of Pediatric Urology (1.9), European Urology Open Science (~3.0 tam thoi), Journal of Clinical Medicine (~3.0 tam thoi), Medicina Intensiva (~2.9 tam thoi), Pediatric Radiology (~2.2 tam thoi); Q3 — World Journal of Nephrology (1.9 tam thoi, chua doi chieu JCR/SJR truc tiep). +15 alias PubMed; sua 2 alias treo: Diagnostics -> Diagnostics (Basel, Switzerland) [Q3 if 1.5, v34], Medicina -> Medicina (Kaunas) [Q2 if 2.6, v13]. Dong bo 3 ban.",
+      "2026-12-04 v41: +9 journal cho bai Gay co xuong dui CT-15 (Bot F): Q1 - International Journal of Surgery (JCR 2024 IF 10.1), Journal of Orthopaedic and Sports Physical Therapy (IF 6.0 tam thoi), The Bone & Joint Journal (IF 4.6 tam thoi); Q2 - Injury (2.5 tam thoi), Journal of Orthopaedic Trauma (2.5 tam thoi), BMC Musculoskeletal Disorders (2.2 tam thoi; sua alias treo BMC Musculoskelet Disord), Journal of Orthopaedic Surgery and Research (2.6 tam thoi); Q3 - Geriatrics (Basel, Switzerland) (1.5 tam thoi), OTA International (1.5 tam thoi, chua co JIF). +11 alias PubMed (ke ca alias 'Medicine' -> 'Medicine (Baltimore)' de resolve PMID 41578567). Dong bo 3 ban.",
+      "2026-12-04 v42: +8 journal cho bai Gay lien mau chuyen CT-16 (Bot F): Q1 - The Journal of Bone and Joint Surgery. American Volume (JCR 2024 IF 4.4, SJR 2024 Q1), Acta Orthopaedica (JCR 2026 IF 3.4, Q1) + ten cu Acta Orthopaedica Scandinavica (Jensen 1980), Clinical Orthopaedics and Related Research (WoS 2024 JIF 4.2), The Journal of the American Academy of Orthopaedic Surgeons (WoS 2024 JIF 3.2; SJR 2024 Q1); Q3 - Journal of Orthopaedic Science (WoS 2024 JIF 1.7), Indian Journal of Orthopaedics (1.5 tam thoi), Journal of Orthopaedics (1.5 tam thoi). +8 alias PubMed. Dong bo 3 ban.",
+      "2026-12-04 v42a: +1 journal cho bai Gay lien mau chuyen CT-16 (Bot F): Q3 - Clinics in Orthopedic Surgery (IF 1.5 tam thoi, chua doi chieu JCR/SJR truc tiep); +2 alias PubMed (Clin Orthop Surg; ten day du cua Journal of Orthopaedic Science). Dong bo 3 ban.",
+      "2026-12-04 v43: +7 journal cho bai Gay khung chau CT-17 (Bot F): Q1 - Scandinavian Journal of Trauma, Resuscitation and Emergency Medicine (SJR 2024 Q1, JIF ~3.0), Journal of the American College of Surgeons (JCR Q1 Surgery rank 55/321, IF 3.2), Archives of Surgery (tien than JAMA Surgery, JIF cuoi ~4.3); Q3 tam thoi - African Journal of Emergency Medicine, ANZ Journal of Surgery, Journal of Clinical Orthopaedics and Trauma, Scandinavian Journal of Urology (IF 1.5 tam thoi, chua doi chieu JCR/SJR truc tiep). +11 alias PubMed (ke ca ten day du PubMed cua JBJS Br, Archives of Surgery, African J Emerg Med). Dong bo 3 ban.",
+      "2026-12-04 v44: +8 journal cho bai Gay cot song CT-18 (Bot F): Q1 - Spine (JCR Jun 2026 Q1 Orthopedics rank 22/147, IF 3.45), European Spine Journal (JCR Q1 Orthopedics rank 30/147, IF 3.16), Global Spine Journal (JCR Q1 Orthopedics rank 33/147, IF 3.01), Neurosurgery (JCR Q1 Surgery rank 38/321, IF 3.61), Journal of Neurosurgery: Spine (JCR Q1 Surgery rank 34/321, IF 3.86), The Spine Journal (JCR 2023 Q1 Orthopedics, IF 4.9); Q2 - Orthopaedic Surgery (JCR Q2 Orthopedics rank 47/147, IF 2.48); Q3 - Journal of Spinal Cord Medicine (JCR 2023 Q3 IF 1.8; Jun 2026 release Q4 Clin Neurol - tier 3 conservative). +13 alias PubMed (ke ca ten day du PubMed). Dong bo 3 ban.",
+      "2026-12-04 v45: +3 journal cho bai Gay xuong don CT-19 (Bot F): Q2 - Journal of Shoulder and Elbow Surgery (IF 2.6 tam thoi); Q3 tam thoi - Bone & Joint Open (IF 1.5), Journal of Pediatric Orthopaedics (IF 1.5, chua doi chieu JCR/SJR truc tiep). +6 alias PubMed (ke ca ten day du PubMed cua 3 tap chi). Dong bo 3 ban.",
+      "2026-12-04 v46: +4 journal cho bai Gay 2 xuong cang tay Monteggia/Galeazzi CT-20 (Bot F): Q2 - The Journal of hand surgery (JCR 2024 IF 2.1, Q2 Orthopedics/Surgery, jrank), JB & JS open access (JCR 2024 IF 3.6 theo SciJournal/CASRAI publisher summary; jrank ghi 2.3, lay Q2), Life (Basel, Switzerland) (JCR 2024 IF 3.2, Q2 Biology; JCR 2025 IF 3.9 Q1 Biology, MDPI); Q3 tam thoi - The journal of hand surgery Asian-Pacific volume (IF 1.5, chua doi chieu JCR/SJR truc tiep). +5 alias PubMed (J Hand Surg Am, J Hand Surg Asian Pac Vol, JBJS Open Access, Life, ten day du PubMed cua 4 tap chi). Dong bo 3 ban.",
+      "2026-12-04 v47: +6 journal cho bai Gay mat ca chan CT-21 (Bot F): Q1 - Annals of Emergency Medicine (JCR 2024 IF 5.4, SJR 2024 Q1), Foot & Ankle International (JCR 2024 IF 2.4, SJR 2024 Q1), Knee Surgery, Sports Traumatology, Arthroscopy (JCR 2024 IF 3.3 tam thoi, SJR 2024 Q1); Q2 - Foot and Ankle Surgery (IF 2.0 tam thoi, SJR 2025 Q1 — ghi Q2 than trong), World Journal of Orthopedics (SJR 2024 Q2, IF 1.5 tam thoi), Foot & Ankle Orthopaedics (SJR 2024 Q2, IF 1.5 tam thoi). +6 alias PubMed. Dong bo 3 ban.",
+      "2026-12-04 v48: +4 journal cho bai Gay xuong banh che CT-22 (Bot F): Q2 - Archives of Orthopaedic and Trauma Surgery (IF 2.0 tam thoi), The Knee (IF 1.9 tam thoi); Q3 tam thoi - Joint Diseases and Related Surgery (IF 1.5, ESCI), European Journal of Orthopaedic Surgery and Traumatology (IF 1.5). +7 alias PubMed. Dong bo 3 ban.",
+      "2026-12-04 v49: Add 3 journal cho bai Gay lien loi cau dui CT-23 (Bot F) — Eur J Trauma Emerg Surg (Q2, IF 2.5 tam thoi), Arch Bone Joint Surg (Q3, IF 1.5 tam thoi), Geriatr Orthop Surg Rehabil (Q3, IF 1.5 tam thoi) + 3 alias PubMed.",
+      "2026-12-04 v50: +9 journal cho bai Bong dien CT-24 (Bot F): Q1 - Graefe's Archive for Clinical and Experimental Ophthalmology (SJR 2024 Q1, IF 2.8); Q2 - Journal of Burn Care & Research (Oxford 2025 IF 1.9, Surgery 145/321), Burns (JCR Q2, IF 2.6); Q3 - Microsurgery (IF 1.7, OOIR); Q3 tam thoi - Journal of Nephrology, Annals of Plastic Surgery, Hand Clinics, Turkish Journal of Surgery, European Burn Journal (IF 1.5 tam thoi, chua doi chieu JCR/SJR truc tiep). +7 alias PubMed. Dong bo 3 ban.",
+      "2026-12-04 v51: Add 2 journal cho bai Da chan thuong CT-25 (Bot F) — The journal of trauma and acute care surgery (Q1 IF 3.0), Critical Care (Q1 IF 8.8) + alias Critical care (London, England).",
+      "2026-12-04 v52: Add 4 Q3 tam thoi cho CT-KN-01 Bo bot va nep co dinh (Bot F): J Bone Joint Surg Br (Sarmiento 2006), Hand (N Y) (intracast pressure 2019), Int Orthop (compartmental pressure 2005), SICOT-J (pediatric distal radius SR/MA 2026). IF tam thoi, chua doi chieu JCR/SJR truc tiep.",
+      "2026-12-04 v53: +5 journal cho bai Nan sai khop CT-KN-02 (Bot F): Q1 - Academic Emergency Medicine (IF 3.4 tam thoi); Q2 - The American Journal of Emergency Medicine (IF 2.9 tam thoi), CJEM (IF 2.0 tam thoi); Q3 tam thoi - Acta Orthopaedica et Traumatologica Turcica (IF 1.5), The Physician and Sportsmedicine (IF 1.5). +6 alias PubMed. Dong bo 3 ban.",
+      "2026-12-04 v54: +4 Q3 tam thoi cho bai Doc X-quang chan thuong CT-KN-04 (Bot F): Emergency medicine journal, Archives of academic emergency medicine, Emergency medicine Australasia, Journal of pediatric orthopedics (chinh ta My, khac voi Journal of Pediatric Orthopaedics chinh ta Anh da co o Q3 v45). IF 1.5 tam thoi, chua doi chieu JCR/SJR truc tiep. +3 alias PubMed. Dong bo 3 ban.",
+      "2026-12-04 v55: +8 journal cho bai Kham than kinh CTSN CT-KN-06 (Bot F): Q1 - Neurology (IF 9.0 tam thoi); Q2 - Journal of neurotrauma (IF 3.5 tam thoi); Q3 tam thoi - Topics in spinal cord injury rehabilitation, Spinal cord, Archives of physical medicine and rehabilitation, Korean journal of neurotrauma, American journal of health-system pharmacy, Journal of nursing management (IF 1.5 tam thoi, chua doi chieu JCR/SJR truc tiep). +7 alias PubMed. Dong bo 3 ban.",
+      "2026-12-04 v56: +6 journal Q3 tam thoi cho bai Keo lien tuc CT-KN-03 (Bot F): Ghana Medical Journal, International Journal of Orthopaedic and Trauma Nursing, Orthopedics, Journal of the Pediatric Orthopaedic Society of North America, Acta Chirurgiae Orthopaedicae et Traumatologiae Cechoslovaca, Annals of African Medicine (IF 1.5 tam thoi, chua doi chieu JCR/SJR truc tiep). +6 alias PubMed (ke ca Arch Bone Jt Surg -> The Archives of Bone and Joint Surgery). Dong bo 3 ban.",
+      "2026-12-04 v57: +2 journal Q3 tam thoi cho bai So cuu chan thuong chi CT-KN-05 (Bot F): Prehospital emergency care, Military medicine (IF 1.5 tam thoi, chua doi chieu JCR/SJR truc tiep). +2 alias PubMed. Dong bo 3 ban.",
+      "2026-12-04 v58: +1 journal Q3 tam thoi cho bai Doc CT so nao CT-KN-07 (Bot F): Neuro-Chirurgie (IF 1.5 tam thoi, chua doi chieu JCR/SJR truc tiep). Dong bo 3 ban.",
+      "2026-12-04 v59: +2 journal Q3 tam thoi cho bai Bat dong/van chuyen CT-KN-09 (Bot F): La Radiologia medica, The western journal of emergency medicine (IF 1.5 tam thoi, chua doi chieu JCR/SJR truc tiep). +2 alias PubMed. Dong bo 3 ban.",
+      "2026-12-05 v60: +2 journal Q1 cho bai GDM OB-08 (Bot F): Diabetes Care (JCR 2024 IF 14.8, ADA Standards of Care 2024/2026 + IADPSG 2010), International Journal of Molecular Sciences (JCR 2023 IF 4.9, Mittal 2025 GDM review). Dong bo 3 ban.",
+      "2026-12-05 v61: Add International Journal of Gynaecology and Obstetrics (FIGO official journal, Q2, IF 2.6) + NLM long-form alias cho OB-03 tien san giat.",
+      "2026-12-05 v62: +Matrix Biology Q1, Frontiers in Immunology Q1, Nature Medicine Q1, Am J Obstet Gynecol MFM Q1 (OB-05); aliases Matrix Biol/Front Immunol/Nat Med/Am J Obstet Gynecol MFM/Ciba Foundation Symposium.",
+      "2026-12-05 v63: +8 journal cho bai OB-01 Lac noi mac tu cung (Bot F): JCEM Q1; Int J Womens Health, Expert Opin Investig Drugs, Expert Opin Drug Metab Toxicol, J Minim Invasive Gynecol, Best Pract Res Clin Obstet Gynaecol Q2; Eur J Obstet Gynecol Reprod Biol X, Yeungnam Univ J Med Q3 (Tier 3 tam, chua doi chieu JCR/SJR). Aliases NLM cho 8 journal + The Lancet. Oncology. Dong bo 3 ban.",
+      "2026-12-05 v62b: +The Lancet Global Health Q1 (OB-05, PMID 41056964).",
+      "2026-12-05 v64: +The Lancet Oncology Q1 (JCR 2024 IF 33.7, thelancet.com metrics page, Clarivate 2025; SJR 2024 Q1) cho bai OB-01 Lac noi mac tu cung (Pearce 2012); alias treo Lancet Oncol / The Lancet. Oncology -> The Lancet Oncology nay resolve duoc. Giu key Q3 tam \"Lancet Oncology\" (v31) cho bundle cu."
     ],
     "data_source": "JCR 2023/2024 categories (CARDIAC, OB/GYN, PEDIATRICS, ENDOCRINOLOGY), cross-checked với SJR 2024. Một số IF là ước lượng.",
     "tier_definitions": {
@@ -257,10 +298,10 @@
       "notes": "MDPI open access. Șirli 2024 WFUMB liver incidental findings. Tier 1."
     },
     "European Radiology": {
-      "if": 5.7,
+      "if": 4.7,
       "field": "Radiology / Medical Imaging",
       "abbr": "Eur Radiol",
-      "notes": "European Society of Radiology flagship. Vassallo 2026 ESR thyroid imaging essentials. Tier 1."
+      "notes": "European Society of Radiology flagship. JCR 2024 IF 4.7 (ESR official 2025-06-25); sua tu 5.7 (sai — IF nam cu) ngay 2026-11-18."
     },
     "Radiographics": {
       "if": 5.0,
@@ -545,6 +586,328 @@
       "field": "General Medicine / Disease Primers",
       "abbr": "Nat Rev Dis Primers",
       "notes": "Flagship Nature Disease Primers, Carapetis 2016"
+    },
+    "Gut": {
+      "if": 25.7,
+      "field": "Gastroenterology",
+      "abbr": "Gut",
+      "notes": "BMJ gastroenterology flagship, top GI journal. PMID 42161575 Gut 2026 ERCP timing RCT (acute cholangitis)."
+    },
+    "Gastrointest Endosc": {
+      "if": 7.7,
+      "field": "Gastroenterology - Endoscopy",
+      "abbr": "Gastrointest Endosc",
+      "notes": "ASGE official journal. PMID 30979521 ASGE 2019 choledocholithiasis guideline."
+    },
+    "Lancet Child Adolesc Health": {
+      "if": 16.1,
+      "field": "Pediatrics - Child & Adolescent Health",
+      "abbr": "Lancet Child Adolesc Health",
+      "notes": "Lancet family flagship pediatrics journal. ASTEROID trial 2019 (dexa vs beta, PMID 31523039)."
+    },
+    "Nature communications": {
+      "if": 14.7,
+      "field": "Multidisciplinary",
+      "abbr": "Nat Commun",
+      "notes": "Q1 Multidisciplinary Sciences — chua doi chieu JCR/SJR truc tiep; them 2026-11-17 cho bai Dau hieu co ban tren CT bung (Bot F, Bai 2)."
+    },
+    "Investigative radiology": {
+      "if": 7.0,
+      "field": "Radiology / Medical Imaging",
+      "abbr": "Invest Radiol",
+      "notes": "Q1 Radiology — chua doi chieu JCR/SJR truc tiep; them 2026-11-17 cho bai Dau hieu co ban tren CT bung (Bot F, Bai 2)."
+    },
+    "The American journal of gastroenterology": {
+      "if": 8.0,
+      "field": "Gastroenterology",
+      "abbr": "Am J Gastroenterol",
+      "notes": "Q1 Gastroenterology — chua doi chieu JCR/SJR truc tiep; them 2026-11-17 cho bai Dau hieu co ban tren CT bung (Bot F, Bai 2)."
+    },
+    "World journal of emergency surgery : WJES": {
+      "if": 5.6,
+      "field": "Emergency Medicine / Surgery",
+      "abbr": "World J Emerg Surg",
+      "notes": "Q1 Emergency Medicine — chua doi chieu JCR/SJR truc tiep; them 2026-11-17 cho bai Dau hieu co ban tren CT bung (Bot F, Bai 2)."
+    },
+    "BJS Open": {
+      "if": 2.96,
+      "field": "Surgery",
+      "abbr": "BJS Open",
+      "notes": "JCR 2024 IF 2.96 (SciJournal/JCR); Oxford: ranked 19/312 Surgery. Them 2026-11-18 cho bai Thoat vi ben & thoat vi dui (Bot F, Bai 26)."
+    },
+    "Annals of Surgery": {
+      "if": 7.5,
+      "field": "Surgery",
+      "abbr": "Ann Surg",
+      "notes": "JCR 2024 IF 7.5 (jrank). Them 2026-11-18 cho bai Thoat vi ben & thoat vi dui (Bot F, Bai 26)."
+    },
+    "Surgery": {
+      "if": 3.2,
+      "field": "Surgery",
+      "abbr": "Surgery",
+      "notes": "JCR 2024 IF 3.2 (jrank; ScienceDirect). Them 2026-11-18 cho bai Thoat vi ben & thoat vi dui (Bot F, Bai 26)."
+    },
+    "JAMA Surgery": {
+      "if": 14.9,
+      "field": "Surgery",
+      "abbr": "JAMA Surg",
+      "notes": "JCR 2024 IF 14.9 (OOIR, rank 1 Surgery). Them 2026-11-18 cho bai Thoat vi ben & thoat vi dui (Bot F, Bai 26)."
+    },
+    "British Journal of Surgery": {
+      "if": 8.8,
+      "field": "Surgery",
+      "abbr": "Br J Surg",
+      "notes": "JCR 2024 IF 8.8 (Wolters Kluwer/JCR). Them 2026-11-18 cho bai Thoat vi ben & thoat vi dui (Bot F, Bai 26)."
+    },
+    "World Journal of Emergency Surgery": {
+      "if": 5.8,
+      "field": "Emergency Medicine / Surgery",
+      "abbr": "World J Emerg Surg",
+      "notes": "JCR 2024 IF 5.8 (BMC official journal metrics); Q1 Surgery/Emergency Medicine. Them 2026-11-18 cho bai Chan thuong bung kin & gan-lach SURG-36 (Bot F, Bai 28). Muc cu 'World journal of emergency surgery : WJES' (if 5.6) giu nguyen de tuong thich nguoc."
+    },
+    "European Urology": {
+      "if": 25.0,
+      "field": "Urology",
+      "abbr": "Eur Urol",
+      "notes": "EAU flagship. BPH/LUTS: EAU 2026 guideline summary (Baboudjian 2026), CombAT 2010. IF uoc luong, chua doi chieu JCR/SJR truc tiep ngay 2026-11-30."
+    },
+    "The Journal of Urology": {
+      "if": 6.0,
+      "field": "Urology",
+      "abbr": "J Urol",
+      "notes": "AUA flagship. BPH/LUTS: AUA 2026 Parts I-III, IPSS Barry 1992, Berry 1984, WATER 2018, LIFT 2013, Rezum 2016, GOLIATH 2015. IF uoc luong, chua doi chieu JCR/SJR truc tiep ngay 2026-11-30."
+    },
+    "American Journal of Kidney Diseases": {
+      "if": 8.2,
+      "field": "Nephrology",
+      "abbr": "Am J Kidney Dis",
+      "notes": "JCR 2024 IF 8.2 (OOIR Urology & Nephrology ranking, rank 7/126); NKF official. Them 2026-11-30 cho bai Than u nuoc & than u mu (Bot F)."
+    },
+    "BJU International": {
+      "if": 4.4,
+      "field": "Urology",
+      "abbr": "BJU Int",
+      "notes": "JCR 2024 IF 4.4 (OOIR, rank 16/126). Them 2026-11-30 cho bai Than u nuoc & than u mu (Bot F)."
+    },
+    "European Urology Focus": {
+      "if": 5.6,
+      "field": "Urology",
+      "abbr": "Eur Urol Focus",
+      "notes": "JCR 2024 IF 5.6 (OOIR, rank 12/126). Them 2026-11-30 cho bai Than u nuoc & than u mu (Bot F)."
+    },
+    "International Brazilian Journal of Urology": {
+      "if": 4.5,
+      "field": "Urology",
+      "abbr": "Int Braz J Urol",
+      "notes": "JCR 2024 IF 4.5 (OOIR, rank 15/126). Them 2026-11-30 cho bai Than u nuoc & than u mu (Bot F)."
+    },
+    "International Journal of Surgery": {
+      "if": 10.1,
+      "field": "Surgery",
+      "abbr": "Int J Surg",
+      "notes": "JCR 2024 IF 10.1, Q1 Surgery (rank 5/321). FNF SHS vs cannulated screws meta-analysis 2018 (Bot F, CT-15)."
+    },
+    "Journal of Orthopaedic and Sports Physical Therapy": {
+      "if": 6.0,
+      "field": "Orthopedics / Rehabilitation",
+      "abbr": "J Orthop Sports Phys Ther",
+      "notes": "JOSPT CPG hip fracture physical therapy 2021 (Bot F, CT-15). IF uoc luong, chua doi chieu JCR/SJR truc tiep."
+    },
+    "The Bone & Joint Journal": {
+      "if": 4.6,
+      "field": "Orthopedics",
+      "abbr": "Bone Joint J",
+      "notes": "WHiTE 5 cemented vs uncemented hemiarthroplasty 2022 (Bot F, CT-15). IF uoc luong, chua doi chieu JCR/SJR truc tiep."
+    },
+    "The Journal of Bone and Joint Surgery. American Volume": {
+      "if": 4.4,
+      "field": "Orthopedics",
+      "abbr": "J Bone Joint Surg Am",
+      "notes": "JCR 2024 IF 4.4, Q1 Orthopedics/Surgery (jrank; SJR 2024 Q1). Them 2026-12-04 cho bai Gay lien mau chuyen CT-16 (Bot F)."
+    },
+    "Acta Orthopaedica": {
+      "if": 3.4,
+      "field": "Orthopedics",
+      "abbr": "Acta Orthop",
+      "notes": "JCR 2026 IF 3.4, Q1 Orthopedics (journalcompass). Them 2026-12-04 cho bai Gay lien mau chuyen CT-16 (Bot F)."
+    },
+    "Acta Orthopaedica Scandinavica": {
+      "if": 3.4,
+      "field": "Orthopedics",
+      "abbr": "Acta Orthop Scand",
+      "notes": "Ten cu cua Acta Orthopaedica (Jensen 1980). JCR Q1 IF 3.4. Them 2026-12-04 cho bai Gay lien mau chuyen CT-16 (Bot F)."
+    },
+    "Clinical Orthopaedics and Related Research": {
+      "if": 4.2,
+      "field": "Orthopedics",
+      "abbr": "Clin Orthop Relat Res",
+      "notes": "WoS 2024 JIF 4.2 (researchpromotion). Them 2026-12-04 cho bai Gay lien mau chuyen CT-16 (Bot F)."
+    },
+    "The Journal of the American Academy of Orthopaedic Surgeons": {
+      "if": 3.2,
+      "field": "Orthopedics",
+      "abbr": "J Am Acad Orthop Surg",
+      "notes": "WoS 2024 JIF 3.2; SJR 2024 Q1. Them 2026-12-04 cho bai Gay lien mau chuyen CT-16 (Bot F)."
+    },
+    "Scandinavian Journal of Trauma, Resuscitation and Emergency Medicine": {
+      "if": 3.0,
+      "field": "Emergency Medicine / Trauma",
+      "abbr": "Scand J Trauma Resusc Emerg Med",
+      "notes": "SJR 2024 Q1 Emergency Medicine; JCR 2024 JIF ~3.0 (jrank/OOIR). Them 2026-12-04 cho bai Gay khung chau CT-17 (Bot F)."
+    },
+    "Journal of the American College of Surgeons": {
+      "if": 3.2,
+      "field": "Surgery",
+      "abbr": "J Am Coll Surg",
+      "notes": "JCR Q1 Surgery rank 55/321, IF 3.2 (publisher/LetPub 2024). Them 2026-12-04 cho bai Gay khung chau CT-17 (Bot F)."
+    },
+    "Archives of Surgery": {
+      "if": 4.3,
+      "field": "Surgery",
+      "abbr": "Arch Surg",
+      "notes": "Tien than cua JAMA Surgery (doi ten 2013); JIF cuoi ~4.3 (2012). Them 2026-12-04 cho bai Gay khung chau CT-17 (Bot F)."
+    },
+    "Spine": {
+      "if": 3.45,
+      "field": "Orthopedics / Spine",
+      "abbr": "Spine",
+      "notes": "JCR June 2026 release Q1 ORTHOPEDICS rank 22/147, IF 3.45 (LetPub); SJR Q1 Orthopedics and Sports Medicine. CT-18 Bot F."
+    },
+    "European Spine Journal": {
+      "if": 3.16,
+      "field": "Orthopedics / Spine",
+      "abbr": "Eur Spine J",
+      "notes": "JCR June 2026 release Q1 ORTHOPEDICS rank 30/147, IF 3.16; SJR Q1 Surgery + Orthopedics and Sports Medicine. CT-18 Bot F."
+    },
+    "Global Spine Journal": {
+      "if": 3.01,
+      "field": "Orthopedics / Spine",
+      "abbr": "Global Spine J",
+      "notes": "JCR June 2026 release Q1 ORTHOPEDICS rank 33/147, IF 3.01; AO Spine official journal. CT-18 Bot F."
+    },
+    "Neurosurgery": {
+      "if": 3.61,
+      "field": "Surgery / Neurosurgery",
+      "abbr": "Neurosurgery",
+      "notes": "JCR June 2026 release Q1 SURGERY rank 38/321, IF 3.61. CT-18 Bot F."
+    },
+    "Journal of Neurosurgery: Spine": {
+      "if": 3.86,
+      "field": "Surgery / Neurosurgery",
+      "abbr": "J Neurosurg Spine",
+      "notes": "JCR June 2026 release Q1 SURGERY rank 34/321, IF 3.86. CT-18 Bot F."
+    },
+    "The Spine Journal": {
+      "if": 4.9,
+      "field": "Orthopedics / Spine",
+      "abbr": "Spine J",
+      "notes": "JCR 2023 Q1 Orthopedics, IF 4.9; NASS official journal. CT-18 Bot F."
+    },
+    "Annals of Emergency Medicine": {
+      "if": 5.4,
+      "field": "Emergency Medicine",
+      "abbr": "Ann Emerg Med",
+      "notes": "ACEP flagship. Stiell 1992 Ottawa ankle rules (Bot F, CT-21). JCR 2024 IF 5.4; SJR 2024 Q1."
+    },
+    "Foot & Ankle International": {
+      "if": 2.4,
+      "field": "Orthopedics / Foot & Ankle Surgery",
+      "abbr": "Foot Ankle Int",
+      "notes": "AOFAS official. Early vs late weight bearing MA 2026 (Bot F, CT-21). JCR 2024 IF 2.4; SJR 2024 Q1."
+    },
+    "Knee Surgery, Sports Traumatology, Arthroscopy": {
+      "if": 3.3,
+      "field": "Orthopedics / Sports Medicine",
+      "abbr": "Knee Surg Sports Traumatol Arthrosc",
+      "notes": "ESSKA official. Osteochondral lesions after ankle fracture SR 2021 (Bot F, CT-21). JCR 2024 IF 3.3 tam thoi; SJR 2024 Q1."
+    },
+    "Graefe's Archive for Clinical and Experimental Ophthalmology": {
+      "if": 2.8,
+      "field": "Ophthalmology",
+      "abbr": "Graefes Arch Clin Exp Ophthalmol",
+      "notes": "SJR 2024 Q1 Ophthalmology, IF 2.8 (research.com). Them 2026-12-04 cho bai Bong dien CT-24 (Bot F)."
+    },
+    "The journal of trauma and acute care surgery": {
+      "if": 3.0,
+      "field": "Surgery / Trauma",
+      "abbr": "J Trauma Acute Care Surg",
+      "notes": "Them 2026-12-04 cho bai Da chan thuong CT-25 (Bot F)."
+    },
+    "Critical Care": {
+      "if": 8.8,
+      "field": "Critical Care Medicine",
+      "abbr": "Crit Care",
+      "notes": "Them 2026-12-04 cho bai Da chan thuong CT-25 (Bot F)."
+    },
+    "Academic Emergency Medicine": {
+      "if": 3.4,
+      "field": "Emergency Medicine",
+      "abbr": "Acad Emerg Med",
+      "notes": "IF uoc luong, chua doi chieu JCR/SJR truc tiep. Them 2026-12-04 cho bai Nan sai khop CT-KN-02 (Bot F)."
+    },
+    "Neurology": {
+      "if": 9.0,
+      "field": "Clinical Neurology",
+      "abbr": "Neurology",
+      "notes": "Q1 tam thoi (IF uoc luong, chua doi chieu JCR/SJR truc tiep) cho CT-KN-06 Kham than kinh CTSN, 2026-12-04. Dong bo 3 ban."
+    },
+    "Diabetes Care": {
+      "if": 14.8,
+      "quartile": "Q1",
+      "category": "Endocrinology & Metabolism",
+      "field": "Endocrinology & Metabolism",
+      "abbr": "Diabetes Care",
+      "notes": "ADA Standards of Care + IADPSG 2010. JCR 2024 IF 14.8, Q1. Them cho bai GDM OB-08 (Bot F), 2026-12-05."
+    },
+    "International Journal of Molecular Sciences": {
+      "if": 4.9,
+      "quartile": "Q1",
+      "category": "Biochemistry & Molecular Biology",
+      "field": "Biochemistry & Molecular Biology",
+      "abbr": "Int J Mol Sci",
+      "notes": "Mittal 2025 GDM pathophysiology review. JCR 2023 IF 4.9, Q1. Them cho bai GDM OB-08 (Bot F), 2026-12-05."
+    },
+    "matrix biology": {
+      "if": 5.7,
+      "field": "Biochemistry & Molecular Biology / Cell Biology",
+      "abbr": "Matrix Biol",
+      "notes": "Q1 JCR (Biochem Mol Biol). Mahendroo 2019 cervical hyaluronan, PMID 29510230, OB-05, 2026-12-05."
+    },
+    "frontiers in immunology": {
+      "if": 5.7,
+      "field": "Immunology",
+      "abbr": "Front Immunol",
+      "notes": "Q1 JCR Immunology. Yellon 2020 immunobiology of cervix ripening, PMID 32038651, OB-05, 2026-12-05."
+    },
+    "nature medicine": {
+      "if": 58.7,
+      "field": "Medicine, General & Internal",
+      "abbr": "Nat Med",
+      "notes": "Q1. WHO Labour Care Guide stepped-wedge trial India, PMID 38291297, OB-05, 2026-12-05."
+    },
+    "american journal of obstetrics & gynecology mfm": {
+      "if": 3.5,
+      "field": "Obstetrics/Gynecology - Maternal-Fetal Medicine",
+      "abbr": "Am J Obstet Gynecol MFM",
+      "notes": "Q1 JCR OB/GYN. Iversen 2021 4 cardinal movements, PMID 34214716, OB-05, 2026-12-05."
+    },
+    "Journal of Clinical Endocrinology and Metabolism": {
+      "if": 5.0,
+      "field": "Endocrinology & Metabolism",
+      "abbr": "J Clin Endocrinol Metab",
+      "notes": "JCEM, Endocrine Society. Raffi 2012 AMH meta-analysis. Added 2026-12-05 OB-01."
+    },
+    "the lancet global health": {
+      "if": 19.5,
+      "field": "Medicine, General & Internal",
+      "abbr": "Lancet Glob Health",
+      "notes": "Q1. Papageorghiou 2025 WHO/FIGO/ICM PPH guidelines comment, PMID 41056964, OB-05, 2026-12-05."
+    },
+    "The Lancet Oncology": {
+      "if": 33.7,
+      "field": "Oncology",
+      "abbr": "Lancet Oncol",
+      "notes": "Lancet family oncology flagship. JCR 2024 JIF 33.7 (thelancet.com journal-impact-metrics, Clarivate 2025); SJR 2024 Q1 Oncology rank 7/404. Pearce 2012 endometriosis-ovarian cancer pooled analysis (OB-01). Added 2026-12-05 v64; Q3 temp key \"Lancet Oncology\" (if 1.5, v31) kept for legacy bundles."
     }
   },
   "Q2": {
@@ -764,6 +1127,330 @@
       "field": "Pediatrics",
       "abbr": "Pediatr Rev",
       "society": "AAP"
+    },
+    "J Hepatobiliary Pancreat Sci": {
+      "if": 3.0,
+      "field": "Hepatobiliary Surgery",
+      "abbr": "J Hepatobiliary Pancreat Sci",
+      "notes": "Official journal of the Japanese Society of Hepato-Biliary-Pancreatic Surgery. Tokyo Guidelines 2018 (TG18) papers: PMID 29032610, 28941329, 29090866, 28834389."
+    },
+    "Mayo Clin Proc Innov Qual Outcomes": {
+      "if": 2.5,
+      "field": "General Medicine",
+      "abbr": "Mayo Clin Proc Innov Qual Outcomes",
+      "notes": "Mayo Clinic open-access companion. PMID 33997636 cholangitis in older adults."
+    },
+    "Abdominal radiology (New York)": {
+      "if": 2.0,
+      "field": "Radiology / Abdominal Imaging",
+      "abbr": "Abdom Radiol (NY)",
+      "notes": "Q2 tam thoi — chua doi chieu JCR/SJR truc tiep; them 2026-11-17 cho bai Dau hieu co ban tren CT bung (Bot F, Bai 2)."
+    },
+    "Academic emergency medicine : official journal of the Society for Academic Emergency Medicine": {
+      "if": 3.5,
+      "field": "Emergency Medicine",
+      "abbr": "Acad Emerg Med",
+      "notes": "Q2 tam thoi — chua doi chieu JCR/SJR truc tiep; them 2026-11-17 cho bai Dau hieu co ban tren CT bung (Bot F, Bai 2)."
+    },
+    "Academic radiology": {
+      "if": 3.8,
+      "field": "Radiology / Medical Imaging",
+      "abbr": "Acad Radiol",
+      "notes": "Q2 tam thoi — chua doi chieu JCR/SJR truc tiep; them 2026-11-17 cho bai Dau hieu co ban tren CT bung (Bot F, Bai 2)."
+    },
+    "American journal of surgery": {
+      "if": 2.5,
+      "field": "Surgery",
+      "abbr": "Am J Surg",
+      "notes": "Q2 tam thoi — chua doi chieu JCR/SJR truc tiep; them 2026-11-17 cho bai Dau hieu co ban tren CT bung (Bot F, Bai 2)."
+    },
+    "European journal of radiology": {
+      "if": 3.0,
+      "field": "Radiology / Medical Imaging",
+      "abbr": "Eur J Radiol",
+      "notes": "Q2 tam thoi — chua doi chieu JCR/SJR truc tiep; them 2026-11-17 cho bai Dau hieu co ban tren CT bung (Bot F, Bai 2)."
+    },
+    "Journal of clinical medicine": {
+      "if": 3.0,
+      "field": "General Medicine",
+      "abbr": "J Clin Med",
+      "notes": "Q2 tam thoi — chua doi chieu JCR/SJR truc tiep; them 2026-11-17 cho bai Dau hieu co ban tren CT bung (Bot F, Bai 2)."
+    },
+    "Journal of gastrointestinal surgery : official journal of the Society for Surgery of the Alimentary Tract": {
+      "if": 2.5,
+      "field": "Surgery / Gastroenterology",
+      "abbr": "J Gastrointest Surg",
+      "notes": "Q2 tam thoi — chua doi chieu JCR/SJR truc tiep; them 2026-11-17 cho bai Dau hieu co ban tren CT bung (Bot F, Bai 2)."
+    },
+    "Journal of the American College of Radiology : JACR": {
+      "if": 4.0,
+      "field": "Radiology / Medical Imaging",
+      "abbr": "J Am Coll Radiol",
+      "notes": "Q2 tam thoi — chua doi chieu JCR/SJR truc tiep; them 2026-11-17 cho bai Dau hieu co ban tren CT bung (Bot F, Bai 2)."
+    },
+    "Surgical endoscopy": {
+      "if": 2.6,
+      "field": "Surgery / Endoscopy",
+      "abbr": "Surg Endosc",
+      "notes": "Q2 tam thoi — chua doi chieu JCR/SJR truc tiep; them 2026-11-17 cho bai Dau hieu co ban tren CT bung (Bot F, Bai 2)."
+    },
+    "The Journal of trauma": {
+      "if": 3.5,
+      "field": "Trauma / Surgery",
+      "abbr": "J Trauma",
+      "notes": "Q2 tam thoi — chua doi chieu JCR/SJR truc tiep; them 2026-11-17 cho bai Dau hieu co ban tren CT bung (Bot F, Bai 2)."
+    },
+    "The journal of trauma and acute care surgery": {
+      "if": 3.5,
+      "field": "Trauma / Surgery",
+      "abbr": "J Trauma Acute Care Surg",
+      "notes": "Q2 tam thoi — chua doi chieu JCR/SJR truc tiep; them 2026-11-17 cho bai Dau hieu co ban tren CT bung (Bot F, Bai 2)."
+    },
+    "Trauma surgery & acute care open": {
+      "if": 2.5,
+      "field": "Trauma / Surgery (open access)",
+      "abbr": "Trauma Surg Acute Care Open",
+      "notes": "Q2 tam thoi — chua doi chieu JCR/SJR truc tiep; them 2026-11-17 cho bai Dau hieu co ban tren CT bung (Bot F, Bai 2)."
+    },
+    "World journal of gastroenterology": {
+      "if": 4.3,
+      "field": "Gastroenterology",
+      "abbr": "World J Gastroenterol",
+      "notes": "Q2 tam thoi — chua doi chieu JCR/SJR truc tiep; them 2026-11-17 cho bai Dau hieu co ban tren CT bung (Bot F, Bai 2)."
+    },
+    "Hernia": {
+      "if": 2.4,
+      "field": "Surgery / Hernia",
+      "abbr": "Hernia",
+      "notes": "JCR 2024 IF 2.4 (OOIR, rank 70 Surgery). Them 2026-11-18 cho bai Thoat vi ben & thoat vi dui (Bot F, Bai 26)."
+    },
+    "BMC Surgery": {
+      "if": 1.8,
+      "field": "Surgery",
+      "abbr": "BMC Surg",
+      "notes": "JCR 2024 IF 1.8 (BMC official metrics page); Q2 Surgery. Them 2026-11-18 cho bai Thoat vi ben & thoat vi dui (Bot F, Bai 26)."
+    },
+    "Open Forum Infectious Diseases": {
+      "if": 3.4,
+      "field": "Infectious Diseases",
+      "abbr": "Open Forum Infect Dis",
+      "notes": "2-year impact ~3.4 (2025, exaly); Q1 Infectious Diseases theo exaly, xep tam Q2 cho than trong. Them 2026-11-18 cho bai SURG-36 (Bot F, Bai 28)."
+    },
+    "The Prostate": {
+      "if": 2.6,
+      "field": "Urology",
+      "abbr": "Prostate",
+      "notes": "McNeal 1981 zonal anatomy. IF uoc luong, chua doi chieu JCR/SJR truc tiep ngay 2026-11-30."
+    },
+    "Journal of Endourology": {
+      "if": 2.2,
+      "field": "Urology - Endourology",
+      "abbr": "J Endourol",
+      "notes": "HoLEP vs TURP meta-analysis Yin 2013. IF uoc luong, chua doi chieu JCR/SJR truc tiep ngay 2026-11-30."
+    },
+    "Asian Journal of Urology": {
+      "if": 1.9,
+      "field": "Urology",
+      "abbr": "Asian J Urol",
+      "notes": "JCR 2024 IF 1.87 (SciJournal, JCR Q2 rank 46/126). Them 2026-11-30 cho bai Than u nuoc & than u mu (Bot F)."
+    },
+    "European Urology Open Science": {
+      "if": 3.0,
+      "field": "Urology",
+      "abbr": "Eur Urol Open Sci",
+      "notes": "IF ~3.0, Q2 tam thoi (chua doi chieu JCR/SJR truc tiep trong dot nay). Them 2026-11-30 cho bai Than u nuoc & than u mu (Bot F)."
+    },
+    "International Journal of Urology": {
+      "if": 2.2,
+      "field": "Urology",
+      "abbr": "Int J Urol",
+      "notes": "JCR 2024 IF 2.2 (OOIR). Them 2026-11-30 cho bai Than u nuoc & than u mu (Bot F)."
+    },
+    "Journal of Clinical Medicine": {
+      "if": 3.0,
+      "field": "General Medicine",
+      "abbr": "J Clin Med",
+      "notes": "IF ~3.0, Q2 tam thoi (chua doi chieu JCR/SJR truc tiep trong dot nay). Them 2026-11-30 cho bai Than u nuoc & than u mu (Bot F)."
+    },
+    "Journal of Pediatric Urology": {
+      "if": 1.9,
+      "field": "Pediatric Urology",
+      "abbr": "J Pediatr Urol",
+      "notes": "JCR 2024 IF 1.9 (OOIR). Them 2026-11-30 cho bai Than u nuoc & than u mu (Bot F)."
+    },
+    "Medicina Intensiva": {
+      "if": 2.9,
+      "field": "Critical Care Medicine",
+      "abbr": "Med Intensiva",
+      "notes": "IF ~2.9, Q2 tam thoi (chua doi chieu JCR/SJR truc tiep trong dot nay). Them 2026-11-30 cho bai Than u nuoc & than u mu (Bot F)."
+    },
+    "Pediatric Radiology": {
+      "if": 2.2,
+      "field": "Radiology",
+      "abbr": "Pediatr Radiol",
+      "notes": "IF ~2.2, Q2 tam thoi (chua doi chieu JCR/SJR truc tiep trong dot nay). Them 2026-11-30 cho bai Than u nuoc & than u mu (Bot F)."
+    },
+    "Urology": {
+      "if": 2.0,
+      "field": "Urology",
+      "abbr": "Urology",
+      "notes": "JCR 2024 IF ~2.0 (OOIR Urology & Nephrology ranking). Them 2026-11-30 cho bai Than u nuoc & than u mu (Bot F) — alias cu tu tro ve chinh no nen khong resolve, them muc that."
+    },
+    "Injury": {
+      "if": 2.5,
+      "field": "Orthopedics / Trauma Surgery",
+      "abbr": "Injury",
+      "notes": "Timing of internal fixation FNF 2015 (Bot F, CT-15). IF uoc luong, chua doi chieu JCR/SJR truc tiep."
+    },
+    "Journal of Orthopaedic Trauma": {
+      "if": 2.5,
+      "field": "Orthopedics / Trauma Surgery",
+      "abbr": "J Orthop Trauma",
+      "notes": "IF vs arthroplasty nondisplaced FNF elderly 2020 (Bot F, CT-15). IF uoc luong, chua doi chieu JCR/SJR truc tiep."
+    },
+    "BMC Musculoskeletal Disorders": {
+      "if": 2.2,
+      "field": "Orthopedics / Musculoskeletal",
+      "abbr": "BMC Musculoskelet Disord",
+      "notes": "Risk factors ONFH after internal fixation FNF 2019 (Bot F, CT-15). Sua alias treo BMC Musculoskelet Disord. IF uoc luong, chua doi chieu JCR/SJR truc tiep."
+    },
+    "Journal of Orthopaedic Surgery and Research": {
+      "if": 2.6,
+      "field": "Orthopedics",
+      "abbr": "J Orthop Surg Res",
+      "notes": "Network meta-analysis CS vs DHS vs HA vs THA 2023 (Bot F, CT-15). IF uoc luong, chua doi chieu JCR/SJR truc tiep."
+    },
+    "Orthopaedic Surgery": {
+      "if": 2.48,
+      "field": "Orthopedics",
+      "abbr": "Orthop Surg",
+      "notes": "JCR June 2026 release Q2 ORTHOPEDICS rank 47/147, IF 2.48; Chinese Orthopaedic Association official journal (Wiley). CT-18 Bot F."
+    },
+    "Journal of Shoulder and Elbow Surgery": {
+      "if": 2.6,
+      "field": "Orthopedics / Shoulder Surgery",
+      "abbr": "J Shoulder Elbow Surg",
+      "notes": "Risk factors complications/reoperation after ORIF displaced midshaft clavicle fx 2022 (Bot F, CT-19). IF uoc luong, chua doi chieu JCR/SJR truc tiep."
+    },
+    "The Journal of hand surgery": {
+      "if": 2.1,
+      "field": "Orthopedics",
+      "abbr": "J Hand Surg Am",
+      "notes": "JCR 2024 IF 2.1, Q2 Orthopedics (rank 45/136) va Surgery (jrank). Them 2026-12-04 cho bai Gay 2 xuong cang tay CT-20 (Bot F)."
+    },
+    "JB & JS open access": {
+      "if": 3.6,
+      "field": "Orthopedics",
+      "abbr": "JBJS Open Access",
+      "notes": "JCR 2024 IF 3.6 (SciJournal; CASRAI publisher summary 3.8); jrank ghi 2.3 — lay Q2. Them 2026-12-04 cho bai CT-20 (Bot F)."
+    },
+    "Life (Basel, Switzerland)": {
+      "if": 3.2,
+      "field": "Biology",
+      "abbr": "Life",
+      "notes": "JCR 2024 IF 3.2, Q2 Biology; JCR 2025 IF 3.9 Q1 Biology (MDPI). Them 2026-12-04 cho bai CT-20 (Bot F)."
+    },
+    "Foot and Ankle Surgery": {
+      "if": 2.0,
+      "field": "Orthopedics / Foot & Ankle Surgery",
+      "abbr": "Foot Ankle Surg",
+      "notes": "EFAS official. Weightbearing after ankle fracture fixation SR/MA 2026 (Bot F, CT-21). JCR 2024 IF ~2.0 tam thoi; SJR 2025 Q1 — ghi Q2 than trong."
+    },
+    "World Journal of Orthopedics": {
+      "if": 1.5,
+      "field": "Orthopedics",
+      "abbr": "World J Orthop",
+      "notes": "Deep deltoid ligament cadaver study 2022 (Bot F, CT-21). SJR 2024 Q2 (0.717); ESCI, chua co JIF — IF tam thoi."
+    },
+    "Foot & Ankle Orthopaedics": {
+      "if": 1.5,
+      "field": "Orthopedics / Foot & Ankle Surgery",
+      "abbr": "Foot Ankle Orthop",
+      "notes": "AOFAS open access. Lateral drawer test 2022 (Bot F, CT-21). SJR 2024 Q2 (0.710); ESCI, chua co JIF — IF tam thoi."
+    },
+    "Archives of Orthopaedic and Trauma Surgery": {
+      "if": 2.0,
+      "field": "Orthopedics",
+      "abbr": "Arch Orthop Trauma Surg",
+      "notes": "IF uoc luong, chua doi chieu JCR/SJR truc tiep. Them 2026-12-04 cho bai Gay xuong banh che CT-22 (Bot F)."
+    },
+    "The Knee": {
+      "if": 1.9,
+      "field": "Orthopedics",
+      "abbr": "Knee",
+      "notes": "IF uoc luong, chua doi chieu JCR/SJR truc tiep. Them 2026-12-04 cho bai Gay xuong banh che CT-22 (Bot F)."
+    },
+    "European Journal of Trauma and Emergency Surgery": {
+      "if": 2.5,
+      "field": "Orthopedics / Trauma Surgery",
+      "abbr": "Eur J Trauma Emerg Surg",
+      "notes": "IF 2.5 tam thoi, chua doi chieu JCR/SJR truc tiep. Them 2026-12-04 cho bai Gay lien loi cau dui CT-23 (Bot F)."
+    },
+    "Journal of Burn Care & Research": {
+      "if": 1.9,
+      "field": "Surgery",
+      "abbr": "J Burn Care Res",
+      "notes": "Oxford 2025 IF 1.9, Surgery rank 145/321 (JCR Q2). Them 2026-12-04 cho bai Bong dien CT-24 (Bot F)."
+    },
+    "Burns": {
+      "if": 2.6,
+      "field": "Surgery",
+      "abbr": "Burns",
+      "notes": "JCR Q2 (Surgery 82/321, Dermatology 41/99, Crit Care 32/66), IF 2.6 (ScienceDirect). Them 2026-12-04 cho bai Bong dien CT-24 (Bot F)."
+    },
+    "The American Journal of Emergency Medicine": {
+      "if": 2.9,
+      "field": "Emergency Medicine",
+      "abbr": "Am J Emerg Med",
+      "notes": "IF uoc luong, chua doi chieu JCR/SJR truc tiep. Them 2026-12-04 cho bai Nan sai khop CT-KN-02 (Bot F)."
+    },
+    "CJEM": {
+      "if": 2.0,
+      "field": "Emergency Medicine",
+      "abbr": "CJEM",
+      "notes": "Canadian Journal of Emergency Medicine. IF uoc luong, chua doi chieu JCR/SJR truc tiep. Them 2026-12-04 cho bai Nan sai khop CT-KN-02 (Bot F)."
+    },
+    "Journal of neurotrauma": {
+      "if": 3.5,
+      "field": "Neurosurgery / Trauma",
+      "abbr": "J Neurotrauma",
+      "notes": "Q2 tam thoi (IF uoc luong, chua doi chieu JCR/SJR truc tiep) cho CT-KN-06 Kham than kinh CTSN, 2026-12-04. Dong bo 3 ban."
+    },
+    "International Journal of Gynaecology and Obstetrics": {
+      "if": 2.6,
+      "field": "Obstetrics/Gynecology - General",
+      "abbr": "Int J Gynaecol Obstet",
+      "notes": "FIGO official journal. Q2 (Tier 2) cho OB-03 tien san giat, 2026-12-05."
+    },
+    "International Journal of Women's Health": {
+      "if": 2.3,
+      "field": "OB/GYN",
+      "abbr": "Int J Womens Health",
+      "notes": "Dove open access, SJR Q2. Othman 2024 oral GnRH antagonists review. Added 2026-12-05 OB-01."
+    },
+    "Expert Opinion on Investigational Drugs": {
+      "if": 4.6,
+      "field": "Pharmacology",
+      "abbr": "Expert Opin Investig Drugs",
+      "notes": "Dababou 2021 linzagolix review. Added 2026-12-05 OB-01."
+    },
+    "Expert Opinion on Drug Metabolism & Toxicology": {
+      "if": 3.0,
+      "field": "Pharmacology",
+      "abbr": "Expert Opin Drug Metab Toxicol",
+      "notes": "Barretta 2024 oral GnRH antagonists review. Added 2026-12-05 OB-01."
+    },
+    "Journal of Minimally Invasive Gynecology": {
+      "if": 3.4,
+      "field": "OB/GYN - Minimally Invasive Surgery",
+      "abbr": "J Minim Invasive Gynecol",
+      "notes": "AAGL official journal. Pundir 2017 excision vs ablation meta-analysis. Added 2026-12-05 OB-01."
+    },
+    "Best Practice & Research: Clinical Obstetrics & Gynaecology": {
+      "if": 3.9,
+      "field": "OB/GYN",
+      "abbr": "Best Pract Res Clin Obstet Gynaecol",
+      "notes": "Perrone 2024 endometrioma surgery review. Added 2026-12-05 OB-01."
     }
   },
   "Q3": {
@@ -856,6 +1543,936 @@
       "field": "Radiology - Ultrasound",
       "abbr": "Med Ultrason",
       "notes": "Romanian ultrasound journal. Muresan 2016 complete AVSD prenatal diagnosis."
+    },
+    "Am J Surg Pathol": {
+      "if": "NA",
+      "field": "Pathology",
+      "abbr": "Am J Surg Pathol",
+      "notes": "Tier 3 khi chua doi chieu JCR/SJR truc tiep — them 2026-11-14 cho bai Qua san noi mac tu cung (Bot F); quartile bao thu."
+    },
+    "BMC Cancer": {
+      "if": "NA",
+      "field": "Oncology",
+      "abbr": "BMC Cancer",
+      "notes": "Tier 3 khi chua doi chieu JCR/SJR truc tiep — them 2026-11-14 cho bai Qua san noi mac tu cung (Bot F); quartile bao thu."
+    },
+    "BMC Womens Health": {
+      "if": "NA",
+      "field": "Obstetrics & Gynecology / Women's Health",
+      "abbr": "BMC Womens Health",
+      "notes": "Tier 3 khi chua doi chieu JCR/SJR truc tiep — them 2026-11-14 cho bai Qua san noi mac tu cung (Bot F); quartile bao thu."
+    },
+    "Br J Cancer": {
+      "if": "NA",
+      "field": "Oncology",
+      "abbr": "Br J Cancer",
+      "notes": "Tier 3 khi chua doi chieu JCR/SJR truc tiep — them 2026-11-14 cho bai Qua san noi mac tu cung (Bot F); quartile bao thu."
+    },
+    "Cancer": {
+      "if": "NA",
+      "field": "Oncology",
+      "abbr": "Cancer",
+      "notes": "Tier 3 khi chua doi chieu JCR/SJR truc tiep — them 2026-11-14 cho bai Qua san noi mac tu cung (Bot F); quartile bao thu."
+    },
+    "Clin Obes": {
+      "if": "NA",
+      "field": "Endocrinology / Obesity",
+      "abbr": "Clin Obes",
+      "notes": "Tier 3 khi chua doi chieu JCR/SJR truc tiep — them 2026-11-14 cho bai Qua san noi mac tu cung (Bot F); quartile bao thu."
+    },
+    "Diagn Pathol": {
+      "if": "NA",
+      "field": "Pathology",
+      "abbr": "Diagn Pathol",
+      "notes": "Tier 3 khi chua doi chieu JCR/SJR truc tiep — them 2026-11-14 cho bai Qua san noi mac tu cung (Bot F); quartile bao thu."
+    },
+    "Facts Views Vis Obgyn": {
+      "if": "NA",
+      "field": "Obstetrics & Gynecology",
+      "abbr": "Facts Views Vis Obgyn",
+      "notes": "Tier 3 khi chua doi chieu JCR/SJR truc tiep — them 2026-11-14 cho bai Qua san noi mac tu cung (Bot F); quartile bao thu."
+    },
+    "Genet Med": {
+      "if": "NA",
+      "field": "Genetics",
+      "abbr": "Genet Med",
+      "notes": "Tier 3 khi chua doi chieu JCR/SJR truc tiep — them 2026-11-14 cho bai Qua san noi mac tu cung (Bot F); quartile bao thu."
+    },
+    "Gynecol Oncol": {
+      "if": "NA",
+      "field": "Gynecologic Oncology",
+      "abbr": "Gynecol Oncol",
+      "notes": "Tier 3 khi chua doi chieu JCR/SJR truc tiep — them 2026-11-14 cho bai Qua san noi mac tu cung (Bot F); quartile bao thu."
+    },
+    "Histopathology": {
+      "if": "NA",
+      "field": "Pathology",
+      "abbr": "Histopathology",
+      "notes": "Tier 3 khi chua doi chieu JCR/SJR truc tiep — them 2026-11-14 cho bai Qua san noi mac tu cung (Bot F); quartile bao thu."
+    },
+    "Int J Gynecol Cancer": {
+      "if": "NA",
+      "field": "Gynecologic Oncology",
+      "abbr": "Int J Gynecol Cancer",
+      "notes": "Tier 3 khi chua doi chieu JCR/SJR truc tiep — them 2026-11-14 cho bai Qua san noi mac tu cung (Bot F); quartile bao thu."
+    },
+    "J Clin Oncol": {
+      "if": "NA",
+      "field": "Oncology",
+      "abbr": "J Clin Oncol",
+      "notes": "Tier 3 khi chua doi chieu JCR/SJR truc tiep — them 2026-11-14 cho bai Qua san noi mac tu cung (Bot F); quartile bao thu."
+    },
+    "J Gynecol Oncol": {
+      "if": "NA",
+      "field": "Gynecologic Oncology",
+      "abbr": "J Gynecol Oncol",
+      "notes": "Tier 3 khi chua doi chieu JCR/SJR truc tiep — them 2026-11-14 cho bai Qua san noi mac tu cung (Bot F); quartile bao thu."
+    },
+    "J Midlife Health": {
+      "if": "NA",
+      "field": "Obstetrics & Gynecology / Menopause",
+      "abbr": "J Midlife Health",
+      "notes": "Tier 3 khi chua doi chieu JCR/SJR truc tiep — them 2026-11-14 cho bai Qua san noi mac tu cung (Bot F); quartile bao thu."
+    },
+    "J Natl Cancer Inst": {
+      "if": "NA",
+      "field": "Oncology",
+      "abbr": "J Natl Cancer Inst",
+      "notes": "Tier 3 khi chua doi chieu JCR/SJR truc tiep — them 2026-11-14 cho bai Qua san noi mac tu cung (Bot F); quartile bao thu."
+    },
+    "J Obstet Gynaecol Can": {
+      "if": "NA",
+      "field": "Obstetrics & Gynecology",
+      "abbr": "J Obstet Gynaecol Can",
+      "notes": "Tier 3 khi chua doi chieu JCR/SJR truc tiep — them 2026-11-14 cho bai Qua san noi mac tu cung (Bot F); quartile bao thu."
+    },
+    "J Pers Med": {
+      "if": "NA",
+      "field": "General Medicine",
+      "abbr": "J Pers Med",
+      "notes": "Tier 3 khi chua doi chieu JCR/SJR truc tiep — them 2026-11-14 cho bai Qua san noi mac tu cung (Bot F); quartile bao thu."
+    },
+    "PLoS Med": {
+      "if": "NA",
+      "field": "General Medicine",
+      "abbr": "PLoS Med",
+      "notes": "Tier 3 khi chua doi chieu JCR/SJR truc tiep — them 2026-11-14 cho bai Qua san noi mac tu cung (Bot F); quartile bao thu."
+    },
+    "Reprod Med Biol": {
+      "if": "NA",
+      "field": "Reproductive Medicine",
+      "abbr": "Reprod Med Biol",
+      "notes": "Tier 3 khi chua doi chieu JCR/SJR truc tiep — them 2026-11-14 cho bai Qua san noi mac tu cung (Bot F); quartile bao thu."
+    },
+    "Ther Clin Risk Manag": {
+      "if": "NA",
+      "field": "General Medicine",
+      "abbr": "Ther Clin Risk Manag",
+      "notes": "Tier 3 khi chua doi chieu JCR/SJR truc tiep — them 2026-11-14 cho bai Qua san noi mac tu cung (Bot F); quartile bao thu."
+    },
+    "Facts, Views and Vision in ObGyn": {
+      "if": "NA",
+      "field": "Obstetrics & Gynecology",
+      "abbr": "Facts, Views and Vision in ObGyn",
+      "notes": "Tier 3 khi chua doi chieu JCR/SJR truc tiep — them 2026-11-14 cho bai Qua san noi mac tu cung (Bot F); quartile bao thu."
+    },
+    "Gynecologic Oncology": {
+      "if": "NA",
+      "field": "Gynecologic Oncology",
+      "abbr": "Gynecologic Oncology",
+      "notes": "Tier 3 khi chua doi chieu JCR/SJR truc tiep — them 2026-11-14 cho bai Qua san noi mac tu cung (Bot F); quartile bao thu."
+    },
+    "Journal of Obstetrics and Gynaecology Canada": {
+      "if": "NA",
+      "field": "Obstetrics & Gynecology",
+      "abbr": "Journal of Obstetrics and Gynaecology Canada",
+      "notes": "Tier 3 khi chua doi chieu JCR/SJR truc tiep — them 2026-11-14 cho bai Qua san noi mac tu cung (Bot F); quartile bao thu."
+    },
+    "PLoS Medicine": {
+      "if": "NA",
+      "field": "General Medicine",
+      "abbr": "PLoS Medicine",
+      "notes": "Tier 3 khi chua doi chieu JCR/SJR truc tiep — them 2026-11-14 cho bai Qua san noi mac tu cung (Bot F); quartile bao thu."
+    },
+    "J Low Genit Tract Dis": {
+      "if": 1.5,
+      "field": "Obstetrics and Gynecology",
+      "abbr": "J Low Genit Tract Dis",
+      "notes": "Q3 tam thoi 2026-11-14 (KN-02), chua doi chieu JCR/SJR truc tiep."
+    },
+    "Ann Med": {
+      "if": 4.0,
+      "field": "General Medicine",
+      "abbr": "Ann Med",
+      "notes": "Q3 tam thoi 2026-11-14 (KN-02), chua doi chieu JCR/SJR truc tiep."
+    },
+    "J Clin Transl Pathol": {
+      "if": 1.0,
+      "field": "Pathology",
+      "abbr": "J Clin Transl Pathol",
+      "notes": "Q3 tam thoi 2026-11-14 (KN-02), tap chi moi, chua doi chieu JCR/SJR truc tiep."
+    },
+    "J Med Virol": {
+      "if": 2.5,
+      "field": "Virology",
+      "abbr": "J Med Virol",
+      "notes": "Q3 tam thoi 2026-11-14 (KN-02), chua doi chieu JCR/SJR truc tiep."
+    },
+    "Cancer Med": {
+      "if": 2.9,
+      "field": "Oncology",
+      "abbr": "Cancer Med",
+      "notes": "Q3 tam thoi 2026-11-14 (KN-02), chua doi chieu JCR/SJR truc tiep."
+    },
+    "J Family Med Prim Care": {
+      "if": 1.0,
+      "field": "Family Medicine",
+      "abbr": "J Family Med Prim Care",
+      "notes": "Q3 tam thoi 2026-11-14 (KN-02), chua doi chieu JCR/SJR truc tiep."
+    },
+    "Frontiers in Medicine": {
+      "if": 3.0,
+      "field": "General Medicine",
+      "abbr": "Front Med (Lausanne)",
+      "notes": "Q3 tam thoi 2026-11-14 (KN-02), sua alias treo, chua doi chieu JCR/SJR truc tiep."
+    },
+    "Journal of Obstetrics and Gynaecology Research": {
+      "if": 1.5,
+      "field": "Obstetrics and Gynecology",
+      "abbr": "J Obstet Gynaecol Res",
+      "notes": "Q3 tam thoi 2026-11-14 (KN-02), sua alias treo, chua doi chieu JCR/SJR truc tiep."
+    },
+    "Asian Pacific Journal of Cancer Prevention": {
+      "if": 1.5,
+      "field": "Oncology",
+      "abbr": "Asian Pac J Cancer Prev",
+      "notes": "Q3 tam thoi 2026-11-14 (KN-02), sua alias treo, chua doi chieu JCR/SJR truc tiep."
+    },
+    "Scientific Reports": {
+      "if": 3.5,
+      "field": "Multidisciplinary",
+      "abbr": "Sci Rep",
+      "notes": "Q3 tam thoi 2026-11-14 (KN-02), sua alias treo, chua doi chieu JCR/SJR truc tiep."
+    },
+    "Acta Cytol": {
+      "if": 1.5,
+      "field": "Cytopathology",
+      "abbr": "Acta Cytol",
+      "notes": "Q3 tam thoi (Tier 3 khi chua doi chieu JCR/SJR truc tiep) cho KN-01 kham phu khoa, 2026-11-14."
+    },
+    "Am Fam Physician": {
+      "if": 1.5,
+      "field": "Family Medicine",
+      "abbr": "Am Fam Physician",
+      "notes": "Q3 tam thoi (Tier 3 khi chua doi chieu JCR/SJR truc tiep) cho KN-01 kham phu khoa, 2026-11-14."
+    },
+    "BMC Health Serv Res": {
+      "if": 1.5,
+      "field": "Health Services Research",
+      "abbr": "BMC Health Serv Res",
+      "notes": "Q3 tam thoi (Tier 3 khi chua doi chieu JCR/SJR truc tiep) cho KN-01 kham phu khoa, 2026-11-14."
+    },
+    "Cancer Epidemiol Biomarkers Prev": {
+      "if": 1.5,
+      "field": "Oncology / Epidemiology",
+      "abbr": "Cancer Epidemiol Biomarkers Prev",
+      "notes": "Q3 tam thoi (Tier 3 khi chua doi chieu JCR/SJR truc tiep) cho KN-01 kham phu khoa, 2026-11-14."
+    },
+    "Contraception": {
+      "if": 1.5,
+      "field": "Obstetrics & Gynecology",
+      "abbr": "Contraception",
+      "notes": "Q3 tam thoi (Tier 3 khi chua doi chieu JCR/SJR truc tiep) cho KN-01 kham phu khoa, 2026-11-14."
+    },
+    "Evid Rep Technol Assess (Full Rep)": {
+      "if": 1.5,
+      "field": "Health Technology Assessment",
+      "abbr": "Evid Rep Technol Assess (Full Rep)",
+      "notes": "Q3 tam thoi (Tier 3 khi chua doi chieu JCR/SJR truc tiep) cho KN-01 kham phu khoa, 2026-11-14. Bao cao danh gia cong nghe AHRQ (khong phai tap chi JCR)."
+    },
+    "Int J Cancer": {
+      "if": 1.5,
+      "field": "Oncology",
+      "abbr": "Int J Cancer",
+      "notes": "Q3 tam thoi (Tier 3 khi chua doi chieu JCR/SJR truc tiep) cho KN-01 kham phu khoa, 2026-11-14."
+    },
+    "Int J Family Med": {
+      "if": 1.5,
+      "field": "Family Medicine",
+      "abbr": "Int J Family Med",
+      "notes": "Q3 tam thoi (Tier 3 khi chua doi chieu JCR/SJR truc tiep) cho KN-01 kham phu khoa, 2026-11-14."
+    },
+    "Int J STD AIDS": {
+      "if": 1.5,
+      "field": "Infectious Diseases / STD",
+      "abbr": "Int J STD AIDS",
+      "notes": "Q3 tam thoi (Tier 3 khi chua doi chieu JCR/SJR truc tiep) cho KN-01 kham phu khoa, 2026-11-14."
+    },
+    "Int Urogynecol J": {
+      "if": 1.5,
+      "field": "Urogynecology",
+      "abbr": "Int Urogynecol J",
+      "notes": "Q3 tam thoi (Tier 3 khi chua doi chieu JCR/SJR truc tiep) cho KN-01 kham phu khoa, 2026-11-14."
+    },
+    "J Midwifery Womens Health": {
+      "if": 1.5,
+      "field": "Midwifery / Womens Health",
+      "abbr": "J Midwifery Womens Health",
+      "notes": "Q3 tam thoi (Tier 3 khi chua doi chieu JCR/SJR truc tiep) cho KN-01 kham phu khoa, 2026-11-14."
+    },
+    "Menopause": {
+      "if": 1.5,
+      "field": "Obstetrics & Gynecology",
+      "abbr": "Menopause",
+      "notes": "Q3 tam thoi (Tier 3 khi chua doi chieu JCR/SJR truc tiep) cho KN-01 kham phu khoa, 2026-11-14."
+    },
+    "NCHS Data Brief": {
+      "if": 1.5,
+      "field": "Public Health Statistics",
+      "abbr": "NCHS Data Brief",
+      "notes": "Q3 tam thoi (Tier 3 khi chua doi chieu JCR/SJR truc tiep) cho KN-01 kham phu khoa, 2026-11-14. Ban tin du lieu cua NCHS (khong phai tap chi JCR)."
+    },
+    "Sex Transm Dis": {
+      "if": 1.5,
+      "field": "Infectious Diseases / STD",
+      "abbr": "Sex Transm Dis",
+      "notes": "Q3 tam thoi (Tier 3 khi chua doi chieu JCR/SJR truc tiep) cho KN-01 kham phu khoa, 2026-11-14."
+    },
+    "Sex Transm Infect": {
+      "if": 1.5,
+      "field": "Infectious Diseases / STD",
+      "abbr": "Sex Transm Infect",
+      "notes": "Q3 tam thoi (Tier 3 khi chua doi chieu JCR/SJR truc tiep) cho KN-01 kham phu khoa, 2026-11-14."
+    },
+    "StatPearls": {
+      "if": 1.5,
+      "field": "Medical Education",
+      "abbr": "StatPearls",
+      "notes": "Q3 tam thoi (Tier 3 khi chua doi chieu JCR/SJR truc tiep) cho KN-01 kham phu khoa, 2026-11-14. Chuong sach giao khoa truc tuyen (khong phai tap chi JCR)."
+    },
+    "Syst Rev": {
+      "if": 1.5,
+      "field": "Systematic Reviews",
+      "abbr": "Syst Rev",
+      "notes": "Q3 tam thoi (Tier 3 khi chua doi chieu JCR/SJR truc tiep) cho KN-01 kham phu khoa, 2026-11-14."
+    },
+    "West J Med": {
+      "if": 1.5,
+      "field": "General Medicine",
+      "abbr": "West J Med",
+      "notes": "Q3 tam thoi (Tier 3 khi chua doi chieu JCR/SJR truc tiep) cho KN-01 kham phu khoa, 2026-11-14."
+    },
+    "Annals of Internal Medicine": {
+      "if": 1.5,
+      "field": "General Medicine",
+      "abbr": "Ann Intern Med",
+      "notes": "Q3 tam thoi (Tier 3 khi chua doi chieu JCR/SJR truc tiep) cho KN-01 kham phu khoa, 2026-11-14. Sua alias treo Ann Intern Med -> Annals of Internal Medicine."
+    },
+    "Lancet Oncology": {
+      "if": 1.5,
+      "field": "Oncology",
+      "abbr": "Lancet Oncol",
+      "notes": "Q3 tam thoi (Tier 3 khi chua doi chieu JCR/SJR truc tiep) cho KN-01 kham phu khoa, 2026-11-14. Sua alias treo Lancet Oncol -> Lancet Oncology."
+    },
+    "European Journal of Cancer": {
+      "if": 1.5,
+      "field": "Oncology",
+      "abbr": "Eur J Cancer",
+      "notes": "Q3 tam thoi (Tier 3 khi chua doi chieu JCR/SJR truc tiep) cho KN-01 kham phu khoa, 2026-11-14. Sua alias treo Eur J Cancer -> European Journal of Cancer."
+    },
+    "Journal of Pediatric and Adolescent Gynecology": {
+      "if": 1.5,
+      "field": "Pediatric Gynecology",
+      "abbr": "J Pediatr Adolesc Gynecol",
+      "notes": "Q3 tam thoi (Tier 3 khi chua doi chieu JCR/SJR truc tiep) cho KN-01 kham phu khoa, 2026-11-14. Sua alias treo J Pediatr Adolesc Gynecol -> Journal of Pediatric and Adolescent Gynecology."
+    },
+    "Advances in Therapy": {
+      "if": 1.5,
+      "field": "General Medicine",
+      "abbr": "Adv Ther",
+      "notes": "Q3 tam thoi (Tier 3 khi chua doi chieu JCR/SJR truc tiep) cho OB-GAP-02, 2026-11-15. Sua alias treo Adv Ther -> Advances in Therapy."
+    },
+    "Balkan Medical Journal": {
+      "if": 1.5,
+      "field": "General Medicine",
+      "abbr": "Balkan Med J",
+      "notes": "Q3 tam thoi (Tier 3 khi chua doi chieu JCR/SJR truc tiep) cho OB-GAP-02, 2026-11-15."
+    },
+    "Circulation: Cardiovascular Quality and Outcomes": {
+      "if": 1.5,
+      "field": "Cardiology",
+      "abbr": "Circ Cardiovasc Qual Outcomes",
+      "notes": "Q3 tam thoi (Tier 3 khi chua doi chieu JCR/SJR truc tiep) cho OB-GAP-02, 2026-11-15."
+    },
+    "Hypertension": {
+      "if": 1.5,
+      "field": "Cardiology",
+      "abbr": "Hypertension",
+      "notes": "Q3 tam thoi (Tier 3 khi chua doi chieu JCR/SJR truc tiep) cho OB-GAP-02, 2026-11-15."
+    },
+    "Indian Journal of Hematology and Blood Transfusion": {
+      "if": 1.5,
+      "field": "Hematology",
+      "abbr": "Indian J Hematol Blood Transfus",
+      "notes": "Q3 tam thoi (Tier 3 khi chua doi chieu JCR/SJR truc tiep) cho OB-GAP-02, 2026-11-15."
+    },
+    "International Journal of Obstetric Anesthesia": {
+      "if": 1.5,
+      "field": "Obstetrics and Gynecology",
+      "abbr": "Int J Obstet Anesth",
+      "notes": "Q3 tam thoi (Tier 3 khi chua doi chieu JCR/SJR truc tiep) cho OB-GAP-02, 2026-11-15."
+    },
+    "Journal of the American Society of Nephrology": {
+      "if": 1.5,
+      "field": "Nephrology",
+      "abbr": "J Am Soc Nephrol",
+      "notes": "Q3 tam thoi (Tier 3 khi chua doi chieu JCR/SJR truc tiep) cho OB-GAP-02, 2026-11-15."
+    },
+    "Journal of Cardiovascular Development and Disease": {
+      "if": 1.5,
+      "field": "Cardiology",
+      "abbr": "J Cardiovasc Dev Dis",
+      "notes": "Q3 tam thoi (Tier 3 khi chua doi chieu JCR/SJR truc tiep) cho OB-GAP-02, 2026-11-15. Sua alias treo J Cardiovasc Dev Dis -> Journal of Cardiovascular Development and Disease."
+    },
+    "Journal of Clinical Hypertension": {
+      "if": 1.5,
+      "field": "Cardiology",
+      "abbr": "J Clin Hypertens (Greenwich)",
+      "notes": "Q3 tam thoi (Tier 3 khi chua doi chieu JCR/SJR truc tiep) cho OB-GAP-02, 2026-11-15."
+    },
+    "Journal of Clinical Investigation": {
+      "if": 1.5,
+      "field": "General Medicine",
+      "abbr": "J Clin Invest",
+      "notes": "Q3 tam thoi (Tier 3 khi chua doi chieu JCR/SJR truc tiep) cho OB-GAP-02, 2026-11-15."
+    },
+    "Journal of Epidemiology and Community Health": {
+      "if": 1.5,
+      "field": "Public Health",
+      "abbr": "J Epidemiol Community Health",
+      "notes": "Q3 tam thoi (Tier 3 khi chua doi chieu JCR/SJR truc tiep) cho OB-GAP-02, 2026-11-15."
+    },
+    "Journal of Thrombosis and Haemostasis": {
+      "if": 1.5,
+      "field": "Hematology",
+      "abbr": "J Thromb Haemost",
+      "notes": "Q3 tam thoi (Tier 3 khi chua doi chieu JCR/SJR truc tiep) cho OB-GAP-02, 2026-11-15."
+    },
+    "Lancet Neurology": {
+      "if": 1.5,
+      "field": "Neurology",
+      "abbr": "Lancet Neurol",
+      "notes": "Q3 tam thoi (Tier 3 khi chua doi chieu JCR/SJR truc tiep) cho OB-GAP-02, 2026-11-15. Sua alias treo Lancet Neurol -> Lancet Neurology."
+    },
+    "Microvascular Research": {
+      "if": 1.5,
+      "field": "Physiology",
+      "abbr": "Microvasc Res",
+      "notes": "Q3 tam thoi (Tier 3 khi chua doi chieu JCR/SJR truc tiep) cho OB-GAP-02, 2026-11-15."
+    },
+    "Pregnancy Hypertension": {
+      "if": 1.5,
+      "field": "Obstetrics and Gynecology",
+      "abbr": "Pregnancy Hypertens",
+      "notes": "Q3 tam thoi (Tier 3 khi chua doi chieu JCR/SJR truc tiep) cho OB-GAP-02, 2026-11-15."
+    },
+    "Reproductive Health": {
+      "if": 1.5,
+      "field": "Obstetrics and Gynecology",
+      "abbr": "Reprod Health",
+      "notes": "Q3 tam thoi (Tier 3 khi chua doi chieu JCR/SJR truc tiep) cho OB-GAP-02, 2026-11-15."
+    },
+    "Seminars in Nephrology": {
+      "if": 1.5,
+      "field": "Nephrology",
+      "abbr": "Semin Nephrol",
+      "notes": "Q3 tam thoi (Tier 3 khi chua doi chieu JCR/SJR truc tiep) cho OB-GAP-02, 2026-11-15."
+    },
+    "Stroke": {
+      "if": 1.5,
+      "field": "Neurology",
+      "abbr": "Stroke",
+      "notes": "Q3 tam thoi (Tier 3 khi chua doi chieu JCR/SJR truc tiep) cho OB-GAP-02, 2026-11-15."
+    },
+    "Current Opinion in Obstetrics and Gynecology": {
+      "if": "NA",
+      "field": "Obstetrics and Gynecology",
+      "abbr": "Curr Opin Obstet Gynecol",
+      "notes": "Q3 tam thoi (Tier 3 khi chua doi chieu JCR/SJR truc tiep) cho bai Xet nghiem noi tiet chu ky FET, 2026-11-15. Sua alias treo Curr Opin Obstet Gynecol -> Current Opinion in Obstetrics and Gynecology."
+    },
+    "AJR. American journal of roentgenology": {
+      "if": 1.5,
+      "field": "Radiology / Medical Imaging",
+      "abbr": "AJR Am J Roentgenol",
+      "notes": "Q3 tam thoi (Tier 3) — chua doi chieu JCR/SJR truc tiep; them 2026-11-17 cho bai Giai phau CT bung (Bot F). IF 1.5 la gia tri tam thoi theo tien le v29-v31."
+    },
+    "Abdominal imaging": {
+      "if": 1.5,
+      "field": "Radiology / Abdominal Imaging",
+      "abbr": "Abdom Imaging",
+      "notes": "Q3 tam thoi (Tier 3) — chua doi chieu JCR/SJR truc tiep; them 2026-11-17 cho bai Giai phau CT bung (Bot F). IF 1.5 la gia tri tam thoi theo tien le v29-v31."
+    },
+    "Arquivos brasileiros de cirurgia digestiva : ABCD = Brazilian archives of digestive surgery": {
+      "if": 1.5,
+      "field": "Surgery / Digestive Surgery",
+      "abbr": "Arq Bras Cir Dig",
+      "notes": "Q3 tam thoi (Tier 3) — chua doi chieu JCR/SJR truc tiep; them 2026-11-17 cho bai Giai phau CT bung (Bot F). IF 1.5 la gia tri tam thoi theo tien le v29-v31."
+    },
+    "BMC nephrology": {
+      "if": 1.5,
+      "field": "Nephrology",
+      "abbr": "BMC Nephrol",
+      "notes": "Q3 tam thoi (Tier 3) — chua doi chieu JCR/SJR truc tiep; them 2026-11-17 cho bai Giai phau CT bung (Bot F). IF 1.5 la gia tri tam thoi theo tien le v29-v31."
+    },
+    "Clinical radiology": {
+      "if": 1.5,
+      "field": "Radiology / Medical Imaging",
+      "abbr": "Clin Radiol",
+      "notes": "Q3 tam thoi (Tier 3) — chua doi chieu JCR/SJR truc tiep; them 2026-11-17 cho bai Giai phau CT bung (Bot F). IF 1.5 la gia tri tam thoi theo tien le v29-v31."
+    },
+    "Diagnostics (Basel, Switzerland)": {
+      "if": 1.5,
+      "field": "Medicine (General)",
+      "abbr": "Diagnostics (Basel)",
+      "notes": "Q3 tam thoi (Tier 3) — chua doi chieu JCR/SJR truc tiep; them 2026-11-17 cho bai Giai phau CT bung (Bot F). IF 1.5 la gia tri tam thoi theo tien le v29-v31."
+    },
+    "Digestive diseases and sciences": {
+      "if": 1.5,
+      "field": "Gastroenterology",
+      "abbr": "Dig Dis Sci",
+      "notes": "Q3 tam thoi (Tier 3) — chua doi chieu JCR/SJR truc tiep; them 2026-11-17 cho bai Giai phau CT bung (Bot F). IF 1.5 la gia tri tam thoi theo tien le v29-v31."
+    },
+    "Insights into imaging": {
+      "if": 1.5,
+      "field": "Radiology / Medical Imaging",
+      "abbr": "Insights Imaging",
+      "notes": "Q3 tam thoi (Tier 3) — chua doi chieu JCR/SJR truc tiep; them 2026-11-17 cho bai Giai phau CT bung (Bot F). IF 1.5 la gia tri tam thoi theo tien le v29-v31."
+    },
+    "JBR-BTR : organe de la Societe royale belge de radiologie (SRBR) = orgaan van de Koninklijke Belgische Vereniging voor Radiologie (KBVR)": {
+      "if": 1.5,
+      "field": "Radiology / Medical Imaging",
+      "abbr": "JBR-BTR",
+      "notes": "Q3 tam thoi (Tier 3) — chua doi chieu JCR/SJR truc tiep; them 2026-11-17 cho bai Giai phau CT bung (Bot F). IF 1.5 la gia tri tam thoi theo tien le v29-v31."
+    },
+    "JNMA; journal of the Nepal Medical Association": {
+      "if": 1.5,
+      "field": "Medicine (General)",
+      "abbr": "JNMA J Nepal Med Assoc",
+      "notes": "Q3 tam thoi (Tier 3) — chua doi chieu JCR/SJR truc tiep; them 2026-11-17 cho bai Giai phau CT bung (Bot F). IF 1.5 la gia tri tam thoi theo tien le v29-v31."
+    },
+    "Journal of ultrasound in medicine : official journal of the American Institute of Ultrasound in Medicine": {
+      "if": 1.5,
+      "field": "Radiology / Ultrasound",
+      "abbr": "J Ultrasound Med",
+      "notes": "Q3 tam thoi (Tier 3) — chua doi chieu JCR/SJR truc tiep; them 2026-11-17 cho bai Giai phau CT bung (Bot F). IF 1.5 la gia tri tam thoi theo tien le v29-v31."
+    },
+    "Polish journal of radiology": {
+      "if": 1.5,
+      "field": "Radiology / Medical Imaging",
+      "abbr": "Pol J Radiol",
+      "notes": "Q3 tam thoi (Tier 3) — chua doi chieu JCR/SJR truc tiep; them 2026-11-17 cho bai Giai phau CT bung (Bot F). IF 1.5 la gia tri tam thoi theo tien le v29-v31."
+    },
+    "Seminars in ultrasound, CT, and MR": {
+      "if": 1.5,
+      "field": "Radiology / Medical Imaging",
+      "abbr": "Semin Ultrasound CT MR",
+      "notes": "Q3 tam thoi (Tier 3) — chua doi chieu JCR/SJR truc tiep; them 2026-11-17 cho bai Giai phau CT bung (Bot F). IF 1.5 la gia tri tam thoi theo tien le v29-v31."
+    },
+    "Surgical and radiologic anatomy : SRA": {
+      "if": 1.5,
+      "field": "Anatomy / Radiology",
+      "abbr": "Surg Radiol Anat",
+      "notes": "Q3 tam thoi (Tier 3) — chua doi chieu JCR/SJR truc tiep; them 2026-11-17 cho bai Giai phau CT bung (Bot F). IF 1.5 la gia tri tam thoi theo tien le v29-v31."
+    },
+    "The British journal of radiology": {
+      "if": 1.5,
+      "field": "Radiology / Medical Imaging",
+      "abbr": "Br J Radiol",
+      "notes": "Q3 tam thoi (Tier 3) — chua doi chieu JCR/SJR truc tiep; them 2026-11-17 cho bai Giai phau CT bung (Bot F). IF 1.5 la gia tri tam thoi theo tien le v29-v31."
+    },
+    "Annals of the Royal College of Surgeons of England": {
+      "if": 1.5,
+      "field": "Surgery",
+      "abbr": "Ann R Coll Surg Engl",
+      "notes": "Q3 tam thoi (Tier 3) — chua doi chieu JCR/SJR truc tiep; them 2026-11-17 cho bai Dau hieu co ban tren CT bung (Bot F, Bai 2)."
+    },
+    "Emergency radiology": {
+      "if": 1.5,
+      "field": "Radiology / Emergency Imaging",
+      "abbr": "Emerg Radiol",
+      "notes": "Q3 tam thoi (Tier 3) — chua doi chieu JCR/SJR truc tiep; them 2026-11-17 cho bai Dau hieu co ban tren CT bung (Bot F, Bai 2)."
+    },
+    "Journal of computer assisted tomography": {
+      "if": 1.0,
+      "field": "Radiology / Medical Imaging",
+      "abbr": "J Comput Assist Tomogr",
+      "notes": "Q3 tam thoi (Tier 3) — chua doi chieu JCR/SJR truc tiep; them 2026-11-17 cho bai Dau hieu co ban tren CT bung (Bot F, Bai 2)."
+    },
+    "Journal of medical imaging and radiation oncology": {
+      "if": 1.5,
+      "field": "Radiology / Radiation Oncology",
+      "abbr": "J Med Imaging Radiat Oncol",
+      "notes": "Q3 tam thoi (Tier 3) — chua doi chieu JCR/SJR truc tiep; them 2026-11-17 cho bai Dau hieu co ban tren CT bung (Bot F, Bai 2)."
+    },
+    "Korean journal of family medicine": {
+      "if": 1.5,
+      "field": "Family Medicine",
+      "abbr": "Korean J Fam Med",
+      "notes": "Q3 tam thoi (Tier 3) — chua doi chieu JCR/SJR truc tiep; them 2026-11-17 cho bai Dau hieu co ban tren CT bung (Bot F, Bai 2)."
+    },
+    "RoFo : Fortschritte auf dem Gebiete der Rontgenstrahlen und der Nuklearmedizin": {
+      "if": 1.5,
+      "field": "Radiology",
+      "abbr": "Rofo",
+      "notes": "Q3 tam thoi (Tier 3) — chua doi chieu JCR/SJR truc tiep; them 2026-11-17 cho bai Dau hieu co ban tren CT bung (Bot F, Bai 2)."
+    },
+    "Rozhledy v chirurgii : mesicnik Ceskoslovenske chirurgicke spolecnosti": {
+      "if": 1.5,
+      "field": "Regional Surgery (Czech)",
+      "abbr": "Rozhl Chir",
+      "notes": "Q3 tam thoi (Tier 3) — tap chi khu vuc Sec — chua doi chieu JCR/SJR truc tiep; them 2026-11-17 cho bai Dau hieu co ban tren CT bung (Bot F, Bai 2)."
+    },
+    "Journal of the American College of Emergency Physicians Open": {
+      "if": 1.5,
+      "field": "Emergency Medicine",
+      "abbr": "J Am Coll Emerg Physicians Open",
+      "notes": "Q3 tam thoi — chua doi chieu JCR/SJR truc tiep; them 2026-11-18 cho bai SURG-36 (Bot F, Bai 28)."
+    },
+    "Pediatric Emergency Care": {
+      "if": 1.1,
+      "field": "Pediatrics / Emergency Medicine",
+      "abbr": "Pediatr Emerg Care",
+      "notes": "JCR 2024 IF 1.13 (SciJournal/JCR). Them 2026-11-18 cho bai SURG-36 (Bot F, Bai 28)."
+    },
+    "JBI Evidence Synthesis": {
+      "if": 1.5,
+      "field": "Evidence-Based Medicine",
+      "abbr": "JBI Evid Synth",
+      "notes": "JIF 2024 1.5 (JCR list 2024-2025). Them 2026-11-18 cho bai SURG-36 (Bot F, Bai 28)."
+    },
+    "World Journal of Nephrology": {
+      "if": 1.9,
+      "field": "Nephrology",
+      "abbr": "World J Nephrol",
+      "notes": "Q3 tam thoi, IF 1.9 tam thoi (chua doi chieu JCR/SJR truc tiep). Them 2026-11-30 cho bai Than u nuoc & than u mu (Bot F)."
+    },
+    "Geriatrics (Basel, Switzerland)": {
+      "if": 1.5,
+      "field": "Geriatrics",
+      "abbr": "Geriatrics (Basel)",
+      "notes": "Surgical treatment FNF brief review 2020 (Bot F, CT-15). Tier 3 tam thoi, chua doi chieu JCR/SJR truc tiep."
+    },
+    "OTA International": {
+      "if": 1.5,
+      "field": "Orthopedics / Trauma Surgery",
+      "abbr": "OTA Int",
+      "notes": "Arthroplasty vs internal fixation elderly displaced FNF 2021 (Bot F, CT-15). Tap chi moi (2018), chua co JIF; Tier 3 tam thoi."
+    },
+    "Journal of Orthopaedic Science": {
+      "if": 1.7,
+      "field": "Orthopedics",
+      "abbr": "J Orthop Sci",
+      "notes": "WoS 2024 JIF 1.7. Them 2026-12-04 cho bai Gay lien mau chuyen CT-16 (Bot F)."
+    },
+    "Indian Journal of Orthopaedics": {
+      "if": 1.5,
+      "field": "Orthopedics",
+      "abbr": "Indian J Orthop",
+      "notes": "IF 1.5 tam thoi, chua doi chieu JCR/SJR truc tiep. Them 2026-12-04 cho bai Gay lien mau chuyen CT-16 (Bot F)."
+    },
+    "Journal of Orthopaedics": {
+      "if": 1.5,
+      "field": "Orthopedics",
+      "abbr": "J Orthop",
+      "notes": "IF 1.5 tam thoi, chua doi chieu JCR/SJR truc tiep. Them 2026-12-04 cho bai Gay lien mau chuyen CT-16 (Bot F)."
+    },
+    "Clinics in Orthopedic Surgery": {
+      "if": 1.5,
+      "field": "Orthopedics",
+      "abbr": "Clin Orthop Surg",
+      "notes": "IF 1.5 tam thoi, chua doi chieu JCR/SJR truc tiep. Them 2026-12-04 cho bai Gay lien mau chuyen CT-16 (Bot F)."
+    },
+    "African Journal of Emergency Medicine": {
+      "if": 1.5,
+      "field": "Emergency Medicine",
+      "abbr": "Afr J Emerg Med",
+      "notes": "Q3 tam thoi (Tier 3 khi chua doi chieu JCR/SJR truc tiep) cho bai Gay khung chau CT-17, 2026-12-04. IF 1.5 la gia tri tam thoi theo tien le v29-v31."
+    },
+    "ANZ Journal of Surgery": {
+      "if": 1.5,
+      "field": "Surgery",
+      "abbr": "ANZ J Surg",
+      "notes": "Q3 tam thoi (Tier 3 khi chua doi chieu JCR/SJR truc tiep) cho bai Gay khung chau CT-17, 2026-12-04. IF 1.5 la gia tri tam thoi theo tien le v29-v31."
+    },
+    "Journal of Clinical Orthopaedics and Trauma": {
+      "if": 1.5,
+      "field": "Orthopedics / Trauma Surgery",
+      "abbr": "J Clin Orthop Trauma",
+      "notes": "Q3 tam thoi (Tier 3 khi chua doi chieu JCR/SJR truc tiep) cho bai Gay khung chau CT-17, 2026-12-04. IF 1.5 la gia tri tam thoi theo tien le v29-v31."
+    },
+    "Scandinavian Journal of Urology": {
+      "if": 1.5,
+      "field": "Urology",
+      "abbr": "Scand J Urol",
+      "notes": "Q3 tam thoi (Tier 3 khi chua doi chieu JCR/SJR truc tiep) cho bai Gay khung chau CT-17, 2026-12-04. IF 1.5 la gia tri tam thoi theo tien le v29-v31."
+    },
+    "Journal of Spinal Cord Medicine": {
+      "if": 1.5,
+      "field": "Rehabilitation / Spinal Cord Injury",
+      "abbr": "J Spinal Cord Med",
+      "notes": "JCR 2023 Q3 (IF 1.8); June 2026 release Q4 Clinical Neurology rank 240/296 (IF 1.34) - tier 3 conservative; official journal of ASIA, source of ISNCSCI standard (Kirshblum 2011). CT-18 Bot F."
+    },
+    "Bone & Joint Open": {
+      "if": 1.5,
+      "field": "Orthopedics",
+      "abbr": "Bone Joint Open",
+      "notes": "Network meta-analysis displaced midshaft clavicle fx 2021 (Bot F, CT-19). IF tam thoi, chua doi chieu JCR/SJR truc tiep."
+    },
+    "Journal of Pediatric Orthopaedics": {
+      "if": 1.5,
+      "field": "Pediatric Orthopedics",
+      "abbr": "J Pediatr Orthop",
+      "notes": "Operative treatment clavicle fx children 2002 (Bot F, CT-19). IF tam thoi, chua doi chieu JCR/SJR truc tiep."
+    },
+    "The journal of hand surgery Asian-Pacific volume": {
+      "if": 1.5,
+      "field": "Orthopedics",
+      "abbr": "J Hand Surg Asian Pac Vol",
+      "notes": "IF 1.5 tam thoi, chua doi chieu JCR/SJR truc tiep. Them 2026-12-04 cho bai CT-20 (Bot F)."
+    },
+    "Joint Diseases and Related Surgery": {
+      "if": 1.5,
+      "field": "Orthopedics",
+      "abbr": "Jt Dis Relat Surg",
+      "notes": "Tier 3 tam thoi (ESCI), chua doi chieu JCR/SJR truc tiep. Them 2026-12-04 cho bai Gay xuong banh che CT-22 (Bot F)."
+    },
+    "European Journal of Orthopaedic Surgery and Traumatology": {
+      "if": 1.5,
+      "field": "Orthopedics",
+      "abbr": "Eur J Orthop Surg Traumatol",
+      "notes": "IF uoc luong, chua doi chieu JCR/SJR truc tiep. Them 2026-12-04 cho bai Gay xuong banh che CT-22 (Bot F)."
+    },
+    "The Archives of Bone and Joint Surgery": {
+      "if": 1.5,
+      "field": "Orthopedics",
+      "abbr": "Arch Bone Joint Surg",
+      "notes": "IF 1.5 tam thoi, chua doi chieu JCR/SJR truc tiep. Them 2026-12-04 cho bai Gay lien loi cau dui CT-23 (Bot F)."
+    },
+    "Geriatric Orthopaedic Surgery & Rehabilitation": {
+      "if": 1.5,
+      "field": "Orthopedics / Geriatrics",
+      "abbr": "Geriatr Orthop Surg Rehabil",
+      "notes": "IF 1.5 tam thoi, chua doi chieu JCR/SJR truc tiep. Them 2026-12-04 cho bai Gay lien loi cau dui CT-23 (Bot F)."
+    },
+    "Journal of Nephrology": {
+      "if": 1.5,
+      "field": "Nephrology",
+      "abbr": "J Nephrol",
+      "notes": "Q3 tam thoi (Tier 3 khi chua doi chieu JCR/SJR truc tiep) cho bai Bong dien CT-24, 2026-12-04. IF 1.5 la gia tri tam thoi theo tien le v29-v31."
+    },
+    "Annals of Plastic Surgery": {
+      "if": 1.5,
+      "field": "Surgery",
+      "abbr": "Ann Plast Surg",
+      "notes": "Q3 tam thoi (Tier 3 khi chua doi chieu JCR/SJR truc tiep) cho bai Bong dien CT-24, 2026-12-04. IF 1.5 la gia tri tam thoi theo tien le v29-v31."
+    },
+    "Microsurgery": {
+      "if": 1.7,
+      "field": "Surgery",
+      "abbr": "Microsurgery",
+      "notes": "JCR 2024 IF ~1.7 (OOIR Surgery ranking). Them 2026-12-04 cho bai Bong dien CT-24 (Bot F)."
+    },
+    "Hand Clinics": {
+      "if": 1.5,
+      "field": "Orthopedics",
+      "abbr": "Hand Clin",
+      "notes": "Q3 tam thoi (Tier 3 khi chua doi chieu JCR/SJR truc tiep) cho bai Bong dien CT-24, 2026-12-04. IF 1.5 la gia tri tam thoi theo tien le v29-v31."
+    },
+    "Turkish Journal of Surgery": {
+      "if": 1.5,
+      "field": "Surgery",
+      "abbr": "Turk J Surg",
+      "notes": "Q3 tam thoi (Tier 3 khi chua doi chieu JCR/SJR truc tiep) cho bai Bong dien CT-24, 2026-12-04. IF 1.5 la gia tri tam thoi theo tien le v29-v31."
+    },
+    "European Burn Journal": {
+      "if": 1.5,
+      "field": "Surgery",
+      "abbr": "Eur Burn J",
+      "notes": "Q3 tam thoi (Tier 3 khi chua doi chieu JCR/SJR truc tiep) cho bai Bong dien CT-24, 2026-12-04. Tap chi moi (MDPI, ESCI, chua co JIF). IF 1.5 la gia tri tam thoi theo tien le v29-v31."
+    },
+    "The Journal of Bone and Joint Surgery. British Volume": {
+      "if": 1.5,
+      "field": "Orthopedics",
+      "abbr": "J Bone Joint Surg Br",
+      "notes": "Q3 tam thoi 2026-12-04 cho bai CT-KN-01 Bo bot va nep co dinh (Bot F) — Sarmiento 2006. IF tam thoi, chua doi chieu JCR/SJR truc tiep."
+    },
+    "Hand (New York, N.Y.)": {
+      "if": 1.5,
+      "field": "Hand Surgery",
+      "abbr": "Hand (N Y)",
+      "notes": "Q3 tam thoi 2026-12-04 cho bai CT-KN-01 (Bot F) — intracast pressure 2019. IF tam thoi, chua doi chieu JCR/SJR truc tiep."
+    },
+    "International Orthopaedics": {
+      "if": 1.5,
+      "field": "Orthopedics",
+      "abbr": "Int Orthop",
+      "notes": "Q3 tam thoi 2026-12-04 cho bai CT-KN-01 (Bot F) — compartmental pressure tibial fracture 2005. IF tam thoi, chua doi chieu JCR/SJR truc tiep."
+    },
+    "SICOT-J": {
+      "if": 1.5,
+      "field": "Orthopedics",
+      "abbr": "SICOT J",
+      "notes": "Q3 tam thoi 2026-12-04 cho bai CT-KN-01 (Bot F) — pediatric distal radius SR/MA 2026. IF tam thoi, chua doi chieu JCR/SJR truc tiep."
+    },
+    "Acta Orthopaedica et Traumatologica Turcica": {
+      "if": 1.5,
+      "field": "Orthopedics",
+      "abbr": "Acta Orthop Traumatol Turc",
+      "notes": "IF tam thoi, chua doi chieu JCR/SJR truc tiep. Them 2026-12-04 cho bai Nan sai khop CT-KN-02 (Bot F)."
+    },
+    "The Physician and Sportsmedicine": {
+      "if": 1.5,
+      "field": "Sports Medicine",
+      "abbr": "Phys Sportsmed",
+      "notes": "IF tam thoi, chua doi chieu JCR/SJR truc tiep. Them 2026-12-04 cho bai Nan sai khop CT-KN-02 (Bot F)."
+    },
+    "Emergency medicine journal": {
+      "if": 1.5,
+      "field": "Emergency Medicine",
+      "abbr": "Emerg Med J",
+      "notes": "Q3 tam thoi (Tier 3) — chua doi chieu JCR/SJR truc tiep; them 2026-12-04 cho bai Doc X-quang chan thuong CT-KN-04 (Bot F)."
+    },
+    "Archives of academic emergency medicine": {
+      "if": 1.5,
+      "field": "Emergency Medicine",
+      "abbr": "Arch Acad Emerg Med",
+      "notes": "Q3 tam thoi (Tier 3) — chua doi chieu JCR/SJR truc tiep; them 2026-12-04 cho bai Doc X-quang chan thuong CT-KN-04 (Bot F)."
+    },
+    "Emergency medicine Australasia": {
+      "if": 1.5,
+      "field": "Emergency Medicine",
+      "abbr": "Emerg Med Australas",
+      "notes": "Q3 tam thoi (Tier 3) — chua doi chieu JCR/SJR truc tiep; them 2026-12-04 cho bai Doc X-quang chan thuong CT-KN-04 (Bot F)."
+    },
+    "Journal of pediatric orthopedics": {
+      "if": 1.5,
+      "field": "Pediatric Orthopedics",
+      "abbr": "J Pediatr Orthop",
+      "notes": "Q3 tam thoi (Tier 3) — chua doi chieu JCR/SJR truc tiep; them 2026-12-04 cho bai Doc X-quang chan thuong CT-KN-04 (Bot F). Khac voi Journal of Pediatric Orthopaedics (chinh ta Anh, da co o Q3 v45)."
+    },
+    "Topics in spinal cord injury rehabilitation": {
+      "if": 1.5,
+      "field": "Rehabilitation / Spinal Cord Injury",
+      "abbr": "Top Spinal Cord Inj Rehabil",
+      "notes": "Q3 tam thoi (Tier 3 khi chua doi chieu JCR/SJR truc tiep) cho CT-KN-06 Kham than kinh CTSN, 2026-12-04. Dong bo 3 ban."
+    },
+    "Spinal cord": {
+      "if": 1.5,
+      "field": "Rehabilitation / Spinal Cord Injury",
+      "abbr": "Spinal Cord",
+      "notes": "Q3 tam thoi (Tier 3 khi chua doi chieu JCR/SJR truc tiep) cho CT-KN-06 Kham than kinh CTSN, 2026-12-04. Dong bo 3 ban."
+    },
+    "Archives of physical medicine and rehabilitation": {
+      "if": 1.5,
+      "field": "Rehabilitation",
+      "abbr": "Arch Phys Med Rehabil",
+      "notes": "Q3 tam thoi (Tier 3 khi chua doi chieu JCR/SJR truc tiep) cho CT-KN-06 Kham than kinh CTSN, 2026-12-04. Dong bo 3 ban."
+    },
+    "Korean journal of neurotrauma": {
+      "if": 1.5,
+      "field": "Neurosurgery / Trauma",
+      "abbr": "Korean J Neurotrauma",
+      "notes": "Q3 tam thoi (Tier 3 khi chua doi chieu JCR/SJR truc tiep) cho CT-KN-06 Kham than kinh CTSN, 2026-12-04. Dong bo 3 ban."
+    },
+    "American journal of health-system pharmacy : AJHP : official journal of the American Society of Health-System Pharmacists": {
+      "if": 1.5,
+      "field": "Pharmacy",
+      "abbr": "Am J Health Syst Pharm",
+      "notes": "Q3 tam thoi (Tier 3 khi chua doi chieu JCR/SJR truc tiep) cho CT-KN-06 Kham than kinh CTSN, 2026-12-04. Dong bo 3 ban."
+    },
+    "Journal of nursing management": {
+      "if": 1.5,
+      "field": "Nursing",
+      "abbr": "J Nurs Manag",
+      "notes": "Q3 tam thoi (Tier 3 khi chua doi chieu JCR/SJR truc tiep) cho CT-KN-06 Kham than kinh CTSN, 2026-12-04. Dong bo 3 ban."
+    },
+    "Ghana Medical Journal": {
+      "if": 1.5,
+      "field": "Orthopedics / General Medicine",
+      "abbr": "Ghana Med J",
+      "notes": "IF 1.5 tam thoi, chua doi chieu JCR/SJR truc tiep. Them 2026-12-04 cho bai Keo lien tuc CT-KN-03 (Bot F)."
+    },
+    "International Journal of Orthopaedic and Trauma Nursing": {
+      "if": 1.5,
+      "field": "Orthopedics / Nursing",
+      "abbr": "Int J Orthop Trauma Nurs",
+      "notes": "IF 1.5 tam thoi, chua doi chieu JCR/SJR truc tiep. Them 2026-12-04 cho bai Keo lien tuc CT-KN-03 (Bot F)."
+    },
+    "Orthopedics": {
+      "if": 1.5,
+      "field": "Orthopedics",
+      "abbr": "Orthopedics",
+      "notes": "IF 1.5 tam thoi, chua doi chieu JCR/SJR truc tiep. Them 2026-12-04 cho bai Keo lien tuc CT-KN-03 (Bot F)."
+    },
+    "Journal of the Pediatric Orthopaedic Society of North America": {
+      "if": 1.5,
+      "field": "Pediatric Orthopedics",
+      "abbr": "J Pediatr Orthop Soc North Am",
+      "notes": "IF 1.5 tam thoi, chua doi chieu JCR/SJR truc tiep. Them 2026-12-04 cho bai Keo lien tuc CT-KN-03 (Bot F)."
+    },
+    "Acta Chirurgiae Orthopaedicae et Traumatologiae Cechoslovaca": {
+      "if": 1.5,
+      "field": "Orthopedics",
+      "abbr": "Acta Chir Orthop Traumatol Cech",
+      "notes": "IF 1.5 tam thoi, chua doi chieu JCR/SJR truc tiep. Them 2026-12-04 cho bai Keo lien tuc CT-KN-03 (Bot F)."
+    },
+    "Annals of African Medicine": {
+      "if": 1.5,
+      "field": "General Medicine",
+      "abbr": "Ann Afr Med",
+      "notes": "IF 1.5 tam thoi, chua doi chieu JCR/SJR truc tiep. Them 2026-12-04 cho bai Keo lien tuc CT-KN-03 (Bot F)."
+    },
+    "Prehospital emergency care": {
+      "if": 1.5,
+      "field": "Emergency Medicine",
+      "abbr": "Prehosp Emerg Care",
+      "notes": "Q3 tam thoi (Tier 3 khi chua doi chieu JCR/SJR truc tiep) cho bai So cuu chan thuong chi CT-KN-05, 2026-12-04. IF 1.5 la gia tri tam thoi theo tien le v29-v31."
+    },
+    "Military medicine": {
+      "if": 1.5,
+      "field": "Military Medicine / Trauma",
+      "abbr": "Mil Med",
+      "notes": "Q3 tam thoi (Tier 3 khi chua doi chieu JCR/SJR truc tiep) cho bai So cuu chan thuong chi CT-KN-05, 2026-12-04. IF 1.5 la gia tri tam thoi theo tien le v29-v31."
+    },
+    "Neuro-Chirurgie": {
+      "if": 1.5,
+      "field": "Neurosurgery",
+      "abbr": "Neurochirurgie",
+      "notes": "Q3 tam thoi (Tier 3 khi chua doi chieu JCR/SJR truc tiep) cho bai Doc CT so nao CT-KN-07, 2026-12-04. IF 1.5 la gia tri tam thoi theo tien le v29-v31."
+    },
+    "La Radiologia medica": {
+      "if": 1.5,
+      "field": "Radiology",
+      "abbr": "Radiol Med",
+      "notes": "Q3 tam thoi cho CT-KN-09 (Ghelichkhani 2021, Canadian vs NEXUS); chua doi chieu JCR/SJR truc tiep."
+    },
+    "The western journal of emergency medicine": {
+      "if": 1.5,
+      "field": "Emergency Medicine",
+      "abbr": "West J Emerg Med",
+      "notes": "Q3 tam thoi cho CT-KN-09 (Ehlers 2021, handover); chua doi chieu JCR/SJR truc tiep."
+    },
+    "European Journal of Obstetrics & Gynecology and Reproductive Biology: X": {
+      "if": 1.5,
+      "field": "OB/GYN",
+      "abbr": "Eur J Obstet Gynecol Reprod Biol X",
+      "notes": "OA companion to EJOGRB. Wu 2024 recurrent pain after endometrioma surgery. Tier 3 temp (chua doi chieu JCR/SJR). Added 2026-12-05 OB-01."
+    },
+    "Yeungnam University Journal of Medicine": {
+      "if": 1.5,
+      "field": "Medicine - General",
+      "abbr": "Yeungnam Univ J Med",
+      "notes": "Lee 2021 classification of endometriosis review. Tier 3 temp (chua doi chieu JCR/SJR). Added 2026-12-05 OB-01."
     }
   },
   "Q4_AVOID": {
@@ -964,7 +2581,7 @@
     "IJGO": "International Journal of Gynecology & Obstetrics",
     "Int J Gynaecol Obstet": "International Journal of Gynecology & Obstetrics",
     "BPRCOG": "Best Practice & Research Clinical Obstetrics & Gynaecology",
-    "Best Pract Res Clin Obstet Gynaecol": "Best Practice & Research Clinical Obstetrics & Gynaecology",
+    "Best Pract Res Clin Obstet Gynaecol": "Best Practice & Research: Clinical Obstetrics & Gynaecology",
     "J Matern Fetal Neonatal Med": "Journal of Maternal-Fetal & Neonatal Medicine",
     "PLoS Med": "PLoS Medicine",
     "PLoS One": "PLoS ONE",
@@ -1023,7 +2640,7 @@
     "Biol Rev Camb Philos Soc": "Biological Reviews",
     "Biol Rev": "Biological Reviews",
     "Clin Chim Acta": "Clinica Chimica Acta",
-    "Insights Imaging": "Insights into Imaging",
+    "Insights Imaging": "Insights into imaging",
     "Eur J Obstet Gynecol Reprod Biol X": "European Journal of Obstetrics & Gynecology and Reproductive Biology: X",
     "Front Pediatr": "Frontiers in Pediatrics",
     "Front Cardiovasc Med": "Frontiers in Cardiovascular Medicine",
@@ -1051,7 +2668,7 @@
     "Eur J Anaesthesiol": "European Journal of Anaesthesiology",
     "Anesthesiology": "Anesthesiology",
     "PLoS Negl Trop Dis": "PLoS Neglected Tropical Diseases",
-    "J Ultrasound Med": "Journal of Ultrasound in Medicine",
+    "J Ultrasound Med": "Journal of ultrasound in medicine : official journal of the American Institute of Ultrasound in Medicine",
     "Quant Imaging Med Surg": "Quantitative Imaging in Medicine and Surgery",
     "Adv Exp Med Biol": "Advances in Experimental Medicine and Biology",
     "Curr Top Dev Biol": "Current Topics in Developmental Biology",
@@ -1100,7 +2717,7 @@
     "Can J Clin Pharmacol": "Canadian Journal of Clinical Pharmacology",
     "Environ Monit Assess": "Environmental Monitoring and Assessment",
     "Environ Sci Technol": "Environmental Science & Technology",
-    "Diagnostics (Basel)": "Diagnostics",
+    "Diagnostics (Basel)": "Diagnostics (Basel, Switzerland)",
     "J Gynecol Obstet Hum Reprod": "Journal of Gynecology Obstetrics and Human Reproduction",
     "Case Rep Obstet Gynecol": "Case Reports in Obstetrics and Gynecology",
     "J Surg Res": "Journal of Surgical Research",
@@ -1110,13 +2727,13 @@
     "Vasc Endovascular Surg": "Vascular and Endovascular Surgery",
     "J Sport Rehabil": "Journal of Sport Rehabilitation",
     "Curr Urol Rep": "Current Urology Reports",
-    "Abdom Radiol (NY)": "Abdominal Radiology",
+    "Abdom Radiol (NY)": "Abdominal radiology (New York)",
     "Hum Genet": "Human Genetics",
     "Cureus": "Cureus",
     "Urology": "Urology",
     "J Heart Lung Transplant": "The Journal of Heart and Lung Transplantation",
     "Heart": "Heart",
-    "Lancet Oncol": "Lancet Oncology",
+    "Lancet Oncol": "The Lancet Oncology",
     "Lancet Neurol": "Lancet Neurology",
     "JNCI": "Journal of the National Cancer Institute",
     "JAMA Netw Open": "JAMA Network Open",
@@ -1159,9 +2776,9 @@
     "J Med Ultrason (2001)": "Journal of Medical Ultrasonics",
     "J Med Ultrasonics": "Journal of Medical Ultrasonics",
     "Radiology": "Radiology",
-    "J Am Coll Radiol": "Journal of the American College of Radiology",
+    "J Am Coll Radiol": "Journal of the American College of Radiology : JACR",
     "Cancers (Basel)": "Cancers",
-    "Eur Radiol": "European Radiology",
+    "Eur Radiol": "European radiology",
     "Can Assoc Radiol J": "Canadian Association of Radiologists Journal",
     "Radiographics": "Radiographics",
     "Thyroid": "Thyroid",
@@ -1276,7 +2893,241 @@
     "nature reviews. cardiology": "Nature Reviews Cardiology",
     "nature reviews. disease primers": "Nature Reviews Disease Primers",
     "nat rev cardiol": "Nature Reviews Cardiology",
-    "nat rev dis primers": "Nature Reviews Disease Primers"
+    "nat rev dis primers": "Nature Reviews Disease Primers",
+    "American Journal of Surgical Pathology": "Am J Surg Pathol",
+    "British Journal of Cancer": "Br J Cancer",
+    "Clinical Obesity": "Clin Obes",
+    "Diagnostic Pathology": "Diagn Pathol",
+    "Genetics in Medicine": "Genet Med",
+    "International Journal of Gynecological Cancer": "Int J Gynecol Cancer",
+    "Journal of Clinical Oncology": "J Clin Oncol",
+    "Journal of Gynecologic Oncology": "J Gynecol Oncol",
+    "Journal of Midlife Health": "J Midlife Health",
+    "Journal of the National Cancer Institute": "J Natl Cancer Inst",
+    "Journal of Personalized Medicine": "J Pers Med",
+    "Reproductive Medicine and Biology": "Reprod Med Biol",
+    "Therapeutics and Clinical Risk Management": "Ther Clin Risk Manag",
+    "BMC Womens Health": "BMC Women's Health",
+    "adv ther": "Advances in Therapy",
+    "Balkan Med J": "Balkan Medical Journal",
+    "balkan med j": "Balkan Medical Journal",
+    "Circ Cardiovasc Qual Outcomes": "Circulation: Cardiovascular Quality and Outcomes",
+    "circ cardiovasc qual outcomes": "Circulation: Cardiovascular Quality and Outcomes",
+    "Hypertension": "Hypertension",
+    "hypertension": "Hypertension",
+    "Indian J Hematol Blood Transfus": "Indian Journal of Hematology and Blood Transfusion",
+    "indian j hematol blood transfus": "Indian Journal of Hematology and Blood Transfusion",
+    "Int J Obstet Anesth": "International Journal of Obstetric Anesthesia",
+    "int j obstet anesth": "International Journal of Obstetric Anesthesia",
+    "J Am Soc Nephrol": "Journal of the American Society of Nephrology",
+    "j am soc nephrol": "Journal of the American Society of Nephrology",
+    "j cardiovasc dev dis": "Journal of Cardiovascular Development and Disease",
+    "J Clin Hypertens (Greenwich)": "Journal of Clinical Hypertension",
+    "j clin hypertens (greenwich)": "Journal of Clinical Hypertension",
+    "J Clin Invest": "Journal of Clinical Investigation",
+    "j clin invest": "Journal of Clinical Investigation",
+    "J Epidemiol Community Health": "Journal of Epidemiology and Community Health",
+    "j epidemiol community health": "Journal of Epidemiology and Community Health",
+    "J Thromb Haemost": "Journal of Thrombosis and Haemostasis",
+    "j thromb haemost": "Journal of Thrombosis and Haemostasis",
+    "lancet neurol": "Lancet Neurology",
+    "Microvasc Res": "Microvascular Research",
+    "microvasc res": "Microvascular Research",
+    "Pregnancy Hypertens": "Pregnancy Hypertension",
+    "pregnancy hypertens": "Pregnancy Hypertension",
+    "Reprod Health": "Reproductive Health",
+    "reprod health": "Reproductive Health",
+    "Semin Nephrol": "Seminars in Nephrology",
+    "semin nephrol": "Seminars in Nephrology",
+    "Stroke": "Stroke",
+    "stroke": "Stroke",
+    "AJR Am J Roentgenol": "AJR. American journal of roentgenology",
+    "Abdom Imaging": "Abdominal imaging",
+    "Arq Bras Cir Dig": "Arquivos brasileiros de cirurgia digestiva : ABCD = Brazilian archives of digestive surgery",
+    "BMC Nephrol": "BMC nephrology",
+    "Clin Radiol": "Clinical radiology",
+    "Dig Dis Sci": "Digestive diseases and sciences",
+    "JBR-BTR": "JBR-BTR : organe de la Societe royale belge de radiologie (SRBR) = orgaan van de Koninklijke Belgische Vereniging voor Radiologie (KBVR)",
+    "JNMA J Nepal Med Assoc": "JNMA; journal of the Nepal Medical Association",
+    "Pol J Radiol": "Polish journal of radiology",
+    "Semin Ultrasound CT MR": "Seminars in ultrasound, CT, and MR",
+    "Surg Radiol Anat": "Surgical and radiologic anatomy : SRA",
+    "Br J Radiol": "The British journal of radiology",
+    "Radiographics : a review publication of the Radiological Society of North America, Inc": "Radiographics",
+    "Nat Commun": "Nature communications",
+    "Invest Radiol": "Investigative radiology",
+    "Am J Gastroenterol": "The American journal of gastroenterology",
+    "World J Emerg Surg": "World Journal of Emergency Surgery",
+    "Acad Emerg Med": "Academic Emergency Medicine",
+    "Acad Radiol": "Academic radiology",
+    "Am J Surg": "American journal of surgery",
+    "Eur J Radiol": "European journal of radiology",
+    "J Clin Med": "Journal of Clinical Medicine",
+    "J Gastrointest Surg": "Journal of gastrointestinal surgery : official journal of the Society for Surgery of the Alimentary Tract",
+    "Surg Endosc": "Surgical endoscopy",
+    "J Trauma": "The Journal of trauma",
+    "J Trauma Acute Care Surg": "The journal of trauma and acute care surgery",
+    "Trauma Surg Acute Care Open": "Trauma surgery & acute care open",
+    "World J Gastroenterol": "World journal of gastroenterology",
+    "Ann R Coll Surg Engl": "Annals of the Royal College of Surgeons of England",
+    "Emerg Radiol": "Emergency radiology",
+    "J Comput Assist Tomogr": "Journal of computer assisted tomography",
+    "J Med Imaging Radiat Oncol": "Journal of medical imaging and radiation oncology",
+    "Korean J Fam Med": "Korean journal of family medicine",
+    "Rofo": "RoFo : Fortschritte auf dem Gebiete der Rontgenstrahlen und der Nuklearmedizin",
+    "Rozhl Chir": "Rozhledy v chirurgii : mesicnik Ceskoslovenske chirurgicke spolecnosti",
+    "Ann Surg": "Annals of Surgery",
+    "BMC Surg": "BMC Surgery",
+    "JAMA Surg": "JAMA Surgery",
+    "Br J Surg": "British Journal of Surgery",
+    "J Am Coll Emerg Physicians Open": "Journal of the American College of Emergency Physicians Open",
+    "Pediatr Emerg Care": "Pediatric Emergency Care",
+    "JBI Evid Synth": "JBI Evidence Synthesis",
+    "Open Forum Infect Dis": "Open Forum Infectious Diseases",
+    "Eur Urol": "European Urology",
+    "J Urol": "The Journal of Urology",
+    "Prostate": "The Prostate",
+    "J Endourol": "Journal of Endourology",
+    "Am J Kidney Dis": "American Journal of Kidney Diseases",
+    "Asian J Urol": "Asian Journal of Urology",
+    "BJU Int": "BJU International",
+    "Eur Urol Focus": "European Urology Focus",
+    "Eur Urol Open Sci": "European Urology Open Science",
+    "Int Braz J Urol": "International Brazilian Journal of Urology",
+    "Int J Urol": "International Journal of Urology",
+    "J Pediatr Urol": "Journal of Pediatric Urology",
+    "Med Intensiva": "Medicina Intensiva",
+    "Med Intensiva (Engl Ed)": "Medicina Intensiva",
+    "Pediatr Radiol": "Pediatric Radiology",
+    "World J Nephrol": "World Journal of Nephrology",
+    "Diagnostics": "Diagnostics (Basel, Switzerland)",
+    "Medicina": "Medicina (Kaunas)",
+    "Int J Surg": "International Journal of Surgery",
+    "International journal of surgery (London, England)": "International Journal of Surgery",
+    "J Orthop Trauma": "Journal of Orthopaedic Trauma",
+    "Geriatrics (Basel)": "Geriatrics (Basel, Switzerland)",
+    "J Orthop Sports Phys Ther": "Journal of Orthopaedic and Sports Physical Therapy",
+    "The Journal of orthopaedic and sports physical therapy": "Journal of Orthopaedic and Sports Physical Therapy",
+    "OTA Int": "OTA International",
+    "OTA international : the open access journal of orthopaedic trauma": "OTA International",
+    "Bone Joint J": "The Bone & Joint Journal",
+    "J Orthop Surg Res": "Journal of Orthopaedic Surgery and Research",
+    "Medicine": "Medicine (Baltimore)",
+    "J Bone Joint Surg Am": "The Journal of Bone and Joint Surgery. American Volume",
+    "Acta Orthop": "Acta Orthopaedica",
+    "Acta Orthop Scand": "Acta Orthopaedica Scandinavica",
+    "Clin Orthop Relat Res": "Clinical Orthopaedics and Related Research",
+    "J Am Acad Orthop Surg": "The Journal of the American Academy of Orthopaedic Surgeons",
+    "J Orthop Sci": "Journal of Orthopaedic Science",
+    "Indian J Orthop": "Indian Journal of Orthopaedics",
+    "J Orthop": "Journal of Orthopaedics",
+    "Clin Orthop Surg": "Clinics in Orthopedic Surgery",
+    "Journal of orthopaedic science : official journal of the Japanese Orthopaedic Association": "Journal of Orthopaedic Science",
+    "J Bone Joint Surg Br": "The Journal of Bone and Joint Surgery. British Volume",
+    "The Journal of bone and joint surgery. British volume": "The Journal of Bone and Joint Surgery. British Volume",
+    "J Am Coll Surg": "Journal of the American College of Surgeons",
+    "Arch Surg": "Archives of Surgery",
+    "Archives of surgery (Chicago, Ill. : 1960)": "Archives of Surgery",
+    "Scand J Trauma Resusc Emerg Med": "Scandinavian Journal of Trauma, Resuscitation and Emergency Medicine",
+    "Afr J Emerg Med": "African Journal of Emergency Medicine",
+    "African journal of emergency medicine : Revue africaine de la medecine d'urgence": "African Journal of Emergency Medicine",
+    "ANZ J Surg": "ANZ Journal of Surgery",
+    "J Clin Orthop Trauma": "Journal of Clinical Orthopaedics and Trauma",
+    "Scand J Urol": "Scandinavian Journal of Urology",
+    "Spine (Phila Pa 1976)": "Spine",
+    "European spine journal : official publication of the European Spine Society, the European Spinal Deformity Society, and the European Section of the Cervical Spine Research Society": "European Spine Journal",
+    "Global spine journal": "Global Spine Journal",
+    "The spine journal : official journal of the North American Spine Society": "The Spine Journal",
+    "The journal of spinal cord medicine": "Journal of Spinal Cord Medicine",
+    "Orthopaedic surgery": "Orthopaedic Surgery",
+    "Journal of neurosurgery. Spine": "Journal of Neurosurgery: Spine",
+    "Eur Spine J": "European Spine Journal",
+    "J Neurosurg Spine": "Journal of Neurosurgery: Spine",
+    "J Spinal Cord Med": "Journal of Spinal Cord Medicine",
+    "Global Spine J": "Global Spine Journal",
+    "Spine J": "The Spine Journal",
+    "Orthop Surg": "Orthopaedic Surgery",
+    "Bone & joint open": "Bone & Joint Open",
+    "Bone Joint Open": "Bone & Joint Open",
+    "Journal of pediatric orthopedics": "Journal of Pediatric Orthopaedics",
+    "J Pediatr Orthop": "Journal of Pediatric Orthopaedics",
+    "Journal of shoulder and elbow surgery": "Journal of Shoulder and Elbow Surgery",
+    "J Shoulder Elbow Surg": "Journal of Shoulder and Elbow Surgery",
+    "J Hand Surg Am": "The Journal of hand surgery",
+    "The journal of hand surgery": "The Journal of hand surgery",
+    "J Hand Surg Asian Pac Vol": "The journal of hand surgery Asian-Pacific volume",
+    "JBJS Open Access": "JB & JS open access",
+    "Life": "Life (Basel, Switzerland)",
+    "Ann Emerg Med": "Annals of Emergency Medicine",
+    "Foot Ankle Int": "Foot & Ankle International",
+    "Foot Ankle Surg": "Foot and Ankle Surgery",
+    "World J Orthop": "World Journal of Orthopedics",
+    "Foot Ankle Orthop": "Foot & Ankle Orthopaedics",
+    "Knee Surg Sports Traumatol Arthrosc": "Knee Surgery, Sports Traumatology, Arthroscopy",
+    "Arch Orthop Trauma Surg": "Archives of Orthopaedic and Trauma Surgery",
+    "Archives of orthopaedic and trauma surgery": "Archives of Orthopaedic and Trauma Surgery",
+    "Knee": "The Knee",
+    "Jt Dis Relat Surg": "Joint Diseases and Related Surgery",
+    "Joint diseases and related surgery": "Joint Diseases and Related Surgery",
+    "Eur J Orthop Surg Traumatol": "European Journal of Orthopaedic Surgery and Traumatology",
+    "European journal of orthopaedic surgery & traumatology : orthopedie traumatologie": "European Journal of Orthopaedic Surgery and Traumatology",
+    "Arch Bone Joint Surg": "The Archives of Bone and Joint Surgery",
+    "Eur J Trauma Emerg Surg": "European Journal of Trauma and Emergency Surgery",
+    "Geriatr Orthop Surg Rehabil": "Geriatric Orthopaedic Surgery & Rehabilitation",
+    "J Burn Care Res": "Journal of Burn Care & Research",
+    "J Nephrol": "Journal of Nephrology",
+    "Ann Plast Surg": "Annals of Plastic Surgery",
+    "Hand Clin": "Hand Clinics",
+    "Turk J Surg": "Turkish Journal of Surgery",
+    "Eur Burn J": "European Burn Journal",
+    "Graefes Arch Clin Exp Ophthalmol": "Graefe's Archive for Clinical and Experimental Ophthalmology",
+    "Critical care (London, England)": "Critical Care",
+    "Crit Care": "Critical Care",
+    "the journal of bone and joint surgery. british volume": "The Journal of Bone and Joint Surgery. British Volume",
+    "j bone joint surg br": "The Journal of Bone and Joint Surgery. British Volume",
+    "Hand (New York, N.Y.)": "Hand (New York, N.Y.)",
+    "hand (new york, n.y.)": "Hand (New York, N.Y.)",
+    "Hand (N Y)": "Hand (New York, N.Y.)",
+    "International orthopaedics": "International Orthopaedics",
+    "international orthopaedics": "International Orthopaedics",
+    "Int Orthop": "International Orthopaedics",
+    "int orthop": "International Orthopaedics",
+    "SICOT-J": "SICOT-J",
+    "sicot-j": "SICOT-J",
+    "SICOT J": "SICOT-J",
+    "Am J Emerg Med": "The American Journal of Emergency Medicine",
+    "Acta Orthop Traumatol Turc": "Acta Orthopaedica et Traumatologica Turcica",
+    "Phys Sportsmed": "The Physician and Sportsmedicine",
+    "Knee surgery, sports traumatology, arthroscopy : official journal of the ESSKA": "Knee Surgery, Sports Traumatology, Arthroscopy",
+    "Academic emergency medicine : official journal of the Society for Academic Emergency Medicine": "Academic Emergency Medicine",
+    "Emerg Med J": "Emergency medicine journal",
+    "Arch Acad Emerg Med": "Archives of academic emergency medicine",
+    "Emerg Med Australas": "Emergency medicine Australasia",
+    "Top Spinal Cord Inj Rehabil": "Topics in spinal cord injury rehabilitation",
+    "Spinal Cord": "Spinal cord",
+    "Arch Phys Med Rehabil": "Archives of physical medicine and rehabilitation",
+    "Korean J Neurotrauma": "Korean journal of neurotrauma",
+    "Am J Health Syst Pharm": "American journal of health-system pharmacy : AJHP : official journal of the American Society of Health-System Pharmacists",
+    "J Nurs Manag": "Journal of nursing management",
+    "J Neurotrauma": "Journal of neurotrauma",
+    "Arch Bone Jt Surg": "The Archives of Bone and Joint Surgery",
+    "Ghana Med J": "Ghana Medical Journal",
+    "Int J Orthop Trauma Nurs": "International Journal of Orthopaedic and Trauma Nursing",
+    "J Pediatr Orthop Soc North Am": "Journal of the Pediatric Orthopaedic Society of North America",
+    "Acta Chir Orthop Traumatol Cech": "Acta Chirurgiae Orthopaedicae et Traumatologiae Cechoslovaca",
+    "Ann Afr Med": "Annals of African Medicine",
+    "Prehosp Emerg Care": "Prehospital emergency care",
+    "Mil Med": "Military medicine",
+    "Radiol Med": "La Radiologia medica",
+    "West J Emerg Med": "The western journal of emergency medicine",
+    "International journal of gynaecology and obstetrics: the official organ of the International Federation of Gynaecology and Obstetrics": "International Journal of Gynaecology and Obstetrics",
+    "international journal of gynaecology and obstetrics: the official organ of the international federation of gynaecology and obstetrics": "International Journal of Gynaecology and Obstetrics",
+    "Ciba Foundation Symposium": "Ciba Foundation Symposia",
+    "Expert Opin Drug Metab Toxicol": "Expert Opinion on Drug Metabolism & Toxicology",
+    "J Minim Invasive Gynecol": "Journal of Minimally Invasive Gynecology",
+    "J Clin Endocrinol Metab": "Journal of Clinical Endocrinology and Metabolism",
+    "The Lancet. Oncology": "The Lancet Oncology",
+    "Lancet Glob Health": "The Lancet Global Health"
   },
   "aliases": {
     "Obstet Gynecol": "Obstetrics and Gynecology",
@@ -1353,6 +3204,13 @@
     "journal of hospital medicine": "Journal of Hospital Medicine",
     "Journal of Hospital Medicine": "Journal of Hospital Medicine",
     "J Hosp Med": "Journal of Hospital Medicine",
-    "j hosp med": "Journal of Hospital Medicine"
+    "j hosp med": "Journal of Hospital Medicine",
+    "Matrix Biol": "Matrix Biology",
+    "Front Immunol": "Frontiers in Immunology",
+    "Nat Med": "Nature Medicine",
+    "Am J Obstet Gynecol MFM": "American Journal of Obstetrics & Gynecology MFM",
+    "Ciba Foundation Symposium": "Ciba Foundation Symposia",
+    "Ciba Found Symp": "Ciba Foundation Symposia",
+    "Lancet Glob Health": "The Lancet Global Health"
   }
 }
