@@ -88,12 +88,11 @@
     ::-webkit-scrollbar-track { background: transparent; }
     ::-webkit-scrollbar-thumb { background: rgba(139, 139, 148, 0.25); border-radius: 99px; }
     ::-webkit-scrollbar-thumb:hover { background: rgba(139, 139, 148, 0.4); }
-    /* Thanh kéo trượt bài đọc — to, dễ cầm */
-    #scrollViewport { scrollbar-width: auto; scrollbar-color: rgba(165, 165, 175, 0.9) rgba(139, 139, 148, 0.14); }
-    #scrollViewport::-webkit-scrollbar { width: 22px; height: 22px; }
-    #scrollViewport::-webkit-scrollbar-track { background: rgba(139, 139, 148, 0.14); }
-    #scrollViewport::-webkit-scrollbar-thumb { background: rgba(165, 165, 175, 0.95); border-radius: 6px; }
-    #scrollViewport::-webkit-scrollbar-thumb:hover { background: rgba(205, 205, 215, 1); border-radius: 6px; }
+    /* Thanh kéo native của khung bài đọc — ẨN, thay bằng thanh custom (bên dưới) vì Chrome overlay/headless và macOS không chịu nhận width 22px */
+    #scrollViewport { scrollbar-width: none; }
+    #scrollViewport::-webkit-scrollbar { width: 0; height: 0; }
+    #scrollViewport::-webkit-scrollbar-track { background: transparent; }
+    #scrollViewport::-webkit-scrollbar-thumb { background: transparent; }
 
     /* Prose đọc bài giảng êm dịu */
     .prose-reader {
@@ -684,6 +683,12 @@
       <div id="readingProgressBar" class="h-full bg-[var(--accent)]" style="width: 0%"></div>
     </div>
 
+    <!-- Thanh kéo trượt bài đọc — custom, to và dễ cầm (kéo thả được, bấm vào track để nhảy) -->
+    <div id="customScrollbar" class="absolute right-0 z-40 w-6" style="top: 52px; bottom: 0; display: none;">
+      <div id="customScrollTrack" class="absolute inset-0 bg-[rgba(139,139,148,0.14)]"></div>
+      <div id="customScrollThumb" class="absolute left-0.5 right-0.5 rounded-lg bg-[rgba(165,165,175,0.95)] hover:bg-[rgba(205,205,215,1)] cursor-grab active:cursor-grabbing" style="height: 48px; top: 0;"></div>
+    </div>
+
     <!-- VÙNG CUỘN ĐỌC BÀI GIẢNG -->
     <div id="scrollViewport" class="flex-1 overflow-y-auto p-4 sm:p-8 lg:p-10 relative">
       <!-- 0. TRANG KHỞI ĐẦU / TRANG CHỦ -->
@@ -806,6 +811,7 @@
     setupH1Observer();
     setupMobileScrollAutoHide();
     setupReadingProgress();
+    setupCustomScrollbar();
 
     // 3. Khởi động ứng dụng
     initApp();
@@ -821,6 +827,53 @@
     const p = max > 0 ? Math.min(100, Math.max(0, Math.round(vp.scrollTop / max * 100))) : 0;
     if (bar) bar.style.width = p + '%';
     if (pct) pct.textContent = p + '%';
+    updateCustomScrollbar();
+  }
+  function updateCustomScrollbar() {
+    const vp = document.getElementById('scrollViewport');
+    const bar = document.getElementById('customScrollbar');
+    const thumb = document.getElementById('customScrollThumb');
+    if (!vp || !bar || !thumb) return;
+    const header = document.getElementById('mainTopBar');
+    bar.style.top = ((header ? header.offsetHeight : 48) + 4) + 'px';
+    const max = vp.scrollHeight - vp.clientHeight;
+    if (max <= 0) { bar.style.display = 'none'; return; }
+    bar.style.display = 'block';
+    const trackH = bar.clientHeight;
+    const thumbH = Math.max(48, Math.round(trackH * vp.clientHeight / vp.scrollHeight));
+    const top = Math.round((vp.scrollTop / max) * (trackH - thumbH));
+    thumb.style.height = thumbH + 'px';
+    thumb.style.top = top + 'px';
+  }
+  function setupCustomScrollbar() {
+    const vp = document.getElementById('scrollViewport');
+    const bar = document.getElementById('customScrollbar');
+    const thumb = document.getElementById('customScrollThumb');
+    const track = document.getElementById('customScrollTrack');
+    if (!vp || !bar || !thumb || !track) return;
+    let dragging = false, startY = 0, startTop = 0;
+    thumb.addEventListener('pointerdown', (e) => {
+      dragging = true;
+      startY = e.clientY;
+      startTop = vp.scrollTop;
+      try { thumb.setPointerCapture(e.pointerId); } catch(err) {}
+      e.preventDefault();
+    });
+    thumb.addEventListener('pointermove', (e) => {
+      if (!dragging) return;
+      const max = vp.scrollHeight - vp.clientHeight;
+      const ratio = max / Math.max(1, bar.clientHeight - thumb.offsetHeight);
+      vp.scrollTop = startTop + (e.clientY - startY) * ratio;
+    });
+    const endDrag = () => { dragging = false; };
+    thumb.addEventListener('pointerup', endDrag);
+    thumb.addEventListener('pointercancel', endDrag);
+    track.addEventListener('pointerdown', (e) => {
+      const rect = bar.getBoundingClientRect();
+      const max = vp.scrollHeight - vp.clientHeight;
+      const ratio = max / Math.max(1, bar.clientHeight - thumb.offsetHeight);
+      vp.scrollTop = (e.clientY - rect.top - thumb.offsetHeight / 2) * ratio;
+    });
   }
   function setupReadingProgress() {
     const vp = document.getElementById('scrollViewport');
