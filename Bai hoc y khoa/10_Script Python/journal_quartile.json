@@ -1,7 +1,7 @@
 {
   "_meta": {
     "description": "Journal quartile mapping cho OB/GYN + ART + Fetal Ultrasound + Cardiology (fetal echo) + Pediatrics (neonatology). Dùng cho citation_audit.py để phân Tier 1-4.",
-    "version": "2026-12-05-v64",
+    "version": "v66",
     "update_log": [
       "2026-06-19 v1: Initial ~50 journal sản phụ khoa + ART + ultrasound",
       "2026-06-19 v2: Add ~50 journal nữa sau khi scan_all_lessons (cardiology for fetal echo, pediatrics, OB/GYN extended, endocrinology, molecular bio)",
@@ -68,7 +68,8 @@
       "2026-12-05 v62: +Matrix Biology Q1, Frontiers in Immunology Q1, Nature Medicine Q1, Am J Obstet Gynecol MFM Q1 (OB-05); aliases Matrix Biol/Front Immunol/Nat Med/Am J Obstet Gynecol MFM/Ciba Foundation Symposium.",
       "2026-12-05 v63: +8 journal cho bai OB-01 Lac noi mac tu cung (Bot F): JCEM Q1; Int J Womens Health, Expert Opin Investig Drugs, Expert Opin Drug Metab Toxicol, J Minim Invasive Gynecol, Best Pract Res Clin Obstet Gynaecol Q2; Eur J Obstet Gynecol Reprod Biol X, Yeungnam Univ J Med Q3 (Tier 3 tam, chua doi chieu JCR/SJR). Aliases NLM cho 8 journal + The Lancet. Oncology. Dong bo 3 ban.",
       "2026-12-05 v62b: +The Lancet Global Health Q1 (OB-05, PMID 41056964).",
-      "2026-12-05 v64: +The Lancet Oncology Q1 (JCR 2024 IF 33.7, thelancet.com metrics page, Clarivate 2025; SJR 2024 Q1) cho bai OB-01 Lac noi mac tu cung (Pearce 2012); alias treo Lancet Oncol / The Lancet. Oncology -> The Lancet Oncology nay resolve duoc. Giu key Q3 tam \"Lancet Oncology\" (v31) cho bundle cu."
+      "2026-12-05 v64: +The Lancet Oncology Q1 (JCR 2024 IF 33.7, thelancet.com metrics page, Clarivate 2025; SJR 2024 Q1) cho bai OB-01 Lac noi mac tu cung (Pearce 2012); alias treo Lancet Oncol / The Lancet. Oncology -> The Lancet Oncology nay resolve duoc. Giu key Q3 tam \"Lancet Oncology\" (v31) cho bundle cu.",
+      "2026-12-05 v66: +7 journal Q3 tam thoi cho bai OB-02 Adenomyosis ART (Bot F): BMJ Open, Reproductive Sciences, JBRA Assisted Reproduction, Frontiers in Reproductive Health, Gynecologic and Obstetric Investigation, Contraception and Reproductive Medicine, Trials (IF 1.5 tam thoi, chua doi chieu JCR/SJR truc tiep). +3 alias PubMed/EPMC (Gynecol Obstet Invest, Contracept Reprod Med, Facts views & vision in ObGyn). Dong bo 3 ban."
     ],
     "data_source": "JCR 2023/2024 categories (CARDIAC, OB/GYN, PEDIATRICS, ENDOCRINOLOGY), cross-checked với SJR 2024. Một số IF là ước lượng.",
     "tier_definitions": {
@@ -78,7 +79,8 @@
       "Q4": "Bottom 25% / predatory - Tier 4 - Tránh cite (block nếu có số liệu cụ thể)"
     },
     "how_to_add_journal": "Thêm journal mới khi gặp, đặc biệt journal thường xuyên cite. Nếu không rõ quartile, mặc định Tier 3 (cân nhắc).",
-    "coverage": "60+ OB/GYN/ART, 25+ Cardiology (fetal echo), 15+ Pediatrics/Neonatology, 15+ Endocrinology/Molecular, 10+ General medicine, 5+ misc"
+    "coverage": "60+ OB/GYN/ART, 25+ Cardiology (fetal echo), 15+ Pediatrics/Neonatology, 15+ Endocrinology/Molecular, 10+ General medicine, 5+ misc",
+    "updated": "2026-12-05"
   },
   "Q1": {
     "Fertility and Sterility": {
@@ -908,6 +910,12 @@
       "field": "Oncology",
       "abbr": "Lancet Oncol",
       "notes": "Lancet family oncology flagship. JCR 2024 JIF 33.7 (thelancet.com journal-impact-metrics, Clarivate 2025); SJR 2024 Q1 Oncology rank 7/404. Pearce 2012 endometriosis-ovarian cancer pooled analysis (OB-01). Added 2026-12-05 v64; Q3 temp key \"Lancet Oncology\" (if 1.5, v31) kept for legacy bundles."
+    },
+    "CMAJ": {
+      "if": 1.5,
+      "field": "General Medicine",
+      "abbr": "CMAJ",
+      "notes": "Tạm thêm 2026-12-05 cho OB-07 (Muraca 2022). Q1 per JCR Medicine General & Internal; IF chưa đối chiếu trực tiếp, ghi tạm 1.5 theo tiền lệ v29-v31/v35."
     }
   },
   "Q2": {
@@ -1451,6 +1459,12 @@
       "field": "OB/GYN",
       "abbr": "Best Pract Res Clin Obstet Gynaecol",
       "notes": "Perrone 2024 endometrioma surgery review. Added 2026-12-05 OB-01."
+    },
+    "Journal of Perinatology": {
+      "if": 1.5,
+      "field": "Neonatology / Perinatology",
+      "abbr": "J Perinatol",
+      "notes": "Tạm thêm 2026-12-05 cho OB-07 (Babata 2025). IF chưa đối chiếu trực tiếp, ghi tạm 1.5 theo tiền lệ v29-v31/v35."
     }
   },
   "Q3": {
@@ -2473,6 +2487,54 @@
       "field": "Medicine - General",
       "abbr": "Yeungnam Univ J Med",
       "notes": "Lee 2021 classification of endometriosis review. Tier 3 temp (chua doi chieu JCR/SJR). Added 2026-12-05 OB-01."
+    },
+    "Pregnancy (Hoboken)": {
+      "if": 1.5,
+      "field": "Obstetrics & Gynecology",
+      "abbr": "Pregnancy",
+      "notes": "Tạm thêm 2026-12-05 cho OB-07 (Sarker 2025). Tạp chí mới của Wiley (2024), chưa có IF JCR; Tier 3 tạm thời."
+    },
+    "BMJ Open": {
+      "if": 1.5,
+      "field": "General Medicine",
+      "abbr": "BMJ Open",
+      "notes": "Tier 3 temp (chua doi chieu JCR/SJR truc tiep). Added 2026-12-05 OB-02."
+    },
+    "Reproductive Sciences": {
+      "if": 1.5,
+      "field": "OB/GYN - Reproductive",
+      "abbr": "Reprod Sci",
+      "notes": "Tier 3 temp (chua doi chieu JCR/SJR truc tiep). Added 2026-12-05 OB-02."
+    },
+    "JBRA Assisted Reproduction": {
+      "if": 1.5,
+      "field": "OB/GYN - Reproductive",
+      "abbr": "JBRA Assist Reprod",
+      "notes": "Tier 3 temp (chua doi chieu JCR/SJR truc tiep). Added 2026-12-05 OB-02."
+    },
+    "Frontiers in Reproductive Health": {
+      "if": 1.5,
+      "field": "OB/GYN - Reproductive",
+      "abbr": "Front Reprod Health",
+      "notes": "Tier 3 temp (chua doi chieu JCR/SJR truc tiep). Added 2026-12-05 OB-02."
+    },
+    "Gynecologic and Obstetric Investigation": {
+      "if": 1.5,
+      "field": "OB/GYN",
+      "abbr": "Gynecol Obstet Invest",
+      "notes": "Tier 3 temp (chua doi chieu JCR/SJR truc tiep). Added 2026-12-05 OB-02."
+    },
+    "Contraception and Reproductive Medicine": {
+      "if": 1.5,
+      "field": "OB/GYN - Reproductive",
+      "abbr": "Contracept Reprod Med",
+      "notes": "Tier 3 temp (chua doi chieu JCR/SJR truc tiep). Added 2026-12-05 OB-02."
+    },
+    "Trials": {
+      "if": 1.5,
+      "field": "General Medicine",
+      "abbr": "Trials",
+      "notes": "Tier 3 temp (chua doi chieu JCR/SJR truc tiep). Added 2026-12-05 OB-02."
     }
   },
   "Q4_AVOID": {
@@ -3127,7 +3189,10 @@
     "J Minim Invasive Gynecol": "Journal of Minimally Invasive Gynecology",
     "J Clin Endocrinol Metab": "Journal of Clinical Endocrinology and Metabolism",
     "The Lancet. Oncology": "The Lancet Oncology",
-    "Lancet Glob Health": "The Lancet Global Health"
+    "Lancet Glob Health": "The Lancet Global Health",
+    "Gynecol Obstet Invest": "Gynecologic and Obstetric Investigation",
+    "Contracept Reprod Med": "Contraception and Reproductive Medicine",
+    "Facts, views & vision in ObGyn": "Facts, Views and Vision in ObGyn"
   },
   "aliases": {
     "Obstet Gynecol": "Obstetrics and Gynecology",
