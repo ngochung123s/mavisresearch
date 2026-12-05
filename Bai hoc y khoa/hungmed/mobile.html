@@ -64,6 +64,20 @@
       --danger: #B42318;
       --warning: #8A5A00;
     }
+    html.beige {
+      --bg: #F3EDE0;
+      --surface: #FBF8F0;
+      --surface-2: #E9E1CE;
+      --border: rgba(93, 74, 47, 0.16);
+      --text: #2E2A23;
+      --text-secondary: #6B5F4C;
+      --text-muted: #8C7E68;
+      --accent: #8A3324;
+      --accent-soft: rgba(138, 51, 36, 0.09);
+      --src-ytb: #6D28D9;
+      --danger: #B42318;
+      --warning: #8A5A00;
+    }
 
     body {
       background-color: var(--bg);
@@ -466,10 +480,11 @@
               </div>
             </div>
             <div>
-              <div class="text-[11px] font-semibold text-[var(--text-muted)] mb-1.5 uppercase tracking-wider">Giao diện (Sáng / Tối)</div>
-              <div class="grid grid-cols-2 gap-1.5 bg-[var(--surface-2)] border border-[var(--border)] rounded-lg p-1 text-xs text-center font-medium">
+              <div class="text-[11px] font-semibold text-[var(--text-muted)] mb-1.5 uppercase tracking-wider">Giao diện (Tối / Sáng / Be)</div>
+              <div class="grid grid-cols-3 gap-1.5 bg-[var(--surface-2)] border border-[var(--border)] rounded-lg p-1 text-xs text-center font-medium">
                 <button onclick="applyTheme('dark')" id="themeOptDark" class="py-1.5 rounded-md transition bg-[var(--surface)] text-[var(--text)] shadow-sm">Tối</button>
                 <button onclick="applyTheme('light')" id="themeOptLight" class="py-1.5 rounded-md transition text-[var(--text-muted)] hover:text-[var(--text)]">Sáng</button>
+                <button onclick="applyTheme('beige')" id="themeOptBeige" class="py-1.5 rounded-md transition text-[var(--text-muted)] hover:text-[var(--text)]" title="Màu be — giấy báo khoa học">Be</button>
               </div>
             </div>
           </div>
@@ -1577,30 +1592,29 @@
     function applyTheme(theme) {
       currentTheme = theme;
       const html = document.documentElement;
-      html.classList.remove('dark', 'light');
+      html.classList.remove('dark', 'light', 'beige');
 
       let effective = theme;
       if (theme === 'auto') {
         effective = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
       }
       html.classList.add(effective);
-      html.style.colorScheme = effective;
+      html.style.colorScheme = effective === 'dark' ? 'dark' : 'light';
 
       try { localStorage.setItem('hungmed_theme', theme); } catch(e) {}
 
       const metaTheme = document.querySelector('meta[name="theme-color"]');
-      if (metaTheme) metaTheme.setAttribute('content', effective === 'light' ? '#F7F6F3' : '#121214');
+      if (metaTheme) metaTheme.setAttribute('content', effective === 'light' ? '#F7F6F3' : effective === 'beige' ? '#F3EDE0' : '#121214');
 
       const optDark = document.getElementById('themeOptDark');
       const optLight = document.getElementById('themeOptLight');
-      if (optDark && optLight) {
-        if (effective === 'dark') {
-          optDark.className = 'py-1.5 rounded-md transition bg-[var(--surface)] text-[var(--text)] shadow-sm';
-          optLight.className = 'py-1.5 rounded-md transition text-[var(--text-muted)] hover:text-[var(--text)]';
-        } else {
-          optLight.className = 'py-1.5 rounded-md transition bg-[var(--surface)] text-[var(--text)] shadow-sm';
-          optDark.className = 'py-1.5 rounded-md transition text-[var(--text-muted)] hover:text-[var(--text)]';
-        }
+      const optBeige = document.getElementById('themeOptBeige');
+      const activeCls = 'py-1.5 rounded-md transition bg-[var(--surface)] text-[var(--text)] shadow-sm';
+      const idleCls = 'py-1.5 rounded-md transition text-[var(--text-muted)] hover:text-[var(--text)]';
+      if (optDark && optLight && optBeige) {
+        optDark.className = theme === 'dark' ? activeCls : idleCls;
+        optLight.className = theme === 'light' ? activeCls : idleCls;
+        optBeige.className = theme === 'beige' ? activeCls : idleCls;
       }
     }
 
