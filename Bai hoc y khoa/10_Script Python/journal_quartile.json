@@ -1,7 +1,7 @@
 {
   "_meta": {
     "description": "Journal quartile mapping cho OB/GYN + ART + Fetal Ultrasound + Cardiology (fetal echo) + Pediatrics (neonatology). Dùng cho citation_audit.py để phân Tier 1-4.",
-    "version": "v87",
+    "version": "v88",
     "update_log": [
       "2026-06-19 v1: Initial ~50 journal sản phụ khoa + ART + ultrasound",
       "2026-06-19 v2: Add ~50 journal nữa sau khi scan_all_lessons (cardiology for fetal echo, pediatrics, OB/GYN extended, endocrinology, molecular bio)",
@@ -88,7 +88,8 @@
       "2026-12-05 v84: +1 journal Q3 tam thoi cho bai Sai khop khuyu CT-09 (Bot F): Shoulder & Elbow (IF 1.5 tam thoi, OpenAlex 2yr mean citedness 1.45, chua doi chieu JCR/SJR truc tiep) + 1 alias PubMed (Shoulder Elbow). Dong bo 3 ban.",
       "2026-12-05 v85: +1 alias PubMed cho bai Sai khop khuyu CT-09 (Bot F): J Orthop Traumatol -> Journal of Orthopaedics and Traumatology (Q2, IF 3.0, da co tu v83). Dong bo 3 ban.",
       "2026-12-05 v86: +1 journal Q1 cho bai Sai khop vai CT-08 (Bot F): Arthroscopy (JCR 2024 IF 5.4, AANA/CASRAI; SJR 2024 Q1) cho Kirkley 1999, Burkhart & De Beer 2000, Shaha 2015; +2 alias PubMed (Curr Rev Musculoskelet Med -> Current Reviews in Musculoskeletal Medicine [Q1, da co tu v83]; Orthop J Sports Med -> Orthopaedic Journal of Sports Medicine [Q1, da co tu v83]). Dong bo 3 ban.",
-      "2026-12-05 v87: +3 journal cho bai Kham BN CTSN CT-11 (Bot F): Q1 Journal of Neurosurgery (IF ~3.7 tam thoi), Annals of Neurology (IF ~11.0 tam thoi); Q3 Neurologia medico-chirurgica (IF ~2.0 tam thoi, chua doi chieu JCR/SJR truc tiep). +7 alias PubMed (J Neurosurg, Ann Neurol, Lancet, Lancet Neurol, N Engl J Med, J Trauma, Neurol Med Chir (Tokyo)) — GHI CHU: audit doc ALIASES (viet hoa), khong phai aliases; da them 3 alias moi vao ALIASES va sua Lancet Neurol tu khoa Q3 cu (Lancet Neurology, IF 1.5) sang The Lancet Neurology Q1 IF 30.0."
+      "2026-12-05 v87: +3 journal cho bai Kham BN CTSN CT-11 (Bot F): Q1 Journal of Neurosurgery (IF ~3.7 tam thoi), Annals of Neurology (IF ~11.0 tam thoi); Q3 Neurologia medico-chirurgica (IF ~2.0 tam thoi, chua doi chieu JCR/SJR truc tiep). +7 alias PubMed (J Neurosurg, Ann Neurol, Lancet, Lancet Neurol, N Engl J Med, J Trauma, Neurol Med Chir (Tokyo)) — GHI CHU: audit doc ALIASES (viet hoa), khong phai aliases; da them 3 alias moi vao ALIASES va sua Lancet Neurol tu khoa Q3 cu (Lancet Neurology, IF 1.5) sang The Lancet Neurology Q1 IF 30.0.",
+      "2026-12-05 v88: +4 journal cho bai Vet thuong so nao ho CT-13 (Bot F): Q2 Neurosurgical Focus (IF 2.9 tam thoi), Acta Neurochirurgica (IF 2.4 tam thoi); Q3 Chinese Journal of Traumatology (IF 1.9 tam thoi), Journal of Emergencies, Trauma, and Shock (IF 1.5 tam thoi, ESCI). +4 alias PubMed. Dong bo 3 ban."
     ],
     "data_source": "JCR 2023/2024 categories (CARDIAC, OB/GYN, PEDIATRICS, ENDOCRINOLOGY), cross-checked với SJR 2024. Một số IF là ước lượng.",
     "tier_definitions": {
@@ -1623,6 +1624,18 @@
       "field": "Orthopaedics",
       "abbr": "J Orthop Traumatol",
       "notes": "Springer; official journal of the Italian Society of Orthopaedics and Traumatology. IF 3.0 (2024). Bankart+remplissage vs Latarjet meta-analysis 2026 (CT-08)."
+    },
+    "Neurosurgical Focus": {
+      "if": 2.9,
+      "field": "Neurosurgery",
+      "abbr": "Neurosurg Focus",
+      "notes": "Q2 tam thoi (IF uoc luong, chua doi chieu JCR/SJR truc tiep) cho CT-13 Vet thuong so nao ho, Aarabi 2000. Dong bo 3 ban."
+    },
+    "Acta Neurochirurgica": {
+      "if": 2.4,
+      "field": "Neurosurgery",
+      "abbr": "Acta Neurochir (Wien)",
+      "notes": "Q2 tam thoi (IF uoc luong, chua doi chieu JCR/SJR truc tiep) cho CT-13 Vet thuong so nao ho, Ganga 2023. Dong bo 3 ban."
     }
   },
   "Q3": {
@@ -2837,6 +2850,18 @@
       "field": "Clinical Neurology / Neurosurgery",
       "abbr": "Neurol Med Chir (Tokyo)",
       "notes": "JCR IF ~2.0 tam thoi, chua doi chieu JCR/SJR truc tiep. Karibe 2023 chronic SDH (CT-11)."
+    },
+    "Chinese Journal of Traumatology": {
+      "if": 1.9,
+      "field": "Trauma / Emergency Medicine",
+      "abbr": "Chin J Traumatol",
+      "notes": "Q3 tam thoi (IF uoc luong, chua doi chieu JCR/SJR truc tiep) cho CT-13 Vet thuong so nao ho, Babichev 2025. Dong bo 3 ban."
+    },
+    "Journal of Emergencies, Trauma, and Shock": {
+      "if": 1.5,
+      "field": "Emergency Medicine / Trauma",
+      "abbr": "J Emerg Trauma Shock",
+      "notes": "Q3 tam thoi (khong co JIF JCR, ESCI; IF uoc luong) cho CT-13 Vet thuong so nao ho, Kazim 2011. Dong bo 3 ban."
     }
   },
   "Q4_AVOID": {
@@ -3539,7 +3564,11 @@
     "Orthop J Sports Med": "Orthopaedic Journal of Sports Medicine",
     "J Neurosurg": "Journal of Neurosurgery",
     "Ann Neurol": "Annals of Neurology",
-    "Neurol Med Chir (Tokyo)": "Neurologia medico-chirurgica"
+    "Neurol Med Chir (Tokyo)": "Neurologia medico-chirurgica",
+    "Neurosurg Focus": "Neurosurgical Focus",
+    "Acta Neurochir (Wien)": "Acta Neurochirurgica",
+    "Chin J Traumatol": "Chinese Journal of Traumatology",
+    "J Emerg Trauma Shock": "Journal of Emergencies, Trauma, and Shock"
   },
   "aliases": {
     "Obstet Gynecol": "Obstetrics and Gynecology",
