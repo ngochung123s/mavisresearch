@@ -69,11 +69,17 @@
       font-family: 'Be Vietnam Pro', sans-serif;
     }
 
-    /* Scrollbars tối giản */
+    /* Scrollbars tối giản (danh sách, menu nhỏ) */
     ::-webkit-scrollbar { width: 5px; height: 5px; }
     ::-webkit-scrollbar-track { background: transparent; }
     ::-webkit-scrollbar-thumb { background: rgba(139, 139, 148, 0.25); border-radius: 99px; }
     ::-webkit-scrollbar-thumb:hover { background: rgba(139, 139, 148, 0.4); }
+    /* Thanh kéo trượt bài đọc — to, dễ cầm */
+    #scrollViewport { scrollbar-width: auto; scrollbar-color: rgba(139, 139, 148, 0.55) transparent; }
+    #scrollViewport::-webkit-scrollbar { width: 18px; height: 18px; }
+    #scrollViewport::-webkit-scrollbar-track { background: transparent; }
+    #scrollViewport::-webkit-scrollbar-thumb { background: rgba(139, 139, 148, 0.55); border-radius: 99px; border: 3px solid transparent; background-clip: padding-box; }
+    #scrollViewport::-webkit-scrollbar-thumb:hover { background: rgba(139, 139, 148, 0.85); border: 3px solid transparent; background-clip: padding-box; }
 
     /* Prose đọc bài giảng êm dịu */
     .prose-reader {
@@ -601,6 +607,9 @@
           <span>Sao chép</span>
         </button>
 
+        <!-- % tiến trình đọc -->
+        <span id="readingProgressPct" class="hidden sm:inline font-mono font-semibold text-[var(--accent)] px-1 shrink-0" title="Đã đọc được bao nhiêu % bài">0%</span>
+
         <!-- Aa Popover -->
         <div class="relative">
           <button onclick="toggleAaPopover()" id="aaBtn" class="px-2.5 py-1 rounded border border-[var(--border)] bg-[var(--surface)] text-[var(--text-muted)] hover:text-[var(--text)] font-mono font-medium" aria-label="Cài đặt cỡ chữ và giao diện">
@@ -654,6 +663,11 @@
         </div>
       </div>
     </header>
+
+    <!-- Thanh tiến trình đọc (% văn bản đã kéo xuống) -->
+    <div id="readingProgressWrap" class="shrink-0 h-1 bg-[var(--surface-2)] z-30" title="Tiến trình đọc bài">
+      <div id="readingProgressBar" class="h-full bg-[var(--accent)]" style="width: 0%"></div>
+    </div>
 
     <!-- VÙNG CUỘN ĐỌC BÀI GIẢNG -->
     <div id="scrollViewport" class="flex-1 overflow-y-auto p-4 sm:p-8 lg:p-10 relative">
@@ -776,12 +790,28 @@
     // 2. Setup IntersectionObserver cho H1
     setupH1Observer();
     setupMobileScrollAutoHide();
+    setupReadingProgress();
 
     // 3. Khởi động ứng dụng
     initApp();
     setupKeyboardShortcuts();
   });
 
+  function setupReadingProgress() {
+    const vp = document.getElementById('scrollViewport');
+    if (!vp) return;
+    const update = () => {
+      const bar = document.getElementById('readingProgressBar');
+      const pct = document.getElementById('readingProgressPct');
+      const max = vp.scrollHeight - vp.clientHeight;
+      const p = max > 0 ? Math.min(100, Math.max(0, Math.round(vp.scrollTop / max * 100))) : 100;
+      if (bar) bar.style.width = p + '%';
+      if (pct) pct.textContent = p + '%';
+    };
+    vp.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', update);
+    update();
+  }
   function setupMobileScrollAutoHide() {
     let lastScrollY = 0;
     const scrollContainer = document.getElementById('scrollViewport');
