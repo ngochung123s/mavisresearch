@@ -1,7 +1,7 @@
 {
  "_meta": {
   "description": "Journal quartile mapping cho OB/GYN + ART + Fetal Ultrasound + Cardiology (fetal echo) + Pediatrics (neonatology). Dùng cho citation_audit.py để phân Tier 1-4.",
-  "version": "v82",
+  "version": "v85",
   "update_log": [
    "2026-06-19 v1: Initial ~50 journal sản phụ khoa + ART + ultrasound",
    "2026-06-19 v2: Add ~50 journal nữa sau khi scan_all_lessons (cardiology for fetal echo, pediatrics, OB/GYN extended, endocrinology, molecular bio)",
@@ -83,7 +83,10 @@
    "2026-12-05 v79: +1 journal Q1 cho bai Gay kin than 2 xuong cang chan CT-03 (Bot F): EFORT Open Reviews (JCR 2024 JIF 4.3, jrank.net; SJR 2024 Q1 Orthopedics). +1 alias PubMed (EFORT Open Rev). Dong bo 3 ban.",
    "2026-12-05 v80: +1 journal Q1 cho bai Gay Pouteau-Colles CT-05 (Bot F): Pain (JCR 2024 IF 5.9, Q1 Anesthesiology). Dong bo 3 ban.",
    "2026-12-05 v81: +2 journal cho bai Gay than xuong dui CT-04 (Bot F): Q2 The Orthopedic clinics of North America (JCR 2024 IF 1.93, JCR Q2 Orthopedics rank 70/147; SJR 2024 Q2) cho Winquist 1980; Q4_AVOID Przeglad epidemiologiczny (SJR 2024 Q4, SJR 0.232, impact score 0.45 — tap chi hop phap nhung Q4 theo chi so; chi dung dinh tinh) cho Stachurski 2020. +2 alias PubMed. Dong bo 3 ban.",
-   "2026-12-05 v82: +4 journal cho bai Dai cuong sai khop CT-07 (Bot F): Q1 - The American Journal of Sports Medicine (IF ~4.8 tam thoi), British Journal of Sports Medicine (IF ~18.4 tam thoi), Deutsches Arzteblatt International (IF ~8.5 tam thoi); Q3 tam thoi - Sports Medicine and Arthroscopy Review (IF 1.5, chua doi chieu JCR/SJR truc tiep). +5 alias PubMed (ke ca 'Arch Orthop Trauma Surg (1978)' cho Hougaard 1986). Dong bo 3 ban."
+   "2026-12-05 v82: +4 journal cho bai Dai cuong sai khop CT-07 (Bot F): Q1 - The American Journal of Sports Medicine (IF ~4.8 tam thoi), British Journal of Sports Medicine (IF ~18.4 tam thoi), Deutsches Arzteblatt International (IF ~8.5 tam thoi); Q3 tam thoi - Sports Medicine and Arthroscopy Review (IF 1.5, chua doi chieu JCR/SJR truc tiep). +5 alias PubMed (ke ca 'Arch Orthop Trauma Surg (1978)' cho Hougaard 1986). Dong bo 3 ban.",
+   "2026-12-05 v83: +3 journal cho bai Sai khop vai CT-08 (Bot F): Q1 - Current Reviews in Musculoskeletal Medicine (SJR 2024 Q1, SJR 1.68), Orthopaedic Journal of Sports Medicine (SJR 2024 Q1, SJR 1.26); Q2 - Journal of Orthopaedics and Traumatology (JCR 2024 IF 3.0, Q2 Orthopedics). Dong bo 3 ban.",
+   "2026-12-05 v84: +1 journal Q3 tam thoi cho bai Sai khop khuyu CT-09 (Bot F): Shoulder & Elbow (IF 1.5 tam thoi, OpenAlex 2yr mean citedness 1.45, chua doi chieu JCR/SJR truc tiep) + 1 alias PubMed (Shoulder Elbow). Dong bo 3 ban.",
+   "2026-12-05 v85: +1 alias PubMed cho bai Sai khop khuyu CT-09 (Bot F): J Orthop Traumatol -> Journal of Orthopaedics and Traumatology (Q2, IF 3.0, da co tu v83). Dong bo 3 ban."
   ],
   "data_source": "JCR 2023/2024 categories (CARDIAC, OB/GYN, PEDIATRICS, ENDOCRINOLOGY), cross-checked với SJR 2024. Một số IF là ước lượng.",
   "tier_definitions": {
@@ -991,6 +994,18 @@
    "field": "General Medicine",
    "abbr": "Dtsch Arztebl Int",
    "notes": "JCR 2024 IF ~8.5, Q1 Medicine, General & Internal. IF uoc luong, chua doi chieu JCR/SJR truc tiep. Them 2026-12-05 cho bai Dai cuong sai khop CT-07 (Bot F)."
+  },
+  "Current Reviews in Musculoskeletal Medicine": {
+   "if": 2.9,
+   "field": "Orthopaedics / Sports Medicine",
+   "abbr": "Curr Rev Musculoskelet Med",
+   "notes": "Springer review journal; SJR Q1 Orthopedics & Sports Medicine 2024 (SJR 1.68). Rotator cuff tears after shoulder dislocation review 2025 (CT-08)."
+  },
+  "Orthopaedic Journal of Sports Medicine": {
+   "if": 2.6,
+   "field": "Orthopaedics / Sports Medicine",
+   "abbr": "Orthop J Sports Med",
+   "notes": "SAGE/AOSSM open-access journal; SJR Q1 Orthopedics & Sports Medicine 2024 (SJR 1.26). ER vs IR immobilization meta-analysis 2020 (CT-08)."
   }
  },
  "Q2": {
@@ -1582,6 +1597,12 @@
    "field": "Orthopedics",
    "abbr": "Orthop Clin North Am",
    "notes": "JCR 2024 IF 1.93, JCR Q2 Orthopedics rank 70/147 (June 2026 release, journalcompass); SJR 2024 Q2 Orthopedics and Sports Medicine; publisher IF 2.0. Them 2026-12-05 cho bai Gay than xuong dui CT-04 (Bot F, Winquist 1980)."
+  },
+  "Journal of Orthopaedics and Traumatology": {
+   "if": 3.0,
+   "field": "Orthopaedics",
+   "abbr": "J Orthop Traumatol",
+   "notes": "Springer; official journal of the Italian Society of Orthopaedics and Traumatology. IF 3.0 (2024). Bankart+remplissage vs Latarjet meta-analysis 2026 (CT-08)."
   }
  },
  "Q3": {
@@ -2784,6 +2805,12 @@
    "field": "Sports Medicine",
    "abbr": "Sports Med Arthrosc Rev",
    "notes": "Q3 tam thoi, chua doi chieu JCR/SJR truc tiep. Them 2026-12-05 cho bai Dai cuong sai khop CT-07 (Bot F)."
+  },
+  "Shoulder & Elbow": {
+   "if": 1.5,
+   "field": "Orthopedics",
+   "abbr": "Shoulder Elbow",
+   "notes": "SAGE journal, Q3 tam thoi (OpenAlex 2yr mean citedness 1.45, chua doi chieu JCR/SJR truc tiep). Them 2026-12-05 cho bai Sai khop khuyu CT-09 (Bot F, Robinson 2017)."
   }
  },
  "Q4_AVOID": {
@@ -3479,7 +3506,9 @@
   "Br J Sports Med": "British Journal of Sports Medicine",
   "Dtsch Arztebl Int": "Deutsches Arzteblatt International",
   "Sports Med Arthrosc Rev": "Sports Medicine and Arthroscopy Review",
-  "Arch Orthop Trauma Surg (1978)": "Archives of Orthopaedic and Trauma Surgery"
+  "Arch Orthop Trauma Surg (1978)": "Archives of Orthopaedic and Trauma Surgery",
+  "Shoulder Elbow": "Shoulder & Elbow",
+  "J Orthop Traumatol": "Journal of Orthopaedics and Traumatology"
  },
  "aliases": {
   "Obstet Gynecol": "Obstetrics and Gynecology",
