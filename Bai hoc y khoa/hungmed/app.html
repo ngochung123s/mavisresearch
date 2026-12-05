@@ -82,7 +82,7 @@
       color: var(--text);
     }
     .prose-reader :where(p, li, blockquote) {
-      max-width: 62ch;
+      max-width: 84ch;
     }
     .prose-reader h1 {
       font-size: 1.625em;
@@ -415,6 +415,9 @@
     .text-balance {
       text-wrap: balance;
     }
+
+    /* Cột bài đọc dùng cỡ chữ Aa làm gốc để max-width ch co giãn theo Aa */
+    #articleContainer { font-size: var(--viewer-font-size, 16px); }
 
     /* Zen Mode */
     body.zen-mode #sidebar { display: none !important; }
