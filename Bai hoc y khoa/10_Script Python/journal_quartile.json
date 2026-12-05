@@ -1,7 +1,7 @@
 {
  "_meta": {
   "description": "Journal quartile mapping cho OB/GYN + ART + Fetal Ultrasound + Cardiology (fetal echo) + Pediatrics (neonatology). Dùng cho citation_audit.py để phân Tier 1-4.",
-  "version": "v75",
+  "version": "v76",
   "update_log": [
    "2026-06-19 v1: Initial ~50 journal sản phụ khoa + ART + ultrasound",
    "2026-06-19 v2: Add ~50 journal nữa sau khi scan_all_lessons (cardiology for fetal echo, pediatrics, OB/GYN extended, endocrinology, molecular bio)",
@@ -88,7 +88,8 @@
   },
   "how_to_add_journal": "Thêm journal mới khi gặp, đặc biệt journal thường xuyên cite. Nếu không rõ quartile, mặc định Tier 3 (cân nhắc).",
   "coverage": "60+ OB/GYN/ART, 25+ Cardiology (fetal echo), 15+ Pediatrics/Neonatology, 15+ Endocrinology/Molecular, 10+ General medicine, 5+ misc",
-  "updated": "2026-12-05"
+  "updated": "2026-12-05",
+  "notes": " v76: +BMJ Sex Reprod Health, Can Fam Physician, Obstet Gynecol Sci (provisional Q3, OB-37B)."
  },
  "Q1": {
   "Fertility and Sterility": {
@@ -2693,6 +2694,24 @@
    "field": "Obstetrics & Gynecology",
    "abbr": "Eur J Contracept Reprod Health Care",
    "notes": "ESC journal; drospirenone-only POP studies. Added 2026-12-05 for OB-37."
+  },
+  "BMJ Sex Reprod Health": {
+   "if": 1.5,
+   "field": "Obstetrics & Gynecology / Reproductive Health",
+   "abbr": "BMJ Sex Reprod Health",
+   "notes": "Provisional Q3 (OB-37B 2026-12-05); Chen 2026 extended implant use."
+  },
+  "Can Fam Physician": {
+   "if": 1.5,
+   "field": "Family Medicine / Primary Care",
+   "abbr": "Can Fam Physician",
+   "notes": "Provisional Q3 (OB-37B 2026-12-05); Guilbert 2025 extended LARC use."
+  },
+  "Obstet Gynecol Sci": {
+   "if": 1.5,
+   "field": "Obstetrics & Gynecology",
+   "abbr": "Obstet Gynecol Sci",
+   "notes": "Provisional Q3 (OB-37B 2026-12-05); Kim 2019 non-palpable implant removal."
   }
  },
  "Q4_AVOID": {
