@@ -62,6 +62,20 @@
       --danger: #B42318;
       --warning: #8A5A00;
     }
+    html.beige {
+      --bg: #F3EDE0;
+      --surface: #FBF8F0;
+      --surface-2: #E9E1CE;
+      --border: rgba(93, 74, 47, 0.16);
+      --text: #2E2A23;
+      --text-secondary: #6B5F4C;
+      --text-muted: #8C7E68;
+      --accent: #8A3324;
+      --accent-soft: rgba(138, 51, 36, 0.09);
+      --src-ytb: #6D28D9;
+      --danger: #B42318;
+      --warning: #8A5A00;
+    }
 
     body {
       background-color: var(--bg);
@@ -75,11 +89,11 @@
     ::-webkit-scrollbar-thumb { background: rgba(139, 139, 148, 0.25); border-radius: 99px; }
     ::-webkit-scrollbar-thumb:hover { background: rgba(139, 139, 148, 0.4); }
     /* Thanh kéo trượt bài đọc — to, dễ cầm */
-    #scrollViewport { scrollbar-width: auto; scrollbar-color: rgba(139, 139, 148, 0.55) transparent; }
-    #scrollViewport::-webkit-scrollbar { width: 18px; height: 18px; }
-    #scrollViewport::-webkit-scrollbar-track { background: transparent; }
-    #scrollViewport::-webkit-scrollbar-thumb { background: rgba(139, 139, 148, 0.55); border-radius: 99px; border: 3px solid transparent; background-clip: padding-box; }
-    #scrollViewport::-webkit-scrollbar-thumb:hover { background: rgba(139, 139, 148, 0.85); border: 3px solid transparent; background-clip: padding-box; }
+    #scrollViewport { scrollbar-width: auto; scrollbar-color: rgba(165, 165, 175, 0.9) rgba(139, 139, 148, 0.14); }
+    #scrollViewport::-webkit-scrollbar { width: 22px; height: 22px; }
+    #scrollViewport::-webkit-scrollbar-track { background: rgba(139, 139, 148, 0.14); }
+    #scrollViewport::-webkit-scrollbar-thumb { background: rgba(165, 165, 175, 0.9); border-radius: 99px; border: 2px solid rgba(139, 139, 148, 0.14); background-clip: padding-box; }
+    #scrollViewport::-webkit-scrollbar-thumb:hover { background: rgba(200, 200, 210, 1); border: 2px solid rgba(139, 139, 148, 0.14); background-clip: padding-box; }
 
     /* Prose đọc bài giảng êm dịu */
     .prose-reader {
@@ -626,9 +640,10 @@
             </div>
             <div>
               <div class="text-[11px] font-semibold text-[var(--text-muted)] mb-1.5 uppercase tracking-wider">Giao diện</div>
-              <div class="grid grid-cols-2 gap-1 bg-[var(--surface-2)] border border-[var(--border)] rounded p-1 text-[11px] text-center">
+              <div class="grid grid-cols-3 gap-1 bg-[var(--surface-2)] border border-[var(--border)] rounded p-1 text-[11px] text-center">
                 <button onclick="applyTheme('dark')" id="themeOptDark" class="py-1 rounded font-medium bg-[var(--surface)] text-[var(--text)] shadow-sm">Tối</button>
                 <button onclick="applyTheme('light')" id="themeOptLight" class="py-1 rounded font-medium text-[var(--text-muted)] hover:text-[var(--text)]">Sáng</button>
+                <button onclick="applyTheme('beige')" id="themeOptBeige" class="py-1 rounded font-medium text-[var(--text-muted)] hover:text-[var(--text)]" title="Màu be — giấy báo khoa học">Be</button>
               </div>
             </div>
           </div>
@@ -797,19 +812,23 @@
     setupKeyboardShortcuts();
   });
 
+  function updateReadingProgress() {
+    const vp = document.getElementById('scrollViewport');
+    if (!vp) return;
+    const bar = document.getElementById('readingProgressBar');
+    const pct = document.getElementById('readingProgressPct');
+    const max = vp.scrollHeight - vp.clientHeight;
+    const p = max > 0 ? Math.min(100, Math.max(0, Math.round(vp.scrollTop / max * 100))) : 0;
+    if (bar) bar.style.width = p + '%';
+    if (pct) pct.textContent = p + '%';
+  }
   function setupReadingProgress() {
     const vp = document.getElementById('scrollViewport');
     if (!vp) return;
-    const update = () => {
-      const bar = document.getElementById('readingProgressBar');
-      const pct = document.getElementById('readingProgressPct');
-      const max = vp.scrollHeight - vp.clientHeight;
-      const p = max > 0 ? Math.min(100, Math.max(0, Math.round(vp.scrollTop / max * 100))) : 100;
-      if (bar) bar.style.width = p + '%';
-      if (pct) pct.textContent = p + '%';
-    };
-    vp.addEventListener('scroll', update, { passive: true });
-    window.addEventListener('resize', update);
+    vp.addEventListener('scroll', updateReadingProgress, { passive: true });
+    window.addEventListener('resize', updateReadingProgress);
+    updateReadingProgress();
+  }
     update();
   }
   function setupMobileScrollAutoHide() {
@@ -1104,6 +1123,7 @@
 
     renderHomeView();
     document.getElementById('scrollViewport').scrollTop = 0;
+    updateReadingProgress();
 
     const kVal = currentSpecialty === 'ped' ? 'nhi' : currentSpecialty;
     history.replaceState(null, '', `?k=${kVal}`);
@@ -1431,6 +1451,7 @@
 
     // Reset scroll
     document.getElementById('scrollViewport').scrollTop = 0;
+    updateReadingProgress();
   }
 
   function updateViewModeButtons(lesson) {
@@ -1985,30 +2006,29 @@
   function applyTheme(theme) {
     currentTheme = theme;
     const html = document.documentElement;
-    html.classList.remove('dark', 'light');
+    html.classList.remove('dark', 'light', 'beige');
 
     let effective = theme;
     if (theme === 'auto') {
       effective = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
     }
     html.classList.add(effective);
-    html.style.colorScheme = effective;
+    html.style.colorScheme = effective === 'dark' ? 'dark' : 'light';
 
     try { localStorage.setItem('hungmed_theme', theme); } catch(e) {}
 
     const metaTheme = document.querySelector('meta[name="theme-color"]');
-    if (metaTheme) metaTheme.setAttribute('content', effective === 'light' ? '#F7F6F3' : '#121214');
+    if (metaTheme) metaTheme.setAttribute('content', effective === 'light' ? '#F7F6F3' : effective === 'beige' ? '#F3EDE0' : '#121214');
 
     const optDark = document.getElementById('themeOptDark');
     const optLight = document.getElementById('themeOptLight');
-    if (optDark && optLight) {
-      if (theme === 'dark') {
-        optDark.className = 'py-1 rounded font-medium bg-[var(--surface)] text-[var(--text)] shadow-sm';
-        optLight.className = 'py-1 rounded font-medium text-[var(--text-muted)] hover:text-[var(--text)]';
-      } else {
-        optLight.className = 'py-1 rounded font-medium bg-[var(--surface)] text-[var(--text)] shadow-sm';
-        optDark.className = 'py-1 rounded font-medium text-[var(--text-muted)] hover:text-[var(--text)]';
-      }
+    const optBeige = document.getElementById('themeOptBeige');
+    const activeCls = 'py-1 rounded font-medium bg-[var(--surface)] text-[var(--text)] shadow-sm';
+    const idleCls = 'py-1 rounded font-medium text-[var(--text-muted)] hover:text-[var(--text)]';
+    if (optDark && optLight && optBeige) {
+      optDark.className = theme === 'dark' ? activeCls : idleCls;
+      optLight.className = theme === 'light' ? activeCls : idleCls;
+      optBeige.className = theme === 'beige' ? activeCls : idleCls;
     }
   }
 
