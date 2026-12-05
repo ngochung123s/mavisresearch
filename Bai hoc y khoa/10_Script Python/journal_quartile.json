@@ -88,7 +88,7 @@
       "2026-12-05 v84: +1 journal Q3 tam thoi cho bai Sai khop khuyu CT-09 (Bot F): Shoulder & Elbow (IF 1.5 tam thoi, OpenAlex 2yr mean citedness 1.45, chua doi chieu JCR/SJR truc tiep) + 1 alias PubMed (Shoulder Elbow). Dong bo 3 ban.",
       "2026-12-05 v85: +1 alias PubMed cho bai Sai khop khuyu CT-09 (Bot F): J Orthop Traumatol -> Journal of Orthopaedics and Traumatology (Q2, IF 3.0, da co tu v83). Dong bo 3 ban.",
       "2026-12-05 v86: +1 journal Q1 cho bai Sai khop vai CT-08 (Bot F): Arthroscopy (JCR 2024 IF 5.4, AANA/CASRAI; SJR 2024 Q1) cho Kirkley 1999, Burkhart & De Beer 2000, Shaha 2015; +2 alias PubMed (Curr Rev Musculoskelet Med -> Current Reviews in Musculoskeletal Medicine [Q1, da co tu v83]; Orthop J Sports Med -> Orthopaedic Journal of Sports Medicine [Q1, da co tu v83]). Dong bo 3 ban.",
-      "2026-12-05 v87: +3 journal cho bai Kham BN CTSN CT-11 (Bot F): Q1 Journal of Neurosurgery (IF ~3.7 tam thoi), Annals of Neurology (IF ~11.0 tam thoi); Q3 Neurologia medico-chirurgica (IF ~2.0 tam thoi, chua doi chieu JCR/SJR truc tiep). +7 alias PubMed (J Neurosurg, Ann Neurol, Lancet, Lancet Neurol, N Engl J Med, J Trauma, Neurol Med Chir (Tokyo))."
+      "2026-12-05 v87: +3 journal cho bai Kham BN CTSN CT-11 (Bot F): Q1 Journal of Neurosurgery (IF ~3.7 tam thoi), Annals of Neurology (IF ~11.0 tam thoi); Q3 Neurologia medico-chirurgica (IF ~2.0 tam thoi, chua doi chieu JCR/SJR truc tiep). +7 alias PubMed (J Neurosurg, Ann Neurol, Lancet, Lancet Neurol, N Engl J Med, J Trauma, Neurol Med Chir (Tokyo)) — GHI CHU: audit doc ALIASES (viet hoa), khong phai aliases; da them 3 alias moi vao ALIASES va sua Lancet Neurol tu khoa Q3 cu (Lancet Neurology, IF 1.5) sang The Lancet Neurology Q1 IF 30.0."
     ],
     "data_source": "JCR 2023/2024 categories (CARDIAC, OB/GYN, PEDIATRICS, ENDOCRINOLOGY), cross-checked với SJR 2024. Một số IF là ước lượng.",
     "tier_definitions": {
@@ -3104,7 +3104,7 @@
     "J Heart Lung Transplant": "The Journal of Heart and Lung Transplantation",
     "Heart": "Heart",
     "Lancet Oncol": "The Lancet Oncology",
-    "Lancet Neurol": "Lancet Neurology",
+    "Lancet Neurol": "The Lancet Neurology",
     "JNCI": "Journal of the National Cancer Institute",
     "JAMA Netw Open": "JAMA Network Open",
     "Ultrasound Med Biol": "Ultrasound in Medicine & Biology",
@@ -3536,7 +3536,10 @@
     "Shoulder Elbow": "Shoulder & Elbow",
     "J Orthop Traumatol": "Journal of Orthopaedics and Traumatology",
     "Curr Rev Musculoskelet Med": "Current Reviews in Musculoskeletal Medicine",
-    "Orthop J Sports Med": "Orthopaedic Journal of Sports Medicine"
+    "Orthop J Sports Med": "Orthopaedic Journal of Sports Medicine",
+    "J Neurosurg": "Journal of Neurosurgery",
+    "Ann Neurol": "Annals of Neurology",
+    "Neurol Med Chir (Tokyo)": "Neurologia medico-chirurgica"
   },
   "aliases": {
     "Obstet Gynecol": "Obstetrics and Gynecology",
