@@ -1546,35 +1546,59 @@ BỆNH NHÂN ĐA CHẤN THƯƠNG TỚI PHÒNG CẤP CỨU
   [1] ABCDE — làm song song, theo đúng thứ tự
         ↓
   [2] A — Đường thở có thông không?
-        ↓ KHÔNG / CÓ NGUY CƠ TẮC → đặt nội khí quản ngay (giữ cổ trung gian, nâng hàm, không ưỡn cổ)
+        ↓ KHÔNG / CÓ NGUY CƠ TẮC → đặt nội khí quản ngay
+          (giữ cổ trung gian, nâng hàm, không ưỡn cổ)
         ↓ KHÔNG ĐẶT ĐƯỢC → mở khí quản cấp cứu / mặt nạ thanh quản
         ↓ CÓ → sang B
   [3] B — Thở: SpO2, nghe phổi 2 bên, nhìn lồng ngực
-        ↓ Tràn khí màng phổi chèn ép? → CHỌC KIM GIẢI ÁP NGAY tại giường, không chờ phim → đặt ống dẫn lưu màng phổi
+        ↓ Tràn khí màng phổi chèn ép?
+          → CHỌC KIM GIẢI ÁP NGAY tại giường, không chờ phim
+          → đặt ống dẫn lưu màng phổi
         ↓ Tràn máu màng phổi nhiều? → đặt ống dẫn lưu + truyền máu
-        ↓ Gãy sườn di động / vết thương ngực hở? → oxy, giảm đau, dán kín vết thương, dẫn lưu
+        ↓ Gãy sườn di động / vết thương ngực hở?
+          → oxy, giảm đau, dán kín vết thương, dẫn lưu
         ↓ Không có tổn thương ngực cấp cứu → sang C
-  [4] C — Tuần hoàn: tìm 5 nguồn chảy máu (ngoài cơ thể → ngực → bụng → sau phúc mạc/khung chậu → xương dài)
+  [4] C — Tuần hoàn: tìm 5 nguồn chảy máu
+        (ngoài cơ thể → ngực → bụng → sau phúc mạc
+        / khung chậu → xương dài)
         ↓ Chảy máu ngoài → ấn trực tiếp, băng ép, garo
-        ↓ Nghi gãy khung chậu → ĐAI CỐ ĐỊNH KHUNG CHẬU NGAY tại giường
-        ↓ Bất động xương dài gãy + 2 đường truyền lớn + lấy máu xét nghiệm
-        ↓ Acid tranexamic nếu còn trong 3 giờ đầu + kích hoạt giao thức truyền máu khối lượng lớn (tỉ lệ 1:1:1) + bù canxi + giữ ấm
+        ↓ Nghi gãy khung chậu
+          → ĐAI CỐ ĐỊNH KHUNG CHẬU NGAY tại giường
+        ↓ Bất động xương dài gãy + 2 đường truyền lớn
+          + lấy máu xét nghiệm
+        ↓ Acid tranexamic nếu còn trong 3 giờ đầu
+          + kích hoạt giao thức truyền máu khối lượng lớn
+          (tỉ lệ 1:1:1) + bù canxi + giữ ấm
   [5] D — Thần kinh: GCS, đồng tử 2 bên, đường máu
-        ↓ GCS giảm dần / đồng tử giãn 1 bên → CT sọ não + hội chẩn phẫu thuật thần kinh ngay
+        ↓ GCS giảm dần / đồng tử giãn 1 bên
+          → CT sọ não + hội chẩn phẫu thuật thần kinh ngay
         ↓ GCS từ 8 trở xuống → đã đặt nội khí quản ở bước A
-  [6] E — Bộc lộ + chống hạ thân nhiệt: khám toàn thân, lật khám sau lưng, khám tầng sinh môn → đắp chăn ấm lại ngay
+  [6] E — Bộc lộ + chống hạ thân nhiệt:
+        khám toàn thân, lật khám sau lưng,
+        khám tầng sinh môn → đắp chăn ấm lại ngay
         ↓
   [7] Bệnh nhân có ổn định không?
-        ↓ KHÔNG ỔN ĐỊNH (huyết áp tụt dù đã truyền máu, FAST dương tính) → KẾ HOẠCH A (MỔ CẤP CỨU):
-        |  Phẫu thuật kiểm soát tổn thương: mổ ngắn, chỉ cầm máu + cố định tạm thời
-        |  Về hồi sức tích cực: truyền máu cân bằng, giữ ấm, sửa toan máu, bù canxi
+        ↓ KHÔNG ỔN ĐỊNH (huyết áp tụt dù đã truyền máu,
+          FAST dương tính) → KẾ HOẠCH A (MỔ CẤP CỨU):
+        |  Phẫu thuật kiểm soát tổn thương:
+        |  mổ ngắn, chỉ cầm máu + cố định tạm thời
+        |  Về hồi sức tích cực: truyền máu cân bằng,
+        |  giữ ấm, sửa toan máu, bù canxi
         |  Mổ lại dứt điểm sau 24–72 giờ khi đã ổn định
-        ↓ ỔN ĐỊNH (huyết áp giữ được, GCS ổn định, không cần truyền máu liên tục) → ĐÁNH GIÁ LẦN 2:
-        |  Khám toàn thân chi tiết + chụp CT toàn thân (nếu đủ ổn định) + hội chẩn chuyên khoa
-        |  Phân tầng 4 nhóm: ổn định → mổ dứt điểm sớm; borderline → cố định tạm thời, đánh giá lại sau 4–6 giờ
-        |  Không ổn định → mổ kiểm soát tổn thương; in extremis → hồi sức tích cực + mổ kiểm soát khẩn cấp
+        ↓ ỔN ĐỊNH (huyết áp giữ được, GCS ổn định,
+          không cần truyền máu liên tục) → ĐÁNH GIÁ LẦN 2:
+        |  Khám toàn thân chi tiết + chụp CT toàn thân
+        |  (nếu đủ ổn định) + hội chẩn chuyên khoa
+        |  Phân tầng 4 nhóm:
+        |  ổn định → mổ dứt điểm sớm;
+        |  borderline → cố định tạm thời,
+        |  đánh giá lại sau 4–6 giờ
+        |  Không ổn định → mổ kiểm soát tổn thương;
+        |  in extremis → hồi sức tích cực
+        |  + mổ kiểm soát khẩn cấp
         ↓
-  [8] Hồi sức tích cực + theo dõi biến chứng (suy hô hấp cấp, suy đa tạng, nhiễm trùng, huyết khối)
+  [8] Hồi sức tích cực + theo dõi biến chứng
+        (suy hô hấp cấp, suy đa tạng, nhiễm trùng, huyết khối)
         ↓
   [9] PHỤC HỒI CHỨC NĂNG + tái khám
 ```
