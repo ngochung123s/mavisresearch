@@ -1,7 +1,7 @@
 {
  "_meta": {
   "description": "Journal quartile mapping cho OB/GYN + ART + Fetal Ultrasound + Cardiology (fetal echo) + Pediatrics (neonatology). Dùng cho citation_audit.py để phân Tier 1-4.",
-  "version": "v78",
+  "version": "v79",
   "update_log": [
    "2026-06-19 v1: Initial ~50 journal sản phụ khoa + ART + ultrasound",
    "2026-06-19 v2: Add ~50 journal nữa sau khi scan_all_lessons (cardiology for fetal echo, pediatrics, OB/GYN extended, endocrinology, molecular bio)",
@@ -79,7 +79,8 @@
    "2026-12-05 v74: +3 journal Q2 tam thoi cho bai OB-39 U xo co tu cung (Bot F): American Journal of Reproductive Immunology (IF 3.0 tam thoi), Health Technology Assessment (IF 3.5 tam thoi), Reproduction (IF 3.5 tam thoi); +1 alias PubMed Nat Rev Dis Primers -> Nature Reviews Disease Primers (da co Q1 IF 65.0). IF chua doi chieu JCR/SJR truc tiep. Dong bo 3 ban.",
    "2026-12-05 v75: +2 alias PubMed cho bai OB-22 AUB (Bot F): Pediatr Ann -> Pediatric Annals (Q3 if 0.5, da co); Res Pract Thromb Haemost -> Research and Practice in Thrombosis and Haemostasis (Q2 IF 3.0, da co tu v16). Dong bo 3 ban.",
    "2026-12-05 v77: +3 journal cho bai Dai cuong gay xuong CT-01 (Bot F): Q1 The Lancet Healthy Longevity (JCR 2024 JIF 20.5, thelancet.com); Q2 Osteoporosis International (JCR 2024 IF 3.96); Q3 British Journal of Hospital Medicine (JCR 2025 IF 1.3). +3 alias PubMed. Dong bo 3 ban.",
-   "2026-12-05 v78: +1 journal Q1 cho bai Dai cuong gay xuong CT-01 (Bot F): Plastic and Reconstructive Surgery (JCR 2024 IF 3.4, Q1 Surgery). +1 alias PubMed (Plast Reconstr Surg). Dong bo 3 ban."
+   "2026-12-05 v78: +1 journal Q1 cho bai Dai cuong gay xuong CT-01 (Bot F): Plastic and Reconstructive Surgery (JCR 2024 IF 3.4, Q1 Surgery). +1 alias PubMed (Plast Reconstr Surg). Dong bo 3 ban.",
+   "2026-12-05 v79: +1 journal Q1 cho bai Gay kin than 2 xuong cang chan CT-03 (Bot F): EFORT Open Reviews (JCR 2024 JIF 4.3, jrank.net; SJR 2024 Q1 Orthopedics). +1 alias PubMed (EFORT Open Rev). Dong bo 3 ban."
   ],
   "data_source": "JCR 2023/2024 categories (CARDIAC, OB/GYN, PEDIATRICS, ENDOCRINOLOGY), cross-checked với SJR 2024. Một số IF là ước lượng.",
   "tier_definitions": {
@@ -957,6 +958,12 @@
    "field": "Surgery / Plastic Surgery",
    "abbr": "Plast Reconstr Surg",
    "notes": "ASPS flagship. JCR 2024 IF 3.4, Q1 Surgery (Frontiers bibliometric table, JCR 2024). Godina 1986 free-flap timing (CT-01). Added 2026-12-05 v78."
+  },
+  "EFORT Open Reviews": {
+   "if": 4.3,
+   "field": "Orthopedics",
+   "abbr": "EFORT Open Rev",
+   "notes": "JCR 2024 JIF 4.3 (jrank.net), SJR 2024 Q1 Orthopedics. Them 2026-12-05 cho bai Gay kin than 2 xuong cang chan CT-03 (Bot F)."
   }
  },
  "Q2": {
@@ -3419,7 +3426,8 @@
   "Lancet Healthy Longev": "The Lancet Healthy Longevity",
   "Osteoporos Int": "Osteoporosis International",
   "Br J Hosp Med (Lond)": "British Journal of Hospital Medicine",
-  "Plast Reconstr Surg": "Plastic and Reconstructive Surgery"
+  "Plast Reconstr Surg": "Plastic and Reconstructive Surgery",
+  "EFORT Open Rev": "EFORT Open Reviews"
  },
  "aliases": {
   "Obstet Gynecol": "Obstetrics and Gynecology",

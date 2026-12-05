@@ -43,7 +43,7 @@ Vì vậy trong chẩn đoán và điều trị phải chú ý tới các thành
 
 🆕 *Khối bổ sung sau mục 1. Đại cương — nội dung dưới đây là EBM hiện đại, không phải chữ barem.*
 
-&emsp;Barem đúng ở bức tranh lớn: gãy xương ngày một gia tăng, hay gặp ở nam giới trẻ tuổi, và người già loãng xương thì gãy chỉ do chấn thương nhẹ. Con số hiện nay cho thấy gánh nặng còn lớn hơn và đang dịch dần sang người già: Wu và cộng sự 2021 (phân tích gánh nặng bệnh tật toàn cầu GBD 2019) ghi nhận 178 triệu ca gãy xương mới trong năm 2019, tăng 33,4% so với năm 1990, với 455 triệu ca hiện mắc và 25,8 triệu năm sống với tàn tật (YLD), tăng 65,3%.
+&emsp;Barem đúng ở bức tranh lớn: gãy xương ngày một gia tăng, hay gặp ở nam giới trẻ tuổi, và người già loãng xương thì gãy chỉ do chấn thương nhẹ. Con số hiện nay cho thấy gánh nặng còn lớn hơn và đang dịch dần sang người già: GBD 2019 Fracture Collaborators 2021 (phân tích gánh nặng bệnh tật toàn cầu GBD 2019) ghi nhận 178 triệu ca gãy xương mới trong năm 2019, tăng 33,4% so với năm 1990, với 455 triệu ca hiện mắc và 25,8 triệu năm sống với tàn tật (YLD), tăng 65,3%.
 
 &emsp;Điểm cần hiểu đúng: tỉ lệ chuẩn hóa theo tuổi thực ra GIẢM 9,6% (còn 2.296,2 ca/100.000 dân năm 2019) — số tuyệt đối tăng vì dân số tăng và già hóa, không phải vì mỗi người dễ gãy hơn. Gánh nặng tập trung ở nhóm tuổi cao nhất: người từ 95 tuổi trở lên có 15.381,5 ca/100.000 dân. Gãy cẳng chân (xương bánh chè, xương chày, xương mác hoặc cổ chân) là loại thường gặp và nặng nề nhất, với 419,9 ca/100.000 dân.
 
