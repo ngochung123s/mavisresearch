@@ -1,7 +1,7 @@
 {
   "_meta": {
     "description": "Journal quartile mapping cho OB/GYN + ART + Fetal Ultrasound + Cardiology (fetal echo) + Pediatrics (neonatology). Dùng cho citation_audit.py để phân Tier 1-4.",
-    "version": "v88",
+    "version": "v89",
     "update_log": [
       "2026-06-19 v1: Initial ~50 journal sản phụ khoa + ART + ultrasound",
       "2026-06-19 v2: Add ~50 journal nữa sau khi scan_all_lessons (cardiology for fetal echo, pediatrics, OB/GYN extended, endocrinology, molecular bio)",
@@ -89,7 +89,8 @@
       "2026-12-05 v85: +1 alias PubMed cho bai Sai khop khuyu CT-09 (Bot F): J Orthop Traumatol -> Journal of Orthopaedics and Traumatology (Q2, IF 3.0, da co tu v83). Dong bo 3 ban.",
       "2026-12-05 v86: +1 journal Q1 cho bai Sai khop vai CT-08 (Bot F): Arthroscopy (JCR 2024 IF 5.4, AANA/CASRAI; SJR 2024 Q1) cho Kirkley 1999, Burkhart & De Beer 2000, Shaha 2015; +2 alias PubMed (Curr Rev Musculoskelet Med -> Current Reviews in Musculoskeletal Medicine [Q1, da co tu v83]; Orthop J Sports Med -> Orthopaedic Journal of Sports Medicine [Q1, da co tu v83]). Dong bo 3 ban.",
       "2026-12-05 v87: +3 journal cho bai Kham BN CTSN CT-11 (Bot F): Q1 Journal of Neurosurgery (IF ~3.7 tam thoi), Annals of Neurology (IF ~11.0 tam thoi); Q3 Neurologia medico-chirurgica (IF ~2.0 tam thoi, chua doi chieu JCR/SJR truc tiep). +7 alias PubMed (J Neurosurg, Ann Neurol, Lancet, Lancet Neurol, N Engl J Med, J Trauma, Neurol Med Chir (Tokyo)) — GHI CHU: audit doc ALIASES (viet hoa), khong phai aliases; da them 3 alias moi vao ALIASES va sua Lancet Neurol tu khoa Q3 cu (Lancet Neurology, IF 1.5) sang The Lancet Neurology Q1 IF 30.0.",
-      "2026-12-05 v88: +4 journal cho bai Vet thuong so nao ho CT-13 (Bot F): Q2 Neurosurgical Focus (IF 2.9 tam thoi), Acta Neurochirurgica (IF 2.4 tam thoi); Q3 Chinese Journal of Traumatology (IF 1.9 tam thoi), Journal of Emergencies, Trauma, and Shock (IF 1.5 tam thoi, ESCI). +4 alias PubMed. Dong bo 3 ban."
+      "2026-12-05 v88: +4 journal cho bai Vet thuong so nao ho CT-13 (Bot F): Q2 Neurosurgical Focus (IF 2.9 tam thoi), Acta Neurochirurgica (IF 2.4 tam thoi); Q3 Chinese Journal of Traumatology (IF 1.9 tam thoi), Journal of Emergencies, Trauma, and Shock (IF 1.5 tam thoi, ESCI). +4 alias PubMed. Dong bo 3 ban.",
+      "2026-12-05 v89: +1 alias PubMed cho bai Dai cuong bong CT-14 (Bot F): J Burn Care Rehabil -> Journal of Burn Care & Research (Q2, IF 1.9, da co tu v50 cho CT-24). Khong them journal moi. Dong bo 3 ban."
     ],
     "data_source": "JCR 2023/2024 categories (CARDIAC, OB/GYN, PEDIATRICS, ENDOCRINOLOGY), cross-checked với SJR 2024. Một số IF là ước lượng.",
     "tier_definitions": {
@@ -3470,6 +3471,7 @@
     "Eur J Trauma Emerg Surg": "European Journal of Trauma and Emergency Surgery",
     "Geriatr Orthop Surg Rehabil": "Geriatric Orthopaedic Surgery & Rehabilitation",
     "J Burn Care Res": "Journal of Burn Care & Research",
+    "J Burn Care Rehabil": "Journal of Burn Care & Research",
     "J Nephrol": "Journal of Nephrology",
     "Ann Plast Surg": "Annals of Plastic Surgery",
     "Hand Clin": "Hand Clinics",
