@@ -105,9 +105,114 @@ không đăng công khai lên HungMed. Ảnh không có cờ này dùng được
 - Đã thay ngày 2026-12-05: ảnh cũ "12_phcn_tap_di_sau_ton_thuong_tuy.jpg" (Khadour FA và cộng sự, "Walking rehabilitation in incomplete spinal cord injury", Biomedical Engineering Online 2026, Hình 2, CC BY-NC-ND 4.0) là tập đi bằng khung xương ngoài (exoskeleton), trong khi bài chỉ dạy tập đi với khung tập đi (và thanh song song), không dạy tập đi bằng exoskeleton — ảnh cũ đã xóa.
 - SHA1: 6026fa597eec6f295b25b1d24d699563df8ab5ac (kích thước 225248 byte).
 
-## Tổng kết
-- Đã điền đủ ảnh: 11/12 slot (Hình 01, 02, 03, 04, 06, 07, 08, 09, 10, 11, 12).
-- Bỏ slot: 01 slot (Hình 05 — bảng điểm TLICS, không tìm được ảnh bảng điểm có giấy phép dùng được; hình cũ chuyển sang Hình 04 vì đúng là thuật toán AO Spine).
-- Cờ CHỈ DÙNG NỘI BỘ: 2 ảnh (Hình 04, Hình 07 — đều CC BY-NC-ND 4.0).
-- Dùng được công khai: 9 ảnh (Hình 01, 02, 06, 10: CC BY 4.0; Hình 03, 09: CC BY-SA 3.0; Hình 08: CC BY-SA 4.0; Hình 11: CC BY-SA 2.5; Hình 12: CC0).
-- Không còn placeholder "[để image agent điền]" nào trong bài.
+## Hình mới 14 — 14_chance_fracture_ct.png (bổ sung 07/12/2026, đợt ảnh CT-18)
+- Nội dung: CT cột sống ngực–thắt lưng mặt cắt dọc — gãy Chance T10/T9 sau tai nạn xe (vòng oval đen khoanh vùng thân đốt sống vỡ + tách dải căng sau). Ảnh thật là CT, KHÔNG phải X-quang.
+- Nguồn: Wikimedia Commons, tập tin "PchancefracCT".
+- URL nguồn: https://commons.wikimedia.org/wiki/File:PchancefracCT.png
+- Tác giả: James Heilman, MD.
+- Giấy phép: CC BY-SA 3.0 (dùng được công khai, ghi rõ nguồn).
+- Đã soi mắt: đúng — CT dọc thấy thân đốt sống vỡ vụn + tách dải căng sau, khớp với gãy Chance (§1.4/§2.4). Lưu ý: file gốc "Chance fracture of T10 and T9 from MVC.jpg" (cùng lát cắt, không khoanh) đã tải về rồi XÓA vì trùng nội dung với file này; giữ bản có khoanh oval để dạy.
+- Vị trí chèn: §1.4, sau sơ đồ Chance (Hình 09 trong bài).
+
+## Hình mới 16 — 16_cot_song_toan_canh.jpg (bổ sung 07/12/2026)
+- Nội dung: Sơ đồ cột sống toàn cảnh nhìn trước + nhìn bên: 7 đốt sống cổ (C1–C7), 12 ngực (T1–T12), 5 thắt lưng (L1–L5), xương cùng, xương cụt, đĩa đệm; các đường cong sinh lý cổ/ngực/thắt lưng/cùng-cụt.
+- Nguồn: OpenStax Anatomy and Physiology 2e, Figure 7.15 "Vertebral Column".
+- URL nguồn: https://commons.wikimedia.org/wiki/File:715_Vertebral_Column.jpg
+- Tác giả: OpenStax College.
+- Giấy phép: CC BY 3.0 (dùng được công khai, ghi rõ nguồn).
+- Đã soi mắt: đúng — đủ 5 đoạn cột sống + đĩa đệm + đường cong sinh lý.
+- Vị trí chèn: §1.0 (nền tảng giải phẫu).
+
+## Hình mới 17 — 17_day_chang_cot_song.jpg (bổ sung 07/12/2026)
+- Nội dung: Sơ đồ dây chằng cột sống cổ nhìn bên: dây chằng dọc trước (anterior longitudinal ligament), dây chằng trên gai (supraspinous ligament), dây chằng gáy (nuchal ligament), lồi chẩm ngoài, mỏm gai T1.
+- Nguồn: OpenStax Anatomy and Physiology 2e, Figure 7.29 "Ligaments of the Vertebral Column".
+- URL nguồn: https://commons.wikimedia.org/wiki/File:729_Ligaments_of_Vertebral_Column.jpg
+- Tác giả: OpenStax College.
+- Giấy phép: CC BY 3.0 (dùng được công khai, ghi rõ nguồn).
+- Đã soi mắt: đúng — dây chằng dọc trước + trên gai + gáy ở cột sống cổ. Lưu ý: ảnh KHÔNG thể hiện dây chằng vàng, dây chằng liên gai hay bao khớp facet (các thành phần còn lại của phức hợp dây chằng sau) — caption chỉ ghi đúng những gì ảnh có; PLC đầy đủ xem bảng trong bài.
+- Vị trí chèn: §1.0 (Hình 02 trong bài).
+
+## Hình mới 18 — 18_xquang_co_nghieng_binh_thuong.jpg (bổ sung 07/12/2026)
+- Nội dung: X-quang cột sống cổ tư thế nghiêng (mặt bên) — thấy rõ C1 tới C7, đường cong sinh lý cổ, thân đốt sống + mỏm gai thẳng hàng, không thấy đường gãy.
+- Nguồn: Wikimedia Commons, tập tin "Cervical Xray Lateral View".
+- URL nguồn: https://commons.wikimedia.org/wiki/File:Cervical_Xray_Lateral_View.jpg
+- Tác giả: Stillwaterising.
+- Giấy phép: CC0 (public domain, dùng được công khai).
+- Đã soi mắt: đúng — phim nghiêng cổ bình thường, C1–C7 + T1 thấy rõ. Lưu ý: có implant răng (vật trắng sáng ở hàm dưới) — không ảnh hưởng đọc cột sống, không cần ghi caption.
+- Vị trí chèn: §3.2 (đọc X-quang cổ — phim nghiêng bình thường để đối chiếu).
+
+## Hình mới 19 — 19_mau_nuoi_tuy.jpg (bổ sung 07/12/2026)
+- Nội dung: Sơ đồ mặt cắt ngang tủy sống — động mạch tủy trước (anterior spinal artery, đường giữa mặt trước), động mạch tủy sau (posterior spinal artery), động mạch rãnh (sulcal artery), đám rối mạch màng mềm (vasocorona), động mạch rễ (radicular artery).
+- Nguồn: Zhou R và cộng sự, "The neurovascular unit in healthy and injured spinal cord", Journal of Cerebral Blood Flow & Metabolism 2023, Hình 2.
+- URL nguồn: https://pmc.ncbi.nlm.nih.gov/articles/PMC10414016/ (DOI 10.1177/0271678X231172008)
+- Giấy phép: CC BY-NC 4.0 — **CHỈ DÙNG NỘI BỘ, không đăng công khai**.
+- Đã soi mắt: đúng — ĐM tủy trước ở rãnh giữa trước + ĐM rãnh xuyên vào chất xám + ĐM tủy sau + vasocorona, khớp đúng điểm dạy "ĐM tủy trước nuôi 2/3 trước, ĐM tủy sau nuôi 1/3 sau".
+- Vị trí chèn: §2.1 (máu nuôi tủy).
+
+## Hình mới 20 — 20_gay_nen_ao_a.jpg (bổ sung 07/12/2026)
+- Nội dung: Sơ đồ gãy nén Type A (AO Spine): A0 gãy nhỏ không ảnh hưởng vững (mỏm ngang/mỏm gai), A1 gãy nén hình chêm (vỡ 1 tấm sụn đầu, thành sau thân còn nguyên), A2 gãy tách (vỡ cả 2 tấm sụn đầu, thành sau còn nguyên).
+- Nguồn: Kweh BTS và cộng sự, "Thoracolumbar Fractures: Historical Systems and Advancements With the AO Spine Classification", Global Spine Journal 2026, Hình 1.
+- URL nguồn: https://pmc.ncbi.nlm.nih.gov/articles/PMC12391042/ (PMID 40859926, DOI 10.1177/21925682251366981)
+- Giấy phép: CC BY-NC-ND 4.0 — **CHỈ DÙNG NỘI BỘ, không đăng công khai**.
+- Đã soi mắt: đúng — 3 panel A0/A1/A2, thành sau thân đốt sống còn nguyên ở cả 3 (điểm phân biệt với gãy vỡ).
+- Vị trí chèn: §1.4 (gãy nén).
+
+## Hình mới 21 — 21_gay_vo_burst_ao_a.jpg (bổ sung 07/12/2026)
+- Nội dung: Sơ đồ gãy vỡ Type A (AO Spine): A3 gãy vỡ không hoàn toàn (thành sau thân bị vỡ, chỉ 1 tấm sụn đầu), A4 gãy vỡ hoàn toàn (thành sau + cả 2 tấm sụn đầu), kèm mặt cắt ngang thấy thân vỡ vụn.
+- Nguồn: Kweh BTS và cộng sự, Global Spine Journal 2026, Hình 2 (cùng bài với Hình 04/20).
+- URL nguồn: https://pmc.ncbi.nlm.nih.gov/articles/PMC12391042/
+- Giấy phép: CC BY-NC-ND 4.0 — **CHỈ DÙNG NỘI BỘ, không đăng công khai**.
+- Đã soi mắt: đúng — thành sau thân vỡ + thân vỡ vụn (mặt cắt ngang), phân biệt rõ với gãy nén Hình 20.
+- Vị trí chèn: §1.4 (gãy vỡ) + §2.2 (chuỗi cơ chế tải dọc trục).
+
+## Hình mới 22 — 22_gay_chance_ao_b.jpg (bổ sung 07/12/2026)
+- Nội dung: Sơ đồ gãy kéo giãn Type B (AO Spine): B1 gãy Chance kinh điển (đứt dải căng sau xuyên qua xương — "transosseous tension band disruption"), B2 đứt dải căng sau xương/dây chằng kèm gãy Type A, B3 tổn thương quá duỗi (đứt dây chằng dọc trước, gặp ở viêm cột sống dính khớp).
+- Nguồn: Kweh BTS và cộng sự, Global Spine Journal 2026, Hình 3 (cùng bài với Hình 04/20).
+- URL nguồn: https://pmc.ncbi.nlm.nih.gov/articles/PMC12391042/
+- Giấy phép: CC BY-NC-ND 4.0 — **CHỈ DÙNG NỘI BỘ, không đăng công khai**.
+- Đã soi mắt: đúng — B1 rách ngang qua thân + cung sau (gãy Chance kinh điển), B2/B3 đúng như chú thích gốc.
+- Vị trí chèn: §1.4 (gãy Chance) + §2.4 (chuỗi cơ chế dây an toàn).
+
+## Hình mới 23 — 23_gay_trat_ao_c.jpg (bổ sung 07/12/2026)
+- Nội dung: Sơ đồ gãy–trật Type C (AO Spine): di lệch/trật khớp — không có phân nhóm vì nhiều dạng di lệch do mất liên tục, có thể kết hợp với phân nhóm A hoặc B.
+- Nguồn: Kweh BTS và cộng sự, Global Spine Journal 2026, Hình 4 (cùng bài với Hình 04/20).
+- URL nguồn: https://pmc.ncbi.nlm.nih.gov/articles/PMC12391042/
+- Giấy phép: CC BY-NC-ND 4.0 — **CHỈ DÙNG NỘI BỘ, không đăng công khai**.
+- Đã soi mắt: đúng — các panel di lệch/trật rõ (trước/sau/bên), cả 3 cột mất vững.
+- Vị trí chèn: §1.4 (gãy–trật).
+
+## Hình mới 24 — 24_trat_facet_2_ben.png (bổ sung 07/12/2026)
+- Nội dung: X-quang cột sống cổ tư thế nghiêng — trật khớp facet 2 bên C4 trên C5 sau tai nạn lặn nước nông: C4 trượt ra trước so với C5, mất thẳng hàng, mũi tên đỏ chỉ mức C4–C5.
+- Nguồn: Norisyam Y và cộng sự, "Bilateral Cervical Facet Dislocation Due to Catastrophic Shallow-Water Diving: A Case Report", Cureus 2023, Hình 1.
+- URL nguồn: https://www.cureus.com/articles/203852-bilateral-cervical-facet-dislocation-due-to-catastrophic-shallow-water-diving-a-case-report (PMC10722344)
+- Giấy phép: CC BY 4.0 (dùng được công khai).
+- Đã soi mắt: đúng — C4 trượt trước rõ trên phim nghiêng, mũi tên đỏ chỉ đúng mức tổn thương.
+- Vị trí chèn: §3.2.3 (AO Spine cổ dưới trục — trật facet 2 bên), Hình 18 trong bài.
+
+## Hình mới 25 — 25_dot_doi_c1_gray.png (bổ sung 07/12/2026)
+- Nội dung: Sơ đồ đốt đội C1 (atlas) nhìn từ trên — cung trước (anter. arch), cung sau (poster. arch), diện khớp trên (super. artic. surface), mỏm ngang (transverse process), lỗ ngang (foramen transversarium), rãnh động mạch đốt sống + thần kinh cổ 1; đường viền đứt nét ghi vị trí mỏm răng + dây chằng ngang đốt đội.
+- Nguồn: Gray's Anatomy, ấn bản 20 (1918), Hình 86 "First cervical vertebra, or atlas".
+- URL nguồn: https://commons.wikimedia.org/wiki/File:Gray86.png
+- Giấy phép: Public domain (dùng được công khai).
+- Đã soi mắt: đúng — vòng đốt đội + vị trí mỏm răng/dây chằng ngang ghi bằng đường viền đứt nét.
+- Vị trí chèn: §1.3 (giải phẫu C1).
+
+## Hình mới 26 — 26_dot_truc_c2_gray.png (bổ sung 07/12/2026)
+- Nội dung: Sơ đồ đốt trục C2 (axis) nhìn từ trên — mỏm răng (dens) ở giữa, chỗ bám dây chằng ngang đốt đội ("For trans. ligament of atlas") + dây chằng cánh ("For alar ligaments"), diện khớp trên, thân đốt sống, mỏm gai.
+- Nguồn: Gray's Anatomy, ấn bản 20 (1918), Hình 87 "Second cervical vertebra, or epistropheus, from above".
+- URL nguồn: https://commons.wikimedia.org/wiki/File:Gray87.png
+- Giấy phép: Public domain (dùng được công khai).
+- Đã soi mắt: đúng — mỏm răng + vị trí dây chằng ngang/cánh ghi rõ, khớp đúng điểm dạy "dây chằng ngang giữ mỏm răng áp sát cung trước C1".
+- Vị trí chèn: §1.3 (giải phẫu C2 + mỏm răng), cạnh Hình 25.
+
+## Ảnh đã tải về rồi LOẠI (bổ sung 07/12/2026)
+- `13_chance_fracture_xquang.jpg` (Wikimedia "Chance fracture of T10 and T9 from MVC", CC BY-SA 4.0): cùng 1 lát cắt CT với Hình 14 nhưng không có khoanh oval — trùng nội dung, đã XÓA, giữ Hình 14 (bản có khoanh).
+- `15_atlas_axis_giai_phau.jpg` (Wikimedia "Vertebra - atlas, axis (skull junction)", CC0): ảnh chụp xương khô thật (nền sọ + C1 + C2 + C3) nhưng KHÔNG có nhãn, không thấy dây chằng ngang/mỏm răng rõ — không đúng điểm dạy "đốt đội + đốt trục + dây chằng ngang", đã XÓA, thay bằng Hình 25/26 (sơ đồ Gray có nhãn).
+
+## Tổng kết (cập nhật 07/12/2026 — đợt bổ sung ảnh)
+- Đã điền đủ ảnh: **23 ảnh** (Hình 01, 02, 03, 04, 06, 07, 08, 09, 10, 11, 12 cũ + 12 ảnh mới 14, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26).
+- Bỏ slot: 01 slot cũ (Hình 05 — bảng điểm TLICS, không tìm được ảnh bảng điểm có giấy phép dùng được; xem ghi chú Hình 05).
+- Cờ CHỈ DÙNG NỘI BỘ: **7 ảnh** (Hình 04, 07 cũ + Hình 19, 20, 21, 22, 23 mới — đều CC BY-NC hoặc CC BY-NC-ND 4.0).
+- Dùng được công khai: **16 ảnh** (cũ 9 + mới 7: Hình 14 CC BY-SA 3.0; 16, 17 CC BY 3.0; 18 CC0; 24 CC BY 4.0; 25, 26 public domain).
+- Mật độ: 32.916 từ / 23 ảnh ≈ 1 ảnh / 1.430 từ (trước đợt này: 1 ảnh / 3.000 từ).
+- Số hiệu caption trong bài: Hình 01–23 liên tục theo thứ tự xuất hiện (đánh lại ngày 07/12/2026 khi chèn; số file 13/15 đã xóa nên số file không liên tục — chỉ số caption trong bài phải liên tục).
