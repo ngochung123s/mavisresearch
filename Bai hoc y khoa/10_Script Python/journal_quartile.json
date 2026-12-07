@@ -1,7 +1,7 @@
 {
  "_meta": {
   "description": "Journal quartile mapping cho OB/GYN + ART + Fetal Ultrasound + Cardiology (fetal echo) + Pediatrics (neonatology). Dùng cho citation_audit.py để phân Tier 1-4.",
-  "version": "v95",
+  "version": "v101",
   "update_log": [
    "2026-06-19 v1: Initial ~50 journal sản phụ khoa + ART + ultrasound",
    "2026-06-19 v2: Add ~50 journal nữa sau khi scan_all_lessons (cardiology for fetal echo, pediatrics, OB/GYN extended, endocrinology, molecular bio)",
@@ -96,7 +96,13 @@
    "2026-12-07 v92: XOA muc Q2 trung lap cho The Journal of Bone and Joint Surgery. British Volume (them nham o v90) — giu muc Q3 goc (IF 1.5 tam thoi, CT-KN-01, 2026-12-04); alias J Bone Joint Surg Br van tro toi muc Q3. Dong bo 3 ban.",
    "2026-12-07 v93: +1 journal Q3 tam thoi cho bai Tham kham than kinh ngoai vi chi duoi CT-KN-13 (Bot F): Int J Sports Phys Ther (IF 1.5 tam thoi, chua doi chieu JCR/SJR truc tiep; bai Cheatham 2013 khong co DOI) + 1 alias PubMed. Dong bo 3 ban.",
    "2026-12-07 v94: +5 journal Q3 tam thoi cho bai Vet thuong khop CT-27 (Bot F): Bulletin of the Hospital for Joint Diseases (2013) (Konda 2014), JBJS Reviews (viem khop nhiem khuan goi 2020), Journal of Bone and Joint Infection (guideline SANJO 2023), Clinical Practice and Cases in Emergency Medicine (POCUS 2024), Journal of Wrist Surgery (CT vs test nuoc muoi co tay 2022). IF 1.5 tam thoi, chua doi chieu JCR/SJR truc tiep. +6 alias PubMed. Dong bo 3 ban.",
-   "2026-12-07 v95: Them Patient Safety in Surgery (Q2, SJR) + alias 'Patient Saf Surg' cho bai Vo xuong chau Y6 barem (Bot F)."
+   "2026-12-07 v95: Them Patient Safety in Surgery (Q2, SJR) + alias 'Patient Saf Surg' cho bai Vo xuong chau Y6 barem (Bot F).",
+   "2026-12-07 v96: Add American Journal of Translational Research (Q3, IF 1.8, JCR Q3 Medicine Research & Experimental) for CT-32 occult hip fracture meta-analysis (PMID 39114706).",
+   "2026-12-07 v97: Clinics in Orthopedic Surgery Q3->Q2 (IF 2.5, JCR Q2, doi chieu JCR) + Journal of Orthopaedic Trauma IF 2.0 (JCR Q2) cho bai Gay lien mau chuyen CT-33 (Bot F). JBJS Am + J Orthop Trauma + CiOS da co san trong map (khong them moi). Dong bo 4 ban.",
+   "2026-12-07 v98: Them Joint Commission Journal on Quality and Patient Safety (Q3 tam thoi, if 1.5) + alias Jt Comm J Qual Patient Saf; alias Scand J Trauma Resusc Emerg Med -> Scandinavian Journal of Trauma, Resuscitation and Emergency Medicine (Q1, da co); alias Eur J Trauma Emerg Surg -> European Journal of Trauma and Emergency Surgery (Q2, da co). Cho bai CT-31 Cach lam benh an chan thuong (Bot F).",
+   "2026-12-07 v99: +4 journal cho bai Dai cuong u nao CT-34 (Bot F): Neuro-Oncology (Q1, JCR 2023 JIF 16.4), Nature Reviews Clinical Oncology (Q1, JIF ~81), Journal of Clinical Oncology (Q1, JIF ~42.1), Journal of Neuro-Oncology (Q2, JIF ~3.2) + 4 alias PubMed. Dong bo 4 ban.",
+   "2026-12-07 v100: +1 alias NLM long-form cho bai Gay lien mau chuyen CT-33 (Bot F): ten day du esummary cua Osteoporosis International -> Osteoporosis International (Q2, IF 4.0, da co tu v77); sua WARN Unknown journal cho PMID 19421703 (Abrahamsen 2009). Dong bo 4 ban.",
+   "2026-12-07 v101: XOA muc Q3 trung lap 'J Clin Oncol' (if 'NA', them 2026-11-14 cho bai Qua san noi mac tu cung, chua doi chieu JCR) — muc nay che (shadow) alias 'J Clin Oncol' -> 'Journal of Clinical Oncology' Q1 (IF 42.1, v99) vi resolve_journal uu tien direct match; audit CT-34 (Bot F) resolve sai PMID 15254054 thanh Q3. Giu alias + muc Q1. Dong bo 4 ban."
   ],
   "data_source": "JCR 2023/2024 categories (CARDIAC, OB/GYN, PEDIATRICS, ENDOCRINOLOGY), cross-checked với SJR 2024. Một số IF là ước lượng.",
   "tier_definitions": {
@@ -1034,6 +1040,24 @@
    "field": "Clinical Neurology",
    "abbr": "Ann Neurol",
    "notes": "JCR 2024 JIF ~11.0 tam thoi, chua doi chieu JCR truc tiep. Gennarelli 1982 DAI; Wijdicks 2005 FOUR score (CT-11)."
+  },
+  "Neuro-Oncology": {
+   "if": 16.4,
+   "field": "Neuro-Oncology",
+   "abbr": "Neuro Oncol",
+   "notes": "SNO official journal; JCR 2023 JIF 16.4 (soc-neuro-onc.org). Them 2026-12-07 v99 cho bai Dai cuong u nao CT-34 (Bot F)."
+  },
+  "Nature Reviews Clinical Oncology": {
+   "if": 81.1,
+   "field": "Oncology",
+   "abbr": "Nat Rev Clin Oncol",
+   "notes": "JIF ~81 (OOIR). Them 2026-12-07 v99 cho bai Dai cuong u nao CT-34 (Bot F)."
+  },
+  "Journal of Clinical Oncology": {
+   "if": 42.1,
+   "field": "Oncology",
+   "abbr": "J Clin Oncol",
+   "notes": "ASCO flagship; JIF ~42.1 (OOIR). Them 2026-12-07 v99 cho bai Dai cuong u nao CT-34 (Bot F)."
   }
  },
  "Q2": {
@@ -1429,10 +1453,10 @@
    "notes": "Timing of internal fixation FNF 2015 (Bot F, CT-15). IF uoc luong, chua doi chieu JCR/SJR truc tiep."
   },
   "Journal of Orthopaedic Trauma": {
-   "if": 2.5,
+   "if": 2.0,
    "field": "Orthopedics / Trauma Surgery",
    "abbr": "J Orthop Trauma",
-   "notes": "IF vs arthroplasty nondisplaced FNF elderly 2020 (Bot F, CT-15). IF uoc luong, chua doi chieu JCR/SJR truc tiep."
+   "notes": "JCR Q2 Orthopedics (70/147), IF 2.0 (JCR June 2026). Updated 2026-12-07 v97 for CT-33 (Bot F); was IF 2.5 uoc luong."
   },
   "BMC Musculoskeletal Disorders": {
    "if": 2.2,
@@ -1667,6 +1691,18 @@
    "field": "Surgery / Patient Safety",
    "abbr": "Patient Saf Surg",
    "notes": "Them 2026-12-07 cho bai Vo xuong chau Y6 barem (Bot F). SJR Q2 Surgery; JCR 2024 IF ~2.6."
+  },
+  "Clinics in Orthopedic Surgery": {
+   "if": 2.5,
+   "field": "Orthopedics / Surgery",
+   "abbr": "Clin Orthop Surg",
+   "notes": "JCR Q2 Orthopedics, IF 2.5 (JCR-sourced list, Dec 2026). Updated 2026-12-07 v97 for CT-33 (Bot F); was Q3 tam thoi IF 1.5 from 2026-12-04."
+  },
+  "Journal of Neuro-Oncology": {
+   "if": 3.2,
+   "field": "Neuro-Oncology",
+   "abbr": "J Neurooncol",
+   "notes": "JIF ~3.2 (OOIR 2023). Them 2026-12-07 v99 cho bai Dai cuong u nao CT-34 (Bot F)."
   }
  },
  "Q3": {
@@ -1830,12 +1866,6 @@
    "if": "NA",
    "field": "Gynecologic Oncology",
    "abbr": "Int J Gynecol Cancer",
-   "notes": "Tier 3 khi chua doi chieu JCR/SJR truc tiep — them 2026-11-14 cho bai Qua san noi mac tu cung (Bot F); quartile bao thu."
-  },
-  "J Clin Oncol": {
-   "if": "NA",
-   "field": "Oncology",
-   "abbr": "J Clin Oncol",
    "notes": "Tier 3 khi chua doi chieu JCR/SJR truc tiep — them 2026-11-14 cho bai Qua san noi mac tu cung (Bot F); quartile bao thu."
   },
   "J Gynecol Oncol": {
@@ -2402,12 +2432,6 @@
    "abbr": "J Orthop",
    "notes": "IF 1.5 tam thoi, chua doi chieu JCR/SJR truc tiep. Them 2026-12-04 cho bai Gay lien mau chuyen CT-16 (Bot F)."
   },
-  "Clinics in Orthopedic Surgery": {
-   "if": 1.5,
-   "field": "Orthopedics",
-   "abbr": "Clin Orthop Surg",
-   "notes": "IF 1.5 tam thoi, chua doi chieu JCR/SJR truc tiep. Them 2026-12-04 cho bai Gay lien mau chuyen CT-16 (Bot F)."
-  },
   "African Journal of Emergency Medicine": {
    "if": 1.5,
    "field": "Emergency Medicine",
@@ -2935,6 +2959,18 @@
    "field": "Orthopedics / Hand Surgery",
    "abbr": "J Wrist Surg",
    "notes": "Q3 tam thoi (Tier 3) — chua doi chieu JCR/SJR truc tiep; them 2026-12-07 cho bai Vet thuong khop CT-27 (Bot F) — CT vs test nuoc muoi o co tay 2022. IF 1.5 la gia tri tam thoi theo tien le v29-v31."
+  },
+  "American Journal of Translational Research": {
+   "if": 1.8,
+   "field": "Medicine, Research & Experimental",
+   "abbr": "Am J Transl Res",
+   "notes": "JCR Q3 (Medicine, Research & Experimental, rank 136/191, June 2026 release), IF 1.8. Added 2026-12-07 for CT-32 (occult hip fracture CT vs MRI meta-analysis, PMID 39114706)."
+  },
+  "Joint Commission Journal on Quality and Patient Safety": {
+   "if": 1.5,
+   "field": "Health Care Sciences & Services / Quality",
+   "abbr": "Jt Comm J Qual Patient Saf",
+   "notes": "Q3 tam thoi (Tier 3 khi chua doi chieu JCR/SJR truc tiep) cho bai Cach lam benh an chan thuong CT-31, 2026-12-07. IF 1.5 la gia tri tam thoi theo tien le v29-v31."
   }
  },
  "Q4_AVOID": {
@@ -3653,7 +3689,14 @@
   "J Bone Jt Infect": "Journal of Bone and Joint Infection",
   "Clin Pract Cases Emerg Med": "Clinical Practice and Cases in Emergency Medicine",
   "J Wrist Surg": "Journal of Wrist Surgery",
-  "Patient Saf Surg": "Patient Safety in Surgery"
+  "Patient Saf Surg": "Patient Safety in Surgery",
+  "Am J Transl Res": "American Journal of Translational Research",
+  "Jt Comm J Qual Patient Saf": "Joint Commission Journal on Quality and Patient Safety",
+  "Neuro Oncol": "Neuro-Oncology",
+  "Nat Rev Clin Oncol": "Nature Reviews Clinical Oncology",
+  "J Clin Oncol": "Journal of Clinical Oncology",
+  "J Neurooncol": "Journal of Neuro-Oncology",
+  "Osteoporosis international : a journal established as result of cooperation between the European Foundation for Osteoporosis and the National Osteoporosis Foundation of the USA": "Osteoporosis International"
  },
  "aliases": {
   "Obstet Gynecol": "Obstetrics and Gynecology",
@@ -3744,6 +3787,7 @@
   "Lancet Neurol": "The Lancet Neurology",
   "N Engl J Med": "New England Journal of Medicine",
   "J Trauma": "The Journal of trauma",
-  "Neurol Med Chir (Tokyo)": "Neurologia medico-chirurgica"
+  "Neurol Med Chir (Tokyo)": "Neurologia medico-chirurgica",
+  "Am J Transl Res": "American Journal of Translational Research"
  }
 }
