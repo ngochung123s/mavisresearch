@@ -1,7 +1,7 @@
 {
   "_meta": {
     "description": "Journal quartile mapping cho OB/GYN + ART + Fetal Ultrasound + Cardiology (fetal echo) + Pediatrics (neonatology). Dùng cho citation_audit.py để phân Tier 1-4.",
-    "version": "v89",
+    "version": "v93",
     "update_log": [
       "2026-06-19 v1: Initial ~50 journal sản phụ khoa + ART + ultrasound",
       "2026-06-19 v2: Add ~50 journal nữa sau khi scan_all_lessons (cardiology for fetal echo, pediatrics, OB/GYN extended, endocrinology, molecular bio)",
@@ -90,7 +90,11 @@
       "2026-12-05 v86: +1 journal Q1 cho bai Sai khop vai CT-08 (Bot F): Arthroscopy (JCR 2024 IF 5.4, AANA/CASRAI; SJR 2024 Q1) cho Kirkley 1999, Burkhart & De Beer 2000, Shaha 2015; +2 alias PubMed (Curr Rev Musculoskelet Med -> Current Reviews in Musculoskeletal Medicine [Q1, da co tu v83]; Orthop J Sports Med -> Orthopaedic Journal of Sports Medicine [Q1, da co tu v83]). Dong bo 3 ban.",
       "2026-12-05 v87: +3 journal cho bai Kham BN CTSN CT-11 (Bot F): Q1 Journal of Neurosurgery (IF ~3.7 tam thoi), Annals of Neurology (IF ~11.0 tam thoi); Q3 Neurologia medico-chirurgica (IF ~2.0 tam thoi, chua doi chieu JCR/SJR truc tiep). +7 alias PubMed (J Neurosurg, Ann Neurol, Lancet, Lancet Neurol, N Engl J Med, J Trauma, Neurol Med Chir (Tokyo)) — GHI CHU: audit doc ALIASES (viet hoa), khong phai aliases; da them 3 alias moi vao ALIASES va sua Lancet Neurol tu khoa Q3 cu (Lancet Neurology, IF 1.5) sang The Lancet Neurology Q1 IF 30.0.",
       "2026-12-05 v88: +4 journal cho bai Vet thuong so nao ho CT-13 (Bot F): Q2 Neurosurgical Focus (IF 2.9 tam thoi), Acta Neurochirurgica (IF 2.4 tam thoi); Q3 Chinese Journal of Traumatology (IF 1.9 tam thoi), Journal of Emergencies, Trauma, and Shock (IF 1.5 tam thoi, ESCI). +4 alias PubMed. Dong bo 3 ban.",
-      "2026-12-05 v89: +1 alias PubMed cho bai Dai cuong bong CT-14 (Bot F): J Burn Care Rehabil -> Journal of Burn Care & Research (Q2, IF 1.9, da co tu v50 cho CT-24). Khong them journal moi. Dong bo 3 ban."
+      "2026-12-05 v89: +1 alias PubMed cho bai Dai cuong bong CT-14 (Bot F): J Burn Care Rehabil -> Journal of Burn Care & Research (Q2, IF 1.9, da co tu v50 cho CT-24). Khong them journal moi. Dong bo 3 ban.",
+      "2026-12-07 v90: +3 journal Q2 cho bai Tham kham than kinh ngoai vi chi tren CT-KN-12 (Bot F): Journal of Hand Therapy (JCR 2024 Q2 Rehabilitation/Surgery, JIF 1.8, MacDermid 2004); Muscle & Nerve (IF 2.7 tam thoi, Seror 2018); The Journal of Bone and Joint Surgery. British Volume (tien than Bone & Joint Journal, IF 2.0 tam thoi, Shao 2005). +2 alias PubMed (J Hand Ther, Muscle Nerve). Dong bo 3 ban.",
+      "2026-12-07 v91: +2 journal cho bai Tham kham than kinh ngoai vi chi duoi CT-KN-13 (Bot F): Pract Neurol (JCR 2026 Q3 Clinical Neurology, IF 2.5, Stewart 2008); Foot Ankle (JCR Q2 Orthopedics, IF 2.5, Cimino 1990). +2 alias PubMed (Practical Neurology, Spine (Phila Pa 1976)). Dong bo 3 ban.",
+      "2026-12-07 v92: XOA muc Q2 trung lap cho The Journal of Bone and Joint Surgery. British Volume (them nham o v90) — giu muc Q3 goc (IF 1.5 tam thoi, CT-KN-01, 2026-12-04); alias J Bone Joint Surg Br van tro toi muc Q3. Dong bo 3 ban.",
+      "2026-12-07 v93: +1 journal Q3 tam thoi cho bai Tham kham than kinh ngoai vi chi duoi CT-KN-13 (Bot F): Int J Sports Phys Ther (IF 1.5 tam thoi, chua doi chieu JCR/SJR truc tiep; bai Cheatham 2013 khong co DOI) + 1 alias PubMed. Dong bo 3 ban."
     ],
     "data_source": "JCR 2023/2024 categories (CARDIAC, OB/GYN, PEDIATRICS, ENDOCRINOLOGY), cross-checked với SJR 2024. Một số IF là ước lượng.",
     "tier_definitions": {
@@ -101,7 +105,7 @@
     },
     "how_to_add_journal": "Thêm journal mới khi gặp, đặc biệt journal thường xuyên cite. Nếu không rõ quartile, mặc định Tier 3 (cân nhắc).",
     "coverage": "60+ OB/GYN/ART, 25+ Cardiology (fetal echo), 15+ Pediatrics/Neonatology, 15+ Endocrinology/Molecular, 10+ General medicine, 5+ misc",
-    "updated": "2026-12-05",
+    "updated": "2026-12-07",
     "notes": " v76: +BMJ Sex Reprod Health, Can Fam Physician, Obstet Gynecol Sci (provisional Q3, OB-37B)."
   },
   "Q1": {
@@ -1637,6 +1641,24 @@
       "field": "Neurosurgery",
       "abbr": "Acta Neurochir (Wien)",
       "notes": "Q2 tam thoi (IF uoc luong, chua doi chieu JCR/SJR truc tiep) cho CT-13 Vet thuong so nao ho, Ganga 2023. Dong bo 3 ban."
+    },
+    "Journal of Hand Therapy": {
+      "if": 1.8,
+      "field": "Rehabilitation",
+      "abbr": "J Hand Ther",
+      "notes": "JCR 2024 Q2 Rehabilitation/Surgery, JIF 1.8 (JCR 2025 Q2), cho CT-KN-12, 2026-12-07."
+    },
+    "Muscle & Nerve": {
+      "if": 2.7,
+      "field": "Clinical Neurology",
+      "abbr": "Muscle Nerve",
+      "notes": "IF 2.7 tam thoi, chua doi chieu JCR/SJR truc tiep, cho CT-KN-12, 2026-12-07."
+    },
+    "Foot Ankle": {
+      "if": 2.5,
+      "field": "Orthopedics",
+      "abbr": "Foot Ankle",
+      "notes": "JCR Q2 ORTHOPEDICS (2024 IF 2.68); SJR Q1 Orthopedics and Sports Medicine; journal renamed Foot & Ankle International. CT-KN-13 Bot F."
     }
   },
   "Q3": {
@@ -2863,6 +2885,18 @@
       "field": "Emergency Medicine / Trauma",
       "abbr": "J Emerg Trauma Shock",
       "notes": "Q3 tam thoi (khong co JIF JCR, ESCI; IF uoc luong) cho CT-13 Vet thuong so nao ho, Kazim 2011. Dong bo 3 ban."
+    },
+    "Pract Neurol": {
+      "if": 2.5,
+      "field": "Clinical Neurology",
+      "abbr": "Pract Neurol",
+      "notes": "JCR June 2026 release Q3 CLINICAL NEUROLOGY rank 161/296, IF 2.5 (publisher figure); SJR Q2 Neurology (clinical). CT-KN-13 Bot F."
+    },
+    "Int J Sports Phys Ther": {
+      "if": 1.5,
+      "field": "Sports Medicine",
+      "abbr": "Int J Sports Phys Ther",
+      "notes": "Tier 3 tam thoi, chua doi chieu JCR/SJR truc tiep (CT-KN-13, Cheatham 2013). Bai nay khong co DOI."
     }
   },
   "Q4_AVOID": {
@@ -3570,7 +3604,11 @@
     "Neurosurg Focus": "Neurosurgical Focus",
     "Acta Neurochir (Wien)": "Acta Neurochirurgica",
     "Chin J Traumatol": "Chinese Journal of Traumatology",
-    "J Emerg Trauma Shock": "Journal of Emergencies, Trauma, and Shock"
+    "J Emerg Trauma Shock": "Journal of Emergencies, Trauma, and Shock",
+    "J Hand Ther": "Journal of Hand Therapy",
+    "Muscle Nerve": "Muscle & Nerve",
+    "Practical Neurology": "Pract Neurol",
+    "International Journal of Sports Physical Therapy": "Int J Sports Phys Ther"
   },
   "aliases": {
     "Obstet Gynecol": "Obstetrics and Gynecology",
