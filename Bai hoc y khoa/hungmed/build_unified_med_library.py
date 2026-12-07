@@ -1145,8 +1145,10 @@ def scan_clinical_ngoai(ngoai_dir: Path) -> list[dict]:
 
 
 def scan_clinical_chanthuong(chanthuong_dir: Path) -> list[dict]:
-    """Mon Chan thuong chinh hinh — 4 category: Y4, Cac bai mo rong, Ky thuat ky nang, Y6.
-    Folder: CT-15_Gay_co_xuong_dui / CT-KN-01_Bo_bot... ; lesson.json co the override id/chapter."""
+    """Mon Chan thuong chinh hinh — 5 category (thu tu hien thi co dinh): Y4, Barem Y6, Cac bai mo rong, Y6, Ky thuat ky nang.
+    Folder: CT-15_Gay_co_xuong_dui / CT-KN-01_Bo_bot... ; lesson.json co the override id/chapter.
+    Thu tu chapter KHONG phu thuoc thu tu gap trong folder (app.html/mobile.html nhom bai theo
+    thu tu xuat hien trong data) — sort on dinh o day de "Barem Y6" luon dung ngay sau "Y4"."""
     if not chanthuong_dir.exists():
         return []
     lessons = []
@@ -1221,6 +1223,13 @@ def scan_clinical_chanthuong(chanthuong_dir: Path) -> list[dict]:
             "content": norm_content,
             "folder_rel": folder_rel,
         })
+    # Thu tu chapter hien thi co dinh (app.html/mobile.html nhom bai theo thu tu xuat hien
+    # trong data nen sort o day quyet dinh vi tri nhom). Stable sort: giu nguyen thu tu bai
+    # trong tung chapter; chapter la thi xep cuoi. Voi bai cu hien tai day la no-op vi thu
+    # tu gap da khop (Y4, mo rong, Y6, KN).
+    _CHAPTER_ORDER = ["Y4", "Barem Y6", "Các bài mở rộng", "Y6", "Kỹ thuật kỹ năng"]
+    _rank = {c: i for i, c in enumerate(_CHAPTER_ORDER)}
+    lessons.sort(key=lambda l: _rank.get(l["chapter"], len(_CHAPTER_ORDER)))
     return lessons
 
 
