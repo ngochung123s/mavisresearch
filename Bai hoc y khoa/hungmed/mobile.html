@@ -677,7 +677,7 @@
   </div>
 
   <!-- NẠP DỮ LIỆU ĐÃ ĐÓNG GÓI SẴN -->
-  <script src="data.js?v=20261207_071819"></script>
+  <script src="data.js?v=20261207_073539"></script>
 
   <!-- APPLICATION SCRIPT LOGIC -->
   <script>
@@ -702,6 +702,8 @@
       initMobileApp();
       setupGlobalListeners();
       setupMobileScrollAutoHide();
+      // Tải nền dần các môn còn lại sau khi trang render xong (không chặn lần đọc đầu).
+      kickBackgroundPreload();
     });
 
     function setupMobileScrollAutoHide() {
@@ -743,15 +745,39 @@
       };
     }
 
-    function initMobileApp() {
+    // Lazy-load môn học: data.js chỉ là index (metadata + manifest); nội dung từng môn nằm ở
+    // data-<môn>.js, tải khi mở môn đó. Mọi chỗ đọc dữ liệu môn đều phải đi qua 3 hàm này.
+    function getSubjectCount(spec) {
+      const D = window.HUNG_MED_DATA;
+      if (D && typeof D.subjectCount === 'function') return D.subjectCount(spec);
       const data = getUnifiedData();
-      const pCount = (data.ped || []).length;
-      const oCount = (data.obgyn || []).length;
+      return (data[spec] || []).length;
+    }
+    function isSubjectLoaded(spec) {
+      const D = window.HUNG_MED_DATA;
+      if (D && typeof D.isLoaded === 'function') return D.isLoaded(spec);
+      return (getUnifiedData()[spec] || []).length > 0;
+    }
+    function ensureSubjectLoaded(spec) {
+      const D = window.HUNG_MED_DATA;
+      if (D && typeof D.loadSubject === 'function') return D.loadSubject(spec);
+      return Promise.resolve(getUnifiedData()[spec] || []);
+    }
+    function kickBackgroundPreload() {
+      const D = window.HUNG_MED_DATA;
+      if (!D || typeof D.loadAll !== 'function') return;
+      if (window.requestIdleCallback) window.requestIdleCallback(() => D.loadAll(), { timeout: 5000 });
+      else setTimeout(() => D.loadAll(), 2000);
+    }
+
+    function initMobileApp() {
+      const pCount = getSubjectCount('ped');
+      const oCount = getSubjectCount('obgyn');
 
       document.getElementById('mobile-count-ped').textContent = `(${pCount})`;
       document.getElementById('mobile-count-obgyn').textContent = `(${oCount})`;
       const hsBadge = document.getElementById('mobile-count-hoasinh');
-      if (hsBadge) hsBadge.textContent = `(${(data.hoasinh || []).length})`;
+      if (hsBadge) hsBadge.textContent = `(${getSubjectCount('hoasinh')})`;
 
       // Parse URL params
       const urlParams = new URLSearchParams(window.location.search);
@@ -804,12 +830,10 @@
     function renderMobileSpecialtyMenu() {
       const menu = document.getElementById('mobileSpecialtyMenu');
       if (!menu) return;
-      const data = getUnifiedData();
       const order = ['faq', 'ngoai', 'chanthuong', 'ped', 'hoasinh', 'sinhly', 'giaiphau', 'san', 'art', 'fus', 'obgyn'];
       menu.innerHTML = order.map(s => {
         const meta = SPECIALTY_META[s];
         if (!meta) return '';
-        const pool = data[s] || [];
         const isCur = s === currentSpecialty;
         return `
           <button onclick="selectMobileSpecialty('${s}')" id="mobile-menu-opt-${s}" class="w-full flex items-center justify-between px-2.5 py-2 rounded-lg text-xs transition text-left hover:bg-[var(--surface-2)] ${isCur ? 'bg-[var(--surface-2)] border border-[var(--accent)]' : ''}">
@@ -823,7 +847,7 @@
                 <div class="text-[10px] text-[var(--text-muted)] truncate">${meta.desc}</div>
               </div>
             </div>
-            <span class="text-[10px] font-mono px-1.5 py-0.5 rounded bg-[var(--surface)] text-[var(--text-muted)] font-medium shrink-0 ml-1 border border-[var(--border)]" id="mobile-count-${s}">${pool.length}</span>
+            <span class="text-[10px] font-mono px-1.5 py-0.5 rounded bg-[var(--surface)] text-[var(--text-muted)] font-medium shrink-0 ml-1 border border-[var(--border)]" id="mobile-count-${s}">${getSubjectCount(s)}</span>
           </button>
         `;
       }).join('');
@@ -886,13 +910,19 @@
     function openSpecialtyFromMobileHome(spec) {
       currentSpecialty = spec;
       try { localStorage.setItem('hungmed_specialty', spec); } catch(e) {}
-      const data = getUnifiedData();
-      const pool = data[spec] || [];
-      if (pool.length > 0) {
-        updateMobileSpecialtyView(pool[0].id);
-      } else {
+      ensureSubjectLoaded(spec).then(() => {
+        if (currentSpecialty !== spec) return;
+        const data = getUnifiedData();
+        const pool = data[spec] || [];
+        if (pool.length > 0) {
+          updateMobileSpecialtyView(pool[0].id);
+        } else {
+          updateMobileSpecialtyView(null);
+        }
+      }).catch(err => {
+        console.warn('Không tải được dữ liệu môn', spec, err);
         updateMobileSpecialtyView(null);
-      }
+      });
     }
 
     function renderMobileHomeView() {
@@ -904,12 +934,11 @@
       const cardsHtml = specialties.map(s => {
         const meta = SPECIALTY_META[s];
         if (!meta) return '';
-        const pool = data[s] || [];
         return `
           <div onclick="openSpecialtyFromMobileHome('${s}')" class="p-4 rounded-xl bg-[var(--surface)] border border-[var(--border)] active:scale-[0.98] transition cursor-pointer">
             <div class="flex items-center justify-between mb-2">
               <span class="text-2xl">${meta.icon}</span>
-              <span class="font-mono text-xs font-semibold px-2 py-0.5 rounded-full bg-[var(--surface-2)] border border-[var(--border)] text-[var(--accent)]">${pool.length} ${meta.unit}</span>
+              <span class="font-mono text-xs font-semibold px-2 py-0.5 rounded-full bg-[var(--surface-2)] border border-[var(--border)] text-[var(--accent)]">${getSubjectCount(s)} ${meta.unit}</span>
             </div>
             <h3 class="text-sm font-bold text-[var(--text)] mb-1">${meta.name}</h3>
             <p class="text-xs text-[var(--text-muted)] line-clamp-2 mb-2 leading-relaxed">${meta.desc}</p>
@@ -958,14 +987,31 @@
         renderMobileHomeView();
       } else {
         updateMobileSpecialtyView();
-        const data = getUnifiedData();
-        const pool = data[spec] || [];
-        if (pool.length > 0) selectLesson(pool[0].id);
+        ensureSubjectLoaded(spec).then(() => {
+          if (currentSpecialty !== spec) return;
+          const data = getUnifiedData();
+          const pool = data[spec] || [];
+          if (pool.length > 0) selectLesson(pool[0].id);
+        }).catch(err => console.warn('Không tải được dữ liệu môn', spec, err));
       }
     }
 
     function updateMobileSpecialtyView(preferLessonId) {
       const isPed = currentSpecialty === 'ped';
+      // Môn chưa tải xong (mở từ link ngoài/trang chủ) — tải rồi render lại.
+      if (!isSubjectLoaded(currentSpecialty)) {
+        const spec = currentSpecialty;
+        const label = document.getElementById('mobileCurSpecialtyCount');
+        if (label) label.textContent = '…';
+        ensureSubjectLoaded(spec).then(() => {
+          if (currentSpecialty !== spec) return;
+          updateMobileSpecialtyView(preferLessonId);
+        }).catch(err => {
+          console.warn('Không tải được dữ liệu môn', spec, err);
+          if (currentSpecialty === spec) updateMobileSpecialtyView(preferLessonId);
+        });
+        return;
+      }
       const data = getUnifiedData();
       const subModesBar = document.getElementById('pedSubModesBar');
 
@@ -1104,6 +1150,15 @@
 
     function filterDrawerLessons() {
       const q = document.getElementById('mobileSearchInput').value.toLowerCase().trim();
+      if (!isSubjectLoaded(currentSpecialty)) {
+        // Môn chưa tải xong — tải rồi lọc lại theo từ khóa hiện tại.
+        const spec = currentSpecialty;
+        ensureSubjectLoaded(spec).then(() => {
+          if (currentSpecialty !== spec) return;
+          filterDrawerLessons();
+        }).catch(err => console.warn('Không tải được dữ liệu môn', spec, err));
+        return;
+      }
       const data = getUnifiedData();
       const pool = data[currentSpecialty] || [];
 
@@ -1123,6 +1178,15 @@
       const data = getUnifiedData();
       const pool = data[currentSpecialty] || [];
       const lesson = pool.find(l => l.id === id);
+      if (!lesson && !isSubjectLoaded(currentSpecialty)) {
+        // Bài chưa có trong bộ nhớ vì môn chưa tải xong (mở từ link ngoài/trang chủ) — tải rồi thử lại 1 lần.
+        const spec = currentSpecialty;
+        ensureSubjectLoaded(spec).then(() => {
+          if (currentSpecialty !== spec) return;
+          selectLesson(id);
+        }).catch(err => console.warn('Không tải được dữ liệu môn', spec, err));
+        return;
+      }
       if (!lesson) return;
 
       isMobileHomeView = false;

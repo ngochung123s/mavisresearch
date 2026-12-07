@@ -21,7 +21,7 @@ from pathlib import Path
 REPO_ROOT = Path(__file__).resolve().parents[1]
 NGOAI_DIR = REPO_ROOT / "16_Ngoai khoa"
 DESKTOP_BAREM_DIR = Path(r"C:\Users\THANHANH\Desktop\barem")
-CATALOG_PATH = REPO_ROOT / "hungmed" / "CATALOG_PED_VIEWER.json"
+CATALOG_PATH = REPO_ROOT / "CATALOG_PED_VIEWER.json"  # build ghi ra Bai hoc y khoa/ (ngoài cây deploy hungmed/)
 REPORT_PATH = Path(__file__).resolve().parent / "audit_reports" / "barem_fidelity_report.md"
 ANKI_URL = "http://127.0.0.1:8765"
 

@@ -1,13 +1,20 @@
 """
 build_unified_med_library.py — builder DUY NHẤT của dữ liệu web HungMed (dvnhmed.pages.dev).
 
-Sinh trong `12_Nhi khoa/`:
-  - data.js                  window.HUNG_MED_DATA {metadata, curriculum, ped, obgyn}
-                             + alias window.PED_LIBRARY_DATA (app/mobile/checklist) + window.SAN_KHOA_DATA
-  - CATALOG_PED_VIEWER.json  cùng payload (bản đọc được cho người/agent)
+Sinh trong `Bai hoc y khoa/hungmed/` (cây deploy Cloudflare Pages):
+  - data.js                  index NHỎ: window.HUNG_MED_DATA {metadata, curriculum, manifest, <môn>: []}
+                             + loader lazy (register/loadSubject/loadAll) + alias window.PED_LIBRARY_DATA
+                             (app/mobile/checklist) + window.SAN_KHOA_DATA / SINH_LY_DATA / GIAI_PHAU_DATA /
+                             CHAN_THUONG_DATA / HOA_SINH_DATA
+  - data-<môn>.js            nội dung từng môn (11 file), tải khi mở môn đó; ?v=<version> theo metadata
+  - CATALOG_PED_VIEWER.json  cùng payload (bản đọc được cho người/agent) — lưu ở `Bai hoc y khoa/`
+                             (NGOÀI cây deploy: file >25 MiB sẽ làm Cloudflare Pages từ chối cả deploy)
   - checklist.html           EMBEDDED_CURRICULUM (dự phòng khi không tải được data.js)
   - app.html, mobile.html, checklist.html: `data.js?v=<version>` để trình duyệt lấy bản mới
   - san_khoa_media/          ảnh giáo trình Sản (chép từ nguồn, xóa ảnh không còn dùng)
+
+Giới hạn Cloudflare Pages: mọi file trong cây deploy phải <25 MiB (26.214.400 byte) —
+build BLOCK nếu file tự sinh nào vượt hạn (xem guard cuối write_outputs).
 
 Nguồn:
   - Nhi khoa: `_CURRICULUM_NHI_KHOA.md` + folder bài `PED-xx_*` (bỏ outputs/). Folder có lesson.json thì
@@ -45,10 +52,90 @@ DEFAULT_FAQ_DIR = REPO_ROOT / "15_Cau_hoi_tu_hoi"
 DEFAULT_CLINICAL_NGOAI_DIR = REPO_ROOT / "16_Ngoai khoa"
 DEFAULT_CLINICAL_CHANTHUONG_DIR = REPO_ROOT / "18_Chan thuong chinh hinh"
 DATA_JS_PATH = BASE_DIR / "data.js"
-CATALOG_JSON_PATH = BASE_DIR / "CATALOG_PED_VIEWER.json"
+CATALOG_JSON_PATH = REPO_ROOT / "CATALOG_PED_VIEWER.json"  # NGOÀI cây deploy (hungmed/) — file này >25 MiB
 CHECKLIST_PATH = BASE_DIR / "checklist.html"
 VERSIONED_PAGES = ("app.html", "mobile.html", "checklist.html")
 DATA_JS_SRC_RE = re.compile(r'<script src="data\.js(?:\?v=[^"]*)?"></script>')
+# Môn -> file dữ liệu riêng (tải lazy khi mở môn). Thứ tự này cũng là thứ tự tải nền.
+SUBJECT_FILES = [
+    ("ped", "data-ped.js"),
+    ("obgyn", "data-obgyn.js"),
+    ("hoasinh", "data-hoasinh.js"),
+    ("sinhly", "data-sinhly.js"),
+    ("giaiphau", "data-giaiphau.js"),
+    ("san", "data-san.js"),
+    ("art", "data-art.js"),
+    ("fus", "data-fus.js"),
+    ("faq", "data-faq.js"),
+    ("ngoai", "data-ngoai.js"),
+    ("chanthuong", "data-chanthuong.js"),
+]
+SUBJECT_KEYS = [k for k, _ in SUBJECT_FILES]
+CF_PAGES_MAX_FILE_BYTES = 25 * 1024 * 1024  # Cloudflare Pages: 1 file tối đa 25 MiB
+# Loader chạy trong data.js (index). File môn chỉ gọi register(); loader tự gắn ?v=<version>.
+DATA_LOADER_JS = """
+/* Lazy loader môn học: data.js chỉ là index (metadata + manifest + mảng rỗng từng môn);
+   nội dung từng môn nằm ở data-<môn>.js, tải khi mở môn đó, tải nền dần các môn còn lại. */
+window.HUNG_MED_DATA._loaded = {};
+window.HUNG_MED_DATA._promises = {};
+window.HUNG_MED_DATA.isLoaded = function (key) {
+  return !!window.HUNG_MED_DATA._loaded[key];
+};
+window.HUNG_MED_DATA.subjectCount = function (key) {
+  var D = window.HUNG_MED_DATA;
+  if (D._loaded[key]) return D[key].length;
+  var entry = D.manifest && D.manifest[key];
+  return entry ? entry.count : (D[key] ? D[key].length : 0);
+};
+window.HUNG_MED_DATA.register = function (key, lessons) {
+  var D = window.HUNG_MED_DATA;
+  var arr = D[key];
+  if (!arr) { D[key] = arr = []; }
+  arr.length = 0;
+  for (var i = 0; i < lessons.length; i++) arr.push(lessons[i]);
+  if (key === 'ped') {
+    /* lesson.content của bài Nhi = PED chuẩn, không có thì sách YTB — gán sau khi tải môn */
+    arr.forEach(function (l) { l.content = l.ped_content || l.pedytb_content; });
+  }
+  D._loaded[key] = true;
+};
+window.HUNG_MED_DATA.loadSubject = function (key) {
+  var D = window.HUNG_MED_DATA;
+  if (D._loaded[key]) return Promise.resolve(D[key]);
+  if (D._promises[key]) return D._promises[key];
+  var entry = D.manifest && D.manifest[key];
+  if (!entry) return Promise.reject(new Error('Không có môn ' + key + ' trong manifest'));
+  if (!entry.count) { D._loaded[key] = true; return Promise.resolve(D[key]); }
+  D._promises[key] = new Promise(function (resolve, reject) {
+    var s = document.createElement('script');
+    s.src = entry.file + '?v=' + encodeURIComponent(D.metadata.version);
+    s.onload = function () {
+      if (D._loaded[key]) resolve(D[key]);
+      else reject(new Error('File ' + entry.file + ' tải xong nhưng không đăng ký dữ liệu'));
+    };
+    s.onerror = function () {
+      delete D._promises[key];
+      reject(new Error('Không tải được ' + entry.file));
+    };
+    document.head.appendChild(s);
+  });
+  return D._promises[key];
+};
+window.HUNG_MED_DATA.loadAll = function () {
+  var D = window.HUNG_MED_DATA;
+  var keys = Object.keys(D.manifest || {});
+  var chain = Promise.resolve();
+  keys.forEach(function (key) {
+    chain = chain.then(function () {
+      return D.loadSubject(key).catch(function (err) {
+        console.warn('Không tải được dữ liệu môn ' + key + ':', err);
+        return D[key];
+      });
+    });
+  });
+  return chain;
+};
+"""
 SAN_MEDIA_WEB = BASE_DIR / "san_khoa_media"  # anh giao trinh San phai nam trong web root moi hien thi duoc
 HOASINH_MEDIA_WEB = BASE_DIR / "hoasinh_media"  # anh Hoa sinh
 SINHLY_MEDIA_WEB = BASE_DIR / "sinhly_media"  # anh Sinh ly hoc
@@ -1231,20 +1318,48 @@ def build_payload(san_dir: Path, hoasinh_dir: Path, clin_san_dir: Path, clin_art
         "ngoai": ngoai_lessons,
         "chanthuong": chanthuong_lessons,
     }
-def write_outputs(payload: dict) -> None:
+def write_outputs(payload: dict) -> dict[str, int]:
+    """Ghi data.js (index nhỏ) + data-<môn>.js (tải lazy) + CATALOG (ngoài cây deploy).
+    Trả về kích thước (byte) từng file môn, để main() in log."""
     version = payload["metadata"]["version"]
+    manifest = {key: {"file": fname, "count": len(payload[key])} for key, fname in SUBJECT_FILES}
+    index = {"metadata": payload["metadata"], "curriculum": payload["curriculum"], "manifest": manifest}
+    for key in SUBJECT_KEYS:
+        index[key] = []
     js = ("/* Auto-generated by build_unified_med_library.py — KHÔNG sửa tay */\n"
-          "window.HUNG_MED_DATA = " + json.dumps(payload, ensure_ascii=False) + ";\n"
+          "window.HUNG_MED_DATA = " + json.dumps(index, ensure_ascii=False) + ";\n"
+          + DATA_LOADER_JS +
           "window.PED_LIBRARY_DATA = { metadata: window.HUNG_MED_DATA.metadata, "
           "curriculum: window.HUNG_MED_DATA.curriculum, lessons: window.HUNG_MED_DATA.ped };\n"
           "window.SAN_KHOA_DATA = window.HUNG_MED_DATA.obgyn;\n"
+          "window.HOA_SINH_DATA = window.HUNG_MED_DATA.hoasinh;\n"
           "window.SINH_LY_DATA = window.HUNG_MED_DATA.sinhly;\n"
           "window.GIAI_PHAU_DATA = window.HUNG_MED_DATA.giaiphau;\n"
-          "window.CHAN_THUONG_DATA = window.HUNG_MED_DATA.chanthuong;\n"
-          "/* lesson.content của bài Nhi = PED chuẩn, không có thì sách YTB — gán bằng tham chiếu, không lưu 2 lần */\n"
-          "window.HUNG_MED_DATA.ped.forEach(function (l) { l.content = l.ped_content || l.pedytb_content; });\n")
+          "window.CHAN_THUONG_DATA = window.HUNG_MED_DATA.chanthuong;\n")
     DATA_JS_PATH.write_text(js, encoding="utf-8")
+
+    subject_sizes: dict[str, int] = {}
+    for key, fname in SUBJECT_FILES:
+        subject_js = ("/* Auto-generated by build_unified_med_library.py — KHÔNG sửa tay */\n"
+                      "if (window.HUNG_MED_DATA && window.HUNG_MED_DATA.register) "
+                      f"window.HUNG_MED_DATA.register({json.dumps(key)}, "
+                      + json.dumps(payload[key], ensure_ascii=False) + ");\n")
+        path = BASE_DIR / fname
+        path.write_text(subject_js, encoding="utf-8")
+        subject_sizes[key] = path.stat().st_size
+    # Xóa file môn cũ không còn trong registry (tránh deploy file rác lỗi thời).
+    for stale in BASE_DIR.glob("data-*.js"):
+        if stale.name not in {fname for _, fname in SUBJECT_FILES}:
+            stale.unlink()
+            print(f"[INFO] xóa file môn cũ không còn trong registry: {stale.name}")
+
+    # CATALOG: cùng payload, bản đọc được cho người/agent — KHÔNG nằm trong cây deploy
+    # (file >25 MiB sẽ làm Cloudflare Pages từ chối cả deploy). Tool dùng nó: barem_audit.py.
     CATALOG_JSON_PATH.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+    old_catalog = BASE_DIR / "CATALOG_PED_VIEWER.json"
+    if old_catalog.exists():
+        old_catalog.unlink()
+        print("[INFO] xóa CATALOG_PED_VIEWER.json khỏi cây deploy (đã chuyển ra Bai hoc y khoa/)")
 
     checklist = CHECKLIST_PATH.read_text(encoding="utf-8")
     embedded = "const EMBEDDED_CURRICULUM = " + json.dumps(payload["curriculum"], ensure_ascii=False, indent=2) + ";"
@@ -1260,6 +1375,18 @@ def write_outputs(payload: dict) -> None:
         if n != 1:
             raise SystemExit(f"[BLOCK] {page}: cần đúng 1 thẻ <script src=\"data.js...\">, thấy {n}")
         path.write_text(text, encoding="utf-8")
+
+    # Guard: Cloudflare Pages từ chối deploy khi có file >25 MiB trong cây deploy.
+    # File build tự sinh vượt hạn -> BLOCK build ngay (đừng để deploy kẹt im lặng như 07/12).
+    built_paths = {DATA_JS_PATH, *[BASE_DIR / fname for _, fname in SUBJECT_FILES]}
+    oversized = [p for p in sorted(BASE_DIR.rglob("*")) if p.is_file() and p.stat().st_size > CF_PAGES_MAX_FILE_BYTES]
+    bad_built = [p for p in oversized if p in built_paths]
+    if bad_built:
+        raise SystemExit("[BLOCK] file build vượt 25 MiB (Cloudflare Pages sẽ từ chối deploy): "
+                         + ", ".join(f"{p.name} ({p.stat().st_size} byte)" for p in bad_built))
+    for p in oversized:
+        print(f"[WARN] file trong cây deploy vượt 25 MiB: {p.relative_to(BASE_DIR)} ({p.stat().st_size} byte)")
+    return subject_sizes
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -1277,11 +1404,13 @@ def main(argv: list[str] | None = None) -> int:
     args = ap.parse_args(argv)
     now = datetime.now()
     payload = build_payload(args.san_dir, args.hoasinh_dir, args.clin_san_dir, args.clin_art_dir, args.clin_fus_dir, args.faq_dir, args.ngoai_dir, now.strftime("%Y%m%d_%H%M%S"), now.strftime("%Y-%m-%d %H:%M:%S"), args.sinhly_dir, args.giaiphau_dir, args.chanthuong_dir)
-    write_outputs(payload)
+    subject_sizes = write_outputs(payload)
     m = payload["metadata"]
     print(f"[OK] data.js v{m['version']} ({DATA_JS_PATH.stat().st_size / 1e6:.2f} MB): "
           f"Tổng {m['total_all']} bài (Nhi {m['total_ped']} · Sản YTB {m['total_obgyn']} · Hóa sinh {m['total_hoasinh']} · Sinh lý {m.get('total_sinhly', 0)} · "
           f"Sản LS {m['total_san']} · ART {m['total_art']} · Siêu âm thai {m['total_fus']} · Câu hỏi {m['total_faq']} · Ngoại {m['total_ngoai']} · Giải phẫu {m.get('total_giaiphau', 0)} · Chấn thương {m.get('total_chanthuong', 0)})")
+    print("[OK] data môn (tải lazy): " + " · ".join(f"{k} {subject_sizes[k] / 1e6:.2f} MB" for k, _ in SUBJECT_FILES))
+    print(f"[OK] CATALOG_PED_VIEWER.json -> {CATALOG_JSON_PATH} ({CATALOG_JSON_PATH.stat().st_size / 1e6:.2f} MB, ngoài cây deploy)")
     return 0
 
 

@@ -783,7 +783,7 @@
 </div>
 
 <!-- NẠP DỮ LIỆU ĐÃ ĐÓNG GÓI SẴN -->
-<script src="data.js?v=20261207_071819"></script>
+<script src="data.js?v=20261207_073539"></script>
 
 <!-- APPLICATION SCRIPT LOGIC -->
 <script>
@@ -816,6 +816,8 @@
     // 3. Khởi động ứng dụng
     initApp();
     setupKeyboardShortcuts();
+    // Tải nền dần các môn còn lại sau khi trang render xong (không chặn lần đọc đầu).
+    kickBackgroundPreload();
   });
 
   function updateReadingProgress() {
@@ -944,6 +946,31 @@
     };
   }
 
+  // Lazy-load môn học: data.js chỉ là index (metadata + manifest); nội dung từng môn nằm ở
+  // data-<môn>.js, tải khi mở môn đó. Mọi chỗ đọc dữ liệu môn đều phải đi qua 3 hàm này.
+  function getSubjectCount(spec) {
+    const D = window.HUNG_MED_DATA;
+    if (D && typeof D.subjectCount === 'function') return D.subjectCount(spec);
+    const data = getUnifiedData();
+    return (data[spec] || []).length;
+  }
+  function isSubjectLoaded(spec) {
+    const D = window.HUNG_MED_DATA;
+    if (D && typeof D.isLoaded === 'function') return D.isLoaded(spec);
+    return (getUnifiedData()[spec] || []).length > 0;
+  }
+  function ensureSubjectLoaded(spec) {
+    const D = window.HUNG_MED_DATA;
+    if (D && typeof D.loadSubject === 'function') return D.loadSubject(spec);
+    return Promise.resolve(getUnifiedData()[spec] || []);
+  }
+  function kickBackgroundPreload() {
+    const D = window.HUNG_MED_DATA;
+    if (!D || typeof D.loadAll !== 'function') return;
+    if (window.requestIdleCallback) window.requestIdleCallback(() => D.loadAll(), { timeout: 5000 });
+    else setTimeout(() => D.loadAll(), 2000);
+  }
+
   let isHomeView = false;
   let isDesktopTocHidden = localStorage.getItem('hungmed_hide_toc') === 'true';
 
@@ -1037,12 +1064,10 @@
   function renderSpecialtyMenu() {
     const menu = document.getElementById('specialtyMenu');
     if (!menu) return;
-    const data = getUnifiedData();
     const order = ['faq', 'ngoai', 'chanthuong', 'ped', 'hoasinh', 'sinhly', 'giaiphau', 'san', 'art', 'fus', 'obgyn'];
     menu.innerHTML = order.map(s => {
       const meta = SPECIALTY_META[s];
       if (!meta) return '';
-      const pool = data[s] || [];
       const isCur = s === currentSpecialty;
       return `
         <button onclick="selectSpecialty('${s}')" id="menu-opt-${s}" class="w-full flex items-center justify-between px-2.5 py-2 rounded-lg text-xs transition text-left hover:bg-[var(--surface-2)] ${isCur ? 'bg-[var(--surface-2)] border border-[var(--accent)]' : ''}">
@@ -1056,7 +1081,7 @@
               <div class="text-[10px] text-[var(--text-muted)] truncate">${meta.desc}</div>
             </div>
           </div>
-          <span class="text-[10px] font-mono px-1.5 py-0.5 rounded bg-[var(--surface)] text-[var(--text-muted)] font-medium shrink-0 ml-1 border border-[var(--border)]" id="count-${s}">${pool.length}</span>
+          <span class="text-[10px] font-mono px-1.5 py-0.5 rounded bg-[var(--surface)] text-[var(--text-muted)] font-medium shrink-0 ml-1 border border-[var(--border)]" id="count-${s}">${getSubjectCount(s)}</span>
         </button>
       `;
     }).join('');
@@ -1100,14 +1125,31 @@
       renderHomeView();
     } else {
       updateSpecialtyView();
-      const data = getUnifiedData();
-      const pool = data[spec] || [];
-      if (pool.length > 0) selectLesson(pool[0].id);
+      ensureSubjectLoaded(spec).then(() => {
+        if (currentSpecialty !== spec) return;
+        const data = getUnifiedData();
+        const pool = data[spec] || [];
+        if (pool.length > 0) selectLesson(pool[0].id);
+      }).catch(err => console.warn('Không tải được dữ liệu môn', spec, err));
     }
   }
 
   function updateSpecialtyView(preferLessonId) {
     const isPed = currentSpecialty === 'ped';
+    // Môn chưa tải xong (mở từ link ngoài/trang chủ) — tải rồi render lại.
+    if (!isSubjectLoaded(currentSpecialty)) {
+      const spec = currentSpecialty;
+      const label = document.getElementById('curSpecialtyCount');
+      if (label) label.textContent = '…';
+      ensureSubjectLoaded(spec).then(() => {
+        if (currentSpecialty !== spec) return;
+        updateSpecialtyView(preferLessonId);
+      }).catch(err => {
+        console.warn('Không tải được dữ liệu môn', spec, err);
+        if (currentSpecialty === spec) updateSpecialtyView(preferLessonId);
+      });
+      return;
+    }
     const data = getUnifiedData();
     const pedSelector = document.getElementById('pedViewModesWrap');
 
@@ -1183,9 +1225,29 @@
   function openSpecialtyFromHome(spec) {
     currentSpecialty = spec;
     try { localStorage.setItem('hungmed_specialty', spec); } catch(e) {}
-    const data = getUnifiedData();
-    const pool = data[spec] || [];
-    updateSpecialtyView(pool.length > 0 ? pool[0].id : null);
+    ensureSubjectLoaded(spec).then(() => {
+      if (currentSpecialty !== spec) return;
+      const data = getUnifiedData();
+      const pool = data[spec] || [];
+      updateSpecialtyView(pool.length > 0 ? pool[0].id : null);
+    }).catch(err => {
+      console.warn('Không tải được dữ liệu môn', spec, err);
+      updateSpecialtyView(null);
+    });
+  }
+
+  function openFeaturedLesson(spec, id) {
+    currentSpecialty = spec;
+    try { localStorage.setItem('hungmed_specialty', spec); } catch(e) {}
+    document.getElementById('searchInput').value = '';
+    ensureSubjectLoaded(spec).then(() => {
+      if (currentSpecialty !== spec) return;
+      updateSpecialtyView(null);
+      selectLesson(id);
+    }).catch(err => {
+      console.warn('Không tải được dữ liệu môn', spec, err);
+      updateSpecialtyView(null);
+    });
   }
 
   function renderHomeView() {
@@ -1197,13 +1259,12 @@
     const specialtyCardsHtml = specialties.map(s => {
       const meta = SPECIALTY_META[s];
       if (!meta) return '';
-      const pool = data[s] || [];
       return `
         <div onclick="openSpecialtyFromHome('${s}')" class="p-5 rounded-2xl bg-[var(--surface)] border border-[var(--border)] hover:border-[var(--accent)] hover:shadow-xl hover:-translate-y-0.5 transition-all cursor-pointer group flex flex-col justify-between">
           <div>
             <div class="flex items-center justify-between mb-3">
               <span class="text-3xl p-2 rounded-xl bg-[var(--surface-2)]">${meta.icon}</span>
-              <span class="font-mono text-xs font-semibold px-2.5 py-0.5 rounded-full bg-[var(--surface-2)] border border-[var(--border)] text-[var(--accent)]">${pool.length} ${meta.unit}</span>
+              <span class="font-mono text-xs font-semibold px-2.5 py-0.5 rounded-full bg-[var(--surface-2)] border border-[var(--border)] text-[var(--accent)]">${getSubjectCount(s)} ${meta.unit}</span>
             </div>
             <h3 class="text-base font-bold text-[var(--text)] group-hover:text-[var(--accent)] transition-colors mb-1.5 flex items-center gap-1.5">
               <span>${meta.name}</span>
@@ -1233,7 +1294,7 @@
 
     const featuredHtml = featuredTopics.map(f => {
       return `
-        <div onclick="switchSpecialty('${f.spec}'); selectLesson('${f.id}');" class="p-3.5 rounded-xl bg-[var(--surface)] border border-[var(--border)] hover:border-[var(--accent)] hover:bg-[var(--surface-2)] transition cursor-pointer group flex items-start gap-3">
+        <div onclick="openFeaturedLesson('${f.spec}', '${f.id}');" class="p-3.5 rounded-xl bg-[var(--surface)] border border-[var(--border)] hover:border-[var(--accent)] hover:bg-[var(--surface-2)] transition cursor-pointer group flex items-start gap-3">
           <span class="text-xl shrink-0 mt-0.5">${f.icon}</span>
           <div class="min-w-0 flex-1">
             <div class="flex items-center gap-1.5 mb-1">
@@ -1395,6 +1456,15 @@
 
   function filterLessons() {
     const q = document.getElementById('searchInput').value.toLowerCase().trim();
+    if (!isSubjectLoaded(currentSpecialty)) {
+      // Môn chưa tải xong — tải rồi lọc lại theo từ khóa hiện tại.
+      const spec = currentSpecialty;
+      ensureSubjectLoaded(spec).then(() => {
+        if (currentSpecialty !== spec) return;
+        filterLessons();
+      }).catch(err => console.warn('Không tải được dữ liệu môn', spec, err));
+      return;
+    }
     const data = getUnifiedData();
     const pool = data[currentSpecialty] || [];
 
@@ -1416,6 +1486,15 @@
     const data = getUnifiedData();
     const pool = data[currentSpecialty] || [];
     const lesson = pool.find(l => l.id === id);
+    if (!lesson && !isSubjectLoaded(currentSpecialty)) {
+      // Bài chưa có trong bộ nhớ vì môn chưa tải xong (mở từ link ngoài/trang chủ) — tải rồi thử lại 1 lần.
+      const spec = currentSpecialty;
+      ensureSubjectLoaded(spec).then(() => {
+        if (currentSpecialty !== spec) return;
+        selectLesson(id);
+      }).catch(err => console.warn('Không tải được dữ liệu môn', spec, err));
+      return;
+    }
     if (!lesson) return;
 
     isHomeView = false;
@@ -2142,22 +2221,28 @@
       reader.onload = (evt) => {
         const text = evt.target.result;
         const pedMatch = file.name.match(/PED-\d+[a-z]?/i);
-        let foundFolder = null;
-        if (pedMatch) {
-          const matchId = pedMatch[0].toUpperCase();
-          const pLesson = (getUnifiedData().ped || []).find(l => l.id === matchId);
-          if (pLesson && pLesson.folder_rel) foundFolder = pLesson.folder_rel;
-        }
-        const fakeLesson = {
-          id: pedMatch ? pedMatch[0].toUpperCase() : 'FILE',
-          title: file.name,
-          block: 'Tệp nạp ngoài',
-          chapter: 'Tệp nạp ngoài',
-          content: text,
-          ped_content: text,
-          folder_rel: foundFolder
+        const openDropped = (foundFolder) => {
+          const fakeLesson = {
+            id: pedMatch ? pedMatch[0].toUpperCase() : 'FILE',
+            title: file.name,
+            block: 'Tệp nạp ngoài',
+            chapter: 'Tệp nạp ngoài',
+            content: text,
+            ped_content: text,
+            folder_rel: foundFolder
+          };
+          selectLessonDirect(fakeLesson);
         };
-        selectLessonDirect(fakeLesson);
+        // Cần dữ liệu Nhi để tìm folder_rel của bài tương ứng (nếu có).
+        ensureSubjectLoaded('ped').then(() => {
+          let foundFolder = null;
+          if (pedMatch) {
+            const matchId = pedMatch[0].toUpperCase();
+            const pLesson = (getUnifiedData().ped || []).find(l => l.id === matchId);
+            if (pLesson && pLesson.folder_rel) foundFolder = pLesson.folder_rel;
+          }
+          openDropped(foundFolder);
+        }).catch(() => openDropped(null));
       };
       reader.readAsText(file, 'utf-8');
     };
