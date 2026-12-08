@@ -1,7 +1,7 @@
 {
  "_meta": {
   "description": "Journal quartile mapping cho OB/GYN + ART + Fetal Ultrasound + Cardiology (fetal echo) + Pediatrics (neonatology). Dùng cho citation_audit.py để phân Tier 1-4.",
-  "version": "v101",
+  "version": "v102",
   "update_log": [
    "2026-06-19 v1: Initial ~50 journal sản phụ khoa + ART + ultrasound",
    "2026-06-19 v2: Add ~50 journal nữa sau khi scan_all_lessons (cardiology for fetal echo, pediatrics, OB/GYN extended, endocrinology, molecular bio)",
@@ -102,7 +102,8 @@
    "2026-12-07 v98: Them Joint Commission Journal on Quality and Patient Safety (Q3 tam thoi, if 1.5) + alias Jt Comm J Qual Patient Saf; alias Scand J Trauma Resusc Emerg Med -> Scandinavian Journal of Trauma, Resuscitation and Emergency Medicine (Q1, da co); alias Eur J Trauma Emerg Surg -> European Journal of Trauma and Emergency Surgery (Q2, da co). Cho bai CT-31 Cach lam benh an chan thuong (Bot F).",
    "2026-12-07 v99: +4 journal cho bai Dai cuong u nao CT-34 (Bot F): Neuro-Oncology (Q1, JCR 2023 JIF 16.4), Nature Reviews Clinical Oncology (Q1, JIF ~81), Journal of Clinical Oncology (Q1, JIF ~42.1), Journal of Neuro-Oncology (Q2, JIF ~3.2) + 4 alias PubMed. Dong bo 4 ban.",
    "2026-12-07 v100: +1 alias NLM long-form cho bai Gay lien mau chuyen CT-33 (Bot F): ten day du esummary cua Osteoporosis International -> Osteoporosis International (Q2, IF 4.0, da co tu v77); sua WARN Unknown journal cho PMID 19421703 (Abrahamsen 2009). Dong bo 4 ban.",
-   "2026-12-07 v101: XOA muc Q3 trung lap 'J Clin Oncol' (if 'NA', them 2026-11-14 cho bai Qua san noi mac tu cung, chua doi chieu JCR) — muc nay che (shadow) alias 'J Clin Oncol' -> 'Journal of Clinical Oncology' Q1 (IF 42.1, v99) vi resolve_journal uu tien direct match; audit CT-34 (Bot F) resolve sai PMID 15254054 thanh Q3. Giu alias + muc Q1. Dong bo 4 ban."
+   "2026-12-07 v101: XOA muc Q3 trung lap 'J Clin Oncol' (if 'NA', them 2026-11-14 cho bai Qua san noi mac tu cung, chua doi chieu JCR) — muc nay che (shadow) alias 'J Clin Oncol' -> 'Journal of Clinical Oncology' Q1 (IF 42.1, v99) vi resolve_journal uu tien direct match; audit CT-34 (Bot F) resolve sai PMID 15254054 thanh Q3. Giu alias + muc Q1. Dong bo 4 ban.",
+   "2026-12-08 v102: Add 7 journals for CT-KT-01 (Front Pediatr Q2, OTSR Q2, Yonsei Med J Q2, J Child Orthop Q3, Am Surg Q3, Case Rep Orthop Q3 temp, J Hand Surg Glob Online Q3 temp) + 6 aliases (Front Pediatr alias already existed)."
   ],
   "data_source": "JCR 2023/2024 categories (CARDIAC, OB/GYN, PEDIATRICS, ENDOCRINOLOGY), cross-checked với SJR 2024. Một số IF là ước lượng.",
   "tier_definitions": {
@@ -1703,6 +1704,24 @@
    "field": "Neuro-Oncology",
    "abbr": "J Neurooncol",
    "notes": "JIF ~3.2 (OOIR 2023). Them 2026-12-07 v99 cho bai Dai cuong u nao CT-34 (Bot F)."
+  },
+  "Frontiers in Pediatrics": {
+   "if": 2.1,
+   "field": "Pediatrics",
+   "abbr": "Front Pediatr",
+   "notes": "JCR Q2 Pediatrics (IF ~2.1). Added 2026-12-08 v102 for CT-KT-01 (Bot F)."
+  },
+  "Orthopaedics & Traumatology: Surgery & Research": {
+   "if": 2.4,
+   "field": "Orthopedics",
+   "abbr": "Orthop Traumatol Surg Res",
+   "notes": "JCR Q2 Orthopedics (IF ~2.4). Added 2026-12-08 v102 for CT-KT-01 (Bot F)."
+  },
+  "Yonsei Medical Journal": {
+   "if": 2.6,
+   "field": "General Medicine",
+   "abbr": "Yonsei Med J",
+   "notes": "JCR Q2 Medicine, General & Internal (IF ~2.6). Added 2026-12-08 v102 for CT-KT-01 (Bot F)."
   }
  },
  "Q3": {
@@ -2971,6 +2990,30 @@
    "field": "Health Care Sciences & Services / Quality",
    "abbr": "Jt Comm J Qual Patient Saf",
    "notes": "Q3 tam thoi (Tier 3 khi chua doi chieu JCR/SJR truc tiep) cho bai Cach lam benh an chan thuong CT-31, 2026-12-07. IF 1.5 la gia tri tam thoi theo tien le v29-v31."
+  },
+  "Journal of Children's Orthopaedics": {
+   "if": 1.5,
+   "field": "Orthopedics / Pediatrics",
+   "abbr": "J Child Orthop",
+   "notes": "JCR Q3 Orthopedics (IF ~1.5). Added 2026-12-08 v102 for CT-KT-01 (Bot F)."
+  },
+  "The American Surgeon": {
+   "if": 1.0,
+   "field": "Surgery",
+   "abbr": "Am Surg",
+   "notes": "JCR Q3 Surgery (IF ~1.0). Added 2026-12-08 v102 for CT-KT-01 (Bot F)."
+  },
+  "Case Reports in Orthopedics": {
+   "if": 1.5,
+   "field": "Orthopedics",
+   "abbr": "Case Rep Orthop",
+   "notes": "ESCI, no JCR IF; Tier 3 temp (IF 1.5). Added 2026-12-08 v102 for CT-KT-01 (Bot F)."
+  },
+  "Journal of Hand Surgery Global Online": {
+   "if": 1.5,
+   "field": "Hand Surgery",
+   "abbr": "J Hand Surg Glob Online",
+   "notes": "ESCI, no JCR IF yet; Tier 3 temp (IF 1.5). Added 2026-12-08 v102 for CT-KT-01 (Bot F)."
   }
  },
  "Q4_AVOID": {
@@ -3696,7 +3739,13 @@
   "Nat Rev Clin Oncol": "Nature Reviews Clinical Oncology",
   "J Clin Oncol": "Journal of Clinical Oncology",
   "J Neurooncol": "Journal of Neuro-Oncology",
-  "Osteoporosis international : a journal established as result of cooperation between the European Foundation for Osteoporosis and the National Osteoporosis Foundation of the USA": "Osteoporosis International"
+  "Osteoporosis international : a journal established as result of cooperation between the European Foundation for Osteoporosis and the National Osteoporosis Foundation of the USA": "Osteoporosis International",
+  "J Child Orthop": "Journal of Children's Orthopaedics",
+  "Orthop Traumatol Surg Res": "Orthopaedics & Traumatology: Surgery & Research",
+  "Yonsei Med J": "Yonsei Medical Journal",
+  "Case Rep Orthop": "Case Reports in Orthopedics",
+  "J Hand Surg Glob Online": "Journal of Hand Surgery Global Online",
+  "Am Surg": "The American Surgeon"
  },
  "aliases": {
   "Obstet Gynecol": "Obstetrics and Gynecology",
