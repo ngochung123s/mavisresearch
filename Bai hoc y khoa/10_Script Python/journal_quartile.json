@@ -1,7 +1,7 @@
 {
   "_meta": {
     "description": "Journal quartile mapping cho OB/GYN + ART + Fetal Ultrasound + Cardiology (fetal echo) + Pediatrics (neonatology). Dùng cho citation_audit.py để phân Tier 1-4.",
-    "version": "v103",
+    "version": "v104",
     "update_log": [
       "2026-06-19 v1: Initial ~50 journal sản phụ khoa + ART + ultrasound",
       "2026-06-19 v2: Add ~50 journal nữa sau khi scan_all_lessons (cardiology for fetal echo, pediatrics, OB/GYN extended, endocrinology, molecular bio)",
@@ -104,7 +104,8 @@
       "2026-12-07 v100: +1 alias NLM long-form cho bai Gay lien mau chuyen CT-33 (Bot F): ten day du esummary cua Osteoporosis International -> Osteoporosis International (Q2, IF 4.0, da co tu v77); sua WARN Unknown journal cho PMID 19421703 (Abrahamsen 2009). Dong bo 4 ban.",
       "2026-12-07 v101: XOA muc Q3 trung lap 'J Clin Oncol' (if 'NA', them 2026-11-14 cho bai Qua san noi mac tu cung, chua doi chieu JCR) — muc nay che (shadow) alias 'J Clin Oncol' -> 'Journal of Clinical Oncology' Q1 (IF 42.1, v99) vi resolve_journal uu tien direct match; audit CT-34 (Bot F) resolve sai PMID 15254054 thanh Q3. Giu alias + muc Q1. Dong bo 4 ban.",
       "2026-12-08 v102: Add 7 journals for CT-KT-01 (Front Pediatr Q2, OTSR Q2, Yonsei Med J Q2, J Child Orthop Q3, Am Surg Q3, Case Rep Orthop Q3 temp, J Hand Surg Glob Online Q3 temp) + 6 aliases (Front Pediatr alias already existed).",
-      "2026-12-08 v103: +7 journal cho bai Nhiem trung cot song CT-37 (Bot F): Q1 - Clinical Infectious Diseases (SJR 2024 Q1, JCR 2024 IF ~8.2, IDSA guideline Berbari 2015), Journal of Antimicrobial Chemotherapy (SJR 2024 Q1, JCR 2024 IF ~3.9, Gouliouris 2010), Seminars in Arthritis and Rheumatism (SJR 2024 Q1, IF 4.4 verified 2026-12-08, Mylona 2009); Q2 - Neurosurgical Review (IF 2.5 tam thoi, Reihsaus 2000 / Turgut 2001 / Kumar 2022), Internal and Emergency Medicine (IF 3.2 tam thoi, Alerhand 2017); Q3 - BioMed Research International (IF 2.3 tam thoi, Bond 2016), Korean Journal of Spine (IF 1.6 tam thoi, Kwon 2017). +7 alias PubMed. IF cua 4 journal Q2/Q3 la kien thuc JCR, chua doi chieu truc tiep. Dong bo 4 ban."
+      "2026-12-08 v103: +7 journal cho bai Nhiem trung cot song CT-37 (Bot F): Q1 - Clinical Infectious Diseases (SJR 2024 Q1, JCR 2024 IF ~8.2, IDSA guideline Berbari 2015), Journal of Antimicrobial Chemotherapy (SJR 2024 Q1, JCR 2024 IF ~3.9, Gouliouris 2010), Seminars in Arthritis and Rheumatism (SJR 2024 Q1, IF 4.4 verified 2026-12-08, Mylona 2009); Q2 - Neurosurgical Review (IF 2.5 tam thoi, Reihsaus 2000 / Turgut 2001 / Kumar 2022), Internal and Emergency Medicine (IF 3.2 tam thoi, Alerhand 2017); Q3 - BioMed Research International (IF 2.3 tam thoi, Bond 2016), Korean Journal of Spine (IF 1.6 tam thoi, Kwon 2017). +7 alias PubMed. IF cua 4 journal Q2/Q3 la kien thuc JCR, chua doi chieu truc tiep. Dong bo 4 ban.",
+      "2026-12-08 v104: +2 journal Q1 cho bai Hep ong song that lung CT-38 (Bot F): Arthritis & Rheumatology (SJR 2024 Q1, JCR 2024 JIF 9.9, Katz 1995), Journal of Pain (SJR 2024 Q1, IF 2024 3.84, Bussières 2021). +2 alias PubMed. Dong bo 4 ban."
     ],
     "data_source": "JCR 2023/2024 categories (CARDIAC, OB/GYN, PEDIATRICS, ENDOCRINOLOGY), cross-checked với SJR 2024. Một số IF là ước lượng.",
     "tier_definitions": {
@@ -1078,6 +1079,18 @@
       "field": "Rheumatology",
       "abbr": "Semin Arthritis Rheum",
       "notes": "SJR 2024 Q1, IF 4.4 (verified 2026-12-08). Mylona 2009 pyogenic vertebral osteomyelitis systematic review (CT-37)."
+    },
+    "Arthritis & Rheumatology": {
+      "if": 9.9,
+      "field": "Rheumatology",
+      "abbr": "Arthritis Rheum",
+      "notes": "JCR 2024 JIF 9.9 (wos-journal.info); SJR 2024 Q1 (SJR 3.784). Katz 1995 lumbar stenosis diagnostic value (CT-38)."
+    },
+    "Journal of Pain": {
+      "if": 3.8,
+      "field": "Anesthesiology / Pain Medicine",
+      "abbr": "J Pain",
+      "notes": "SJR 2024 Q1 (SJR 1.357); IF 2024 3.84. Bussières 2021 conservative guideline GRADE (CT-38)."
     }
   },
   "Q2": {
@@ -3874,7 +3887,9 @@
     "Semin Arthritis Rheum": "Seminars in Arthritis and Rheumatism",
     "Korean J Spine": "Korean Journal of Spine",
     "Intern Emerg Med": "Internal and Emergency Medicine",
-    "Br J Hosp Med": "British Journal of Hospital Medicine"
+    "Br J Hosp Med": "British Journal of Hospital Medicine",
+    "Arthritis Rheum": "Arthritis & Rheumatology",
+    "J Pain": "Journal of Pain"
   },
   "aliases": {
     "Obstet Gynecol": "Obstetrics and Gynecology",
