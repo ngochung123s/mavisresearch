@@ -3057,6 +3057,84 @@
       "field": "Neurosurgery / Orthopedics",
       "abbr": "Korean J Spine",
       "notes": "JCR knowledge, IF ~1.6 (chua doi chieu JCR/SJR truc tiep). Kwon 2017 pyogenic vertebral osteomyelitis review (CT-37)."
+    },
+    "Clin Cancer Res": {
+      "if": 1.5,
+      "field": "Oncology",
+      "abbr": "Clin Cancer Res",
+      "notes": "Q3 tạm thời (Tier 3 khi chưa đối chiếu JCR/SJR trực tiếp) cho CT-36 U cột sống, 2026-12-08."
+    },
+    "Curr Neurol Neurosci Rep": {
+      "if": 1.5,
+      "field": "Neurology",
+      "abbr": "Curr Neurol Neurosci Rep",
+      "notes": "Q3 tạm thời (Tier 3 khi chưa đối chiếu JCR/SJR trực tiếp) cho CT-36 U cột sống, 2026-12-08."
+    },
+    "Oncologist": {
+      "if": 1.5,
+      "field": "Oncology",
+      "abbr": "Oncologist",
+      "notes": "Q3 tạm thời (Tier 3 khi chưa đối chiếu JCR/SJR trực tiếp) cho CT-36 U cột sống, 2026-12-08."
+    },
+    "Cancer Control": {
+      "if": 1.5,
+      "field": "Oncology",
+      "abbr": "Cancer Control",
+      "notes": "Q3 tạm thời (Tier 3 khi chưa đối chiếu JCR/SJR trực tiếp) cho CT-36 U cột sống, 2026-12-08."
+    },
+    "Ann Oncol": {
+      "if": 1.5,
+      "field": "Oncology",
+      "abbr": "Ann Oncol",
+      "notes": "Q3 tạm thời (Tier 3 khi chưa đối chiếu JCR/SJR trực tiếp) cho CT-36 U cột sống, 2026-12-08."
+    },
+    "Rev Clin Esp": {
+      "if": 1.5,
+      "field": "Medicine, General & Internal",
+      "abbr": "Rev Clin Esp",
+      "notes": "Q3 tạm thời (Tier 3 khi chưa đối chiếu JCR/SJR trực tiếp) cho CT-36 U cột sống, 2026-12-08."
+    },
+    "Clin Imaging": {
+      "if": 1.5,
+      "field": "Radiology",
+      "abbr": "Clin Imaging",
+      "notes": "Q3 tạm thời (Tier 3 khi chưa đối chiếu JCR/SJR trực tiếp) cho CT-36 U cột sống, 2026-12-08."
+    },
+    "Am J Med": {
+      "if": 1.5,
+      "field": "Medicine, General & Internal",
+      "abbr": "Am J Med",
+      "notes": "Q3 tạm thời (Tier 3 khi chưa đối chiếu JCR/SJR trực tiếp) cho CT-36 U cột sống, 2026-12-08."
+    },
+    "Neuroradiology": {
+      "if": 1.5,
+      "field": "Radiology / Neuroradiology",
+      "abbr": "Neuroradiology",
+      "notes": "Q3 tạm thời (Tier 3 khi chưa đối chiếu JCR/SJR trực tiếp) cho CT-36 U cột sống, 2026-12-08."
+    },
+    "World Neurosurg": {
+      "if": 1.5,
+      "field": "Neurosurgery",
+      "abbr": "World Neurosurg",
+      "notes": "Q3 tạm thời (Tier 3 khi chưa đối chiếu JCR/SJR trực tiếp) cho CT-36 U cột sống, 2026-12-08."
+    },
+    "Ann Med Surg": {
+      "if": 1.5,
+      "field": "Surgery",
+      "abbr": "Ann Med Surg",
+      "notes": "Q3 tạm thời (Tier 3 khi chưa đối chiếu JCR/SJR trực tiếp) cho CT-36 U cột sống, 2026-12-08."
+    },
+    "Neurosurg Clin N Am": {
+      "if": 1.5,
+      "field": "Neurosurgery",
+      "abbr": "Neurosurg Clin N Am",
+      "notes": "Q3 tạm thời (Tier 3 khi chưa đối chiếu JCR/SJR trực tiếp) cho CT-36 U cột sống, 2026-12-08."
+    },
+    "Neuroimaging Clin N Am": {
+      "if": 1.5,
+      "field": "Radiology",
+      "abbr": "Neuroimaging Clin N Am",
+      "notes": "Q3 tạm thời (Tier 3 khi chưa đối chiếu JCR/SJR trực tiếp) cho CT-36 U cột sống, 2026-12-08."
     }
   },
   "Q4_AVOID": {
@@ -3795,7 +3873,8 @@
     "Biomed Res Int": "BioMed Research International",
     "Semin Arthritis Rheum": "Seminars in Arthritis and Rheumatism",
     "Korean J Spine": "Korean Journal of Spine",
-    "Intern Emerg Med": "Internal and Emergency Medicine"
+    "Intern Emerg Med": "Internal and Emergency Medicine",
+    "Br J Hosp Med": "British Journal of Hospital Medicine"
   },
   "aliases": {
     "Obstet Gynecol": "Obstetrics and Gynecology",
