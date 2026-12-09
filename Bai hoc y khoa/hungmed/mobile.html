@@ -2043,7 +2043,7 @@ render();
       <span class="wb-sep"></span>
       <button type="button" class="wb-btn" id="wbEraserBtn" onclick="wbSetTool('erase')">🧽 Tẩy</button>
       <button type="button" class="wb-btn" onclick="wbUndo()">↩ Hoàn tác</button>
-      <button type="button" class="wb-btn" onclick="wbClear()">🗑 Xóa hết</button>
+      <button type="button" class="wb-btn" onclick="wbClear(this)">🗑 Xóa hết</button>
     </div>
     <div class="wb-canvas-wrap"><canvas id="wbCanvas"></canvas></div>
     <div class="wb-note">Vẽ bằng chuột hoặc ngón tay. Tự lưu theo từng bài — mở lại bài là thấy hình cũ.</div>
@@ -2183,14 +2183,25 @@ window.wbSetTool=function(t){
   var eb=document.getElementById('wbEraserBtn');if(eb)eb.classList.toggle('active',wbTool==='erase');
 };
 window.wbUndo=function(){
-  if(wbStrokes.length<1)return;
-  wbStrokes.pop();wbRedraw();wbScheduleSave();
+  if(wbStrokes.length>0){wbStrokes.pop();}
+  else if(wbBase){wbBase=null;}
+  else return;
+  wbRedraw();wbScheduleSave();
 };
-window.wbClear=function(){
-  if(!confirm('Xóa hết hình trên bảng này?'))return;
+var wbClearArm=0;
+window.wbClear=function(btn){
+  var now=Date.now();
+  if(now-wbClearArm>3000){
+    wbClearArm=now;
+    if(btn){var old=btn.textContent;btn.textContent='Bấm lại để xóa';btn.classList.add('active');setTimeout(function(){btn.textContent=old;btn.classList.remove('active');},3000);}
+    return;
+  }
+  wbClearArm=0;
+  if(wbSaveTimer){clearTimeout(wbSaveTimer);wbSaveTimer=null;}
   wbStrokes=[];wbBase=null;wbRedraw();
   try{localStorage.removeItem(wbActiveKey||wbKey());}catch(e){}
   wbDirty=false;
+  if(btn){btn.textContent='🗑 Xóa hết';btn.classList.remove('active');}
 };
 if(cv){
   cv.addEventListener('pointerdown',wbStart);
