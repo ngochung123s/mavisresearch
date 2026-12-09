@@ -2293,7 +2293,7 @@
     showToast("Đang đồng bộ dữ liệu mới nhất...");
   }
 </script>
-<!-- ===== Pomodoro HungMed (nút nổi + popup) ===== -->
+<!-- ===== Pomodoro HungMed (nút nổi + popup) — bản basic ===== -->
 <style>
 #pomoFab{position:fixed;right:20px;bottom:20px;z-index:30;display:flex;align-items:center;gap:6px;padding:10px 14px;border-radius:999px;background:var(--surface);color:var(--text);border:1px solid var(--border);box-shadow:0 8px 24px rgba(0,0,0,.25);font-size:18px;cursor:pointer}
 #pomoFab:hover{transform:scale(1.05)}
@@ -2301,38 +2301,21 @@
 @media (max-width:768px){#pomoFab{right:auto;left:16px;bottom:20px}}
 #pomoOverlay{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.55);display:none;align-items:center;justify-content:center;padding:16px}
 #pomoOverlay.open{display:flex}
-.pomo-card{width:100%;max-width:380px;max-height:92vh;overflow:auto;background:var(--surface);color:var(--text);border:1px solid var(--border);border-radius:20px;padding:18px 18px 14px;box-shadow:0 24px 60px rgba(0,0,0,.4)}
+.pomo-card{width:100%;max-width:340px;max-height:92vh;overflow:auto;background:var(--surface);color:var(--text);border:1px solid var(--border);border-radius:20px;padding:18px 18px 14px;box-shadow:0 24px 60px rgba(0,0,0,.4)}
 .pomo-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
 .pomo-title{font-weight:800;font-size:17px}
 .pomo-x{background:none;border:none;color:var(--text-secondary);font-size:18px;cursor:pointer;padding:4px 8px}
 .pomo-modes{display:flex;gap:6px;margin-bottom:14px}
 .pomo-modes button{flex:1;padding:8px 4px;border-radius:10px;border:1px solid var(--border);background:var(--surface-2);color:var(--text-secondary);font-size:12px;font-weight:700;cursor:pointer}
 .pomo-modes button.active{background:var(--accent);color:#fff;border-color:var(--accent)}
-.pomo-visual-wrap{position:relative;height:180px;display:flex;align-items:center;justify-content:center;margin-bottom:6px}
-.pomo-visual{display:none;width:170px;height:170px}
-.pomo-visual.show{display:block}
-.pomo-time{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;pointer-events:none}
-.pomo-time span{background:rgba(0,0,0,.5);color:#fff;border-radius:14px;padding:4px 14px;font-size:40px;font-weight:800;font-variant-numeric:tabular-nums}
-.pomo-rasengan-ball{width:140px;height:140px;border-radius:50%;background:conic-gradient(from 0deg,#bae6fd,#2563eb,#93c5fd,#1e40af,#60a5fa,#bae6fd);box-shadow:0 0 34px 8px rgba(59,130,246,.55),inset 0 0 30px rgba(255,255,255,.65);animation:pomo-spin 1.1s linear infinite}
-.pomo-rasengan-ball.done{clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%);animation-duration:.35s}
-@keyframes pomo-spin{to{transform:rotate(360deg)}}
+.pomo-time-big{text-align:center;margin:6px 0 10px}
+.pomo-time-big span{font-size:52px;font-weight:800;font-variant-numeric:tabular-nums;line-height:1}
 .pomo-cycle{display:flex;gap:6px;justify-content:center;margin:4px 0 12px}
 .pomo-cycle i{width:10px;height:10px;border-radius:50%;background:var(--border);display:block}
 .pomo-cycle i.done{background:#dc2626}
 .pomo-controls{display:flex;gap:8px;margin-bottom:12px}
 .pomo-controls button{flex:1;padding:10px 6px;border-radius:12px;border:1px solid var(--border);background:var(--surface-2);color:var(--text);font-weight:700;cursor:pointer;font-size:14px}
 #pomoStartBtn{background:#dc2626;border-color:#dc2626;color:#fff}
-.pomo-styles{display:flex;gap:6px;flex-wrap:wrap;align-items:center;justify-content:center;font-size:12px;color:var(--text-secondary);margin-bottom:10px}
-.pomo-styles button{padding:6px 10px;border-radius:999px;border:1px solid var(--border);background:var(--surface-2);color:var(--text);cursor:pointer;font-size:12px}
-.pomo-styles button.active{border-color:#dc2626;color:#dc2626;font-weight:700}
-.pomo-stats{display:flex;justify-content:space-between;font-size:13px;color:var(--text-secondary);margin-bottom:8px}
-.pomo-stats b{color:var(--text)}
-.pomo-stats button{background:var(--surface-2);border:1px solid var(--border);color:var(--text);border-radius:6px;padding:0 7px;margin:0 2px;cursor:pointer}
-.pomo-chart{display:flex;align-items:flex-end;gap:6px;height:64px;padding:6px 2px 0;border-top:1px solid var(--border)}
-.pomo-chart .bar{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%}
-.pomo-chart .bar i{display:block;width:100%;max-width:22px;border-radius:4px 4px 0 0;background:var(--accent);min-height:2px}
-.pomo-chart .bar.today i{background:#dc2626}
-.pomo-chart .bar span{font-size:10px;color:var(--text-muted);margin-top:3px}
 .pomo-note{font-size:12px;color:var(--text-muted);text-align:center;margin-top:8px;line-height:1.5}
 </style>
 <button id="pomoFab" type="button" aria-label="Mở hẹn giờ Pomodoro" onclick="togglePomo()">🍅<span id="pomoFabTime"></span></button>
@@ -2344,37 +2327,13 @@
       <button type="button" data-mode="short" onclick="pomoSetMode('short')">Nghỉ ngắn · 5'</button>
       <button type="button" data-mode="long" onclick="pomoSetMode('long')">Nghỉ dài · 15'</button>
     </div>
-    <div class="pomo-visual-wrap">
-      <svg id="pomoTomato" class="pomo-visual" viewBox="0 0 160 160" aria-hidden="true">
-        <defs><clipPath id="pomoTomatoClip"><path d="M80 34 C48 34 30 58 30 90 C30 122 52 140 80 140 C108 140 130 122 130 90 C130 58 112 34 80 34 Z"/></clipPath></defs>
-        <path d="M80 34 C48 34 30 58 30 90 C30 122 52 140 80 140 C108 140 130 122 130 90 C130 58 112 34 80 34 Z" fill="#fecaca"/>
-        <rect id="pomoTomatoFill" x="24" y="140" width="112" height="0" fill="#dc2626" clip-path="url(#pomoTomatoClip)"/>
-        <path d="M80 34 C48 34 30 58 30 90 C30 122 52 140 80 140 C108 140 130 122 130 90 C130 58 112 34 80 34 Z" fill="none" stroke="#b91c1c" stroke-width="2"/>
-        <path d="M80 36 C74 22 62 16 50 18 C60 26 66 30 72 34 M80 36 C86 22 98 16 110 18 C100 26 94 30 88 34 M80 36 L80 20" fill="none" stroke="#16a34a" stroke-width="5" stroke-linecap="round"/>
-      </svg>
-      <div id="pomoRasengan" class="pomo-visual"><div id="pomoRasenganScale" style="display:flex;align-items:center;justify-content:center"><div class="pomo-rasengan-ball" id="pomoRasenganBall"></div></div></div>
-      <svg id="pomoCircle" class="pomo-visual" viewBox="0 0 160 160" aria-hidden="true">
-        <circle cx="80" cy="80" r="64" fill="none" stroke="var(--border)" stroke-width="10"/>
-        <circle id="pomoRing" cx="80" cy="80" r="64" fill="none" stroke="#dc2626" stroke-width="10" stroke-linecap="round" transform="rotate(-90 80 80)" stroke-dasharray="402.1" stroke-dashoffset="0"/>
-      </svg>
-      <div class="pomo-time"><span id="pomoTime">25:00</span></div>
-    </div>
+    <div class="pomo-time-big"><span id="pomoTime">25:00</span></div>
     <div class="pomo-cycle" id="pomoCycle"><i></i><i></i><i></i><i></i></div>
     <div class="pomo-controls">
       <button id="pomoStartBtn" type="button" onclick="pomoToggle()">▶ Bắt đầu</button>
       <button type="button" onclick="pomoReset()">↺ Đặt lại</button>
       <button type="button" onclick="pomoSkip()">⏭ Bỏ qua</button>
     </div>
-    <div class="pomo-styles"><span>Kiểu:</span>
-      <button type="button" data-style="tomato" onclick="pomoSetStyle('tomato')">🍅 Cà chua</button>
-      <button type="button" data-style="rasengan" onclick="pomoSetStyle('rasengan')">🌀 Rasengan</button>
-      <button type="button" data-style="circle" onclick="pomoSetStyle('circle')">⭕ Vòng tròn</button>
-    </div>
-    <div class="pomo-stats">
-      <span>Hôm nay: <b id="pomoToday">0</b> / <button type="button" onclick="pomoGoal(-1)" aria-label="Giảm mục tiêu">−</button><b id="pomoGoal">8</b><button type="button" onclick="pomoGoal(1)" aria-label="Tăng mục tiêu">+</button> phiên</span>
-      <span>Chuỗi: <b id="pomoStreak">0</b> ngày 🔥</span>
-    </div>
-    <div class="pomo-chart" id="pomoChart"></div>
     <div class="pomo-note" id="pomoNote">Tập trung 25 phút, nghỉ 5 phút. Đủ 4 phiên thì nghỉ dài 15 phút.</div>
   </div>
 </div>
@@ -2382,20 +2341,15 @@
 (function(){
 if(window.__hungmedPomo)return;window.__hungmedPomo=true;
 var MODES={focus:{label:'Tập trung',mins:25},short:{label:'Nghỉ ngắn',mins:5},long:{label:'Nghỉ dài',mins:15}};
-var K={style:'hungmed_pomo_style',goal:'hungmed_pomo_goal',log:'hungmed_pomo_log',state:'hungmed_pomo_state'};
-var CIRC=402.1;
+var K='hungmed_pomo_state';
 var origTitle=document.title;
 var st={mode:'focus',remaining:25*60*1000,running:false,endsAt:0,cycle:0};
-var style=localStorage.getItem(K.style)||'tomato';
-var goal=parseInt(localStorage.getItem(K.goal)||'8',10)||8;
-function todayKey(d){d=d||new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');}
-function loadLog(){try{return JSON.parse(localStorage.getItem(K.log)||'{}')}catch(e){return{}}}
-function saveLog(l){localStorage.setItem(K.log,JSON.stringify(l))}
-function saveState(){try{localStorage.setItem(K.state,JSON.stringify({mode:st.mode,remaining:st.remaining,running:st.running,endsAt:st.endsAt,cycle:st.cycle}))}catch(e){}}
-function loadState(){try{var s=JSON.parse(localStorage.getItem(K.state)||'null');if(!s)return;st.mode=MODES[s.mode]?s.mode:'focus';st.cycle=s.cycle||0;if(s.running&&s.endsAt>Date.now()){st.running=true;st.endsAt=s.endsAt;st.remaining=s.endsAt-Date.now()}else if(s.running&&s.endsAt<=Date.now()){finishSession(true)}else{st.remaining=s.remaining||MODES[st.mode].mins*60*1000}}catch(e){}}
+// Dọn key cũ của bản pomodoro đầy đủ (kiểu hiển thị, mục tiêu, log) — bản basic không dùng nữa.
+try{localStorage.removeItem('hungmed_pomo_style');localStorage.removeItem('hungmed_pomo_goal');localStorage.removeItem('hungmed_pomo_log')}catch(e){}
+function saveState(){try{localStorage.setItem(K,JSON.stringify({mode:st.mode,remaining:st.remaining,running:st.running,endsAt:st.endsAt,cycle:st.cycle}))}catch(e){}}
+function loadState(){try{var s=JSON.parse(localStorage.getItem(K)||'null');if(!s)return;st.mode=MODES[s.mode]?s.mode:'focus';st.cycle=s.cycle||0;if(s.running&&s.endsAt>Date.now()){st.running=true;st.endsAt=s.endsAt;st.remaining=s.endsAt-Date.now()}else if(s.running&&s.endsAt<=Date.now()){finishSession(true)}else{st.remaining=s.remaining||MODES[st.mode].mins*60*1000}}catch(e){}}
 function fmt(ms){ms=Math.max(0,ms);var s=Math.floor(ms/1000);return String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0')}
 function total(){return MODES[st.mode].mins*60*1000}
-function progress(){return 1-st.remaining/total()}
 function beep(){try{var ctx=new (window.AudioContext||window.webkitAudioContext)();[0,250,500].forEach(function(t){var o=ctx.createOscillator(),g=ctx.createGain();o.connect(g);g.connect(ctx.destination);o.frequency.value=880;g.gain.setValueAtTime(0.001,ctx.currentTime+t/1000);g.gain.exponentialRampToValueAtTime(0.25,ctx.currentTime+t/1000+0.02);g.gain.exponentialRampToValueAtTime(0.001,ctx.currentTime+t/1000+0.22);o.start(ctx.currentTime+t/1000);o.stop(ctx.currentTime+t/1000+0.25)})}catch(e){}}
 function render(){
   document.getElementById('pomoTime').textContent=fmt(st.remaining);
@@ -2403,42 +2357,15 @@ function render(){
   fab.textContent=(st.running||st.remaining<total())?fmt(st.remaining):'';
   document.getElementById('pomoStartBtn').textContent=st.running?'⏸ Tạm dừng':'▶ Bắt đầu';
   document.querySelectorAll('.pomo-modes button').forEach(function(b){b.classList.toggle('active',b.dataset.mode===st.mode)});
-  document.querySelectorAll('.pomo-styles button').forEach(function(b){b.classList.toggle('active',b.dataset.style===style)});
-  document.getElementById('pomoTomato').classList.toggle('show',style==='tomato');
-  document.getElementById('pomoRasengan').classList.toggle('show',style==='rasengan');
-  document.getElementById('pomoCircle').classList.toggle('show',style==='circle');
-  var p=progress();
-  var fill=document.getElementById('pomoTomatoFill');
-  fill.setAttribute('y',String(140-106*p));fill.setAttribute('height',String(106*p));
-  document.getElementById('pomoRing').setAttribute('stroke-dashoffset',String(CIRC*(1-p)));
-  document.getElementById('pomoRasenganScale').style.transform='scale('+(0.55+0.45*p)+')';
   document.querySelectorAll('#pomoCycle i').forEach(function(dot,i){dot.classList.toggle('done',i<st.cycle)});
-  var log=loadLog(),tk=todayKey();
-  document.getElementById('pomoToday').textContent=log[tk]||0;
-  document.getElementById('pomoGoal').textContent=goal;
-  document.getElementById('pomoStreak').textContent=streak(log);
-  renderChart(log);
   document.title=st.running?('🍅 '+fmt(st.remaining)+' · '+MODES[st.mode].label+' — HungMed'):origTitle;
-}
-function streak(log){
-  var n=0,d=new Date();
-  if(!(log[todayKey(d)]>0))d.setDate(d.getDate()-1);
-  while(log[todayKey(d)]>0){n++;d.setDate(d.getDate()-1)}
-  return n;
-}
-function renderChart(log){
-  var el=document.getElementById('pomoChart');if(!el)return;
-  var days=['CN','T2','T3','T4','T5','T6','T7'],html='';
-  for(var i=6;i>=0;i--){var d=new Date();d.setDate(d.getDate()-i);var k=todayKey(d);var c=log[k]||0;var h=Math.min(100,Math.round(c/Math.max(goal,1)*100));html+='<div class="bar'+(i===0?' today':'')+'"><i style="height:'+Math.max(h,3)+'%"></i><span>'+days[d.getDay()]+'</span></div>'}
-  el.innerHTML=html;
 }
 function finishSession(silent){
   if(st.mode==='focus'){
-    var log=loadLog(),tk=todayKey();log[tk]=(log[tk]||0)+1;saveLog(log);
     st.cycle++;
-    if(!silent){beep();var ball=document.getElementById('pomoRasenganBall');ball.classList.add('done');setTimeout(function(){ball.classList.remove('done')},2500)}
+    if(!silent)beep();
     var next=st.cycle>=4?'long':'short';
-    document.getElementById('pomoNote').textContent=st.cycle>=4?'🎉 Đủ 4 phiên! Nghỉ dài 15 phút nhé — Rasen Shuriken hoàn thành!':'✅ Xong 1 phiên! Nghỉ '+(next==='long'?'dài 15':'ngắn 5')+' phút nhé.';
+    document.getElementById('pomoNote').textContent=st.cycle>=4?'🎉 Đủ 4 phiên! Nghỉ dài 15 phút nhé.':'✅ Xong 1 phiên! Nghỉ '+(next==='long'?'dài 15':'ngắn 5')+' phút nhé.';
     st.mode=next;
     if(next==='long')st.cycle=0;
   }else{
@@ -2477,8 +2404,6 @@ window.pomoSetMode=function(m){
   if(!MODES[m])return;
   st.mode=m;st.running=false;st.endsAt=0;st.remaining=total();saveState();render();
 };
-window.pomoSetStyle=function(s){style=s;localStorage.setItem(K.style,s);render()};
-window.pomoGoal=function(d){goal=Math.min(20,Math.max(1,goal+d));localStorage.setItem(K.goal,String(goal));render()};
 loadState();
 setInterval(tick,250);
 render();
