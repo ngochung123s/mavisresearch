@@ -215,6 +215,8 @@
 
 &emsp;Cửa sổ xương có bề rộng rất rộng nên xương trắng rõ, còn não và máu đều thành xám mờ, không đọc được nhu mô não trên cửa sổ này.
 
+![Cửa sổ xương (bone window) ở tầng nền sọ: đường gãy xương thái dương phải thấy rõ (vạch trắng) — cùng lát cắt này đọc bằng cửa sổ não sẽ khó thấy đường gãy, vì vậy gãy sọ phải đọc bằng cửa sổ xương. Nguồn: Wikimedia Commons (Cerevisae), CC BY-SA 4.0.](images/07_cua_so_xuong_gay_xuong_thai_duong.jpg)
+
 &emsp;Cửa sổ máu là cửa sổ đọc thứ 3, bắt buộc phải đọc, dùng để nhìn máu tụ mỏng sát xương, nơi cửa sổ não thường bỏ sót vì máu tụ và xương đều trắng.
 
 &emsp;Cửa sổ máu có trung tâm cao hơn cửa sổ não, nên máu tụ sát xương hiện rõ hơn, còn não trở nên tối hơn.
@@ -395,6 +397,8 @@ Phù não nhẹ: rãnh não còn thấy, chỉ hẹp lại
 
 &emsp;Ví dụ: 1 bệnh nhân GCS 6 điểm, CT không có máu tụ lớn nào, nhưng rãnh não mất hoàn toàn, não thất 3 không thấy, bể quanh thân não mất, thì tiên lượng rất nặng dù không có khối máu tụ nào để mổ.
 
+![Phù não lan tỏa: rãnh não bị xóa gần hết, não thất khe hẹp, mất phân biệt chất xám–trắng (A: lát ngang tầng não thất; B: tầng nền sọ; C: lát dọc) — ảnh minh họa mẫu phù não từ ca bệnh não không do chấn thương, hình thái giống hệt phù não sau chấn thương. Nguồn: Aboudargham và cộng sự, Front Med 2026 (CC BY 4.0).](images/07_phu_nao_lan_toa.jpg)
+
 ### 2.5 Chuỗi cơ chế 5 — Vì sao thoát vị não chèn ép mạch máu gây nhồi máu thứ phát
 
 &emsp;Thoát vị não không chỉ chèn ép thân não, mà còn chèn ép các động mạch não, gây nhồi máu não thứ phát ở vùng xa tổn thương gốc.
@@ -493,6 +497,8 @@ Thoát vị dưới liềm: hồi đai bị đẩy qua liềm não, chèn ép đ
 
 ![Máu tụ ngoài màng cứng cấp: khối tăng đậm độ hình thấu kính 2 mặt lồi ở vùng trán phải, bờ trong lồi vào nhu mô não, không vượt đường khớp sọ. Nguồn: Wikimedia Commons, CC BY-SA 3.0.](images/01_mau_tu_ngoai_mang_cung.jpg)
 
+![Máu tụ ngoài màng cứng: khối tăng đậm độ hình thấu kính (2 mặt lồi), mũi tên đỏ chỉ máu tụ — đối chiếu với hình lưỡi liềm của máu tụ dưới màng cứng ở §3.3. Nguồn: Wikimedia Commons (James Heilman, MD), CC BY-SA 4.0.](images/07_so_sanh_edh_thau_kinh.jpg)
+
 &emsp;Ví dụ: 1 bệnh nhân nam 25 tuổi tai nạn giao thông, có khoảng tỉnh 2 giờ rồi hôn mê trở lại, CT thấy khối thấu kính trắng ở thái dương phải, gãy xương thái dương phải trên cửa sổ xương, thì chẩn đoán máu tụ ngoài màng cứng cấp là chắc chắn.
 
 > ⚠️ HỌC VIÊN HAY NHẦM: Nhầm máu tụ ngoài màng cứng với máu tụ dưới màng cứng vì cả 2 đều là khối trắng sát xương. Cách phân biệt là hình dạng: ngoài màng cứng hình thấu kính 2 mặt lồi và không vượt đường khớp sọ; dưới màng cứng hình lưỡi liềm và vượt đường khớp sọ.
@@ -509,11 +515,15 @@ Thoát vị dưới liềm: hồi đai bị đẩy qua liềm não, chèn ép đ
 
 &emsp;Máu tụ dưới màng cứng bán cấp có đậm độ ngang não, xám, khó thấy, chỉ thấy dấu hiệu gián tiếp là lệch đường giữa và chèn ép não thất.
 
+![Bẫy máu tụ dưới màng cứng đẳng đậm độ: khối máu gần như cùng đậm độ với vỏ não nên dễ bỏ sót ở cửa sổ não thường — manh mối là rãnh não bị xóa, não thất bị ép và đường giữa lệch; đổi sang cửa sổ dưới màng cứng (subdural window) để thấy rõ. Nguồn: Grelat và cộng sự, J Med Case Rep 2016 (CC BY 4.0).](images/07_sdh_dang_dam_do.jpg)
+
 &emsp;Máu tụ dưới màng cứng mạn có đậm độ thấp, đen hơn não, dễ nhầm với teo não ở người già, nhưng teo não thì rãnh não rộng đều 2 bên, còn máu tụ mạn thì chỉ 1 bên và có lệch đường giữa.
 
 &emsp;Máu tụ dưới màng cứng hay kèm dập não và phù não, nên bệnh nhân ít khi có khoảng tỉnh rõ như máu tụ ngoài màng cứng.
 
 ![Máu tụ dưới màng cứng cấp: khối tăng đậm độ hình lưỡi liềm dọc bờ phải, mũi tên vàng chỉ máu tụ, kèm lệch đường giữa và chèn ép não thất. Nguồn: Wikimedia Commons, phạm vi công cộng.](images/02_mau_tu_duoi_mang_cung.jpg)
+
+![Máu tụ dưới màng cứng cấp: dải tăng đậm độ hình lưỡi liềm mỏng ôm theo vỏ não, dày 10,49 mm, lệch đường giữa 10,68 mm — đối chiếu với hình thấu kính của máu tụ ngoài màng cứng ở §3.2. Nguồn: Guo và cộng sự, Front Surg 2026 (CC BY 4.0).](images/07_so_sanh_sdh_luoi_liem.jpg)
 
 &emsp;Ví dụ: 1 bệnh nhân nữ 70 tuổi ngã đập đầu 3 tuần trước, nay đau đầu tăng dần, yếu dần tay trái, CT thấy khối đen hình lưỡi liềm dọc bờ phải, lệch đường giữa sang trái, thì chẩn đoán máu tụ dưới màng cứng mạn là chắc chắn.
 
@@ -551,6 +561,8 @@ Thoát vị dưới liềm: hồi đai bị đẩy qua liềm não, chèn ép đ
 
 &emsp;Ví dụ: 1 bệnh nhân nam 30 tuổi ngã cao, CT thấy ổ trắng 3 cm ở thùy trán phải, xung quanh là vùng phù não, thì chẩn đoán dập não xuất huyết thùy trán là chắc chắn.
 
+![Dập não trán (contrecoup): 2 ổ tăng đậm độ trong nhu mô trán phải kèm phù giảm đậm độ xung quanh — máu tụ trong não do dập não, khác máu tụ ngoài trục ở chỗ nằm TRONG nhu mô. Nguồn: Wikimedia Commons (Hellerhoff), CC BY-SA 3.0.](images/07_dap_nao_tran.jpg)
+
 ### 3.6 Đo thể tích máu tụ bằng công thức ABC/2 — làm từng bước [CỐT LÕI]
 
 &emsp;Công thức ABC/2 là cách ước tính nhanh thể tích máu tụ trên CT, không cần phần mềm đo thể tích chuyên dụng.
@@ -566,6 +578,8 @@ Thoát vị dưới liềm: hồi đai bị đẩy qua liềm não, chèn ép đ
 &emsp;Công thức ABC/2 cho kết quả gần đúng với đo thể tích bằng phần mềm, và đủ chính xác để ra quyết định lâm sàng.
 
 &emsp;Ví dụ: 1 máu tụ có A là 4 cm, B là 3 cm, C là 2,5 cm, thì thể tích là 4 nhân 3 nhân 2,5 chia 2, bằng 15 cm3.
+
+![Đo thể tích máu tụ bằng công thức ABC/2 trên máu tụ ngoài màng cứng thái dương–đỉnh phải: A là đường kính lớn nhất của máu tụ trên lát cắt có máu tụ rộng nhất, B là đường kính vuông góc với A trên cùng lát cắt, C là số lát cắt có máu tụ nhân với độ dày lát cắt, thể tích bằng A nhân B nhân C rồi chia 2 — máu tụ này kèm artefact kim loại hình sao do ốc tai điện tử. Nguồn: Albhnasawi và cộng sự, Surgical Neurology International 2026 (CC BY 4.0).](images/07_abc2_mau_tu.jpg)
 
 &emsp;Ngưỡng mổ của máu tụ ngoài màng cứng là thể tích trên 30 cm3, bất kể GCS bao nhiêu.
 
@@ -603,6 +617,8 @@ Thoát vị dưới liềm: hồi đai bị đẩy qua liềm não, chèn ép đ
 
 ![Các kiểu thoát vị não: 1 là thoát vị móc thái dương, 2 là thoát vị trung tâm, 3 là thoát vị dưới liềm, 4 là thoát vị qua chỗ vỡ xương sọ, 5 là thoát vị hạnh nhân tiểu não lên trên, 6 là thoát vị hạnh nhân tiểu não xuống dưới. Nguồn: Wikimedia Commons, CC BY-SA 3.0.](images/06_cac_kieu_thoat_vi_nao.png)
 
+![Thoát vị móc thái dương (uncal herniation) trên CT thật: các lát đứng (A–C) và lát ngang (D–G) thấy móc thái dương trượt xuống qua lều tiểu não, chèn ép thân não và xóa bể nền — đối chiếu với sơ đồ 6 kiểu thoát vị đã có trong bài. Nguồn: Wikimedia Commons (Dr. Miki Katzir), CC BY-SA 3.0.](images/07_thoat_vi_moc_thai_duong.jpg)
+
 &emsp;Ví dụ: 1 bệnh nhân máu tụ thái dương phải, đồng tử phải giãn 5 mm, đồng tử trái 3 mm, CT thấy bể quanh cuống não phải bị xóa, thân não bị đẩy sang trái, thì chẩn đoán thoát vị móc thái dương phải là chắc chắn.
 
 > ⚠️ HỌC VIÊN HAY NHẦM: Nghĩ rằng thoát vị não chỉ có 1 loại, và chỉ tìm thoát vị móc thái dương. Thực tế có 3 loại hay gặp, và thoát vị dưới liềm hay bị bỏ sót nhất vì không có dấu hiệu lâm sàng rõ ràng như đồng tử giãn. Cách sửa là đọc đủ 3 vị trí: liềm não, khe lều tiểu não và lỗ chẩm.
@@ -612,6 +628,8 @@ Thoát vị dưới liềm: hồi đai bị đẩy qua liềm não, chèn ép đ
 &emsp;Gãy vòm sọ trên cửa sổ xương là đường nứt đen chạy qua xương trắng, có thể thẳng hoặc ngoằn ngoèo, có thể lún vào trong hoặc không lún.
 
 &emsp;Gãy vòm sọ lún là mảnh xương vỡ lún sâu vào trong hơn bề dày xương sọ, hay gây rách màng cứng và máu tụ dưới màng cứng, cần mổ nâng mảnh xương lún.
+
+![Gãy vòm sọ lún: mảnh xương vòm sọ bị đẩy lõm vào trong (a: lát ngang; b: lát đứng) — lún sâu kèm tổn thương não bên dưới là chỉ định mổ, khác gãy đường nứt chỉ nứt không lún. Nguồn: Bevacqua và cộng sự, NeuroSci 2026 (CC BY 4.0).](images/07_gay_vom_so_lun.jpg)
 
 &emsp;Gãy nền sọ khó thấy trực tiếp, nên phải tìm 4 dấu hiệu gián tiếp: khí trong sọ, mức dịch trong xoang, máu trong xoang, và rò dịch não tủy.
 
