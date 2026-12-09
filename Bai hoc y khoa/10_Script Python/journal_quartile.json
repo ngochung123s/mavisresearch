@@ -1,7 +1,7 @@
 {
  "_meta": {
   "description": "Journal quartile mapping cho OB/GYN + ART + Fetal Ultrasound + Cardiology (fetal echo) + Pediatrics (neonatology). Dùng cho citation_audit.py để phân Tier 1-4.",
-  "version": "v105",
+  "version": "v110",
   "update_log": [
    "2026-06-19 v1: Initial ~50 journal sản phụ khoa + ART + ultrasound",
    "2026-06-19 v2: Add ~50 journal nữa sau khi scan_all_lessons (cardiology for fetal echo, pediatrics, OB/GYN extended, endocrinology, molecular bio)",
@@ -106,7 +106,12 @@
    "2026-12-08 v102: Add 7 journals for CT-KT-01 (Front Pediatr Q2, OTSR Q2, Yonsei Med J Q2, J Child Orthop Q3, Am Surg Q3, Case Rep Orthop Q3 temp, J Hand Surg Glob Online Q3 temp) + 6 aliases (Front Pediatr alias already existed).",
    "2026-12-08 v103: +7 journal cho bai Nhiem trung cot song CT-37 (Bot F): Q1 - Clinical Infectious Diseases (SJR 2024 Q1, JCR 2024 IF ~8.2, IDSA guideline Berbari 2015), Journal of Antimicrobial Chemotherapy (SJR 2024 Q1, JCR 2024 IF ~3.9, Gouliouris 2010), Seminars in Arthritis and Rheumatism (SJR 2024 Q1, IF 4.4 verified 2026-12-08, Mylona 2009); Q2 - Neurosurgical Review (IF 2.5 tam thoi, Reihsaus 2000 / Turgut 2001 / Kumar 2022), Internal and Emergency Medicine (IF 3.2 tam thoi, Alerhand 2017); Q3 - BioMed Research International (IF 2.3 tam thoi, Bond 2016), Korean Journal of Spine (IF 1.6 tam thoi, Kwon 2017). +7 alias PubMed. IF cua 4 journal Q2/Q3 la kien thuc JCR, chua doi chieu truc tiep. Dong bo 4 ban.",
    "2026-12-08 v104: +2 journal Q1 cho bai Hep ong song that lung CT-38 (Bot F): Arthritis & Rheumatology (SJR 2024 Q1, JCR 2024 JIF 9.9, Katz 1995), Journal of Pain (SJR 2024 Q1, IF 2024 3.84, Bussières 2021). +2 alias PubMed. Dong bo 4 ban.",
-   "2026-12-08 v105: +3 journal cho bai Xuat huyet duoi nhen do vo phinh mach CT-39 (Bot F): Q1 - Journal of Neurology, Neurosurgery, and Psychiatry (JCR 2024 IF 8.6, de Rooij 2007); Q2 - Frontiers in Neurology (JCR 2024 IF 2.8, Rostami 2014), World Neurosurgery (JCR 2024 IF 2.0, Mahmoud 2022). +3 alias PubMed. IF la kien thuc JCR, chua doi chieu truc tiep. Dong bo 4 ban."
+   "2026-12-08 v105: +3 journal cho bai Xuat huyet duoi nhen do vo phinh mach CT-39 (Bot F): Q1 - Journal of Neurology, Neurosurgery, and Psychiatry (JCR 2024 IF 8.6, de Rooij 2007); Q2 - Frontiers in Neurology (JCR 2024 IF 2.8, Rostami 2014), World Neurosurgery (JCR 2024 IF 2.0, Mahmoud 2022). +3 alias PubMed. IF la kien thuc JCR, chua doi chieu truc tiep. Dong bo 4 ban.",
+   "2026-12-09 v106: +8 journal cho bai Nao ung thuy CT-40 (Bot bang chung): Q2 - Journal of the Neurological Sciences (IF 3.0 tam thoi, Hakim 1965), AJNR. American Journal of Neuroradiology (IF 3.5 tam thoi, Kitagaki 1998), Journal of Neurosurgery. Pediatrics (IF 2.0 tam thoi, Schneider 2015 / Jackson 2025), Clinical Neuroradiology (IF 2.5 tam thoi, Cantre 2026); Q3 tam thoi - Cerebrospinal Fluid Research (Rekate 2008 / Hashimoto 2010), Brain Sciences (Alsharif 2026), Journal of Integrative Neuroscience (Panagopoulos 2022), Asian Journal of Neurosurgery (Pasqualotto 2023). +8 alias PubMed. IF chua doi chieu JCR/SJR truc tiep. XOA 2 muc Q3 che alias (tien le v101): 'Lancet Neurology' (che alias Lancet Neurol -> The Lancet Neurology Q1 IF 30.0; audit CT-40 PMID 25934242 resolve sai Q3) va 'World Neurosurg' (che alias World Neurosurg -> World Neurosurgery Q2 IF 2.0, v105; audit CT-40 PMID 39978673 resolve sai Q3). Dong bo 4 ban.",
+   "2026-12-09 v107: +2 journal Q3 tam thoi cho bai Nao ung thuy CT-40 (assembler): Journal of Taibah University Medical Sciences (IF 1.5 tam thoi, Tarimah 2024), Medeniyet Medical Journal (IF 1.5 tam thoi, Susanto 2022). +2 alias PubMed. IF chua doi chieu JCR/SJR truc tiep. Dong bo 4 ban.",
+   "2026-12-09 v108: +5 journal cho bai FRI CT-43 (Bot F): Q1 Science (IF 44.7), Eur J Nucl Med Mol Imaging (IF 8.6), J Clin Microbiol (IF 6.1); Q2 Int J Gen Med (IF 2.3); Q3 tam thoi Ann Chir Plast Esthet (IF 1.5 tam thoi, chua doi chieu JCR/SJR). +4 alias PubMed. Dong bo 4 ban.",
+   "2026-12-09 v109: +9 journal cho bai Viem bao gan nhiem trung ban tay CT-41 (Bot bang chung): Q2 - The Journal of hand surgery, European volume (IF 2.1 tam thoi, Giladi 2015), Microorganisms (IF 4.1 tam thoi, Malizos 2020), International journal of emergency medicine (IF 2.5 tam thoi, Buchan 2025); Q3 tam thoi - The open orthopaedics journal (Raval 2014), BMJ case reports (Giri 2023), Journal of hand and microsurgery (Chapman 2019), Hand surgery & rehabilitation (Lataste 2026), GMS Interdisciplinary plastic and reconstructive surgery DGPW (Nicklas 2026), Muscles, ligaments and tendons journal (Chandrasekharan 2016). +9 alias PubMed. IF chua doi chieu JCR/SJR truc tiep. Dong bo 4 ban.",
+   "2026-12-09 v110: +15 journal cho bai Vet thuong ho mat to chuc phan mem CT-42 (Bot F): Q1 - Nature (IF ~50), J Vasc Surg (IF ~4.0), Clin Nutr (IF ~7.0), J Dent Res (IF ~7.0); Q2 - Acta Derm Venereol (IF ~3.0), Adv Wound Care (New Rochelle) (IF ~3.5), Ann Vasc Surg (IF ~2.0), Diabetes Metab Res Rev (IF ~4.5), Front Physiol (IF ~3.5), Pharmacoepidemiol Drug Saf (IF ~2.5), Wound Repair Regen (IF ~2.5); Q3 tam thoi - Front Biosci, J Wound Care, Belitung Nurs J, Wounds (IF 1.5 tam thoi, chua doi chieu JCR/SJR truc tiep). +13 alias PubMed. Dong bo 4 ban."
   ],
   "data_source": "JCR 2023/2024 categories (CARDIAC, OB/GYN, PEDIATRICS, ENDOCRINOLOGY), cross-checked với SJR 2024. Một số IF là ước lượng.",
   "tier_definitions": {
@@ -117,7 +122,7 @@
   },
   "how_to_add_journal": "Thêm journal mới khi gặp, đặc biệt journal thường xuyên cite. Nếu không rõ quartile, mặc định Tier 3 (cân nhắc).",
   "coverage": "60+ OB/GYN/ART, 25+ Cardiology (fetal echo), 15+ Pediatrics/Neonatology, 15+ Endocrinology/Molecular, 10+ General medicine, 5+ misc",
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "notes": " v76: +BMJ Sex Reprod Health, Can Fam Physician, Obstet Gynecol Sci (provisional Q3, OB-37B)."
  },
  "Q1": {
@@ -1098,6 +1103,48 @@
    "field": "Clinical Neurology",
    "abbr": "J Neurol Neurosurg Psychiatry",
    "notes": "JNNP, BMJ. de Rooij 2007 SAH incidence systematic review; JCR 2024 Q1."
+  },
+  "Science": {
+   "if": 44.7,
+   "field": "Multidisciplinary",
+   "abbr": "Science",
+   "notes": "AAAS flagship. JCR 2024 JIF 44.7, Q1. Costerton 1999 biofilm classic (PMID 10334980) — CT-43 FRI (Bot F), 2026-12-09."
+  },
+  "European Journal of Nuclear Medicine and Molecular Imaging": {
+   "if": 8.6,
+   "field": "Nuclear Medicine",
+   "abbr": "Eur J Nucl Med Mol Imaging",
+   "notes": "JCR 2023 JIF 8.6, Q1 Radiology, Nuclear Medicine & Medical Imaging. Govaert 2017 PTO imaging SR (PMID 28451827) — CT-43 FRI (Bot F), 2026-12-09."
+  },
+  "Journal of Clinical Microbiology": {
+   "if": 6.1,
+   "field": "Microbiology",
+   "abbr": "J Clin Microbiol",
+   "notes": "JCR 2023 JIF 6.1, Q1 Microbiology. Atkins 1998 sampling criteria (PMID 9738046) — CT-43 FRI (Bot F), 2026-12-09."
+  },
+  "Nature": {
+   "if": 50.0,
+   "field": "Multidisciplinary",
+   "abbr": "Nature",
+   "notes": "Q1 tam thoi, IF ~50, chua doi chieu JCR/SJR truc tiep. Winter 1962 — bai Vet thuong ho cho CT-42."
+  },
+  "J Vasc Surg": {
+   "if": 4.0,
+   "field": "Surgery / Peripheral Vascular Disease",
+   "abbr": "J Vasc Surg",
+   "notes": "Q1 tam thoi, IF ~4.0, chua doi chieu JCR/SJR truc tiep. Mills 2014 — bai Vet thuong ho cho CT-42."
+  },
+  "Clin Nutr": {
+   "if": 7.0,
+   "field": "Nutrition & Dietetics",
+   "abbr": "Clin Nutr",
+   "notes": "Q1 tam thoi, IF ~7.0, chua doi chieu JCR/SJR truc tiep. Weimann 2017 — bai Vet thuong ho cho CT-42."
+  },
+  "J Dent Res": {
+   "if": 7.0,
+   "field": "Dentistry",
+   "abbr": "J Dent Res",
+   "notes": "Q1 tam thoi, IF ~7.0, chua doi chieu JCR/SJR truc tiep. Guo 2010 — bai Vet thuong ho cho CT-42."
   }
  },
  "Q2": {
@@ -1785,6 +1832,96 @@
    "field": "Neurosurgery",
    "abbr": "World Neurosurg",
    "notes": "Mahmoud 2022 modified nimodipine dosing; JCR 2024 Q2."
+  },
+  "Journal of the Neurological Sciences": {
+   "if": 3.0,
+   "field": "Clinical Neurology",
+   "abbr": "J Neurol Sci",
+   "notes": "IF 3.0 tam thoi, chua doi chieu JCR/SJR truc tiep, cho CT-40 Nao ung thuy (Hakim 1965, NPH goc)."
+  },
+  "AJNR. American Journal of Neuroradiology": {
+   "if": 3.5,
+   "field": "Radiology / Neuroradiology",
+   "abbr": "AJNR Am J Neuroradiol",
+   "notes": "IF 3.5 tam thoi, chua doi chieu JCR/SJR truc tiep, cho CT-40 (Kitagaki 1998 DESH)."
+  },
+  "Journal of Neurosurgery. Pediatrics": {
+   "if": 2.0,
+   "field": "Neurosurgery / Pediatrics",
+   "abbr": "J Neurosurg Pediatr",
+   "notes": "IF 2.0 tam thoi, chua doi chieu JCR/SJR truc tiep, cho CT-40 (Schneider 2015, Jackson 2025 HCRN)."
+  },
+  "Clinical Neuroradiology": {
+   "if": 2.5,
+   "field": "Radiology / Neuroradiology",
+   "abbr": "Clin Neuroradiol",
+   "notes": "IF 2.5 tam thoi, chua doi chieu JCR/SJR truc tiep, cho CT-40 (Cantre 2026 Evans index)."
+  },
+  "International Journal of General Medicine": {
+   "if": 2.3,
+   "field": "General Medicine",
+   "abbr": "Int J Gen Med",
+   "notes": "JCR 2023 JIF 2.3, Q2 Medicine, General & Internal. Xu 2023 FRI biomarkers (PMID 37576914) — CT-43 FRI (Bot F), 2026-12-09."
+  },
+  "The Journal of hand surgery, European volume": {
+   "if": 2.1,
+   "field": "Orthopedics / Hand Surgery",
+   "abbr": "J Hand Surg Eur Vol",
+   "notes": "IF 2.1 tam thoi, chua doi chieu JCR/SJR truc tiep, cho CT-41 (Giladi 2015)."
+  },
+  "Microorganisms": {
+   "if": 4.1,
+   "field": "Microbiology",
+   "abbr": "Microorganisms",
+   "notes": "IF 4.1 tam thoi (MDPI), chua doi chieu JCR/SJR truc tiep, cho CT-41 (Malizos 2020)."
+  },
+  "International journal of emergency medicine": {
+   "if": 2.5,
+   "field": "Emergency Medicine",
+   "abbr": "Int J Emerg Med",
+   "notes": "IF 2.5 tam thoi, chua doi chieu JCR/SJR truc tiep, cho CT-41 (Buchan 2025)."
+  },
+  "Acta Derm Venereol": {
+   "if": 3.0,
+   "field": "Dermatology",
+   "abbr": "Acta Derm Venereol",
+   "notes": "Q2 tam thoi, IF ~3.0, chua doi chieu JCR/SJR truc tiep. Kyaw 2018 — bai Vet thuong ho cho CT-42."
+  },
+  "Adv Wound Care (New Rochelle)": {
+   "if": 3.5,
+   "field": "Dermatology / Surgery",
+   "abbr": "Adv Wound Care (New Rochelle)",
+   "notes": "Q2 tam thoi, IF ~3.5, chua doi chieu JCR/SJR truc tiep. Percival 2015 — bai Vet thuong ho cho CT-42."
+  },
+  "Ann Vasc Surg": {
+   "if": 2.0,
+   "field": "Surgery",
+   "abbr": "Ann Vasc Surg",
+   "notes": "Q2 tam thoi, IF ~2.0, chua doi chieu JCR/SJR truc tiep. Peeters 2026 — bai Vet thuong ho cho CT-42."
+  },
+  "Diabetes Metab Res Rev": {
+   "if": 4.5,
+   "field": "Endocrinology & Metabolism",
+   "abbr": "Diabetes Metab Res Rev",
+   "notes": "Q2 tam thoi, IF ~4.5, chua doi chieu JCR/SJR truc tiep. Bus 2023 — bai Vet thuong ho cho CT-42."
+  },
+  "Front Physiol": {
+   "if": 3.5,
+   "field": "Physiology",
+   "abbr": "Front Physiol",
+   "notes": "Q2 tam thoi, IF ~3.5, chua doi chieu JCR/SJR truc tiep. Krzyszczyk 2018 — bai Vet thuong ho cho CT-42."
+  },
+  "Pharmacoepidemiol Drug Saf": {
+   "if": 2.5,
+   "field": "Pharmacology",
+   "abbr": "Pharmacoepidemiol Drug Saf",
+   "notes": "Q2 tam thoi, IF ~2.5, chua doi chieu JCR/SJR truc tiep. Shiffman 2015 — bai Vet thuong ho cho CT-42."
+  },
+  "Wound Repair Regen": {
+   "if": 2.5,
+   "field": "Dermatology / Surgery",
+   "abbr": "Wound Repair Regen",
+   "notes": "Q2 tam thoi, IF ~2.5, chua doi chieu JCR/SJR truc tiep. Zhao 2010 — bai Vet thuong ho cho CT-42."
   }
  },
  "Q3": {
@@ -2285,12 +2422,6 @@
    "field": "Hematology",
    "abbr": "J Thromb Haemost",
    "notes": "Q3 tam thoi (Tier 3 khi chua doi chieu JCR/SJR truc tiep) cho OB-GAP-02, 2026-11-15."
-  },
-  "Lancet Neurology": {
-   "if": 1.5,
-   "field": "Neurology",
-   "abbr": "Lancet Neurol",
-   "notes": "Q3 tam thoi (Tier 3 khi chua doi chieu JCR/SJR truc tiep) cho OB-GAP-02, 2026-11-15. Sua alias treo Lancet Neurol -> Lancet Neurology."
   },
   "Microvascular Research": {
    "if": 1.5,
@@ -3144,12 +3275,6 @@
    "abbr": "Neuroradiology",
    "notes": "Q3 tạm thời (Tier 3 khi chưa đối chiếu JCR/SJR trực tiếp) cho CT-36 U cột sống, 2026-12-08."
   },
-  "World Neurosurg": {
-   "if": 1.5,
-   "field": "Neurosurgery",
-   "abbr": "World Neurosurg",
-   "notes": "Q3 tạm thời (Tier 3 khi chưa đối chiếu JCR/SJR trực tiếp) cho CT-36 U cột sống, 2026-12-08."
-  },
   "Ann Med Surg": {
    "if": 1.5,
    "field": "Surgery",
@@ -3167,6 +3292,108 @@
    "field": "Radiology",
    "abbr": "Neuroimaging Clin N Am",
    "notes": "Q3 tạm thời (Tier 3 khi chưa đối chiếu JCR/SJR trực tiếp) cho CT-36 U cột sống, 2026-12-08."
+  },
+  "Cerebrospinal Fluid Research": {
+   "if": 1.5,
+   "field": "Neurosurgery",
+   "abbr": "Cerebrospinal Fluid Res",
+   "notes": "Q3 tam thoi (Tier 3 khi chua doi chieu JCR/SJR truc tiep) cho CT-40 (Rekate 2008, Hashimoto 2010 DESH)."
+  },
+  "Brain Sciences": {
+   "if": 1.5,
+   "field": "Neuroscience",
+   "abbr": "Brain Sci",
+   "notes": "Q3 tam thoi (Tier 3 khi chua doi chieu JCR/SJR truc tiep) cho CT-40 (Alsharif 2026 EVD infection SR/MA)."
+  },
+  "Journal of Integrative Neuroscience": {
+   "if": 1.5,
+   "field": "Neuroscience",
+   "abbr": "J Integr Neurosci",
+   "notes": "Q3 tam thoi (Tier 3 khi chua doi chieu JCR/SJR truc tiep) cho CT-40 (Panagopoulos 2022 overdrainage)."
+  },
+  "Asian Journal of Neurosurgery": {
+   "if": 1.5,
+   "field": "Neurosurgery",
+   "abbr": "Asian J Neurosurg",
+   "notes": "Q3 tam thoi (Tier 3 khi chua doi chieu JCR/SJR truc tiep) cho CT-40 (Pasqualotto 2023 ETV vs VPS MA)."
+  },
+  "Journal of Taibah University Medical Sciences": {
+   "if": 1.5,
+   "field": "General Medicine",
+   "abbr": "J Taibah Univ Med Sci",
+   "notes": "Q3 tam thoi, IF chua doi chieu JCR/SJR truc tiep. Tarimah 2024 (PMID 39397874) — bai Nao ung thuy CT-40."
+  },
+  "Medeniyet Medical Journal": {
+   "if": 1.5,
+   "field": "General Medicine",
+   "abbr": "Medeni Med J",
+   "notes": "Q3 tam thoi, IF chua doi chieu JCR/SJR truc tiep (ESCI, chua co JCR IF). Susanto 2022 (PMID 35735001) — bai Nao ung thuy CT-40."
+  },
+  "Annales de Chirurgie Plastique et Esthétique": {
+   "if": 1.5,
+   "field": "Surgery",
+   "abbr": "Ann Chir Plast Esthet",
+   "notes": "Q3 tam thoi (Tier 3) — chua doi chieu JCR/SJR truc tiep; them 2026-12-09 cho bai FRI CT-43 (Bot F). IF 1.5 la gia tri tam thoi theo tien le v29-v31. Masquelet 2000 (PMID 10929461) — bai goc mo ta ky thuat mang cam ung."
+  },
+  "The open orthopaedics journal": {
+   "if": 1.5,
+   "field": "Orthopedics",
+   "abbr": "Open Orthop J",
+   "notes": "Q3 tam thoi, IF chua doi chieu JCR/SJR truc tiep (Bentham, chua co JCR IF). Raval 2014 — bai Viem bao gan nhiem trung ban tay CT-41."
+  },
+  "BMJ case reports": {
+   "if": 1.5,
+   "field": "General Medicine",
+   "abbr": "BMJ Case Rep",
+   "notes": "Q3 tam thoi, IF chua doi chieu JCR/SJR truc tiep (ESCI). Giri 2023 — bai Viem bao gan nhiem trung ban tay CT-41."
+  },
+  "Journal of hand and microsurgery": {
+   "if": 1.5,
+   "field": "Orthopedics / Hand Surgery",
+   "abbr": "J Hand Microsurg",
+   "notes": "Q3 tam thoi, IF chua doi chieu JCR/SJR truc tiep (ESCI). Chapman 2019 — bai Viem bao gan nhiem trung ban tay CT-41."
+  },
+  "Hand surgery & rehabilitation": {
+   "if": 1.5,
+   "field": "Orthopedics / Hand Surgery",
+   "abbr": "Hand Surg Rehabil",
+   "notes": "Q3 tam thoi, IF chua doi chieu JCR/SJR truc tiep. Lataste 2026 — bai Viem bao gan nhiem trung ban tay CT-41."
+  },
+  "GMS Interdisciplinary plastic and reconstructive surgery DGPW": {
+   "if": 1.5,
+   "field": "Plastic Surgery",
+   "abbr": "GMS Interdiscip Plast Reconstr Surg DGPW",
+   "notes": "Q3 tam thoi, IF chua doi chieu JCR/SJR truc tiep (ESCI). Nicklas 2026 — bai Viem bao gan nhiem trung ban tay CT-41."
+  },
+  "Muscles, ligaments and tendons journal": {
+   "if": 1.5,
+   "field": "Orthopedics",
+   "abbr": "Muscles Ligaments Tendons J",
+   "notes": "Q3 tam thoi, IF chua doi chieu JCR/SJR truc tiep (ESCI). Chandrasekharan 2016 — bai Viem bao gan nhiem trung ban tay CT-41."
+  },
+  "Front Biosci": {
+   "if": 1.5,
+   "field": "Biochemistry & Molecular Biology",
+   "abbr": "Front Biosci",
+   "notes": "Q3 tam thoi, IF chua doi chieu JCR/SJR truc tiep. Diegelmann 2004 — bai Vet thuong ho cho CT-42."
+  },
+  "J Wound Care": {
+   "if": 1.5,
+   "field": "Nursing / Dermatology",
+   "abbr": "J Wound Care",
+   "notes": "Q3 tam thoi, IF chua doi chieu JCR/SJR truc tiep. Atkin 2019, Malone 2017 — bai Vet thuong ho cho CT-42."
+  },
+  "Belitung Nurs J": {
+   "if": 1.5,
+   "field": "Nursing",
+   "abbr": "Belitung Nurs J",
+   "notes": "Q3 tam thoi, IF chua doi chieu JCR/SJR truc tiep. Burhan 2022 — bai Vet thuong ho cho CT-42."
+  },
+  "Wounds": {
+   "if": 1.5,
+   "field": "Dermatology / Surgery",
+   "abbr": "Wounds",
+   "notes": "Q3 tam thoi, IF chua doi chieu JCR/SJR truc tiep. Wilson 2016 — bai Vet thuong ho cho CT-42."
   }
  },
  "Q4_AVOID": {
@@ -3911,7 +4138,43 @@
   "J Pain": "Journal of Pain",
   "J Neurol Neurosurg Psychiatry": "Journal of Neurology, Neurosurgery, and Psychiatry",
   "Front Neurol": "Frontiers in Neurology",
-  "World Neurosurg": "World Neurosurgery"
+  "World Neurosurg": "World Neurosurgery",
+  "J Neurol Sci": "Journal of the Neurological Sciences",
+  "AJNR Am J Neuroradiol": "AJNR. American Journal of Neuroradiology",
+  "Cerebrospinal Fluid Res": "Cerebrospinal Fluid Research",
+  "Brain Sci": "Brain Sciences",
+  "J Neurosurg Pediatr": "Journal of Neurosurgery. Pediatrics",
+  "J Integr Neurosci": "Journal of Integrative Neuroscience",
+  "Asian J Neurosurg": "Asian Journal of Neurosurgery",
+  "Clin Neuroradiol": "Clinical Neuroradiology",
+  "J Taibah Univ Med Sci": "Journal of Taibah University Medical Sciences",
+  "Medeni Med J": "Medeniyet Medical Journal",
+  "Eur J Nucl Med Mol Imaging": "European Journal of Nuclear Medicine and Molecular Imaging",
+  "J Clin Microbiol": "Journal of Clinical Microbiology",
+  "Int J Gen Med": "International Journal of General Medicine",
+  "Ann Chir Plast Esthet": "Annales de Chirurgie Plastique et Esthétique",
+  "J Hand Surg Eur Vol": "The Journal of hand surgery, European volume",
+  "Microorganisms (Basel)": "Microorganisms",
+  "Open Orthop J": "The open orthopaedics journal",
+  "BMJ Case Rep": "BMJ case reports",
+  "J Hand Microsurg": "Journal of hand and microsurgery",
+  "Hand Surg Rehabil": "Hand surgery & rehabilitation",
+  "Int J Emerg Med": "International journal of emergency medicine",
+  "GMS Interdiscip Plast Reconstr Surg DGPW": "GMS Interdisciplinary plastic and reconstructive surgery DGPW",
+  "Muscles Ligaments Tendons J": "Muscles, ligaments and tendons journal",
+  "Acta Dermato-Venereologica": "Acta Derm Venereol",
+  "Advances in Wound Care": "Adv Wound Care (New Rochelle)",
+  "Annals of Vascular Surgery": "Ann Vasc Surg",
+  "Belitung Nursing Journal": "Belitung Nurs J",
+  "Clinical Nutrition": "Clin Nutr",
+  "Diabetes/Metabolism Research and Reviews": "Diabetes Metab Res Rev",
+  "Frontiers in Bioscience": "Front Biosci",
+  "Frontiers in Physiology": "Front Physiol",
+  "Journal of Dental Research": "J Dent Res",
+  "Journal of Vascular Surgery": "J Vasc Surg",
+  "Journal of Wound Care": "J Wound Care",
+  "Pharmacoepidemiology and Drug Safety": "Pharmacoepidemiol Drug Saf",
+  "Wound Repair and Regeneration": "Wound Repair Regen"
  },
  "aliases": {
   "Obstet Gynecol": "Obstetrics and Gynecology",
