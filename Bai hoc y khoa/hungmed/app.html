@@ -2413,8 +2413,9 @@ render();
 
 <!-- ===== Đánh dấu — Đọc tiếp (desktop only, lưu localStorage) ===== -->
 <style>
-#bmFab{position:fixed;left:20px;bottom:20px;z-index:30;display:flex;align-items:center;gap:6px;padding:10px 14px;border-radius:999px;background:var(--surface);color:var(--text);border:1px solid var(--border);box-shadow:0 8px 24px rgba(0,0,0,.25);font-size:18px;cursor:pointer}
+#bmFab{position:fixed;right:20px;bottom:148px;z-index:30;display:flex;align-items:center;gap:6px;padding:10px 14px;border-radius:999px;background:var(--surface);color:var(--text);border:1px solid var(--border);box-shadow:0 8px 24px rgba(0,0,0,.25);font-size:18px;cursor:pointer}
 #bmFab:hover{transform:scale(1.05)}
+@media (max-width:768px){#bmFab{right:auto;left:16px;bottom:148px}}
 #bmFabCount{font-size:12px;font-weight:800;background:var(--accent);color:#fff;border-radius:999px;min-width:20px;height:20px;display:flex;align-items:center;justify-content:center;padding:0 5px}
 #bmFabCount.hidden{display:none}
 #bmOverlay{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.55);display:none;align-items:center;justify-content:center;padding:16px}
@@ -2550,21 +2551,25 @@ bmUpdateBadge();
 </script>
 <!-- ===== /Đánh dấu — Đọc tiếp ===== -->
 
-<!-- ===== Bảng vẽ tay — Whiteboard (nút nổi + popup, lưu localStorage theo bài) ===== -->
-<!-- CHÈN: paste toàn bộ block này vào app.html VÀ mobile.html, ngay SAU block Đánh dấu
-     (sau dòng kết thúc block Đánh dấu — Đọc tiếp), ngay trước thẻ đóng body.
-     KHÔNG cần hook nào trong script chính. Đọc bài đang mở qua biến bare `currentLesson`
-     (đã guard typeof); không dùng window.currentLesson. -->
+<!-- ===== Nháp — Ghi chú đánh máy & Vẽ tay (lưu localStorage theo bài) ===== -->
+<!-- Chế độ chính là đánh máy; vẽ tay chỉ là 1 mode. Nút nổi xếp dọc cột phải cùng 🍅 và 🔖. -->
 <style>
-#wbFab{position:fixed;left:50%;transform:translateX(-50%);bottom:20px;z-index:30;display:flex;align-items:center;gap:6px;padding:10px 16px;border-radius:999px;background:var(--surface);color:var(--text);border:1px solid var(--border);box-shadow:0 8px 24px rgba(0,0,0,.25);font-size:18px;cursor:pointer}
-#wbFab:hover{transform:translateX(-50%) scale(1.05)}
-#wbOverlay{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.55);display:none;align-items:center;justify-content:center;padding:16px}
-#wbOverlay.open{display:flex}
-.wb-card{width:100%;max-width:720px;max-height:92vh;overflow:auto;background:var(--surface);color:var(--text);border:1px solid var(--border);border-radius:20px;padding:18px;box-shadow:0 24px 60px rgba(0,0,0,.4)}
-.wb-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
-.wb-title{font-weight:800;font-size:17px}
-.wb-x{background:none;border:none;color:var(--text-secondary);font-size:18px;cursor:pointer;padding:4px 8px}
-.wb-lesson{font-size:12px;color:var(--text-muted);margin-bottom:10px}
+#npFab{position:fixed;right:20px;bottom:84px;z-index:30;display:flex;align-items:center;gap:6px;padding:10px 14px;border-radius:999px;background:var(--surface);color:var(--text);border:1px solid var(--border);box-shadow:0 8px 24px rgba(0,0,0,.25);font-size:18px;cursor:pointer}
+#npFab:hover{transform:scale(1.05)}
+@media (max-width:768px){#npFab{right:auto;left:16px;bottom:84px}}
+#npOverlay{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.55);display:none;align-items:center;justify-content:center;padding:16px}
+#npOverlay.open{display:flex}
+.np-card{width:100%;max-width:720px;max-height:92vh;overflow:auto;background:var(--surface);color:var(--text);border:1px solid var(--border);border-radius:20px;padding:18px;box-shadow:0 24px 60px rgba(0,0,0,.4)}
+.np-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
+.np-title{font-weight:800;font-size:17px}
+.np-x{background:none;border:none;color:var(--text-secondary);font-size:18px;cursor:pointer;padding:4px 8px}
+.np-lesson{font-size:12px;color:var(--text-muted);margin-bottom:10px}
+.np-tabs{display:flex;gap:6px;margin-bottom:10px}
+.np-tabs button{flex:1;padding:8px 4px;border-radius:10px;border:1px solid var(--border);background:var(--surface-2);color:var(--text-secondary);font-size:13px;font-weight:700;cursor:pointer}
+.np-tabs button.active{background:var(--accent);color:#fff;border-color:var(--accent)}
+#npText{width:100%;min-height:220px;box-sizing:border-box;resize:vertical;padding:10px;border:1px solid var(--border);border-radius:12px;background:var(--surface-2);color:var(--text);font-size:14px;line-height:1.6;font-family:inherit}
+#npText:focus{outline:2px solid var(--accent);outline-offset:-1px}
+.np-text-foot{display:flex;justify-content:space-between;align-items:center;margin-top:8px;font-size:12px;color:var(--text-muted)}
 .wb-tools{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:10px}
 .wb-tools .wb-sep{width:1px;height:22px;background:var(--border);margin:0 4px}
 .wb-color{width:26px;height:26px;border-radius:50%;border:2px solid var(--border);cursor:pointer;padding:0}
@@ -2574,43 +2579,75 @@ bmUpdateBadge();
 .wb-btn .wb-dot{display:block;border-radius:50%;background:currentColor}
 .wb-canvas-wrap{border:1px solid var(--border);border-radius:12px;overflow:hidden;background:#fffdf5}
 #wbCanvas{display:block;width:100%;height:min(56vh,520px);touch-action:none;cursor:crosshair;background:#fffdf5}
-.wb-note{font-size:12px;color:var(--text-muted);text-align:center;margin-top:8px;line-height:1.5}
+.np-note{font-size:12px;color:var(--text-muted);text-align:center;margin-top:8px;line-height:1.5}
 </style>
-<button id="wbFab" type="button" aria-label="Mở bảng vẽ tay" onclick="wbTogglePanel()">✏️</button>
-<div id="wbOverlay" onclick="if(event.target===this)wbTogglePanel(false)">
-  <div class="wb-card" role="dialog" aria-label="Bảng vẽ tay">
-    <div class="wb-head"><span class="wb-title">✏️ Bảng vẽ tay</span><button type="button" class="wb-x" onclick="wbTogglePanel(false)" aria-label="Đóng">✕</button></div>
-    <div class="wb-lesson" id="wbLessonLabel">Chưa mở bài nào — lưu chung</div>
-    <div class="wb-tools">
-      <button type="button" class="wb-color active" style="background:#1f2937" onclick="wbSetColor('#1f2937',this)" aria-label="Mực đen"></button>
-      <button type="button" class="wb-color" style="background:#dc2626" onclick="wbSetColor('#dc2626',this)" aria-label="Mực đỏ"></button>
-      <button type="button" class="wb-color" style="background:#2563eb" onclick="wbSetColor('#2563eb',this)" aria-label="Mực xanh"></button>
-      <span class="wb-sep"></span>
-      <button type="button" class="wb-btn" data-wb-size="2" onclick="wbSetSize(2,this)"><span class="wb-dot" style="width:4px;height:4px"></span>Mảnh</button>
-      <button type="button" class="wb-btn active" data-wb-size="4" onclick="wbSetSize(4,this)"><span class="wb-dot" style="width:8px;height:8px"></span>Vừa</button>
-      <button type="button" class="wb-btn" data-wb-size="8" onclick="wbSetSize(8,this)"><span class="wb-dot" style="width:12px;height:12px"></span>Đậm</button>
-      <span class="wb-sep"></span>
-      <button type="button" class="wb-btn" id="wbEraserBtn" onclick="wbSetTool('erase')">🧽 Tẩy</button>
-      <button type="button" class="wb-btn" onclick="wbUndo()">↩ Hoàn tác</button>
-      <button type="button" class="wb-btn" onclick="wbClear(this)">🗑 Xóa hết</button>
+<button id="npFab" type="button" aria-label="Mở nháp" onclick="npTogglePanel()">📝</button>
+<div id="npOverlay" onclick="if(event.target===this)npTogglePanel(false)">
+  <div class="np-card" role="dialog" aria-label="Nháp">
+    <div class="np-head"><span class="np-title">📝 Nháp</span><button type="button" class="np-x" onclick="npTogglePanel(false)" aria-label="Đóng">✕</button></div>
+    <div class="np-lesson" id="npLessonLabel">Chưa mở bài nào — lưu chung</div>
+    <div class="np-tabs">
+      <button type="button" data-np-mode="text" class="active" onclick="npSetMode('text')">📝 Đánh máy</button>
+      <button type="button" data-np-mode="draw" onclick="npSetMode('draw')">✏️ Vẽ tay</button>
     </div>
-    <div class="wb-canvas-wrap"><canvas id="wbCanvas"></canvas></div>
-    <div class="wb-note">Vẽ bằng chuột hoặc ngón tay. Tự lưu theo từng bài — mở lại bài là thấy hình cũ.</div>
+    <div id="npTextPane">
+      <textarea id="npText" placeholder="Ghi nhanh vào đây… tự lưu theo từng bài." oninput="npOnTextInput()"></textarea>
+      <div class="np-text-foot"><span id="npCount">0 ký tự</span><button type="button" class="wb-btn" onclick="npClearText(this)">🗑 Xóa ghi chú</button></div>
+    </div>
+    <div id="npDrawPane" style="display:none">
+      <div class="wb-tools">
+        <button type="button" class="wb-color active" style="background:#1f2937" onclick="wbSetColor('#1f2937',this)" aria-label="Mực đen"></button>
+        <button type="button" class="wb-color" style="background:#dc2626" onclick="wbSetColor('#dc2626',this)" aria-label="Mực đỏ"></button>
+        <button type="button" class="wb-color" style="background:#2563eb" onclick="wbSetColor('#2563eb',this)" aria-label="Mực xanh"></button>
+        <span class="wb-sep"></span>
+        <button type="button" class="wb-btn" data-wb-size="2" onclick="wbSetSize(2,this)"><span class="wb-dot" style="width:4px;height:4px"></span>Mảnh</button>
+        <button type="button" class="wb-btn active" data-wb-size="4" onclick="wbSetSize(4,this)"><span class="wb-dot" style="width:8px;height:8px"></span>Vừa</button>
+        <button type="button" class="wb-btn" data-wb-size="8" onclick="wbSetSize(8,this)"><span class="wb-dot" style="width:12px;height:12px"></span>Đậm</button>
+        <span class="wb-sep"></span>
+        <button type="button" class="wb-btn" id="wbEraserBtn" onclick="wbSetTool('erase')">🧽 Tẩy</button>
+        <button type="button" class="wb-btn" onclick="wbUndo()">↩ Hoàn tác</button>
+        <button type="button" class="wb-btn" onclick="wbClear(this)">🗑 Xóa hết</button>
+      </div>
+      <div class="wb-canvas-wrap"><canvas id="wbCanvas"></canvas></div>
+    </div>
+    <div class="np-note">Nháp theo từng bài — đánh máy là chính, vẽ tay khi cần. Mở lại bài là thấy nháp cũ.</div>
   </div>
 </div>
 <script>
 (function(){
-if(window.__hungmedWb)return;window.__hungmedWb=true;
+if(window.__hungmedNp)return;window.__hungmedNp=true;
 var PAPER='#fffdf5';
-var MAX_SAVE=1572864; // ~1.5MB dataURL — quá lớn thì giữ bản đã lưu, không ghi đè
+var MAX_SAVE=1048576; // ~1MB JSON nét vẽ — quá lớn thì giữ bản đã lưu, không ghi đè
+// ---------- dùng chung: bài đang mở ----------
+function npLessonId(){try{if(typeof currentLesson!=='undefined'&&currentLesson&&currentLesson.id)return currentLesson.id;}catch(e){}return null;}
+function npLessonTitle(){try{if(typeof currentLesson!=='undefined'&&currentLesson&&currentLesson.title)return currentLesson.title;}catch(e){}return '';}
+function wbKey(){var id=npLessonId();return id?('hungmed_whiteboard_'+id):'hungmed_whiteboard_global';}
+function npKey(){var id=npLessonId();return id?('hungmed_nhap_'+id):'hungmed_nhap_global';}
+function npLabel(){var el=document.getElementById('npLessonLabel');if(!el)return;var id=npLessonId();if(id){var t=npLessonTitle();el.textContent='Đang lưu cho bài: '+id+(t?' — '+t:'');}else{el.textContent='Chưa mở bài nào — lưu chung';}}
+// ---------- chế độ đánh máy ----------
+var npMode='text', npDirty=false, npSaveTimer=null, npActiveKey=null, npClearArm=0;
+function npLoadText(){var ta=document.getElementById('npText');if(!ta)return;var k=npKey();npActiveKey=k;var v='';try{v=localStorage.getItem(k)||'';}catch(e){}ta.value=v;npDirty=false;npCount();}
+function npSaveText(){var ta=document.getElementById('npText');if(!ta||!npDirty)return;npDirty=false;try{localStorage.setItem(npActiveKey||npKey(),ta.value);}catch(e){}}
+function npScheduleSaveText(){npDirty=true;if(npSaveTimer)clearTimeout(npSaveTimer);npSaveTimer=setTimeout(npSaveText,500);}
+function npCount(){var ta=document.getElementById('npText');var el=document.getElementById('npCount');if(ta&&el)el.textContent=ta.value.length+' ký tự';}
+window.npOnTextInput=function(){npCount();npScheduleSaveText();};
+window.npClearText=function(btn){
+  var now=Date.now();
+  if(now-npClearArm>3000){npClearArm=now;if(btn){var old=btn.textContent;btn.textContent='Bấm lại để xóa';btn.classList.add('active');setTimeout(function(){btn.textContent=old;btn.classList.remove('active');},3000);}return;}
+  npClearArm=0;
+  if(npSaveTimer){clearTimeout(npSaveTimer);npSaveTimer=null;}
+  var ta=document.getElementById('npText');if(ta){ta.value='';npCount();}
+  try{localStorage.removeItem(npActiveKey||npKey());}catch(e){}
+  npDirty=false;
+  if(btn){btn.textContent='🗑 Xóa ghi chú';btn.classList.remove('active');}
+};
+// ---------- chế độ vẽ tay ----------
 var cv=document.getElementById('wbCanvas');
 var ctx=cv?cv.getContext('2d'):null;
 var wbColor='#1f2937', wbSize=4, wbTool='pen';
-var wbStrokes=[];      // nét vẽ trong phiên hiện tại (để Hoàn tác)
-var wbBase=null;       // ảnh đã lưu từ lần trước (Image) — vẽ lót dưới các nét mới
+var wbStrokes=[], wbBase=null;
 var wbActiveKey=null, wbDirty=false, wbPoll=null, wbCssW=0, wbCssH=0, wbDrawing=false, wbCur=null;
-function wbKey(){try{if(typeof currentLesson!=='undefined'&&currentLesson&&currentLesson.id)return 'hungmed_whiteboard_'+currentLesson.id;}catch(e){}return 'hungmed_whiteboard_global';}
-function wbLabel(){var el=document.getElementById('wbLessonLabel');if(!el)return;try{if(typeof currentLesson!=='undefined'&&currentLesson&&currentLesson.id){el.textContent='Đang lưu cho bài: '+(currentLesson.title?currentLesson.id+' — '+currentLesson.title:currentLesson.id);return;}}catch(e){}el.textContent='Chưa mở bài nào — lưu chung';}
+var wbSaveTimer=null, wbClearArm=0;
 function wbDpr(){return window.devicePixelRatio||1;}
 function wbFit(){
   if(!cv||!ctx)return;
@@ -2656,24 +2693,29 @@ function wbSave(){
   if(!cv||!wbDirty)return;
   wbDirty=false;
   var key=wbActiveKey||wbKey();
-  var url='';
-  try{url=cv.toDataURL('image/png');}catch(e){return;}
-  if(!url||url.length>MAX_SAVE)return; // quá lớn: giữ bản đã lưu trước đó, không ghi đè
-  try{localStorage.setItem(key,url);}catch(e){}
+  var data='';
+  try{data=JSON.stringify({v:1,strokes:wbStrokes});}catch(e){return;}
+  if(!data||data.length>MAX_SAVE)return; // quá lớn: giữ bản đã lưu trước đó
+  try{localStorage.setItem(key,data);}catch(e){}
 }
-var wbSaveTimer=null;
 function wbScheduleSave(){wbDirty=true;if(wbSaveTimer)clearTimeout(wbSaveTimer);wbSaveTimer=setTimeout(wbSave,500);}
 function wbLoad(){
   if(!cv)return;
-  var key=wbKey();wbActiveKey=key;wbLabel();
+  var key=wbKey();wbActiveKey=key;
   wbStrokes=[];wbBase=null;
   wbFit();
-  var url=null;try{url=localStorage.getItem(key);}catch(e){}
-  if(!url){wbRedraw();return;}
-  var img=new Image();
-  img.onload=function(){wbBase=img;wbRedraw();};
-  img.onerror=function(){wbBase=null;wbRedraw();};
-  img.src=url;
+  var raw=null;try{raw=localStorage.getItem(key);}catch(e){}
+  if(!raw){wbRedraw();return;}
+  if(raw.charAt(0)==='{'){
+    try{var o=JSON.parse(raw);if(o&&Array.isArray(o.strokes)){wbStrokes=o.strokes;wbRedraw();return;}}catch(e){}
+  }
+  if(raw.indexOf('data:image')===0){ // bản lưu PNG đời cũ — vẫn đọc được, vẽ lót dưới
+    var img=new Image();
+    img.onload=function(){wbBase=img;wbRedraw();};
+    img.onerror=function(){wbBase=null;wbRedraw();};
+    img.src=raw;return;
+  }
+  wbRedraw();
 }
 function wbPos(e){var r=cv.getBoundingClientRect();return [e.clientX-r.left,e.clientY-r.top];}
 function wbStart(e){
@@ -2698,23 +2740,6 @@ function wbEnd(){
   if(wbCur&&wbCur.pts.length>0){wbStrokes.push(wbCur);wbScheduleSave();}
   wbCur=null;
 }
-window.wbTogglePanel=function(open){
-  var ov=document.getElementById('wbOverlay');if(!ov)return;
-  var show=typeof open==='boolean'?open:!ov.classList.contains('open');
-  ov.classList.toggle('open',show);
-  if(show){
-    requestAnimationFrame(function(){wbLoad();});
-    if(wbPoll)clearInterval(wbPoll);
-    wbPoll=setInterval(function(){
-      var k=wbKey();
-      if(k!==wbActiveKey){wbSave();wbLoad();}
-      else wbLabel();
-    },1000);
-  }else{
-    if(wbPoll){clearInterval(wbPoll);wbPoll=null;}
-    wbSave();
-  }
-};
 window.wbSetColor=function(c,btn){
   wbColor=c;wbTool='pen';
   var eb=document.getElementById('wbEraserBtn');if(eb)eb.classList.remove('active');
@@ -2733,11 +2758,10 @@ window.wbSetTool=function(t){
 };
 window.wbUndo=function(){
   if(wbStrokes.length>0){wbStrokes.pop();}
-  else if(wbBase){wbBase=null;}
+  else if(wbBase){wbBase=null;} // ảnh PNG đời cũ chỉ là 1 khối — hoàn tác xóa cả khối
   else return;
   wbRedraw();wbScheduleSave();
 };
-var wbClearArm=0;
 window.wbClear=function(btn){
   var now=Date.now();
   if(now-wbClearArm>3000){
@@ -2752,6 +2776,35 @@ window.wbClear=function(btn){
   wbDirty=false;
   if(btn){btn.textContent='🗑 Xóa hết';btn.classList.remove('active');}
 };
+// ---------- panel + tab ----------
+function npLoadAll(){npLoadText();wbLoad();npLabel();}
+function npSaveAll(){npSaveText();wbSave();}
+window.npSetMode=function(m){
+  npMode=(m==='draw')?'draw':'text';
+  var tp=document.getElementById('npTextPane'),dp=document.getElementById('npDrawPane');
+  if(tp)tp.style.display=npMode==='text'?'block':'none';
+  if(dp)dp.style.display=npMode==='draw'?'block':'none';
+  var tabs=document.querySelectorAll('[data-np-mode]');
+  for(var i=0;i<tabs.length;i++)tabs[i].classList.toggle('active',tabs[i].getAttribute('data-np-mode')===npMode);
+  if(npMode==='draw'){requestAnimationFrame(function(){wbFit();wbRedraw();});}
+};
+window.npTogglePanel=function(open){
+  var ov=document.getElementById('npOverlay');if(!ov)return;
+  var show=typeof open==='boolean'?open:!ov.classList.contains('open');
+  ov.classList.toggle('open',show);
+  if(show){
+    requestAnimationFrame(function(){npLoadAll();window.npSetMode(npMode);});
+    if(wbPoll)clearInterval(wbPoll);
+    wbPoll=setInterval(function(){
+      var k=wbKey();
+      if(k!==wbActiveKey){npSaveAll();npLoadAll();}
+      else npLabel();
+    },1000);
+  }else{
+    if(wbPoll){clearInterval(wbPoll);wbPoll=null;}
+    npSaveAll();
+  }
+};
 if(cv){
   cv.addEventListener('pointerdown',wbStart);
   cv.addEventListener('pointermove',wbMove);
@@ -2759,11 +2812,11 @@ if(cv){
   cv.addEventListener('pointercancel',wbEnd);
   cv.addEventListener('contextmenu',function(e){e.preventDefault();});
 }
-window.addEventListener('resize',function(){var ov=document.getElementById('wbOverlay');if(ov&&ov.classList.contains('open'))wbFit();});
-document.addEventListener('keydown',function(e){if(e.key==='Escape'){var ov=document.getElementById('wbOverlay');if(ov&&ov.classList.contains('open'))window.wbTogglePanel(false);}});
+window.addEventListener('resize',function(){var ov=document.getElementById('npOverlay');if(ov&&ov.classList.contains('open')&&npMode==='draw')wbFit();});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'){var ov=document.getElementById('npOverlay');if(ov&&ov.classList.contains('open'))window.npTogglePanel(false);}});
 })();
 </script>
-<!-- ===== /Bảng vẽ tay — Whiteboard ===== -->
+<!-- ===== /Nháp — Ghi chú đánh máy & Vẽ tay ===== -->
 
 </body>
 </html>
