@@ -1597,6 +1597,7 @@
     // Reset scroll
     document.getElementById('scrollViewport').scrollTop = 0;
     updateReadingProgress();
+    if (typeof bmOnLessonOpen === 'function') bmOnLessonOpen();
   }
 
   function updateViewModeButtons(lesson) {
@@ -2483,6 +2484,145 @@ render();
 })();
 </script>
 <!-- ===== /Pomodoro HungMed ===== -->
+
+<!-- ===== Đánh dấu — Đọc tiếp (desktop only, lưu localStorage) ===== -->
+<style>
+#bmFab{position:fixed;left:20px;bottom:20px;z-index:30;display:flex;align-items:center;gap:6px;padding:10px 14px;border-radius:999px;background:var(--surface);color:var(--text);border:1px solid var(--border);box-shadow:0 8px 24px rgba(0,0,0,.25);font-size:18px;cursor:pointer}
+#bmFab:hover{transform:scale(1.05)}
+#bmFabCount{font-size:12px;font-weight:800;background:var(--accent);color:#fff;border-radius:999px;min-width:20px;height:20px;display:flex;align-items:center;justify-content:center;padding:0 5px}
+#bmFabCount.hidden{display:none}
+#bmOverlay{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.55);display:none;align-items:center;justify-content:center;padding:16px}
+#bmOverlay.open{display:flex}
+.bm-card{width:100%;max-width:420px;max-height:85vh;overflow:auto;background:var(--surface);color:var(--text);border:1px solid var(--border);border-radius:20px;padding:18px;box-shadow:0 24px 60px rgba(0,0,0,.4)}
+.bm-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+.bm-title{font-weight:800;font-size:17px}
+.bm-x{background:none;border:none;color:var(--text-secondary);font-size:18px;cursor:pointer;padding:4px 8px}
+.bm-toggle{width:100%;padding:10px;border-radius:10px;border:1px solid var(--border);background:var(--surface-2);color:var(--text);font-size:13px;font-weight:700;cursor:pointer;margin-bottom:12px}
+.bm-toggle.marked{background:var(--accent);color:#fff;border-color:var(--accent)}
+.bm-item{display:flex;gap:8px;align-items:flex-start;padding:10px;border:1px solid var(--border);border-radius:12px;margin-bottom:8px;background:var(--surface-2)}
+.bm-item-info{flex:1;min-width:0}
+.bm-item-title{font-weight:700;font-size:13px;line-height:1.35}
+.bm-item-meta{font-size:11px;color:var(--text-muted);margin-top:3px}
+.bm-item-go{flex-shrink:0;padding:6px 10px;border-radius:8px;border:none;background:var(--accent);color:#fff;font-size:12px;font-weight:700;cursor:pointer}
+.bm-item-del{flex-shrink:0;background:none;border:none;color:var(--text-muted);font-size:15px;cursor:pointer;padding:4px}
+.bm-empty{color:var(--text-muted);font-size:13px;text-align:center;padding:18px 0;line-height:1.6}
+.bm-clear{background:none;border:none;color:var(--text-muted);font-size:12px;cursor:pointer;text-decoration:underline}
+#bmResumePill{position:fixed;top:60px;left:50%;transform:translateX(-50%);z-index:40;display:none;align-items:center;gap:8px;padding:8px 12px;border-radius:999px;background:var(--accent);color:#fff;font-size:13px;font-weight:700;box-shadow:0 8px 24px rgba(0,0,0,.3);cursor:pointer;border:none;max-width:92vw}
+#bmResumePill.show{display:flex}
+#bmResumePill .bm-pill-x{background:none;border:none;color:#fff;font-size:14px;cursor:pointer;padding:0 2px;flex-shrink:0}
+#bmResumePill .bm-pill-text{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+</style>
+<button id="bmFab" type="button" aria-label="Bài đang đọc dở" onclick="bmTogglePanel()">🔖<span id="bmFabCount" class="hidden">0</span></button>
+<button id="bmResumePill" type="button" onclick="bmResumePillGo()"><span class="bm-pill-text" id="bmResumeText"></span><span class="bm-pill-x" onclick="event.stopPropagation();bmHidePill()">✕</span></button>
+<div id="bmOverlay" onclick="if(event.target===this)bmTogglePanel(false)">
+  <div class="bm-card">
+    <div class="bm-head"><span class="bm-title">🔖 Đang đọc dở</span><button class="bm-x" onclick="bmTogglePanel(false)">✕</button></div>
+    <button id="bmToggleCurrent" class="bm-toggle" onclick="bmToggleCurrent()"></button>
+    <div id="bmList"></div>
+    <div style="text-align:right;margin-top:4px"><button class="bm-clear" onclick="bmClearAll()">Xóa hết</button></div>
+  </div>
+</div>
+<script>
+// Đánh dấu bài đang đọc dở để mở lại đúng chỗ (desktop only — chỉ có trong app.html).
+// Lưu localStorage key hungmed_bookmarks: [{id, spec, specName, title, pct, updatedAt}], tối đa 10.
+var bmKEY = 'hungmed_bookmarks';
+var bmMAX = 10;
+var bmPending = null;
+function bmLoad(){ try { var a = JSON.parse(localStorage.getItem(bmKEY) || '[]'); return Array.isArray(a) ? a : []; } catch(e){ return []; } }
+function bmSave(list){ try { localStorage.setItem(bmKEY, JSON.stringify(list)); } catch(e){} bmUpdateBadge(); }
+function bmGet(id){ return bmLoad().find(function(b){ return b.id === id; }); }
+function bmPct(){ var vp = document.getElementById('scrollViewport'); if(!vp) return 0; var max = vp.scrollHeight - vp.clientHeight; return max > 0 ? Math.min(100, Math.max(0, Math.round(vp.scrollTop / max * 100))) : 0; }
+function bmEsc(s){ return String(s == null ? '' : s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
+function bmTimeAgo(ts){ var s = Math.floor((Date.now() - ts) / 1000); if (s < 60) return 'vừa xong'; var m = Math.floor(s / 60); if (m < 60) return m + ' phút trước'; var h = Math.floor(m / 60); if (h < 24) return h + ' giờ trước'; return Math.floor(h / 24) + ' ngày trước'; }
+function bmUpdateBadge(){ var el = document.getElementById('bmFabCount'); if(!el) return; var n = bmLoad().length; el.textContent = n; el.classList.toggle('hidden', n === 0); }
+function bmTogglePanel(open){ var ov = document.getElementById('bmOverlay'); if(!ov) return; var willOpen = (typeof open === 'boolean') ? open : !ov.classList.contains('open'); ov.classList.toggle('open', willOpen); if (willOpen) bmRenderList(); }
+function bmRenderList(){
+  var list = bmLoad();
+  var cur = window.currentLesson;
+  var tog = document.getElementById('bmToggleCurrent');
+  if (tog) {
+    if (!cur) { tog.style.display = 'none'; }
+    else {
+      tog.style.display = 'block';
+      var marked = !!bmGet(cur.id);
+      tog.textContent = marked ? '✓ Đã đánh dấu bài này — bấm để bỏ' : '🔖 Đánh dấu bài đang đọc';
+      tog.classList.toggle('marked', marked);
+    }
+  }
+  var box = document.getElementById('bmList');
+  if (!box) return;
+  if (list.length === 0) { box.innerHTML = '<div class="bm-empty">Chưa có bài nào đang đọc dở.<br>Mở một bài rồi bấm “Đánh dấu bài đang đọc”.</div>'; return; }
+  box.innerHTML = list.map(function(b){
+    var idq = String(b.id).replace(/'/g, "\\'");
+    return '<div class="bm-item"><div class="bm-item-info"><div class="bm-item-title">' + bmEsc(b.title) + '</div><div class="bm-item-meta">' + bmEsc(b.specName || b.spec) + ' · ' + b.pct + '% · ' + bmTimeAgo(b.updatedAt) + '</div></div><button class="bm-item-go" onclick="bmResume(\'' + idq + '\')">Đọc tiếp</button><button class="bm-item-del" onclick="bmRemove(\'' + idq + '\')" aria-label="Xóa">✕</button></div>';
+  }).join('');
+}
+function bmToggleCurrent(){
+  var l = window.currentLesson; if (!l) return;
+  var list = bmLoad();
+  var i = list.findIndex(function(b){ return b.id === l.id; });
+  if (i >= 0) { list.splice(i, 1); }
+  else {
+    var meta = (typeof SPECIALTY_META !== 'undefined' && SPECIALTY_META[window.currentSpecialty]) ? SPECIALTY_META[window.currentSpecialty] : null;
+    list.unshift({ id: l.id, spec: window.currentSpecialty, specName: meta ? meta.name : window.currentSpecialty, title: l.title || l.id, pct: bmPct(), updatedAt: Date.now() });
+    if (list.length > bmMAX) list.length = bmMAX;
+  }
+  bmSave(list); bmRenderList(); bmOnLessonOpen();
+}
+function bmRemove(id){ bmSave(bmLoad().filter(function(b){ return b.id !== id; })); bmRenderList(); }
+function bmClearAll(){ if (!confirm('Xóa hết các bài đang đọc dở?')) return; bmSave([]); bmRenderList(); }
+function bmResume(id){
+  var bm = bmGet(id); if (!bm) return;
+  bmPending = { id: bm.id, pct: bm.pct };
+  bmTogglePanel(false); bmHidePill();
+  if (window.currentSpecialty !== bm.spec) {
+    window.currentSpecialty = bm.spec;
+    try { localStorage.setItem('hungmed_specialty', bm.spec); } catch(e){}
+    if (typeof updateSpecialtyView === 'function') updateSpecialtyView();
+  }
+  selectLesson(bm.id);
+}
+function bmOnLessonOpen(){
+  var l = window.currentLesson;
+  if (!l) { bmHidePill(); return; }
+  if (bmPending && bmPending.id === l.id) { var pct = bmPending.pct; bmPending = null; bmScrollToPct(pct); bmHidePill(); return; }
+  var bm = bmGet(l.id);
+  if (bm && bm.pct >= 5) {
+    var t = document.getElementById('bmResumeText');
+    if (t) t.textContent = 'Đọc tiếp từ ' + bm.pct + '%';
+    var pill = document.getElementById('bmResumePill');
+    if (pill) pill.classList.add('show');
+  } else bmHidePill();
+}
+function bmScrollToPct(pct){
+  var vp = document.getElementById('scrollViewport'); if (!vp) return;
+  var go = function(){ var max = vp.scrollHeight - vp.clientHeight; if (max > 0) { vp.scrollTop = Math.round(pct / 100 * max); if (typeof updateReadingProgress === 'function') updateReadingProgress(); } };
+  requestAnimationFrame(go);
+  setTimeout(go, 400);
+}
+function bmHidePill(){ var pill = document.getElementById('bmResumePill'); if (pill) pill.classList.remove('show'); }
+function bmResumePillGo(){ var l = window.currentLesson; if (!l) return; var bm = bmGet(l.id); if (!bm) return; bmHidePill(); bmScrollToPct(bm.pct); }
+document.addEventListener('keydown', function(e){ if (e.key === 'Escape') { var ov = document.getElementById('bmOverlay'); if (ov && ov.classList.contains('open')) bmTogglePanel(false); } });
+// Tự cập nhật vị trí đã đọc của bài đang đánh dấu khi cuộn (throttle 1 giây)
+(function(){
+  var vp = document.getElementById('scrollViewport');
+  if (!vp) return;
+  var last = 0;
+  vp.addEventListener('scroll', function(){
+    var now = Date.now(); if (now - last < 1000) return; last = now;
+    var l = window.currentLesson; if (!l) return;
+    var list = bmLoad();
+    var i = list.findIndex(function(b){ return b.id === l.id; });
+    if (i < 0) return;
+    var p = bmPct();
+    if (Math.abs(p - list[i].pct) < 1) return;
+    list[i].pct = p; list[i].updatedAt = Date.now();
+    try { localStorage.setItem(bmKEY, JSON.stringify(list)); } catch(e){}
+  }, { passive: true });
+})();
+bmUpdateBadge();
+</script>
+<!-- ===== /Đánh dấu — Đọc tiếp ===== -->
 
 </body>
 </html>
