@@ -1232,6 +1232,7 @@
     renderHomeView();
     document.getElementById('scrollViewport').scrollTop = 0;
     updateReadingProgress();
+    if (typeof bmHidePill === 'function') bmHidePill();
 
     const kVal = currentSpecialty === 'ped' ? 'nhi' : currentSpecialty;
     history.replaceState(null, '', `?k=${kVal}`);
