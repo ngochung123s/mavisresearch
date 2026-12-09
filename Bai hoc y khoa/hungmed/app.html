@@ -2538,7 +2538,7 @@ function bmUpdateBadge(){ var el = document.getElementById('bmFabCount'); if(!el
 function bmTogglePanel(open){ var ov = document.getElementById('bmOverlay'); if(!ov) return; var willOpen = (typeof open === 'boolean') ? open : !ov.classList.contains('open'); ov.classList.toggle('open', willOpen); if (willOpen) bmRenderList(); }
 function bmRenderList(){
   var list = bmLoad();
-  var cur = window.currentLesson;
+  var cur = currentLesson;
   var tog = document.getElementById('bmToggleCurrent');
   if (tog) {
     if (!cur) { tog.style.display = 'none'; }
@@ -2558,13 +2558,13 @@ function bmRenderList(){
   }).join('');
 }
 function bmToggleCurrent(){
-  var l = window.currentLesson; if (!l) return;
+  var l = currentLesson; if (!l) return;
   var list = bmLoad();
   var i = list.findIndex(function(b){ return b.id === l.id; });
   if (i >= 0) { list.splice(i, 1); }
   else {
-    var meta = (typeof SPECIALTY_META !== 'undefined' && SPECIALTY_META[window.currentSpecialty]) ? SPECIALTY_META[window.currentSpecialty] : null;
-    list.unshift({ id: l.id, spec: window.currentSpecialty, specName: meta ? meta.name : window.currentSpecialty, title: l.title || l.id, pct: bmPct(), updatedAt: Date.now() });
+    var meta = (typeof SPECIALTY_META !== 'undefined' && SPECIALTY_META[currentSpecialty]) ? SPECIALTY_META[currentSpecialty] : null;
+    list.unshift({ id: l.id, spec: currentSpecialty, specName: meta ? meta.name : currentSpecialty, title: l.title || l.id, pct: bmPct(), updatedAt: Date.now() });
     if (list.length > bmMAX) list.length = bmMAX;
   }
   bmSave(list); bmRenderList(); bmOnLessonOpen();
@@ -2575,15 +2575,15 @@ function bmResume(id){
   var bm = bmGet(id); if (!bm) return;
   bmPending = { id: bm.id, pct: bm.pct };
   bmTogglePanel(false); bmHidePill();
-  if (window.currentSpecialty !== bm.spec) {
-    window.currentSpecialty = bm.spec;
+  if (currentSpecialty !== bm.spec) {
+    currentSpecialty = bm.spec;
     try { localStorage.setItem('hungmed_specialty', bm.spec); } catch(e){}
     if (typeof updateSpecialtyView === 'function') updateSpecialtyView();
   }
   selectLesson(bm.id);
 }
 function bmOnLessonOpen(){
-  var l = window.currentLesson;
+  var l = currentLesson;
   if (!l) { bmHidePill(); return; }
   if (bmPending && bmPending.id === l.id) { var pct = bmPending.pct; bmPending = null; bmScrollToPct(pct); bmHidePill(); return; }
   var bm = bmGet(l.id);
@@ -2601,7 +2601,7 @@ function bmScrollToPct(pct){
   setTimeout(go, 400);
 }
 function bmHidePill(){ var pill = document.getElementById('bmResumePill'); if (pill) pill.classList.remove('show'); }
-function bmResumePillGo(){ var l = window.currentLesson; if (!l) return; var bm = bmGet(l.id); if (!bm) return; bmHidePill(); bmScrollToPct(bm.pct); }
+function bmResumePillGo(){ var l = currentLesson; if (!l) return; var bm = bmGet(l.id); if (!bm) return; bmHidePill(); bmScrollToPct(bm.pct); }
 document.addEventListener('keydown', function(e){ if (e.key === 'Escape') { var ov = document.getElementById('bmOverlay'); if (ov && ov.classList.contains('open')) bmTogglePanel(false); } });
 // Tự cập nhật vị trí đã đọc của bài đang đánh dấu khi cuộn (throttle 1 giây)
 (function(){
@@ -2610,7 +2610,7 @@ document.addEventListener('keydown', function(e){ if (e.key === 'Escape') { var 
   var last = 0;
   vp.addEventListener('scroll', function(){
     var now = Date.now(); if (now - last < 1000) return; last = now;
-    var l = window.currentLesson; if (!l) return;
+    var l = currentLesson; if (!l) return;
     var list = bmLoad();
     var i = list.findIndex(function(b){ return b.id === l.id; });
     if (i < 0) return;
