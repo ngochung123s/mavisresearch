@@ -1,7 +1,7 @@
 {
  "_meta": {
   "description": "Journal quartile mapping cho OB/GYN + ART + Fetal Ultrasound + Cardiology (fetal echo) + Pediatrics (neonatology). Dùng cho citation_audit.py để phân Tier 1-4.",
-  "version": "v110",
+  "version": "v111",
   "update_log": [
    "2026-06-19 v1: Initial ~50 journal sản phụ khoa + ART + ultrasound",
    "2026-06-19 v2: Add ~50 journal nữa sau khi scan_all_lessons (cardiology for fetal echo, pediatrics, OB/GYN extended, endocrinology, molecular bio)",
@@ -111,7 +111,8 @@
    "2026-12-09 v107: +2 journal Q3 tam thoi cho bai Nao ung thuy CT-40 (assembler): Journal of Taibah University Medical Sciences (IF 1.5 tam thoi, Tarimah 2024), Medeniyet Medical Journal (IF 1.5 tam thoi, Susanto 2022). +2 alias PubMed. IF chua doi chieu JCR/SJR truc tiep. Dong bo 4 ban.",
    "2026-12-09 v108: +5 journal cho bai FRI CT-43 (Bot F): Q1 Science (IF 44.7), Eur J Nucl Med Mol Imaging (IF 8.6), J Clin Microbiol (IF 6.1); Q2 Int J Gen Med (IF 2.3); Q3 tam thoi Ann Chir Plast Esthet (IF 1.5 tam thoi, chua doi chieu JCR/SJR). +4 alias PubMed. Dong bo 4 ban.",
    "2026-12-09 v109: +9 journal cho bai Viem bao gan nhiem trung ban tay CT-41 (Bot bang chung): Q2 - The Journal of hand surgery, European volume (IF 2.1 tam thoi, Giladi 2015), Microorganisms (IF 4.1 tam thoi, Malizos 2020), International journal of emergency medicine (IF 2.5 tam thoi, Buchan 2025); Q3 tam thoi - The open orthopaedics journal (Raval 2014), BMJ case reports (Giri 2023), Journal of hand and microsurgery (Chapman 2019), Hand surgery & rehabilitation (Lataste 2026), GMS Interdisciplinary plastic and reconstructive surgery DGPW (Nicklas 2026), Muscles, ligaments and tendons journal (Chandrasekharan 2016). +9 alias PubMed. IF chua doi chieu JCR/SJR truc tiep. Dong bo 4 ban.",
-   "2026-12-09 v110: +15 journal cho bai Vet thuong ho mat to chuc phan mem CT-42 (Bot F): Q1 - Nature (IF ~50), J Vasc Surg (IF ~4.0), Clin Nutr (IF ~7.0), J Dent Res (IF ~7.0); Q2 - Acta Derm Venereol (IF ~3.0), Adv Wound Care (New Rochelle) (IF ~3.5), Ann Vasc Surg (IF ~2.0), Diabetes Metab Res Rev (IF ~4.5), Front Physiol (IF ~3.5), Pharmacoepidemiol Drug Saf (IF ~2.5), Wound Repair Regen (IF ~2.5); Q3 tam thoi - Front Biosci, J Wound Care, Belitung Nurs J, Wounds (IF 1.5 tam thoi, chua doi chieu JCR/SJR truc tiep). +13 alias PubMed. Dong bo 4 ban."
+   "2026-12-09 v110: +15 journal cho bai Vet thuong ho mat to chuc phan mem CT-42 (Bot F): Q1 - Nature (IF ~50), J Vasc Surg (IF ~4.0), Clin Nutr (IF ~7.0), J Dent Res (IF ~7.0); Q2 - Acta Derm Venereol (IF ~3.0), Adv Wound Care (New Rochelle) (IF ~3.5), Ann Vasc Surg (IF ~2.0), Diabetes Metab Res Rev (IF ~4.5), Front Physiol (IF ~3.5), Pharmacoepidemiol Drug Saf (IF ~2.5), Wound Repair Regen (IF ~2.5); Q3 tam thoi - Front Biosci, J Wound Care, Belitung Nurs J, Wounds (IF 1.5 tam thoi, chua doi chieu JCR/SJR truc tiep). +13 alias PubMed. Dong bo 4 ban.",
+   "2026-12-09 v111: Chuyen Annales de Chirurgie Plastique et Esthetique tu Q3 tam sang Q4_AVOID (JCR 2024 IF 0,4, Q4; SJR Q3) theo kiem chung Bot G cho bai FRI CT-43 (Bot F). Dong bo 4 ban."
   ],
   "data_source": "JCR 2023/2024 categories (CARDIAC, OB/GYN, PEDIATRICS, ENDOCRINOLOGY), cross-checked với SJR 2024. Một số IF là ước lượng.",
   "tier_definitions": {
@@ -3329,12 +3330,6 @@
    "abbr": "Medeni Med J",
    "notes": "Q3 tam thoi, IF chua doi chieu JCR/SJR truc tiep (ESCI, chua co JCR IF). Susanto 2022 (PMID 35735001) — bai Nao ung thuy CT-40."
   },
-  "Annales de Chirurgie Plastique et Esthétique": {
-   "if": 1.5,
-   "field": "Surgery",
-   "abbr": "Ann Chir Plast Esthet",
-   "notes": "Q3 tam thoi (Tier 3) — chua doi chieu JCR/SJR truc tiep; them 2026-12-09 cho bai FRI CT-43 (Bot F). IF 1.5 la gia tri tam thoi theo tien le v29-v31. Masquelet 2000 (PMID 10929461) — bai goc mo ta ky thuat mang cam ung."
-  },
   "The open orthopaedics journal": {
    "if": 1.5,
    "field": "Orthopedics",
@@ -3473,6 +3468,12 @@
    "field": "Epidemiology / Public Health",
    "abbr": "Przegl Epidemiol",
    "notes": "Tap chi dich te hoc quoc gia Ba Lan (hop phap, MEDLINE-indexed, NLM ID 0413725), NHUNG xep hang thap: SJR 2024 Q4 Medicine (miscellaneous), SJR 0.232, impact score 0.45; best quartile Q4 (Resurchify/scimagojr). KHONG phai predatory — chi la Q4 theo chi so. Audit BLOCK neu dung so lieu cu the tu tap chi nay; chi dung dinh tinh (direction only). Them 2026-12-05 cho bai Gay than xuong dui CT-04 (Bot F, Stachurski 2020)."
+  },
+  "Annales de Chirurgie Plastique et Esthétique": {
+   "if": 0.4,
+   "field": "Surgery",
+   "abbr": "Ann Chir Plast Esthet",
+   "notes": "JCR 2024 Q4 (IF 0,4), Surgery 260/290; Scopus/SJR Q3. Chuyen tu Q3 tam (IF 1,5) sang Q4 theo kiem chung Bot G 2026-12-09 cho CT-43. Masquelet 2000 (PMID 10929461) — chi day huong ky thuat, khong day so cu the."
   }
  },
  "ALIASES": {
