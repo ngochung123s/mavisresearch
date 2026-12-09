@@ -234,6 +234,21 @@
       display: block;
       border: 1px solid var(--border);
     }
+    /* Chú thích ảnh (rule 27): alt text được bọc thành <figcaption> dưới ảnh */
+    .prose-reader figure.lesson-figure {
+      margin: 1.3em auto;
+      max-width: 100%;
+    }
+    .prose-reader figure.lesson-figure img {
+      margin: 0 auto;
+    }
+    .prose-reader figure.lesson-figure figcaption {
+      margin-top: 0.5em;
+      font-size: 0.875em;
+      line-height: 1.55;
+      color: var(--text-muted);
+      text-align: center;
+    }
     .prose-reader hr {
       border: none;
       height: 1px;
@@ -1892,6 +1907,18 @@
     }
 
     html = html.replace(/@@MATH_(?:BLOCK|INLINE)_(\d+)@@/g, (m, idx) => mathStore[Number(idx)] || m);
+
+    // Chú thích ảnh (rule 27): bọc mỗi ảnh thành <figure> + <figcaption> lấy từ alt text.
+    // marked render ![caption](src) thành <img alt="caption"> trơn — alt không tự hiện thành
+    // dòng chú thích dưới ảnh, nên phải bọc figure ở đây thì người đọc mới thấy chú thích.
+    // Ảnh không có alt thì giữ nguyên (không caption), để grep kiểm tra còn bắt được.
+    html = html.replace(/<p>\s*(<img\b[^>]*>)\s*<\/p>|(<img\b[^>]*>)/gi, (m, pImg, bareImg) => {
+      const imgTag = pImg || bareImg;
+      const altMatch = imgTag.match(/alt="([^"]*)"/i);
+      const alt = altMatch ? altMatch[1].trim() : '';
+      if (!alt) return m;
+      return `<figure class="lesson-figure">${imgTag}<figcaption>${alt}</figcaption></figure>`;
+    });
 
     // Callouts Rule 5.6: Cờ đỏ, Barem, Pearl
     html = html.replace(/<li>\s*<strong>(Bước 0 — Báo động đỏ[^<]*?)<\/strong>\s*:?(.*?)<\/li>/gi, (m, title, rest) => {
