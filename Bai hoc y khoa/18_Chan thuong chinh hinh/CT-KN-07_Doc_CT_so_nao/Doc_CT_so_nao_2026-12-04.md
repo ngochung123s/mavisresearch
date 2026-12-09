@@ -992,7 +992,14 @@ Thoát vị dưới liềm: hồi đai bị đẩy qua liềm não, chèn ép đ
 
 &emsp;Phân loại Marshall chia CT chấn thương sọ não thành 6 nhóm, dựa trên tổn thương lan tỏa hay khối choán chỗ, tình trạng bể nền sọ, và lệch đường giữa.
 
-&emsp;Phân loại Marshall gồm tổn thương lan tỏa độ 1 là CT bình thường, độ 2 là tổn thương lan tỏa nhẹ, độ 3 là phù não lan tỏa kèm bể nền sọ bị chèn ép, độ 4 là lệch đường giữa trên 5 mm, khối choán chỗ đã lấy ra, và khối choán chỗ chưa lấy ra.
+&emsp;Phân loại Marshall gồm 6 nhóm riêng biệt:
+
+- **Độ 1:** CT bình thường — tổn thương lan tỏa nhưng không thấy bất thường trên phim.
+- **Độ 2:** tổn thương lan tỏa nhẹ — bể nền sọ còn, lệch đường giữa 0–5 mm, không có khối choán chỗ trên 25 cm³.
+- **Độ 3:** phù não lan tỏa — bể nền sọ bị chèn ép hoặc mất, lệch đường giữa 0–5 mm, không có khối choán chỗ trên 25 cm³.
+- **Độ 4:** lệch đường giữa trên 5 mm, không có khối choán chỗ trên 25 cm³.
+- **Nhóm V:** khối choán chỗ đã lấy ra.
+- **Nhóm VI:** khối choán chỗ chưa lấy ra — khối trên 25 cm³ chưa mổ.
 
 &emsp;Điểm CT Rotterdam là điểm số kết hợp từng yếu tố CT riêng lẻ, gồm bể nền sọ, lệch đường giữa, xuất huyết dưới nhện, xuất huyết trong não thất và loại khối choán chỗ, dự đoán tử vong tốt hơn phân loại Marshall.
 
