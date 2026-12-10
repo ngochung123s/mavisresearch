@@ -1,7 +1,7 @@
 {
   "_meta": {
     "description": "Journal quartile mapping cho OB/GYN + ART + Fetal Ultrasound + Cardiology (fetal echo) + Pediatrics (neonatology). Dùng cho citation_audit.py để phân Tier 1-4.",
-    "version": "v112",
+    "version": "v113",
     "update_log": [
       "2026-06-19 v1: Initial ~50 journal sản phụ khoa + ART + ultrasound",
       "2026-06-19 v2: Add ~50 journal nữa sau khi scan_all_lessons (cardiology for fetal echo, pediatrics, OB/GYN extended, endocrinology, molecular bio)",
@@ -113,7 +113,8 @@
       "2026-12-09 v109: +9 journal cho bai Viem bao gan nhiem trung ban tay CT-41 (Bot bang chung): Q2 - The Journal of hand surgery, European volume (IF 2.1 tam thoi, Giladi 2015), Microorganisms (IF 4.1 tam thoi, Malizos 2020), International journal of emergency medicine (IF 2.5 tam thoi, Buchan 2025); Q3 tam thoi - The open orthopaedics journal (Raval 2014), BMJ case reports (Giri 2023), Journal of hand and microsurgery (Chapman 2019), Hand surgery & rehabilitation (Lataste 2026), GMS Interdisciplinary plastic and reconstructive surgery DGPW (Nicklas 2026), Muscles, ligaments and tendons journal (Chandrasekharan 2016). +9 alias PubMed. IF chua doi chieu JCR/SJR truc tiep. Dong bo 4 ban.",
       "2026-12-09 v110: +15 journal cho bai Vet thuong ho mat to chuc phan mem CT-42 (Bot F): Q1 - Nature (IF ~50), J Vasc Surg (IF ~4.0), Clin Nutr (IF ~7.0), J Dent Res (IF ~7.0); Q2 - Acta Derm Venereol (IF ~3.0), Adv Wound Care (New Rochelle) (IF ~3.5), Ann Vasc Surg (IF ~2.0), Diabetes Metab Res Rev (IF ~4.5), Front Physiol (IF ~3.5), Pharmacoepidemiol Drug Saf (IF ~2.5), Wound Repair Regen (IF ~2.5); Q3 tam thoi - Front Biosci, J Wound Care, Belitung Nurs J, Wounds (IF 1.5 tam thoi, chua doi chieu JCR/SJR truc tiep). +13 alias PubMed. Dong bo 4 ban.",
       "2026-12-09 v111: Chuyen Annales de Chirurgie Plastique et Esthetique tu Q3 tam sang Q4_AVOID (JCR 2024 IF 0,4, Q4; SJR Q3) theo kiem chung Bot G cho bai FRI CT-43 (Bot F). Dong bo 4 ban.",
-      "2026-12-09 v112: +1 journal Q2 cho bai Doc CT cot song CT-KN-14 (Bot F): BMC Emergency Medicine (JCR Jun 2026 Q2 Emergency Medicine rank 14/55, IF 3.0; SJR 2024 Q1). +1 alias PubMed (BMC Emerg Med). Dong bo 4 ban."
+      "2026-12-09 v112: +1 journal Q2 cho bai Doc CT cot song CT-KN-14 (Bot F): BMC Emergency Medicine (JCR Jun 2026 Q2 Emergency Medicine rank 14/55, IF 3.0; SJR 2024 Q1). +1 alias PubMed (BMC Emerg Med). Dong bo 4 ban.",
+      "2026-12-10 v113: +5 journal cho bai CT-KT-02 Dut gan co than kinh mach mau (Bot F): Q2 - Plastic and Reconstructive Surgery. Global Open (IF 2.6 tam thoi), Journal of Plastic, Reconstructive & Aesthetic Surgery (IF 2.0 tam thoi), Langenbeck's Archives of Surgery (IF 2.0 tam thoi); Q3 tam thoi - Surgical Infections (IF 1.9), Seminars in Plastic Surgery (IF 1.5). +5 alias PubMed. IF chua doi chieu JCR/SJR truc tiep. Dong bo 4 ban."
     ],
     "data_source": "JCR 2023/2024 categories (CARDIAC, OB/GYN, PEDIATRICS, ENDOCRINOLOGY), cross-checked với SJR 2024. Một số IF là ước lượng.",
     "tier_definitions": {
@@ -124,7 +125,7 @@
     },
     "how_to_add_journal": "Thêm journal mới khi gặp, đặc biệt journal thường xuyên cite. Nếu không rõ quartile, mặc định Tier 3 (cân nhắc).",
     "coverage": "60+ OB/GYN/ART, 25+ Cardiology (fetal echo), 15+ Pediatrics/Neonatology, 15+ Endocrinology/Molecular, 10+ General medicine, 5+ misc",
-    "updated": "2026-12-09",
+    "updated": "2026-12-10",
     "notes": " v76: +BMJ Sex Reprod Health, Can Fam Physician, Obstet Gynecol Sci (provisional Q3, OB-37B)."
   },
   "Q1": {
@@ -1930,6 +1931,24 @@
       "field": "Emergency Medicine",
       "abbr": "BMC Emerg Med",
       "notes": "JCR Jun 2026 Q2 Emergency Medicine rank 14/55, IF 3.0 (journalcompass/journalsearches); SJR 2024 Q1. PMID 35501709 (CT-KN-14 §4.6, Westerveld AS/DISH delay-diagnosis cohort)."
+    },
+    "Plastic and Reconstructive Surgery. Global Open": {
+      "if": 2.6,
+      "field": "Surgery / Plastic Surgery",
+      "abbr": "Plast Reconstr Surg Glob Open",
+      "notes": "IF 2.6 tam thoi, chua doi chieu JCR/SJR truc tiep. Them 2026-12-10 cho bai CT-KT-02 Dut gan co than kinh mach mau (Bot F)."
+    },
+    "Journal of Plastic, Reconstructive & Aesthetic Surgery": {
+      "if": 2.0,
+      "field": "Surgery / Plastic Surgery",
+      "abbr": "J Plast Reconstr Aesthet Surg",
+      "notes": "IF 2.0 tam thoi, chua doi chieu JCR/SJR truc tiep. Them 2026-12-10 cho bai CT-KT-02 (Bot F)."
+    },
+    "Langenbeck's Archives of Surgery": {
+      "if": 2.0,
+      "field": "Surgery",
+      "abbr": "Langenbecks Arch Surg",
+      "notes": "IF 2.0 tam thoi, chua doi chieu JCR/SJR truc tiep. Them 2026-12-10 cho bai CT-KT-02 (Bot F)."
     }
   },
   "Q3": {
@@ -3396,6 +3415,18 @@
       "field": "Dermatology / Surgery",
       "abbr": "Wounds",
       "notes": "Q3 tam thoi, IF chua doi chieu JCR/SJR truc tiep. Wilson 2016 — bai Vet thuong ho cho CT-42."
+    },
+    "Surgical Infections": {
+      "if": 1.9,
+      "field": "Surgery / Infectious Diseases",
+      "abbr": "Surg Infect (Larchmt)",
+      "notes": "IF 1.9 tam thoi, chua doi chieu JCR/SJR truc tiep. Them 2026-12-10 cho bai CT-KT-02 (Bot F)."
+    },
+    "Seminars in Plastic Surgery": {
+      "if": 1.5,
+      "field": "Surgery / Plastic Surgery",
+      "abbr": "Semin Plast Surg",
+      "notes": "IF 1.5 tam thoi, chua doi chieu JCR/SJR truc tiep. Them 2026-12-10 cho bai CT-KT-02 (Bot F)."
     }
   },
   "Q4_AVOID": {
@@ -4183,7 +4214,12 @@
     "Journal of Wound Care": "J Wound Care",
     "Pharmacoepidemiology and Drug Safety": "Pharmacoepidemiol Drug Saf",
     "Wound Repair and Regeneration": "Wound Repair Regen",
-    "BMC Emerg Med": "BMC Emergency Medicine"
+    "BMC Emerg Med": "BMC Emergency Medicine",
+    "Plast Reconstr Surg Glob Open": "Plastic and Reconstructive Surgery. Global Open",
+    "J Plast Reconstr Aesthet Surg": "Journal of Plastic, Reconstructive & Aesthetic Surgery",
+    "Langenbecks Arch Surg": "Langenbeck's Archives of Surgery",
+    "Surg Infect (Larchmt)": "Surgical Infections",
+    "Semin Plast Surg": "Seminars in Plastic Surgery"
   },
   "aliases": {
     "Obstet Gynecol": "Obstetrics and Gynecology",
