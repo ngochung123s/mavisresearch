@@ -1,7 +1,7 @@
 {
  "_meta": {
   "description": "Journal quartile mapping cho OB/GYN + ART + Fetal Ultrasound + Cardiology (fetal echo) + Pediatrics (neonatology). Dùng cho citation_audit.py để phân Tier 1-4.",
-  "version": "v115",
+  "version": "v117",
   "update_log": [
    "2026-06-19 v1: Initial ~50 journal sản phụ khoa + ART + ultrasound",
    "2026-06-19 v2: Add ~50 journal nữa sau khi scan_all_lessons (cardiology for fetal echo, pediatrics, OB/GYN extended, endocrinology, molecular bio)",
@@ -116,7 +116,9 @@
    "2026-12-09 v112: +1 journal Q2 cho bai Doc CT cot song CT-KN-14 (Bot F): BMC Emergency Medicine (JCR Jun 2026 Q2 Emergency Medicine rank 14/55, IF 3.0; SJR 2024 Q1). +1 alias PubMed (BMC Emerg Med). Dong bo 4 ban.",
    "2026-12-10 v113: +5 journal cho bai CT-KT-02 Dut gan co than kinh mach mau (Bot F): Q2 - Plastic and Reconstructive Surgery. Global Open (IF 2.6 tam thoi), Journal of Plastic, Reconstructive & Aesthetic Surgery (IF 2.0 tam thoi), Langenbeck's Archives of Surgery (IF 2.0 tam thoi); Q3 tam thoi - Surgical Infections (IF 1.9), Seminars in Plastic Surgery (IF 1.5). +5 alias PubMed. IF chua doi chieu JCR/SJR truc tiep. Dong bo 4 ban.",
    "2026-12-10 v114: +2 journal cho bai Hoi chung chen ep khoang CT-44 (Bot F): Q1 - Anaesthesia (JCR Q1 Anesthesiology, IF 7.4, rank 5/72, June 2026 release) cho guideline Nathanson 2021 PMID 34096035; Q3 - Journal of pediatric orthopedics. Part B (JCR Q3 Pediatrics, IF 0.9, rank 98/190) cho meta-analysis Lin 2020 PMID 30688754. +3 alias PubMed (J Pediatr Orthop B, Journal of Pediatric Orthopaedics B, Journal of Pediatric Orthopaedics Part B). Dong bo 4 ban.",
-   "2026-12-10 v115: +8 journal cho bai Gay xuong got CT-45 (Bot F): Q2 - JBJS Essential Surgical Techniques (IF 1.5 tam thoi, SJR), Musculoskeletal Surgery (IF 1.88 tam thoi, SJR), Saudi Medical Journal (IF 1.84 tam thoi), The Foot (IF 1.56 tam thoi, SJR); Q3 tam thoi - The Journal of Foot and Ankle Surgery (IF 1.3), Pakistan Journal of Medical Sciences (IF 1.2; JCR/SJR mau thuan, xep tam Q3 bao thu), Clinical Medicine Insights: Arthritis and Musculoskeletal Disorders (IF 1.2), La Clinica Terapeutica (IF 1.57). +8 alias PubMed. IF chua doi chieu JCR/SJR truc tiep. Dong bo 4 ban."
+   "2026-12-10 v115: +8 journal cho bai Gay xuong got CT-45 (Bot F): Q2 - JBJS Essential Surgical Techniques (IF 1.5 tam thoi, SJR), Musculoskeletal Surgery (IF 1.88 tam thoi, SJR), Saudi Medical Journal (IF 1.84 tam thoi), The Foot (IF 1.56 tam thoi, SJR); Q3 tam thoi - The Journal of Foot and Ankle Surgery (IF 1.3), Pakistan Journal of Medical Sciences (IF 1.2; JCR/SJR mau thuan, xep tam Q3 bao thu), Clinical Medicine Insights: Arthritis and Musculoskeletal Disorders (IF 1.2), La Clinica Terapeutica (IF 1.57). +8 alias PubMed. IF chua doi chieu JCR/SJR truc tiep. Dong bo 4 ban.",
+   "2026-12-10 v116: +5 journal cho bai Viem bao gan tong quat CT-46 (Bot F): Q1 - Annals of Physical and Rehabilitation Medicine (IF 4.0, JCR Q1); Q2 - American Journal of Physical Medicine and Rehabilitation (IF 2.3, JCR Q2), Journal of Investigative Surgery (IF 2.3, JCR Q2 2024; June 2026 release Q1 — xep Q2 bao thu); Q3 - Medical Journal of the Islamic Republic of Iran (IF 1.0 tam thoi, SJR Q3, chua co JCR IF), Musculoskeletal Care (IF 1.5, JCR Q3). +4 alias PubMed. Khong co Q4 — khong phai bo PMID nao. Dong bo 4 ban.",
+   "2026-12-10 v117: +7 journal cho bai Trat khop cung don CT-47 (Bot F): Q1 - Journal of ISAKOS (IF 3.7, JCR Q1); Q2 - Joints (IF 1.5 tam thoi, ngung xuat ban 2019, SJR 0.648, CiteScore Q1 legacy — xep Q2 bao thu); Q3 - Advances in Orthopedics (IF 1.5, JCR Q3), Asia-Pacific Journal of Sports Medicine, Arthroscopy, Rehabilitation and Technology (IF 1.7, JCR Q3), Clinics in Sports Medicine (IF 1.6, JCR Q3 June 2026; JCR 2024 Q2 — xep Q3 bao thu), Emergency Medicine International (IF 1.6, JCR Q3), JSES Reviews, Reports, and Techniques (IF 1.5 tam thoi, chua co JCR IF, SJR Q2 nhung CiteScore Q3 — xep Q3 bao thu). +6 alias PubMed. Khong co Q4 — khong phai bo PMID nao. Dong bo 4 ban."
   ],
   "data_source": "JCR 2023/2024 categories (CARDIAC, OB/GYN, PEDIATRICS, ENDOCRINOLOGY), cross-checked với SJR 2024. Một số IF là ước lượng.",
   "tier_definitions": {
@@ -1156,6 +1158,18 @@
    "field": "Anesthesiology",
    "abbr": "Anaesthesia",
    "notes": "Them 2026-12-10 cho bai Hoi chung chen ep khoang CT-44 (Bot F): JCR Q1 Anesthesiology (IF 7.4, rank 5/72, June 2026 release), guideline Nathanson 2021 PMID 34096035."
+  },
+  "Annals of Physical and Rehabilitation Medicine": {
+   "if": 4.0,
+   "field": "Rehabilitation",
+   "abbr": "Ann Phys Rehabil Med",
+   "notes": "JCR Q1 REHABILITATION rank 7/175 (IF 4.0, June 2026 release); SJR Q1. Them 2026-12-10 cho bai Viem bao gan tong quat CT-46 (Bot F)."
+  },
+  "Journal of ISAKOS": {
+   "if": 3.7,
+   "field": "Orthopedics / Sports Medicine",
+   "abbr": "J ISAKOS",
+   "notes": "ISAKOS official journal (BMJ/Elsevier). JCR Q1 ORTHOPEDICS 22/147 + SPORT SCIENCES 22/136, June 2026 release; IF 3.7 publisher. Van Eecke 2026 Rockwood VI systematic review (Bot F, CT-47)."
   }
  },
  "Q2": {
@@ -1981,6 +1995,24 @@
    "field": "Orthopedics / Foot and Ankle Surgery",
    "abbr": "Foot (Edinb)",
    "notes": "Gay xuong got CT-45 (Bot F). IF tam thoi (SJR), chua doi chieu JCR/SJR truc tiep."
+  },
+  "American Journal of Physical Medicine and Rehabilitation": {
+   "if": 2.3,
+   "field": "Rehabilitation",
+   "abbr": "Am J Phys Med Rehabil",
+   "notes": "JCR Q2 REHABILITATION rank 46/175 (IF 2.28 LetPub / 2.3 publisher, June 2026 release); SJR Q1 Rehabilitation / Q2 Phys Ther — xep Q2 bao thu theo JCR. Them 2026-12-10 cho bai Viem bao gan tong quat CT-46 (Bot F)."
+  },
+  "Journal of Investigative Surgery": {
+   "if": 2.3,
+   "field": "Surgery",
+   "abbr": "J Invest Surg",
+   "notes": "JCR Q2 SURGERY rank 98/290 (IF 2.28, JCR 2024); June 2026 release Q1 IF 2.7 — xep Q2 bao thu. SJR Q2. Them 2026-12-10 cho bai Viem bao gan tong quat CT-46 (Bot F)."
+  },
+  "Joints": {
+   "if": 1.5,
+   "field": "Orthopedics / Sports Medicine",
+   "abbr": "Joints",
+   "notes": "CIC Edizioni, OA; NGUNG XUAT BAN 2019 (coverage 2013-2019). Khong co JCR IF/quartile; SJR 0.648; CiteScore Q1 legacy (Rehab/Surgery/Orthopedics, June 2026 release) — xep Q2 bao thu; IF 1.5 tam thoi. Saccomanno 2014 Rockwood review (Bot F, CT-47)."
   }
  },
  "Q3": {
@@ -3489,6 +3521,48 @@
    "field": "Medicine, General & Internal",
    "abbr": "Clin Ter",
    "notes": "Gay xuong got CT-45 (Bot F). IF tam thoi (SJR), chua doi chieu JCR/SJR truc tiep."
+  },
+  "Medical Journal of the Islamic Republic of Iran": {
+   "if": 1.0,
+   "field": "General Medicine",
+   "abbr": "Med J Islam Repub Iran",
+   "notes": "SJR Q3 Medicine (miscellaneous) 2024, SJR 0.384, cites/doc 2yr 1.08; chua co JCR IF (ESCI) — IF 1.0 tam thoi theo SJR. Them 2026-12-10 cho bai Viem bao gan tong quat CT-46 (Bot F)."
+  },
+  "Musculoskeletal Care": {
+   "if": 1.5,
+   "field": "Rheumatology / Musculoskeletal",
+   "abbr": "Musculoskeletal Care",
+   "notes": "JCR Q3 RHEUMATOLOGY rank 41/58 (IF 1.5 publisher 2025, June 2026 release); SJR Q2/Q3 tuy chuyen muc — xep Q3 bao thu theo JCR. Them 2026-12-10 cho bai Viem bao gan tong quat CT-46 (Bot F)."
+  },
+  "Advances in Orthopedics": {
+   "if": 1.5,
+   "field": "Orthopedics",
+   "abbr": "Adv Orthop",
+   "notes": "Wiley/Hindawi OA. JCR Q3 ORTHOPEDICS 96/147, June 2026 release; IF 1.5 publisher. (Bot F, CT-47)."
+  },
+  "Asia-Pacific Journal of Sports Medicine, Arthroscopy, Rehabilitation and Technology": {
+   "if": 1.7,
+   "field": "Orthopedics / Sports Medicine",
+   "abbr": "Asia Pac J Sports Med Arthrosc Rehabil Technol",
+   "notes": "Elsevier. JCR Q3 ORTHOPEDICS 82/147 + SPORT SCIENCES 82/136, June 2026 release; IF 1.7 publisher. Villagran-Lujan 2025 TightRope vs hook plate meta-analysis (Bot F, CT-47)."
+  },
+  "Clinics in Sports Medicine": {
+   "if": 1.6,
+   "field": "Sports Medicine",
+   "abbr": "Clin Sports Med",
+   "notes": "Elsevier/Saunders review journal. JCR Q3 SPORT SCIENCES 99/136, June 2026 release (JCR 2024 Q2 — xep Q3 bao thu); IF 1.6 publisher (JCR 2024). (Bot F, CT-47)."
+  },
+  "Emergency Medicine International": {
+   "if": 1.6,
+   "field": "Emergency Medicine",
+   "abbr": "Emerg Med Int",
+   "notes": "Wiley/Hindawi. JCR Q3 EMERGENCY MEDICINE 28/55, June 2026 release; IF 1.6. (Bot F, CT-47)."
+  },
+  "JSES Reviews, Reports, and Techniques": {
+   "if": 1.5,
+   "field": "Orthopedics / Shoulder & Elbow Surgery",
+   "abbr": "JSES Rev Rep Tech",
+   "notes": "Elsevier, ASES companion OA journal (2021). Chua co JCR IF/quartile; SJR 0.576 Q2 (Surgery + Orthopedics, 2025) nhung CiteScore Q3 Orthopedics — xep Q3 bao thu; IF 1.5 tam thoi. Postma 2025 autograft vs allograft (Bot F, CT-47)."
   }
  },
  "Q4_AVOID": {
@@ -4292,7 +4366,17 @@
   "Saudi Med J": "Saudi Medical Journal",
   "Foot (Edinb)": "The Foot",
   "Clin Med Insights Arthritis Musculoskelet Disord": "Clinical Medicine Insights: Arthritis and Musculoskeletal Disorders",
-  "Clin Ter": "La Clinica Terapeutica"
+  "Clin Ter": "La Clinica Terapeutica",
+  "Am J Phys Med Rehabil": "American Journal of Physical Medicine and Rehabilitation",
+  "Ann Phys Rehabil Med": "Annals of Physical and Rehabilitation Medicine",
+  "J Invest Surg": "Journal of Investigative Surgery",
+  "Med J Islam Repub Iran": "Medical Journal of the Islamic Republic of Iran",
+  "Adv Orthop": "Advances in Orthopedics",
+  "Asia Pac J Sports Med Arthrosc Rehabil Technol": "Asia-Pacific Journal of Sports Medicine, Arthroscopy, Rehabilitation and Technology",
+  "Clin Sports Med": "Clinics in Sports Medicine",
+  "Emerg Med Int": "Emergency Medicine International",
+  "J ISAKOS": "Journal of ISAKOS",
+  "JSES Rev Rep Tech": "JSES Reviews, Reports, and Techniques"
  },
  "aliases": {
   "Obstet Gynecol": "Obstetrics and Gynecology",
