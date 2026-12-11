@@ -2299,6 +2299,15 @@ document.addEventListener('keydown', function(e){ if (e.key === 'Escape') { var 
   }, { passive: true });
 })();
 bmUpdateBadge();
+// Đồng bộ huy hiệu khi bookmark đổi ở tab khác: desktop/mobile cùng origin chia
+// localStorage, nhưng 'storage' chỉ bắn sang tab KHÁC tab vừa ghi — tab này
+// không tự biết nếu tab kia thêm/xóa bookmark nên huy hiệu cũ vẫn giữ số cũ.
+window.addEventListener('storage', function(e){
+  if (e.key !== bmKEY) return;
+  bmUpdateBadge();
+  var ov = document.getElementById('bmOverlay');
+  if (ov && ov.classList.contains('open')) bmRenderList();
+});
 </script>
 <!-- ===== /Đánh dấu — Đọc tiếp ===== -->
 
