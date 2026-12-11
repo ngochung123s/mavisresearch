@@ -2664,6 +2664,15 @@ document.addEventListener('keydown', function(e){ if (e.key === 'Escape') { var 
   }, { passive: true });
 })();
 bmUpdateBadge();
+// Đồng bộ huy hiệu khi bookmark đổi ở tab khác: desktop/mobile cùng origin chia
+// localStorage, nhưng 'storage' chỉ bắn sang tab KHÁC tab vừa ghi — tab này
+// không tự biết nếu tab kia thêm/xóa bookmark nên huy hiệu cũ vẫn giữ số cũ.
+window.addEventListener('storage', function(e){
+  if (e.key !== bmKEY) return;
+  bmUpdateBadge();
+  var ov = document.getElementById('bmOverlay');
+  if (ov && ov.classList.contains('open')) bmRenderList();
+});
 </script>
 <!-- ===== /Đánh dấu — Đọc tiếp ===== -->
 
@@ -2701,10 +2710,11 @@ body > main{transition:margin-right 200ms ease-out}
   body.np-open > main{margin-right:420px}
   body.np-open #npFab,body.np-open #pomoFab,body.np-open #bmFab{right:440px}
 }
-/* Mở Nháp ở màn ≤1440px thì ẩn cột Mục lục phải để nút nổi không đè lên nó */
-@media (max-width:1440px){
-  body.np-open #stickyRightToc{display:none}
-}
+/* Mở Nháp thì ẩn cột Mục lục phải để nút nổi không đè lên nó.
+   Không giới hạn max-width: rule cũ (max-width:1440px) không có tác dụng khi
+   viewport thực tế >1440px CSS, trong khi rule đẩy nút nổi (right:440px) lại
+   áp dụng ở mọi chiều rộng ≥768px — hai rule lệch phạm vi nhau. */
+body.np-open #stickyRightToc{display:none !important}
 </style>
 <button id="npFab" type="button" aria-label="Mở nháp" onclick="npTogglePanel()">📝</button>
 <aside id="npPanel" aria-label="Nháp">
