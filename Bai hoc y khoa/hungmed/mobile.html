@@ -486,8 +486,8 @@
         </button>
 
         <div id="headerLessonInfo" class="flex items-center gap-1.5 min-w-0">
-          <span id="headerLessonID" class="font-mono text-xs font-bold px-1.5 py-0.5 rounded bg-[var(--surface-2)] text-[var(--accent)] border border-[var(--border)] shrink-0">PED-46</span>
-          <span id="headerLessonTitle" class="text-xs font-semibold text-[var(--text)] truncate">Tiếp cận gan to ở trẻ em</span>
+          <span id="headerLessonID" class="font-mono text-xs font-bold px-1.5 py-0.5 rounded bg-[var(--surface-2)] text-[var(--accent)] border border-[var(--border)] shrink-0">…</span>
+          <span id="headerLessonTitle" class="text-xs font-semibold text-[var(--text)] truncate">Đang tải bài học…</span>
         </div>
         <div id="headerHomeInfo" class="hidden font-bold text-xs text-[var(--text)] truncate">
           <span>HungMed · Trang chủ</span>
@@ -501,6 +501,8 @@
           <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
           <span>Desktop</span>
         </a>
+        <!-- % tiến trình đọc -->
+        <span id="mobileReadingProgressPct" class="font-mono font-semibold text-[var(--accent)] text-xs px-0.5 shrink-0" title="Đã đọc được bao nhiêu % bài">0%</span>
         <!-- Nút Aa: Cỡ chữ và Chế độ Sáng / Tối -->
         <div class="relative">
           <button onclick="toggleAaPopover()" id="mobileAaBtn" aria-label="Cài đặt cỡ chữ và giao diện Tối / Sáng / Be" class="h-11 px-2.5 rounded-lg flex items-center justify-center font-mono font-medium text-xs text-[var(--text-muted)] hover:text-[var(--text)] active:bg-[var(--surface-2)] transition">
@@ -555,6 +557,11 @@
     </div>
   </header>
 
+  <!-- Thanh tiến trình đọc (% văn bản đã kéo xuống) -->
+  <div id="mobileReadingProgressWrap" class="shrink-0 h-[3px] bg-[var(--surface-2)] z-30" title="Tiến trình đọc bài">
+    <div id="mobileReadingProgressBar" class="h-full bg-[var(--accent)]" style="width: 0%"></div>
+  </div>
+
   <!-- ================= 2. KHUNG NỘI DUNG CHÍNH ================= -->
   <main class="flex-1 overflow-hidden relative">
 
@@ -569,18 +576,18 @@
         <!-- ĐẦU BÀI (META LINE -> H1 DUY NHẤT -> MÔ TẢ) -->
         <header id="mobileLeadHeader" class="mb-5 space-y-2">
           <div class="flex items-center gap-2 text-xs">
-            <span id="leadLessonID" class="font-mono font-bold px-1.5 py-0.5 rounded bg-[var(--surface-2)] text-[var(--accent)] border border-[var(--border)]">PED-46</span>
+            <span id="leadLessonID" class="font-mono font-bold px-1.5 py-0.5 rounded bg-[var(--surface-2)] text-[var(--accent)] border border-[var(--border)]">…</span>
             <span class="text-[var(--text-muted)]">·</span>
-            <span id="leadPriorityChip" class="px-2 py-0.5 rounded font-medium text-[11px] whitespace-nowrap bg-amber-500/10 text-[var(--warning)] border border-amber-500/20">Ưu tiên P0</span>
+            <span id="leadPriorityChip" class="hidden px-2 py-0.5 rounded font-medium text-[11px] whitespace-nowrap bg-amber-500/10 text-[var(--warning)] border border-amber-500/20">Ưu tiên P0</span>
             <span id="leadSecondaryMeta" class="text-[var(--text-muted)] text-xs font-medium"></span>
           </div>
 
           <h1 id="leadMainTitle" class="text-xl sm:text-2xl font-bold text-[var(--text)] tracking-tight leading-snug">
-            Tiếp cận gan to ở trẻ em (Hepatomegaly)
+            Đang tải bài học…
           </h1>
 
           <p id="leadScopeText" class="text-xs sm:text-sm text-[var(--text-secondary)] leading-relaxed">
-            Định nghĩa kích thước gan theo tuổi &amp; công thức Nelson; kỹ thuật khám (gõ bờ trên, sờ bờ dưới, các nghiệm pháp Murphy, rung gan, ấn kẽ sườn, phản hồi gan TMC); phân loại nguyên nhân 6 cơ chế và hội chứng lâm sàng.
+            Nội dung bài học đang được tải, vui lòng chờ trong giây lát…
           </p>
 
           <div id="keyChipsContainer" class="hidden pt-2 flex-wrap items-center gap-1.5"></div>
@@ -592,13 +599,29 @@
       </div>
     </div>
 
-    <!-- ================= 3. NÚT MỤC LỤC NỔI GÓC DƯỚI (MỤC 4.3 & 5.10) ================= -->
-    <button id="floatingTocBtn" onclick="openTocSheet()" aria-label="Mở mục lục bài đọc" class="fixed bottom-5 right-4 z-20 px-3.5 py-2 rounded-full bg-[var(--surface)] text-[var(--text)] border border-[var(--border)] shadow-2xl flex items-center gap-1.5 text-xs font-semibold backdrop-blur active:scale-95 transition">
-      <svg class="w-4 h-4 text-[var(--accent)]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h7"/></svg>
-      <span>Mục lục ▴</span>
-    </button>
-
   </main>
+
+  <!-- ================= 3. THANH CÔNG CỤ ĐÁY (gom 🔖 📝 🍅 + Mục lục, thay cho các nút nổi) ================= -->
+  <!-- Một thanh đáy cố định có chiều cao xác định; nội dung cuộn chừa padding-bottom nên không bị che chữ. -->
+  <style>
+  #mobileBottomBar{position:fixed;left:0;right:0;bottom:0;z-index:35;display:flex;align-items:stretch;justify-content:space-around;height:56px;padding-bottom:env(safe-area-inset-bottom,0px);background:var(--surface);border-top:1px solid var(--border)}
+  #mobileBottomBar button{flex:1;display:flex;align-items:center;justify-content:center;gap:6px;background:none;border:none;color:var(--text);font-size:20px;cursor:pointer;min-width:0}
+  #mobileBottomBar #floatingTocBtn{font-size:13px;font-weight:700}
+  #mobileBottomBar #floatingTocBtn.hidden{display:none}
+  #mobileBottomBar #bmFabCount{font-size:12px;font-weight:800;background:var(--accent);color:#fff;border-radius:999px;min-width:20px;height:20px;display:flex;align-items:center;justify-content:center;padding:0 5px}
+  #mobileBottomBar #bmFabCount.hidden{display:none}
+  #mobileBottomBar #pomoFabTime{font-size:12px;font-weight:700;font-variant-numeric:tabular-nums}
+  /* Nút trong thanh đáy không còn nổi tự do nữa (ghi đè CSS fixed của từng nút) */
+  #mobileBottomBar #bmFab,#mobileBottomBar #npFab,#mobileBottomBar #pomoFab,#mobileBottomBar #floatingTocBtn{position:static;right:auto;left:auto;bottom:auto;top:auto;transform:none;box-shadow:none;border-radius:0;padding:0}
+  /* Nội dung cuộn chừa chỗ cho thanh đáy (56px + khoảng thở) */
+  #mobileScrollViewport{padding-bottom:76px}
+  </style>
+  <div id="mobileBottomBar">
+    <button id="bmFab" type="button" aria-label="Bài đang đọc dở" onclick="bmTogglePanel()">🔖<span id="bmFabCount" class="hidden">0</span></button>
+    <button id="npFab" type="button" aria-label="Mở nháp" onclick="npTogglePanel()">📝</button>
+    <button id="pomoFab" type="button" aria-label="Mở hẹn giờ Pomodoro" onclick="togglePomo()">🍅<span id="pomoFabTime"></span></button>
+    <button id="floatingTocBtn" type="button" onclick="openTocSheet()" aria-label="Mở mục lục bài đọc"><svg class="w-4 h-4 text-[var(--accent)]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h7"/></svg><span>Mục lục ▴</span></button>
+  </div>
 
   <!-- ================= 4. BOTTOM SHEET MỤC LỤC (BẬT LÊN KHI BẤM MỤC LỤC ▴) ================= -->
   <div id="tocSheetOverlay" onclick="closeTocSheet()" class="fixed inset-0 bg-black/60 backdrop-blur-sm z-40 hidden opacity-0 transition-opacity duration-200"></div>
@@ -746,6 +769,7 @@
       initMobileApp();
       setupGlobalListeners();
       setupMobileScrollAutoHide();
+      setupMobileReadingProgress();
       // Tải nền dần các môn còn lại sau khi trang render xong (không chặn lần đọc đầu).
       kickBackgroundPreload();
     });
@@ -774,6 +798,23 @@
           lastScrollY = currentY;
         }, { passive: true });
       }
+    }
+    function updateMobileReadingProgress() {
+      const vp = document.getElementById('mobileScrollViewport');
+      if (!vp) return;
+      const bar = document.getElementById('mobileReadingProgressBar');
+      const pct = document.getElementById('mobileReadingProgressPct');
+      const max = vp.scrollHeight - vp.clientHeight;
+      const p = max > 0 ? Math.min(100, Math.max(0, Math.round(vp.scrollTop / max * 100))) : 0;
+      if (bar) bar.style.width = p + '%';
+      if (pct) pct.textContent = p + '%';
+    }
+    function setupMobileReadingProgress() {
+      const vp = document.getElementById('mobileScrollViewport');
+      if (!vp) return;
+      vp.addEventListener('scroll', updateMobileReadingProgress, { passive: true });
+      window.addEventListener('resize', updateMobileReadingProgress);
+      updateMobileReadingProgress();
     }
     function getUnifiedData() {
       if (window.HUNG_MED_DATA) return window.HUNG_MED_DATA;
@@ -994,6 +1035,27 @@
         `;
       }).join('');
 
+      // Thẻ "Đọc tiếp" (Fix 5): hiện bài đang đọc dở gần nhất ngay đầu Trang chủ.
+      let resumeHtml = '';
+      if (typeof bmLoad === 'function') {
+        const bmList = bmLoad();
+        if (bmList.length > 0) {
+          const b = bmList[0];
+          const idq = String(b.id).replace(/'/g, "\\'");
+          resumeHtml = `
+            <div class="mb-6 p-3.5 rounded-xl bg-[var(--surface)] border-2 border-[var(--accent)] flex items-center gap-3 shadow-sm">
+              <span class="text-xl shrink-0">🔖</span>
+              <div class="min-w-0 flex-1">
+                <div class="text-[10px] font-bold uppercase tracking-wider text-[var(--text-muted)]">Đang đọc dở — tiếp tục ngay</div>
+                <div class="text-sm font-bold text-[var(--text)] truncate">${bmEsc(b.title)}</div>
+                <div class="text-[11px] text-[var(--text-muted)]">${bmEsc(b.specName || b.spec)} · Đọc tiếp từ ${b.pct}% · ${bmTimeAgo(b.updatedAt)}</div>
+              </div>
+              <button onclick="bmResume('${idq}')" class="shrink-0 px-3 py-2 rounded-lg bg-[var(--accent)] text-white text-xs font-bold active:scale-95 transition">Đọc tiếp →</button>
+            </div>
+          `;
+        }
+      }
+
       container.innerHTML = `
         <div class="text-center py-6 border-b border-[var(--border)] mb-6">
           <div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-[var(--surface-2)] text-[11px] text-[var(--text-muted)] mb-3">
@@ -1010,6 +1072,7 @@
           </div>
         </div>
 
+        ${resumeHtml}
         <div class="mb-6">
           <div class="flex items-center justify-between mb-3">
             <h2 class="text-xs font-bold uppercase tracking-wider text-[var(--text-muted)]">Chuyên khoa &amp; Giáo trình</h2>
@@ -1111,7 +1174,7 @@
       renderDrawerList(pool);
     }
 
-    function renderDrawerList(lessons) {
+    function renderDrawerList(lessons, cross) {
       const container = document.getElementById('drawerList');
       container.innerHTML = '';
 
@@ -1190,8 +1253,91 @@
         groupWrap.appendChild(itemsWrap);
         container.appendChild(groupWrap);
       });
+
+      // Kết quả tìm kiếm ở chuyên khoa khác (Fix 4): nhóm riêng, bấm để chuyển môn + mở bài.
+      if (cross && cross.length) {
+        const bySpec = {};
+        cross.forEach(function(c){ (bySpec[c.spec] = bySpec[c.spec] || []).push(c.lesson); });
+        Object.keys(bySpec).forEach(function(spec){
+          const meta = SPECIALTY_META[spec] || { name: spec };
+          const items = bySpec[spec];
+          const groupWrap = document.createElement('div');
+          groupWrap.className = 'mb-1 mt-3';
+          const head = document.createElement('div');
+          head.className = 'px-2 pt-2 pb-1 text-[11px] font-bold uppercase tracking-wider text-[var(--accent)]';
+          head.textContent = 'Ở chuyên khoa khác · ' + meta.name + ' (' + items.length + ')';
+          groupWrap.appendChild(head);
+          const itemsWrap = document.createElement('div');
+          itemsWrap.className = 'space-y-0.5 mt-0.5';
+          items.forEach(function(l){
+            const row = document.createElement('a');
+            row.href = `?k=${spec}&bai=${l.id}`;
+            row.id = `drawer-cross-${l.id}`;
+            row.className = 'lesson-row';
+            row.title = l.title;
+            row.onclick = function(e){
+              e.preventDefault();
+              openCrossLessonMobile(spec, l.id);
+            };
+            let dots = '';
+            if (spec === 'ped') {
+              const pedDot = l.has_ped ? '<span class="dot-source ped-filled"></span>' : '<span class="dot-source ped-empty"></span>';
+              const ytbDot = l.has_pedytb ? '<span class="dot-source ytb-filled"></span>' : '<span class="dot-source ytb-empty"></span>';
+              dots = '<div class="source-dots">' + pedDot + ytbDot + '</div>';
+            } else {
+              dots = '<span class="text-[11px] text-[var(--text-muted)] font-mono tabular-nums shrink-0 pt-0.5">' + (l.word_count ? l.word_count.toLocaleString() + ' từ' : '') + '</span>';
+            }
+            row.innerHTML = '<span class="lesson-id">' + l.id + '</span><span class="lesson-title">' + l.title + '</span>' + dots;
+            itemsWrap.appendChild(row);
+          });
+          groupWrap.appendChild(itemsWrap);
+          container.appendChild(groupWrap);
+        });
+        if (cross.total > cross.length) {
+          const note = document.createElement('div');
+          note.className = 'px-2 py-1 text-[11px] text-[var(--text-muted)]';
+          note.textContent = 'Hiển thị ' + cross.length + '/' + cross.total + ' kết quả ở chuyên khoa khác — gõ thêm từ khóa để thu hẹp.';
+          container.appendChild(note);
+        }
+      }
     }
 
+    function openCrossLessonMobile(spec, id){
+      document.getElementById('mobileSearchInput').value = '';
+      closeDrawer();
+      currentSpecialty = spec;
+      try { localStorage.setItem('hungmed_specialty', spec); } catch(e){}
+      ensureSubjectLoaded(spec).then(function(){
+        if (currentSpecialty !== spec) return;
+        updateMobileSpecialtyView(null);
+        selectLesson(id);
+      }).catch(function(err){ console.warn('Không tải được dữ liệu môn', spec, err); });
+    }
+
+    // Tìm kiếm xuyên chuyên khoa (Fix 4): xem ghi chú tương ứng trong app.html.
+    const SPECS_ORDER = ['faq', 'ngoai', 'chanthuong', 'ped', 'hoasinh', 'sinhly', 'giaiphau', 'san', 'art', 'fus', 'obgyn'];
+    function lessonMatchesQuery(l, q) {
+      return !q ||
+        l.id.toLowerCase().includes(q) ||
+        l.title.toLowerCase().includes(q) ||
+        (l.author && l.author.toLowerCase().includes(q)) ||
+        (l.block && l.block.toLowerCase().includes(q)) ||
+        (l.chapter && l.chapter.toLowerCase().includes(q));
+    }
+    function searchOtherSpecialties(q) {
+      const data = getUnifiedData();
+      const all = [];
+      SPECS_ORDER.forEach(function(spec){
+        if (spec === currentSpecialty) return;
+        if (!isSubjectLoaded(spec)) return;
+        (data[spec] || []).forEach(function(l){
+          if (lessonMatchesQuery(l, q)) all.push({ spec: spec, lesson: l });
+        });
+      });
+      const out = all.slice(0, 20);
+      out.total = all.length;
+      return out;
+    }
     function filterDrawerLessons() {
       const q = document.getElementById('mobileSearchInput').value.toLowerCase().trim();
       if (!isSubjectLoaded(currentSpecialty)) {
@@ -1206,16 +1352,27 @@
       const data = getUnifiedData();
       const pool = data[currentSpecialty] || [];
 
-      const filtered = pool.filter(l => {
-        return !q ||
-          l.id.toLowerCase().includes(q) ||
-          l.title.toLowerCase().includes(q) ||
-          (l.author && l.author.toLowerCase().includes(q)) ||
-          (l.block && l.block.toLowerCase().includes(q)) ||
-          (l.chapter && l.chapter.toLowerCase().includes(q));
-      });
+      const filtered = pool.filter(l => lessonMatchesQuery(l, q));
 
-      renderDrawerList(filtered);
+      // Nhóm "Ở chuyên khoa khác" + kích hoạt tải nền các môn chưa tải để lần gõ sau đủ kết quả.
+      let cross = null;
+      if (q) {
+        cross = searchOtherSpecialties(q);
+        const D = window.HUNG_MED_DATA;
+        if (D && typeof D.loadAll === 'function' && !window.__hmSearchPreloading) {
+          const missing = SPECS_ORDER.some(function(s){ return !isSubjectLoaded(s); });
+          if (missing) {
+            window.__hmSearchPreloading = true;
+            D.loadAll().then(function(){
+              window.__hmSearchPreloading = false;
+              const input = document.getElementById('mobileSearchInput');
+              if (input && input.value.trim()) filterDrawerLessons();
+            }).catch(function(){ window.__hmSearchPreloading = false; });
+          }
+        }
+      }
+
+      renderDrawerList(filtered, cross);
     }
 
     function selectLesson(id) {
@@ -1301,6 +1458,8 @@
       updateUrlState(true);
 
       document.getElementById('mobileScrollViewport').scrollTop = 0;
+      if (typeof bmOnLessonOpen === 'function') bmOnLessonOpen();
+      if (typeof updateMobileReadingProgress === 'function') updateMobileReadingProgress();
     }
 
     function updateMobileSourceButtons(lesson) {
@@ -1852,9 +2011,10 @@
         return;
       }
       const kVal = currentSpecialty === 'ped' ? 'nhi' : currentSpecialty;
-      const xemVal = mobileSource;
+      // Chỉ gắn &xem= khi đang ở Nhi khoa (nguồn PED / Sách YTB); các môn khác không thêm.
+      const xemPart = currentSpecialty === 'ped' ? `&xem=${mobileSource}` : '';
       const hashVal = window.location.hash || '';
-      const newUrl = `?k=${kVal}&bai=${currentLesson.id}&xem=${xemVal}${hashVal}`;
+      const newUrl = `?k=${kVal}&bai=${currentLesson.id}${xemPart}${hashVal}`;
       if (isNewHistoryItem) {
         history.pushState(null, '', newUrl);
       } else {
@@ -1908,7 +2068,6 @@
 #pomoStartBtn{background:#dc2626;border-color:#dc2626;color:#fff}
 .pomo-note{font-size:12px;color:var(--text-muted);text-align:center;margin-top:8px;line-height:1.5}
 </style>
-<button id="pomoFab" type="button" aria-label="Mở hẹn giờ Pomodoro" onclick="togglePomo()">🍅<span id="pomoFabTime"></span></button>
 <div id="pomoOverlay" onclick="if(event.target===this)togglePomo(false)">
   <div class="pomo-card" role="dialog" aria-label="Hẹn giờ Pomodoro">
     <div class="pomo-head"><span class="pomo-title">🍅 Pomodoro</span><button type="button" class="pomo-x" onclick="togglePomo(false)" aria-label="Đóng">✕</button></div>
@@ -2001,6 +2160,148 @@ render();
 </script>
 <!-- ===== /Pomodoro HungMed ===== -->
 
+<!-- ===== Đánh dấu — Đọc tiếp (lưu localStorage, dùng chung key hungmed_bookmarks với bản desktop) ===== -->
+<style>
+#bmFab{position:fixed;right:20px;bottom:148px;z-index:30;display:flex;align-items:center;gap:6px;padding:10px 14px;border-radius:999px;background:var(--surface);color:var(--text);border:1px solid var(--border);box-shadow:0 8px 24px rgba(0,0,0,.25);font-size:18px;cursor:pointer}
+#bmFab:hover{transform:scale(1.05)}
+@media (max-width:768px){#bmFab{right:auto;left:16px;bottom:148px}}
+#bmFabCount{font-size:12px;font-weight:800;background:var(--accent);color:#fff;border-radius:999px;min-width:20px;height:20px;display:flex;align-items:center;justify-content:center;padding:0 5px}
+#bmFabCount.hidden{display:none}
+#bmOverlay{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.55);display:none;align-items:center;justify-content:center;padding:16px}
+#bmOverlay.open{display:flex}
+.bm-card{width:100%;max-width:420px;max-height:85vh;overflow:auto;background:var(--surface);color:var(--text);border:1px solid var(--border);border-radius:20px;padding:18px;box-shadow:0 24px 60px rgba(0,0,0,.4)}
+.bm-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+.bm-title{font-weight:800;font-size:17px}
+.bm-x{background:none;border:none;color:var(--text-secondary);font-size:18px;cursor:pointer;padding:4px 8px}
+.bm-toggle{width:100%;padding:10px;border-radius:10px;border:1px solid var(--border);background:var(--surface-2);color:var(--text);font-size:13px;font-weight:700;cursor:pointer;margin-bottom:12px}
+.bm-toggle.marked{background:var(--accent);color:#fff;border-color:var(--accent)}
+.bm-item{display:flex;gap:8px;align-items:flex-start;padding:10px;border:1px solid var(--border);border-radius:12px;margin-bottom:8px;background:var(--surface-2)}
+.bm-item-info{flex:1;min-width:0}
+.bm-item-title{font-weight:700;font-size:13px;line-height:1.35}
+.bm-item-meta{font-size:11px;color:var(--text-muted);margin-top:3px}
+.bm-item-go{flex-shrink:0;padding:6px 10px;border-radius:8px;border:none;background:var(--accent);color:#fff;font-size:12px;font-weight:700;cursor:pointer}
+.bm-item-del{flex-shrink:0;background:none;border:none;color:var(--text-muted);font-size:15px;cursor:pointer;padding:4px}
+.bm-empty{color:var(--text-muted);font-size:13px;text-align:center;padding:18px 0;line-height:1.6}
+.bm-clear{background:none;border:none;color:var(--text-muted);font-size:12px;cursor:pointer;text-decoration:underline}
+#bmResumePill{position:fixed;top:96px;left:50%;transform:translateX(-50%);z-index:40;display:none;align-items:center;gap:8px;padding:8px 12px;border-radius:999px;background:var(--accent);color:#fff;font-size:13px;font-weight:700;box-shadow:0 8px 24px rgba(0,0,0,.3);cursor:pointer;border:none;max-width:92vw}
+#bmResumePill.show{display:flex}
+#bmResumePill .bm-pill-x{background:none;border:none;color:#fff;font-size:14px;cursor:pointer;padding:0 2px;flex-shrink:0}
+#bmResumePill .bm-pill-text{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+</style>
+<button id="bmResumePill" type="button" onclick="bmResumePillGo()"><span class="bm-pill-text" id="bmResumeText"></span><span class="bm-pill-x" onclick="event.stopPropagation();bmHidePill()">✕</span></button>
+<div id="bmOverlay" onclick="if(event.target===this)bmTogglePanel(false)">
+  <div class="bm-card">
+    <div class="bm-head"><span class="bm-title">🔖 Đang đọc dở</span><button class="bm-x" onclick="bmTogglePanel(false)">✕</button></div>
+    <button id="bmToggleCurrent" class="bm-toggle" onclick="bmToggleCurrent()"></button>
+    <div id="bmList"></div>
+    <div style="text-align:right;margin-top:4px"><button class="bm-clear" onclick="bmClearAll()">Xóa hết</button></div>
+  </div>
+</div>
+<script>
+// Đánh dấu bài đang đọc dở để mở lại đúng chỗ (dùng chung localStorage key với bản desktop).
+// Lưu localStorage key hungmed_bookmarks: [{id, spec, specName, title, pct, updatedAt}], tối đa 10.
+// Nút 🔖 nằm trong thanh công cụ đáy (#mobileBottomBar) — xem cuối file.
+var bmKEY = 'hungmed_bookmarks';
+var bmMAX = 10;
+var bmPending = null;
+function bmLoad(){ try { var a = JSON.parse(localStorage.getItem(bmKEY) || '[]'); return Array.isArray(a) ? a : []; } catch(e){ return []; } }
+function bmSave(list){ try { localStorage.setItem(bmKEY, JSON.stringify(list)); } catch(e){} bmUpdateBadge(); }
+function bmGet(id){ return bmLoad().find(function(b){ return b.id === id; }); }
+function bmPct(){ var vp = document.getElementById('mobileScrollViewport'); if(!vp) return 0; var max = vp.scrollHeight - vp.clientHeight; return max > 0 ? Math.min(100, Math.max(0, Math.round(vp.scrollTop / max * 100))) : 0; }
+function bmEsc(s){ return String(s == null ? '' : s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
+function bmTimeAgo(ts){ var s = Math.floor((Date.now() - ts) / 1000); if (s < 60) return 'vừa xong'; var m = Math.floor(s / 60); if (m < 60) return m + ' phút trước'; var h = Math.floor(m / 60); if (h < 24) return h + ' giờ trước'; return Math.floor(h / 24) + ' ngày trước'; }
+function bmUpdateBadge(){ var el = document.getElementById('bmFabCount'); if(!el) return; var n = bmLoad().length; el.textContent = n; el.classList.toggle('hidden', n === 0); }
+function bmTogglePanel(open){ var ov = document.getElementById('bmOverlay'); if(!ov) return; var willOpen = (typeof open === 'boolean') ? open : !ov.classList.contains('open'); ov.classList.toggle('open', willOpen); if (willOpen) bmRenderList(); }
+function bmRenderList(){
+  var list = bmLoad();
+  var cur = currentLesson;
+  var tog = document.getElementById('bmToggleCurrent');
+  if (tog) {
+    if (!cur) { tog.style.display = 'none'; }
+    else {
+      tog.style.display = 'block';
+      var marked = !!bmGet(cur.id);
+      tog.textContent = marked ? '✓ Đã đánh dấu bài này — bấm để bỏ' : '🔖 Đánh dấu bài đang đọc';
+      tog.classList.toggle('marked', marked);
+    }
+  }
+  var box = document.getElementById('bmList');
+  if (!box) return;
+  // Đang ở Trang chủ thì vẽ lại thẻ "Đọc tiếp" cho khớp danh sách mới (kể cả khi vừa xóa hết).
+  if (typeof isMobileHomeView !== 'undefined' && isMobileHomeView && typeof renderMobileHomeView === 'function') renderMobileHomeView();
+  if (list.length === 0) { box.innerHTML = '<div class="bm-empty">Chưa có bài nào đang đọc dở.<br>Mở một bài rồi bấm “Đánh dấu bài đang đọc”.</div>'; return; }
+  box.innerHTML = list.map(function(b){
+    var idq = String(b.id).replace(/'/g, "\\'");
+    return '<div class="bm-item"><div class="bm-item-info"><div class="bm-item-title">' + bmEsc(b.title) + '</div><div class="bm-item-meta">' + bmEsc(b.specName || b.spec) + ' · ' + b.pct + '% · ' + bmTimeAgo(b.updatedAt) + '</div></div><button class="bm-item-go" onclick="bmResume(\'' + idq + '\')">Đọc tiếp</button><button class="bm-item-del" onclick="bmRemove(\'' + idq + '\')" aria-label="Xóa">✕</button></div>';
+  }).join('');
+}
+function bmToggleCurrent(){
+  var l = currentLesson; if (!l) return;
+  var list = bmLoad();
+  var i = list.findIndex(function(b){ return b.id === l.id; });
+  if (i >= 0) { list.splice(i, 1); }
+  else {
+    var meta = (typeof SPECIALTY_META !== 'undefined' && SPECIALTY_META[currentSpecialty]) ? SPECIALTY_META[currentSpecialty] : null;
+    list.unshift({ id: l.id, spec: currentSpecialty, specName: meta ? meta.name : currentSpecialty, title: l.title || l.id, pct: bmPct(), updatedAt: Date.now() });
+    if (list.length > bmMAX) list.length = bmMAX;
+  }
+  bmSave(list); bmRenderList(); bmOnLessonOpen();
+}
+function bmRemove(id){ bmSave(bmLoad().filter(function(b){ return b.id !== id; })); bmRenderList(); }
+function bmClearAll(){ if (!confirm('Xóa hết các bài đang đọc dở?')) return; bmSave([]); bmRenderList(); }
+function bmResume(id){
+  var bm = bmGet(id); if (!bm) return;
+  bmPending = { id: bm.id, pct: bm.pct };
+  bmTogglePanel(false); bmHidePill();
+  if (currentSpecialty !== bm.spec) {
+    currentSpecialty = bm.spec;
+    try { localStorage.setItem('hungmed_specialty', bm.spec); } catch(e){}
+    if (typeof updateMobileSpecialtyView === 'function') updateMobileSpecialtyView();
+  }
+  selectLesson(bm.id);
+}
+function bmOnLessonOpen(){
+  var l = currentLesson;
+  if (!l) { bmHidePill(); return; }
+  if (bmPending && bmPending.id === l.id) { var pct = bmPending.pct; bmPending = null; bmScrollToPct(pct); bmHidePill(); return; }
+  var bm = bmGet(l.id);
+  if (bm && bm.pct >= 5) {
+    var t = document.getElementById('bmResumeText');
+    if (t) t.textContent = 'Đọc tiếp từ ' + bm.pct + '%';
+    var pill = document.getElementById('bmResumePill');
+    if (pill) pill.classList.add('show');
+  } else bmHidePill();
+}
+function bmScrollToPct(pct){
+  var vp = document.getElementById('mobileScrollViewport'); if (!vp) return;
+  var go = function(){ var max = vp.scrollHeight - vp.clientHeight; if (max > 0) { vp.scrollTop = Math.round(pct / 100 * max); if (typeof updateMobileReadingProgress === 'function') updateMobileReadingProgress(); } };
+  requestAnimationFrame(go);
+  setTimeout(go, 400);
+}
+function bmHidePill(){ var pill = document.getElementById('bmResumePill'); if (pill) pill.classList.remove('show'); }
+function bmResumePillGo(){ var l = currentLesson; if (!l) return; var bm = bmGet(l.id); if (!bm) return; bmHidePill(); bmScrollToPct(bm.pct); }
+document.addEventListener('keydown', function(e){ if (e.key === 'Escape') { var ov = document.getElementById('bmOverlay'); if (ov && ov.classList.contains('open')) bmTogglePanel(false); } });
+// Tự cập nhật vị trí đã đọc của bài đang đánh dấu khi cuộn (throttle 1 giây)
+(function(){
+  var vp = document.getElementById('mobileScrollViewport');
+  if (!vp) return;
+  var last = 0;
+  vp.addEventListener('scroll', function(){
+    var now = Date.now(); if (now - last < 1000) return; last = now;
+    var l = currentLesson; if (!l) return;
+    var list = bmLoad();
+    var i = list.findIndex(function(b){ return b.id === l.id; });
+    if (i < 0) return;
+    var p = bmPct();
+    if (Math.abs(p - list[i].pct) < 1) return;
+    list[i].pct = p; list[i].updatedAt = Date.now();
+    try { localStorage.setItem(bmKEY, JSON.stringify(list)); } catch(e){}
+  }, { passive: true });
+})();
+bmUpdateBadge();
+</script>
+<!-- ===== /Đánh dấu — Đọc tiếp ===== -->
+
 <!-- ===== Nháp — Ghi chú đánh máy & Vẽ tay (bảng bên cạnh, chia màn hình) ===== -->
 <!-- Bảng trượt từ phải, desktop ≥1024px thì bài đọc co lại (chia màn hình); dưới 1024px thì trượt đè lên. Đánh máy là chính, vẽ tay là 1 mode. -->
 <style>
@@ -2036,7 +2337,6 @@ body > main{transition:margin-right 200ms ease-out}
   body.np-open #npFab,body.np-open #pomoFab,body.np-open #bmFab{right:440px}
 }
 </style>
-<button id="npFab" type="button" aria-label="Mở nháp" onclick="npTogglePanel()">📝</button>
 <aside id="npPanel" aria-label="Nháp">
   <div class="np-panel-body">
     <div class="np-head"><span class="np-title">📝 Nháp</span><button type="button" class="np-x" onclick="npTogglePanel(false)" aria-label="Đóng">✕</button></div>

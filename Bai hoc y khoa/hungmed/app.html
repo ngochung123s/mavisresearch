@@ -604,8 +604,8 @@
           <svg class="w-4 h-4 text-[var(--accent)] shrink-0" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4.5 3v5a4.5 4.5 0 0 0 9 0V3"/><path d="M9 12.5v4a4.5 4.5 0 0 0 9 0v-2"/><circle cx="18" cy="12" r="2.5"/></svg>
           <span>HungMed</span>
         </div>
-        <nav aria-label="Vị trí trang" class="truncate text-xs font-medium text-[var(--text-muted)]">
-          <span id="breadcrumbText">Block 4 — Tiêu hóa &amp; Dinh dưỡng Nhi khoa › PED-46</span>
+        <nav aria-label="Vị trí trang" class="truncate min-w-0 text-xs font-medium text-[var(--text-muted)]">
+          <span id="breadcrumbText">Đang tải bài học…</span>
         </nav>
       </div>
 
@@ -722,18 +722,18 @@
           <!-- ĐẦU BÀI (META LINE -> H1 DUY NHẤT -> MÔ TẢ -> THÂN BÀI) -->
           <header id="articleLeadHeader" class="mb-6 space-y-2">
             <div class="flex items-center gap-2 text-xs">
-              <span id="lessonBadgeID" class="font-mono font-bold px-1.5 py-0.5 rounded bg-[var(--surface-2)] text-[var(--accent)] border border-[var(--border)]">PED-46</span>
+              <span id="lessonBadgeID" class="font-mono font-bold px-1.5 py-0.5 rounded bg-[var(--surface-2)] text-[var(--accent)] border border-[var(--border)]">Đang tải</span>
               <span class="text-[var(--text-muted)]">·</span>
-              <span id="priorityChip" class="px-2 py-0.5 rounded font-medium text-[11px] whitespace-nowrap bg-amber-500/10 text-[var(--warning)] border border-amber-500/20">Ưu tiên P0</span>
+              <span id="priorityChip" class="hidden px-2 py-0.5 rounded font-medium text-[11px] whitespace-nowrap bg-amber-500/10 text-[var(--warning)] border border-amber-500/20">Ưu tiên P0</span>
               <span id="secondarySourceMeta" class="text-[var(--text-muted)] text-xs font-medium"></span>
             </div>
 
             <h1 id="lessonMainTitle" class="text-[2.125em] font-bold text-[var(--text)] tracking-tight leading-[1.2] text-balance">
-              Tiếp cận gan to ở trẻ em (Hepatomegaly)
+              Đang tải bài học…
             </h1>
 
             <p id="lessonLeadScope" class="text-[1em] text-[var(--text-secondary)] leading-relaxed max-w-[84ch]">
-              Định nghĩa kích thước gan theo tuổi &amp; công thức Nelson; kỹ thuật khám (gõ bờ trên, sờ bờ dưới, các nghiệm pháp Murphy, rung gan, ấn kẽ sườn, phản hồi gan TMC); phân loại nguyên nhân 6 cơ chế và hội chứng lâm sàng (gan to đơn thuần, gan to vàng da, gan to lách to, gan lách hạch to); chỉ định CLS định hướng.
+              Nội dung bài học đang được tải, vui lòng chờ trong giây lát…
             </p>
 
             <div id="keyChipsContainer" class="hidden pt-2 flex-wrap items-center gap-1.5"></div>
@@ -1327,6 +1327,27 @@
       `;
     }).join('');
 
+    // Thẻ "Đọc tiếp" (Fix 5): hiện bài đang đọc dở gần nhất ngay đầu Trang chủ.
+    let resumeHtml = '';
+    if (typeof bmLoad === 'function') {
+      const bmList = bmLoad();
+      if (bmList.length > 0) {
+        const b = bmList[0];
+        const idq = String(b.id).replace(/'/g, "\\'");
+        resumeHtml = `
+          <div class="mb-8 p-4 rounded-2xl bg-[var(--surface)] border-2 border-[var(--accent)] flex items-center gap-3 shadow-sm">
+            <span class="text-2xl shrink-0">🔖</span>
+            <div class="min-w-0 flex-1">
+              <div class="text-[11px] font-bold uppercase tracking-wider text-[var(--text-muted)]">Đang đọc dở — tiếp tục ngay</div>
+              <div class="text-sm font-bold text-[var(--text)] truncate">${bmEsc(b.title)}</div>
+              <div class="text-xs text-[var(--text-muted)]">${bmEsc(b.specName || b.spec)} · Đọc tiếp từ ${b.pct}% · ${bmTimeAgo(b.updatedAt)}</div>
+            </div>
+            <button onclick="bmResume('${idq}')" class="shrink-0 px-3.5 py-2 rounded-xl bg-[var(--accent)] text-white text-xs font-bold hover:opacity-90 transition">Đọc tiếp →</button>
+          </div>
+        `;
+      }
+    }
+
     container.innerHTML = `
       <!-- Hero -->
       <div class="text-center py-8 sm:py-12 border-b border-[var(--border)] mb-8">
@@ -1347,6 +1368,7 @@
         </div>
       </div>
 
+      ${resumeHtml}
       <!-- Chuyên khoa Hub -->
       <div class="mb-10">
         <div class="flex items-center justify-between mb-4">
@@ -1390,7 +1412,7 @@
     renderSidebarList(pool);
   }
 
-  function renderSidebarList(lessons) {
+  function renderSidebarList(lessons, cross) {
     const listEl = document.getElementById('lessonsList');
     listEl.innerHTML = '';
 
@@ -1472,8 +1494,82 @@
       groupWrap.appendChild(itemsWrap);
       listEl.appendChild(groupWrap);
     });
+
+    // Kết quả tìm kiếm ở chuyên khoa khác (Fix 4): nhóm riêng, bấm để chuyển môn + mở bài.
+    if (cross && cross.length) {
+      const bySpec = {};
+      cross.forEach(function(c){ (bySpec[c.spec] = bySpec[c.spec] || []).push(c.lesson); });
+      Object.keys(bySpec).forEach(function(spec){
+        const meta = SPECIALTY_META[spec] || { name: spec };
+        const items = bySpec[spec];
+        const groupWrap = document.createElement('div');
+        groupWrap.className = 'mb-1 mt-3';
+        const head = document.createElement('div');
+        head.className = 'px-2 pt-2 pb-1 text-[11px] font-bold uppercase tracking-wider text-[var(--accent)]';
+        head.textContent = 'Ở chuyên khoa khác · ' + meta.name + ' (' + items.length + ')';
+        groupWrap.appendChild(head);
+        const itemsWrap = document.createElement('div');
+        itemsWrap.className = 'space-y-0.5 mt-0.5';
+        items.forEach(function(l){
+          const row = document.createElement('a');
+          row.href = `?k=${spec}&bai=${l.id}`;
+          row.className = 'lesson-row';
+          row.title = l.title;
+          row.onclick = function(e){
+            if (!e.ctrlKey && !e.metaKey) {
+              e.preventDefault();
+              openFeaturedLesson(spec, l.id);
+            }
+          };
+          let dots = '';
+          if (spec === 'ped') {
+            const pedDot = l.has_ped ? '<span class="dot-source ped-filled"></span>' : '<span class="dot-source ped-empty"></span>';
+            const ytbDot = l.has_pedytb ? '<span class="dot-source ytb-filled"></span>' : '<span class="dot-source ytb-empty"></span>';
+            dots = '<div class="source-dots">' + pedDot + ytbDot + '</div>';
+          } else {
+            dots = '<span class="text-[11px] text-[var(--text-muted)] font-mono tabular-nums shrink-0 pt-0.5">' + (l.word_count ? l.word_count.toLocaleString() + ' từ' : '') + '</span>';
+          }
+          row.innerHTML = '<span class="lesson-id">' + l.id + '</span><span class="lesson-title">' + l.title + '</span>' + dots;
+          itemsWrap.appendChild(row);
+        });
+        groupWrap.appendChild(itemsWrap);
+        listEl.appendChild(groupWrap);
+      });
+      if (cross.total > cross.length) {
+        const note = document.createElement('div');
+        note.className = 'px-2 py-1 text-[11px] text-[var(--text-muted)]';
+        note.textContent = 'Hiển thị ' + cross.length + '/' + cross.total + ' kết quả ở chuyên khoa khác — gõ thêm từ khóa để thu hẹp.';
+        listEl.appendChild(note);
+      }
+    }
   }
 
+  // Tìm kiếm xuyên chuyên khoa (Fix 4): data.js chỉ là chỉ mục, nội dung từng môn nằm ở
+  // data-<môn>.js và được tải nền dần (kickBackgroundPreload). Tìm trong các môn đã tải;
+  // môn chưa tải thì kích hoạt tải nền rồi lọc lại khi xong.
+  const SPECS_ORDER = ['faq', 'ngoai', 'chanthuong', 'ped', 'hoasinh', 'sinhly', 'giaiphau', 'san', 'art', 'fus', 'obgyn'];
+  function lessonMatchesQuery(l, q) {
+    return !q ||
+      l.id.toLowerCase().includes(q) ||
+      l.title.toLowerCase().includes(q) ||
+      (l.author && l.author.toLowerCase().includes(q)) ||
+      (l.block && l.block.toLowerCase().includes(q)) ||
+      (l.chapter && l.chapter.toLowerCase().includes(q));
+  }
+  function searchOtherSpecialties(q) {
+    const data = getUnifiedData();
+    const all = [];
+    SPECS_ORDER.forEach(function(spec){
+      if (spec === currentSpecialty) return;
+      if (!isSubjectLoaded(spec)) return;
+      (data[spec] || []).forEach(function(l){
+        if (lessonMatchesQuery(l, q)) all.push({ spec: spec, lesson: l });
+      });
+    });
+    const out = all.slice(0, 20);
+    out.total = all.length;
+    return out;
+  }
   function filterLessons() {
     const q = document.getElementById('searchInput').value.toLowerCase().trim();
     if (!isSubjectLoaded(currentSpecialty)) {
@@ -1488,16 +1584,27 @@
     const data = getUnifiedData();
     const pool = data[currentSpecialty] || [];
 
-    const filtered = pool.filter(l => {
-      return !q ||
-        l.id.toLowerCase().includes(q) ||
-        l.title.toLowerCase().includes(q) ||
-        (l.author && l.author.toLowerCase().includes(q)) ||
-        (l.block && l.block.toLowerCase().includes(q)) ||
-        (l.chapter && l.chapter.toLowerCase().includes(q));
-    });
+    const filtered = pool.filter(l => lessonMatchesQuery(l, q));
 
-    renderSidebarList(filtered);
+    // Nhóm "Ở chuyên khoa khác" + kích hoạt tải nền các môn chưa tải để lần gõ sau đủ kết quả.
+    let cross = null;
+    if (q) {
+      cross = searchOtherSpecialties(q);
+      const D = window.HUNG_MED_DATA;
+      if (D && typeof D.loadAll === 'function' && !window.__hmSearchPreloading) {
+        const missing = SPECS_ORDER.some(function(s){ return !isSubjectLoaded(s); });
+        if (missing) {
+          window.__hmSearchPreloading = true;
+          D.loadAll().then(function(){
+            window.__hmSearchPreloading = false;
+            const input = document.getElementById('searchInput');
+            if (input && input.value.trim()) filterLessons();
+          }).catch(function(){ window.__hmSearchPreloading = false; });
+        }
+      }
+    }
+
+    renderSidebarList(filtered, cross);
     const meta = SPECIALTY_META[currentSpecialty] || SPECIALTY_META.ped;
     const countLabel = q ? `${filtered.length} kết quả` : `${pool.length} ${meta.unit} · ${meta.name}`;
     document.getElementById('sidebarTotalLabel').textContent = countLabel;
@@ -1706,9 +1813,12 @@
       return;
     }
     const kVal = currentSpecialty === 'ped' ? 'nhi' : currentSpecialty;
+    // Chỉ gắn &xem= khi đang ở Nhi khoa (chế độ xem PED / Sách YTB / Song song);
+    // các môn khác không có chế độ xem nên không thêm tham số này vào URL.
     const xemVal = currentViewMode === 'split' ? 'song-song' : currentViewMode;
+    const xemPart = currentSpecialty === 'ped' ? `&xem=${xemVal}` : '';
     const hashVal = window.location.hash || '';
-    const newUrl = `?k=${kVal}&bai=${currentLesson.id}&xem=${xemVal}${hashVal}`;
+    const newUrl = `?k=${kVal}&bai=${currentLesson.id}${xemPart}${hashVal}`;
     if (isNewHistoryItem) {
       history.pushState(null, '', newUrl);
     } else {
@@ -2482,6 +2592,8 @@ function bmRenderList(){
   }
   var box = document.getElementById('bmList');
   if (!box) return;
+  // Đang ở Trang chủ thì vẽ lại thẻ "Đọc tiếp" cho khớp danh sách mới (kể cả khi vừa xóa hết).
+  if (typeof isHomeView !== 'undefined' && isHomeView && typeof renderHomeView === 'function') renderHomeView();
   if (list.length === 0) { box.innerHTML = '<div class="bm-empty">Chưa có bài nào đang đọc dở.<br>Mở một bài rồi bấm “Đánh dấu bài đang đọc”.</div>'; return; }
   box.innerHTML = list.map(function(b){
     var idq = String(b.id).replace(/'/g, "\\'");
@@ -2588,6 +2700,10 @@ body > main{transition:margin-right 200ms ease-out}
 @media (min-width:768px){
   body.np-open > main{margin-right:420px}
   body.np-open #npFab,body.np-open #pomoFab,body.np-open #bmFab{right:440px}
+}
+/* Mở Nháp ở màn ≤1440px thì ẩn cột Mục lục phải để nút nổi không đè lên nó */
+@media (max-width:1440px){
+  body.np-open #stickyRightToc{display:none}
 }
 </style>
 <button id="npFab" type="button" aria-label="Mở nháp" onclick="npTogglePanel()">📝</button>
