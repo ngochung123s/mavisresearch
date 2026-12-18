@@ -1,7 +1,7 @@
 {
  "_meta": {
   "description": "Journal quartile mapping cho OB/GYN + ART + Fetal Ultrasound + Cardiology (fetal echo) + Pediatrics (neonatology). Dùng cho citation_audit.py để phân Tier 1-4.",
-  "version": "v120",
+  "version": "v121",
   "update_log": [
    "2026-06-19 v1: Initial ~50 journal sản phụ khoa + ART + ultrasound",
    "2026-06-19 v2: Add ~50 journal nữa sau khi scan_all_lessons (cardiology for fetal echo, pediatrics, OB/GYN extended, endocrinology, molecular bio)",
@@ -121,7 +121,8 @@
    "2026-12-10 v117: +7 journal cho bai Trat khop cung don CT-47 (Bot F): Q1 - Journal of ISAKOS (IF 3.7, JCR Q1); Q2 - Joints (IF 1.5 tam thoi, ngung xuat ban 2019, SJR 0.648, CiteScore Q1 legacy — xep Q2 bao thu); Q3 - Advances in Orthopedics (IF 1.5, JCR Q3), Asia-Pacific Journal of Sports Medicine, Arthroscopy, Rehabilitation and Technology (IF 1.7, JCR Q3), Clinics in Sports Medicine (IF 1.6, JCR Q3 June 2026; JCR 2024 Q2 — xep Q3 bao thu), Emergency Medicine International (IF 1.6, JCR Q3), JSES Reviews, Reports, and Techniques (IF 1.5 tam thoi, chua co JCR IF, SJR Q2 nhung CiteScore Q3 — xep Q3 bao thu). +6 alias PubMed. Khong co Q4 — khong phai bo PMID nao. Dong bo 4 ban.",
    "2026-12-14 v118: +1 journal for CT-48 Ban do gay xuong chi (Bot F): Q2 - International Journal of Environmental Research and Public Health (IF 3.7 tam thoi theo citations/doc, SJR 2024 Q2). +1 alias PubMed. Khong co Q4. Dong bo 4 ban.",
    "2026-12-18 v119: Add 5 journals for CT-49 nerve injury lesson - Burns & Trauma (Q2 provisional), Children (Q2 provisional), Anesthesia and Analgesia (Q1 provisional), Trauma Case Reports (Q3 provisional), Der Orthopade (Q3 provisional); aliases Burns Trauma, Children (Basel), Anesth Analg, Trauma Case Rep, Orthopade.",
-   "2026-12-18 v120: Add 5 journals for CT-50 posture/columns lesson - Journal of Electromyography and Kinesiology (Q2 provisional), Journal of Foot and Ankle Research (Q2 provisional), Journal of Spinal Disorders and Techniques (Q3 provisional), Orthopedic Reviews (Q3 provisional), Zentralblatt für Chirurgie (Q3 provisional); aliases J Electromyogr Kinesiol, J Foot Ankle Res, J Spinal Disord Tech, Orthop Rev (Pavia), Zentralbl Chir. Dong bo 4 ban."
+   "2026-12-18 v120: Add 5 journals for CT-50 posture/columns lesson - Journal of Electromyography and Kinesiology (Q2 provisional), Journal of Foot and Ankle Research (Q2 provisional), Journal of Spinal Disorders and Techniques (Q3 provisional), Orthopedic Reviews (Q3 provisional), Zentralblatt für Chirurgie (Q3 provisional); aliases J Electromyogr Kinesiol, J Foot Ankle Res, J Spinal Disord Tech, Orthop Rev (Pavia), Zentralbl Chir. Dong bo 4 ban.",
+   "2026-12-18 v121: Add 5 journals for CT-51 spinal first aid/positioning lesson - Resuscitation (Q1 provisional), Musculoskeletal Science and Practice (Q2 provisional), Prehospital and Disaster Medicine (Q3 provisional), Journal of Trauma Nursing (Q3 provisional), Ontario Health Technology Assessment Series (Q3 provisional); aliases Prehosp Disaster Med, Musculoskelet Sci Pract, J Trauma Nurs, Ont Health Technol Assess Ser. Dong bo 4 ban. Bo sung alias J Med Life."
   ],
   "data_source": "JCR 2023/2024 categories (CARDIAC, OB/GYN, PEDIATRICS, ENDOCRINOLOGY), cross-checked với SJR 2024. Một số IF là ước lượng.",
   "tier_definitions": {
@@ -1179,6 +1180,12 @@
    "field": "Anesthesiology",
    "abbr": "Anesth Analg",
    "notes": "Provisional Q1 (Tier 3, chua doi chieu JCR/SJR), CT-49 Kakalecik 2025 compartment syndrome."
+  },
+  "Resuscitation": {
+   "if": 6.0,
+   "field": "Emergency Medicine / Resuscitation",
+   "abbr": "Resuscitation",
+   "notes": "Elsevier, European Resuscitation Council journal, provisional Q1 (Tier 3, chua doi chieu JCR/SJR), CT-51 Guly 2008 neurogenic shock."
   }
  },
  "Q2": {
@@ -2052,6 +2059,12 @@
    "field": "Orthopaedics / Foot & Ankle",
    "abbr": "J Foot Ankle Res",
    "notes": "BMC open access, provisional Q2 (Tier 3, chua doi chieu JCR/SJR), CT-50 Chen 2023 Lisfranc radiography."
+  },
+  "Musculoskeletal Science and Practice": {
+   "if": 2.0,
+   "field": "Musculoskeletal / Physiotherapy",
+   "abbr": "Musculoskelet Sci Pract",
+   "notes": "Elsevier, provisional Q2 (Tier 3, chua doi chieu JCR/SJR), CT-51 Dionne 2019 cauda equina red flags."
   }
  },
  "Q3": {
@@ -3632,6 +3645,24 @@
    "field": "Surgery",
    "abbr": "Zentralbl Chir",
    "notes": "Thieme German surgery journal, provisional Q3 (Tier 3), CT-50 Rikli 2003 three-column wrist."
+  },
+  "Prehospital and Disaster Medicine": {
+   "if": 1.0,
+   "field": "Emergency Medicine / Disaster",
+   "abbr": "Prehosp Disaster Med",
+   "notes": "Cambridge, provisional Q3 (Tier 3, chua doi chieu JCR/SJR), CT-51 Kwan 2005 immobilization + Mahshidfar 2013 vacuum mattress."
+  },
+  "Journal of Trauma Nursing": {
+   "if": 1.0,
+   "field": "Trauma Nursing",
+   "abbr": "J Trauma Nurs",
+   "notes": "Wolters Kluwer, provisional Q3 (Tier 3, chua doi chieu JCR/SJR), CT-51 Ham 2014 collar pressure ulcer."
+  },
+  "Ontario Health Technology Assessment Series": {
+   "if": 1.0,
+   "field": "Health Technology Assessment",
+   "abbr": "Ont Health Technol Assess Ser",
+   "notes": "Health Quality Ontario, provisional Q3 (Tier 3, chua doi chieu JCR/SJR), CT-51 Bergstrom 2014 TURN trial."
   }
  },
  "Q4_AVOID": {
@@ -4456,7 +4487,13 @@
   "J Foot Ankle Res": "Journal of Foot and Ankle Research",
   "J Spinal Disord Tech": "Journal of Spinal Disorders and Techniques",
   "Orthop Rev (Pavia)": "Orthopedic Reviews",
-  "Zentralbl Chir": "Zentralblatt für Chirurgie"
+  "Zentralbl Chir": "Zentralblatt für Chirurgie",
+  "Prehosp Disaster Med": "Prehospital and Disaster Medicine",
+  "J Trauma Nurs": "Journal of Trauma Nursing",
+  "Ont Health Technol Assess Ser": "Ontario Health Technology Assessment Series",
+  "Resuscitation": "Resuscitation",
+  "Musculoskelet Sci Pract": "Musculoskeletal Science and Practice",
+  "J Med Life": "Journal of Medicine and Life"
  },
  "aliases": {
   "Obstet Gynecol": "Obstetrics and Gynecology",
