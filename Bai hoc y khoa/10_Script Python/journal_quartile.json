@@ -1,7 +1,7 @@
 {
  "_meta": {
   "description": "Journal quartile mapping cho OB/GYN + ART + Fetal Ultrasound + Cardiology (fetal echo) + Pediatrics (neonatology). Dùng cho citation_audit.py để phân Tier 1-4.",
-  "version": "v119",
+  "version": "v120",
   "update_log": [
    "2026-06-19 v1: Initial ~50 journal sản phụ khoa + ART + ultrasound",
    "2026-06-19 v2: Add ~50 journal nữa sau khi scan_all_lessons (cardiology for fetal echo, pediatrics, OB/GYN extended, endocrinology, molecular bio)",
@@ -120,7 +120,8 @@
    "2026-12-10 v116: +5 journal cho bai Viem bao gan tong quat CT-46 (Bot F): Q1 - Annals of Physical and Rehabilitation Medicine (IF 4.0, JCR Q1); Q2 - American Journal of Physical Medicine and Rehabilitation (IF 2.3, JCR Q2), Journal of Investigative Surgery (IF 2.3, JCR Q2 2024; June 2026 release Q1 — xep Q2 bao thu); Q3 - Medical Journal of the Islamic Republic of Iran (IF 1.0 tam thoi, SJR Q3, chua co JCR IF), Musculoskeletal Care (IF 1.5, JCR Q3). +4 alias PubMed. Khong co Q4 — khong phai bo PMID nao. Dong bo 4 ban.",
    "2026-12-10 v117: +7 journal cho bai Trat khop cung don CT-47 (Bot F): Q1 - Journal of ISAKOS (IF 3.7, JCR Q1); Q2 - Joints (IF 1.5 tam thoi, ngung xuat ban 2019, SJR 0.648, CiteScore Q1 legacy — xep Q2 bao thu); Q3 - Advances in Orthopedics (IF 1.5, JCR Q3), Asia-Pacific Journal of Sports Medicine, Arthroscopy, Rehabilitation and Technology (IF 1.7, JCR Q3), Clinics in Sports Medicine (IF 1.6, JCR Q3 June 2026; JCR 2024 Q2 — xep Q3 bao thu), Emergency Medicine International (IF 1.6, JCR Q3), JSES Reviews, Reports, and Techniques (IF 1.5 tam thoi, chua co JCR IF, SJR Q2 nhung CiteScore Q3 — xep Q3 bao thu). +6 alias PubMed. Khong co Q4 — khong phai bo PMID nao. Dong bo 4 ban.",
    "2026-12-14 v118: +1 journal for CT-48 Ban do gay xuong chi (Bot F): Q2 - International Journal of Environmental Research and Public Health (IF 3.7 tam thoi theo citations/doc, SJR 2024 Q2). +1 alias PubMed. Khong co Q4. Dong bo 4 ban.",
-   "2026-12-18 v119: Add 5 journals for CT-49 nerve injury lesson - Burns & Trauma (Q2 provisional), Children (Q2 provisional), Anesthesia and Analgesia (Q1 provisional), Trauma Case Reports (Q3 provisional), Der Orthopade (Q3 provisional); aliases Burns Trauma, Children (Basel), Anesth Analg, Trauma Case Rep, Orthopade."
+   "2026-12-18 v119: Add 5 journals for CT-49 nerve injury lesson - Burns & Trauma (Q2 provisional), Children (Q2 provisional), Anesthesia and Analgesia (Q1 provisional), Trauma Case Reports (Q3 provisional), Der Orthopade (Q3 provisional); aliases Burns Trauma, Children (Basel), Anesth Analg, Trauma Case Rep, Orthopade.",
+   "2026-12-18 v120: Add 5 journals for CT-50 posture/columns lesson - Journal of Electromyography and Kinesiology (Q2 provisional), Journal of Foot and Ankle Research (Q2 provisional), Journal of Spinal Disorders and Techniques (Q3 provisional), Orthopedic Reviews (Q3 provisional), Zentralblatt für Chirurgie (Q3 provisional); aliases J Electromyogr Kinesiol, J Foot Ankle Res, J Spinal Disord Tech, Orthop Rev (Pavia), Zentralbl Chir. Dong bo 4 ban."
   ],
   "data_source": "JCR 2023/2024 categories (CARDIAC, OB/GYN, PEDIATRICS, ENDOCRINOLOGY), cross-checked với SJR 2024. Một số IF là ước lượng.",
   "tier_definitions": {
@@ -2039,6 +2040,18 @@
    "field": "Pediatrics",
    "abbr": "Children (Basel)",
    "notes": "MDPI Children, provisional Q2 (Tier 3), CT-49 Graff 2023 supracondylar nerve palsies."
+  },
+  "Journal of Electromyography and Kinesiology": {
+   "if": 2.0,
+   "field": "Biomechanics / Rehabilitation",
+   "abbr": "J Electromyogr Kinesiol",
+   "notes": "Elsevier, provisional Q2 (Tier 3, chua doi chieu JCR/SJR), CT-50 Panjabi 2003 spinal instability."
+  },
+  "Journal of Foot and Ankle Research": {
+   "if": 2.0,
+   "field": "Orthopaedics / Foot & Ankle",
+   "abbr": "J Foot Ankle Res",
+   "notes": "BMC open access, provisional Q2 (Tier 3, chua doi chieu JCR/SJR), CT-50 Chen 2023 Lisfranc radiography."
   }
  },
  "Q3": {
@@ -3601,6 +3614,24 @@
    "field": "Orthopaedics",
    "abbr": "Orthopade",
    "notes": "Springer German orthopaedics journal, provisional Q3 (Tier 3), CT-49 Pohlemann 1992 sacral fractures."
+  },
+  "Journal of Spinal Disorders and Techniques": {
+   "if": 1.5,
+   "field": "Spine Surgery",
+   "abbr": "J Spinal Disord Tech",
+   "notes": "Lippincott, nay la Clinical Spine Surgery, provisional Q3 (Tier 3), CT-50 Vaccaro 2005 TLICS."
+  },
+  "Orthopedic Reviews": {
+   "if": 1.0,
+   "field": "Orthopaedics",
+   "abbr": "Orthop Rev (Pavia)",
+   "notes": "PAGEPress open access, provisional Q3 (Tier 3, chua doi chieu JCR/SJR), CT-50 Nasrallah 2021 posterior malleolus."
+  },
+  "Zentralblatt für Chirurgie": {
+   "if": 1.0,
+   "field": "Surgery",
+   "abbr": "Zentralbl Chir",
+   "notes": "Thieme German surgery journal, provisional Q3 (Tier 3), CT-50 Rikli 2003 three-column wrist."
   }
  },
  "Q4_AVOID": {
@@ -4420,7 +4451,12 @@
   "Children (Basel)": "Children",
   "Anesth Analg": "Anesthesia and Analgesia",
   "Trauma Case Rep": "Trauma Case Reports",
-  "Orthopade": "Der Orthopade"
+  "Orthopade": "Der Orthopade",
+  "J Electromyogr Kinesiol": "Journal of Electromyography and Kinesiology",
+  "J Foot Ankle Res": "Journal of Foot and Ankle Research",
+  "J Spinal Disord Tech": "Journal of Spinal Disorders and Techniques",
+  "Orthop Rev (Pavia)": "Orthopedic Reviews",
+  "Zentralbl Chir": "Zentralblatt für Chirurgie"
  },
  "aliases": {
   "Obstet Gynecol": "Obstetrics and Gynecology",
