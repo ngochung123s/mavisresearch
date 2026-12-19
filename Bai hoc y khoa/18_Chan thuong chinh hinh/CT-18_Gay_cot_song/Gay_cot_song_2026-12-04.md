@@ -16,6 +16,9 @@
 
 &emsp;Bài CT-11 khám bệnh nhân chấn thương sọ não đã dạy đánh giá thần kinh, thang điểm hôn mê Glasgow và khám cấp cứu theo ABCDE, vì vậy bài này chỉ dẫn chéo bài CT-11 khi nhắc tới đánh giá ý thức và đường thở, không dạy lại.
 
+&emsp;Ba bài tổng hợp đi kèm chương này là CT-49 thần kinh tổn thương theo gãy và trật khớp, CT-50 cơ chế tư thế trong gãy xương và cấu trúc các trụ, và CT-51 sơ cứu và tư thế nằm chấn thương cột sống, và bài này gắn chéo 3 bài đó ở các mục liên quan, không dạy lại toàn bộ nội dung của chúng.
+
+
 **Mục tiêu của bài:**
 
 - Bất động được cột sống của bệnh nhân nghi gãy cột sống ngay từ hiện trường và trong suốt quá trình vận chuyển, bằng cổ cồn bán cứng, ván cứng và kỹ thuật lật log-roll đúng.
@@ -151,16 +154,16 @@
 &emsp;Gãy nén là gãy do lực gập kết hợp với lực nén, làm xẹp phần trước thân đốt sống thành hình chêm, và gãy nén chỉ tổn thương cột trước nên cột sống thường vẫn vững.
 
 ![Hình 06 — Gãy nén Type A (AO Spine)](images/20_gay_nen_ao_a.jpg)
-*Hình 06 — Gãy nén Type A (AO Spine). Mô tả: A0 gãy nhỏ không ảnh hưởng độ vững (mỏm ngang/mỏm gai); A1 gãy nén hình chêm — vỡ 1 tấm sụn đầu, thành sau thân đốt sống còn nguyên; A2 gãy tách — vỡ cả 2 tấm sụn đầu, thành sau còn nguyên. Nguồn: Kweh BTS và cộng sự, "Thoracolumbar Fractures: Historical Systems and Advancements With the AO Spine Classification", Global Spine Journal 2026, Hình 1, CC BY-NC-ND 4.0 — CHỈ DÙNG NỘI BỘ, không đăng công khai, https://pmc.ncbi.nlm.nih.gov/articles/PMC12391042/*
+*Hình 06 — Gãy nén Type A (AO Spine). Mô tả: A0 gãy nhỏ không ảnh hưởng độ vững (mỏm ngang/mỏm gai); A1 gãy nén hình chêm — vỡ 1 tấm sụn đầu, thành sau thân đốt sống còn nguyên; A2 gãy tách — vỡ cả 2 tấm sụn đầu, thành sau còn nguyên. Nguồn: Kweh BTS và cộng sự, "Thoracolumbar Fractures: Historical Systems and Advancements With the AO Spine Classification", Global Spine Journal 2026, Hình 1, CC BY-NC-ND 4.0, https://pmc.ncbi.nlm.nih.gov/articles/PMC12391042/*
 
 &emsp;Gãy vỡ còn gọi là gãy burst, là gãy do tải dọc trục thuần túy, làm thân đốt sống vỡ vụn ra nhiều mảnh, và mảnh xương ở phía sau có thể bị đẩy vào ống sống, gây chèn ép tủy hoặc đuôi ngựa.
 
 ![Hình 07 — Gãy vỡ Type A (AO Spine)](images/21_gay_vo_burst_ao_a.jpg)
-*Hình 07 — Gãy vỡ Type A (AO Spine). Mô tả: A3 gãy vỡ không hoàn toàn — thành sau thân đốt sống bị vỡ, chỉ 1 tấm sụn đầu; A4 gãy vỡ hoàn toàn — thành sau vỡ kèm cả 2 tấm sụn đầu; mặt cắt ngang thấy thân đốt sống vỡ vụn. Nguồn: Kweh BTS và cộng sự, Global Spine Journal 2026, Hình 2, CC BY-NC-ND 4.0 — CHỈ DÙNG NỘI BỘ, không đăng công khai, https://pmc.ncbi.nlm.nih.gov/articles/PMC12391042/*
+*Hình 07 — Gãy vỡ Type A (AO Spine). Mô tả: A3 gãy vỡ không hoàn toàn — thành sau thân đốt sống bị vỡ, chỉ 1 tấm sụn đầu; A4 gãy vỡ hoàn toàn — thành sau vỡ kèm cả 2 tấm sụn đầu; mặt cắt ngang thấy thân đốt sống vỡ vụn. Nguồn: Kweh BTS và cộng sự, Global Spine Journal 2026, Hình 2, CC BY-NC-ND 4.0, https://pmc.ncbi.nlm.nih.gov/articles/PMC12391042/*
 &emsp;Gãy dây an toàn còn gọi là gãy Chance, là gãy do lực gập kèm kéo giãn khi thắt dây an toàn ngang bụng, làm rách ngang qua thân đốt sống, đĩa đệm hoặc phức hợp dây chằng sau, và gãy này tổn thương cột sau nên cột sống mất vững dù X-quang có thể trông không nặng.
 
 ![Hình 08 — Gãy kéo giãn Type B (AO Spine)](images/22_gay_chance_ao_b.jpg)
-*Hình 08 — Gãy kéo giãn Type B (AO Spine). Mô tả: B1 gãy Chance kinh điển — đứt dải căng sau xuyên qua xương; B2 đứt dải căng sau (xương/dây chằng) kèm gãy Type A; B3 tổn thương quá duỗi — đứt dây chằng dọc trước, thường gặp ở viêm cột sống dính khớp. Nguồn: Kweh BTS và cộng sự, Global Spine Journal 2026, Hình 3, CC BY-NC-ND 4.0 — CHỈ DÙNG NỘI BỘ, không đăng công khai, https://pmc.ncbi.nlm.nih.gov/articles/PMC12391042/*
+*Hình 08 — Gãy kéo giãn Type B (AO Spine). Mô tả: B1 gãy Chance kinh điển — đứt dải căng sau xuyên qua xương; B2 đứt dải căng sau (xương/dây chằng) kèm gãy Type A; B3 tổn thương quá duỗi — đứt dây chằng dọc trước, thường gặp ở viêm cột sống dính khớp. Nguồn: Kweh BTS và cộng sự, Global Spine Journal 2026, Hình 3, CC BY-NC-ND 4.0, https://pmc.ncbi.nlm.nih.gov/articles/PMC12391042/*
 
 ![Hình 09 — Gãy Chance trên CT](images/14_chance_fracture_ct.png)
 *Hình 09 — Gãy Chance trên CT. Mô tả: ảnh CT cột sống ngực–thắt lưng mặt cắt dọc — gãy Chance T10/T9 sau tai nạn xe, vòng oval đen khoanh vùng thân đốt sống vỡ và tách dải căng sau; đây là ảnh CT, không phải X-quang. Nguồn: Wikimedia Commons, "PchancefracCT", tác giả James Heilman, MD, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:PchancefracCT.png*
@@ -168,7 +171,7 @@
 &emsp;Gãy trật khớp là gãy do lực xoay kết hợp với lực cắt, làm đốt sống trên trượt hẳn so với đốt sống dưới, và gãy trật khớp tổn thương cả 3 cột nên mất vững nặng nhất và thường kèm tổn thương thần kinh.
 
 ![Hình 10 — Gãy–trật Type C (AO Spine)](images/23_gay_trat_ao_c.jpg)
-*Hình 10 — Gãy–trật Type C (AO Spine). Mô tả: di lệch/trật khớp cột sống — đốt sống trên trượt hẳn so với đốt sống dưới theo nhiều hướng (trước/sau/bên), tổn thương cả 3 cột, có thể kết hợp với phân nhóm A hoặc B. Nguồn: Kweh BTS và cộng sự, Global Spine Journal 2026, Hình 4, CC BY-NC-ND 4.0 — CHỈ DÙNG NỘI BỘ, không đăng công khai, https://pmc.ncbi.nlm.nih.gov/articles/PMC12391042/*
+*Hình 10 — Gãy–trật Type C (AO Spine). Mô tả: di lệch/trật khớp cột sống — đốt sống trên trượt hẳn so với đốt sống dưới theo nhiều hướng (trước/sau/bên), tổn thương cả 3 cột, có thể kết hợp với phân nhóm A hoặc B. Nguồn: Kweh BTS và cộng sự, Global Spine Journal 2026, Hình 4, CC BY-NC-ND 4.0, https://pmc.ncbi.nlm.nih.gov/articles/PMC12391042/*
 &emsp;Chi tiết từng phân nhóm nhỏ của Denis gồm các nhóm con của gãy nén, gãy vỡ, gãy dây an toàn và gãy trật khớp được dạy theo sách giáo khoa, gắn nhãn [NGOÀI ABSTRACT], vì phần tóm tắt của Denis et al. (1983) chỉ nêu 4 kiểu lớn và cỡ mẫu 412 ca mà không liệt kê chi tiết từng nhóm con.
 
 > ⚠️ HỌC VIÊN HAY NHẦM: Gãy nén và gãy vỡ đều làm thân đốt sống xẹp lại, nhưng gãy nén chỉ xẹp phần trước và không có mảnh xương vào ống sống, còn gãy vỡ làm thân đốt sống vỡ vụn và mảnh xương phía sau có thể chèn ép tủy, vì vậy 2 kiểu này khác nhau hoàn toàn về độ vững và về nguy cơ tổn thương thần kinh.
@@ -193,7 +196,7 @@
 &emsp;Máu nuôi tủy đến từ động mạch tủy trước chi phối 2 phần 3 trước của tủy gồm đường vận động và đường cảm giác đau nhiệt, và động mạch tủy sau chi phối 1 phần 3 sau của tủy gồm đường cảm giác sâu và cảm giác phân biệt 2 điểm.
 
 ![Hình 11 — Máu nuôi tủy sống (mặt cắt ngang tủy)](images/19_mau_nuoi_tuy.jpg)
-*Hình 11 — Máu nuôi tủy sống (mặt cắt ngang tủy). Mô tả: động mạch tủy trước ở rãnh giữa mặt trước, động mạch rãnh xuyên vào chất xám, động mạch tủy sau, đám rối mạch màng mềm (vasocorona) và động mạch rễ đi qua lỗ liên hợp. Nguồn: Zhou R và cộng sự, "The neurovascular unit in healthy and injured spinal cord", Journal of Cerebral Blood Flow & Metabolism 2023, Hình 2, CC BY-NC 4.0 — CHỈ DÙNG NỘI BỘ, không đăng công khai, https://pmc.ncbi.nlm.nih.gov/articles/PMC10414016/*
+*Hình 11 — Máu nuôi tủy sống (mặt cắt ngang tủy). Mô tả: động mạch tủy trước ở rãnh giữa mặt trước, động mạch rãnh xuyên vào chất xám, động mạch tủy sau, đám rối mạch màng mềm (vasocorona) và động mạch rễ đi qua lỗ liên hợp. Nguồn: Zhou R và cộng sự, "The neurovascular unit in healthy and injured spinal cord", Journal of Cerebral Blood Flow & Metabolism 2023, Hình 2, CC BY-NC 4.0, https://pmc.ncbi.nlm.nih.gov/articles/PMC10414016/*
 
 &emsp;Tủy sống cần được tưới máu liên tục vì tế bào thần kinh không có dự trữ năng lượng, và huyết áp trung bình càng thấp thì áp lực tưới máu tủy càng thấp, vì vậy tụt huyết áp sau chấn thương làm tổn thương tủy nặng thêm dù xương gãy không di lệch thêm.
 
@@ -300,6 +303,28 @@ Cột sau: mất khả năng chịu kéo  |  Cột trước: có thể còn nguy
 Kết luận: mất vững vì cột sau đứt → thường cần mổ cố định cột sau + luôn khám bụng tìm thủng ruột
 ```
 
+#### Chuỗi cơ chế bổ sung: Quá duỗi cột sống cổ — người già hẹp ống sống, gãy giọt lệ duỗi và hội chứng tủy trung tâm
+
+&emsp;Quá duỗi (hyperextension) là cơ chế cổ bị bẻ ngửa ra sau quá mức, thường gặp khi người già ngã đập mặt hoặc đập trán xuống đất, khi tai nạn làm đầu bị hất ra sau, hoặc khi bệnh nhân viêm cột sống dính khớp ngã nhẹ mà cột sống cứng như 1 thanh tre bị bẻ gãy.
+
+&emsp;Khi cổ ngửa quá mức, mặt trước cột sống cổ bị kéo căng nên dây chằng dọc trước và đĩa đệm phía trước có thể rách, trong khi mặt sau bị ép lại nên cung sống và dây chằng vàng bị gấp nếp chèn vào ống sống, và tủy bị kẹp giữa đĩa đệm hoặc gai xương phía trước với cung sống phía sau như bị kẹp trong 1 cái kìm, và định nghĩa cơ chế này dạy kèm nhãn [NGOÀI ABSTRACT].
+
+&emsp;Người cao tuổi thoái hóa cột sống cổ có ống sống hẹp sẵn là nhóm nguy cơ điển hình, vì ống sống đã hẹp thì chỉ cần cổ ngửa quá mức trong chốc lát là tủy bị kẹp đủ để dập, dù xương có thể không gãy hoặc chỉ gãy rất kín đáo trên phim.
+&emsp;Biểu hiện thần kinh kinh điển của cơ chế này là hội chứng tủy trung tâm đã dạy ở §3.1, tức yếu 2 tay nhiều hơn 2 chân kèm rối loạn bàng quang, và hướng dẫn AOSpine 2017 về hội chứng tủy trung tâm đã dạy ở §4.2 gợi ý cân nhắc mổ giải ép sớm như 1 lựa chọn [ABSTRACT VERIFIED].
+
+&emsp;Gãy giọt lệ duỗi (extension teardrop fracture) là mảnh xương nhỏ hình giọt nước bị giật ra ở góc trước dưới của thân đốt sống cổ khi dây chằng dọc trước kéo giật điểm bám của nó, và mảnh xương nhỏ này là dấu hiệu của tổn thương dây chằng dọc trước cùng đĩa đệm, không phải gãy vụn vô hại.
+
+&emsp;Điểm hay bị hỏi thi là gãy giọt lệ duỗi vững khi gập nhưng mất vững khi duỗi, vì cấu trúc giữ mặt trước đã đứt, nên cổ cồn phải giữ cổ ở tư thế trung gian hoặc hơi gập nhẹ theo chỉ định chuyên khoa, tuyệt đối không nắn ngửa cổ bệnh nhân để chụp phim cho đẹp, và phân biệt này dạy kèm nhãn [NGOÀI ABSTRACT].
+
+&emsp;Ở bệnh nhân viêm cột sống dính khớp hoặc tăng tạo xương lan tỏa, tổn thương quá duỗi đứt qua đĩa đệm hoặc thân đốt sống cứng thuộc type B3 của AO Spine như chú thích hình ở §1.4 đã nêu, và tổn thương này mất vững nặng dù lực ngã rất nhẹ, vì cột sống cứng không còn đĩa đệm mềm để hấp thu lực.
+
+&emsp;Vì vậy người già ngã đập mặt kèm yếu tay, hoặc bệnh nhân cột sống dính khớp ngã nhẹ kèm đau cổ mới xuất hiện, đều phải chụp CT cột sống cổ và chụp MRI khi có dấu thần kinh, dù X-quang thường có thể chỉ thấy thoái hóa và không thấy đường gãy rõ.
+
+![Hình 12 — MRI quá duỗi cột sống cổ, hẹp ống sống, tủy tăng tín hiệu](images/27_qua_duoi_hep_ong_song_co_mri.jpg)
+*Hình 12 — MRI quá duỗi cột sống cổ trên nền hẹp ống sống nhiều tầng: đĩa đệm và gai xương chèn mặt trước tủy, tủy tăng tín hiệu gợi ý dập tủy, khoang đĩa phía trước giãn rộng. Điểm dạy: người già hẹp ống sống sẵn ngã đập mặt là tủy bị kẹp gây hội chứng tủy trung tâm.*
+
+*Nguồn: Effects of two posterior procedures for treatment of cervical hyperextension injury with multilevel spinal stenosis, BMC Musculoskeletal Disorders 2024, Hình 1 panel trái, đã cắt bỏ panel X-quang sau mổ ở phía phải, CC BY-NC-ND 4.0, https://pmc.ncbi.nlm.nih.gov/articles/PMC11603961/*
+
 ### 2.5. Chuỗi cơ chế 4: Tổn thương tủy nguyên phát → tổn thương tủy thứ phát → mất chức năng thần kinh lan rộng [CỐT LÕI]
 
 &emsp;**Tầng 1, cơ chế phân tử và cơ học:** Tổn thương tủy nguyên phát xảy ra ngay lúc chấn thương, khi mảnh xương, đĩa đệm thoát vị hoặc đốt sống trật khớp chèn ép, dập hoặc cắt đứt tủy, và tế bào thần kinh tại chỗ chết ngay do lực cơ học.
@@ -335,8 +360,8 @@ Tổn thương thứ phát:       [phù tủy + thiếu máu tủy + viêm → v
 Kết luận: mọi xử trí nhằm ngăn thứ phát — giải ép sớm + giữ MAP đủ cao + tránh tụt huyết áp và thiếu oxy
 ```
 
-![Hình 12 — MRI tổn thương tủy sống sau chấn thương](images/07_mri_ton_thuong_tuy_song.jpg)
-*Hình 12 — MRI tổn thương tủy sống sau chấn thương. Mô tả: ảnh MRI cột sống cổ mặt cắt dọc T2: (A) MRI ngay sau chấn thương thấy tủy phù nề với tín hiệu tăng (mũi tên); (B) MRI theo dõi sau 47 ngày, tín hiệu phù nề đã giảm. Nguồn: Daulat SR và cộng sự, "Hyperbaric oxygen therapy for cervical spinal cord injury", Radiology Case Reports 2026, Hình 2, CC BY-NC-ND 4.0 — CHỈ DÙNG NỘI BỘ, không đăng công khai, https://pmc.ncbi.nlm.nih.gov/articles/PMC13718287/*
+![Hình 13 — MRI tổn thương tủy sống sau chấn thương](images/07_mri_ton_thuong_tuy_song.jpg)
+*Hình 13 — MRI tổn thương tủy sống sau chấn thương. Mô tả: ảnh MRI cột sống cổ mặt cắt dọc T2: (A) MRI ngay sau chấn thương thấy tủy phù nề với tín hiệu tăng (mũi tên); (B) MRI theo dõi sau 47 ngày, tín hiệu phù nề đã giảm. Nguồn: Daulat SR và cộng sự, "Hyperbaric oxygen therapy for cervical spinal cord injury", Radiology Case Reports 2026, Hình 2, CC BY-NC-ND 4.0, https://pmc.ncbi.nlm.nih.gov/articles/PMC13718287/*
 
 ### 2.6. Chuỗi cơ chế 5: Liệt tủy → nằm lâu → huyết khối, loét tì đè, viêm phổi và nhiễm trùng tiết niệu [CỐT LÕI]
 
@@ -452,6 +477,21 @@ Bệnh nhân liệt tủy, ngày 1: vận động thụ động + bơm hơi ng�
 &emsp;Bệnh nhân gãy cột sống thường đến vì đau tại chỗ gãy sau chấn thương, và đau tăng khi ấn vào mỏm gai, khi cử động cột sống và khi ho, và đau có thể lan theo rễ thần kinh bị chèn ép.
 &emsp;Đau cột sống cổ sau chấn thương là dấu hiệu phải nghĩ tới gãy cột sống cổ, và cứng cổ cùng hạn chế xoay cổ là dấu hiệu thường gặp, nhưng cổ mềm và xoay được không loại trừ được gãy cột sống cổ.
 
+#### Tư thế đầu cổ điển hình — đầu nghiêng, vẹo, gập cố định gợi ý trật khớp facet khóa
+
+&emsp;Tư thế đầu cổ sau chấn thương là dấu hiệu khám nhìn thấy ngay từ cửa phòng cấp cứu, và đầu nghiêng sang 1 bên kèm xoay cằm sang bên đối diện, cố định không tự đưa về đường giữa được, là tư thế điển hình của trật khớp facet khóa 1 bên (unilateral locked facet), trong đó diện khớp trên của đốt dưới trượt ra trước và khóa cứng trước diện khớp dưới của đốt trên, và mô tả tư thế này dạy kèm nhãn [NGOÀI ABSTRACT].
+
+&emsp;Trật facet khóa 2 bên thường làm đầu gập ra trước cố định, bệnh nhân không ngửa cổ lên được, và tổn thương này mất vững nặng kèm nguy cơ tổn thương tủy cao hơn trật 1 bên, như phim trật facet 2 bên ở §3.2.3 đã minh họa.
+
+&emsp;Phân biệt với vẹo cổ cơ (muscular torticollis) ở chỗ vẹo cổ cơ thường không có chấn thương mạnh, đau khu trú ở cơ ức đòn chũm hoặc cơ thang, đầu vẫn đưa về đường giữa được dù đau, và không có yếu tay, tê tay hay dấu hiệu thần kinh đi kèm.
+
+&emsp;Ngược lại, đầu vẹo cố định ngay sau tai nạn giao thông, ngã cao hoặc lặn nước nông phải coi là trật facet khóa cho tới khi chụp CT cột sống cổ chứng minh ngược lại, vì cố nắn thẳng cổ tại giường có thể làm diện khớp khóa di lệch thêm và chèn ép tủy hoặc rễ thần kinh.
+
+&emsp;Xử trí đúng là giữ đầu ở đúng tư thế bệnh nhân đang giữ, đeo cổ cồn vừa với tư thế đó nếu đeo được mà không ép cổ về đường giữa, chụp CT cột sống cổ khẩn để xác định mức trật và gãy kèm theo, rồi hội chẩn chuyên khoa cột sống để quyết định nắn chỉnh kín bằng kéo hoặc mổ.
+
+&emsp;Cơ chế tư thế của các gãy và trật khớp khác, gồm vì sao chân ngắn và xoay ngoài trong gãy cổ xương đùi, đã dạy hệ thống ở bài CT-50, và bài này chỉ dạy tư thế đầu cổ vì đó là dấu hiệu riêng của cột sống cổ hay bị hỏi thi.
+
+
 &emsp;Bệnh nhân gãy cột sống ngực thắt lưng đau lưng tại chỗ gãy, đau tăng khi ngồi dậy và khi đứng, giảm khi nằm ngửa, và có thể có gù góc nhìn thấy được tại chỗ gãy khi gãy nén hoặc gãy vỡ nặng.
 &emsp;Dấu hiệu báo động thần kinh gồm yếu tay hoặc yếu chân, tê bì tay hoặc chân, mất cảm giác vùng hậu môn, bí tiểu, và mất phản xạ gân xương, và bất kỳ dấu hiệu nào trong số này cũng có nghĩa là tủy hoặc rễ thần kinh đã bị tổn thương.
 
@@ -464,13 +504,31 @@ Bệnh nhân liệt tủy, ngày 1: vận động thụ động + bơm hơi ng�
 
 &emsp;Bản chuẩn ISNCSCI 2011 là chuẩn quốc tế về phân loại thần kinh tổn thương tủy, gồm xác định mức tổn thương, phân biệt hoàn toàn với không hoàn toàn, và xếp thang ASIA từ A tới E, và bài gốc ISNCSCI 2011 không có phần tóm tắt trên PubMed nên phần này chỉ dạy ở mức phạm vi và định nghĩa theo bản chuẩn, không dạy số liệu từ bài gốc.
 
-![Hình 13 — Thang đánh giá tủy ASIA từ A tới E](images/06_thang_asia_danh_gia_tuy.jpg)
+![Hình 14 — Thang đánh giá tủy ASIA từ A tới E](images/06_thang_asia_danh_gia_tuy.jpg)
 
-*Hình 13 — Thang đánh giá tủy ASIA từ A tới E. Mô tả: 4 ca lâm sàng minh họa thang ASIA: (A) ASIA A — mất vận động và cảm giác 2 chân sau tai nạn giao thông, CT và MRI dọc T2 thấy trật gãy T11–T12; (B) ASIA B — còn cảm giác, mất vận động, MRI thấy hẹp C3–C4 và dập tủy;*
+*Hình 14 — Thang đánh giá tủy ASIA từ A tới E. Mô tả: 4 ca lâm sàng minh họa thang ASIA: (A) ASIA A — mất vận động và cảm giác 2 chân sau tai nạn giao thông, CT và MRI dọc T2 thấy trật gãy T11–T12; (B) ASIA B — còn cảm giác, mất vận động, MRI thấy hẹp C3–C4 và dập tủy;*
 
 *(C) ASIA C — yếu tay 2/5, còn cảm giác, MRI dập tủy C4–C6; (D) ASIA D — tê tay, còn vận động, MRI thoát vị đĩa đệm chấn thương C3–C4; mức E là bình thường nên không có hình ảnh bệnh lý. Định nghĩa từng mức A–E và cách khám 10 nhóm cơ chính, cảm giác theo vùng da, bảo tồn vùng cùng S4–S5 xem bảng trong bài.*
 
 *Nguồn: Quinones C và cộng sự, "Clinical Assessment and Management of Acute Spinal Cord Injury", Journal of Clinical Medicine 2024, Hình 1, CC BY 4.0, https://pmc.ncbi.nlm.nih.gov/articles/PMC11477398/*
+
+#### Thang Frankel A tới E — thang cũ hay bị hỏi thi, đối chiếu với ASIA
+
+&emsp;Thang Frankel do Frankel và cộng sự công bố năm 1969 là thang phân độ tổn thương tủy đầu tiên được dùng rộng rãi, và bài gốc của thang này không có phần tóm tắt trên PubMed nên bài học chỉ ghi nhận nguồn gốc của thang, còn định nghĩa từng độ dưới đây dạy theo sách giáo khoa kèm nhãn [NGOÀI ABSTRACT].
+
+&emsp;Thi cử và bệnh án cũ vẫn hay hỏi thang Frankel, trong khi chuẩn hiện nay là thang ASIA theo bản chuẩn ISNCSCI đã dạy ở trên, vì vậy người học phải đối chiếu được 2 thang với nhau.
+
+| Độ | Thang Frankel | ASIA tương ứng gần nhất |
+|---|---|---|
+| A | Mất hoàn toàn vận động và cảm giác dưới mức tổn thương | A |
+| B | Còn cảm giác, mất hoàn toàn vận động dưới mức tổn thương | B |
+| C | Còn vận động nhưng không dùng được, bệnh nhân không đi lại được | C |
+| D | Còn vận động dùng được, bệnh nhân đi lại được có hoặc không có dụng cụ hỗ trợ | D |
+| E | Vận động và cảm giác bình thường | E |
+
+&emsp;Khác biệt cốt lõi nằm ở ranh giới độ C và độ D, vì Frankel chia theo chức năng dùng được hay không dùng được, còn ASIA chia theo tỉ lệ cơ chính dưới mức tổn thương đạt điểm sức cơ từ 3 trở lên, nên cùng 1 bệnh nhân có thể xếp Frankel C nhưng ASIA D hoặc ngược lại ở vùng biên.
+
+&emsp;Thang Frankel cũng thô hơn ASIA ở chỗ không định nghĩa bảo tồn vùng cùng S4 tới S5, không chấm điểm vận động và cảm giác từng nhóm cơ và vùng da, và không xác định mức tổn thương thần kinh, vì vậy khi ghi bệnh án và theo dõi hồi phục phải dùng ASIA, còn Frankel chỉ dùng để đọc bệnh án cũ và trả lời câu hỏi thi về thang cổ điển.
 
 &emsp;Bốn hội chứng tủy không hoàn toàn cần nhận diện ở giường bệnh vì mỗi hội chứng có cơ chế và tiên lượng khác nhau.
 &emsp;Hội chứng tủy trung tâm là tổn thương phần giữa của tủy cổ, thường gặp ở người cao tuổi có hẹp ống sống cổ từ trước rồi ngã đập cằm, và bệnh nhân yếu 2 tay nhiều hơn 2 chân, kèm rối loạn bàng quang, và tiên lượng hồi phục vận động chân tốt hơn tay.
@@ -480,8 +538,27 @@ Bệnh nhân liệt tủy, ngày 1: vận động thụ động + bơm hơi ng�
 
 &emsp;Hội chứng Brown-Séquard là tổn thương nửa bên của tủy do vết thương thấu hoặc gãy trật khớp, và bệnh nhân liệt cùng bên với tổn thương, mất cảm giác sâu cùng bên, nhưng mất cảm giác đau và nhiệt ở bên đối diện dưới mức tổn thương, và hội chứng này có tiên lượng hồi phục tốt nhất trong 4 hội chứng.
 
-![Hình 14 — Hội chứng Brown-Séquard, tổn thương nửa bên tủy](images/11_hoi_chung_brown_sequard_so_do.jpg)
-*Hình 14 — Hội chứng Brown-Séquard, tổn thương nửa bên tủy. Mô tả: sơ đồ mặt cắt ngang tủy sống với đường đi các bó: mũi tên đỏ là bó vận động (bó vỏ–tủy) đi xuống, mũi tên xanh là các bó cảm giác đi lên; vạch đen phía trên bên phải là nửa bên tủy bị tổn thương. Bảng triệu chứng (liệt cùng bên, mất cảm giác sâu cùng bên, mất đau–nhiệt đối bên dưới mức tổn thương) xem bảng trong bài. Nguồn: Wikimedia Commons, "Brown-Sequard-Syndrom 2", tác giả Gardini (dựa trên sơ đồ của Polarlys), CC BY-SA 2.5, https://commons.wikimedia.org/wiki/File:Brown-Sequard-Syndrom_2.PNG*
+![Hình 15 — Hội chứng Brown-Séquard, tổn thương nửa bên tủy](images/11_hoi_chung_brown_sequard_so_do.jpg)
+*Hình 15 — Hội chứng Brown-Séquard, tổn thương nửa bên tủy. Mô tả: sơ đồ mặt cắt ngang tủy sống với đường đi các bó: mũi tên đỏ là bó vận động (bó vỏ–tủy) đi xuống, mũi tên xanh là các bó cảm giác đi lên; vạch đen phía trên bên phải là nửa bên tủy bị tổn thương. Bảng triệu chứng (liệt cùng bên, mất cảm giác sâu cùng bên, mất đau–nhiệt đối bên dưới mức tổn thương) xem bảng trong bài. Nguồn: Wikimedia Commons, "Brown-Sequard-Syndrom 2", tác giả Gardini (dựa trên sơ đồ của Polarlys), CC BY-SA 2.5, https://commons.wikimedia.org/wiki/File:Brown-Sequard-Syndrom_2.PNG*
+
+#### Hội chứng đuôi ngựa — gọi tên, dấu hiệu riêng và phân biệt tổn thương chóp tủy
+
+&emsp;Hội chứng đuôi ngựa (cauda equina syndrome) là chèn ép bó rễ thần kinh thắt lưng cùng trong ống sống dưới mức chóp tủy, thường ở mức thắt lưng 1 tới thắt lưng 2 trở xuống như §0.1 đã dạy, và trong chấn thương hội chứng này gặp khi gãy vỡ hoặc gãy trật cột sống thắt lưng đẩy mảnh xương vào ống sống chèn ép các rễ đuôi ngựa.
+
+&emsp;Dấu hiệu cờ đỏ của hội chứng đuôi ngựa gồm đau kiểu rễ thần kinh 2 bên, giảm cảm giác vùng yên ngựa là vùng da tiếp xúc với yên xe gồm tầng sinh môn và mặt trong đùi, rối loạn bàng quang tiến tới bí tiểu không đau kèm tiểu tràn, mất trương lực cơ thắt hậu môn, và mất chức năng tình dục [ABSTRACT VERIFIED].
+
+&emsp;Điểm hay bị bỏ sót là bệnh nhân thường không có đủ mọi dấu hiệu cùng lúc, và khám lâm sàng đơn lẻ có độ nhạy kém, vì vậy chỉ cần bí tiểu mới xuất hiện kèm tê vùng yên ngựa sau chấn thương thắt lưng là đã phải chụp MRI cột sống thắt lưng khẩn và hội chẩn phẫu thuật cột sống để giải ép [ABSTRACT VERIFIED].
+
+&emsp;Yếu 2 chân, mất phản xạ gân gót và gân bánh chè, cùng mất phản xạ hậu môn là dấu hiệu đi kèm khi nhiều rễ cùng bị chèn ép, và tiên lượng hồi phục bàng quang xấu đi rõ rệt khi bí tiểu không đau đã thành lập, nên đây là cấp cứu phẫu thuật, không phải bệnh để theo dõi ngoại trú.
+
+&emsp;Phân biệt với tổn thương chóp tủy (conus medullaris) ở chỗ tổn thương chóp tủy thường đối xứng 2 bên, rối loạn bàng quang và tê vùng yên ngựa xuất hiện sớm và đối xứng, đau kiểu rễ ít nổi bật, còn hội chứng đuôi ngựa thường bất đối xứng, đau lan theo rễ 1 bên nặng hơn bên kia, tê vùng yên ngựa lệch bên, và rối loạn bàng quang xuất hiện muộn hơn, và bảng phân biệt này dạy kèm nhãn [NGOÀI ABSTRACT].
+
+&emsp;Tổn thương thần kinh theo từng vùng gãy và trật khớp, gồm đám rối thắt lưng cùng và đuôi ngựa trong gãy khung chậu, đã dạy hệ thống ở bài CT-49, và bài này chỉ gọi tên hội chứng đuôi ngựa trong bối cảnh gãy cột sống để người học không bỏ sót cấp cứu này.
+
+![Hình 16 — MRI chèn ép đuôi ngựa thắt lưng](images/28_chen_ep_duoi_ngua_mri.jpg)
+*Hình 16 — MRI chèn ép đuôi ngựa thắt lưng: khối chèn ép phía sau cùng lồi đĩa đệm phía trước ép hẹp túi màng cứng. Điểm dạy: chèn ép đủ lớn dưới chóp tủy, dù do mảnh xương, đĩa đệm hay áp xe như trong hình, đều gây bí tiểu và tê vùng yên ngựa.*
+
+*Nguồn: Jing Jing Chan và Jen Jen Oh, Wikimedia Commons, CC BY 4.0, https://commons.wikimedia.org/wiki/File:MRI_of_the_lumbar_spine_with_abscess_in_the_posterior_epidural_space,_causing_cauda_equina_syndrome.jpg*
 
 &emsp;Sốc tủy (spinal shock) là tình trạng mất tạm thời mọi phản xạ dưới mức tổn thương sau chấn thương tủy, và bệnh nhân liệt mềm, mất phản xạ gân xương, mất phản xạ da, bí tiểu và mất trương lực cơ thắt hậu môn trong giai đoạn này.
 &emsp;Sốc tủy hết dần trong vài ngày tới vài tuần, phản xạ trở lại từ dưới lên trên, và chỉ khi sốc tủy đã hết thì mới đánh giá chính xác được mức độ tổn thương tủy hoàn toàn hay không hoàn toàn.
@@ -517,8 +594,8 @@ Bệnh nhân liệt tủy, ngày 1: vận động thụ động + bơm hơi ng�
 
 &emsp;X-quang cột sống cổ thẳng, nghiêng và há miệng là xét nghiệm đầu tiên ở bệnh nhân nghi gãy cột sống cổ nhưng không có dấu thần kinh, và X-quang nghiêng thấy được đường gãy thân đốt sống, gù góc và di lệch trước sau.
 
-![Hình 15 — X-quang cột sống cổ nghiêng bình thường](images/18_xquang_co_nghieng_binh_thuong.jpg)
-*Hình 15 — X-quang cột sống cổ nghiêng bình thường. Mô tả: phim nghiêng (mặt bên) thấy rõ C1 tới C7 và T1, đường cong sinh lý cổ, thân đốt sống và mỏm gai thẳng hàng, không thấy đường gãy — dùng để đối chiếu với phim gãy. Nguồn: Wikimedia Commons, "Cervical Xray Lateral View", tác giả Stillwaterising, CC0 (public domain), https://commons.wikimedia.org/wiki/File:Cervical_Xray_Lateral_View.jpg*
+![Hình 17 — X-quang cột sống cổ nghiêng bình thường](images/18_xquang_co_nghieng_binh_thuong.jpg)
+*Hình 17 — X-quang cột sống cổ nghiêng bình thường. Mô tả: phim nghiêng (mặt bên) thấy rõ C1 tới C7 và T1, đường cong sinh lý cổ, thân đốt sống và mỏm gai thẳng hàng, không thấy đường gãy — dùng để đối chiếu với phim gãy. Nguồn: Wikimedia Commons, "Cervical Xray Lateral View", tác giả Stillwaterising, CC0 (public domain), https://commons.wikimedia.org/wiki/File:Cervical_Xray_Lateral_View.jpg*
 &emsp;X-quang há miệng thấy được vòng đốt đội và mỏm răng, và gãy Jefferson thấy 2 khối bên của đốt đội di lệch ra ngoài so với bờ trên của đốt trục, còn gãy mỏm răng thấy đường gãy ngang qua đáy mỏm răng.
 
 &emsp;X-quang cột sống ngực thắt lưng thẳng và nghiêng là xét nghiệm đầu tiên ở bệnh nhân nghi gãy cột sống ngực thắt lưng không có dấu thần kinh, và X-quang thấy thân đốt sống hình chêm ở gãy nén, chiều cao thân đốt sống giảm ở gãy vỡ, và khoảng liên gai giãn rộng ở gãy dây an toàn.
@@ -526,8 +603,8 @@ Bệnh nhân liệt tủy, ngày 1: vận động thụ động + bơm hơi ng�
 
 &emsp;Hướng dẫn NICE NG41 khuyến cáo chụp X-quang là xét nghiệm đầu tiên cho người nghi gãy cột sống ngực thắt lưng từ đốt sống ngực 1 tới thắt lưng 3 mà không có dấu thần kinh bất thường, và chụp CT nếu X-quang bất thường hoặc có dấu hiệu lâm sàng của gãy cột sống [GUIDELINE VERIFIED].
 
-![Hình 16 — Gãy C1 Jefferson trên X-quang và CT](images/02_gay_c1_jefferson_xquang_ct.jpg)
-*Hình 16 — Gãy C1 Jefferson trên X-quang và CT. Mô tả: ảnh CT cột sống cổ: (a) mặt cắt ngang và (b) mặt cắt đứng dọc, thấy vòng đốt đội vỡ với các mũi tên chỉ đường gãy; ảnh X-quang há miệng xem mô tả trong bài. Nguồn: Wikimedia Commons, "CT of Jefferson fracture", tác giả Michael Utz, Shadab Khan, Daniel O'Connor và Stephen Meyers, CC BY 4.0, https://commons.wikimedia.org/wiki/File:CT_of_Jefferson_fracture.jpg*
+![Hình 18 — Gãy C1 Jefferson trên X-quang và CT](images/02_gay_c1_jefferson_xquang_ct.jpg)
+*Hình 18 — Gãy C1 Jefferson trên X-quang và CT. Mô tả: ảnh CT cột sống cổ: (a) mặt cắt ngang và (b) mặt cắt đứng dọc, thấy vòng đốt đội vỡ với các mũi tên chỉ đường gãy; ảnh X-quang há miệng xem mô tả trong bài. Nguồn: Wikimedia Commons, "CT of Jefferson fracture", tác giả Michael Utz, Shadab Khan, Daniel O'Connor và Stephen Meyers, CC BY 4.0, https://commons.wikimedia.org/wiki/File:CT_of_Jefferson_fracture.jpg*
 
 #### CT đa lát cắt — xét nghiệm quyết định khi có dấu thần kinh hoặc nghi ngờ mạnh
 
@@ -576,11 +653,11 @@ Bệnh nhân liệt tủy, ngày 1: vận động thụ động + bơm hơi ng�
 
 &emsp;Kappa 0,72 có nghĩa là 2 bác sĩ khác nhau xếp cùng 1 ca gãy vào cùng 1 type trong phần lớn trường hợp, nhưng vẫn có 1 phần số ca bị xếp khác nhau, vì vậy phân loại AO Spine là khung mô tả hỗ trợ quyết định, không phải chẩn đoán tuyệt đối.
 
-![Hình 17 — Thuật toán phân loại hình thái AO Spine ngực–thắt lưng](images/04_ao_spine_thuat_toan_phan_loai.jpg)
+![Hình 19 — Thuật toán phân loại hình thái AO Spine ngực–thắt lưng](images/04_ao_spine_thuat_toan_phan_loai.jpg)
 
-*Hình 17 — Thuật toán phân loại hình thái AO Spine ngực–thắt lưng. Mô tả: lưu đồ bắt đầu từ hình thái tổn thương — di lệch/dịch chuyển xếp type C, đứt dải căng xếp type B3/B2/B1, gãy thân đốt sống xếp type A4/A3/A2/A1/A0 — rồi đánh giá thần kinh (N0–N4, +) và yếu tố điều chỉnh (M1, M2), kèm ví dụ đặt tên ca lâm sàng (T8–T9: C; L1: A4).*
+*Hình 19 — Thuật toán phân loại hình thái AO Spine ngực–thắt lưng. Mô tả: lưu đồ bắt đầu từ hình thái tổn thương — di lệch/dịch chuyển xếp type C, đứt dải căng xếp type B3/B2/B1, gãy thân đốt sống xếp type A4/A3/A2/A1/A0 — rồi đánh giá thần kinh (N0–N4, +) và yếu tố điều chỉnh (M1, M2), kèm ví dụ đặt tên ca lâm sàng (T8–T9: C; L1: A4).*
 
-*Nguồn: Kweh BTS và cộng sự, "Thoracolumbar Fractures: Historical Systems and Advancements With the AO Spine Classification", Global Spine Journal 2026, Hình 5, CC BY-NC-ND 4.0 — CHỈ DÙNG NỘI BỘ, không đăng công khai, https://pmc.ncbi.nlm.nih.gov/articles/PMC12391042/*
+*Nguồn: Kweh BTS và cộng sự, "Thoracolumbar Fractures: Historical Systems and Advancements With the AO Spine Classification", Global Spine Journal 2026, Hình 5, CC BY-NC-ND 4.0, https://pmc.ncbi.nlm.nih.gov/articles/PMC12391042/*
 
 #### 3.2.3. Phân loại AO Spine cổ dưới trục — phân loại theo hình thái và facet [CỐT LÕI]
 
@@ -592,11 +669,11 @@ Bệnh nhân liệt tủy, ngày 1: vận động thụ động + bơm hơi ng�
 
 &emsp;Ví dụ ở giường bệnh: bệnh nhân trật facet 2 bên cổ dưới trục kèm yếu 2 tay thì phân loại AO Spine xếp type C kèm tổn thương facet, và quyết định thường là nắn chỉnh kín bằng kéo cột sống cổ rồi mổ cố định, chứ không phải chỉ đeo cổ cồn.
 
-![Hình 18 — Trật khớp facet 2 bên C4 trên C5 trên X-quang](images/24_trat_facet_2_ben.png)
-*Hình 18 — Trật khớp facet 2 bên C4 trên C5 trên X-quang. Mô tả: X-quang cột sống cổ tư thế nghiêng sau tai nạn lặn nước nông — C4 trượt ra trước so với C5, mất thẳng hàng, mũi tên đỏ chỉ mức C4–C5. Nguồn: Norisyam Y và cộng sự, "Bilateral Cervical Facet Dislocation Due to Catastrophic Shallow-Water Diving: A Case Report", Cureus 2023, Hình 1, CC BY 4.0, https://www.cureus.com/articles/203852-bilateral-cervical-facet-dislocation-due-to-catastrophic-shallow-water-diving-a-case-report*
+![Hình 20 — Trật khớp facet 2 bên C4 trên C5 trên X-quang](images/24_trat_facet_2_ben.png)
+*Hình 20 — Trật khớp facet 2 bên C4 trên C5 trên X-quang. Mô tả: X-quang cột sống cổ tư thế nghiêng sau tai nạn lặn nước nông — C4 trượt ra trước so với C5, mất thẳng hàng, mũi tên đỏ chỉ mức C4–C5. Nguồn: Norisyam Y và cộng sự, "Bilateral Cervical Facet Dislocation Due to Catastrophic Shallow-Water Diving: A Case Report", Cureus 2023, Hình 1, CC BY 4.0, https://www.cureus.com/articles/203852-bilateral-cervical-facet-dislocation-due-to-catastrophic-shallow-water-diving-a-case-report*
 
-![Hình 19 — Gãy mỏm răng type II trên CT](images/03_gay_mom_rang_type_ii.jpg)
-*Hình 19 — Gãy mỏm răng type II trên CT. Mô tả: ảnh CT cột sống cổ mặt cắt dọc, thấy đường gãy ngang qua đáy mỏm răng của đốt trục (mũi tên), kèm chú thích phân biệt type I ở đỉnh, type II ở đáy và type III lan xuống thân đốt sống cổ 2. Nguồn: Wikimedia Commons, "PdensfracCT", tác giả James Heilman, MD, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:PdensfracCT.png*
+![Hình 21 — Gãy mỏm răng type II trên CT](images/03_gay_mom_rang_type_ii.jpg)
+*Hình 21 — Gãy mỏm răng type II trên CT. Mô tả: ảnh CT cột sống cổ mặt cắt dọc, thấy đường gãy ngang qua đáy mỏm răng của đốt trục (mũi tên), kèm chú thích phân biệt type I ở đỉnh, type II ở đáy và type III lan xuống thân đốt sống cổ 2. Nguồn: Wikimedia Commons, "PdensfracCT", tác giả James Heilman, MD, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:PdensfracCT.png*
 
 ### 3.3. Chẩn đoán phân biệt [CỐT LÕI]
 
@@ -728,8 +805,18 @@ Bệnh nhân liệt tủy, ngày 1: vận động thụ động + bơm hơi ng�
 &emsp;Bẫy và an toàn: cổ cồn sai cỡ hoặc đeo quá chặt làm chèn ép tĩnh mạch cảnh và tăng áp lực nội sọ, cổ cồn đeo khi bệnh nhân có biến dạng cột sống từ trước như viêm cột sống dính khớp sẽ làm cột sống lệch khỏi tư thế tự nhiên của bệnh nhân, và trong trường hợp đó phải giữ cột sống ở tư thế hiện tại của bệnh nhân.
 &emsp;Khi nào chuyển tuyến: mọi bệnh nhân nghi gãy cột sống kèm dấu thần kinh phải chuyển tới trung tâm chấn thương lớn, không chuyển thẳng tới trung tâm tổn thương tủy từ hiện trường, theo khuyến cáo NICE NG41 1.3.2 và 1.3.5 [GUIDELINE VERIFIED].
 
-![Hình 20 — Cổ cồn bán cứng và kỹ thuật lật log-roll khi sơ cứu](images/09_co_con_log_roll_so_cuu.jpg)
-*Hình 20 — Cổ cồn bán cứng và kỹ thuật lật log-roll khi sơ cứu. Mô tả: bệnh nhân đeo cổ cồn bán cứng Stifneck Select nằm trên ván cứng, nhân viên cấp cứu đang cố định bệnh nhân vào ván bằng dây đai; kỹ thuật giữ đầu thẳng trục bằng tay và lật log-roll 4–5 người như 1 khúc gỗ xem mô tả trong bài. Nguồn: Wikimedia Commons, "Cervical Collar Emergency", tác giả Alexisrael, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Cervical_Collar_Emergency.jpg*
+#### Tóm tắt sơ cứu và tư thế nằm — gắn chéo bài CT-51
+
+&emsp;Tóm tắt phần sơ cứu và nằm của bài này gồm 5 việc không được quên: giữ đầu thẳng trục bằng tay và đeo cổ cồn bán cứng đúng cỡ cho bệnh nhân nghi gãy cột sống cổ, lật log-roll 4 tới 5 người như 1 khúc gỗ khi khám lưng và chuyển cáng, chỉ dùng ván cứng để đưa bệnh nhân ra khỏi xe chứ không vận chuyển dài trên ván cứng, nằm bất động thẳng trục và xoay trở bằng log-roll để phòng loét tì đè như §2.6 đã dạy, và giữ huyết áp động mạch trung bình theo hướng dẫn AOSpine 2024 đã dạy ở §2.5 và §4.3 [ABSTRACT VERIFIED].
+
+&emsp;Methylprednisolone không dùng thường quy theo NICE NG41 như §4.1 đã dạy, và sắc thái gợi ý yếu của AOSpine 2017 về truyền ngắn khi đến sớm trong cửa sổ giờ đầu đã dạy ở §4.6, nên tại cấp cứu không tự dùng thuốc này khi chưa hội chẩn chuyên khoa.
+
+&emsp;Toàn bộ kỹ thuật sơ cứu tại hiện trường, tư thế nằm đúng theo tầng tổn thương cổ, ngực và thắt lưng, lịch lăn trở, phòng loét tì đè, viêm phổi, huyết khối và bàng quang thần kinh, cùng mốc ngồi dậy và đứng lên, đã dạy đầy đủ ở bài CT-51 sơ cứu và tư thế nằm chấn thương cột sống, và người học cần đọc bài CT-51 ngay sau bài này.
+
+&emsp;Tương tự, thần kinh tổn thương theo từng gãy và trật khớp đọc ở bài CT-49, còn cơ chế tư thế và cấu trúc các trụ, gồm 3 cột Denis trong khung trụ chung của cơ thể, đọc ở bài CT-50.
+
+![Hình 22 — Cổ cồn bán cứng và kỹ thuật lật log-roll khi sơ cứu](images/09_co_con_log_roll_so_cuu.jpg)
+*Hình 22 — Cổ cồn bán cứng và kỹ thuật lật log-roll khi sơ cứu. Mô tả: bệnh nhân đeo cổ cồn bán cứng Stifneck Select nằm trên ván cứng, nhân viên cấp cứu đang cố định bệnh nhân vào ván bằng dây đai; kỹ thuật giữ đầu thẳng trục bằng tay và lật log-roll 4–5 người như 1 khúc gỗ xem mô tả trong bài. Nguồn: Wikimedia Commons, "Cervical Collar Emergency", tác giả Alexisrael, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Cervical_Collar_Emergency.jpg*
 
 #### 5.2.2. Điều trị bảo tồn gãy cột sống ngực thắt lưng — nẹp TLSO và vận động sớm [CỐT LÕI]
 
@@ -747,8 +834,8 @@ Bệnh nhân liệt tủy, ngày 1: vận động thụ động + bơm hơi ng�
 &emsp;Theo dõi đáp ứng: đánh giá đau, thần kinh và gù góc trên X-quang sau 1 tuần, 2 tuần và 6 tuần, và nếu gù tăng hoặc thần kinh xấu đi thì chuyển sang mổ.
 &emsp;Mốc đổi điều trị: đau không kiểm soát được bằng thuốc giảm đau, gù góc tăng trên 10 độ so với lúc vào viện, hoặc xuất hiện khiếm khuyết thần kinh mới thì phải hội chẩn mổ ngay.
 
-![Hình 21 — Nẹp TLSO cho gãy cột sống ngực thắt lưng](images/08_nep_tlso.jpg)
-*Hình 21 — Nẹp TLSO cho gãy cột sống ngực–thắt lưng. Mô tả: nẹp thân cứng vỏ cứng (TLSO) dạng vỏ ôm từ ngực tới xương cùng, lót vàng bên trong, đai cố định phía trước và dây đeo vai; ảnh chụp nẹp khi chưa đeo trên người bệnh, hướng dẫn đeo nẹp khi ngồi dậy và đi lại, tháo nẹp khi nằm xem trong bài. Nguồn: Wikimedia Commons, "Full rigid shell back brace", tác giả Orthodontist101, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Full_rigid_shell_back_brace.jpg*
+![Hình 23 — Nẹp TLSO cho gãy cột sống ngực thắt lưng](images/08_nep_tlso.jpg)
+*Hình 23 — Nẹp TLSO cho gãy cột sống ngực–thắt lưng. Mô tả: nẹp thân cứng vỏ cứng (TLSO) dạng vỏ ôm từ ngực tới xương cùng, lót vàng bên trong, đai cố định phía trước và dây đeo vai; ảnh chụp nẹp khi chưa đeo trên người bệnh, hướng dẫn đeo nẹp khi ngồi dậy và đi lại, tháo nẹp khi nằm xem trong bài. Nguồn: Wikimedia Commons, "Full rigid shell back brace", tác giả Orthodontist101, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Full_rigid_shell_back_brace.jpg*
 
 #### 5.2.3. Mổ giải ép và cố định cột sống — khi nào mổ và mổ như thế nào [CỐT LÕI]
 
@@ -764,8 +851,8 @@ Bệnh nhân liệt tủy, ngày 1: vận động thụ động + bơm hơi ng�
 &emsp;Theo dõi đáp ứng: đánh giá thần kinh mỗi ngày sau mổ, chụp X-quang và CT kiểm tra vị trí vít, và theo dõi dấu hiệu nhiễm trùng vết mổ, rò dịch não tủy và di lệch dụng cụ.
 &emsp;Mốc đổi điều trị: thần kinh xấu đi sau mổ thì chụp CT và MRI khẩn để tìm máu tụ ngoài màng cứng hoặc vít lạc vào ống sống, và mổ lại cấp cứu nếu có chèn ép mới.
 
-![Hình 22 — Mổ cố định cột sống bằng vít cuống sống](images/10_mo_co_dinh_cot_song_vit_cuong_song.jpg)
-*Hình 22 — Mổ cố định cột sống bằng vít cuống sống. Mô tả: X-quang sau mổ thẳng (A) và nghiêng (B): vít cuống sống bắt vào các đốt sống trên và dưới mức gãy, nối bằng thanh dọc 2 bên, kèm giải ép ống sống. Nguồn: Miyamoto A và cộng sự, "Transdiscal Versus Cement-Augmented Pedicle Screw Fixation for Thoracolumbar Fractures in Patients with Diffuse Idiopathic Skeletal Hyperostosis (DISH)", Diagnostics 2026, Hình 2, CC BY 4.0, https://pmc.ncbi.nlm.nih.gov/articles/PMC13761969/*
+![Hình 24 — Mổ cố định cột sống bằng vít cuống sống](images/10_mo_co_dinh_cot_song_vit_cuong_song.jpg)
+*Hình 24 — Mổ cố định cột sống bằng vít cuống sống. Mô tả: X-quang sau mổ thẳng (A) và nghiêng (B): vít cuống sống bắt vào các đốt sống trên và dưới mức gãy, nối bằng thanh dọc 2 bên, kèm giải ép ống sống. Nguồn: Miyamoto A và cộng sự, "Transdiscal Versus Cement-Augmented Pedicle Screw Fixation for Thoracolumbar Fractures in Patients with Diffuse Idiopathic Skeletal Hyperostosis (DISH)", Diagnostics 2026, Hình 2, CC BY 4.0, https://pmc.ncbi.nlm.nih.gov/articles/PMC13761969/*
 
 #### 5.2.4. Điều trị gãy mỏm răng C2 — mổ hay bảo tồn ở người cao tuổi [CỐT LÕI]
 
@@ -806,9 +893,9 @@ Bệnh nhân liệt tủy, ngày 1: vận động thụ động + bơm hơi ng�
 &emsp;Tâm lý và hòa nhập cộng đồng là phần không thể thiếu, vì bệnh nhân liệt tủy có nguy cơ trầm cảm cao, và hỗ trợ tâm lý cùng tư vấn nghề nghiệp giúp bệnh nhân chấp nhận di chứng và quay lại cuộc sống.
 &emsp;Hướng dẫn NICE NG41 khuyến cáo mọi bệnh nhân tổn thương tủy đều cần được chăm sóc cá thể hóa suốt đời dưới hướng dẫn của trung tâm tổn thương tủy, vì vậy phục hồi chức năng không kết thúc khi xuất viện mà theo dõi suốt đời [GUIDELINE VERIFIED].
 
-![Hình 23 — Phục hồi chức năng tập đi với khung tập đi sau tổn thương tủy](images/12_phcn_tap_di_khung_tap_di.jpg)
+![Hình 25 — Phục hồi chức năng tập đi với khung tập đi sau tổn thương tủy](images/12_phcn_tap_di_khung_tap_di.jpg)
 
-*Hình 23 — Phục hồi chức năng tập đi với khung tập đi sau tổn thương tủy. Mô tả: bệnh nhân nội trú tập đứng và tập đi với khung tập đi (walking frame) tại giường bệnh — 2 tay vịn vào khung, đứng vững rồi bước từng bước ngắn; đây là bước tập đi đầu tiên sau khi cột sống đã cố định vững và bệnh nhân ngồi dậy được. Nguồn: Wikimedia Commons, "A woman supporting herself with a walking frame", tác giả rawpixel.com, CC0 (public domain), https://commons.wikimedia.org/wiki/File:A_woman_supporting_herself_with_a_walking_frame.jpg*
+*Hình 25 — Phục hồi chức năng tập đi với khung tập đi sau tổn thương tủy. Mô tả: bệnh nhân nội trú tập đứng và tập đi với khung tập đi (walking frame) tại giường bệnh — 2 tay vịn vào khung, đứng vững rồi bước từng bước ngắn; đây là bước tập đi đầu tiên sau khi cột sống đã cố định vững và bệnh nhân ngồi dậy được. Nguồn: Wikimedia Commons, "A woman supporting herself with a walking frame", tác giả rawpixel.com, CC0 (public domain), https://commons.wikimedia.org/wiki/File:A_woman_supporting_herself_with_a_walking_frame.jpg*
 
 ### 5.3. Phác đồ mẫu — Đơn thuốc điển hình [CỐT LÕI]
 
@@ -1308,7 +1395,7 @@ Trước khi kê morphine, xác nhận:
 3. Gãy mỏm răng C2 type II là type nguy cơ không liền xương cao nhất, và ở người cao tuổi thì không liền vững là mục tiêu chấp nhận được vì chỉ 4,8% số bệnh nhân bảo tồn phải mổ lại.
 4. Quy tắc NEXUS có độ nhạy 99,0% và quy tắc Canadian C-spine có độ nhạy 100% với độ đặc hiệu 42,5%, và 2 quy tắc này quyết định ai cần chụp phim cột sống cổ và ai không cần.
 5. Chụp CT khi quy tắc Canadian C-spine chỉ định hoặc khi nghi ngờ mạnh gãy cột sống ngực thắt lưng kèm dấu thần kinh, và chụp MRI sau CT khi có bất thường thần kinh có thể do tổn thương tủy.
-6. Thang ASIA từ A tới E phân biệt tổn thương tủy hoàn toàn với không hoàn toàn dựa trên bảo tồn cảm giác và vận động vùng cùng S4 tới S5, và khám cảm giác hậu môn là bước bắt buộc.
+6. Thang ASIA từ A tới E phân biệt tổn thương tủy hoàn toàn với không hoàn toàn dựa trên bảo tồn cảm giác và vận động vùng cùng S4 tới S5, và khám cảm giác hậu môn là bước bắt buộc, thang Frankel A tới E là thang cũ đối chiếu với ASIA khi thi và khi đọc bệnh án cũ, và bí tiểu kèm tê vùng yên ngựa phải nghĩ ngay tới hội chứng đuôi ngựa.
 7. Điểm TLICS từ 3 trở xuống thì bảo tồn, 4 điểm là vùng xám, và từ 5 điểm trở lên thì mổ [NGOÀI ABSTRACT], và ngưỡng này dạy kèm nhãn ngoài abstract vì chưa đối chiếu được toàn văn.
 8. Mổ sớm dưới 24 giờ ở bệnh nhân tổn thương tủy cải thiện thần kinh tốt hơn mổ muộn mà không làm tăng biến chứng, và hướng dẫn AOSpine 2017 gợi ý mổ sớm với khuyến cáo yếu và bằng chứng thấp.
 9. Giữ huyết áp động mạch trung bình 75 tới 95 mmHg trong 3 tới 7 ngày sau tổn thương tủy để bảo vệ tưới máu tủy, và không dùng methylprednisolone thường quy theo hướng dẫn NICE NG41.
@@ -1369,6 +1456,10 @@ Trước khi kê morphine, xác nhận:
 
 22. **National Institute for Health and Care Excellence (2016, cập nhật 2020)** "Spinal injury: assessment and initial management." *Clinical Guideline NG41.* Hướng dẫn quyết định về đánh giá, bất động, chụp phim, nơi chuyển đến và quản lý sớm chấn thương cột sống, trích nguyên văn kèm số khuyến cáo trong bài. [GUIDELINE VERIFIED]
 
+23. **Frankel et al. (1969)** "The value of postural reduction in the initial management of closed injuries of the spine with paraplegia and tetraplegia." *Paraplegia.* Xem §14, mục 22. [FETCHED]
+24. **Long et al. (2020)** "Evaluation and management of cauda equina syndrome in the emergency department." *The American Journal of Emergency Medicine.* Xem §14, mục 23. [ABSTRACT VERIFIED]
+
+
 ---
 
 ## 14. TÓM TẮT PMID — BẰNG CHỨNG ĐỊNH TÍNH [CỐT LÕI]
@@ -1418,3 +1509,8 @@ Trước khi kê morphine, xác nhận:
 &emsp;Hướng dẫn thực hành về quản lý huyết động sau tổn thương tủy cấp, gợi ý tăng huyết áp động mạch trung bình lên tới giới hạn dưới và không tăng chủ động vượt quá giới hạn trên trong nhiều ngày, với chất lượng bằng chứng rất thấp và sức mạnh khuyến cáo yếu, và không có đủ bằng chứng để khuyến cáo về lựa chọn thuốc vận mạch hay đích áp lực tưới máu tủy.
 21. **Journal of Neurosurgery: Spine.** "Nonoperative versus operative management of type II odontoid fracture in older adults: a systematic review and meta-analysis." *Journal of Neurosurgery: Spine.* PMID: 37877937. [ABSTRACT VERIFIED]
 &emsp;Phân tích gộp so sánh mổ với bảo tồn ở gãy mỏm răng type ở đáy ở người cao tuổi, với mổ cho tỉ lệ liền xương cao hơn rõ rệt, nhưng chỉ một phần rất nhỏ số bệnh nhân bảo tồn phải mổ lại, tử vong chung vẫn đáng kể, tử vong thấp hơn ở nhóm mổ có thể do lệch chọn bệnh vì nhóm mổ trẻ hơn, và biến chứng mổ cùng thời gian nằm viện đều nhiều hơn ở nhóm mổ.
+
+22. **Frankel et al.** "The value of postural reduction in the initial management of closed injuries of the spine with paraplegia and tetraplegia." *Paraplegia.* PMID: 5360915. [FETCHED]
+&emsp;Bài báo gốc của thang Frankel phân độ tổn thương tủy từ mức mất hoàn toàn vận động và cảm giác tới mức bình thường, và bài này không có phần tóm tắt trên PubMed, vì vậy bài học chỉ ghi nhận nguồn gốc của thang, còn định nghĩa từng độ và đối chiếu với thang ASIA dạy theo sách giáo khoa kèm nhãn định tính.
+23. **Long et al.** "Evaluation and management of cauda equina syndrome in the emergency department." *The American Journal of Emergency Medicine.* PMID: 31471075. [ABSTRACT VERIFIED]
+&emsp;Bài tổng quan về chẩn đoán và xử trí hội chứng đuôi ngựa tại khoa cấp cứu, với dấu hiệu cờ đỏ gồm đau kiểu rễ hai bên, giảm cảm giác vùng yên ngựa, rối loạn bàng quang tiến tới bí tiểu không đau, mất trương lực cơ thắt hậu môn và mất chức năng tình dục, khám lâm sàng đơn lẻ có độ nhạy kém, và chẩn đoán dựa vào chụp cộng hưởng từ kèm hội chẩn phẫu thuật để giải ép.

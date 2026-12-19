@@ -1,7 +1,7 @@
 {
  "_meta": {
   "description": "Journal quartile mapping cho OB/GYN + ART + Fetal Ultrasound + Cardiology (fetal echo) + Pediatrics (neonatology). Dùng cho citation_audit.py để phân Tier 1-4.",
-  "version": "v121",
+  "version": "v122",
   "update_log": [
    "2026-06-19 v1: Initial ~50 journal sản phụ khoa + ART + ultrasound",
    "2026-06-19 v2: Add ~50 journal nữa sau khi scan_all_lessons (cardiology for fetal echo, pediatrics, OB/GYN extended, endocrinology, molecular bio)",
@@ -122,7 +122,8 @@
    "2026-12-14 v118: +1 journal for CT-48 Ban do gay xuong chi (Bot F): Q2 - International Journal of Environmental Research and Public Health (IF 3.7 tam thoi theo citations/doc, SJR 2024 Q2). +1 alias PubMed. Khong co Q4. Dong bo 4 ban.",
    "2026-12-18 v119: Add 5 journals for CT-49 nerve injury lesson - Burns & Trauma (Q2 provisional), Children (Q2 provisional), Anesthesia and Analgesia (Q1 provisional), Trauma Case Reports (Q3 provisional), Der Orthopade (Q3 provisional); aliases Burns Trauma, Children (Basel), Anesth Analg, Trauma Case Rep, Orthopade.",
    "2026-12-18 v120: Add 5 journals for CT-50 posture/columns lesson - Journal of Electromyography and Kinesiology (Q2 provisional), Journal of Foot and Ankle Research (Q2 provisional), Journal of Spinal Disorders and Techniques (Q3 provisional), Orthopedic Reviews (Q3 provisional), Zentralblatt für Chirurgie (Q3 provisional); aliases J Electromyogr Kinesiol, J Foot Ankle Res, J Spinal Disord Tech, Orthop Rev (Pavia), Zentralbl Chir. Dong bo 4 ban.",
-   "2026-12-18 v121: Add 5 journals for CT-51 spinal first aid/positioning lesson - Resuscitation (Q1 provisional), Musculoskeletal Science and Practice (Q2 provisional), Prehospital and Disaster Medicine (Q3 provisional), Journal of Trauma Nursing (Q3 provisional), Ontario Health Technology Assessment Series (Q3 provisional); aliases Prehosp Disaster Med, Musculoskelet Sci Pract, J Trauma Nurs, Ont Health Technol Assess Ser. Dong bo 4 ban. Bo sung alias J Med Life."
+   "2026-12-18 v121: Add 5 journals for CT-51 spinal first aid/positioning lesson - Resuscitation (Q1 provisional), Musculoskeletal Science and Practice (Q2 provisional), Prehospital and Disaster Medicine (Q3 provisional), Journal of Trauma Nursing (Q3 provisional), Ontario Health Technology Assessment Series (Q3 provisional); aliases Prehosp Disaster Med, Musculoskelet Sci Pract, J Trauma Nurs, Ont Health Technol Assess Ser. Dong bo 4 ban. Bo sung alias J Med Life.",
+   "2026-12-19 v122: +alias Paraplegia -> Spinal cord (Q3) cho Frankel 1969, va CT-18 (Bot F)."
   ],
   "data_source": "JCR 2023/2024 categories (CARDIAC, OB/GYN, PEDIATRICS, ENDOCRINOLOGY), cross-checked với SJR 2024. Một số IF là ước lượng.",
   "tier_definitions": {
@@ -4493,7 +4494,8 @@
   "Ont Health Technol Assess Ser": "Ontario Health Technology Assessment Series",
   "Resuscitation": "Resuscitation",
   "Musculoskelet Sci Pract": "Musculoskeletal Science and Practice",
-  "J Med Life": "Journal of Medicine and Life"
+  "J Med Life": "Journal of Medicine and Life",
+  "Paraplegia": "Spinal cord"
  },
  "aliases": {
   "Obstet Gynecol": "Obstetrics and Gynecology",
@@ -4585,6 +4587,7 @@
   "N Engl J Med": "New England Journal of Medicine",
   "J Trauma": "The Journal of trauma",
   "Neurol Med Chir (Tokyo)": "Neurologia medico-chirurgica",
-  "Am J Transl Res": "American Journal of Translational Research"
+  "Am J Transl Res": "American Journal of Translational Research",
+  "Paraplegia": "Spinal cord"
  }
 }

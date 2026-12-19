@@ -216,3 +216,9 @@ không đăng công khai lên HungMed. Ảnh không có cờ này dùng được
 - Dùng được công khai: **16 ảnh** (cũ 9 + mới 7: Hình 14 CC BY-SA 3.0; 16, 17 CC BY 3.0; 18 CC0; 24 CC BY 4.0; 25, 26 public domain).
 - Mật độ: 32.916 từ / 23 ảnh ≈ 1 ảnh / 1.430 từ (trước đợt này: 1 ảnh / 3.000 từ).
 - Số hiệu caption trong bài: Hình 01–23 liên tục theo thứ tự xuất hiện (đánh lại ngày 07/12/2026 khi chèn; số file 13/15 đã xóa nên số file không liên tục — chỉ số caption trong bài phải liên tục).
+
+## Ảnh bổ sung vá 19/12/2026
+- `27_qua_duoi_hep_ong_song_co_mri.jpg`: MRI cột sống cổ mặt cắt dọc, hẹp ống sống nhiều tầng + tủy tăng tín hiệu + khoang đĩa trước giãn, tổn thương quá duỗi. Nguồn: Effects of two posterior procedures for treatment of cervical hyperextension injury with multilevel spinal stenosis, BMC Musculoskeletal Disorders 2024, Hình 1 panel trái (cắt bỏ panel X-quang sau mổ phía phải), CC BY-NC-ND 4.0, https://pmc.ncbi.nlm.nih.gov/articles/PMC11603961/ — đã soi mắt, khớp điểm dạy quá duỗi trên nền hẹp ống sống.
+- `28_chen_ep_duoi_ngua_mri.jpg`: MRI thắt lưng mặt cắt dọc, khối chèn ép sau ống sống + lồi đĩa đệm ép túi màng cứng/đuôi ngựa. Nguồn: Jing Jing Chan và Jen Jen Oh, Wikimedia Commons, CC BY 4.0, https://commons.wikimedia.org/wiki/File:MRI_of_the_lumbar_spine_with_abscess_in_the_posterior_epidural_space,_causing_cauda_equina_syndrome.jpg — đã soi mắt; nguyên nhân trong hình là áp xe ngoài màng cứng + lồi đĩa đệm, caption ghi rõ, điểm dạy là chèn ép đuôi ngựa dưới chóp tủy.
+- Slot bỏ: tư thế đầu vẹo trật facet khóa 1 bên — không có ảnh thật đạt chuẩn, chỉ có sơ đồ vẽ (loại rule 8) và ảnh vẹo cổ cơ (dạy sai), dạy bằng chữ.
+- Tổng ảnh sau vá: 25 refs = 25 file, caption đánh lại Hình 01–25 theo thứ tự xuất hiện.
