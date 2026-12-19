@@ -29,6 +29,12 @@
 - Nhận diện và xử trí được các biến chứng: hoại tử chỏm, không liền, huyết khối tĩnh mạch, lú lẫn sau mổ, viêm phổi, loét tì đè.
 - Lập được kế hoạch phục hồi chức năng và dự phòng ngã, gãy xương lần sau cho người cao tuổi.
 
+&emsp;Bài này gắn chéo với 3 bài mở rộng cùng đợt: CT-49 Thần kinh tổn thương theo gãy và trật khớp dạy thần kinh nào nguy cơ theo từng vị trí gãy, khám nhanh và tiên lượng.
+&emsp;CT-50 Cơ chế tư thế trong gãy xương và cấu trúc các trụ dạy cách đọc tư thế chân để đoán di lệch và hiểu trụ nào vỡ thì mất vững.
+
+&emsp;CT-51 Sơ cứu và tư thế nằm chấn thương cột sống dạy nguyên tắc giữ trục khi vận chuyển ở cột sống, còn mục 5.1 của bài này dạy riêng sơ cứu và tư thế nằm chờ mổ cho gãy cổ xương đùi.
+&emsp;Riêng khái niệm cựa đùi và điểm tựa mặt trong nối sang bài CT-16 Gãy liên mấu chuyển, nơi cấu trúc này quyết định gãy vững hay không vững.
+
 > **TIÊU CHUẨN BẮT BUỘC — DẠY TỪ GỐC, KHÔNG GIỚI HẠN ĐỘ DÀI:** Viết để một người học mất gốc vẫn theo được. Trước khi dùng một thuật ngữ, chữ viết tắt, chỉ số, cơ quan, cơ chế, thủ thuật hoặc quyết định điều trị lần đầu, phải giải thích bằng tiếng Việt đơn giản: **nó là gì → bình thường hoạt động ra sao → vì sao bất thường này quan trọng → nhận ra bằng cách nào → làm gì tiếp theo**. Sau lần giải thích đầu tiên, mới dùng viết tắt/thuật ngữ ngắn. Không dùng “rõ ràng”, “thường quy”, “theo protocol” hoặc danh sách bước trần nếu chưa giải thích lý do và ý nghĩa của hành động. Độ dài không có giới hạn tối đa: tiếp tục viết khi còn một mắt xích cần thiết để người học hiểu hoặc ra quyết định an toàn; ưu tiên chia nhỏ bằng tiêu đề, ví dụ và checkpoint thay vì cắt bỏ nền tảng.
 
 > **CÁCH GIẢI THÍCH BẮT BUỘC CHO MỖI QUY TRÌNH:** Mỗi xét nghiệm, thang điểm, thuốc, thủ thuật hoặc algorithm phải ghi theo thứ tự: **mục tiêu → khi nào dùng/không dùng → cần chuẩn bị/đầu vào gì → làm hoặc đọc kết quả như thế nào → kết quả thay đổi quyết định ra sao → bẫy/an toàn → khi nào chuyển tuyến**. Chi tiết liều, đường dùng, trình tự và thời điểm phải có nguồn xác minh; không lấp chỗ trống bằng suy đoán.
@@ -112,11 +118,11 @@
 &emsp;*Sơ đồ toàn bộ động mạch đùi, nhãn tiếng Anh; không vẽ riêng các nhánh dây chằng vào chỏm, xem thêm Hình 1b.*
 &emsp;*Nguồn: Mikael Häggström, dựa trên Gray's Anatomy 1918, Wikimedia Commons. Giấy phép: Public domain.*
 
-![Sơ đồ cấp máu chỏm xương đùi, mặt trước (a) và mặt sau (b): 1 = động mạch đùi, 2 = động mạch mũ đùi ngoài, 3 = động mạch dây chằng tròn, 4 = động mạch mũ đùi trong. Nguồn: Palocaren T, Indian Journal of Orthopaedics 2018;52(5):501–506, PMC6142798, Figure 1. Giấy phép: CC BY-NC-SA 4.0 — chỉ dùng nội bộ, KHÔNG đăng công khai.](images/01b_cap_mau_chom_xuong_dui_so_do.jpg)
+![Sơ đồ cấp máu chỏm xương đùi, mặt trước (a) và mặt sau (b): 1 = động mạch đùi, 2 = động mạch mũ đùi ngoài, 3 = động mạch dây chằng tròn, 4 = động mạch mũ đùi trong. Nguồn: Palocaren T, Indian Journal of Orthopaedics 2018;52(5):501–506, PMC6142798, Figure 1. Giấy phép: CC BY-NC-SA 4.0.](images/01b_cap_mau_chom_xuong_dui_so_do.jpg)
 
 &emsp;*Hình 1b. Sơ đồ cấp máu chỏm xương đùi chuyên biệt, mặt trước (a) và mặt sau (b).*
 &emsp;*Số 4 là động mạch mũ đùi trong, nguồn chính nuôi chỏm; số 3 là động mạch dây chằng tròn, nguồn phụ nhỏ ở người trưởng thành.*
-&emsp;*Nguồn: Palocaren T, Indian Journal of Orthopaedics 2018, PMC6142798, Figure 1. Giấy phép: CC BY-NC-SA 4.0 — chỉ dùng nội bộ, KHÔNG đăng công khai.*
+&emsp;*Nguồn: Palocaren T, Indian Journal of Orthopaedics 2018, PMC6142798, Figure 1. Giấy phép: CC BY-NC-SA 4.0.*
 
 > ⚠️ HỌC VIÊN HAY NHẦM: Nhiều người học tưởng chỏm xương đùi được nuôi máu giống như các xương khác, tức là có động mạch nuôi xương chạy trong tủy xương. Thực tế chỏm xương đùi gần như không có động mạch nuôi xương từ trong tủy, mà sống nhờ các mạch dây chằng chạy dọc mặt ngoài cổ xương đùi rồi chui vào chỏm. Vì vậy chỉ cần đường gãy cắt ngang cổ là đủ cắt nguồn sống của chỏm, dù ổ gãy được nắn chỉnh đẹp đến đâu.
 
@@ -137,6 +143,49 @@
 &emsp;Chân phải ngắn hơn chân trái, bàn chân xoay ra ngoài, cụ đau dữ dội khi cử động háng phải.
 &emsp;X-quang cho thấy đường gãy ngang giữa cổ xương đùi phải, chỏm di lệch nghiêng vào trong theo kiểu varus.
 &emsp;Đây là hình ảnh điển hình của gãy cổ xương đùi di lệch ở người cao tuổi loãng xương, và là tình huống sẽ gặp lại nhiều lần trong bài này.
+
+### 1.3. Cựa đùi, cung Adams, 3 trụ đầu trên xương đùi và chỉ số Singh
+
+&emsp;Đầu trên xương đùi truyền lực từ chỏm xuống thân qua 3 vùng vỏ xương có thể gọi là 3 trụ để đọc phim và để nắn.
+&emsp;Trụ trong là vỏ xương mặt dưới và mặt trong của cổ xương đùi, dày nhất ở đoạn cổ dưới, là nơi lực nén từ chỏm dồn xuống.
+
+&emsp;Trụ ngoài là vỏ xương mặt trên và mặt ngoài của cổ, nối ra mấu chuyển lớn, là nơi lực kéo tác động và là thành bên giữ dụng cụ kết hợp xương.
+&emsp;Trụ sau là vỏ xương mặt sau của cổ và mào liên mấu chuyển, là phần hay vỡ vụn thành mảnh sau khi gãy di lệch và làm ổ gãy mất vững xoay.
+
+&emsp;Cách gọi 3 trụ ở đây là khung dạy để đọc điểm tựa, không phải 1 phân loại chính thức như phân loại cột của ổ cối hay cột sống ở bài CT-50.
+
+&emsp;Chữ cựa đùi (calcar femorale) trong thực hành thi và lâm sàng thường được dùng để chỉ vùng vỏ xương dày mặt trong và mặt dưới của cổ xương đùi, tức là cột chống chịu nén của đầu trên xương đùi.
+&emsp;Cần biết 1 điểm thuật ngữ dễ bị hỏi vặn: Bartoníček và cộng sự (2023) chỉ ra vỏ xương dày mặt trong của đầu trên xương đùi về mặt giải phẫu gốc được gọi là cung Adams (Adams' arch), còn cựa đùi đúng nghĩa là 1 vách xương dọc đứng lên từ vỏ trong, ngay dưới mấu chuyển nhỏ [ABSTRACT VERIFIED].
+
+&emsp;Vì vậy khi đọc tài liệu, phải xem tác giả đang dùng chữ calcar để chỉ vỏ trong dày chịu nén hay chỉ vách xương dọc dưới mấu chuyển nhỏ, vì 2 cấu trúc này kề nhau nhưng không phải là 1.
+&emsp;Điểm dạy không đổi dù gọi tên nào: mặt dưới và mặt trong của cổ là điểm tựa chịu nén chính, mất điểm tựa này thì ổ gãy dễ xẹp ngắn và nghiêng varus khi tỳ chân.
+
+![Hình đầu trên xương đùi nhuộm bè xương và mẫu xương thật cắt mở: nhãn AA chỉ cung Adams, tức là vỏ xương dày mặt trong và mặt dưới cổ xương đùi chịu lực nén; nhãn CF chỉ cựa đùi đúng nghĩa, tức là vách xương dọc ở mặt trong ngay dưới mấu chuyển nhỏ. Điểm dạy là phân biệt 2 cấu trúc kề nhau này và nhận ra mặt dưới và mặt trong cổ là điểm tựa khi nắn. Nguồn: Bartoníček J, Alt J, Naňka O, International Orthopaedics 2023, Figure 5. Giấy phép: CC BY 4.0.](images/12_calcar_cung_adams_dau_tren_xuong_dui.png)
+
+&emsp;*Hình 12. Cung Adams và cựa đùi ở đầu trên xương đùi.*
+&emsp;*AA là viết tắt của Adams' arch, dịch là cung Adams; CF là viết tắt của calcar femorale, dịch là cựa đùi.*
+&emsp;*Nguồn: Bartoníček J, Alt J, Naňka O, International Orthopaedics 2023, Figure 5. Giấy phép: CC BY 4.0.*
+
+&emsp;Khi nắn gãy cổ xương đùi để giữ chỏm, mục tiêu cơ học là đưa vỏ xương mặt dưới và mặt trong của mảnh chỏm và cổ áp lại vào vỏ xương mặt dưới và mặt trong của mảnh thân, để 2 mặt vỏ tựa được vào nhau khi chịu lực.
+
+&emsp;Chang và cộng sự (2015) định nghĩa điểm tựa vỏ trong dương tính là vỏ trong của mảnh chỏm và cổ nằm hơi lệch lên trên và vào trong so với vỏ trong của thân, điểm tựa trung tính là 2 vỏ trong chạm nhau trơn tru, còn điểm tựa âm tính là vỏ trong của cổ nằm lệch ra ngoài so với vỏ trong của thân nên không còn bệ tựa vỏ xương [ABSTRACT VERIFIED].
+
+&emsp;Nghiên cứu đó làm trên gãy liên mấu chuyển không vững, và nhóm điểm tựa vỏ trong dương tính mất góc cổ và thân và mất chiều dài cổ ít nhất, đồng thời đi lại chạm đất sớm hơn nhóm điểm tựa âm tính [ABSTRACT VERIFIED].
+
+&emsp;Áp nguyên lý này sang gãy cổ xương đùi là suy luận cơ học cùng vùng điểm tựa mặt trong, dạy định tính là tránh để lại điểm tựa âm tính sau nắn, không mượn con số kết quả của gãy liên mấu chuyển để hứa hẹn kết quả cho gãy cổ xương đùi [NGOÀI ABSTRACT].
+&emsp;Cùng nguyên lý đó giải thích vì sao vít xốp dưới cùng khi giữ chỏm thường được đặt sát vỏ dưới của cổ để tựa lên vùng vỏ dày này, thay vì nằm lơ lửng giữa xương xốp yếu [NGOÀI ABSTRACT].
+
+&emsp;Nối sang bài CT-16: ở gãy liên mấu chuyển, cựa đùi vỡ vụn nghĩa là trụ trong mất điểm tựa, còn thành bên vỡ nghĩa là trụ ngoài mất điểm tựa, và cả 2 đều làm ổ gãy xẹp khi tỳ chân.
+
+&emsp;Chỉ số Singh (Singh index) là cách chấm mức loãng xương ngay trên phim X-quang háng thẳng, dựa vào mức còn nhìn thấy của các nhóm bè xương trong đầu trên xương đùi.
+&emsp;Kalavakonda và cộng sự (2024) mô tả chỉ số Singh là công cụ bán định lượng đơn giản để đánh giá loãng xương bằng phim háng thường quy, dựa trên mức hiển thị của hình ảnh bè xương ở đầu trên xương đùi [ABSTRACT VERIFIED].
+
+&emsp;Thang Singh chia 6 độ, độ 6 là bè xương còn đầy đủ như xương bình thường, càng xuống thấp các nhóm bè càng mất dần, và độ 1 là chỉ còn lại nhóm bè chịu nén chính rất thưa [NGOÀI ABSTRACT].
+
+&emsp;Thứ tự mất bè thường dạy là các nhóm bè phụ mất trước, nhóm bè chịu kéo chính và chịu nén chính mất sau, vì vậy phim còn thấy rõ cả bè kéo và bè nén thì xương còn tốt hơn phim chỉ còn 1 vệt bè thưa dưới chỏm [NGOÀI ABSTRACT].
+&emsp;Giá trị thực hành của chỉ số Singh là cảnh báo nhanh xương loãng nặng ngay trên phim đã chụp để chẩn đoán gãy, từ đó thận trọng hơn khi chọn giữ chỏm bằng vít trong xương xốp yếu.
+
+&emsp;Giới hạn của nó là chấm bằng mắt nên phụ thuộc chất lượng phim, tư thế xoay của chân và người đọc, vì vậy nó không thay thế đo mật độ xương bằng DEXA khi cần chẩn đoán và điều trị loãng xương lâu dài [NGOÀI ABSTRACT].
 
 ### 🛑 DỪNG 1 PHÚT — TỰ KIỂM TRA
 
@@ -384,6 +433,29 @@ Ngồi dậy sớm, tập đi sớm → các biến chứng giảm, khả năng 
   - *Dấu hiệu nhận biết sớm:* Tuổi cao, nam giới, nhiều bệnh đồng mắc, mất khả năng vận động trước gãy, trì hoãn mổ.
   - *Phòng ngừa:* Mổ đúng thời điểm, tối ưu bệnh đồng mắc nhanh, vận động sớm, chăm sóc lão khoa toàn diện.
 
+- **Tổn thương thần kinh quanh háng:**
+  - *Cơ chế hình thành:* Gãy cổ xương đùi đơn thuần hiếm khi làm tổn thương thần kinh, vì đường gãy nằm trong bao khớp và các thần kinh lớn đều chạy ngoài bao khớp, cách ổ gãy bởi cơ và bao khớp.
+  - *Khi nào phải nghĩ tới:* Có liệt thần kinh rõ sau chấn thương háng thì phải tìm tổn thương đi kèm như trật khớp háng, gãy ổ cối, gãy khung chậu, máu tụ lớn, hoặc tổn thương do phẫu thuật và tư thế mổ, thay vì đổ cho đường gãy cổ xương đùi đơn thuần.
+  - *Dấu hiệu nhận biết sớm:* Yếu hoặc tê theo đúng vùng chi phối của 1 thần kinh, ghi được ngay từ lần khám đầu tiên trước khi phong bế giảm đau, nắn hoặc mổ.
+  - *Phòng ngừa:* Khám và ghi thần kinh trước và sau mọi can thiệp, tránh kéo giãn chân quá mức, tránh tì đè dây thần kinh da đùi ngoài bởi đai cố định và tư thế nằm, và nắn sớm khi có trật khớp háng kèm theo.
+
+&emsp;4 thần kinh cần gọi tên được quanh khớp háng là thần kinh đùi, thần kinh hông to, thần kinh bịt và thần kinh da đùi ngoài.
+&emsp;Bảng dưới đây tóm tắt vì sao từng thần kinh nguy cơ, khám bằng động tác nào và tiên lượng ra sao, chi tiết khám tại giường dạy ở mục 3.1 và dạy đầy đủ theo từng vị trí gãy ở bài CT-49.
+
+| Thần kinh | Vì sao nguy cơ quanh háng | Khám nhanh và tiên lượng |
+|---|---|---|
+| Thần kinh đùi (femoral nerve) | Chạy trước khớp háng dưới dây chằng bẹn, ngoài bao khớp, nên gãy cổ đơn thuần hiếm gây liệt; nguy cơ tăng khi trật háng ra trước, máu tụ lớn vùng bẹn, hoặc kéo giãn và tì đè trong mổ | Duỗi gối bằng cơ tứ đầu đùi, cảm giác mặt trước đùi và mặt trong cẳng chân; liệt rõ làm gối khuỵu khi đứng, hồi phục thường tính bằng tháng và cần tập cơ tứ đầu sớm [NGOÀI ABSTRACT] |
+| Thần kinh hông to (sciatic nerve) | Chạy sau khớp háng sát thành sau ổ cối, nên nguy cơ chính là trật háng ra sau và gãy thành sau hoặc cột sau ổ cối, không phải gãy cổ xương đùi đơn thuần | Tách 2 nhánh: gập mu cổ chân và duỗi ngón cái cho nhánh mác, gập gan bàn chân cho nhánh chày, kèm cảm giác mu chân và gan chân; tiên lượng theo số liệu trật háng ở đoạn dưới |
+| Thần kinh bịt (obturator nerve) | Đi qua ống bịt ở mặt trong khung chậu, sát xương mu và thành trong ổ cối, nên nguy cơ khi gãy khung chậu, gãy ổ cối hoặc dụng cụ và xi măng lấn vào vùng này | Khép đùi chống lại lực cản và cảm giác mặt trong đùi; vùng cảm giác nhỏ và thay đổi giữa các người nên yếu khép đùi đáng tin hơn tê mặt trong đùi, hồi phục thường chậm và khó đánh giá vì cơ khép còn nguồn chi phối phụ [NGOÀI ABSTRACT] |
+| Thần kinh da đùi ngoài (lateral femoral cutaneous nerve) | Là thần kinh cảm giác thuần, chui dưới dây chằng bẹn gần gai chậu trước trên, dễ bị tì đè bởi đai cố định, tư thế nằm và đường mổ phía trước | Tê, rát hoặc đau bỏng mặt ngoài đùi mà không yếu cơ nào; không yếu cơ là dấu phân biệt với thần kinh đùi, và triệu chứng thường giảm dần khi bỏ tì đè [NGOÀI ABSTRACT] |
+
+&emsp;Phân biệt với trật khớp háng là điểm thi và điểm giường bệnh quan trọng nhất của mục này.
+&emsp;Cornwall và Radomisli (2000) tổng quan y văn trật khớp háng và ghi nhận tổn thương thần kinh khoảng 10% ở người lớn, thần kinh hông to và thường là nhánh mác của nó là thần kinh hay tổn thương nhất [DATA VERIFIED].
+&emsp;Cùng tổng quan ghi nhận ít nhất hồi phục 1 phần chức năng thần kinh xảy ra ở 60–70% bệnh nhân, và khuyến cáo cốt lõi là nắn kín sớm để giải phóng thần kinh bị biến dạng bởi chỏm trật hoặc mảnh ổ cối di lệch [DATA VERIFIED].
+
+&emsp;2 con số trên là số của trật khớp háng, không phải số của gãy cổ xương đùi, và bài này không dạy tỉ lệ tổn thương thần kinh riêng cho gãy cổ xương đùi vì chưa có nguồn abstract đáng tin cho tỉ lệ đó.
+&emsp;Câu chốt tiên lượng cho gia đình khi có liệt hông to kèm trật háng là hồi phục tính bằng tháng, 1 phần đáng kể chỉ hồi phục 1 phần, và trong lúc chờ hồi phục phải phòng bàn chân rủ và biến dạng gập gan bằng nẹp cổ chân và tập phục hồi sớm.
+
 > ⚠️ **ĐIỂM MẤU CHỐT:** Biến chứng không xuất hiện ngẫu nhiên — mỗi biến chứng là hậu quả trực tiếp của một cơ chế bệnh sinh chưa được kiểm soát. Giải thích rõ chuỗi nhân quả: gãy làm mất vận động → nằm lâu → huyết khối, viêm phổi, loét tì đè, lú lẫn → tử vong tăng. Vì vậy điều trị gãy cổ xương đùi là điều trị toàn thân, không chỉ là mổ cái háng.
 
 **Yếu tố tiên lượng xấu (Poor Prognostic Factors):**
@@ -422,9 +494,50 @@ Ngồi dậy sớm, tập đi sớm → các biến chứng giảm, khả năng 
 &emsp;Sờ: đau chói khi ấn vào vùng bẹn và vùng mấu chuyển lớn, đau tăng khi gõ nhẹ vào gót chân theo trục chân.
 &emsp;Vận động: cử động háng thụ động rất đau, đặc biệt khi xoay trong và xoay ngoài, bệnh nhân không thể chủ động nâng chân thẳng khỏi giường.
 
+&emsp;**Tư thế chân và cơ kéo từng mảnh.**
+&emsp;Muốn giải thích tư thế chân ngắn và xoay ngoài thì phải tách ổ gãy thành 2 mảnh và hỏi cơ nào còn bám vào mảnh nào.
+&emsp;Mảnh gần gồm chỏm và phần cổ còn lại, vẫn nằm trong ổ cối và được bao khớp cùng dây chằng tròn giữ tương đối yên, lại gần như không có cơ lớn bám trực tiếp nên mảnh này ít bị kéo đi đâu.
+
+&emsp;Mảnh xa gồm nền cổ, 2 mấu chuyển và toàn bộ thân xương đùi cùng cả chân, là mảnh bị cơ kéo và là mảnh tạo ra tư thế nhìn thấy.
+&emsp;Cơ dạng háng là cơ mông nhỡ và cơ mông bé cùng nhóm cơ xoay ngoài ngắn gồm cơ hình lê, cơ sinh đôi, cơ bịt trong và cơ vuông đùi đều bám vào mấu chuyển lớn, kéo mảnh xa dạng và xoay ngoài.
+&emsp;Cơ thắt lưng và chậu bám vào mấu chuyển nhỏ, kéo mảnh xa gấp háng và xoay ngoài.
+
+&emsp;Nhóm cơ khép bám dọc mặt trong thân xương đùi, kéo mảnh xa khép vào trong, còn cơ tứ đầu đùi phía trước và cơ đùi sau phía sau co thắt phản xạ quanh ổ gãy, kéo mảnh xa trồi lên trên và chồng ngắn lên mảnh gần.
+&emsp;Kết quả tổng hợp là chân ngắn lại vì mảnh xa bị kéo trồi lên, bàn chân đổ xoay ngoài vì cổ xương đùi nguyên vẹn vốn là cái chốt giữ chân ở trục trung tính nay đã gãy, nên trọng lực và trương lực cơ xoay ngoài bình thường cũng đủ làm cả chân đổ ra ngoài.
+
+&emsp;Bao khớp còn nguyên 1 phần nên mức ngắn và xoay ngoài ở gãy cổ xương đùi thường ít hơn gãy liên mấu chuyển nằm ngoài bao khớp, nơi không có bao khớp giữ mảnh, chi tiết đọc tư thế dạy ở bài CT-50 mục 2.1 [NGOÀI ABSTRACT].
+
+![Ảnh lâm sàng 2 chân bệnh nhân nằm ngửa: chân bên mũi tên xanh bàn chân đổ xoay ngoài rõ và nằm bẹp xuống giường, chân còn lại gần trục trung tính hơn; ngắn chi không đánh giá rõ trong khung hình này. Điểm dạy là tư thế xoay ngoài điển hình của gãy cổ xương đùi do mảnh xa mất chốt cổ đùi và đổ theo trọng lực cùng cơ xoay ngoài. Nguồn: surgicalclinic.ru, trang gãy cổ xương đùi.](images/11_tu_the_chan_xoay_ngoai_gay_co_xuong_dui.jpg)
+
+&emsp;*Hình 11. Tư thế chân xoay ngoài trong gãy cổ xương đùi.*
+&emsp;*Chân bên mũi tên xanh xoay ngoài rõ, bàn chân nằm bẹp xuống giường; ngắn chi phải đo và đối chiếu 2 bên, không kết luận chỉ từ khung hình này.*
+&emsp;*Nguồn: surgicalclinic.ru.*
+
+&emsp;Tư thế này phải phân biệt với trật khớp háng ra sau, nơi đùi gập, khép và xoay trong và bị khóa cứng không duỗi ra được, tức là hướng xoay của bàn chân ngược hẳn gãy cổ xương đùi.
+&emsp;Trật khớp háng ra trước thì đùi duỗi, dạng và xoay ngoài, gần giống tư thế gãy cổ xương đùi hơn, nên phải dựa thêm vào cơ chế chấn thương năng lượng cao, mức đau và phim X-quang thấy chỏm còn trong ổ cối hay đã ra khỏi ổ cối.
+&emsp;**Gãy cài valgus Garden I và bẫy còn đi được.**
+
+&emsp;Garden I là gãy không hoàn toàn, chỏm lún nhẹ theo kiểu valgus và 2 mảnh còn cài vào nhau, phần vỏ xương mặt dưới và mặt trong còn liên tục 1 phần nên ổ gãy còn điểm tựa.
+&emsp;Vì còn cài và còn điểm tựa nên chân thường không ngắn rõ, không xoay ngoài rõ, bệnh nhân có thể còn nhấc được chân khỏi giường và còn đi lại khập khiễng được, chỉ đau âm ỉ vùng bẹn.
+&emsp;Đây là dạng dễ bỏ sót nhất, và cho bệnh nhân tỳ chân đi lại tiếp có thể làm ổ gãy cài bị di lệch thứ phát thành gãy di lệch hoàn toàn [NGOÀI ABSTRACT].
+
+&emsp;Vì vậy người cao tuổi ngã, đau bẹn, còn đi được vẫn phải chụp X-quang 2 tư thế, và nếu phim chưa rõ mà lâm sàng vẫn nghi ngờ thì chụp thêm CT hoặc MRI theo mục 3.2.3, đồng thời không cho tỳ chân trong lúc chờ kết quả.
 &emsp;Khám thần kinh mạch máu: kiểm tra mạch mu chân và mạch chày sau, kiểm tra cảm giác và vận động bàn chân, vì chấn thương háng có thể kèm tổn thương mạch máu hoặc thần kinh dù hiếm.
+&emsp;**Khám thần kinh theo vùng chi phối.**
+
+&emsp;Khám thần kinh ở gãy cổ xương đùi phải làm theo từng thần kinh và ghi lại trước khi phong bế giảm đau, trước khi nắn và trước khi mổ, vì ghi chép này là mốc tiên lượng và mốc pháp lý khi sau mổ phát hiện liệt.
+&emsp;Thần kinh đùi khám bằng duỗi gối chống lại lực cản của tay người khám, kèm cảm giác mặt trước đùi và mặt trong cẳng chân.
+&emsp;Thần kinh hông to khám tách 2 nhánh: gập mu cổ chân và duỗi ngón cái cùng cảm giác mu chân cho nhánh mác, gập gan bàn chân và gấp ngón chân cùng cảm giác gan chân cho nhánh chày.
+
+&emsp;Thần kinh bịt khám bằng khép đùi chống lại lực cản, kèm cảm giác mặt trong đùi, và phải nhớ vùng cảm giác này nhỏ nên yếu khép đùi có giá trị hơn.
+&emsp;Thần kinh da đùi ngoài khám chỉ bằng cảm giác mặt ngoài đùi, vì đây là thần kinh cảm giác thuần nên tê mặt ngoài đùi mà duỗi gối và khép đùi vẫn mạnh thì nghĩ tới thần kinh này, không phải thần kinh đùi.
+
+&emsp;Mọi động tác đều đối chiếu với chân lành, và đau háng làm bệnh nhân không dám gắng sức nên phải phân biệt yếu thật do liệt thần kinh với không dám vận động vì đau bằng cách khám các động tác xa ổ gãy như gập mu và gập gan bàn chân.
+
+&emsp;Nếu khám thấy liệt hông to rõ, yếu duỗi gối rõ hoặc mất cảm giác theo vùng thần kinh rõ ở 1 ca tưởng là gãy cổ xương đùi đơn thuần, phải chụp và tìm lại tổn thương đi kèm ở ổ cối, khung chậu và khớp háng, đồng thời hội chẩn sớm, chi tiết quy trình khám và khi nào thám sát dạy ở bài CT-49.
 &emsp;Khám toàn thân: đo huyết áp, nhịp tim, SpO2, nghe tim phổi, khám bụng, đánh giá tri giác, vì phải tìm nguyên nhân gây ngã và bệnh đồng mắc trước khi mổ.
 &emsp;**Bẫy lâm sàng.**
+
 &emsp;Gãy không di lệch có thể chỉ đau nhẹ và bệnh nhân vẫn đi được, vì vậy đừng loại trừ gãy háng chỉ vì bệnh nhân còn đi lại được.
 
 &emsp;Người cao tuổi sa sút trí tuệ có thể không kêu đau rõ, chỉ biểu hiện bằng việc không chịu đi lại hoặc lú lẫn tăng lên.
@@ -542,6 +655,9 @@ Ngồi dậy sớm, tập đi sớm → các biến chứng giảm, khả năng 
 &emsp;Dụng cụ thường dùng là vít trượt hông (DHS) hoặc đinh nội tủy, khác với gãy cổ xương đùi là vít xốp hoặc thay khớp.
 
 &emsp;Bài CT-16 sẽ dạy đầy đủ về gãy liên mấu chuyển, ở đây chỉ cần nhớ 1 câu phân biệt: đường gãy ở cổ thì lo chỏm chết, đường gãy ở giữa 2 mấu chuyển thì chỏm an toàn.
+&emsp;Trật khớp háng cũng phải phân biệt ngay tại giường: trật ra sau cho tư thế gập, khép và xoay trong khóa cứng, ngược hướng xoay ngoài của gãy cổ xương đùi, và là tổn thương đe dọa thần kinh hông to chứ không phải đường gãy cổ xương đùi.
+
+&emsp;Đọc tư thế để tách 2 cấp cứu này dạy ở bài CT-50, còn khám thần kinh hông to trước và sau nắn trật háng dạy ở bài CT-49.
 
 ![Sơ đồ phân loại gãy háng: trong bao khớp (Intracapsular: Head, Neck — subcapital, transcervical, basicervical) so với ngoài bao khớp (Intertrochanteric, Pertrochanteric, Subtrochanteric), với vị trí đường gãy vẽ trên đầu trên xương đùi. Nguồn: Mikael Häggström, Wikimedia Commons. Giấy phép: CC0.](images/09a_phan_loai_gay_hang.jpg)
 
@@ -683,6 +799,59 @@ Theo Prestmo và cộng sự (Lancet, 2015):
 
 &emsp;Giảm đau phải bắt đầu ngay từ khi nhập viện, vì đau làm bệnh nhân không cử động được, tăng nguy cơ lú lẫn và biến chứng hô hấp.
 &emsp;Phong bế thần kinh vùng háng như phong bế fascia iliaca giúp giảm đau tốt và giảm nhu cầu opioid, từ đó giảm lú lẫn sau mổ.
+
+### 5.1b. Sơ cứu, bất động và tư thế nằm chờ mổ
+
+&emsp;Sơ cứu gãy cổ xương đùi có 4 mục tiêu theo thứ tự: giữ an toàn toàn thân, giảm đau, giữ ổ gãy không di lệch thêm, và đưa bệnh nhân tới nơi chụp phim và mổ được mà không làm nặng thêm tổn thương.
+&emsp;**Tại hiện trường.**
+&emsp;Trước hết đánh giá đường thở, hô hấp, tuần hoàn và tri giác, vì người cao tuổi ngã có thể ngã do đột quỵ, nhồi máu cơ tim hoặc hạ đường huyết như đã dạy ở mục 0.1.
+
+&emsp;Không đỡ bệnh nhân dậy, không cho thử đứng và không cho tỳ chân bên đau để kiểm tra xem có gãy hay không.
+&emsp;Giữ nguyên tư thế chân như lúc tìm thấy, kể cả khi chân đang ngắn và xoay ngoài, vì tư thế đó là tư thế ổ gãy đã ổn định tạm thời trong bao khớp và phần mềm quanh nó.
+
+&emsp;Tuyệt đối không nắn thẳng chân, không kéo dọc trục và không xoay chân về trục trung tính cho đẹp tại hiện trường, vì mỗi lần di chuyển mảnh xa là thêm đau, thêm chảy máu trong bao khớp và thêm nguy cơ làm gãy cài Garden I di lệch thứ phát [NGOÀI ABSTRACT].
+
+&emsp;Kiểm tra nhanh mạch mu chân, màu sắc và nhiệt độ bàn chân, cảm giác và vận động bàn chân trước khi di chuyển, để có mốc so sánh sau vận chuyển.
+
+&emsp;**Kê gối và bất động.**
+&emsp;Kê 1 chiếc gối hoặc chăn cuộn giữa 2 đùi và 2 gối để 2 chân tách nhẹ khỏi nhau, tránh chân gãy khép và xoay thêm vào trong khi di chuyển.
+&emsp;Gối kê giữa 2 chân có tác dụng giữ khoảng cách và nhắc người vận chuyển không để 2 chân chéo qua nhau, nó không phải là dụng cụ nắn chỉnh và không được dùng để ép chân gãy về tư thế trung tính.
+
+&emsp;Có thể kê mỏng dưới gối bên gãy nếu tư thế gối hơi gấp làm bệnh nhân đỡ đau rõ, nhưng tránh gấp háng quá mức và tránh giữ nguyên tư thế gấp lâu vì dễ cứng khớp và đau lưng.
+&emsp;Đệm mềm dưới gót chân bên gãy để tránh tì đè gót trong lúc nằm chờ, vì da gót người cao tuổi mỏng và loét gót hình thành rất sớm khi nằm bất động.
+
+&emsp;Bất động thêm khi vận chuyển xa bằng cách cố định chân gãy với chân lành qua lớp đệm mềm ở đùi và cẳng chân, hoặc dùng nẹp đệm dọc mặt ngoài từ hông tới cổ chân, buộc vừa đủ giữ chân không lăn xoay chứ không siết chặt.
+
+&emsp;Sau mỗi lần buộc cố định phải kiểm tra lại mạch mu chân, cảm giác và màu sắc bàn chân, và nới lỏng ngay nếu bàn chân tái, lạnh, tê tăng hoặc đau tăng.
+&emsp;Không dùng nẹp kéo dọc trục thường quy cho gãy cổ xương đùi tại hiện trường khi không có chỉ định và quy trình địa phương rõ ràng, vì kéo giãn qua ổ gãy trong bao khớp làm tăng đau và không thay thế được mổ sớm [NGOÀI ABSTRACT].
+&emsp;Giảm đau phải bắt đầu sớm theo mục 5.1 và 5.3, vì đau kiểm soát kém làm bệnh nhân co cơ, không nằm yên được và tăng nguy cơ lú lẫn.
+
+![Ảnh người bệnh nằm ngửa trên giường với gối dạng háng chuyên dụng bằng xốp đặt giữa 2 đùi, có đai giữ 2 chân tách khỏi nhau và tránh khép chéo chân. Điểm dạy là nguyên tắc kê gối giữa 2 chân để tránh khép và xoay thêm khi nằm chờ mổ và vận chuyển, gối thường hoặc chăn cuộn cũng dùng được theo cùng nguyên tắc. Nguồn: Kettering Surgical, trang sản phẩm gối dạng háng AliMed.](images/13_goi_dang_hang_giua_hai_chan.jpg)
+
+&emsp;*Hình 13. Gối dạng háng đặt giữa 2 chân.*
+&emsp;*Đây là gối chuyên dụng có đai giữ, minh họa nguyên tắc kê gối giữa 2 đùi và 2 gối để 2 chân không khép chéo qua nhau; tại hiện trường dùng gối thường hoặc chăn cuộn theo cùng nguyên tắc, không ép chân gãy về trung tính.*
+&emsp;*Nguồn: Kettering Surgical, trang sản phẩm gối dạng háng AliMed.*
+
+&emsp;**Vận chuyển.**
+&emsp;Chuyển bệnh nhân lên cáng bằng nhiều người nâng đồng bộ, 1 người giữ riêng chân gãy theo đúng trục háng, đùi và bàn chân như tư thế ban đầu, tránh để thân xoay 1 hướng còn chân xoay 1 hướng khác.
+
+&emsp;Dùng tấm trượt hoặc ván chuyển khi chuyển giường để giảm số lần nhấc và giảm lực xoắn qua háng gãy.
+&emsp;Trên đường vận chuyển giữ gối kê giữa 2 chân, tránh để chân gãy lăn ra ngoài khỏi cáng và tránh va đập vào thành xe hoặc cửa thang máy.
+
+&emsp;Tới nơi phải khám lại thần kinh và mạch máu bàn chân và ghi lại, vì thay đổi sau vận chuyển là dấu hiệu ổ gãy di lệch thêm hoặc cố định quá chặt.
+&emsp;Nguyên tắc giữ trục và nâng đồng bộ này cùng họ với sơ cứu cột sống ở bài CT-51, nhưng ở gãy cổ xương đùi đối tượng giữ trục là háng và chân gãy, không phải cột sống, và không cần ván cứng toàn thân nếu không nghi ngờ tổn thương cột sống kèm theo.
+
+&emsp;**Nằm chờ mổ.**
+&emsp;Tư thế nằm chờ mổ chuẩn là nằm ngửa, gối kê giữa 2 đùi và 2 gối, chân gãy để ở tư thế đỡ đau nhất mà không bị ép xoay, gót chân được đệm và không tì trực tiếp xuống giường.
+&emsp;Không nằm nghiêng về bên gãy, không bắt chéo chân lành qua chân gãy và không tự xoay người bằng cách chống chân gãy xuống giường.
+
+&emsp;Khi trở mình để phòng loét tì đè, phải có người đỡ chân gãy và xoay cả thân cùng chân như 1 khối, đồng thời kiểm tra da vùng cùng cụt và gót chân mỗi lần trở mình.
+&emsp;Nâng đầu giường nhẹ nếu huyết động ổn định và không làm đau háng tăng rõ, để phổi nở tốt hơn và giảm nguy cơ viêm phổi, đồng thời tập thở sâu và ho có trợ giúp.
+
+&emsp;Vận động cổ chân bên lành thường xuyên và vận động cổ chân bên gãy nhẹ nhàng trong giới hạn đau cho phép để giảm ứ trệ tĩnh mạch, nhưng tuyệt đối không tỳ chân gãy và không tập nhấc chân thẳng khi chưa mổ.
+
+&emsp;Nhịn ăn và uống theo lịch mổ dự kiến, rà soát thuốc chống đông và bệnh đồng mắc song song với giảm đau, vì mục tiêu là mổ trong ngày nhập viện hoặc ngày hôm sau theo mục 4.1 chứ không phải nằm chờ kéo dài.
+&emsp;Đau tăng đột ngột, chân ngắn và xoay ngoài tăng rõ sau 1 lần di chuyển, hoặc xuất hiện tê yếu mới ở bàn chân là dấu hiệu phải khám lại ngay và chụp lại phim nếu cần, vì có thể ổ gãy đã di lệch thêm.
 
 ### 5.2. Điều trị cụ thể — Phân tầng & Lựa chọn [CỐT LÕI]
 
@@ -1372,6 +1541,10 @@ Trước khi kê morphine, xác nhận:
 18. **British Orthopaedic Association (2012)** "BOAST 1: The care of patients with fragility fracture." *British Orthopaedic Association Standards for Trauma.* Nguồn của con số tử vong 30 ngày và tử vong 1 năm thường được trích dẫn về gãy háng.
 19. **Kazley et al. (2018)** "Classifications in Brief: Garden Classification of Femoral Neck Fractures." *Clinical Orthopaedics and Related Research.* Bài tóm tắt phân loại Garden, không có tóm tắt trong hồ sơ PubMed.
 20. **Haentjens et al. (2010)** "Meta-analysis: excess mortality after hip fracture among older women and men." *Annals of Internal Medicine.* Xem §14, mục 14. [DATA VERIFIED]
+21. **Cornwall et al. (2000)** "Nerve injury in traumatic dislocation of the hip." *Clinical Orthopaedics and Related Research.* Xem §14, mục 15. [DATA VERIFIED]
+22. **Chang et al. (2015)** "Fracture reduction with positive medial cortical support: a key element in stability reconstruction for the unstable pertrochanteric hip fractures." *Archives of Orthopaedic and Trauma Surgery.* Xem §14, mục 16. [ABSTRACT VERIFIED]
+23. **Bartoníček et al. (2023)** "Internal architecture of the proximal femur: calcar femorale or Adams' arch?" *International Orthopaedics.* Xem §14, mục 17. [ABSTRACT VERIFIED]
+24. **Kalavakonda et al. (2024)** "Automated Screening of Hip X-rays for Osteoporosis by Singh's Index Using Machine Learning Algorithms." *Indian Journal of Orthopaedics.* Xem §14, mục 18. [ABSTRACT VERIFIED]
 
 ---
 
@@ -1409,3 +1582,11 @@ Trước khi kê morphine, xác nhận:
 &emsp;Phân tích gộp về tỉ lệ và yếu tố nguy cơ lú lẫn sau mổ gãy háng ở người cao tuổi, cho thấy lú lẫn sau mổ khá thường gặp và liên quan đến tuổi cao, sa sút trí tuệ, tiền sử lú lẫn, đái tháo đường, gây mê toàn thân và nam giới.
 14. **Haentjens et al.** "Meta-analysis: excess mortality after hip fracture among older women and men." *Annals of Internal Medicine*, 2010. PMID: 20231569. [DATA VERIFIED]
 &emsp;Phân tích gộp về tử vong thừa sau gãy háng ở người cao tuổi, cho thấy nguy cơ tử vong tăng cao nhất trong vài tháng đầu sau gãy và vẫn cao hơn người cùng tuổi không gãy trong nhiều năm sau, đặc biệt ở nam giới.
+15. **Cornwall et al.** "Nerve injury in traumatic dislocation of the hip." *Clinical Orthopaedics and Related Research*, 2000. PMID: 10943188. [DATA VERIFIED]
+&emsp;Tổng quan y văn về tổn thương thần kinh trong trật khớp háng và gãy trật khớp háng, cho thấy thần kinh hông to và thường là nhánh mác của nó hay tổn thương nhất, hồi phục ít nhất 1 phần xảy ra ở đa số bệnh nhân, và nắn kín sớm là khuyến cáo cốt lõi để giải phóng thần kinh bị biến dạng.
+16. **Chang et al.** "Fracture reduction with positive medial cortical support: a key element in stability reconstruction for the unstable pertrochanteric hip fractures." *Archives of Orthopaedic and Trauma Surgery*, 2015. PMID: 25840887. [ABSTRACT VERIFIED]
+&emsp;Nghiên cứu gãy liên mấu chuyển không vững định nghĩa điểm tựa vỏ trong dương tính, trung tính và âm tính theo vị trí tương đối của vỏ trong mảnh chỏm và cổ so với vỏ trong thân xương đùi, cho thấy điểm tựa dương tính giữ góc cổ và thân và chiều dài cổ tốt nhất vì mảnh chỏm và cổ trượt có giới hạn tới khi chạm thân và đạt vững thứ phát.
+17. **Bartoníček et al.** "Internal architecture of the proximal femur: calcar femorale or Adams' arch?" *International Orthopaedics*, 2023. PMID: 36928707. [ABSTRACT VERIFIED]
+&emsp;Bài giải phẫu và lịch sử thuật ngữ cho thấy vỏ xương dày mặt trong của đầu trên xương đùi nên gọi là cung Adams, còn cựa đùi đúng nghĩa là vách xương dọc đứng lên từ vỏ trong ngay dưới mấu chuyển nhỏ, và sự lẫn lộn 2 tên này bắt nguồn từ văn liệu tiếng Anh.
+18. **Kalavakonda et al.** "Automated Screening of Hip X-rays for Osteoporosis by Singh's Index Using Machine Learning Algorithms." *Indian Journal of Orthopaedics*, 2024. PMID: 39324087. [ABSTRACT VERIFIED]
+&emsp;Nghiên cứu sàng lọc loãng xương trên phim háng bằng chỉ số Singh, mô tả chỉ số này là công cụ bán định lượng đơn giản dựa trên mức hiển thị của hình ảnh bè xương ở đầu trên xương đùi trên phim thường quy.

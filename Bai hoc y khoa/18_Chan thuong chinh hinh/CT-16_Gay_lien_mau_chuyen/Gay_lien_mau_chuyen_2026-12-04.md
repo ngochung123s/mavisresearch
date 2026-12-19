@@ -29,6 +29,12 @@
 - Đo và diễn giải được khoảng cách từ đầu vít tới đỉnh chỏm, và hiểu vì sao ngưỡng 25 mm quan trọng.
 - Nhận diện và xử trí được các biến chứng riêng của gãy liên mấu chuyển: cắt vít ra ngoài, xuyên chỏm, xẹp ổ gãy, không liền, gãy xương do dụng cụ.
 - Lập được kế hoạch phục hồi chức năng với chịu sức nặng toàn phần ngay sau mổ và dự phòng gãy lần sau.
+- Giải thích được tư thế chân ngắn, xoay ngoài theo lực kéo của từng nhóm cơ lên từng mảnh gãy, và gọi được tên trụ trong, trụ ngoài của vùng liên mấu chuyển.
+- Khám được thần kinh và mạch máu chi dưới theo vùng chi phối, sơ cứu và cho bệnh nhân nằm chờ mổ đúng tư thế mà không nắn thẳng chân tại hiện trường.
+
+&emsp;Bài này gắn chéo với 3 bài mở rộng đi kèm: CT-49 dạy thần kinh nào bị tổn thương theo từng gãy và trật khớp, CT-50 dạy đọc tư thế chi để đoán di lệch và hiểu khái niệm trụ, còn CT-51 dạy sơ cứu và tư thế nằm trong chấn thương cột sống.
+&emsp;Phần vá của bài này chỉ lấy từ 3 bài đó những ý áp trực tiếp được cho vùng liên mấu chuyển, và viết lại theo giải phẫu của vùng này, không chép nguyên văn.
+&emsp;Riêng CT-51 là bài về cột sống, nên nguyên tắc giữ trục cột sống và lăn người đồng trục của bài đó không áp máy móc cho gãy liên mấu chuyển đơn thuần.
 
 > **TIÊU CHUẨN BẮT BUỘC — DẠY TỪ GỐC, KHÔNG GIỚI HẠN ĐỘ DÀI:** Viết để một người học mất gốc vẫn theo được. Trước khi dùng một thuật ngữ, chữ viết tắt, chỉ số, cơ quan, cơ chế, thủ thuật hoặc quyết định điều trị lần đầu, phải giải thích bằng tiếng Việt đơn giản: **nó là gì → bình thường hoạt động ra sao → vì sao bất thường này quan trọng → nhận ra bằng cách nào → làm gì tiếp theo**. Sau lần giải thích đầu tiên, mới dùng viết tắt/thuật ngữ ngắn. Không dùng “rõ ràng”, “thường quy”, “theo protocol” hoặc danh sách bước trần nếu chưa giải thích lý do và ý nghĩa của hành động. Độ dài không có giới hạn tối đa: tiếp tục viết khi còn một mắt xích cần thiết để người học hiểu hoặc ra quyết định an toàn; ưu tiên chia nhỏ bằng tiêu đề, ví dụ và checkpoint thay vì cắt bỏ nền tảng.
 
@@ -93,6 +99,18 @@
 &emsp;Cựa đùi (calcar femorale) là 1 vách xương đặc chạy dọc mặt trong của cổ và vùng liên mấu chuyển, giống như 1 cột chống bên trong xương.
 &emsp;Cựa đùi chịu lực nén từ chỏm truyền xuống thân xương đùi, vì vậy khi cựa đùi còn nguyên thì ổ gãy còn chỗ tựa, khi cựa đùi vỡ vụn thì ổ gãy mất chỗ tựa và dễ xẹp.
 &emsp;Thành bên (lateral wall) là vỏ xương ở mặt ngoài của mấu chuyển lớn, là bức tường bên ngoài giữ cho vít trượt không bị bật ra ngoài khi ổ gãy trượt nén.
+
+&emsp;Nói theo ngôn ngữ trụ của bài CT-50, vùng liên mấu chuyển có 2 trụ xương phải gọi đúng tên: trụ trong chính là cựa đùi, và trụ ngoài chính là thành bên.
+&emsp;Trụ trong chịu lực nén ở mặt trong và làm chỗ tựa để đầu trên không sụp xuống, còn trụ ngoài chịu lực kéo ở mặt ngoài và làm điểm tựa để dụng cụ nén ổ gãy.
+&emsp;Mất trụ trong thì ổ gãy dễ xẹp và nghiêng vào trong, mất trụ ngoài thì vít trượt mất điểm tựa, và mất cả 2 trụ thì ổ gãy không còn khung nào giữ trục khi chịu tải.
+&emsp;Vì vậy khi đọc X-quang, câu hỏi đúng không chỉ là gãy có vụn hay không, mà là trụ trong còn nguyên hay đã vỡ, và trụ ngoài còn nguyên hay đã vỡ.
+
+&emsp;Quanh vùng liên mấu chuyển có 4 thần kinh phải gọi được tên, dù tổn thương thần kinh ở gãy này là hiếm.
+&emsp;Thần kinh đùi (femoral nerve) chạy ở mặt trước, dưới dây chằng bẹn, chi phối cơ tứ đầu đùi và cảm giác mặt trước đùi.
+&emsp;Thần kinh hông to (sciatic nerve) chạy ở mặt sau khớp háng, sát thành sau ổ cối, rồi đi xuống mặt sau đùi, và là thần kinh của trật khớp háng ra sau nhiều hơn là của gãy liên mấu chuyển.
+&emsp;Thần kinh bịt (obturator nerve) đi qua lỗ bịt ở mặt trong khung chậu, chi phối nhóm cơ khép đùi và cảm giác mặt trong đùi.
+&emsp;Thần kinh da đùi ngoài (lateral femoral cutaneous nerve) là thần kinh thuần cảm giác, chạy gần gai chậu trước trên và dưới dây chằng bẹn, chi phối cảm giác mặt ngoài đùi.
+&emsp;Nhớ vị trí của 4 thần kinh này thì khám thần kinh ở mục 3.1 chỉ còn là kiểm tra đúng vùng chi phối của từng thần kinh, không phải khám mò.
 
 &emsp;Bao khớp háng bám ở phía dưới quanh nền cổ xương đùi, vì vậy toàn bộ vùng liên mấu chuyển nằm ngoài bao khớp.
 &emsp;Đây là chi tiết giải phẫu quyết định: đường gãy ở vùng liên mấu chuyển không cắt các mạch dây chằng nuôi chỏm, và chỏm xương đùi tiếp tục được nuôi máu bình thường sau gãy.
@@ -203,6 +221,34 @@ Ngã nhẹ cũng đủ gãy → gãy do loãng xương (fragility fracture)
 &emsp;Hiểu chuỗi này thì người học thấy ngay 2 việc phải làm sau khi mổ xong: điều trị loãng xương để xương chắc lại, và dự phòng ngã để không gãy bên còn lại.
 &emsp;Chỉ mổ xương mà không điều trị loãng xương thì bệnh nhân sẽ gãy xương khác trong thời gian ngắn, vì xương toàn thân vẫn yếu.
 &emsp;Dự phòng ngã gồm xem lại thuốc gây chóng mặt, đo thị lực, sửa nhà cửa, tập thăng bằng, và dùng khung tập đi đúng cách.
+
+#### Tư thế chân ngắn, xoay ngoài — cơ nào kéo mảnh nào
+
+&emsp;Tư thế kinh điển của gãy liên mấu chuyển là chân ngắn hơn bên lành và bàn chân xoay ra ngoài, và tư thế này thường rõ hơn ở gãy cổ xương đùi.
+&emsp;Lý do là đường gãy nằm ngoài bao khớp nên không có bao khớp giữ các mảnh, và các cơ bám quanh mấu chuyển kéo từng mảnh đi theo hướng của chính chúng [NGOÀI ABSTRACT].
+&emsp;Hiểu tư thế theo mảnh gãy thì nhìn bàn chân là đoán được đầu trên xương đùi đang nằm ở đâu, và khi nắn trong mổ cũng biết phải chống lại lực kéo nào.
+
+&emsp;Mảnh gần gồm chỏm, cổ xương đùi và phần mấu chuyển còn dính với cổ, và mảnh này bị kéo dạng, gấp và xoay ngoài.
+&emsp;Cơ mông nhỡ và cơ mông bé bám vào mấu chuyển lớn kéo mảnh gần dạng ra ngoài.
+&emsp;Nhóm cơ xoay ngoài ngắn bám vào mấu chuyển lớn và mào liên mấu chuyển, gồm cơ hình lê, cơ sinh đôi, cơ bịt trong và cơ vuông đùi, kéo mảnh gần xoay ngoài.
+&emsp;Khi mấu chuyển nhỏ còn dính với mảnh gần, cơ thắt lưng–chậu bám vào mấu chuyển nhỏ kéo mảnh gần gấp ra trước và xoay ngoài thêm.
+
+&emsp;Thân xương đùi ở phía xa bị kéo theo hướng ngược lại, đó là khép vào trong và trồi lên trên.
+&emsp;Nhóm cơ khép bám dọc mặt trong thân xương đùi kéo thân xa khép vào đường giữa.
+&emsp;Các cơ dài của đùi, gồm cơ tứ đầu ở mặt trước và nhóm cơ gấp gối ở mặt sau, co rút kéo thân xa trồi lên, và đây là cơ chế làm chân ngắn lại.
+&emsp;Trọng lực của chính cẳng chân và bàn chân khi nằm ngửa cũng làm đoạn xa đổ xoay ngoài, vì chốt xương giữ trục xoay đã gãy.
+&emsp;Mảnh gần dạng ra ngoài trong khi thân xa khép vào trong là tổ hợp tạo góc nghiêng vào trong của đầu trên, tức là di lệch varus mà bài này nhắc lại nhiều lần ở phần chọn dụng cụ.
+
+&emsp;Khi mấu chuyển nhỏ vỡ thành mảnh rời, mảnh đó bị cơ thắt lưng–chậu kéo lên trên và vào trong, vì cơ này bám đúng vào mấu chuyển nhỏ.
+&emsp;Mảnh mấu chuyển nhỏ rời ra cũng đồng nghĩa trụ trong mất chỗ tựa, vì vùng cựa đùi ở mặt trong đã vỡ theo mảnh đó.
+&emsp;Khi mấu chuyển lớn vỡ thành mảnh rời, mảnh đó bị cơ mông nhỡ, cơ mông bé và nhóm cơ xoay ngoài ngắn kéo lên trên và ra ngoài.
+&emsp;Mảnh mấu chuyển lớn rời ra đồng nghĩa trụ ngoài yếu đi, vì thành bên ở mặt ngoài mấu chuyển lớn không còn là 1 bức tường nguyên vẹn.
+&emsp;Chi tiết đọc tư thế chi để đoán di lệch ở các vùng khác nằm ở bài CT-50, mục 2.2, và phần trên là cách áp nguyên lý đó riêng cho vùng liên mấu chuyển.
+
+![Cơ thắt lưng lớn (Psoas major, cơ thắt lưng lớn) và cơ chậu (Iliacus, cơ chậu) hợp thành cơ thắt lưng–chậu, bám vào mấu chuyển nhỏ (Lesser trochanter, mấu chuyển nhỏ); điểm dạy là mảnh mấu chuyển nhỏ rời ra sẽ bị chính cơ này kéo lên trên và vào trong, đồng thời làm mất trụ trong. Nguồn: hình sách giải phẫu qua Knowt, dùng lại từ bài CT-50.](images/14_co_that_lung_chau_bam_mau_chuyen_be.jpg)
+
+*Hình bổ sung. Cơ thắt lưng–chậu bám vào mấu chuyển nhỏ.*
+*Nhãn Anh trong hình: Psoas major là cơ thắt lưng lớn, Iliacus là cơ chậu, Lesser trochanter là mấu chuyển nhỏ, Inguinal ligament là dây chằng bẹn.*
 
 ### 2.3. Chuỗi cơ chế 2: Gãy không vững → xẹp ổ gãy và di lệch thứ phát [CỐT LÕI]
 
@@ -366,6 +412,16 @@ Vít chui ra ngoài chỏm (cut-out) → đau, mất cố định, mổ lại
   - *Thời điểm xuất hiện:* Trong lúc mổ hoặc nhiều tháng sau mổ, khi bệnh nhân ngã lại hoặc tỳ chân mạnh.
   - *Dấu hiệu nhận biết sớm:* Đau đùi mới xuất hiện sau mổ, X-quang thấy đường gãy mới ở đầu đinh hoặc quanh vít.
   - *Phòng ngừa:* Kỹ thuật khoan đúng, chọn độ dài đinh phù hợp, tránh tạo điểm tập trung ứng suất ở cuối đinh.
+- **Tổn thương thần kinh (nerve injury) — hiếm, nhưng phải khám và ghi hồ sơ:**
+  - *Cơ chế hình thành:* Đường gãy liên mấu chuyển nằm ngoài bao khớp và xa đường đi chính của thần kinh hông to ở mặt sau khớp háng, nên thần kinh bị cắt đứt hay kéo giãn trực tiếp bởi đường gãy là hiếm [NGOÀI ABSTRACT].
+  - *Cơ chế hình thành:* Nguy cơ thực tế hơn là tụ máu lớn vùng đùi trên chèn ép thần kinh đùi ở mặt trước, mảnh gãy hoặc dụng cụ chèn ép tại chỗ, và tư thế nằm hoặc băng ép đè lên thần kinh da đùi ngoài gần gai chậu trước trên [NGOÀI ABSTRACT].
+  - *Thời điểm xuất hiện:* Ngay sau chấn thương nếu có tổn thương kèm theo, hoặc sau mổ nếu liên quan đến tư thế, tụ máu hay dụng cụ.
+  - *Dấu hiệu nhận biết sớm:* Yếu duỗi gối và tê mặt trước đùi gợi ý thần kinh đùi, yếu gập mu cổ chân và duỗi ngón cái gợi ý nhánh mác của thần kinh hông to, yếu khép đùi và tê mặt trong đùi gợi ý thần kinh bịt, còn tê rát mặt ngoài đùi mà không yếu gợi ý thần kinh da đùi ngoài.
+  - *Phòng ngừa:* Khám thần kinh và mạch máu trước khi di chuyển, trước mổ và sau mổ, đối chiếu 2 bên, và ghi rõ từng vùng chi phối vào hồ sơ thay vì ghi chung chung là thần kinh còn tốt.
+  - *Tiên lượng:* Phần lớn tổn thương dạng đụng dập và kéo giãn hồi phục dần trong nhiều tuần đến nhiều tháng, nhưng hồi phục không bao giờ được hứa chắc khi chưa biết mức độ tổn thương [NGOÀI ABSTRACT].
+  - *Tiên lượng:* Con số hồi phục được dạy kèm nhãn nguồn ở mục 3.1 là số của trật khớp háng, không phải số của gãy liên mấu chuyển, và không được mượn để tiên lượng cho bệnh nhân gãy liên mấu chuyển.
+  - *Phân biệt quyết định:* Thiếu hụt thần kinh hông to rõ, nhất là yếu gập mu cổ chân, ở bệnh nhân đau háng sau tai nạn phải làm người khám nghĩ lại đến trật khớp háng ra sau hoặc gãy ổ cối kèm theo, thay vì gán cho gãy liên mấu chuyển đơn thuần.
+  - *Chi tiết đầy đủ:* Thần kinh nào theo từng gãy và trật khớp, cách khám nhanh và khi nào thám sát nằm ở bài CT-49, mục 3.1.
 - **Mổ lại (reoperation):**
   - *Cơ chế hình thành:* Hậu quả cuối cùng của cắt vít, xuyên chỏm, xẹp ổ gãy, không liền hoặc gãy do dụng cụ, khi cố định ban đầu thất bại.
   - *Thời điểm xuất hiện:* Thường trong 6 tháng đầu sau mổ, khi biến chứng cố định lộ rõ.
@@ -396,6 +452,38 @@ Vít chui ra ngoài chỏm (cut-out) → đau, mất cố định, mổ lại
 &emsp;Khám thấy chân bên gãy ngắn hơn chân lành, bàn chân xoay ra ngoài, và háng đau khi ấn vào vùng mấu chuyển lớn.
 &emsp;Chân ngắn và xoay ngoài ở gãy liên mấu chuyển thường rõ hơn ở gãy cổ xương đùi, vì đường gãy ở vùng mấu chuyển làm cơ kéo chân ngắn và xoay ngoài mạnh hơn.
 &emsp;Cử động háng bị hạn chế vì đau, đặc biệt là cử động dạng và xoay trong, và bệnh nhân không thể nâng chân thẳng khỏi giường.
+
+![Tư thế gãy đầu trên xương đùi trên giường bệnh: chân bên phải của ảnh, có mũi tên xanh chỉ vào, ngắn hơn và bàn chân xoay ra ngoài rõ so với chân lành; điểm dạy là ở gãy liên mấu chuyển tư thế ngắn và xoay ngoài này cùng cơ chế nhưng thường rõ hơn vì đường gãy nằm ngoài bao khớp, và ảnh này là ca gãy cổ xương đùi minh họa tư thế chung, không phải ca gãy liên mấu chuyển. Nguồn: surgicalclinic.ru, dùng lại từ bài CT-50.](images/13_tu_the_chan_ngan_xoay_ngoai.jpg)
+
+*Hình bổ sung. Chân ngắn và xoay ngoài trong gãy đầu trên xương đùi.*
+*Mũi tên xanh chỉ chân gãy, và hướng xoay của bàn chân là dấu phân biệt nhanh nhất với trật khớp háng ra sau, vốn xoay trong.*
+
+&emsp;Khám thần kinh và mạch máu chi dưới là bắt buộc ở mọi bệnh nhân gãy liên mấu chuyển, dù tổn thương thần kinh ở gãy này là hiếm.
+&emsp;Lý do phải khám không phải vì thần kinh hay bị tổn thương, mà vì kết quả khám ban đầu là mốc để phân biệt tổn thương có từ lúc chấn thương với tổn thương xuất hiện sau di chuyển, sau nắn hay sau mổ.
+&emsp;Khám theo vùng chi phối của từng thần kinh, đối chiếu với chân lành, và chỉ thử vận động ở gối, cổ chân và ngón chân, không ép cử động khớp háng đang gãy để thử sức cơ.
+&emsp;Đau làm bệnh nhân không gắng sức được nên yếu do đau phải ghi là chưa đánh giá được, không ghi thành liệt.
+
+| Thần kinh | Khám vận động và cảm giác | Dấu hiệu gợi ý tổn thương |
+|---|---|---|
+| Thần kinh đùi | Duỗi gối chống lại sức cản nhẹ, cảm giác mặt trước đùi và mặt trong cẳng chân | Yếu duỗi gối, gối khuỵu khi tập đứng, tê mặt trước đùi |
+| Thần kinh hông to, nhánh mác | Gập mu cổ chân, duỗi ngón cái, cảm giác mu chân | Bàn chân rủ, không gập mu được, tê mu chân |
+| Thần kinh hông to, nhánh chày | Gập gan bàn chân, gấp ngón chân, cảm giác gan chân | Yếu gập gan, tê gan chân |
+| Thần kinh bịt | Khép đùi chống lại sức cản nhẹ, cảm giác mặt trong đùi | Yếu khép đùi, tê mặt trong đùi, đau lan mặt trong đùi |
+| Thần kinh da đùi ngoài | Chỉ khám cảm giác mặt ngoài đùi, không có vận động để thử | Tê, rát hoặc đau bỏng mặt ngoài đùi mà sức cơ vẫn bình thường |
+
+&emsp;Khám mạch máu đi cùng lúc với khám thần kinh: bắt mạch đùi ở bẹn, mạch mu chân và mạch chày sau, so màu sắc, nhiệt độ và độ đầy mao mạch của 2 bàn chân.
+&emsp;Vùng liên mấu chuyển là xương xốp giàu mạch máu nên tụ máu đùi trên và sưng bầm thường rõ, và đùi sưng tăng nhanh kèm đau căng là dấu hiệu phải báo ngay, không chờ đến lượt khám sau.
+&emsp;Mạch yếu hoặc mất, bàn chân lạnh và nhợt hơn bên lành là dấu hiệu cấp cứu mạch máu, không được gán cho đau hay cho tư thế nằm.
+
+&emsp;Điểm phân biệt với trật khớp háng nằm ở hướng xoay và ở thần kinh bị đe dọa.
+&emsp;Gãy liên mấu chuyển cho chân ngắn và xoay ngoài, còn trật khớp háng ra sau cho đùi gập, khép và xoay trong, và chỏm xương đùi nằm sau ổ cối kéo giãn trực tiếp thần kinh hông to.
+&emsp;Tổng quan của Cornwall và Radomisli (2000) về trật khớp háng do chấn thương ghi nhận tổn thương thần kinh khoảng 10% ở người lớn, thần kinh hông to và thường là nhánh mác hay tổn thương nhất, và ít nhất hồi phục một phần xảy ra ở 60–70% bệnh nhân (Cornwall et al., 2000) [ABSTRACT VERIFIED].
+
+&emsp;Ba con số đó là của trật khớp háng, và giá trị của chúng trong bài này là để thấy gãy liên mấu chuyển đơn thuần khác hẳn: thần kinh hông to không nằm trên đường gãy, nên thiếu hụt thần kinh hông to rõ phải làm người khám tìm trật khớp hoặc gãy ổ cối kèm theo.
+&emsp;Khuyến cáo cốt lõi của cùng tổng quan là nắn kín sớm để giải phóng thần kinh bị biến dạng bởi chỏm xương trật hoặc mảnh ổ cối di lệch (Cornwall et al., 2000) [ABSTRACT VERIFIED].
+
+&emsp;Khuyến cáo đó áp cho trật khớp háng, không áp thành chỉ định nắn thẳng chân gãy liên mấu chuyển tại hiện trường.
+&emsp;Chi tiết khám thần kinh theo từng gãy và trật khớp nằm ở bài CT-49, mục 3.1, và chi tiết đọc tư thế để phân biệt gãy với trật nằm ở bài CT-50, mục 2.2 và 2.3.
 
 &emsp;Khám toàn thân là bắt buộc: tìm nguyên nhân gây ngã như đột quỵ, nhồi máu cơ tim, hạ đường huyết, hạ huyết áp tư thế, và đánh giá bệnh đồng mắc như tăng huyết áp, đái tháo đường, suy tim, bệnh phổi mạn.
 &emsp;Khám da vùng mông và gót để phát hiện loét tì đè sớm, khám phổi để phát hiện viêm phổi, khám chi dưới để phát hiện huyết khối tĩnh mạch.
@@ -530,7 +618,8 @@ Vít chui ra ngoài chỏm (cut-out) → đau, mất cố định, mổ lại
 | Thoái hóa khớp háng | Đau háng, đi lại khó khăn ở người cao tuổi | Đau mạn tính tăng dần, không có chấn thương, X-quang thấy hẹp khe khớp |
 | Viêm khớp háng nhiễm khuẩn | Đau háng dữ dội, không cử động được | Sốt cao, háng sưng nóng, xét nghiệm viêm tăng, không có tiền sử ngã |
 | Gãy xương mu hoặc gãy khung chậu | Đau vùng háng sau ngã, không đi được | Đau khi ấn xương mu, X-quang khung chậu thấy đường gãy ở xương mu |
-| Đau lan từ cột sống thắt lưng | Đau vùng háng và đùi | Đau theo rễ thần kinh, X-quang háng bình thường, MRI cột sống thấy thoát vị đĩa đệm |
+| Trật khớp háng ra sau | Cùng đau háng dữ dội và ngắn chi sau tai nạn | Đùi gập, khép và xoay trong, chỏm nằm ngoài ổ cối, nguy cơ tổn thương thần kinh hông to; xem bài CT-49 và CT-50 |
+| Đau lan từ cột sống thắt lưng || Đau lan từ cột sống thắt lưng | Đau vùng háng và đùi | Đau theo rễ thần kinh, X-quang háng bình thường, MRI cột sống thấy thoát vị đĩa đệm |
 
 > ⚠️ HỌC VIÊN HAY NHẦM: Nhầm lẫn thường gặp nhất là cho rằng gãy cổ xương đùi và gãy liên mấu chuyển là 1 bệnh. Thực tế 2 loại gãy này khác nhau về vị trí, về cấp máu chỏm, về nguy cơ hoại tử chỏm, và về lựa chọn phẫu thuật. Gãy cổ xương đùi nằm trong bao khớp và đe dọa chỏm, gãy liên mấu chuyển nằm ngoài bao khớp và chỏm được an toàn. Vì vậy đừng bao giờ gộp 2 chẩn đoán này thành "gãy háng" chung chung khi quyết định điều trị.
 
@@ -660,6 +749,35 @@ Vít chui ra ngoài chỏm (cut-out) → đau, mất cố định, mổ lại
 &emsp;Mục tiêu điều trị gãy liên mấu chuyển gồm 4 mục tiêu xếp theo thứ tự: cứu sống bệnh nhân, giảm đau, cho bệnh nhân đi lại sớm, và phục hồi khả năng vận động về gần như trước gãy.
 &emsp;Hầu như mọi gãy liên mấu chuyển ở người trưởng thành đều cần phẫu thuật, vì điều trị bảo tồn bằng nằm bất động kéo dài làm tử vong tăng cao do biến chứng nằm lâu.
 &emsp;Ngoại lệ hiếm là bệnh nhân quá yếu, bệnh đồng mắc quá nặng, không chịu được gây mê, hoặc bệnh nhân từ chối mổ, thì mới điều trị bảo tồn với giảm đau và chăm sóc hỗ trợ.
+
+#### Sơ cứu, vận chuyển và tư thế nằm chờ mổ
+
+&emsp;Sơ cứu gãy liên mấu chuyển bắt đầu bằng nguyên tắc giữ nguyên tư thế tìm thấy, vì chân ngắn và xoay ngoài là tư thế các mảnh gãy đã tự nằm yên dưới lực kéo của cơ.
+&emsp;Không nắn thẳng chân, không xoay chân về vị trí giải phẫu và không kéo chân cho dài bằng chân lành tại hiện trường, vì mỗi lần di chuyển mảnh gãy là thêm đau, thêm chảy máu vào ổ gãy và thêm nguy cơ mảnh sắc chèn ép mạch máu, thần kinh.
+&emsp;Việc nắn chỉnh thuộc về phòng mổ, nơi có giảm đau, gây mê, màn hình tăng sáng và dụng cụ cố định giữ được ổ gãy sau khi nắn.
+
+&emsp;Cụm từ nằm bất động đúng tư thế trong bài này được định nghĩa rõ như sau, để người chăm sóc không phải đoán.
+&emsp;Một là bệnh nhân nằm ngửa trên mặt phẳng cứng, chân gãy để nguyên ở tư thế ngắn và xoay ngoài như lúc tìm thấy, không ép chân về đường giữa.
+&emsp;Hai là kê gối hoặc chăn cuộn giữa 2 chân, từ đùi đến cẳng chân, để 2 đầu gối và 2 mắt cá không tỳ vào nhau và chân gãy không bị kéo khép hay xoay thêm khi trở mình.
+&emsp;Ba là đỡ mặt ngoài chân gãy bằng gối hoặc chăn cuộn dọc theo đùi và cẳng chân, để bàn chân không đổ xoay ngoài thêm theo trọng lực.
+&emsp;Bốn là gót chân gãy được kê hở hoặc lót mềm, vì gót là điểm tỳ đè loét sớm nhất ở người cao tuổi nằm chờ mổ.
+&emsp;Năm là bệnh nhân không tự ngồi dậy, không tự xoay người và không tỳ chân gãy, và mọi lần dịch chuyển đều có người đỡ cả khung chậu lẫn chân gãy thành 1 khối.
+
+![Gối dạng đặt giữa 2 chân bệnh nhân nằm ngửa trên giường, có đai giữ qua 2 đùi, giữ 2 chân tách nhau và ngăn chân khép vào đường giữa; điểm dạy là kê gối giữa 2 chân khi nằm chờ mổ gãy liên mấu chuyển để tránh khép và xoay thêm, trong khi chân gãy vẫn để nguyên tư thế tìm thấy chứ không nắn thẳng. Nguồn: Pelican Manufacturing, trang sản phẩm đệm dạng háng.](images/15_goi_dang_giua_hai_chan.jpg)
+
+*Hình bổ sung. Gối dạng giữa 2 chân khi nằm trên giường.*
+*Gối thường hoặc chăn cuộn đặt đúng vị trí giữa 2 chân cũng đạt cùng mục đích, không bắt buộc phải có gối chuyên dụng.*
+
+&emsp;Bất động khi vận chuyển dùng nẹp hoặc đệm đỡ ôm dọc mặt ngoài và mặt trong chân gãy, cố định từ khung chậu đến bàn chân, nhưng nẹp chỉ đỡ tư thế sẵn có chứ không ép chân thẳng ra.
+&emsp;Khi không có nẹp, buộc nhẹ 2 chân với nhau có gối kê ở giữa là cách bất động tạm thời chấp nhận được, với điều kiện không buộc chặt đến mức cản trở tuần hoàn và phải kiểm tra màu sắc, nhiệt độ bàn chân sau khi buộc.
+&emsp;Chuyển bệnh nhân lên cáng và lên giường bằng cách nâng cả người thành 1 khối, có 1 người riêng đỡ chân gãy và giữ nguyên góc xoay của bàn chân trong suốt quá trình nâng.
+&emsp;Sau mỗi lần di chuyển, khám lại nhanh thần kinh và mạch máu theo bảng ở mục 3.1 và hỏi lại mức đau, vì thay đổi sau di chuyển là thông tin phải ghi hồ sơ.
+
+&emsp;Trong lúc nằm chờ mổ, giảm đau đầy đủ là một phần của bất động, vì bệnh nhân đau sẽ co cơ và tự xoay chân, làm mảnh gãy di chuyển thêm.
+&emsp;Đầu giường nâng nhẹ cho bệnh nhân dễ thở và dễ nuốt chỉ khi khung chậu vẫn nằm yên trên mặt giường và chân gãy không bị gấp thêm ở khớp háng.
+&emsp;Trở mình phòng loét tì đè vẫn phải làm, nhưng trở cả người thành 1 khối có gối kê giữa 2 chân, không xoay riêng phần vai rồi để chân gãy xoắn theo sau.
+&emsp;Kéo tạ qua da hoặc qua xương không thay thế được mổ sớm và không tự ý đặt tại khoa phòng khi chưa có chỉ định của bác sĩ chấn thương chỉnh hình, vì kéo sai hướng làm tăng đau mà không giữ được ổ gãy.
+&emsp;Nguyên tắc sơ cứu và tư thế nằm của chấn thương cột sống ở bài CT-51, gồm giữ trục cột sống và lăn người đồng trục, chỉ áp thêm khi bệnh nhân có chấn thương cột sống kèm theo, không phải là quy trình thường quy của gãy liên mấu chuyển đơn thuần.
 
 &emsp;Quyết định trung tâm là chọn vít trượt hông hay đinh nội tủy, và quyết định này dựa trên 3 trục: gãy vững hay không vững, thành bên còn nguyên hay đã vỡ, và đường gãy có ngược chéo hay không.
 &emsp;Trục thứ 1 là độ vững: gãy vững thì vít trượt hông hoặc đinh nội tủy đều được, gãy không vững thì ưu tiên đinh nội tủy.
@@ -997,7 +1115,10 @@ Vít chui ra ngoài chỏm (cut-out) → đau, mất cố định, mổ lại
 | 9 | Cấm tỳ chân sau mổ kết hợp xương vững → teo cơ, nằm lâu, phục hồi vận động kém | Cho chịu sức nặng toàn phần ngay sau mổ theo NICE và AAOS |
 | 10 | Chỉ mổ xương mà không điều trị loãng xương → gãy xương khác trong thời gian ngắn | Bắt đầu canxi, vitamin D và thuốc chống loãng xương sau mổ |
 
-&emsp;**Ví dụ:** gặp X-quang âm tính nhưng lâm sàng nghi ngờ cao — đau háng sau ngã, không đứng dậy được → nhập viện theo dõi và chụp CT hoặc MRI, không cho về nhà.
+&emsp;**Ví dụ:** gặp X-quang âm tính
+| 11 | Nắn thẳng hoặc xoay chân gãy về vị trí giải phẫu tại hiện trường → thêm đau, chảy máu và nguy cơ chèn ép mạch máu, thần kinh | Giữ nguyên tư thế tìm thấy, kê gối giữa 2 chân, nắn chỉnh để dành cho phòng mổ |
+| 12 | Không khám thần kinh và mạch máu vì cho rằng gãy liên mấu chuyển không tổn thương thần kinh → bỏ sót trật khớp háng kèm theo và mất mốc hồ sơ trước mổ | Khám theo vùng chi phối của 4 thần kinh, đối chiếu 2 bên, ghi rõ từng vùng trước và sau mổ |
+ nhưng lâm sàng nghi ngờ cao — đau háng sau ngã, không đứng dậy được → nhập viện theo dõi và chụp CT hoặc MRI, không cho về nhà.
 
 ---
 
@@ -1168,6 +1289,10 @@ Trước khi kê thuốc chống đông và giảm đau sau mổ gãy liên mấ
 12. Chỉ mổ xương mà không điều trị loãng xương thì bệnh nhân sẽ gãy xương khác trong thời gian ngắn, vì xương toàn thân vẫn yếu.
 13. Bệnh nhân ở viện dưỡng lão, suy giảm nhận thức hoặc vận động kém trước gãy thì không được lợi thêm từ đinh nội tủy so với vít trượt, vì vậy nên chọn dụng cụ mà phẫu thuật viên thành thạo nhất.
 14. Khi bệnh viện không có đinh nội tủy, gãy vững thì mổ vít trượt tại chỗ, gãy không vững và gãy ngược chéo thì chuyển tuyến trên trong ngày, không cố mổ vít trượt cho gãy mà vít trượt không giữ được.
+16. Đọc tư thế theo mảnh gãy: mảnh gần bị cơ dạng và cơ xoay ngoài kéo dạng, xoay ngoài, thân xa bị cơ khép kéo khép và trồi lên gây ngắn chi, mảnh mấu chuyển nhỏ bị cơ thắt lưng–chậu kéo lên và vào trong.
+17. Trụ trong là cựa đùi và trụ ngoài là thành bên, và câu hỏi khi đọc X-quang là từng trụ còn nguyên hay đã vỡ.
+18. Nằm bất động đúng tư thế nghĩa là giữ nguyên tư thế tìm thấy, kê gối giữa 2 chân, đỡ mặt ngoài chân gãy và không nắn thẳng chân tại hiện trường.
+19. Thiếu hụt thần kinh hông to rõ ở bệnh nhân đau háng sau tai nạn là dấu hiệu nghĩ đến trật khớp háng hoặc gãy ổ cối kèm theo, không gán cho gãy liên mấu chuyển đơn thuần.
 15. Hỏi người nhà về mức vận động trước gãy trước khi quyết định mục tiêu phục hồi, vì mục tiêu phục hồi là trở về mức vận động trước gãy, không phải đi lại như người trẻ.
 
 ---
@@ -1380,14 +1505,16 @@ Trước khi kê thuốc chống đông và giảm đau sau mổ gãy liên mấ
 17. **Panth et al. (2024)** "Accelerated Care of Patients with Hip Fractures is Associated with Lower Risk of Delirium and Infection, and a Shorter Length of Hospital Stay: Systematic Review and Meta-analysis of Level One Evidence." *Indian Journal of Orthopaedics.* Xem §14, mục 17. [ABSTRACT VERIFIED]
 18. **Mazarello Paes et al. (2026)** "What is the association between time to surgery and patient outcome after hip fracture? A systematic review." *The Bone and Joint Journal.* Xem §14, mục 18. [ABSTRACT VERIFIED]
 
+19. **Cornwall et al. (2000)** "Nerve injury in traumatic dislocation of the hip." *Clinical Orthopaedics and Related Research.* Xem §14, mục 19. [ABSTRACT VERIFIED]
+
 **Tài liệu tham khảo bổ sung không có số định danh PubMed trong bundle:**
 
-19. **National Institute for Health and Care Excellence (2011, cập nhật 2017 và 2023)** "Hip fracture: management." *Clinical Guideline CG124.* [GUIDELINE VERIFIED]
-20. **American Academy of Orthopaedic Surgeons (2021)** "Management of Hip Fractures in Older Adults." *Evidence-based Clinical Practice Guideline.* Hướng dẫn được AAOS thông qua năm 2021, tóm tắt đăng năm 2022. [GUIDELINE VERIFIED]
-21. **Evans (1949)** "The treatment of trochanteric fractures of the femur." *Journal of Bone and Joint Surgery, British Volume.* Bài báo gốc không tra được trên PubMed, dạy theo tổng quan thứ cấp và sách giáo khoa với nhãn [NGOÀI ABSTRACT].
-22. **British Orthopaedic Association (2012)** "BOAST 1: The care of patients with fragility fracture." *British Orthopaedic Association Standards for Trauma.* Chuẩn về quy trình chăm sóc gãy háng do loãng xương, gần như trùng NICE CG124, không có khuyến cáo riêng về chọn dụng cụ.
+20. **National Institute for Health and Care Excellence (2011, cập nhật 2017 và 2023)** "Hip fracture: management." *Clinical Guideline CG124.* [GUIDELINE VERIFIED]
+21. **American Academy of Orthopaedic Surgeons (2021)** "Management of Hip Fractures in Older Adults." *Evidence-based Clinical Practice Guideline.* Hướng dẫn được AAOS thông qua năm 2021, tóm tắt đăng năm 2022. [GUIDELINE VERIFIED]
+22. **Evans (1949)** "The treatment of trochanteric fractures of the femur." *Journal of Bone and Joint Surgery, British Volume.* Bài báo gốc không tra được trên PubMed, dạy theo tổng quan thứ cấp và sách giáo khoa với nhãn [NGOÀI ABSTRACT].
+23. **British Orthopaedic Association (2012)** "BOAST 1: The care of patients with fragility fracture." *British Orthopaedic Association Standards for Trauma.* Chuẩn về quy trình chăm sóc gãy háng do loãng xương, gần như trùng NICE CG124, không có khuyến cáo riêng về chọn dụng cụ.
 
-Kiểm chứng trích dẫn (citation_audit, xem audit_report.md): 18/18 PASS, 0 WARN, 0 BLOCK.
+Kiểm chứng trích dẫn (citation_audit): xem báo cáo bàn giao của đợt vá, kèm toàn bộ WARN nếu có.
 
 ---
 
@@ -1432,3 +1559,5 @@ Kiểm chứng trích dẫn (citation_audit, xem audit_report.md): 18/18 PASS, 0
 &emsp;Tổng quan mức một về chăm sóc tăng tốc ở bệnh nhân gãy háng, cho thấy mổ sớm làm giảm lú lẫn, giảm nhiễm trùng và nằm viện ngắn hơn, nhưng ảnh hưởng lên tử vong không rõ ràng.
 18. **Mazarello Paes et al.** "What is the association between time to surgery and patient outcome after hip fracture? A systematic review." *The Bone and Joint Journal*, 2026. PMID: 41475363. [ABSTRACT VERIFIED]
 &emsp;Tổng quan hệ thống về thời điểm mổ gãy háng trên quần thể rất lớn ở nhiều quốc gia, cho thấy mổ sớm cho vận động và chức năng tốt hơn, ít biến chứng hơn, nằm viện ngắn hơn, ít tái nhập viện hơn và tử vong thấp hơn, nhưng không phân tích gộp được vì định nghĩa mổ sớm khác nhau giữa các phân tích.
+19. **Cornwall et al.** "Nerve injury in traumatic dislocation of the hip." *Clinical Orthopaedics and Related Research*, 2000. PMID: 10943188. [ABSTRACT VERIFIED]
+&emsp;Tổng quan về tổn thương thần kinh trong trật khớp háng do chấn thương, cho thấy thần kinh hông to và thường là nhánh mác hay tổn thương nhất, nắn kín sớm giúp giải phóng thần kinh bị biến dạng bởi chỏm xương trật hoặc mảnh ổ cối di lệch, và phần lớn bệnh nhân hồi phục ít nhất một phần, trong khi phục hồi chức năng cần bắt đầu sớm để phòng biến dạng bàn chân ngựa.

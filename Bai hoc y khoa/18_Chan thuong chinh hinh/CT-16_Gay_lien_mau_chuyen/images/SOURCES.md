@@ -260,3 +260,22 @@ cần Bot F sửa caption):**
   X-quang): hình đẹp nhưng tạp chí cấp phép **CC BY-NC 4.0** — không lấy để giữ bộ
   ảnh toàn CC0/CC BY.
 - Không lấy ảnh nào từ Radiopaedia (chặn bot) hay nguồn paywall. Không dùng ảnh AI.
+
+---
+
+## Ảnh bổ sung đợt vá 19/12/2026 (CT-49/50/51)
+
+### 13_tu_the_chan_ngan_xoay_ngoai.jpg
+- Mô tả: Ảnh lâm sàng chân ngắn, bàn chân xoay ngoài rõ, mũi tên xanh chỉ chân gãy. Đây là ca gãy cổ xương đùi minh họa tư thế chung của gãy đầu trên xương đùi; caption trong bài ghi rõ điều này, điểm dạy là gãy liên mấu chuyển cùng tư thế và thường rõ hơn.
+- Nguồn: surgicalclinic.ru (https://surgicalclinic.ru/bolezni/perelom-sheyki-bedrennoy-kosti), dùng lại từ bài CT-50 (a01). Đã soi mắt 19/12/2026.
+- Giấy phép: chưa xác minh — dùng theo luật ảnh Hưng chốt 09/12/2026 (nội dung đúng + ghi nguồn).
+
+### 14_co_that_lung_chau_bam_mau_chuyen_be.jpg
+- Mô tả: Cơ thắt lưng lớn (Psoas major) và cơ chậu (Iliacus) bám vào mấu chuyển nhỏ (Lesser trochanter); điểm dạy là mảnh mấu chuyển nhỏ rời bị cơ thắt lưng–chậu kéo lên trên và vào trong.
+- Nguồn: hình sách giải phẫu qua Knowt (https://knowt.com/flashcards/c7ed58c1-f485-4ccf-87a6-1cc2f2bfbfec), dùng lại từ bài CT-50 (b01). Đã soi mắt 19/12/2026.
+- Giấy phép: chưa xác minh — dùng theo luật ảnh Hưng chốt 09/12/2026 (nội dung đúng + ghi nguồn).
+
+### 15_goi_dang_giua_hai_chan.jpg (480×480, JPEG)
+- Mô tả: Gối dạng đặt giữa 2 chân bệnh nhân nằm ngửa, đai giữ qua 2 đùi, giữ 2 chân tách nhau; điểm dạy là kê gối giữa 2 chân khi nằm chờ mổ để tránh khép và xoay thêm.
+- Nguồn: Pelican Manufacturing, trang sản phẩm đệm dạng háng (https://www.pelicanmanufacturing.com.au/product/mattress-strap/), file https://www.pelicanmanufacturing.com.au/wp-content/uploads/2019/12/e-cushion-9-800p-480x480.jpg. Tải 19/12/2026, đã soi mắt.
+- Giấy phép: chưa xác minh — dùng theo luật ảnh Hưng chốt 09/12/2026 (nội dung đúng + ghi nguồn).

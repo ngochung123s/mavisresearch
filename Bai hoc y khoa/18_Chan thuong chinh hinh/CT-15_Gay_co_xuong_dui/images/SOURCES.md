@@ -5,7 +5,7 @@ Ngày tải: 04/12/2026. Tất cả ảnh đã tải về đĩa (không hotlink)
 nội dung khớp mô tả. Không có ảnh AI tự tạo, không tự vẽ.
 
 Quy ước giấy phép: CC0 = public domain; CC BY / CC BY-SA = dùng tự do kèm ghi công.
-**Chỉ 1 file là CC BY-NC-SA (01b) — xem cảnh báo bên dưới; còn lại đều CC0 / CC BY / CC BY-SA.**
+**Cập nhật 19/12/2026: thêm ảnh 11–13 (vá CT-15); giấy phép không còn là tiêu chí loại ảnh theo luật Hưng chốt 09/12/2026, chỉ cần nội dung đúng + ghi rõ nguồn.**
 
 ---
 
@@ -34,8 +34,7 @@ Quy ước giấy phép: CC0 = public domain; CC BY / CC BY-SA = dùng tự do k
   giấy phép. Đây là sơ đồ chuyên biệt duy nhất tìm được về cấp máu chỏm (nhánh mũ đùi
   trong + động mạch dây chằng tròn); không có bản CC BY / public domain tương đương
   (bản tương tự ở Pinto et al., PMC7851244 Fig. 1, mang bản quyền © Indian Orthopaedics
-  Association, KHÔNG phải CC nên không lấy). **Nếu đăng công khai lên HungMed thì cân
-  nhắc chỉ dùng 01a (public domain), hoặc xin phép / thay 01b bằng sơ đồ tự vẽ.**
+  Association, KHÔNG phải CC nên không lấy).
 - Ghi chú: Hình vẽ tay, độ phân giải thấp, nhãn số nhỏ; bài gốc là về trẻ em nhưng
   sơ đồ giải phẫu mạch máu áp dụng chung cho người lớn.
 
@@ -172,6 +171,43 @@ Quy ước giấy phép: CC0 = public domain; CC BY / CC BY-SA = dùng tự do k
   (`10_hoai_tu_chom_xuong_dui_avn.jpg`, X-quang hoại tử chỏm vô căn của Häggström,
   CC0, cổ xương đùi không gãy) đã GỠ vì không phải hoại tử sau gãy; ảnh mới là ca
   hoại tử sau gãy thật — chỏm xẹp sau khi cổ đã liền, đúng điểm dạy của mục 2.3.
+
+---
+
+
+## 11. Tư thế chân xoay ngoài (vá 19/12/2026, mục 3.1)
+
+### 11_tu_the_chan_xoay_ngoai_gay_co_xuong_dui.jpg (500×358, JPEG)
+- Mô tả: Ảnh lâm sàng 2 chân bệnh nhân nằm ngửa, chân bên mũi tên xanh bàn chân
+  đổ xoay ngoài rõ và nằm bẹp xuống giường, chân còn lại gần trục trung tính hơn.
+  Ngắn chi không đánh giá rõ trong khung hình này (caption trong bài ghi rõ).
+- Nguồn (trang): https://surgicalclinic.ru/bolezni/perelom-sheyki-bedrennoy-kosti
+- File gốc: https://surgicalclinic.ru/files/resize/2016/perel-shejk-bedra-5-500x358.jpg
+- Giấy phép: chưa xác minh — dùng theo luật ảnh Hưng chốt 09/12/2026 (nội dung
+  đúng + ghi nguồn). Ảnh thật, không phải ảnh AI. Đã soi mắt 19/12/2026.
+
+## 12. Cựa đùi và cung Adams (vá 19/12/2026, mục 1.3)
+
+### 12_calcar_cung_adams_dau_tren_xuong_dui.png (685×424, PNG)
+- Mô tả: Đầu trên xương đùi nhuộm bè xương và mẫu xương thật cắt mở; nhãn AA
+  (Adams' arch = cung Adams, vỏ dày mặt trong và mặt dưới cổ) và CF (calcar
+  femorale = cựa đùi, vách xương dọc mặt trong ngay dưới mấu chuyển nhỏ).
+- Nguồn (bài báo): Bartoníček J, Alt J, Naňka O. Internal architecture of the
+  proximal femur: calcar femorale or Adams' arch? Int Orthop. 2023;47(7):1871–1877.
+  https://link.springer.com/article/10.1007/s00264-023-05764-3 (Figure 5, PMC10267251).
+- File gốc: https://media.springernature.com/lw685/springer-static/image/art%3A10.1007%2Fs00264-023-05764-3/MediaObjects/264_2023_5764_Fig5_HTML.png
+- Giấy phép: CC BY 4.0 (bài báo mở). Đã soi mắt 19/12/2026.
+
+## 13. Gối dạng háng giữa 2 chân (vá 19/12/2026, mục 5.1b)
+
+### 13_goi_dang_hang_giua_hai_chan.jpg (1920×1920, JPEG)
+- Mô tả: Người bệnh nằm ngửa trên giường, gối dạng háng chuyên dụng bằng xốp đặt
+  giữa 2 đùi, đai giữ 2 chân tách khỏi nhau, tránh khép chéo chân. Caption trong
+  bài ghi rõ gối thường hoặc chăn cuộn dùng theo cùng nguyên tắc.
+- Nguồn (trang sản phẩm): https://ketteringsurgical.co.uk/product/alimed-abduction-pillow/
+- File gốc: https://ketteringsurgical.co.uk/wp-content/uploads/2023/02/95-263C_1000x1000-pad-e372.jpg
+- Giấy phép: chưa xác minh — dùng theo luật ảnh Hưng chốt 09/12/2026 (nội dung
+  đúng + ghi nguồn). Ảnh thật, không phải ảnh AI. Đã soi mắt 19/12/2026.
 
 ---
 
