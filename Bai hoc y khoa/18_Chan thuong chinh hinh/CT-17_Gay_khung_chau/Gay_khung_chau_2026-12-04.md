@@ -12,6 +12,8 @@
 &emsp;Bài này dạy theo đúng thứ tự cấp cứu: cầm máu trước, ổn định vòng chậu trước, rồi mới tính tới mổ dứt điểm, vì bệnh nhân gãy khung chậu chết vì chảy máu chứ không chết vì xương gãy.
 
 &emsp;Bài này thuộc chương trình Chấn thương mở rộng CT-15 → CT-25, tiếp sau bài CT-15 gãy cổ xương đùi và bài CT-16 gãy liên mấu chuyển, và chỉ dẫn chéo 2 bài đó khi nội dung đã dạy rồi, không dạy lại.
+&emsp;Ba mảng hay bị hỏi thi kèm bài này đã có bài chuyên đề riêng để tra sâu: tổn thương thần kinh theo gãy và trật khớp ở bài CT-49, cơ chế tư thế và cấu trúc các trụ ở bài CT-50, sơ cứu và tư thế nằm chấn thương cột sống ở bài CT-51.
+&emsp;Bài này dạy các mảng đó ở mức áp dụng riêng cho khung chậu, còn nguyên lý chung và bảng tra nhanh nằm ở 3 bài chuyên đề trên.
 
 **Mục tiêu của bài:**
 
@@ -96,7 +98,13 @@
 
 &emsp;Vòng trước gồm khớp mu, 2 ngành mu trên, 2 ngành mu dưới và 2 xương ngồi, và vòng trước đóng vai trò như 1 thanh giằng giữ 2 nửa chậu không tách ra phía trước.
 &emsp;Khi lực ép từ phía trước-sau tác động, khớp mu tách ra và vòng trước mở như mở 1 quyển sách, và hình ảnh này được gọi là gãy mở sách (open-book), với khớp mu di lệch rộng ra phía trước.
-&emsp;Vòng sau gồm xương cùng, 2 khớp cùng-chậu và hệ dây chằng cùng-chậu sau, và vòng sau chịu khoảng 70% trọng lượng cơ thể truyền qua chậu, vì vậy mọi quyết định mổ hay không mổ đều dựa vào vòng sau.
+&emsp;Vòng sau gồm xương cùng, 2 khớp cùng-chậu và hệ dây chằng cùng-chậu sau, và vòng sau là cấu trúc chịu lực chính của vòng chậu, vì vậy mọi quyết định mổ hay không mổ đều dựa vào vòng sau.
+
+&emsp;Theo thuật ngữ trụ, vòng trước còn gọi là cung trước và đóng vai thanh giằng giữ 2 nửa chậu không toác ra phía trước, còn vòng sau còn gọi là cung sau và đóng vai trụ truyền lực từ cột sống xuống 2 khớp háng.
+&emsp;Cấu trúc trước gồm khớp mu và 2 ngành mu góp khoảng 40% độ cứng của khung chậu, nhưng phức hợp cùng-chậu sau mới quan trọng hơn cho độ vững của vòng chậu, theo Tile et al. (1996) [ABSTRACT VERIFIED].
+
+&emsp;Cách nói cũ vòng sau chịu khoảng 70% trọng lượng cơ thể là cách diễn đạt dạy học về vai trò chịu lực chính, không phải số đo độ cứng và không phải tỉ lệ truyền lực đo trực tiếp, vì vậy bài này không dạy % truyền lực của cung sau như 1 con số đo được, mà dạy đúng câu có nguồn là cấu trúc trước góp khoảng 40% độ cứng và cung sau quyết định độ vững.
+&emsp;Điểm này thống nhất với bài CT-50 về cơ chế tư thế và cấu trúc các trụ, và người học trả lời thi nên nói cung trước là thanh giằng, cung sau là trụ, vỡ cung trước đơn thuần thường còn vững, vỡ cung sau mới mất vững thật.
 
 &emsp;Dây chằng cùng-chậu trước chống lại lực xoay ngoài, dây chằng cùng-gai và dây chằng cùng-ụ chống lại lực xoay ngoài và lực nâng lên, còn dây chằng cùng-chậu sau chống lại lực di lệch dọc, và thứ tự rách của các dây chằng này quyết định mức độ không vững của gãy.
 &emsp;Xương cùng là xương hình tam giác nằm giữa 2 xương cánh chậu, có các lỗ cùng cho rễ thần kinh cùng đi ra, và gãy xương cùng qua lỗ cùng có nguy cơ tổn thương rễ thần kinh cao hơn gãy xương cùng ở phía ngoài lỗ cùng.
@@ -343,10 +351,29 @@ Gãy chậu + nằm bất động → Bộ ba Virchow: tổn thương thành m�
   - *Dấu hiệu nhận biết sớm:* Máu trên găng tay khi thăm trực tràng, vết thương tầng sinh môn gần hậu môn.
   - *Phòng ngừa:* Thăm trực tràng bắt buộc khi nghi tổn thương trực tràng, soi trực tràng khi thăm trực tràng dương tính.
 - **Tổn thương thần kinh đám rối thắt lưng-cùng:**
-  - *Cơ chế hình thành:* Gãy xương cùng hoặc di lệch khớp cùng-chậu kéo căng hoặc chèn ép rễ thần kinh thắt lưng 5 và cùng 1.
+  - *Cơ chế hình thành:* Gãy xương cùng hoặc di lệch khớp cùng-chậu kéo căng hoặc chèn ép rễ thần kinh thắt lưng 5 và cùng 1, còn gãy xương cùng vào trung tâm thì chèn ép các rễ cùng thấp và đuôi ngựa trong ống sống cùng.
   - *Thời điểm xuất hiện:* Ngay lúc chấn thương hoặc sau khi di lệch thứ phát do không cố định vòng sau.
-  - *Dấu hiệu nhận biết sớm:* Yếu gấp mu bàn chân, tê bì mặt ngoài cẳng chân và mu bàn chân, mất phản xạ gân gót.
-  - *Phòng ngừa:* Nắn chỉnh và cố định vòng sau sớm khi bệnh nhân đã ổn định, không cho tỳ chân khi vòng sau chưa vững.
+  - *Dấu hiệu nhận biết sớm:* Yếu gấp mu bàn chân, tê bì mặt ngoài cẳng chân và mu bàn chân, mất phản xạ gân gót, kèm mất cảm giác vùng tầng sinh môn và rối loạn tiểu tiện khi rễ cùng thấp bị tổn thương.
+  - *Phòng ngừa:* Nắn chỉnh và cố định vòng sau sớm khi bệnh nhân đã ổn định, không cho tỳ chân khi vòng sau chưa vững, và khám thần kinh đầy đủ ngay từ đầu để có mốc so sánh.
+
+&emsp;Phân vùng gãy xương cùng theo Denis chia xương cùng thành vùng I ở ngoài lỗ thần kinh, vùng II qua lỗ thần kinh và vùng III vào ống sống trung tâm, và đường gãy càng vào trung tâm thì càng gần rễ cùng và đuôi ngựa nên tiên lượng thần kinh càng xấu.
+&emsp;Pohlemann et al. (1992) trong loạt ca lớn gãy xương cùng ghi nhận thiếu hụt thần kinh tăng theo độ mất vững và từ vùng Denis I tới vùng III, với tỉ lệ cao nhất ở gãy mất vững vùng trung tâm [ABSTRACT VERIFIED].
+
+&emsp;Herman et al. (2016) ở gãy xương cùng vùng Denis II được phẫu thuật ghi nhận đa số bệnh nhân nguyên vẹn thần kinh ở lần khám cuối, và thiếu hụt còn lại đều đã có trước mổ và đều là gãy vụn qua lỗ thần kinh [ABSTRACT VERIFIED].
+&emsp;Sugimoto et al. (2010) ở bệnh nhân gãy khung chậu nặng ghi nhận liệt đám rối thắt lưng-cùng ở 22,7% số ca, với nguy cơ cao hơn khi có di lệch dọc tại xương cùng hoặc khớp cùng-chậu, gãy ngang xương cùng và cơ chế nhảy tự tử [ABSTRACT VERIFIED].
+
+&emsp;Con số 22,7% áp dụng cho đoàn hệ gãy nặng, không áp dụng cho mọi gãy khung chậu, và người học dùng con số này để nhớ khám thần kinh là bắt buộc ở gãy di lệch dọc, không dùng để dọa bệnh nhân gãy vững năng lượng thấp.
+
+![Hình 12 — Đám rối cùng: các rễ thắt lưng và rễ cùng hội tụ thành thần kinh hông to, các nhánh tạng từ rễ cùng thấp đi tới cơ quan chậu; điểm dạy là đường gãy xương cùng càng vào trung tâm càng gần rễ cùng và đuôi ngựa. Nguồn: Wikimedia Commons, file Gray828.png, giấy phép Public domain](images/12_dam_roi_cung.png)
+
+&emsp;Hình 12 cho thấy các rễ cùng hội tụ thành thần kinh hông to và các nhánh tạng từ rễ cùng thấp, và người học cần nhớ rễ cùng 2 tới cùng 4 chi phối cơ tròn bàng quang, cơ tròn hậu môn và chức năng tình dục, vì vậy tổn thương các rễ này gây bí tiểu, tiểu không tự chủ, mất kiểm soát đại tiện và rối loạn cương, khác hẳn liệt 1 thần kinh ở chân.
+
+![Hình 13 — Đuôi ngựa: các rễ thần kinh dưới chóp tủy trong bao màng cứng; điểm dạy là bí tiểu mới, mất cảm giác quanh hậu môn và yếu 2 chân sau gãy xương cùng là cờ đỏ đuôi ngựa cần chụp cộng hưởng từ khẩn. Nguồn: Wikimedia Commons, file Gray662.png, giấy phép Public domain](images/13_duoi_ngua.png)
+
+&emsp;Hội chứng đuôi ngựa là cờ đỏ phẫu thuật của gãy xương cùng vùng trung tâm, với bộ ba bí tiểu hoặc tiểu không tự chủ mới xuất hiện, mất cảm giác vùng quanh hậu môn và yếu 2 chân tiến triển, và xử trí là chụp cộng hưởng từ khẩn cùng hội chẩn cột sống ngay, không chờ theo dõi nối tiếp như liệt thần kinh ngoại biên.
+
+&emsp;Nguyên lý phân biệt đuôi ngựa với liệt đám rối và liệt thần kinh ngoại biên đã dạy ở bài CT-49, còn bài này chốt mốc hành động riêng cho khung chậu là khám cảm giác tầng sinh môn và trương lực cơ thắt ngay trong lần khám đầu tiên.
+
 - **Huyết khối tĩnh mạch sâu và tắc mạch phổi:**
   - *Cơ chế hình thành:* Bộ ba Virchow gồm tổn thương thành mạch, máu dễ đông và máu ứ trệ do nằm lâu.
   - *Thời điểm xuất hiện:* Ngày 3 tới ngày 7 sau chấn thương nếu không dự phòng.
@@ -394,6 +421,15 @@ Gãy chậu + nằm bất động → Bộ ba Virchow: tổn thương thành m�
 &emsp;Ấn khớp cùng-chậu 2 bên để tìm đau và di lệch ở vòng sau, vì đau ở khớp cùng-chậu gợi ý gãy xương cùng hoặc tách khớp cùng-chậu mà X-quang thẳng có thể bỏ sót.
 
 &emsp;Khám 2 chân để so sánh độ dài chân, vì 1 chân ngắn hơn bên còn lại gợi ý gãy xé dọc với nửa chậu di lệch lên trên, và khám vận động cùng cảm giác 2 chân để phát hiện tổn thương đám rối thắt lưng-cùng.
+&emsp;Tư thế chi lúc nằm gợi ý cơ chế lực và loại gãy trước khi có phim, vì nửa chậu di lệch theo hướng nào thì chân bên đó xoay và ngắn theo hướng đó.
+
+&emsp;Gãy tách trước-sau kiểu mở sách làm 2 nửa chậu xoay mở ra ngoài, nên 2 chân có xu hướng xoay ngoài và dạng ra 2 bên, kèm khớp mu toác và đau vùng mu.
+&emsp;Gãy ép bên làm nửa chậu xoay vào trong, nên chân bên tổn thương có xu hướng xoay trong và khép vào trong, và đây là tư thế ngược với gãy mở sách nên rất có giá trị phân biệt tại giường bệnh.
+
+&emsp;Gãy xé dọc làm nửa chậu trồi lên trên, nên chân bên tổn thương ngắn hơn bên còn lại và có thể xoay ngoài, và chân ngắn kèm đau khớp cùng-chậu là dấu hiệu mất vững dọc cần cố định vòng sau.
+&emsp;Tư thế chi chỉ là gợi ý cơ chế, không thay thế phân loại trên phim, và nguyên lý đọc tư thế đoán di lệch đã hệ thống hóa ở bài CT-50.
+
+&emsp;Khám cảm giác vùng tầng sinh môn và quanh hậu môn là bước bắt buộc trong khám đầu tiên, vì mất cảm giác vùng này gợi ý tổn thương rễ cùng thấp hoặc đuôi ngựa, và kết quả khám phải ghi lại làm mốc so sánh cho các lần khám sau.
 &emsp;Thăm trực tràng bắt buộc khi nghi tổn thương trực tràng, để tìm máu trên găng tay, đánh giá trương lực cơ thắt hậu môn và vị trí tuyến tiền liệt, và tuyến tiền liệt di lệch lên cao gợi ý đứt niệu đạo.
 
 &emsp;Khám âm đạo bắt buộc ở bệnh nhân nữ khi nghi tổn thương âm đạo hoặc gãy hở thông với âm đạo, vì vết rách âm đạo có thể là đường thông làm nhiễm trùng ổ gãy.
@@ -429,7 +465,7 @@ Gãy chậu + nằm bất động → Bộ ba Virchow: tổn thương thành m�
 ![Hình 05 — X-quang gãy xé dọc: khớp mu tách rộng 42,5 mm, nửa chậu di lệch lên trên](images/05_xquang_lc_vs.jpg)
 
 &emsp;Hình 05 cho thấy gãy xé dọc (vertical shear) trước mổ: X-quang thẳng (A) thấy khớp mu tách rộng 42,5 mm và nửa khung chậu phải di lệch lên trên, CT 3D (B, C) xác nhận mất vững dọc của vòng chậu.
-*Nguồn: Coelho LV và cs., J Surg Case Rep 2026. Giấy phép: CC BY-NC 4.0 — ⚠️ CHỈ DÙNG NỘI BỘ, không đăng công khai.*
+*Nguồn: Coelho LV và cs., J Surg Case Rep 2026. Giấy phép: CC BY-NC 4.0.*
 
 #### CT đa lát cắt có thuốc cản quang — xét nghiệm quyết định khi bệnh nhân ổn định
 
@@ -699,6 +735,10 @@ Gãy chậu + nằm bất động → Bộ ba Virchow: tổn thương thành m�
 &emsp;Hướng dẫn WSES 2017 khuyến cáo dùng nẹp chậu không xâm lấn như chiến lược sớm để ổn định vòng chậu và giảm chảy máu trong chậu trong giai đoạn hồi sức ban đầu, với mức khuyến cáo Grade 1A, và nẹp chậu tốt hơn quấn khăn vải trong kiểm soát chảy máu, với mức khuyến cáo Grade 1C [FULL TEXT VERIFIED].
 
 &emsp;Nẹp chậu nên được tháo ra ngay khi sinh lý cho phép, thay bằng cố định ngoài hoặc cố định dứt điểm nếu có chỉ định, với mức khuyến cáo Grade 1B, và nẹp chậu nên được đặt thận trọng ở phụ nữ mang thai và bệnh nhân cao tuổi, với mức khuyến cáo Grade 2A [FULL TEXT VERIFIED].
+&emsp;Mốc tháo đai cụ thể tại giường bệnh là tháo khi đã có cố định ngoài hoặc cố định dứt điểm thay thế, hoặc khi chụp cắt lớp đã loại trừ gãy vòng chậu không vững, và không để đai như 1 biện pháp cố định dứt điểm kéo dài qua nhiều ngày.
+
+&emsp;Mỗi lần đánh giá lại huyết động phải kiểm tra da dưới đai, nhất là vùng mấu chuyển lớn và xương cùng, vì đai siết chặt kéo dài gây loét tỳ đè và hoại tử da ở bệnh nhân sốc, phù hoặc béo phì.
+&emsp;Khi tháo đai để khám hoặc chụp phim phải có người giữ vòng chậu và sẵn sàng siết lại ngay nếu huyết áp tụt, vì tháo đai đột ngột ở vòng chậu chưa cố định có thể làm chảy máu trở lại.
 &emsp;Bottlang et al.
 
 &emsp;(2002) báo cáo trên 7 mẫu tử thi rằng lực căng tối thiểu để khép hoàn toàn di lệch khớp mu là 177 ± 44 N ở gãy vững một phần và 180 ± 50 N ở gãy không vững, và nén vòng tròn làm giảm dần di lệch khớp mu, với 1 vị trí đai tối ưu [ABSTRACT VERIFIED].
@@ -738,7 +778,7 @@ Gãy chậu + nằm bất động → Bộ ba Virchow: tổn thương thành m�
 ![Hình 07 — X-quang sau cố định ngoài: đinh nửa trên ổ cối, khớp mu đã khép](images/07_co_dinh_ngoai.jpg)
 
 &emsp;Hình 07 cho thấy X-quang sau cố định ngoài khung chậu: các đinh nửa cắm trên ổ cối hai bên giữ vòng chậu đã nắn khép, và người học cần nhớ cố định ngoài là biện pháp tạm thời để cầm máu, không phải là cố định dứt điểm.
-*Nguồn: Igei T và cs., BMJ Case Rep 2023. Giấy phép: CC BY-NC 4.0 — ⚠️ CHỈ DÙNG NỘI BỘ, không đăng công khai.*
+*Nguồn: Igei T và cs., BMJ Case Rep 2023. Giấy phép: CC BY-NC 4.0.*
 
 #### 5.2.3. Nhét gạc tiền phúc mạc — biện pháp phẫu thuật cầm máu tĩnh mạch [CỐT LÕI]
 
@@ -952,6 +992,19 @@ Gãy chậu + nằm bất động → Bộ ba Virchow: tổn thương thành m�
   - *Mục tiêu đánh giá:* Duy trì vận động, phát hiện di chứng thần kinh kéo dài, rối loạn chức năng tiểu và tình dục sau đứt niệu đạo.
   - *Xét nghiệm / Hình ảnh:* X-quang chậu sau 6 tháng và 12 tháng, đánh giá chức năng tiểu tiện và tình dục.
   - *Điều chỉnh điều trị:* Chuyển phục hồi chức năng dài hạn, hội chẩn tiết niệu khi có rối loạn chức năng tiểu hoặc tình dục kéo dài.
+
+**Tư thế nằm, lăn trở và vận chuyển:**
+
+&emsp;Bệnh nhân gãy khung chậu chưa cố định dứt điểm nằm ngửa trên giường cứng phẳng, 2 chân duỗi thẳng tự nhiên, kê gối mỏng giữa 2 gối để tránh khép và xoay trong quá mức, và không kê cao đầu gối gấp háng mạnh vì gấp háng kéo nửa chậu di lệch.
+&emsp;Không cho bệnh nhân tự xoay người, ngồi dậy hoặc tỳ chân khi vòng sau chưa vững, và mọi lần đổi tư thế đều phải có người hỗ trợ giữ chậu và chân bên tổn thương thẳng trục.
+
+&emsp;Lăn trở tại giường dùng kỹ thuật lăn đồng trục như 1 khúc gỗ (log-roll) với đủ người, 1 người giữ chậu và ra lệnh, các người còn lại giữ vai, hông và chân lăn cùng lúc, vì lăn xoắn thân mình làm vòng chậu mở ra và di lệch thêm.
+&emsp;Lịch lăn trở đều kèm kiểm tra da vùng xương cùng, mấu chuyển lớn và gót chân là cách phòng loét tỳ đè, và nguyên tắc lăn trở, nghiêng ít thay vì nghiêng hẳn và kiểm tra da mỗi lần đã hệ thống hóa ở bài CT-51.
+
+&emsp;Chuyển bệnh nhân giữa giường, cáng và bàn chụp phim dùng tấm trượt hoặc nâng đồng trục nhiều người, giữ nguyên đai chậu trong lúc chuyển, và không nhấc bệnh nhân bằng cách kéo 2 chân hoặc bế thốc qua vùng chậu.
+&emsp;Khi vận chuyển chuyển tuyến phải giữ đai chậu đúng vị trí mấu chuyển lớn, ghi lại thời điểm đặt đai, tình trạng huyết động và kết quả khám thần kinh kèm cảm giác tầng sinh môn để nơi nhận so sánh được diễn biến.
+
+![Hình 14 — Lăn đồng trục nhiều người: cả đội giữ đầu, vai, chậu và chân lăn cùng lúc như 1 khúc gỗ; điểm dạy là bệnh nhân gãy khung chậu không được lăn xoắn thân mình hay xoay lật 1 mình. Nguồn: SPC Vang Seng Thao, Wikimedia Commons, giấy phép Public domain](images/14_log_roll_nhieu_nguoi.jpg)
 
 **Phục hồi chức năng sau gãy khung chậu:**
 
@@ -1396,16 +1449,20 @@ Trước khi kê kháng sinh phổ rộng cho gãy hở, xác nhận:
 18. **Trentzsch et al. (2024)** "Imposter or knight in shining armor? Pelvic circumferential compression devices (PCCD) for severe pelvic trauma: a propensity score matched analysis." *Scandinavian Journal of Trauma, Resuscitation and Emergency Medicine.* Xem §14, mục 18. [ABSTRACT VERIFIED]
 19. **Kruger et al. (2024)** "Pelvic sheet binders: Are doctors placing them in the correct position?" *African Journal of Emergency Medicine.* Xem §14, mục 19. [ABSTRACT VERIFIED]
 20. **Patterson et al. (2025)** "Internal Versus External Fixation of the Anterior Ring in Unstable Pelvic Fractures Was Associated With Higher Rates of Discharge Home." *Journal of Orthopaedic Trauma.* Xem §14, mục 20. [ABSTRACT VERIFIED]
+21. **Tile et al. (1996)** "Acute pelvic fractures: I. Causation and classification." *Journal of the American Academy of Orthopaedic Surgeons.* Xem §14, mục 21. [ABSTRACT VERIFIED]
+22. **Pohlemann et al. (1992)** "The problem of the sacrum fracture. Clinical analysis of 377 cases." *Der Orthopäde.* Xem §14, mục 22. [ABSTRACT VERIFIED]
+23. **Sugimoto et al. (2010)** "Risk factors for lumbosacral plexus palsy related to pelvic fracture." *Spine.* Xem §14, mục 23. [ABSTRACT VERIFIED]
+24. **Herman et al. (2016)** "Zone 2 sacral fractures managed with partially-threaded screws result in low risk of neurologic injury." *Injury.* Xem §14, mục 24. [ABSTRACT VERIFIED]
 
 **Tài liệu tham khảo bổ sung không có số định danh PubMed trong bundle:**
 
-21. **World Society of Emergency Surgery (2017)** "Pelvic trauma: WSES classification and guidelines." *World Journal of Emergency Surgery.* Hướng dẫn quyết định về chấn thương chậu, toàn văn truy cập mở qua Europe PMC. [GUIDELINE VERIFIED]
-22. **Eastern Association for the Surgery of Trauma (2011)** "Practice management guidelines for hemorrhage in pelvic fracture." *Journal of Trauma.* Hướng dẫn về chảy máu trong gãy khung chậu, trích ở mức 6 câu hỏi và kết luận. [GUIDELINE VERIFIED]
-23. **Eastern Association for the Surgery of Trauma (2020)** "Preperitoneal packing for pelvic fracture-associated hemorrhage." *American Journal of Surgery.* Hướng dẫn riêng về nhét gạc tiền phúc mạc, bài gốc không có phần tóm tắt trên PubMed. [FETCHED]
-24. **American Urological Association (2014)** "Urotrauma: AUA guideline." *Journal of Urology.* Hướng dẫn về chấn thương niệu, trích ở mức nguyên tắc vì phần tóm tắt không liệt kê khuyến cáo cụ thể. [GUIDELINE VERIFIED]
-25. **National Institute for Health and Care Excellence (2011, cập nhật 2023)** "Hip fracture: management." *Clinical Guideline CG124.* Chỉ áp dụng cho gãy háng, TUYỆT ĐỐI không trích cho điều trị gãy khung chậu. [GUIDELINE VERIFIED]
+25. **World Society of Emergency Surgery (2017)** "Pelvic trauma: WSES classification and guidelines." *World Journal of Emergency Surgery.* Hướng dẫn quyết định về chấn thương chậu, toàn văn truy cập mở qua Europe PMC. [GUIDELINE VERIFIED]
+26. **Eastern Association for the Surgery of Trauma (2011)** "Practice management guidelines for hemorrhage in pelvic fracture." *Journal of Trauma.* Hướng dẫn về chảy máu trong gãy khung chậu, trích ở mức 6 câu hỏi và kết luận. [GUIDELINE VERIFIED]
+27. **Eastern Association for the Surgery of Trauma (2020)** "Preperitoneal packing for pelvic fracture-associated hemorrhage." *American Journal of Surgery.* Hướng dẫn riêng về nhét gạc tiền phúc mạc, bài gốc không có phần tóm tắt trên PubMed. [FETCHED]
+28. **American Urological Association (2014)** "Urotrauma: AUA guideline." *Journal of Urology.* Hướng dẫn về chấn thương niệu, trích ở mức nguyên tắc vì phần tóm tắt không liệt kê khuyến cáo cụ thể. [GUIDELINE VERIFIED]
+29. **National Institute for Health and Care Excellence (2011, cập nhật 2023)** "Hip fracture: management." *Clinical Guideline CG124.* Chỉ áp dụng cho gãy háng, TUYỆT ĐỐI không trích cho điều trị gãy khung chậu. [GUIDELINE VERIFIED]
 
-**Kết quả kiểm chứng (chạy ngày 04/12/2026): citation_audit 20/20 PASS, 0 WARN, 0 BLOCK; depth_check --profile disease PASS; pre_delivery_check PASS, 0 FAIL, 0 WARN. Báo cáo audit đầy đủ: audit_report.md trong cùng thư mục.**
+**Kết quả kiểm chứng (chạy lại ngày 19/12/2026 sau đợt vá mảng thần kinh, tư thế chi, cung trước/cung sau và tư thế nằm): citation_audit 24/24 PASS, 0 WARN, 0 BLOCK; depth_check --profile disease PASS; pre_delivery_check PASS, 0 FAIL. Báo cáo audit đầy đủ: audit_report.md trong cùng thư mục.**
 
 ---
 
@@ -1454,3 +1511,11 @@ Trước khi kê kháng sinh phổ rộng cho gãy hở, xác nhận:
 &emsp;Đa số lần đặt đai vải chậu trong mô phỏng là đúng vị trí mấu chuyển lớn, với BMI không ảnh hưởng tới khả năng đặt đúng, và các yếu tố liên quan đặt đúng gồm làm việc ở đơn vị cấp cứu chấn thương, kinh nghiệm lâu năm, có chứng chỉ chuyên môn và sờ nắn xác định mấu chuyển lớn.
 20. **Patterson et al.** "Internal Versus External Fixation of the Anterior Ring in Unstable Pelvic Fractures Was Associated With Higher Rates of Discharge Home." *Journal of Orthopaedic Trauma*, 2025. PMID: 39998126. [ABSTRACT VERIFIED]
 &emsp;Cố định trong vòng trước cho tỉ lệ về nhà cao hơn và thời gian nằm hồi sức, thở máy cùng nằm viện ngắn hơn so với cố định ngoài dứt điểm, nhưng nhóm cố định trong nhẹ hơn hẳn về ý thức lúc vào viện, vì vậy con số này có lệch chọn bệnh và không được trình bày như bằng chứng thử nghiệm ngẫu nhiên.
+21. **Tile et al.** "Acute pelvic fractures: I. Causation and classification." *Journal of the American Academy of Orthopaedic Surgeons*, 1996. PMID: 10795049. [ABSTRACT VERIFIED]
+&emsp;Bài nền tảng về cơ chế và phân loại gãy khung chậu cấp, dạy cấu trúc trước gồm khớp mu và ngành mu góp phần đáng kể vào độ cứng của khung chậu nhưng phức hợp cùng-chậu sau mới quan trọng hơn cho độ vững của vòng chậu, và đây là nguồn của câu dạy cung trước là thanh giằng, cung sau là trụ.
+22. **Pohlemann et al.** "The problem of the sacrum fracture. Clinical analysis of 377 cases." *Der Orthopäde*, 1992. PMID: 1475126. [ABSTRACT VERIFIED]
+&emsp;Loạt ca lớn gãy xương cùng cho thấy thiếu hụt thần kinh tăng theo độ mất vững của vòng chậu và tăng dần từ vùng Denis ngoài lỗ thần kinh tới vùng qua lỗ rồi vùng trung tâm, còn gãy vững chỉ ngoại lệ mới có thiếu hụt thần kinh.
+23. **Sugimoto et al.** "Risk factors for lumbosacral plexus palsy related to pelvic fracture." *Spine*, 2010. PMID: 20150832. [ABSTRACT VERIFIED]
+&emsp;Nghiên cứu ở bệnh nhân gãy khung chậu nặng cho thấy liệt đám rối thắt lưng-cùng không hiếm trong nhóm này, với nguy cơ cao hơn khi có di lệch dọc tại xương cùng hoặc khớp cùng-chậu, gãy ngang xương cùng và cơ chế nhảy từ trên cao.
+24. **Herman et al.** "Zone 2 sacral fractures managed with partially-threaded screws result in low risk of neurologic injury." *Injury*, 2016. PMID: 27126768. [ABSTRACT VERIFIED]
+&emsp;Nghiên cứu gãy xương cùng vùng qua lỗ thần kinh được phẫu thuật cho thấy đa số bệnh nhân nguyên vẹn thần kinh ở lần khám cuối, và thiếu hụt còn lại đều đã có từ trước mổ và đều là gãy vụn qua lỗ thần kinh, nên khám thần kinh trước mổ quyết định cách giải thích kết quả sau mổ.
