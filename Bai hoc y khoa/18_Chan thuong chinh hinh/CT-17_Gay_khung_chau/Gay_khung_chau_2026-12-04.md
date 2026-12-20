@@ -94,6 +94,11 @@
 &emsp;Gãy khung chậu hở là gãy mà ổ gãy thông với bên ngoài qua vết thương da, trực tràng hoặc âm đạo, và gãy hở có nguy cơ nhiễm trùng và tử vong cao hơn hẳn gãy kín, vì vậy xử trí gãy hở khác hẳn gãy kín.
 &emsp;Gãy khung chậu ở người cao tuổi loãng xương sau ngã nhẹ là 1 thể đặc biệt: lực chấn thương thấp nhưng xương yếu nên vẫn gãy vòng chậu, và thể này thường gãy vòng sau kín đáo mà X-quang dễ bỏ sót.
 
+&emsp;Thể này có phân loại riêng là gãy khung chậu do suy yếu xương (fragility fractures of the pelvis, FFP) của Rommens et al. (2013), vì phân loại Tile và Young–Burgess vốn xây cho chấn thương năng lượng cao ở người trẻ không phản ánh hết hình thái và độ mất vững của xương loãng ở người già [ABSTRACT VERIFIED].
+
+&emsp;Phân nhóm FFP gồm FFP I chỉ gãy cung trước, FFP II gãy cung sau không di lệch, FFP III gãy cung sau 1 bên có di lệch và FFP IV gãy cung sau 2 bên có di lệch, với độ mất vững tăng dần theo thứ tự này [NGOÀI ABSTRACT].
+&emsp;Người học không dùng Tile hay Young–Burgess của chấn thương năng lượng cao để quyết định điều trị cho người già loãng xương, mà đánh giá theo FFP kết hợp đau, khả năng đi lại và di lệch tiến triển trên phim chụp lại.
+
 ### 1.2. Giải phẫu vòng trước và vòng sau — cấu trúc quyết định điều trị [CỐT LÕI]
 
 &emsp;Vòng trước gồm khớp mu, 2 ngành mu trên, 2 ngành mu dưới và 2 xương ngồi, và vòng trước đóng vai trò như 1 thanh giằng giữ 2 nửa chậu không tách ra phía trước.
@@ -332,6 +337,7 @@ Gãy chậu + nằm bất động → Bộ ba Virchow: tổn thương thành m�
 &emsp;Giai đoạn kiểm soát chảy máu là giai đoạn các biện pháp cầm máu theo bậc thang được triển khai, và mục tiêu là huyết áp ổn định, không cần truyền máu liên tục, và lactat máu giảm dần.
 
 &emsp;Giai đoạn ổn định và mổ dứt điểm là giai đoạn quyết định thời điểm cố định trong, và hướng dẫn WSES 2017 dạy bệnh nhân ổn định và bệnh nhân borderline mổ dứt điểm trong 24 giờ, còn bệnh nhân rối loạn sinh lý hoãn mổ sau ngày 4 [FULL TEXT VERIFIED].
+&emsp;Mốc này được bổ sung bằng nguyên tắc chăm sóc thích hợp sớm (Early Appropriate Care, EAC) của Vallier et al. (2015): cố định dứt điểm trong 36 giờ khi hồi sức đã đạt lactat dưới 4,0 mmol/L hoặc pH từ 7,25 trở lên hoặc kiềm dư từ -5,5 mmol/L trở lên, chi tiết dạy ở §5.2.6 [ABSTRACT VERIFIED].
 
 **Biến chứng — Nếu không điều trị hoặc điều trị sai:**
 
@@ -356,7 +362,14 @@ Gãy chậu + nằm bất động → Bộ ba Virchow: tổn thương thành m�
   - *Dấu hiệu nhận biết sớm:* Yếu gấp mu bàn chân, tê bì mặt ngoài cẳng chân và mu bàn chân, mất phản xạ gân gót, kèm mất cảm giác vùng tầng sinh môn và rối loạn tiểu tiện khi rễ cùng thấp bị tổn thương.
   - *Phòng ngừa:* Nắn chỉnh và cố định vòng sau sớm khi bệnh nhân đã ổn định, không cho tỳ chân khi vòng sau chưa vững, và khám thần kinh đầy đủ ngay từ đầu để có mốc so sánh.
 
-&emsp;Phân vùng gãy xương cùng theo Denis chia xương cùng thành vùng I ở ngoài lỗ thần kinh, vùng II qua lỗ thần kinh và vùng III vào ống sống trung tâm, và đường gãy càng vào trung tâm thì càng gần rễ cùng và đuôi ngựa nên tiên lượng thần kinh càng xấu.
+&emsp;Phân vùng gãy xương cùng theo Denis et al. (1988) chia xương cùng thành 3 vùng theo vị trí đường gãy, và đường gãy càng vào trung tâm thì càng gần rễ cùng và đuôi ngựa nên tiên lượng thần kinh càng xấu [ABSTRACT VERIFIED].
+&emsp;Vùng I là vùng cánh xương cùng ở ngoài lỗ cùng, và gãy vùng này đôi khi kèm tổn thương 1 phần rễ thắt lưng 5 [ABSTRACT VERIFIED].
+&emsp;Vùng II là vùng qua lỗ cùng, thường kèm đau thần kinh tọa nhưng hiếm khi rối loạn bàng quang [ABSTRACT VERIFIED].
+
+&emsp;Vùng III là vùng ống sống cùng trung tâm, thường kèm mất cảm giác yên ngựa và mất chức năng cơ vòng [ABSTRACT VERIFIED].
+&emsp;Tỉ lệ tổn thương thần kinh kinh điển theo 3 vùng lần lượt là 5,9% ở vùng I, 28,4% ở vùng II và 56,7% ở vùng III [NGOÀI ABSTRACT].
+
+&emsp;Ba con số này lấy từ đoàn hệ năm 1988, trước thời chụp cắt lớp thường quy, nên không phải nguy cơ cá nhân của bệnh nhân hiện nay và không dùng để tiên lượng cho từng người, nhưng thứ tự nguy cơ tăng dần vùng I thấp hơn vùng II và vùng II thấp hơn vùng III vẫn đúng.
 &emsp;Pohlemann et al. (1992) trong loạt ca lớn gãy xương cùng ghi nhận thiếu hụt thần kinh tăng theo độ mất vững và từ vùng Denis I tới vùng III, với tỉ lệ cao nhất ở gãy mất vững vùng trung tâm [ABSTRACT VERIFIED].
 
 &emsp;Herman et al. (2016) ở gãy xương cùng vùng Denis II được phẫu thuật ghi nhận đa số bệnh nhân nguyên vẹn thần kinh ở lần khám cuối, và thiếu hụt còn lại đều đã có trước mổ và đều là gãy vụn qua lỗ thần kinh [ABSTRACT VERIFIED].
@@ -509,7 +522,7 @@ Gãy chậu + nằm bất động → Bộ ba Virchow: tổn thương thành m�
 &emsp;Chụp niệu đạo ngược dòng hoặc chụp niệu đạo-bàng quang có thuốc cản quang trên CT được khuyến cáo khi có máu tụ ở tầng sinh môn và gãy khung chậu trên X-quang, theo hướng dẫn WSES 2017 với mức khuyến cáo Grade 1B [FULL TEXT VERIFIED].
 
 &emsp;Mục tiêu của chụp niệu đạo ngược dòng là xác định đứt niệu đạo trước khi đặt sonde tiểu, vì đặt sonde tiểu mù khi niệu đạo đã đứt sẽ làm tổn thương nặng thêm và tạo đường rò giả.
-&emsp;Khuyến cáo chi tiết của hướng dẫn AUA 2014 về chấn thương niệu được dạy ở mức nguyên tắc trong bài này, vì phần tóm tắt của hướng dẫn AUA 2014 không liệt kê khuyến cáo cụ thể nào, và mọi khuyến cáo AUA chi tiết đều được gắn nhãn [NGOÀI ABSTRACT] cho tới khi đối chiếu toàn văn.
+&emsp;Khuyến cáo chi tiết của hướng dẫn AUA về chấn thương niệu, bản gốc 2014 và bản sửa đổi 2020, được dạy ở §4.4 và §5.2.9, trong đó phần đã đối chiếu được toàn văn bản sửa đổi ghi nhãn [GUIDELINE VERIFIED] và phần còn lại ghi nhãn [NGOÀI ABSTRACT].
 
 #### 3.2.1. Phân loại Tile — phân loại theo độ vững [CỐT LÕI]
 
@@ -518,7 +531,14 @@ Gãy chậu + nằm bất động → Bộ ba Virchow: tổn thương thành m�
 &emsp;Tile B là gãy xoay không vững nhưng dọc vững, gồm gãy mở sách và gãy ép bên, và vòng chậu có thể xoay mở ra hoặc xoay vào trong nhưng chưa di lệch lên trên vì dây chằng cùng-chậu sau còn nguyên.
 
 &emsp;Tile C là gãy xoay và dọc đều không vững, gồm gãy xé dọc và gãy kết hợp, và toàn bộ dây chằng vòng sau đã đứt nên nửa chậu có thể di lệch lên trên.
-&emsp;Chi tiết từng phân nhóm của Tile như A1, A2, A3, B1, B2, B3, C1, C2, C3 và 26 phân nhóm cấp 2 được dạy theo sách giáo khoa và tổng quan thứ cấp với nhãn [NGOÀI ABSTRACT], vì bài gốc của Tile (1988) không có phần tóm tắt trên PubMed để đối chiếu.
+&emsp;Chi tiết từng phân nhóm của Tile được dạy theo sách giáo khoa và tổng quan thứ cấp với nhãn [NGOÀI ABSTRACT], vì bài gốc của Tile (1988) không có phần tóm tắt trên PubMed để đối chiếu.
+&emsp;Tile A1 là gãy bong điểm bám cơ, A2 là gãy cánh chậu di lệch tối thiểu và A3 là gãy ngang xương cùng hoặc xương cụt ở dưới khớp cùng-chậu [NGOÀI ABSTRACT].
+
+&emsp;Tile B1 là gãy mở sách do xoay ngoài, B2 là gãy ép bên do xoay trong và B3 là gãy xoay không vững cả 2 bên [NGOÀI ABSTRACT].
+&emsp;Trong B2, B2.1 là ép bên cùng bên, còn B2.2 là ép bên đối bên kiểu quai xô (bucket-handle) [NGOÀI ABSTRACT].
+&emsp;Bucket-handle là kiểu gãy trong đó 1 nửa chậu xoay vào trong ở phía trước qua gãy ngành mu, đồng thời tổn thương vòng sau ở phía đối bên, làm nửa chậu đó giống quai xô bị lật vào trong và dễ di lệch xoay tiến triển [NGOÀI ABSTRACT].
+
+&emsp;Tile C1 là gãy mất vững hoàn toàn 1 bên qua cánh chậu, khớp cùng-chậu hoặc xương cùng, C2 là 1 bên type C kết hợp 1 bên type B và C3 là mất vững hoàn toàn cả 2 bên [NGOÀI ABSTRACT].
 
 &emsp;Phân loại chính để dạy quyết định điều trị trong bài này là Tile A, B và C theo mức độ vững, kết hợp với phân loại Young–Burgess theo vector lực và phân loại WSES theo huyết động.
 &emsp;Độ tin cậy giữa người chấm của phân loại Tile chỉ ở mức khá tới trung bình, với hệ số kappa 0,44 cho 3 nhóm chính và kappa 0,31 cho 9 phân nhóm cấp 1, theo Zingg et al.
@@ -544,8 +564,13 @@ Gãy chậu + nằm bất động → Bộ ba Virchow: tổn thương thành m�
 
 &emsp;VS là gãy xé dọc (vertical shear), do lực xé theo chiều dọc, làm 1 nửa chậu di lệch lên trên, và loại này không vững nặng nhất về mặt cơ học.
 &emsp;CM là gãy kết hợp (combined mechanism), do lực tác động từ nhiều hướng, và loại này có đặc điểm của cả 2 loại lực trở lên.
-&emsp;Chi tiết từng type như APC I, APC II và APC III hay LC I, LC II và LC III được dạy với nhãn [NGOÀI ABSTRACT], vì phần tóm tắt của Burgess et al.
-&emsp;(1990) chỉ nêu 4 nhóm lớn là LC, APC, VS và kết hợp cùng số liệu tử vong và truyền máu theo nhóm lớn.
+&emsp;Chi tiết từng type được dạy với nhãn [NGOÀI ABSTRACT], vì phần tóm tắt của Burgess et al. (1990) chỉ nêu 4 nhóm lớn là LC, APC, VS và kết hợp cùng số liệu tử vong và truyền máu theo nhóm lớn.
+&emsp;LC I là gãy ngành mu ngang kèm ép cánh xương cùng cùng bên, LC II là LC kèm gãy cánh chậu phía sau kiểu lưỡi liềm (crescent fracture) và LC III là LC 1 bên kèm APC đối bên kiểu gió thổi (windswept pelvis) [NGOÀI ABSTRACT].
+
+&emsp;APC I là toác khớp mu dưới 2,5 cm với cung sau còn nguyên, APC II là toác khớp mu trên 2,5 cm kèm đứt dây chằng cùng-chậu trước, dây chằng cùng-gai và dây chằng cùng-ụ nhưng dây chằng cùng-chậu sau còn nguyên, tương đương Tile B1, và APC III là đứt cả dây chằng cùng-chậu sau, tương đương Tile C [NGOÀI ABSTRACT].
+&emsp;Một số bảng cũ ghi ngưỡng toác khớp mu là 2 cm, nhưng bài này dạy ngưỡng 2,5 cm theo hướng dẫn WSES 2017 đã xác minh ở §4.1, và người học gặp bảng ghi 2 cm thì phải nhận ra đó là bảng cũ.
+
+&emsp;Độ toác khớp mu đo trên phim tĩnh, nhất là phim chụp khi nẹp chậu đã ép vòng chậu khép lại, không tự nó kết luận được độ vững, vì nẹp đã che mất di lệch thật và quyết định phải dựa thêm vào tổn thương cung sau trên chụp cắt lớp cùng huyết động.
 &emsp;Burgess et al.
 
 &emsp;(1990) báo cáo trên 210 bệnh nhân gãy vòng chậu năng lượng cao với 162 hồ sơ đầy đủ rằng truyền máu trung bình là 5,9 đơn vị, với LC là 3,6 đơn vị, APC là 14,8 đơn vị, VS là 9,2 đơn vị và kết hợp là 8,5 đơn vị [ABSTRACT VERIFIED].
@@ -558,6 +583,11 @@ Gãy chậu + nằm bất động → Bộ ba Virchow: tổn thương thành m�
 
 &emsp;Hình 03 cho thấy phân loại Young–Burgess theo hướng của lực chấn thương, và người học cần nhớ APC là loại chảy máu nhiều nhất còn VS là loại không vững dọc nặng nhất. Chú giải màu trong hình: APC I cam, APC II xanh lá, APC III xanh dương; LC I đỏ, LC II tím, LC III đen.
 *Nguồn: Wikimedia Commons, File:Pelvic_Fracture_Young-Burgess_Classification.png. Giấy phép: Public domain. Chú giải màu theo caption bài Wikipedia "Pelvic fracture" (không có sẵn trong hình).*
+
+#### Phân loại AO/OTA 61 — mã hóa cung sau cho hồ sơ và nghiên cứu
+
+&emsp;Phân loại AO/OTA 61 mã hóa gãy vòng chậu theo cung sau: 61A là cung sau còn nguyên, 61B là cung sau phá vỡ không hoàn toàn và 61C là cung sau phá vỡ hoàn toàn [NGOÀI ABSTRACT].
+&emsp;Cảnh báo đổi số: trong AO/OTA bản 2018, B1 là gãy không mất vững xoay và B2 là gãy không vững xoay 1 bên, khác hẳn Tile cũ trong đó B1 là mở sách và B2 là ép bên, nên đọc mã B1 hay B2 mà không biết hệ phân loại nào là đọc sai tổn thương [NGOÀI ABSTRACT].
 
 #### 3.2.3. Phân loại WSES — phân loại kết hợp cơ học và huyết động [CỐT LÕI]
 
@@ -628,6 +658,8 @@ Gãy chậu + nằm bất động → Bộ ba Virchow: tổn thương thành m�
 - Cố định dứt điểm gãy khung chậu nên được hoãn tới sau ngày 4 sau chấn thương ở bệnh nhân đa chấn thương rối loạn sinh lý, với mức khuyến cáo Grade 2A [FULL TEXT VERIFIED].
 - Bệnh nhân ổn định huyết động và không vững cơ học, không có tổn thương khác cần điều trị và CT âm tính, có thể tiến thẳng tới ổn định cơ học dứt điểm, với mức khuyến cáo Grade 2B [FULL TEXT VERIFIED].
 - Ở bệnh nhân không ổn định huyết động với nghi ngờ chảy máu chậu, huyết áp tâm thu dưới 90 mmHg hoặc không đáp ứng với truyền máu trực tiếp, bóng chẹn động mạch chủ hồi sức (resuscitative endovascular balloon occlusion of the aorta, REBOA) ở vùng III nên được cân nhắc như cầu nối tới điều trị dứt điểm, với mức khuyến cáo Grade 2B [FULL TEXT VERIFIED].
+- Cảnh báo bằng chứng mới đã vượt qua khuyến cáo trên: thử nghiệm UK-REBOA của Jansen et al. (2023) ghi nhận tử vong 90 ngày là 54% ở nhóm REBOA kèm chăm sóc chuẩn so với 42% ở nhóm chăm sóc chuẩn đơn thuần [ABSTRACT VERIFIED].
+- Hướng dẫn EAST 2025 của Harfouche et al. khuyến cáo có điều kiện chống dùng REBOA thường quy ở bệnh nhân chấn thương không ổn định huyết động do nghi chảy máu dưới cơ hoành, với phân nhóm gãy khung chậu có tử vong cao hơn ở nhóm REBOA, OR 2,15 [ABSTRACT VERIFIED].
 
 ### 4.2. Hướng dẫn EAST 2011 — Chảy máu trong gãy khung chậu [CỐT LÕI]
 
@@ -647,14 +679,18 @@ Gãy chậu + nằm bất động → Bộ ba Virchow: tổn thương thành m�
 
 &emsp;Người học cần nhớ EAST 2020 có hướng dẫn riêng về nhét gạc tiền phúc mạc, và nhét gạc là biện pháp phẫu thuật kiểm soát chảy máu sớm ở bệnh nhân hạ huyết áp với gãy vòng chậu đang chảy máu, theo hướng dẫn WSES 2017 với mức khuyến cáo Grade 1B [FULL TEXT VERIFIED].
 
-### 4.4. Hướng dẫn AUA 2014 — Chấn thương niệu [CỐT LÕI]
+### 4.4. Hướng dẫn AUA 2014, sửa đổi 2020 — Chấn thương niệu [CỐT LÕI]
 
 &emsp;Hướng dẫn AUA 2014 của Hội Tiết niệu Hoa Kỳ (American Urological Association, AUA) là hướng dẫn về chấn thương niệu, do Morey et al. đăng trên Journal of Urology năm 2014 [ABSTRACT VERIFIED].
 &emsp;Tổng quan hệ thống của AUA 2014 tìm kiếm MEDLINE và EMBASE từ ngày 01/01/1990 tới ngày 19/09/2012, chọn 372 công trình, và đưa ra khuyến cáo về đánh giá và điều trị tổn thương thận, niệu quản, bàng quang, niệu đạo và sinh dục [ABSTRACT VERIFIED].
 &emsp;Khuyến cáo của AUA 2014 được phân mức Standard, Recommendation và Option, với độ mạnh bằng chứng A là cao, B là trung bình và C là thấp [ABSTRACT VERIFIED].
 
-&emsp;Phần tóm tắt của AUA 2014 không liệt kê khuyến cáo cụ thể nào, vì vậy mọi khuyến cáo AUA chi tiết trong bài này đều được gắn nhãn [NGOÀI ABSTRACT], và bài này dạy ở mức nguyên tắc cùng khuyến cáo đã xác minh của hướng dẫn WSES 2017 về chụp niệu đạo ngược dòng.
-&emsp;Nguyên tắc chung từ hướng dẫn AUA 2014 là đánh giá đầy đủ tổn thương đường tiểu dưới trước khi đặt sonde tiểu khi nghi đứt niệu đạo, và xử trí tổn thương bàng quang cùng niệu đạo theo mức độ tổn thương và tình trạng huyết động của bệnh nhân, với các chi tiết cụ thể được gắn nhãn [NGOÀI ABSTRACT].
+&emsp;Bản sửa đổi 2020 của Morey et al. cập nhật hướng dẫn AUA bằng y văn tới tháng 02/2020, và đây là bản hiện hành thay cho cách trích AUA 2014 đơn thuần, còn bản 2014 được giữ trong bài như ghi chú bản cũ [ABSTRACT VERIFIED].
+&emsp;Theo bản sửa đổi 2020, vỡ bàng quang ngoài phúc mạc không biến chứng được điều trị bằng dẫn lưu sonde niệu đạo, để sonde 2–3 tuần là chuẩn và chụp bàng quang kiểm tra trước khi rút sonde để xác nhận đã lành [GUIDELINE VERIFIED].
+&emsp;Cũng theo bản sửa đổi 2020, đặt ống mở bàng quang trên xương mu qua da hoặc mổ mở là xử trí ban đầu ưu tiên cho đa số ca tổn thương niệu đạo do gãy khung chậu (pelvic fracture urethral injury, PFUI) [GUIDELINE VERIFIED].
+
+&emsp;Vỡ bàng quang trong phúc mạc phải mổ sửa, và vỡ ngoài phúc mạc có biến chứng như tổn thương cổ bàng quang, mảnh xương trong bàng quang hoặc rách trực tràng hay âm đạo kèm theo cũng phải mổ sửa, và 2 khuyến cáo này là khuyến cáo giữ nguyên từ bản gốc không in lại trong bản sửa đổi nên ghi nhãn [NGOÀI ABSTRACT].
+&emsp;Nguyên tắc chung không đổi là đánh giá đầy đủ tổn thương đường tiểu dưới trước khi đặt sonde tiểu khi nghi đứt niệu đạo, và xử trí tổn thương bàng quang cùng niệu đạo theo vị trí vỡ, biến chứng kèm theo và tình trạng huyết động của bệnh nhân.
 
 ### 4.5. Cảnh báo — NICE CG124 không phải là hướng dẫn về gãy khung chậu [CỐT LÕI]
 
@@ -736,6 +772,9 @@ Gãy chậu + nằm bất động → Bộ ba Virchow: tổn thương thành m�
 
 &emsp;Nẹp chậu nên được tháo ra ngay khi sinh lý cho phép, thay bằng cố định ngoài hoặc cố định dứt điểm nếu có chỉ định, với mức khuyến cáo Grade 1B, và nẹp chậu nên được đặt thận trọng ở phụ nữ mang thai và bệnh nhân cao tuổi, với mức khuyến cáo Grade 2A [FULL TEXT VERIFIED].
 &emsp;Mốc tháo đai cụ thể tại giường bệnh là tháo khi đã có cố định ngoài hoặc cố định dứt điểm thay thế, hoặc khi chụp cắt lớp đã loại trừ gãy vòng chậu không vững, và không để đai như 1 biện pháp cố định dứt điểm kéo dài qua nhiều ngày.
+&emsp;Hướng dẫn WSES 2017 ghi rõ nẹp chậu không được để quá 24–48 giờ, vì hoại tử da và loét tỳ đè tăng lên khi áp lực cao kéo dài, và bệnh nhân có nẹp chậu cần được chuyển khỏi ván cứng sớm nhất có thể để giảm tổn thương da do tỳ đè [FULL TEXT VERIFIED].
+
+&emsp;Ở gãy ép bên LC, nẹp chậu không bị cấm tuyệt đối khi còn nghi chảy máu mà chưa biết kiểu gãy, vì lúc đó cầm máu vẫn là ưu tiên, nhưng nẹp ít ích hơn ở LC và siết quá mạnh có thể làm nặng thêm di lệch xoay vào trong, nên khi đã chẩn đoán LC và huyết động ổn định thì tháo nẹp [NGOÀI ABSTRACT].
 
 &emsp;Mỗi lần đánh giá lại huyết động phải kiểm tra da dưới đai, nhất là vùng mấu chuyển lớn và xương cùng, vì đai siết chặt kéo dài gây loét tỳ đè và hoại tử da ở bệnh nhân sốc, phù hoặc béo phì.
 &emsp;Khi tháo đai để khám hoặc chụp phim phải có người giữ vòng chậu và sẵn sàng siết lại ngay nếu huyết áp tụt, vì tháo đai đột ngột ở vòng chậu chưa cố định có thể làm chảy máu trở lại.
@@ -842,7 +881,8 @@ Gãy chậu + nằm bất động → Bộ ba Virchow: tổn thương thành m�
 &emsp;Tử vong do mất máu trong 24 giờ đầu là 9,2% ở nhóm 1:1:1 so với 14,6% ở nhóm 1:1:2, và cầm máu đạt được ở 86% so với 78% số ca, và cả 2 khác biệt này đều có ý nghĩa thống kê, trong khi 23 biến chứng định trước không khác biệt giữa 2 nhóm [ABSTRACT VERIFIED].
 &emsp;Quần thể trong thử nghiệm PROPPR là chấn thương nặng chung, không riêng gãy khung chậu, vì vậy số liệu này được dạy như bằng chứng hồi sức cầm máu chung, không phải bằng chứng riêng cho gãy chậu [ABSTRACT VERIFIED].
 
-&emsp;Acid tranexamic là thuốc ức chế tiêu sợi huyết, làm cục máu đông bền hơn, và thuốc này được dùng sớm trong giờ đầu tiên sau chấn thương theo phác đồ bệnh viện, với liều cụ thể được ghi nhãn [NGOÀI ABSTRACT] trong phác đồ mẫu ở §5.3.
+&emsp;Acid tranexamic là thuốc ức chế tiêu sợi huyết, làm cục máu đông bền hơn, và hướng dẫn châu Âu về chảy máu nặng sau chấn thương bản 6 của Rossaint et al. (2023) khuyến cáo dùng càng sớm càng tốt, nếu được thì ngay trên đường tới bệnh viện, và trong vòng 3 giờ sau chấn thương, với liều nạp 1 g truyền tĩnh mạch trong 10 phút rồi truyền tiếp 1 g trong 8 giờ, mức khuyến cáo Grade 1A [FULL TEXT VERIFIED].
+&emsp;Giờ đầu tiên là mốc lý tưởng sớm nhất chứ không phải mốc cứng, mốc cứng là 3 giờ sau chấn thương, và không chờ kết quả xét nghiệm đông máu hay xét nghiệm đàn hồi cục máu mới cho thuốc, mức khuyến cáo Grade 1B [FULL TEXT VERIFIED].
 &emsp;Theo dõi trong hồi sức cầm máu gồm huyết áp, mạch, lượng nước tiểu, lactat, kiềm dư, nhiệt độ cơ thể, công thức máu và chức năng đông máu, và mục tiêu là huyết áp tâm thu trên 90 mmHg, lactat giảm dần và nhiệt độ cơ thể trên 35 độ C.
 
 #### 5.2.6. Cố định dứt điểm — vòng trước và vòng sau [CỐT LÕI]
@@ -851,9 +891,15 @@ Gãy chậu + nằm bất động → Bộ ba Virchow: tổn thương thành m�
 &emsp;Vòng trước được cố định bằng nẹp khớp mu khi di lệch khớp mu trên 2,5 cm, và hướng dẫn WSES 2017 khuyến cáo nẹp khớp mu là lựa chọn hàng đầu để cố định vòng trước ở gãy mở sách với di lệch khớp mu trên 2,5 cm, với mức khuyến cáo Grade 1A [FULL TEXT VERIFIED].
 
 &emsp;Vòng sau được cố định bằng vít cùng-chậu bắt qua khớp cùng-chậu vào xương cùng, và hướng dẫn WSES 2017 khuyến cáo không vững vòng sau là chỉ định phẫu thuật để nắn chỉnh giải phẫu và cố định trong vững chắc, với các hình thái cần cố định gồm gãy xoay không vững và gãy dọc không vững, với mức khuyến cáo Grade 2A [FULL TEXT VERIFIED].
+&emsp;Ngưỡng kinh điển để cố định cung sau gồm di lệch phía sau hoặc di lệch dọc trên 1 cm, gãy xé dọc VS và gãy crescent không vững, nhưng đây là ngưỡng tham khảo chứ không phải luật tuyệt đối, vì quyết định còn phụ thuộc đau, khả năng chịu lực, tổn thương thần kinh và toàn trạng [NGOÀI ABSTRACT].
 
 &emsp;Thời điểm mổ dứt điểm theo hướng dẫn WSES 2017 là trong 24 giờ sau chấn thương ở bệnh nhân ổn định và bệnh nhân borderline, và hoãn tới sau ngày 4 sau chấn thương ở bệnh nhân đa chấn thương rối loạn sinh lý, với mức khuyến cáo Grade 2A [FULL TEXT VERIFIED].
 &emsp;Bệnh nhân không ổn định huyết động và bệnh nhân rối loạn đông máu ở tình trạng nguy kịch nên được hồi sức thành công trước khi tiến hành cố định dứt điểm, với mức khuyến cáo Grade 1B [FULL TEXT VERIFIED].
+
+&emsp;Nguyên tắc chăm sóc thích hợp sớm (Early Appropriate Care, EAC) của Vallier et al. (2015) bổ sung cho mốc WSES: cố định dứt điểm trong 36 giờ khi hồi sức đã đạt lactat dưới 4,0 mmol/L hoặc pH từ 7,25 trở lên hoặc kiềm dư từ -5,5 mmol/L trở lên [ABSTRACT VERIFIED].
+&emsp;Trong công trình của Vallier et al. (2015), biến chứng là 16,3% ở nhóm cố định trong 36 giờ so với 33,3% ở nhóm trì hoãn, và quần thể gồm gãy đùi, vòng chậu, ổ cối và cột sống chứ không riêng gãy khung chậu [ABSTRACT VERIFIED].
+
+&emsp;Chờ 5–10 ngày cho mọi bệnh nhân là cửa sổ cũ, còn mổ trong 24 giờ bất kể sinh lý cũng sai, vì mốc đúng là sinh lý đã hồi sức đạt ngưỡng, không phải lịch ngày cố định cho mọi người.
 &emsp;Patterson et al.
 
 &emsp;(2025) báo cáo trên 122 bệnh nhân gãy vòng chậu không vững rằng nhóm cố định trong vòng trước về nhà 53,2% so với 27,9% ở nhóm cố định ngoài dứt điểm, với OR 3,39, và nhóm cố định trong nằm hồi sức 6,0 ngày so với 9,8 ngày, thở máy 3,5 ngày so với 6,9 ngày, và nằm viện 18,7 ngày so với 31,2 ngày [ABSTRACT VERIFIED].
@@ -875,6 +921,10 @@ Gãy chậu + nằm bất động → Bộ ba Virchow: tổn thương thành m�
 &emsp;Vùng III của động mạch chủ là đoạn động mạch chủ bụng dưới động mạch thận, và bóng chẹn ở vùng III chỉ chặn máu xuống chậu và chi dưới, không chặn máu tới thận và ruột như bóng chẹn ở vùng I.
 &emsp;REBOA chỉ là cầu nối, không phải điều trị dứt điểm, vì bóng chẹn chỉ chặn máu được trong thời gian ngắn, và bệnh nhân vẫn cần nẹp chậu, cố định ngoài, nhét gạc hoặc nút mạch để cầm máu thực sự.
 
+&emsp;Khuyến cáo WSES 2017 Grade 2B ở trên phải đọc kèm cảnh báo bằng chứng mới đã vượt qua nó, vì thử nghiệm ngẫu nhiên UK-REBOA của Jansen et al. (2023) ghi nhận tử vong 90 ngày là 54% ở nhóm REBOA kèm chăm sóc chuẩn so với 42% ở nhóm chăm sóc chuẩn đơn thuần, và kết luận chiến lược REBOA không làm giảm mà có thể làm tăng tử vong [ABSTRACT VERIFIED].
+&emsp;Hướng dẫn EAST 2025 của Harfouche et al. khuyến cáo có điều kiện chống dùng REBOA thường quy ở bệnh nhân chấn thương không ổn định huyết động do nghi chảy máu dưới cơ hoành, và phân nhóm gãy khung chậu có tử vong cao hơn ở nhóm REBOA với OR 2,15 [ABSTRACT VERIFIED].
+
+&emsp;Chốt dạy trong bài này là không dùng REBOA thường quy cho gãy khung chậu chảy máu, và chỉ cân nhắc chọn lọc ở hệ thống có đội đã huấn luyện cùng khả năng kiểm soát chảy máu dứt điểm ngay sau đó, thay cho bậc thang nẹp chậu, cố định ngoài, nhét gạc và nút mạch đã dạy.
 &emsp;Bài này chỉ nhắc REBOA ở mức nguyên tắc và không dạy sâu ở trình độ L3, vì REBOA là thủ thuật chuyên sâu của phẫu thuật mạch máu và hồi sức, và người học chỉ cần biết khi nào cần hội chẩn để cân nhắc REBOA.
 
 #### 5.2.8. Gãy khung chậu hở — xử trí khác hẳn gãy kín [CỐT LÕI]
@@ -886,6 +936,7 @@ Gãy chậu + nằm bất động → Bộ ba Virchow: tổn thương thành m�
 &emsp;Chuyển lưu phân chọn lọc là trụ cột thứ 3, và chuyển lưu phân được chỉ định khi vết thương gần trực tràng hoặc trực tràng đã rách, vì ngăn phân tiếp tục nhiễm vào ổ gãy mới kiểm soát được nhiễm trùng, và Grotz et al.
 
 &emsp;(2005) nhấn mạnh chuyển lưu phân chọn lọc theo vị trí vết thương là bắt buộc và an toàn [ABSTRACT VERIFIED].
+&emsp;Thuật ngữ đúng của chuyển lưu phân là hậu môn nhân tạo chuyển dòng (diverting colostomy), và thủ thuật này làm chọn lọc theo vị trí vết thương chứ không làm thường quy cho mọi gãy hở, vì làm hậu môn nhân tạo cho mọi ca gãy hở là thực hành cũ đã bị thay bằng chọn lọc.
 &emsp;Cố định xương ở gãy hở thường bắt đầu bằng cố định ngoài, vì cố định trong qua vùng nhiễm trùng sẽ làm nhiễm trùng lan theo dụng cụ, và chỉ chuyển sang cố định trong khi nhiễm trùng đã được kiểm soát.
 &emsp;Theo dõi gãy hở gồm sốt, bạch cầu, dấu hiệu nhiễm trùng vết thương, lượng dịch dẫn lưu, và dấu hiệu sốc nhiễm trùng, và hội chẩn ngoại tiêu hóa, truyền nhiễm và chấn thương chỉnh hình là bắt buộc.
 
@@ -894,7 +945,9 @@ Gãy chậu + nằm bất động → Bộ ba Virchow: tổn thương thành m�
 &emsp;Tổn thương bàng quang thường là vỡ bàng quang ngoài phúc mạc do mảnh xương mu đâm vào, và biểu hiện bằng tiểu máu đại thể, đau hạ vị, bí tiểu, và nước tiểu rò ra ngoài qua vết thương tầng sinh môn.
 &emsp;Tổn thương niệu đạo thường là đứt niệu đạo tại vị trí nối với tuyến tiền liệt, và biểu hiện bằng máu ở lỗ niệu đạo, máu tụ tầng sinh môn, bí tiểu, và tuyến tiền liệt di lệch lên cao khi thăm trực tràng.
 
-&emsp;Nguyên tắc xử trí tổn thương niệu đạo là không đặt sonde tiểu mù khi nghi đứt niệu đạo, mà chụp niệu đạo ngược dòng trước, và khi đứt niệu đạo đã được xác định thì đặt sonde qua da trên xương mu để dẫn lưu bàng quang, rồi xử trí niệu đạo sau khi bệnh nhân đã ổn định.
+&emsp;Vỡ bàng quang trong phúc mạc phải mổ sửa, còn vỡ ngoài phúc mạc không biến chứng chỉ cần dẫn lưu sonde niệu đạo 2–3 tuần rồi chụp bàng quang kiểm tra trước khi rút sonde, và vỡ ngoài phúc mạc có biến chứng như tổn thương cổ bàng quang, mảnh xương trong bàng quang hoặc rách trực tràng hay âm đạo kèm theo thì mổ sửa, theo hướng dẫn AUA sửa đổi 2020 đã dạy ở §4.4 [GUIDELINE VERIFIED].
+
+&emsp;Nguyên tắc xử trí tổn thương niệu đạo là không đặt sonde tiểu mù khi nghi đứt niệu đạo, mà chụp niệu đạo ngược dòng trước, và khi tổn thương niệu đạo do gãy khung chậu đã được xác định thì mở bàng quang trên xương mu qua da hoặc mổ mở là xử trí ban đầu ưu tiên cho đa số ca, rồi xử trí niệu đạo dứt điểm sau khi bệnh nhân đã ổn định, theo hướng dẫn AUA sửa đổi 2020 [GUIDELINE VERIFIED].
 &emsp;Tổn thương trực tràng được phát hiện bằng thăm trực tràng và soi trực tràng, và khi trực tràng đã rách thì cần cắt lọc, khâu trực tràng nếu có thể, và chuyển lưu phân để ngăn phân nhiễm vào ổ gãy.
 
 &emsp;Tổn thương thần kinh đám rối thắt lưng-cùng được phát hiện bằng khám vận động và cảm giác 2 chân, và xử trí là nắn chỉnh và cố định vòng sau sớm khi bệnh nhân đã ổn định, đồng thời theo dõi phục hồi thần kinh trong nhiều tháng sau đó.
@@ -905,14 +958,14 @@ Gãy chậu + nằm bất động → Bộ ba Virchow: tổn thương thành m�
 > **Yêu cầu bắt buộc:** Mỗi bài có thuốc phải có ít nhất 2 phác đồ mẫu cho các tình huống lâm sàng điển hình khác nhau. Phác đồ mẫu là đơn thuốc hoàn chỉnh — không phải danh sách nhóm thuốc. Liều lượng phải có PMID hoặc nguồn guideline xác minh.
 
 &emsp;Lưu ý về nguồn liều trong 2 phác đồ dưới đây: các khuyến cáo về hồi sức cầm máu, nẹp chậu, cố định ngoài, nhét gạc và nút mạch lấy từ hướng dẫn WSES 2017, ghi nhãn [GUIDELINE VERIFIED].
-&emsp;Các liều thuốc cụ thể như enoxaparin, cefazolin, paracetamol và acid tranexamic là liều chuẩn theo phác đồ bệnh viện, ghi nhãn [NGOÀI ABSTRACT], và phải kiểm tra lại theo phác đồ bệnh viện trước khi kê.
+&emsp;Các liều thuốc cụ thể như enoxaparin, cefazolin và paracetamol là liều chuẩn theo phác đồ bệnh viện, ghi nhãn [NGOÀI ABSTRACT], và phải kiểm tra lại theo phác đồ bệnh viện trước khi kê, còn liều acid tranexamic lấy từ hướng dẫn châu Âu 2023 đã đối chiếu toàn văn ở §5.2.5.
 &emsp;Dự phòng huyết khối bằng thuốc chung đã dạy ở bài CT-15 theo hướng dẫn CHEST 2012, và phác đồ ở đây tập trung vào bệnh nhân gãy khung chậu sau cầm máu và sau mổ cố định.
 
 #### Phác đồ 1: Bệnh nhân nam 32 tuổi, gãy khung chậu mở sách APC II, huyết động ổn định sau nẹp chậu, mổ cố định trong vòng trước và vòng sau
 
 **Đơn thuốc:**
 
-1. Acid tranexamic — tiêm tĩnh mạch — 1 liều trước mổ theo phác đồ bệnh viện, để giảm mất máu và truyền máu [NGOÀI ABSTRACT].
+1. Acid tranexamic 1 g — truyền tĩnh mạch trong 10 phút, rồi truyền tiếp 1 g trong 8 giờ — cho trong vòng 3 giờ sau chấn thương, không chờ xét nghiệm đông máu [FULL TEXT VERIFIED].
 2. Enoxaparin 40 mg — tiêm dưới da — 1 lần/ngày — bắt đầu khi nguy cơ chảy máu đã được kiểm soát, dùng tối thiểu 10–14 ngày, cân nhắc kéo dài tới 35 ngày [NGOÀI ABSTRACT].
 3. Cefazolin 2 g — tiêm tĩnh mạch — 1 liều duy nhất trước mổ 30–60 phút [NGOÀI ABSTRACT].
 4. Paracetamol 1 g — uống hoặc tiêm tĩnh mạch — mỗi 6 giờ — tối đa 4 g/ngày, dùng 5–7 ngày sau mổ [NGOÀI ABSTRACT].
@@ -1453,16 +1506,23 @@ Trước khi kê kháng sinh phổ rộng cho gãy hở, xác nhận:
 22. **Pohlemann et al. (1992)** "The problem of the sacrum fracture. Clinical analysis of 377 cases." *Der Orthopäde.* Xem §14, mục 22. [ABSTRACT VERIFIED]
 23. **Sugimoto et al. (2010)** "Risk factors for lumbosacral plexus palsy related to pelvic fracture." *Spine.* Xem §14, mục 23. [ABSTRACT VERIFIED]
 24. **Herman et al. (2016)** "Zone 2 sacral fractures managed with partially-threaded screws result in low risk of neurologic injury." *Injury.* Xem §14, mục 24. [ABSTRACT VERIFIED]
+25. **Denis et al. (1988)** "Sacral fractures: an important problem. Retrospective analysis of 236 cases." *Clinical Orthopaedics and Related Research.* Xem §14, mục 25. [ABSTRACT VERIFIED]
+26. **Jansen et al. (2023)** "Emergency Department Resuscitative Endovascular Balloon Occlusion of the Aorta in Trauma Patients With Exsanguinating Hemorrhage: The UK-REBOA Randomized Clinical Trial." *JAMA.* Xem §14, mục 26. [ABSTRACT VERIFIED]
+27. **Harfouche et al. (2025)** "Resuscitative Endovascular Balloon Occlusion of the Aorta in surgical and trauma patients: a systematic review, meta-analysis and practice management guideline from the Eastern Association for the Surgery of Trauma." *Trauma Surgery & Acute Care Open.* Xem §14, mục 27. [ABSTRACT VERIFIED]
+28. **Vallier et al. (2015)** "Complications are reduced with a protocol to standardize timing of fixation based on response to resuscitation." *Journal of Orthopaedic Surgery and Research.* Xem §14, mục 28. [ABSTRACT VERIFIED]
+29. **Morey et al. (2021)** "Urotrauma Guideline 2020: AUA Guideline." *Journal of Urology.* Xem §14, mục 29. [GUIDELINE VERIFIED]
+30. **Rossaint et al. (2023)** "The European guideline on management of major bleeding and coagulopathy following trauma: sixth edition." *Critical Care.* Xem §14, mục 30. [FULL TEXT VERIFIED]
+31. **Rommens et al. (2013)** "Comprehensive classification of fragility fractures of the pelvic ring: Recommendations for surgical treatment." *Injury.* Xem §14, mục 31. [ABSTRACT VERIFIED]
 
 **Tài liệu tham khảo bổ sung không có số định danh PubMed trong bundle:**
 
-25. **World Society of Emergency Surgery (2017)** "Pelvic trauma: WSES classification and guidelines." *World Journal of Emergency Surgery.* Hướng dẫn quyết định về chấn thương chậu, toàn văn truy cập mở qua Europe PMC. [GUIDELINE VERIFIED]
-26. **Eastern Association for the Surgery of Trauma (2011)** "Practice management guidelines for hemorrhage in pelvic fracture." *Journal of Trauma.* Hướng dẫn về chảy máu trong gãy khung chậu, trích ở mức 6 câu hỏi và kết luận. [GUIDELINE VERIFIED]
-27. **Eastern Association for the Surgery of Trauma (2020)** "Preperitoneal packing for pelvic fracture-associated hemorrhage." *American Journal of Surgery.* Hướng dẫn riêng về nhét gạc tiền phúc mạc, bài gốc không có phần tóm tắt trên PubMed. [FETCHED]
-28. **American Urological Association (2014)** "Urotrauma: AUA guideline." *Journal of Urology.* Hướng dẫn về chấn thương niệu, trích ở mức nguyên tắc vì phần tóm tắt không liệt kê khuyến cáo cụ thể. [GUIDELINE VERIFIED]
-29. **National Institute for Health and Care Excellence (2011, cập nhật 2023)** "Hip fracture: management." *Clinical Guideline CG124.* Chỉ áp dụng cho gãy háng, TUYỆT ĐỐI không trích cho điều trị gãy khung chậu. [GUIDELINE VERIFIED]
+32. **World Society of Emergency Surgery (2017)** "Pelvic trauma: WSES classification and guidelines." *World Journal of Emergency Surgery.* Hướng dẫn quyết định về chấn thương chậu, toàn văn truy cập mở qua Europe PMC. [GUIDELINE VERIFIED]
+33. **Eastern Association for the Surgery of Trauma (2011)** "Practice management guidelines for hemorrhage in pelvic fracture." *Journal of Trauma.* Hướng dẫn về chảy máu trong gãy khung chậu, trích ở mức 6 câu hỏi và kết luận. [GUIDELINE VERIFIED]
+34. **Eastern Association for the Surgery of Trauma (2020)** "Preperitoneal packing for pelvic fracture-associated hemorrhage." *American Journal of Surgery.* Hướng dẫn riêng về nhét gạc tiền phúc mạc, bài gốc không có phần tóm tắt trên PubMed. [FETCHED]
+35. **American Urological Association (2014)** "Urotrauma: AUA guideline." *Journal of Urology.* Bản gốc của hướng dẫn chấn thương niệu, giữ như ghi chú bản cũ, bản hiện hành là bản sửa đổi ở mục trên. [GUIDELINE VERIFIED]
+36. **National Institute for Health and Care Excellence (2011, cập nhật 2023)** "Hip fracture: management." *Clinical Guideline CG124.* Chỉ áp dụng cho gãy háng, TUYỆT ĐỐI không trích cho điều trị gãy khung chậu. [GUIDELINE VERIFIED]
 
-**Kết quả kiểm chứng (chạy lại ngày 19/12/2026 sau đợt vá mảng thần kinh, tư thế chi, cung trước/cung sau và tư thế nằm): citation_audit 24/24 PASS, 0 WARN, 0 BLOCK; depth_check --profile disease PASS; pre_delivery_check PASS, 0 FAIL. Báo cáo audit đầy đủ: audit_report.md trong cùng thư mục.**
+**Kết quả kiểm chứng (chạy lại ngày 21/12/2026 sau đợt vá định nghĩa và phân loại): citation_audit 31/31 PASS, 0 WARN, 0 BLOCK; depth_check --profile disease PASS; pre_delivery_check PASS, 0 FAIL. Báo cáo audit đầy đủ: audit_report.md trong cùng thư mục.**
 
 ---
 
@@ -1519,3 +1579,18 @@ Trước khi kê kháng sinh phổ rộng cho gãy hở, xác nhận:
 &emsp;Nghiên cứu ở bệnh nhân gãy khung chậu nặng cho thấy liệt đám rối thắt lưng-cùng không hiếm trong nhóm này, với nguy cơ cao hơn khi có di lệch dọc tại xương cùng hoặc khớp cùng-chậu, gãy ngang xương cùng và cơ chế nhảy từ trên cao.
 24. **Herman et al.** "Zone 2 sacral fractures managed with partially-threaded screws result in low risk of neurologic injury." *Injury*, 2016. PMID: 27126768. [ABSTRACT VERIFIED]
 &emsp;Nghiên cứu gãy xương cùng vùng qua lỗ thần kinh được phẫu thuật cho thấy đa số bệnh nhân nguyên vẹn thần kinh ở lần khám cuối, và thiếu hụt còn lại đều đã có từ trước mổ và đều là gãy vụn qua lỗ thần kinh, nên khám thần kinh trước mổ quyết định cách giải thích kết quả sau mổ.
+
+25. **Denis et al.** "Sacral fractures: an important problem. Retrospective analysis of 236 cases." *Clinical Orthopaedics and Related Research*, 1988. PMID: 3338224. [ABSTRACT VERIFIED]
+&emsp;Bài gốc phân vùng gãy xương cùng theo vị trí đường gãy, với vùng cánh xương cùng đôi khi tổn thương một phần rễ thắt lưng thấp nhất, vùng qua lỗ cùng thường đau thần kinh tọa nhưng hiếm rối loạn bàng quang, và vùng ống sống trung tâm thường mất cảm giác yên ngựa kèm mất chức năng cơ vòng.
+26. **Jansen et al.** "Emergency Department Resuscitative Endovascular Balloon Occlusion of the Aorta in Trauma Patients With Exsanguinating Hemorrhage: The UK-REBOA Randomized Clinical Trial." *JAMA*, 2023. PMID: 37824132. [ABSTRACT VERIFIED]
+&emsp;Thử nghiệm ngẫu nhiên về bóng chẹn động mạch chủ hồi sức tại khoa cấp cứu ở bệnh nhân chấn thương chảy máu ồ ạt cho thấy chiến lược dùng bóng chẹn kèm chăm sóc chuẩn không làm giảm tử vong so với chăm sóc chuẩn đơn thuần, mà còn có xu hướng tử vong cao hơn.
+27. **Harfouche et al.** "Resuscitative Endovascular Balloon Occlusion of the Aorta in surgical and trauma patients: a systematic review, meta-analysis and practice management guideline from the Eastern Association for the Surgery of Trauma." *Trauma Surgery & Acute Care Open*, 2025. PMID: 40166770. [ABSTRACT VERIFIED]
+&emsp;Hướng dẫn thực hành về bóng chẹn động mạch chủ hồi sức khuyến cáo có điều kiện chống dùng thường quy ở bệnh nhân chấn thương không ổn định huyết động do nghi chảy máu dưới cơ hoành, và phân nhóm gãy khung chậu là nhóm có tử vong cao hơn khi dùng bóng chẹn.
+28. **Vallier et al.** "Complications are reduced with a protocol to standardize timing of fixation based on response to resuscitation." *Journal of Orthopaedic Surgery and Research*, 2015. PMID: 26429572. [ABSTRACT VERIFIED]
+&emsp;Phác đồ chăm sóc thích hợp sớm chuẩn hóa thời điểm cố định dứt điểm theo mức toan chuyển hóa và đáp ứng hồi sức, với nhóm được cố định sớm khi đã hồi sức đạt ngưỡng có ít biến chứng hơn và nằm viện ngắn hơn nhóm trì hoãn.
+29. **Morey et al.** "Urotrauma Guideline 2020: AUA Guideline." *Journal of Urology*, 2021. PMID: 33053308. [GUIDELINE VERIFIED]
+&emsp;Bản sửa đổi của hướng dẫn chấn thương niệu cập nhật khuyến cáo về thận, niệu quản, bàng quang, niệu đạo và sinh dục, trong đó vỡ bàng quang ngoài phúc mạc không biến chứng được dẫn lưu bằng sonde và mở bàng quang trên xương mu là xử trí ban đầu ưu tiên cho đa số ca tổn thương niệu đạo do gãy khung chậu.
+30. **Rossaint et al.** "The European guideline on management of major bleeding and coagulopathy following trauma: sixth edition." *Critical Care*, 2023. PMID: 36859355. [FULL TEXT VERIFIED]
+&emsp;Hướng dẫn châu Âu về chảy máu nặng và rối loạn đông máu sau chấn thương khuyến cáo acid tranexamic càng sớm càng tốt trong cửa sổ vàng sau chấn thương, không chờ kết quả xét nghiệm đông máu, kèm hồi sức cầm máu và kiểm soát nguồn chảy máu dứt điểm.
+31. **Rommens et al.** "Comprehensive classification of fragility fractures of the pelvic ring: Recommendations for surgical treatment." *Injury*, 2013. PMID: 23871193. [ABSTRACT VERIFIED]
+&emsp;Phân loại gãy khung chậu do suy yếu xương ở người già loãng xương dựa trên hình thái và độ mất vững của cung trước cùng cung sau, vì phân loại chấn thương năng lượng cao ở người trẻ không phản ánh hết đặc điểm của thể gãy này.
