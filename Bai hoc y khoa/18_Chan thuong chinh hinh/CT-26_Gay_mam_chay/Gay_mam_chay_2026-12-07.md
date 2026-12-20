@@ -90,7 +90,7 @@
 
 &emsp;Cùng nghiên cứu không thấy khác biệt tỉ lệ chuyển thay khớp giữa 2 nhóm, 4,8% ở người già so với 7,9% ở nhóm chứng, nên tuổi cao đơn thuần không phải lý do từ chối mổ [ABSTRACT VERIFIED].
 
-&emsp;Sau 2025, Sauhta và Makkar nhấn mạnh xương loãng ở đầu trên xương chày làm cố định dễ thất bại và cần điều trị nội khoa loãng xương kèm theo, dạy định tính vì bài tổng quan không cho số quyết định [ABSTRACT VERIFIED].
+&emsp;Sauhta và Makkar, 2025, nhấn mạnh xương loãng ở đầu trên xương chày làm cố định dễ thất bại và cần điều trị nội khoa loãng xương kèm theo, dạy định tính vì bài tổng quan không cho số quyết định [ABSTRACT VERIFIED].
 
 ### 1.3 Tổn thương phối hợp — bẫy bỏ sót
 
@@ -165,11 +165,11 @@ Mặt khớp lún hoặc bậc thang tồn dư
 
 &emsp;Vẹo trong ít gặp hơn nhưng nặng hơn: mâm trong vỡ, khớp dễ bán trật, và phía ngoài bị kéo giãn làm thần kinh mác chung cùng dây chằng bên ngoài tổn thương [NGOÀI ABSTRACT].
 
-&emsp;Quá duỗi gối ép mâm trước và kéo căng cấu trúc sau gối, nên mảnh lún nằm phía trước và nguy cơ mạch khoeo tăng, phải soi kỹ cột trước và cột sau trên CT mặt phẳng đứng dọc.
+&emsp;Quá duỗi gối ép mâm trước và kéo căng cấu trúc sau gối, nên mảnh lún nằm phía trước và nguy cơ mạch khoeo tăng, phải soi kỹ mảnh phía trước và cột sau trên CT mặt phẳng đứng dọc, nhớ hệ Luo không có cột trước nên mảnh trước thuộc cột trong hoặc cột ngoài tùy vị trí.
 
 ![Gãy lún mâm trước do quá duỗi gối, cột sau còn nguyên: cơ chế duỗi quá mức tạo mảnh lún phía trước, phim thẳng dễ bỏ sót nên cần CT mặt phẳng đứng dọc. Nguồn: Retrospective analysis of 514 cases of tibial plateau fractures, PMC6708221, hình 8.](images/a05_gay_mam_truoc_duoi_got.jpg)
 
-&emsp;Tải dọc trục thuần túy khi ngã cao tiếp đất chân duỗi làm cả 2 mâm vỡ và hành xương tách khỏi thân, tức là Schatzker V và VI.
+&emsp;Tải dọc trục thuần túy khi ngã cao tiếp đất chân duỗi có thể làm cả 2 mâm vỡ: hành xương còn nối với thân là Schatzker V, hành xương tách khỏi thân mới là Schatzker VI.
 
 &emsp;Người già loãng xương chỉ cần ngã đứng cũng lún mâm ngoài, vì xương xốp yếu sụp dưới tải sinh lý, và đây là lý do type II hay gặp ở nhóm tuổi này [NGOÀI ABSTRACT].
 
@@ -223,7 +223,7 @@ Mặt khớp lún hoặc bậc thang tồn dư
 
 - **Type III — lún thuần túy mâm ngoài:** mặt khớp sụp xuống như miệng núi lửa, vỏ xương còn nguyên, thường ở người già loãng xương, phim thẳng dễ đánh giá thấp độ lún.
 
-- **Type IV — gãy mâm trong:** chẻ hoặc lún mâm trong, thường năng lượng cao và là gãy-trật, nguy cơ mạch khoeo, thần kinh mác và chèn ép khoang cao nhất trong các type một mâm.
+- **Type IV — gãy mâm trong:** định nghĩa gốc là chẻ mâm trong, thực hành gồm cả chẻ-lún mâm trong, thường năng lượng cao và là gãy-trật, nguy cơ mạch khoeo, thần kinh mác và chèn ép khoang cao nhất trong các type một mâm, gặp định nghĩa rút gọn này trong barem thì vẫn nhận ra là type IV.
 
 - **Type V — gãy hai mâm:** cả mâm trong và mâm ngoài vỡ nhưng hành xương còn nối với thân, gối mất vững 2 phía.
 
@@ -237,7 +237,15 @@ Mặt khớp lún hoặc bậc thang tồn dư
 
 &emsp;Tư thế chi điển hình theo type suy ra từ cột vỡ: type I–III gối có xu hướng vẹo ngoài khi chịu tải, type IV vẹo trong và bán trật, type V–VI gối mất vững mọi hướng và cẳng chân sưng to, ngắn hoặc xoay bất thường [NGOÀI ABSTRACT].
 
-&emsp;Điểm yếu của Schatzker là dựa trên X-quang 2 chiều nên bỏ sót mảnh cột sau, và đây là lý do phải bổ sung CT cùng phân loại cột.
+&emsp;Nhóm theo số lồi cầu để nhớ năng lượng: type I–IV là gãy một lồi cầu, type V–VI là gãy hai lồi cầu, và type III là lún trung tâm mâm ngoài chứ không phải lún bất kỳ vị trí nào [NGOÀI ABSTRACT].
+
+&emsp;Điểm yếu của Schatzker là dựa trên X-quang 2 chiều nên không mô tả được mảnh sau-trong, sau-ngoài và không nói đường mổ, và đây là lý do phải bổ sung CT cùng phân loại cột.
+
+&emsp;Ahmad và cộng sự, 2022, nhấn mạnh cả Schatzker lẫn AO/OTA kinh điển đều không nhận diện tổn thương cột sau, nên ghi type Schatzker mà không ghi cột sau trên CT là hồ sơ thiếu cho kế hoạch mổ [ABSTRACT VERIFIED].
+
+&emsp;Độ thống nhất giữa người đọc của Schatzker cũng chỉ ở mức vừa: Mellema và cộng sự, 2016, trên CT 2 chiều ghi kappa Schatzker 0,32 và kappa Luo 0,28, cả hai chỉ đạt mức fair, thêm CT 3 chiều không cải thiện độ thống nhất [ABSTRACT VERIFIED].
+
+&emsp;Vì vậy không tranh luận type bằng miệng khi phim mờ: ghi mô tả mảnh vỡ theo cột và góc trên CT kèm type, để người đọc sau kiểm chứng được.
 
 ### 3.2 Phân loại AO/OTA 41A/B/C
 
@@ -245,9 +253,15 @@ Mặt khớp lún hoặc bậc thang tồn dư
 
 - **41A — ngoài khớp:** đường gãy không vào mặt khớp, không phải trọng tâm bài này nhưng phải nhận diện để không gọi nhầm gãy mâm chày.
 
-- **41B — một phần mặt khớp:** B1 chẻ, B2 lún, B3 chẻ-lún, phần mặt khớp còn lại vẫn nối với thân xương.
+- **41B — một phần mặt khớp:** B1 chẻ, B2 lún, B3 chẻ-lún, phần mặt khớp còn lại vẫn nối với thân xương, hậu tố .1 là mâm ngoài, .2 là mâm trong, còn B1.3 và B3.3 là đường gãy qua vùng gai chày kèm 1 mâm [NGOÀI ABSTRACT].
 
-- **41C — toàn bộ mặt khớp:** mặt khớp tách khỏi thân, C1 đơn giản, C2 mảnh chêm hoặc nhiều mảnh hành xương, C3 nhiều mảnh mặt khớp.
+- **41C — toàn bộ mặt khớp:** mặt khớp tách khỏi thân, C1 mặt khớp đơn giản kèm hành xương đơn giản, C2 mặt khớp đơn giản kèm hành xương chêm hoặc nhiều mảnh, C3 mặt khớp nhiều mảnh, và bản 2018 dùng thuật ngữ nhiều mảnh (multifragmentary) thay cho phức tạp (complex) [NGOÀI ABSTRACT].
+
+- **41A chi tiết:** A1 giật đứt, A2 gãy đơn giản, A3 gãy chêm hoặc nhiều mảnh hành xương, tất cả đều ngoài mặt khớp [NGOÀI ABSTRACT].
+
+&emsp;Điểm mới quan trọng của AO/OTA 2018 là qualification theo góc trên CT cho gãy 41B: t là trước-ngoài, u là sau-ngoài, v là trước-trong, w là sau-trong và x là trung tâm, đường chia trước-sau kẻ từ mặt trước đầu xương mác tới bờ sau dây chằng bên trong [NGOÀI ABSTRACT].
+
+&emsp;Barem thường chỉ hỏi khung 41A, 41B, 41C và B1, B2, B3, C1, C2, C3, nhưng hồ sơ mổ hiện đại nên ghi thêm góc qualification vì góc sau mới quyết định đường mổ phía sau.
 
 ![Bản đồ đường gãy AO 41-B trên mặt khớp nhìn từ trên: 41-B là gãy một phần mặt khớp, vị trí đường gãy trên CT mặt phẳng ngang cho biết cột nào vỡ. Nguồn: The Tibial Plateau Map, PMC8408007, hình 3.](images/b05_ao_41B_ban_do_duong_gay.jpg)
 
@@ -259,19 +273,23 @@ Mặt khớp lún hoặc bậc thang tồn dư
 
 &emsp;Luo và cộng sự, 2010, đề xuất 3 cột gồm cột ngoài, cột trong và cột sau, và gãy 3 cột nghĩa là mỗi cột có ít nhất 1 mảnh riêng trên CT [ABSTRACT VERIFIED].
 
-&emsp;Nhấn mạnh cho đúng gốc: hệ Luo không có cột trước, mảnh phía trước thuộc cột trong hoặc cột ngoài tùy vị trí, còn chia mặt khớp thành 4 góc trước-sau-trong-ngoài là hệ khác của Kfuri.
+&emsp;Nhấn mạnh cho đúng gốc: hệ Luo không có cột trước, mảnh phía trước thuộc cột trong hoặc cột ngoài tùy vị trí, và lún thuần túy không phá vỏ xương của cột nào thì tính là 0 cột chứ không tự thành gãy 3 cột [NGOÀI ABSTRACT].
+
+&emsp;Chia mặt khớp thành 4 góc trước-trong, trước-ngoài, sau-trong, sau-ngoài là hệ bốn góc gốc của Chang, còn Kfuri và Schatzker, 2018, là hệ Schatzker mở rộng 3 chiều, hai hệ này không phải một.
 
 ![Sơ đồ phân loại 3 cột Luo trên CT mặt phẳng ngang: cột ngoài, cột trong và cột sau; cột nào vỡ quyết định đường tiếp cận và vị trí đặt nẹp chống trượt. Nguồn: Inter-observer reliability assessment of Schatzker, AO/OTA and three-column classification, PMC3848575, hình 1.](images/b07_luo_3_cot_so_do.jpg)
 
-&emsp;Kfuri và Schatzker, 2018, revisiting phân loại cũ bằng 2 cột giải phẫu trong và ngoài, thêm đường xích đạo ảo (virtual equator) chia mỗi cột thành góc trước và góc sau [ABSTRACT VERIFIED].
+&emsp;Kfuri và Schatzker, 2018, không phải 2016, revisiting phân loại cũ bằng 2 cột giải phẫu trong và ngoài, thêm đường xích đạo ảo (virtual equator) chia mỗi cột thành góc trước A và góc sau P, type I–IV thêm hậu tố A hoặc P, type V–VI thêm A hoặc P kèm L hoặc M theo mặt gãy chính để chọn tư thế, đường mổ và vị trí nẹp [ABSTRACT VERIFIED].
 
-![Mâm chày chia 4 góc trước-ngoài, sau-ngoài, trước-trong, sau-trong trên hình 3 chiều: định vị mảnh vỡ theo 4 góc để chọn đường mổ, đây là hệ 4 góc chứ không phải 3 cột Luo. Nguồn: Orthobullets, qua bài CT-50.](images/b08_mam_chay_4_goc.jpg)
+&emsp;Chang và cộng sự, 2018, công bố hệ bốn góc trên tạp chí không có abstract để đối chiếu nguyên văn, nên định nghĩa 4 góc dạy định tính và độ thống nhất hoàn hảo trong loạt nhỏ của Ahmad không đủ để thay Schatzker làm chuẩn trao đổi [NGOÀI ABSTRACT].
+
+![Mâm chày chia 4 góc trước-ngoài, sau-ngoài, trước-trong, sau-trong trên hình 3 chiều: định vị mảnh vỡ theo 4 góc của Chang để chọn đường mổ, phân biệt với hậu tố A và P của Kfuri 2018 và với 3 cột Luo. Nguồn: Orthobullets, qua bài CT-50.](images/b08_mam_chay_4_goc.jpg)
 
 ![Ba kiểu gãy cột sau gồm chẻ sau-trong, lún sau-ngoài và phối hợp: cột sau quyết định đường mổ phía sau và phim thẳng rất dễ bỏ sót mảnh sau. Nguồn: Retrospective analysis of 514 cases of tibial plateau fractures, PMC6708221, hình 6.](images/b04_schatzker_cot_sau_3_kieu.jpg)
 
 &emsp;Zhu và cộng sự, 2013, đo độ tin cậy giữa 4 người đọc trên 50 ca và thấy hệ số kappa của Schatzker là 0,567, của AO/OTA là 0,623 và của 3 cột là 0,766 [ABSTRACT VERIFIED].
 
-&emsp;Ý nghĩa thực hành là phân loại cột trên CT bắt được mảnh sau và thống nhất giữa các phẫu thuật viên tốt hơn, nên kế hoạch mổ phải ghi cột vỡ chứ không chỉ ghi type Schatzker.
+&emsp;Ý nghĩa thực hành là phân loại cột trên CT bắt được mảnh sau, nhưng kappa Luo 0,28 ở loạt của Mellema nhắc rằng ghi cột không tự bảo đảm mọi người đọc thống nhất, nên kế hoạch mổ phải ghi cột vỡ kèm mô tả mảnh sau chứ không chỉ ghi type Schatzker.
 
 &emsp;Luo và cộng sự điều trị 29 ca Schatzker V–VI gãy cả 3 cột bằng cố định 3 cột, liền xương trung bình 13,1 tuần và tỳ đè toàn phần trung bình 16,7 tuần, không ca nhiễm trùng trong loạt chọn lọc này [ABSTRACT VERIFIED].
 
@@ -375,7 +393,13 @@ Mặt khớp lún hoặc bậc thang tồn dư
 
 ![Tắc động mạch khoeo sau gãy-trật gối trên chụp mạch: tắc mạch khoeo là cấp cứu mạch, thời gian thiếu máu quyết định sống còn của cẳng chân. Nguồn: Acta Radiologica PMC4001432, hình 1, CC BY-NC 3.0, qua bài bản đồ gãy xương chi.](images/d04_tac_mach_khoeo_gay_trat_goi.jpg)
 
-&emsp;Không có tỉ lệ tổn thương mạch khoeo riêng cho gãy mâm chày đủ chất lượng trong dossier này, nên bài không dạy tỉ lệ % mạch riêng và chỉ dạy cảnh giác theo cơ chế kèm ABI, CTA khi nghi [NGOÀI ABSTRACT].
+&emsp;Ngưỡng ABI 0,90 ban đầu là ngoại suy từ trật khớp gối sang gãy-trật mâm chày, nay đã có kiểm chứng trực tiếp: Kantor và cộng sự, 2025, sàng lọc 437 gãy Schatzker IV–VI còn mạch đối xứng, ABI từ 0,90 trở xuống thì chụp CTA và ghi tổn thương mạch kèm theo ở 2% số gãy, không ca nào bị bỏ sót [ABSTRACT VERIFIED].
+
+&emsp;Cùng nghiên cứu ghi ABI từ 0,90 trở xuống có giá trị tiên đoán dương 0,250 và ABI trên 0,90 có giá trị tiên đoán âm 1,000, nghĩa là ABI thấp là lệnh chụp CTA chứ không phải chẩn đoán chắc chắn tắc mạch, còn ABI trên ngưỡng vẫn phải khám nối tiếp [ABSTRACT VERIFIED].
+
+&emsp;Bài không dạy độ đặc hiệu in trong abstract của Kantor vì con số đó không khớp với giá trị tiên đoán dương và tỉ lệ tổn thương mạch trong cùng abstract, chỉ dạy độ nhạy, giá trị tiên đoán dương và giá trị tiên đoán âm đã đối chiếu được [NGOÀI ABSTRACT].
+
+&emsp;Cách ghi ngưỡng để thi và để hành động không mâu thuẫn: Mills gốc dùng ABI dưới 0,90 chụp mạch và từ 0,90 trở lên theo dõi, còn protocol trực tiếp cho Schatzker IV–VI của Kantor chụp CTA khi ABI từ 0,90 trở xuống, nên ở giường bệnh lấy mốc hành động là ABI từ 0,90 trở xuống.
 
 ### 4.5 Hội chứng chèn ép khoang cẳng chân [CỐT LÕI]
 
@@ -393,6 +417,10 @@ Mặt khớp lún hoặc bậc thang tồn dư
 
 &emsp;Cùng nghiên cứu cho thấy dùng ngưỡng tuyệt đối 30 mmHg sẽ chỉ định mở cân thừa cho 43% số ca, nên phải dùng chênh áp kèm lâm sàng chứ không dùng một con số tuyệt đối đơn độc [ABSTRACT VERIFIED].
 
+&emsp;Phải nói rõ nguồn gốc ngoại suy: ngưỡng ΔP dưới 30 mmHg lấy từ gãy thân xương chày đo áp lực khoang trước liên tục, áp sang gãy mâm chày là suy luận lâm sàng, không phải ngưỡng thử nghiệm riêng cho mâm chày [ABSTRACT VERIFIED].
+
+&emsp;McQueen và cộng sự, 2013, ở gãy thân xương chày ghi đo áp lực khoang liên tục có độ nhạy ước tính 94% và độ đặc hiệu ước tính 98% cho chèn ép khoang, nhưng huyết áp tâm trương thấp làm ΔP thấp giả và đau lâm sàng vẫn là chỉ định độc lập, không chờ số đo mới mở cân [ABSTRACT VERIFIED].
+
 ![Máy đo áp lực khoang Stryker: đo áp lực khi nghi chèn ép khoang mà lâm sàng chưa rõ, không dùng máy đo để trì hoãn mở cân khi dấu hiệu lâm sàng đã rõ. Nguồn: The Pathophysiology, Diagnosis and Current Management of Acute Compartment Syndrome, PMC4110398, hình 2.](images/d07_do_ap_luc_khoang_stryker.jpg)
 
 &emsp;Kakalecik và cộng sự, 2025, ghi chèn ép khoang bị bỏ sót 0,9% trong 791 ca gãy thân và mâm chày gộp, nên theo dõi nối tiếp sau mổ quan trọng ngang chẩn đoán ban đầu [ABSTRACT VERIFIED].
@@ -401,7 +429,7 @@ Mặt khớp lún hoặc bậc thang tồn dư
 
 ### 4.6 BOX ĐỎ và sơ cứu, tư thế nằm chờ mổ [CỐT LÕI]
 
-&emsp;**BOX ĐỎ — dấu hiệu → nguy cơ bỏ sót → hành động ngay:** mất mạch hoặc ABI dưới 0,90 → tắc mạch khoeo → hội chẩn mạch máu và CTA ngay; đau quá mức kèm đau khi kéo giãn thụ động → chèn ép khoang → mở cân cấp cứu; bàn chân rủ mới xuất hiện → liệt mác chung → ghi hồ sơ, nẹp giữ cổ chân trung tính và hội chẩn; vết thương hở hoặc bọng da căng → nhiễm trùng và hoại tử da → kháng sinh, băng vô khuẩn, cố định tạm, không mổ mở ngay.
+&emsp;**BOX ĐỎ — dấu hiệu → nguy cơ bỏ sót → hành động ngay:** mất mạch hoặc ABI từ 0,90 trở xuống → tắc mạch khoeo → hội chẩn mạch máu và CTA ngay; đau quá mức kèm đau khi kéo giãn thụ động → chèn ép khoang → mở cân cấp cứu; bàn chân rủ mới xuất hiện → liệt mác chung → ghi hồ sơ, nẹp giữ cổ chân trung tính và hội chẩn; vết thương hở hoặc bọng da căng → nhiễm trùng và hoại tử da → kháng sinh, băng vô khuẩn, cố định tạm, không mổ mở ngay.
 
 &emsp;Sơ cứu tại hiện trường gồm giữ nguyên tư thế chi, bất động nẹp ôm gối và cổ chân, kê cao chân trên mức tim, chườm lạnh qua lớp vải, không tỳ đè và vận chuyển bằng cáng cứng [NGOÀI ABSTRACT].
 
@@ -461,7 +489,7 @@ Mặt khớp lún hoặc bậc thang tồn dư
 
 **Checkpoint 4 — Schatzker IV, mạch mu chân yếu, ABI 0,82. Bước tiếp theo là gì?**
 
-&emsp;Đáp án: coi như nghi tổn thương mạch khoeo, hội chẩn mạch máu và CTA ngay theo ngưỡng ABI dưới 0,90, đồng thời bất động và theo dõi khoang, không chờ chụp MRI gối.
+&emsp;Đáp án: coi như nghi tổn thương mạch khoeo, hội chẩn mạch máu và CTA ngay theo ngưỡng hành động ABI từ 0,90 trở xuống, đồng thời bất động và theo dõi khoang, không chờ chụp MRI gối.
 
 ---
 
@@ -525,7 +553,7 @@ Mặt khớp lún hoặc bậc thang tồn dư
 
 ```text
 Đau gối sau chấn thương + tràn máu khớp + không chịu lực
-├── Mạch yếu/mất hoặc ABI < 0,90 → 🛑 hội chẩn mạch máu + CTA ngay
+├── Mạch yếu/mất hoặc ABI ≤ 0,90 → 🛑 hội chẩn mạch máu + CTA ngay
 ├── Đau quá mức + đau kéo giãn thụ động → 🛑 mở cân cấp cứu
 ├── Bàn chân rủ → ghi liệt mác, nẹp cổ chân trung tính, hội chẩn
 └── Ổn định → X-quang thẳng + nghiêng
@@ -566,6 +594,14 @@ Mặt khớp lún hoặc bậc thang tồn dư
 &emsp;Cùng nghiên cứu ghi biến chứng 4% ở nhóm mổ so với 0% ở nhóm bảo tồn và mổ lại 39% so với 6%, chủ yếu tháo dụng cụ [ABSTRACT VERIFIED].
 
 &emsp;Giới hạn bằng chứng phải dạy kèm: 2 nghiên cứu trên là cohort chọn lọc, tỉ lệ đáp ứng thấp, không áp cho gãy mất vững, gãy-trật, lệch trục tiến triển hoặc người trẻ nhu cầu cao.
+
+&emsp;Ngưỡng kinh điển trong sách và barem cần nhận ra khi thi là bước khớp hoặc lún trên 2–3 mm, toác rộng trên 5 mm và mất vững vẹo trong hoặc vẹo ngoài trên 5–10 độ khi khám stress thì nghiêng về mổ, nhưng đây là ngưỡng truyền thống chứ không phải ngưỡng từ thử nghiệm ngẫu nhiên [NGOÀI ABSTRACT].
+
+&emsp;Chính Vaartjes gọi giới hạn 2 mm là arbitrary, tức quy ước tùy tiện cần xem lại, nên không dạy câu lún trên 2 mm là mổ cho mọi bệnh nhân bất kể trục, độ vững, sụn chêm kẹt, mâm trong hay hai lồi cầu và mô mềm [ABSTRACT VERIFIED].
+
+&emsp;Đừng trộn ngưỡng chỉ định mổ với ngưỡng chất lượng nắn sau mổ: Olerud và cộng sự, 2024, định nghĩa nắn không đủ là bậc thang mặt khớp tồn dư từ 2 mm trở lên sau mổ và ghi nguy cơ chuyển thay khớp trong 2 năm cao gấp 8,4 lần, nên đã quyết định mổ thì phải nắn dưới mốc tồn dư này [ABSTRACT VERIFIED].
+
+&emsp;Toác rộng trên 5 mm kèm lún trên 6 mm ở Schatzker II trong §5.3 là ngưỡng dự báo rách sụn chêm ngoài, không tự nó là ngưỡng mổ độc lập.
 
 &emsp;Bảo tồn đúng kỹ thuật gồm nẹp bất động hoặc nẹp bản lề, kê cao, chườm lạnh, vận động gối sớm có kiểm soát, không tỳ đè ban đầu và chụp phim kiểm tra di lệch thứ phát [NGOÀI ABSTRACT].
 
@@ -629,7 +665,7 @@ Mặt khớp lún hoặc bậc thang tồn dư
 
 ### 6.5 Mâu thuẫn bằng chứng và dạy thế nào
 
-&emsp;Mâu thuẫn 1: ngưỡng lún 2 mm truyền thống so với số liệu mới tới 4 mm vẫn tốt ở ca chọn lọc. Dạy thế nào: 4 mm chỉ áp cho gãy di lệch tối thiểu, gối vững, trục thẳng và theo dõi sát, không áp cho mất vững.
+&emsp;Mâu thuẫn 1: ngưỡng lún 2 mm truyền thống, vốn arbitrary, so với số liệu mới tới 4 mm vẫn tốt ở ca chọn lọc. Dạy thế nào: 4 mm chỉ áp cho gãy di lệch tối thiểu, gối vững, trục thẳng và theo dõi sát, không áp cho mất vững, còn bậc thang tồn dư từ 2 mm sau mổ là nắn không đủ.
 
 &emsp;Mâu thuẫn 2: mổ sớm trong 72 giờ ít nhiễm trùng sâu hơn trong phân tích gộp so với chuẩn mổ từng giai đoạn năng lượng cao. Dạy thế nào: phần mềm quyết định, số liệu mổ sớm bị thiên lệch chọn ca.
 
@@ -698,6 +734,12 @@ Gãy mâm chày đã có CT + khám thần kinh/mạch/khoang
 
 ![X-quang thoái hóa gối lệch trục vẹo trong, hẹp khe khớp trong: thoái hóa sau chấn thương kèm lệch trục là hậu quả mặt khớp và trục không được khôi phục. Nguồn: Wikimedia Commons, Varus Knee Osteoarthritis Xray.](images/f01_thoai_hoa_goi_varus_xquang.jpg)
 
+&emsp;Thoái hóa trên X-quang thường gặp hơn thay khớp nhiều: Rademakers và cộng sự, 2007, theo dõi trung bình 14 năm ghi thoái hóa thứ phát ở 31% người bệnh nhưng đa số dung nạp được, và lệch trục trên 5 độ đi kèm thoái hóa vừa đến nặng thường hơn trục giải phẫu [ABSTRACT VERIFIED].
+
+&emsp;Klasér và cộng sự, 2025, chụp X-quang ở theo dõi trung bình 10 năm ghi thoái hóa trên phim ở 50% người bệnh tính cả gối chấn thương và cả hai gối, gắn với gãy mâm trong hoặc hai lồi cầu hơn gãy mâm ngoài, nên tỉ lệ thoái hóa phải luôn kèm định nghĩa và thời gian theo dõi [ABSTRACT VERIFIED].
+
+&emsp;Haslhofer và cộng sự, 2023, tổng hợp các nghiên cứu chuyển thay khớp ghi tỉ lệ chuyển thay khớp toàn bộ là 5,1% và nguy cơ tập trung trong 5 năm đầu sau gãy, khớp với ý thay khớp chỉ là phần nổi của thoái hóa sau chấn thương [ABSTRACT VERIFIED].
+
 &emsp;Maseda và cộng sự, 2023, ghi nhóm thoái hóa sớm sau chấn thương có lún ban đầu và bậc thang sau mổ lớn hơn, cố định ngoài ban đầu, mổ lại và biến chứng vết thương nhiều hơn, biên độ gối và chức năng xấu hơn mọi thời điểm [ABSTRACT VERIFIED].
 
 ![So sánh lệch trục chi dưới vẹo trong và vẹo ngoài, trục cơ học lệch khỏi tâm gối: lún mâm ngoài gây vẹo ngoài, lún mâm trong gây vẹo trong, mỗi hướng quá tải khoang khớp tương ứng. Nguồn: Radiological assessment of lower limb alignment, PMC8246117, hình 6.](images/f02_lech_truc_valgus_chi_duoi.jpg)
@@ -714,11 +756,15 @@ Gãy mâm chày đã có CT + khám thần kinh/mạch/khoang
 
 ### 7.4 Phục hồi và tỳ đè tiến triển [CỐT LÕI]
 
+&emsp;Lịch tỳ đè kinh điển sau mổ mà barem hay hỏi là không tỳ đè 4–6 tuần, rồi tỳ đè một phần thêm 4–6 tuần, tới 9–12 tuần mới tỳ đè toàn phần: Arnold và cộng sự, 2017, tổng quan phạm vi ghi đây là lịch được báo cáo thường gặp nhất, gãy phức tạp type IV–VI thường bảo vệ lâu hơn [ABSTRACT VERIFIED].
+
 &emsp;Williamson và cộng sự, 2018, hồi cứu 90 ca tỳ đè toàn phần ngay sau nẹp vít và ghi không thất bại cố định ở cả 2 nhóm tới 3 tháng, 1 ca nhóm tỳ đè lún 4 mm không tiến triển [ABSTRACT VERIFIED].
 
 &emsp;Giới hạn phải dạy kèm: hồi cứu chọn ca theo phẫu thuật viên và theo dõi ngắn, không dạy thành lệnh tỳ đè ngay cho mọi type gãy.
 
 &emsp;Kadam và cộng sự, 2024, thử nghiệm thí điểm tỳ đè sớm chỉ ở type I–III ghi tín hiệu giảm đau, tăng biên độ gối, sức cơ tứ đầu và chất lượng sống không biến cố bất lợi [ABSTRACT VERIFIED].
+
+&emsp;Elsenosy và cộng sự, 2025, phân tích gộp tỳ đè sớm so với tỳ đè muộn không thấy tăng đau, chậm liền hoặc không liền và ghi hồi phục chức năng sớm hơn, nhưng định nghĩa sớm không đồng nhất giữa các nghiên cứu nên chưa bỏ cấm tỳ đè cho mọi type [ABSTRACT VERIFIED].
 
 &emsp;Luo và Wang cho mốc tỳ đè toàn phần trung bình 16,7 tuần và 14,8 tuần ở gãy nặng cố định 3 cột, nhắc người học rằng gãy nặng vẫn cần thời gian bảo vệ dài [ABSTRACT VERIFIED].
 
@@ -866,7 +912,7 @@ Gãy mâm chày đã có CT + khám thần kinh/mạch/khoang
 
 - Bước 1, nhận diện nguy cơ: mạch khoeo, chèn ép khoang và liệt mác chung cùng xuất hiện ở gãy-trật cột trong.
 
-- Bước 2, dữ kiện thay đổi quyết định: ABI dưới 0,90 là ngưỡng chụp mạch theo Mills 2004, bàn chân rủ ghi liệt mác hoàn toàn hay một phần để tiên lượng.
+- Bước 2, dữ kiện thay đổi quyết định: ABI từ 0,90 trở xuống là ngưỡng hành động chụp CTA, gốc Mills 2004 ở trật gối và Kantor 2025 kiểm chứng trực tiếp ở Schatzker IV–VI, bàn chân rủ ghi liệt mác hoàn toàn hay một phần để tiên lượng.
 
 - Bước 3, hành động ngay: hội chẩn mạch máu và CTA, khám khoang nối tiếp, bất động nẹp, nẹp cổ chân trung tính, không nắn mù.
 
@@ -888,7 +934,7 @@ Gãy mâm chày đã có CT + khám thần kinh/mạch/khoang
 
 4. **Lật trong phân biệt rễ L5:** liệt mác còn lật trong, tổn thương L5 yếu cả lật trong và dạng háng.
 
-5. **ABI dưới 0,90 là ngưỡng hành động mạch:** hội chẩn và CTA, không chờ mất mạch hẳn.
+5. **ABI từ 0,90 trở xuống là ngưỡng hành động mạch:** hội chẩn và CTA, không chờ mất mạch hẳn.
 
 6. **Đau quá mức là dấu hiệu khoang sớm:** mất mạch là dấu hiệu muộn.
 
@@ -910,7 +956,7 @@ Gãy mâm chày đã có CT + khám thần kinh/mạch/khoang
 
 ### 11.2 Câu hỏi tự kiểm tra (checkpoint)
 
-&emsp;Câu 1: Luo 3 cột gồm cột nào, hệ 4 góc của ai? Đáp án: Luo gồm ngoài, trong, sau; 4 góc trước-sau-trong-ngoài là hệ Kfuri revisiting.
+&emsp;Câu 1: Luo 3 cột gồm cột nào, hệ 4 góc của ai, Kfuri thêm gì? Đáp án: Luo gồm ngoài, trong, sau; 4 góc gốc là của Chang; Kfuri và Schatzker 2018 thêm đường xích đạo ảo với hậu tố A và P.
 
 &emsp;Câu 2: Liệt mác do chính gãy và do can thiệp khác nhau ra sao? Đáp án: do gãy 1,47% và đa số hồi phục, do kéo giãn trong mổ 16,4% trong 1 series và chỉ 60% hồi phục.
 
@@ -930,11 +976,11 @@ Gãy mâm chày đã có CT + khám thần kinh/mạch/khoang
 
 3. Schatzker hỏi mâm nào vỡ, AO 41 hỏi mặt khớp vỡ một phần hay toàn bộ, Luo hỏi cột nào vỡ để đặt nẹp.
 
-4. Luo gốc là cột ngoài, trong, sau; hệ 4 góc là của Kfuri, không trộn 2 hệ.
+4. Luo gốc là cột ngoài, trong, sau; hệ 4 góc gốc là của Chang, Kfuri 2018 thêm hậu tố A và P, không trộn các hệ.
 
 5. Khám thần kinh mác, mạch kèm ABI và khoang ngay giờ đầu, ghi hồ sơ kèm giờ.
 
-6. ABI dưới 0,90 hành động mạch, đau quá mức hành động khoang, bọng da hoãn ORIF.
+6. ABI từ 0,90 trở xuống hành động mạch, đau quá mức hành động khoang, bọng da hoãn ORIF.
 
 7. Di lệch tối thiểu tới 4 mm, gối vững, trục thẳng thì bảo tồn có bằng chứng ủng hộ.
 
@@ -948,7 +994,7 @@ Gãy mâm chày đã có CT + khám thần kinh/mạch/khoang
 
 &emsp;Câu 1: Schatzker IV kèm bàn chân rủ và ABI 0,82, thứ tự xử trí là gì? Đáp án: mạch và khoang trước, ghi liệt mác, cố định tạm, ORIF sau khi mạch và phần mềm cho phép.
 
-&emsp;Câu 2: Vì sao phân loại cột trên CT hơn Schatzker đơn độc khi lập kế hoạch mổ? Đáp án: bắt được mảnh sau và độ thống nhất giữa người đọc cao hơn, quyết định đường mổ và vị trí nẹp.
+&emsp;Câu 2: Vì sao phân loại cột trên CT hơn Schatzker đơn độc khi lập kế hoạch mổ? Đáp án: bắt được mảnh sau mà Schatzker và AO kinh điển bỏ sót, quyết định đường mổ và vị trí nẹp, dù kappa giữa người đọc của cả Schatzker và Luo đều chỉ ở mức fair.
 
 &emsp;Câu 3: Ca lún 3 mm gối vững ở người già, vì sao chưa mổ ngay? Đáp án: bằng chứng di lệch tối thiểu tới 4 mm bảo tồn chức năng tốt, mổ thêm biến chứng mà không hơn kết cục.
 
@@ -964,7 +1010,7 @@ Gãy mâm chày đã có CT + khám thần kinh/mạch/khoang
 
 &emsp;(c) Giải phẫu chi tiết, tỉ lệ chịu tải trong-ngoài, độ dốc sau mâm chày, cơ chế tư thế và sơ cứu dạy định tính [NGOÀI ABSTRACT], bài không dạy các số thứ cấp về phân bố theo bên, độ nhạy X-quang và tỉ lệ biến chứng lấy từ nguồn tóm tắt.
 
-&emsp;(d) Ngưỡng ABI lấy từ quần thể trật khớp gối của Mills và cộng sự, The Journal of Trauma, xem §14, mục 12, áp cho gãy-trật mâm chày là suy luận lâm sàng, mẫu nhỏ nên độ nhạy và độ đặc hiệu tuyệt đối không phải bảo đảm.
+&emsp;(d) Ngưỡng ABI gốc lấy từ quần thể trật khớp gối của Mills và cộng sự, The Journal of Trauma, xem §14, mục 12, nay có kiểm chứng trực tiếp ở Schatzker IV–VI của Kantor và cộng sự, The Journal of Bone and Joint Surgery American Volume, xem §14, mục 41, nhưng độ đặc hiệu in trong abstract Kantor không khớp nội tại nên bài không dạy con số đó.
 
 &emsp;(e) Tiên lượng liệt mác theo mức liệt lấy từ quần thể trật gối của Krych và cộng sự, Clinical Orthopaedics and Related Research, xem §14, mục 11, và ghép thần kinh lấy từ quần thể thể thao tại gối của Cho và cộng sự, Neurosurgical Focus, xem §14, mục 39.
 
@@ -978,11 +1024,15 @@ Gãy mâm chày đã có CT + khám thần kinh/mạch/khoang
 
 &emsp;(j) Ba tạp chí Journal of Knee Surgery, Journal of Trauma Management and Outcomes và Skeletal Radiology được thêm provisional vào journal map, chưa đối chiếu JCR hoặc SJR, số dạy từ các bài này giữ cảnh báo audit nếu phát sinh, xem §14, mục 2, mục 6, mục 19 và mục 33.
 
-&emsp;(k) Không có tỉ lệ tổn thương mạch khoeo riêng cho gãy mâm chày đủ chất lượng trong dossier, bài chỉ dạy cảnh giác theo cơ chế kèm ABI và CTA khi nghi.
+&emsp;(k) Tỉ lệ tổn thương mạch dạy trong bài lấy từ đoàn hệ Schatzker IV–VI còn mạch đối xứng của Kantor và cộng sự, The Journal of Bone and Joint Surgery American Volume, xem §14, mục 41, không suy ra tỉ lệ cho mọi type gãy mâm chày.
 
-&emsp;(l) Hướng dẫn chèn ép khoang BOAST và dự phòng huyết khối NICE chưa đọc toàn văn bản hiện hành trong dossier, số áp lực khoang dạy từ McQueen và cộng sự, The Journal of Bone and Joint Surgery British Volume, xem §14, mục 14, cần đối chiếu bản guideline hiện hành trước khi dạy như khuyến cáo guideline.
+&emsp;(l) Hướng dẫn chèn ép khoang BOAST và dự phòng huyết khối NICE chưa đọc toàn văn bản hiện hành trong dossier, ngưỡng chênh áp dạy từ McQueen và cộng sự ở gãy thân xương chày, The Journal of Bone and Joint Surgery British Volume và American Volume, xem §14, mục 14 và mục 42, là ngoại suy sang mâm chày và cần đối chiếu bản guideline hiện hành trước khi dạy như khuyến cáo guideline.
 
 &emsp;(m) Hướng dẫn đau sau mổ của Chou và cộng sự, Journal of Pain, xem §14, mục 40, có erratum sửa lỗi liều trong văn bản gốc, bài này chỉ dạy nguyên tắc giảm đau đa mô thức định tính từ hướng dẫn đó và lấy liều cụ thể từ nhãn FDA nên không bị ảnh hưởng bởi erratum.
+
+&emsp;(n) Qualification theo góc của AO/OTA và hệ bốn góc của Chang dạy định tính [NGOÀI ABSTRACT] vì bản hợp tuyển và thư Chang không có abstract, xem §14, mục 5 và mục 44, còn ngưỡng mổ kinh điển theo độ toác và mất vững góc là ngưỡng sách giáo khoa truyền thống, không phải ngưỡng thử nghiệm ngẫu nhiên.
+
+&emsp;(o) Tỉ lệ thoái hóa trên X-quang thay đổi theo định nghĩa, đoàn hệ và thời gian theo dõi, bài dạy kèm bối cảnh của từng nguồn ở §7.2 và không gộp thành một tỉ lệ duy nhất cho mọi gãy mâm chày.
 
 ## 14. TÀI LIỆU THAM KHẢO
 
@@ -1107,3 +1157,36 @@ Gãy mâm chày đã có CT + khám thần kinh/mạch/khoang
 
 40. **Chou et al. (2016)** "Management of Postoperative Pain: A Clinical Practice Guideline From the American Pain Society, the American Society of Regional Anesthesia and Pain Medicine, and the American Society of Anesthesiologists." *Journal of Pain.* PMID: 26827847. [ABSTRACT VERIFIED]
 &emsp;Hướng dẫn đau sau mổ ủng hộ giảm đau đa mô thức cá thể hóa.
+
+41. **Kantor et al. (2025)** "Ankle-Brachial Index Is an Effective Screening Tool for Vascular Injury in Schatzker Type-4 to 6 Tibial Plateau Fractures with Symmetric Pulses." *The Journal of Bone and Joint Surgery. American Volume.* PMID: 39715289. [ABSTRACT VERIFIED]
+&emsp;Kiểm chứng trực tiếp ngưỡng ABI sàng lọc tổn thương mạch ở gãy mâm chày năng lượng cao còn mạch đối xứng.
+
+42. **McQueen et al. (2013)** "The estimated sensitivity and specificity of compartment pressure monitoring for acute compartment syndrome." *The Journal of Bone and Joint Surgery. American Volume.* PMID: 23595064. [ABSTRACT VERIFIED]
+&emsp;Độ chính xác ước tính của đo áp lực khoang liên tục ở gãy thân xương chày, là nền ngoại suy cho mâm chày.
+
+43. **Mellema et al. (2016)** "Interobserver reliability of the Schatzker and Luo classification systems for tibial plateau fractures." *Injury.* PMID: 26777468. [ABSTRACT VERIFIED]
+&emsp;Độ thống nhất giữa người đọc của Schatzker và Luo trên CT chỉ ở mức fair và CT ba chiều không cải thiện.
+
+44. **Chang et al. (2018)** "Four-quadrant/column classification of tibial plateau fractures." *International Orthopaedics.* PMID: 29279950. [FETCHED]
+&emsp;Hệ bốn góc gốc của mặt khớp mâm chày, không có abstract nên định nghĩa dạy định tính.
+
+45. **Ahmad et al. (2022)** "Comparison between reliability of Schatzker's classification and CT based four quadrant classification for tibial plateau fractures." *Journal of Clinical Orthopaedics and Trauma.* PMID: 36039049. [ABSTRACT VERIFIED]
+&emsp;Schatzker và AO kinh điển không nhận diện cột sau, hệ bốn góc trên CT được đề xuất để lập kế hoạch mổ.
+
+46. **Olerud et al. (2024)** "Risk of conversion to total knee arthroplasty after surgically treated tibial plateau fractures: an observational cohort study of 439 patients." *Acta Orthopaedica.* PMID: 38712764. [ABSTRACT VERIFIED]
+&emsp;Bậc thang mặt khớp tồn dư sau mổ và kiểu gãy nhiều mảnh gắn với nguy cơ chuyển thay khớp sớm.
+
+47. **Arnold et al. (2017)** "Characteristics of postoperative weight bearing and management protocols for tibial plateau fractures: Findings from a scoping review." *Injury.* PMID: 29102370. [ABSTRACT VERIFIED]
+&emsp;Lịch không tỳ đè, tỳ đè một phần rồi tỳ đè toàn phần được báo cáo thường gặp nhất sau mổ.
+
+48. **Elsenosy et al. (2025)** "Early Versus Delayed Weight-Bearing Following Tibial Plateau Fracture Surgery: A Systematic Review and Meta-Analysis." *Cureus.* PMID: 41281038. [ABSTRACT VERIFIED]
+&emsp;Tỳ đè sớm không thấy tăng biến chứng liền xương trong phân tích gộp nhưng định nghĩa sớm không đồng nhất.
+
+49. **Rademakers et al. (2007)** "Operative treatment of 109 tibial plateau fractures: five- to 27-year follow-up results." *Journal of Orthopaedic Trauma.* PMID: 17211262. [ABSTRACT VERIFIED]
+&emsp;Thoái hóa thứ phát dài hạn thường gặp nhưng đa số dung nạp được và lệch trục làm thoái hóa nặng hơn.
+
+50. **Klasér et al. (2025)** "Prevalence of osteoarthritis and clinical outcomes in patients with fractures of the tibial plateau - medium- and long-term analysis." *BMC Musculoskeletal Disorders.* PMID: 40426131. [ABSTRACT VERIFIED]
+&emsp;Thoái hóa trên X-quang trung và dài hạn gắn với gãy mâm trong hoặc hai lồi cầu hơn mâm ngoài.
+
+51. **Haslhofer et al. (2023)** "Risk for total knee arthroplasty after tibial plateau fractures: a systematic review." *Knee Surgery, Sports Traumatology, Arthroscopy.* PMID: 37792085. [ABSTRACT VERIFIED]
+&emsp;Tỉ lệ chuyển thay khớp toàn bộ sau gãy mâm chày và nguy cơ tập trung ở giai đoạn đầu sau gãy.
