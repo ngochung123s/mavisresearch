@@ -132,7 +132,11 @@
 &emsp;Theo vị trí đường gãy trên cổ, người ta chia thành 3 loại nhỏ: gãy dưới chỏm (subcapital) khi đường gãy sát ngay dưới chỏm, gãy giữa cổ (transcervical) khi đường gãy ở giữa cổ, và gãy nền cổ (basicervical) khi đường gãy ở sát nền cổ.
 &emsp;Gãy dưới chỏm là loại nguy hiểm nhất về mặt cấp máu, vì đường gãy nằm sát chỏm nên cắt đứt gần như toàn bộ mạch dây chằng trước khi chúng kịp chui vào chỏm.
 
-&emsp;Gãy nền cổ là loại lành tính nhất trong 3 loại, vì đường gãy xa chỏm hơn, 1 phần mạch dây chằng vẫn còn nguyên, và đoạn cổ còn lại đủ dài để bắt vít vững chắc.
+&emsp;Gãy nền cổ là loại lành tính nhất trong 3 loại về cấp máu, vì đường gãy xa chỏm hơn và 1 phần mạch dây chằng vẫn còn nguyên.
+&emsp;Nhưng phải dạy đúng vị trí bao khớp: gãy dưới chỏm và gãy giữa cổ nằm trong bao khớp rõ ràng, còn gãy nền cổ nằm ở vùng chuyển tiếp giữa trong bao và ngoài bao, vì bao khớp bám phía trước dọc đường liên mấu chuyển còn phía sau bám trên mào liên mấu chuyển 1 đoạn [NGOÀI ABSTRACT].
+
+&emsp;Về chức năng, gãy nền cổ xử trí gần gãy ngoài bao khớp hơn: nguy cơ hoại tử chỏm thấp hơn hẳn, vấn đề chính là cơ học mất vững và trượt cắt qua chỏm khi kết hợp xương, nên thường cần vít trượt hông hoặc đinh đầu gần thay vì chỉ vít xốp [NGOÀI ABSTRACT].
+&emsp;Cách nói cũ xếp gãy nền cổ là gãy trong bao khớp thuần túy như gãy dưới chỏm là cách nói gọn để thi, khi quyết định dụng cụ phải nhớ tính chuyển tiếp này.
 &emsp;Gãy cổ xương đùi phải được phân biệt với gãy chỏm xương đùi, là đường gãy nằm ngay trong khối cầu chỏm, thường do trật khớp háng gây ra, hiếm gặp hơn nhiều và cơ chế hoàn toàn khác.
 &emsp;Bài này chỉ dạy gãy cổ xương đùi, không dạy gãy chỏm.
 
@@ -185,7 +189,10 @@
 &emsp;Thứ tự mất bè thường dạy là các nhóm bè phụ mất trước, nhóm bè chịu kéo chính và chịu nén chính mất sau, vì vậy phim còn thấy rõ cả bè kéo và bè nén thì xương còn tốt hơn phim chỉ còn 1 vệt bè thưa dưới chỏm [NGOÀI ABSTRACT].
 &emsp;Giá trị thực hành của chỉ số Singh là cảnh báo nhanh xương loãng nặng ngay trên phim đã chụp để chẩn đoán gãy, từ đó thận trọng hơn khi chọn giữ chỏm bằng vít trong xương xốp yếu.
 
-&emsp;Giới hạn của nó là chấm bằng mắt nên phụ thuộc chất lượng phim, tư thế xoay của chân và người đọc, vì vậy nó không thay thế đo mật độ xương bằng DEXA khi cần chẩn đoán và điều trị loãng xương lâu dài [NGOÀI ABSTRACT].
+&emsp;Ngưỡng kinh điển thường dạy là Singh độ 3 trở xuống gợi ý loãng xương rõ, khi nhóm bè chịu kéo chính đã đứt liên tục [NGOÀI ABSTRACT].
+&emsp;Nhưng giá trị hiện nay của chỉ số này thấp: nghiên cứu độ tin cậy cho thấy chỉ 3 trong 72 phim được cả 6 người đọc chấm cùng 1 độ, hệ số kappa giữa người đọc chỉ từ 0,15 đến 0,54, và không tương quan với mật độ xương đo bằng DEXA [DATA VERIFIED].
+&emsp;Tổng quan hệ thống gần đây cũng cho thấy khoảng 1 nửa số nghiên cứu coi chỉ số Singh là công cụ sàng lọc loãng xương kém so với DEXA [ABSTRACT VERIFIED].
+&emsp;Vì vậy chỉ số Singh giữ để nhận diện kiến thức kinh điển và cảnh báo nhanh trên phim, không dùng để chẩn đoán loãng xương, không thay DEXA, và không dùng 1 mình để chọn xi măng hay kết hợp xương.
 
 ### 🛑 DỪNG 1 PHÚT — TỰ KIỂM TRA
 
@@ -286,6 +293,8 @@ Ngã nhẹ trong nhà (lực thấp)
 &emsp;Dạy định tính: gãy Garden III–IV liên quan đến hoại tử chỏm sau kết hợp xương [DATA VERIFIED].
 
 &emsp;Tỉ lệ hoại tử chỏm tuyệt đối lấy từ thử nghiệm FAITH: trong 24 tháng, hoại tử chỏm xảy ra ở 9% nhóm vít trượt hông và 5% nhóm vít xốp [DATA VERIFIED].
+&emsp;Số kinh điển ở gãy di lệch được kết hợp xương: phân tích gộp Lu-Yao cho thấy trong vòng 2 năm, không liền xương xảy ra ở 33% và hoại tử chỏm ở 16% bệnh nhân [DATA VERIFIED].
+&emsp;Đây là số gộp của thời kỳ cũ, chỉ áp cho gãy di lệch được kết hợp xương và theo dõi tối đa 2 năm, không áp nguyên xi cho gãy không di lệch hay người trẻ được nắn tốt bằng kỹ thuật hiện đại.
 &emsp;Lưu ý: 1 phân tích gộp về yếu tố nguy cơ hoại tử chỏm có phần tóm tắt viết mâu thuẫn về con số odds ratio, vì vậy bài này chỉ dạy định tính về mối liên quan Garden III–IV với hoại tử chỏm, không dạy con số odds ratio đó.
 
 ```text
@@ -519,7 +528,10 @@ Ngồi dậy sớm, tập đi sớm → các biến chứng giảm, khả năng 
 
 &emsp;Garden I là gãy không hoàn toàn, chỏm lún nhẹ theo kiểu valgus và 2 mảnh còn cài vào nhau, phần vỏ xương mặt dưới và mặt trong còn liên tục 1 phần nên ổ gãy còn điểm tựa.
 &emsp;Vì còn cài và còn điểm tựa nên chân thường không ngắn rõ, không xoay ngoài rõ, bệnh nhân có thể còn nhấc được chân khỏi giường và còn đi lại khập khiễng được, chỉ đau âm ỉ vùng bẹn.
-&emsp;Đây là dạng dễ bỏ sót nhất, và cho bệnh nhân tỳ chân đi lại tiếp có thể làm ổ gãy cài bị di lệch thứ phát thành gãy di lệch hoàn toàn [NGOÀI ABSTRACT].
+&emsp;Đây là dạng dễ bỏ sót nhất, và cho bệnh nhân tỳ chân đi lại tiếp có thể làm ổ gãy cài bị di lệch thứ phát thành gãy di lệch hoàn toàn.
+
+&emsp;Gãy cài valgus không phải gãy vững để yên cũng được ở người cao tuổi: phân tích gộp cho thấy tỉ lệ di lệch thứ phát là 22,8% khi điều trị bảo tồn so với 2,8% khi cố định tại chỗ, và tỉ lệ phải can thiệp thêm là 23% so với 10% [DATA VERIFIED].
+&emsp;Vì vậy mặc định ở người cao tuổi còn đi lại được là cố định tại chỗ, điều trị bảo tồn chỉ chọn lọc ở bệnh nhân rất yếu và phải theo dõi X-quang sát.
 
 &emsp;Vì vậy người cao tuổi ngã, đau bẹn, còn đi được vẫn phải chụp X-quang 2 tư thế, và nếu phim chưa rõ mà lâm sàng vẫn nghi ngờ thì chụp thêm CT hoặc MRI theo mục 3.2.3, đồng thời không cho tỳ chân trong lúc chờ kết quả.
 &emsp;Khám thần kinh mạch máu: kiểm tra mạch mu chân và mạch chày sau, kiểm tra cảm giác và vận động bàn chân, vì chấn thương háng có thể kèm tổn thương mạch máu hoặc thần kinh dù hiếm.
@@ -568,8 +580,15 @@ Ngồi dậy sớm, tập đi sớm → các biến chứng giảm, khả năng 
 &emsp;Garden III là gãy hoàn toàn, di lệch 1 phần, chỏm nghiêng varus, tức là chỏm nghiêng vào trong, các bè xương chịu nén không còn thẳng hàng.
 
 &emsp;Garden IV là gãy hoàn toàn, di lệch hoàn toàn, chỏm tách hẳn khỏi cổ, không còn liên quan gì với đoạn xa.
+&emsp;Dấu hiệu nghịch lý của Garden IV là các bè xương trong chỏm lại song song với bè xương ổ cối vì chỏm đã tách hẳn và tự xoay về vị trí trung tính, đừng đọc nhầm là nắn đẹp [NGOÀI ABSTRACT].
+&emsp;Garden I đúng nghĩa là vỏ xương mặt ngoài đã đứt còn vỏ mặt trong còn liên tục và cài valgus, chi tiết này phân biệt với gãy hoàn toàn chưa di lệch Garden II [NGOÀI ABSTRACT].
+
 &emsp;Garden I–II gọi chung là gãy không di lệch (undisplaced), Garden III–IV gọi chung là gãy di lệch (displaced).
 &emsp;Sự phân chia này quyết định điều trị: gãy không di lệch thường giữ chỏm bằng vít xốp, gãy di lệch ở người cao tuổi thường thay khớp.
+
+&emsp;Cảnh báo độ tin cậy: tách riêng 4 độ Garden trên X-quang có độ nhất quán giữa và trong người đọc thấp, hệ số kappa chỉ từ 0,18 đến 0,43, trong khi gộp Garden I và II thành nhóm không di lệch thì độ đồng thuận gần như hoàn hảo, kappa từ 0,76 đến 0,90 [DATA VERIFIED].
+&emsp;Nghiên cứu đó còn đặt vấn đề ở người cao tuổi, gãy không di lệch có thể đều là gãy hoàn toàn Garden II và Garden I thật có thể không tồn tại như 1 thực thể chắc chắn [ABSTRACT VERIFIED].
+&emsp;Vì vậy giữ 4 độ để thi và mô tả phim, nhưng quyết định lâm sàng dựa trên 2 nhóm không di lệch và di lệch, không dựa trên việc tách Garden I khỏi II hay III khỏi IV.
 &emsp;Phân loại Garden còn giúp tiên lượng: gãy di lệch Garden III–IV liên quan đến hoại tử chỏm và không liền nhiều hơn gãy không di lệch [DATA VERIFIED].
 
 ![X-quang minh hoạ 4 độ Garden, xếp dọc: (a) Garden I — gãy không hoàn toàn, lún valgus; (b) Garden II — gãy hoàn toàn, không di lệch; (c) Garden III — gãy hoàn toàn, di lệch 1 phần (varus); (d) Garden IV — gãy hoàn toàn, di lệch hoàn toàn. Nguồn: Lutnick E, Kang J, Freccero DM, Geriatrics 2020;5(2):22, PMC7345750, Figure 1. Giấy phép: CC BY 4.0.](images/02_garden_I_IV.jpg)
@@ -602,6 +621,18 @@ Ngồi dậy sớm, tập đi sớm → các biến chứng giảm, khả năng 
 
 &emsp;Phân loại Pauwels giúp bác sĩ phẫu thuật quyết định loại dụng cụ kết hợp xương: góc lớn có thể cần vít trượt hông (DHS) thay vì vít xốp, vì DHS chịu lực cắt tốt hơn.
 &emsp;Trong thực hành, phân loại Garden được dùng nhiều hơn Pauwels để quyết định giữ chỏm hay thay khớp, còn Pauwels dùng để chọn dụng cụ khi đã quyết định giữ chỏm.
+&emsp;Cảnh báo giới hạn: phân loại Pauwels có độ tin cậy đo thấp, khuyến cáo điều trị gốc đã cũ và giá trị tiên lượng không đáng tin cậy, nên không áp dụng nguyên vẹn 1 mình để chọn điều trị trong thực hành hiện đại [ABSTRACT VERIFIED].
+&emsp;Bẫy ngưỡng hay nhầm: ngưỡng Pauwels gốc là 30 độ và 50 độ, còn các mốc 30 độ và 70 độ là ký hiệu phụ về góc trong hệ AO/OTA cho gãy giữa cổ, không phải Pauwels III [NGOÀI ABSTRACT].
+&emsp;Bài nào viết Pauwels III là góc trên 70 độ là đang trộn 2 hệ phân loại.
+
+#### 3.2.2b. Phân loại AO/OTA 31B
+
+&emsp;Hệ AO/OTA bản hiện hành xếp gãy cổ xương đùi vào nhóm 31B và chia theo vị trí đường gãy [NGOÀI ABSTRACT].
+&emsp;31B1 là gãy dưới chỏm, gồm cài valgus, không di lệch và di lệch [NGOÀI ABSTRACT].
+&emsp;31B2 là gãy giữa cổ, gồm gãy đơn giản, gãy vụn và gãy cắt, kèm ký hiệu phụ về góc đường gãy [NGOÀI ABSTRACT].
+&emsp;31B3 là gãy nền cổ [NGOÀI ABSTRACT].
+&emsp;Cảnh báo nhầm bản cũ: trong bản AO cũ, mã của gãy nền cổ và gãy dưới chỏm di lệch khác bản hiện hành, vì vậy khi đọc tài liệu phải kiểm tra năm của hệ phân loại trước khi đối chiếu mã [NGOÀI ABSTRACT].
+&emsp;Trong thực hành, mã AO/OTA dùng để ghi hồ sơ và nghiên cứu, còn quyết định giữ chỏm hay thay khớp vẫn dựa trên di lệch hay không di lệch theo Garden gộp.
 
 #### 3.2.3. Khi nào cần CT hoặc MRI
 
@@ -698,7 +729,9 @@ Ngồi dậy sớm, tập đi sớm → các biến chứng giảm, khả năng 
 **Nguồn:** American Academy of Orthopaedic Surgeons (AAOS), "Management of Hip Fractures in Older Adults", được AAOS thông qua năm 2021, đăng trên Journal of the American Academy of Orthopaedic Surgeons năm 2022.
 **Khuyến cáo chính:**
 
-- Hướng dẫn AAOS 2021 (đăng 2022) khuyến cáo phẫu thuật sớm, đánh giá và tối ưu bệnh đồng mắc nhanh, giảm đau đa phương thức, dự phòng huyết khối, và phục hồi chức năng sớm.
+- Hướng dẫn AAOS 2021 (đăng 2022) áp cho người từ 55 tuổi trở lên, khuyến cáo phẫu thuật trong 24–48 giờ từ lúc nhập viện có thể liên quan kết cục tốt hơn [NGOÀI ABSTRACT].
+- AAOS khuyến cáo thay khớp hơn kết hợp xương ở gãy cổ xương đùi di lệch không vững, còn gãy cài hoặc không di lệch thì thay khớp bán phần, kết hợp xương hoặc điều trị bảo tồn đều có thể cân nhắc ở bệnh nhân chọn lọc [NGOÀI ABSTRACT].
+- AAOS cũng khuyến cáo chuôi có xi măng khi thay khớp gãy cổ xương đùi [NGOÀI ABSTRACT].
 - Hướng dẫn này đồng thuận với NICE về nguyên tắc mổ sớm và chăm sóc đa chuyên khoa, và là 1 trong 2 hướng dẫn lớn nhất thế giới về gãy háng người cao tuổi.
 - **Dạy thế nào:** Dùng NICE và AAOS làm chuẩn vàng kép — khi 2 hướng dẫn lớn đồng thuận về mổ sớm và chăm sóc đa chuyên khoa thì dạy chắc chắn, không cần tranh luận.
 
@@ -860,6 +893,7 @@ Theo Prestmo và cộng sự (Lancet, 2015):
 | Garden I–II, dưới 65 tuổi, xương tốt | Vít xốp 3 vít song song | Vít trượt hông nếu góc Pauwels lớn | Giữ chỏm, mục tiêu liền xương và dùng chỏm thật cả đời |
 | Garden I–II, trên 65 tuổi, xương loãng | Vít xốp | Thay khớp bán phần nếu nguy cơ mổ lại cao | Cân nhắc thay khớp vì thay khớp giảm mổ lại (xem bảng §4.8) |
 | Garden III–IV, dưới 60 tuổi | Vít xốp hoặc vít trượt hông | Thay khớp toàn phần nếu chỏm tổn thương nặng | Ưu tiên giữ chỏm ở người trẻ, nắn chỉnh giải phẫu tốt |
+| Garden III–IV, 60–65 tuổi | Cân nhắc từng ca theo tuổi sinh lý, vận động, nhận thức và chất lượng xương | Thay khớp nếu nhu cầu vận động cao hoặc nguy cơ mổ lại lớn | Không có ngưỡng tuổi cứng, xem ghi chú dưới bảng |
 | Garden III–IV, trên 65 tuổi, đi lại độc lập, kỳ vọng sống trên 2 năm | Thay khớp toàn phần | Thay khớp bán phần nếu nguy cơ trật khớp cao | Theo điều 1.6.2 NICE [GUIDELINE VERIFIED] |
 | Garden III–IV, trên 80 tuổi, vận động ít, nhiều bệnh đồng mắc | Thay khớp bán phần có xi măng | Thay khớp bán phần không xi măng nếu xương tốt | Mổ ngắn hơn, ít trật khớp hơn thay khớp toàn phần |
 | Bệnh nhân quá yếu, không chịu được mổ lớn | Thay khớp bán phần | Điều trị bảo tồn nếu từ chối mổ | Mục tiêu là giảm đau và ngồi dậy sớm, không phải phục hồi hoàn toàn |
@@ -868,6 +902,8 @@ Theo Prestmo và cộng sự (Lancet, 2015):
 
 &emsp;Giải thích bảng trên cho người mới: bảng này sắp xếp theo mức độ di lệch tăng dần và tuổi tăng dần, càng về cuối bảng thì càng nghiêng về thay khớp.
 &emsp;Nguyên tắc xuyên suốt là chỏm còn sống được và bệnh nhân còn trẻ thì giữ chỏm, chỏm đã mất máu nuôi và bệnh nhân đã cao tuổi thì thay khớp.
+&emsp;Cảnh báo ngưỡng tuổi: các mốc 60, 65 và 80 tuổi trong bảng là mốc dạy học và tiêu chí tuyển chọn của thử nghiệm, không phải luật cứng trong hướng dẫn hiện hành [NGOÀI ABSTRACT].
+&emsp;Quyết định thật dựa trên di lệch hay không, tuổi sinh lý, mức vận động, nhận thức, bệnh đồng mắc, chất lượng xương và kỳ vọng sống, vì vậy bệnh nhân 62 tuổi khỏe mạnh đi lại nhiều và bệnh nhân 62 tuổi yếu, sa sút trí tuệ không được xử trí giống nhau chỉ vì cùng 1 con số tuổi.
 &emsp;Thay khớp không phải là "thất bại" của điều trị, mà là lựa chọn chủ động để bệnh nhân đi lại sớm và tránh mổ lại.
 
 &emsp;Ngược lại, cố giữ chỏm ở người cao tuổi gãy di lệch không phải là "bảo tồn", mà là đẩy bệnh nhân vào nguy cơ hoại tử chỏm và mổ lại sau 6–24 tháng.
@@ -880,6 +916,12 @@ Theo Prestmo và cộng sự (Lancet, 2015):
 
 &emsp;**Cách thực hiện:** Mổ kín dưới màn tăng sáng (C-arm), nắn chỉnh trên bàn kéo, khoan 3 lỗ từ mặt ngoài thân xương đùi qua cổ vào chỏm, bắt 3 vít song song theo hình tam giác ngược.
 &emsp;Vít phải nằm đúng vị trí: đầu vít cách mặt chỏm khoảng 5–10 mm, không xuyên qua sụn khớp, 3 vít phân bố đều trong chỏm.
+
+&emsp;Tiêu chuẩn nắn kinh điển là chỉ số thẳng trục Garden: trên phim thẳng, góc giữa bè xương chịu nén chính của chỏm và cổ với vỏ trong thân xương đùi lý tưởng khoảng 160 độ, trên phim nghiêng thật trục chỏm và cổ thẳng hàng khoảng 180 độ [NGOÀI ABSTRACT].
+&emsp;Khoảng chấp nhận được thường dạy là 155–180 độ ở cả 2 bình diện, nhưng các nguồn không thống nhất tuyệt đối nên không dạy 1 khoảng duy nhất như luật cứng [NGOÀI ABSTRACT].
+
+&emsp;Kiểu nắn xấu nhất là còn nghiêng varus vì làm tăng lực cắt qua ổ gãy, valgus quá mức cũng không đạt.
+&emsp;Đừng nhầm chỉ số thẳng trục Garden với góc Pauwels là góc của đường gãy, hay với góc cổ và thân là góc giải phẫu của cổ xương đùi.
 &emsp;**Ưu điểm:** Mổ nhỏ, ít mất máu, thời gian mổ ngắn, giữ được chỏm thật.
 &emsp;**Nhược điểm:** Nguy cơ mổ lại cao nhất trong 4 phương pháp (xem bảng §4.8).
 
@@ -925,6 +967,9 @@ Theo Prestmo và cộng sự (Lancet, 2015):
 &emsp;Trật khớp thấp hơn thay khớp toàn phần trong thử nghiệm HEALTH (xem bảng §4.8).
 
 &emsp;**Nhược điểm:** Đau háng lâu dài do mòn ổ cối, chức năng kém hơn thay khớp toàn phần 1 chút, có thể phải mổ lại để chuyển sang thay khớp toàn phần sau nhiều năm.
+&emsp;**Đường mổ và trật khớp:** Đường mổ sau liên quan tỉ lệ trật khớp và mổ lại cao hơn đường bên trực tiếp trong thay khớp bán phần, với nguy cơ trật khớp cao gấp khoảng 4 lần trong dữ liệu sổ đăng ký Na Uy gồm hơn 48.000 ca [DATA VERIFIED].
+&emsp;Đường trước-bên là lựa chọn an toàn thay thế, còn đường sau nếu dùng phải sửa lại bao khớp và nhóm cơ xoay ngoài cẩn thận [ABSTRACT VERIFIED].
+&emsp;Các hướng dẫn không thống nhất chọn 1 đường mổ duy nhất, vì vậy chọn đường theo kinh nghiệm của phẫu thuật viên và nguy cơ trật khớp của bệnh nhân, không dạy đường trước là không bao giờ trật [NGOÀI ABSTRACT].
 &emsp;**Xi măng hay không xi măng:** Thay khớp bán phần có xi măng giúp chuôi vững ngay lập tức trong ống tủy xốp, bệnh nhân tỳ chân sớm — xem §5.2.5.
 
 &emsp;Trong thực hành, người cao tuổi xương loãng thường dùng chuôi có xi măng vì xi măng giúp chuôi vững ngay lập tức trong ống tủy xốp.
@@ -971,7 +1016,10 @@ Theo Prestmo và cộng sự (Lancet, 2015):
 &emsp;Chuôi không xi măng dựa vào bề mặt phủ hydroxyapatite để xương mọc vào sau vài tuần, phù hợp với người trẻ xương tốt.
 &emsp;Nhược điểm là bệnh nhân phải hạn chế tỳ chân trong thời gian đầu để chờ xương mọc vào chuôi.
 
-&emsp;Ở gãy cổ xương đùi người cao tuổi, đa số bác sĩ chọn chuôi có xi măng vì chuôi vững ngay và bệnh nhân tỳ chân sớm, phù hợp với xương loãng.
+&emsp;Ở gãy cổ xương đùi người cao tuổi, chuôi có xi măng là lựa chọn mặc định vì chuôi vững ngay và bệnh nhân tỳ chân sớm, phù hợp với xương loãng.
+&emsp;Thử nghiệm WHiTE 5 ở người từ 60 tuổi trở lên cho thấy thay khớp bán phần có xi măng cho chất lượng cuộc sống tốt hơn đôi chút và ít gãy quanh chuôi hơn, 0,5% so với 2,1% ở nhóm không xi măng [DATA VERIFIED].
+&emsp;Không dạy chuôi không xi măng giúp giảm tử vong, vì thử nghiệm đó không chứng minh được điều này.
+&emsp;Chuôi không xi măng chỉ cân nhắc khi dùng xi măng nguy hiểm hoặc không phù hợp ở từng bệnh nhân cụ thể, và phải dự phòng hội chứng xi măng xương cùng bác sĩ gây mê khi dùng xi măng.
 
 ### 5.3. Phác đồ mẫu — Đơn thuốc điển hình [CỐT LÕI]
 
@@ -1545,6 +1593,14 @@ Trước khi kê morphine, xác nhận:
 22. **Chang et al. (2015)** "Fracture reduction with positive medial cortical support: a key element in stability reconstruction for the unstable pertrochanteric hip fractures." *Archives of Orthopaedic and Trauma Surgery.* Xem §14, mục 16. [ABSTRACT VERIFIED]
 23. **Bartoníček et al. (2023)** "Internal architecture of the proximal femur: calcar femorale or Adams' arch?" *International Orthopaedics.* Xem §14, mục 17. [ABSTRACT VERIFIED]
 24. **Kalavakonda et al. (2024)** "Automated Screening of Hip X-rays for Osteoporosis by Singh's Index Using Machine Learning Algorithms." *Indian Journal of Orthopaedics.* Xem §14, mục 18. [ABSTRACT VERIFIED]
+25. **Cai et al. (2022)** "Does Garden type I incomplete femoral neck fracture really exist in older adults?" *BMC Surgery.* Xem §14, mục 19. [DATA VERIFIED]
+26. **Nandi (2021)** "Revisiting Pauwels' classification of femoral neck fractures." *World Journal of Orthopedics.* Xem §14, mục 20. [ABSTRACT VERIFIED]
+27. **Koot et al. (1996)** "Evaluation of the Singh index for measuring osteoporosis." *Journal of Bone and Joint Surgery, British Volume.* Xem §14, mục 21. [DATA VERIFIED]
+28. **Ghalenavi et al. (2024)** "Diagnostic Value of Radiographic Singh Index Compared to Dual-Energy X-Ray Absorptiometry Scan in Diagnosing Osteoporosis: A Systematic Review." *Archives of Bone and Joint Surgery.* Xem §14, mục 22. [ABSTRACT VERIFIED]
+29. **Vidakovic et al. (2024)** "Valgus-impacted subcapital neck of femur fractures: a systematic review, meta-analysis with cost analysis of fixation in-situ versus nonoperative management." *Hip International.* Xem §14, mục 23. [DATA VERIFIED]
+30. **Lu-Yao et al. (1994)** "Outcomes after displaced fractures of the femoral neck. A meta-analysis of one hundred and six published reports." *Journal of Bone and Joint Surgery, American Volume.* Xem §14, mục 24. [DATA VERIFIED]
+31. **Fernandez et al. (2022)** "Cemented or Uncemented Hemiarthroplasty for Intracapsular Hip Fracture." *New England Journal of Medicine.* Xem §14, mục 25. [DATA VERIFIED]
+32. **Tellefsen et al. (2025)** "Surgical approaches in hemiarthroplasty for hip fracture." *Bone and Joint Open.* Xem §14, mục 26. [DATA VERIFIED]
 
 ---
 
@@ -1590,3 +1646,19 @@ Trước khi kê morphine, xác nhận:
 &emsp;Bài giải phẫu và lịch sử thuật ngữ cho thấy vỏ xương dày mặt trong của đầu trên xương đùi nên gọi là cung Adams, còn cựa đùi đúng nghĩa là vách xương dọc đứng lên từ vỏ trong ngay dưới mấu chuyển nhỏ, và sự lẫn lộn 2 tên này bắt nguồn từ văn liệu tiếng Anh.
 18. **Kalavakonda et al.** "Automated Screening of Hip X-rays for Osteoporosis by Singh's Index Using Machine Learning Algorithms." *Indian Journal of Orthopaedics*, 2024. PMID: 39324087. [ABSTRACT VERIFIED]
 &emsp;Nghiên cứu sàng lọc loãng xương trên phim háng bằng chỉ số Singh, mô tả chỉ số này là công cụ bán định lượng đơn giản dựa trên mức hiển thị của hình ảnh bè xương ở đầu trên xương đùi trên phim thường quy.
+19. **Cai et al.** "Does Garden type I incomplete femoral neck fracture really exist in older adults? To evaluate the stability and consistency of Garden classification." *BMC Surgery*, 2022. PMID: 35840959. [DATA VERIFIED]
+&emsp;Nghiên cứu độ nhất quán của phân loại Garden cho thấy tách riêng từng độ có độ đồng thuận thấp, gộp nhóm không di lệch thì đồng thuận cao, và đặt vấn đề gãy không hoàn toàn thật ở người cao tuổi có thể hiếm hơn cách dạy kinh điển.
+20. **Nandi.** "Revisiting Pauwels' classification of femoral neck fractures." *World Journal of Orthopedics*, 2021. PMID: 34888141. [ABSTRACT VERIFIED]
+&emsp;Bài tổng quan về phân loại Pauwels cho thấy nguyên lý lực cắt vẫn hữu ích để chọn cấu hình kết hợp xương, nhưng độ tin cậy đo và giá trị tiên lượng hạn chế nên không áp dụng nguyên vẹn vào thực hành hiện đại.
+21. **Koot et al.** "Evaluation of the Singh index for measuring osteoporosis." *Journal of Bone and Joint Surgery, British Volume*, 1996. PMID: 8836082. [DATA VERIFIED]
+&emsp;Nghiên cứu độ tin cậy của chỉ số Singh cho thấy biến thiên giữa người đọc lớn và không tương quan với mật độ xương đo bằng hấp thụ tia X năng lượng kép.
+22. **Ghalenavi et al.** "Diagnostic Value of Radiographic Singh Index Compared to Dual-Energy X-Ray Absorptiometry Scan in Diagnosing Osteoporosis: A Systematic Review." *Archives of Bone and Joint Surgery*, 2024. PMID: 38318309. [ABSTRACT VERIFIED]
+&emsp;Tổng quan hệ thống so sánh chỉ số Singh với đo mật độ xương cho thấy nhiều nghiên cứu coi chỉ số Singh là công cụ sàng lọc loãng xương kém với đồng thuận và tương quan thấp.
+23. **Vidakovic et al.** "Valgus-impacted subcapital neck of femur fractures: a systematic review, meta-analysis with cost analysis of fixation in-situ versus nonoperative management." *Hip International*, 2024. PMID: 38116748. [DATA VERIFIED]
+&emsp;Tổng quan hệ thống và phân tích gộp về gãy cổ xương đùi cài valgus cho thấy điều trị bảo tồn có di lệch thứ phát và can thiệp thêm nhiều hơn cố định tại chỗ, kèm chi phí cao hơn khi tính mổ cứu vãn.
+24. **Lu-Yao et al.** "Outcomes after displaced fractures of the femoral neck. A meta-analysis of one hundred and six published reports." *Journal of Bone and Joint Surgery, American Volume*, 1994. PMID: 8288658. [DATA VERIFIED]
+&emsp;Phân tích gộp kinh điển về gãy cổ xương đùi di lệch cho thấy sau kết hợp xương, không liền và hoại tử chỏm xảy ra ở tỉ lệ đáng kể và mổ lần hai thường gặp hơn so với thay khớp bán phần.
+25. **Fernandez et al.** "Cemented or Uncemented Hemiarthroplasty for Intracapsular Hip Fracture." *New England Journal of Medicine*, 2022. PMID: 35139272. [DATA VERIFIED]
+&emsp;Thử nghiệm ngẫu nhiên so sánh thay khớp bán phần có xi măng với không xi măng hiện đại cho thấy nhóm có xi măng có chất lượng cuộc sống tốt hơn đôi chút và ít gãy quanh chuôi hơn.
+26. **Tellefsen et al.** "Surgical approaches in hemiarthroplasty for hip fracture: results of hemiarthroplasties in the Norwegian Hip Fracture Register." *Bone and Joint Open*, 2025. PMID: 41120102. [DATA VERIFIED]
+&emsp;Dữ liệu sổ đăng ký gãy háng Na Uy cho thấy đường mổ sau trong thay khớp bán phần liên quan mổ lại và trật khớp nhiều hơn đường bên trực tiếp, còn đường trước-bên là lựa chọn an toàn thay thế.
