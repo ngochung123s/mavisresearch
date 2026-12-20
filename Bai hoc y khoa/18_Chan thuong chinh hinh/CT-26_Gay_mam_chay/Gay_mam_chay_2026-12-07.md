@@ -12,6 +12,8 @@
 
 ## 0. TỔNG QUAN
 
+&emsp;Phân vai 2 bài cùng chủ đề: CT-26 là bài gãy mâm chày viết trước (07/12/2026), CT-52 là bản mở rộng sâu hơn viết sau với 50 ảnh và số liệu đối chiếu abstract gốc — học chính CT-52, bài này giữ làm bản đối chiếu.
+
 &emsp;Gãy mâm chày là gãy xương trong khớp ở đầu trên xương chày, nơi xương đùi ngồi lên xương chày để tạo thành khớp gối.
 
 &emsp;Bài này dạy gãy mâm chày như một bài toán quyết định theo từng giai đoạn, không phải như một danh sách tên gọi.

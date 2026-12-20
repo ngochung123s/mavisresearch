@@ -1,7 +1,7 @@
 {
  "_meta": {
   "description": "Journal quartile mapping cho OB/GYN + ART + Fetal Ultrasound + Cardiology (fetal echo) + Pediatrics (neonatology). Dùng cho citation_audit.py để phân Tier 1-4.",
-  "version": "v122",
+  "version": "v123",
   "update_log": [
    "2026-06-19 v1: Initial ~50 journal sản phụ khoa + ART + ultrasound",
    "2026-06-19 v2: Add ~50 journal nữa sau khi scan_all_lessons (cardiology for fetal echo, pediatrics, OB/GYN extended, endocrinology, molecular bio)",
@@ -123,7 +123,8 @@
    "2026-12-18 v119: Add 5 journals for CT-49 nerve injury lesson - Burns & Trauma (Q2 provisional), Children (Q2 provisional), Anesthesia and Analgesia (Q1 provisional), Trauma Case Reports (Q3 provisional), Der Orthopade (Q3 provisional); aliases Burns Trauma, Children (Basel), Anesth Analg, Trauma Case Rep, Orthopade.",
    "2026-12-18 v120: Add 5 journals for CT-50 posture/columns lesson - Journal of Electromyography and Kinesiology (Q2 provisional), Journal of Foot and Ankle Research (Q2 provisional), Journal of Spinal Disorders and Techniques (Q3 provisional), Orthopedic Reviews (Q3 provisional), Zentralblatt für Chirurgie (Q3 provisional); aliases J Electromyogr Kinesiol, J Foot Ankle Res, J Spinal Disord Tech, Orthop Rev (Pavia), Zentralbl Chir. Dong bo 4 ban.",
    "2026-12-18 v121: Add 5 journals for CT-51 spinal first aid/positioning lesson - Resuscitation (Q1 provisional), Musculoskeletal Science and Practice (Q2 provisional), Prehospital and Disaster Medicine (Q3 provisional), Journal of Trauma Nursing (Q3 provisional), Ontario Health Technology Assessment Series (Q3 provisional); aliases Prehosp Disaster Med, Musculoskelet Sci Pract, J Trauma Nurs, Ont Health Technol Assess Ser. Dong bo 4 ban. Bo sung alias J Med Life.",
-   "2026-12-19 v122: +alias Paraplegia -> Spinal cord (Q3) cho Frankel 1969, va CT-18 (Bot F)."
+   "2026-12-19 v122: +alias Paraplegia -> Spinal cord (Q3) cho Frankel 1969, va CT-18 (Bot F).",
+   "2026-12-19 v123: Add 3 provisional Q3 journals for CT-52 tibial plateau lesson - Journal of Knee Surgery, Journal of Trauma Management & Outcomes, Skeletal Radiology (if 1.5, unverified JCR/SJR); aliases J Knee Surg, J Trauma Manag Outcomes, Skeletal Radiol. Dong bo 4 ban."
   ],
   "data_source": "JCR 2023/2024 categories (CARDIAC, OB/GYN, PEDIATRICS, ENDOCRINOLOGY), cross-checked với SJR 2024. Một số IF là ước lượng.",
   "tier_definitions": {
@@ -3664,6 +3665,24 @@
    "field": "Health Technology Assessment",
    "abbr": "Ont Health Technol Assess Ser",
    "notes": "Health Quality Ontario, provisional Q3 (Tier 3, chua doi chieu JCR/SJR), CT-51 Bergstrom 2014 TURN trial."
+  },
+  "Journal of Knee Surgery": {
+   "if": 1.5,
+   "field": "Orthopaedics / Knee",
+   "abbr": "J Knee Surg",
+   "notes": "Provisional Q3 Tier 3, unverified against JCR/SJR, CT-52 tibial plateau Oladeji 2020, Maseda 2023."
+  },
+  "Journal of Trauma Management & Outcomes": {
+   "if": 1.5,
+   "field": "Trauma",
+   "abbr": "J Trauma Manag Outcomes",
+   "notes": "Provisional Q3 Tier 3, unverified against JCR/SJR, CT-52 Zhu 2013 classification reliability."
+  },
+  "Skeletal Radiology": {
+   "if": 1.5,
+   "field": "Radiology / Musculoskeletal",
+   "abbr": "Skeletal Radiol",
+   "notes": "Provisional Q3 Tier 3, unverified against JCR/SJR, CT-52 Mui 2007 CT vs MRI."
   }
  },
  "Q4_AVOID": {
@@ -4495,7 +4514,10 @@
   "Resuscitation": "Resuscitation",
   "Musculoskelet Sci Pract": "Musculoskeletal Science and Practice",
   "J Med Life": "Journal of Medicine and Life",
-  "Paraplegia": "Spinal cord"
+  "Paraplegia": "Spinal cord",
+  "J Knee Surg": "Journal of Knee Surgery",
+  "J Trauma Manag Outcomes": "Journal of Trauma Management & Outcomes",
+  "Skeletal Radiol": "Skeletal Radiology"
  },
  "aliases": {
   "Obstet Gynecol": "Obstetrics and Gynecology",
