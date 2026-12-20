@@ -52,7 +52,11 @@
 
 &emsp;Rửa khớp là phẫu thuật mở khớp hoặc nội soi khớp để rửa sạch vi khuẩn, mủ và dị vật, đồng thời cắt lọc bao hoạt dịch viêm.
 
-&emsp;Gãy hở là gãy xương thông với môi trường bên ngoài qua vết thương da, xử trí theo mốc kháng sinh trong 1 giờ, cắt lọc 12 giờ và che phủ dứt điểm trong 72 giờ, đã dạy kỹ ở CT-02.
+&emsp;Gãy hở là gãy xương thông với môi trường bên ngoài qua vết thương da, kháng sinh tĩnh mạch dự phòng càng sớm càng tốt, lý tưởng trong 1 giờ đầu sau chấn thương [NGOÀI ABSTRACT].
+
+&emsp;Cắt lọc gãy hở không còn theo mốc 6 giờ cứng nhắc: cắt lọc ngay khi ô nhiễm nặng hoặc tổn thương mạch máu, trong 12 giờ cho gãy hở năng lượng cao không ô nhiễm nặng, trong 24 giờ cho các gãy hở còn lại, và che phủ mô mềm dứt điểm cùng lúc cắt lọc hoặc trong 72 giờ, theo NICE NG37 và BOAST [NGOÀI ABSTRACT].
+
+&emsp;Tổng quan hệ thống Schenker và cộng sự (2012) không thấy khác biệt nhiễm khuẩn giữa cắt lọc sớm và muộn theo các mốc thời gian đã dùng, và quy tắc 6 giờ kinh điển ít được bằng chứng ủng hộ, nhưng trì hoãn tùy ý vẫn không được khuyến cáo [ABSTRACT VERIFIED].
 
 &emsp;Chèn ép khoang là tình trạng áp lực trong khoang cân cơ tăng cao làm mất tưới máu cơ và thần kinh, là cấp cứu phẫu thuật, đã dạy kỹ ở CT-01 và CT-03.
 
@@ -100,7 +104,17 @@
 
 &emsp;Vết thương khớp còn gọi là vết thương khớp hở, hay traumatic arthrotomy trong tiếng Anh, nghĩa là khớp bị mở ra do chấn thương.
 
-&emsp;Chẩn đoán vết thương khớp được xác định khi thấy trực tiếp mặt khớp hoặc dịch khớp chảy ra từ vết thương, khi X-quang hoặc CT thấy khí trong khớp, khi test nước muối dương tính, hoặc khi mổ thám sát thấy bao khớp rách.
+&emsp;Không có một định nghĩa chuẩn quốc tế duy nhất được một tổ chức ban hành cho vết thương khớp, định nghĩa vận hành thống nhất là bao khớp bị phá vỡ trong chấn thương xuyên thấu, làm khoang khớp nhiễm bẩn và nguy cơ viêm khớp nhiễm khuẩn, theo Colmer và cộng sự (2022) [ABSTRACT VERIFIED].
+
+&emsp;Vết thương quanh khớp là vết thương gần khớp chưa chứng minh được xuyên bao khớp, đây là tình trạng nghi ngờ cần loại trừ, không phải chẩn đoán cuối cùng.
+
+&emsp;Chẩn đoán vết thương khớp được xác định khi thấy trực tiếp mặt khớp hoặc dịch khớp chảy ra từ vết thương, khi test nước muối dương tính, hoặc khi mổ thám sát thấy bao khớp rách.
+
+&emsp;Khí trong khớp trên X-quang hoặc CT ở người bệnh có vết thương quanh khớp là dấu hiệu mạnh của vết thương khớp, nhưng khí đơn độc không xác định tuyệt đối, vì gãy nội khớp kín và hiện tượng chân không cũng đưa khí vào khớp mà không có vết thương xuyên bao.
+
+&emsp;Tràn máu mỡ trong khớp, tức máu kèm giọt mỡ tủy xương tạo mức mỡ và dịch, là dấu hiệu của gãy nội khớp, không phải dấu hiệu trực tiếp của vết thương xuyên bao khớp từ ngoài vào [NGOÀI ABSTRACT].
+
+&emsp;Giọt mỡ trong dịch hút trả lời câu hỏi có gãy vào khớp không, không trả lời câu hỏi vết thương có vào khớp không, và vết thương khớp thuần túy không gãy xương thì không có tràn máu mỡ.
 
 &emsp;Ngược lại, vết thương quanh khớp là vết thương da nằm gần khớp nhưng bao khớp còn nguyên, khoang khớp vẫn kín và vô khuẩn.
 
@@ -138,11 +152,13 @@
 
 &emsp;Khớp nhỏ có bao khớp nhỏ, thể tích khoang khớp nhỏ, nên thể tích test nước muối cần thiết nhỏ hơn gối rất nhiều.
 
-&emsp;Ở cổ chân, test nước muối 30 mL đã đạt độ nhạy 95–99%, và ở khuỷu, 45 mL đã đạt độ nhạy 95% [ABSTRACT VERIFIED].
+&emsp;Ở cổ chân, tổng quan hệ thống ghi test nước muối 30 mL đạt độ nhạy 95–99%, còn mô hình tử thi cổ chân ghi 95% số ca được phát hiện chỉ với 10 mL, và ở khuỷu, 45 mL đã đạt độ nhạy 95% [ABSTRACT VERIFIED].
+
+&emsp;Chênh lệch thể tích cổ chân giữa các nghiên cứu là do kích thước lỗ thủng và mô hình nghiên cứu khác nhau, nên dạy khoảng thể tích theo khớp, không dạy một con số tuyệt đối duy nhất cho mỗi khớp.
 
 &emsp;Ở cổ tay, mô hình tử thi cho thấy CT phát hiện được khí trong khớp ở 8 trên 9 cổ tay, còn test nước muối chỉ cần bơm trung bình 3,7 mL, bơm tới 7 mL thì phát hiện được toàn bộ số ca [ABSTRACT VERIFIED].
 
-&emsp;Ở cổ chân, mô hình tử thi cho thấy CT phát hiện được khí trong khớp ở toàn bộ 11 cổ chân, còn test nước muối cần trung bình 7,7 mL, dao động từ 3 đến 22 mL.
+&emsp;Ở cổ chân, mô hình tử thi Gheewala và cộng sự (2024) cho thấy CT phát hiện được khí trong khớp ở toàn bộ 11 cổ chân, còn test nước muối cần trung bình 7,7 mL, dao động từ 3 đến 22 mL [ABSTRACT VERIFIED].
 
 &emsp;Luật cứng của bài này: KHÔNG bao giờ áp số 155–194 mL của gối cho khớp nhỏ, vì bơm thể tích của gối vào khớp cổ tay hay khớp bàn-ngón tay sẽ làm căng vỡ bao khớp và gây đau dữ dội mà không thêm thông tin gì.
 
@@ -175,6 +191,32 @@
 &emsp;Gộp các đoàn hệ lại, gãy xương kèm theo gặp ở 24–55% số ca, và tỉ lệ nhiễm khuẩn dao động từ 0 đến 11,8% tùy đoàn hệ và mức độ năng lượng của chấn thương [FULL TEXT VERIFIED].
 
 &emsp;Ví dụ: một khoa cấp cứu tiếp nhận 10 ca vết thương quanh gối trong một tháng thì khoảng 5 ca là vết thương khớp thật sự, khoảng 3 ca có gãy xương kèm theo, và khoảng 1 ca có tổn thương mạch máu cần xử trí song song.
+
+### 1.5 Gustilo–Anderson — phân loại gãy hở, không phải phân loại vết thương khớp [NÂNG CAO]
+
+&emsp;Phân loại Gustilo–Anderson là phân loại gãy xương hở theo kích thước vết thương, mức ô nhiễm, tổn thương mô mềm và mạch máu, không phải phân loại của vết thương khớp [NGOÀI ABSTRACT].
+
+- **Độ I:** vết thương nhỏ hơn 1 cm, sạch, năng lượng thấp, tổn thương mô mềm tối thiểu [NGOÀI ABSTRACT].
+- **Độ II:** vết thương lớn hơn 1 cm, thường dạy 1–10 cm, không tổn thương mô mềm lan rộng, không vạt da và không lóc da [NGOÀI ABSTRACT].
+- **Độ IIIA:** tổn thương mô mềm lan rộng hoặc vạt da nhưng còn đủ mô mềm che xương, hoặc chấn thương năng lượng cao bất kể kích thước vết thương [NGOÀI ABSTRACT].
+- **Độ IIIB:** mất mô mềm lan rộng, bong màng xương, lộ xương, thường ô nhiễm nặng, cần vạt che phủ [NGOÀI ABSTRACT].
+- **Độ IIIC:** gãy hở kèm tổn thương động mạch cần sửa chữa, bất kể mức tổn thương mô mềm [NGOÀI ABSTRACT].
+
+&emsp;Độ IIIA không phải là vết thương lớn hơn 10 cm, tiêu chí quyết định là còn đủ mô mềm che xương hay không và năng lượng chấn thương cao hay thấp [NGOÀI ABSTRACT].
+
+&emsp;Vết thương nhỏ do năng lượng cao như đạn bắn hoặc tai nạn nông nghiệp vẫn có thể là độ III, còn vết thương dài nhưng sạch và che phủ tốt không tự động là độ IIIB [NGOÀI ABSTRACT].
+
+&emsp;Phân độ Gustilo–Anderson cuối cùng được xác định sau cắt lọc trong mổ, không phải chỉ nhìn vết thương da ở khoa cấp cứu, vì vết thương da đánh giá thấp tổn thương sâu [NGOÀI ABSTRACT].
+
+&emsp;Đồng thuận trung bình giữa người quan sát khi phân loại gãy chày hở theo Gustilo–Anderson chỉ đạt 60% trong khảo sát của Brumback và Jones (1994), nên phân loại này có giới hạn độ tin cậy khi dùng để so sánh kết quả và quyết định điều trị [ABSTRACT VERIFIED].
+
+&emsp;Vết thương xuyên bao khớp không gãy xương không có xương lộ, bong màng xương hay che phủ xương để phân độ IIIA và IIIB, nên áp Gustilo–Anderson cho vết thương khớp thuần túy chỉ là ngoại suy ngôn ngữ ô nhiễm và năng lượng để chọn kháng sinh, phải ghi rõ là ngoại suy [NGOÀI ABSTRACT].
+
+&emsp;Khi vết thương khớp kèm gãy xương hở thì Gustilo–Anderson áp dụng cho thành phần gãy hở, còn nguy cơ chính của thành phần khớp vẫn là viêm khớp nhiễm khuẩn.
+
+&emsp;Ví dụ: một vết đâm 2 cm xuyên bao khớp gối, xương còn nguyên vẹn, không gọi là Gustilo độ II, mà gọi là vết thương khớp đã xác định cần rửa khớp cấp cứu.
+
+&emsp;Ví dụ: một vết rách 3 cm trước gối kèm gãy mâm chày hở, mô mềm còn che được xương sau cắt lọc, thành phần gãy hở là Gustilo độ IIIA và thành phần khớp là vết thương khớp kèm theo.
 
 ### 🛑 DỪNG 1 PHÚT — TỰ KIỂM TRA
 
@@ -375,7 +417,7 @@ Cắt cụt hoặc mất chức năng chi nếu bỏ sót bất kỳ mắt xích
 
 &emsp;Khí trong khớp trên X-quang là vệt đen trong khoang khớp, thường thấy rõ nhất ở túi trên xương bánh chè trên phim nghiêng gối.
 
-&emsp;Theo tổng quan Colmer và cộng sự (2022), X-quang có độ nhạy 78% và độ đặc hiệu 90% với khí trong khớp.
+&emsp;X-quang có độ nhạy 78% và độ đặc hiệu 90% với khí trong khớp, số này đối chiếu trong toàn văn loạt ca siêu âm tại giường trích lại nghiên cứu trước, không nằm trong abstract của tổng quan Colmer và cộng sự (2022) [NGOÀI ABSTRACT].
 
 &emsp;Con số đó có nghĩa là X-quang bỏ sót khoảng một phần năm số ca vết thương khớp thật sự, nên X-quang âm tính không loại trừ được vết thương khớp.
 
@@ -413,6 +455,12 @@ Cắt cụt hoặc mất chức năng chi nếu bỏ sót bất kỳ mắt xích
 
 &emsp;Một đoàn hệ 63 gối (62 bệnh nhân) cho thấy CT có độ nhạy và độ đặc hiệu đều 100% trong chẩn đoán vết thương khớp gối, với dấu hiệu là khí trong khớp [ABSTRACT VERIFIED].
 
+&emsp;Con số 100% này là kết quả một nghiên cứu hồi cứu một trung tâm, chuẩn tham chiếu một phần là không viêm khớp nhiễm khuẩn khi theo dõi chứ không phải mọi ca âm tính đều được mổ xác nhận, nên không dạy CT loại trừ tuyệt đối mọi vết thương khớp.
+
+&emsp;CT phát hiện khí trong khớp, không phát hiện trực tiếp lỗ thủng bao khớp, nên lỗ thủng không đưa khí vào khớp vẫn có thể âm tính giả.
+
+&emsp;Tổng quan hệ thống năm 2025 cho thấy test nước muối vẫn là phương pháp đáng tin cậy nhất cho phần lớn vết thương khớp ngoài gối, và bằng chứng CT ở khớp khác gối còn mỏng hơn nhiều [ABSTRACT VERIFIED].
+
 &emsp;Mô hình tử thi 10 gối cho thấy CT phát hiện được 0,1 mL khí trong khớp ở liều bức xạ 0,74 mGy, tương đương khoảng 0,10 mSv, và độ nhạy và độ đặc hiệu đều 100% ở mọi thể tích khí [ABSTRACT VERIFIED].
 
 &emsp;Liều bức xạ đó rất thấp, tương đương khoảng 10 ngày bức xạ nền tự nhiên, nên không phải là lý do để từ chối chụp CT khi cần.
@@ -447,6 +495,14 @@ Cắt cụt hoặc mất chức năng chi nếu bỏ sót bất kỳ mắt xích
 
 &emsp;Dịch khớp nghi ngờ viêm khớp nhiễm khuẩn có bạch cầu trên 50.000/mm³, nhưng con số đó gợi ý chứ không đủ để khẳng định, và bạch cầu dưới 25.000/mm³ làm giảm khả năng nhưng không loại trừ được viêm khớp nhiễm khuẩn [FULL TEXT VERIFIED].
 
+&emsp;Ngưỡng bạch cầu dịch khớp trên 50.000/mm³ chỉ có độ nhạy 56% và độ đặc hiệu 80%, còn bạch cầu đa nhân trên 90% có độ nhạy 65% và độ đặc hiệu 78%, theo Varady và cộng sự (2022), nên không ngưỡng đơn độc nào khẳng định hay loại trừ được viêm khớp nhiễm khuẩn [ABSTRACT VERIFIED].
+
+&emsp;Thấy tinh thể gout hoặc tinh thể calci pyrophosphat trong dịch khớp không loại trừ nhiễm khuẩn đồng thời, và thứ tự ưu tiên khi dịch khớp ít là nuôi cấy vi khuẩn, đếm bạch cầu kèm tỉ lệ bạch cầu đa nhân, rồi tìm tinh thể [FULL TEXT VERIFIED].
+
+&emsp;Thang Kocher chỉ dùng cho khớp háng trẻ em để phân biệt viêm khớp nhiễm khuẩn với viêm màng hoạt dịch thoáng qua, không áp cho người lớn, khớp gối hay vết thương khớp sau chấn thương [NGOÀI ABSTRACT].
+
+&emsp;Phân loại Newman là định nghĩa ca bệnh cho nghiên cứu theo phân lập vi khuẩn từ khớp, từ nơi khác hoặc không phân lập được, không phải thang điểm quyết định mổ tại giường bệnh [NGOÀI ABSTRACT].
+
 &emsp;Nhuộm Gram dịch khớp có độ nhạy hạn chế, nên nhuộm Gram âm tính không loại trừ được viêm khớp nhiễm khuẩn, và phải chờ kết quả nuôi cấy dịch khớp.
 
 &emsp;Cấy máu kèm theo là bắt buộc ở ca sốt, vì vi khuẩn từ khớp có thể lan vào máu và gây nhiễm khuẩn huyết.
@@ -463,6 +519,8 @@ Cắt cụt hoặc mất chức năng chi nếu bỏ sót bất kỳ mắt xích
 
 &emsp;Tràn máu khớp do gãy xương: khớp sưng căng sau chấn thương, X-quang thấy gãy xương, chọc hút thấy máu, không có vi khuẩn.
 
+&emsp;Tràn máu mỡ trong khớp: máu kèm giọt mỡ tủy xương trong khớp là dấu hiệu gãy nội khớp, gặp ở gãy kín hay gãy hở đều được, và không tự nó chứng minh vết thương xuyên bao khớp từ ngoài vào [NGOÀI ABSTRACT].
+
 &emsp;Viêm khớp nhiễm khuẩn do đường máu: không có vết thương da, khớp sưng nóng đau và sốt sau nhiễm khuẩn ở nơi khác, chọc hút thấy dịch mủ.
 
 &emsp;Ví dụ: một người bệnh ngã đập gối, X-quang thấy gãy xương bánh chè, khớp sưng to, chọc hút thấy máu — đó là tràn máu khớp do gãy xương, không phải vết thương khớp hở, dù khớp sưng rất to.
@@ -473,7 +531,7 @@ Cắt cụt hoặc mất chức năng chi nếu bỏ sót bất kỳ mắt xích
 |---|---|---|
 | X-quang | Thấy khí trong khớp, gãy xương, dị vật; độ nhạy 78%, độ đặc hiệu 90% | Âm tính không loại trừ được; bỏ sót khoảng 1/5 số ca |
 | Test nước muối | Dịch rò ra vết thương = dương tính; gối cần 155–194 mL cho độ nhạy 95% | Test 60 mL âm tính giả rất nhiều; dương tính giả khoảng 9% |
-| CT | Thấy 0,1 mL khí; độ nhạy và độ đặc hiệu đều 100% ở gối | Dương tính giả khi gãy nội khớp kín; liều thấp 0,74 mGy |
+| CT | Thấy 0,1 mL khí; độ nhạy và độ đặc hiệu đều 100% trong một đoàn hệ gối | Dương tính giả khi gãy nội khớp kín; một trung tâm, không loại trừ tuyệt đối; liều thấp 0,74 mGy |
 | Siêu âm tại giường | Thấy ổ khí tăng âm và tràn dịch; độ nhạy 65%, độ đặc hiệu 75% | Độ nhạy thấp; âm tính không loại trừ được |
 
 &emsp;Bảng này là bảng so sánh duy nhất của bài, và là nơi duy nhất tập trung toàn bộ số liệu so sánh giữa các xét nghiệm.
@@ -502,7 +560,7 @@ Cắt cụt hoặc mất chức năng chi nếu bỏ sót bất kỳ mắt xích
 
 ### 4.2 Test 60 mL tĩnh chỉ phát hiện được khoảng 1/3 số ca
 
-&emsp;Tornetta và cộng sự (2007) bơm 60 mL tĩnh vào 80 gối và thấy độ nhạy chỉ 36%, còn bơm động cùng thể tích thì độ nhạy 43%.
+&emsp;Tornetta và cộng sự (2008) bơm 60 mL vào 80 gối và thấy độ nhạy tĩnh chỉ 36%, còn sau vận động khớp thì độ nhạy động là 43% [ABSTRACT VERIFIED].
 &emsp;Dạy thế nào: không bao giờ dùng test 60 mL để loại trừ vết thương khớp gối, và luôn làm test động thay vì test tĩnh.
 
 ### 4.3 Test động nhạy 94% với thể tích trung bình 74,9 mL
@@ -532,14 +590,20 @@ Cắt cụt hoặc mất chức năng chi nếu bỏ sót bất kỳ mắt xích
 
 ### 4.8 X-quang nhạy 78%, siêu âm tại giường nhạy 65%
 
-&emsp;Về X-quang, tổng quan Colmer và cộng sự (2022) cho thấy độ nhạy 78% và độ đặc hiệu 90% với khí trong khớp.
+&emsp;Về X-quang, độ nhạy 78% và độ đặc hiệu 90% với khí trong khớp đối chiếu trong toàn văn loạt ca siêu âm tại giường, không nằm trong abstract của tổng quan Colmer và cộng sự (2022) [NGOÀI ABSTRACT].
+
 &emsp;Mô hình tử thi 20 gối cho thấy siêu âm phát hiện khí trong khớp với độ nhạy 65% và độ đặc hiệu 75% khi có 1 mL khí, và một loạt 3 ca lâm sàng cho thấy siêu âm tại giường phát hiện được khí trong khớp ở cả 3 ca [ABSTRACT VERIFIED].
+
 &emsp;Dạy thế nào: X-quang là xét nghiệm đầu tiên, siêu âm là xét nghiệm bổ sung tại giường, và cả 2 đều âm tính thì vẫn chưa loại trừ được vết thương khớp.
 
 ### 4.9 Khớp nhỏ cần thể tích test nhỏ hơn gối rất nhiều
 
 &emsp;Tổng quan hệ thống năm 2016 cho thấy test nước muối ở gối cần 73,8–194 mL cho độ nhạy 91–99%, còn ở cổ chân chỉ cần 30 mL đã đạt độ nhạy 95–99%, và ở khuỷu chỉ cần 45 mL đã đạt độ nhạy 95% [ABSTRACT VERIFIED].
+
+&emsp;Mô hình tử thi cổ chân ghi 95% số ca được phát hiện chỉ với 10 mL, và mô hình tử thi Gheewala và cộng sự (2024) ghi CT thấy khí ở toàn bộ 11 cổ chân với test nước muối trung bình 7,7 mL [ABSTRACT VERIFIED].
+
 &emsp;Mô hình tử thi cổ tay cho thấy CT phát hiện được khí trong khớp ở 8 trên 9 cổ tay, còn test nước muối chỉ cần bơm trung bình 3,7 mL và bơm tới 7 mL thì phát hiện được toàn bộ số ca [ABSTRACT VERIFIED].
+
 &emsp;Dạy thế nào: khớp nhỏ dạy định tính kết hợp khám và CT, không bao giờ áp số 155–194 mL của gối cho khớp nhỏ.
 
 ### 4.10 Xanh methylen không làm tăng độ nhạy của test
@@ -550,6 +614,9 @@ Cắt cụt hoặc mất chức năng chi nếu bỏ sót bất kỳ mắt xích
 ### 4.11 Chẩn đoán viêm khớp nhiễm khuẩn: bạch cầu dịch khớp và dấu hiệu lâm sàng
 
 &emsp;Margaretten và cộng sự (2007) phân tích 14 đoàn hệ với 6.242 ca và thấy đau khớp có độ nhạy 85%, tiền sử khớp sưng có độ nhạy 78%, sốt chỉ gặp ở 57% số ca, bạch cầu dịch khớp trên 50.000/mm³ có tỉ số khả dĩ 7,7 và trên 100.000/mm³ có tỉ số khả dĩ 28,0 [ABSTRACT VERIFIED].
+
+&emsp;Varady và cộng sự (2022) ghi ngưỡng bạch cầu dịch khớp trên 50.000/mm³ chỉ nhạy 56% và đặc hiệu 80%, còn bạch cầu đa nhân trên 90% nhạy 65% và đặc hiệu 78% [ABSTRACT VERIFIED].
+
 &emsp;Dạy thế nào: không sốt không loại trừ được viêm khớp nhiễm khuẩn, và bạch cầu dịch khớp trên 50.000/mm³ là dấu hiệu mạnh nhưng không phải là tiêu chuẩn duy nhất.
 
 ### 4.12 Hướng dẫn SANJO 2023: chọc hút trước kháng sinh, rửa khớp nội soi, kháng sinh 1–2 tuần tĩnh mạch rồi uống
@@ -568,13 +635,46 @@ Cắt cụt hoặc mất chức năng chi nếu bỏ sót bất kỳ mắt xích
 
 &emsp;Dạy thế nào: rửa khớp cấp cứu là điều trị chính, dẫn lưu 24–48 giờ, kháng sinh ngắn ngày nếu vết thương sạch, và chọn mổ mở hay nội soi theo mức độ tổn thương phần mềm.
 
+### 4.14 Quy tắc 6 giờ cắt lọc gãy hở ít được bằng chứng ủng hộ
+
+&emsp;Schenker và cộng sự (2012) tổng hợp các nghiên cứu gãy hở và không thấy khác biệt nhiễm khuẩn giữa cắt lọc sớm và muộn theo các mốc thời gian đã dùng [ABSTRACT VERIFIED].
+&emsp;Dạy thế nào: bỏ mốc 6 giờ cứng nhắc, thay bằng kháng sinh trong 1 giờ và cắt lọc ngay, trong 12 giờ hoặc trong 24 giờ theo ô nhiễm và năng lượng, không trì hoãn tùy ý.
+
+### 4.15 Kháng sinh gãy hở: EAST và SIS chưa thống nhất
+
+&emsp;Hướng dẫn SIS năm 2022 khuyến cáo kháng sinh gãy hở nặng không quá 24 giờ sau chấn thương khi không có nhiễm khuẩn đang hoạt động và chống mở rộng phổ quá vi khuẩn gram dương thường quy [ABSTRACT VERIFIED].
+
+&emsp;Hướng dẫn EAST cũ hơn phủ thêm vi khuẩn gram âm cho gãy hở độ III và kéo dài kháng sinh lâu hơn, còn penicillin liều cao chỉ thêm khi ô nhiễm phân hoặc nguy cơ vi khuẩn Clostridium như tai nạn nông nghiệp [NGOÀI ABSTRACT].
+
+&emsp;Dạy thế nào: nêu cả hai chuẩn đang xung đột về gram âm độ III và thời gian kháng sinh, chọn theo phác đồ địa phương, không trình bày một phía như đồng thuận tuyệt đối.
+
+### 4.16 Đóng kỳ đầu chọn lọc và băng áp lực âm
+
+&emsp;Moola và cộng sự (2014) ghi đóng kỳ đầu mọi vết thương gãy hở sau cắt lọc có nhiễm khuẩn sâu 4,7% và không làm tăng nhiễm khuẩn sau mổ trong đoàn hệ của họ [ABSTRACT VERIFIED].
+&emsp;Thử nghiệm WOLLF ghi băng áp lực âm không khác băng thường về nhiễm khuẩn vết mổ, biến chứng và chất lượng sống ở gãy hở chi dưới [ABSTRACT VERIFIED].
+&emsp;Dạy thế nào: đóng kỳ đầu chọn lọc sau cắt lọc kỹ là chấp nhận được, để hở thường quy mọi vết thương là giáo điều cũ, và băng áp lực âm chỉ là cầu nối che phủ tạm, không phải liệu pháp chống nhiễm trùng đã chứng minh.
+
+### 4.17 Gustilo–Anderson đồng thuận chỉ ở mức vừa
+
+&emsp;Brumback và Jones (1994) ghi đồng thuận trung bình giữa người quan sát khi phân loại gãy chày hở theo Gustilo–Anderson chỉ đạt 60% [ABSTRACT VERIFIED].
+&emsp;Dạy thế nào: phân độ cuối cùng sau cắt lọc trong mổ, độ IIIA và IIIB phân biệt bằng che phủ xương chứ không chỉ bằng kích thước vết thương, và không áp phân loại này cho vết thương khớp không gãy xương.
+
+### 4.18 Khớp ngoài gối: test nước muối vẫn là chính
+
+&emsp;Tổng quan hệ thống năm 2025 ghi test nước muối vẫn là phương pháp đáng tin cậy nhất cho phần lớn vết thương khớp ngoài gối [ABSTRACT VERIFIED].
+&emsp;Dạy thế nào: ở gối thì CT khí trong khớp là lựa chọn mạnh, ở khớp khác thì test nước muối đúng thể tích vẫn là chính và CT là bổ trợ.
+
 ## 5. ĐIỀU TRỊ, QUẢN LÝ & THEO DÕI
 
 ### 5.1 Nguyên tắc điều trị — rửa khớp là điều trị chính, kháng sinh chỉ là hỗ trợ [CỐT LÕI]
 
 &emsp;Nguyên tắc 1: rửa khớp cấp cứu là điều trị chính, vì chỉ có rửa khớp mới loại bỏ được vi khuẩn, mủ, dị vật và mô hoại tử ra khỏi khoang khớp.
 
-&emsp;Nguyên tắc 2: kháng sinh chỉ là hỗ trợ, vì kháng sinh không thấm tốt vào khoang khớp đã viêm và không thay thế được rửa khớp cơ học.
+&emsp;Nguyên tắc 2: kháng sinh chỉ là hỗ trợ, vì kháng sinh thấm được vào dịch khớp nhưng không loại bỏ được mủ, dị vật, giả mạc và mô hoại tử, nên không thay thế được rửa khớp cơ học [NGOÀI ABSTRACT].
+
+&emsp;Nguyên tắc 2b: đóng vết thương sau rửa khớp và cắt lọc kỹ được chọn lọc theo mức ô nhiễm và mô mềm, vết thương sạch đã cắt lọc kỹ có thể đóng kỳ đầu, còn vết thương ô nhiễm nặng, mô hoại tử chưa rõ hoặc vết cắn fight bite ở tay thì không đóng kỳ đầu [NGOÀI ABSTRACT].
+
+&emsp;Đóng bao khớp sau rửa khi mô cho phép và đóng da vết thương là hai lớp quyết định khác nhau, da ô nhiễm có thể để hở hoặc đóng muộn trong khi khớp đã được rửa [NGOÀI ABSTRACT].
 
 &emsp;Nguyên tắc 3: không khâu kín vết thương khớp trước khi rửa khớp, vì khâu kín sẽ nhốt vi khuẩn trong khoang khớp kín và làm viêm nặng thêm.
 
@@ -599,6 +699,12 @@ Cắt cụt hoặc mất chức năng chi nếu bỏ sót bất kỳ mắt xích
 &emsp;Rửa khớp nội soi có ưu điểm là ít xâm lấn, ít đau sau mổ, vận động sớm hơn, nhưng có nhược điểm là khó lấy dị vật lớn và khó cắt lọc triệt để khi viêm nặng.
 
 &emsp;Mổ mở có ưu điểm là nhìn trực tiếp toàn bộ khớp, lấy được dị vật lớn, cắt lọc triệt để, nhưng có nhược điểm là sẹo lớn, đau sau mổ nhiều hơn và cứng khớp nhiều hơn.
+
+&emsp;Phân giai đoạn Gächter của viêm khớp nhiễm khuẩn dựa trên hình ảnh trong khớp: giai đoạn I dịch đục và màng hoạt dịch viêm, giai đoạn II viêm nặng kèm fibrin và mủ, giai đoạn III màng hoạt dịch dày kèm dính và tạo khoang, giai đoạn IV pannus xâm lấn sụn kèm tiêu xương dưới sụn [FULL TEXT VERIFIED].
+
+&emsp;Hướng dẫn SANJO ghi rửa nội soi đủ cho Gächter giai đoạn I, II và có thể III, cân nhắc mổ mở ở giai đoạn III và chắc chắn ở giai đoạn IV, đồng thời phân giai đoạn Gächter chưa được kiểm chứng lâm sàng đầy đủ cho quyết định điều trị [FULL TEXT VERIFIED].
+
+&emsp;Người bệnh viêm khớp nhiễm khuẩn không sốc nhiễm khuẩn có thể hoãn mổ nhưng không quá 24 giờ, với điều kiện đã chọc hút và rửa kim, đã khởi kháng sinh kinh nghiệm và chờ được phẫu thuật viên kinh nghiệm [FULL TEXT VERIFIED].
 
 &emsp;Ví dụ: một vết đạn bắn vào gối, mảnh đạn nằm trong khớp, gãy mâm chày kèm theo — đó là chỉ định mổ mở, vì nội soi không lấy được mảnh đạn và không cố định được gãy xương.
 
@@ -636,6 +742,10 @@ Cắt cụt hoặc mất chức năng chi nếu bỏ sót bất kỳ mắt xích
 
 &emsp;Phác đồ 1 dùng cefazolin 2 g tiêm tĩnh mạch mỗi 8 giờ, còn tài liệu Konda 2014 ghi cefazolin 1 g mỗi 8 giờ theo phác đồ gãy hở Gustilo thời đó; thực hành hiện nay ở người lớn thường dùng 2 g.
 
+&emsp;Chưa có thời gian kháng sinh chuẩn được kiểm chứng sau rửa vết thương khớp, và chuẩn hóa điều trị kháng sinh là khoảng trống nghiên cứu được Brubacher và cộng sự (2020) nêu rõ [ABSTRACT VERIFIED].
+
+&emsp;Kháng sinh ngắn ngày sau rửa sạch vết thương sạch và kéo dài hơn khi ô nhiễm nặng, gãy xương kèm theo hoặc đến muộn là thực hành theo phác đồ trung tâm, không dạy một mốc cố định cho mọi vết thương khớp [NGOÀI ABSTRACT].
+
 &emsp;Cefazolin diệt vi khuẩn bằng cách gắn vào protein gắn penicillin trên thành tế bào vi khuẩn, làm vi khuẩn không tổng hợp được vách tế bào và chết, theo chuỗi 5 tầng dưới đây.
 
 ```text
@@ -651,6 +761,10 @@ Tầng 5: Nồng độ kháng sinh trong khớp duy trì trên nồng độ ức
 &emsp;Theo dõi sau mổ gồm khám khớp mỗi ngày: sưng, nóng, đau, vận động, dịch dẫn lưu, nhiệt độ và bạch cầu máu.
 
 &emsp;Dẫn lưu hút kín được rút sau 24–48 giờ khi dịch dẫn lưu trong và ít, theo tổng quan Konda 2014.
+
+&emsp;Chưa có bằng chứng thử nghiệm ngẫu nhiên ủng hộ đặt dẫn lưu thường quy sau rửa vết thương khớp sạch, cũng không có mốc ngày rút dẫn lưu chuẩn quốc tế, dẫn lưu dùng chọn lọc khi còn dịch mủ, khoang chết hoặc rửa chưa sạch và rút càng sớm khi hết chỉ định [NGOÀI ABSTRACT].
+
+&emsp;Vận động khớp bắt đầu càng sớm càng tốt khi nhiễm khuẩn đã kiểm soát và đã rút dẫn lưu, theo hướng dẫn SANJO [FULL TEXT VERIFIED].
 
 &emsp;Mổ rửa lại khi khớp vẫn sưng nóng đau sau 24–48 giờ, dịch dẫn lưu vẫn đục, sốt không giảm, hoặc bạch cầu máu không giảm.
 
@@ -773,6 +887,10 @@ CỨU  MỔ   Theo  ┌──┴──┐
 
 &emsp;Vi khuẩn gây bệnh chính là Eikenella corrodens, vi khuẩn thường trú trong miệng người, kháng với nhiều kháng sinh thông thường và gây viêm khớp nhiễm khuẩn nhanh.
 
+&emsp;Eikenella corrodens kháng cephalosporin thế hệ 1 và clindamycin đơn độc, nên cephalexin hoặc clindamycin đơn độc là bẫy kháng sinh kinh điển ở vết cắn fight bite [NGOÀI ABSTRACT].
+
+&emsp;Vết thương fight bite ở tay không đóng kỳ đầu, nghi xuyên bao khớp bàn-ngón tay hoặc gân duỗi, đến muộn hoặc đã nhiễm khuẩn thì nhập viện, kháng sinh tĩnh mạch và mổ thăm dò rửa khớp [NGOÀI ABSTRACT].
+
 &emsp;Vết cắn động vật cũng có bẫy tương tự, nhưng vi khuẩn chính là Pasteurella, vi khuẩn thường trú trong miệng chó và mèo.
 
 &emsp;Cách tránh bẫy: hỏi kỹ cơ chế chấn thương, vì người bệnh thường nói dối là ngã hoặc va đập, không nói là đấm vào răng người khác.
@@ -817,6 +935,16 @@ CỨU  MỔ   Theo  ┌──┴──┐
 
 &emsp;Bảng này là bảng thuốc duy nhất của bài, và mọi liều trong bảng đều là liều người lớn có chức năng thận bình thường.
 
+&emsp;Uốn ván phân loại vết thương sạch và nhỏ khác với vết thương bẩn hoặc lớn, vết thương khớp xuyên bao, vết thương xuyên thấu, vết thương chứa đất, phân hoặc nước bọt, mô hoại tử và gãy hở đều thuộc nhóm bẩn hoặc lớn [NGOÀI ABSTRACT].
+
+&emsp;Người đã tiêm đủ loạt cơ bản từ 3 liều trở lên: vết thương bẩn hoặc lớn tiêm nhắc khi liều cuối từ 5 năm trở lên, vết thương sạch và nhỏ tiêm nhắc khi liều cuối từ 10 năm trở lên, và không cần globulin miễn dịch uốn ván [NGOÀI ABSTRACT].
+
+&emsp;Người không rõ tiền sử hoặc tiêm chưa đủ 3 liều: vết thương sạch và nhỏ chỉ tiêm vaccine, vết thương bẩn hoặc lớn tiêm vaccine kèm globulin miễn dịch uốn ván 250 đơn vị quốc tế tiêm bắp [NGOÀI ABSTRACT].
+
+&emsp;Globulin miễn dịch uốn ván không bao giờ chỉ định cho vết thương sạch và nhỏ, còn người suy giảm miễn dịch nặng có vết thương ô nhiễm thì dùng globulin bất kể tiền sử tiêm [NGOÀI ABSTRACT].
+
+&emsp;Vaccine uốn ván ở người lớn là Td, hoặc Tdap nếu chưa từng nhận Tdap [NGOÀI ABSTRACT].
+
 &emsp;Liều cefazolin 2 g mỗi 8 giờ là liều thực hành hiện nay ở người lớn, còn tài liệu Konda 2014 ghi 1 g mỗi 8 giờ theo phác đồ gãy hở Gustilo thời đó.
 
 &emsp;Vancomycin phải điều chỉnh liều theo chức năng thận và theo dõi nồng độ thuốc trong máu, vì vancomycin gây độc thận và độc tai khi quá liều.
@@ -844,7 +972,7 @@ CỨU  MỔ   Theo  ┌──┴──┐
 
 &emsp;Người bệnh suy giảm miễn dịch: dùng kháng sinh phổ rộng hơn, theo dõi chặt hơn, và mổ rửa lại sớm hơn khi không cải thiện.
 
-&emsp;Người bệnh dị ứng penicillin: thay cefazolin bằng vancomycin cộng ceftriaxone, và thay ampicillin-sulbactam bằng doxycycline cộng metronidazole theo ý kiến chuyên khoa nhiễm.
+&emsp;Người bệnh dị ứng penicillin: thay cefazolin bằng vancomycin cộng ceftriaxone, và thay ampicillin-sulbactam bằng doxycycline cộng metronidazole theo ý kiến chuyên khoa nhiễm, tránh cephalosporin thế hệ 1 và clindamycin đơn độc khi nghi Eikenella corrodens [NGOÀI ABSTRACT].
 
 &emsp;Phụ nữ có thai: tránh fluoroquinolone và tetracycline, dùng cefazolin và vancomycin theo liều người lớn, và hội chẩn sản khoa trước mổ.
 
@@ -974,6 +1102,8 @@ CỨU  MỔ   Theo  ┌──┴──┐
 12. **Vận động khớp sớm sau 24–48 giờ sau mổ, đừng bất động quá lâu vì sẽ dính khớp và cứng khớp vĩnh viễn.**
 13. **Mổ rửa lại ngay khi khớp vẫn sưng nóng đau sau 24–48 giờ, đừng chờ kháng sinh phát huy tác dụng.**
 14. **Ở bệnh viện không có CT, test nước muối động đủ thể tích là xét nghiệm quyết định, và chuyển tuyến khi vẫn nghi ngờ mà không chẩn đoán được.**
+15. **Gustilo–Anderson là phân loại gãy hở, phân độ sau cắt lọc, độ IIIA và IIIB khác nhau ở che phủ xương chứ không chỉ ở kích thước vết thương.**
+16. **Uốn ván vết thương bẩn mốc nhắc 5 năm, vết thương sạch mốc nhắc 10 năm, globulin chỉ khi vết bẩn kèm tiền sử không đủ hoặc không rõ.**
 
 ## 11b. MÂU THUẪN — TEST NƯỚC MUỐI HAY CT?
 
@@ -1023,9 +1153,13 @@ CỨU  MỔ   Theo  ┌──┴──┐
 
 &emsp;Viêm khớp nhiễm khuẩn: chọc hút trước kháng sinh, bạch cầu dịch khớp trên 50.000/mm³ gợi ý, nhuộm Gram âm tính không loại trừ, mổ rửa khớp cấp cứu.
 
+&emsp;Gustilo–Anderson: I nhỏ hơn 1 cm sạch, II lớn hơn 1 cm, IIIA còn che được xương, IIIB lộ xương cần vạt, IIIC tổn thương động mạch cần sửa.
+
+&emsp;Uốn ván: vết bẩn nhắc sau 5 năm, vết sạch nhắc sau 10 năm, globulin 250 đơn vị quốc tế khi vết bẩn kèm tiền sử không đủ hoặc không rõ.
+
 ## 12. TÓM TẮT — 10 ĐIỂM CẦN NHỚ
 
-1. **Vết thương khớp là vết thương xuyên rách bao khớp, khoang khớp vô khuẩn thông ra ngoài.**
+1. **Vết thương khớp là vết thương xuyên rách bao khớp, khoang khớp vô khuẩn thông ra ngoài; vết thương quanh khớp là nghi ngờ chưa chứng minh, Gustilo–Anderson là phân loại gãy hở chứ không phải vết thương khớp.**
 2. **Gối hay gặp nhất, chiếm 51–91% số ca, chủ yếu ở nam trẻ, và túi trên xương bánh chè lan lên 3–4 cm.**
 3. **Bỏ sót vết thương khớp là nguy hiểm nhất, vì vết thương ngoài da tự bít nhưng vi khuẩn vẫn ở trong khớp kín.**
 4. **X-quang là xét nghiệm đầu tiên, nhưng âm tính không loại trừ được, vì độ nhạy chỉ 78%.**
@@ -1033,7 +1167,7 @@ CỨU  MỔ   Theo  ┌──┴──┐
 6. **CT là xét nghiệm xác định ở gối, phát hiện được 0,1 mL khí, nhưng cẩn thận bẫy Noble khi gãy nội khớp kín.**
 7. **Khớp nhỏ không dùng số của gối, cổ chân cần 30 mL, khuỷu cần 45 mL, cổ tay chỉ cần vài mL.**
 8. **Rửa khớp cấp cứu là điều trị chính, kháng sinh chỉ là hỗ trợ, và không khâu kín vết thương trước khi rửa khớp.**
-9. **Viêm khớp nhiễm khuẩn: chọc hút trước kháng sinh, bạch cầu dịch khớp trên 50.000/mm³ gợi ý, nhuộm Gram âm tính không loại trừ.**
+9. **Viêm khớp nhiễm khuẩn: chọc hút trước kháng sinh, bạch cầu dịch khớp trên 50.000/mm³ gợi ý nhưng chỉ nhạy 56%, nhuộm Gram âm tính và tinh thể không loại trừ.**
 10. **Vận động sớm sau 24–48 giờ sau mổ, và mổ rửa lại ngay khi khớp vẫn sưng nóng đau.**
 
 ### Tự kiểm tra cuối bài — 3 câu có đáp án
@@ -1076,14 +1210,21 @@ CỨU  MỔ   Theo  ┌──┴──┐
 14. Kongkatong et al. (2019), J Emerg Med — siêu âm phát hiện vết thương khớp gối, mô hình tử thi. Xem §14, mục 14.
 15. Margaretten et al. (2007), JAMA — chẩn đoán viêm khớp nhiễm khuẩn ở người lớn. Xem §14, mục 15.
 16. Perloff et al. (2022), J Wrist Surg — CT so với test nước muối ở vết thương khớp cổ tay. Xem §14, mục 16.
+17. Tornetta et al. (2008), Clin Orthop Relat Res — test nước muối thể tích nhỏ ở gối, tĩnh và động. Xem §14, mục 17.
+18. Gheewala et al. (2024), J Orthop Trauma — CT so với test nước muối ở vết thương khớp cổ chân, mô hình tử thi. Xem §14, mục 18.
+19. Colmer et al. (2022), Am J Emerg Med — tổng quan vết thương khớp ở khoa cấp cứu. Xem §14, mục 19.
+20. Schenker et al. (2012), J Bone Joint Surg Am — thời điểm cắt lọc gãy hở và nhiễm khuẩn. Xem §14, mục 20.
+21. Surgical Infection Society (2022), Surg Infect (Larchmt) — hướng dẫn kháng sinh dự phòng gãy hở chi. Xem §14, mục 21.
+22. Varady et al. (2022), J Bone Joint Surg Am — ngưỡng bạch cầu dịch khớp trong viêm khớp nhiễm khuẩn. Xem §14, mục 22.
+23. Moola et al. (2014), Can J Surg — đóng kỳ đầu vết thương gãy hở. Xem §14, mục 23.
+24. WOLLF (2018), Health Technol Assess — băng áp lực âm so với băng thường ở gãy hở chi dưới. Xem §14, mục 24.
+25. Brumback và Jones (1994), J Bone Joint Surg Am — đồng thuận phân loại gãy chày hở. Xem §14, mục 25.
+26. Systematic review (2025), Injury — chiến lược chẩn đoán vết thương khớp. Xem §14, mục 26.
+27. Foot Ankle Orthop (2020) — thể tích test nước muối ở vết thương khớp cổ chân. Xem §14, mục 27.
 
 ### 13.2 Nguồn trích dẫn prose-only (không có PMID trong bundle)
 
-&emsp;Tornetta et al. (2007) — test nước muối 60 mL tĩnh và động ở gối; số liệu đối chiếu trong toàn văn Konda 2014 và tổng quan hệ thống 2016, không đưa vào bundle vì chưa tìm được PMID.
-
 &emsp;Voit et al. (1996) — dự đoán lâm sàng vết thương khớp và test nước muối làm thay đổi xử trí; số liệu đối chiếu trong toàn văn Konda 2014, không đưa vào bundle vì chưa tìm được PMID.
-
-&emsp;Gheewala et al. (2022), Foot & Ankle Orthopaedics — CT so với test nước muối ở cổ chân, mô hình tử thi; bài chưa được PubMed lập chỉ mục nên không có PMID, trích dẫn prose-only.
 
 &emsp;Hutaif et al. — tài liệu giảng dạy về vết thương khớp trên trang web chuyên khoa, trích dẫn prose-only cho túi trên xương bánh chè lan tới 6 cm và đạn tốc độ thấp dưới 2.000 ft/giây.
 
@@ -1091,7 +1232,13 @@ CỨU  MỔ   Theo  ┌──┴──┐
 
 &emsp;Collins và Temple — đoàn hệ 54 ca vết thương khớp; số liệu đối chiếu trong toàn văn Konda 2014, không đưa vào bundle vì chưa tìm được PMID.
 
-&emsp;Colmer et al. (2022), Am J Emerg Med — tổng quan chẩn đoán vết thương khớp; nguồn của các số X-quang 78%/90% với khí trong khớp, trích dẫn prose-only.
+&emsp;Kim và Leopold (2012), Clin Orthop Relat Res — định nghĩa phân loại Gustilo–Anderson, bài không có abstract nên dạy định tính kèm nhãn ngoài abstract, không đưa vào bundle.
+
+&emsp;EAST (2011), J Trauma — hướng dẫn kháng sinh gãy hở, bài không có abstract nên khuyến cáo dạy kèm nhãn ngoài abstract, đối chiếu xung đột với hướng dẫn SIS trong bundle.
+
+&emsp;CDC — hướng dẫn xử trí vết thương phòng uốn ván, phân loại vết thương sạch và nhỏ khác vết thương bẩn hoặc lớn, mốc nhắc vaccine và globulin miễn dịch uốn ván dạy kèm nhãn ngoài abstract.
+
+&emsp;NICE NG37 và BOAST — mốc kháng sinh, cắt lọc và che phủ gãy hở dạy kèm nhãn ngoài abstract, mã guideline gãy xương phức tạp là NG37.
 
 ### 13.3 Giới hạn bằng chứng — những gì bài này đã sửa và đã bỏ
 
@@ -1107,6 +1254,14 @@ CỨU  MỔ   Theo  ┌──┴──┐
 
 &emsp;Điểm 5: các số X-quang 78%/90% không đến từ đoàn hệ 78 ca mà đến từ tổng quan Colmer và cộng sự (2022); bài này đã sửa nguồn, giữ nguyên các số.
 
+&emsp;Đợt soát định nghĩa ngày 21/12/2026 đã sửa các nguồn ghi sai prose-only: Tornetta đúng năm 2008, Gheewala bản tạp chí năm 2024 và Colmer năm 2022 đều có PMID và đã đưa vào bundle.
+
+&emsp;Đợt soát này bổ sung phân loại Gustilo–Anderson, giai đoạn Gächter, mốc cắt lọc thay quy tắc 6 giờ, xung đột kháng sinh EAST và SIS, đóng kỳ đầu chọn lọc, băng áp lực âm, ngưỡng bạch cầu dịch khớp kèm độ nhạy và độ đặc hiệu, phân loại vết thương uốn ván và globulin, cùng cảnh báo thang Kocher chỉ cho khớp háng trẻ em.
+
+&emsp;Các định nghĩa Gustilo–Anderson, khuyến cáo EAST, mốc NICE NG37 và BOAST, bảng uốn ván CDC, kháng Eikenella với cephalosporin thế hệ 1 và clindamycin đơn độc, tràn máu mỡ là dấu gãy nội khớp, và không đóng kỳ đầu vết cắn fight bite dạy kèm nhãn [NGOÀI ABSTRACT] vì abstract gốc không chứa các chi tiết đó hoặc nguồn là guideline không PMID.
+
+&emsp;Hai tạp chí mới trong bundle là American Journal of Emergency Medicine và Canadian Journal of Surgery được ghi tạm thời Q3 với hệ số ảnh hưởng tạm thời, chưa đối chiếu JCR và SJR, nên số liệu từ hai tạp chí này giữ cảnh báo trong báo cáo bàn giao.
+
 &emsp;Bài này đã bỏ 5 nhóm số trong dàn khung vì không đối chiếu được với abstract hoặc toàn văn gốc, và dạy định tính thay vì dạy số.
 
 &emsp;Nhóm 1: tỉ lệ mới mắc viêm khớp nhiễm khuẩn 2–10/100.000/năm và phân bố theo khớp (gối 45%, háng 15–20%, vai 10%, cổ chân 9%, cổ tay 6%) — bỏ số, dạy định tính là gối hay gặp nhất rồi đến háng, vai, cổ chân và cổ tay.
@@ -1121,7 +1276,7 @@ CỨU  MỔ   Theo  ┌──┴──┐
 
 &emsp;Nhóm 6: thể tích rửa khớp 6–9 lít và ngưỡng rút dẫn lưu dưới 50 mL mỗi ngày — bỏ số vì không đối chiếu được với nguồn nào trong bundle (2 tổng quan có thể chứa số này là Brubacher 2020 và JBJS Reviews 2020 đều trả phí, không có toàn văn mở), dạy định tính là rửa khớp bằng nhiều lít nước muối sinh lý và rút dẫn lưu khi dịch trong và ít.
 
-&emsp;Bài này dạy 3 nhận định kèm nhãn [NGOÀI ABSTRACT], vì các nhận định này là dạy chuẩn trong sách giáo khoa nhưng chưa đối chiếu được với abstract gốc.
+&emsp;Bài này dạy nhiều nhận định kèm nhãn [NGOÀI ABSTRACT], gồm 3 nhận định cũ dưới đây và các định nghĩa, phân loại bổ sung trong đợt soát định nghĩa, vì các nhận định này chưa đối chiếu được với abstract gốc.
 
 &emsp;Nhận định 1: sụn khớp bị hủy rất nhanh, tính bằng giờ chứ không phải bằng tuần, nếu khớp nhiễm khuẩn không được dẫn lưu.
 
@@ -1208,3 +1363,47 @@ CỨU  MỔ   Theo  ┌──┴──┐
 **16. Perloff et al. (2022) — CT Scan versus Saline Load Test for Detection of Traumatic Wrist Arthrotomy. J Wrist Surg, 2022. PMID: 35478947 [ABSTRACT VERIFIED]**
 
 &emsp;Bài này so sánh CT với test nước muối trong phát hiện vết thương khớp cổ tay, dùng mô hình tử thi. Kết quả cho thấy CT phát hiện được phần lớn số ca, còn test nước muối chỉ cần thể tích rất nhỏ đã phát hiện được mọi ca. Bài này là cơ sở cho phần khớp nhỏ mà bài giảng dạy ở phần định nghĩa và phần chẩn đoán.
+
+**17. Tornetta et al. (2008) — How effective is a saline arthrogram for wounds around the knee? Clin Orthop Relat Res, 2008. PMID: 18196428 [ABSTRACT VERIFIED]**
+
+&emsp;Bài này đo độ nhạy của test nước muối thể tích nhỏ ở gối, so sánh bơm tĩnh và bơm rồi vận động khớp. Kết quả cho thấy test tĩnh bỏ sót phần lớn số ca và vận động khớp chỉ cải thiện được một phần. Bài này là cơ sở cho bẫy test thể tích nhỏ âm tính giả trong bài giảng.
+
+**18. Gheewala et al. (2024) — Computed Tomography Scan Versus Saline Load Test in the Detection of Traumatic Arthrotomies of the Ankle: A Cadaveric Study. J Orthop Trauma, 2024. PMID: 38442239 [ABSTRACT VERIFIED]**
+
+&emsp;Bài này so sánh CT với test nước muối trong phát hiện vết thương khớp cổ chân trên mô hình tử thi. Kết quả cho thấy CT thấy khí trong khớp ở mọi cổ chân và test nước muối cần thể tích nhỏ hơn gối rất nhiều. Bài này là cơ sở cho phần khớp nhỏ trong bài giảng.
+
+**19. Colmer et al. (2022) — High risk and low prevalence diseases: Traumatic arthrotomy. Am J Emerg Med, 2022. PMID: 35121477 [ABSTRACT VERIFIED]**
+
+&emsp;Bài tổng quan này trình bày vết thương khớp do chấn thương ở khoa cấp cứu, định nghĩa là bao khớp bị phá vỡ trong chấn thương xuyên thấu làm khoang khớp nhiễm bẩn. Bài này nhấn mạnh mọi vết thương quanh khớp đều phải đánh giá xuyên bao khớp và xử trí sớm để giảm bệnh tật.
+
+**20. Schenker et al. (2012) — Does timing to operative debridement affect infectious complications in open long-bone fractures? A systematic review. J Bone Joint Surg Am, 2012. PMID: 22572980 [ABSTRACT VERIFIED]**
+
+&emsp;Bài tổng quan hệ thống này xem thời điểm cắt lọc gãy hở có ảnh hưởng nhiễm khuẩn hay không. Kết quả cho thấy quy tắc thời gian kinh điển ít được bằng chứng ủng hộ, nhưng trì hoãn tùy ý vẫn không được khuyến cáo. Bài này là cơ sở cho mốc cắt lọc hiện hành trong bài giảng.
+
+**21. Surgical Infection Society (2022) — Surgical Infection Society Guidelines: Updated Guidelines for Antibiotic Use in Open Fractures. Surg Infect (Larchmt), 2022. PMID: 36350736 [ABSTRACT VERIFIED]**
+
+&emsp;Hướng dẫn này trình bày kháng sinh dự phòng cho gãy hở chi. Hướng dẫn khuyến cáo thời gian kháng sinh ngắn khi không có nhiễm khuẩn đang hoạt động và chống mở rộng phổ quá vi khuẩn gram dương thường quy. Bài này được dạy đối chiếu với hướng dẫn cũ hơn trong phần bằng chứng.
+
+**22. Varady et al. (2022) — Synovial Fluid and Serum Neutrophil-to-Lymphocyte Ratio: Novel Biomarkers for the Diagnosis and Prognosis of Septic Arthritis. J Bone Joint Surg Am, 2022. PMID: 35726876 [ABSTRACT VERIFIED]**
+
+&emsp;Bài này đánh giá tiêu chuẩn chẩn đoán truyền thống của viêm khớp nhiễm khuẩn dựa trên bạch cầu dịch khớp và tỉ lệ bạch cầu đa nhân. Kết quả cho thấy các ngưỡng truyền thống không đặc biệt nhạy cũng không đặc biệt đặc hiệu. Bài này là cơ sở cho cảnh báo không ngưỡng đơn độc nào khẳng định hay loại trừ được bệnh.
+
+**23. Moola et al. (2014) — Attempting primary closure for all open fractures: the effectiveness of an institutional protocol. Can J Surg, 2014. PMID: 24869621 [ABSTRACT VERIFIED]**
+
+&emsp;Bài này đánh giá quy trình đóng kỳ đầu mọi vết thương gãy hở sau cắt lọc. Kết quả cho thấy đóng ngay không làm tăng nhiễm khuẩn sau mổ trong đoàn hệ này. Bài này là cơ sở cho đóng kỳ đầu chọn lọc sau cắt lọc kỹ trong bài giảng.
+
+**24. WOLLF (2018) — Negative-pressure wound therapy versus standard dressings for adults with an open fracture of the lower limb. Health Technol Assess, 2018. PMID: 30573002 [ABSTRACT VERIFIED]**
+
+&emsp;Thử nghiệm này so sánh băng áp lực âm với băng thường ở gãy hở chi dưới sau cắt lọc. Kết quả cho thấy không khác biệt nhiễm khuẩn vết mổ, biến chứng và chất lượng sống. Bài này là cơ sở cho vai trò cầu nối che phủ tạm của băng áp lực âm trong bài giảng.
+
+**25. Brumback và Jones (1994) — Interobserver agreement in the classification of open fractures of the tibia. J Bone Joint Surg Am, 1994. PMID: 8056796 [ABSTRACT VERIFIED]**
+
+&emsp;Bài này kiểm tra độ tin cậy của phân loại Gustilo và Anderson cho gãy chày hở qua khảo sát nhiều phẫu thuật viên. Kết quả cho thấy mức đồng thuận trung bình chỉ ở mức vừa. Bài này là cơ sở cho cảnh báo giới hạn độ tin cậy của phân loại trong bài giảng.
+
+**26. Systematic review (2025) — Traumatic arthrotomy: A systematic review evaluating diagnostic strategies. Injury, 2025. PMID: 39883966 [ABSTRACT VERIFIED]**
+
+&emsp;Bài tổng quan hệ thống này xem các chiến lược chẩn đoán vết thương khớp do chấn thương ở nhiều khớp. Kết quả cho thấy test nước muối vẫn là phương pháp đáng tin cậy nhất cho phần lớn khớp ngoài gối. Bài này là cơ sở cho lựa chọn xét nghiệm theo khớp trong bài giảng.
+
+**27. Foot Ankle Orthop (2020) — Diagnosis of Traumatic Ankle Arthrotomies Using Saline Load Tests, Methylene Blue, and Arthroscopy. Foot Ankle Orthop, 2020. PMID: 35097365 [ABSTRACT VERIFIED]**
+
+&emsp;Bài này xác định thể tích test nước muối cần thiết để phát hiện vết thương khớp cổ chân trên mô hình tử thi, so sánh nước muối và xanh methylen. Kết quả cho thấy phần lớn vết thương khớp cổ chân được phát hiện với thể tích nhỏ và xanh methylen không hơn nước muối. Bài này được dạy cùng với mô hình cổ chân khác trong phần khớp nhỏ.
