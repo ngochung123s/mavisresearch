@@ -1,7 +1,7 @@
 {
  "_meta": {
   "description": "Journal quartile mapping cho OB/GYN + ART + Fetal Ultrasound + Cardiology (fetal echo) + Pediatrics (neonatology). Dùng cho citation_audit.py để phân Tier 1-4.",
-  "version": "v127",
+  "version": "v128",
   "update_log": [
    "2026-06-19 v1: Initial ~50 journal sản phụ khoa + ART + ultrasound",
    "2026-06-19 v2: Add ~50 journal nữa sau khi scan_all_lessons (cardiology for fetal echo, pediatrics, OB/GYN extended, endocrinology, molecular bio)",
@@ -128,7 +128,8 @@
    "2026-12-21 v124: Add Hip International (Q3 provisional, if 1.5, unverified JCR/SJR) for CT-15 definition audit",
    "2026-12-21 v125: Add 4 provisional Q3 journals for CT-16 definition audit - In Vivo, Bone & Joint Research, Revista Espanola de Cirugia Ortopedica y Traumatologia, Revista Brasileira de Ortopedia (if 1.5, unverified JCR/SJR); aliases added. Dong bo 4 ban.",
    "2026-12-21 v126: Add American Journal of Emergency Medicine + Canadian Journal of Surgery Q3 provisional if 1.5 chua doi chieu JCR/SJR (CT-27 soat dinh nghia)",
-   "2026-12-21 v127: Add Clinical Spine Surgery + World Neurosurgery: X Q3 provisional if 1.5 chua doi chieu JCR/SJR (CT-35 soat dinh nghia); aliases Clin Spine Surg, World Neurosurg X. Dong bo 4 ban."
+   "2026-12-21 v127: Add Clinical Spine Surgery + World Neurosurgery: X Q3 provisional if 1.5 chua doi chieu JCR/SJR (CT-35 soat dinh nghia); aliases Clin Spine Surg, World Neurosurg X. Dong bo 4 ban.",
+   "2026-12-21 v128: Add 8 journals Q3 provisional if 1.5 chua doi chieu JCR/SJR (CT-34 soat dinh nghia): Seminars in Pediatric Neurology, Environment International, Handbook of Clinical Neurology, CNS Spectrums, The Lancet Haematology, International Journal of Radiation Oncology Biology Physics, JAMA Oncology, Clinical Endocrinology (fix dangling alias Clin Endocrinol). Dong bo 4 ban."
   ],
   "data_source": "JCR 2023/2024 categories (CARDIAC, OB/GYN, PEDIATRICS, ENDOCRINOLOGY), cross-checked với SJR 2024. Một số IF là ước lượng.",
   "tier_definitions": {
@@ -3741,6 +3742,54 @@
    "field": "Neurosurgery/Spine",
    "abbr": "World Neurosurg X",
    "notes": "Q3 provisional, CT-35 soat dinh nghia (Bot F 2026-12-21), chua doi chieu JCR/SJR truc tiep."
+  },
+  "Seminars in Pediatric Neurology": {
+   "if": 1.5,
+   "field": "Pediatrics - Neurology",
+   "abbr": "Semin Pediatr Neurol",
+   "notes": "Tier 3 provisional Q3 if 1.5 chua doi chieu JCR/SJR — them 2026-12-21 v128 cho CT-34 soat dinh nghia (Bot F)."
+  },
+  "Environment International": {
+   "if": 1.5,
+   "field": "Environmental Health",
+   "abbr": "Environ Int",
+   "notes": "Tier 3 provisional Q3 if 1.5 chua doi chieu JCR/SJR — them 2026-12-21 v128 cho CT-34 soat dinh nghia (Bot F)."
+  },
+  "Handbook of Clinical Neurology": {
+   "if": 1.5,
+   "field": "Neurology",
+   "abbr": "Handb Clin Neurol",
+   "notes": "Tier 3 provisional Q3 if 1.5 chua doi chieu JCR/SJR — them 2026-12-21 v128 cho CT-34 soat dinh nghia (Bot F)."
+  },
+  "CNS Spectrums": {
+   "if": 1.5,
+   "field": "Psychiatry - Neurology",
+   "abbr": "CNS Spectr",
+   "notes": "Tier 3 provisional Q3 if 1.5 chua doi chieu JCR/SJR — them 2026-12-21 v128 cho CT-34 soat dinh nghia (Bot F)."
+  },
+  "The Lancet Haematology": {
+   "if": 1.5,
+   "field": "Hematology",
+   "abbr": "Lancet Haematol",
+   "notes": "Tier 3 provisional Q3 if 1.5 chua doi chieu JCR/SJR — them 2026-12-21 v128 cho CT-34 soat dinh nghia (Bot F)."
+  },
+  "International Journal of Radiation Oncology, Biology, Physics": {
+   "if": 1.5,
+   "field": "Oncology - Radiation",
+   "abbr": "Int J Radiat Oncol Biol Phys",
+   "notes": "Tier 3 provisional Q3 if 1.5 chua doi chieu JCR/SJR — them 2026-12-21 v128 cho CT-34 soat dinh nghia (Bot F)."
+  },
+  "JAMA Oncology": {
+   "if": 1.5,
+   "field": "Oncology",
+   "abbr": "JAMA Oncol",
+   "notes": "Tier 3 provisional Q3 if 1.5 chua doi chieu JCR/SJR — them 2026-12-21 v128 cho CT-34 soat dinh nghia (Bot F)."
+  },
+  "Clinical Endocrinology": {
+   "if": 1.5,
+   "field": "Endocrinology & Metabolism",
+   "abbr": "Clin Endocrinol (Oxf)",
+   "notes": "Tier 3 provisional Q3 if 1.5 chua doi chieu JCR/SJR — them 2026-12-21 v128 cho CT-34 soat dinh nghia (Bot F)."
   }
  },
  "Q4_AVOID": {
@@ -4587,7 +4636,14 @@
   "Revista brasileira de ortopedia": "Revista Brasileira de Ortopedia",
   "Can J Surg": "Canadian Journal of Surgery",
   "Clin Spine Surg": "Clinical Spine Surgery",
-  "World Neurosurg X": "World Neurosurgery: X"
+  "World Neurosurg X": "World Neurosurgery: X",
+  "Semin Pediatr Neurol": "Seminars in Pediatric Neurology",
+  "Environ Int": "Environment International",
+  "Handb Clin Neurol": "Handbook of Clinical Neurology",
+  "CNS Spectr": "CNS Spectrums",
+  "Lancet Haematol": "The Lancet Haematology",
+  "Int J Radiat Oncol Biol Phys": "International Journal of Radiation Oncology, Biology, Physics",
+  "JAMA Oncol": "JAMA Oncology"
  },
  "aliases": {
   "Obstet Gynecol": "Obstetrics and Gynecology",

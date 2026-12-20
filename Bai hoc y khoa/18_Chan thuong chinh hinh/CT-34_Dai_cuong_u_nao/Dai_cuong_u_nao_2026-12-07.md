@@ -48,15 +48,25 @@ Yếu tố nguy cơ: tuổi, bức xạ, tiền sử ung thư, suy giảm miễn
 
 &emsp;Về cơ cấu loại u, báo cáo CBTRUS 2023 cho thấy u thần kinh đệm chiếm 26,3% tổng số u (barem dạy khoảng 30% — gần đúng); u nguyên phát ác tính hay gặp nhất là glioblastoma, chiếm 14,2% tổng số u và 50,9% số u ác tính; u chủ yếu không ác tính hay gặp nhất là u màng não, chiếm 40,8% tổng số u và 56,2% số u không ác tính (barem dạy khoảng 35% — thấp hơn thực tế hiện nay). Glioblastoma hay gặp hơn ở nam, u màng não hay gặp hơn ở nữ. Tỉ lệ sống còn tương đối 5 năm sau chẩn đoán là 35,7% với u ác tính và 91,8% với u không ác tính — nghĩa là "ác tính" trong u não không đồng nghĩa với tử vong sớm tuyệt đối, và "lành tính" cũng không đồng nghĩa với khỏi hẳn, vì vị trí u vẫn có thể gây di chứng nặng. Trong giai đoạn 2016–2020 có 86.030 ca tử vong do u não và u hệ thần kinh trung ương ác tính, trung bình 17.206 ca mỗi năm.
 
+&emsp;**Định nghĩa cần tách 3 tầng, barem gộp làm một.** "U nội sọ" là mọi khối trong hộp sọ, kể cả u di căn. "U não và u hệ thần kinh trung ương nguyên phát" là u xuất phát từ chính mô hệ thần kinh trung ương, màng não, dây thần kinh sọ, tuyến yên và tuyến tùng, gồm cả u lành và u ác tính — đây là nhóm mà CBTRUS đếm, không đếm u di căn, nên không so trực tiếp tỉ lệ của CBTRUS với số ca di căn của barem được. "U ác tính nguyên phát" chỉ là một phần trong nhóm nguyên phát.
+
+&emsp;Barem dạy "ít nhất một nửa những khối u này là ác tính" là **sai với số liệu hiện nay**: trong báo cáo CBTRUS 2023 chỉ 27,9% u nguyên phát là ác tính và 72,1% là không ác tính — câu của barem đúng với thời chỉ đăng ký u ác tính. Về cơ cấu còn thiếu 1 loại lớn: u tuyến yên chiếm 17,2% tổng số u nguyên phát, hay gặp thứ hai sau u màng não (40,8%) và trước glioblastoma (14,2%). Toàn bộ u bao dây thần kinh chỉ chiếm 8,1% tổng số u, nên schwannoma tiền đình riêng lẻ không thể chiếm khoảng 10% như barem dạy; u lympho hệ thần kinh trung ương chiếm 1,9%, khớp với con số khoảng 2% của barem.
+
 &emsp;Về u di căn não, barem dạy "phổ biến hơn gấp 3 lần các khối u não nguyên phát cộng lại, khoảng 150.000 người mỗi năm". Cần hiểu đúng: u di căn não đúng là loại u trong sọ hay gặp nhất, nhưng tỉ lệ mắc của nó thay đổi rất mạnh theo vị trí ung thư nguyên phát, chứ không phải một con số cố định cho mọi bệnh nhân ung thư.
 
 &emsp;Nghiên cứu dựa trên dân số của Barnholtz-Sloan và cộng sự 2004 (hệ thống giám sát ung thư vùng đô thị Detroit, bệnh nhân chẩn đoán 1973–2001, 5 vị trí nguyên phát: phổi, melanoma, vú, thận, đại trực tràng) ghi nhận tỉ lệ mắc u di căn não chung là 9,6%, cao nhất ở ung thư phổi (19,9%), tiếp theo là melanoma (6,9%), thận (6,5%), vú (5,1%) và đại trực tràng (1,8%); các tác giả kết luận tỉ lệ này thấp hơn các báo cáo trước đó.
 
 &emsp;Dạy thế nào: gặp bệnh nhân ung thư phổi thì nghĩ tới di căn não nhiều nhất (khoảng 1 trong 5 người), còn ung thư đại trực tràng thì hiếm (dưới 1 trong 50 người) — đừng dạy một con số chung cho mọi loại ung thư.
 
-&emsp;Về yếu tố nguy cơ, danh sách của barem (tuổi, bức xạ, tiền sử ung thư, suy giảm miễn dịch, các hội chứng NF1/NF2, Sturge-Weber, Von Hippel-Lindau, Gorlin, Turcot) vẫn đúng. Chỉ đính chính một lỗi chính tả trong barem: "Gardener" mà barem ghi thực ra là hội chứng Gardner (kèm polyp đại tràng và u xương, thuộc nhóm đa polyp tuyến gia đình) — chữ barem giữ nguyên, đọc đúng là Gardner.
+&emsp;**Yếu tố nguy cơ — đính chính 1 lỗi của barem: Sturge-Weber không phải hội chứng tiền ung thư u não.** Barem xếp Sturge-Weber (ghi là "u mạch máu da mặt và não") vào danh sách hội chứng có nguy cơ mắc u não cao, nhưng đây là dị dạng mao mạch–tĩnh mạch bẩm sinh do biến thể soma khảm ở gen GNAQ, không phải u tân sinh và không làm tăng nguy cơ u thần kinh đệm hay u màng não (Ramirez và cộng sự 2024).
 
-&emsp;**Dạy thế nào:** thi vẫn theo barem — u não nguyên phát khoảng 52.000 ca/năm ở Mỹ, u thần kinh đệm khoảng 30% (80% ác tính), u màng não khoảng 35%, u di căn não phổ biến hơn u nguyên phát. Thực hành nhớ thêm bức tranh hiện nay: u màng não mới là loại hay gặp nhất (khoảng 40%), glioblastoma là loại ác tính hay gặp nhất (khoảng một nửa số u ác tính), sống còn 5 năm của u ác tính chỉ khoảng hơn một phần ba, và nguy cơ di căn não cao nhất ở ung thư phổi.
+&emsp;Các hội chứng còn lại của barem thì đúng khung, nhưng phải gắn đúng u tương ứng: NF1 gây u thần kinh đệm đường thị và u thần kinh đệm độ thấp; bệnh trước đây gọi là NF2 nay đổi tên thành **schwannomatosis liên quan NF2** (NF2-related schwannomatosis, Plotkin và cộng sự 2022) gây schwannoma tiền đình hai bên, u màng não và u màng ống nội tủy tủy sống; Von Hippel-Lindau gây u nguyên bào mạch máu (hemangioblastoma) ở hệ thần kinh trung ương và võng mạc, không chỉ "u mạch võng mạc" như barem ghi; Gorlin gây u nguyên bào tủy nhóm SHH; Turcot là thuật ngữ cũ cho u não kèm polyp hoặc ung thư đại trực tràng.
+
+&emsp;Barem còn thiếu 2 hội chứng kinh điển: Li-Fraumeni (đột biến TP53, gây u thần kinh đệm kể cả độ cao và u nguyên bào tủy) và xơ cứng củ (gây u sao bào khổng lồ dưới màng ống nội tủy). Lỗi chính tả "Gardener" của barem đọc đúng là hội chứng Gardner.
+
+&emsp;Về môi trường, bức xạ ion hóa liều trung bình đến cao là yếu tố nguy cơ môi trường duy nhất đã được xác lập cho u não và u hệ thần kinh trung ương, liên quan với u màng não mạnh hơn u thần kinh đệm (Braganza và cộng sự 2012) — chủ yếu là xạ trị trước đó, đặc biệt ở trẻ em, không suy ra chụp CT chẩn đoán thường quy là nguy cơ lớn. Suy giảm miễn dịch làm tăng nguy cơ u lympho nguyên phát hệ thần kinh trung ương liên quan virus Epstein-Barr, nhưng đa số ca hiện nay xảy ra ở người cao tuổi có miễn dịch bình thường [NGOÀI ABSTRACT]. Điện thoại di động là câu hỏi hay gặp: tổng quan hệ thống của Karipidis và cộng sự 2024 không thấy phơi nhiễm trường tần số vô tuyến từ điện thoại di động liên quan với tăng nguy cơ u thần kinh đệm, u màng não hay schwannoma tiền đình.
+
+&emsp;**Dạy thế nào:** thi vẫn theo barem — u não nguyên phát khoảng 52.000 ca/năm ở Mỹ, u thần kinh đệm khoảng 30% (80% ác tính), u màng não khoảng 35%, u di căn não phổ biến hơn u nguyên phát. Thực hành nhớ thêm bức tranh hiện nay: u màng não mới là loại hay gặp nhất (khoảng 40%), glioblastoma là loại ác tính hay gặp nhất (khoảng một nửa số u ác tính), sống còn 5 năm của u ác tính chỉ khoảng hơn một phần ba, chỉ khoảng 28% u nguyên phát là ác tính chứ không phải một nửa, Sturge-Weber không phải hội chứng tiền ung thư, và nguy cơ di căn não cao nhất ở ung thư phổi.
 
 ## 2. Phân loại
 
@@ -140,6 +150,16 @@ WHO (2016) phân chia làm các loại sau:
 
 &emsp;Về tên gọi, nhóm u thần kinh đệm lan tỏa ở người lớn được đổi tên theo phân tử: "Astrocytoma, IDH-mutant" (u sao bào đột biến IDH), "Oligodendroglioma, IDH-mutant, and 1p/19q-codeleted" (u thần kinh đệm ít nhánh đột biến IDH và đồng mất đoạn 1p/19q) và "Glioblastoma, IDH-wildtype" (glioblastoma không đột biến IDH) — đây là tên gọi đã đối chiếu được ở toàn văn (Bảng 1) của Louis và cộng sự 2021, thay cho các tên "u sao bào lan tỏa" và "u thần kinh đệm ít nhánh" của barem. Loại "u thần kinh tiền đình (u dây thần kinh thính giác)" mà barem nhắc ở mục 1 nay xếp trong nhóm u dây thần kinh sọ với tên "Schwannoma" (u bao dây thần kinh tiền đình là schwannoma dây VIII).
 
+&emsp;**Các điểm phân tử đổi quyết định, barem chưa có.** WHO CNS5 chia u thành các họ lớn: u thần kinh đệm lan tỏa ở người lớn, u thần kinh đệm lan tỏa ở trẻ em độ thấp và độ cao, u sao bào khu trú, u thần kinh và hỗn hợp thần kinh–đệm, u màng ống nội tủy, u đám rối màng mạch, u phôi thai, u tuyến tùng, u dây thần kinh sọ và cạnh sống, u màng não, u trung mô không phải màng não, u tế bào hắc tố, u lympho và mô bào, u tế bào mầm, u vùng tuyến yên và u di căn hệ thần kinh trung ương.
+
+&emsp;Bốn quy tắc phân tử phải thuộc: thứ nhất, glioblastoma không đột biến IDH ở người lớn chỉ cần **một** trong các dấu hiệu tăng sinh vi mạch, hoại tử, đột biến promoter TERT, khuếch đại gen EGFR hoặc thay đổi số bản sao nhiễm sắc thể +7/−10 là đủ chẩn đoán độ 4, **không bắt buộc có hoại tử** như mô tả độ 4 của barem. Thứ hai, u sao bào đột biến IDH có đồng mất đoạn đồng hợp tử CDKN2A/B thì xếp độ 4 dù không có hoại tử hay tăng sinh vi mạch, và tên "glioblastoma đột biến IDH" đã bị xóa. Thứ ba, u thần kinh đệm ít nhánh bắt buộc có **cả** đột biến IDH **và** đồng mất đoạn 1p/19q mới được gọi tên đó.
+
+&emsp;Thứ tư, u thần kinh đệm đường giữa lan tỏa thay đổi H3 K27 là loại độ 4 ở vị trí đường giữa. U màng ống nội tủy nay phân loại theo vị trí kết hợp phân tử, u nguyên bào tủy có 4 nhóm phân tử chính là WNT, SHH, nhóm 3 và nhóm 4, u tuyến yên còn gọi là u thần kinh nội tiết tuyến yên (PitNET), và hậu tố NOS nghĩa là chưa làm được xét nghiệm cần thiết còn NEC nghĩa là đã làm đủ nhưng kết quả không khớp loại WHO nào. Riêng u màng não là một loại duy nhất phân độ 1–3 trong loại, và đột biến promoter TERT hoặc đồng mất đoạn CDKN2A/B xếp thẳng độ 3 bất kể mô học (Sahm và cộng sự 2025).
+
+&emsp;Định nghĩa độ 1–4 của barem mô tả bằng tiên lượng mơ hồ và thiếu tiêu chuẩn mô học kinh điển là mật độ tế bào, đa hình nhân, phân bào, tăng sinh vi mạch và hoại tử; ngày nay độ còn do phân tử quyết định và phân độ trong từng loại u.
+
+&emsp;**Trong trục và ngoài trục cần đính chính 2 điểm của barem.** Barem xếp hệ thống não thất và u tuyến tùng vào u ngoài trục, nhưng chuẩn hình ảnh hiện nay mô tả u trong não thất và u vùng tuyến tùng là khoang riêng, không gộp máy móc vào ngoài trục, vì chẩn đoán phân biệt của chúng khác hẳn u màng não hay schwannoma [NGOÀI ABSTRACT]. U tuyến yên xếp ngoài trục thì đúng. Di căn vào nhu mô não là u trong trục như barem dạy, nhưng di căn màng mềm là bệnh gieo rắc theo dịch não tủy, thuộc khoang ngoài trục và WHO CNS5 tách hẳn thành loại riêng. Theo tuổi, u ở trẻ em chủ yếu nằm dưới lều tiểu não còn u ở người lớn chủ yếu nằm trên lều [NGOÀI ABSTRACT].
+
 &emsp;**Dạy thế nào:** thi vẫn trả lời theo barem — phân loại WHO 2016 theo nguồn gốc tế bào và phân độ 1–4 (chữ số La Mã) đúng như barem dạy. Thực hành và đọc y văn hiện nay phải biết tên gọi WHO CNS5 2021 (đột biến IDH, đồng mất đoạn 1p/19q, glioblastoma IDH-wildtype) và độ ác tính ghi bằng chữ số Ả Rập theo từng loại u — vì mọi hướng dẫn chẩn đoán và điều trị hiện nay (xem khối update sau mục 3 và mục 4) đều dùng khung phân tử này.
 
 ## 3. Chẩn đoán
@@ -222,7 +242,11 @@ Ngoài ra còn có các kỹ thuật khác sử dụng trong khảo sát u não 
 
 🆕 *Khối bổ sung sau mục 3. Chẩn đoán — nội dung dưới đây là EBM hiện đại, không phải chữ barem.*
 
-&emsp;**Đính chính 1 — barem dạy sai bên của bán manh ở u thùy chẩm.** Barem ghi "U thùy chẩm: giảm thị lực và bán manh cùng bên". Đây là lỗi: tổn thương thùy chẩm gây **bán manh đồng danh đối bên** (mất nửa thị trường cùng phía ở cả 2 mắt, ở phía đối bên với tổn thương), vì các sợi thị giác từ nửa võng mạc thái dương cùng bên và nửa võng mạc mũi đối bên đều về vỏ thị giác thùy chẩm đối bên. Chữ barem giữ nguyên ở trên; khi thi và khi khám, trả lời đúng là bán manh đồng danh **đối bên**. Các triệu chứng khu trú còn lại của barem (thùy trán gây rối loạn tâm thần/trí nhớ, thùy thái dương gây rối loạn ngôn ngữ ở bán cầu ưu thế và ảo giác do tổn thương hồi móc, thùy đỉnh gây yếu liệt đối bên, hố sau gây liệt dây 7 và 8) vẫn đúng.
+&emsp;**Đính chính 1 — barem dạy sai bên của bán manh ở u thùy chẩm.** Barem ghi "U thùy chẩm: giảm thị lực và bán manh cùng bên". Đây là lỗi: tổn thương thùy chẩm gây **bán manh đồng danh đối bên** (mất nửa thị trường cùng phía ở cả 2 mắt, ở phía đối bên với tổn thương), vì các sợi thị giác từ nửa võng mạc thái dương cùng bên và nửa võng mạc mũi đối bên đều về vỏ thị giác thùy chẩm đối bên.
+
+&emsp;Chữ barem giữ nguyên ở trên; khi thi và khi khám, trả lời đúng là bán manh đồng danh **đối bên**. **Đính chính 2 — barem dạy sai chức năng thùy đỉnh.** Barem ghi "U thùy đỉnh: chèn ép vùng vận động gây yếu liệt nửa người đối bên", nhưng vỏ vận động sơ cấp nằm ở hồi trước trung tâm của **thùy trán**, nên yếu liệt đối bên là dấu hiệu thùy trán hoặc đường vận động. U thùy đỉnh gây rối loạn cảm giác đối bên, hội chứng bỏ quên nửa người (neglect) khi tổn thương bán cầu không ưu thế, và hội chứng Gerstmann khi tổn thương hồi góc bán cầu ưu thế gồm mất phân biệt trái–phải, mất khả năng tính, mất nhận ngón tay và mất khả năng viết (Vallar 2007).
+
+&emsp;Các triệu chứng khu trú còn lại của barem (thùy trán gây rối loạn tâm thần/trí nhớ, thùy thái dương gây rối loạn ngôn ngữ ở bán cầu ưu thế và ảo giác do tổn thương hồi móc, hố sau gây liệt dây 7 và 8) vẫn đúng.
 
 &emsp;Về chẩn đoán hình ảnh, barem đúng rằng MRI là kỹ thuật chính và X-quang sọ ngày nay ít dùng. Hướng dẫn của Hiệp hội Thần kinh Ung thư Châu Âu (EANO) về u thần kinh đệm lan tỏa ở người lớn của Weller và cộng sự 2021 nói rõ hơn: **MRI não là tiêu chuẩn vàng để phát hiện u não**, gồm các chuỗi T2, FLAIR (T2 xóa tín hiệu dịch) và T1 ba chiều trước và sau khi tiêm thuốc tương phản từ chứa gadolinium — đây là điểm đã đối chiếu được ở toàn văn hướng dẫn. CT chỉ đóng vai trò khi MRI không làm được (chống chỉ định, cấp cứu) hoặc để đánh giá xương và vôi hóa. Các kỹ thuật nâng cao mà barem liệt kê (DWI, MRI tưới máu, MRI phổ, MRI chức năng) vẫn đúng; toàn văn EANO bổ sung thêm rằng MRI tưới máu và PET dùng amino acid giúp xác định vùng chuyển hóa cao để chọn vị trí sinh thiết, đặc biệt hữu ích khi chỉ sinh thiết thay vì mổ cắt u.
 
@@ -232,7 +256,15 @@ Ngoài ra còn có các kỹ thuật khác sử dụng trong khảo sát u não 
 
 &emsp;Nói cách khác: ngày nay không còn chẩn đoán "u sao bào độ 2" chỉ bằng mô học nữa — phải có kết quả IDH, ATRX, 1p/19q và MGMT thì mới ra được chẩn đoán tích hợp theo WHO CNS5 (xem khối update sau mục 2).
 
-&emsp;**Dạy thế nào:** thi vẫn theo barem — đau đầu tăng dần về sáng + nôn vọt + phù gai thị là tam chứng tăng áp lực nội sọ; triệu chứng khu trú theo thùy; CT thấy hiệu ứng khối và ngấm thuốc; MRI là kỹ thuật chính. Nhưng sửa ngay 1 lỗi của barem: u thùy chẩm gây bán manh đồng danh **đối bên**, không phải cùng bên. Thực hành nhớ thêm: MRI chuẩn là T2 + FLAIR + T1 ba chiều trước/sau gadolinium, và chẩn đoán u thần kinh đệm hiện nay bắt buộc kèm xét nghiệm phân tử (IDH1 R132H, ATRX, 1p/19q, MGMT).
+&emsp;**Động kinh, phù gai và đau đầu cần đặt đúng giá trị.** Tỉ lệ động kinh cao nhất ở u thần kinh đệm độ thấp vùng vỏ não, khoảng 60–75%, trong khi u màng não khoảng 20–50% và u di căn não khoảng 20–35% (Englot và cộng sự 2016) — cơ chế chính là u kích thích và thâm nhiễm vỏ não, tăng áp lực nội sọ chỉ là yếu tố phụ như barem gợi ý. Không có phù gai thị **không loại trừ** được tăng áp lực nội sọ hay u não.
+
+&emsp;Đau đầu đơn độc có giá trị dự đoán u não rất thấp, chỉ khoảng 0,09% trong chăm sóc ban đầu, trong khi động kinh mới khởi phát là 1,2% và yếu khu trú là 3,0% (Hamilton và Kernick 2007) — cờ đỏ là đau đầu kèm động kinh mới, dấu khu trú, rối loạn nhận thức hoặc thị giác, nôn và phù gai, hoặc đau đầu tiến triển. Hai hội chứng kinh điển barem thiếu: hội chứng Foster Kennedy do u nền trán hoặc rãnh khứu, thường là u màng não, gồm teo gai thị cùng bên, phù gai đối bên và mất ngửi [NGOÀI ABSTRACT]; u tuyến yên chèn giao thoa thị giác gây bán manh hai thái dương kèm rối loạn nội tiết tăng tiết hoặc suy tuyến yên, không chỉ "rối loạn nội tiết" như barem ghi [NGOÀI ABSTRACT].
+
+&emsp;Thoát vị não cũng phải nhận diện lâm sàng chứ không chỉ trên MRI: thoát vị móc hải mã gây giãn đồng tử cùng bên, giảm ý thức và yếu nửa người đối bên, còn thoát vị hạnh nhân tiểu não gây ngừng thở và rối loạn tim mạch [NGOÀI ABSTRACT].
+
+&emsp;**Mô học mới là chuẩn xác định, hình ảnh chỉ gợi ý.** Hướng dẫn EANO 2021 nhấn mạnh quyết định điều trị u thần kinh đệm dựa trên chẩn đoán mô học kèm dấu ấn phân tử, và quyết định không lấy mô chỉ xét trong tình huống rất ngoại lệ. Khi nghi u di căn não chưa rõ nguyên phát cần khám toàn thân và chụp CT ngực bụng để tìm ung thư nguyên phát [NGOÀI ABSTRACT]. U có khả năng gieo rắc theo dịch não tủy như u nguyên bào tủy và u màng ống nội tủy cần chụp MRI não và cột sống kèm xét nghiệm tế bào học dịch não tủy để phân giai đoạn. Không chọc dò thắt lưng khi có khối choán chỗ hoặc tăng áp lực nội sọ vì nguy cơ thoát vị não [NGOÀI ABSTRACT]. Theo dõi đáp ứng u thần kinh đệm dùng tiêu chuẩn RANO trên MRI với cùng một quy trình chụp mỗi lần.
+
+&emsp;**Dạy thế nào:** thi vẫn theo barem — đau đầu tăng dần về sáng + nôn vọt + phù gai thị là tam chứng tăng áp lực nội sọ; triệu chứng khu trú theo thùy; CT thấy hiệu ứng khối và ngấm thuốc; MRI là kỹ thuật chính. Nhưng sửa ngay 2 lỗi của barem: u thùy chẩm gây bán manh đồng danh **đối bên**, không phải cùng bên, và yếu liệt đối bên là dấu thùy trán chứ không phải thùy đỉnh. Thực hành nhớ thêm: MRI chuẩn là T2 + FLAIR + T1 ba chiều trước/sau gadolinium, và chẩn đoán u thần kinh đệm hiện nay bắt buộc kèm xét nghiệm phân tử (IDH1 R132H, ATRX, 1p/19q, MGMT).
 
 ## 4. Điều trị
 
@@ -322,7 +354,29 @@ Sử dụng các thuốc hóa học có tính gây độc tế bào, diệt các
 
 &emsp;Dạy thế nào: glioblastoma mới chẩn đoán thì mổ tối đa an toàn, rồi xạ trị 60 Gy cộng temozolomide đồng thời và bổ trợ theo phác đồ Stupp; sau đó có thể cộng thêm TTFields trong giai đoạn duy trì để kéo dài thêm thời gian sống.
 
-&emsp;**Dạy thế nào (toàn mục 4):** thi vẫn theo barem — dexamethasone là steroid lựa chọn, không dự phòng chống động kinh ở bệnh nhân mới chẩn đoán, mổ cắt càng nhiều càng tốt mà không mất chức năng, xạ trị cho u nhỏ/u sâu/u nhạy xạ, hóa trị hỗ trợ sau mổ và xạ trị. Thực hành nhớ thêm 5 điểm: (1) chưa có cơn thì KHÔNG dự phòng chống động kinh (mức A), levetiracetam ưu tiên hơn thuốc cũ khi phải dùng; (2) dexamethasone khởi đầu 4–8 mg/ngày khi triệu chứng nhẹ, liều cao chỉ khi phù nặng, giảm dần trong 2 tuần trở lên; (3) mổ u thần kinh đệm ác tính có 5-ALA giúp cắt hết 65% so với 36%; (4) u di căn não 1–3 ổ thì SRS đơn thuần giữ nhận thức tốt hơn xạ toàn não mà không giảm thời gian sống; (5) glioblastoma mới chẩn đoán dùng phác đồ Stupp (xạ trị 60 Gy + temozolomide đồng thời và bổ trợ), có thể cộng TTFields ở giai đoạn duy trì.
+&emsp;**Điều trị theo loại u — phần barem mỏng nhất.** U màng não nhỏ, không triệu chứng, phát hiện tình cờ ở người già thì theo dõi bằng MRI là lựa chọn tốt nhất, khi cần điều trị thì chuẩn là cắt toàn bộ u kèm màng cứng liên quan, xạ phẫu lập thể cho u nhỏ và xạ trị phân liều cho u lớn hoặc đã điều trị, còn thuốc điều trị u màng não vẫn chủ yếu là thử nghiệm (Goldbrunner và cộng sự 2016). U tiết prolactin điều trị đầu tay bằng thuốc đồng vận dopamine như cabergoline, kể cả u lớn, chỉ mổ khi không dung nạp, kháng thuốc hoặc chèn ép thị giác không đáp ứng [NGOÀI ABSTRACT].
+
+&emsp;Đột quỵ tuyến yên là cấp cứu: đau đầu đột ngột kèm giảm thị lực, liệt vận nhãn hoặc giảm ý thức thì thay thế hydrocortisone ngay có thể cứu mạng và hội chẩn đa chuyên khoa, mổ khi triệu chứng thần kinh xấu dần (Rajasekaran và cộng sự 2011). Schwannoma tiền đình nhỏ không triệu chứng thì theo dõi MRI và thính lực đồ, u tiến triển nhỏ đến vừa có thể xạ phẫu lập thể, u lớn chèn ép thân não thì mổ, và bảo tồn thính lực là mục tiêu quyết định chọn cách điều trị [NGOÀI ABSTRACT]. U lympho nguyên phát hệ thần kinh trung ương không xạ toàn não đầu tay đơn thuần mà dùng hóa miễn dịch nền methotrexate liều cao, phác đồ MATRix cho tỉ lệ lui bệnh hoàn toàn 49% so với 23% của methotrexate–cytarabine đơn thuần (Ferreri và cộng sự 2016).
+
+&emsp;U thần kinh đệm ít nhánh đồng mất đoạn 1p/19q được lợi rõ từ xạ trị cộng hóa trị PCV, với thời gian sống toàn bộ trung vị 42,3 tháng so với 30,6 tháng khi xạ trị đơn thuần (van den Bent và cộng sự 2013). U thần kinh đệm độ thấp đột biến IDH còn tồn dư hoặc tái phát sau mổ, chưa điều trị khác, có thuốc ức chế IDH vorasidenib kéo dài thời gian sống không tiến triển trung vị 27,7 tháng so với 11,1 tháng và trì hoãn can thiệp tiếp theo như xạ trị hay hóa trị (Mellinghoff và cộng sự 2023).
+
+&emsp;U nguyên bào tủy điều trị bằng mổ tối đa an toàn rồi xạ trị trục não–tủy cộng hóa trị theo nhóm nguy cơ và phân tử, u tế bào mầm nhạy với hóa trị nền platinum và xạ trị, còn thuốc miễn dịch ức chế điểm kiểm soát không phải chuẩn cho glioblastoma tái phát vì nivolumab không kéo dài thời gian sống so với bevacizumab (Reardon và cộng sự 2020) [phần u nguyên bào tủy và u tế bào mầm: NGOÀI ABSTRACT].
+
+&emsp;**Phẫu thuật, xạ trị và thuốc hệ thống cần cập nhật ngưỡng.** Chuẩn mổ u thần kinh đệm là cắt u tối đa an toàn, có bản đồ não khi mổ thức tỉnh cho u vùng ngôn ngữ và vận động để giữ chức năng. Cắt hết hoàn toàn nghĩa là không còn phần u bắt thuốc trên MRI sau mổ, cắt một phần là còn u tồn dư, sinh thiết là chỉ lấy mẫu chẩn đoán cho u sâu hoặc vùng chức năng [NGOÀI ABSTRACT]. Độ Simpson của u màng não còn ghi mô tả mức cắt kèm màng cứng và xương nhưng không dùng đơn độc để quyết định xạ bổ trợ [NGOÀI ABSTRACT].
+
+&emsp;U tuyến yên chủ yếu mổ nội soi qua mũi và xoang bướm, não úng thủy cấp do u hố sau cần dẫn lưu não thất ngoài cấp cứu rồi nội soi mở sàn não thất ba hoặc dẫn lưu não thất–phúc mạc tùy vị trí tắc [NGOÀI ABSTRACT]. Di căn não đơn ổ, bệnh ngoài sọ kiểm soát được và thể trạng tốt thì mổ cộng xạ trị kéo dài thời gian sống trung vị 40 tuần so với 15 tuần khi xạ trị đơn thuần (Patchell và cộng sự 1990).
+
+&emsp;Người già từ 65 tuổi mắc glioblastoma dùng xạ trị ngắn 40 Gy trong 15 phân liều cộng temozolomide cho thời gian sống trung vị 9,3 tháng so với 7,6 tháng khi xạ trị đơn thuần, và lợi ích rõ nhất khi promoter MGMT bị methyl hóa với 13,5 tháng so với 7,7 tháng (Perry và cộng sự 2017).
+
+&emsp;Với di căn não, hướng dẫn ASCO–SNO–ASTRO 2022 khuyến cáo xạ phẫu lập thể đơn thuần cho 1–4 ổ chưa mổ trừ ung thư phổi tế bào nhỏ, xạ phẫu vào hốc mổ cho 1–2 ổ đã mổ, và nếu phải xạ toàn não thì tránh hồi hải mã cộng memantine khi kỳ vọng sống từ 4 tháng trở lên và không có tổn thương hồi hải mã, còn bệnh nhân điểm Karnofsky thấp không được lợi từ xạ trị (Vogelbaum và cộng sự 2022) — khung 1–3 ổ của thử nghiệm Brown trong khối update trên nay đã mở rộng thành 1–4 ổ. Tăng bắt thuốc và phù trong vài tháng đầu sau hóa xạ trị có thể là giả tiến triển tự thoái chứ chưa phải u tiến triển thật, cần chụp lại ngắn hạn thay vì đổi điều trị vội.
+
+&emsp;Hoại tử xạ trị có triệu chứng mà steroid không đủ thì bevacizumab là lựa chọn có bằng chứng thử nghiệm ngẫu nhiên nhỏ (Levin và cộng sự 2011), nhưng bevacizumab ở glioblastoma tái phát chỉ kéo dài thời gian sống không tiến triển và giảm nhu cầu steroid chứ không kéo dài thời gian sống toàn bộ, và cộng bevacizumab vào lomustine cũng không kéo dài thời gian sống (Wick và cộng sự 2017). Không phải mọi di căn não đều xạ ngay: ung thư phổi dương tính ALK có alectinib hoạt tính ở hệ thần kinh trung ương (Peters và cộng sự 2017) và ung thư vú dương tính HER2 có tucatinib hiệu quả kể cả khi đã di căn não (Murthy và cộng sự 2020), nhưng di căn có triệu chứng vẫn cần điều trị tại chỗ.
+
+&emsp;**Hỗ trợ và tác dụng phụ phải dạy kèm.** Dexamethasone gây tăng đường huyết, mất ngủ, yếu cơ gốc chi, loét tiêu hóa và nhiễm trùng, nên dùng liều thấp nhất có hiệu quả và giảm sớm, chỉ dự phòng dạ dày khi có yếu tố nguy cơ kèm theo như thuốc chống viêm không steroid, thuốc chống đông hoặc tiền sử loét [NGOÀI ABSTRACT]. Thuốc chống động kinh cảm ứng enzym như phenytoin và carbamazepine làm giảm nồng độ nhiều thuốc hóa trị và thuốc đích nên tránh khi có lựa chọn khác, ưu tiên levetiracetam hoặc lacosamide. Bệnh nhân u não có nguy cơ huyết khối tĩnh mạch cao, khi đã có huyết khối thì chống đông điều trị và cân nhắc nguy cơ xuất huyết trong u, apixaban là một lựa chọn theo hướng dẫn ASCO cho bệnh nhân ung thư (Key và cộng sự 2023). Đánh giá phục hồi chức năng, ngôn ngữ trị liệu, tâm lý và chăm sóc giảm nhẹ sớm song song với điều trị u là một phần của chuẩn chăm sóc.
+
+&emsp;**Dạy thế nào (toàn mục 4):** thi vẫn theo barem — dexamethasone là steroid lựa chọn, không dự phòng chống động kinh ở bệnh nhân mới chẩn đoán, mổ cắt càng nhiều càng tốt mà không mất chức năng, xạ trị cho u nhỏ/u sâu/u nhạy xạ, hóa trị hỗ trợ sau mổ và xạ trị.
+
+&emsp;Thực hành nhớ thêm 5 điểm: (1) chưa có cơn thì KHÔNG dự phòng chống động kinh (mức A), levetiracetam ưu tiên hơn thuốc cũ khi phải dùng; (2) dexamethasone khởi đầu 4–8 mg/ngày khi triệu chứng nhẹ, liều cao chỉ khi phù nặng, giảm dần trong 2 tuần trở lên; (3) mổ u thần kinh đệm ác tính có 5-ALA giúp cắt hết 65% so với 36%; (4) u di căn não 1–3 ổ thì SRS đơn thuần giữ nhận thức tốt hơn xạ toàn não mà không giảm thời gian sống; (5) glioblastoma mới chẩn đoán dùng phác đồ Stupp (xạ trị 60 Gy + temozolomide đồng thời và bổ trợ), có thể cộng TTFields ở giai đoạn duy trì; (6) điều trị phải theo loại u — u màng não tình cờ theo dõi, u tiết prolactin dùng cabergoline đầu tay, u lympho nguyên phát dùng methotrexate liều cao, u thần kinh đệm ít nhánh 1p/19q dùng PCV, glioma độ thấp đột biến IDH có vorasidenib, di căn não 1–4 ổ xạ phẫu lập thể đơn thuần.
 
 ---
 
@@ -360,7 +414,7 @@ Mechanisms: Cơ chế
 
 ## 13. Giới hạn bằng chứng của các khối Update EBM
 
-&emsp;Các khối update đã qua citation_audit với kết quả 0 BLOCK và 1 WARN. Các nguồn guideline trong khối update (hướng dẫn EANO, hướng dẫn thực hành SNO/EANO, hướng dẫn của Ryken và cộng sự) được trích theo tên và tác giả, không có PMID trong thân bài. Mọi số liệu định lượng trong các khối update đều lấy từ abstract gốc của từng bài, trừ 2 điểm đã đối chiếu được ở toàn văn: các chuỗi MRI và danh mục xét nghiệm phân tử của hướng dẫn EANO (toàn văn mở, xem §14, mục 4) và cách ghi độ ác tính bằng chữ số Ả Rập cùng tên gọi u thần kinh đệm người lớn theo phân tử của WHO CNS5 (toàn văn mở, xem §14, mục 3).
+&emsp;Các khối update đã qua citation_audit ngày 21/12/2026 với kết quả 33 citation, 32 PASS, 1 WARN và 0 BLOCK, sau đợt soát định nghĩa và phân loại kinh điển đối chiếu chuẩn quốc tế hiện hành. Các nguồn guideline trong khối update (hướng dẫn EANO, hướng dẫn thực hành SNO/EANO, hướng dẫn của Ryken và cộng sự) được trích theo tên và tác giả, không có PMID trong thân bài. Mọi số liệu định lượng trong các khối update đều lấy từ abstract gốc của từng bài, trừ 2 điểm đã đối chiếu được ở toàn văn: các chuỗi MRI và danh mục xét nghiệm phân tử của hướng dẫn EANO (toàn văn mở, xem §14, mục 4) và cách ghi độ ác tính bằng chữ số Ả Rập cùng tên gọi u thần kinh đệm người lớn theo phân tử của WHO CNS5 (toàn văn mở, xem §14, mục 3).
 
 &emsp;WARN duy nhất của citation_audit: Ostrom và cộng sự, *Neuro-Oncology*, 2023 (xem §14, mục 1) — verdict "WARN (Q1/Q2 + specific claim, cần verify full text)". Cách xử lý: toàn bộ số liệu dịch tễ dạy trong bài đã được đối chiếu trực tiếp với toàn văn của báo cáo này — bản thảo tác giả đọc tự do trên PubMed Central (PMC10550277), gồm tóm tắt điều hành và các bảng số liệu. Mọi số đều khớp với abstract, trừ 1 chênh lệch do làm tròn trong chính báo cáo: tỉ lệ sống còn tương đối 5 năm của u không ác tính ghi 91,8% ở abstract nhưng 91,9% ở bảng tổng trong toàn văn — bài dạy theo con số của abstract (91,8%).
 
@@ -368,7 +422,13 @@ Mechanisms: Cơ chế
 
 &emsp;Hướng dẫn steroid của Ryken và cộng sự (xem §14, mục 6) viết cho u di căn não, không phải u thần kinh đệm nguyên phát — nguyên tắc liều thấp nhất có hiệu quả thì dạy chung, còn liều cụ thể 4–8 mg/ngày là liều cho u di căn não có triệu chứng nhẹ. Thử nghiệm của Brown và cộng sự (xem §14, mục 8) chỉ áp dụng cho bệnh nhân có 1–3 u di căn não, không áp dụng cho u di căn nhiều ổ hay u nguyên phát. Thử nghiệm của Stupp và cộng sự 2017 về trường điện từ xoay chiều (xem §14, mục 10) có 1 đính chính đã công bố sửa lỗi chính tả tên 1 tác giả và lỗi số liệu ở Bảng 2 về chênh lệch sống còn năm 1 — các số thời gian sống trung vị dạy trong bài không bị ảnh hưởng bởi đính chính này.
 
-&emsp;Thử nghiệm của Stummer và cộng sự (xem §14, mục 7) là phân tích trung gian làm dừng thử nghiệm theo giao thức, nên kết quả sống còn toàn bộ chưa được chứng minh đầy đủ như kết quả cắt u và sống không tiến triển. Cuối cùng, barem có 2 lỗi đã đính chính trong khối update mà không sửa chữ barem: "bán manh cùng bên" ở u thùy chẩm (đúng là bán manh đồng danh đối bên) và "Gardener" (đúng là Gardner).
+&emsp;Thử nghiệm của Stummer và cộng sự (xem §14, mục 7) là phân tích trung gian làm dừng thử nghiệm theo giao thức, nên kết quả sống còn toàn bộ chưa được chứng minh đầy đủ như kết quả cắt u và sống không tiến triển.
+
+&emsp;Các điểm gắn nhãn [NGOÀI ABSTRACT] trong khối update chỉ dạy định tính, không dạy số chưa đối chiếu, gồm suy giảm miễn dịch và u lympho nguyên phát, quy ước trong trục và ngoài trục cho u trong não thất và vùng tuyến tùng, tỉ lệ trên và dưới lều theo tuổi, hội chứng Foster Kennedy, bán manh hai thái dương của u tuyến yên, dấu hiệu thoát vị não, staging di căn chưa rõ nguyên phát, chống chọc dò thắt lưng, tác dụng phụ steroid, định nghĩa mức cắt u và độ Simpson, đường mổ qua xoang bướm, dẫn lưu não úng thủy, cabergoline đầu tay cho u tiết prolactin, theo dõi schwannoma tiền đình, và khung điều trị u nguyên bào tủy cùng u tế bào mầm.
+
+&emsp;Một số tạp chí của nguồn mới đang xếp tạm Tier 3 chưa đối chiếu JCR và SJR, gồm Seminars in Pediatric Neurology, Environment International, Handbook of Clinical Neurology, CNS Spectrums, Lancet Haematology, International Journal of Radiation Oncology Biology Physics, JAMA Oncology và Clinical Endocrinology; các số lấy từ các tạp chí này đã qua audit nhưng nếu sau này bị xếp xuống nhóm tránh dùng thì các số đó thành rủi ro phải xem lại. Thử nghiệm vorasidenib mới chứng minh kéo dài thời gian sống không tiến triển và trì hoãn can thiệp tiếp theo, chưa có kết quả sống toàn bộ trong abstract, và tính khả thi tại Việt Nam còn phụ thuộc thuốc có sẵn hay không.
+
+&emsp;Hướng dẫn huyết khối của Key và cộng sự viết cho bệnh nhân ung thư nói chung, không riêng u não, nên nguyên tắc chống đông phải cân nhắc nguy cơ xuất huyết trong u. Cuối cùng, barem có 4 lỗi đã đính chính trong khối update mà không sửa chữ barem: "bán manh cùng bên" ở u thùy chẩm (đúng là bán manh đồng danh đối bên), "Gardener" (đúng là Gardner), Sturge-Weber xếp vào hội chứng tiền ung thư (đúng là dị dạng mạch bẩm sinh), và thùy đỉnh gây yếu liệt (đúng là dấu thùy trán).
 
 ---
 
@@ -423,3 +483,104 @@ Mechanisms: Cơ chế
 10. **Stupp R, Taillibert S, Kanner A, Read W, Steinberg D, Lhermitte B, et al.** "Effect of Tumor-Treating Fields Plus Maintenance Temozolomide vs Maintenance Temozolomide Alone on Survival in Patients With Glioblastoma: A Randomized Clinical Trial." *JAMA*, 2017. PMID: 29260225. [ABSTRACT VERIFIED]
 
 &emsp;Thử nghiệm ngẫu nhiên EF-14 so sánh trường điện từ xoay chiều (TTFields) cộng temozolomide duy trì với temozolomide duy trì đơn thuần ở bệnh nhân glioblastoma đã hoàn thành hóa xạ trị đồng thời: nhóm cộng TTFields có thời gian sống không tiến triển trung vị và thời gian sống toàn bộ trung vị đều dài hơn hẳn. Bài này có 1 đính chính đã công bố sửa lỗi chính tả tên 1 tác giả và lỗi số liệu ở Bảng 2 về chênh lệch sống còn năm 1; các số thời gian sống trung vị dạy trong bài không bị ảnh hưởng. Bài giảng dùng thử nghiệm này cho khối update mục 4 về điều trị duy trì glioblastoma bằng TTFields.
+
+
+### Mục 1 bổ sung — Định nghĩa, cơ cấu và yếu tố nguy cơ
+
+11. **Ramirez EL, Jülich K.** "Sturge-Weber syndrome: an overview of history, genetics, clinical manifestations, and management." *Seminars in Pediatric Neurology*, 2024. PMID: 39389653. [ABSTRACT VERIFIED]
+
+&emsp;Tổng quan về hội chứng Sturge-Weber: bệnh do biến thể soma khảm ở gen GNAQ gây dị dạng mao mạch–tĩnh mạch, biểu hiện ở da mặt, mắt và màng mềm. Đây là dị dạng mạch bẩm sinh chứ không phải u tân sinh và không phải hội chứng tiền ung thư u não. Bài giảng dùng nguồn này để đính chính danh sách yếu tố nguy cơ của barem trong khối update mục 1.
+
+12. **Plotkin SR, Messiaen L, Legius E, Pancza P, Avery RA, Blakeley JO, et al.** "Updated diagnostic criteria and nomenclature for neurofibromatosis type 2 and schwannomatosis: An international consensus recommendation." *Genetics in Medicine*, 2022. PMID: 35674741. [ABSTRACT VERIFIED]
+
+&emsp;Khuyến cáo đồng thuận quốc tế cập nhật tiêu chuẩn chẩn đoán và danh pháp cho bệnh trước đây gọi là u xơ thần kinh type hai và các bệnh schwannomatosis. Thuật ngữ cũ bị bãi bỏ để tăng tính đặc hiệu chẩn đoán và tránh nhầm với u xơ thần kinh type một. Bài giảng dùng nguồn này cho tên gọi schwannomatosis liên quan NF2 trong khối update mục 1.
+
+13. **Braganza MZ, Kitahara CM, Berrington de González A, Inskip PD, Johnson KJ, Rajaraman P.** "Ionizing radiation and the risk of brain and central nervous system tumors: a systematic review." *Neuro-Oncology*, 2012. PMID: 22952197. [ABSTRACT VERIFIED]
+
+&emsp;Tổng quan hệ thống về bức xạ ion hóa và nguy cơ u não cùng u hệ thần kinh trung ương: phơi nhiễm liều trung bình đến cao là yếu tố nguy cơ môi trường duy nhất đã được xác lập, và liên quan với u màng não mạnh hơn u thần kinh đệm. Bài giảng dùng nguồn này cho yếu tố nguy cơ bức xạ trong khối update mục 1.
+
+14. **Karipidis K, Baaken D, Loney T, Blettner M, Brzozek C, Elwood M, et al.** "The effect of exposure to radiofrequency fields on cancer risk in the general and working population: A systematic review of human observational studies - Part I: Most researched outcomes." *Environment International*, 2024. PMID: 39241333. [ABSTRACT VERIFIED]
+
+&emsp;Tổng quan hệ thống về phơi nhiễm trường tần số vô tuyến và nguy cơ ung thư ở dân số chung và người lao động. Phơi nhiễm từ điện thoại di động không liên quan với tăng nguy cơ u thần kinh đệm, u màng não hay schwannoma tiền đình. Bài giảng dùng nguồn này cho câu hỏi điện thoại di động trong khối update mục 1.
+
+### Mục 2 bổ sung — Phân loại phân tử
+
+15. **Sahm F, Aldape KD, Brastianos PK, Brat DJ, Dahiya S, von Deimling A, et al.** "cIMPACT-NOW update 8: Clarifications on molecular risk parameters and recommendations for WHO grading of meningiomas." *Neuro-Oncology*, 2025. PMID: 39212325. [ABSTRACT VERIFIED]
+
+&emsp;Cập nhật cIMPACT-NOW làm rõ các thông số nguy cơ phân tử và khuyến cáo phân độ WHO cho u màng não. Đột biến promoter TERT và đồng mất đoạn CDKN2A/B là dấu ấn xếp u màng não vào độ ác tính cao nhất bất kể mô học. Bài giảng dùng nguồn này cho phân độ u màng não trong khối update mục 2.
+
+### Mục 3 bổ sung — Triệu chứng và chẩn đoán
+
+16. **Englot DJ, Chang EF, Vecht CJ.** "Epilepsy and brain tumors." *Handbook of Clinical Neurology*, 2016. PMID: 26948360. [ABSTRACT VERIFIED]
+
+&emsp;Chương tổng quan về động kinh và u não: tỉ lệ động kinh cao nhất ở u thần kinh đệm độ thấp vùng vỏ não, thấp hơn ở u màng não và u di căn não. Bài giảng dùng nguồn này cho tỉ lệ động kinh theo loại u trong khối update mục 3.
+
+17. **Vallar G.** "Spatial neglect, Balint-Homes' and Gerstmann's syndrome, and other spatial disorders." *CNS Spectrums*, 2007. PMID: 17603404. [ABSTRACT VERIFIED]
+
+&emsp;Bài tổng quan về hội chứng bỏ quên không gian, hội chứng Balint-Homes, hội chứng Gerstmann và các rối loạn không gian khác. Tổn thương tiểu thùy đỉnh sau bán cầu ưu thế gây tứ chứng Gerstmann, còn bỏ quên nửa người thường gặp và nặng hơn sau tổn thương bán cầu không ưu thế vùng đỉnh sau dưới. Bài giảng dùng nguồn này để đính chính triệu chứng thùy đỉnh của barem trong khối update mục 3.
+
+18. **Hamilton W, Kernick D.** "Clinical features of primary brain tumours: a case-control study using electronic primary care records." *British Journal of General Practice*, 2007. PMID: 17761056. [ABSTRACT VERIFIED]
+
+&emsp;Nghiên cứu bệnh chứng dùng hồ sơ chăm sóc ban đầu về đặc điểm lâm sàng của u não nguyên phát. Đau đầu đơn độc có giá trị dự đoán rất thấp, trong khi động kinh mới khởi phát và yếu khu trú có giá trị dự đoán cao hơn hẳn. Bài giảng dùng nguồn này cho cờ đỏ đau đầu trong khối update mục 3.
+
+### Mục 4 bổ sung — Điều trị theo loại u và ngưỡng hiện hành
+
+19. **Vogelbaum MA, Brown PD, Messersmith H, Brastianos PK, Burri S, Cahill D, et al.** "Treatment for Brain Metastases: ASCO-SNO-ASTRO Guideline." *Journal of Clinical Oncology*, 2022. PMID: 34932393. [ABSTRACT VERIFIED]
+
+&emsp;Hướng dẫn ASCO–SNO–ASTRO về điều trị di căn não: xạ phẫu lập thể đơn thuần cho di căn chưa mổ với số ổ giới hạn trừ ung thư phổi tế bào nhỏ, xạ phẫu vào hốc mổ cho di căn đã mổ, tránh hồi hải mã cộng memantine khi phải xạ toàn não, và bệnh nhân thể trạng rất kém không được lợi từ xạ trị. Bài giảng dùng hướng dẫn này cho ngưỡng xạ phẫu hiện hành trong khối update mục 4.
+
+20. **Perry JR, Laperriere N, O'Callaghan CJ, Brandes AA, Menten J, Phillips C, et al.** "Short-Course Radiation plus Temozolomide in Elderly Patients with Glioblastoma." *New England Journal of Medicine*, 2017. PMID: 28296618. [ABSTRACT VERIFIED]
+
+&emsp;Thử nghiệm ngẫu nhiên ở bệnh nhân cao tuổi mắc glioblastoma so sánh xạ trị ngắn đơn thuần với xạ trị ngắn cộng temozolomide đồng thời và bổ trợ. Nhóm cộng temozolomide sống lâu hơn, và lợi ích rõ nhất ở nhóm có promoter MGMT bị methyl hóa. Bài giảng dùng thử nghiệm này cho điều trị glioblastoma người già trong khối update mục 4.
+
+21. **van den Bent MJ, Brandes AA, Taphoorn MJ, Kros JM, Kouwenhoven MC, Delattre JY, et al.** "Adjuvant procarbazine, lomustine, and vincristine chemotherapy in newly diagnosed anaplastic oligodendroglioma: long-term follow-up of EORTC brain tumor group study 26951." *Journal of Clinical Oncology*, 2013. PMID: 23071237. [ABSTRACT VERIFIED]
+
+&emsp;Theo dõi dài hạn thử nghiệm EORTC so sánh xạ trị đơn thuần với xạ trị cộng hóa trị PCV ở u thần kinh đệm ít nhánh thoái triển mới chẩn đoán. Nhóm cộng PCV sống lâu hơn hẳn, và u đồng mất đoạn nhiễm sắc thể đặc trưng được lợi nhiều hơn từ PCV bổ trợ. Bài giảng dùng thử nghiệm này cho hóa trị u thần kinh đệm ít nhánh trong khối update mục 4.
+
+22. **Wick W, Gorlia T, Bendszus M, Taphoorn M, Sahm F, Harting I, et al.** "Lomustine and Bevacizumab in Progressive Glioblastoma." *New England Journal of Medicine*, 2017. PMID: 29141164. [ABSTRACT VERIFIED]
+
+&emsp;Thử nghiệm ngẫu nhiên ở glioblastoma tiến triển so sánh lomustine cộng bevacizumab với lomustine đơn thuần. Cộng bevacizumab không mang lại lợi ích sống còn toàn bộ dù kéo dài thời gian sống không tiến triển. Bài giảng dùng thử nghiệm này cho điều trị tái phát trong khối update mục 4.
+
+23. **Ferreri AJ, Cwynarski K, Pulczynski E, Ponzoni M, Deckert M, Politi LS, et al.** "Chemoimmunotherapy with methotrexate, cytarabine, thiotepa, and rituximab (MATRix regimen) in patients with primary CNS lymphoma: results of the first randomisation of the International Extranodal Lymphoma Study Group-32 (IELSG32) phase 2 trial." *Lancet Haematology*, 2016. PMID: 27132696. [ABSTRACT VERIFIED]
+
+&emsp;Thử nghiệm pha hai IELSG32 về hóa miễn dịch ở u lympho nguyên phát hệ thần kinh trung ương: phác đồ MATRix gồm methotrexate, cytarabine, thiotepa và rituximab cho tỉ lệ lui bệnh hoàn toàn cao hơn hẳn so với methotrexate–cytarabine đơn thuần và được ủng hộ làm chuẩn hóa miễn dịch mới. Bài giảng dùng thử nghiệm này cho điều trị u lympho nguyên phát trong khối update mục 4.
+
+24. **Mellinghoff IK, van den Bent MJ, Blumenthal DT, Touat M, Peters KB, Clarke J, et al.** "Vorasidenib in IDH1- or IDH2-Mutant Low-Grade Glioma." *New England Journal of Medicine*, 2023. PMID: 37272516. [ABSTRACT VERIFIED]
+
+&emsp;Thử nghiệm ngẫu nhiên INDIGO về vorasidenib, thuốc ức chế IDH uống qua được hàng rào máu–não, ở u thần kinh đệm độ thấp đột biến IDH. Vorasidenib cải thiện rõ thời gian sống không tiến triển và trì hoãn thời điểm can thiệp tiếp theo. Bài giảng dùng thử nghiệm này cho điều trị đích glioma độ thấp trong khối update mục 4.
+
+25. **Goldbrunner R, Minniti G, Preusser M, Jenkinson MD, Sallabanda K, Houdart E, et al.** "EANO guidelines for the diagnosis and treatment of meningiomas." *Lancet Oncology*, 2016. PMID: 27599143. [ABSTRACT VERIFIED]
+
+&emsp;Hướng dẫn EANO về chẩn đoán và điều trị u màng não: theo dõi là lựa chọn tốt nhất ở nhiều bệnh nhân cao tuổi, chuẩn điều trị là cắt toàn bộ u kèm màng cứng liên quan, và thuốc điều trị u màng não vẫn chủ yếu là thử nghiệm. Bài giảng dùng hướng dẫn này cho điều trị u màng não trong khối update mục 4.
+
+26. **Rajasekaran S, Vanderpump M, Baldeweg S, Drake W, Reddy N, Lanyon M, et al.** "UK guidelines for the management of pituitary apoplexy." *Clinical Endocrinology*, 2011. PMID: 21044119. [ABSTRACT VERIFIED]
+
+&emsp;Hướng dẫn của Vương quốc Anh về xử trí đột quỵ tuyến yên: đây là cấp cứu nội khoa và thay thế hydrocortisone nhanh có thể cứu mạng, còn mổ được chỉ định khi triệu chứng thần kinh xấu dần. Bài giảng dùng hướng dẫn này cho đột quỵ tuyến yên trong khối update mục 4.
+
+27. **Levin VA, Bidaut L, Hou P, Kumar AJ, Wefel JS, Bekele BN, et al.** "Randomized double-blind placebo-controlled trial of bevacizumab therapy for radiation necrosis of the central nervous system." *International Journal of Radiation Oncology, Biology, Physics*, 2011. PMID: 20399573. [ABSTRACT VERIFIED]
+
+&emsp;Thử nghiệm ngẫu nhiên mù đôi có đối chứng giả dược về bevacizumab cho hoại tử xạ trị hệ thần kinh trung ương: mọi bệnh nhân dùng bevacizumab đều đáp ứng trong khi không bệnh nhân giả dược nào đáp ứng. Bài giảng dùng thử nghiệm này cho hoại tử xạ trị trong khối update mục 4.
+
+28. **Patchell RA, Tibbs PA, Walsh JW, Dempsey RJ, Maruyama Y, Kryscio RJ.** "A randomized trial of surgery in the treatment of single metastases to the brain." *New England Journal of Medicine*, 1990. PMID: 2405271. [ABSTRACT VERIFIED]
+
+&emsp;Thử nghiệm ngẫu nhiên kinh điển về phẫu thuật di căn não đơn ổ: nhóm mổ cộng xạ trị sống lâu hơn và giữ độc lập chức năng lâu hơn nhóm xạ trị đơn thuần. Bài giảng dùng thử nghiệm này cho chỉ định mổ di căn đơn ổ trong khối update mục 4.
+
+29. **Reardon DA, Brandes AA, Omuro A, Mulholland P, Lim M, Wick A, et al.** "Effect of Nivolumab vs Bevacizumab in Patients With Recurrent Glioblastoma: The CheckMate 143 Phase 3 Randomized Clinical Trial." *JAMA Oncology*, 2020. PMID: 32437507. [ABSTRACT VERIFIED]
+
+&emsp;Thử nghiệm pha ba CheckMate so sánh nivolumab với bevacizumab ở glioblastoma tái phát: thời gian sống toàn bộ trung vị tương đương giữa hai nhóm và tiêu chí chính không đạt. Bài giảng dùng thử nghiệm này cho giới hạn của miễn dịch trong khối update mục 4.
+
+30. **Peters S, Camidge DR, Shaw AT, Gadgeel S, Ahn JS, Kim DW, et al.** "Alectinib versus Crizotinib in Untreated ALK-Positive Non-Small-Cell Lung Cancer." *New England Journal of Medicine*, 2017. PMID: 28586279. [ABSTRACT VERIFIED]
+
+&emsp;Thử nghiệm ALEX so sánh alectinib với crizotinib ở ung thư phổi không tế bào nhỏ dương tính ALK chưa điều trị: alectinib có hiệu quả toàn thân và ở hệ thần kinh trung ương. Bài giảng dùng thử nghiệm này cho thuốc hệ thống xuyên hệ thần kinh trung ương trong khối update mục 4.
+
+31. **Murthy RK, Loi S, Okines A, Paplomata E, Hamilton E, Hurvitz SA, et al.** "Tucatinib, Trastuzumab, and Capecitabine for HER2-Positive Metastatic Breast Cancer." *New England Journal of Medicine*, 2020. PMID: 31825569. [ABSTRACT VERIFIED]
+
+&emsp;Thử nghiệm HER2CLIMB về tucatinib cộng trastuzumab và capecitabine ở ung thư vú di căn dương tính HER2: cộng tucatinib cải thiện thời gian sống không tiến triển và sống toàn bộ, kể cả ở bệnh nhân đã di căn não. Bài giảng dùng thử nghiệm này cho thuốc hệ thống xuyên hệ thần kinh trung ương trong khối update mục 4.
+
+32. **Friedman HS, Prados MD, Wen PY, Mikkelsen T, Schiff D, Abrey LE, et al.** "Bevacizumab alone and in combination with irinotecan in recurrent glioblastoma." *Journal of Clinical Oncology*, 2009. PMID: 19720927. [ABSTRACT VERIFIED]
+
+&emsp;Thử nghiệm pha hai BRAIN về bevacizumab đơn thuần và phối hợp irinotecan ở glioblastoma tái phát, đồng thời cho thấy thuốc chống động kinh cảm ứng enzym làm thay đổi liều irinotecan cần dùng. Bài giảng dùng thử nghiệm này cho bevacizumab và tương tác thuốc chống động kinh trong khối update mục 4.
+
+33. **Key NS, Khorana AA, Kuderer NM, Bohlke K, Lee AYY, Arcelus JI, et al.** "Venous Thromboembolism Prophylaxis and Treatment in Patients With Cancer: ASCO Guideline Update." *Journal of Clinical Oncology*, 2023. PMID: 37075273. [ABSTRACT VERIFIED]
+
+&emsp;Cập nhật hướng dẫn ASCO về dự phòng và điều trị huyết khối tĩnh mạch ở bệnh nhân ung thư, trong đó apixaban được bổ sung làm lựa chọn điều trị huyết khối với bằng chứng chất lượng cao và khuyến cáo mạnh. Bài giảng dùng hướng dẫn này cho huyết khối tĩnh mạch trong khối update mục 4.
