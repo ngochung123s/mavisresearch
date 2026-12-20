@@ -96,7 +96,8 @@
 &emsp;Mặt trước của vùng này có đường liên mấu chuyển (intertrochanteric line), là 1 gờ xương chạy chéo từ mấu chuyển lớn xuống mấu chuyển nhỏ.
 &emsp;Mặt sau của vùng này có mào liên mấu chuyển (intertrochanteric crest), là 1 gờ xương nổi rõ hơn, nơi bám của nhiều cơ xoay háng.
 
-&emsp;Cựa đùi (calcar femorale) là 1 vách xương đặc chạy dọc mặt trong của cổ và vùng liên mấu chuyển, giống như 1 cột chống bên trong xương.
+&emsp;Cựa đùi (calcar femorale) trong lâm sàng chỉ vỏ xương sau–trong dày chạy dọc mặt trong của cổ và vùng liên mấu chuyển, giống như 1 cột chống bên trong xương.
+&emsp;Về giải phẫu chặt chẽ, calcar femorale là tấm xương dọc bên trong ngay dưới mấu chuyển bé, nhưng khi quyết định độ vững, điều quan trọng là vỏ sau–trong còn nguyên hay đã vỡ [NGOÀI ABSTRACT].
 &emsp;Cựa đùi chịu lực nén từ chỏm truyền xuống thân xương đùi, vì vậy khi cựa đùi còn nguyên thì ổ gãy còn chỗ tựa, khi cựa đùi vỡ vụn thì ổ gãy mất chỗ tựa và dễ xẹp.
 &emsp;Thành bên (lateral wall) là vỏ xương ở mặt ngoài của mấu chuyển lớn, là bức tường bên ngoài giữ cho vít trượt không bị bật ra ngoài khi ổ gãy trượt nén.
 
@@ -130,19 +131,27 @@
 
 &emsp;Gãy liên mấu chuyển (intertrochanteric fracture) là đường gãy nằm giữa mấu chuyển lớn và mấu chuyển nhỏ, ở ngoài bao khớp háng.
 &emsp;Đường gãy thường chạy chéo từ mặt ngoài của mấu chuyển lớn xuống mặt trong của mấu chuyển nhỏ, cắt ngang vùng xương xốp của đầu trên xương đùi.
-&emsp;Gãy liên mấu chuyển còn được gọi là gãy quanh mấu chuyển (pertrochanteric fracture), và 2 tên này trong thực hành được dùng thay thế cho nhau.
+&emsp;Trong thực hành lâm sàng, gãy quanh mấu chuyển (pertrochanteric fracture) và gãy liên mấu chuyển (intertrochanteric fracture) thường được dùng chồng lấn cho cùng nhóm gãy vùng mấu chuyển.
+&emsp;Nhưng trong AO/OTA 2018 hai từ tách bạch: 31A1 và 31A2 là gãy quanh mấu chuyển, chỉ 31A3 (ngược chéo hoặc ngang) mới gọi là gãy liên mấu chuyển thật [NGOÀI ABSTRACT].
+&emsp;Gãy ngoài bao khớp gồm cả gãy vùng mấu chuyển và gãy dưới mấu chuyển, và sách cũ gọi pertrochanteric bằng intertrochanteric là cách gọi lỏng cần nhận diện khi thi.
 
-&emsp;Gãy liên mấu chuyển chiếm khoảng 1 nửa số gãy háng nói chung, theo tổng quan về gãy ngoài bao khớp không vững [ABSTRACT VERIFIED].
-&emsp;Cụ thể, gãy ngoài bao khớp chiếm khoảng 1 nửa số gãy háng, và phần lớn gãy ngoài bao khớp là gãy liên mấu chuyển (Raj et al., 2023) [ABSTRACT VERIFIED].
+&emsp;Gãy ngoài bao khớp chiếm khoảng 1 nửa số gãy háng nói chung (Raj et al., 2023) [ABSTRACT VERIFIED].
+&emsp;Phần lớn gãy ngoài bao khớp là gãy vùng mấu chuyển [NGOÀI ABSTRACT].
 &emsp;Bệnh nhân điển hình là người cao tuổi loãng xương, ngã đập hông, và đường gãy thường vụn nhiều mảnh hơn gãy cổ xương đùi.
 
 &emsp;Gãy liên mấu chuyển phải được phân biệt với gãy dưới mấu chuyển (subtrochanteric fracture), là đường gãy nằm dưới mấu chuyển nhỏ, trong thân xương đùi.
-&emsp;Gãy dưới mấu chuyển chịu lực uốn rất lớn, khó liền hơn, và điều trị luôn bằng đinh nội tủy dài, khác với gãy liên mấu chuyển còn có lựa chọn vít trượt hông.
+&emsp;Vùng dưới mấu chuyển được quy ước là đoạn từ bờ dưới mấu chuyển bé xuống khoảng 5 cm về phía eo thân xương đùi [NGOÀI ABSTRACT].
+&emsp;Gãy dưới mấu chuyển thuần túy thuộc đoạn thân xương đùi, mã AO/OTA 32A, 32B hoặc 32C theo hình thái đơn giản, hình chêm hay vụn nhiều mảnh [NGOÀI ABSTRACT].
+
+&emsp;Phân loại Russell–Taylor chia gãy dưới mấu chuyển theo đường gãy có vào hố piriformis hay không và mấu chuyển bé có vỡ hay không, gồm 1A, 1B, 2A và 2B; phân loại này còn dùng để mô tả nhưng giá trị chọn dụng cụ đã giảm từ khi đinh vào từ mấu chuyển lớn thành thường quy [NGOÀI ABSTRACT].
+&emsp;Đường gãy ngược chéo lan xuống dưới mấu chuyển bé nằm ở vùng chồng lấn giữa 31A3 và gãy dưới mấu chuyển cao, vì vậy quyết định dụng cụ theo cơ chế chứ không theo tên gọi.
+&emsp;Gãy dưới mấu chuyển chịu lực uốn rất lớn, khó liền hơn, và điều trị bằng đinh nội tủy, khác với gãy liên mấu chuyển còn có lựa chọn vít trượt hông.
 &emsp;Gãy liên mấu chuyển cũng phải được phân biệt với gãy cổ xương đùi, là đường gãy nằm trong bao khớp và đe dọa chỏm, đã dạy đầy đủ ở bài CT-15.
 
 &emsp;Câu phân biệt cần nhớ chỉ có 1 dòng: đường gãy ở cổ thì lo chỏm chết, đường gãy ở giữa 2 mấu chuyển thì chỏm an toàn, chỉ lo ổ gãy có vững hay không.
 &emsp;Vì chỏm an toàn, mục tiêu điều trị gãy liên mấu chuyển là giữ ổ gãy vững cho đến khi xương liền, cho bệnh nhân đi lại sớm, và tránh mổ lại.
 &emsp;Không có chỉ định thay khớp cho gãy liên mấu chuyển đơn thuần, trừ trường hợp đặc biệt có thoái hóa khớp háng nặng từ trước, và đó là ngoại lệ hiếm.
+&emsp;Thay khớp nguyên phát chỉ cân nhắc khi khớp háng đã thoái hóa nặng có triệu chứng từ trước, gãy bệnh lý, hoặc chỏm bị phá hủy; thay khớp cứu vãn dùng khi cắt vít, xuyên chỏm hoặc không liền làm hỏng chỏm [NGOÀI ABSTRACT].
 
 **Ví dụ:** 1 cụ bà 86 tuổi trượt chân trong nhà bếp, ngã đập hông trái xuống sàn, sau đó không đứng dậy được.
 &emsp;Chân trái ngắn hơn chân phải, bàn chân xoay ra ngoài, cụ đau dữ dội khi cử động háng trái.
@@ -309,6 +318,12 @@ Vít kẹt ở góc xấu → cắt qua chỏm (cut-out) / ổ gãy xẹp
 &emsp;Vì vậy phẫu thuật viên phải tránh làm vỡ thành bên khi khoan, và khi thành bên đã vỡ từ trước thì không nên cố dùng vít trượt.
 
 &emsp;Vỡ thành bên cũng liên quan chặt với mức độ vụn của gãy: chỉ 3% ở gãy AO/OTA 31-A1.1/A1.2/A1.3/A2.1, nhưng tới 31% ở gãy 31-A2.2/A2.3 (Palm et al., 2007) [ABSTRACT VERIFIED].
+&emsp;Mã AO/OTA trong nghiên cứu Palm năm 2007 là bản trước 2018, còn mã A2.1 và nghĩa A2.2, A2.3 khác bản 2018, vì vậy không đọc các mã này theo nghĩa hiện hành [NGOÀI ABSTRACT].
+
+&emsp;Độ dày thành bên đo trên phim thẳng từ điểm 3 cm dưới củ vô danh của mấu chuyển lớn, kẻ đường nghiêng 135 độ tới đường gãy [NGOÀI ABSTRACT].
+&emsp;Độ dày thành bên dưới 20,5 mm là ngưỡng nguy cơ vỡ thành bên thứ phát sau mổ vít trượt, và gãy có độ dày dưới ngưỡng này không nên điều trị bằng vít trượt đơn độc (Hsu et al., 2013) [DATA VERIFIED].
+&emsp;Tuy nhiên khi cựa trong còn nguyên, độ dày thành bên dưới 20,5 mm không tự nó làm tăng nguy cơ mổ lại hay tử vong (Chen et al., 2024) [DATA VERIFIED].
+&emsp;Nói cách khác, hai trụ bù nhau: thành bên mỏng chỉ thật nguy hiểm khi trụ trong cũng mất, và mất cả hai trụ mới là không vững thật sự.
 &emsp;Nói cách khác, gãy càng vụn thì thành bên càng dễ vỡ, và càng vụn thì càng không nên dùng vít trượt.
 &emsp;Mọi ca xẹp gãy sau mổ đều theo sau vỡ thành bên, và thành bên là yếu tố chính quyết định dụng cụ cố định, theo tổng quan về thành bên (Gotfried et al., 2004) [ABSTRACT VERIFIED].
 
@@ -384,17 +399,20 @@ Vít chui ra ngoài chỏm (cut-out) → đau, mất cố định, mổ lại
 &emsp;Diễn biến tự nhiên của gãy liên mấu chuyển không mổ là nằm liệt giường kéo dài, và nằm lâu ở người cao tuổi dẫn tới viêm phổi, loét tì đè, huyết khối tĩnh mạch, lú lẫn và tử vong.
 &emsp;Chi tiết biến chứng toàn thân do nằm lâu đã dạy đầy đủ ở bài CT-15, mục 2.5, vì vậy bài này chỉ nhắc 1 câu và tập trung vào biến chứng riêng của gãy liên mấu chuyển.
 &emsp;Tử vong chung sau gãy háng và các biến chứng toàn thân như huyết khối, lú lẫn và phục hồi chức năng chung cũng xem bài CT-15, không dạy lại ở đây.
+&emsp;Để có mốc tư vấn, khoảng 1 trong 5 bệnh nhân gãy háng cao tuổi tử vong trong năm đầu sau gãy ở các sổ đăng ký hiện đại (Núñez et al., 2025) [ABSTRACT VERIFIED].
+&emsp;Con số này thay đổi mạnh theo tuổi, bệnh đồng mắc và khả năng vận động trước gãy, và cao hơn nhiều khi không mổ được.
 
 **Biến chứng — Nếu không điều trị hoặc điều trị sai:**
 
 - **Cắt vít ra ngoài (cut-out):**
   - *Cơ chế hình thành:* Đầu vít cắt dần qua xương chỏm và chui ra ngoài chỏm, do TAD lớn, vị trí vít lệch, hoặc nắn sai.
   - *Thời điểm xuất hiện:* Thường trong 3 tháng đầu sau mổ, khi bệnh nhân bắt đầu tỳ chân nhiều.
+  - *Tỉ lệ:* Cắt vít gặp ở khoảng 5,6% bệnh nhân trong đoàn hệ đinh nội tủy hiện đại, và cao hơn nhiều khi TAD trên 25 mm hoặc vít ở vùng trên, vùng ngoại vi của chỏm (Caruso et al., 2017) [ABSTRACT VERIFIED].
   - *Dấu hiệu nhận biết sớm:* Đau háng tăng lại sau 1 thời gian đã đỡ, chân ngắn thêm, X-quang thấy đầu vít đã xuyên qua mặt chỏm.
   - *Phòng ngừa:* Đặt vít đúng trung tâm chỏm, TAD từ 25 mm trở xuống, nắn đúng giải phẫu, chọn đinh nội tủy khi gãy không vững.
 - **Xuyên chỏm (cut-through):**
   - *Cơ chế hình thành:* Lưỡi xoắn hoặc vít xuyên thẳng qua chỏm vào trong khớp háng, khác với cắt vít là chui ra ngoài phía trên.
-  - *Thời điểm xuất hiện:* Thường sớm sau mổ, khi lưỡi xoắn được đóng vào xương loãng và xuyên quá sâu.
+  - *Thời điểm xuất hiện:* Có thể sớm sau mổ khi lưỡi xoắn đóng quá sâu vào xương loãng, hoặc tiến triển dần trong những tháng đầu khi đầu dụng cụ di chuyển vào trong xuyên qua mặt khớp [NGOÀI ABSTRACT].
   - *Dấu hiệu nhận biết sớm:* Đau háng dữ dội, cử động háng kẹt, X-quang thấy đầu dụng cụ đã vào trong khớp.
   - *Phòng ngừa:* Đặt dụng cụ đúng độ sâu, không đóng lưỡi xoắn quá mạnh vào xương loãng, cân nhắc dùng vít trượt thay lưỡi xoắn ở xương rất loãng.
 - **Xẹp ổ gãy (collapse):**
@@ -404,11 +422,15 @@ Vít chui ra ngoài chỏm (cut-out) → đau, mất cố định, mổ lại
   - *Phòng ngừa:* Chọn đinh nội tủy khi thành bên vỡ hoặc gãy không vững, tránh làm vỡ thành bên trong lúc mổ.
 - **Không liền xương (nonunion):**
   - *Cơ chế hình thành:* Ổ gãy không tạo được cầu xương, do mất vững kéo dài, nắn sai, hoặc máu nuôi ổ gãy kém.
-  - *Thời điểm xuất hiện:* Sau 6 tháng vẫn đau và X-quang không thấy cầu xương bắc qua đường gãy.
+  - *Thời điểm xuất hiện:* Sau 6 tháng vẫn đau khi tỳ chân và X-quang không thấy cầu xương bắc qua đường gãy, hoặc không tiến triển liền xương qua các phim liên tiếp; mốc này là quy ước, không phải ngưỡng của hướng dẫn [NGOÀI ABSTRACT].
   - *Dấu hiệu nhận biết sớm:* Đau háng kéo dài khi tỳ chân, X-quang sau 3 tháng không thấy dấu hiệu liền xương.
   - *Phòng ngừa:* Nắn đúng giải phẫu, cố định vững, cho chịu sức nặng toàn phần sớm để kích thích liền xương.
+- **Liền lệch (malunion):**
+  - *Cơ chế hình thành:* Xương liền nhưng sai trục, thường nghiêng varus và ngắn chi, do ổ gãy xẹp trong lúc liền.
+  - *Dấu hiệu nhận biết sớm:* Chân ngắn, đi khập khiễng, đau háng; so góc cổ–thân và độ dài chi với bên lành kèm triệu chứng, vì bài này không dùng 1 ngưỡng độ hay cm cứng cho liền lệch [NGOÀI ABSTRACT].
+  - *Phòng ngừa:* Nắn đúng trục, chọn dụng cụ giữ được ổ gãy không vững, phát hiện xẹp sớm trên X-quang theo dõi.
 - **Gãy xương do dụng cụ (implant-related fracture):**
-  - *Cơ chế hình thành:* Xương gãy thêm ở vị trí dụng cụ, do khoan sai trong mổ hoặc do đầu đinh tạo điểm tập trung ứng suất ở thân xương đùi.
+  - *Cơ chế hình thành:* Gãy quanh dụng cụ là đường gãy mới tại đầu đinh, quanh vít hoặc nẹp, hoặc ngay dưới dụng cụ, do khoan sai trong mổ hoặc do đầu đinh tạo điểm tập trung ứng suất ở thân xương đùi; phân biệt với gãy quanh khớp giả sau thay khớp [NGOÀI ABSTRACT].
   - *Thời điểm xuất hiện:* Trong lúc mổ hoặc nhiều tháng sau mổ, khi bệnh nhân ngã lại hoặc tỳ chân mạnh.
   - *Dấu hiệu nhận biết sớm:* Đau đùi mới xuất hiện sau mổ, X-quang thấy đường gãy mới ở đầu đinh hoặc quanh vít.
   - *Phòng ngừa:* Kỹ thuật khoan đúng, chọn độ dài đinh phù hợp, tránh tạo điểm tập trung ứng suất ở cuối đinh.
@@ -521,49 +543,58 @@ Vít chui ra ngoài chỏm (cut-out) → đau, mất cố định, mổ lại
 
 #### 3.2.1. Phân loại Evans — phân loại lịch sử [NGOÀI ABSTRACT]
 
-&emsp;Phân loại Evans là phân loại gãy liên mấu chuyển đầu tiên, do Evans đề xuất năm 1949, chia gãy thành gãy vững và gãy không vững dựa trên khả năng nắn vững ổ gãy.
-&emsp;Gãy vững theo Evans là gãy mà sau khi nắn chỉnh, 2 đầu gãy áp sát nhau và không trượt thêm khi tỳ chân.
-&emsp;Gãy không vững theo Evans là gãy mà sau khi nắn chỉnh, ổ gãy vẫn trượt và di lệch khi tỳ chân, vì cựa đùi vỡ vụn hoặc mấu chuyển lớn vỡ.
+&emsp;Phân loại Evans là phân loại gãy vùng mấu chuyển đầu tiên, do Evans đề xuất năm 1949.
+&emsp;Evans chia gãy thành Type I và Type II, trong đó Type II là gãy ngược chéo [NGOÀI ABSTRACT].
+&emsp;Type I vững khi sau nắn chỉnh, vỏ sau–trong áp được vào nhau làm chỗ tựa; Type I không vững khi vỏ sau–trong vỡ vụn, không áp được vào nhau [NGOÀI ABSTRACT].
+&emsp;Bài báo gốc của Evans năm 1949 có trên PubMed nhưng không có phần tóm tắt, vì vậy chi tiết phân loại dạy theo y văn thứ cấp với nhãn [NGOÀI ABSTRACT].
+&emsp;Phân loại Evans có giá trị lịch sử vì nó đặt ra khái niệm vững và không vững dựa trên vỏ sau–trong, là khái niệm trung tâm của cả bài này.
+&emsp;Tuy nhiên độ đồng thuận giữa các phẫu thuật viên của phân loại Evans thấp nhất trong các hệ thường dùng, với kappa 0,456, trong khi nhóm chính AO/OTA đạt kappa 0,699 (Yıldırım et al., 2022) [ABSTRACT VERIFIED].
+&emsp;Vì vậy bài này dạy Evans để hiểu gốc rễ, còn quyết định điều trị dựa vào AO/OTA 31A kèm tình trạng thành bên và cựa đùi.
 
-&emsp;Bản gốc của Evans năm 1949 không tra được trên PubMed, vì vậy phần này dạy theo tổng quan thứ cấp và sách giáo khoa, gắn nhãn [NGOÀI ABSTRACT].
-&emsp;Phân loại Evans có giá trị lịch sử vì nó là phân loại đầu tiên đặt ra khái niệm vững và không vững, là khái niệm trung tâm của cả bài này.
-&emsp;Tuy nhiên phân loại Evans không đủ chi tiết để quyết định dụng cụ trong thực hành hiện nay, vì vậy bài này dạy Evans để hiểu gốc rễ, còn quyết định điều trị dựa vào Jensen và AO/OTA 31A.
+#### 3.2.2. Phân loại Evans–Jensen — 5 type theo trụ nào bị mất [CỐT LÕI]
 
-#### 3.2.2. Phân loại Jensen — 5 type theo vụn cựa đùi và mấu chuyển lớn [CỐT LÕI]
+&emsp;Jensen sửa đổi phân loại Evans thành 5 type, thường được trích là Evans–Jensen, và hệ 5 type này được Jensen kiểm chứng năm 1980.
+&emsp;Hệ thống 5 type được thấy là vượt trội so với các hệ phân loại khác, vì nó chứa nhiều thông tin đáng tin cậy nhất về khả năng nắn vững được gãy và dự báo chính xác nhất nguy cơ di lệch thứ phát sau mổ (Jensen et al., 1980) [ABSTRACT VERIFIED].
+&emsp;Chi tiết từng type không có trong phần tóm tắt của bài báo gốc, vì vậy chi tiết dưới đây gắn nhãn [NGOÀI ABSTRACT].
 
-&emsp;Phân loại Jensen do Jensen đề xuất năm 1980, chia gãy mấu chuyển thành 5 type theo mức độ vụn của cựa đùi (calcar femorale) và mấu chuyển lớn.
-&emsp;Hệ thống 5 type này được thấy là vượt trội so với 4 hệ thống phân loại khác, vì nó chứa nhiều thông tin đáng tin cậy nhất về khả năng nắn vững được gãy và dự báo chính xác nhất nguy cơ di lệch thứ phát sau mổ (Jensen et al., 1980) [ABSTRACT VERIFIED].
-&emsp;Nói cách khác, Jensen không chỉ mô tả hình ảnh gãy, mà còn dự báo được gãy này nắn có vững hay không và có di lệch lại sau mổ hay không.
+- Type 1: gãy 2 mảnh không di lệch, là gãy vững [NGOÀI ABSTRACT].
+- Type 2: gãy 2 mảnh di lệch, vững sau khi nắn chỉnh [NGOÀI ABSTRACT].
+- Type 3: gãy 3 mảnh mất trụ sau–ngoài do mảnh mấu chuyển lớn, là gãy không vững [NGOÀI ABSTRACT].
+- Type 4: gãy 3 mảnh mất trụ sau–trong do mảnh mấu chuyển bé và cựa đùi, là gãy không vững [NGOÀI ABSTRACT].
+- Type 5: gãy 4 mảnh mất cả hai trụ, là gãy không vững nhất [NGOÀI ABSTRACT].
 
-&emsp;Chi tiết từng type của Jensen không có trong phần tóm tắt của bài báo gốc, vì vậy bài này chỉ dạy định tính: Jensen chia theo vụn cựa đùi và mấu chuyển lớn, và càng vụn thì càng không vững [NGOÀI ABSTRACT].
-&emsp;Người học cần biết rằng Jensen là phân loại kinh điển để phân biệt gãy vững và gãy không vững, nhưng để đọc được từng type cụ thể thì cần đối chiếu toàn văn bài báo gốc năm 1980.
-&emsp;Trong thực hành hiện nay, phân loại Jensen được dùng kèm với phân loại AO/OTA 31A, vì AO/OTA 31A mô tả chi tiết hình thái gãy hơn và được dùng phổ biến hơn trong quyết định dụng cụ.
-
-&emsp;Điểm cần nhớ về Jensen là nguyên tắc, không phải số thứ tự từng type: vụn cựa đùi càng nhiều thì ổ gãy càng mất chỗ tựa, vụn mấu chuyển lớn càng nhiều thì thành bên càng dễ vỡ, và cả 2 đều làm gãy mất vững.
+&emsp;Điểm cần nhớ về Evans–Jensen là nguyên tắc, không phải số thứ tự từng type: mất trụ sau–trong thì ổ gãy mất chỗ tựa nén, mất trụ sau–ngoài thì thành bên dễ vỡ, và mất cả hai trụ thì ổ gãy không còn khung giữ trục.
 &emsp;Vì vậy khi đọc X-quang, người học đừng chỉ đếm mảnh vỡ, mà hãy trả lời 2 câu hỏi: cựa đùi còn nguyên hay đã vỡ, và mấu chuyển lớn còn nguyên hay đã vỡ.
-&emsp;Trả lời được 2 câu hỏi đó thì đã nắm được tinh thần của Jensen, và đã đủ để phân biệt gãy vững với gãy không vững.
+&emsp;Trong thực hành hiện nay, Evans–Jensen được dùng kèm với AO/OTA 31A, vì AO/OTA mô tả hình thái gãy theo thành bên và được dùng phổ biến hơn trong quyết định dụng cụ.
 
-#### 3.2.3. Phân loại AO/OTA 31A — phân loại quyết định điều trị [CỐT LÕI]
+#### 3.2.3. Phân loại AO/OTA 31A bản 2018 — phân loại quyết định điều trị [CỐT LÕI]
 
-&emsp;Phân loại AO/OTA 31A là phân loại gãy đầu trên xương đùi ngoài bao khớp, chia thành 3 nhóm chính: 31A1, 31A2 và 31A3.
-&emsp;Nhóm 31A1 là gãy liên mấu chuyển đơn giản, đường gãy 2 mảnh, cựa đùi còn nguyên, thành bên còn nguyên, là gãy vững.
-&emsp;Nhóm 31A2 là gãy liên mấu chuyển vụn nhiều mảnh, cựa đùi vỡ, mấu chuyển lớn vỡ, là gãy không vững.
+&emsp;Phân loại AO/OTA 31A là phân loại gãy đầu trên xương đùi ngoài bao khớp, và bản 2018 chia gãy quanh mấu chuyển thành 31A1 và 31A2 theo thành bên, còn 31A3 là gãy liên mấu chuyển thật [NGOÀI ABSTRACT].
+&emsp;Tiêu chí chia 31A1 và 31A2 không phải số mảnh hay cựa đùi, mà là độ dày thành bên: trên 20,5 mm là thành bên còn đủ vững, từ 20,5 mm trở xuống là thành bên không đủ vững [NGOÀI ABSTRACT].
+&emsp;Nhóm 31A1 là gãy quanh mấu chuyển thành bên còn đủ vững, gồm 31A1.1 gãy đơn độc một mấu chuyển, 31A1.2 gãy 2 mảnh đơn giản, và 31A1.3 gãy đơn giản có mảnh sau–trong nhưng thành bên nguyên [NGOÀI ABSTRACT].
+&emsp;Nhóm 31A2 là gãy quanh mấu chuyển vụn nhiều mảnh với thành bên không đủ vững, gồm 31A2.2 có 1 mảnh trung gian và 31A2.3 có từ 2 mảnh trung gian trở lên; bản 2018 không còn mã 31A2.1 [NGOÀI ABSTRACT].
 
-&emsp;Nhóm 31A3 là gãy ngược chéo (reverse obliquity), đường gãy chạy ngược hướng so với gãy thường, là gãy rất không vững và có cách điều trị riêng.
-&emsp;Phân loại AO/OTA 31A là phân loại quyết định điều trị trong bài này, vì mỗi nhóm gắn với 1 lựa chọn dụng cụ khác nhau.
-&emsp;Gãy 31A1 vững thì vít trượt hông hoặc đinh nội tủy đều được, gãy 31A2 không vững thì ưu tiên đinh nội tủy, gãy 31A3 ngược chéo thì bắt buộc đinh nội tủy.
+&emsp;Nhóm 31A3 là gãy liên mấu chuyển thật, gồm 31A3.1 ngược chéo đơn giản, 31A3.2 ngang đơn giản, và 31A3.3 hình chêm hoặc vụn nhiều mảnh [NGOÀI ABSTRACT].
+&emsp;Sách và nghiên cứu cũ dùng mã AO trước 2018, trong đó 31A1.1 là gãy đơn giản không di lệch và còn mã 31A2.1, vì vậy phải cảnh giác khi đọc số liệu cũ theo mã mới [NGOÀI ABSTRACT].
+&emsp;Độ đồng thuận của phân nhóm phụ AO/OTA mới chỉ ở mức trung bình ngay cả với chuyên gia phẫu thuật háng, vì vậy không thần thánh hóa mã phụ khi quyết định dụng cụ (Busato et al., 2022) [ABSTRACT VERIFIED].
 
-| Nhóm AO/OTA | Hình thái gãy và độ vững | Dụng cụ ưu tiên |
+| Nhóm AO/OTA 2018 | Hình thái gãy và độ vững | Dụng cụ ưu tiên |
 |---|---|---|
-| 31A1 | Gãy 2 mảnh, đơn giản — vững | Vít trượt hông hoặc đinh nội tủy |
-| 31A2 | Gãy vụn nhiều mảnh — không vững | Đinh nội tủy |
-| 31A3 | Gãy ngược chéo — rất không vững | Đinh nội tủy bắt buộc |
+| 31A1 | Quanh mấu chuyển, thành bên đủ vững — vững | Vít trượt hông hoặc đinh nội tủy |
+| 31A2 | Quanh mấu chuyển vụn, thành bên không đủ vững — không vững | Đinh nội tủy |
+| 31A3 | Liên mấu chuyển thật: ngược chéo, ngang, vụn — rất không vững | Đinh nội tủy bắt buộc |
 
-&emsp;Bảng trên là bảng tra nhanh để ra quyết định, nhưng người học phải hiểu lý do đằng sau bảng: gãy càng vụn thì ổ gãy càng mất chỗ tựa, và dụng cụ càng phải nằm trong ống tủy để chống di lệch.
+&emsp;Bảng trên là chốt thực hành theo AAOS 2021; NICE CG124 vẫn ưu tiên vít trượt hông cho mọi gãy mấu chuyển trừ ngược chéo, kể cả nhiều gãy 31A2 còn thành bên nguyên trên phim.
+&emsp;Mã 31A1, 31A2 và 31A3 mô tả hình thái, không thay đánh giá thành bên và cựa đùi trên từng phim cụ thể.
 &emsp;Vít trượt hông giữ ổ gãy từ bên ngoài, vì vậy nó cần thành bên và cựa đùi còn nguyên để làm điểm tựa.
 &emsp;Đinh nội tủy giữ ổ gãy từ bên trong ống tủy, vì vậy nó không cần thành bên làm điểm tựa, và giữ được cả gãy vụn nhiều mảnh.
 
-&emsp;**Ví dụ:** gặp X-quang thấy thành bên vỡ kèm mấu chuyển nhỏ vụn → xếp gãy không vững 31A2, chọn đinh nội tủy, không xếp 31A1 vững chỉ vì đường gãy chính nhìn đơn giản.
+&emsp;**Ví dụ:** gặp X-quang thấy gãy vụn nhiều mảnh, độ dày thành bên dưới 20,5 mm kèm mấu chuyển nhỏ vụn → xếp gãy không vững 31A2, chọn đinh nội tủy, không xếp 31A1 vững chỉ vì đường gãy chính nhìn đơn giản.
+
+&emsp;Gãy đơn độc mấu chuyển lớn, mã 31A1.1, trông lành tính nhưng có thể giấu đường gãy quanh mấu chuyển không di lệch lan vào trong; đau nhiều và không tỳ chân được thì chụp MRI để loại trừ trước khi điều trị bảo tồn [NGOÀI ABSTRACT].
+&emsp;Phần lớn gãy đơn độc mấu chuyển lớn được điều trị bảo tồn sau khi đã loại trừ đường gãy lan vào vùng liên mấu chuyển (Saad et al., 2021) [ABSTRACT VERIFIED].
+&emsp;Ngược lại, gãy bong đơn độc mấu chuyển bé ở người trưởng thành không do chấn thương mạnh phải nghi gãy bệnh lý, đặc biệt di căn: trong tổng hợp các ca đã báo cáo, 27 trong 32 ca là gãy bệnh lý và 11 ca là biểu hiện đầu tiên của ung thư (Cho et al., 2020) [DATA VERIFIED].
+&emsp;Số của Cho là tổng hợp ca báo cáo nên có sai lệch chọn lọc, không phải tỉ lệ quần thể, nhưng đủ để bắt buộc tìm tổn thương hủy xương và bệnh nguyên phát thay vì cho về như bong gân cơ thắt lưng–chậu.
 
 ![Sơ đồ phân loại AO/OTA 31A: 31A1 gãy đơn giản 2 mảnh, 31A2 gãy vụn nhiều mảnh, 31A3 gãy ngược chéo, vẽ trên đầu trên xương đùi. Nguồn: Wikimedia Commons. Giấy phép: CC BY 4.0.](images/04_phan_loai_ao_ota_31a.jpg)
 
@@ -583,6 +614,10 @@ Vít chui ra ngoài chỏm (cut-out) → đau, mất cố định, mổ lại
 &emsp;Tuy nhiên TAD chỉ là điều kiện cần, chưa phải điều kiện đủ: cắt vít vẫn xảy ra khi TAD dưới 25 mm nếu nắn sai hoặc vị trí vít xấu.
 &emsp;Bằng chứng về nắn sai cho thấy nắn sai mặt trước-trong làm tăng thất bại cố định, với độ tin cậy trung bình, trong khi các dấu hiệu X-quang sau mổ khác đều không chắc chắn (Yamamoto et al., 2022) [ABSTRACT VERIFIED].
 &emsp;Vì vậy sau mổ phải kiểm tra cả 3 thứ cùng lúc: TAD, vị trí vít có ở trung tâm chỏm hay không, và nắn chỉnh có đúng giải phẫu hay không.
+
+&emsp;Vị trí vít còn được mô tả bằng lưới 9 vùng Cleveland trên 2 phim: vít ở vùng trên, vùng sau hoặc vùng ngoại vi làm nguy cơ cắt vít cao hơn vùng trung tâm (Caruso et al., 2017) [ABSTRACT VERIFIED].
+&emsp;Cal-TAD là biến thể của TAD đo từ đầu vít tới điểm tham chiếu cựa đùi trên phim thẳng cộng với phim nghiêng; ở đinh nội tủy, Cal-TAD là yếu tố dự báo cắt vít độc lập duy nhất trong phân tích đa biến, và vít đặt thấp–trung tâm có thể tốt hơn trung tâm tuyệt đối (Kashigar et al., 2014) [DATA VERIFIED].
+&emsp;Vì vậy vị trí vít lý tưởng nên hiểu là trung tâm hoặc hơi thấp–trung tâm của chỏm, tuyệt đối tránh vùng trên và vùng trước.
 
 ![X-quang sau mổ đo khoảng cách từ đầu vít tới đỉnh chỏm (TAD): phim thẳng 14 mm, phim nghiêng 10 mm, tổng TAD 24 mm (dưới ngưỡng an toàn 25 mm). Nguồn: Thant et al., Cureus 2026, PMC OA. Giấy phép: CC BY 4.0.](images/05_so_do_do_tad.jpg)
 
@@ -669,7 +704,7 @@ Vít chui ra ngoài chỏm (cut-out) → đau, mất cố định, mổ lại
 - Chịu sức nặng: chịu sức nặng toàn phần ngay sau mổ theo khả năng chịu đựng có thể cân nhắc, chữ gốc là "Following surgical treatment of hip fractures, immediate, full weight bearing to tolerance may be considered", mức bằng chứng thấp, mức khuyến cáo tùy chọn [GUIDELINE VERIFIED].
 - Dự phòng huyết khối: phải dùng dự phòng huyết khối tĩnh mạch ở bệnh nhân gãy háng, chữ gốc là "Venous thromboembolism (VTE) prophylaxis should be used in hip fracture patients", mức bằng chứng trung bình, mức khuyến cáo mạnh [GUIDELINE VERIFIED].
 - Các khuyến cáo khác của AAOS đã dạy ở bài CT-15, mục 4.2, gồm không dùng kéo liên tục thường quy trước mổ, giảm đau đa phương thức kèm phong bế thần kinh trước mổ, dùng acid tranexamic để giảm mất máu và truyền máu, ngưỡng truyền máu không cao hơn 8 g/dL ở bệnh nhân sau mổ không triệu chứng, và chăm sóc liên chuyên khoa để giảm biến chứng và cải thiện kết cục.
-- Tóm tắt hướng dẫn AAOS 2021 đăng trên tạp chí năm 2022 không có phần tóm tắt trên PubMed, vì vậy mọi khuyến cáo AAOS trong bài này đều trích từ toàn văn hướng dẫn trên trang của AAOS, không trích từ bản ghi tạp chí (Switzer et al., 2022) [ABSTRACT VERIFIED].
+- Tóm tắt hướng dẫn AAOS 2021 đăng trên tạp chí năm 2022 không có phần tóm tắt trên PubMed, vì vậy mọi khuyến cáo AAOS trong bài này đều trích từ toàn văn hướng dẫn trên trang của AAOS, không trích từ bản ghi tạp chí (Switzer et al., 2022) [FETCHED].
 
 &emsp;Điểm cần nhớ là NICE và AAOS đồng thuận về nguyên tắc mổ sớm và chăm sóc đa chuyên khoa, nhưng khác nhau về chọn dụng cụ ở gãy không vững.
 &emsp;NICE viết năm 2011 và sửa đổi năm 2023 vẫn ưu tiên vít trượt hông, trừ gãy ngược chéo, trong khi AAOS 2021 khuyến cáo mạnh đinh nội tủy cho gãy không vững.
@@ -677,7 +712,7 @@ Vít chui ra ngoài chỏm (cut-out) → đau, mất cố định, mổ lại
 
 ### 4.3. Tổng quan Cochrane 2022 — Đinh nội tủy so với dụng cụ ngoài tủy [CỐT LÕI]
 
-&emsp;Tổng quan Cochrane 2022 so sánh đinh nội tủy với dụng cụ ngoài tủy ở gãy háng ngoài bao khớp người cao tuổi, gồm 76 phân tích với 10.979 bệnh nhân (Lewis et al., 2022) [ABSTRACT VERIFIED].
+&emsp;Tổng quan Cochrane 2022 so sánh đinh nội tủy với dụng cụ ngoài tủy ở gãy háng ngoài bao khớp người cao tuổi, gồm 76 nghiên cứu với 10.979 bệnh nhân (Lewis et al., 2022) [ABSTRACT VERIFIED].
 &emsp;Tử vong không khác biệt giữa 2 nhóm: tử vong trong 4 tháng tỉ số nguy cơ RR 0,96, tử vong 12 tháng RR 0,99, với độ tin cậy trung bình (Lewis et al., 2022) [ABSTRACT VERIFIED].
 &emsp;Đinh nội tủy giảm nhiễm trùng nông với RR 0,71, và giảm không liền xương với RR 0,55, nhưng tăng gãy xương do dụng cụ trong mổ với RR 2,94 và gãy muộn với RR 3,62 (Lewis et al., 2022) [ABSTRACT VERIFIED].
 
@@ -697,7 +732,7 @@ Vít chui ra ngoài chỏm (cut-out) → đau, mất cố định, mổ lại
 
 ### 4.5. Gãy ngoài bao khớp không vững — Vít trượt hông so với đinh nội tủy [CỐT LÕI]
 
-&emsp;Tổng quan hệ thống năm 2023 về gãy ngoài bao khớp không vững so sánh vít trượt hông với đinh nội tủy, gồm 22 phân tích với 3.151 bệnh nhân (Raj et al., 2023) [ABSTRACT VERIFIED].
+&emsp;Tổng quan hệ thống năm 2023 về gãy ngoài bao khớp không vững so sánh vít trượt hông với đinh nội tủy, gồm 22 nghiên cứu với 3.151 bệnh nhân (Raj et al., 2023) [ABSTRACT VERIFIED].
 &emsp;Tử vong không khác biệt giữa 2 nhóm, với OR 0,98, mổ lại không khác biệt với OR 1,03, biến chứng không khác biệt với OR 1,29, và thất bại cố định không khác biệt với OR 1,32 (Raj et al., 2023) [ABSTRACT VERIFIED].
 &emsp;Vít trượt hông mổ lâu hơn và mất máu nhiều hơn đinh nội tủy, với cả 2 khác biệt đều có ý nghĩa thống kê rõ rệt (Raj et al., 2023) [ABSTRACT VERIFIED].
 
@@ -727,7 +762,7 @@ Vít chui ra ngoài chỏm (cut-out) → đau, mất cố định, mổ lại
 
 ### 4.8. Thời điểm mổ — Tổng quan hệ thống 2026 và chăm sóc tăng tốc 2024 [CỐT LÕI]
 
-&emsp;Tổng quan hệ thống năm 2026 về thời điểm mổ gãy háng gồm 139 phân tích với 4.336.707 bệnh nhân từ 50 tuổi trở lên, ở 36 quốc gia, trong giai đoạn 1980–2022 (Mazarello Paes et al., 2026) [ABSTRACT VERIFIED].
+&emsp;Tổng quan hệ thống năm 2026 về thời điểm mổ gãy háng gồm 139 nghiên cứu với 4.336.707 bệnh nhân từ 50 tuổi trở lên, ở 36 quốc gia, trong giai đoạn 1980–2022 (Mazarello Paes et al., 2026) [ABSTRACT VERIFIED].
 &emsp;Mổ trong 48 giờ cho vận động và chức năng tốt hơn, ít biến chứng hơn, nằm viện ngắn hơn, ít tái nhập viện hơn và tử vong thấp hơn so với mổ muộn hơn (Mazarello Paes et al., 2026) [ABSTRACT VERIFIED].
 &emsp;Mổ trong 24 giờ còn cho thêm ít mổ lại hơn và chất lượng cuộc sống tốt hơn so với mổ trong 48 giờ, nhưng không phân tích gộp được vì định nghĩa "mổ sớm" khác nhau giữa các phân tích (Mazarello Paes et al., 2026) [ABSTRACT VERIFIED].
 
@@ -749,6 +784,10 @@ Vít chui ra ngoài chỏm (cut-out) → đau, mất cố định, mổ lại
 &emsp;Mục tiêu điều trị gãy liên mấu chuyển gồm 4 mục tiêu xếp theo thứ tự: cứu sống bệnh nhân, giảm đau, cho bệnh nhân đi lại sớm, và phục hồi khả năng vận động về gần như trước gãy.
 &emsp;Hầu như mọi gãy liên mấu chuyển ở người trưởng thành đều cần phẫu thuật, vì điều trị bảo tồn bằng nằm bất động kéo dài làm tử vong tăng cao do biến chứng nằm lâu.
 &emsp;Ngoại lệ hiếm là bệnh nhân quá yếu, bệnh đồng mắc quá nặng, không chịu được gây mê, hoặc bệnh nhân từ chối mổ, thì mới điều trị bảo tồn với giảm đau và chăm sóc hỗ trợ.
+
+&emsp;Điều trị bảo tồn không gồm bó bột hay kéo liên tục kéo dài; mục tiêu là giảm đau, chăm sóc hỗ trợ và ngồi dậy sớm nhất có thể [NGOÀI ABSTRACT].
+&emsp;Tiên lượng không mổ rất xấu: tử vong gộp 36% ở 30 ngày, 46% ở 6 tháng và 60% ở 1 năm, và chỉ 9,6% bệnh nhân vận động lại được ở 6 tháng (Loggers et al., 2020) [ABSTRACT VERIFIED].
+&emsp;Các con số này dùng để tư vấn gia đình, không phải để ép mổ khi bệnh nhân đã từ chối hoặc quá yếu.
 
 #### Sơ cứu, vận chuyển và tư thế nằm chờ mổ
 
@@ -785,7 +824,7 @@ Vít chui ra ngoài chỏm (cut-out) → đau, mất cố định, mổ lại
 
 &emsp;Trục thứ 3 là hướng đường gãy: gãy thường thì vít trượt còn giữ được, gãy ngược chéo thì vít trượt không giữ được và bắt buộc đinh nội tủy.
 &emsp;Thời điểm mổ: mổ trong ngày nhập viện hoặc ngày hôm sau theo chữ của hướng dẫn NICE [GUIDELINE VERIFIED].
-&emsp;Trước mổ phải tối ưu nhanh bệnh đồng mắc: bù dịch, sửa điện giải, truyền máu nếu thiếu máu nặng, hội chẩn tim mạch nếu có bệnh tim không ổn định, hội chẩn gây mê về phương pháp vô cảm.
+&emsp;Trước mổ phải tối ưu nhanh bệnh đồng mắc: bù dịch, sửa điện giải, truyền máu nếu hemoglobin dưới 8 g/dL hoặc có triệu chứng thiếu máu, hội chẩn tim mạch nếu có bệnh tim không ổn định, hội chẩn gây mê về phương pháp vô cảm.
 
 &emsp;Không trì hoãn mổ chỉ để làm thêm xét nghiệm không cần thiết, nhưng cũng không mổ vội khi bệnh nhân đang có nhồi máu cơ tim cấp, suy tim mất bù, hoặc nhiễm trùng chưa kiểm soát.
 &emsp;Giảm đau phải bắt đầu ngay từ khi nhập viện, vì đau làm bệnh nhân không cử động được, tăng nguy cơ lú lẫn và biến chứng hô hấp.
@@ -855,7 +894,8 @@ Vít chui ra ngoài chỏm (cut-out) → đau, mất cố định, mổ lại
 #### 5.2.3. Gãy ngược chéo (reverse obliquity) — bắt buộc đinh nội tủy [CỐT LÕI]
 
 &emsp;Gãy ngược chéo là đường gãy chạy từ mặt trong dưới lên mặt ngoài trên, ngược hướng với đường gãy liên mấu chuyển thường.
-&emsp;Hướng đường gãy ngược làm cho vít trượt không giữ được ổ gãy: khi bệnh nhân tỳ chân, đầu trên trượt ra ngoài thay vì nén vào trong, và vít trượt bị bật ra.
+&emsp;Đường gãy ngược gần song song với trục vít trượt và thành bên không còn nguyên để chặn, vì vậy khi bệnh nhân tỳ chân, thân xương đùi trượt dần vào trong thay vì ổ gãy được nén ép có kiểm soát (Kokoroghiannis et al., 2012) [ABSTRACT VERIFIED].
+&emsp;Vít trượt vì vậy chống chỉ định về mặt cơ học ở gãy ngược chéo, còn đinh nội tủy chặn được di lệch vào trong này.
 &emsp;Vì vậy gãy ngược chéo là chỉ định bắt buộc của đinh nội tủy, cả theo NICE CG124 điều 1.6.9 và AAOS 2021, và là 1 trong những điểm dễ sai nhất khi quyết định dụng cụ.
 
 &emsp;Gãy ngược chéo chiếm 2% số gãy háng và 5% số gãy liên mấu chuyển và dưới mấu chuyển, nhưng tỉ lệ thất bại cố định lên tới 32% trong đoàn hệ kinh điển (Haidukewych et al., 2001) [ABSTRACT VERIFIED].
@@ -924,6 +964,14 @@ Vít chui ra ngoài chỏm (cut-out) → đau, mất cố định, mổ lại
 *Hình 9. Cắt vít ra ngoài chỏm (cut-out) sau mổ vít trượt.*
 *Đầu vít đã xuyên qua mặt chỏm phía trên; đây là thất bại cố định thường gặp nhất khi TAD lớn hoặc vị trí vít lệch.*
 
+#### 5.2.7. Bơm xi măng quanh đầu vít hoặc lưỡi xoắn (cement augmentation) — thủ thuật chọn lọc [NÂNG CAO]
+
+&emsp;Bơm xi măng PMMA quanh đầu vít hoặc lưỡi xoắn trong chỏm là thủ thuật chọn lọc cho gãy không vững ở xương loãng nặng, nguy cơ cắt vít cao, không phải thường quy cho mọi gãy liên mấu chuyển.
+&emsp;Thử nghiệm ngẫu nhiên đa trung tâm ở bệnh nhân từ 75 tuổi trở lên, gãy mấu chuyển không vững, dùng đinh PFNA có hoặc không bơm xi măng tối đa 6 mL, cho thấy không bệnh nhân nào ở nhóm bơm xi măng phải mổ lại vì thất bại cơ học hay di lệch dụng cụ có triệu chứng, so với 6 bệnh nhân ở nhóm chứng (Kammerlander et al., 2018) [ABSTRACT VERIFIED].
+&emsp;Tuy nhiên bơm xi măng không cải thiện khả năng đi lại của bệnh nhân trong thử nghiệm đó (Kammerlander et al., 2018) [ABSTRACT VERIFIED].
+&emsp;NICE CG124 và AAOS 2021 không có khuyến cáo bơm xi măng cho gãy liên mấu chuyển, vì vậy đây là lựa chọn của phẫu thuật viên ở ca nguy cơ cơ học cao, không phải chuẩn bắt buộc.
+&emsp;Nguy cơ gồm rò xi măng vào khớp hoặc ổ gãy và khó khăn khi phải mổ lại [NGOÀI ABSTRACT].
+
 ### 5.3. Phác đồ mẫu — Đơn thuốc điển hình [CỐT LÕI]
 
 > **Yêu cầu bắt buộc:** Mỗi bài có thuốc phải có ít nhất 2 phác đồ mẫu cho các tình huống lâm sàng điển hình khác nhau. Phác đồ mẫu là đơn thuốc hoàn chỉnh — không phải danh sách nhóm thuốc. Liều lượng phải có PMID hoặc nguồn guideline xác minh.
@@ -984,7 +1032,7 @@ Vít chui ra ngoài chỏm (cut-out) → đau, mất cố định, mổ lại
 - Alendronate phải uống vào buổi sáng với 1 ly nước đầy, đứng hoặc ngồi thẳng ít nhất 30 phút sau uống, không ăn gì trong 30 phút, vì thuốc gây kích ứng thực quản nếu nằm ngay sau uống.
 - **Theo dõi đặc biệt:** Theo dõi creatinin máu, kali máu, canxi máu, số lượng tiểu cầu, dấu hiệu chảy máu như bầm da lan rộng, tiểu máu, đi ngoài phân đen.
 - **Dặn bệnh nhân và người nhà:** Báo ngay nếu có chảy máu bất thường, tiểu ít, phù chân tăng, lú lẫn, hoặc vết mổ sưng đau.
-- **Mốc đánh giá đáp ứng:** Sau 6 tuần, X-quang cho thấy đường gãy mờ dần; sau 3 tháng, bệnh nhân tỳ chân tốt và đi lại với khung tập đi; sau 6 tháng, X-quang cho thấy cầu xương bắc qua đường gãy.
+- **Mốc đánh giá đáp ứng:** Sau 6 tuần, X-quang cho thấy đường gãy mờ dần; sau 3 tháng, bệnh nhân đi lại với khung tập đi hoặc gậy; sau 6 tháng, X-quang cho thấy cầu xương bắc qua đường gãy.
 
 ### 5.4. Hướng dẫn Theo dõi & Tái khám [CỐT LÕI]
 
@@ -1013,7 +1061,7 @@ Vít chui ra ngoài chỏm (cut-out) → đau, mất cố định, mổ lại
 - **Lần 2 (6 tuần):**
   - *Mục tiêu đánh giá:* Liền xương sớm, khả năng vận động, phát hiện xẹp ổ gãy sớm.
   - *Xét nghiệm / Hình ảnh:* X-quang háng, so sánh độ dài chân với phim ngay sau mổ, đánh giá khả năng đi lại và cơ lực.
-  - *Điều chỉnh điều trị:* Cho tỳ chân tăng dần nếu X-quang cho thấy liền xương tốt, tăng cường tập phục hồi chức năng.
+  - *Điều chỉnh điều trị:* Tiếp tục chịu sức nặng toàn phần theo khả năng chịu đựng như ngay sau mổ, tăng cường tập phục hồi chức năng; không chờ X-quang liền xương mới cho tỳ chân.
 - **Lần 3 (3 tháng):**
   - *Mục tiêu đánh giá:* Phục hồi vận động, phát hiện sớm không liền, cắt vít hoặc xuyên chỏm.
   - *Xét nghiệm / Hình ảnh:* X-quang háng, đo mật độ xương DEXA nếu chưa đo.
@@ -1127,7 +1175,7 @@ Vít chui ra ngoài chỏm (cut-out) → đau, mất cố định, mổ lại
 - **Acid tranexamic:**
   - *Liều & Đường dùng:* 1 liều tiêm tĩnh mạch trước mổ theo phác đồ bệnh viện — [GUIDELINE VERIFIED] cho chỉ định, [NGOÀI ABSTRACT] cho liều cụ thể.
   - *Chỉ định:* Giảm mất máu và truyền máu ở bệnh nhân gãy háng.
-  - *Chống chỉ định:* Tiền sử huyết khối tĩnh mạch chưa điều trị, dị ứng thuốc.
+  - *Chống chỉ định:* Dị ứng thuốc; cân nhắc thận trọng khi có tiền sử huyết khối hoặc nguy cơ huyết khối cao, quyết định theo phác đồ bệnh viện [NGOÀI ABSTRACT].
   - *Ghi chú:* Hướng dẫn AAOS 2021 khuyến cáo dùng acid tranexamic để giảm mất máu và truyền máu.
 - **Enoxaparin:**
   - *Liều & Đường dùng:* 40 mg tiêm dưới da 1 lần/ngày, liều giảm 20 mg khi suy thận — [NGOÀI ABSTRACT].
@@ -1331,9 +1379,9 @@ Trước khi kê thuốc chống đông và giảm đau sau mổ gãy liên mấ
 6. **Đinh ngắn so với đinh dài và vít trượt so với đinh ở gãy vững đều cho kết quả không khác biệt, nhưng thực hành ngày càng nghiêng về đinh nội tủy.**
    - Tổng quan hệ thống và phân tích gộp không thấy khác biệt tử vong và mổ lại, nhưng đinh được dùng ngày càng nhiều vì mổ nhanh hơn và mất máu ít hơn.
    - Dạy thế nào: dạy không khác biệt về kết cục chính là kết luận của bằng chứng, còn lựa chọn dụng cụ còn phụ thuộc kinh nghiệm phẫu thuật viên và đặc điểm gãy.
-7. **Phân loại Evans 1949 không tra được bản gốc trên PubMed, và chi tiết từng type của Jensen 1980 không có trong phần tóm tắt của bài báo gốc.**
-   - Evans chỉ còn đọc được qua tổng quan thứ cấp và sách giáo khoa, còn Jensen chỉ dạy được định tính theo vụn cựa đùi và mấu chuyển lớn.
-   - Dạy thế nào: dạy Evans và Jensen như phân loại lịch sử và kinh điển với nhãn [NGOÀI ABSTRACT]; phân loại quyết định điều trị trong bài là AO/OTA 31A kèm tình trạng thành bên, vì phân loại này có bằng chứng về mổ lại.
+7. **Bài báo gốc Evans 1949 có trên PubMed nhưng không có phần tóm tắt, và chi tiết từng type của Evans–Jensen không có trong phần tóm tắt của bài báo kiểm chứng năm 1980.**
+   - Chi tiết Evans và Evans–Jensen chỉ đọc được qua y văn thứ cấp và sách giáo khoa, vì vậy gắn nhãn [NGOÀI ABSTRACT].
+   - Dạy thế nào: dạy Evans và Evans–Jensen như phân loại lịch sử và kinh điển, chi tiết từng type gắn nhãn [NGOÀI ABSTRACT]; phân loại quyết định điều trị trong bài là AO/OTA 31A bản 2018 kèm độ dày thành bên và tình trạng cựa đùi.
 
 ### Sinh lý bệnh các thể đặc biệt
 
@@ -1448,7 +1496,7 @@ Trước khi kê thuốc chống đông và giảm đau sau mổ gãy liên mấ
 
 1. Gãy liên mấu chuyển là đường gãy giữa mấu chuyển lớn và mấu chuyển nhỏ, ngoài bao khớp háng, vì vậy chỏm an toàn và không bị hoại tử chỏm.
 2. Gãy ngoài bao khớp chiếm khoảng 1 nửa số gãy háng, và phần lớn gãy ngoài bao khớp là gãy liên mấu chuyển.
-3. Phân loại AO/OTA 31A chia gãy thành 31A1 vững, 31A2 không vững và 31A3 ngược chéo, và phân loại này quyết định dụng cụ.
+3. Phân loại AO/OTA 31A bản 2018 chia gãy quanh mấu chuyển thành 31A1 thành bên đủ vững và 31A2 thành bên không đủ vững theo ngưỡng độ dày 20,5 mm, còn 31A3 là gãy liên mấu chuyển thật gồm ngược chéo, ngang và vụn; phân loại này kèm cựa đùi quyết định dụng cụ.
 4. Thành bên là yếu tố quyết định dụng cụ: thành bên vỡ làm tỉ lệ mổ lại tăng từ 3% lên 22% ở bệnh nhân mổ vít trượt.
 5. Gãy ngược chéo bắt buộc dùng đinh nội tủy, vì vít trượt thất bại 9 trên 16 ca trong đoàn hệ kinh điển.
 6. TAD từ 25 mm trở xuống là mục tiêu khi đặt vít, và TAD trên 25 mm làm nguy cơ cắt vít cao gấp 12,71 lần.
@@ -1507,12 +1555,24 @@ Trước khi kê thuốc chống đông và giảm đau sau mổ gãy liên mấ
 
 19. **Cornwall et al. (2000)** "Nerve injury in traumatic dislocation of the hip." *Clinical Orthopaedics and Related Research.* Xem §14, mục 19. [ABSTRACT VERIFIED]
 
+20. **Hsu et al. (2013)** "Lateral femoral wall thickness. A reliable predictor of post-operative lateral wall fracture in intertrochanteric fractures." *The Bone & Joint Journal.* Xem §14, mục 20. [DATA VERIFIED]
+21. **Chen et al. (2024)** "Lateral wall thickness is not associated with revision risk of medially stable intertrochanteric fractures fixed with a sliding hip screw." *Bone & Joint Open.* Xem §14, mục 21. [DATA VERIFIED]
+22. **Cho et al. (2020)** "Isolated Avulsion Fracture of the Lesser Trochanter in Adults." *In Vivo.* Xem §14, mục 22. [DATA VERIFIED]
+23. **Saad et al. (2021)** "The incidence and management of Isolated Greater Trochanteric Fractures - A systematic review of 166 cases." *Journal of Clinical Orthopaedics and Trauma.* Xem §14, mục 23. [ABSTRACT VERIFIED]
+24. **Kashigar et al. (2014)** "Predictors of failure for cephalomedullary nailing of proximal femoral fractures." *The Bone & Joint Journal.* Xem §14, mục 24. [DATA VERIFIED]
+25. **Caruso et al. (2017)** "A six-year retrospective analysis of cut-out risk predictors in cephalomedullary nailing for pertrochanteric fractures: Can the tip-apex distance (TAD) still be considered the best parameter?" *Bone & Joint Research.* Xem §14, mục 25. [ABSTRACT VERIFIED]
+26. **Kammerlander et al. (2018)** "Cement augmentation of the Proximal Femoral Nail Antirotation (PFNA) - A multicentre randomized controlled trial." *Injury.* Xem §14, mục 26. [ABSTRACT VERIFIED]
+27. **Loggers et al. (2020)** "Prognosis of nonoperative treatment in elderly patients with a hip fracture: A systematic review and meta-analysis." *Injury.* Xem §14, mục 27. [ABSTRACT VERIFIED]
+28. **Núñez et al. (2025)** "Hip fractures in Spain. How are we? Systematic review and meta-analysis of the published registries." *Revista Espanola de Cirugia Ortopedica y Traumatologia.* Xem §14, mục 28. [ABSTRACT VERIFIED]
+29. **Yıldırım et al. (2022)** "The intra- and interobserver reliability of five commonly used intertrochanteric femur fracture classification systems." *Joint Diseases and Related Surgery.* Xem §14, mục 29. [ABSTRACT VERIFIED]
+30. **Busato et al. (2022)** "Evaluation of the Intraobserver and Interobserver Agreements of the New AO/OTA Classification for Fractures of the Trochanteric Region and the Femoral Neck." *Revista Brasileira de Ortopedia.* Xem §14, mục 30. [ABSTRACT VERIFIED]
+
 **Tài liệu tham khảo bổ sung không có số định danh PubMed trong bundle:**
 
-20. **National Institute for Health and Care Excellence (2011, cập nhật 2017 và 2023)** "Hip fracture: management." *Clinical Guideline CG124.* [GUIDELINE VERIFIED]
-21. **American Academy of Orthopaedic Surgeons (2021)** "Management of Hip Fractures in Older Adults." *Evidence-based Clinical Practice Guideline.* Hướng dẫn được AAOS thông qua năm 2021, tóm tắt đăng năm 2022. [GUIDELINE VERIFIED]
-22. **Evans (1949)** "The treatment of trochanteric fractures of the femur." *Journal of Bone and Joint Surgery, British Volume.* Bài báo gốc không tra được trên PubMed, dạy theo tổng quan thứ cấp và sách giáo khoa với nhãn [NGOÀI ABSTRACT].
-23. **British Orthopaedic Association (2012)** "BOAST 1: The care of patients with fragility fracture." *British Orthopaedic Association Standards for Trauma.* Chuẩn về quy trình chăm sóc gãy háng do loãng xương, gần như trùng NICE CG124, không có khuyến cáo riêng về chọn dụng cụ.
+31. **National Institute for Health and Care Excellence (2011, cập nhật 2017 và 2023)** "Hip fracture: management." *Clinical Guideline CG124.* [GUIDELINE VERIFIED]
+32. **American Academy of Orthopaedic Surgeons (2021)** "Management of Hip Fractures in Older Adults." *Evidence-based Clinical Practice Guideline.* Hướng dẫn được AAOS thông qua năm 2021, tóm tắt đăng năm 2022. [GUIDELINE VERIFIED]
+33. **Evans (1949)** "The treatment of trochanteric fractures of the femur." *Journal of Bone and Joint Surgery, British Volume.* Bài báo gốc có trên PubMed nhưng không có phần tóm tắt, dạy chi tiết phân loại theo y văn thứ cấp với nhãn [NGOÀI ABSTRACT].
+34. **British Orthopaedic Association (2012)** "BOAST 1: The care of patients with fragility fracture." *British Orthopaedic Association Standards for Trauma.* Chuẩn về quy trình chăm sóc gãy háng do loãng xương, gần như trùng NICE CG124, không có khuyến cáo riêng về chọn dụng cụ.
 
 Kiểm chứng trích dẫn (citation_audit): xem báo cáo bàn giao của đợt vá, kèm toàn bộ WARN nếu có.
 
@@ -1561,3 +1621,26 @@ Kiểm chứng trích dẫn (citation_audit): xem báo cáo bàn giao của đ�
 &emsp;Tổng quan hệ thống về thời điểm mổ gãy háng trên quần thể rất lớn ở nhiều quốc gia, cho thấy mổ sớm cho vận động và chức năng tốt hơn, ít biến chứng hơn, nằm viện ngắn hơn, ít tái nhập viện hơn và tử vong thấp hơn, nhưng không phân tích gộp được vì định nghĩa mổ sớm khác nhau giữa các phân tích.
 19. **Cornwall et al.** "Nerve injury in traumatic dislocation of the hip." *Clinical Orthopaedics and Related Research*, 2000. PMID: 10943188. [ABSTRACT VERIFIED]
 &emsp;Tổng quan về tổn thương thần kinh trong trật khớp háng do chấn thương, cho thấy thần kinh hông to và thường là nhánh mác hay tổn thương nhất, nắn kín sớm giúp giải phóng thần kinh bị biến dạng bởi chỏm xương trật hoặc mảnh ổ cối di lệch, và phần lớn bệnh nhân hồi phục ít nhất một phần, trong khi phục hồi chức năng cần bắt đầu sớm để phòng biến dạng bàn chân ngựa.
+
+20. **Hsu et al.** "Lateral femoral wall thickness. A reliable predictor of post-operative lateral wall fracture in intertrochanteric fractures." *The Bone & Joint Journal*, 2013. PMID: 23908432. [DATA VERIFIED]
+&emsp;Độ dày thành bên dự báo vỡ thành bên thứ phát sau mổ vít trượt, với ngưỡng nguy cơ rõ ràng mà dưới ngưỡng đó không nên dùng vít trượt đơn độc.
+21. **Chen et al.** "Lateral wall thickness is not associated with revision risk of medially stable intertrochanteric fractures fixed with a sliding hip screw." *Bone & Joint Open*, 2024. PMID: 38342131. [DATA VERIFIED]
+&emsp;Khi cựa trong còn nguyên, thành bên mỏng không tự nó làm tăng nguy cơ mổ lại hay tử vong sau mổ vít trượt, cho thấy hai trụ bù nhau.
+22. **Cho et al.** "Isolated Avulsion Fracture of the Lesser Trochanter in Adults." *In Vivo*, 2020. PMID: 33144462. [DATA VERIFIED]
+&emsp;Gãy bong đơn độc mấu chuyển bé ở người trưởng thành hiếm gặp và phần lớn là gãy bệnh lý do ung thư, không ít ca là biểu hiện đầu tiên của bệnh ác tính.
+23. **Saad et al.** "The incidence and management of Isolated Greater Trochanteric Fractures - A systematic review of 166 cases." *Journal of Clinical Orthopaedics and Trauma*, 2021. PMID: 34405090. [ABSTRACT VERIFIED]
+&emsp;Tổng quan hệ thống về gãy đơn độc mấu chuyển lớn cho thấy phần lớn bệnh nhân được điều trị bảo tồn, sau khi đã loại trừ đường gãy lan vào vùng liên mấu chuyển.
+24. **Kashigar et al.** "Predictors of failure for cephalomedullary nailing of proximal femoral fractures." *The Bone & Joint Journal*, 2014. PMID: 25086117. [DATA VERIFIED]
+&emsp;Khoảng cách đầu vít tới điểm tham chiếu cựa đùi là yếu tố dự báo cắt vít độc lập duy nhất ở đinh nội tủy, và vít đặt thấp–trung tâm có thể tốt hơn trung tâm tuyệt đối.
+25. **Caruso et al.** "A six-year retrospective analysis of cut-out risk predictors in cephalomedullary nailing for pertrochanteric fractures: Can the tip-apex distance (TAD) still be considered the best parameter?" *Bone & Joint Research*, 2017. PMID: 28790037. [ABSTRACT VERIFIED]
+&emsp;Cắt vít vẫn gặp ở tỉ lệ đáng kể trong đoàn hệ đinh nội tủy hiện đại, với nguy cơ cao hơn khi đầu vít ở vùng trên, vùng sau hoặc vùng ngoại vi của chỏm.
+26. **Kammerlander et al.** "Cement augmentation of the Proximal Femoral Nail Antirotation (PFNA) - A multicentre randomized controlled trial." *Injury*, 2018. PMID: 29724590. [ABSTRACT VERIFIED]
+&emsp;Thử nghiệm ngẫu nhiên bơm xi măng quanh lưỡi xoắn ở gãy mấu chuyển không vững người cao tuổi cho thấy không ca mổ lại vì thất bại cơ học ở nhóm bơm xi măng, nhưng khả năng đi lại không cải thiện.
+27. **Loggers et al.** "Prognosis of nonoperative treatment in elderly patients with a hip fracture: A systematic review and meta-analysis." *Injury*, 2020. PMID: 32907702. [ABSTRACT VERIFIED]
+&emsp;Tiên lượng điều trị bảo tồn gãy háng ở người cao tuổi yếu rất xấu, với tử vong tăng dần theo thời gian và chỉ một phần nhỏ bệnh nhân vận động lại được.
+28. **Núñez et al.** "Hip fractures in Spain. How are we? Systematic review and meta-analysis of the published registries." *Revista Espanola de Cirugia Ortopedica y Traumatologia*, 2025. PMID: 39419269. [ABSTRACT VERIFIED]
+&emsp;Tổng hợp các sổ đăng ký gãy háng cho thấy khoảng một phần năm bệnh nhân cao tuổi tử vong trong năm đầu sau gãy.
+29. **Yıldırım et al.** "The intra- and interobserver reliability of five commonly used intertrochanteric femur fracture classification systems." *Joint Diseases and Related Surgery*, 2022. PMID: 35361094. [ABSTRACT VERIFIED]
+&emsp;Trong các hệ phân loại gãy liên mấu chuyển thường dùng, Evans có độ đồng thuận giữa các phẫu thuật viên thấp nhất, còn nhóm chính AO/OTA đồng thuận tốt nhất.
+30. **Busato et al.** "Evaluation of the Intraobserver and Interobserver Agreements of the New AO/OTA Classification for Fractures of the Trochanteric Region and the Femoral Neck." *Revista Brasileira de Ortopedia*, 2022. PMID: 35652025. [ABSTRACT VERIFIED]
+&emsp;Phân loại AO/OTA mới đạt đồng thuận cao ở mức nhóm chính nhưng chỉ trung bình ở phân nhóm phụ, ngay cả với chuyên gia phẫu thuật háng.
