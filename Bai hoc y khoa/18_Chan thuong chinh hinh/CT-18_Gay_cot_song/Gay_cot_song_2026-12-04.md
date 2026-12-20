@@ -50,7 +50,8 @@
 &emsp;Giữa 2 thân đốt sống kề nhau có đĩa đệm là 1 miếng đệm sụn có nhân nhầy ở giữa và vòng sợi bao quanh, và đĩa đệm vừa làm giảm chấn khi vận động, vừa cho phép cột sống cúi, ngửa và xoay.
 &emsp;Tủy sống là phần kéo dài của não, chạy trong ống sống từ nền sọ xuống tới ngang mức đốt sống thắt lưng 1 tới thắt lưng 2, và dưới mức đó ống sống chỉ còn chứa đuôi ngựa là bó các rễ thần kinh thắt lưng cùng.
 
-&emsp;Điều này có nghĩa là gãy cột sống ở mức cổ, ngực và thắt lưng trên có thể làm tổn thương tủy sống, còn gãy cột sống thắt lưng dưới mức thắt lưng 2 chỉ làm tổn thương rễ thần kinh đuôi ngựa, và 2 loại tổn thương này khác nhau hoàn toàn về tiên lượng và cách xử trí.
+&emsp;Mức tận của tủy không cố định tuyệt đối ở mọi người, vì chóp tủy người lớn thường kết thúc quanh bờ dưới đốt sống thắt lưng 1 tới đĩa thắt lưng 1–thắt lưng 2 nhưng khoảng biến thiên bình thường rộng, nên không được dạy cứng rằng dưới đốt sống thắt lưng 2 luôn chỉ còn đuôi ngựa, và phân biệt tổn thương chóp tủy với đuôi ngựa phải dựa vào khám thần kinh cùng MRI, dạy kèm nhãn [NGOÀI ABSTRACT].
+&emsp;Điều này có nghĩa là gãy cột sống ở mức cổ, ngực và thắt lưng trên có thể làm tổn thương tủy sống, còn gãy cột sống thắt lưng thấp chủ yếu làm tổn thương rễ thần kinh đuôi ngựa, và 2 loại tổn thương này khác nhau hoàn toàn về tiên lượng và cách xử trí.
 &emsp;Mỗi đốt sống cho ra 1 đôi rễ thần kinh đi qua lỗ liên hợp 2 bên, và rễ thần kinh chi phối vận động và cảm giác cho 1 vùng da và 1 nhóm cơ nhất định, vì vậy khám vận động và cảm giác theo từng vùng da giúp xác định được mức tổn thương.
 
 &emsp;Độ vững của cột sống nghĩa là cột sống giữ được hình dạng và chức năng chịu lực khi vận động bình thường mà không làm tổn thương thần kinh, còn mất vững nghĩa là cột sống có thể di lệch thêm khi vận động và đe dọa tủy sống.
@@ -120,7 +121,12 @@
 &emsp;Cột giữa gồm nửa sau của thân đốt sống, nửa sau của đĩa đệm và dây chằng dọc sau, và cột giữa là cột quan trọng nhất vì nó nằm sát ống sống và quyết định tổn thương thần kinh.
 
 &emsp;Cột sau gồm cung đốt sống, các mỏm khớp, dây chằng vàng và phức hợp dây chằng sau, và cột sau là dải căng chống lại lực gập và lực kéo giãn.
-&emsp;Nguyên tắc của Denis et al. (1983) là gãy làm tổn thương 1 cột thì cột sống vẫn vững, còn gãy làm tổn thương 2 cột trở lên thì cột sống mất vững, và cách cột giữa bị phá vỡ tương quan với kiểu gãy và với tổn thương thần kinh [ABSTRACT VERIFIED].
+
+&emsp;Ghi chú ranh giới cột để thi không nhầm: bản gốc Denis chia thân đốt sống và đĩa đệm thành nửa trước và nửa sau như trên, còn cách chia cột trước gồm 2 phần 3 trước và cột giữa gồm 1 phần 3 sau là bản sửa đổi sinh cơ học của Panjabi et al. (1995) về sau, được nhiều sách giáo khoa và trang tra cứu dạy như thể là Denis gốc, vì vậy khi trả lời thi phải nhận ra cả 2 cách chia và nói rõ cách chia 2 phần 3–1 phần 3 không phải nguyên văn Denis 1983, dạy kèm nhãn [NGOÀI ABSTRACT] vì phần tóm tắt của Panjabi et al. (1995) không nêu ranh giới cột.
+
+&emsp;Nguyên tắc của Denis et al. (1983) là tổn thương từ 2 cột trở lên, đặc biệt cột giữa kèm cột trước hoặc cột sau, thì cột sống mất vững, và cách cột giữa bị phá vỡ tương quan với kiểu gãy và với tổn thương thần kinh [ABSTRACT VERIFIED].
+
+&emsp;Nguyên tắc này không được rút gọn thành luật cơ học tuyệt đối, vì gãy vỡ phá cột trước và cột giữa vẫn có thể vững để điều trị bảo tồn khi phức hợp dây chằng sau còn nguyên và thần kinh bình thường như §5.2.2 đã dạy, và quyết định hiện nay dựa thêm vào phức hợp dây chằng sau, thần kinh và phân loại TLICS cùng AO Spine chứ không chỉ đếm số cột.
 
 &emsp;Ví dụ ở giường bệnh: gãy nén chỉ làm xẹp cột trước thì cột sống vẫn vững và thường điều trị bảo tồn, còn gãy vỡ làm vỡ cả cột trước và cột giữa, đẩy mảnh xương vào ống sống, thì cột sống mất vững và có nguy cơ tổn thương tủy.
 &emsp;Ba cột Denis là khung giải phẫu nền cho mọi phân loại gãy cột sống ngực thắt lưng sau này, và phân loại TLICS cùng phân loại AO Spine đều xây dựng trên ý tưởng cột giữa và phức hợp dây chằng sau của Denis.
@@ -146,7 +152,14 @@
 &emsp;Phân loại cải biên của Grauer et al. (2005) phân biệt type II với type III nông bằng tổn thương diện khớp giữa đốt đội và đốt trục, và phân type II tiếp theo độ chéo của đường gãy, mức độ di lệch và mức độ vụn xương [ABSTRACT VERIFIED].
 
 &emsp;Độ tin cậy giữa người chấm của phân loại Grauer chỉ ở mức trung bình, với kappa toàn thể 0,48 trong 52 ca do 7 người chấm, và đồng thuận đáng kể từ 5 trên 7 người trở lên chỉ đạt ở 70% số ca [ABSTRACT VERIFIED].
+
+&emsp;Phân nhóm type II của Grauer gồm type IIA là đường gãy ngang, không vụn xương và di lệch dưới 1 mm, type IIB là đường gãy chéo từ trước trên xuống sau dưới hoặc đường gãy ngang di lệch trên 1 mm, và type IIC là đường gãy chéo từ trước dưới xuống sau trên hoặc có vụn xương đáng kể, và các ngưỡng này dạy kèm nhãn [NGOÀI ABSTRACT] vì phần tóm tắt của Grauer et al. (2005) chỉ nêu nguyên tắc phân loại theo độ chéo, di lệch và vụn xương.
+
+&emsp;Cảnh báo nhầm tên phân loại: type IIA của Hadley là type II có mảnh vụn xương, ngược hẳn type IIA của Grauer là type không di lệch và không vụn, vì vậy khi ghi bệnh án hoặc trả lời thi phải ghi rõ họ phân loại là Grauer hay Hadley, dạy kèm nhãn [NGOÀI ABSTRACT].
+
 &emsp;Điều này có nghĩa là 2 bác sĩ có thể xếp cùng 1 ca gãy mỏm răng vào 2 type khác nhau, vì vậy quyết định mổ hay bảo tồn không được dựa vào 1 chữ type duy nhất mà phải dựa thêm vào di lệch, tuổi, bệnh kèm và nguyện vọng của bệnh nhân.
+
+&emsp;Gãy người treo cổ (hangman fracture) là gãy 2 bên eo đốt sống cổ 2, tức phần xương giữa diện khớp trên và diện khớp dưới của đốt trục, thường do quá duỗi kèm tải dọc trục, và tổn thương này khác gãy mỏm răng vì đường gãy nằm ở eo đốt trục chứ không nằm ở mỏm răng, dạy kèm nhãn [NGOÀI ABSTRACT].
 
 ### 1.4. Gãy cột sống ngực thắt lưng — 4 kiểu gãy nặng của Denis [CỐT LÕI]
 
@@ -156,11 +169,11 @@
 ![Hình 06 — Gãy nén Type A (AO Spine)](images/20_gay_nen_ao_a.jpg)
 *Hình 06 — Gãy nén Type A (AO Spine). Mô tả: A0 gãy nhỏ không ảnh hưởng độ vững (mỏm ngang/mỏm gai); A1 gãy nén hình chêm — vỡ 1 tấm sụn đầu, thành sau thân đốt sống còn nguyên; A2 gãy tách — vỡ cả 2 tấm sụn đầu, thành sau còn nguyên. Nguồn: Kweh BTS và cộng sự, "Thoracolumbar Fractures: Historical Systems and Advancements With the AO Spine Classification", Global Spine Journal 2026, Hình 1, CC BY-NC-ND 4.0, https://pmc.ncbi.nlm.nih.gov/articles/PMC12391042/*
 
-&emsp;Gãy vỡ còn gọi là gãy burst, là gãy do tải dọc trục thuần túy, làm thân đốt sống vỡ vụn ra nhiều mảnh, và mảnh xương ở phía sau có thể bị đẩy vào ống sống, gây chèn ép tủy hoặc đuôi ngựa.
+&emsp;Gãy vỡ còn gọi là gãy burst, là gãy do tải dọc trục thuần túy, làm thân đốt sống vỡ vụn ra nhiều mảnh và vỡ thành sau thân đốt sống, và mảnh xương ở phía sau có thể bị đẩy vào ống sống, gây chèn ép tủy hoặc đuôi ngựa, nhưng gãy vỡ không đồng nghĩa luôn mất vững hay luôn phải mổ, vì độ vững còn phụ thuộc phức hợp dây chằng sau và tình trạng thần kinh.
 
 ![Hình 07 — Gãy vỡ Type A (AO Spine)](images/21_gay_vo_burst_ao_a.jpg)
 *Hình 07 — Gãy vỡ Type A (AO Spine). Mô tả: A3 gãy vỡ không hoàn toàn — thành sau thân đốt sống bị vỡ, chỉ 1 tấm sụn đầu; A4 gãy vỡ hoàn toàn — thành sau vỡ kèm cả 2 tấm sụn đầu; mặt cắt ngang thấy thân đốt sống vỡ vụn. Nguồn: Kweh BTS và cộng sự, Global Spine Journal 2026, Hình 2, CC BY-NC-ND 4.0, https://pmc.ncbi.nlm.nih.gov/articles/PMC12391042/*
-&emsp;Gãy dây an toàn còn gọi là gãy Chance, là gãy do lực gập kèm kéo giãn khi thắt dây an toàn ngang bụng, làm rách ngang qua thân đốt sống, đĩa đệm hoặc phức hợp dây chằng sau, và gãy này tổn thương cột sau nên cột sống mất vững dù X-quang có thể trông không nặng.
+&emsp;Gãy dây an toàn là họ tổn thương gập kèm kéo giãn khi thắt dây an toàn ngang bụng, trong đó cột giữa và cột sau bị kéo đứt quanh trục quay ở phía trước cột sống, và gãy Chance kinh điển là thể đường gãy ngang xuyên qua xương thuộc type B1 của AO Spine, còn thể đứt qua dây chằng hoặc xương kèm dây chằng thuộc type B2, vì vậy không phải mọi tổn thương dây an toàn đều gọi là gãy Chance, và cột sống mất vững dù X-quang có thể trông không nặng, dạy kèm nhãn [NGOÀI ABSTRACT].
 
 ![Hình 08 — Gãy kéo giãn Type B (AO Spine)](images/22_gay_chance_ao_b.jpg)
 *Hình 08 — Gãy kéo giãn Type B (AO Spine). Mô tả: B1 gãy Chance kinh điển — đứt dải căng sau xuyên qua xương; B2 đứt dải căng sau (xương/dây chằng) kèm gãy Type A; B3 tổn thương quá duỗi — đứt dây chằng dọc trước, thường gặp ở viêm cột sống dính khớp. Nguồn: Kweh BTS và cộng sự, Global Spine Journal 2026, Hình 3, CC BY-NC-ND 4.0, https://pmc.ncbi.nlm.nih.gov/articles/PMC12391042/*
@@ -314,7 +327,8 @@ Kết luận: mất vững vì cột sau đứt → thường cần mổ cố đ
 
 &emsp;Gãy giọt lệ duỗi (extension teardrop fracture) là mảnh xương nhỏ hình giọt nước bị giật ra ở góc trước dưới của thân đốt sống cổ khi dây chằng dọc trước kéo giật điểm bám của nó, và mảnh xương nhỏ này là dấu hiệu của tổn thương dây chằng dọc trước cùng đĩa đệm, không phải gãy vụn vô hại.
 
-&emsp;Điểm hay bị hỏi thi là gãy giọt lệ duỗi vững khi gập nhưng mất vững khi duỗi, vì cấu trúc giữ mặt trước đã đứt, nên cổ cồn phải giữ cổ ở tư thế trung gian hoặc hơi gập nhẹ theo chỉ định chuyên khoa, tuyệt đối không nắn ngửa cổ bệnh nhân để chụp phim cho đẹp, và phân biệt này dạy kèm nhãn [NGOÀI ABSTRACT].
+&emsp;Điểm hay bị hỏi thi là gãy giọt lệ duỗi thường vững khi gập nhưng có thể mất vững khi duỗi, vì cấu trúc giữ mặt trước đã đứt, nên cổ cồn phải giữ cổ ở tư thế trung gian hoặc hơi gập nhẹ theo chỉ định chuyên khoa, tuyệt đối không nắn ngửa cổ bệnh nhân để chụp phim cho đẹp, và độ vững vẫn phải đánh giá thêm đĩa đệm cùng dây chằng dọc trước chứ không kết luận vững tuyệt đối chỉ từ mảnh xương nhỏ, dạy kèm nhãn [NGOÀI ABSTRACT].
+&emsp;Phân biệt với gãy giọt lệ gập (flexion teardrop) là tổn thương gập kèm nén dọc trục, trong đó mảnh xương tam giác ở góc trước dưới thân đốt sống cổ đi kèm phần thân còn lại bị đẩy ra sau vào ống sống, tổn thương đĩa đệm và phức hợp dây chằng sau, mất vững nặng và thường kèm tổn thương tủy, vì vậy 2 thể giọt lệ có mảnh xương giống nhau nhưng cơ chế và độ vững ngược nhau, dạy kèm nhãn [NGOÀI ABSTRACT].
 
 &emsp;Ở bệnh nhân viêm cột sống dính khớp hoặc tăng tạo xương lan tỏa, tổn thương quá duỗi đứt qua đĩa đệm hoặc thân đốt sống cứng thuộc type B3 của AO Spine như chú thích hình ở §1.4 đã nêu, và tổn thương này mất vững nặng dù lực ngã rất nhẹ, vì cột sống cứng không còn đĩa đệm mềm để hấp thu lực.
 
@@ -500,9 +514,15 @@ Bệnh nhân liệt tủy, ngày 1: vận động thụ động + bơm hơi ng�
 
 &emsp;Khám vận động dùng thang điểm 0 tới 5, trong đó 0 là không có co cơ, 3 là cử động được chống lại trọng lực, và 5 là sức cơ bình thường, và khám cảm giác dùng thang điểm 0 là mất cảm giác, 1 là cảm giác giảm hoặc cảm giác lạ, và 2 là cảm giác bình thường, và cách khám này dạy theo bản chuẩn ISNCSCI, gắn nhãn [NGOÀI ABSTRACT].
 
-&emsp;Thang ASIA (American Spinal Injury Association Impairment Scale) chia tổn thương tủy thành 5 mức gồm A là tổn thương hoàn toàn, B là còn cảm giác nhưng mất vận động dưới mức tổn thương, C là còn vận động yếu với hơn một nửa số cơ chính dưới mức tổn thương có điểm dưới 3, D là còn vận động khá với ít nhất một nửa số cơ chính dưới mức tổn thương có điểm từ 3 trở lên, và E là chức năng thần kinh bình thường, và định nghĩa 5 mức này dạy theo bản chuẩn ISNCSCI 2011, gắn nhãn [NGOÀI ABSTRACT].
+&emsp;Thang ASIA (American Spinal Injury Association Impairment Scale) chia tổn thương tủy thành 5 mức gồm A là tổn thương hoàn toàn không còn cảm giác và vận động ở vùng cùng S4 tới S5, B là còn cảm giác kể cả vùng cùng nhưng không còn vận động quá 3 mức dưới mức vận động ở mỗi bên, C là còn vận động dưới mức tổn thương thần kinh với dưới một nửa số cơ chính dưới mức đó có điểm từ 3 trở lên, D là còn vận động với ít nhất một nửa số cơ chính dưới mức tổn thương thần kinh có điểm từ 3 trở lên, và E là chức năng thần kinh bình thường ở người từng có tổn thương tủy, và định nghĩa 5 mức này dạy theo bản chuẩn ISNCSCI sửa đổi 2019, gắn nhãn [NGOÀI ABSTRACT].
 
-&emsp;Bản chuẩn ISNCSCI 2011 là chuẩn quốc tế về phân loại thần kinh tổn thương tủy, gồm xác định mức tổn thương, phân biệt hoàn toàn với không hoàn toàn, và xếp thang ASIA từ A tới E, và bài gốc ISNCSCI 2011 không có phần tóm tắt trên PubMed nên phần này chỉ dạy ở mức phạm vi và định nghĩa theo bản chuẩn, không dạy số liệu từ bài gốc.
+&emsp;Mức tổn thương thần kinh (neurological level of injury, NLI) là khoanh tủy cao nhất trong 4 mức cảm giác và vận động 2 bên, tức mức thấp nhất còn chức năng bình thường ở cả 2 bên theo quy tắc ISNCSCI, và NLI không phải tầng xương gãy, dạy kèm nhãn [NGOÀI ABSTRACT].
+
+&emsp;Bảo tồn vùng cùng (sacral sparing) là còn cảm giác chạm nhẹ hoặc kim châm ở S4 tới S5, còn cảm giác áp lực hậu môn sâu, hoặc còn co cơ thắt hậu môn chủ động, và đây là tiêu chuẩn duy nhất phân biệt tổn thương hoàn toàn với không hoàn toàn, dạy kèm nhãn [NGOÀI ABSTRACT].
+
+&emsp;Vùng bảo tồn một phần (zone of partial preservation, ZPP) là khoanh tủy thấp nhất còn một phần chức năng dưới mức tương ứng, và bản sửa đổi 2019 không còn giới hạn ZPP chỉ cho mức A như sách cũ, vì ZPP vận động và cảm giác có thể áp dụng chọn lọc cả ở tổn thương không hoàn toàn, dạy kèm nhãn [NGOÀI ABSTRACT].
+
+&emsp;Bản chuẩn ISNCSCI là chuẩn quốc tế về phân loại thần kinh tổn thương tủy, gồm xác định mức tổn thương thần kinh, phân biệt hoàn toàn với không hoàn toàn, và xếp thang ASIA từ A tới E, và bài này dạy định nghĩa theo bản sửa đổi 2019 của Rupp et al. (2021) kèm nhãn [NGOÀI ABSTRACT], không dạy số liệu từ bài gốc.
 
 ![Hình 14 — Thang đánh giá tủy ASIA từ A tới E](images/06_thang_asia_danh_gia_tuy.jpg)
 
@@ -524,7 +544,7 @@ Bệnh nhân liệt tủy, ngày 1: vận động thụ động + bơm hơi ng�
 | B | Còn cảm giác, mất hoàn toàn vận động dưới mức tổn thương | B |
 | C | Còn vận động nhưng không dùng được, bệnh nhân không đi lại được | C |
 | D | Còn vận động dùng được, bệnh nhân đi lại được có hoặc không có dụng cụ hỗ trợ | D |
-| E | Vận động và cảm giác bình thường | E |
+| E | Không yếu, không mất cảm giác, không rối loạn cơ vòng, phản xạ có thể còn bất thường | E |
 
 &emsp;Khác biệt cốt lõi nằm ở ranh giới độ C và độ D, vì Frankel chia theo chức năng dùng được hay không dùng được, còn ASIA chia theo tỉ lệ cơ chính dưới mức tổn thương đạt điểm sức cơ từ 3 trở lên, nên cùng 1 bệnh nhân có thể xếp Frankel C nhưng ASIA D hoặc ngược lại ở vùng biên.
 
@@ -536,7 +556,7 @@ Bệnh nhân liệt tủy, ngày 1: vận động thụ động + bơm hơi ng�
 &emsp;Hội chứng tủy trước là tổn thương 2 phần 3 trước của tủy do động mạch tủy trước bị tổn thương, và bệnh nhân mất vận động cùng mất cảm giác đau và nhiệt dưới mức tổn thương, nhưng còn cảm giác sâu và cảm giác phân biệt 2 điểm, và tiên lượng hồi phục vận động kém.
 &emsp;Hội chứng tủy sau là tổn thương 1 phần 3 sau của tủy, và bệnh nhân mất cảm giác sâu, mất cảm giác rung và mất cảm giác vị trí khớp, nhưng còn vận động và còn cảm giác đau nhiệt, và bệnh nhân đi lại loạng choạng vì không cảm nhận được vị trí chân.
 
-&emsp;Hội chứng Brown-Séquard là tổn thương nửa bên của tủy do vết thương thấu hoặc gãy trật khớp, và bệnh nhân liệt cùng bên với tổn thương, mất cảm giác sâu cùng bên, nhưng mất cảm giác đau và nhiệt ở bên đối diện dưới mức tổn thương, và hội chứng này có tiên lượng hồi phục tốt nhất trong 4 hội chứng.
+&emsp;Hội chứng Brown-Séquard là tổn thương nửa bên của tủy do vết thương thấu hoặc gãy trật khớp, và bệnh nhân liệt cùng bên với tổn thương, mất cảm giác sâu cùng bên, nhưng mất cảm giác đau và nhiệt ở bên đối diện thường bắt đầu từ 1 tới 2 khoanh dưới mức tổn thương, kèm dấu tổn thương nơron vận động dưới tại chính mức tổn thương, và hội chứng này có tiên lượng hồi phục tốt nhất trong 4 hội chứng, dạy kèm nhãn [NGOÀI ABSTRACT].
 
 ![Hình 15 — Hội chứng Brown-Séquard, tổn thương nửa bên tủy](images/11_hoi_chung_brown_sequard_so_do.jpg)
 *Hình 15 — Hội chứng Brown-Séquard, tổn thương nửa bên tủy. Mô tả: sơ đồ mặt cắt ngang tủy sống với đường đi các bó: mũi tên đỏ là bó vận động (bó vỏ–tủy) đi xuống, mũi tên xanh là các bó cảm giác đi lên; vạch đen phía trên bên phải là nửa bên tủy bị tổn thương. Bảng triệu chứng (liệt cùng bên, mất cảm giác sâu cùng bên, mất đau–nhiệt đối bên dưới mức tổn thương) xem bảng trong bài. Nguồn: Wikimedia Commons, "Brown-Sequard-Syndrom 2", tác giả Gardini (dựa trên sơ đồ của Polarlys), CC BY-SA 2.5, https://commons.wikimedia.org/wiki/File:Brown-Sequard-Syndrom_2.PNG*
@@ -561,12 +581,13 @@ Bệnh nhân liệt tủy, ngày 1: vận động thụ động + bơm hơi ng�
 *Nguồn: Jing Jing Chan và Jen Jen Oh, Wikimedia Commons, CC BY 4.0, https://commons.wikimedia.org/wiki/File:MRI_of_the_lumbar_spine_with_abscess_in_the_posterior_epidural_space,_causing_cauda_equina_syndrome.jpg*
 
 &emsp;Sốc tủy (spinal shock) là tình trạng mất tạm thời mọi phản xạ dưới mức tổn thương sau chấn thương tủy, và bệnh nhân liệt mềm, mất phản xạ gân xương, mất phản xạ da, bí tiểu và mất trương lực cơ thắt hậu môn trong giai đoạn này.
-&emsp;Sốc tủy hết dần trong vài ngày tới vài tuần, phản xạ trở lại từ dưới lên trên, và chỉ khi sốc tủy đã hết thì mới đánh giá chính xác được mức độ tổn thương tủy hoàn toàn hay không hoàn toàn.
+&emsp;Sốc tủy diễn biến theo mô hình 4 pha của Ditunno et al. (2004) gồm mất hoặc giảm phản xạ trong 24 giờ đầu, phản xạ da và phản xạ hành hang trở lại trong 1 tới 3 ngày, phản xạ gân sâu tăng dần từ 4 ngày tới 1 tháng, và tăng phản xạ cùng co cứng từ 1 tới 12 tháng, dạy kèm nhãn [NGOÀI ABSTRACT] vì phần tóm tắt của Ditunno et al. (2004) chỉ nêu mô hình 4 pha mà không liệt kê mốc từng pha.
+&emsp;Phản xạ hành hang trở lại không có nghĩa mọi phản xạ đã hồi phục và không cho phép kết luận chắc chắn ngay tổn thương hoàn toàn hay không hoàn toàn, vì vậy khám thần kinh phải lặp lại nối tiếp và phân loại ASIA sớm chỉ là phân loại tại thời điểm khám, dạy kèm nhãn [NGOÀI ABSTRACT].
 
-&emsp;Sốc thần kinh (neurogenic shock) hoàn toàn khác với sốc tủy, vì sốc thần kinh là tụt huyết áp kèm nhịp tim chậm do mất trương lực giao cảm khi tổn thương tủy trên mức ngực 6, và đây là 1 chẩn đoán huyết động, không phải chẩn đoán thần kinh.
+&emsp;Sốc thần kinh (neurogenic shock) hoàn toàn khác với sốc tủy, vì sốc thần kinh là tụt huyết áp kèm nhịp tim chậm do mất trương lực giao cảm khi tổn thương tủy từ mức ngực 6 trở lên, và đây là 1 chẩn đoán huyết động, không phải chẩn đoán thần kinh.
 &emsp;Phân biệt sốc thần kinh với sốc mất máu là kỹ năng sống còn ở giường bệnh, vì sốc mất máu có nhịp tim nhanh và đầu chi lạnh, còn sốc thần kinh có nhịp tim chậm và da ấm khô do mạch máu giãn, và 2 loại sốc này có thể cùng tồn tại ở bệnh nhân đa chấn thương.
 
-&emsp;Dấu hiệu báo động khác gồm khó thở và liệt cơ hoành ở tổn thương tủy cổ cao, cương dương vật kéo dài ở bệnh nhân nam bất tỉnh, và hạ thân nhiệt vì mất kiểm soát nhiệt độ do tổn thương tủy trên mức ngực 6.
+&emsp;Dấu hiệu báo động khác gồm khó thở và liệt cơ hoành ở tổn thương tủy cổ cao, cương dương vật kéo dài ở bệnh nhân nam bất tỉnh, và hạ thân nhiệt vì mất kiểm soát nhiệt độ do tổn thương tủy từ mức ngực 6 trở lên.
 
 > 🚨 **BOX ĐỎ — AN TOÀN TRƯỚC KHI CHẨN ĐOÁN THƯỜNG QUY:** Dấu hiệu liệt tiến triển, yếu tay chân tăng dần, mất cảm giác lan lên trên, bí tiểu mới xuất hiện, khó thở hoặc huyết áp tụt kèm nhịp tim chậm là dấu hiệu cấp cứu của tổn thương tủy đang nặng thêm. **Nguy cơ đang bỏ sót:** Chèn ép tủy tiến triển, phù tủy lan rộng, sốc thần kinh hoặc sốc mất máu phối hợp. **Hành động ngay:** Bất động cột sống tuyệt đối, giữ đường thở và oxy, truyền dịch và dùng thuốc vận mạch để giữ huyết áp, chụp CT cột sống khẩn và hội chẩn chuyên khoa cột sống cùng hồi sức, không đưa bệnh nhân đi chụp MRI khi chưa ổn định huyết động. **Nơi chuyển đến:** Trung tâm chấn thương lớn có chuyên khoa cột sống và hồi sức tích cực, không chuyển thẳng tới trung tâm tổn thương tủy từ hiện trường khi chưa qua trung tâm chấn thương lớn.
 
@@ -588,6 +609,7 @@ Bệnh nhân liệt tủy, ngày 1: vận động thụ động + bơm hơi ng�
 &emsp;Cơ chế nguy hiểm theo NICE NG41 gồm ngã từ độ cao trên 1 mét hoặc 5 bậc thang, tải dọc trục lên đầu như lặn, tai nạn giao thông tốc độ cao, xe lật, văng khỏi xe, tai nạn xe giải trí có động cơ, va chạm xe đạp và tai nạn cưỡi ngựa [GUIDELINE VERIFIED].
 &emsp;Ví dụ ở giường bệnh: bệnh nhân 70 tuổi ngã từ cầu thang 6 bậc, đau cổ và tê 2 tay thì có 2 yếu tố nguy cơ cao là tuổi từ 65 trở lên và cơ chế nguy hiểm, vì vậy phải chụp CT cột sống cổ ngay, không được áp dụng bước xoay cổ 45 độ để loại trừ.
 
+&emsp;Yếu tố nguy cơ thấp của quy tắc Canadian C-spine gồm va chạm phía sau đơn giản, ngồi được tại khoa cấp cứu, đi lại được vào bất kỳ lúc nào, đau cổ xuất hiện muộn, và không đau đường giữa cột sống cổ, và bệnh nhân không có yếu tố nguy cơ cao nhưng cũng không có yếu tố nguy cơ thấp nào thì vẫn phải chụp phim, dạy kèm nhãn [NGOÀI ABSTRACT].
 &emsp;Ví dụ ngược lại: bệnh nhân 30 tuổi tai nạn xe máy va chạm nhẹ phía sau, ngồi thoải mái, đi lại được từ lúc bị thương, không đau đường giữa cột sống cổ và đau cổ xuất hiện muộn, thì có yếu tố nguy cơ thấp và có thể làm bước xoay cổ 45 độ để quyết định có cần chụp phim hay không.
 
 #### X-quang — xét nghiệm đầu tiên khi không có dấu thần kinh
@@ -652,6 +674,8 @@ Bệnh nhân liệt tủy, ngày 1: vận động thụ động + bơm hơi ng�
 &emsp;Độ tin cậy giữa người chấm của phân loại AO Spine ngực thắt lưng là đáng kể, với kappa 0,72 khi xác định kiểu hình thái trong 40 ca được chấm độc lập 2 lần cách nhau 1 tháng [ABSTRACT VERIFIED].
 
 &emsp;Kappa 0,72 có nghĩa là 2 bác sĩ khác nhau xếp cùng 1 ca gãy vào cùng 1 type trong phần lớn trường hợp, nhưng vẫn có 1 phần số ca bị xếp khác nhau, vì vậy phân loại AO Spine là khung mô tả hỗ trợ quyết định, không phải chẩn đoán tuyệt đối.
+&emsp;Thang thần kinh AO Spine gồm N0 là thần kinh nguyên vẹn, N1 là khiếm khuyết thoáng qua đã hồi phục, N2 là triệu chứng rễ thần kinh, N3 là tổn thương tủy hoặc đuôi ngựa không hoàn toàn, N4 là tổn thương tủy hoàn toàn, NX là không khám được, và dấu cộng đi kèm nghĩa là còn chèn ép tủy, dạy kèm nhãn [NGOÀI ABSTRACT].
+&emsp;Yếu tố điều chỉnh ở cột sống ngực thắt lưng gồm M1 là tổn thương dải căng chưa xác định chắc chắn và M2 là bệnh kèm ảnh hưởng quyết định mổ, và ý nghĩa M1 cùng M2 ở cột sống cổ dưới trục khác hẳn như mục dưới đây dạy, dạy kèm nhãn [NGOÀI ABSTRACT].
 
 ![Hình 19 — Thuật toán phân loại hình thái AO Spine ngực–thắt lưng](images/04_ao_spine_thuat_toan_phan_loai.jpg)
 
@@ -662,7 +686,12 @@ Bệnh nhân liệt tủy, ngày 1: vận động thụ động + bơm hơi ng�
 #### 3.2.3. Phân loại AO Spine cổ dưới trục — phân loại theo hình thái và facet [CỐT LÕI]
 
 &emsp;Phân loại AO Spine cổ dưới trục chia gãy cột sống cổ từ đốt sống cổ 3 tới đốt sống cổ 7 thành type A, type B và type C tương tự như phân loại ngực thắt lưng, và cộng thêm tổn thương diện khớp facet là cấu trúc khớp liên đốt sống ở phía sau.
-&emsp;Tổn thương facet gồm gãy facet, trật facet 1 bên và trật facet 2 bên, và trật facet 2 bên là tổn thương mất vững nặng, thường kèm tổn thương tủy và cần được nắn chỉnh sớm.
+
+&emsp;Tổn thương facet được mã hóa F1 là gãy facet không di lệch với mảnh nhỏ dưới 1 cm và dưới 40% khối bên, F2 là gãy facet có nguy cơ mất vững với mảnh trên 1 cm hoặc trên 40% khối bên hoặc có di lệch, F3 là khối bên trôi tự do, và F4 là bán trật bệnh lý hoặc facet kẹt và trật khớp, kèm ký hiệu BL khi tổn thương 2 bên, dạy kèm nhãn [NGOÀI ABSTRACT].
+
+&emsp;Yếu tố điều chỉnh ở cột sống cổ dưới trục gồm M1 là tổn thương phức hợp dây chằng sau chưa đứt hoàn toàn, M2 là thoát vị đĩa đệm nguy cấp, M3 là cột sống cứng hoặc bệnh chuyển hóa xương, và M4 là bất thường động mạch đốt sống, khác ý nghĩa M1 cùng M2 ở cột sống ngực thắt lưng, dạy kèm nhãn [NGOÀI ABSTRACT].
+
+&emsp;Trật facet 2 bên là tổn thương mất vững nặng, thường kèm tổn thương tủy và cần được nắn chỉnh sớm.
 
 &emsp;Độ tin cậy của phân loại AO Spine cổ dưới trục là đáng kể, với kappa trong cùng người chấm là 0,75 và kappa giữa người chấm là 0,64 trong 30 ca được chấm 2 lần cách nhau 1 tháng [ABSTRACT VERIFIED].
 &emsp;Kappa giữa người chấm 0,64 thấp hơn kappa trong cùng người chấm 0,75, có nghĩa là cùng 1 bác sĩ chấm lại sau 1 tháng thì nhất quán hơn 2 bác sĩ khác nhau chấm cùng 1 ca, và đây là giới hạn chung của mọi phân loại hình ảnh.
@@ -730,12 +759,14 @@ Bệnh nhân liệt tủy, ngày 1: vận động thụ động + bơm hơi ng�
 - Không dùng thuốc nhằm bảo vệ thần kinh và phòng ngừa tổn thương thứ phát trong giai đoạn cấp sau tổn thương tủy, gồm methylprednisolone, nimodipine và naloxone [1.7.3] [GUIDELINE VERIFIED].
 - Không dùng thuốc trong giai đoạn cấp sau tổn thương tủy để phòng ngừa đau thần kinh mạn tính về sau [1.7.4] [GUIDELINE VERIFIED].
 
-### 4.2. Hướng dẫn AOSpine 2017 — Thời điểm mổ giải ép [CỐT LÕI]
+### 4.2. Hướng dẫn AOSpine 2017 và cập nhật 2024 — Thời điểm mổ giải ép [CỐT LÕI]
 
 &emsp;Hướng dẫn AOSpine 2017 của Fehlings et al. (2017) về thời điểm mổ giải ép đưa ra 2 khuyến cáo, và cả 2 khuyến cáo đều dùng từ "we suggest", tức là khuyến cáo yếu theo GRADE, không phải "we recommend" là khuyến cáo mạnh [ABSTRACT VERIFIED].
 &emsp;Khuyến cáo thứ nhất gợi ý cân nhắc mổ sớm như 1 lựa chọn điều trị ở bệnh nhân người lớn có hội chứng tủy trung tâm do chấn thương, và khuyến cáo thứ hai gợi ý mổ sớm như 1 lựa chọn ở bệnh nhân người lớn tổn thương tủy cấp bất kể mức tổn thương, và cả 2 khuyến cáo đều có chất lượng bằng chứng thấp [ABSTRACT VERIFIED].
 
 &emsp;Điều này có nghĩa là mổ sớm dưới 24 giờ là lựa chọn nên cân nhắc và nên đề nghị ở bệnh nhân tổn thương tủy, không phải chỉ định tuyệt đối, và bác sĩ phải cân nhắc thêm tình trạng toàn thân, bệnh kèm và nguyện vọng của bệnh nhân trước khi quyết định mổ sớm.
+&emsp;Cập nhật AOSpine và Praxis năm 2024 nâng khuyến cáo này thành khuyến cáo mạnh với chất lượng bằng chứng trung bình, đề nghị mổ giải ép sớm trong vòng 24 giờ là lựa chọn ưu tiên ở bệnh nhân người lớn tổn thương tủy cấp bất kể mức tổn thương khi khả thi [ABSTRACT VERIFIED].
+&emsp;Vì vậy dạy theo chuẩn hiện hành là mổ giải ép trong vòng 24 giờ là lựa chọn ưu tiên, còn cách nói khuyến cáo yếu và bằng chứng thấp chỉ đúng cho bản AOSpine 2017, và thi cử hỏi bản nào thì trả lời theo bản đó.
 
 &emsp;Đoàn hệ STASCIS (2012) là bằng chứng chính ủng hộ mổ sớm, với cải thiện ít nhất 2 độ ASIA ở 19,8% nhóm mổ sớm so với 8,8% nhóm mổ muộn, tỉ số odds 2,57 với khoảng tin cậy 95% từ 1,11 tới 5,97, và tỉ số odds hiệu chỉnh đa biến là 2,83 với khoảng tin cậy 95% từ 1,10 tới 7,28 [ABSTRACT VERIFIED].
 
@@ -764,7 +795,7 @@ Bệnh nhân liệt tủy, ngày 1: vận động thụ động + bơm hơi ng�
 &emsp;Hướng dẫn NICE CG124 "Hip fracture: management" chỉ áp dụng cho gãy háng, và các mốc như mổ vào ngày nhập viện hoặc ngày hôm sau cùng thay khớp cho gãy trong bao khớp di lệch không áp dụng cho gãy cột sống, vì vậy tuyệt đối không trích NICE CG124 cho điều trị gãy cột sống.
 &emsp;Hướng dẫn AAOS 2021 "Management of Hip Fractures in Older Adults" cũng chỉ áp dụng cho gãy háng, và bài này chỉ nhắc tên 2 hướng dẫn gãy háng để cảnh báo không nhầm lẫn, không trích bất kỳ khuyến cáo nào của 2 hướng dẫn này cho gãy cột sống.
 
-&emsp;Hướng dẫn quyết định cho gãy cột sống là NICE NG41 cùng AOSpine 2017 và 2024 và EAST 2009, và mọi khuyến cáo điều trị trong bài này đều lấy từ 4 nguồn này cùng các bằng chứng định lượng trong bundle.
+&emsp;Hướng dẫn quyết định cho gãy cột sống là NICE NG41 cùng AOSpine 2017, cập nhật AOSpine 2024 về thời điểm mổ và huyết động, và EAST 2009, và mọi khuyến cáo điều trị trong bài này đều lấy từ các nguồn này cùng các bằng chứng định lượng trong bundle.
 
 ### 4.6. Các bằng chứng định lượng chính — đọc kèm §5 [CỐT LÕI]
 
@@ -823,6 +854,7 @@ Bệnh nhân liệt tủy, ngày 1: vận động thụ động + bơm hơi ng�
 &emsp;Mục tiêu của điều trị bảo tồn là giữ cột sống vững trong lúc xương liền, giảm đau và cho bệnh nhân vận động sớm mà không làm gãy di lệch thêm.
 &emsp;Ai phù hợp: bệnh nhân gãy nén, gãy vỡ vững không khiếm khuyết thần kinh, điểm TLICS từ 3 trở xuống [NGOÀI ABSTRACT], phân loại AO Spine type A, và bệnh nhân có bệnh kèm nặng không chịu được phẫu thuật lớn.
 &emsp;Ai không phù hợp: bệnh nhân gãy mất vững, gãy đứt phức hợp dây chằng sau, gãy trật khớp, điểm TLICS từ 5 trở lên [NGOÀI ABSTRACT], và bệnh nhân có khiếm khuyết thần kinh tiến triển.
+&emsp;Cảnh báo ngưỡng kinh điển lệch chuẩn: các mốc gù trên 30 độ, mất trên 50% chiều cao thân đốt sống, hoặc hẹp trên 50% ống sống hay được sách cũ dạy như chỉ định mổ tự động, nhưng chuẩn hiện hành không dùng bất kỳ ngưỡng đơn độc nào trong 3 mốc này để quyết định mổ gãy vỡ, vì quyết định dựa vào hình thái AO Spine, điểm TLICS, phức hợp dây chằng sau, thần kinh, biến dạng tiến triển và đau, dạy kèm nhãn [NGOÀI ABSTRACT].
 
 &emsp;Cách thực hiện: nẹp TLSO (thoracolumbosacral orthosis) là nẹp thân cứng ôm từ ngực tới xương cùng, giữ cột sống thắt lưng không gập, và bệnh nhân đeo nẹp khi ngồi dậy và đi lại, tháo nẹp khi nằm.
 &emsp;Thử nghiệm tương đương của Bailey et al. (2014) cho thấy nẹp TLSO tương đương không nẹp ở gãy vỡ AO A3, với 96 bệnh nhân gồm 47 ca nẹp TLSO và 49 ca không nẹp, đều trên 60 tuổi, gãy vỡ từ đốt sống ngực 11 tới thắt lưng 3, trong vòng 72 giờ, gù dưới 35 độ và không khiếm khuyết thần kinh [ABSTRACT VERIFIED].
@@ -845,7 +877,7 @@ Bệnh nhân liệt tủy, ngày 1: vận động thụ động + bơm hơi ng�
 &emsp;Ai không phù hợp: bệnh nhân gãy vững không khiếm khuyết thần kinh, bệnh nhân quá nặng không chịu được gây mê, và bệnh nhân có nhiễm trùng toàn thân chưa được kiểm soát.
 &emsp;Cách thực hiện: mổ cố định cột sống thường dùng vít cuống sống bắt vào 2 đốt sống trên và 2 đốt sống dưới mức gãy, nối với nhau bằng thanh dọc, và giải ép bằng cách lấy mảnh xương trong ống sống hoặc cắt cung sống để mở rộng ống sống.
 
-&emsp;Mổ sớm dưới 24 giờ được gợi ý ở bệnh nhân tổn thương tủy, và đoàn hệ STASCIS (2012) cho thấy mổ sớm cải thiện ít nhất 2 độ ASIA ở 19,8% so với 8,8% ở nhóm mổ muộn, với biến chứng không khác biệt giữa 2 nhóm [ABSTRACT VERIFIED].
+&emsp;Mổ giải ép trong vòng 24 giờ là lựa chọn ưu tiên ở bệnh nhân tổn thương tủy theo cập nhật AOSpine 2024, và đoàn hệ STASCIS (2012) cho thấy mổ sớm cải thiện ít nhất 2 độ ASIA ở 19,8% so với 8,8% ở nhóm mổ muộn, với biến chứng không khác biệt giữa 2 nhóm [ABSTRACT VERIFIED].
 &emsp;Hướng dẫn AOSpine 2017 gợi ý mổ sớm cho cả hội chứng tủy trung tâm, với khuyến cáo yếu và chất lượng bằng chứng thấp, vì vậy mổ sớm ở hội chứng tủy trung tâm là lựa chọn nên cân nhắc, không phải chỉ định tuyệt đối [ABSTRACT VERIFIED].
 
 &emsp;Theo dõi đáp ứng: đánh giá thần kinh mỗi ngày sau mổ, chụp X-quang và CT kiểm tra vị trí vít, và theo dõi dấu hiệu nhiễm trùng vết mổ, rò dịch não tủy và di lệch dụng cụ.
@@ -877,7 +909,7 @@ Bệnh nhân liệt tủy, ngày 1: vận động thụ động + bơm hơi ng�
 &emsp;Cần chuẩn bị: đường truyền tĩnh mạch lớn, monitor huyết áp liên tục, thuốc vận mạch, và giường hồi sức tích cực để theo dõi huyết áp trung bình liên tục.
 
 &emsp;Cách làm: tăng huyết áp động mạch trung bình lên ít nhất 75 tới 80 mmHg làm giới hạn dưới, và không tăng chủ động vượt quá giới hạn trên 90 tới 95 mmHg, trong thời gian 3 tới 7 ngày, theo hướng dẫn AOSpine 2024 với khuyến cáo yếu và bằng chứng rất thấp [ABSTRACT VERIFIED].
-&emsp;Kết quả thay đổi quyết định ra sao: huyết áp trung bình dưới 75 mmHg thì tăng thuốc vận mạch hoặc truyền dịch, còn huyết áp trung bình trên 95 mmHg thì giảm thuốc vận mạch, vì tăng huyết áp quá cao không làm tủy tốt hơn mà làm tăng nguy cơ biến chứng tim mạch.
+&emsp;Kết quả thay đổi quyết định ra sao: huyết áp trung bình dưới giới hạn dưới thì tăng thuốc vận mạch hoặc truyền dịch, còn giới hạn trên 90 tới 95 mmHg nghĩa là không chủ động nâng huyết áp vượt quá mốc đó bằng thuốc vận mạch, không phải bắt buộc hạ huyết áp tự nhiên đang cao xuống dưới mốc đó, dạy kèm nhãn [NGOÀI ABSTRACT].
 
 &emsp;Bẫy và an toàn: dùng thuốc vận mạch qua đường truyền ngoại vi lâu ngày gây hoại tử da, tăng huyết áp quá mức gây chảy máu ở vết mổ và tăng áp lực nội sọ ở bệnh nhân chấn thương sọ não phối hợp, vì vậy phải theo dõi huyết áp liên tục và điều chỉnh liều theo giờ.
 &emsp;Khi nào chuyển tuyến: bệnh nhân tổn thương tủy cần hồi sức huyết động kéo dài phải nằm tại trung tâm chấn thương lớn có hồi sức tích cực, và liên hệ với trung tâm tổn thương tủy trong vòng 4 giờ sau chẩn đoán theo khuyến cáo NICE NG41 1.6.3 [GUIDELINE VERIFIED].
@@ -1397,8 +1429,8 @@ Trước khi kê morphine, xác nhận:
 5. Chụp CT khi quy tắc Canadian C-spine chỉ định hoặc khi nghi ngờ mạnh gãy cột sống ngực thắt lưng kèm dấu thần kinh, và chụp MRI sau CT khi có bất thường thần kinh có thể do tổn thương tủy.
 6. Thang ASIA từ A tới E phân biệt tổn thương tủy hoàn toàn với không hoàn toàn dựa trên bảo tồn cảm giác và vận động vùng cùng S4 tới S5, và khám cảm giác hậu môn là bước bắt buộc, thang Frankel A tới E là thang cũ đối chiếu với ASIA khi thi và khi đọc bệnh án cũ, và bí tiểu kèm tê vùng yên ngựa phải nghĩ ngay tới hội chứng đuôi ngựa.
 7. Điểm TLICS từ 3 trở xuống thì bảo tồn, 4 điểm là vùng xám, và từ 5 điểm trở lên thì mổ [NGOÀI ABSTRACT], và ngưỡng này dạy kèm nhãn ngoài abstract vì chưa đối chiếu được toàn văn.
-8. Mổ sớm dưới 24 giờ ở bệnh nhân tổn thương tủy cải thiện thần kinh tốt hơn mổ muộn mà không làm tăng biến chứng, và hướng dẫn AOSpine 2017 gợi ý mổ sớm với khuyến cáo yếu và bằng chứng thấp.
-9. Giữ huyết áp động mạch trung bình 75 tới 95 mmHg trong 3 tới 7 ngày sau tổn thương tủy để bảo vệ tưới máu tủy, và không dùng methylprednisolone thường quy theo hướng dẫn NICE NG41.
+8. Mổ giải ép trong vòng 24 giờ ở bệnh nhân tổn thương tủy cải thiện thần kinh tốt hơn mổ muộn mà không làm tăng biến chứng, và cập nhật AOSpine 2024 đề nghị mổ sớm là lựa chọn ưu tiên với khuyến cáo mạnh và bằng chứng trung bình, thay cho khuyến cáo yếu của bản 2017.
+9. Nâng huyết áp động mạch trung bình lên ít nhất 75 tới 80 mmHg và không chủ động nâng vượt quá 90 tới 95 mmHg trong 3 tới 7 ngày sau tổn thương tủy để bảo vệ tưới máu tủy, và không dùng methylprednisolone thường quy theo hướng dẫn NICE NG41.
 10. Nẹp TLSO tương đương không nẹp ở gãy vỡ AO A3 vững không khiếm khuyết thần kinh, nhưng 6 trên 96 bệnh nhân vẫn cần mổ, vì vậy bảo tồn phải kèm theo dõi sát đau, thần kinh và X-quang.
 
 ---
@@ -1409,7 +1441,7 @@ Trước khi kê morphine, xác nhận:
 > 2. Bệnh nhân gãy vỡ thắt lưng, thần kinh bình thường, điểm TLICS 4 điểm thì quyết định mổ hay bảo tồn, và cần thêm thông tin gì?
 > 3. Bệnh nhân nam 30 tuổi, ngã từ giàn giáo, yếu 2 chân tiến triển, huyết áp 80/50 mmHg, nhịp tim 48 lần/phút, da ấm khô thì chẩn đoán sốc nào, và xử trí đầu tiên là gì?
 >
-> *(Đáp án: 1. Chụp CT cột sống cổ ngay, vì bệnh nhân có yếu tố nguy cơ cao nên phải chụp phim, và bước xoay cổ 45 độ chỉ dùng khi bệnh nhân có yếu tố nguy cơ thấp. 2. Điểm TLICS 4 điểm rơi vào vùng xám, cần cân nhắc thêm tuổi, bệnh kèm, mức độ đau, MRI đánh giá phức hợp dây chằng sau và nguyện vọng của bệnh nhân trước khi quyết định, và ngưỡng này dạy kèm nhãn [NGOÀI ABSTRACT]. 3. Sốc thần kinh do tổn thương tủy trên mức ngực 6, vì nhịp tim chậm và da ấm khô khác với sốc mất máu, và xử trí đầu tiên là bất động cột sống tuyệt đối, giữ đường thở và oxy, truyền dịch cùng thuốc vận mạch để nâng huyết áp, rồi chụp CT cột sống khẩn.)*
+> *(Đáp án: 1. Chụp CT cột sống cổ ngay, vì bệnh nhân có yếu tố nguy cơ cao nên phải chụp phim, và bước xoay cổ 45 độ chỉ dùng khi bệnh nhân có yếu tố nguy cơ thấp. 2. Điểm TLICS 4 điểm rơi vào vùng xám, cần cân nhắc thêm tuổi, bệnh kèm, mức độ đau, MRI đánh giá phức hợp dây chằng sau và nguyện vọng của bệnh nhân trước khi quyết định, và ngưỡng này dạy kèm nhãn [NGOÀI ABSTRACT]. 3. Sốc thần kinh do tổn thương tủy từ mức ngực 6 trở lên, vì nhịp tim chậm và da ấm khô khác với sốc mất máu, và xử trí đầu tiên là bất động cột sống tuyệt đối, giữ đường thở và oxy, truyền dịch cùng thuốc vận mạch để nâng huyết áp, rồi chụp CT cột sống khẩn.)*
 
 ---
 
@@ -1458,6 +1490,10 @@ Trước khi kê morphine, xác nhận:
 
 23. **Frankel et al. (1969)** "The value of postural reduction in the initial management of closed injuries of the spine with paraplegia and tetraplegia." *Paraplegia.* Xem §14, mục 22. [FETCHED]
 24. **Long et al. (2020)** "Evaluation and management of cauda equina syndrome in the emergency department." *The American Journal of Emergency Medicine.* Xem §14, mục 23. [ABSTRACT VERIFIED]
+25. **Panjabi et al. (1995)** "Validity of the three-column theory of thoracolumbar fractures. A biomechanic investigation." *Spine.* Xem §14, mục 24. [ABSTRACT VERIFIED]
+26. **Ditunno et al. (2004)** "Spinal shock revisited: a four-phase model." *Spinal Cord.* Xem §14, mục 25. [ABSTRACT VERIFIED]
+27. **Rupp et al. (2021)** "International Standards for Neurological Classification of Spinal Cord Injury: Revised 2019." *Topics in Spinal Cord Injury Rehabilitation.* Xem §14, mục 26. [FETCHED]
+28. **Fehlings et al. (2024)** "An Update of a Clinical Practice Guideline for the Management of Patients With Acute Spinal Cord Injury: Recommendations on the Role and Timing of Decompressive Surgery." *Global Spine Journal.* Xem §14, mục 27. [ABSTRACT VERIFIED]
 
 
 ---
@@ -1514,3 +1550,11 @@ Trước khi kê morphine, xác nhận:
 &emsp;Bài báo gốc của thang Frankel phân độ tổn thương tủy từ mức mất hoàn toàn vận động và cảm giác tới mức bình thường, và bài này không có phần tóm tắt trên PubMed, vì vậy bài học chỉ ghi nhận nguồn gốc của thang, còn định nghĩa từng độ và đối chiếu với thang ASIA dạy theo sách giáo khoa kèm nhãn định tính.
 23. **Long et al.** "Evaluation and management of cauda equina syndrome in the emergency department." *The American Journal of Emergency Medicine.* PMID: 31471075. [ABSTRACT VERIFIED]
 &emsp;Bài tổng quan về chẩn đoán và xử trí hội chứng đuôi ngựa tại khoa cấp cứu, với dấu hiệu cờ đỏ gồm đau kiểu rễ hai bên, giảm cảm giác vùng yên ngựa, rối loạn bàng quang tiến tới bí tiểu không đau, mất trương lực cơ thắt hậu môn và mất chức năng tình dục, khám lâm sàng đơn lẻ có độ nhạy kém, và chẩn đoán dựa vào chụp cộng hưởng từ kèm hội chẩn phẫu thuật để giải ép.
+24. **Panjabi et al.** "Validity of the three-column theory of thoracolumbar fractures. A biomechanic investigation." *Spine.* PMID: 7638654. [ABSTRACT VERIFIED]
+&emsp;Nghiên cứu sinh cơ học trên mẫu tử thi kiểm chứng thuyết ba cột, cho thấy tổn thương cột giữa tương quan mạnh nhất với mất vững đa hướng và là yếu tố chính quyết định độ vững cơ học của cột sống ngực thắt lưng, và bài học dùng nguồn này để ghi chú nguồn gốc cách chia cột theo tỉ lệ khác với bản gốc của Denis, với chi tiết ranh giới dạy kèm nhãn định tính.
+25. **Ditunno et al.** "Spinal shock revisited: a four-phase model." *Spinal Cord.* PMID: 15037862. [ABSTRACT VERIFIED]
+&emsp;Bài tổng quan đề xuất mô hình bốn pha của sốc tủy dựa trên sinh lý thần kinh và tính mềm dẻo thần kinh sau tổn thương tủy, và bài học dạy mốc từng pha kèm nhãn định tính vì phần tóm tắt không liệt kê chi tiết từng pha.
+26. **Rupp et al.** "International Standards for Neurological Classification of Spinal Cord Injury: Revised 2019." *Topics in Spinal Cord Injury Rehabilitation.* PMID: 34108832. [FETCHED]
+&emsp;Bản chuẩn quốc tế sửa đổi về phân loại thần kinh tổn thương tủy, và bài này không có phần tóm tắt trên PubMed, vì vậy bài học chỉ dạy định nghĩa mức tổn thương thần kinh, bảo tồn vùng cùng và vùng bảo tồn một phần theo bản chuẩn kèm nhãn định tính.
+27. **Fehlings et al.** "An Update of a Clinical Practice Guideline for the Management of Patients With Acute Spinal Cord Injury: Recommendations on the Role and Timing of Decompressive Surgery." *Global Spine Journal.* PMID: 38526922. [ABSTRACT VERIFIED]
+&emsp;Bản cập nhật hướng dẫn thực hành về thời điểm mổ giải ép sau tổn thương tủy cấp, đề nghị mổ sớm trong cửa sổ ngày đầu là lựa chọn ưu tiên bất kể mức tổn thương với bằng chứng chất lượng trung bình, trong khi mổ siêu sớm vẫn chưa đủ bằng chứng để khuyến cáo.
