@@ -638,7 +638,10 @@ def scan_clinical_san(san_dir: Path) -> list[dict]:
         m = re.match(r"^(?:OB-)?(\d+)([A-Za-z]?)", d.name, re.IGNORECASE) or re.match(r"^(\d+)([A-Za-z]?)", d.name)
         num_str = m.group(1) if m else "00"
         suffix = m.group(2).upper() if m and m.group(2) else ""
-        if d.name.startswith("07_De_chi_huy"):
+        if d.name.startswith("OB-CC-"):
+            lid = d.name.split("_", 1)[0]
+            ch = "Cấp cứu Sản phụ khoa"
+        elif d.name.startswith("07_De_chi_huy"):
             lid = "OB-07"
             ch = chapter_map["07_De_chi_huy"]
         elif d.name.startswith("07_U_xo"):
