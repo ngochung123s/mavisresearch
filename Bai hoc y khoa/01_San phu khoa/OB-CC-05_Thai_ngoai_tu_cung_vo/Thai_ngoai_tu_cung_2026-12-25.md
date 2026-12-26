@@ -476,13 +476,19 @@ hCG tăng chậm / chững / giảm không về âm tính
 
 ### 4.12 Chờ đợi ở hCG thấp ổn định
 
-&emsp;Jurkovic và cộng sự ghi ở thai vòi ổn định hCG dưới **1.500 IU/L**, thành công của methotrexate là **83%** so với **76%** của giả dược và không khác biệt [ABSTRACT VERIFIED].
+&emsp;Jurkovic và cộng sự, ở 80 người thai vòi ổn định được chẩn đoán chắc chắn bằng siêu âm và hCG dưới **1.500 IU/L**, ghi thành công **83%** với methotrexate so với **76%** với giả dược, khác biệt không có ý nghĩa thống kê [ABSTRACT VERIFIED].
 
-&emsp;Dạy thế nào: ở hCG thấp và ổn định, theo dõi chờ đợi là lựa chọn thật, không tiêm methotrexate thường quy cho mọi ca.
+&emsp;Thành công trong thử nghiệm đó nghĩa là hết triệu chứng và hCG giảm dưới **20 IU/L** hoặc thử thai nước tiểu âm tính mà không cần can thiệp thêm [ABSTRACT VERIFIED].
+
+&emsp;Phân nhóm hCG **1.000–1.500 IU/L** chỉ có 14 người, thành công chờ đợi **33%** so với methotrexate **62%**, khác biệt không có ý nghĩa và thử nghiệm thiếu lực để kết luận riêng phân nhóm này [ABSTRACT VERIFIED].
+
+&emsp;Dạy thế nào: ở hCG thấp và ổn định, theo dõi chờ đợi là lựa chọn thật và không tiêm methotrexate thường quy cho mọi ca, nhưng không dạy chờ đợi ngang hàng tuyệt đối ở mọi mức dưới 1.500 IU/L vì phân nhóm 1.000–1.500 IU/L chưa được kết luận.
 
 ### 4.13 Mở vòi so với cắt vòi khi vòi đối bên lành
 
-&emsp;Mol và cộng sự trong thử nghiệm ESEP ghi có thai tự nhiên tích lũy **60,7%** sau mở vòi so với **56,2%** sau cắt vòi, không khác biệt, khi vòi đối bên lành [ABSTRACT VERIFIED].
+&emsp;Mol và cộng sự trong thử nghiệm ESEP, ở người thai vòi trứng có vòi đối bên lành xác nhận khi nội soi, ghi thai tiếp diễn tích lũy do thụ thai tự nhiên **60,7%** sau mở vòi so với **56,2%** sau cắt vòi trong chân trời theo dõi 36 tháng, không khác biệt có ý nghĩa [ABSTRACT VERIFIED].
+
+&emsp;Trong nhóm mở vòi, **20%** phải chuyển sang cắt vòi ngay trong cuộc mổ đầu vì vòi chảy máu dai dẳng [ABSTRACT VERIFIED].
 
 &emsp;Tồn lưu nguyên bào nuôi là **7%** sau mở vòi so với dưới **1%** sau cắt vòi, và tái phát thai ngoài tử cung là **8%** so với **5%** [ABSTRACT VERIFIED].
 
@@ -490,7 +496,11 @@ hCG tăng chậm / chững / giảm không về âm tính
 
 ### 4.14 Sinh sản sau điều trị trong thử nghiệm DEMETER
 
-&emsp;Fernandez và cộng sự ghi thai trong tử cung sau 2 năm là **67%** sau methotrexate so với **71%** sau mổ bảo tồn ở nhóm ít hoạt động, và **70%** sau mổ bảo tồn so với **64%** sau cắt vòi ở nhóm hoạt động nhiều, đều không khác biệt có ý nghĩa [ABSTRACT VERIFIED].
+&emsp;Fernandez và cộng sự trong thử nghiệm DEMETER chia bệnh theo mức hoạt động, trong đó nhóm ít hoạt động là điểm Fernandez dưới 13 và không suy huyết động [ABSTRACT VERIFIED].
+
+&emsp;Thai trong tử cung sau 2 năm là **67%** sau methotrexate so với **71%** sau mổ bảo tồn ở nhóm ít hoạt động, và **70%** sau mổ bảo tồn so với **64%** sau cắt vòi ở nhóm hoạt động nhiều, đều không khác biệt có ý nghĩa [ABSTRACT VERIFIED].
+
+&emsp;Điểm không được bỏ là mổ bảo tồn trong DEMETER luôn kèm methotrexate tiêm bắp hệ thống trong 24 giờ sau mổ ở cả hai nhánh, nên kết quả không phải của mổ bảo tồn đơn thuần [ABSTRACT VERIFIED].
 
 &emsp;Dạy thế nào: chọn điều trị theo an toàn cấp tính và điều kiện chọn lọc trước, sinh sản không phải lý do ép một phương pháp không an toàn cho ca cụ thể.
 
@@ -510,7 +520,11 @@ hCG tăng chậm / chững / giảm không về âm tính
 
 ### 4.17 Anti-D đang đổi chuẩn
 
-&emsp;NICE bản cập nhật gần nhất khuyến cáo không dùng anti-D dự phòng cho thai ngoài tử cung và sảy thai tới hết **11+6 tuần**, thay khuyến cáo cũ cho **250 IU** khi mổ [NGOÀI ABSTRACT].
+&emsp;NICE NG126 cập nhật ngày 17/06/2026 khuyến cáo không dùng anti-D dự phòng cho thai ngoài tử cung và sảy thai tới hết **11+6 tuần**, kể cả khi mổ, thay khuyến cáo cũ cho **250 IU** khi mổ [NGOÀI ABSTRACT].
+
+&emsp;Cùng cập nhật đó, ở **12+0 đến 12+6 tuần**, người RhD âm được xử trí nội khoa hoặc phẫu thuật thai ngoài tử cung hay sảy thai thì cho anti-D ít nhất **250 IU**, tương đương 50 mcg [NGOÀI ABSTRACT].
+
+&emsp;Khi tuổi thai theo siêu âm lệch tuổi thai theo ngày kinh cuối, NICE lấy siêu âm để quyết định mốc anti-D [NGOÀI ABSTRACT].
 
 &emsp;ACOG cập nhật hướng dẫn Rh D cho phá thai và mất thai dưới **12 0/7 tuần**, nhưng abstract không nói riêng thai ngoài tử cung nên không tự suy sang thai ngoài tử cung [ABSTRACT VERIFIED].
 
@@ -521,7 +535,7 @@ hCG tăng chậm / chững / giảm không về âm tính
 > 1. Vòi đối bên lành, mở vòi có cải thiện có thai tự nhiên không?
 > 2. hCG thấp ổn định, methotrexate có hơn chờ đợi rõ ràng không?
 >
-> *(Đáp án: 1. Không, ESEP ghi 60,7% so với 56,2% và không khác biệt [ABSTRACT VERIFIED]. 2. Không, thử nghiệm ghi 83% so với 76% và không khác biệt [ABSTRACT VERIFIED].)*
+> *(Đáp án: 1. Không, ESEP ghi thai tiếp diễn tích lũy do thụ thai tự nhiên 60,7% so với 56,2% và không khác biệt có ý nghĩa [ABSTRACT VERIFIED]. 2. Không khác biệt có ý nghĩa chung với 83% so với 76%, nhưng phân nhóm 1.000–1.500 IU/L chỉ có 14 người và chưa kết luận được [ABSTRACT VERIFIED].)*
 
 ---
 
@@ -557,7 +571,7 @@ Vỡ vòi → máu chảy vào khoang phúc mạc → giảm thể tích tuần 
 
 &emsp;Thuật ngữ mở vòi trong văn liệu còn được viết là salpingostomy và hai từ dùng lẫn nhau, nên hồ sơ mổ phải ghi rõ thao tác đã làm thay vì chỉ ghi nhãn [NGOÀI ABSTRACT].
 
-&emsp;Khi vòi đối bên lành, ESEP không cho thấy mở vòi cải thiện có thai tự nhiên tích lũy so với cắt vòi [ABSTRACT VERIFIED].
+&emsp;Khi vòi đối bên lành, ESEP không cho thấy mở vòi cải thiện thai tiếp diễn tích lũy do thụ thai tự nhiên so với cắt vòi, và **20%** ca mở vòi phải chuyển cắt vòi trong mổ vì chảy máu dai dẳng [ABSTRACT VERIFIED].
 
 &emsp;Ví dụ: người bệnh có vòi đối bên lành được tư vấn cắt vòi chứa thai thì không hứa rằng giữ lại vòi bệnh bằng mở vòi sẽ giúp dễ có thai tự nhiên hơn, vì bằng chứng ESEP không cho thấy lợi thế đó [ABSTRACT VERIFIED].
 
@@ -569,7 +583,9 @@ Vỡ vòi → máu chảy vào khoang phúc mạc → giảm thể tích tuần 
 
 ![Bệnh phẩm vòi trứng chứa thai ngoài tử cung, mở dọc thành vòi thấy thai nằm trong lòng vòi — điểm dạy là bệnh phẩm cần gửi giải phẫu bệnh xác nhận gai rau. Nguồn: PMC.](images/13_benh-pham-voi-chua-thai.jpg)
 
-&emsp;Sau mở vòi, hCG phải theo dõi tới âm tính vì tồn lưu nguyên bào nuôi có thể tiếp tục chảy máu hoặc vỡ thứ phát [NGOÀI ABSTRACT].
+&emsp;Sau mở vòi, NICE lấy hCG ngày 7 sau mổ rồi hằng tuần tới âm tính, vì tồn lưu nguyên bào nuôi có thể tiếp tục chảy máu hoặc vỡ thứ phát [NGOÀI ABSTRACT].
+
+&emsp;Sau cắt vòi, NICE khuyên thử thai nước tiểu sau 3 tuần và tái khám đánh giá lại nếu còn dương tính [NGOÀI ABSTRACT].
 
 ### 5.3 Methotrexate: chỉ định, chống chỉ định và chọn lọc [CỐT LÕI]
 
@@ -603,6 +619,8 @@ Methotrexate → ức chế dihydrofolate reductase → giảm tetrahydrofolate 
 
 &emsp;Quy tắc kinh điển là hCG phải giảm ít nhất **15%** giữa ngày 4 và ngày 7, nếu không giảm đủ thì cân nhắc liều thứ hai hoặc mổ tùy lâm sàng [NGOÀI ABSTRACT].
 
+&emsp;Mốc hCG chững hoặc tăng trong theo dõi methotrexate là điểm dừng cứng, phải đánh giá lại ngay để quyết định xử trí tiếp chứ không chờ lịch hẹn hằng tuần [NGOÀI ABSTRACT].
+
 &emsp;Ví dụ: hCG ngày 7 giảm chưa đủ **15%** so với ngày 4 sau một liều methotrexate thì không hẹn theo dõi mơ hồ, mà phải đánh giá lại để cân nhắc liều thứ hai hoặc mổ tùy triệu chứng và huyết động [NGOÀI ABSTRACT].
 
 &emsp;Phác đồ **hai liều** của Barnhart dùng **50 mg/m2** ngày 0 và ngày 4, thêm liều ngày 7 hoặc ngày 11 nếu hCG không giảm **15%** trong thời gian theo dõi, thành công **87%** [ABSTRACT VERIFIED].
@@ -621,9 +639,17 @@ Methotrexate → ức chế dihydrofolate reductase → giảm tetrahydrofolate 
 
 &emsp;Theo dõi chờ đợi là không tiêm thuốc và không mổ ngay, nhưng có lịch hCG nối tiếp, siêu âm lại và đường cấp cứu rõ ràng [NGOÀI ABSTRACT].
 
-&emsp;NICE đặt chờ đợi ở ca ổn định, không đau, khối dưới **35 mm**, không tim thai, hCG tới **1.000 IU/L** và cân nhắc ở **1.000–1.500 IU/L**, với điều kiện tái khám được [NGOÀI ABSTRACT].
+&emsp;NICE mời chờ đợi ở ca ổn định, không đau, khối dưới **35 mm**, không tim thai, hCG tới **1.000 IU/L** và tái khám được, và cân nhắc chờ đợi khi hCG trên **1.000 IU/L** nhưng dưới **1.500 IU/L** với cùng các điều kiện còn lại [NGOÀI ABSTRACT].
 
-&emsp;Thử nghiệm ngẫu nhiên ở hCG dưới **1.500 IU/L** không ủng hộ methotrexate thường quy vì thành công không khác giả dược [ABSTRACT VERIFIED].
+&emsp;Lịch chờ đợi của NICE là lặp lại hCG vào ngày 2, ngày 4 và ngày 7 sau xét nghiệm gốc [NGOÀI ABSTRACT].
+
+&emsp;Nếu mỗi mốc ngày 2, ngày 4 và ngày 7 đều giảm ít nhất **15%** so với giá trị ngay trước đó thì tiếp tục hCG hằng tuần tới âm tính, tức là dưới **20 IU/L** [NGOÀI ABSTRACT].
+
+&emsp;Nếu hCG giảm dưới **15%**, chững lại hoặc tăng so với giá trị trước thì dừng chờ đợi thụ động, rà soát lại lâm sàng và xin ý kiến cấp trên để quyết định methotrexate hay mổ [NGOÀI ABSTRACT].
+
+&emsp;Lịch ngày 2, ngày 4 và ngày 7 của chờ đợi khác lịch ngày 4 và ngày 7 của methotrexate một liều, và quy tắc giảm **15%** của chờ đợi so từng mốc với giá trị ngay trước chứ không chỉ so ngày 4 với ngày 7 [NGOÀI ABSTRACT].
+
+&emsp;Thử nghiệm ngẫu nhiên ở hCG dưới **1.500 IU/L** không ủng hộ methotrexate thường quy vì thành công không khác biệt có ý nghĩa với giả dược, nhưng phân nhóm **1.000–1.500 IU/L** quá nhỏ để dạy chờ đợi ngang hàng ở khoảng đó [ABSTRACT VERIFIED].
 
 ### 5.6 Anti-D: dạy đổi chuẩn, không suy diễn [CỐT LÕI]
 
@@ -631,13 +657,17 @@ Methotrexate → ức chế dihydrofolate reductase → giảm tetrahydrofolate 
 
 &emsp;Chuẩn cũ trong sách và guideline cũ là cho **250 IU** anti-D khi mổ thai ngoài tử cung ở người Rh âm [NGOÀI ABSTRACT].
 
-&emsp;NICE bản cập nhật gần nhất khuyến cáo **không** dùng anti-D dự phòng cho thai ngoài tử cung và sảy thai tới hết **11+6 tuần** [NGOÀI ABSTRACT].
+&emsp;NICE NG126 cập nhật ngày 17/06/2026 khuyến cáo **không** dùng anti-D dự phòng cho thai ngoài tử cung và sảy thai tới hết **11+6 tuần**, kể cả khi mổ [NGOÀI ABSTRACT].
+
+&emsp;Ở **12+0 đến 12+6 tuần**, người RhD âm được xử trí nội khoa hoặc phẫu thuật thì cho anti-D ít nhất **250 IU**, tương đương 50 mcg, và tuổi thai quyết định theo siêu âm khi lệch với ngày kinh cuối [NGOÀI ABSTRACT].
 
 &emsp;ACOG cập nhật hướng dẫn Rh D cho phá thai và mất thai dưới **12 0/7 tuần**, nhưng abstract không nói riêng thai ngoài tử cung [ABSTRACT VERIFIED].
 
 &emsp;Không được tự suy phạm vi của ACOG sang thai ngoài tử cung, và không được dạy chuẩn cũ như chuẩn hiện hành mà không nêu chuẩn mới của NICE.
 
-&emsp;Quyết định thực hành tại cơ sở phải theo phác đồ địa phương hiện hành, ghi rõ nhóm máu, tuổi thai, cách xử trí và lý do cho hoặc không cho anti-D trong hồ sơ [NGOÀI ABSTRACT].
+&emsp;Ngoài khoảng tới 12+6 tuần, bài không suy diễn khuyến cáo NICE trên thành không cho anti-D, mà quyết định theo guideline và phác đồ địa phương hiện hành cho tuổi thai đó [NGOÀI ABSTRACT].
+
+&emsp;Quyết định thực hành tại cơ sở phải theo phác đồ địa phương hiện hành, ghi rõ nhóm máu, tuổi thai theo siêu âm, cách xử trí và lý do cho hoặc không cho anti-D trong hồ sơ [NGOÀI ABSTRACT].
 
 ### 5.7 Phác đồ mẫu
 
@@ -648,7 +678,8 @@ Methotrexate → ức chế dihydrofolate reductase → giảm tetrahydrofolate 
 - Xét nghiệm máu, nhóm máu phản ứng chéo và đông máu lấy song song, không chờ kết quả mới chuẩn bị mổ [NGOÀI ABSTRACT].
 - FAST tại giường, dịch khoang Morrison kèm sốc là chốt mổ khẩn [ABSTRACT VERIFIED].
 - Truyền máu sớm, mổ cầm máu, thường cắt vòi khi vòi phá hủy và huyết động không ổn định [NGOÀI ABSTRACT].
-- Sau mổ theo dõi hồi sức, giải phẫu bệnh, tư vấn tái phát và anti-D theo phác đồ địa phương [NGOÀI ABSTRACT].
+- Sau mổ theo dõi hồi sức, giải phẫu bệnh, tư vấn tái phát và anti-D theo mốc tuổi thai cùng phác đồ địa phương [NGOÀI ABSTRACT].
+- Sau mở vòi lấy hCG ngày 7 rồi hằng tuần tới âm tính, sau cắt vòi thử thai nước tiểu sau 3 tuần và tái khám nếu dương tính [NGOÀI ABSTRACT].
 
 #### Phác đồ 2: Thai vòi chưa vỡ, ổn định, đủ tiêu chuẩn methotrexate
 
@@ -666,6 +697,14 @@ Methotrexate → ức chế dihydrofolate reductase → giảm tetrahydrofolate 
 - Siêu âm lại theo diễn biến hCG và triệu chứng, quét kỹ hai phần phụ và túi cùng [NGOÀI ABSTRACT].
 - Dặn dấu hiệu vỡ gồm đau tăng, đau vai, choáng và ngất, kèm số liên lạc khẩn cấp [NGOÀI ABSTRACT].
 - hCG không về âm tính hoặc tăng chững kéo dài thì hội chẩn hướng thai ngoài tử cung hoặc PUL dai dẳng [NGOÀI ABSTRACT].
+
+#### Phác đồ 4: Thai vòi chưa vỡ, ổn định, theo dõi chờ đợi
+
+- Đối chiếu điều kiện NICE gồm ổn định, không đau, khối dưới **35 mm**, không tim thai, hCG tới **1.000 IU/L** hoặc cân nhắc trên **1.000 IU/L** nhưng dưới **1.500 IU/L**, và tái khám được [NGOÀI ABSTRACT].
+- Lặp lại hCG ngày 2, ngày 4 và ngày 7 sau xét nghiệm gốc [NGOÀI ABSTRACT].
+- Mỗi mốc giảm ít nhất **15%** so với giá trị ngay trước thì hCG hằng tuần tới dưới **20 IU/L** [NGOÀI ABSTRACT].
+- Giảm dưới **15%**, chững hoặc tăng thì rà soát lâm sàng và xin ý kiến cấp trên quyết định methotrexate hay mổ, không tiếp tục chờ đợi thụ động [NGOÀI ABSTRACT].
+- Đau tăng, đau vai, choáng hoặc ngất là vào cấp cứu ngay, không chờ mốc hCG kế tiếp [NGOÀI ABSTRACT].
 
 ### 🛑 DỪNG 1 PHÚT — TỰ KIỂM TRA
 
@@ -694,7 +733,7 @@ Methotrexate → ức chế dihydrofolate reductase → giảm tetrahydrofolate 
                   │    → vẫn hỏi dị vị trí nếu nguy cơ cao
                   ├─ Thai ngoài tử cung rõ
                   │    ├─ Đủ tiêu chuẩn NICE + tái khám được
-                  │    │    → Plan A: methotrexate hoặc chờ đợi hCG thấp
+                  │    │    → Plan A: methotrexate ngày 4 và ngày 7, hoặc chờ đợi hCG ngày 2, ngày 4 và ngày 7
                   │    │    → Plan B: mổ khi thất bại / vỡ / đổi ý
                   │    └─ Không đủ tiêu chuẩn
                   │         → Plan A: mổ nội soi, cắt hoặc mở vòi
@@ -718,7 +757,9 @@ Methotrexate → ức chế dihydrofolate reductase → giảm tetrahydrofolate 
 - **Bẫy: Gọi vòng lửa là chắc chắn thai ngoài** mà không tách khối khỏi buồng trứng, nhầm hoàng thể giàu mạch [NGOÀI ABSTRACT].
 - **Bẫy: Xuất viện thai chưa rõ vị trí không lịch theo dõi**, không dặn dấu hiệu vỡ và không có đường liên lạc [NGOÀI ABSTRACT].
 - **Bẫy: Tiêm methotrexate cho ca đau đáng kể, có tim thai, hCG cao hoặc không tái khám được** ngoài khung chọn lọc [NGOÀI ABSTRACT].
-- **Bẫy: Trộn quy tắc giảm hCG của hai phác đồ**, lấy mốc ngày của phác đồ này áp cho phác đồ kia [NGOÀI ABSTRACT].
+- **Bẫy: Trộn quy tắc giảm hCG của hai phác đồ**, lấy mốc ngày của phác đồ này áp cho phác đồ kia, đặc biệt lấy lịch ngày 4 và ngày 7 của methotrexate áp cho chờ đợi vốn là ngày 2, ngày 4 và ngày 7 [NGOÀI ABSTRACT].
+- **Bẫy: Chờ đợi không điểm dừng**, hCG giảm dưới 15%, chững hoặc tăng vẫn hẹn hằng tuần thay vì rà soát cấp trên quyết định methotrexate hay mổ [NGOÀI ABSTRACT].
+- **Bẫy: Dạy anti-D không cho ở mọi tuổi thai**, quên mốc 12+0 đến 12+6 tuần phải cho ít nhất 250 IU khi xử trí nội khoa hoặc phẫu thuật ở người RhD âm [NGOÀI ABSTRACT].
 - **Bẫy: Hứa bảo tồn vòi giúp dễ có thai hơn** khi vòi đối bên lành, trái bằng chứng ESEP [ABSTRACT VERIFIED].
 - **Bẫy: Mở vòi xong không theo dõi hCG**, bỏ sót tồn lưu nguyên bào nuôi [ABSTRACT VERIFIED].
 - **Bẫy: Nạo hút mù thai sẹo mổ cũ hoặc thai cổ tử cung** như sảy thai thông thường, gây chảy máu ồ ạt [NGOÀI ABSTRACT].
@@ -730,7 +771,7 @@ Methotrexate → ức chế dihydrofolate reductase → giảm tetrahydrofolate 
 | Methotrexate một liều | 50 mg/m2 tiêm bắp một lần, hCG ngày 4 và ngày 7 | [NGOÀI ABSTRACT] |
 | Methotrexate hai liều | 50 mg/m2 ngày 0 và ngày 4, thêm liều khi hCG không giảm 15% | [ABSTRACT VERIFIED] |
 | Anti-D chuẩn cũ khi mổ | 250 IU ở người Rh âm theo sách và guideline cũ | [NGOÀI ABSTRACT] |
-| Anti-D chuẩn NICE mới | Không dùng dự phòng tới hết 11+6 tuần | [NGOÀI ABSTRACT] |
+| Anti-D chuẩn NICE cập nhật 17/06/2026 | Không dùng tới hết 11+6 tuần, 12+0–12+6 tuần cho ít nhất 250 IU khi nội khoa hoặc phẫu thuật ở người RhD âm | [NGOÀI ABSTRACT] |
 | Máu và chế phẩm máu | Truyền sớm khi sốc mất máu theo phác đồ cơ sở | [NGOÀI ABSTRACT] |
 
 ### 8.1 Checklist an toàn trước khi kê đơn
@@ -780,9 +821,9 @@ Methotrexate → ức chế dihydrofolate reductase → giảm tetrahydrofolate 
 
 &emsp;**Bước 3 — Xét nghiệm quyết định:** đối chiếu khung NICE gồm không đau đáng kể, khối dưới **35 mm**, không tim thai, hCG dưới **1.500 IU/L** và tái khám được [NGOÀI ABSTRACT].
 
-&emsp;**Bước 4 — Hướng xử trí:** tư vấn và tiêm methotrexate **50 mg/m2**, hoặc bàn chờ đợi nếu hCG thấp và người bệnh chọn theo dõi, vì thử nghiệm ở hCG dưới **1.500 IU/L** không cho thấy methotrexate hơn giả dược [ABSTRACT VERIFIED].
+&emsp;**Bước 4 — Hướng xử trí:** tư vấn và tiêm methotrexate **50 mg/m2**, hoặc bàn chờ đợi nếu hCG thấp và người bệnh chọn theo dõi, vì thử nghiệm ở hCG dưới **1.500 IU/L** không cho thấy methotrexate hơn giả dược có ý nghĩa, riêng khoảng **1.000–1.500 IU/L** chưa kết luận được [ABSTRACT VERIFIED].
 
-&emsp;**Bước 5 — Theo dõi và tư vấn:** hCG ngày 4 và ngày 7 rồi hằng tuần tới âm tính, quy tắc giảm **15%** giữa ngày 4 và ngày 7, đau tăng kèm choáng vào cấp cứu ngay [NGOÀI ABSTRACT].
+&emsp;**Bước 5 — Theo dõi và tư vấn:** nếu tiêm methotrexate thì hCG ngày 4 và ngày 7 rồi hằng tuần tới âm tính với quy tắc giảm **15%** giữa ngày 4 và ngày 7, còn nếu chờ đợi thì hCG ngày 2, ngày 4 và ngày 7 với mỗi mốc giảm ít nhất **15%** so với giá trị trước, đau tăng kèm choáng vào cấp cứu ngay ở cả hai nhánh [NGOÀI ABSTRACT].
 
 ### Case 3: Thai chưa rõ vị trí sau hỗ trợ sinh sản
 
@@ -807,7 +848,7 @@ Methotrexate → ức chế dihydrofolate reductase → giảm tetrahydrofolate 
 7. **Vòng lửa phải tách khỏi buồng trứng mới có giá trị, hoàng thể cũng vòng lửa** [NGOÀI ABSTRACT].
 8. **PUL xuất viện phải có lịch hCG, lịch siêu âm lại và số liên lạc khẩn cấp** [NGOÀI ABSTRACT].
 9. **Dịch khoang Morrison là dịch ở bụng trên, máu đã lan xa, chuẩn bị mổ** [ABSTRACT VERIFIED].
-10. **hCG thấp ổn định thì chờ đợi là điều trị thật, không phải bỏ mặc** [ABSTRACT VERIFIED].
+10. **hCG thấp ổn định thì chờ đợi là điều trị thật với hCG ngày 2, ngày 4 và ngày 7, mỗi mốc giảm ít nhất 15% mới đi tiếp** [NGOÀI ABSTRACT].
 11. **Không tái khám được thì không methotrexate, không chờ đợi** [NGOÀI ABSTRACT].
 12. **Đau sau methotrexate kèm choáng phải xử trí như thai đã vỡ, không chờ thêm bằng chứng mới kích hoạt cấp cứu** [NGOÀI ABSTRACT].
 
@@ -821,9 +862,9 @@ Methotrexate → ức chế dihydrofolate reductase → giảm tetrahydrofolate 
 
 &emsp;**Mâu thuẫn 2 — Methotrexate ở hCG thấp:** thói quen tiêm sớm đối đầu thử nghiệm ghi thành công **83%** so với **76%** giả dược ở hCG dưới **1.500 IU/L** [ABSTRACT VERIFIED].
 
-&emsp;Dạy thế nào: ca ổn định hCG thấp bàn chờ đợi có theo dõi như một lựa chọn ngang hàng.
+&emsp;Dạy thế nào: ca ổn định hCG thấp bàn chờ đợi có theo dõi như một lựa chọn thật, nhưng khoảng 1.000–1.500 IU/L chưa có đủ lực bằng chứng để dạy ngang hàng tuyệt đối.
 
-&emsp;**Mâu thuẫn 3 — Bảo tồn vòi và sinh sản:** thói quen giữ vòi đối đầu ESEP ghi có thai **60,7%** so với **56,2%** khi vòi đối bên lành [ABSTRACT VERIFIED].
+&emsp;**Mâu thuẫn 3 — Bảo tồn vòi và sinh sản:** thói quen giữ vòi đối đầu ESEP ghi thai tiếp diễn tích lũy do thụ thai tự nhiên **60,7%** so với **56,2%** khi vòi đối bên lành, kèm **20%** mở vòi phải chuyển cắt vòi trong mổ [ABSTRACT VERIFIED].
 
 &emsp;Dạy thế nào: bảo tồn khi vòi đối bên tổn thương hoặc yếu tố vô sinh, không hứa hẹn khi vòi đối bên lành.
 
@@ -835,7 +876,7 @@ Methotrexate → ức chế dihydrofolate reductase → giảm tetrahydrofolate 
 
 &emsp;Dạy thế nào: một liều cho ca chọn lọc thuận lợi, hai liều khi hCG cao hoặc khối lớn và người bệnh chấp nhận tác dụng phụ.
 
-&emsp;**Mâu thuẫn 6 — Anti-D cho hay không cho:** chuẩn cũ cho **250 IU** khi mổ, NICE mới không dùng dự phòng tới hết **11+6 tuần** [NGOÀI ABSTRACT].
+&emsp;**Mâu thuẫn 6 — Anti-D cho hay không cho:** chuẩn cũ cho **250 IU** khi mổ, NICE cập nhật 17/06/2026 không dùng dự phòng tới hết **11+6 tuần** nhưng cho ít nhất **250 IU** ở **12+0 đến 12+6 tuần** khi xử trí nội khoa hoặc phẫu thuật ở người RhD âm [NGOÀI ABSTRACT].
 
 &emsp;Dạy thế nào: nêu cả hai chuẩn kèm nguồn, quyết định theo phác đồ địa phương, không suy diễn từ guideline phá thai và mất thai.
 
@@ -848,12 +889,14 @@ Methotrexate → ức chế dihydrofolate reductase → giảm tetrahydrofolate 
 | Tình huống | Hành động ngay | Mốc nhớ |
 |---|---|---|
 | Sốc, đau bụng, thử thai dương | BOX ĐỎ, máu, mổ cầm máu | FAST dịch Morrison LR+ 112 [ABSTRACT VERIFIED] |
-| Ổn định, thai ngoài rõ, đủ tiêu chuẩn | Methotrexate hoặc chờ đợi hCG thấp | Khối dưới 35 mm, hCG dưới 1.500 [NGOÀI ABSTRACT] |
+| Ổn định, thai ngoài rõ, đủ tiêu chuẩn | Methotrexate, hoặc chờ đợi khi hCG tới 1.000 và cân nhắc trên 1.000 dưới 1.500 | Khối dưới 35 mm, không tim thai, tái khám được [NGOÀI ABSTRACT] |
+| Đang chờ đợi | hCG ngày 2, ngày 4 và ngày 7 | Mỗi mốc giảm ít nhất 15% so với giá trị trước, không đủ thì rà soát cấp trên [NGOÀI ABSTRACT] |
 | Ổn định, hCG cao hoặc tim thai | Mổ tuyến đầu | hCG từ 5.000 [NGOÀI ABSTRACT] |
 | Chưa thấy thai ở đâu | PUL, hCG nối tiếp, dặn vỡ | Chỉ 6–20% là thai ngoài [ABSTRACT VERIFIED] |
 | Thấy thai trong, nguy cơ cao | Quét phần phụ tìm dị vị trí | Hỗ trợ sinh sản là cờ đỏ [NGOÀI ABSTRACT] |
-| Sau mở vòi | hCG tới âm tính | Tồn lưu 7% trong ESEP [ABSTRACT VERIFIED] |
-| Rh âm, thai nhỏ | Anti-D theo phác đồ địa phương | NICE mới không dùng tới 11+6 tuần [NGOÀI ABSTRACT] |
+| Sau mở vòi | hCG ngày 7 rồi hằng tuần tới âm tính | Tồn lưu 7% trong ESEP [ABSTRACT VERIFIED] |
+| Sau cắt vòi | Thử thai nước tiểu sau 3 tuần | Dương tính thì tái khám đánh giá lại [NGOÀI ABSTRACT] |
+| RhD âm, thai nhỏ | Anti-D theo mốc tuổi thai và phác đồ địa phương | NICE không dùng tới hết 11+6 tuần, 12+0–12+6 tuần cho ít nhất 250 IU khi nội khoa hoặc phẫu thuật [NGOÀI ABSTRACT] |
 
 ## 12. TÓM TẮT — 10 ĐIỂM CẦN NHỚ
 
@@ -865,8 +908,8 @@ Methotrexate → ức chế dihydrofolate reductase → giảm tetrahydrofolate 
 6. Thai chưa rõ vị trí chỉ 6–20% cuối cùng là thai ngoài tử cung, nhưng mọi ca cần hCG nối tiếp và dặn dấu hiệu vỡ [ABSTRACT VERIFIED].
 7. Dịch khoang Morrison báo động nhu cầu mổ, siêu âm tại giường rút ngắn thời gian tới chẩn đoán vỡ [ABSTRACT VERIFIED].
 8. Ca vỡ sốc là ABCDE, máu sớm và mổ cầm máu song song, không chờ xét nghiệm [NGOÀI ABSTRACT].
-9. Methotrexate và chờ đợi chỉ cho ca ổn định chưa vỡ đủ tiêu chuẩn chọn lọc và tái khám được, hCG thấp ổn định chờ đợi ngang hàng methotrexate [ABSTRACT VERIFIED].
-10. Mở vòi không cải thiện sinh sản khi vòi đối bên lành và bắt buộc theo dõi hCG, anti-D dạy đổi chuẩn NICE mới so với chuẩn cũ [ABSTRACT VERIFIED].
+9. Methotrexate và chờ đợi chỉ cho ca ổn định chưa vỡ đủ tiêu chuẩn chọn lọc và tái khám được, chờ đợi theo hCG ngày 2, ngày 4 và ngày 7 với mỗi mốc giảm ít nhất 15% so với giá trị trước [NGOÀI ABSTRACT].
+10. Mở vòi không cải thiện thai tiếp diễn do thụ thai tự nhiên khi vòi đối bên lành và bắt buộc theo dõi hCG, anti-D theo NICE không cho tới hết 11+6 tuần nhưng cho ít nhất 250 IU ở 12+0–12+6 tuần khi xử trí nội khoa hoặc phẫu thuật [NGOÀI ABSTRACT].
 
 ---
 
@@ -876,7 +919,7 @@ Methotrexate → ức chế dihydrofolate reductase → giảm tetrahydrofolate 
 > 2. Thai vòi ổn định hCG dưới 1.500 IU/L, methotrexate có hơn chờ đợi rõ ràng không?
 > 3. Vòi đối bên lành, mở vòi đổi lại nguy cơ gì?
 >
-> *(Đáp án: 1. Tăng tối thiểu 33% [ABSTRACT VERIFIED]. 2. Không, thành công 83% so với 76% giả dược và không khác biệt [ABSTRACT VERIFIED]. 3. Tồn lưu nguyên bào nuôi 7% so với dưới 1% và tái phát 8% so với 5% [ABSTRACT VERIFIED].)*
+> *(Đáp án: 1. Tăng tối thiểu 33% [ABSTRACT VERIFIED]. 2. Không khác biệt có ý nghĩa chung với 83% so với 76% giả dược, phân nhóm 1.000–1.500 IU/L chưa kết luận [ABSTRACT VERIFIED]. 3. Tồn lưu nguyên bào nuôi 7% so với dưới 1%, tái phát 8% so với 5% và 20% mở vòi chuyển cắt vòi trong mổ [ABSTRACT VERIFIED].)*
 
 ---
 
@@ -896,13 +939,15 @@ Methotrexate → ức chế dihydrofolate reductase → giảm tetrahydrofolate 
 
 &emsp;Giới hạn thứ bảy là liều chống chỉ định chi tiết của methotrexate, thời gian tránh thai sau methotrexate và tỉ lệ chế phẩm máu không nằm trong bộ bằng chứng, bài dạy định tính kèm nhãn [NGOÀI ABSTRACT].
 
-&emsp;Giới hạn thứ tám là anti-D đang đổi chuẩn giữa NICE mới, sách cũ và phạm vi hẹp của cập nhật ACOG, bài không suy diễn phạm vi guideline này sang guideline khác, xem §14, mục 26.
+&emsp;Giới hạn thứ tám là anti-D đang đổi chuẩn giữa NICE cập nhật 17/06/2026 với mốc 11+6 và 12+0–12+6 tuần, sách cũ và phạm vi hẹp của cập nhật ACOG, bài không suy diễn phạm vi guideline này sang guideline khác, xem §14, mục 26.
 
 &emsp;Giới hạn thứ chín là chưa đối chiếu văn bản Bộ Y tế Việt Nam và không có dữ liệu Việt Nam trong bộ bằng chứng, ngưỡng Việt Nam không dạy như đã kiểm chứng [NGOÀI ABSTRACT].
 
 &emsp;Giới hạn thứ mười là mô hình phân tầng thai chưa rõ vị trí triển khai tại Anh cần xét nghiệm và quy trình riêng, tính áp dụng tại Việt Nam là suy luận, xem §14, mục 7.
 
 &emsp;Về tạp chí, American Journal of Preventive Medicine và American Journal of Epidemiology được ghi tạm thời ở nhóm xếp hạng ba trong bản đồ tạp chí, chưa đối chiếu xếp hạng chính thức, số liệu từ hai nguồn này cần đọc kèm giới hạn đó, xem §14, mục 14 và mục 25.
+
+&emsp;Hai nguồn xếp hạng ba đó chỉ dùng theo hướng định tính trong kiểm tra trích dẫn nên không phát sinh cảnh báo, và việc không có cảnh báo không có nghĩa xếp hạng đã được đối chiếu chính thức.
 
 &emsp;Kiểm tra trích dẫn chính thức và danh sách cảnh báo, nếu có, được báo cáo đầy đủ trong handoff giao bài kèm báo cáo kiểm tra.
 
@@ -1008,13 +1053,13 @@ Methotrexate → ức chế dihydrofolate reductase → giảm tetrahydrofolate 
 20. **Hajenius và cộng sự.** "Interventions for Tubal Ectopic Pregnancy." *Cochrane Database of Systematic Reviews*. PMID: 17253448. [ABSTRACT VERIFIED]
 &emsp;Tổng quan Cochrane cũ về can thiệp thai vòi trứng, kết luận chờ đợi đã được bằng chứng muộn hơn cập nhật.
 21. **Fernandez và cộng sự.** "Fertility after Ectopic Pregnancy: The DEMETER Randomized Trial." *Human Reproduction*. PMID: 23482340. [ABSTRACT VERIFIED]
-&emsp;Thử nghiệm ngẫu nhiên sinh sản sau methotrexate, mổ bảo tồn và cắt vòi theo mức hoạt động của bệnh.
+&emsp;Thử nghiệm ngẫu nhiên sinh sản sau methotrexate, mổ bảo tồn kèm methotrexate sau mổ và cắt vòi theo mức hoạt động của bệnh.
 22. **Mol và cộng sự.** "Salpingotomy versus Salpingectomy in Women with Tubal Pregnancy: The ESEP Study." *The Lancet*. PMID: 24499812. [ABSTRACT VERIFIED]
 &emsp;Thử nghiệm ngẫu nhiên mở vòi so với cắt vòi khi vòi đối bên lành, gồm sinh sản, tồn lưu nguyên bào nuôi và tái phát.
 23. **Kirk và cộng sự.** "Diagnosing Ectopic Pregnancy and Current Concepts in the Management of Pregnancy of Unknown Location." *Human Reproduction Update*. PMID: 24101604. [ABSTRACT VERIFIED]
 &emsp;Tổng quan chẩn đoán siêu âm thai ngoài tử cung và quản lý thai chưa rõ vị trí, nền độ chính xác của siêu âm đầu dò.
 24. **Jurkovic và cộng sự.** "Single-dose Systemic Methotrexate vs Expectant Management for Treatment of Tubal Ectopic Pregnancy: A Placebo-controlled Randomized Trial." *Ultrasound in Obstetrics and Gynecology*. PMID: 27731538. [ABSTRACT VERIFIED]
-&emsp;Thử nghiệm ngẫu nhiên có giả dược ở thai vòi ổn định hCG thấp, nền cho lựa chọn theo dõi chờ đợi.
+&emsp;Thử nghiệm ngẫu nhiên có giả dược ở thai vòi ổn định hCG thấp, nền cho lựa chọn theo dõi chờ đợi, phân nhóm hCG cao hơn trong khoảng chọn lọc còn thiếu lực kết luận.
 25. **Bouyer và cộng sự.** "Risk Factors for Ectopic Pregnancy: A Comprehensive Analysis Based on a Large Case-control, Population-based Study in France." *American Journal of Epidemiology*. PMID: 12543617. [ABSTRACT VERIFIED]
 &emsp;Nghiên cứu bệnh chứng lớn về yếu tố nguy cơ, nổi bật tiền sử nhiễm trùng vùng chậu và hút thuốc.
 26. **American College of Obstetricians and Gynecologists.** "ACOG Clinical Practice Update: Rh D Immune Globulin Administration after Abortion or Pregnancy Loss at Less Than Twelve Weeks of Gestation." *Obstetrics and Gynecology*. PMID: 39255498. [ABSTRACT VERIFIED]
