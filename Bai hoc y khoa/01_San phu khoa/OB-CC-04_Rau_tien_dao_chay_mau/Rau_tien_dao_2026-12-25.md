@@ -19,7 +19,7 @@
 
 &emsp;Hướng dẫn Green-top số 27a của Trường Cao đẳng Sản phụ khoa Hoàng gia Anh (Royal College of Obstetricians and Gynaecologists, RCOG), ấn bản mới năm 2026, là xương sống phía Anh của bài này [FULL TEXT VERIFIED].
 
-&emsp;Phía Hoa Kỳ, bài dựa vào đồng thuận của Hội Sản phụ khoa Hoa Kỳ và Hiệp hội Y học Mẹ và Thai (American College of Obstetricians and Gynecologists và Society for Maternal-Fetal Medicine, ACOG và SMFM) về rau cài răng lược, cùng khuyến cáo SMFM về chảy máu giai đoạn sinh non muộn [ABSTRACT VERIFIED].
+&emsp;Phía Hoa Kỳ, bài dựa vào đồng thuận của Hội Sản phụ khoa Hoa Kỳ và Hiệp hội Y học Mẹ và Thai (American College of Obstetricians and Gynecologists và Society for Maternal-Fetal Medicine, ACOG và SMFM) về rau cài răng lược, cùng khuyến cáo SMFM về chảy máu giai đoạn sinh non muộn và Committee Opinion 831 của ACOG về thời điểm sinh sớm có chỉ định y khoa [ABSTRACT VERIFIED].
 
 &emsp;Cần sửa ngay một hiểu lầm hay gặp là ACOG không có Practice Bulletin riêng về rau tiền đạo, nên không được trích dẫn một văn bản không tồn tại.
 
@@ -30,7 +30,7 @@
 - Giải thích cơ chế chảy máu ở đoạn dưới tử cung và cơ chế rau cài răng lược bằng chuỗi nhân quả.
 - Dùng siêu âm đầu dò âm đạo đo khoảng cách mép rau tới lỗ trong để phân loại và lập kế hoạch sinh.
 - Xử trí chảy máu cấp theo thứ tự hồi sức, máu dự trữ, corticoid đúng cửa sổ và quyết định sinh không trì hoãn khi mẹ hoặc thai không ổn định.
-- Chọn thời điểm mổ theo đối chiếu SMFM và RCOG 2026, đồng thời chuẩn bị kỹ thuật tránh rau, bóng chèn, khâu cầm máu và cắt tử cung khi có rau cài răng lược.
+- Chọn thời điểm mổ theo đối chiếu ACOG Committee Opinion 831, SMFM và RCOG 2026, đồng thời chuẩn bị kỹ thuật tránh rau, bóng chèn, khâu cầm máu và cắt tử cung khi có rau cài răng lược.
 
 ### 0.1 Nền tảng tối thiểu cần dùng ngay [CỐT LÕI]
 
@@ -75,6 +75,8 @@
 
 &emsp;Mép rau cách lỗ trong từ 20 mm trở lên được xem là vị trí bình thường, không còn là bệnh lý vị trí rau [FULL TEXT VERIFIED].
 
+&emsp;Biên 0 mm nghĩa là mép rau chạm tới lỗ trong, tức là không còn khoảng cách an toàn giữa mép rau và lỗ trong, nên không xếp vào nhóm rau bám thấp bàn thử chuyển dạ 11–20 mm mà xử trí nghiêng về rau tiền đạo với mổ kế hoạch [NGOÀI ABSTRACT].
+
 &emsp;Điểm mấu chốt là phân loại hiện hành dựa trên hình ảnh siêu âm và một số đo khoảng cách cụ thể, thay vì dựa trên cảm giác khám lâm sàng phụ thuộc độ mở cổ tử cung.
 
 &emsp;RCOG 2026 nói rõ cách phân loại chuẩn hóa này ít gây nhầm lẫn hơn phân loại lâm sàng cũ gồm bám thấp, bám mép và che một phần [FULL TEXT VERIFIED].
@@ -91,7 +93,7 @@
 |---|---|---|
 | Trung tâm hoặc toàn phần, che toàn bộ lỗ trong | Rau tiền đạo | Mổ lấy thai kế hoạch, nguy cơ cao nhất khi mặt trước kèm mổ cũ |
 | Bán trung tâm hoặc bán phần, che một phần lỗ trong | Rau tiền đạo, không tách riêng | Như trên, bỏ khái niệm bán phần vì phụ thuộc độ mở cổ tử cung |
-| Bám mép, mép rau tới sát lỗ trong chưa che | Bám thấp nếu cách lỗ trong dưới 20 mm, tiền đạo nếu chạm hoặc che lỗ trong | Số đo mm quyết định thử chuyển dạ hay mổ |
+| Bám mép, mép rau tới sát lỗ trong chưa che | Bám thấp nếu cách lỗ trong 1–19 mm, tiền đạo hoặc biên 0 mm nếu chạm hoặc che lỗ trong | Biên 0 mm không bàn thử chuyển dạ như nhóm 11–20 mm |
 | Bám thấp ở đoạn dưới chưa tới lỗ trong | Bám thấp nếu dưới 20 mm, bình thường nếu từ 20 mm | Từ 20 mm không còn bệnh lý vị trí |
 
 &emsp;Khi thi theo thuật ngữ cũ vẫn hỏi bốn thể, người học trả lời bằng bảng đối chiếu này và nói rõ thể nào gộp vào rau tiền đạo, thể nào gộp vào rau bám thấp.
@@ -126,11 +128,19 @@
 
 ![Rau cài răng lược theo độ sâu: accreta dính cơ, increta xâm nhập cơ, percreta xuyên thanh mạc (serosa = thanh mạc, myometrium = cơ tử cung, endometrium = nội mạc). Nguồn: Lecturio.](images/03_phan_loai_rau_cai_rang_luoc.jpg)
 
-&emsp;Silver và cộng sự năm 2006 là nguồn gốc của bảng nguy cơ kinh điển, trong 723 phụ nữ có rau tiền đạo nguy cơ rau cài răng lược là 3%, 11%, 40%, 61% và 67% theo lần mổ lấy thai lặp lại thứ nhất, thứ hai, thứ ba, thứ tư và thứ năm trở lên [ABSTRACT VERIFIED].
+&emsp;Silver và cộng sự năm 2006 là nguồn gốc của bảng nguy cơ kinh điển ở 723 phụ nữ có rau tiền đạo, và bảng phải đọc theo số lần mổ lấy thai cũ trước thai kỳ này, không đọc theo chữ mổ lặp lại trong abstract vì cách đọc đó lệch một bậc [FULL TEXT VERIFIED].
 
-&emsp;Mẫu số của bảng này phải nói rõ khi dạy, vì đây là nguy cơ ở người đã có rau tiền đạo theo lần mổ lấy thai thứ mấy, không phải nguy cơ của mọi thai phụ từng mổ cũ.
+| Số mổ lấy thai cũ | Nguy cơ rau cài răng lược khi có rau tiền đạo |
+|---|---|
+| 0 lần, lần mổ này là mổ đầu | 3% |
+| 1 lần | 11% |
+| 2 lần | 40% |
+| 3 lần | 61% |
+| Từ 4 lần trở lên | 67% |
 
-&emsp;Cách đọc phổ biến quy đổi thành không mổ cũ khoảng 3% và một mổ cũ khoảng 11% là cách đọc lại bảng gốc, và người dạy phải ghi chú quy đổi đó thay vì trình bày như số nguyên văn.
+&emsp;Mẫu số của bảng này phải nói rõ khi dạy, vì đây là nguy cơ ở người đã có rau tiền đạo phân tầng theo số mổ cũ, không phải nguy cơ của mọi thai phụ từng mổ cũ [FULL TEXT VERIFIED].
+
+&emsp;Cảnh báo lệch bậc là điểm thi hay bẫy nhất của bảng này, vì 3% ứng với không mổ cũ chứ không ứng với một mổ cũ, và một mổ cũ đã là 11% [FULL TEXT VERIFIED].
 
 &emsp;Trong toàn thể ca mổ không chuyển dạ của cùng nghiên cứu, rau cài răng lược tăng từ 0,24% ở lần mổ đầu lên 6,74% ở lần mổ thứ sáu trở lên [ABSTRACT VERIFIED].
 
@@ -163,7 +173,7 @@
 > 1. Mép rau cách lỗ trong 15 mm không che lỗ trong gọi là gì theo RCOG 2026?
 > 2. Bảng nguy cơ 3%, 11%, 40%, 61%, 67% có mẫu số là gì?
 >
-> *(Đáp án: 1. Rau bám thấp, vì dưới 20 mm và không che lỗ trong [FULL TEXT VERIFIED]. 2. Phụ nữ đã có rau tiền đạo, theo lần mổ lấy thai lặp lại thứ mấy [ABSTRACT VERIFIED].)*
+> *(Đáp án: 1. Rau bám thấp, vì dưới 20 mm và không che lỗ trong [FULL TEXT VERIFIED]. 2. Phụ nữ đã có rau tiền đạo, phân tầng theo số mổ lấy thai cũ, với 0 mổ cũ là 3% và 1 mổ cũ là 11% [FULL TEXT VERIFIED].)*
 
 ---
 
@@ -360,15 +370,19 @@ Xuyên thanh mạc → xâm nhập bàng quang và mô lân cận
 
 &emsp;SMFM ghi cửa sổ sinh mạch máu tiền đạo ổn định là 34–37 tuần với GRADE 1B [ABSTRACT VERIFIED].
 
+&emsp;ACOG Committee Opinion 831 ghi cửa sổ mạch máu tiền đạo là 34 0/7 đến 37 0/7 tuần [NGOÀI ABSTRACT].
+
 ### 3.5 Khoảng cách mép rau và khả năng sinh ngả âm đạo
 
 &emsp;Jansen và cộng sự năm 2019, trong phân tích gộp rau bám thấp, ghi sinh ngả âm đạo thành công 43% khi khoảng cách mép rau tới lỗ trong 0–10 mm, 85% khi 11–20 mm và 82% khi trên 20 mm [ABSTRACT VERIFIED].
+
+&emsp;Nhóm 0–10 mm của Jansen gộp cả biên 0 mm, tức là mép rau chạm lỗ trong, nên con số 43% không được dùng để biện minh thử chuyển dạ cho riêng ca biên 0 mm [ABSTRACT VERIFIED].
 
 &emsp;Khoảng cách càng ngắn càng nhiều chảy máu trước sinh, trong khi băng huyết sau sinh không phụ thuộc khoảng cách trong cùng phân tích [ABSTRACT VERIFIED].
 
 &emsp;Froeliger và cộng sự năm 2022 ghi băng huyết sau sinh nặng trên 1.000 mL ở nhóm thử chuyển dạ 22,9% so với mổ chủ động 23,0% trong rau bám thấp [ABSTRACT VERIFIED].
 
-&emsp;Tỉ lệ sinh ngả âm đạo trong nhóm thử chuyển dạ là 50,0% khi khoảng cách 11–20 mm so với 18,5% khi khoảng cách 1–10 mm [ABSTRACT VERIFIED].
+&emsp;Tỉ lệ sinh ngả âm đạo trong nhóm thử chuyển dạ là 50,0% khi khoảng cách 11–20 mm so với 18,5% khi khoảng cách 1–10 mm, và nhóm 1–10 mm này đã loại biên 0 mm ra khỏi mẫu số [ABSTRACT VERIFIED].
 
 &emsp;Bhide và cộng sự năm 2003 ghi tỉ lệ mổ lấy thai 90% khi khoảng cách mép rau tới lỗ trong 0,1–2,0 cm, giảm còn 37% khi trên 2,0 cm [ABSTRACT VERIFIED].
 
@@ -405,27 +419,31 @@ Xuyên thanh mạc → xâm nhập bàng quang và mô lân cận
 
 ### 4.3 Thử chuyển dạ khi rau bám thấp 11–20 mm
 
-&emsp;Jansen và cộng sự năm 2019 ghi sinh ngả âm đạo thành công 85% ở khoảng cách 11–20 mm so với 43% ở 0–10 mm [ABSTRACT VERIFIED].
+&emsp;Jansen và cộng sự năm 2019 ghi sinh ngả âm đạo thành công 85% ở khoảng cách 11–20 mm so với 43% ở 0–10 mm, nhóm sau gộp cả biên 0 mm [ABSTRACT VERIFIED].
 
 &emsp;RCOG 2026 khuyến cáo bàn thử chuyển dạ ở nhóm 11–20 mm không triệu chứng sau 36 tuần [FULL TEXT VERIFIED].
 
-&emsp;Dạy thế nào: 11–20 mm là vùng bàn thử chuyển dạ có chuẩn bị mổ cấp cứu, 0–10 mm nghiêng mạnh về mổ kế hoạch.
+&emsp;Dạy thế nào: 11–20 mm là vùng bàn thử chuyển dạ có chuẩn bị mổ cấp cứu, 1–10 mm nghiêng mạnh về mổ kế hoạch, còn biên 0 mm chạm lỗ trong thì không bàn thử chuyển dạ mà đi đường mổ kế hoạch như rau tiền đạo.
 
 ### 4.4 Thời điểm sinh rau tiền đạo ổn định
+
+&emsp;ACOG Committee Opinion 831 ghi thời điểm sinh rau tiền đạo không biến chứng là 36 0/7 đến 37 6/7 tuần [NGOÀI ABSTRACT].
 
 &emsp;SMFM năm 2018 khuyến cáo sinh ở 36–37 6/7 tuần cho rau tiền đạo ổn định không chảy máu, GRADE 1B [ABSTRACT VERIFIED].
 
 &emsp;RCOG 2026 khuyến cáo sinh kế hoạch không muộn hơn 37+6 tuần theo triệu chứng [FULL TEXT VERIFIED].
 
-&emsp;Dạy thế nào: hai cửa sổ chồng nhau và đều là sinh kế hoạch trước khi chảy máu buộc mổ cấp cứu, chọn một hệ guideline và ghi rõ nguồn.
+&emsp;Dạy thế nào: các cửa sổ chồng nhau và đều là sinh kế hoạch trước khi chảy máu buộc mổ cấp cứu, chọn một hệ guideline và ghi rõ nguồn.
 
 ### 4.5 Thời điểm sinh rau cài răng lược ổn định
+
+&emsp;ACOG Committee Opinion 831 ghi thời điểm sinh khi nghi ngờ rau cài răng lược, xâm nhập cơ hoặc xuyên cơ là 34 0/7 đến 35 6/7 tuần, sớm hơn cả hai cửa sổ còn lại trong bài này [NGOÀI ABSTRACT].
 
 &emsp;SMFM khuyến cáo sinh ở 34–37 tuần cho rau cài răng lược ổn định, GRADE 1B [ABSTRACT VERIFIED].
 
 &emsp;RCOG 2026 ghi sinh kế hoạch 36+1 đến 37+0 tuần khi không có yếu tố nguy cơ sinh non hoặc chảy máu trước sinh [FULL TEXT VERIFIED].
 
-&emsp;Dạy thế nào: cửa sổ Anh muộn hơn cửa sổ Hoa Kỳ, dạy đối chiếu cả hai kèm lý do cân bằng non tháng với mổ khẩn.
+&emsp;Dạy thế nào: ACOG Committee Opinion 831 là mốc sớm nhất, SMFM cho khoảng rộng hơn và RCOG 2026 muộn nhất khi không nguy cơ chảy máu, dạy đối chiếu cả ba kèm lý do cân bằng non tháng với mổ khẩn và không trộn thành một khoảng tự chế.
 
 ### 4.6 Không trì hoãn sinh vì corticoid khi chảy máu hoạt động
 
@@ -471,7 +489,11 @@ Xuyên thanh mạc → xâm nhập bàng quang và mô lân cận
 
 &emsp;Cùng thử nghiệm ghi acid tranexamic không giảm cắt tử cung, nguy cơ tương đối 1,02 [ABSTRACT VERIFIED].
 
-&emsp;Dạy thế nào: dùng sớm trong chảy máu sản khoa như ngoại suy ghi rõ, không có thử nghiệm riêng trên chảy máu rau tiền đạo trước sinh.
+&emsp;Phác đồ WOMAN cho liều thứ hai 1 g tĩnh mạch khi chảy máu vẫn tiếp diễn sau 30 phút từ liều đầu, hoặc khi chảy máu đã dừng rồi chảy lại trong vòng 24 giờ từ liều đầu [ABSTRACT VERIFIED].
+
+&emsp;Liều thứ hai không phải lý do trì hoãn bóng chèn, khâu ép hay cắt tử cung, vì acid tranexamic không giảm cắt tử cung trong cùng thử nghiệm [ABSTRACT VERIFIED].
+
+&emsp;Dạy thế nào: dùng sớm trong chảy máu sản khoa như ngoại suy ghi rõ, liều thứ hai chỉ khi đủ điều kiện của WOMAN và không có thử nghiệm riêng trên chảy máu rau tiền đạo trước sinh.
 
 ### 4.12 Bảo tồn để rau tại chỗ so với cắt tử cung
 
@@ -483,10 +505,10 @@ Xuyên thanh mạc → xâm nhập bàng quang và mô lân cận
 
 ### 🛑 DỪNG 1 PHÚT — TỰ KIỂM TRA
 
-> 1. Rau tiền đạo ổn định không chảy máu, hai cửa sổ sinh kế hoạch là gì?
+> 1. Rau tiền đạo ổn định không chảy máu, các cửa sổ sinh kế hoạch là gì?
 > 2. Bóng chèn giảm được kết cục nào và không giảm kết cục nào trong phân tích gộp đã dạy?
 >
-> *(Đáp án: 1. SMFM 36–37 6/7 tuần [ABSTRACT VERIFIED] và RCOG 2026 không muộn hơn 37+6 tuần [FULL TEXT VERIFIED]. 2. Giảm mất máu ước tính, không giảm truyền máu, hồi sức tích cực hay cắt tử cung [ABSTRACT VERIFIED].)*
+> *(Đáp án: 1. ACOG Committee Opinion 831 ở 36 0/7 đến 37 6/7 tuần [NGOÀI ABSTRACT], SMFM 36–37 6/7 tuần [ABSTRACT VERIFIED] và RCOG 2026 không muộn hơn 37+6 tuần [FULL TEXT VERIFIED]. 2. Giảm mất máu ước tính, không giảm truyền máu, hồi sức tích cực hay cắt tử cung [ABSTRACT VERIFIED].)*
 
 ---
 
@@ -545,13 +567,13 @@ quyết định sinh ngay nếu mẹ hoặc thai không ổn định
 
 &emsp;Anti-D cho người Rh(D) âm chảy máu trước sinh chưa có nguồn đối chiếu trong bài này, nên chỉ nhắc nguyên tắc cần đánh giá và không dạy liều [NGOÀI ABSTRACT].
 
-### 5.3 Thời điểm sinh đối chiếu SMFM và RCOG 2026 [CỐT LÕI]
+### 5.3 Thời điểm sinh đối chiếu ACOG, SMFM và RCOG 2026 [CỐT LÕI]
 
-| Tình huống | SMFM 2018 | RCOG 2026 |
+| Tình huống | ACOG Committee Opinion 831 và SMFM 2018 | RCOG 2026 |
 |---|---|---|
-| Rau tiền đạo ổn định không chảy máu | Sinh 36–37 6/7 tuần, GRADE 1B | Sinh kế hoạch không muộn hơn 37+6 tuần |
-| Rau cài răng lược ổn định | Sinh 34–37 tuần, GRADE 1B | 36+1 đến 37+0 tuần nếu không nguy cơ sinh non hoặc chảy máu |
-| Mạch máu tiền đạo ổn định | Sinh 34–37 tuần, GRADE 1B | Hướng dẫn riêng, không trong bài này |
+| Rau tiền đạo ổn định không chảy máu | ACOG 36 0/7 đến 37 6/7 tuần [NGOÀI ABSTRACT], SMFM 36–37 6/7 tuần GRADE 1B | Sinh kế hoạch không muộn hơn 37+6 tuần |
+| Rau cài răng lược ổn định | ACOG 34 0/7 đến 35 6/7 tuần [NGOÀI ABSTRACT], SMFM 34–37 tuần GRADE 1B | 36+1 đến 37+0 tuần nếu không nguy cơ sinh non hoặc chảy máu |
+| Mạch máu tiền đạo ổn định | ACOG 34 0/7 đến 37 0/7 tuần [NGOÀI ABSTRACT], SMFM 34–37 tuần GRADE 1B | Hướng dẫn riêng, không trong bài này |
 
 &emsp;Schwartz và cộng sự năm 2022 đề xuất mổ ở 38 0/7 đến 38 6/7 tuần cho rau tiền đạo không biến chứng, nhất là không chảy máu trước sinh [ABSTRACT VERIFIED].
 
@@ -576,7 +598,7 @@ Thuốc tăng co + acid tranexamic sớm → bóng chèn đoạn dưới → kh�
   → thắt mạch / cắt tử cung khi không cầm được hoặc rau cài răng lược
 ```
 
-&emsp;Bước thuốc gồm thuốc tăng co tử cung và acid tranexamic dùng sớm, liều thuốc tăng co cụ thể chưa đối chiếu trong bài này [NGOÀI ABSTRACT].
+&emsp;Bước thuốc gồm thuốc tăng co tử cung và acid tranexamic 1 g tĩnh mạch dùng sớm, với liều thứ hai 1 g chỉ khi chảy máu tiếp diễn sau 30 phút hoặc chảy lại trong 24 giờ từ liều đầu theo phác đồ WOMAN, còn liều thuốc tăng co cụ thể chưa đối chiếu trong bài này [ABSTRACT VERIFIED].
 
 ![Ống tranexamic acid — thuốc chống tiêu sợi huyết dùng sớm khi chảy máu sản khoa. Nguồn: LSHTM.](images/18_ong_tranexamic_acid.jpg)
 
@@ -626,7 +648,7 @@ Thuốc tăng co + acid tranexamic sớm → bóng chèn đoạn dưới → kh�
 
 &emsp;Giảm co cân nhắc trong 48 giờ để kịp corticoid theo RCOG 2026, không khâu vòng cổ tử cung [FULL TEXT VERIFIED].
 
-&emsp;Chốt ngày sinh kế hoạch theo một hệ guideline, rau tiền đạo ổn định không muộn hơn 37+6 tuần theo RCOG 2026 hoặc 36–37 6/7 tuần theo SMFM [FULL TEXT VERIFIED].
+&emsp;Chốt ngày sinh kế hoạch theo một hệ guideline ghi rõ nguồn, rau tiền đạo ổn định ở 36 0/7 đến 37 6/7 tuần theo ACOG Committee Opinion 831 [NGOÀI ABSTRACT], 36–37 6/7 tuần theo SMFM [ABSTRACT VERIFIED] hoặc không muộn hơn 37+6 tuần theo RCOG 2026 [FULL TEXT VERIFIED].
 
 #### Phác đồ 3: Rau tiền đạo kèm sẹo mổ cũ, nghi cài răng lược
 
@@ -634,7 +656,7 @@ Thuốc tăng co + acid tranexamic sớm → bóng chèn đoạn dưới → kh�
 
 &emsp;Hội chẩn đa chuyên khoa, tư vấn cắt tử cung và truyền máu khối lượng lớn, máu dự trữ trong phòng mổ, kế hoạch tránh phá vỡ bánh rau.
 
-&emsp;Sinh kế hoạch theo cửa sổ đã chọn, SMFM 34–37 tuần hoặc RCOG 2026 ở 36+1 đến 37+0 tuần khi không nguy cơ sinh non và chảy máu [ABSTRACT VERIFIED].
+&emsp;Sinh kế hoạch theo cửa sổ đã chọn và ghi rõ hệ, ACOG Committee Opinion 831 ở 34 0/7 đến 35 6/7 tuần [NGOÀI ABSTRACT], SMFM 34–37 tuần [ABSTRACT VERIFIED] hoặc RCOG 2026 ở 36+1 đến 37+0 tuần khi không nguy cơ sinh non và chảy máu [FULL TEXT VERIFIED].
 
 &emsp;Trong mổ lấy thai tránh rau, không cố bóc rau khi không có mặt phẳng tách, cắt tử cung để rau tại chỗ là cách thường được chấp nhận [ABSTRACT VERIFIED].
 
@@ -671,7 +693,7 @@ Có sẹo mổ cũ và dấu hiệu cài răng lược không?
 │
 └─ Ổn định, chảy máu đã dừng
    PLAN A: chờ đợi giám sát → corticoid đúng cửa sổ
-   → sinh kế hoạch theo SMFM hoặc RCOG 2026
+   → sinh kế hoạch theo hệ đã chọn, ACOG, SMFM hoặc RCOG 2026
    PLAN B: chảy máu lại, chuyển dạ, suy thai
    → quay ngay nhánh cấp cứu, hủy lịch kế hoạch
         ↓
@@ -700,13 +722,17 @@ Rau che lỗ trong → mổ lấy thai kế hoạch
 
 &emsp;Sai lầm thứ tám là chờ đủ corticoid khi chảy máu hoạt động và mẹ không ổn định, trái khuyến cáo SMFM GRADE 1B [ABSTRACT VERIFIED].
 
-&emsp;Sai lầm thứ chín là trộn cửa sổ sinh của SMFM và RCOG 2026 thành một khoảng tự chế, làm mất nguồn gốc của quyết định.
+&emsp;Sai lầm thứ chín là trộn cửa sổ sinh của ACOG Committee Opinion 831, SMFM và RCOG 2026 thành một khoảng tự chế, làm mất nguồn gốc của quyết định, đặc biệt khi mốc cài răng lược của ACOG sớm hơn hẳn mốc của RCOG 2026 [NGOÀI ABSTRACT].
 
 &emsp;Sai lầm thứ mười là cắt xuyên bánh rau mặt trước vì đường rạch quen thuộc, gây mất máu mẹ và thai cùng lúc.
 
 &emsp;Sai lầm thứ 11 là cố bóc rau cài răng lược để bảo tồn tử cung bằng mọi giá, xé cơ và mở mạch máu lớn.
 
-&emsp;Sai lầm thứ 13 là quên loại trừ mạch máu tiền đạo khi rau bám thấp giữa thai kỳ, bỏ sót nguồn máu của thai [ABSTRACT VERIFIED].
+&emsp;Sai lầm thứ 12 là đọc bảng Silver lệch một bậc, gán 3% cho một mổ cũ trong khi 3% là không mổ cũ và một mổ cũ đã là 11% khi có rau tiền đạo [FULL TEXT VERIFIED].
+
+&emsp;Sai lầm thứ 13 là xếp biên 0 mm chạm lỗ trong vào nhóm bám thấp bàn thử chuyển dạ, hoặc cho liều acid tranexamic thứ hai ngoài điều kiện chảy tiếp sau 30 phút hay chảy lại trong 24 giờ của WOMAN [ABSTRACT VERIFIED].
+
+&emsp;Sai lầm thứ 14 là quên loại trừ mạch máu tiền đạo khi rau bám thấp giữa thai kỳ, bỏ sót nguồn máu của thai [ABSTRACT VERIFIED].
 
 &emsp;Ví dụ: acid tranexamic dùng sớm trong chảy máu sau sinh là bằng chứng ngoại suy, không phải thử nghiệm riêng trên rau tiền đạo [ABSTRACT VERIFIED].
 
@@ -714,7 +740,7 @@ Rau che lỗ trong → mổ lấy thai kế hoạch
 
 | Thuốc hoặc biện pháp | Vai trò trong bài | Liều và nhãn |
 |---|---|---|
-| Acid tranexamic | Chống tiêu sợi huyết, dùng sớm khi chảy máu | 1 g tĩnh mạch trong thử nghiệm băng huyết sau sinh, ngoại suy [ABSTRACT VERIFIED] |
+| Acid tranexamic | Chống tiêu sợi huyết, dùng sớm khi chảy máu | 1 g tĩnh mạch, liều thứ hai 1 g nếu chảy tiếp sau 30 phút hoặc chảy lại trong 24 giờ từ liều đầu, ngoại suy từ băng huyết sau sinh [ABSTRACT VERIFIED] |
 | Thuốc tăng co tử cung | Co cơ tử cung, bước thuốc đầu chuỗi cầm máu | Liều cụ thể chưa đối chiếu [NGOÀI ABSTRACT] |
 | Corticoid trước sinh | Trưởng thành phổi thai khi sinh non sắp xảy ra | Cửa sổ tuổi thai theo guideline, liều chưa đối chiếu [NGOÀI ABSTRACT] |
 | Magnesium sulfate | Bảo vệ thần kinh thai non theo RCOG 2026 tới 30+0 tuần | Liều chưa đối chiếu [NGOÀI ABSTRACT] |
@@ -793,11 +819,12 @@ Rau che lỗ trong → mổ lấy thai kế hoạch
 - **Siêu âm âm tính không xóa nguy cơ** cài răng lược khi rau tiền đạo chồng sẹo mổ cũ.
 - **Bóng chèn hợp cơ chế đoạn dưới** vì ép trực tiếp diện rau nơi cơ co kém.
 - **Loại trừ mạch máu tiền đạo** ở rau bám thấp giữa thai kỳ, vì đó là máu của thai chứ không phải máu mẹ.
-- **Đo khoảng cách mép rau bằng milimét** thay vì ghi thể cũ, vì con số quyết định thử chuyển dạ hay mổ.
+- **Đo khoảng cách mép rau bằng milimét** thay vì ghi thể cũ, vì con số quyết định thử chuyển dạ hay mổ, và biên 0 mm chạm lỗ trong không phải nhóm bàn thử chuyển dạ.
+- **Đọc bảng Silver theo số mổ cũ**, 0 mổ cũ là 3% và 1 mổ cũ là 11% khi có rau tiền đạo.
 - **Không khám âm đạo bằng tay** trước khi siêu âm loại trừ rau tiền đạo ở chảy máu nửa sau thai kỳ [NGOÀI ABSTRACT].
 - **Chảy máu không đau không đồng nghĩa nhẹ**, đợt sau có thể ồ ạt hơn đợt đầu.
 - **Chuẩn bị máu trước khi cần**, vì mổ rau tiền đạo nguy cơ truyền máu cao hơn mổ chỉ định khác.
-- **Chốt một hệ thời điểm sinh** SMFM hoặc RCOG 2026 cho từng ca, không trộn hai cửa sổ.
+- **Chốt một hệ thời điểm sinh** ACOG Committee Opinion 831, SMFM hoặc RCOG 2026 cho từng ca, không trộn các cửa sổ.
 - **Corticoid đúng cửa sổ**, không trì hoãn sinh khi chảy máu hoạt động để chờ đủ liều.
 - **Tránh cắt xuyên rau** khi mổ mặt trước, lách qua mép rau để lấy thai.
 - **Quyết định cắt tử cung sớm** khi rau cài răng lược không có mặt phẳng tách, trước khi sốc và rối loạn đông máu.
@@ -806,13 +833,13 @@ Rau che lỗ trong → mổ lấy thai kế hoạch
 
 ### Mâu thuẫn
 
-&emsp;Mâu thuẫn thứ nhất là thời điểm sinh rau tiền đạo ổn định, SMFM ở 36–37 6/7 tuần còn RCOG 2026 cho phép không muộn hơn 37+6 tuần và Schwartz đề xuất tới 38 0/7 đến 38 6/7 tuần cho ca không biến chứng [ABSTRACT VERIFIED].
+&emsp;Mâu thuẫn thứ nhất là thời điểm sinh rau tiền đạo ổn định, ACOG Committee Opinion 831 ở 36 0/7 đến 37 6/7 tuần [NGOÀI ABSTRACT], SMFM ở 36–37 6/7 tuần, RCOG 2026 cho phép không muộn hơn 37+6 tuần và Schwartz đề xuất tới 38 0/7 đến 38 6/7 tuần cho ca không biến chứng [ABSTRACT VERIFIED].
 
 &emsp;Dạy thế nào: sinh kế hoạch theo một hệ guideline ghi rõ nguồn, đề xuất muộn hơn chỉ là tranh luận hồi cứu một trung tâm.
 
-&emsp;Mâu thuẫn thứ hai là thời điểm sinh rau cài răng lược, SMFM ở 34–37 tuần còn RCOG 2026 ở 36+1 đến 37+0 tuần khi không nguy cơ sinh non và chảy máu [FULL TEXT VERIFIED].
+&emsp;Mâu thuẫn thứ hai là thời điểm sinh rau cài răng lược, ACOG Committee Opinion 831 ở 34 0/7 đến 35 6/7 tuần [NGOÀI ABSTRACT], SMFM ở 34–37 tuần còn RCOG 2026 ở 36+1 đến 37+0 tuần khi không nguy cơ sinh non và chảy máu [FULL TEXT VERIFIED].
 
-&emsp;Dạy thế nào: dạy cả hai kèm cân bằng non tháng với mổ khẩn, không trộn thành khoảng trung bình.
+&emsp;Dạy thế nào: dạy cả ba mốc kèm cân bằng non tháng với mổ khẩn, chọn một hệ cho từng ca và không trộn thành khoảng trung bình.
 
 &emsp;Mâu thuẫn thứ ba là tỉ lệ sinh ngả âm đạo ở rau bám thấp 11–20 mm, phân tích gộp Jansen ghi 85% còn đoàn hệ Froeliger ghi 50,0% trong nhóm thử chuyển dạ [ABSTRACT VERIFIED].
 
@@ -841,7 +868,7 @@ Rau che lỗ trong → mổ lấy thai kế hoạch
 | Tình huống | Hành động ngay | Nguồn |
 |---|---|---|
 | Chảy máu không đau, chưa biết vị trí rau | Hồi sức, không khám tay, siêu âm đầu dò âm đạo | [NGOÀI ABSTRACT] |
-| Rau che lỗ trong, ổn định | Mổ kế hoạch theo SMFM hoặc RCOG 2026 | [FULL TEXT VERIFIED] |
+| Rau che lỗ trong, ổn định | Mổ kế hoạch theo hệ đã chọn, ACOG, SMFM hoặc RCOG 2026 | [NGOÀI ABSTRACT] |
 | Mép rau 11–20 mm, không triệu chứng, sau 36 tuần | Bàn thử chuyển dạ, sẵn sàng mổ cấp cứu | [FULL TEXT VERIFIED] |
 | Rau tiền đạo kèm mổ cũ | Đánh giá cài răng lược, chuyển tuyến mức cao | [ABSTRACT VERIFIED] |
 | Chảy máu hoạt động, mẹ không ổn định | Sinh cấp cứu, không chờ corticoid | [ABSTRACT VERIFIED] |
@@ -909,23 +936,23 @@ Rau che lỗ trong → mổ lấy thai kế hoạch
 1. Rau tiền đạo che lỗ trong cổ tử cung, rau bám thấp có mép rau cách lỗ trong dưới 20 mm, từ 20 mm là bình thường theo RCOG 2026 [FULL TEXT VERIFIED].
 2. Chảy máu đỏ tươi không đau ở đoạn dưới cầm máu kém là hình ảnh cốt lõi, không đau không có nghĩa là nhẹ.
 3. Không khám âm đạo bằng tay trước khi loại trừ rau tiền đạo, siêu âm đầu dò âm đạo đo khoảng cách mép rau là xét nghiệm quyết định [NGOÀI ABSTRACT].
-4. Số lần mổ lấy thai cũ phân tầng nguy cơ cài răng lược, siêu âm âm tính không loại trừ bệnh khi rau chồng sẹo cũ [ABSTRACT VERIFIED].
-5. Rau bám thấp 11–20 mm không triệu chứng sau 36 tuần bàn thử chuyển dạ, rau che lỗ trong mổ kế hoạch [FULL TEXT VERIFIED].
-6. Rau tiền đạo ổn định sinh kế hoạch 36–37 6/7 tuần theo SMFM hoặc không muộn hơn 37+6 tuần theo RCOG 2026, ghi rõ nguồn [ABSTRACT VERIFIED].
+4. Số lần mổ lấy thai cũ phân tầng nguy cơ cài răng lược theo bảng Silver, 0 mổ cũ là 3% và 1 mổ cũ là 11% khi có rau tiền đạo, siêu âm âm tính không loại trừ bệnh khi rau chồng sẹo cũ [FULL TEXT VERIFIED].
+5. Rau bám thấp 11–20 mm không triệu chứng sau 36 tuần bàn thử chuyển dạ, biên 0 mm chạm lỗ trong và rau che lỗ trong đi đường mổ kế hoạch [FULL TEXT VERIFIED].
+6. Rau tiền đạo ổn định sinh kế hoạch 36 0/7 đến 37 6/7 tuần theo ACOG Committee Opinion 831 [NGOÀI ABSTRACT], 36–37 6/7 tuần theo SMFM [ABSTRACT VERIFIED] hoặc không muộn hơn 37+6 tuần theo RCOG 2026 [FULL TEXT VERIFIED], ghi rõ nguồn, và rau cài răng lược theo ACOG là 34 0/7 đến 35 6/7 tuần [NGOÀI ABSTRACT].
 7. Chảy máu hoạt động kèm mẹ hoặc thai không ổn định thì hồi sức và sinh, không chờ corticoid [ABSTRACT VERIFIED].
 8. Corticoid đúng cửa sổ tuổi thai của guideline đã chọn, liều cụ thể chưa đối chiếu trong bài này [NGOÀI ABSTRACT].
-9. Chuỗi cầm máu đi từ thuốc tăng co và acid tranexamic tới bóng chèn, khâu ép và cắt tử cung kịp thời [FULL TEXT VERIFIED].
+9. Chuỗi cầm máu đi từ thuốc tăng co và acid tranexamic, liều thứ hai chỉ khi chảy tiếp sau 30 phút hoặc chảy lại trong 24 giờ, tới bóng chèn, khâu ép và cắt tử cung kịp thời [ABSTRACT VERIFIED].
 10. Rau cài răng lược tránh phá vỡ bánh rau, sinh tại cơ sở mức cao với ê-kíp đa chuyên khoa và máu dự trữ [ABSTRACT VERIFIED].
 
 ---
 
 ### 🛑 TỰ KIỂM TRA CUỐI BÀI
 
-> 1. Mép rau cách lỗ trong 8 mm, không triệu chứng, kế hoạch nghiêng về đâu?
+> 1. Mép rau cách lỗ trong 8 mm và một ca khác biên 0 mm chạm lỗ trong, kế hoạch nghiêng về đâu?
 > 2. Rau tiền đạo kèm hai lần mổ cũ, siêu âm chưa thấy dấu hiệu cài răng lược, có yên tâm loại trừ bệnh không?
 > 3. Thuốc không cầm được máu diện rau đoạn dưới, bước cơ học theo RCOG 2026 là gì?
 >
-> *(Đáp án: 1. Nghiêng mạnh về mổ kế hoạch, sinh ngả âm đạo thành công thấp ở khoảng cách 0–10 mm [ABSTRACT VERIFIED]. 2. Không, yếu tố nguy cơ lâm sàng quan trọng ngang siêu âm [ABSTRACT VERIFIED]. 3. Bóng chèn tử cung và cân nhắc khâu ép tử cung [FULL TEXT VERIFIED].)*
+> *(Đáp án: 1. Cả hai nghiêng mạnh về mổ kế hoạch, sinh ngả âm đạo thành công thấp ở khoảng cách 0–10 mm của Jansen [ABSTRACT VERIFIED] và biên 0 mm không thuộc nhóm bàn thử chuyển dạ 11–20 mm. 2. Không, yếu tố nguy cơ lâm sàng quan trọng ngang siêu âm [ABSTRACT VERIFIED]. 3. Bóng chèn tử cung và cân nhắc khâu ép tử cung [FULL TEXT VERIFIED].)*
 
 ---
 
@@ -933,7 +960,7 @@ Rau che lỗ trong → mổ lấy thai kế hoạch
 
 &emsp;Giới hạn thứ nhất là ba bài FIGO năm 2018 về chẩn đoán trước sinh, phẫu thuật không bảo tồn và quản lý bảo tồn rau cài răng lược không có abstract và chưa đọc toàn văn, nên mọi chi tiết FIGO trong bài gắn nhãn [NGOÀI ABSTRACT].
 
-&emsp;Giới hạn thứ hai là hai tạp chí Tropical Medicine and International Health và Minerva Obstetrics and Gynecology chưa đối chiếu JCR hoặc SJR, được ghi tạm thời ở nhóm Q3 trong bản đồ tạp chí và số liệu từ hai nguồn này giữ cảnh báo khi giao bài.
+&emsp;Giới hạn thứ hai là hai tạp chí Tropical Medicine and International Health và Minerva Obstetrics and Gynecology chưa đối chiếu JCR hoặc SJR, được ghi tạm thời ở nhóm Q3 trong bản đồ tạp chí, nên số liệu từ hai nguồn này chỉ dạy kèm mẫu số và không làm nền duy nhất cho quyết định, dù kiểm tra trích dẫn xếp chúng ở mức hướng đi kèm chứ không phát cảnh báo.
 
 &emsp;Giới hạn thứ ba là hướng dẫn RCOG năm 2026 không có abstract trên cơ sở dữ liệu, số trong bài đã đối chiếu toàn văn mở, nhưng kiểm tra trích dẫn tự động có thể cảnh báo vì abstract trống.
 
@@ -941,7 +968,7 @@ Rau che lỗ trong → mổ lấy thai kế hoạch
 
 &emsp;Giới hạn thứ năm là không có thử nghiệm ngẫu nhiên về thời điểm sinh rau tiền đạo, bóng chèn chọn lọc hay bảo tồn so với cắt tử cung, toàn bộ là đoàn hệ và phân tích gộp quan sát có thiên lệch chọn lọc.
 
-&emsp;Giới hạn thứ sáu là acid tranexamic, truyền máu khối lượng lớn và xét nghiệm đông máu tại giường là ngoại suy từ băng huyết sau sinh nói chung, không có thử nghiệm riêng trên chảy máu rau tiền đạo trước sinh.
+&emsp;Giới hạn thứ sáu là acid tranexamic kể cả điều kiện liều thứ hai, truyền máu khối lượng lớn và xét nghiệm đông máu tại giường là ngoại suy từ băng huyết sau sinh nói chung, không có thử nghiệm riêng trên chảy máu rau tiền đạo trước sinh, và bảng thời điểm sinh của ACOG Committee Opinion 831 nằm ngoài abstract nên gắn nhãn [NGOÀI ABSTRACT] tại chỗ dạy.
 
 &emsp;Giới hạn thứ bảy là liều corticoid, magnesium sulfate, thuốc giảm co, thuốc tăng co, anti-D và tỉ lệ chế phẩm máu chưa đối chiếu trong bài này nên chỉ dạy định tính kèm nhãn [NGOÀI ABSTRACT].
 
@@ -1004,6 +1031,8 @@ Rau che lỗ trong → mổ lấy thai kế hoạch
 
 26. Bowman và cộng sự, yếu tố nguy cơ rau cài răng lược trong đoàn hệ tiền cứu lớn, American Journal of Perinatology, 2014. Xem §14, mục 26.
 
+27. ACOG và SMFM, thời điểm sinh sớm có chỉ định y khoa ở giai đoạn sinh non muộn và đủ tháng sớm, Obstetrics and Gynecology, 2021. Xem §14, mục 27.
+
 ---
 
 ## 14. TÓM TẮT PMID — BẰNG CHỨNG ĐỊNH TÍNH
@@ -1024,8 +1053,8 @@ Rau che lỗ trong → mổ lấy thai kế hoạch
 &emsp;Hướng dẫn FIGO về quản lý bảo tồn rau cài răng lược, chưa đối chiếu toàn văn nên chi tiết dạy định tính kèm nhãn.
 7. **Cresswell và cộng sự.** "Prevalence of placenta praevia by world region: a systematic review and meta-analysis." *Tropical Medicine and International Health*. PMID: 23551357. [ABSTRACT VERIFIED]
 &emsp;Tổng quan hệ thống tỉ lệ rau tiền đạo theo vùng trên thế giới, tạp chí chưa đối chiếu xếp hạng nên giữ cảnh báo khi giao bài.
-8. **Silver và cộng sự.** "Maternal morbidity associated with multiple repeat cesarean deliveries." *Obstetrics and Gynecology*. PMID: 16738145. [ABSTRACT VERIFIED]
-&emsp;Nguồn gốc bảng nguy cơ rau cài răng lược và cắt tử cung tăng theo số lần mổ lấy thai lặp lại ở người có rau tiền đạo.
+8. **Silver và cộng sự.** "Maternal morbidity associated with multiple repeat cesarean deliveries." *Obstetrics and Gynecology*. PMID: 16738145. [FULL TEXT VERIFIED]
+&emsp;Nguồn gốc bảng nguy cơ rau cài răng lược theo số mổ lấy thai cũ và cắt tử cung tăng theo thứ tự lần mổ ở người có rau tiền đạo, đối chiếu bảng gốc để tránh lệch một bậc.
 9. **Getahun và cộng sự.** "Previous cesarean delivery and risks of placenta previa and placental abruption." *Obstetrics and Gynecology*. PMID: 16582111. [ABSTRACT VERIFIED]
 &emsp;Quan hệ liều đáp ứng giữa mổ lấy thai trước và rau tiền đạo ở thai kỳ sau, dữ liệu quần thể đã cũ.
 10. **Leerentveld và cộng sự.** "Accuracy and safety of transvaginal sonographic placental localization." *Obstetrics and Gynecology*. PMID: 2216220. [ABSTRACT VERIFIED]
@@ -1062,3 +1091,5 @@ Rau che lỗ trong → mổ lấy thai kế hoạch
 &emsp;Đồng thuận quốc tế sàng lọc mạch máu tiền đạo khi rau bám thấp và mổ theo lịch, chẩn đoán phân biệt chảy máu không đau.
 26. **Bowman và cộng sự.** "Risk factors for placenta accreta: a large prospective cohort." *American Journal of Perinatology*. PMID: 24338130. [ABSTRACT VERIFIED]
 &emsp;Đoàn hệ tiền cứu lớn cho thấy rau tiền đạo kèm số lần mổ trước là yếu tố quyết định rau cài răng lược.
+27. **American College of Obstetricians and Gynecologists.** "Medically Indicated Late-Preterm and Early-Term Deliveries: ACOG Committee Opinion, Number 831." *Obstetrics and Gynecology*. PMID: 34259491. [NGOÀI ABSTRACT]
+&emsp;Bảng thời điểm sinh có chỉ định y khoa cho rau tiền đạo, rau cài răng lược và mạch máu tiền đạo, bảng nằm ngoài abstract nên số dạy kèm nhãn tại chỗ.
