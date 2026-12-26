@@ -4,7 +4,7 @@
 
 &emsp;Chuyển dạ là quá trình sinh lý đưa thai nhi từ trong tử cung ra ngoài qua đường sinh dục, và đỡ đẻ là kỹ năng tay nghề mà mọi bác sĩ sản khoa đều phải làm được một cách an toàn, bình tĩnh và có căn cứ.
 
-&emsp;Bài này dạy cơ chế chuyển dạ theo chuỗi 5 tầng, cách đánh giá tiến triển chuyển dạ, cách theo dõi tim thai, và cách đỡ đẻ thường từng bước — từ lúc sản phụ vào viện đến giờ thứ 4 sau sinh.
+&emsp;Bài này dạy cơ chế chuyển dạ theo chuỗi 5 tầng, cách đánh giá tiến triển chuyển dạ, cách theo dõi tim thai, và cách đỡ đẻ thường từng bước — từ lúc sản phụ vào viện đến hết giai đoạn 4, tức 2 giờ đầu sau khi nhau sổ.
 
 &emsp;Bài này KHÔNG phải là danh mục bệnh lý chuyển dạ.
 
@@ -109,9 +109,17 @@
 
 &emsp;Đường kính chậu quan trọng nhất tại giường bệnh là đường kính liên gai ngồi ở mặt phẳng hẹp, khoảng 10 cm, vì đây là nơi hẹp nhất của khung chậu.
 
-&emsp;Thai nhi đi qua khung chậu bằng đường kính nhỏ nhất của đầu: khi đầu cúi tốt, đường kính dưới chẩm-trán là 9,5 cm.
+&emsp;Thai nhi đi qua khung chậu bằng đường kính nhỏ nhất của đầu: khi đầu cúi tốt, đường kính hạ chẩm–thóp trước (suboccipitobregmatic) là 9,5 cm.
 
-&emsp;Khi đầu ngửa, đường kính chẩm-trán là 11,5 cm, đường kính chẩm-cằm là 13,5 cm, và thai khó sổ qua đường âm đạo hơn nhiều.
+&emsp;Khi đầu không cúi (ngôi chỏm không cúi), đường kính chẩm–trán (occipitofrontal) là 11,5 cm.
+
+&emsp;Ngửa chưa hoàn toàn trình diện ngôi trán với đường kính khoảng 13,5 cm, thường không sổ được qua đường âm đạo ở thai đủ tháng; đường kính này được gọi là cằm–đỉnh (mentovertical) trong nhiều giáo trình và chẩm–cằm (occipitomental) trong một số nguồn quốc tế, thuật ngữ chưa thống nhất nên khi thi ghi kèm tên thay thế.
+
+&emsp;Ngửa tối đa là ngôi mặt với đường kính hạ cằm–thóp trước (submentobregmatic) khoảng 9,5 cm, chỉ sổ được khi cằm ở phía trước; cằm sau hoặc cằm ngang tồn tại không xoay ra trước khi chuyển dạ tiến triển thì không sổ được qua đường âm đạo, còn cằm sau phát hiện ban đầu còn có thể xoay ra trước.
+
+&emsp;Mọi đường kính trên là số đo trung bình của thai đủ tháng, không phải ngưỡng tuyệt đối cho từng ca.
+
+&emsp;Ngửa nhiều hơn không đồng nghĩa đường kính luôn lớn hơn, vì mốc trình diện thay đổi theo mức ngửa.
 
 &emsp;Ngôi thai được xác định bằng phần thai trình diện: ngôi chỏm là ngôi thường gặp nhất, chiếm khoảng 96% thai đủ tháng.
 
@@ -413,7 +421,7 @@ BẢY CỬ ĐỘNG CƠ BẢN — NGÔI CHỎM
   2. Xuống: đầu thai xuống dần qua từng mặt phẳng
         │
         ▼
-  3. Cúi: cằm thai chạm ngực, đường kính dưới chẩm-trán 9,5 cm
+  3. Cúi: cằm thai chạm ngực, đường kính hạ chẩm–thóp trước 9,5 cm
         │
         ▼
   4. Xoay trong: chẩm thai xoay về phía trước (chẩm trái trước)
@@ -422,7 +430,7 @@ BẢY CỬ ĐỘNG CƠ BẢN — NGÔI CHỎM
   5. Sổ: đầu thai sổ ra ngoài qua lối ra
         │
         ▼
-  6. Xoay ngoài: đầu thai xoay trở lại vị trí ban đầu
+  6. Xoay ngoài: đầu thai quay hồi phục về thẳng hàng với vai, rồi quay ngoài theo vai quay trong (hai pha của cùng một quá trình quay; một số giáo trình gộp hai tên này thành một cử động)
         │
         ▼
   7. Sổ vai: vai trước rồi vai sau sổ ra ngoài
@@ -736,7 +744,7 @@ BẢY CỬ ĐỘNG CƠ BẢN — NGÔI CHỎM
 
 &emsp;Dạy thế nào: chườm ấm và xoa tầng sinh môn cho mọi sản phụ trong giai đoạn 2, vì đây là can thiệp đơn giản và hiệu quả.
 
-&emsp;Đỡ tay và không đỡ tay không khác biệt rõ rệt về tầng sinh môn nguyên vẹn hay rách, nhưng đỡ tay làm tăng cắt tầng sinh môn RR 0,58 theo hướng ngược lại (Aasheim 2017) [DATA VERIFIED].
+&emsp;Đỡ tay và không đỡ tay không khác biệt rõ rệt về tầng sinh môn nguyên vẹn hay rách, nhưng cắt tầng sinh môn thường gặp hơn ở nhóm đỡ tay, với RR 0,58 khi so không đỡ tay với đỡ tay (Aasheim 2017) [DATA VERIFIED].
 
 &emsp;Dạy thế nào: kỹ thuật đỡ tay hay không đỡ tay đều chấp nhận được, quan trọng là kiểm soát tốc độ sổ đầu thai.
 
@@ -752,7 +760,7 @@ BẢY CỬ ĐỘNG CƠ BẢN — NGÔI CHỎM
 
 &emsp;Dạy thế nào: oxytocin 10 đơn vị là thuốc dự phòng băng huyết sau sinh hàng đầu cho mọi sản phụ.
 
-&emsp;Kẹp dây rốn muộn làm tăng cân nặng sơ sinh 101 g, tăng hemoglobin trẻ lúc 24–48 giờ, giảm thiếu sắt lúc 3–6 tháng RR 2,65 theo hướng có lợi, nhưng làm tăng cần chiếu đèn điều trị vàng da (McDonald 2013) [DATA VERIFIED].
+&emsp;Kẹp dây rốn muộn làm tăng cân nặng sơ sinh 101 g, tăng hemoglobin trẻ lúc 24–48 giờ, thiếu sắt lúc 3–6 tháng: nhóm kẹp rốn sớm có nguy cơ cao gấp 2,65 lần nhóm kẹp muộn (RR 2,65; KTC 95% 1,04–6,73; 5 thử nghiệm, 1.152 trẻ đủ tháng khỏe mạnh, dị hợp rất cao I² = 82% nên ước lượng gộp kém ổn định), trong khi chiếu đèn điều trị vàng da ít hơn ở nhóm kẹp sớm (RR 0,62; KTC 95% 0,41–0,96) — kẹp muộn có lợi khi có điều trị vàng da chiếu đèn (McDonald 2013) [DATA VERIFIED].
 
 &emsp;Dạy thế nào: kẹp dây rốn muộn là chuẩn cho mọi trẻ sơ sinh khỏe mạnh, và chuẩn bị sẵn sàng điều trị vàng da nếu cần.
 
@@ -852,17 +860,39 @@ BẢY CỬ ĐỘNG CƠ BẢN — NGÔI CHỎM
 
 &emsp;Kỹ thuật Ritgen là dùng tay đỡ tầng sinh môn và đẩy cằm thai lên qua tầng sinh môn trong lúc đầu thai sổ, giúp đầu thai cúi tốt hơn và giảm rách tầng sinh môn.
 
-&emsp;Bước 4: khi đầu thai sổ, kiểm tra dây rốn có quấn cổ không, nếu dây rốn quấn lỏng thì luồn qua đầu thai, nếu quấn chặt thì kẹp và cắt trước khi sổ vai.
+&emsp;Bước 4: khi đầu thai sổ, sờ quanh cổ thai kiểm tra dây rốn có quấn cổ không. Dây quấn lỏng không cản cuộc sinh thì nhẹ nhàng luồn qua đầu thai hoặc để nguyên, rồi tiếp tục đỡ vai như thường.
 
-&emsp;Dây rốn quấn cổ gặp ở khoảng 1 trong 3 ca sinh, thường là quấn lỏng một vòng và không gây nguy hiểm, chỉ cần luồn qua đầu thai sau khi đầu sổ.
+&emsp;Dây rốn quấn cổ gặp ở khoảng 20–30% ca sinh, thường là quấn lỏng một vòng và không gây nguy hiểm (Mercer 2005) [ABSTRACT VERIFIED].
 
-&emsp;Nếu dây rốn quấn chặt nhiều vòng và không luồn được qua đầu thai, kẹp dây rốn ở hai điểm và cắt giữa hai kẹp, rồi sổ vai ngay để tránh thai nhi bị ngạt.
+&emsp;Nếu dây quấn chặt, không luồn được qua đầu thai: gọi người đỡ đẻ có kinh nghiệm, không kéo đầu mạnh. Y văn mô tả hai lựa chọn ở người có kinh nghiệm, và nguồn hiện có không thiết lập thứ tự bắt buộc giữa hai lựa chọn — thứ tự áp dụng tại cơ sở chờ duyệt chuyên môn, bài này không tự chốt thứ tự (Dresang và Yonke 2015) [FULL TEXT VERIFIED].
 
-&emsp;Bước 5: chờ đầu thai xoay ngoài tự nhiên, sau đó đỡ vai trước bằng cách kéo đầu thai nhẹ nhàng xuống dưới, rồi đỡ vai sau bằng cách nâng đầu thai lên trên.
+&emsp;Lựa chọn thứ nhất là thủ thuật somersault: giữ nguyên dây quanh cổ, đưa đầu thai sát đùi mẹ để giảm khoảng cách từ dây tới nhau, sổ vai và thân kiểu lộn vòng, sổ xong mới gỡ dây.
+
+&emsp;Lựa chọn thứ hai là kẹp dây rốn ở hai điểm rồi cắt giữa hai kẹp trước khi vai sổ; đã cắt dây thì phải sổ vai và thân ngay, đồng thời sẵn sàng hồi sức sơ sinh, vì cắt dây làm ngừng dòng máu qua dây trước khi thân sổ.
+
+&emsp;Kẹp và cắt trước sổ vai có báo cáo ca liên quan biến chứng sơ sinh nặng, nhưng chính dây quấn chặt cũng có thể góp phần gây các kết cục đó, nên không kết luận nhân quả và không khẳng định trẻ chắc chắn mất một lượng máu cụ thể; somersault cũng còn cần thêm nghiên cứu về an toàn và hiệu quả.
+
+&emsp;Nếu vai vẫn không sổ sau hỗ trợ thông thường, chuyển quy trình kẹt vai riêng ở Bước 5, không mặc định dây quấn là nguyên nhân.
+
+&emsp;Bước 5: chờ đầu thai tự quay hồi phục rồi quay ngoài theo vai, nâng đỡ đầu theo trục, không vặn cổ. Quay hồi phục và xoay ngoài là hai pha của cùng một quá trình quay sau sổ đầu; một số giáo trình quốc tế gộp hai tên này thành một cử động, nên khi thi nêu rõ cách gọi của giáo trình đang dùng. Hỗ trợ vai trước nhẹ xuống dưới, vai sau nâng nhẹ lên trên bằng lực kéo trục thường quy.
+
+&emsp;Điểm dừng nghi kẹt vai: nếu vai không sổ với hỗ trợ thông thường và lực kéo trục thường quy đã thất bại thì đó là kẹt vai — dừng kéo, gọi hỗ trợ ngay và chuyển quy trình kẹt vai riêng, không tăng lực kéo và không kéo theo hướng khác (RCOG GTG 42, ấn bản 3) [GUIDELINE VERIFIED].
+
+&emsp;Không ấn đáy tử cung để đẩy thai ra trong giai đoạn 2, vì ấn đáy làm vai kẹt nặng hơn; ấn đáy khác hẳn ấn trên xương mu, là thủ thuật điều trị kẹt vai trong quy trình riêng (WHO 2018, khuyến cáo 40) [GUIDELINE VERIFIED].
+
+&emsp;Khoảng đầu–thân trên 60 giây là mốc định nghĩa khách quan được đề xuất cho kẹt vai, không phải ngưỡng chờ đợi: không chờ đủ 60 giây mới gọi hỗ trợ khi vai đã không sổ với hỗ trợ thông thường.
 
 &emsp;Bước 6: khi vai sổ, đỡ thân thai trượt ra ngoài, đặt trẻ lên bụng mẹ và lau khô ngay.
 
 &emsp;Bước 7: ghi giờ sinh, giới tính, cân nặng và điểm Apgar lúc 1 phút và 5 phút.
+
+&emsp;Nhánh sơ sinh ngay sau sổ thân: lau khô, giữ ấm, kích thích, đồng thời đánh giá hô hấp, nhịp tim và trương lực trong những phút đầu để quyết định hồi sức; điểm Apgar ghi ở 1 phút và 5 phút cho mọi ca nhưng không dùng để quyết định bắt đầu hồi sức, bước hồi sức nào hay khi nào làm, vì hồi sức phải bắt đầu trước khi có điểm 1 phút (ACOG 644) [ABSTRACT VERIFIED].
+
+&emsp;Trẻ thở tốt, nhịp tim trên 100 lần/phút và trương lực tốt thì da kề da với mẹ và kẹp dây rốn chậm không sớm hơn 60 giây.
+
+&emsp;Trẻ ngừng thở, thở hổn hển hoặc nhịp tim dưới 100 lần/phút sau bước đầu thì thông khí áp lực dương bằng bóng không chậm trễ, bắt đầu bằng khí trời ở trẻ đủ tháng; thông khí làm phổi nở là ưu tiên số một, và không trì hoãn thông khí vì kẹp dây rốn chậm — trẻ ngạt cần hồi sức ngay là ngoại lệ được kẹp dây sớm để chuyển đi hồi sức (AHA/AAP; WHO 2025, khuyến cáo 19) [GUIDELINE VERIFIED].
+
+&emsp;Nhịp tim vẫn dưới 60 lần/phút sau 30 giây thông khí làm lồng ngực di động thì ấn ngực phối hợp thông khí tỉ lệ 3 ấn : 1 bóp; vẫn dưới 60 lần/phút sau 60 giây ấn ngực và thông khí đầy đủ thì dùng epinephrine đường mạch máu (tĩnh mạch rốn hoặc trong xương) 0,01–0,03 mg/kg dung dịch 0,1 mg/mL, nhắc lại mỗi 3–5 phút nếu nhịp tim vẫn dưới 60 lần/phút; đường nội khí quản chỉ trong lúc chờ đường mạch máu, liều 0,05–0,1 mg/kg, và không trì hoãn liều mạch máu khi đã có đường vào (AHA/AAP) [GUIDELINE VERIFIED].
 
 &emsp;Bảo vệ tầng sinh môn gồm 3 biện pháp: chườm ấm, xoa tầng sinh môn với chất bôi trơn tan trong nước, và kiểm soát tốc độ sổ đầu thai.
 
@@ -870,9 +900,13 @@ BẢY CỬ ĐỘNG CƠ BẢN — NGÔI CHỎM
 
 &emsp;Khi cần cắt tầng sinh môn, cắt giữa-bên từ mép sau âm đạo, thường về phía phải, góc 45–60 độ so với đường thẳng đứng, và gây tê hiệu quả trước khi cắt trừ trường hợp cấp cứu (NICE NG235 2023) [GUIDELINE VERIFIED].
 
-&emsp;Rách tầng sinh môn được phân độ theo Sultan: độ 1 chỉ rách da và niêm mạc, độ 2 rách cơ tầng sinh môn nhưng không rách cơ thắt hậu môn, độ 3 rách cơ thắt hậu môn ngoài và có thể cả cơ thắt trong, độ 4 rách đến niêm mạc trực tràng.
+&emsp;Rách tầng sinh môn được phân độ theo Sultan: độ 1 chỉ rách da và niêm mạc, độ 2 rách cơ tầng sinh môn nhưng không rách cơ thắt hậu môn, độ 3 rách cơ thắt hậu môn (3a rách dưới 50% bề dày cơ thắt ngoài, 3b rách trên 50% bề dày cơ thắt ngoài, 3c rách cả cơ thắt trong), độ 4 rách đến niêm mạc trực tràng.
 
-&emsp;Mọi vết rách đều phải được đánh giá đầy đủ, khâu đúng lớp giải phẫu và kiểm tra trực tràng sau khi khâu.
+&emsp;Mọi vết rách đều phải được đánh giá hệ thống trước khi khâu, gồm khám trực tràng khi nghi tổn thương cơ để loại trừ rách cơ thắt hậu môn. Rách độ II phải khâu phục hồi lớp cơ tầng sinh môn để cải thiện lành thương; sau khi khâu cơ mà mép da đã áp tốt thì không cần khâu da, da chỉ khâu riêng khi mép da không áp tốt (NICE NG235, khuyến cáo 1.12.17–1.12.18) [GUIDELINE VERIFIED].
+
+&emsp;Kỹ thuật khâu độ II theo NICE NG235: khâu liên tục không khóa cho thành âm đạo và lớp cơ, chỉ tổng hợp tự tiêu, da nếu cần khâu thì khâu dưới da liên tục; khám trực tràng sau khi khâu để chắc chắn chỉ không xuyên niêm mạc trực tràng [GUIDELINE VERIFIED].
+
+&emsp;Rách độ 3 và độ 4 là tổn thương cơ thắt hậu môn do sản khoa: không tự khâu tại phòng sinh khi chưa đủ kinh nghiệm, gọi ngay bác sĩ sản có kinh nghiệm, khâu tại phòng mổ với gây tê hoặc gây mê đầy đủ, kháng sinh dự phòng theo phác đồ cơ sở, và theo dõi chức năng hậu môn trực tràng sau sinh; bỏ sót rách độ 3 và độ 4 gây són phân và rò trực tràng âm đạo.
 
 ![Cơ tầng sinh môn nữ nhìn từ dưới lên: cơ hành hang, cơ ngồi hang, niệu đạo, âm đạo, cơ ngang tầng sinh môn, hậu môn, cơ thắt hậu môn ngoài, cơ nâng hậu môn, xương cùng cụt và cơ mông lớn. Hình giúp định vị vị trí cắt tầng sinh môn giữa-bên và các lớp cơ cần khâu khi rách. Nguồn: OpenStax, CC BY 3.0, Wikimedia Commons.](images/06_female_perineum.png)
 
@@ -882,11 +916,17 @@ BẢY CỬ ĐỘNG CƠ BẢN — NGÔI CHỎM
 
 &emsp;Giai đoạn 3 tính từ lúc thai nhi sổ cho đến khi nhau và màng ối sổ hết hoàn toàn.
 
-&emsp;Quản lý tích cực giai đoạn 3 gồm 3 thành phần: dùng thuốc co tử cung thường quy, kéo dây rốn có kiểm soát sau khi có dấu hiệu bong nhau, và xoa đáy tử cung sau khi nhau sổ.
+&emsp;Quản lý tích cực giai đoạn 3 gồm: dùng thuốc co tử cung thường quy là thành phần chính, kéo dây rốn có kiểm soát sau khi có dấu hiệu bong nhau khi có người đỡ đẻ lành nghề, và đánh giá trương lực tử cung qua thành bụng cho mọi sản phụ để phát hiện đờ tử cung sớm; xoa đáy tử cung kéo dài không còn là thành phần dự phòng thường quy khi đã dùng oxytocin dự phòng (WHO 2025, khuyến cáo 20 và 23) [GUIDELINE VERIFIED].
 
 &emsp;Thuốc co tử cung hàng đầu là oxytocin 10 đơn vị tiêm bắp, hoặc 5 đơn vị tiêm tĩnh mạch chậm, ngay sau khi thai sổ và trước khi kẹp dây rốn (NICE NG235 2023) [GUIDELINE VERIFIED].
 
-&emsp;Hướng dẫn hợp nhất của WHO, FIGO và ICM về băng huyết sau sinh năm 2025 xác nhận oxytocin 10 đơn vị tiêm bắp hoặc tĩnh mạch là lựa chọn đầu tay cho mọi ca sinh, carbetocin bền nhiệt 100 microgam là lựa chọn thay thế khi chuỗi lạnh không tin cậy, và misoprostol uống 400–600 microgam chỉ dùng khi không thể tiêm và không có chuỗi lạnh tin cậy (Papageorghiou 2025) [ABSTRACT VERIFIED].
+&emsp;Hướng dẫn hợp nhất của WHO, FIGO và ICM về băng huyết sau sinh năm 2025 khuyến cáo chỉ dùng một thuốc co hồi duy nhất để dự phòng cho mọi ca sinh: oxytocin, carbetocin hoặc misoprostol, cho ngay sau sổ thai, tốt nhất trong 1 phút (WHO 2025, khuyến cáo 7) [GUIDELINE VERIFIED].
+
+&emsp;Thứ tự ưu tiên theo bối cảnh: có nhiều lựa chọn thì oxytocin 10 đơn vị tiêm bắp hoặc tĩnh mạch theo WHO 2025 là thuốc chọn đầu (hệ NICE NG235 là 10 đơn vị tiêm bắp hoặc 5 đơn vị tĩnh mạch chậm, không trộn hai hệ liều); chuỗi lạnh oxytocin không bảo đảm thì carbetocin bền nhiệt 100 microgam tiêm bắp hoặc tĩnh mạch là lựa chọn khuyến cáo, không có carbetocin bền nhiệt thì misoprostol 400 hoặc 600 microgam uống là lựa chọn thay thế; 
+
+&emsp;Không có nhân viên lành nghề tiêm thuốc thì misoprostol 400 hoặc 600 microgam uống do nhân viên y tế cộng đồng dùng (WHO 2025, khuyến cáo 7.3, 10, 11 và 12) [GUIDELINE VERIFIED].
+
+&emsp;Liều misoprostol dự phòng viết là 400 hoặc 600 microgam uống, không phải khoảng chỉnh liều; liều cao hơn nhiều tác dụng phụ hơn như run, sốt và tiêu chảy, thường tự giới hạn. Misoprostol điều trị băng huyết là liều và đường dùng khác hẳn — 800 microgam ngậm dưới lưỡi khi không có oxytocin tĩnh mạch hoặc chảy máu không đáp ứng oxytocin — không trộn với liều dự phòng (WHO 2025, khuyến cáo 25) [GUIDELINE VERIFIED].
 
 &emsp;Hướng dẫn WHO 2025 cũng nêu rõ ergometrine, phối hợp oxytocin-ergometrine và prostaglandin tiêm không còn được khuyến cáo để phòng ngừa băng huyết sau sinh (Papageorghiou 2025) [ABSTRACT VERIFIED].
 
@@ -912,7 +952,17 @@ BẢY CỬ ĐỘNG CƠ BẢN — NGÔI CHỎM
 
 &emsp;Bẫy: kéo dây rốn trước khi có dấu hiệu bong nhau — kéo sớm có thể gây lộn tử cung hoặc đứt dây rốn.
 
-&emsp;Sau khi nhau sổ, xoa đáy tử cung cho đến khi tử cung co chắc, kiểm tra nhau và màng ối đầy đủ, kiểm tra dây rốn có 3 mạch máu, và đo lượng máu mất.
+&emsp;Sau khi nhau sổ, đánh giá trương lực tử cung qua thành bụng, kiểm tra nhau và màng ối đầy đủ, kiểm tra dây rốn có 3 mạch máu, và đo lượng máu mất.
+
+&emsp;Xoa đáy tử cung phải tách 4 bối cảnh, không dạy một lệnh chung.
+
+&emsp;Bối cảnh dự phòng thường quy đã có oxytocin: không xoa kéo dài để dự phòng, thay bằng đánh giá trương lực định kỳ.
+
+&emsp;Bối cảnh điều trị băng huyết hoặc đờ tử cung đã chẩn đoán: xoa tử cung ngay khi chẩn đoán, trong gói xử trí đầu tay cùng thuốc co hồi và các biện pháp khác, duy trì đến khi hết chảy máu hoặc tử cung co chắc.
+
+&emsp;Bối cảnh sau oxytocin dự phòng nhưng tử cung mềm hoặc dâng cao chưa đạt tiêu chuẩn băng huyết: đánh giá trương lực và nguyên nhân như bàng quang căng, sót nhau, rách đường sinh dục, xử trí theo phát hiện; xác định đờ thì xoa là xử trí điều trị.
+
+&emsp;Bối cảnh không có thuốc co hồi: thiếu bằng chứng cho xoa dự phòng, không dạy xoa thường quy thay thuốc, quyết định theo phán đoán lâm sàng từng ca và theo dõi sát trương lực (WHO 2025, khuyến cáo 20, 23 và 26) [GUIDELINE VERIFIED].
 
 &emsp;Giai đoạn 3 kéo dài được định nghĩa là chưa hoàn thành trong 30 phút với quản lý tích cực hoặc 60 phút với quản lý sinh lý (NICE NG235 2023) [GUIDELINE VERIFIED].
 
@@ -922,7 +972,7 @@ BẢY CỬ ĐỘNG CƠ BẢN — NGÔI CHỎM
 
 #### Phác đồ mẫu 1 — Tăng cường oxytocin khi chuyển dạ chậm giai đoạn 1
 
-&emsp;Chỉ định: con so, cổ tử cung mở 6 cm, ối đã vỡ, cơn co yếu dưới 3 cơn trong 10 phút, tim thai bình thường, đã loại trừ bất tương xứng đầu-chậu.
+&emsp;Chỉ định: con so đã chẩn đoán chuyển dạ chậm giai đoạn hoạt động (mở dưới 2 cm trong 4 giờ hoặc tiêu chuẩn tương đương của ACOG 2024 và NICE NG235, không chỉ dựa vào một lần khám), cổ tử cung mở 6 cm, ối đã vỡ, cơn co yếu dưới 3 cơn trong 10 phút, tim thai bình thường, đã loại trừ bất tương xứng đầu-chậu.
 
 &emsp;Chuẩn bị: truyền tĩnh mạch oxytocin liều thấp, theo dõi CTG liên tục, ghi biểu đồ chăm sóc chuyển dạ.
 
@@ -944,7 +994,7 @@ BẢY CỬ ĐỘNG CƠ BẢN — NGÔI CHỎM
 
 &emsp;Kéo dây rốn có kiểm soát sau khi có dấu hiệu bong nhau, một tay giữ đáy tử cung, tay còn lại kéo dây rốn nhẹ nhàng.
 
-&emsp;Sau khi nhau sổ: xoa đáy tử cung cho đến khi co chắc, kiểm tra nhau và màng ối đầy đủ, kiểm tra dây rốn 3 mạch máu, đo lượng máu mất.
+&emsp;Sau khi nhau sổ: đánh giá trương lực tử cung, không xoa kéo dài dự phòng khi đã có oxytocin; tử cung đờ hoặc chảy máu thì xoa ngay như xử trí điều trị trong gói đầu tay. Kiểm tra nhau và màng ối đầy đủ, kiểm tra dây rốn 3 mạch máu, đo lượng máu mất.
 
 &emsp;Theo dõi 2 giờ sau sinh: mạch, huyết áp, lượng máu mất, co hồi tử cung và tình trạng toàn thân của sản phụ.
 
@@ -954,7 +1004,7 @@ BẢY CỬ ĐỘNG CƠ BẢN — NGÔI CHỎM
 
 &emsp;Theo dõi mạch, huyết áp, lượng máu mất và co hồi tử cung mỗi 15 phút trong giờ đầu và mỗi 30 phút trong giờ thứ 2.
 
-&emsp;Tử cung phải co chắc và nằm ở rốn hoặc dưới rốn, nếu tử cung mềm và dâng cao thì xoa đáy tử cung và kiểm tra bàng quang có căng không.
+&emsp;Tử cung phải co chắc và nằm ở rốn hoặc dưới rốn; nếu tử cung mềm và dâng cao thì đánh giá trương lực và nguyên nhân ngay, kiểm tra bàng quang có căng không, và xác định đờ tử cung thì xoa tử cung như xử trí điều trị kèm thuốc co hồi theo gói đầu tay, không chờ đợi.
 
 &emsp;Bàng quang căng làm tử cung không co được, vì vậy cho sản phụ đi tiểu hoặc đặt sonde tiểu nếu cần.
 
@@ -1104,7 +1154,7 @@ PLAN B: NẾU CHƯA LẤY THAI ĐƯỢC NGAY
 
 ### §7.8. Quên kiểm tra dây rốn quấn cổ sau khi đầu thai sổ
 
-&emsp;Bỏ qua bước kiểm tra dây rốn quấn cổ sau khi đầu thai sổ có thể làm thai nhi bị ngạt khi sổ vai, vì dây rốn quấn chặt sẽ bị kéo căng và chèn ép.
+&emsp;Bỏ qua bước kiểm tra dây rốn quấn cổ sau khi đầu thai sổ làm mất cơ hội nhận biết dây quấn chặt trước khi sổ vai; dây lỏng luồn qua đầu hoặc để nguyên, dây chặt không luồn được thì gọi người có kinh nghiệm cân nhắc hai lựa chọn somersault giữ dây hoặc kẹp hai điểm rồi cắt, thứ tự theo quy trình cơ sở chờ duyệt, không tự chốt một lệnh duy nhất.
 
 &emsp;Cách tránh: luôn kiểm tra dây rốn ngay sau khi đầu thai sổ, luồn dây rốn qua đầu thai nếu quấn lỏng, và kẹp cắt dây rốn trước khi sổ vai nếu quấn chặt không luồn được.
 
@@ -1124,16 +1174,16 @@ PLAN B: NẾU CHƯA LẤY THAI ĐƯỢC NGAY
 
 &emsp;Bảng dưới đây tóm tắt các thuốc dùng trong đỡ đẻ thường và quản lý giai đoạn 3.
 
-&emsp;Mọi liều trong bảng đều đã đối chiếu với hướng dẫn NICE NG235 2023 hoặc WHO 2025, và được ghi chú nguồn trong từng dòng.
+&emsp;Các liều trong bảng đối chiếu với hướng dẫn NICE NG235 2023 hoặc WHO 2025; liều khởi đầu và liều tối đa của oxytocin truyền tăng cường theo phác đồ cơ sở, bài này dạy nguyên tắc chỉnh liều theo cơn co và CTG, không tự chốt một phác đồ truyền duy nhất.
 
 | Thuốc | Liều và đường dùng | Chỉ định | Lưu ý |
 |---|---|---|---|
 | Oxytocin | 10 đơn vị tiêm bắp, hoặc 5 đơn vị tiêm tĩnh mạch chậm | Dự phòng băng huyết sau sinh, giai đoạn 3 | Lựa chọn đầu tay cho mọi ca sinh |
-| Oxytocin truyền | Liều thấp, tăng không nhanh hơn mỗi 30 phút | Tăng cường chuyển dạ chậm | Mục tiêu 3–4 cơn co/10 phút |
+| Oxytocin truyền | Liều thấp theo phác đồ cơ sở, tăng không nhanh hơn mỗi 30 phút | Tăng cường chuyển dạ chậm | Mục tiêu 3–4 cơn co/10 phút |
 | Carbetocin bền nhiệt | 100 microgam tiêm bắp hoặc tĩnh mạch | Dự phòng băng huyết sau sinh khi chuỗi lạnh không tin cậy | Thay thế oxytocin theo WHO 2025 |
-| Misoprostol | 400–600 microgam uống | Dự phòng băng huyết sau sinh khi không thể tiêm | Chỉ dùng khi không có oxytocin và carbetocin |
+| Misoprostol | 400 hoặc 600 microgam uống, một thuốc co hồi duy nhất, trong 1 phút sau sổ thai | Dự phòng băng huyết sau sinh khi chuỗi lạnh không bảo đảm và không có carbetocin bền nhiệt, hoặc không có người tiêm được | Oxytocin là thuốc chọn đầu khi có sẵn; điều trị băng huyết là 800 microgam ngậm dưới lưỡi, không trộn liều dự phòng |
 | Ergometrine | Không khuyến cáo dự phòng theo WHO 2025 | — | NICE NG235 2023 vẫn liệt kê phối hợp oxytocin-ergometrine, xem §11b mục 7 |
-| Acid tranexamic | Tiêm tĩnh mạch sớm trong 3 giờ đầu sau sinh | Điều trị băng huyết sau sinh, gói MOTIVE | Dùng kèm chăm sóc chuẩn, không thay thế oxytocin |
+| Acid tranexamic | 1 g tiêm tĩnh mạch trong 10 phút, càng sớm càng tốt và trong 3 giờ đầu sau sinh; liều thứ hai 1 g nếu chảy máu tiếp diễn sau 30 phút hoặc chảy máu lại trong 24 giờ | Điều trị băng huyết sau sinh, gói MOTIVE | Dùng kèm chăm sóc chuẩn, không thay thế oxytocin |
 
 ### §8.1. Checklist an toàn trước khi đỡ đẻ
 
@@ -1191,7 +1241,7 @@ PLAN B: NẾU CHƯA LẤY THAI ĐƯỢC NGAY
 
 &emsp;Oxytocin và misoprostol có trong danh mục thuốc thiết yếu và sẵn có tại hầu hết các bệnh viện, nhưng carbetocin bền nhiệt chưa phổ biến tại Việt Nam.
 
-&emsp;Dạy thế nào: oxytocin 10 đơn vị tiêm bắp là chuẩn dự phòng băng huyết sau sinh tại Việt Nam, misoprostol uống là lựa chọn thay thế khi không có oxytocin.
+&emsp;Dạy thế nào: oxytocin 10 đơn vị tiêm bắp là chuẩn dự phòng băng huyết sau sinh tại Việt Nam; chuỗi lạnh không bảo đảm thì carbetocin bền nhiệt, không có carbetocin bền nhiệt hoặc không có người tiêm được thì misoprostol 400 hoặc 600 microgam uống, chỉ dùng một thuốc co hồi duy nhất.
 
 &emsp;Tại tuyến huyện, khi không có CTG liên tục, nghe tim thai ngắt quãng bằng ống nghe Pinard hoặc máy Doppler cầm tay là phương pháp chuẩn.
 
@@ -1269,7 +1319,7 @@ PLAN B: NẾU CHƯA LẤY THAI ĐƯỢC NGAY
 
 &emsp;Bước 2 — Xử trí ngay: gọi hỗ trợ, xoa đáy tử cung, làm rỗng bàng quang, truyền oxytocin tĩnh mạch.
 
-&emsp;Bước 3 — Áp dụng gói MOTIVE: xoa tử cung, thuốc co tử cung, acid tranexamic sớm trong 3 giờ, dịch truyền tĩnh mạch, khám âm đạo và đường sinh dục tìm rách và sót nhau.
+&emsp;Bước 3 — Áp dụng gói MOTIVE: xoa tử cung, thuốc co tử cung, acid tranexamic 1 g tiêm tĩnh mạch trong 10 phút trong 3 giờ đầu sau sinh, dịch truyền tĩnh mạch, khám âm đạo và đường sinh dục tìm rách và sót nhau.
 
 &emsp;Bước 4 — Kiểm tra nhau đã sổ: phát hiện thiếu một múi nhau, lấy sót nhau dưới gây mê.
 
@@ -1324,7 +1374,7 @@ PLAN B: NẾU CHƯA LẤY THAI ĐƯỢC NGAY
 
 ### Mâu thuẫn 5 — Đỡ tay và không đỡ tay trong giai đoạn 2
 
-&emsp;Aasheim 2017 cho thấy đỡ tay và không đỡ tay không khác biệt rõ rệt về tầng sinh môn nguyên vẹn hay rách, nhưng đỡ tay làm tăng cắt tầng sinh môn.
+&emsp;Aasheim 2017 cho thấy đỡ tay và không đỡ tay không khác biệt rõ rệt về tầng sinh môn nguyên vẹn hay rách, nhưng cắt tầng sinh môn thường gặp hơn ở nhóm đỡ tay (RR 0,58 khi so không đỡ tay với đỡ tay).
 
 &emsp;Dạy thế nào: cả hai kỹ thuật đều chấp nhận được, quan trọng là kiểm soát tốc độ sổ đầu thai.
 
@@ -1415,9 +1465,9 @@ PLAN B: NẾU CHƯA LẤY THAI ĐƯỢC NGAY
 
 &emsp;Hỏi: oxytocin hay misoprostol tốt hơn để dự phòng băng huyết sau sinh?
 
-&emsp;Đáp: oxytocin 10 đơn vị là lựa chọn đầu tay cho mọi ca sinh, misoprostol uống 400–600 microgam chỉ là lựa chọn thay thế khi không thể tiêm và không có chuỗi lạnh tin cậy.
+&emsp;Đáp: oxytocin 10 đơn vị là thuốc chọn đầu khi có nhiều lựa chọn; misoprostol 400 hoặc 600 microgam uống là một trong ba thuốc co hồi dự phòng được khuyến cáo, dùng thay thế khi chuỗi lạnh không bảo đảm và không có carbetocin bền nhiệt, hoặc khi không có người tiêm được — chỉ dùng một thuốc duy nhất, trong 1 phút sau sổ thai.
 
-&emsp;Ví dụ: cơ sở không có oxytocin dự trữ lạnh — carbetocin bền nhiệt 100 microgam là lựa chọn thay thế theo WHO 2025, misoprostol uống chỉ dùng khi không thể tiêm.
+&emsp;Ví dụ: cơ sở không bảo đảm chuỗi lạnh oxytocin — carbetocin bền nhiệt 100 microgam là lựa chọn khuyến cáo theo WHO 2025; không có carbetocin bền nhiệt thì misoprostol 400 hoặc 600 microgam uống là lựa chọn thay thế.
 
 &emsp;Hỏi: mất máu bao nhiêu thì gọi là băng huyết sau sinh?
 
@@ -1473,7 +1523,7 @@ PLAN B: NẾU CHƯA LẤY THAI ĐƯỢC NGAY
 
 &emsp;Câu 3: thuốc nào là lựa chọn đầu tay để dự phòng băng huyết sau sinh theo WHO 2025?
 
-&emsp;Trả lời: oxytocin 10 đơn vị tiêm bắp hoặc tĩnh mạch cho mọi ca sinh.
+&emsp;Trả lời: oxytocin 10 đơn vị tiêm bắp hoặc tĩnh mạch theo WHO 2025 cho mọi ca sinh; hệ NICE NG235 là 10 đơn vị tiêm bắp hoặc 5 đơn vị tĩnh mạch chậm, không trộn hai hệ liều.
 
 &emsp;Câu 4: giai đoạn 3 kéo dài được định nghĩa như thế nào?
 
@@ -1541,6 +1591,20 @@ Vogel (2024) "Effects of the WHO Labour Care Guide on cesarean section in India:
 
 Papageorghiou (2025) "New guidelines for the prevention, diagnosis, and treatment of postpartum haemorrhage: ending the geography of risk." *The Lancet Global Health.* Xem §14, mục 28. [ABSTRACT VERIFIED]
 
+RCOG Green-top Guideline No. 42 (ấn bản 3) "Shoulder Dystocia: Green-Top Guideline No. 42." *BJOG.* Xem §14, mục 29. [GUIDELINE VERIFIED]
+
+Dresang và Yonke (2015) "Management of Spontaneous Vaginal Delivery." *American Family Physician.* Xem §14, mục 30. [FULL TEXT VERIFIED]
+
+Mercer (2005) "Nuchal cord management and nurse-midwifery practice." *Journal of Midwifery & Women's Health.* Xem §14, mục 31. [ABSTRACT VERIFIED]
+
+Hofmeyr (2013) "Uterine massage for preventing postpartum haemorrhage." *The Cochrane Database of Systematic Reviews.* Xem §14, mục 32. [ABSTRACT VERIFIED]
+
+ACOG Committee Opinion No. 644 (2015) "Committee Opinion No. 644: The Apgar Score." *Obstetrics & Gynecology.* Xem §14, mục 33. [ABSTRACT VERIFIED]
+
+ACOG Committee Opinion No. 814 (2020) "Delayed Umbilical Cord Clamping After Birth: ACOG Committee Opinion, Number 814." *Obstetrics & Gynecology.* Xem §14, mục 34. [ABSTRACT VERIFIED]
+
+AHA/AAP (2021) "Part 5: Neonatal Resuscitation 2020 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care." *Pediatrics.* Xem §14, mục 35. [GUIDELINE VERIFIED]
+
 ### Giới hạn bằng chứng
 
 &emsp;Ngưỡng quản lý chuyển dạ của ACOG Clinical Practice Guideline No. 8 (2024) được đối chiếu qua bản tóm tắt có bình duyệt của Hwang và Banks trên American Family Physician 2025 và đồng thuận tiền thân Caughey 2014, vì toàn văn hướng dẫn ACOG bị trả phí và không có bản sao trên PMC.
@@ -1558,6 +1622,20 @@ Papageorghiou (2025) "New guidelines for the prevention, diagnosis, and treatmen
 &emsp;Hướng dẫn WHO 2025 và NICE NG235 2023 khác nhau về phối hợp oxytocin-ergometrine trong dự phòng băng huyết sau sinh, bài này dạy oxytocin đơn độc làm chuẩn mặc định và ghi chú sự khác biệt trong §11b mục 7.
 
 &emsp;Các con số trong bài — tỷ lệ, nguy cơ tương đối và chênh lệch trung bình — đều lấy từ tóm tắt đã đối chiếu của các tổng quan hệ thống Cochrane và các nghiên cứu gốc trong gói bằng chứng, không lấy từ tóm tắt thứ cấp.
+
+&emsp;Bản sửa ngày 26/12/2026 vá các mã P0-A, P0-B và P1-A đến P1-G theo nghiên cứu nguồn riêng, đã qua soát Bot G ngày 27/12/2026 (đỡ tay và RR cắt tầng sinh môn, chỉ định tăng cường oxytocin, hai hệ liều oxytocin WHO và NICE, liều epinephrine, liều acid tranexamic, rách độ 3 và độ 4) và phát hành theo ủy quyền của Hưng; thứ tự somersault hay kẹp cắt dây rốn quấn chặt vẫn theo quy trình cơ sở.
+
+&emsp;Dây rốn quấn chặt: y văn mô tả hai lựa chọn somersault giữ dây và kẹp hai điểm rồi cắt, nguồn hiện có không thiết lập thứ tự bắt buộc và chưa tìm thấy thử nghiệm ngẫu nhiên trực tiếp so sánh hai lựa chọn trong phạm vi tìm kiếm đã ghi; thứ tự áp dụng tại cơ sở chờ duyệt chuyên môn.
+
+&emsp;Câu cấm ấn đáy trong RCOG GTG 42 ấn bản 3 chưa đọc được nguyên văn trong đợt sửa này, bài dựa vào khuyến cáo WHO 2018 về ấn đáy và định nghĩa kẹt vai đã đọc của GTG 42. Đính chính của GTG 42 đã đọc toàn văn ngày 26/12/2026: chỉ sửa câu nguy cơ bệnh não thiếu oxy theo khoảng đầu–thân, bổ sung một liên kết hỗ trợ và thay thông tin thư mục ba tài liệu tham khảo, không đổi định nghĩa, điểm dừng hay mốc 60 giây bài dạy, và bài không dạy các số đã đính chính đó.
+
+&emsp;Liều epinephrine hồi sức sơ sinh dạy theo khoảng liều đường mạch máu của AHA/AAP tại chỗ dạy; nồng độ dung dịch phải đọc nhãn ống thuốc trước khi bơm, không dựa vào tỉ lệ pha loãng ghi nhớ.
+
+&emsp;Thuật ngữ đường kính đầu thai ở ngôi trán và cặp thuật ngữ quay hồi phục, xoay ngoài chưa thống nhất giữa các nguồn quốc tế; bài ghi tên thay thế và chờ chốt thuật ngữ theo giáo trình của trường.
+
+&emsp;Cảnh báo gate citation_audit, liệt kê đầy đủ: 0 BLOCK và 0 WARN sau khi bổ sung alias tên đầy đủ cho American Family Physician (xem §14, mục 30) và Journal of Midwifery & Women's Health (xem §14, mục 31), hai tạp chí này ở hạng Q3 tạm thời chưa đối chiếu JCR và SJR trực tiếp nên số liệu dựa riêng vào hai nguồn này phải đọc thận trọng; đính chính của hướng dẫn kẹt vai RCOG trên BJOG (xem §14, mục 29) đã đọc toàn văn và phân xử không ảnh hưởng phần bài dạy ngày 26/12/2026.
+
+&emsp;Kiểm kê mệnh đề R0 và R1 toàn bài cho thấy nhiều mệnh đề quy trình lặp lại ở bảng, lưu đồ, tips và FAQ chưa có nguồn gắn tại chỗ; các mâu thuẫn liều acid tranexamic, xử trí rách độ 3 và độ 4, chỉ định tăng cường oxytocin và hai hệ liều oxytocin đã sửa ngày 27/12/2026, còn liều khởi đầu và liều tối đa của oxytocin truyền theo phác đồ cơ sở như đã ghi ở bảng thuốc.
 
 ## §14. TÓM TẮT PMID
 
@@ -1616,3 +1694,17 @@ Papageorghiou (2025) "New guidelines for the prevention, diagnosis, and treatmen
 27. Vogel (2024) — Thử nghiệm cụm ngẫu nhiên theo bậc thang tại Ấn Độ đánh giá tác động của Labour Care Guide của WHO đối với tỷ lệ mổ lấy thai và dùng oxytocin tăng cường. PMID: 38291297
 
 28. Papageorghiou (2025) — Bài bình luận trên Lancet Global Health về hướng dẫn hợp nhất mới của WHO, FIGO và ICM về phòng ngừa, chẩn đoán và điều trị băng huyết sau sinh, mô tả hệ thống phân cấp phòng ngừa và gói xử trí MOTIVE. PMID: 41056964
+
+29. RCOG Green-top Guideline No. 42 (ấn bản 3) — Hướng dẫn kẹt vai, định nghĩa kẹt vai khi lực kéo trục thường quy thất bại, mốc thời gian đầu–thân và nguyên tắc tránh kéo mạnh hoặc kéo sai hướng. PMID: 42660544
+
+30. Dresang và Yonke (2015) — Bài hướng dẫn đỡ đẻ thường qua đường âm đạo, xử trí dây rốn quấn cổ lỏng và chặt, hai lựa chọn somersault giữ dây hoặc kẹp cắt trước sổ vai. PMID: 26280140
+
+31. Mercer (2005) — Tổng quan xử trí dây rốn quấn cổ trong thực hành hộ sinh, tần suất quấn cổ, rủi ro cắt dây trước sổ và đề xuất somersault kèm kẹp rốn chậm. PMID: 16154063
+
+32. Hofmeyr (2013) — Tổng quan hệ thống Cochrane về xoa tử cung để phòng ngừa băng huyết sau sinh ở sản phụ đã dùng oxytocin, bằng chứng chưa kết luận được. PMID: 23818022
+
+33. ACOG Committee Opinion No. 644 (2015) — Ý kiến đồng thuận về điểm Apgar, nhấn mạnh Apgar không dùng để quyết định bắt đầu hồi sức hay bước hồi sức. PMID: 26393460
+
+34. ACOG Committee Opinion No. 814 (2020) — Ý kiến đồng thuận về kẹp dây rốn chậm sau sinh ở trẻ đủ tháng và non tháng khỏe, lợi ích và nhu cầu theo dõi vàng da. PMID: 33214530
+
+35. AHA/AAP (2021) — Hướng dẫn hồi sức sơ sinh, ưu tiên thông khí làm phổi nở, ngưỡng nhịp tim leo thang ấn ngực và epinephrine, kẹp dây rốn chậm khi trẻ không cần hồi sức. PMID: 33087555
