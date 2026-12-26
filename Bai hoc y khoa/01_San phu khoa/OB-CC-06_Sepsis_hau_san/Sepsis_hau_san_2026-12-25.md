@@ -275,7 +275,7 @@ Tầng 1 ổ nhiễm trùng hậu sản
 
 &emsp;Nước tiểu theo giờ, ý thức, nhịp thở và lactate là bốn cửa sổ nhìn tưới máu cơ quan, và bất thường ở bất kỳ cửa sổ nào cũng phải kéo theo tìm nguồn và leo thang chăm sóc [NGOÀI ABSTRACT].
 
-![Sơ đồ sốt hậu sản trong 6 tuần: nhiễm trùng gồm phổi, tử cung và sót rau, vú, tiết niệu, vết mổ và tầng sinh môn, so với không nhiễm trùng gồm xẹp phổi, thuyên tắc phổi và huyết khối tĩnh mạch chậu nhiễm trùng, điểm dạy là sốt hậu sản phải phân biệt nguồn. Nguồn: University of Calgary — Black Book.](images/06_sot_hau_san_phan_biet_nguon.jpg)
+![Sơ đồ sốt hậu sản trong 6 tuần: nhiễm trùng gồm phổi, tử cung và sót rau, vú, tiết niệu, vết mổ và tầng sinh môn, so với không nhiễm trùng gồm xẹp phổi và thuyên tắc phổi, đồng thời cảnh báo sơ đồ gốc xếp viêm tắc tĩnh mạch chậu nhiễm trùng vào nhánh huyết khối không nhiễm trùng là cách xếp gây hiểu lầm vì đây là biến chứng của nhiễm trùng chậu, điểm dạy là sốt hậu sản phải phân biệt nguồn. Nguồn: University of Calgary — Black Book.](images/06_sot_hau_san_phan_biet_nguon.jpg)
 
 ### 3.2 Thang điểm cảnh báo sớm, qSOFA và SOFA: dùng đúng giới hạn [CỐT LÕI]
 
@@ -283,7 +283,7 @@ Tầng 1 ổ nhiễm trùng hậu sản
 
 &emsp;Giá trị của MEOWS nằm ở đo lặp lại, nhìn xu hướng và hành động leo thang bắt buộc, không nằm ở một lần chấm điểm rồi yên tâm khi điểm còn thấp [ABSTRACT VERIFIED].
 
-![Bảng điểm cảnh báo sớm sản khoa sửa đổi cho sepsis (MOEWS): cột bình thường, trung bình màu vàng và cao màu đỏ theo ý thức, nhịp thở, SpO2, huyết áp, mạch, nhiệt độ, nước tiểu và sản dịch, 1 đỏ hoặc từ 2 vàng trở lên là báo động. Nguồn: NHS North Bristol / Sunnybrook.](images/07_bang_moews_canh_bao_som.jpg)
+![Bảng điểm cảnh báo sớm sản khoa sửa đổi cho sepsis (MOEWS): cột bình thường, trung bình màu vàng và cao màu đỏ theo ý thức, nhịp thở, SpO2, huyết áp, mạch, nhiệt độ, nước tiểu và sản dịch, 1 đỏ hoặc từ 2 vàng trở lên là báo động, đồng thời hàng tim thai trong bảng dành cho thai kỳ nên hậu sản bỏ qua hàng này và ngưỡng từng ô là của hệ thống trong ảnh, không trộn với bảng khác. Nguồn: NHS North Bristol / Sunnybrook.](images/07_bang_moews_canh_bao_som.jpg)
 
 &emsp;Ngưỡng từng sinh hiệu và màu điểm khác nhau giữa các hệ thống MEOWS, nên cơ sở phải chọn một bảng, ghi nguồn và đào tạo nhất quán, không trộn ngưỡng nhiều bảng, và chi tiết ngưỡng từng ô dạy kèm nhãn [NGOÀI ABSTRACT].
 
@@ -323,7 +323,16 @@ Tầng 1 ổ nhiễm trùng hậu sản
 
 &emsp;Lactate tăng báo hiệu mô thiếu tưới máu và nguy cơ nặng hơn, lactate giảm theo hồi sức gợi ý tưới máu cải thiện, nhưng lactate bình thường không loại trừ sepsis và lactate tăng cũng gặp trong co giật, thuốc và thiếu máu nặng [NGOÀI ABSTRACT].
 
-&emsp;Ngưỡng hành động lactate cụ thể cho sản khoa, kiểu mốc từ 2 mmol/L hay từ 4 mmol/L của các hướng dẫn khác nhau, không nằm trong abstract bộ bằng chứng nên không trộn hai mốc và dạy kèm nhãn [NGOÀI ABSTRACT].
+&emsp;Ngưỡng hành động lactate phải tách theo vai trò của từng mốc, vì mốc định nghĩa sốc, mốc báo động và mốc leo thang không phải cùng một quyết định [NGOÀI ABSTRACT].
+
+| Mốc lactate | Ý nghĩa và hành động | Nguồn và nhãn |
+|---|---|---|
+| Trên 2 mmol/L sau hồi sức dịch, kèm nhu cầu vận mạch giữ MAP từ 65 mmHg trở lên | Thuộc định nghĩa sốc nhiễm trùng Sepsis-3, không phải mốc sàng lọc đơn độc [ABSTRACT VERIFIED] | Singer và cộng sự năm 2016 [ABSTRACT VERIFIED] |
+| Từ 2 mmol/L trở lên | Báo động giảm tưới máu, cần bác sĩ cấp cao đánh giá ngay, cho dịch tĩnh mạch và đo lại lactate để xem đáp ứng [NGOÀI ABSTRACT] | RCOG Green-top Guideline 64, toàn văn ngoài abstract [NGOÀI ABSTRACT] |
+| Trên 2 mmol/L ở lần đo đầu | Đo lại lactate trong giờ đầu để theo dõi xu hướng hồi sức [NGOÀI ABSTRACT] | Gói Hour-1 Surviving Sepsis Campaign trong ảnh, ngoài abstract [NGOÀI ABSTRACT] |
+| Từ 4 mmol/L trở lên | Giảm tưới máu mô nặng, leo thang chăm sóc ngay và bàn với hồi sức tích cực, đồng thời hồi sức dịch khẩn theo đánh giá đáp ứng [NGOÀI ABSTRACT] | RCOG Green-top Guideline 64, toàn văn ngoài abstract [NGOÀI ABSTRACT] |
+
+&emsp;Điểm dừng của bảng này là lactate từ 4 mmol/L trở lên không chờ thêm một lần đo mới leo thang, và lactate dưới 2 mmol/L không loại trừ sepsis khi cơ quan đang suy giảm [NGOÀI ABSTRACT].
 
 &emsp;SMFM năm 2023 khuyến cáo lấy cấy vi sinh thích hợp gồm cấy máu trước kháng sinh, miễn là không chậm đáng kể việc cho kháng sinh kịp thời [ABSTRACT VERIFIED].
 
@@ -355,7 +364,7 @@ Tầng 1 ổ nhiễm trùng hậu sản
 
 ![Áp xe khung chậu trên chụp cắt lớp và siêu âm, panel B ghi Abscess nghĩa là áp xe và panel C có kim dẫn lưu, điểm dạy là tìm ổ mủ khi sốt không đáp ứng kháng sinh. Nguồn: PMC10432259.](images/16_ap_xe_khung_chau_ct_sieu_am.jpg)
 
-![Huyết khối tĩnh mạch buồng trứng hậu sản trên chụp cắt lớp và siêu âm Doppler với mũi tên và vòng đỏ, điểm dạy là sốt hậu sản dai dẳng dù kháng sinh phải nghĩ viêm tắc tĩnh mạch chậu nhiễm trùng. Nguồn: PMC9011956.](images/17_huyet_khoi_tinh_mach_buong_trung.jpg)
+![Huyết khối tĩnh mạch buồng trứng hậu sản trên chụp cắt lớp và siêu âm Doppler với vòng đỏ và thước đo, điểm dạy là thể huyết khối tĩnh mạch buồng trứng nhìn thấy được trên hình ảnh, phân biệt với viêm tắc tĩnh mạch chậu sâu nhiễm trùng thường không thấy huyết khối và là chẩn đoán loại trừ khi sốt dai dẳng dù kháng sinh. Nguồn: PMC9011956.](images/17_huyet_khoi_tinh_mach_buong_trung.jpg)
 
 &emsp;X-quang ngực đánh giá viêm phổi, phù phổi và dịch màng phổi khi ho, khó thở hoặc giảm oxy máu, còn siêu âm thận và đường tiết niệu tìm ứ nước, sỏi hoặc áp xe khi viêm bể thận không đáp ứng [NGOÀI ABSTRACT].
 
@@ -489,7 +498,7 @@ Tầng 1 ổ nhiễm trùng hậu sản
 > 1. Ba quyết định giờ đầu nào được RCOG, SMFM và SOMANZ cùng nhấn mạnh qua bài so sánh guideline?
 > 2. Azithromycin bổ trợ đã chứng minh ở quần thể mổ lấy thai nào?
 >
-> *(Đáp án: 1. Kháng sinh phổ rộng giờ đầu, kiểm soát nguồn sớm và hồi sức dịch nhắm MAP trên 65 mmHg [ABSTRACT VERIFIED]. 2. Mổ lấy thai không chủ động [ABSTRACT VERIFIED].)*
+> *(Đáp án: 1. Kháng sinh phổ rộng giờ đầu, kiểm soát nguồn sớm và hồi sức dịch nhắm MAP từ 65 mmHg trở lên, trong đó bài so sánh guideline ghi trên 65 mmHg còn bài này thống nhất mốc từ 65 mmHg trở lên theo định nghĩa Sepsis-3 [ABSTRACT VERIFIED]. 2. Mổ lấy thai không chủ động [ABSTRACT VERIFIED].)*
 
 ---
 
@@ -504,15 +513,21 @@ Tầng 1 ổ nhiễm trùng hậu sản
 - **Cấy và lactate song song:** cấy máu và cấy theo nguồn trước kháng sinh nếu không chậm đáng kể, đo lactate huyết thanh [ABSTRACT VERIFIED].
 - **Kháng sinh phổ rộng tĩnh mạch trong 1 giờ:** áp dụng khi sốc nhiễm trùng hoặc khả năng sepsis cao, chọn phác đồ theo nguồn nghi ngờ, dị ứng, kháng thuốc địa phương và chức năng thận [ABSTRACT VERIFIED].
 - **Dịch tinh thể cân bằng 1–2 L trong 3 giờ đầu:** áp dụng khi tụt huyết áp hoặc nghi giảm tưới máu cơ quan, đánh giá đáp ứng và dấu quá tải dịch liên tục [ABSTRACT VERIFIED].
-- **Noradrenaline tuyến đầu:** bắt đầu khi tụt huyết áp hoặc giảm tưới máu kéo dài, nhắm MAP trên 65 mmHg theo bài so sánh guideline của Giouleka và cộng sự năm 2023 [ABSTRACT VERIFIED].
+- **Noradrenaline tuyến đầu:** bắt đầu khi tụt huyết áp hoặc giảm tưới máu kéo dài, nhắm **MAP từ 65 mmHg trở lên** thống nhất trong toàn bài theo mốc định nghĩa sốc nhiễm trùng của Sepsis-3 [ABSTRACT VERIFIED], lưu ý bài so sánh guideline của Giouleka và cộng sự năm 2023 ghi trên 65 mmHg nên không đọc hai cách ghi thành hai mục tiêu khác nhau [ABSTRACT VERIFIED].
 - **Kiểm soát nguồn khẩn:** lấy bỏ sót rau nhiễm trùng, dẫn lưu áp xe, mở vết thương nhiễm trùng, cắt lọc mô hoại tử hoặc phẫu thuật tử cung khi nguồn không kiểm soát được [ABSTRACT VERIFIED].
 - **Đánh giá lại liên tục:** sinh hiệu, ý thức, nước tiểu, lactate, oxy máu và nguồn nhiễm trùng được đánh giá lại sau mỗi can thiệp, leo thang hồi sức khi không đáp ứng [NGOÀI ABSTRACT].
 
-![Gói Hour-1 hồi sức sepsis và sốc nhiễm trùng: đo lactate và đo lại nếu trên 2 mmol/L, cấy máu trước kháng sinh, kháng sinh phổ rộng tĩnh mạch, dịch tinh thể 30 mL/kg khi hạ huyết áp hoặc lactate từ 4 mmol/L trở lên, vận mạch giữ MAP từ 65 mmHg trở lên, điểm dạy là các bước giờ đầu chạy song song và thể tích dịch theo cân nặng trong ảnh là chuẩn người lớn ngoài abstract phải điều chỉnh theo SMFM. Nguồn: Surviving Sepsis Campaign — SCCM/ESICM.](images/09_hour1_bundle_lactate_khang_sinh_dich_van_mach.jpg)
+![Gói Hour-1 hồi sức sepsis và sốc nhiễm trùng: đo lactate và đo lại nếu trên 2 mmol/L, cấy máu trước kháng sinh, kháng sinh phổ rộng tĩnh mạch, dịch tinh thể 30 mL/kg khi hạ huyết áp hoặc lactate từ 4 mmol/L trở lên, vận mạch giữ MAP từ 65 mmHg trở lên, điểm dạy là các bước giờ đầu chạy song song, đồng thời cảnh báo bệnh nhân trong ảnh là nam giới người lớn và thể tích dịch theo cân nặng trong ảnh là chuẩn người lớn ngoài abstract, không áp máy móc cho hậu sản mà phải điều chỉnh theo SMFM. Nguồn: Surviving Sepsis Campaign — SCCM/ESICM.](images/09_hour1_bundle_lactate_khang_sinh_dich_van_mach.jpg)
 
 &emsp;Thể tích dịch 30 mL/kg trong ảnh gói Hour-1 là chuẩn Surviving Sepsis Campaign cho người lớn nói chung và không nằm trong abstract bộ bằng chứng, trong khi SMFM dạy 1–2 L tinh thể cân bằng trong 3 giờ đầu khi tụt huyết áp hoặc giảm tưới máu ở thai kỳ, hậu sản [ABSTRACT VERIFIED].
 
 &emsp;Hai mốc dịch này phải dạy tách bạch kèm cảnh báo quá tải dịch và phù phổi ở sản phụ, nhất là khi tiền sản giật, bệnh tim, thiếu máu nặng hoặc suy thận đi kèm [NGOÀI ABSTRACT].
+
+> **CẢNH BÁO ẢNH HOUR-1:** Mốc dịch 30 mL/kg và lactate từ 4 mmol/L trở lên trong ảnh là gói người lớn của Surviving Sepsis Campaign [NGOÀI ABSTRACT].
+>
+> Tại giường hậu sản, mốc dịch dạy chính của bài là tinh thể cân bằng 1–2 L trong 3 giờ đầu khi tụt huyết áp hoặc giảm tưới máu theo SMFM [ABSTRACT VERIFIED], kèm đánh giá đáp ứng và dấu quá tải sau mỗi phần dịch [NGOÀI ABSTRACT].
+>
+> Lactate từ 4 mmol/L trở lên là tín hiệu leo thang và bàn hồi sức tích cực theo RCOG [NGOÀI ABSTRACT], không phải giấy phép truyền đủ thể tích theo cân nặng bất kể phổi, tim và đáp ứng huyết áp [NGOÀI ABSTRACT].
 
 &emsp;Ví dụ: sản phụ tụt huyết áp, rét run và đau tử cung sau mổ lấy thai được lấy cấy máu, đo lactate, cho kháng sinh phổ rộng và dịch tinh thể cân bằng song song trong giờ đầu, đồng thời ê-kíp khám vết mổ và siêu âm tìm sót rau [ABSTRACT VERIFIED].
 
@@ -538,6 +553,10 @@ Tầng 1 ổ nhiễm trùng hậu sản
 
 &emsp;Không đáp ứng kháng sinh không tự động nghĩa là cần kháng sinh mạnh hơn, vì nguyên nhân thường gặp là áp xe chưa dẫn lưu, sót rau chưa lấy, mô hoại tử chưa cắt, huyết khối tĩnh mạch nhiễm trùng hoặc chẩn đoán nguồn sai [NGOÀI ABSTRACT].
 
+&emsp;Viêm nội mạc tử cung còn sốt sau 48–72 giờ kháng sinh đúng phổ phải khám lại nguồn, siêu âm tìm sót rau và áp xe, đồng thời cân nhắc bổ sung bao phủ cầu khuẩn ruột theo vi sinh địa phương trước khi chỉ mở rộng phổ một cách mù quáng, mốc thời gian và thuốc bổ sung đều gắn nhãn [NGOÀI ABSTRACT].
+
+&emsp;Gentamicin liều mẫu theo cân nặng phải tính theo cân nặng hiệu chỉnh khi béo phì và chỉnh theo chức năng thận, đồng thời theo dõi độc thận và độc tai, chi tiết tính liều gắn nhãn [NGOÀI ABSTRACT].
+
 ### 5.3 Dịch, noradrenaline và hồi sức cơ quan [CỐT LÕI]
 
 &emsp;SMFM năm 2023 khuyến cáo dịch tinh thể cân bằng tuyến đầu, chống tinh bột và gelatin, đồng thời đánh giá đáp ứng dịch liên tục bằng biện pháp động về tiền tải [ABSTRACT VERIFIED].
@@ -550,7 +569,11 @@ Tầng 1 ổ nhiễm trùng hậu sản
 
 &emsp;Oxy, thông khí hỗ trợ, điều trị suy thận, rối loạn đông máu, đường huyết và dự phòng huyết khối thuộc hồi sức cơ quan, trong đó SMFM gợi ý insulin khi glucose trên 180 mg/dL ở người bệnh nặng mang thai có sepsis [ABSTRACT VERIFIED].
 
-&emsp;SMFM gợi ý corticosteroid tĩnh mạch khi sốc còn cần vận mạch và khuyến cáo dự phòng huyết khối tĩnh mạch bằng thuốc trong sốc nhiễm trùng, cân nhắc chảy máu và phẫu thuật sắp tới [ABSTRACT VERIFIED].
+&emsp;SMFM gợi ý corticosteroid tĩnh mạch khi sốc còn cần vận mạch và khuyến cáo dự phòng huyết khối tĩnh mạch bằng thuốc trong sốc nhiễm trùng [ABSTRACT VERIFIED].
+
+&emsp;Điểm dừng của dự phòng huyết khối bằng thuốc là chảy máu hậu sản đang hoạt động, phẫu thuật sắp tới hoặc nguy cơ chảy máu cao, khi đó dùng biện pháp cơ học và đánh giá lại hằng ngày theo phác đồ địa phương [NGOÀI ABSTRACT].
+
+&emsp;Ngưỡng glucose trên 180 mg/dL trong abstract SMFM viết cho người bệnh nặng mang thai có sepsis [ABSTRACT VERIFIED], nên áp cho hậu sản là suy rộng cùng nguyên tắc hồi sức và phải theo phác đồ đường huyết tại cơ sở [NGOÀI ABSTRACT].
 
 &emsp;Truyền máu chỉ định theo chảy máu, thiếu máu và tưới máu cơ quan chứ không theo riêng chẩn đoán sepsis, ngưỡng hemoglobin cụ thể gắn nhãn [NGOÀI ABSTRACT].
 
@@ -592,7 +615,13 @@ Tầng 1 ổ nhiễm trùng hậu sản
 
 &emsp;**Viêm phổi hậu sản** cần oxy, cấy đờm và máu, kháng sinh bao phủ tác nhân hô hấp và Gram âm theo mức nặng, chụp ngực và loại trừ phù phổi, thuyên tắc phổi khi khó thở không tương xứng, liều cụ thể gắn nhãn [NGOÀI ABSTRACT].
 
-&emsp;**Huyết khối tĩnh mạch buồng trứng hoặc chậu nhiễm trùng** nghi khi sốt dai dẳng, đau chậu hoặc hông lưng dù kháng sinh thích hợp, cần hình ảnh học và hội chẩn về kháng sinh kéo dài cùng chống đông, chỉ định chống đông cụ thể gắn nhãn [NGOÀI ABSTRACT].
+&emsp;**Huyết khối tĩnh mạch buồng trứng** là huyết khối nhìn thấy được trong tĩnh mạch buồng trứng, thường đau chậu hoặc hông lưng một bên kèm sốt hậu sản, và nguy cơ chính là huyết khối lan rộng hoặc thuyên tắc phổi [NGOÀI ABSTRACT].
+
+&emsp;**Viêm tắc tĩnh mạch chậu sâu nhiễm trùng** khác ở chỗ sốt dai dẳng từ 48–72 giờ dù kháng sinh thích hợp, khám và hình ảnh học không tìm thấy áp xe, sót rau hay nguồn khác, và huyết khối tĩnh mạch sâu trong chậu thường không nhìn thấy trực tiếp nên đây là chẩn đoán loại trừ [NGOÀI ABSTRACT].
+
+&emsp;Điểm dừng trước khi gán chẩn đoán viêm tắc tĩnh mạch chậu sâu là phải loại trừ áp xe khung chậu, sót rau nhiễm trùng, vết thương nhiễm trùng và viêm bể thận, vì chống đông không thay dẫn lưu hoặc lấy bỏ ổ nhiễm trùng [NGOÀI ABSTRACT].
+
+&emsp;Chống đông điều trị cân nhắc khi huyết khối tĩnh mạch buồng trứng được xác nhận, huyết khối lan rộng, thuyên tắc phổi, hoặc sốt dai dẳng kiểu viêm tắc tĩnh mạch chậu sâu sau khi đã loại trừ ổ mủ, đồng thời phải cân nguy cơ chảy máu hậu sản, phẫu thuật gần đây và gây tê trục thần kinh, còn thuốc, liều và thời gian chống đông thực hiện theo hội chẩn và phác đồ địa phương [NGOÀI ABSTRACT].
 
 ### 5.6 Dự phòng nhiễm trùng sau mổ lấy thai và vệ sinh tay
 
@@ -600,9 +629,13 @@ Tầng 1 ổ nhiễm trùng hậu sản
 
 &emsp;ACOG Practice Bulletin 199 năm 2018 bàn sát khuẩn da và âm đạo, cefazolin theo cân nặng, azithromycin bổ trợ và chọn thuốc khi dị ứng penicillin ở mức nguyên tắc trong abstract, liều chi tiết gắn nhãn [NGOÀI ABSTRACT].
 
-![Bảng kháng sinh dự phòng phẫu thuật với liều khuyến cáo cefazolin 2 g, 3 g nếu trên 120 kg, thời gian bán thải và khoảng liều lặp trong mổ, điểm dạy là liều dự phòng theo cân nặng và liều lặp, đồng thời Bot F đối chiếu liều với guideline hiện hành và brief trước khi dạy số nên các liều trong ảnh gắn nhãn ngoài abstract. Nguồn: bài Consensus Bundle phòng nhiễm trùng vết mổ phụ khoa của ACOG đăng tạp chí.](images/21_du_phong_khang_sinh_mo_lay_thai.jpg)
+![Bảng kháng sinh dự phòng phẫu thuật với liều khuyến cáo cefazolin 2 g, 3 g nếu từ 120 kg trở lên theo chuẩn dạy của bài, trong khi chữ in trong ảnh ghi trên 120 kg, thời gian bán thải và khoảng liều lặp trong mổ, điểm dạy là liều dự phòng theo cân nặng và liều lặp, đồng thời Bot F đối chiếu liều với guideline hiện hành và brief trước khi dạy số nên các liều trong ảnh gắn nhãn ngoài abstract. Nguồn: bài Consensus Bundle phòng nhiễm trùng vết mổ phụ khoa của ACOG đăng tạp chí.](images/21_du_phong_khang_sinh_mo_lay_thai.jpg)
 
-&emsp;Liều cefazolin 2 g, 3 g khi trên 120 kg, thời điểm trước rạch da và liều lặp khi mổ kéo dài hoặc mất máu nhiều trong ảnh và thực hành dự phòng đều gắn nhãn [NGOÀI ABSTRACT] vì abstract ACOG trong bộ bằng chứng chỉ chứa nguyên tắc.
+&emsp;Liều cefazolin dự phòng là 2 g tĩnh mạch, tăng lên 3 g khi cân nặng **từ 120 kg trở lên**, nghĩa là người bệnh đúng 120 kg cũng nhận 3 g, và mốc biên này gắn nhãn [NGOÀI ABSTRACT] vì abstract ACOG trong bộ bằng chứng chỉ chứa nguyên tắc theo cân nặng.
+
+&emsp;Cefazolin cho trong vòng 60 phút trước rạch da, liều lặp cân nhắc khi mổ kéo dài khoảng 4 giờ từ liều đầu hoặc mất máu trên 1.500 mL, các mốc thời gian và mất máu này gắn nhãn [NGOÀI ABSTRACT].
+
+&emsp;Các liều thuốc khác in trong bảng ảnh dự phòng, như vancomycin và gentamicin, không phải liều dạy chính của bài và không tự áp cho dự phòng mổ lấy thai khi chưa đối chiếu phác đồ địa phương và dị ứng [NGOÀI ABSTRACT].
 
 &emsp;Tita và cộng sự năm 2016 chứng minh azithromycin 500 mg tĩnh mạch bổ trợ giảm nhiễm trùng ở mổ lấy thai không chủ động, và đây là liều dự phòng duy nhất trong bài có số nguyên văn abstract [ABSTRACT VERIFIED].
 
@@ -633,8 +666,8 @@ Tầng 1 ổ nhiễm trùng hậu sản
 
 #### Phác đồ 3: Dự phòng mổ lấy thai không chủ động
 
-- Cefazolin dự phòng theo cân nặng trước rạch da theo phác đồ địa phương, liều mẫu 2 g và 3 g khi trên 120 kg gắn nhãn [NGOÀI ABSTRACT].
-- Azithromycin 500 mg tĩnh mạch bổ trợ ở mổ lấy thai không chủ động theo Tita và cộng sự năm 2016 [ABSTRACT VERIFIED].
+- Cefazolin dự phòng theo cân nặng trong vòng 60 phút trước rạch da theo phác đồ địa phương, liều mẫu 2 g và 3 g khi từ 120 kg trở lên, liều lặp khoảng 4 giờ hoặc mất máu trên 1.500 mL, đều gắn nhãn [NGOÀI ABSTRACT].
+- Azithromycin 500 mg tĩnh mạch bổ trợ ở mổ lấy thai không chủ động theo Tita và cộng sự năm 2016 [ABSTRACT VERIFIED], cho cùng cửa sổ trước rạch da với cefazolin theo phác đồ địa phương [NGOÀI ABSTRACT].
 - Sát khuẩn da và âm đạo, vệ sinh tay, kỹ thuật vô khuẩn và liều lặp khi mổ kéo dài hoặc mất máu nhiều theo phác đồ địa phương [NGOÀI ABSTRACT].
 
 ### 🛑 DỪNG 1 PHÚT — TỰ KIỂM TRA
@@ -658,7 +691,7 @@ Hậu sản suy giảm hoặc sốt kèm đau nguồn nhiễm trùng
    └─ Khả năng cao hoặc sốc: BOX ĐỎ giờ đầu
         → Cấy máu, cấy theo nguồn, lactate song song kháng sinh phổ rộng trong 1 giờ
         → Dịch tinh thể cân bằng 1–2 L trong 3 giờ khi tụt huyết áp hoặc giảm tưới máu
-        → Noradrenaline khi còn tụt huyết áp, nhắm MAP trên 65 mmHg
+        → Noradrenaline khi còn tụt huyết áp, nhắm MAP từ 65 mmHg trở lên
         → Tìm nguồn: tử cung và sót rau, vết mổ, tầng sinh môn, vú, tiết niệu, phổi
         → Kiểm soát nguồn khẩn: lấy sót rau, dẫn lưu áp xe, mở vết thương, cắt lọc hoại tử, phẫu thuật tử cung khi cần
         → Đánh giá lại: đáp ứng thì thu hẹp kháng sinh theo cấy, không đáp ứng thì tìm ổ còn sót và leo thang hồi sức
@@ -831,7 +864,7 @@ Plan B: phẫu thuật mở rộng hoặc cắt tử cung khi mô hoại tử, n
 
 &emsp;Dạy thế nào: giữ nguyên tắc phối hợp thuốc và dự phòng, liều và phổ kinh nghiệm đối chiếu vi sinh địa phương.
 
-&emsp;**Mâu thuẫn 6 — GAS tử vong gộp thấp và diễn tiến tối cấp:** Harris và cộng sự năm 2023 ghi tử vong gộp 2,0% nhưng sepsis hậu sản 28,2% và khoảng một phần ba số ca sepsis tiến triển sốc độc tố [ABSTRACT VERIFIED].
+&emsp;**Mâu thuẫn 6 — GAS tử vong gộp thấp và diễn tiến tối cấp:** Harris và cộng sự năm 2023 ghi tử vong gộp 2,0% trên toàn bộ ca nhiễm GAS quanh thai kỳ, trong khi sepsis hậu sản được mô tả ở 28,2% số ca và khoảng một phần ba số ca sepsis đó tiến triển sốc độc tố, hai con số khác mẫu số và 28,2% không phải tỉ lệ tử vong [ABSTRACT VERIFIED].
 
 &emsp;Dạy thế nào: không dùng tử vong gộp để trấn an ca hậu sản đang suy giảm, đau hoại tử là phẫu thuật khẩn.
 
@@ -850,7 +883,7 @@ Plan B: phẫu thuật mở rộng hoặc cắt tử cung khi mô hoại tử, n
 | Đau vết thương dữ dội, da đổi màu | Ngoại khoa khẩn, kháng sinh, hồi sức | GAS và hoại tử [NGOÀI ABSTRACT] |
 | Sốt, đau hông lưng, tiểu buốt | Cấy nước tiểu, kháng sinh E. coli, siêu âm thận | Nguồn tiết niệu 25% [ABSTRACT VERIFIED] |
 | Vú đỏ đau, ổn định | Bảo tồn 1–2 ngày, theo dõi sát | Không cải thiện thì kháng sinh phổ hẹp [ABSTRACT VERIFIED] |
-| Tụt huyết áp sau dịch | Noradrenaline, hồi sức, kiểm soát nguồn | MAP trên 65 mmHg [ABSTRACT VERIFIED] |
+| Tụt huyết áp sau dịch | Noradrenaline, hồi sức, kiểm soát nguồn | MAP từ 65 mmHg trở lên [ABSTRACT VERIFIED] |
 | Mổ lấy thai không chủ động | Cefazolin dự phòng, cân nhắc azithromycin bổ trợ | Azithromycin 500 mg [ABSTRACT VERIFIED] |
 
 ---
@@ -896,7 +929,7 @@ Plan B: phẫu thuật mở rộng hoặc cắt tử cung khi mô hoại tử, n
 
 &emsp;Giới hạn thứ bảy là qSOFA sửa đổi theo thai kỳ đến từ một trung tâm hồi cứu chưa kiểm chứng rộng, thang điểm Scotland đối chiếu cấy dương tính là chuẩn tham chiếu yếu và MEOWS trong bộ bằng chứng là bài quan điểm áp dụng, không phải thử nghiệm hiệu quả [ABSTRACT VERIFIED].
 
-&emsp;Giới hạn thứ tám là không có PMID riêng trong bộ bằng chứng cho viêm phổi hậu sản, viêm bể thận hậu sản, dẫn lưu áp xe vú, kỹ thuật mở vết thương và ngưỡng lactate sản khoa, nên các phần này dạy định tính kèm nhãn [NGOÀI ABSTRACT].
+&emsp;Giới hạn thứ tám là không có PMID riêng trong bộ bằng chứng cho viêm phổi hậu sản, viêm bể thận hậu sản, dẫn lưu áp xe vú, kỹ thuật mở vết thương, viêm tắc tĩnh mạch chậu sâu nhiễm trùng và chống đông của nó, nên các phần này dạy kèm nhãn [NGOÀI ABSTRACT], còn ngưỡng lactate RCOG lấy từ toàn văn guideline ngoài abstract và cũng gắn nhãn tại chỗ [NGOÀI ABSTRACT].
 
 &emsp;Về tạp chí provisional trong đồng bộ quartile v134, Intensive Care Medicine, Obstetrics and Gynecology Clinics of North America và Obstetrical & Gynecological Survey được ghi tạm Q3 với if 1.5, chưa đối chiếu JCR hoặc SJR, nên số liệu chỉ dựa các tạp chí này giữ cảnh báo khi kiểm toán và bài ưu tiên dạy định tính cho các điểm đó.
 
@@ -904,7 +937,7 @@ Plan B: phẫu thuật mở rộng hoặc cắt tử cung khi mô hoại tử, n
 
 &emsp;Rà soát vòng 3 trước phát hành theo tầng R0 và R1 cho thấy tầng R0 gồm liều kháng sinh điều trị mẫu, liều noradrenaline, chống chỉ định theo dị ứng và chức năng thận, gan, cùng điểm dừng leo thang hồi sức, chuyển tuyến và kiểm soát nguồn đều chưa có số nguyên văn abstract, trừ azithromycin dự phòng, nên toàn bộ tầng R0 phải đối chiếu phác đồ địa phương trước khi dùng tại giường bệnh [NGOÀI ABSTRACT].
 
-&emsp;Tầng R1 gồm ngưỡng MAP, lactate và glucose có mốc nguyên văn abstract nhưng phải phân biệt định nghĩa sốc nhiễm trùng với mục tiêu hồi sức và không trộn ngưỡng lactate của các hướng dẫn khác nhau thành một mốc sản khoa duy nhất [ABSTRACT VERIFIED].
+&emsp;Tầng R1 gồm ngưỡng MAP thống nhất từ 65 mmHg trở lên trong toàn bài, lactate tách bốn vai trò gồm định nghĩa sốc, báo động, đo lại và leo thang, cùng glucose trên 180 mg/dL, trong đó mốc RCOG và gói Hour-1 dạy kèm nhãn ngoài abstract tại chỗ [NGOÀI ABSTRACT].
 
 **Tài liệu tham khảo theo thứ tự bộ bằng chứng, chi tiết định tính ở §14:**
 
