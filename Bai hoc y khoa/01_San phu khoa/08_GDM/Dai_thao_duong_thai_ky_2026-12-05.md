@@ -60,6 +60,13 @@
 
 &emsp;Macrosomia (thai to, cân nặng lúc sinh từ 4.000 g trở lên) và large for gestational age (LGA, thai lớn so với tuổi thai, cân nặng trên bách phân vị thứ 90) là hai cách gọi thai to, khác nhau ở chỗ macrosomia dùng ngưỡng cân nặng tuyệt đối còn LGA dùng ngưỡng tương đối theo tuổi thai.
 
+&emsp;Đường huyết đói phản ánh glucose gan xuất ra qua đêm; đường huyết sau ăn phản ánh khả năng insulin đưa glucose vào tế bào và ức chế gan xuất glucose.
+&emsp;Nhau thai tiết hormone gây kháng insulin tăng dần theo tuổi thai, nên nhu cầu insulin ở nửa sau thai kỳ cao hơn hẳn đầu thai kỳ.
+&emsp;HbA1c trong thai kỳ bị ảnh hưởng bởi thay đổi vòng đời hồng cầu và thiếu sắt, nên không thay thế đo glucose đói/sau ăn để chỉnh điều trị hằng ngày.
+&emsp;Glucose qua nhau thai theo gradient nồng độ, còn insulin mẹ không qua nhau thai; thai tự tiết insulin đáp ứng với glucose mẹ cao.
+&emsp;Insulin thai cao kéo dài vừa làm thai tăng trưởng quá mức, vừa gây hạ glucose sơ sinh sau khi cắt dây rốn vì nguồn glucose mẹ mất đột ngột.
+&emsp;Mục tiêu điều trị là giữ glucose mẹ gần sinh lý mà không gây hạ glucose mẹ, đồng thời theo dõi tăng trưởng thai và huyết áp.
+
 ### 0.2. Dịch tễ — GDM phổ biến tới mức nào?
 
 &emsp;GDM là một trong những biến chứng nội khoa thường gặp nhất của thai kỳ.

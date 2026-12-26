@@ -995,6 +995,8 @@ Ung thư đồng thời đã có sẵn ở khoảng 4 trong 10 ca atypia ✗
 
 &emsp;Bảo tồn sinh sản ở nhóm atypia chỉ áp dụng cho phụ nữ trẻ, còn mong muốn có thai, đã được tư vấn đầy đủ về nguy cơ ung thư đồng thời và tái phát, và đồng ý theo dõi sát bằng sinh thiết định kỳ.
 
+&emsp;**Điều kiện bắt buộc trước khi bảo tồn — bổ sung 27/12/2026 vì bản trước thiếu:** (1) mong muốn có thai rõ ràng và chấp nhận cắt tử cung sau khi hoàn tất sinh sản; (2) giải phẫu bệnh được chuyên gia phụ khoa đọc lại, xác nhận quá sản atypia/EIN và loại trừ ung thư bằng lấy mẫu đầy đủ, ưu tiên soi buồng tử cung sinh thiết định hướng; (3) hình ảnh học (MRI vùng chậu hoặc siêu âm chuyên gia) không gợi ý xâm lấn cơ tử cung, tổn thương ngoài tử cung hay ung thư buồng trứng đồng thời; (4) không có chống chỉ định progestin liều cao và kiểm soát được yếu tố chuyển hóa đi kèm; (5) cam kết sinh thiết lại mỗi 3 tháng và dừng bảo tồn, chuyển cắt tử cung nếu tiến triển, không đáp ứng trong khung thời gian guideline, hoặc không tuân thủ theo dõi. Thiếu bất kỳ điều kiện nào thì không bảo tồn ngoài trung tâm chuyên sâu/hội chẩn đa chuyên khoa.
+
 &emsp;RCOG ghi chỉ cần thoái triển trên ít nhất 1 mẫu nội mạc trước khi thử thai, mức P [GUIDELINE VERIFIED].
 
 &emsp;ESGO chặt hơn: cần 2 sinh thiết đáp ứng hoàn toàn liên tiếp, cách nhau tối thiểu 3 tháng, mới xác nhận lui bệnh trước khi chuyển sang duy trì và hướng tới sinh sản [FULL TEXT VERIFIED].

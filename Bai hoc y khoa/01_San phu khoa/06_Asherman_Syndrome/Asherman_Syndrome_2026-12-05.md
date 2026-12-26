@@ -7,7 +7,13 @@
 
 ## 0. TỔNG QUAN — VÌ SAO BÀI NÀY QUAN TRỌNG?
 
-### 0.1. TRƯỚC KHI ĐỌC
+### 0.1. Nền tảng tối thiểu cần dùng ngay
+
+&emsp;Nội mạc tử cung có lớp chức năng bong mỗi chu kỳ và lớp đáy tái tạo lớp chức năng.
+&emsp;Tổn thương lớp đáy sau nạo, nhiễm trùng hoặc phẫu thuật làm hai thành tử cung dính trực tiếp vào nhau.
+&emsp;Dính làm buồng tử cung hẹp hoặc bít, gây kinh ít, vô kinh, vô sinh và sảy thai liên tiếp.
+&emsp;Soi buồng tử cung nhìn trực tiếp dải dính nên là chẩn đoán vàng và là đường điều trị.
+&emsp;Tách dính xong vẫn tái dính nếu không ngừa tái dính và không soi kiểm tra lại.
 
 &emsp;**Dính buồng tử cung** là một trong những nguyên nhân **có thể chữa được** của vô sinh và sảy thai liên tiếp — nhưng lại là nguyên nhân **dễ bị bỏ sót nhất** vì triệu chứng của nó rất "im lặng".
 &emsp;Một bệnh nhân vô kinh sau nạo hút thai lưu có thể bị chẩn đoán nhầm là suy buồng trứng, rối loạn nội tiết, hay "stress".
@@ -386,7 +392,7 @@ MỔ MỞ KHOANG (u xơ dưới niêm mạc, metroplasty)
 &emsp;**Điểm quyết định của chuỗi này:** **kỹ thuật mổ**.
 &emsp;Hạn chế đốt điện trong khoang tử cung, khâu cầm máu vừa đủ (không khâu quá chặt gây thiếu máu), và **đặt biện pháp chống dính ngay trong lúc mổ** (gel hyaluronic acid) là 3 việc làm giảm dính sau mổ tử cung.
 
-&emsp;Phân tích gộp Munro 2025 cho thấy gel hyaluronic acid giảm nguy cơ dính mới sau bóc u xơ tử cung tới hơn 60% và sau phẫu thuật tạo hình tử cung tới hơn 70% (xem §4.4) — một con số đủ lớn để **gel chống dính trở thành chuẩn** sau mổ tử cung mở khoang.
+&emsp;Phân tích gộp Munro 2025 cho thấy gel hyaluronic acid giảm nguy cơ dính mới sau bóc u xơ tử cung tới hơn 60% và sau phẫu thuật tạo hình tử cung tới hơn 70% (xem §4.4) — nhưng mỗi ước lượng chỉ từ 3 nghiên cứu, nên đây là lựa chọn cân nhắc theo ca, không phải chuẩn bắt buộc cho mọi ca mổ tử cung mở khoang. **Đính chính 27/12/2026:** bản trước gọi gel là lựa chọn đầu tay/chuẩn; riêng ngừa tái dính sau tách dính, tỉ lệ gộp 28% có khoảng tin cậy 95% rất rộng 4–62% (3 nghiên cứu, I² 94%) nên không đủ chắc để khẳng định vượt trội.
 
 ### 2.4. Chuỗi 4 — Estrogen thấp hậu sản → tái tạo chậm → cửa sổ dính kéo dài
 
@@ -603,7 +609,7 @@ DÍNH NẶNG (toàn bộ khoang, dính đặc)
 &emsp;Ưu điểm của HSG: đánh giá được cả **vòi trứng** (thông hay tắc) trong cùng một lần chụp — điều mà soi buồng tử cung không làm được.
 &emsp;**Dạy thế nào:** HSG là xét nghiệm **sàng lọc** trong đánh giá vô sinh — nếu HSG thấy dính, phải soi buồng tử cung để khẳng định; nếu HSG không thấy dính nhưng bệnh sử rất gợi ý, vẫn phải soi buồng tử cung.
 
-![Hình 03 — HSG của bệnh nhân dính buồng tử cung: thuốc cản quang không lấp đầy buồng tử cung, các dải dính hiện ra dưới dạng khuyết thuốc cản quang. Chú thích gốc tiếng Pháp trong ảnh: trompe droite (vòi phải), trompe gauche (vòi trái), uterus (tử cung), col (cổ tử cung), injecteur de colorant (dụng cụ bơm thuốc cản quang)](images/03_hsg_dinh.jpg)
+![Hình 03 — HSG của bệnh nhân dính buồng tử cung: thuốc cản quang không lấp đầy buồng tử cung, các dải dính hiện ra dưới dạng khuyết thuốc cản quang. Chú thích gốc tiếng Pháp trong ảnh: adhérences (dính, ngoặc đỏ), trompe droite (vòi phải), trompe gauche (vòi trái), uterus (tử cung), col (cổ tử cung), injecteur de colorant (dụng cụ bơm thuốc cản quang). Hình dạng buồng tử cung trên phim này không dùng để chẩn đoán tử cung hai sừng](images/03_hsg_dinh.jpg)
 
 *Nguồn ảnh: Neroli, Wikimedia Commons, CC BY-SA 3.0. HSG cho thấy buồng tử cung bị dính: thuốc cản quang không phân bố đều, có vùng khuyết. HSG chỉ gợi ý dính — cần soi buồng tử cung để khẳng định và phân loại mức độ.*
 
@@ -733,7 +739,7 @@ DÍNH NẶNG (toàn bộ khoang, dính đặc)
 &emsp;Phân tích gộp Munro 2025 cho con số cụ thể: gel hyaluronic acid giảm nguy cơ dính mới sau lấy phần thai còn sót với tỉ số nguy cơ 0,45, sau bóc u xơ tử cung với tỉ số nguy cơ 0,38, và sau phẫu thuật tạo hình tử cung với tỉ số nguy cơ 0,29.
 &emsp;Nghĩa là gel giảm nguy cơ dính mới **55–71%** tùy loại thủ thuật.
 
-&emsp;**Dạy thế nào:** đặt gel hyaluronic acid vào buồng tử cung **ngay sau** mọi thủ thuật có nguy cơ gây dính — lấy phần thai còn sót, bóc u xơ, phẫu thuật tạo hình tử cung.
+&emsp;**Dạy thế nào:** cân nhắc gel hyaluronic acid ngay sau thủ thuật có nguy cơ gây dính — lấy phần thai còn sót, bóc u xơ, phẫu thuật tạo hình tử cung — kèm tư vấn bằng chứng còn ít nghiên cứu; không dạy thành bắt buộc mọi ca.
 
 ### 4.5. Điều trị — tách dính bằng soi buồng tử cung (Level B), không nạo mù (Level C)
 
@@ -765,7 +771,7 @@ DÍNH NẶNG (toàn bộ khoang, dính đặc)
 
 &emsp;Phân tích gộp Munro 2025: tỉ lệ tái dính sau tách dính là 35% khi không dùng biện pháp ngừa dính, 43% khi dùng bóng, 43% khi dùng vòng tránh thai, và 28% khi dùng gel (phòng thứ phát).
 &emsp;Con số 43% cho bóng và vòng tránh thai **mâu thuẫn** với khuyến cáo Grade A của hướng dẫn AAGL 2017 — xem phân tích ở §11b, mục 4.
-&emsp;**Dạy thế nào:** tư vấn tái dính 35% (không can thiệp) cho bệnh nhân trước tách dính; ưu tiên **gel hyaluronic acid** hơn bóng và vòng tránh thai cho ngừa tái dính.
+&emsp;**Dạy thế nào:** tư vấn tái dính 35% (không can thiệp) cho bệnh nhân trước tách dính; gel là một lựa chọn ngừa tái dính (28%, khoảng tin cậy 95% 4–62%, I² 94%) — khoảng tin cậy quá rộng để xếp hạng chắc chắn trên bóng Foley.
 
 ### 4.10. Độ dày nội mạc sau tách dính dự báo thai (Fouks 2022)
 
@@ -861,12 +867,12 @@ DÍNH NẶNG (toàn bộ khoang, dính đặc)
 | **Tế bào gốc trung mô** | Tiêm vào buồng tử cung sau tách dính | Chưa có — chỉ nghiên cứu | Tăng độ dày nội mạc, tăng thai (Jha 2025) — nhưng không có nhóm chứng |
 | **Kháng sinh** | Uống sau tách dính | Grade C — không có bằng chứng | Không giảm tái dính; chỉ dùng khi có nhiễm trùng |
 
-&emsp;**Gel hyaluronic acid** là biện pháp ngừa dính có bằng chứng tốt nhất hiện nay — cả phòng tiên phát (giảm dính mới 55–71%) và phòng thứ phát (tái dính 28% so với 35% không can thiệp).
+&emsp;**Gel hyaluronic acid** có bằng chứng giảm dính mới ở phòng tiên phát (55–71%, mỗi ước lượng 3 nghiên cứu); ở phòng thứ phát tái dính gộp 28% so với 35% không can thiệp nhưng khoảng tin cậy 95% 4–62% và I² 94% nên chưa kết luận chắc được mức lợi.
 &emsp;Cơ chế: gel tạo một lớp màng ngăn cách hai mặt cơ trần trong vài ngày đầu — đúng vào "cửa sổ dính" (xem §2.4) — để nội mạc kịp tái tạo và phủ lên trước khi fibrin tổ chức hóa.
 
 &emsp;Nghiên cứu Ciftci 2026 (77 bệnh nhân, thử nghiệm ngẫu nhiên có đối chứng): gel hyaluronic acid sau soi buồng tử cung phẫu thuật làm giảm tỉ lệ dính mới từ 43,2% xuống 8,8% (p = 0,001) — giảm tuyệt đối 34,4%, giảm tương đối khoảng 80%.
 &emsp;Dính hình thành trong nhóm dùng gel đều là dính màng nhẹ, chiếm dưới 1/3 khoang — dễ tách lại nếu cần.
-&emsp;**Dạy thế nào:** gel hyaluronic acid là **lựa chọn đầu tay** cho ngừa dính — cả tiên phát (sau mổ tử cung) và thứ phát (sau tách dính).
+&emsp;**Dạy thế nào:** gel hyaluronic acid là **một lựa chọn** ngừa dính — cả tiên phát (sau mổ tử cung) và thứ phát (sau tách dính).
 &emsp;**Bóng Foley** là biện pháp cơ học: bóng căng trong buồng tử cung, ngăn hai thành tử cung áp vào nhau.
 
 &emsp;Phân tích gộp Xu 2026: đặt bóng Foley hơn 1 tuần giảm tái dính tốt hơn đặt 1 tuần (log tỉ số odds −0,74) — nhưng đặt lâu hơn không làm tăng tỉ lệ có thai hay sinh con sống.
@@ -1201,7 +1207,7 @@ THỬ THAI + THEO DÕI THAI KỲ NGUY CƠ CAO
 6. **Tách dính từ dưới lên trên, từ giữa ra hai bên** — luôn giữ được mốc giải phẫu và tránh thủng tử cung.
 7. **Dừng tách khi thấy nội mạc hồng có mạch máu** — thấy cơ tử cung trắng không mạch máu là đã tách quá sâu, dừng ngay.
 8. **Dính nặng tách nhiều lần, đừng cố tách hết một lần** — tách hết một lần dễ thủng và tái dính gần như chắc chắn.
-9. **Gel hyaluronic acid là lựa chọn đầu tay ngừa dính** — cả tiên phát (sau mổ) và thứ phát (sau tách dính).
+9. **Gel hyaluronic acid là một lựa chọn ngừa dính, bằng chứng tái dính còn rất không chắc** — cả tiên phát (sau mổ) và thứ phát (sau tách dính).
 10. **Estradiol 4 mg/ngày là đủ** — đừng dùng liều cao hơn vì nghĩ liều cao tốt hơn; 4 mg tương đương 6 mg và 8 mg.
 11. **Không dùng vòng tránh thai thường quy để ngừa tái dính** — tái dính 43%, kẹt gần 70%; chỉ dùng khi không có gel hoặc bóng.
 12. **Soi kiểm tra lại sau 1–2 tháng là bắt buộc** — không hẹn soi lại nghĩa là chưa hoàn thành điều trị.
@@ -1345,7 +1351,7 @@ THỬ THAI + THEO DÕI THAI KỲ NGUY CƠ CAO
 4. **Soi buồng tử cung là tiêu chuẩn vàng** — vừa chẩn đoán vừa điều trị; HSG và siêu âm chỉ để sàng lọc, siêu âm 2D bình thường không loại trừ dính.
 5. **Phân loại bằng hệ AFS hoặc ESGE, tiên lượng thai bằng hệ Nasr** — hệ Nasr dự báo có thai sau tách dính tốt nhất.
 6. **Tách dính bằng soi buồng tử cung, không nạo mù** — dính màng dùng kéo lạnh, dính đặc dùng dao điện, dính nặng tách nhiều lần có hướng dẫn siêu âm.
-7. **Ngừa tái dính ngay sau tách dính** — gel hyaluronic acid là lựa chọn đầu tay, kết hợp estrogen 4 mg/ngày; không dùng vòng tránh thai thường quy.
+7. **Ngừa tái dính ngay sau tách dính** — gel hyaluronic acid là một lựa chọn (bằng chứng tái dính khoảng tin cậy rất rộng), kết hợp estrogen 4 mg/ngày; không dùng vòng tránh thai thường quy.
 8. **Soi kiểm tra lại sau 1–2 tháng là bắt buộc** — phát hiện tái dính sớm khi còn mỏng và tách lại ngay.
 9. **Độ dày nội mạc sau tách dính dự báo thai** — dưới 7 mm là tiên lượng xấu; thử thai chỉ sau khi soi lại xác nhận khoang đã phục hồi.
 10. **Thai kỳ sau tách dính là thai kỳ nguy cơ cao** — theo dõi sát vị trí nhau thai, tăng trưởng thai, chuẩn bị cho băng huyết sau sinh.
@@ -1368,7 +1374,7 @@ THỬ THAI + THEO DÕI THAI KỲ NGUY CƠ CAO
 &emsp;Đáp: Nạo mù không nhìn thấy dính, dễ gây thủng tử cung và làm dính nặng thêm — hướng dẫn AAGL/ESGE 2017 cấm nạo mù, chỉ tách dính bằng soi buồng tử cung có nhìn thấy.
 
 **Checkpoint 6:** Biện pháp ngừa tái dính nào là lựa chọn đầu tay, và vì sao không dùng vòng tránh thai thường quy?
-&emsp;Đáp: Gel hyaluronic acid là lựa chọn đầu tay — giảm dính mới 55–71% và giảm tái dính; vòng tránh thai không dùng thường quy vì tái dính 43% (cao hơn không can thiệp) và tỉ lệ kẹt gần 70%.
+&emsp;Đáp: Gel hyaluronic acid là một lựa chọn — giảm dính mới 55–71% ở phòng tiên phát; ngừa tái dính chưa chắc vì khoảng tin cậy 4–62%; vòng tránh thai không dùng thường quy vì tái dính 43% (cao hơn không can thiệp) và tỉ lệ kẹt gần 70%.
 
 **Checkpoint 7:** Liều estradiol nào đủ sau tách dính, và vì sao không cần liều cao hơn?
 &emsp;Đáp: Estradiol 4 mg/ngày là đủ — nghiên cứu so sánh 3 liều cho thấy 4 mg tương đương 6 mg và 8 mg về phục hồi kinh nguyệt, phục hồi khoang tử cung và có thai; liều cao hơn chỉ thêm tác dụng phụ.

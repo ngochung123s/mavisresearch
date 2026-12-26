@@ -22,7 +22,37 @@
 
 &emsp;Mọi số liệu trong bài đều có nguồn đã đối chiếu; phần bổ sung mới được gắn nhãn theo đúng quy tắc của bài giảng.
 
-### 0.1. Định nghĩa
+### 0.1. Nền tảng tối thiểu cần dùng ngay
+
+&emsp;Chu kỳ kinh là kết quả của trục hạ đồi — tuyến yên — buồng trứng — nội mạc tử cung hoạt động theo xung nhịp.
+
+&emsp;Hạ đồi tiết GnRH theo xung, tuyến yên đáp ứng bằng FSH và LH.
+
+&emsp;FSH nuôi nang noãn và làm estrogen tăng dần ở nửa đầu chu kỳ.
+
+&emsp;Estrogen làm nội mạc tăng sinh và, khi đủ cao đủ lâu, kích hoạt đỉnh LH gây rụng trứng.
+
+&emsp;Sau rụng trứng, hoàng thể tiết progesterone làm nội mạc chuyển sang pha chế tiết.
+
+&emsp;Không có thai thì hoàng thể thoái triển, estrogen và progesterone tụt, nội mạc bong ra thành kinh nguyệt.
+
+&emsp;Ra máu khi dùng thuốc nội tiết theo lịch nghỉ là chảy máu do cai thuốc, không phải kinh nguyệt sinh lý sau rụng trứng.
+
+&emsp;Viên tránh thai phối hợp ức chế đỉnh LH nên ngăn rụng trứng và giữ nội mạc mỏng, ổn định.
+
+&emsp;Progestin đơn thuần làm đặc chất nhầy cổ tử cung, mỏng nội mạc và tùy loại/liều có ức chế rụng trứng hay không.
+
+&emsp;Dụng cụ tử cung levonorgestrel tác dụng chủ yếu tại chỗ, làm teo nội mạc nên giảm hoặc mất kinh.
+
+&emsp;Vô kinh do thuốc nội tiết thường là tác dụng mong đợi, không đồng nghĩa máu kinh bị ứ lại trong tử cung.
+
+&emsp;Trước khi kiểm soát chu kỳ phải loại trừ thai, ra máu bất thường cần chẩn đoán, và chống chỉ định estrogen.
+
+&emsp;Đau bụng kinh nguyên phát do prostaglandin gây co tử cung; đau thứ phát phải tìm lạc nội mạc, u xơ hoặc bệnh lý khác.
+
+&emsp;Mục tiêu kiểm soát chu kỳ phải do bệnh nhân chọn: dời kinh, giảm số lần kinh, mất kinh, hay điều trị bệnh lý.
+
+### 0.1b. Định nghĩa
 
 &emsp;"Làm chủ kinh nguyệt theo ý muốn" là việc sử dụng các chế phẩm nội tiết để đạt một trong bốn mục tiêu sau.
 

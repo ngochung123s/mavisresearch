@@ -997,6 +997,9 @@ không cần thiết.
 
 ### 5.5. MRI tuyến yên — khi nào chỉ định [CỐT LÕI]
 
+![MRI sọ mặt cắt dọc giữa cho thấy khối vùng tuyến yên được khoanh sáng xanh ở hố yên, phía trên xoang bướm và dưới giao thoa thị giác; ảnh minh họa vị trí prolactinoma và vì sao u lớn gần giao thoa thị giác gây nguy cơ chèn ép thị giác. Chữ STATPEARLS là watermark của nguồn. Nguồn: StatPearls qua Wikimedia Commons, CC BY 4.0.](images/01_prolactinoma_mri.jpg)
+
+
 MRI tuyến yên được chỉ định khi tăng prolactin đã được xác nhận là tăng thật sự, đã loại trừ
 thuốc và suy giáp rõ, và vẫn chưa rõ nguyên nhân — hoặc khi có triệu chứng chèn ép như đau đầu,
 nhìn mờ, hẹp thị trường.
@@ -1241,7 +1244,7 @@ có chỉ định riêng.
 **Lưu ý an toàn:**
 - Tăng liều 30% là đề xuất từ nghiên cứu Alexander, dựa trên nhu cầu thực tế tăng trung bình 47%.
 - Bài này không dạy con số tăng liều 20% đến 30% như khuyến cáo ATA 2026, vì con số đó chưa kiểm chứng được từ nguồn gốc.
-- Phụ nữ suy giáp rõ mới được chẩn đoán trong thai kỳ cần được bắt đầu levothyroxine ngay, với liều khởi đầu và lịch theo dõi do chuyên gia nội tiết quyết định theo từng trường hợp, vì bài này không có liều khởi đầu chuẩn đã kiểm chứng từ trial cho tình huống đó.
+- Phụ nữ suy giáp rõ mới chẩn đoán trong thai kỳ (hoặc suy giáp cận lâm sàng nặng TSH trên 10 mIU/L): bắt đầu levothyroxine ngay khoảng 1,6 microgam/kg/ngày theo RCOG Green-top Guideline quản lý rối loạn tuyến giáp thai kỳ, xét nghiệm lại chức năng giáp sau 4 tuần rồi chỉnh liều; suy giáp cận lâm sàng nhẹ hơn cân nhắc 1,0–1,2 microgam/kg/ngày. **Bổ sung 27/12/2026:** bản trước để trống liều khởi đầu.
 
 > 🚨 **BOX ĐỎ 1 — SUY GIÁP RÕ TRONG THAI KỲ: ĐIỀU TRỊ NGAY, TĂNG LIỀU LEVOTHYROXINE KHOẢNG 30% KHI BIẾT CÓ THAI**
 >
@@ -1574,7 +1577,7 @@ gia nội tiết, dựa trên mức độ nặng của cường giáp, tuổi th
 >
 > Quyết định là cân bằng lợi và hại cho từng bệnh nhân, cùng chuyên gia nội tiết — không phải đổi thuốc là xong.
 >
-> **CỜ — Tỉ lệ dị tật PTU 8,8 và MMI 17,1 trên 1.000 chưa kiểm chứng, cấm dạy.** Dạy số Andersen, Swedish và phân tích gộp đã kiểm chứng ở trên, không dạy số trong bản tóm tắt thứ cấp.
+> **CỜ — Tỉ lệ dị tật tuyệt đối trong bản tóm tắt thứ cấp chưa kiểm chứng, cấm dạy.** Chỉ dạy số Andersen, Swedish và phân tích gộp đã kiểm chứng ở trên.
 
 **CHƯA KIỂM CHỨNG — không dạy thời điểm đổi thuốc:** Thời điểm đổi từ PTU sang MMI sau tam cá
 nguyệt đầu, và liều lượng cụ thể của từng thuốc trong thai kỳ, chưa được kiểm chứng từ nguồn
@@ -1715,15 +1718,13 @@ Không có thử nghiệm nào báo cáo suy giáp hay tăng TSH sau giai đoạ
 Tác giả Cochrane kết luận không có đủ dữ liệu để đưa ra kết luận có ý nghĩa về lợi ích và tác
 hại của bổ sung iod thường quy cho phụ nữ trước, trong và sau thai kỳ.
 
-**CHƯA KIỂM CHỨNG — không dạy liều iod:** Liều iod khuyến cáo khoảng 250 mcg mỗi ngày trong
-thai kỳ và cho con bú, và ngưỡng tránh dùng kéo dài trên 500 mcg mỗi ngày, chưa được kiểm chứng
-từ bất kỳ nguồn gốc nào đã đọc trong đợt nghiên cứu này.
+**CHƯA KIỂM CHỨNG — không dạy liều iod:** Liều iod khuyến cáo và ngưỡng tránh dùng kéo dài chưa được kiểm chứng từ nguồn gốc đã đọc trong đợt nghiên cứu này, nên bài không in con số liều iod.
 
 Tổng quan Cochrane 2017 không nêu liều khuyến cáo trong abstract, và kết luận dữ liệu không đủ.
 
 Bài này dạy khoảng trống bằng chứng này, không dạy liều iod cụ thể như khuyến cáo.
 
-> **CỜ — Liều iod 250 và 500 mcg chưa kiểm chứng, cấm dạy như khuyến cáo.** Dạy kết luận của Cochrane: dữ liệu không đủ để kết luận lợi và hại của bổ sung iod thường quy.
+> **CỜ — Liều iod chưa kiểm chứng, cấm dạy như khuyến cáo.** Dạy kết luận của Cochrane: dữ liệu không đủ để kết luận lợi và hại của bổ sung iod thường quy.
 
 Ví dụ: một phụ nữ mang thai hỏi có nên uống viên bổ sung iod liều cao hay không.
 
@@ -1751,9 +1752,7 @@ Viêm giáp hậu sản làm tăng nguy cơ suốt đời bị suy giáp vĩnh v
 
 Triệu chứng dễ bị bỏ qua vì cho là bình thường sau sinh.
 
-**CHƯA KIỂM CHỨNG — không dạy tỉ lệ tiến triển:** Tỉ lệ viêm giáp hậu sản tiến triển thành suy
-giáp vĩnh viễn, với con số tới 50% lan truyền trong bản tóm tắt thứ cấp, chưa được kiểm chứng
-từ bất kỳ abstract nào đã đọc trong đợt nghiên cứu này.
+**CHƯA KIỂM CHỨNG — không dạy tỉ lệ tiến triển:** Tỉ lệ viêm giáp hậu sản tiến triển thành suy giáp vĩnh viễn chưa được kiểm chứng từ abstract đã đọc, nên bài không in tỉ lệ phần trăm.
 
 Bài BMJ 2021 chỉ nói nguy cơ suốt đời tăng lên, không nêu số.
 
@@ -1933,8 +1932,7 @@ và dung nạp tốt hơn.
 **Tình huống:** Phụ nữ 28 tuổi, vô kinh 1 năm do prolactinoma vi thể 7 mm, prolactin 150 ng/mL,
 TSH bình thường, không dùng thuốc gây tăng prolactin, muốn có thai.
 
-**Đơn thuốc:** 1. Cabergoline 0,5 mg — uống 2 lần mỗi tuần — bắt đầu với liều thấp, tăng dần
-tới 1,0 mg 2 lần mỗi tuần nếu prolactin chưa về bình thường. 2. Không dùng bromocriptine trong
+**Đơn thuốc:** 1. Cabergoline 0,25 mg — uống 2 lần mỗi tuần — tăng thêm 0,25 mg mỗi lần uống, cách nhau ít nhất 4 tuần, tới tối đa nhãn 1,0 mg 2 lần mỗi tuần nếu prolactin chưa về bình thường. **Đính chính 27/12/2026:** bản trước khởi đầu 0,5 mg 2 lần mỗi tuần, gấp đôi liều khởi đầu chuẩn. 2. Không dùng bromocriptine trong
 phác đồ này, trừ khi bệnh nhân không dung nạp cabergoline hoặc không có cabergoline.
 
 **Giải thích đơn:**

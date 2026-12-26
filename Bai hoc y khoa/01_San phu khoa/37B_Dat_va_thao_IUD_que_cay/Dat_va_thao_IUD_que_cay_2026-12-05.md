@@ -49,7 +49,7 @@
 
 &emsp;Người học phải nhớ rằng mọi liều thuốc trong bài đều ở 1 trong 2 mức: liều trong thử nghiệm, không phải liều khuyến cáo cứng, hoặc liều trong phụ lục FSRH ở mức ý kiến kinh nghiệm.
 
-&emsp;Không có liều kháng sinh dự phòng, liều giảm đau uống, hay liều misoprostol thường quy nào được guideline khuyến cáo cứng trong các nguồn đã đọc.
+&emsp;Không có liều kháng sinh dự phòng hay giảm đau uống thường quy nào được guideline khuyến cáo cứng; misoprostol không dùng thường quy, liều 400 microgam đặt âm đạo trước 3–4 giờ chỉ dành cho ca cổ tử cung hẹp/đã đặt thất bại theo bằng chứng thử nghiệm, kèm tư vấn đau và co thắt.
 
 &emsp;Bài giảng dùng thuật ngữ tiếng Anh kèm giải thích tiếng Việt ở lần xuất hiện đầu tiên, giữ nguyên tên dụng cụ quốc tế như inserter (dụng cụ đưa), applicator (dụng cụ đưa que), tenaculum (kẹp cổ tử cung), và pop-out (kỹ thuật bật que ra).
 
@@ -342,6 +342,8 @@ KIỂM TRA TRONG LÚC ĐẶT: quan sát từ bên + sờ trước khi thả que
 
 &emsp;Sàng lọc nhiễm trùng lây qua đường tình dục trước đặt dụng cụ tử cung: nếu chưa sàng lọc theo hướng dẫn thì có thể làm tại lúc đặt và không trì hoãn đặt, viêm cổ tử cung mủ hiện tại hay nhiễm chlamydia hay lậu hiện tại là không đặt, và khám 2 tay cùng khám cổ tử cung là cần thiết để đánh giá kích thước và vị trí tử cung cùng phát hiện bất thường.
 
+&emsp;**Dự phòng bổ sung sau đặt (CDC SPR 2024) — bổ sung 27/12/2026 vì bản trước thiếu:** dụng cụ đồng hiệu quả ngay, không cần dự phòng. Dụng cụ levonorgestrel đặt trong vòng 7 ngày từ ngày đầu chảy máu kinh thì không cần dự phòng; đặt sau mốc đó thì dùng bao cao su hoặc kiêng quan hệ 7 ngày. Que cấy đặt trong vòng 5 ngày từ ngày đầu chảy máu kinh thì không cần dự phòng; đặt sau mốc đó thì dự phòng 7 ngày. Mốc ngày tính từ ngày đầu chảy máu kinh, không tính từ ngày sạch kinh.
+
 &emsp;Guideline Canada bổ sung rằng tư vấn nguy cơ viêm vùng chậu tăng nhẹ trong 20 ngày đầu sau đặt, sàng lọc bằng bệnh sử và khám với xét nghiệm ở người nguy cơ cao mà không cần chờ kết quả, và kháng sinh dự phòng thường quy không được khuyến cáo; với que cấy, CDC SPR nêu rõ không cần khám hay xét nghiệm nào trước đặt ở người khỏe, kể cả khám chậu, vì khám chậu không giúp phát hiện chống chỉ định của que cấy.
 
 &emsp;Không cần xét nghiệm hemoglobin, lipid, men gan, khám vú, tế bào học cổ tử cung, hay xét nghiệm HIV trước đặt dụng cụ tử cung ở người khỏe, theo toàn văn CDC SPR, và người học không được yêu cầu các xét nghiệm này như điều kiện tiên quyết.
@@ -544,7 +546,7 @@ KIỂM TRA TRONG LÚC ĐẶT: quan sát từ bên + sờ trước khi thả que
 
 ### 5.7. Xử trí khó — cổ tử cung hẹp, tử cung ngả sau, thủng, chỉ mất [CỐT LÕI]
 
-&emsp;**Cổ tử cung hẹp.** Không dùng lực đẩy thước đo hay ống đặt qua cổ tử cung hẹp. Dùng thuốc giãn cổ tử cung trước đặt (misoprostol uống hay đặt âm đạo trước 3–4 giờ — chỉ cho trường hợp khó, không dùng thường quy, xem §4.5), hay nong cổ tử cung từ từ bằng que nong. Nếu vẫn không qua được, dừng thủ thuật, hẹn lại sau khi dùng thuốc giãn, hay chuyển chuyên gia.
+&emsp;**Cổ tử cung hẹp.** Không dùng lực đẩy thước đo hay ống đặt qua cổ tử cung hẹp. Dùng thuốc giãn cổ tử cung trước đặt (misoprostol 400 microgam đặt âm đạo trước 3–4 giờ cho trường hợp cổ tử cung hẹp/đã đặt thất bại — liều này từ thử nghiệm ngẫu nhiên ở người chưa sinh, không phải khuyến cáo thường quy; không dùng thường quy, xem §4.5), hay nong cổ tử cung từ từ bằng que nong. Nếu vẫn không qua được, dừng thủ thuật, hẹn lại sau khi dùng thuốc giãn, hay chuyển chuyên gia.
 
 &emsp;**Tử cung ngả sau.** Khám 2 tay xác định hướng tử cung trước đặt; kéo cổ tử cung ra trước bằng tenaculum để làm thẳng góc; đưa thước đo và ống đặt theo hướng ngả sau, không đẩy theo hướng ngả trước mặc định. Siêu âm hướng dẫn nếu có.
 
@@ -695,7 +697,7 @@ Tái khám: không sờ thấy que dưới da
 | Lidocaine 1% | 1–2 mL dưới da tại điểm châm | Gây tê tại chỗ khi đặt/tháo que cấy | Chờ tê trước khi châm kim |
 | Ibuprofen 400 mg | Uống 30–60 phút trước đặt dụng cụ tử cung | Giảm đau quặn sau đặt | Dùng kèm lidocaine, không thay thế tư vấn đau |
 | Paracetamol 500 mg | Uống khi cần sau thủ thuật | Giảm đau nhẹ tại chỗ sau đặt que | Liều theo cân nặng và hướng dẫn chung |
-| Misoprostol | Uống hay đặt âm đạo trước 3–4 giờ | Giãn cổ tử cung hẹp đã biết | Chỉ cho trường hợp khó, không dùng thường quy (§4.5); làm tăng đau |
+| Misoprostol | 400 microgam đặt âm đạo trước 3–4 giờ (chỉ ca khó) | Giãn cổ tử cung hẹp đã biết | Chỉ cho trường hợp khó, không dùng thường quy (§4.5); làm tăng đau |
 
 ### 8.2. Checklist an toàn trước thủ thuật [NÂNG CAO]
 
@@ -754,7 +756,7 @@ Tái khám: không sờ thấy que dưới da
 
 &emsp;**Bước 3, phân tích:** Kháng cự ở ống cổ tử cung trong kèm đau nhói gợi ý cổ tử cung hẹp, không phải sai hướng tử cung (tử cung ngả trước đã xác định bằng khám 2 tay). Đẩy tiếp bằng lực có nguy cơ thủng và tạo đường giả. Misoprostol không dùng thường quy, nhưng đây là trường hợp khó đã biết — dùng thuốc giãn cổ tử cung trước đặt là chỉ định hợp lý.
 
-&emsp;**Bước 4, hướng xử trí:** Dừng thủ thuật, không đẩy tiếp. Cho misoprostol đặt âm đạo hay uống, hẹn lại sau 3–4 giờ hay ngày hôm sau để đặt; hay nong cổ tử cung từ từ bằng que nong nếu có nhân lực và dụng cụ. Tư vấn người bệnh về kế hoạch và lý do trì hoãn.
+&emsp;**Bước 4, hướng xử trí:** Dừng thủ thuật, không đẩy tiếp. Cho misoprostol 400 microgam đặt âm đạo, hẹn lại sau 3–4 giờ để đặt (tư vấn đau/co thắt tăng); hay nong cổ tử cung từ từ bằng que nong nếu có nhân lực và dụng cụ. Tư vấn người bệnh về kế hoạch và lý do trì hoãn.
 
 &emsp;**Bước 5, bài học:** Kháng cự bất ngờ nghĩa là dừng lại, không phải đẩy mạnh hơn; cổ tử cung hẹp là chỉ định dùng thuốc giãn, không phải lý do bỏ biện pháp.
 

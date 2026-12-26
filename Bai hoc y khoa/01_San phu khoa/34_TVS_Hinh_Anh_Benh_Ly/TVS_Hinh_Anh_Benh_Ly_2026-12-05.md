@@ -394,9 +394,11 @@ Cơ tử cung không đồng nhất, có các nang nhỏ trong cơ và bóng c�
 &emsp;Đánh giá nội mạc phải đặt trong bối cảnh: tuổi, ngày chu kỳ, đang dùng hormone, ra máu bất thường, sau mãn kinh hay chưa.
 &emsp;Mô tả tối thiểu: bề dày nội mạc, đều hay không đều, có dịch lòng tử cung không, có khối khu trú không, và có tăng sinh mạch khu trú trên Doppler không.
 &emsp;Thuật ngữ IETA dùng để mô tả nội mạc: bề dày đo tại chỗ dày nhất trên mặt cắt dọc giữa, hồi âm đồng nhất hay không đồng nhất, đường giữa nội mạc thẳng hay không đều.
-&emsp;Ngưỡng nội mạc sau mãn kinh đã được kiểm chứng: ở phụ nữ sau mãn kinh có ra máu, nội mạc dày trên 5 mm thì nguy cơ ung thư khoảng 7,3%, còn nội mạc mỏng từ 5 mm trở xuống thì nguy cơ dưới 0,07% (Smith-Bindman và cộng sự, 2004).
+&emsp;Ngưỡng nội mạc sau mãn kinh: ACOG dùng mốc trên 4 mm để sinh thiết ở phụ nữ sau mãn kinh ra máu lần đầu (từ 4 mm trở xuống giá trị dự đoán âm tính trên 99%). Con số Smith-Bindman 2004 là mô hình lý thuyết ở phụ nữ từ 50 tuổi không dùng hormone: trên 5 mm nguy cơ khoảng 7,3%, từ 5 mm trở xuống dưới 0,07% — không dùng mốc 5 mm để trì hoãn sinh thiết khi nội mạc 4–5 mm.
 
-&emsp;Ở phụ nữ sau mãn kinh không ra máu, ngưỡng cần sinh thiết là trên 11 mm, vì khi đó nguy cơ ung thư khoảng 6,7%, còn từ 11 mm trở xuống thì nguy cơ cực thấp và không cần sinh thiết (Smith-Bindman và cộng sự, 2004).
+&emsp;**Đính chính 27/12/2026:** bản trước dạy ngưỡng sinh thiết 5 mm như chuẩn, đè lên mốc ACOG 4 mm.
+
+&emsp;Ở phụ nữ sau mãn kinh không ra máu, Smith-Bindman 2004 gợi ý cân nhắc sinh thiết khi nội mạc trên 11 mm (nguy cơ mô hình khoảng 6,7%); từ 11 mm trở xuống nguy cơ mô hình cực thấp, nhưng tổn thương khu trú, dịch lòng tử cung hay yếu tố nguy cơ vẫn có thể đổi quyết định — không dạy thành cấm sinh thiết.
 &emsp;**Bẫy:** không lấy một con số nội mạc đơn độc để kết luận bệnh nếu không biết ngày chu kỳ và bối cảnh lâm sàng.
 &emsp;Nội mạc 12 mm ở ngày 25 của chu kỳ là bình thường (pha chế tiết), nhưng nội mạc 12 mm ở phụ nữ sau mãn kinh 5 năm không ra máu là bất thường và cần sinh thiết.
 &emsp;**Ví dụ:** một phụ nữ 58 tuổi, mãn kinh 6 năm, ra máu âm đạo 3 ngày, nội mạc 8 mm không đều, thì kết luận cần sinh thiết nội mạc, không hẹn theo dõi.
@@ -596,7 +598,7 @@ Cạnh tử cung trái có cấu trúc dạng ống chứa dịch, tách biệt 
 > 2. Phân biệt nang xuất huyết với endometrioma bằng những điểm nào?
 > 3. Vì sao không thấy khối ngoài tử cung vẫn chưa loại trừ thai ngoài tử cung?
 >
-> *(Đáp án: 1. Có ra máu: trên 5 mm thì sinh thiết (nguy cơ ung thư khoảng 7,3%); không ra máu: trên 11 mm thì sinh thiết (nguy cơ khoảng 6,7%). 2. Nang xuất huyết có hồi âm dạng lưới fibrin, thay đổi theo thời gian, thường đau cấp mới xuất hiện; endometrioma có hồi âm thấp đồng nhất dạng kính mờ, ổn định, thường đau bụng kinh mạn tính. 3. Vì thai ngoài tử cung có thể quá nhỏ chưa thấy, hoặc đã vỡ, hoặc nằm ở vị trí khó nhìn; cần theo dõi beta-hCG và siêu âm lại.)*
+> *(Đáp án: 1. Có ra máu lần đầu: trên 4 mm thì sinh thiết theo ACOG (Smith-Bindman trên 5 mm là mô hình nguy cơ 7,3%, không thay mốc 4 mm); không ra máu: trên 11 mm cân nhắc sinh thiết (nguy cơ mô hình khoảng 6,7%). 2. Nang xuất huyết có hồi âm dạng lưới fibrin, thay đổi theo thời gian, thường đau cấp mới xuất hiện; endometrioma có hồi âm thấp đồng nhất dạng kính mờ, ổn định, thường đau bụng kinh mạn tính. 3. Vì thai ngoài tử cung có thể quá nhỏ chưa thấy, hoặc đã vỡ, hoặc nằm ở vị trí khó nhìn; cần theo dõi beta-hCG và siêu âm lại.)*
 
 ## 4. EVIDENCE & GUIDELINES — NHỮNG NGHIÊN CỨU VÀ GUIDELINE LÀM THAY ĐỔI THỰC HÀNH
 
@@ -665,7 +667,7 @@ Cạnh tử cung trái có cấu trúc dạng ống chứa dịch, tách biệt 
 ### 4.12. Nội mạc sau mãn kinh 2004 — ngưỡng 5 mm và 11 mm
 
 &emsp;Smith-Bindman và cộng sự (2004) tính toán trên mô hình lý thuyết: phụ nữ sau mãn kinh có ra máu, nội mạc trên 5 mm thì nguy cơ ung thư khoảng 7,3%, còn từ 5 mm trở xuống thì dưới 0,07%; phụ nữ không ra máu, nội mạc trên 11 mm thì nguy cơ khoảng 6,7% và nên sinh thiết.
-&emsp;Dạy thế nào: dùng ngưỡng 5 mm khi có ra máu và 11 mm khi không ra máu, luôn kèm bối cảnh lâm sàng, không dùng một con số cho mọi trường hợp.
+&emsp;Dạy thế nào: ra máu lần đầu dùng mốc ACOG trên 4 mm; mốc 5 mm của Smith-Bindman chỉ là mô hình nguy cơ; không ra máu cân nhắc sinh thiết khi trên 11 mm, luôn kèm bối cảnh lâm sàng và tổn thương khu trú.
 
 ### 4.13. Niche sẹo mổ lấy thai 2019 — định nghĩa và đánh giá
 
@@ -882,7 +884,9 @@ Thấy bất thường trên TVS
 **Câu hỏi:** Phân tầng khối này thế nào, và quản lý tiếp theo là gì?
 
 **Bước 1, nhận diện nguy cơ/cấp cứu:** Không có dấu hiệu cấp cứu ngay (không đau cấp, huyết động ổn định), nhưng khối có nhiều đặc điểm ác tính nên cần đánh giá chuyên sâu khẩn.
-**Bước 2, hướng xử trí:** Áp dụng IOTA simple rules: khối có chồi và dịch ổ bụng là 2 quy tắc M, phân loại ác tính; tính ADNEX để ước tính nguy cơ bằng số; gán mức O-RADS cao.
+**Bước 2, hướng xử trí:** Áp dụng IOTA simple rules cho đúng: dịch ổ bụng là M2, nhưng 2 chồi chưa đạt M3 (M3 cần từ 4 cấu trúc chồi trở lên) — đếm chồi thành quy tắc M là sai. Khối vẫn nguy cơ cao vì phần đặc/chồi có mạch, vách dày không đều và dịch ổ bụng; tính ADNEX, gán O-RADS theo mô tả đầy đủ và chuyển ung bướu phụ khoa.
+
+&emsp;**Đính chính 27/12/2026:** bản trước đếm 2 chồi thành 1 quy tắc M.
 **Bước 3, hành động ngay:** Kết luận mức 2: cần đánh giá chuyên sâu; chuyển chuyên gia ung thư phụ khoa trong tuần, bổ sung CA125 và chụp cắt lớp khi có chỉ định.
 **Bước 4, theo dõi hoặc chuyển tuyến:** Không hẹn theo dõi 3 tháng; không siêu âm lại rồi mới chuyển, vì khối đã đủ đặc điểm để chuyển ngay.
 **Bước 5, vì sao các lựa chọn sai không phù hợp:** Không gọi chung chung "khối phần phụ phức tạp" rồi hẹn theo dõi, vì tuổi sau mãn kinh cộng với chồi có mạch và dịch ổ bụng làm nguy cơ ác tính cao; không dùng simple rules để kết luận lành tính khi đã có quy tắc M.
@@ -914,7 +918,7 @@ Thấy bất thường trên TVS
 
 &emsp;Một số guideline dùng ngưỡng 4 mm, số khác dùng 5 mm để chỉ định sinh thiết ở phụ nữ sau mãn kinh có ra máu.
 &emsp;Smith-Bindman và cộng sự (2004) tính toán ngưỡng 5 mm cho nguy cơ ung thư khoảng 7,3%, còn từ 5 mm trở xuống thì dưới 0,07%.
-&emsp;Dạy thế nào: dùng ngưỡng 5 mm như bài này đã dạy, vì đó là ngưỡng có tính toán nguy cơ đi kèm; khi nội mạc ở khoảng 4 đến 5 mm thì đối chiếu thêm yếu tố nguy cơ và triệu chứng thay vì tranh cãi 1 mm.
+&emsp;Dạy thế nào: dùng mốc ACOG trên 4 mm cho ra máu lần đầu; nội mạc trên 4 tới 5 mm vẫn sinh thiết, không chờ qua 5 mm. Mốc Smith-Bindman trên 5 mm là mô hình lý thuyết, không phải ngưỡng trì hoãn.
 
 ### 2. Simple rules hay ADNEX: dùng cái nào trước?
 
@@ -957,7 +961,7 @@ Thấy bất thường trên TVS
 | **Nang đơn giản là gì?** | Trống âm, thành mỏng đều, không vách dày, không chồi, không phần đặc |
 | **Endometrioma điển hình?** | Hồi âm thấp đồng nhất dạng kính mờ, thành đều, ít mạch trong lòng |
 | **Nang xuất huyết điển hình?** | Hồi âm dạng lưới fibrin, thay đổi theo thời gian, cục máu không có mạch |
-| **Khi nào sinh thiết nội mạc sau mãn kinh?** | Có ra máu và nội mạc trên 5 mm; không ra máu và nội mạc trên 11 mm |
+| **Khi nào sinh thiết nội mạc sau mãn kinh?** | Ra máu lần đầu và nội mạc trên 4 mm (ACOG); không ra máu và nội mạc trên 11 mm thì cân nhắc (Smith-Bindman) |
 | **Dấu hiệu xoắn cần báo ngay?** | Đau cấp + buồng trứng to phù, dù Doppler còn tín hiệu |
 | **Thai ngoài tử cung nghĩ đến khi nào?** | beta-hCG dương + đau/ra máu + chưa thấy thai trong tử cung |
 | **Khối nào cần đánh giá chuyên sâu?** | Có chồi, phần đặc, vách dày, dịch ổ bụng |
@@ -1041,7 +1045,7 @@ Thấy bất thường trên TVS
 > 2. Vì sao một khối phần phụ có chồi 10 mm với mạch trong chồi không thể kết luận mức 1?
 > 3. Một phụ nữ sau mãn kinh ra máu, nội mạc 8 mm: làm gì tiếp theo?
 >
-> *(Đáp án: 1. Mức 1, nang đơn giản điển hình, theo dõi được, hẹn siêu âm lại sau 3 tháng. 2. Vì chồi có mạch là đặc điểm của khối phức tạp, cần đánh giá chuyên sâu theo IOTA và O-RADS, không theo dõi thông thường. 3. Nội mạc trên 5 mm ở phụ nữ sau mãn kinh có ra máu thì chỉ định sinh thiết nội mạc.)*
+> *(Đáp án: 1. Mức 1, nang đơn giản điển hình, theo dõi được, hẹn siêu âm lại sau 3 tháng. 2. Vì chồi có mạch là đặc điểm của khối phức tạp, cần đánh giá chuyên sâu theo IOTA và O-RADS, không theo dõi thông thường. 3. Nội mạc trên 4 mm ở phụ nữ sau mãn kinh ra máu lần đầu thì chỉ định sinh thiết nội mạc theo ACOG.)*
 
 ## 13. TÀI LIỆU THAM KHẢO
 

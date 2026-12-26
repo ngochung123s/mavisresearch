@@ -90,7 +90,7 @@ cho quyết định sai:
 - **WHO 2015 KHÔNG khuyến cáo thuốc giảm co; WHO 2022 KHUYẾN CÁO nifedipine.** Ai trích WHO 2015 để nói "không dùng thuốc giảm co" là đang dùng guideline đã lỗi thời.
 - **Cochrane về MgSO4 bảo vệ thần kinh vừa có bản cập nhật 2026 (pub5) thay thế bản 2024 (pub4).** Số liệu chính không đổi, nhưng lợi ích tới tuổi đi học không còn chắc chắn, và một số liệu phụ đã mất ý nghĩa thống kê. Bài này dạy số bản 2026, không dạy số bản 2024.
 
-### §0.1. Nền tảng tối thiểu cần dùng ngay
+### 0.1. Nền tảng tối thiểu cần dùng ngay
 
 Đọc kỹ mục này trước khi vào thân bài. Nắm được 10 điểm dưới đây thì đã xử trí được ca doạ đẻ
 non thường gặp nhất.
@@ -421,6 +421,11 @@ thời gian tới cao, phải điều trị như đẻ non đã chẩn đoán.
 chuyển viện — hoặc giải thích là khó phải đẻ non và theo dõi, nếu test âm tính.
 
 ### §3.3. Chẩn đoán bằng chiều dài cổ tử cung — ngưỡng NICE NG25
+
+![Siêu âm đầu dò âm đạo mặt cắt dọc cổ tử cung khi thai kỳ: đường chấm nối hai caliper đo chiều dài ống cổ tử cung còn đóng, từ lỗ trong tới lỗ ngoài. Đây là phép đo chiều dài cổ tử cung dùng để phân tầng nguy cơ đẻ non, không phải khám tay. Nguồn: Arisoy và Yayla, Journal of Pregnancy 2012, PMC3317216, CC BY.](images/01_chieu_dai_co_tu_cung.jpg)
+
+![Siêu âm đầu dò âm đạo cho thấy phễu hóa cổ tử cung (funneling): lỗ trong mở hình phễu, các caliper đánh dấu phần ống còn đóng; phễu hóa kèm cổ tử cung ngắn làm tăng nguy cơ đẻ non hơn chiều dài đơn thuần. Nguồn: Arisoy và Yayla, Journal of Pregnancy 2012, PMC3317216, CC BY.](images/02_pheu_hoa_co_tu_cung.jpg)
+
 
 Ngưỡng chẩn đoán bằng chiều dài cổ tử cung chỉ áp dụng cho phụ nữ nghi ngờ doạ đẻ non từ 30+0
 tuần trở lên, có siêu âm đo chiều dài cổ tử cung qua đường âm đạo.

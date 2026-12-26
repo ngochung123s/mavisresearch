@@ -47,6 +47,10 @@
 &emsp;**Phần đặc (solid component)** là mô đặc bên trong hoặc tạo thành khối, khác với dịch và khác với cục máu đông.
 &emsp;Cục máu đông không có mạch máu bên trong, trong khi phần đặc thật thường có tín hiệu Doppler.
 
+&emsp;Khối phần phụ phải được mô tả bằng thuật ngữ chuẩn trước khi gán mức nguy cơ.
+&emsp;Dịch ổ bụng, phần đặc có mạch và chồi nhiều là dấu hiệu làm tăng nghi ngờ ác tính.
+&emsp;Đau bụng cấp kèm khối phần phụ phải loại trừ xoắn, vỡ nang và thai ngoài tử cung trước mọi phân tầng.
+
 ---
 
 ## 1. ĐỊNH NGHĨA, PHÂN LOẠI & NỀN TẢNG SINH LÝ
@@ -423,11 +427,13 @@ SƠ ĐỒ 10 — DOPPLER CÒN FLOW CÓ LOẠI TRỪ XOẮN KHÔNG?
 #### 3.2.6. Dấu hiệu nguy cơ ác tính — IOTA Simple Rules tại chỗ
 
 &emsp;IOTA Simple Rules gồm 5 dấu hiệu lành tính (B-features) và 5 dấu hiệu ác tính (M-features), áp dụng tại chỗ ngay khi đang siêu âm.
-&emsp;**B-features (lành tính):** B1 là nang đơn giản, một thùy, trống âm; B2 là có thành phần đặc nhưng phần đặc lớn nhất dưới 7 mm; B3 là bóng cản; B4 là nang đa thùy, đường kính lớn nhất dưới 100 mm, không có phần đặc; B5 là không có mạch trong phần đặc (color score 1).
-&emsp;**M-features (ác tính):** M1 là phần đặc không đều; M2 là ascites; M3 là ít nhất 4 chồi nhú; M4 là khối đặc đa thùy không đều, đường kính từ 100 mm trở lên; M5 là tăng tưới máu phần đặc (color score 4).
+&emsp;**B-features (lành tính):** B1 là nang một thùy (unilocular, không nhất thiết trống âm hoàn toàn); B2 là có thành phần đặc nhưng phần đặc lớn nhất dưới 7 mm; B3 là bóng cản; B4 là khối đa thùy bờ trơn, đường kính lớn nhất dưới 100 mm; B5 là không có dòng chảy Doppler (color score 1).
+&emsp;**M-features (ác tính):** M1 là khối đặc không đều; M2 là dịch ổ bụng (ascites); M3 là ít nhất 4 cấu trúc chồi; M4 là khối đa thùy có phần đặc, không đều, đường kính từ 100 mm trở lên; M5 là dòng chảy Doppler rất mạnh (color score 4).
+
+&emsp;**Đính chính 27/12/2026:** bản trước định nghĩa sai B1/B4/B5/M1 và lẫn số lượng chồi với kích thước chồi.
 &emsp;**Cách áp dụng:** nếu có ít nhất 1 M-feature và không có B-feature thì xếp ác tính; nếu có ít nhất 1 B-feature và không có M-feature thì xếp lành tính; nếu có cả B và M, hoặc không có feature nào, thì không kết luận được — cần MRI hoặc đánh giá của chuyên gia.
 
-&emsp;Bảng red flags trên TVS: phần đặc có mạch là nghi ngờ cao; chồi nhú từ 4 mm trở lên là nghi ngờ cao; vách dày, không đều, có mạch là trung bình đến cao; thành nang không đều, dày trên 3 mm là trung bình; ascites là nghi ngờ cao; khối hai bên dạng đặc hoặc hỗn hợp là nghi ngờ cao; nốt mạc nối hoặc nốt phúc mạc là rất cao; tăng kích thước nhanh là trung bình đến cao; sau mãn kinh có nang phức tạp hoặc khối đặc là trung bình đến cao.
+&emsp;Bảng red flags trên TVS: phần đặc có mạch là nghi ngờ cao; từ 4 cấu trúc chồi trở lên là M3 (đây là số lượng chồi, không phải chồi cao 4 mm); vách dày, không đều, có mạch là trung bình đến cao; thành nang không đều, dày trên 3 mm là trung bình; ascites là nghi ngờ cao; khối hai bên dạng đặc hoặc hỗn hợp là nghi ngờ cao; nốt mạc nối hoặc nốt phúc mạc là rất cao; tăng kích thước nhanh là trung bình đến cao; sau mãn kinh có nang phức tạp hoặc khối đặc là trung bình đến cao.
 &emsp;Ví dụ: khối buồng trứng 8 cm, phần đặc không đều 3 cm có mạch trung tâm, kèm ascites — có M1, M2, M5, không có B-feature nào — xếp ác tính theo Simple Rules, chuyển ung bướu phụ khoa ngay, không hẹn theo dõi.
 
 > ⚠️ HỌC VIÊN HAY NHẦM: Thấy phần đặc là kết luận ác tính ngay. Phần đặc dưới 7 mm (B2), phần đặc là nốt Rokitansky của dermoid, và cục máu đông không mạch đều không phải là phần đặc ác tính. Luôn đo kích thước phần đặc, đánh giá Doppler của nó, rồi mới áp Simple Rules.
@@ -580,7 +586,7 @@ SƠ ĐỒ 10 — DOPPLER CÒN FLOW CÓ LOẠI TRỪ XOẮN KHÔNG?
 ### 4.10. Smith-Bindman 2004 — ngưỡng nội mạc sau mãn kinh
 
 &emsp;Theo Smith-Bindman và cộng sự (2004) (*Ultrasound Obstet Gynecol*): ở phụ nữ sau mãn kinh có ra máu, nội mạc trên 5 mm thì nguy cơ ung thư khoảng 7,3%, nội mạc 5 mm trở xuống thì nguy cơ dưới 0,07%; ở phụ nữ không ra máu, nội mạc trên 11 mm thì nguy cơ khoảng 6,7% [DATA VERIFIED].
-&emsp;**Dạy thế nào:** Ra máu sau mãn kinh thì ngưỡng sinh thiết là 5 mm; không ra máu thì ngưỡng là 11 mm; đừng sinh thiết mọi nội mạc dày ở phụ nữ không có triệu chứng.
+&emsp;**Dạy thế nào:** Ra máu sau mãn kinh lần đầu dùng mốc ACOG trên 4 mm để sinh thiết; mốc trên 5 mm của Smith-Bindman là mô hình nguy cơ lý thuyết, không dùng để trì hoãn khi nội mạc trên 4 tới 5 mm. Không ra máu thì trên 11 mm cân nhắc sinh thiết; đừng sinh thiết mọi nội mạc dày ở phụ nữ không có triệu chứng, nhưng tổn thương khu trú vẫn đổi quyết định.
 
 ### 4.11. ACOG PB 193 (2018) — thai ngoài tử cung ở vòi trứng
 
@@ -638,18 +644,18 @@ SƠ ĐỒ 10 — DOPPLER CÒN FLOW CÓ LOẠI TRỪ XOẮN KHÔNG?
 &emsp;O-RADS 0 là khảo sát chưa đầy đủ — siêu âm lại hoặc MRI.
 &emsp;O-RADS 1 là buồng trứng bình thường (nang noãn, hoàng thể 3 cm trở xuống) — không cần theo dõi.
 &emsp;O-RADS 2 là gần như chắc chắn lành tính, nguy cơ ác tính dưới 1% — theo dõi theo guideline, bao gồm nang đơn giản dưới 10 cm, nang xuất huyết điển hình, endometrioma điển hình, dermoid điển hình, nang cạnh buồng trứng.
-&emsp;O-RADS 3 là nguy cơ ác tính thấp, 1–10% — siêu âm lại và khám phụ khoa chuyên sâu.
-&emsp;O-RADS 4 là nguy cơ ác tính trung bình, 10–50% — hội chẩn ung bướu phụ khoa.
-&emsp;O-RADS 5 là nguy cơ ác tính cao, trên 50% — hội chẩn ung bướu phụ khoa ngay.
+&emsp;O-RADS 3 là nguy cơ ác tính thấp, từ 1% tới dưới 10% — siêu âm lại và khám phụ khoa chuyên sâu.
+&emsp;O-RADS 4 là nguy cơ ác tính trung bình, từ 10% tới dưới 50% — hội chẩn ung bướu phụ khoa.
+&emsp;O-RADS 5 là nguy cơ ác tính cao, từ 50% trở lên — hội chẩn ung bướu phụ khoa ngay.
 
 | Mức | Ý nghĩa | Hành động |
 |---|---|---|
 | O-RADS 0 | Khảo sát chưa đầy đủ | Siêu âm lại hoặc MRI |
 | O-RADS 1 | Buồng trứng bình thường | Không cần theo dõi |
 | O-RADS 2 | Gần như chắc chắn lành tính (<1%) | Theo dõi theo guideline |
-| O-RADS 3 | Nguy cơ thấp (1–10%) | Siêu âm lại + phụ khoa |
-| O-RADS 4 | Nguy cơ trung bình (10–50%) | Hội chẩn ung bướu phụ khoa |
-| O-RADS 5 | Nguy cơ cao (>50%) | Hội chẩn ung bướu phụ khoa ngay |
+| O-RADS 3 | Nguy cơ thấp (1% tới dưới 10%) | Siêu âm lại + phụ khoa |
+| O-RADS 4 | Nguy cơ trung bình (10% tới dưới 50%) | Hội chẩn ung bướu phụ khoa |
+| O-RADS 5 | Nguy cơ cao (từ 50% trở lên) | Hội chẩn ung bướu phụ khoa ngay |
 
 &emsp;Khi Simple Rules không kết luận được thì dùng ADNEX để ước lượng nguy cơ định lượng, hoặc chuyển chuyên gia siêu âm và MRI.
 &emsp;Khi O-RADS và Simple Rules mâu thuẫn nhau thì ưu tiên mức nguy cơ cao hơn để quyết định chuyển tuyến, và ghi rõ cả hai kết quả trong báo cáo.

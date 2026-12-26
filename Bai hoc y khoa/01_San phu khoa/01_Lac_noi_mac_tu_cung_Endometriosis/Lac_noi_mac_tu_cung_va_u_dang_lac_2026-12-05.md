@@ -533,7 +533,9 @@ Mô lạc chỗ trong buồng trứng chảy máu theo chu kỳ
 #### rASRM — phân loại phẫu thuật cổ điển
 
 &emsp;Phân loại sửa đổi của Hội Sinh sản Hoa Kỳ (revised American Society for Reproductive Medicine, rASRM, 1996) là hệ thống phổ biến nhất, tính điểm dựa trên kích thước và độ sâu tổn thương phúc mạc, mức độ dính, u dạng lạc nội mạc mỗi bên và tắc vòi trứng.
-&emsp;Điểm 1–15 là giai đoạn 1 (tối thiểu), 16–40 là giai đoạn 2 (nhẹ), 41–70 là giai đoạn 3 (vừa), trên 70 là giai đoạn 4 (nặng).
+&emsp;Điểm 1–5 là giai đoạn 1 (tối thiểu), 6–15 là giai đoạn 2 (nhẹ), 16–40 là giai đoạn 3 (vừa), trên 40 là giai đoạn 4 (nặng).
+
+&emsp;**Đính chính 27/12/2026:** bản trước ghi lệch cả 4 băng điểm (1–15/16–40/41–70/trên 70); băng đúng của rASRM là 1–5, 6–15, 16–40 và trên 40.
 &emsp;Hạn chế lớn nhất của rASRM là đánh giá kém tổn thương xâm lấn sâu, và không tương quan tốt với mức độ đau hay với khả năng sinh sản.
 &emsp;Nghiên cứu tiền cứu đa trung tâm của Keckstein 2022 trên 735 phụ nữ mổ tổn thương xâm lấn sâu cho thấy trong số 31 phụ nữ ở giai đoạn 1 rASRM, tức là “bệnh tối thiểu”, có tới 65% có tổn thương xâm lấn sâu ở khoang dây chằng tử cung – cùng, 45% ở khoang âm đạo – vách trực tràng và 26% ở khoang trực tràng.
 
@@ -544,8 +546,10 @@ Mô lạc chỗ trong buồng trứng chảy máu theo chu kỳ
 
 &emsp;Phân loại #ENZIAN, cập nhật 2021, được thiết kế để mô tả tổn thương xâm lấn sâu theo vị trí giải phẫu, giúp lên kế hoạch phẫu thuật.
 &emsp;Hệ thống chia tổn thương xâm lấn sâu thành 3 khoang chính: A là vách âm đạo – trực tràng, B là dây chằng tử cung – cùng và mô quanh tử cung, C là trực tràng.
-&emsp;Thêm các khoang: FA là bàng quang, FB là niệu quản, FI là ruột khác ngoài trực tràng, FU là thận, FO là vị trí ngoài khác.
-&emsp;Ngoài ra #ENZIAN còn mô tả tổn thương phúc mạc (P), buồng trứng (O), vòi trứng – buồng trứng (T) và adenomyosis kèm theo.
+&emsp;Thêm các mã F: FA là adenomyosis, FB là bàng quang, FU là niệu quản, FI là ruột khác ngoài trực tràng (trên chỗ nối trực tràng – đại tràng sigma), FO là vị trí ngoài khác.
+&emsp;Ngoài ra #ENZIAN còn mô tả tổn thương phúc mạc (P), buồng trứng (O) và đơn vị vòi trứng – buồng trứng (T).
+
+&emsp;**Đính chính 27/12/2026:** bản trước gán sai FA/FB/FU và bịa mã thận; FA là adenomyosis, FB là bàng quang, FU là niệu quản, và #ENZIAN không có mã riêng cho thận.
 &emsp;Mỗi khoang được phân độ 1 (dưới 1 cm), độ 2 (1–3 cm), độ 3 (trên 3 cm).
 
 &emsp;Tổng quan của Lee 2021 nhấn mạnh chưa có hệ thống phân loại nào được coi là tiêu chuẩn vàng, và mỗi hệ thống có ưu, nhược riêng: rASRM phổ biến nhất, #ENZIAN tốt nhất cho tổn thương xâm lấn sâu, EFI tốt nhất cho tiên lượng sinh sản.

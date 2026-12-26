@@ -1138,7 +1138,7 @@ Trước khi kê acid tranexamic, xác nhận:
 
 **Bước 3, hành động ngay:** Siêu âm đầu dò âm đạo đo ET ngay; nếu ET trên 4 mm thì sinh thiết nội mạc hoặc soi buồng tử cung lấy bệnh phẩm; tuyệt đối không kê hormone cầm máu khi chưa có kết quả mô bệnh học.
 
-**Bước 4, hướng xử trí:** Nếu ET từ 4 mm trở xuống và đây là lần chảy máu đầu tiên thì có thể theo dõi sát 1 đến 2 tháng; nếu chảy máu tái phát thì bắt buộc sinh thiết dù ET vẫn mỏng; nếu kết quả ác tính thì chuyển ung bướu phụ khoa.
+**Bước 4, hướng xử trí:** Ca này đã chảy máu 2 lần trong 1 tháng, tức là chảy máu tái phát — bắt buộc sinh thiết nội mạc hoặc soi buồng tử cung lấy bệnh phẩm dù ET từ 4 mm trở xuống, không theo dõi chờ. Chỉ lần chảy máu đầu tiên với ET từ 4 mm trở xuống mới cân nhắc theo dõi sát kèm dặn tái khám ngay khi tái phát. **Đính chính 27/12/2026:** bản trước tự mâu thuẫn — bệnh nhân chảy máu 2 lần nhưng bước xử trí lại coi như lần đầu. Nếu kết quả ác tính thì chuyển ung bướu phụ khoa.
 
 **Bước 5, vì sao các lựa chọn sai không phù hợp:** Kê thuốc cầm máu hoặc hormone rồi cho về là sai và nguy hiểm nhất vì sẽ trì hoãn chẩn đoán ung thư; chỉ làm Pap smear là sai vì Pap smear tầm soát ung thư cổ tử cung, không loại trừ ung thư nội mạc; chờ xem thêm vài tháng là sai vì PMB cần đánh giá ngay, không phải theo dõi chờ đợi.
 

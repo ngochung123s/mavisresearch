@@ -823,7 +823,7 @@ Sảy thai + tiền sản giật + thai chậm phát triển
 
 &emsp;Phân tích gộp so sánh trực tiếp của Akhigbe và cộng sự (2024) [DATA VERIFIED]: dienogest giảm đau và giảm thể tích tử cung tốt hơn LNG-IUS, nhưng nhóm LNG-IUS có hemoglobin cao hơn — tức là LNG-IUS tốt hơn trong việc cải thiện thiếu máu do rong kinh.
 
-&emsp;Dạy thế nào: dienogest là lựa chọn tốt nhất khi đau là vấn đề chính, LNG-IUS là lựa chọn tốt khi rong kinh và thiếu máu là vấn đề chính — và cả hai đều là thuốc tránh thai, nên không dùng được khi bệnh nhân đang cố gắng có thai.
+&emsp;Dạy thế nào: dienogest là lựa chọn tốt nhất khi đau là vấn đề chính, LNG-IUS là lựa chọn tốt khi rong kinh và thiếu máu là vấn đề chính — và LNG-IUS là biện pháp tránh thai, còn dienogest 2 mg không phải thuốc tránh thai được cấp phép (ức chế rụng trứng ở đa số người dùng nhưng vẫn phải dùng biện pháp tránh thai không nội tiết nếu cần tránh thai); cả hai đều không dùng khi bệnh nhân đang cố gắng có thai.
 
 ### 4.17. Phẫu thuật bảo tồn tử cung và can thiệp không xâm lấn — có thai được, nhưng bằng chứng yếu
 
@@ -909,7 +909,7 @@ Sảy thai + tiền sản giật + thai chậm phát triển
 
 &emsp;**Tầng 4 — Vì sao chọn lựa chọn này:** Dienogest là lựa chọn tốt nhất khi đau là vấn đề chính và bệnh nhân chưa muốn có thai ngay, vì nó kiểm soát đau tốt nhất trong các thuốc nội tiết, không gây mất xương như GnRHa, và có thể dùng dài hạn.
 
-&emsp;**Tầng 5 — Phản chứng và hậu quả nếu chọn sai:** Dienogest là thuốc tránh thai — không dùng được khi bệnh nhân đang cố gắng có thai, và phải dừng thuốc ít nhất một chu kỳ trước khi bắt đầu kích thích buồng trứng.
+&emsp;**Tầng 5 — Phản chứng và hậu quả nếu chọn sai:** Dienogest 2 mg không phải thuốc tránh thai được cấp phép — nhãn thuốc yêu cầu biện pháp tránh thai không nội tiết nếu cần tránh thai; thuốc vẫn không dùng khi bệnh nhân đang cố gắng có thai và phải dừng trước khi bắt đầu kích thích buồng trứng theo kế hoạch điều trị.
 
 &emsp;Tác dụng phụ thường gặp là ra máu bất thường trong những tháng đầu, đau đầu, đau ngực và tăng cân nhẹ; một số ít bệnh nhân phải ngừng thuốc vì ra máu kéo dài không dứt.
 
@@ -1014,7 +1014,7 @@ Sảy thai + tiền sản giật + thai chậm phát triển
 
 - **Tại sao kèm sắt:** rong kinh kéo dài gây thiếu máu mạn; bổ sung sắt song song với kiểm soát rong kinh giúp hemoglobin hồi phục nhanh hơn chỉ dùng một trong hai.
 
-- **Dặn bệnh nhân:** dienogest là thuốc tránh thai — không có thai được trong thời gian dùng thuốc, và phải dừng thuốc ít nhất một chu kỳ kinh trước khi bắt đầu cố gắng có thai; ra máu bất thường trong 3 tháng đầu là thường gặp và thường tự hết.
+- **Dặn bệnh nhân:** dienogest 2 mg không phải thuốc tránh thai được cấp phép — nếu cần tránh thai phải dùng thêm biện pháp không nội tiết (ví dụ bao cao su); khi muốn có thai thì dừng thuốc theo kế hoạch của bác sĩ điều trị; ra máu bất thường trong 3 tháng đầu là thường gặp và thường tự hết.
 
 - **Mốc đánh giá đáp ứng:** sau 3 tháng, điểm đau VAS giảm ít nhất một nửa và hemoglobin tăng lên thì tiếp tục; nếu đau không giảm hoặc ra máu kéo dài không dứt thì đổi sang LNG-IUS hoặc GnRHa.
 
@@ -1023,7 +1023,7 @@ Sảy thai + tiền sản giật + thai chậm phát triển
 **Bối cảnh:** Bệnh nhân 36 tuổi, adenomyosis lan tỏa, đã có thai sau FET, hiện thai 8 tuần, chưa có biến chứng.
 
 **Đơn thuốc và theo dõi:**
-1. Aspirin 81 mg — uống — mỗi ngày 1 lần vào buổi tối — bắt đầu từ tuần 12, tiếp tục tới khi sinh (dự phòng tiền sản giật theo tiêu chuẩn dự phòng tiền sản giật cho thai kỳ nguy cơ cao)
+1. Aspirin 81 mg — uống — mỗi ngày 1 lần vào buổi tối — bắt đầu từ tuần 12, tiếp tục tới khi sinh **chỉ khi bệnh nhân đủ tiêu chuẩn nguy cơ tiền sản giật theo ACOG/USPSTF** (adenomyosis đơn thuần không phải chỉ định aspirin; ca này phải rà thêm yếu tố nguy cơ cao/trung bình trước khi kê)
 2. Progesterone đặt âm đạo 400 mg — đặt âm đạo — mỗi 12 giờ 1 lần — tiếp tục tới tuần 10–12 rồi giảm dần theo hướng dẫn của bác sĩ điều trị
 3. Siêu âm hình thái thai 18–22 tuần, kèm siêu âm vị trí nhau và đo chiều dài cổ tử cung
 4. Theo dõi tăng trưởng thai bằng siêu âm mỗi 4 tuần từ tuần 28, đo huyết áp và protein niệu mỗi lần khám
@@ -1031,7 +1031,9 @@ Sảy thai + tiền sản giật + thai chậm phát triển
 
 **Giải thích đơn:**
 
-- **Tại sao aspirin 81 mg từ tuần 12:** adenomyosis làm tăng nguy cơ tiền sản giật (OR 1,70 theo Busnelli và cộng sự (2024) [DATA VERIFIED]), và aspirin liều thấp từ tuần 12 là biện pháp dự phòng tiền sản giật chuẩn cho thai kỳ nguy cơ cao theo hướng dẫn của ACOG.
+- **Tại sao aspirin 81 mg từ tuần 12 — và khi nào không kê:** adenomyosis liên quan tăng nguy cơ tiền sản giật (OR 1,70 theo Busnelli và cộng sự (2024) [DATA VERIFIED]), nhưng adenomyosis không nằm trong danh sách yếu tố nguy cơ của ACOG/USPSTF và chưa có thử nghiệm aspirin riêng ở quần thể này. Aspirin chỉ kê khi có ít nhất 1 yếu tố nguy cơ cao hoặc trên 1 yếu tố nguy cơ trung bình theo ACOG; không kê cho mọi thai adenomyosis.
+
+&emsp;**Đính chính 27/12/2026:** bản trước dạy aspirin cho mọi thai adenomyosis và gọi dienogest là thuốc tránh thai ở nhiều chỗ — cả hai đều sai.
 
 - **Tại sao tiếp tục progesterone tới tuần 10–12:** bánh nhau chưa tự sản xuất đủ progesterone trước tuần 10, nên vẫn cần bổ sung từ bên ngoài để duy trì thai trong 3 tháng đầu — giai đoạn sảy thai cao nhất ở bệnh nhân adenomyosis.
 
@@ -1128,7 +1130,7 @@ PHỤ NỮ HIẾM MUỘN NGHI ADENOMYOSIS
   [8] Có thai? → sang [9]
       KHÔNG có thai sau 2 lần FET → đánh giá
       lại: MRI lại? mổ bóc u? HIFU? hội chẩn
-  [9] Thai kỳ nguy cơ cao: aspirin 81 mg
+  [9] Thai kỳ nguy cơ cao: rà tiêu chuẩn aspirin ACOG
       từ tuần 12 + siêu âm tăng trưởng thai
       + theo dõi tiền sản giật, đẻ non
         ↓
@@ -1171,7 +1173,7 @@ PHỤ NỮ HIẾM MUỘN NGHI ADENOMYOSIS
 
 8. **Bước 8 — Đánh giá lại sau thất bại:** không có thai sau 2 lần FET thì dừng lại đánh giá toàn diện, không tiếp tục chuyển phôi theo cùng một cách.
 
-9. **Bước 9 — Thai kỳ nguy cơ cao:** aspirin dự phòng tiền sản giật, siêu âm tăng trưởng thai và theo dõi huyết áp từ sớm.
+9. **Bước 9 — Thai kỳ nguy cơ cao:** rà tiêu chuẩn aspirin theo ACOG/USPSTF (không kê chỉ vì adenomyosis), siêu âm tăng trưởng thai và theo dõi huyết áp từ sớm.
 
 10. **Bước 10 — Chuẩn bị sinh:** băng huyết sau sinh là biến chứng đã được dự báo trước, nên kế hoạch xử trí phải có sẵn trước khi sinh.
 
@@ -1185,10 +1187,10 @@ PHỤ NỮ HIẾM MUỘN NGHI ADENOMYOSIS
 | 2 | Làm ART ngay mà không siêu âm đánh giá tử cung trước | Chuyển phôi vào nội mạc đang viêm và co thắt, thất bại làm tổ không rõ lý do | Siêu âm MUSA là bước bắt buộc trước mọi chu kỳ ART, đặc biệt khi đã thất bại lần trước |
 | 3 | Trích ESHRE 2022 làm nguồn cho adenomyosis | Dạy sai nguồn, vì ESHRE 2022 không có khuyến cáo nào về adenomyosis | Trích SOGC 437 hoặc đồng thuận GynFoch 2025 khi cần nguồn hướng dẫn về adenomyosis |
 | 4 | Dạy ngưỡng progesterone huyết thanh cho adenomyosis | Không có ngưỡng nào được chứng minh; bệnh nhân bị yêu cầu xét nghiệm và bổ sung progesterone không cần thiết | Nhớ rằng nghiên cứu về progesterone ở adenomyosis chỉ cho thấy một liên quan thống kê, không đề xuất ngưỡng |
-| 5 | Dùng dienogest hoặc LNG-IUS cho bệnh nhân đang muốn có thai ngay | Ngăn rụng trứng, làm chậm quá trình có thai, bệnh nhân mất thời gian | Hỏi rõ mục tiêu trước khi kê: muốn có thai thì dừng mọi thuốc tránh thai, chuyển sang chiến lược ức chế ngắn hạn trước FET |
+| 5 | Dùng dienogest hoặc LNG-IUS cho bệnh nhân đang muốn có thai ngay | Ngăn rụng trứng, làm chậm quá trình có thai, bệnh nhân mất thời gian | Hỏi rõ mục tiêu trước khi kê: muốn có thai thì dừng dienogest/LNG-IUS, chuyển sang chiến lược ức chế ngắn hạn trước FET |
 | 6 | Chuyển phôi tươi trong chu kỳ estrogen cao ở bệnh nhân adenomyosis nặng | Tỉ lệ có thai thấp hẳn so với FET, lãng phí phôi tốt | Ưu tiên đông lạnh toàn bộ phôi và FET ở bệnh nhân adenomyosis, đặc biệt khi đã thất bại chu kỳ tươi |
 | 7 | Chỉ bổ sung progesterone sau chuyển phôi mà không xử lý kháng progesterone từ trước | Progesterone trong máu đủ nhưng tế bào không đáp ứng, phôi vẫn thất bại làm tổ | Xử lý kháng progesterone bằng ức chế estrogen kéo dài trước FET, không chỉ tăng liều progesterone sau chuyển |
-| 8 | Không quản lý thai kỳ adenomyosis như thai kỳ nguy cơ cao | Bỏ sót tiền sản giật, đẻ non và băng huyết sau sinh vì không theo dõi sát | Lập kế hoạch thai kỳ nguy cơ cao ngay khi có thai: aspirin dự phòng, siêu âm tăng trưởng, chuẩn bị xử trí băng huyết |
+| 8 | Không quản lý thai kỳ adenomyosis như thai kỳ nguy cơ cao | Bỏ sót tiền sản giật, đẻ non và băng huyết sau sinh vì không theo dõi sát | Lập kế hoạch thai kỳ nguy cơ cao ngay khi có thai: rà tiêu chuẩn aspirin, siêu âm tăng trưởng, chuẩn bị xử trí băng huyết |
 
 ---
 
@@ -1331,7 +1333,7 @@ Trước khi đặt **LNG-IUS**, xác nhận:
 - **Bẫy 5 — Chuyển phôi tươi hay trữ đông:** Câu thi hay hỏi "bệnh nhân adenomyosis đã thất bại chuyển phôi tươi 2 lần, bước tiếp theo là gì" — đáp án là đông lạnh toàn bộ phôi và chuyển phôi trữ đông sau ức chế GnRHa, không phải làm thêm chu kỳ tươi.
 - **Bẫy 6 — Chu kỳ FET tự nhiên hay nhân tạo:** Chu kỳ nhân tạo làm tăng độc lập nguy cơ tiền sản giật so với chu kỳ tự nhiên (Busnelli 2024 [DATA VERIFIED]). Câu thi hay hỏi "chu kỳ nào an toàn hơn cho bệnh nhân adenomyosis có rụng trứng" — đáp án là chu kỳ tự nhiên.
 - **Bẫy 7 — Không có ngưỡng progesterone cho adenomyosis:** Câu thi có thể đưa một ngưỡng progesterone huyết thanh và hỏi có nên bổ sung không — đáp án là không có ngưỡng nào được chứng minh cho adenomyosis, đừng bị lừa bởi các ngưỡng từ lạc nội mạc tử cung.
-- **Bẫy 8 — Dienogest và LNG-IUS đều là thuốc tránh thai:** Câu thi hay hỏi "bệnh nhân muốn có thai ngay thì dùng thuốc nào trong các thuốc sau" — dienogest và LNG-IUS đều loại, vì cả hai đều ngăn có thai.
+- **Bẫy 8 — Dienogest và LNG-IUS đều là thuốc tránh thai:** Câu thi hay hỏi "bệnh nhân muốn có thai ngay thì dùng thuốc nào trong các thuốc sau" — dienogest và LNG-IUS đều loại khi đang muốn có thai ngay: LNG-IUS là biện pháp tránh thai, còn dienogest ức chế rụng trứng ở đa số người dùng dù không được cấp phép tránh thai.
 - **Bẫy 9 — Tỉ lệ sinh sống sau ức chế GnRHa:** Câu thi hay hỏi "ức chế GnRHa trước FET có cải thiện tỉ lệ sinh sống không" — đáp án là chưa chứng minh được, chỉ cải thiện tỉ lệ làm tổ và có thai lâm sàng, tỉ lệ sinh sống không khác biệt có ý nghĩa (Latif 2024 [DATA VERIFIED], Galati 2025 [DATA VERIFIED]).
 - **Bẫy 10 — Adenomyosis và lạc nội mạc tử cung thường đi kèm:** 35,1% bệnh nhân adenomyosis trong đoàn hệ ART có lạc nội mạc tử cung đi kèm (Puente 2016 [DATA VERIFIED]) — câu thi hay hỏi "chẩn đoán đi kèm thường gặp nhất" hoặc "tại sao phải đánh giá cả hai".
 
@@ -1394,7 +1396,7 @@ Trước khi đặt **LNG-IUS**, xác nhận:
 |---|---|---|---|
 | GnRHa 1–3 tháng + FET | Cải thiện làm tổ và có thai lâm sàng | Latif 2024, Galati 2025 | Sinh sống chưa chứng minh; mất xương nếu kéo dài |
 | GnRHa 3 tháng (ultra-long) vs chuẩn trước FET | Chưa chứng minh hơn ức chế chuẩn | Ansaripour 2024 (RCT duy nhất về thời gian) | Chỉ 72 bệnh nhân; không khác biệt kết cục chính |
-| Dienogest 2 mg/ngày | Kiểm soát đau và rong kinh | Ali 2024, Etrusco 2025 | Là thuốc tránh thai; không làm nhỏ tử cung có ý nghĩa |
+| Dienogest 2 mg/ngày | Kiểm soát đau và rong kinh | Ali 2024, Etrusco 2025 | Không phải thuốc tránh thai được cấp phép; ức chế rụng trứng ở đa số người dùng; không làm nhỏ tử cung có ý nghĩa |
 | LNG-IUS 52 mg | Rong kinh và thiếu máu | Abbas 2020, Akhigbe 2024 | Là thuốc tránh thai; dễ tuột nếu buồng tử cung biến dạng |
 | Relugolix kết hợp | Kiểm soát triệu chứng | Catherino 2025 (n=111) | Không có dữ liệu sinh sản; chưa có tại Việt Nam |
 | Mổ bóc adenomyosis | Có thai tự nhiên hoặc sau ART | Jiang 2023 (quan sát) | Không có RCT đối chứng; không có số liệu vỡ tử cung gộp |
@@ -1446,9 +1448,9 @@ Không nên dùng một mình để chẩn đoán, vì CA-125 tăng trong nhiề
 5. **Ức chế GnRHa kéo dài trước FET cải thiện làm tổ và có thai lâm sàng, nhưng chưa chứng minh cải thiện sinh sống:** thời gian thường dùng 1–6 tháng, trung vị 2,5 tháng; thử nghiệm ngẫu nhiên duy nhất không chứng minh ức chế 3 tháng hơn ức chế chuẩn.
 6. **Ưu tiên đông lạnh toàn bộ phôi và chuyển phôi trữ đông:** trong chu kỳ FET, khoảng cách với người không bệnh gần như biến mất, trong khi chuyển phôi tươi thì khoảng cách rất lớn.
 7. **Chu kỳ FET tự nhiên tốt hơn chu kỳ nhân tạo khi có rụng trứng:** chu kỳ nhân tạo làm tăng độc lập nguy cơ tiền sản giật, đẻ non và băng huyết sau sinh.
-8. **Dienogest là thuốc tốt nhất cho đau, LNG-IUS tốt nhất cho rong kinh và thiếu máu:** cả hai đều là thuốc tránh thai, không dùng khi đang muốn có thai ngay.
+8. **Dienogest là thuốc tốt nhất cho đau, LNG-IUS tốt nhất cho rong kinh và thiếu máu:** LNG-IUS là biện pháp tránh thai; dienogest 2 mg không được cấp phép tránh thai nhưng ức chế rụng trứng ở đa số người dùng — cả hai đều không dùng khi đang muốn có thai ngay.
 9. **Mổ bóc, HIFU và UAE chưa phải là chuẩn bị ART thường quy:** bằng chứng là quan sát, không có thử nghiệm ngẫu nhiên đối chứng; chỉ cân nhắc khi đã thất bại nhiều lần hoặc triệu chứng quá nặng.
-10. **Không có hướng dẫn adenomyosis duy nhất:** ESHRE 2022 không có khuyến cáo nào về adenomyosis; SOGC 437 và đồng thuận GynFoch 2025 là hai nguồn có thẩm quyền nhất hiện nay; thai kỳ adenomyosis là thai kỳ nguy cơ cao cần aspirin dự phòng tiền sản giật từ tuần 12.
+10. **Không có hướng dẫn adenomyosis duy nhất:** ESHRE 2022 không có khuyến cáo nào về adenomyosis; SOGC 437 và đồng thuận GynFoch 2025 là hai nguồn có thẩm quyền nhất hiện nay; thai kỳ adenomyosis cần theo dõi nguy cơ cao; aspirin dự phòng chỉ khi đủ tiêu chuẩn nguy cơ ACOG/USPSTF, adenomyosis đơn thuần không phải chỉ định.
 
 Mười câu hỏi tự kiểm tra dưới đây giúp người học kiểm tra nhanh mức độ nắm bài trước khi thi.
 
@@ -1482,7 +1484,7 @@ Mười câu hỏi tự kiểm tra dưới đây giúp người học kiểm tra
 > **Đáp:** Không — ESHRE 2022 là hướng dẫn về lạc nội mạc tử cung và không có khuyến cáo nào về adenomyosis; nguồn có thẩm quyền nhất là SOGC 437 và đồng thuận GynFoch 2025 — xem §4.3.
 
 **Câu 10:** Thai kỳ ở bệnh nhân adenomyosis cần theo dõi gì đặc biệt?
-> **Đáp:** Aspirin 81 mg từ tuần 12 dự phòng tiền sản giật, siêu âm tăng trưởng thai từ tuần 28, theo dõi huyết áp và protein niệu, và chuẩn bị sẵn kế hoạch xử trí băng huyết sau sinh — xem §5.3 (phác đồ 3) và §5.4.
+> **Đáp:** Rà tiêu chuẩn nguy cơ tiền sản giật theo ACOG/USPSTF — đủ tiêu chuẩn mới dùng aspirin 81 mg từ tuần 12 (adenomyosis đơn thuần không phải chỉ định); siêu âm tăng trưởng thai từ tuần 28, theo dõi huyết áp và protein niệu, và chuẩn bị sẵn kế hoạch xử trí băng huyết sau sinh — xem §5.3 (phác đồ 3) và §5.4.
 
 ---
 
