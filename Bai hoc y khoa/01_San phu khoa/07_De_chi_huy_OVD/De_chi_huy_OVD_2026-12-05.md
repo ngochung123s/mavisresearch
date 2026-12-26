@@ -1155,23 +1155,23 @@ Trước khi kê co-amoxiclav dự phòng sau đẻ chỉ huy, xác nhận:
 
 ---
 
-### Case 3: Con so, thai to, giác hút thất bại sau 2 lần cốc tuột
+### Case 3: Con so, thai to, chẩm sau — vì sao không thử giác hút
 
 **Bệnh sử:** Sản phụ 28 tuổi, con so, 39 tuần, thai ước tính 4.100 g, giai đoạn 2 kéo dài 3 giờ, đầu thai chẩm sau, station +1, caput +2.
 
 **Khám & đánh giá:** Cổ tử cung mở hết, ối đã vỡ, đầu ≤1/5 sờ được, tim thai 140 lần/phút, không có dấu hiệu suy thai; khung chậu lâm sàng đủ rộng.
 
-**Câu hỏi:** Có nên thử giác hút không, và nếu thất bại thì xử trí như thế nào?
+**Câu hỏi:** Có nên thử giác hút không, và nếu không thì xử trí như thế nào?
 
 **Bước 1, nhận diện nguy cơ:** Đây là ca eo giữa xoay kèm thai to và caput +2 — ca khó, tỉ lệ thất bại cao, phải chuẩn bị sẵn phương án mổ lấy thai trước khi làm.
 
 **Bước 2, dữ kiện thay đổi lựa chọn:** Thai ước tính 4.100 g và caput +2 làm đặt cốc khó và tăng nguy cơ xuất huyết dưới cân đầu theo Levin 2019; chẩm sau cần xoay mà giác hút không xoay được, nên forceps hoặc xoay tay rồi forceps phù hợp hơn giác hút.
 
-**Bước 3, hành động ngay:** Làm thử đẻ chỉ huy trong phòng mổ với gây tê đầy đủ, đặt ống thông tiểu lưu, chuẩn bị sẵn ê-kíp mổ lấy thai; thử giác hút tối đa theo ngưỡng dừng của RCOG 2020.
+**Bước 3, hành động ngay:** Làm thử đẻ chỉ huy trong phòng mổ với gây tê đầy đủ, đặt ống thông tiểu lưu, chuẩn bị sẵn ê-kíp mổ lấy thai; KHÔNG thử giác hút ở ca này — chẩm sau cần xoay, thai ước tính 4.100 g và caput +2 là tổ hợp thất bại/chấn thương cao mà chính bài đã dạy phải tránh giác hút; lựa chọn đúng là xoay tay rồi forceps không xoay hoặc forceps Kielland bởi người có kinh nghiệm, hoặc mổ lấy thai ngay nếu không có người làm xoay an toàn. *(Đính chính 27/12/2026: bản trước viết 'thử giác hút' ở bước này, mâu thuẫn với bước 2 và phần dạy chọn dụng cụ của chính bài; đã sửa thành không thử giác hút.)*
 
-**Bước 4, hướng xử trí:** Giác hút tuột 2 lần và đầu không xuống — DỪNG ngay theo quy tắc 2 lần cốc tuột, KHÔNG dùng forceps nối tiếp vì Panelli 2021 cho thấy mọi ca dùng kết hợp cả giác hút và forceps đều thất bại và làm tăng biến chứng mẹ nặng; chuyển mổ lấy thai ngay; giải thích cho sản phụ và gia đình vì sao dừng và vì sao mổ; sau mổ theo dõi trẻ vì đã có 2 lần cốc tuột.
+**Bước 4, hướng xử trí:** Nếu xoay/forceps không tiến triển với lực kéo hợp lý theo ngưỡng dừng của bài — DỪNG ngay, KHÔNG đổi sang giác hút nối tiếp vì Panelli 2021 cho thấy mọi ca dùng kết hợp cả giác hút và forceps đều thất bại và làm tăng biến chứng mẹ nặng; chuyển mổ lấy thai ngay; giải thích cho sản phụ và gia đình vì sao dừng và vì sao mổ; sau mổ theo dõi trẻ sát vì thai to và giai đoạn 2 kéo dài.
 
-**Bước 5, vì sao các lựa chọn sai không phù hợp:** Cố kéo lần thứ 3 là sai vì đã hết ngưỡng dừng và đầu không xuống; đổi sang forceps sau giác hút thất bại là sai vì dụng cụ nối tiếp làm tăng biến chứng mà không tăng tỉ lệ thành công; về phòng đẻ chờ thêm là sai vì giai đoạn 2 đã kéo dài 3 giờ và thai to, chờ thêm chỉ làm tăng nguy cơ suy thai.
+**Bước 5, vì sao các lựa chọn sai không phù hợp:** Thử giác hút là sai vì giác hút không xoay được chẩm sau và thai 4.100 g kèm caput +2 làm cốc khó bám, tăng xuất huyết dưới cân đầu; cố kéo quá ngưỡng dừng là sai; đổi dụng cụ nối tiếp sau thất bại là sai vì dụng cụ nối tiếp làm tăng biến chứng mà không tăng tỉ lệ thành công; về phòng đẻ chờ thêm là sai vì giai đoạn 2 đã kéo dài 3 giờ và thai to, chờ thêm chỉ làm tăng nguy cơ suy thai.
 
 ---
 

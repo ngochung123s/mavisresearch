@@ -835,12 +835,14 @@ vessel). Nội mạc 2 lớp dày [x] mm, đồng nhất/không đồng nhất. 
 | Phương pháp | Mô tả | Ưu điểm | Nhược điểm |
 |---|---|---|---|
 | **Kẹp cắt bằng kéo (mechanical)** | Dùng kéo hoặc kìm cắt cuống polyp | Đơn giản, rẻ | Khó với polyp to, dễ sót cuống |
-| **Cắt bằng dao điện lưỡng cực (bipolar resectoscope)** | Cắt + đốt đồng thời | Hiệu quả, cầm máu tốt | Cần dung dịch không dẫn điện, nguy cơ quá tải dịch |
+| **Cắt bằng dao điện lưỡng cực (bipolar resectoscope)** | Cắt + đốt đồng thời | Hiệu quả, cầm máu tốt | Dùng dung dịch DẪN điện đẳng trương (nước muối sinh lý) — đính chính 27/12/2026: bản trước ghi ngược thành không dẫn điện; dung dịch không dẫn điện (glycine/sorbitol nhược trương) là của dao điện ĐƠN cực, nguy cơ quá tải dịch/hạ natri máu |
 | **Morsellation (tissue removal system)** | Máy nghiền và hút polyp | Nhanh, ít tổn thương nội mạc lành | Chi phí cao, không có mẫu mô bệnh học nguyên vẹn |
 | **Laser hoặc điện cực nhỏ** | Phá hủy polyp bằng năng lượng | Ít chảy máu | Không lấy được toàn bộ mô |
 | **Nạo buồng tử cung mù (blind D&C)** | KHÔNG KHUYẾN CÁO | — | Bỏ sót phần lớn polyp, tổn thương nội mạc lan tỏa |
 
 > **Nguyên tắc:** Nạo mù (blind D&C) **không được chấp nhận** để điều trị polyp. Polyp phải được cắt dưới soi.
+
+> 🚨 **CẢNH BÁO ĐỎ:** Nhầm dung dịch căng buồng là lỗi an toàn: bipolar dùng nước muối sinh lý dẫn điện; monopolar bắt buộc dung dịch không dẫn điện nhược trương và phải theo dõi chênh lệch dịch vào–ra chặt vì nguy cơ quá tải dịch, hạ natri máu, phù phổi. Nguồn: hướng dẫn nội soi buồng tử cung của French College of Gynaecologists and Obstetricians, Eur J Obstet Gynecol Reprod Biol 2014. PMID: 24835861 [NGOÀI ABSTRACT].
 
 &emsp;AAGL 2012 khẳng định: "Blind removal is not indicated where instrumentation for guided removal is available" — nạo mù không được chỉ định khi đã có dụng cụ soi (AAGL 2012) [ABSTRACT VERIFIED].
 
@@ -2335,6 +2337,10 @@ KÍCH THƯỚC + VỊ TRÍ?
 &emsp;PMID: 20859150
 
 &emsp;Thử nghiệm ngẫu nhiên mù đôi có đối chứng giả dược về acid tranexamic trong điều trị rong kinh. Nghiên cứu cho thấy acid tranexamic liều đã kiểm chứng làm giảm lượng máu kinh rõ rệt so với giả dược.
+
+&emsp;Hướng dẫn thực hành nội soi buồng tử cung của French College of Gynaecologists and Obstetricians, dùng trong bài này cho nguyên tắc an toàn dung dịch căng buồng theo loại dao điện và theo dõi quá tải dịch; chi tiết liều/dung dịch gắn nhãn ngoài abstract tại chỗ dạy.
+
+&emsp;PMID: 24835861
 
 ---
 

@@ -769,11 +769,11 @@ Tinh trùng sống tới 5 ngày trong đường sinh dục
 
 &emsp;Quên trong cửa sổ trễ thì uống ngay khi nhớ, không cần bao cao su dự phòng.
 
-&emsp;Quên quá cửa sổ trễ thì uống ngay, dùng bao cao su 48 giờ, và cân nhắc tránh thai khẩn cấp nếu có giao hợp không bảo vệ trong 5 ngày trước đó [GUIDELINE VERIFIED].
+&emsp;Quên quá cửa sổ trễ thì uống ngay; bao cao su dự phòng 48 giờ cho viên truyền thống/desogestrel, nhưng viên drospirenone 4 mg phải dự phòng 7 NGÀY (không phải 48 giờ — đính chính 27/12/2026 theo CDC U.S. SPR 2024, toàn văn: drospirenone POP bắt đầu muộn hơn 1 ngày sau kinh thì kiêng/bao cao su 7 ngày; viên norethindrone/norgestrel là 2 ngày). Cân nhắc tránh thai khẩn cấp nếu có giao hợp không bảo vệ trong 5 ngày trước đó. PMID: 39106301 [GUIDELINE VERIFIED — toàn văn PMC].
 
-&emsp;Bắt đầu nhanh cho mọi viên chỉ progestin: bất kỳ ngày nào nếu chắc chắn không có thai; nếu bắt đầu quá 5 ngày sau khi bắt đầu kinh thì dùng bao cao su 48 giờ [GUIDELINE VERIFIED].
+&emsp;Bắt đầu nhanh cho viên chỉ progestin: bất kỳ ngày nào nếu chắc chắn không có thai; dự phòng bao cao su 48 giờ nếu bắt đầu quá 5 ngày sau khi bắt đầu kinh (viên truyền thống/desogestrel), riêng drospirenone 4 mg dự phòng 7 ngày nếu bắt đầu quá 1 ngày sau khi bắt đầu kinh (CDC U.S. SPR 2024, PMID: 39106301).
 
-&emsp;Sau tránh thai khẩn cấp bằng ulipristal phải trì hoãn viên chỉ progestin 5 ngày; sau tránh thai khẩn cấp bằng levonorgestrel thì bắt đầu ngay, dùng bao cao su 48 giờ [GUIDELINE VERIFIED].
+&emsp;Sau tránh thai khẩn cấp bằng ulipristal phải trì hoãn viên chỉ progestin 5 ngày; sau tránh thai khẩn cấp bằng levonorgestrel thì bắt đầu ngay, dùng bao cao su 48 giờ (drospirenone 4 mg: 7 ngày) [GUIDELINE VERIFIED].
 
 #### 5.2.3. DMPA — Tiêm 3 tháng một lần, hiệu quả cao, hồi phục chậm
 

@@ -706,7 +706,7 @@ Ngưng thuốc → trục HPO hồi phục → kinh nguyệt trở lại
 
 &emsp;COCs liều cao: 1 viên 30 đến 35 mcg ethinyl estradiol uống 3 đến 4 lần mỗi ngày trong 5 đến 7 ngày rồi giảm dần, estrogen làm lành nội mạc và progestin ổn định nội mạc.
 
-&emsp;Estrogen đơn thuần: conjugated estrogen 25 mg tiêm bắp mỗi 4 đến 6 giờ trong 24 giờ, hoặc estradiol 2 mg uống 2 đến 4 lần mỗi ngày, làm tăng sinh nội mạc nhanh để che phủ vị trí chảy máu.
+&emsp;Estrogen đơn thuần: conjugated estrogen 25 mg tiêm TĨNH MẠCH chậm mỗi 4 đến 6 giờ trong tối đa 24 giờ (không tiêm bắp — đường bắp không phải phác đồ cầm máu cấp; đính chính 27/12/2026), hoặc estradiol 2 mg uống 2 đến 4 lần mỗi ngày, làm tăng sinh nội mạc nhanh để che phủ vị trí chảy máu. Nguồn đường tĩnh mạch: ACOG Committee Opinion No. 557, quản lý chảy máu tử cung bất thường cấp. PMID: 23635706 [NGOÀI ABSTRACT — liều/đường dùng theo toàn văn].
 
 &emsp;Tranexamic acid: liều châu Âu 1 g uống 3 lần mỗi ngày tối đa 4 ngày, liều Hoa Kỳ 1,3 g uống 3 lần mỗi ngày tối đa 5 ngày, tổng 3,9 g mỗi ngày như trong thử nghiệm Lukes 2010.
 
@@ -1450,3 +1450,9 @@ PMID: 36701629
 PMID: 37973069
 
 &emsp;Hướng dẫn thực hành lâm sàng của ACOG về quản lý rối loạn tiền kinh nguyệt bao gồm thuốc nội tiết và không nội tiết, tư vấn tâm lý, vận động, dinh dưỡng, giáo dục bệnh nhân và phẫu thuật, áp dụng cả cho tuổi vị thành niên, với tóm tắt tập trung vào phương pháp nên bài giảng chỉ dạy định tính từ tài liệu này.
+
+### 21. ACOG — Ý kiến Ủy ban số 557: chảy máu tử cung bất thường cấp
+
+PMID: 23635706
+
+&emsp;Ý kiến Ủy ban của ACOG về quản lý chảy máu tử cung bất thường cấp ở phụ nữ tuổi sinh sản không mang thai, trong đó estrogen liên hợp đường tĩnh mạch là một lựa chọn cầm máu cấp sau đánh giá và ổn định huyết động; bài này dùng tài liệu ở mức định tính cho đường dùng tĩnh mạch, liều cụ thể gắn nhãn ngoài abstract tại chỗ dạy.

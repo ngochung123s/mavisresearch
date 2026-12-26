@@ -967,7 +967,7 @@ Thai phụ đơn thai, 16 tới 24 tuần, đã đo CL qua ngã âm đạo
 │           │
 │           ├── CL từ 20 mm trở xuống, không tiền sử sinh non
 │           │     ├── Plan A: Progesterone đặt âm đạo 200 mg mỗi tối tới 34 tới 36 tuần
-│           │     └── Plan B: Nếu không dùng được thuốc đặt → tư vấn pessary (đã giải thích TOPS) hoặc theo dõi sát
+│           │     └── Plan B: Nếu không dùng được thuốc đặt → theo dõi sát, quyết định chung; KHÔNG đặt pessary thường quy (TOPS: không giảm sinh non, tín hiệu tử vong thai cao hơn — đính chính 27/12/2026, bản trước để pessary làm Plan B trái BOX ĐỎ của chính bài)
 │           │
 │           ├── CL 21 tới 25 mm, không tiền sử sinh non
 │           │     ├── Plan A: Cân nhắc progesterone, quyết định chung với thai phụ
