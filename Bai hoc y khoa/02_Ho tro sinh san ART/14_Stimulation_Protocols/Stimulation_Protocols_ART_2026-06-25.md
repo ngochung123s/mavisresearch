@@ -1,5 +1,7 @@
 # Bài học: Các phác đồ kích trứng hiện đại trong ART — Tổng quan tất cả protocols (theo ESHRE 2025 update)
 
+> **⚠️ HỘP CẢNH BÁO ART — rà soát 27/12/2026 (đọc trước thân bài):** ESHRE 2025, PMID 41732035: không khuyến cáo gonadotropin trên 300 IU/ngày ở người dự kiến đáp ứng thấp, nên các lịch short hoặc microflare 225–450 IU và 300–450 IU trong thân bài không phải mặc định hiện hành. LH ceiling, LH floor và progesterone ngày trigger quanh 1,5 ng/mL là mốc thực hành phụ thuộc xét nghiệm và bối cảnh, không phải cutoff cứng tự hủy chu kỳ tươi. Dual trigger với hCG liều đầy đủ 5.000–10.000 IU ở người đáp ứng cao làm mất phần lớn lợi ích giảm quá kích của trigger đồng vận. Trích dẫn khuyến cáo ESHRE phải đối chiếu toàn văn guideline, không chỉ dựa tóm tắt trong bài.
+
 **Ngày:** 2026-06-25 | **Chuyên khoa:** Hỗ trợ sinh sản (ART) | **Đối tượng:** Bác sĩ sản phụ khoa / học viên sau đại học / chuyên viên phôi học lâm sàng
 
 > **⚠️ ERRATA — SỬA SAU KHI VERIFY ESHRE 2025 FULL TEXT (2026-06-25 16:00):**
@@ -347,7 +349,7 @@ Mỗi chu kỳ, có **2-3 sóng nang** được tuyển chọn (recruitment):
 
 **Dosing:**
 - Leuprolide 0,5-1 mg/ngày từ day 1-3
-- FSH 225-450 IU/ngày (liều cao hơn long vì cần vượt suppress sau flare)
+- FSH theo dự kiến đáp ứng, không mặc định trên 300 IU/ngày ở người dự kiến đáp ứng thấp theo ESHRE 2025
 - Trigger hCG 10.000 IU
 
 **Indication (limited):** Ít dùng hiện nay, chủ yếu low responder thời xưa — nhưng ESHRE 2025 cho rằng long agonist vẫn tốt hơn.
@@ -360,7 +362,7 @@ Mỗi chu kỳ, có **2-3 sóng nang** được tuyển chọn (recruitment):
 
 **Dosing:**
 - Leuprolide 20-50 µg SC x 2/ngày từ day 1
-- FSH liều cao 300-450 IU từ day 3
+- FSH từ ngày 3, không mặc định trên 300 IU/ngày ở người dự kiến đáp ứng thấp
 - Trigger hCG
 
 **Indication:** Low responder, advanced age, nơi cần giữ LH nội sinh. Hiện ít dùng, thay bằng DuoStim.

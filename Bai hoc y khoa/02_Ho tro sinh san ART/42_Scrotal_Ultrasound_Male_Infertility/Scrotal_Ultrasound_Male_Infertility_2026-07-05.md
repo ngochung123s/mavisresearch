@@ -1,4 +1,6 @@
 # Siêu âm hệ sinh dục nam trong hỗ trợ sinh sản: kỹ thuật, chẩn đoán và xử trí theo kết quả
+
+> **⚠️ HỘP CẢNH BÁO ART — rà soát 27/12/2026 (đọc trước thân bài):** Giãn tĩnh mạch thừng tinh chỉ trên siêu âm, không sờ thấy lâm sàng, không tự động chỉ định phẫu thuật; quyết định cần khám lâm sàng, tinh dịch đồ lặp lại, tuổi và dự trữ của vợ, đau hoặc teo tinh hoàn. Cắt đốt nội soi ống phóng tinh chỉ chọn lọc ở trung tâm chuyên khoa. FSH trên 7,6 IU/L và thể tích tinh hoàn là mốc hỗ trợ, không tự phân loại tuyệt đối tắc và không tắc. CBAVD cần xét nghiệm CFTR cho cả hai vợ chồng và tư vấn di truyền trước ICSI.
 **Ngày:** 2026-07-05 | **Chuyên khoa:** Hỗ trợ sinh sản / Nam khoa | **Đối tượng:** Bác sĩ hiếm muộn, bác sĩ siêu âm, bác sĩ nam khoa
 
 > **Tier 0 / guideline nền:**

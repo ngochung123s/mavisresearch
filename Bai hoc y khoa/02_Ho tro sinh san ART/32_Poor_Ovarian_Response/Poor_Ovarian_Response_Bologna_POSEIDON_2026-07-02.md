@@ -1,5 +1,7 @@
 # BÀI HỌC Y KHOA: NGƯỜI ĐÁP ỨNG KÉM TRONG IVF — BOLOGNA, POSEIDON VÀ CHIẾN LƯỢC KÍCH THÍCH BUỒNG TRỨNG
 
+> **⚠️ HỘP CẢNH BÁO ART — rà soát 27/12/2026 (đọc trước thân bài):** Growth hormone, testosterone, DHEA và CoQ10 không phải bổ trợ thường quy cho đáp ứng kém theo ESHRE 2025. DuoStim có thể dùng để tích lũy noãn hoặc phôi khi không chuyển tươi, nhưng không bảo đảm tăng sinh sống cho mọi nhóm POSEIDON. Liều gonadotropin trên 300 IU/ngày ở người dự kiến đáp ứng thấp không được khuyến cáo. Thêm LH là chọn lọc, không bắt buộc theo tuổi hoặc POSEIDON đơn độc.
+
 **Ngày:** 2026-07-02 | **Chuyên khoa:** Hỗ trợ sinh sản (ART) | **Đối tượng:** Bác sĩ sản phụ khoa
 
 > **Tier 0 guideline chính:** ESHRE guideline ovarian stimulation update 2025. PMID và journal ghi ở phần tài liệu tham khảo.  
@@ -258,7 +260,7 @@ Bệnh nhân 41 tuổi, AMH 0,25 ng/mL, AFC 2, mong con bằng noãn tự thân.
 
 ## 10. LƯU ĐỒ QUYẾT ĐỊNH LÂM SÀNG
 
-```mermaid
+```text
 flowchart TD
     A["Bệnh nhân IVF nguy cơ đáp ứng kém"] --> B{"Đã có chu kỳ IVF trước?"}
     B -->|"Có"| C["Xem số noãn thu được, liều FSH, trigger, số nang ngày trigger"]

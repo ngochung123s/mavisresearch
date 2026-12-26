@@ -1,4 +1,6 @@
 # XÉT NGHIỆM NỘI TIẾT CHU KÌ IVF (KÍCH TRỨNG → CHỌC HÚT)
+
+> **⚠️ HỘP CẢNH BÁO ART — rà soát 27/12/2026 (đọc trước thân bài):** Progesterone ngày trigger quanh 1,5 ng/mL là mốc cân nhắc đông toàn bộ, phụ thuộc xét nghiệm và bối cảnh, không tự hủy chu kỳ. Dual trigger triptorelin 0,2 mg cộng hCG 2.000 IU là liều trong nghiên cứu được trích, không phải mặc định cho mọi người nguy cơ thấp. Ảnh bút tiêm gắn cổng tiêm trong bản cũ không phải thuốc trigger ART và đã được gỡ để tránh trái chữ. Chú thích ảnh đã bổ sung điểm dạy và nguồn vào alt text.
 **Ngày:** 2026-11-15 | **Chuyên khoa:** Hỗ trợ sinh sản (ART) | **Đối tượng:** Bác sĩ, học viên sau đại học và người học mất gốc cần học từ nền tảng
 
 ---
@@ -34,7 +36,7 @@
 - Quyết định chuyển tươi hay đông toàn bộ phôi dựa trên P4 và nguy cơ hội chứng quá kích buồng trứng (OHSS)
 - Theo dõi P4 và E2 sau chọc hút để hỗ trợ hoàng thể đúng cách
 
-![Siêu âm buồng trứng nhiều nang noãn đang phát triển trong chu kì kích trứng](images/sieu-am-buong-trung-nhieu-nang.png)
+![Siêu âm qua ngã âm đạo trong kích trứng: hai buồng trứng to với nhiều nang đang phát triển, xét nghiệm nội tiết phải đọc cùng siêu âm. Nguồn: Wikimedia Commons, Mikael Häggström, CC0](images/sieu-am-buong-trung-nhieu-nang.png)
 
 *Hình 1: Siêu âm qua ngã âm đạo trong chu kì kích trứng: hai buồng trứng to (53–62 mm) [NGOÀI ABSTRACT] với nhiều nang noãn đang phát triển — xét nghiệm nội tiết luôn được đọc cùng siêu âm, không đọc một mình. Nguồn: Wikimedia Commons, Mikael Häggström, CC0.*
 
@@ -196,7 +198,7 @@
 
 > ⚠️ HỌC VIÊN HAY NHẦM: Xét nghiệm baseline ngày 2–3 không phải [NGOÀI ABSTRACT] xét nghiệm chẩn đoán dự trữ buồng trứng để tiên lượng chung. Baseline ngày 2–3 là xét nghiệm [NGOÀI ABSTRACT] kiểm tra điều kiện bắt đầu chu kì này: E2 và P4 phải thấp thì mới chắc chu kì trước đã sạch, LH phải thấp thì mới chắc chưa rụng trứng sớm. AMH thì không thay đổi theo ngày chu kì, nên AMH baseline không phải để kiểm tra "sạch" mà để chọn liều khởi đầu.
 
-![Lấy máu xét nghiệm hormone tại phòng xét nghiệm](images/ong-mau-xet-nghiem-hormone.png)
+![Lấy máu tĩnh mạch xét nghiệm hormone: kết quả nội tiết trong kích trứng phải có nhanh để quyết định trigger, chỉnh liều hoặc hủy chu kỳ. Nguồn: Wikimedia Commons, Jengod, CC BY-SA 4.0](images/ong-mau-xet-nghiem-hormone.png)
 
 *Hình 2: Lấy máu xét nghiệm hormone tại phòng xét nghiệm — xét nghiệm nội tiết trong chu kì IVF phải có kết quả nhanh, quyết định trigger hay hủy chu kì không chờ được qua ngày hôm sau. Nguồn: Wikimedia Commons, Jengod, CC BY-SA 4.0.*
 
@@ -409,7 +411,7 @@ E2 cao + nhiều nang lớn ngày trigger
 
 > ⚠️ HỌC VIÊN HAY NHẦM: E2 cao không đồng nghĩa OHSS chắc chắn xảy ra, và E2 thấp không đồng nghĩa không có OHSS. E2 là một trong các tín hiệu nguy cơ, phải đọc cùng số nang, kích thước nang, tuổi, chỉ số khối cơ thể và tiền sử đáp ứng. Quyết định phòng OHSS dựa trên tổng thể nguy cơ, không dựa trên một con số E2 đơn độc.
 
-![Buồng trứng quá kích với nhiều nang lớn trên siêu âm](images/buong-trung-qua-kich.png)
+![Siêu âm quá kích buồng trứng: dịch tự do ở túi cùng sau tử cung, đo khoảng 33 mm, kèm buồng trứng to; không chỉ dựa một ảnh để phân độ quá kích. Nguồn: Wikimedia Commons, Mikael Häggström, CC0](images/buong-trung-qua-kich.png)
 
 *Hình 3: Siêu âm trong hội chứng quá kích buồng trứng nhẹ: dịch tự do 33 mm [NGOÀI ABSTRACT] ở túi cùng sau tử cung, buồng trứng to — E2 cao kèm nhiều nang lớn là tín hiệu nguy cơ OHSS, cần đổi trigger và cân nhắc đông toàn bộ. Nguồn: Wikimedia Commons, Mikael Häggström, CC0.*
 
@@ -544,7 +546,7 @@ Ngày 2–3 chu kì: xét nghiệm FSH, LH, E2, P4, AMH, prolactin, TSH + siêu 
 
 4. **Bước 4 — Chọn liều:** AMH và AFC là 2 công cụ dự báo đáp ứng mà ESHRE khuyến cáo mạnh; nếu thiếu AMH thì dùng AFC cùng tuổi và tiền sử đáp ứng.
 
-![Minh họa tuyến yên — trung tâm điều khiển FSH và LH](images/tuyen-yen.png)
+![Minh họa tuyến yên: tuyến yên tiết FSH và LH theo GnRH từ vùng dưới đồi, trục nền của xét nghiệm baseline. Nguồn: Wikimedia Commons, DataBase Center for Life Science, CC BY 4.0](images/tuyen-yen.png)
 
 *Hình 4: Minh họa tuyến yên — tuyến yên tiết FSH và LH theo lệnh của GnRH từ vùng hạ đồi, mọi xét nghiệm baseline đều đọc xoay quanh trục này. Nguồn: Wikimedia Commons, DataBase Center for Life Science (DBCLS), CC BY 4.0.*
 
@@ -616,7 +618,7 @@ Ngày 2–3 chu kì: xét nghiệm FSH, LH, E2, P4, AMH, prolactin, TSH + siêu 
 
 > ⚠️ HỌC VIÊN HAY NHẦM: E2 tăng gấp đôi mỗi 2–3 ngày là xu hướng [NGOÀI ABSTRACT] tham khảo, không phải tiêu chuẩn bắt buộc. Một chu kì E2 tăng chậm hơn nhưng nang lớn đều vẫn có thể cho noãn tốt. Ngược lại, E2 tăng nhanh không phải lúc nào cũng tốt, vì có thể là đáp ứng quá mức. Đọc E2 là đọc xu hướng và đọc cùng siêu âm, không phải so một con số với một ngưỡng cứng.
 
-![Nang noãn trưởng thành trên siêu âm Doppler](images/lay-mau-xet-nghiem.png)
+![Nang noãn trưởng thành trên siêu âm Doppler: nang chứa dịch đen với dòng máu quanh nang; kích thước nang đọc cùng estradiol, LH và progesterone để quyết định trigger. Nguồn: Wikimedia Commons, Luis F. Goncalves, CC BY-SA 3.0](images/lay-mau-xet-nghiem.png)
 
 *Hình 5: Nang noãn trưởng thành trên siêu âm Doppler — nang lớn chứa dịch đen với dòng máu quanh nang; kích thước nang cùng với E2, LH và P4 quyết định thời điểm trigger. Nguồn: Wikimedia Commons, Luis F. Goncalves, CC BY-SA 3.0.*
 
@@ -722,7 +724,7 @@ Ngày 2–3 chu kì: xét nghiệm FSH, LH, E2, P4, AMH, prolactin, TSH + siêu 
 
 > ⚠️ HỌC VIÊN HAY NHẦM: P4 tăng sớm không có nghĩa là noãn kém chất lượng. Nhiều học viên thấy P4 cao thì nghĩ noãn đã hỏng và muốn hủy chu kì. Thực tế P4 tăng sớm làm hại nội mạc, không làm hại noãn hay phôi. Phân tích gộp Venetis 2013 chứng minh chu kì đông lạnh không bị tác hại của P4 tăng sớm. Quyết định đúng là đông toàn bộ phôi, không phải hủy chu kì.
 
-![Phôi nang ngày 5 dưới kính hiển vi](images/phoi-nang-ngay-5.png)
+![Phôi nang ngày 5 dưới kính hiển vi: progesterone tăng sớm chủ yếu hại đồng bộ nội mạc, phôi có thể đông toàn bộ chuyển chu kỳ sau. Nguồn: Wikimedia Commons, Harimiao, CC BY-SA 3.0](images/phoi-nang-ngay-5.png)
 
 *Hình 6: Phôi nang ngày 5 — P4 tăng sớm làm hại nội mạc chứ không làm hại phôi, nên phôi vẫn được đông toàn bộ và chuyển ở chu kì sau. Nguồn: Wikimedia Commons, Harimiao, CC BY-SA 3.0.*
 
@@ -841,9 +843,7 @@ Ngày trigger: xét nghiệm E2, LH, P4 + siêu âm đếm nang
 
 4. **Bước 4 — Bình thường:** P4 thấp, E2 vừa, LH thấp thì trigger hCG hoặc dual trigger và chuyển tươi; bệnh nhân lớn tuổi ưu tiên dual trigger.
 
-![Bút tiêm gắn vào cổng tiêm dưới da — minh họa đường tiêm dưới da](images/thuoc-trigger.png)
 
-*Hình 7: Bút tiêm gắn vào cổng tiêm dưới da — minh họa đường tiêm dưới da dùng cho thuốc kích trứng và thuốc trigger; hCG, chất đồng vận GnRH hay dual trigger đều làm noãn trưởng thành, nhưng khác nhau về hoàng thể sau đó và nguy cơ OHSS. Nguồn: Wikimedia Commons, Marius Vassnes, CC BY-SA 4.0.*
 
 ---
 
@@ -960,9 +960,9 @@ Ngày trigger: xét nghiệm E2, LH, P4 + siêu âm đếm nang
 
 > ⚠️ HỌC VIÊN HAY NHẦM: OHSS sau trigger đồng vận GnRH không phải là không bao giờ xảy ra. Tổng quan Humaidan 2011 ghi nhận 0 ca OHSS trong các thử nghiệm ngẫu nhiên, [ABSTRACT VERIFIED] nhưng trong thực hành vẫn có ca OHSS hiếm sau trigger đồng vận, đặc biệt khi có thai. Vì vậy bệnh nhân sau trigger đồng vận vẫn cần được dặn theo dõi triệu chứng, không được nói "chắc chắn không sao".
 
-![Minh họa đầu dò siêu âm qua ngã âm đạo dùng trong chọc hút noãn](images/choc-hut-noan.png)
+![Sơ đồ chọc hút noãn qua ngã âm đạo: đầu dò âm đạo, kim qua thành âm đạo vào buồng trứng to, tử cung và bàng quang là mốc tránh; nhãn gốc Enlarged ovary là buồng trứng to, Uterus là tử cung, Bladder là bàng quang, Vaginal transducer là đầu dò âm đạo. Nguồn: Wikimedia Commons, BruceBlaus, CC BY 3.0](images/choc-hut-noan.png)
 
-*Hình 8: Minh họa đầu dò siêu âm qua ngã âm đạo bên cạnh tử cung và buồng trứng to — chọc hút noãn thực hiện dưới hướng dẫn siêu âm qua ngã âm đạo, khoảng 36 giờ sau mũi trigger [NGOÀI ABSTRACT]. Nguồn: Wikimedia Commons, BruceBlaus, CC BY 3.0.*
+*Hình 7: Minh họa đầu dò siêu âm qua ngã âm đạo bên cạnh tử cung và buồng trứng to — chọc hút noãn thực hiện dưới hướng dẫn siêu âm qua ngã âm đạo, khoảng 36 giờ sau mũi trigger [NGOÀI ABSTRACT]. Nguồn: Wikimedia Commons, BruceBlaus, CC BY 3.0.*
 
 ---
 

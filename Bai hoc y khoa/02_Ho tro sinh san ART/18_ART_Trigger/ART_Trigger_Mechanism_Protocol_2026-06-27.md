@@ -1,5 +1,7 @@
 # ART Trigger Mechanism Protocol Lecture — Bài 18
 
+> **⚠️ HỘP CẢNH BÁO ART — rà soát 27/12/2026 (đọc trước thân bài):** Dual trigger bằng triptorelin cộng hCG liều đầy đủ 5.000–10.000 IU ở người đáp ứng cao làm mất lợi ích giảm quá kích; nếu cần hCG kèm trigger đồng vận thường là liều giảm chọn lọc và vẫn còn nguy cơ quá kích. GnRH đồng vận 0,1 mg mỗi 8 giờ hỗ trợ hoàng thể không phải phác đồ chuẩn phổ biến. hCG hỗ trợ hoàng thể thường quy sau trigger hCG không mặc định và tăng nguy cơ quá kích. Beta-hCG dưới 40 IU/L sau trigger không phải cutoff duy nhất chẩn đoán hội chứng nang trống; cần kiểm tra thuốc, thời điểm tiêm, LH và hCG sau trigger theo phác đồ trung tâm. Kisspeptin vẫn là nghiên cứu.
+
 > **Ngày tạo:** 2026-06-27 · **Chuyên đề:** Hỗ trợ sinh sản (ART) — Kích thích buồng trứng & Trigger
 > **Phạm vi:** Cơ chế LH/hCG signaling trên nang noãn, các phác đồ trigger (hCG đơn thuần, GnRHa đơn thuần, dual trigger, double trigger, kisspeptin), hỗ trợ hoàng thể (LPS) sau GnRHa trigger, OHSS prevention, hướng dẫn ESHRE 2025.
 > **Đối tượng:** Bác sĩ sản phụ khoa, học viên chuyên ngành Hỗ trợ sinh sản.

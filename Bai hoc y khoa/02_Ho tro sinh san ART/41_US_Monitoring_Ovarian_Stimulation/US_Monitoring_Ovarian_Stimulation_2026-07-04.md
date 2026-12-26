@@ -1,5 +1,7 @@
 # SIÊU ÂM THEO DÕI KÍCH THÍCH BUỒNG TRỨNG TRONG IVF/ICSI
 
+> **⚠️ HỘP CẢNH BÁO ART — rà soát 27/12/2026 (đọc trước thân bài):** Viên tránh thai kết hợp để làm thoái triển nang tồn dư không dùng thường quy và không thay đánh giá nang chức năng, thai kỳ và thời gian. Progesterone ngày trigger trên 1,5 ng/mL là lý do cân nhắc đông toàn bộ, không tự động hủy mọi chu kỳ tươi. LH sau trigger đồng vận dưới 15 IU/L không phải cutoff duy nhất chẩn đoán trigger thất bại; cần đọc thời điểm lấy máu, LH nền, thuốc đã tiêm và phác đồ cứu của trung tâm. AFC và AMH dùng dự đoán đáp ứng, FSH nền không thay thế hai chỉ số này.
+
 **Ngày:** 2026-07-04 | **Chuyên khoa:** Hỗ trợ sinh sản (ART) | **Đối tượng:** Bác sĩ siêu âm, bác sĩ IVF, học viên ART
 
 > **Nguồn chính:** ESHRE 2025 guideline ovarian stimulation (PMID 41732035); ESHRE 2020 (PMID 32395637); ASRM ovarian reserve (PMID 33280722); OHSS consensus (PMID 26597569); Sunkara egg number (PMID 21558332).

@@ -1,4 +1,6 @@
 # XÉT NGHIỆM NỘI TIẾT CHU KÌ FET (CHUYỂN PHÔI TRỮ)
+
+> **⚠️ HỘP CẢNH BÁO ART — rà soát 27/12/2026 (đọc trước thân bài):** Estradiol valerate 8 mg/ngày và progesterone đặt âm đạo 800 mg/ngày là phác đồ thử nghiệm được trích, không mặc định cho mọi FET. Ngưỡng progesterone cứu chu kỳ phụ thuộc đường dùng, thời điểm lấy máu và xét nghiệm; một liều progesterone tiêm bắp 50 mg là thực hành trong nghiên cứu được trích, không bảo đảm cứu sinh sống khi progesterone rất thấp. Ảnh nang hoàng thể chảy máu không phải hoàng thể bình thường. Chú thích ảnh đã bổ sung điểm dạy và nguồn vào alt text, thứ tự hình 7 và 8 đã sửa.
 **Ngày:** 2026-11-15 | **Chuyên khoa:** Hỗ trợ sinh sản (ART) | **Đối tượng:** Bác sĩ, học viên sau đại học và người học mất gốc cần học từ nền tảng
 
 ---
@@ -40,7 +42,7 @@
 - Dạy cả 2 phía của tranh luận về ngưỡng P4 ngày chuyển phôi, không chọn một số duy nhất làm luật
 - Biết khi nào bổ sung P4, đổi đường dùng P4, hoặc hủy và dời lịch chuyển phôi
 
-![Siêu âm đo độ dày nội mạc tử cung trước chuyển phôi đông lạnh](images/sieu-am-noi-mac-tu-cung.png)
+![Siêu âm qua ngã âm đạo tử cung trước chuyển phôi đông lạnh: đánh giá nội mạc phải đọc cùng hình thái, loại chu kỳ và progesterone, không chỉ một số đo độ dày. Nguồn: Wikimedia Commons, Luis F. Goncalves, CC BY-SA 3.0](images/sieu-am-noi-mac-tu-cung.png)
 
 *Hình 1: Siêu âm qua ngã âm đạo đo độ dày nội mạc tử cung — dấu cộng đánh dấu hai bờ nội mạc; xét nghiệm nội tiết luôn được đọc cùng siêu âm nội mạc, không đọc một mình. Nguồn: Wikimedia Commons, Luis F. Goncalves, CC BY-SA 3.0.*
 
@@ -186,7 +188,7 @@
 
 > ⚠️ HỌC VIÊN HAY NHẦM: Chu kì nhân tạo không có rụng trứng nên không có đỉnh LH để theo dõi. Nhiều học viên quen theo dõi đỉnh LH ở chu kì tự nhiên rồi áp sang chu kì nhân tạo, đi tìm đỉnh LH không tồn tại. Trong chu kì nhân tạo, "ngày rụng trứng" được thay bằng "ngày bắt đầu P4", và mọi lịch chuyển phôi đều tính từ ngày này.
 
-![Hoàng thể trên siêu âm sau rụng trứng](images/noi-mac-va-hoang-the.png)
+![Siêu âm buồng trứng sau rụng trứng gợi ý hoàng thể: chu kỳ tự nhiên có hoàng thể tiết progesterone, chu kỳ nhân tạo không có hoàng thể. Nguồn: Wikimedia Commons, Mikael Häggström, CC0](images/noi-mac-va-hoang-the.png)
 
 *Hình 2: Hoàng thể sau rụng trứng tiết progesterone — chu kì tự nhiên có hoàng thể thật, chu kì nhân tạo không có. Nguồn: Wikimedia Commons, Mikael Häggström, CC0.*
 
@@ -387,7 +389,7 @@ P4 ngày chuyển phôi thấp
 
 > ⚠️ HỌC VIÊN HAY NHẦM: P4 máu thấp không đồng nghĩa P4 tại nội mạc thấp, đặc biệt khi dùng đường đặt âm đạo. Nhiều học viên thấy P4 máu 8 ng/mL ở bệnh nhân đặt âm đạo thì hoảng sợ và muốn hủy chuyển [NGOÀI ABSTRACT]. Thực tế progesterone đặt âm đạo cho nồng độ tại nội mạc cao dù nồng độ máu thấp hơn đường tiêm. Quyết định phải dựa trên đường dùng, thời điểm lấy máu và xu hướng, không dựa trên một con số đơn độc.
 
-![Phôi nang ngày 5 dưới kính hiển vi](images/phoi-lam-to.png)
+![Phôi nang ngày 5 dưới kính hiển vi: giai đoạn phôi thường chuyển trong FET, cần đồng bộ thời gian phơi nhiễm progesterone. Nguồn: Wikimedia Commons, Harimiao, CC BY-SA 3.0](images/phoi-lam-to.png)
 
 *Hình 3: Phôi nang ngày 5 dưới kính hiển vi — giai đoạn phôi được chuyển trong FET; phôi chỉ làm tổ được khi đến đúng lúc cửa sổ làm tổ mở ra. Nguồn: Wikimedia Commons, Harimiao, CC BY-SA 3.0.*
 
@@ -504,7 +506,7 @@ Ngày 8–10 chu kì: siêu âm + xét nghiệm LH, E2, P4 [NGOÀI ABSTRACT]
 
 4. **Bước 4 — Định thời:** Ngày rụng trứng là ngày 0, phôi ngày 3 chuyển sau 3 ngày, phôi nang chuyển sau 5 ngày; nếu bắt đỉnh LH khó thì dùng P4 tăng để định thời theo nghiên cứu Aydin 2026 [NGOÀI ABSTRACT].
 
-![Siêu âm nang trội trước rụng trứng](images/sieu-am-nang-troi.png)
+![Nang trội trên siêu âm Doppler: nang chứa dịch đen với dòng máu quanh nang; theo dõi chu kỳ tự nhiên cần siêu âm và xét nghiệm đi cùng nhau. Nguồn: Wikimedia Commons, Luis F. Goncalves, CC BY-SA 3.0](images/sieu-am-nang-troi.png)
 
 *Hình 4: Nang trội trên siêu âm Doppler — nang lớn chứa dịch đen với dòng máu quanh nang, sẵn sàng rụng trứng; theo dõi chu kì tự nhiên cần siêu âm và xét nghiệm đi cùng nhau. Nguồn: Wikimedia Commons, Luis F. Goncalves, CC BY-SA 3.0.*
 
@@ -618,7 +620,7 @@ Ngày 8–10 chu kì: siêu âm + xét nghiệm LH, E2, P4 [NGOÀI ABSTRACT]
 
 &emsp;Ngoài P4, E2 ngày chuyển phôi cũng được đo ở một số trung tâm, nhưng E2 ngày chuyển không có ngưỡng đã verify trong các nghiên cứu của bài này, nên bài này không dạy ngưỡng E2 ngày chuyển.
 
-![Lấy máu tĩnh mạch đo progesterone ngày chuyển phôi](images/xet-nghiem-progesterone.png)
+![Lấy máu tĩnh mạch đo progesterone ngày chuyển phôi: kết quả phải có trước giờ chuyển và đọc theo đường dùng progesterone cùng xét nghiệm. Nguồn: Wikimedia Commons, Harrison Keely, CC BY 4.0](images/xet-nghiem-progesterone.png)
 
 *Hình 5: Lấy máu tĩnh mạch đo progesterone vào buổi sáng ngày chuyển phôi — kết quả phải có trước giờ chuyển để kịp bổ sung hoặc dời lịch. Nguồn: Wikimedia Commons, Harrison Keely, CC BY 4.0.*
 
@@ -742,7 +744,7 @@ Ngày 2–4 chu kì: bắt đầu estrogen [ABSTRACT VERIFIED]
 
 > ⚠️ HỌC VIÊN HAY NHẦM: Ngưỡng P4 10 ng/mL không phải là luật. Nhiều học viên nhớ số 10 rồi áp máy móc cho mọi bệnh nhân và mọi xét nghiệm. Thực tế ngưỡng Youden trong nghiên cứu Goc 2026 chỉ là 5,3 ng/mL, ngưỡng Labarta 2017 là 9,2 ng/mL, và cả 2 đều đặc hiệu theo nền tảng xét nghiệm và đường dùng progesterone. Dạy 2 mốc và vùng xám giữa 2 mốc, không dạy một số duy nhất [ABSTRACT VERIFIED].
 
-![Cấu trúc 3D của progesterone và dydrogesterone](images/progesterone-duong-dung.png)
+![Sơ đồ vòng steroid của progesterone ở trên và dydrogesterone ở dưới: khác cấu trúc và chuyển hóa, đổi đường dùng là một cách xử trí khi progesterone máu thấp. Nguồn: Wikimedia Commons, Medgirl131, CC BY-SA 4.0](images/progesterone-duong-dung.png)
 
 *Hình 6: Cấu trúc 3D của progesterone (trên) và dydrogesterone (dưới) — 4 vòng steroid A–D; các dạng progesterone khác nhau về đường dùng và chuyển hóa, và đổi đường dùng là một cách xử trí khi P4 máu thấp. Nguồn: Wikimedia Commons, Medgirl131, CC BY-SA 4.0.*
 
@@ -898,15 +900,15 @@ Sáng ngày chuyển phôi: xét nghiệm P4 huyết thanh
 
 &emsp;Hủy chu kì FET không phải thất bại điều trị, mà là quyết định bảo vệ phôi khỏi một chu kì chưa sẵn sàng.
 
-![Siêu âm qua ngã âm đạo — nang hoàng thể có chảy máu, đo 32,0 mm](images/hoang-the-sieu-am-that.png)
+![Siêu âm qua ngã âm đạo nang hoàng thể chảy máu đo 32,0 mm: đây không phải hoàng thể bình thường, máu và khối máu đông làm hình ảnh khác hoàng thể tiết progesterone. Nguồn: Wikimedia Commons, Mikael Häggström, CC0](images/hoang-the-sieu-am-that.png)
 
-*Hình 8: Siêu âm qua ngã âm đạo — nang hoàng thể có chảy máu (đo 32,0 mm): máu tươi hiện đen (không vang), khối máu đông nhô lên phía trên. Đây là nang hoàng thể có chảy máu (biến thể thường gặp), không phải hoàng thể bình thường. Hoàng thể trên siêu âm là cấu trúc tạo progesterone trong chu kì tự nhiên. Nguồn: Wikimedia Commons, Mikael Häggström, CC0.*
+*Hình 7: Siêu âm qua ngã âm đạo — nang hoàng thể có chảy máu (đo 32,0 mm): máu tươi hiện đen (không vang), khối máu đông nhô lên phía trên. Đây là nang hoàng thể có chảy máu (biến thể thường gặp), không phải hoàng thể bình thường. Hoàng thể trên siêu âm là cấu trúc tạo progesterone trong chu kì tự nhiên. Nguồn: Wikimedia Commons, Mikael Häggström, CC0.*
 
 > ⚠️ HỌC VIÊN HAY NHẦM: Ngừng progesterone ngay khi thử thai dương tính là sai lầm nguy hiểm. Thai sớm chưa tự tiết đủ progesterone, hoàng thể thai kì cần thời gian mới hoạt động đủ. Ngừng progesterone sớm có thể gây sảy thai. Hỗ trợ hoàng thể phải tiếp tục theo hướng dẫn của bác sĩ, thường đến tuần thai 8–10, tùy phác đồ của trung tâm [NGOÀI ABSTRACT].
 
-![Siêu âm qua thành bụng hướng dẫn chuyển phôi (6 panel A–F)](images/chuyen-phoi-sieu-am-huong-dan.png)
+![Siêu âm qua thành bụng hướng dẫn chuyển phôi, 6 panel A tới F: vị trí ống thông, tử cung ngả sau, khoảng cách đầu ống thông tới đáy nội mạc và artefact gương. Nguồn: D'Angelo và cộng sự, Human Reproduction Open 2022, CC BY 4.0](images/chuyen-phoi-sieu-am-huong-dan.png)
 
-*Hình 7: Siêu âm qua thành bụng hướng dẫn chuyển phôi: (A) cửa sổ phóng đại tập trung vào buồng tử cung; (B) chuyển phôi trong lúc đưa ống thông; (C) chuyển phôi khi tử cung ngả sau; (D) đầu ống thông tiến về phía đáy nội mạc; (E) đo khoảng cách từ đầu ống thông tới nội mạc đáy và từ bọt khí phôi tới nội mạc; (F) artefact hình ảnh gương. Kỹ thuật chuyển phôi dưới siêu âm giống nhau ở IVF tươi và FET. Nguồn: D'Angelo và cộng sự, Human Reproduction Open 2022, CC BY 4.0.*
+*Hình 8: Siêu âm qua thành bụng hướng dẫn chuyển phôi: (A) cửa sổ phóng đại tập trung vào buồng tử cung; (B) chuyển phôi trong lúc đưa ống thông; (C) chuyển phôi khi tử cung ngả sau; (D) đầu ống thông tiến về phía đáy nội mạc; (E) đo khoảng cách từ đầu ống thông tới nội mạc đáy và từ bọt khí phôi tới nội mạc; (F) artefact hình ảnh gương. Kỹ thuật chuyển phôi dưới siêu âm giống nhau ở IVF tươi và FET. Nguồn: D'Angelo và cộng sự, Human Reproduction Open 2022, CC BY 4.0.*
 
 ---
 

@@ -1,5 +1,7 @@
 # Tiêu chuẩn thực hành: Thai trong buồng tử cung vs Thai ngoài tử cung sau IUI
 
+> **⚠️ HỘP CẢNH BÁO ART — rà soát 27/12/2026 (đọc trước thân bài):** Không dùng hCG 1.500–2.000 mIU/mL làm ngưỡng phân biệt cứng để kết luận thai ngoài tử cung hoặc can thiệp làm mất thai trong tử cung mong muốn: ACOG khuyên nếu dùng ngưỡng phân biệt thì đặt cao, tới 3.500 mIU/mL, và luôn đọc cùng siêu âm, triệu chứng và hCG nối tiếp. Methotrexate: phác đồ một liều 50 mg/m2 tiêm bắp ngày 1, hCG ngày 4 và 7, giảm ít nhất 15% từ ngày 4 tới 7; phác đồ hai liều tiêm ngày 1 và 4; phác đồ đa liều là methotrexate 1 mg/kg các ngày 1, 3, 5, 7 xen leucovorin, không phải lịch ghi lẫn trong bản cũ. Sau ART hoặc kích thích nhiều nang phải loại trừ thai dị vị trí, gồm thai trong và ngoài tử cung đồng thời: methotrexate toàn thân chống chỉ định khi còn thai trong tử cung sống mong muốn giữ. Mô hình M6 chỉ hỗ trợ phân tầng thai không rõ vị trí, không thay siêu âm và đánh giá lâm sàng.
+
 ## Nguồn chính
 - **SOGC Guideline No. 414** (2021): Management of Pregnancy of Unknown Location and Tubal/Nontubal Ectopic Pregnancies — *Po L et al., J Obstet Gynaecol Can, PMID 33453378* [^1]
 - **NICE NG126** (2019): Ectopic pregnancy and miscarriage: diagnosis and initial management — *Webster K et al., BMJ* [^2]
@@ -169,11 +171,7 @@ Sau khi theo dõi, PUL được phân loại thành:
 - **Có thai trong buồng tử cung đang sống** (heterotopic → không dùng MTX)
 - Miễn dịch suy giảm nặng
 
-**Phác đồ MTX đa liều (2 liều):**
-- Ngày 0, 2, 4, 6: hCG (theo dõi)
-- MTX 50 mg/m² tiêm bắp
-- Ngày 7: hCG — nếu giảm ≥ 15% so với ngày 4 → hoàn thành
-- Ngày 7: hCG — nếu giảm < 15% → liều 2 MTX
+**Phác đồ MTX một liều:** MTX 50 mg/m² tiêm bắp ngày 1; hCG ngày 4 và 7; giảm ít nhất 15% từ ngày 4 tới 7 thì theo dõi hằng tuần tới âm tính, giảm dưới 15% thì cân nhắc liều thứ hai hoặc phẫu thuật. **Phác đồ hai liều:** MTX 50 mg/m² ngày 1 và 4, cùng lịch hCG ngày 4 và 7. **Phác đồ đa liều:** MTX 1 mg/kg các ngày 1, 3, 5, 7 xen leucovorin 0,1 mg/kg các ngày 2, 4, 6, 8 theo ACOG.
 - Theo dõi hCG đến âm tính (thường 3–4 tuần)
 
 ### 6.3. Phẫu thuật

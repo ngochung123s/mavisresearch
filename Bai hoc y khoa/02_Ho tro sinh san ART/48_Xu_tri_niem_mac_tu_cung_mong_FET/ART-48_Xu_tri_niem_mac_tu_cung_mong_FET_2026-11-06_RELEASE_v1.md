@@ -1,4 +1,6 @@
 # XỬ TRÍ NIÊM MẠC TỬ CUNG MỎNG & TỐI ƯU HÓA CỬA SỔ LÀM TỔ TRONG FET
+
+> **⚠️ HỘP CẢNH BÁO ART — rà soát 27/12/2026 (đọc trước thân bài):** Estradiol valerate 8 mg/ngày và progesterone đặt âm đạo 800 mg/ngày trong bài là phác đồ của thử nghiệm chuẩn bị nội mạc, không phải phác đồ tăng liều chữa nội mạc mỏng cho mọi bệnh nhân. Sildenafil, G-CSF, PRP và pentoxifylline cộng vitamin E là can thiệp ngoài chuẩn hoặc bằng chứng thấp, cần tư vấn off-label, chi phí và không trì hoãn chuyển phôi vô hạn, đặc biệt khi tuổi cao hoặc ít phôi. Tăng độ dày nội mạc không đồng nghĩa tăng sinh sống.
 **Mã bài học:** ART-48 | **Chuyên khoa:** art
 
 **Mã bài:** ART-GAP-03

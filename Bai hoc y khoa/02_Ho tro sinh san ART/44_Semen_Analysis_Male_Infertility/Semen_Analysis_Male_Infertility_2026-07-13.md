@@ -1,5 +1,7 @@
 # Tinh dịch đồ trong vô sinh nam và ART: lấy mẫu, đọc kết quả và tránh diễn giải quá mức
 
+> **⚠️ HỘP CẢNH BÁO ART — rà soát 27/12/2026 (đọc trước thân bài):** Giá trị tham chiếu bách phân vị thứ 5 của WHO 2021 không phải cutoff vô sinh và không tự động chỉ định IUI, IVF hay ICSI. Xét nghiệm vi mất đoạn nhiễm sắc thể Y chỉ khi đủ điều kiện lâm sàng và nồng độ tinh trùng theo guideline, kèm tư vấn di truyền. Phân mảnh DNA tinh trùng phụ thuộc xét nghiệm và labo phải tự thẩm định ngưỡng. Azoospermia cần lặp mẫu, ly tâm tìm tinh trùng và phân biệt xuất tinh ngược trước khi kết luận.
+
 **Ngày:** 2026-07-13 | **Chuyên khoa:** Hỗ trợ sinh sản / Nam khoa | **Đối tượng:** Bác sĩ hiếm muộn, bác sĩ nam khoa, labo ART
 
 > **Thông điệp trung tâm:** Tinh dịch đồ là một **ảnh chụp chuẩn hóa** của mẫu tinh dịch tại một thời điểm. Nó giúp định hướng workup và ART, nhưng **không phải xét nghiệm đậu/rớt khả năng sinh sản**.

@@ -1,5 +1,7 @@
 # ART-47: Sảy thai liên tiếp (Recurrent Pregnancy Loss — RPL) — Bài giảng Why-based hoàn toàn mới
 
+> **⚠️ HỘP CẢNH BÁO ART — rà soát 27/12/2026 (đọc trước thân bài):** Progesterone đặt âm đạo chỉ có tín hiệu lợi ích ở dưới nhóm ra máu sớm kèm tiền sử sảy, không dùng thường quy cho RPL không ra máu. Heparin cộng aspirin chỉ cân nhắc khi hội chứng kháng phospholipid dai dẳng đã xác nhận; liều trong bài chưa kiểm chứng nên phải đối chiếu guideline và dược thư, không tự điền số. IVIG chỉ là cân nhắc hẹp ở sảy từ 4 lần, rất sớm, độ chắc chắn thấp và có cờ an toàn. Không kháng đông cho thrombophilia di truyền hoặc RPL không rõ nguyên nhân, không levothyroxine khi bình giáp có kháng thể.
+
 **Mã bài học:** ART-47 | **Chuyên khoa:** Hỗ trợ sinh sản (ART) / Sản Phụ Khoa  
 **Đối tượng:** Bác sĩ hỗ trợ sinh sản, Bác sĩ sản phụ khoa, Bác sĩ nội trú, Chuyên viên phôi học lâm sàng  
 **Ngày ban hành:** 2026-11-04 | **Cập nhật:** Hướng dẫn thực hành lâm sàng ESHRE 2022/2023 (PMID: 36873081), RCOG Green-top Guideline 2023, Đồng thuận Sydney / ACR-EULAR 2023  

@@ -1,4 +1,6 @@
 # BÀI GIẢNG Y KHOA CHUYÊN SÂU: U LẠC NỘI MẠC BUỒNG TRỨNG & LẠC NỘI MẠC TỬ CUNG TRONG CƠ TRONG VÔ SINH VÀ HỖ TRỢ SINH SẢN (ART)
+
+> **⚠️ HỘP CẢNH BÁO ART — rà soát 27/12/2026 (đọc trước thân bài):** Ultra-long GnRH đồng vận không bắt buộc cho mọi adenomyosis lan tỏa hoặc tử cung to; quyết định theo triệu chứng, tuổi, dự trữ, thất bại trước và chậm thai. Trigger GnRH đồng vận chỉ dùng được trong phác đồ đối kháng, không dùng sau down-regulation long hoặc ultra-long. Progesterone đặt âm đạo 800 mg/ngày cộng tiêm bắp hoặc dưới da không phải mặc định cho mọi FET. Mục tiêu progesterone máu 10–15 ng/mL và nội mạc từ 8 mm không phải luật cứng tự hủy chu kỳ. Aspirin chỉ khi đủ tiêu chuẩn dự phòng tiền sản giật.
 ## TỪ CƠ CHẾ SINH BỆNH HỌC, CHẨN ĐOÁN HÌNH ẢNH NÂNG CAO ĐẾN CHIẾN LƯỢC CAN THIỆP CÁ THỂ HÓA DỰA TRÊN BẰNG CHỨNG (EBM)
 
 ---
@@ -169,7 +171,7 @@
 
 ### CHƯƠNG 4: KÍCH THÍCH BUỒNG TRỨNG & CHỌC HÚT NOÃN AN TOÀN
 * **4.1. Lựa chọn phác đồ kích thích buồng trứng (COS):**
- * **Phác đồ GnRH Antagonist linh hoạt:** Phối hợp rFSH + hMG, khởi động GnRH Antagonist khi nang noãn đạt 14 mm hoặc E2 > 500 pg/mL. Trưởng thành noãn bằng GnRH Agonist (Trigger Agonist) để phòng ngừa OHSS.
+ * **Phác đồ GnRH Antagonist linh hoạt:** Phối hợp rFSH + hMG, khởi động GnRH Antagonist khi nang noãn đạt 14 mm hoặc E2 > 500 pg/mL. Trưởng thành noãn bằng GnRH đồng vận chỉ khi dùng phác đồ đối kháng; không dùng sau down-regulation long hoặc ultra-long.
  * **Phác đồ Progestin-primed Ovarian Stimulation (PPOS):** Sử dụng Progestin từ ngày đầu kích trứng để ức chế đỉnh LH, tối ưu cho chu kỳ gom noãn/gom phôi Freeze-all.
  * **Phác đồ Kích thích kép (DuoStim):** Kích thích buồng trứng 2 lần trong cùng 1 chu kỳ kinh nguyệt (pha nang noãn + pha hoàng thể) nhằm gom tối đa số noãn/phôi trong thời gian ngắn nhất cho bệnh nhân Endometriosis có dự trữ buồng trứng giảm nặng, tránh để bệnh tiến triển thêm.
 * **4.2. Kỹ thuật chọc hút noãn an toàn & Phòng ngừa biến chứng (Clinical Pearls):**
@@ -185,13 +187,13 @@
  * Chuyển phôi tươi ở bệnh nhân Adenomyosis có tỷ lệ làm tổ thấp do nồng độ Estrogen cao trong kích trứng làm nặng thêm tình trạng viêm cơ tử cung. Đông phôi nuôi ngày 5 và chuyển phôi đông lạnh (FET) là lựa chọn hàng đầu.
 * **5.2. Cá thể hóa phác đồ chuẩn bị nội mạc:**
  * **Thể khu trú nhỏ (< 2 cm, JZ dày vừa phải):** Có thể áp dụng phác đồ HRT chuẩn hoặc phác đồ chu kỳ tự nhiên cải biên / Letrozole mà không nhất thiết phải dùng GnRHa kéo dài.
- * **Thể lan tỏa nặng (Tử cung to > 8 cm, JZ >= 12 mm):** Áp dụng bắt buộc phác đồ **Ultra-long GnRH Agonist Protocol** (tiêm GnRHa Depot 3.75 mg từ 1 đến 3 liều, mỗi liều cách nhau 28 ngày).
+ * **Thể lan tỏa nặng (Tử cung to > 8 cm, JZ >= 12 mm):** Cân nhắc chọn lọc phác đồ **Ultra-long GnRH Agonist Protocol**, không bắt buộc (tiêm GnRHa Depot 3.75 mg từ 1 đến 3 liều, mỗi liều cách nhau 28 ngày).
 * **5.3. Đánh giá lại cơ tử cung trước khi chuyển phôi (Clinical Pearl):**
  * Sau 2-3 tháng dùng GnRHa, bắt buộc phải siêu âm ngả âm đạo kiểm tra lại thể tích tử cung và độ dày JZ xem tổn thương đã thoái triển đạt yêu cầu chưa trước khi quyết định bắt đầu chuẩn bị niêm mạc bằng HRT.
 * **5.4. Chuẩn bị nội mạc bằng HRT & Tối ưu hóa Luteal Phase Support (LPS):**
  * Sử dụng Estradiol valerate (Progynova 4-6 mg/ngày), siêu âm kiểm tra niêm mạc đạt độ dày >= 8 mm, cấu trúc 3 lá.
  * Phối hợp Progesterone đặt âm đạo (800 mg/ngày) + Progesterone tiêm bắp (50 mg/ngày) hoặc tiêm dưới da (Prolutex 25 mg/ngày).
- * Định lượng Progesterone huyết thanh vào ngày chuyển phôi, đảm bảo mục tiêu P4 > 10-15 ng/mL để đạt tỷ lệ làm tổ tối đa.
+ * Định lượng Progesterone huyết thanh vào ngày chuyển phôi, đọc P4 theo đường dùng, thời điểm và xét nghiệm; 10–15 ng/mL không phải mục tiêu cứng cho mọi ca.
 
 ---
 

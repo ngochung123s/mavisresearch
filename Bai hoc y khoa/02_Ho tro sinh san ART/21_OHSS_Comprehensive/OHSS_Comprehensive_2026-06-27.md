@@ -1,5 +1,7 @@
 # Bài học: OHSS — Cơ chế, Phòng ngừa & Xử trí Toàn diện (ASRM 2024)
 
+> **⚠️ HỘP CẢNH BÁO ART — rà soát 27/12/2026 (đọc trước thân bài):** Hồi sức quá kích nặng không dạy thành albumin thay thế hoàn toàn dịch tinh thể: cần đánh giá thể tích, điện giải, hematocrit, nước tiểu, hô hấp và quá tải dịch theo guideline, tránh cả thiếu dịch và truyền quá nhiều. Cabergoline không bắt buộc cho mọi người nguy cơ cao đã trigger đồng vận và đông toàn bộ. LMWH cho người nhập viện theo đánh giá nguy cơ huyết khối và chảy máu. Tramadol trong thai kỳ hoặc nghi thai cần thận trọng và đối chiếu dược thư. Giá thuốc tại Việt Nam trong bài cũ chưa kiểm chứng, không dùng để tư vấn chi phí hiện tại. Triptorelin trigger thường 0,2 mg; chế phẩm 0,1 mg không tự động tương đương một mũi trigger.
+
 **Ngày:** 2026-06-27 | **Chuyên khoa:** Hỗ trợ sinh sản (ART) | **Đối tượng:** Bác sĩ sản phụ khoa / học viên IVF
 
 > **Tier 0 Guidelines:** ASRM 2024 (PMID 38099867, Fertil Steril 2024;121:230-245) — thay thế ASRM 2016; ESHRE 2025 (PMID 41732035, Hum Reprod 2026) — OHSS section; RCOG GTG No.5 (2016) — vẫn áp dụng.
@@ -128,7 +130,7 @@ Hậu quả: Ascites, pleural effusion, hypovolemia,
 
 ### 1.4. Sơ đồ cơ chế bệnh sinh (Flowchart)
 
-```mermaid
+```text
 flowchart TD
     A["hCG (ngoại sinh hoặc nội sinh từ thai)"] --> B["LH/hCG Receptor trên<br>Granulosa Lutein Cells"]
     B --> C["↑ cAMP → ↑ VEGF-A mRNA"]
@@ -359,7 +361,7 @@ ASRM 2024 khuyến cáo dùng **kết hợp nhiều yếu tố** thay vì 1 mark
 
 ## 5. LƯU ĐỒ QUYẾT ĐỊNH LÂM SÀNG
 
-```mermaid
+```text
 flowchart TD
     START["Bệnh nhân chuẩn bị COS"] --> RISK["Đánh giá nguy cơ OHSS<br>AMH, AFC, PCOS, tuổi, BMI"]
     RISK --> HIGH{"Nguy cơ CAO?"}
@@ -570,13 +572,13 @@ flowchart TD
 2. **PCOS = Antagonist protocol MẶC ĐỊNH** — KHÔNG dùng long GnRH agonist cho nhóm này
 3. **Agonist trigger + Freeze-all = "vaccine" OHSS** — hiệu quả nhất, đặc biệt cho AMH >3.0, AFC >20
 4. **Dual trigger (hCG 1,500 + agonist) = lựa chọn cân bằng** — nếu không muốn freeze-all nhưng vẫn cần giảm OHSS
-5. **Cabergoline = "bảo hiểm thêm"** — rẻ, an toàn, nên cho MỌI nguy cơ cao dù đã freeze-all
+5. **Cabergoline = "bảo hiểm thêm"** — rẻ, an toàn, cân nhắc ở nguy cơ cao, không bắt buộc mọi ca đã trigger đồng vận và đông toàn bộ
 6. **Early OHSS + fresh ET = coi chừng late OHSS** — nếu có thai, theo dõi sát đến tuần 8-10
 7. **Hct >45% = báo động đỏ** — nhập viện, LMWH, theo dõi I/O
 8. **Không dùng NSAIDs giảm đau OHSS** — paracetamol hoặc opiate nhẹ (tramadol)
-9. **Truyền albumin, không truyền nhiều NaCl** — keo giữ dịch trong lòng mạch, tinh thể thoát ra ngoài
+9. **Hồi sức dịch theo đánh giá thể tích, tránh cả thiếu dịch và quá tải; albumin chỉ chọn lọc** — keo giữ dịch trong lòng mạch, tinh thể thoát ra ngoài
 10. **Paracentesis sớm nếu khó thở** — đừng trì hoãn, an toàn dưới siêu âm
-11. **TED stockings + LMWH cho MỌI OHSS nhập viện** — VTE là nguyên nhân tử vong #1
+11. **TED stockings + Đánh giá LMWH cho mọi ca quá kích nhập viện theo nguy cơ huyết khối và chảy máu** — VTE là nguyên nhân tử vong #1
 12. **Tư vấn trước COS: "bạn có nguy cơ OHSS X%, chúng tôi sẽ phòng ngừa bằng..."** — informed consent
 
 ---
@@ -590,7 +592,7 @@ flowchart TD
 5. **Freeze-all = loại bỏ late OHSS** — không có thai → không có hCG nội sinh → không có late OHSS
 6. **Cabergoline 0.5mg × 8d = "bảo hiểm giá rẻ"** — OR 0.48, nên cho mọi nguy cơ cao
 7. **Hct >45% = NHẬP VIỆN** — đừng trì hoãn
-8. **Albumin 20% (không phải NaCl) cho hồi sức dịch** — keo giữ dịch, tinh thể làm nặng ascites
+8. **Albumin 20% chỉ chọn lọc trong hồi sức quá kích nặng, không thay thế đánh giá dịch tinh thể** — keo giữ dịch, tinh thể làm nặng ascites
 9. **LMWH dự phòng cho mọi OHSS nặng** — VTE là nguyên nhân tử vong số 1
 10. **TUYỆT ĐỐI không NSAIDs cho OHSS** — suy thận cấp trên nền hypovolemia
 

@@ -1,5 +1,7 @@
 # ART-45: Thất bại chuyển phôi liên tiếp (Recurrent Implantation Failure — RIF) — Bài giảng Why-based hoàn toàn mới
 
+> **⚠️ HỘP CẢNH BÁO ART — rà soát 27/12/2026 (đọc trước thân bài):** Một số liều nghiên cứu trong thân bài thiếu đơn vị mg trong bản cũ: prednisone 10 mg, aspirin 100 mg và nolasiban 900 mg là liều nghiên cứu, không phải phác đồ chuẩn. Doxycycline, ciprofloxacin và metronidazole cho viêm nội mạc mạn trong bài chỉ ghi số ngày, không ghi liều mg đã kiểm chứng, nên không tự kê theo bài này. PRP, G-CSF, hCG bơm buồng, PBMC, IVIG, truyền lipid và growth hormone không có liều chuẩn và không thường quy trong RIF. Heparin cộng aspirin không dùng cho RIF không có hội chứng kháng phospholipid.
+
 **Mã bài học:** ART-45 | **Chuyên khoa:** Hỗ trợ sinh sản (ART) / Vô sinh - Hiếm muộn  
 **Đối tượng:** Bác sĩ hỗ trợ sinh sản, Bác sĩ sản phụ khoa, Chuyên viên phôi học lâm sàng  
 **Ngày ban hành:** 2026-11-04 | **Cập nhật:** Hướng dẫn thực hành lâm sàng ESHRE 2023 (PMID: 37332387), ESHRE Add-ons Good Practice 2023, ASRM Practice Committee 2020–2024  
@@ -871,11 +873,11 @@ KỸ THUẬT CHUYỂN PHÔI — MỀM, SIÊU ÂM DẪN ĐƯỜNG, KHÔNG NẰM N
 
 &emsp;Viêm nội mạc mạn phải được chẩn đoán trước khi làm xét nghiệm tiếp nhận, vì viêm làm nhiễu kết quả, với tỉ lệ nội mạc tiếp nhận thấp hơn nhiều ở nhóm viêm chưa điều trị so với nhóm không viêm và nhóm viêm đã chữa trong một nghiên cứu nhỏ.
 
-&emsp;Viêm nội mạc mạn được khảo sát khi có nghi ngờ, với sinh thiết nội mạc kèm nhuộm CD138, ngưỡng không chuẩn hóa, và điều trị kháng sinh theo phác đồ nghiên cứu hồi cứu, gồm doxycycline 10 4 ngày, rồi ciprofloxacin kèm metronidazole 7 ngày nếu còn tồn tại, với thời điểm sinh thiết ngày 8 tới 9 của chu kỳ là tối ưu trong nghiên cứu đó.
+&emsp;Viêm nội mạc mạn được khảo sát khi có nghi ngờ, với sinh thiết nội mạc kèm nhuộm CD138, ngưỡng không chuẩn hóa, và điều trị kháng sinh theo phác đồ nghiên cứu hồi cứu, gồm doxycycline 14 ngày (bài không ghi liều mg đã kiểm chứng), rồi ciprofloxacin kèm metronidazole 7 ngày nếu còn tồn tại, với thời điểm sinh thiết ngày 8 tới 9 của chu kỳ là tối ưu trong nghiên cứu đó.
 
 &emsp;Sau điều trị, kết cục tương đương nhóm không viêm trong các nghiên cứu hồi cứu, nhưng phân tích gộp khác không thấy liên quan giữa RIF và viêm nội mạc mạn, nên dạy cả 2 kèm hỗn loạn ngưỡng.
 
-&emsp;Một nghiên cứu hồi cứu nhỏ về prednisone 10 mỗi ngày từ khi bắt đầu kích thích, không có nhóm chứng, không được dạy như phác đồ, và liều này chỉ là liều nghiên cứu yếu.
+&emsp;Một nghiên cứu hồi cứu nhỏ về prednisone 10 mg mỗi ngày (liều nghiên cứu) từ khi bắt đầu kích thích, không có nhóm chứng, không được dạy như phác đồ, và liều này chỉ là liều nghiên cứu yếu.
 
 &emsp;Nội mạc mỏng, định nghĩa từ 7 trở xuống ở giữa pha hoàng thể, được xử trí bằng xem lại phác đồ estradiol, loại trừ dính buồng tử cung, và tư vấn rằng các can thiệp làm dày nội mạc đều chưa có liều chuẩn, với xếp hạng từ phân tích gộp mạng lưới không phải là bằng chứng vững.
 
@@ -903,7 +905,7 @@ KỸ THUẬT CHUYỂN PHÔI — MỀM, SIÊU ÂM DẪN ĐƯỜNG, KHÔNG NẰM N
 
 &emsp;Lệch KIR và HLA-C chỉ có một nghiên cứu hồi cứu nhỏ, đơn biến âm tính, nên không dạy như bằng chứng vững, và ESHRE không khuyến cáo xét nghiệm tương thích HLA-C.
 
-&emsp;Kháng đông cho RIF không có bằng chứng: một thử nghiệm ngẫu nhiên năm 2003, với heparin không phân đoạn 5000 đơn vị tiêm dưới da 2 lần mỗi ngày kèm aspirin 100 mỗi ngày từ ngày chuyển phôi, so với giả dược, ở phụ nữ có kháng thể dương tính và thất bại làm tổ, cho kết quả âm tính về làm tổ và thai, và liều này là liều thử nghiệm âm tính, không nâng thành phác đồ.
+&emsp;Kháng đông cho RIF không có bằng chứng: một thử nghiệm ngẫu nhiên năm 2003, với heparin không phân đoạn 5000 đơn vị tiêm dưới da 2 lần mỗi ngày kèm aspirin 100 mg mỗi ngày (liều thử nghiệm) từ ngày chuyển phôi, so với giả dược, ở phụ nữ có kháng thể dương tính và thất bại làm tổ, cho kết quả âm tính về làm tổ và thai, và liều này là liều thử nghiệm âm tính, không nâng thành phác đồ.
 
 &emsp;Không có tổng quan Cochrane nào về kháng đông cho hỗ trợ sinh sản, nên không được trích rằng Cochrane nói gì về kháng đông trong ART.
 

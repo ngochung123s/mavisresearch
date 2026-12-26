@@ -1,4 +1,6 @@
 # Nội tiết 4 chỉ số trong ART — AMH, FSH, E2, P4 & LH: Ý nghĩa, Ngưỡng & Ra quyết định
+
+> **⚠️ HỘP CẢNH BÁO ART — rà soát 27/12/2026 (đọc trước thân bài):** AMH thấp hoặc FSH nền cao không tự động kê FSH 300–450 IU/ngày: ESHRE 2025 không khuyến cáo trên 300 IU/ngày ở người dự kiến đáp ứng thấp và không khuyến cáo FSH, estradiol, LH nền để dự đoán đáp ứng. Estradiol trên 4.000–5.000 pg/mL không tự động bắt buộc đông toàn bộ nếu không đọc số nang, triệu chứng, trigger và nguy cơ quá kích tổng thể. LH dưới 1,0 IU/L không tự động bổ sung LH. Rụng trứng sớm trong long protocol không giải thích đơn giản là đỉnh LH xuyên qua down-regulation nếu chưa kiểm tra tuân thủ thuốc, nang tồn dư và hoàng thể hóa sớm.
 **Ngày:** 2026-07-06 | **Chuyên khoa:** Hỗ trợ sinh sản | **Đối tượng:** Bác sĩ hiếm muộn, bác sĩ siêu âm theo dõi kích thích buồng trứng, học viên ART
 
 > **Tier 0:**
@@ -73,7 +75,7 @@ AMH được tiết bởi **tế bào hạt của nang non** (pre-antral và ant
 ### 1.5. Khi nào AMH đặc biệt hữu ích?
 
 - **Chọn protocol:** AMH cao → antagonist. AMH thấp → cân nhắc agonist long hoặc short.
-- **Chọn liều FSH:** AMH <1.0 → bắt đầu 300-450 IU/ngày. AMH 1.0-3.5 → 150-300 IU/ngày. AMH >3.5 → 100-150 IU/ngày.
+- **Chọn liều FSH:** AMH <1,0 → cá thể hóa, không mặc định trên 300 IU/ngày ở người dự kiến đáp ứng thấp. AMH 1.0-3.5 → 150-300 IU/ngày. AMH >3.5 → 100-150 IU/ngày.
 - **Tư vấn trước IVF:** Dự đoán số noãn thu được → quản lý kỳ vọng.
 
 ---
@@ -91,7 +93,7 @@ FSH tăng lên vào đầu chu kỳ để kích thích nang noãn phát triển.
 | FSH (IU/L) | Ý nghĩa | Hành động |
 |---|---|---|
 | **<10** | Bình thường | Bắt đầu với liều FSH chuẩn |
-| **10-15** | Ranh giới — dự trữ giảm | Tăng liều FSH khởi đầu (300-450 IU). Theo dõi sát |
+| **10-15** | Ranh giới — dự trữ giảm | Cá thể hóa liều FSH, không mặc định trên 300 IU/ngày ở người dự kiến đáp ứng thấp. Theo dõi sát |
 | **15-20** | Giảm rõ | Tiên lượng kém. Cần tư vấn. Có thể thử 1-2 chu kỳ với liều cao |
 | **>20** | Rất kém | Cân nhắc xin noãn. IVF với noãn tự thân tiên lượng rất thấp |
 
@@ -147,7 +149,7 @@ E2 được tiết bởi **tế bào hạt của nang noãn** dưới tác độ
 |---|---|---|
 | **E2 không tăng sau 5-6 ngày kích thích** | Không đáp ứng. Sai liều? Sai thuốc? Suy buồng trứng? | Tăng liều 50-100 IU. Siêu âm lại sau 2-3 ngày |
 | **E2 tăng rồi giảm đột ngột** | **Nghi rụng trứng sớm** | Siêu âm khẩn: còn nang không? Nếu rụng → hủy chu kỳ |
-| **E2 tăng rất nhanh >5000 pg/mL trước trigger** | Nguy cơ OHSS cao | Dùng GnRHa trigger thay hCG. **Freeze-all bắt buộc** |
+| **E2 tăng rất nhanh >5000 pg/mL trước trigger** | Nguy cơ OHSS cao | Dùng GnRHa trigger thay hCG. **Cân nhắc mạnh freeze-all cùng số nang và nguy cơ quá kích tổng thể** |
 | **E2 >4000 pg/mL ngày trigger** | Nguy cơ OHSS | Cân nhắc GnRHa trigger + freeze-all |
 | **E2 tăng chậm, không theo kỳ vọng** | Chất lượng nang kém hoặc sai liều | So sánh với siêu âm: số nang có tương xứng với E2? |
 
@@ -285,7 +287,7 @@ SAU TRIGGER 12h / 36h
 
 ### Case 1: AMH thấp + FSH cao → Poor responder
 
-Nữ 38 tuổi. AMH 0.6, FSH 14, AFC 4. → **Poor responder rõ.** Protocol: short antagonist, FSH 450 IU/ngày. Mục tiêu: 2-4 noãn. Tư vấn: có thể cần 2-3 chu kỳ tích lũy phôi. → 3 noãn → 1 phôi → đông → chu kỳ sau gom phôi.
+Nữ 38 tuổi. AMH 0.6, FSH 14, AFC 4. → **Poor responder rõ.** Protocol: short antagonist, FSH tối đa 300 IU/ngày theo khung ESHRE 2025 cho người dự kiến đáp ứng thấp, cá thể hóa tại trung tâm. Mục tiêu: 2-4 noãn. Tư vấn: có thể cần 2-3 chu kỳ tích lũy phôi. → 3 noãn → 1 phôi → đông → chu kỳ sau gom phôi.
 
 ### Case 2: E2 baseline cao → Hoãn chu kỳ
 

@@ -1,5 +1,7 @@
 # BÀI HỌC: CÁC TÌNH HUỐNG LÂM SÀNG KHI ĐỌC KẾT QUẢ SIÊU ÂM HyCoSy & HyFoSy
 
+> **⚠️ HỘP CẢNH BÁO ART — rà soát 27/12/2026 (đọc trước thân bài):** Trước HyCoSy hoặc HyFoSy phải loại trừ thai kỳ và nhiễm trùng sinh dục đang hoạt động theo phác đồ cơ sở. Ibuprofen, hyoscine butylbromide và glucagon không dùng thường quy cho mọi ca; hyoscine và glucagon tĩnh mạch chỉ chọn lọc khi co thắt, có chống chỉ định và theo dõi phù hợp. Chất tương phản perfluoropropane albumin trong thử nghiệm pha III không đồng nghĩa đã là chuẩn phổ biến tại Việt Nam. Kết quả không thấy thuốc tràn không tự động kết luận tắc vòi nếu co thắt, kỹ thuật hoặc vị trí catheter chưa được loại trừ.
+
 **Ngày:** 2026-06-28 | **Chuyên khoa:** Siêu âm sản phụ khoa / Hỗ trợ sinh sản | **Đối tượng:** Bác sĩ sản phụ khoa, học viên sau đại học
 
 > **Phạm vi:** Tổng quan kỹ thuật HyCoSy/HyFoSy + 8 tình huống lâm sàng thường gặp khi quan sát kết quả (bình thường, tắc đoạn gần, tắc đoạn xa/hydrosalpinx, trào ngược tĩnh mạch, dính quanh vòi, co thắt do đau, tắc 1 bên, hiệu ứng tubal flushing) + So sánh HyCoSy vs HyFoSy vs HSG + Sai lầm thường gặp + Áp dụng tại Việt Nam.
@@ -340,7 +342,7 @@
 
 ## 5. LƯU ĐỒ QUYẾT ĐỊNH LÂM SÀNG
 
-```mermaid
+```text
 flowchart TD
     A["Bệnh nhân vô sinh<br>cần đánh giá vòi trứng"] --> B{"Có chống chỉ định<br>siêu âm cản quang?"}
     B -->|"Có (viêm nhiễm cấp,<br>đang có thai)"| C["Điều trị / trì hoãn<br>→ làm sau"]

@@ -1,5 +1,7 @@
 # GONADOTROPIN DOSING TRONG IVF (Controlled Ovarian Stimulation)
 
+> **⚠️ HỘP CẢNH BÁO ART — rà soát 27/12/2026 (đọc trước thân bài):** Corifollitropin alfa liều theo cân nặng và chỉ định chế phẩm, không dùng như kích thích tối đa cho mọi người dự trữ thấp và không linh hoạt chỉnh liều trong 7 ngày đầu. Letrozole không phải thuốc chữa nội mạc mỏng. FSH và estradiol nền không được ESHRE 2025 khuyến cáo để dự đoán đáp ứng buồng trứng; dùng AFC hoặc AMH. Coasting không phải chiến lược phòng quá kích chính. Liều gonadotropin trên 300 IU/ngày ở người dự kiến đáp ứng thấp không được khuyến cáo.
+
 **Bài học ngày 2026-06-27 — Hỗ trợ sinh sản (ART)**
 **Tác giả:** MiniMax Agent (Mavis) dưới sự giám sát BS Ngọc Hưng
 **Nguồn:** 13 citation đã verify abstract qua PubMed E-utilities (Tier 0 guideline + Tier 1/2 papers Q1/Q2)
@@ -58,7 +60,7 @@ Theo HERA (Hyperresponse Risk Assessment) Delphi consensus 2024 (Fertil Steril, 
 ### 2.2. Thuật toán AMH-based (Sopa 2019 - PMID 31009858)
 
 Sopa 2019 (Eur J Obstet Gynecol Reprod Biol, n = 589 bệnh nhân) đề xuất:
-- **AMH < 12 pmol/L**: kích thích tối đa với corifollitropin (1 mũi long-acting).
+- **AMH < 12 pmol/L**: cân nhắc corifollitropin theo cân nặng và chỉ định chế phẩm, không phải kích thích tối đa cho mọi người dự trữ thấp.
 - **AMH 12–32 pmol/L**: kích thích tiêu chuẩn 150 IU/ngày rFSH.
 - **AMH > 32 pmol/L**: kích thích tối thiểu 112 IU/ngày HP-hMG.
 
@@ -130,7 +132,7 @@ Corifollitropin (Elonva) cho **1 mũi duy nhất** thay 7 ngày rFSH, tiện cho
 |--------|----------|------------------------|
 | **E2 huyết thanh** | Đánh giá đáp ứng sớm | E2 < 200 pg/mL → step-up; E2 > 500–800 pg/mL → step-down |
 | **Số nang ≥ 10 mm** | Tiên lượng số noãn | < 4 nang ngày 7 → cân nhắc tăng liều; > 14 nang → giảm liều/coasting |
-| **Nội mạc tử cung** | Đánh giá tiếp nhận | < 7 mm → cân nhắc thêm Letrozole hoặc thay protocol |
+| **Nội mạc tử cung** | Đánh giá tiếp nhận | < 7 mm → xem lại phác đồ estrogen và bệnh lý buồng tử cung; letrozole không phải thuốc chữa nội mạc mỏng |
 
 ### 5.2. Các chiến lược điều chỉnh
 

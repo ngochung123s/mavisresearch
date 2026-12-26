@@ -1,5 +1,7 @@
 # BÀI HỌC Y KHOA: CÁC KHÁI NIỆM NỀN TRONG ART VÀ NGƯỠNG THỰC HÀNH
 
+> **⚠️ HỘP CẢNH BÁO ART — rà soát 27/12/2026 (đọc trước thân bài):** Progesterone ngày trigger quanh 1,5 ng/mL, độ dày nội mạc và thời gian phơi nhiễm progesterone là mốc phụ thuộc xét nghiệm, quy ước tính ngày và loại chu kỳ, không phải cutoff cứng tự hủy hoặc tự chuyển phôi. FSH ceiling là khái niệm giải thích giới hạn pool nang, không phải một con số liều duy nhất cho mọi bệnh nhân. ESHRE 2025 không khuyến cáo gonadotropin trên 300 IU/ngày ở người dự kiến đáp ứng thấp.
+
 **Ngày:** 2026-07-03 | **Chuyên khoa:** Hỗ trợ sinh sản (ART) | **Đối tượng:** Bác sĩ sản phụ khoa
 
 > Bài này là bản đồ tư duy lâm sàng cho IVF/ICSI: FSH threshold/ceiling, ovarian response, trigger, progesterone, nội mạc và phôi học. Mục tiêu không phải học thuộc một con số cố định, mà biết khi nào một ngưỡng có ý nghĩa và khi nào nó chỉ là tín hiệu cần đặt vào bối cảnh.
@@ -179,7 +181,7 @@ Trong FET chu kỳ hormone replacement, thời gian tiếp xúc progesterone ph�
 
 Không phải mọi noãn đều là MII, không phải mọi MII đều thụ tinh, và không phải mọi hợp tử đều thành blastocyst. Vì vậy khi tư vấn, cần tránh nói “lấy được 8 trứng là có 8 phôi”. Funnel phôi học luôn hao hụt.
 
-```mermaid
+```text
 flowchart LR
     A[Noãn thu được] --> B[MII]
     B --> C[2PN/fertilization]
@@ -201,7 +203,7 @@ Nuôi blastocyst giúp chọn lọc phôi có tiềm năng phát triển và thu
 
 ## 8. LƯU ĐỒ QUYẾT ĐỊNH LÂM SÀNG
 
-```mermaid
+```text
 flowchart TD
     A[Chuẩn bị quyết định trong IVF/ICSI] --> B{Mục tiêu chu kỳ?}
     B -->|Lấy noãn/tạo phôi| C[Đánh giá AMH, AFC, tuổi, đáp ứng trước]

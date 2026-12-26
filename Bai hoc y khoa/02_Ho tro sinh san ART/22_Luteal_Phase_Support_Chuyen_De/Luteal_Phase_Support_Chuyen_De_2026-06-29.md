@@ -1,4 +1,6 @@
 # CHUYÊN ĐỀ: HỖ TRỢ PHA HOÀNG THỂ (LUTEAL PHASE SUPPORT) TRONG ART — CẬP NHẬT 2026
+
+> **⚠️ HỘP CẢNH BÁO ART — rà soát 27/12/2026 (đọc trước thân bài):** Progesterone đặt âm đạo thường tổng 400–800 mg/ngày tùy chế phẩm; dydrogesterone trong thử nghiệm thường 30 mg/ngày chia 3 lần. GnRH đồng vận hỗ trợ hoàng thể và hCG cứu hoàng thể chưa phải thường quy, hCG tăng nguy cơ quá kích. Không bổ sung progesterone thường quy trong chu kỳ tự nhiên cải biên không có nghĩa cấm cá thể hóa khi có chỉ định riêng. Vô kinh vùng dưới đồi không chỉ có một đường hỗ trợ hoàng thể bắt buộc bằng hCG. Giá thuốc trong bài cũ chưa kiểm chứng. Ngưỡng progesterone phụ thuộc đường dùng, thời điểm và xét nghiệm.
 **Ngày:** 2026-06-29 | **Chuyên khoa:** Hỗ trợ sinh sản (ART) | **Loại:** Chuyên đề chuyên sâu (cập nhật từ Bài 19, 22/06/2026)
 **Đối tượng:** Bác sĩ sản phụ khoa — Bác sĩ IVF
 
@@ -288,7 +290,7 @@ Trong COS, **nồng độ steroid tăng gấp 5-10 lần** sinh lý do nhiều n
 
 ### 7.1. Lưu Đồ Quyết Định LPS Cho Fresh Cycle
 
-```mermaid
+```text
 flowchart TD
     A["Fresh IVF/ICSI cycle<br>Đã có trigger"] --> B{"Loại trigger?"}
     B -->|"hCG 5.000-10.000 IU"| C["Standard LPS:<br>Vaginal P4 200mg × 2-3/ngày<br>± E2 nếu nội mạc <8mm"]
@@ -310,7 +312,7 @@ flowchart TD
 
 ### 7.2. Lưu Đồ Quyết Định Protocol FET + LPS
 
-```mermaid
+```text
 flowchart TD
     A["FET cycle"] --> B{"Bệnh nhân có<br>rụng trứng đều?"}
     B -->|"Có"| C{"Có thể theo dõi<br>ovulation?"}
@@ -447,7 +449,7 @@ P4 ngày ET <10 μg/L:
 
 ## 12. LƯU ĐỒ TỔNG QUÁT — CHỌN PROTOCOL LPS
 
-```mermaid
+```text
 flowchart TD
     A["Bắt đầu chu kỳ ART"] --> B{"Fresh cycle<br>hay FET?"}
     B -->|"Fresh"| C{"Trigger?"}
