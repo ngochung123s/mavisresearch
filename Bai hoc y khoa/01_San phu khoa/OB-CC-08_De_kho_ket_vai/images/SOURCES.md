@@ -125,3 +125,9 @@
 4. **Siêu âm vòng bụng (AC) thai to chuẩn:** RSNA RadioGraphics (hiệp hội X-quang) chặn tải; thay bằng siêu âm thể tích đùi ước lượng cân thai PMC (ảnh 16) với caption ghi rõ.
 5. **Đồng hồ bấm giờ riêng:** không lấy ảnh stock đồng hồ; thời gian dạy qua proforma NHS 22 (giờ sổ đầu/thân, khoảng đầu–thân) và quy tắc mỗi thủ thuật 30–60 giây trong chữ.
 6. **Mở khớp mu (symphysiotomy):** chỉ nêu trong lưu đồ NHS 04, không có ảnh riêng đạt chuẩn — dạy bằng chữ.
+
+## Đính chính G 27/12/2026
+- HELPERR đúng: H Help, E Evaluate episiotomy, L Legs McRoberts, P suprapubic Pressure, E Enter rotational, R Remove posterior arm, R Roll all-fours; Repeat trong ảnh 03 không phải chữ R.
+- Mỗi thủ thuật 30–60 giây rồi chuyển bước.
+- Ảnh 17 số nhúng (>4,5 kg, 24–28 tuần, glucose, tỉ lệ Mexico) chỉ minh họa, không dùng độc lập làm ngưỡng.
+- Ngưỡng ACOG PB216: cân nhắc mổ chủ động EFW ≥5.000 g không đái tháo đường, ≥4.500 g có đái tháo đường; nghi thai to đơn thuần không khởi phát trước 39 tuần 0 ngày.
