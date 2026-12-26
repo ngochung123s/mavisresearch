@@ -49,7 +49,7 @@ Giấy phép ghi theo mức đã xác minh được; "chưa xác minh" = không 
 - Giấy phép: chưa xác minh
 - Lý do giữ: hình WHO có sẵn là khâu rách cổ tử cung sâu, không cùng điểm dạy khâu tầng sinh môn theo lớp A–D; RCOG GTG 29/52 không có hình khâu tầng sinh môn tương đương.
 - Điểm dạy: khâu phục hồi rách tầng sinh môn theo lớp (A–D), có ống thông tiểu; tử cung co tốt mà vẫn chảy máu phải kiểm tra rách.
-- Caption đề xuất: Khâu rách tầng sinh môn theo từng lớp (A→D), ống thông tiểu màu vàng giúp nhận diện niệu đạo — nguyên nhân Trauma phải được tìm và khâu cầm máu ngay cả khi tử cung đã co tốt. Nguồn: ClinicalGate (hình sách giáo khoa).
+- Caption đề xuất: Khâu rách tầng sinh môn theo từng lớp (A→D): ống vàng mảnh phía trên là ống thông tiểu giúp nhận diện niệu đạo, khối vàng lớn ở giữa các panel A–C không có nhãn trong hình gốc nên không dùng làm mốc giải phẫu — nguyên nhân Trauma phải được tìm và khâu cầm máu ngay cả khi tử cung đã co tốt. Nguồn: ClinicalGate (hình sách giáo khoa, minh họa kỹ thuật, không phải chuẩn phác đồ).
 
 ## 06_rau_cai_rang_luoc_sieu_am.jpg — khoa học/y tế/giáo dục (giữ)
 - Nguồn: https://cdn.ncbi.nlm.nih.gov/pmc/blobs/3a38/9544821/eb14afeb68df/UOG-60-381-g002.jpg (Fratelli et al., Ultrasound Obstet Gynecol 2022, PMC9544821, Hình 1; UOG là tạp chí của ISUOG)
@@ -61,34 +61,34 @@ Giấy phép ghi theo mức đã xác minh được; "chưa xác minh" = không 
 ## 07_tui_hung_mau_vach_chia.jpg — HIỆP HỘI: WHO (đã có từ trước, giữ)
 - Nguồn: https://cdn.who.int/media/images/default-source/topics/womens-childrens-and-adolescent-health/maternal-health/calibrated-drape-2.tmb-1920v.jpg?sfvrsn=47d7eb31_1 (WHO)
 - Giấy phép: chưa xác minh (ảnh WHO)
-- Điểm dạy: đo máu khách quan bằng túi hứng có vạch chia, mốc 300 ml và 500 ml (đỏ) đọc trực tiếp.
-- Caption đề xuất: Túi hứng máu có vạch chia (calibrated drape): đọc thể tích trực tiếp trên thang ml, mốc 300 ml và 500 ml (in đỏ) là ngưỡng cảnh báo sớm — đo khách quan thay ước lượng bằng mắt. Nguồn: WHO.
+- Điểm dạy: đo máu khách quan bằng túi hứng có vạch chia, mốc 300 ml in vàng/cam và 500 ml in đỏ đọc trực tiếp.
+- Caption đề xuất: Túi hứng máu có vạch chia (calibrated drape): đọc thể tích trực tiếp trên thang ml, mốc 300 ml in vàng/cam và mốc 500 ml in đỏ là ngưỡng cảnh báo sớm — đo khách quan thay ước lượng bằng mắt. Nguồn: WHO.
 
 ## 08_ep_tu_cung_hai_tay.jpg — HIỆP HỘI: WHO (đã thay)
 - Nguồn: WHO, *Bleeding after birth — Provider guide* 2025, trang 32 "Bimanual compression". Thay hình TeachMeObGyn (© C. B-Lynch) cũ.
 - Giấy phép: tài liệu WHO (© WHO 2025); chưa xác minh điều khoản tái dùng chi tiết.
 - Điểm dạy: ép tử cung hai tay — nắm tay trong âm đạo/vòm trước đẩy tử cung lên, tay ngoài ép đáy xuống, kẹp tử cung giữa hai tay.
-- Caption đề xuất: Ép tử cung hai tay (bimanual compression): nắm tay trong âm đạo đẩy đoạn dưới tử cung lên, tay ngoài qua thành bụng ép đáy tử cung xuống — tử cung bị kẹp giữa hai tay để cầm máu tạm thời khi đờ, trong lúc chờ thuốc phát huy tác dụng hoặc chuẩn bị can thiệp tiếp theo. Nguồn: WHO.
+- Caption đề xuất: Ép tử cung hai tay (bimanual compression), ảnh cắt sát mép trái nên tay ngoài chỉ thấy một phần: nắm tay trong âm đạo đẩy đoạn dưới tử cung lên, tay ngoài qua thành bụng ép đáy tử cung xuống — tử cung bị kẹp giữa hai tay để cầm máu tạm thời khi đờ, trong lúc chờ thuốc phát huy tác dụng hoặc chuẩn bị can thiệp tiếp theo. Nguồn: WHO.
 
-## 09_misoprostol_200mcg.jpg — HIỆP HỘI: WHO (đã thay vì ngoài nguồn phép)
+## 09_bang_thuoc_who.jpg — HIỆP HỘI: WHO (đã thay vì ngoài nguồn phép)
 - Nguồn: WHO, *Bleeding after birth — Provider guide* 2025, trang 6 "Medication information to prevent and treat PPH" (bảng liều thuốc). Thay ảnh vỉ misoprostol của Infosperber (báo thường, ngoài nguồn phép theo luật 25/12).
 - Giấy phép: tài liệu WHO (© WHO 2025); chưa xác minh điều khoản tái dùng chi tiết.
-- Lưu ý: tên file giữ nguyên theo yêu cầu; nội dung nay là bảng liều WHO (điểm dạy chuyển từ dạng bào chế sang liều dùng thuốc co hồi + TXA, đúng chuẩn WHO/FIGO/ICM 2025).
+- Lưu ý: tên file đã đổi 26/12/2026 theo review G cho khớp nội dung bảng liều WHO (tên cũ 09_misoprostol_200mcg.jpg sai nội dung); điểm dạy là liều dùng thuốc co hồi + TXA, đúng chuẩn WHO/FIGO/ICM 2025.
 - Điểm dạy: liều dự phòng/điều trị của oxytocin, carbetocin, misoprostol, ergometrine và tranexamic acid (TXA).
-- Caption đề xuất: Bảng liều thuốc dự phòng và điều trị băng huyết sau sinh của WHO: cột Prevention = dự phòng, Treatment first dose = liều điều trị đầu, Additional doses = liều bổ sung, Max dose = liều tối đa. Điểm chốt: oxytocin 10 IU là thuốc co hồi hàng đầu; misoprostol dự phòng 400–600 µg uống, điều trị 800 µg ngậm dưới lưỡi hoặc đặt trực tràng, tối đa 1600 µg/24 giờ; tranexamic acid (TXA) không dùng dự phòng, điều trị 1 g tĩnh mạch trong 10 phút, tối đa 2 liều. Nguồn: WHO.
+- Caption đề xuất: Bảng liều thuốc dự phòng và điều trị băng huyết sau sinh của WHO: cột Prevention = dự phòng, Treatment first dose = liều điều trị đầu, Additional doses = liều bổ sung, Max dose = liều tối đa. Điểm chốt: oxytocin 10 IU là thuốc co hồi hàng đầu, trần 60 IU/24 giờ và không quá 3 L dịch chứa oxytocin; carbetocin và carbetocin bền nhiệt chỉ dự phòng, không dùng điều trị, một liều duy nhất không lặp; misoprostol dự phòng 400–600 µg uống, điều trị 800 µg ngậm dưới lưỡi hoặc đặt trực tràng, bổ sung 200–800 µg, tối đa 1.600 µg/24 giờ; ergometrine không dự phòng, điều trị 200 µg, bổ sung mỗi 4 giờ tối đa 5 liều/1 mg/24 giờ, phối hợp cố định ergometrine 500 µg/oxytocin 5 IU không lặp; tranexamic acid (TXA) không dùng dự phòng, điều trị 1 g tĩnh mạch trong 10 phút, tối đa 2 liều. Nguồn: WHO.
 
 ## 10_bong_chen_bakri.jpg — HIỆP HỘI: WHO (đã thay)
 - Nguồn: WHO, *Bleeding after birth — Provider guide* 2025, trang 31 "Aortic compression and uterine balloon tamponade" (hình bóng chèn trong buồng tử cung). Thay hình Cook Medical qua CoreEM cũ.
 - Giấy phép: tài liệu WHO (© WHO 2025); chưa xác minh điều khoản tái dùng chi tiết.
 - Điểm dạy: bóng chèn bơm phồng trong buồng tử cung ép diện rau bám từ bên trong, ống qua cổ tử cung ra ngoài.
-- Caption đề xuất: Bóng chèn buồng tử cung (uterine balloon tamponade): bóng bơm phồng trong buồng tử cung, các mũi tên xanh cho thấy lực ép tỏa ra thành tử cung và diện rau bám, ống dẫn qua cổ tử cung ra ngoài để bơm và theo dõi — cầm máu khi thuốc co hồi không đủ, trong lúc chờ phẫu thuật hoặc chuyển tuyến. Nguồn: WHO.
+- Caption đề xuất: Bóng chèn buồng tử cung (uterine balloon tamponade): bóng bơm phồng trong buồng tử cung, các mũi tên xanh cho thấy lực ép tỏa ra thành tử cung và diện rau bám, ống qua cổ tử cung ra ngoài, bóng Bakri thật có kênh bơm riêng và kênh dẫn lưu riêng để theo dõi máu còn chảy, khác sơ đồ bóng chung trong hình — cầm máu khi thuốc co hồi không đủ, trong lúc chờ phẫu thuật hoặc chuyển tuyến. Nguồn: WHO.
 
 ## 11_khau_ep_b_lynch.jpg — khoa học/y tế/giáo dục (giữ)
 - Nguồn: https://cdn.ncbi.nlm.nih.gov/pmc/blobs/b904/12273897/f81ca271c3a2/rjaf545f7.jpg (Jomaa et al. 2025, PMC12273897, Hình 7 "B-lynch suture after it has been applied")
 - Giấy phép: CC BY 4.0 (xác minh trên PMC)
 - Lý do giữ: ảnh tử cung thật sau khâu ép B-Lynch; sơ đồ hiệp hội yếu hơn, mất điểm dạy nhìn thật tử cung bị ép co nhăn.
 - Điểm dạy: tử cung thật sau khâu ép B-Lynch — bị ép nhăn, co nhỏ lại.
-- Caption đề xuất: Tử cung thật sau khâu ép B-Lynch trong mổ: chỉ khâu vòng qua đáy ép tử cung co nhăn lại như đeo đai, cầm máu mà vẫn giữ tử cung. Nguồn: Jomaa et al. 2025, PMC12273897 (CC BY 4.0).
+- Caption đề xuất: Tử cung thật trong mổ sau khâu ép B-Lynch theo chú thích bài báo nguồn: tử cung bị ép co nhăn lại thành khối, đường chỉ vòng qua đáy không nhìn thấy rõ trong ảnh này — điểm dạy nhìn thấy được là hình dạng tử cung sau ép, không phải đường đi của chỉ. Nguồn: Jomaa et al. 2025, PMC12273897 (CC BY 4.0).
 
 ## 12_that_dong_mach_tu_cung.jpg — khoa học/y tế/giáo dục (giữ)
 - Nguồn: https://w1.med.cmu.ac.th/obgyn/files/2025/05/word-image-54198-12.jpeg (Khoa Sản, Đại học Chiang Mai)
@@ -102,21 +102,21 @@ Giấy phép ghi theo mức đã xác minh được; "chưa xác minh" = không 
 - Giấy phép: chưa xác minh
 - Lý do giữ: ảnh chụp mạch thật thấy thoát thuốc cản quang; hiệp hội sản khoa không có hình chụp mạch tương đương.
 - Điểm dạy: chụp mạch thấy thoát thuốc cản quang (mũi tên) trong băng huyết muộn, trước nút mạch chọn lọc.
-- Caption đề xuất: Chụp mạch chậu trong băng huyết sau sinh muộn (10 ngày sau mổ lấy thai): (A) pha sớm, (B,C) pha muộn thấy thuốc cản quang thoát ra ngoài mạch (mũi tên trắng) từ động mạch tử cung phải — đích để nút mạch chọn lọc giữ tử cung. Nguồn: Iranian Journal of Radiology (Brieflands).
+- Caption đề xuất: Chụp mạch chậu: (A) pha sớm, (B,C) pha muộn thấy thuốc cản quang thoát ra ngoài mạch (mũi tên trắng) — đích để nút mạch chọn lọc giữ tử cung; bệnh sử băng huyết muộn 10 ngày sau mổ lấy thai và động mạch tử cung phải là thông tin từ bài báo nguồn, không đọc được từ hình, và ca muộn này thuộc băng huyết thứ phát ngoài phạm vi chính của bài. Nguồn: Iranian Journal of Radiology (Brieflands).
 
 ## 14_tui_mau_truyen.jpg — khoa học/y tế/giáo dục (giữ)
 - Nguồn: https://www.bartshealth.nhs.uk/media/images/versions/img94joktmu745386.jpg?bev=23680 (Barts Health NHS, bệnh viện)
 - Giấy phép: chưa xác minh
 - Lý do giữ: túi chế phẩm máu thật đọc được nhãn; tài liệu WHO về truyền máu không có ảnh nhãn túi máu thật tương đương.
 - Điểm dạy: túi chế phẩm máu thật, nhãn nhóm O RhD âm, thể tích; lưu ý đây là chế phẩm hồng cầu + huyết tương kết hợp, không phải khối hồng cầu đơn thuần.
-- Caption đề xuất: Túi chế phẩm máu thật cầm trên tay: nhãn ghi nhóm O RhD âm (O Rh D NEGATIVE), thể tích 518 ml, loại "hồng cầu và huyết tương" (RED CELLS AND PLASMA) — đọc nhãn, nhóm máu và hạn dùng là bước bắt buộc trước truyền trong băng huyết. Nguồn: Barts Health NHS.
+- Caption đề xuất: Túi máu toàn phần cầm trên tay, không phải khối hồng cầu lắng: nhãn ghi nhóm O RhD âm (O Rh D NEGATIVE), thể tích 518 ml, loại "hồng cầu và huyết tương" (RED CELLS AND PLASMA), hạn dùng 04 Feb 2019 đã hết hạn và dòng dưới ảnh ghi PHENOTYPED NOT ISSUED, tức chưa cấp phát, nên túi trong ảnh không dùng được — bài học đọc nhãn là kiểm tra loại chế phẩm, nhóm máu, hạn dùng và tình trạng cấp phát trước truyền. Nguồn: Barts Health NHS.
 
 ## 15_rotem_dong_mau.jpg — khoa học/y tế/giáo dục (giữ)
 - Nguồn: https://www.ekja.org/upload//thumbnails/kja-19169f6.gif (Korean Journal of Anesthesiology)
 - Giấy phép: chưa xác minh
 - Lý do giữ: kết quả ROTEM thật 4 kênh; hiệp hội sản khoa không có hình ROTEM tương đương.
 - Điểm dạy: 4 kênh ROTEM (FIBTEM/EXTEM/INTEM/HEPTEM) với CT, CFT, góc alpha, A5/A10, MCF — đánh giá đông máu tại giường, FIBTEM phản ánh phần fibrinogen.
-- Caption đề xuất: Kết quả ROTEM 4 kênh: FIBTEM (trên trái, MCF 25 mm — phần đóng góp của fibrinogen vào cục máu), EXTEM (trên phải, MCF 63 mm), INTEM và HEPTEM (dưới, CT kéo dài 460 s và 555 s, khung đỏ) — xét nghiệm đàn hồi cục máu tại giường để hướng dẫn bù fibrinogen/máu theo đích. Nguồn: Korean Journal of Anesthesiology.
+- Caption đề xuất: Kết quả ROTEM 4 kênh, ví dụ đọc máy chứ không phải ngưỡng bù fibrinogen: FIBTEM (trên trái, A5 21 mm, MCF 25 mm — phần đóng góp của fibrinogen vào cục máu, trong hình này không thấp), EXTEM (trên phải, MCF 63 mm), INTEM và HEPTEM (dưới, CT kéo dài 460 s và 555 s, khung đỏ, kiểu kéo dài có heparin) — bất thường của hình nằm ở INTEM/HEPTEM, không phải hình ảnh điển hình thiếu fibrinogen trong băng huyết sản khoa, nên không dùng hình này làm mốc quyết định bù. Nguồn: Korean Journal of Anesthesiology.
 
 ## 16_benh_pham_cat_tu_cung.jpg — khoa học/y tế/giáo dục (giữ)
 - Nguồn: https://assets.cureus.com/uploads/figure/file/274426/article_river_d76a5f60301211ec800529e8fa6f7f6c-Figure-3.png (Cureus, ca cắt tử cung chu sinh cấp cứu; Hình 3)
@@ -136,7 +136,7 @@ Giấy phép ghi theo mức đã xác minh được; "chưa xác minh" = không 
 | 06 rau cài răng lược siêu âm | Khoa học/y tế/giáo dục | Tạp chí UOG (của ISUOG), CC BY 4.0 |
 | 07 túi hứng máu | **Hiệp hội — WHO** | Đã có từ trước |
 | 08 ép tử cung hai tay | **Hiệp hội — WHO** | Đã thay TeachMeObGyn |
-| 09 misoprostol/thuốc | **Hiệp hội — WHO** | **Đã thay vì ngoài nguồn phép** (Infosperber báo thường → bảng liều WHO) |
+| 09 bảng thuốc WHO | **Hiệp hội — WHO** | **Đã thay vì ngoài nguồn phép** (Infosperber báo thường → bảng liều WHO) |
 | 10 bóng chèn | **Hiệp hội — WHO** | Đã thay hình Cook Medical/CoreEM |
 | 11 khâu ép B-Lynch | Khoa học/y tế/giáo dục | PMC, CC BY 4.0, ảnh thật |
 | 12 thắt động mạch tử cung | Khoa học/y tế/giáo dục | Đại học Chiang Mai |
