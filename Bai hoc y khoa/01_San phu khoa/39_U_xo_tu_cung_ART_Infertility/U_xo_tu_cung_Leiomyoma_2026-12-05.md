@@ -650,7 +650,7 @@ Lưu ý quan trọng về bằng chứng: một RCT 171 bệnh nhân so sánh so
 
 Dạy thế nào: soi buồng tử cung vẫn là công cụ chẩn đoán và điều trị khoang tốt nhất khi đã biết có tổn thương trong khoang, nhưng KHÔNG nên dạy rằng "soi buồng tử cung thường quy trước IVF lần đầu làm tăng tỷ lệ có thai" — bằng chứng RCT không ủng hộ điều đó.
 
-![Hình 05: Nội soi buồng tử cung: u xơ FIGO type 3 ở thành bên trái lồi vào buồng tử cung; vòng cắt nội soi đang áp sát khối u. Nguồn: Yan và cộng sự, Frontiers in Surgery 2025, Hình 1 (PMC12813155). Giấy phép: CC BY 4.0.](images/03_hysteroscopy_type3_myoma.jpg)
+![Hình 05: Nội soi buồng tử cung: u xơ FIGO type 3 ở thành bên trái đang được cắt bằng vòng cắt nội soi — lưu ý type 3 theo định nghĩa chạm nội mạc nhưng KHÔNG lồi tự nhiên vào khoang; hình này là lúc thủ thuật đã bộc lộ/cắt khối u, không dùng để suy type 3 lồi vào buồng như type 0–2. Nguồn: Yan và cộng sự, Frontiers in Surgery 2025, Hình 1 (PMC12813155). Giấy phép: CC BY 4.0.](images/03_hysteroscopy_type3_myoma.jpg)
 
 > ⚠️ HỌC VIÊN HAY NHẦM: "Siêu âm thấy u xơ là đủ, không cần SIS/MRI" — sai.
 >
@@ -985,9 +985,9 @@ Nội mạc trên u xơ: fibrinolysis tăng → cục máu tan nhanh → rong ki
 
 | Thuốc | Liều chuẩn (kiểm tra lại tờ hướng dẫn thuốc trước khi kê) | Vai trò | Lưu ý |
 |---|---|---|---|
-| Linzagolix | 100 mg hoặc 200 mg uống 1 lần/ngày, có hoặc không có add-back (estradiol 1,0 mg + norethisterone acetate 0,5 mg) [ABSTRACT VERIFIED] | Giảm rong kinh do u xơ có triệu chứng | Add-back cải thiện đáp ứng và dung nạp; không thay thế phẫu thuật khi cần khôi phục khoang |
+| Linzagolix | 100 mg hoặc 200 mg uống 1 lần/ngày kèm add-back (estradiol 1,0 mg + norethisterone acetate 0,5 mg); hoặc 100 mg/ngày khi không dùng add-back; 200 mg/ngày không add-back chỉ ngắn hạn dưới 6 tháng khi cần giảm thể tích tử cung/u xơ [ABSTRACT VERIFIED; giới hạn thời gian theo SmPC Yselty — NGOÀI ABSTRACT] | Giảm rong kinh do u xơ có triệu chứng | 200 mg không add-back KHÔNG dùng quá 6 tháng vì mất mật độ xương; DXA trước điều trị nếu có yếu tố nguy cơ loãng xương và sau 1 năm cho mọi người dùng; không thay thế phẫu thuật khi cần khôi phục khoang |
 | GnRH agonist (vd leuprolide) | Liều chuẩn theo tờ hướng dẫn thuốc, thường 2–3 tháng trước mổ | Làm nhỏ u, cầm máu, cải thiện Hb trước mổ | Flare ban đầu có thể làm chảy máu tăng thoáng qua; mất xương nếu kéo dài không add-back |
-| Tranexamic acid | 1,3 g uống 3 lần/ngày trong những ngày kinh nhiều, tối đa 5 ngày/chu kỳ (liều chuẩn theo tờ hướng dẫn thuốc) | Cầu nối kiểm soát rong kinh | Chỉ giảm chảy máu, không làm nhỏ u; thận trọng tiền sử huyết khối |
+| Tranexamic acid | 1,3 g uống 3 lần/ngày trong những ngày kinh nhiều, tối đa 5 ngày/chu kỳ, khi chức năng thận bình thường; giảm liều khi creatinin trên 1,4 mg/dL theo nhãn thuốc | Cầu nối kiểm soát rong kinh | CHỐNG CHỈ ĐỊNH khi đang/từng huyết khối, nguy cơ huyết khối nội tại, tắc mạch võng mạc, hoặc đang dùng tránh thai nội tiết phối hợp; chỉ giảm chảy máu, không làm nhỏ u |
 | NSAID (vd mefenamic acid/ibuprofen) | Liều chuẩn giảm đau theo tờ hướng dẫn thuốc, trong những ngày kinh | Giảm đau bụng kinh và giảm mất máu kinh phần nào | Không dùng khi loét dạ dày, suy thận, hoặc đang dùng thuốc chống đông |
 | Sắt uống (ferrous sulfate) | 325 mg (tương đương 65 mg sắt nguyên tố) uống 1 lần/ngày, uống lúc đói hoặc với vitamin C để tăng hấp thu | Bù thiếu máu thiếu sắt do rong kinh | Táo bón, buồn nôn thường gặp; kiểm tra lại Hb/ferritin sau 4–6 tuần |
 | Sắt truyền tĩnh mạch | Theo phác đồ bệnh viện khi thiếu máu nặng hoặc không dung nạp sắt uống | Hồi phục Hb nhanh trước mổ | Cần theo dõi phản ứng truyền; không tự ý truyền tại nhà |
@@ -1010,7 +1010,7 @@ UAE hiệu quả kiểm soát chảy máu và làm nhỏ u ở bệnh nhân khô
 
 FEMME RCT cho thấy chất lượng sống sau myomectomy tốt hơn UAE (xem §4.11).
 
-![Hình 08: Chụp mạch động mạch tử cung hai bên (A: phải, B: trái) trong thủ thuật nút mạch điều trị u xơ tử cung; mũi tên chỉ động mạch tử cung — đây là hình chụp sau nút mạch, cho thấy đích của thủ thuật. Nguồn: Lunge Patil và cộng sự, Cureus 2024, Hình 2 (PMC10893988). Giấy phép: CC BY 4.0.](images/07_uae_angiogram_uterine_arteries.jpg)
+![Hình 08: Chụp mạch động mạch tử cung hai bên (A: phải, B: trái) trong thủ thuật nút mạch điều trị u xơ tử cung; mũi tên chỉ động mạch tử cung, đích của thủ thuật nút mạch — ảnh không tự chứng minh chụp trước hay sau khi bơm hạt tắc mạch. Nguồn: Lunge Patil và cộng sự, Cureus 2024, Hình 2 (PMC10893988). Giấy phép: CC BY 4.0.](images/07_uae_angiogram_uterine_arteries.jpg)
 
 **HIFU (high-intensity focused ultrasound).** Sóng siêu âm hội tụ tạo nhiệt đốt mô u từ ngoài cơ thể, không cần rạch da.
 
@@ -1079,14 +1079,14 @@ Chiến lược này tránh tình huống "mổ xong thì hết noãn" và cho p
 
 **Đơn 1 — Cầu nối kiểm soát rong kinh và thiếu máu trước xử trí triệt để (bệnh nhân rong kinh, Hb 9,5 g/dL, chờ mổ cắt u type 1):**
 
-- Tranexamic acid 1,3 g uống 3 lần/ngày trong những ngày kinh nhiều, tối đa 5 ngày/chu kỳ.
-- Mefenamic acid 500 mg uống 3 lần/ngày trong những ngày đau bụng kinh (uống sau ăn).
+- Tranexamic acid 1,3 g uống 3 lần/ngày trong những ngày kinh nhiều, tối đa 5 ngày/chu kỳ — chỉ khi không có chống chỉ định huyết khối/tránh thai nội tiết phối hợp và chức năng thận bình thường (creatinin trên 1,4 mg/dL phải giảm liều theo nhãn).
+- Mefenamic acid 500 mg uống 3 lần/ngày trong những ngày đau bụng kinh, uống sau ăn, ngắn ngày nhất có thể và không quá 7 ngày — tránh khi loét/xuất huyết tiêu hóa, suy thận, hen nhạy aspirin/NSAID hoặc đang chống đông.
 - Ferrous sulfate 325 mg uống 1 lần/ngày (uống lúc đói hoặc với nước cam để tăng hấp thu; tránh uống cùng trà, cà phê, sữa).
 - Tái khám sau 4 tuần: kiểm tra lại Hb, ferritin; đánh giá mức độ rong kinh; xác nhận lịch mổ.
 
 **Đơn 2 — Chuẩn bị trước mổ cắt u xơ lớn bằng GnRH antagonist (bệnh nhân rong kinh nặng, u 8 cm, Hb 8 g/dL, dự kiến mổ sau 3 tháng):**
 
-- Linzagolix 100 mg uống 1 lần/ngày kèm add-back (estradiol 1,0 mg + norethisterone acetate 0,5 mg) — liều và add-back theo PRIMROSE [ABSTRACT VERIFIED].
+- Linzagolix 100 mg uống 1 lần/ngày kèm add-back (estradiol 1,0 mg + norethisterone acetate 0,5 mg) — liều và add-back theo PRIMROSE [ABSTRACT VERIFIED]; đây là suy rộng từ chỉ định triệu chứng/rong kinh sang chuẩn bị trước mổ, không phải chỉ định làm nhỏ u đã được phê duyệt riêng — quyết định theo bác sĩ phẫu thuật, kèm đánh giá nguy cơ xương/DXA khi có yếu tố nguy cơ.
 - Ferrous sulfate 325 mg uống 1 lần/ngày; cân nhắc sắt truyền tĩnh mạch nếu Hb không cải thiện hoặc không dung nạp sắt uống.
 - Theo dõi: Hb sau 4 tuần; triệu chứng bốc hỏa; huyết áp; tái khám trước mổ để đánh giá kích thước u sau điều trị.
 - Lưu ý: ngừng linzagolix theo chỉ định của bác sĩ phẫu thuật trước mổ; u sẽ lớn trở lại sau khi ngừng thuốc nên không trì hoãn mổ quá lâu.

@@ -1003,7 +1003,7 @@ Không có tử cung (MRKH):
 **Đơn thuốc:**
 1. Estradiol 2 mg uống mỗi ngày, hoặc estradiol dán qua da 100 µg mỗi ngày — dùng liên tục, không ngắt quãng.
 2. Progestogen kèm theo theo chu kỳ để bảo vệ nội mạc — guideline ESHRE 2024 khuyến cáo mạnh rằng mọi phụ nữ còn tử cung dùng estrogen đều phải kèm progestogen để ngừa quá sản và ung thư nội mạc, và liều progestogen tăng lên khi dùng liều estrogen cao hơn [FULL TEXT VERIFIED].
-3. Loại progestogen và lịch dùng cụ thể (uống chu kỳ hay liên tục, đặt âm đạo hay uống) theo phác đồ của trung tâm điều trị, vì guideline không quy định một liều progestogen duy nhất cho mọi người.
+3. Progestogen kèm theo — ví dụ phác đồ tuần tự thường dùng: progesterone vi hạt (micronized progesterone) 200 mg uống mỗi ngày trong 12–14 ngày mỗi tháng [NGOÀI ABSTRACT — bảng liều guideline POI 2024]; liều progestogen phải tăng khi liều estrogen cao hơn và loại/lịch cụ thể (tuần tự hay liên tục) theo phác đồ của trung tâm điều trị, vì guideline không quy định một liều duy nhất cho mọi người.
 4. Bổ sung canxi và vitamin D theo nhu cầu, và theo dõi mật độ xương định kỳ.
 
 **Giải thích đơn:**
@@ -1020,7 +1020,7 @@ Không có tử cung (MRKH):
 
 #### Phác đồ 2: Aspirin liều thấp dự phòng tiền sản giật trong thai kỳ sau nong buồng
 
-**Tình huống:** Phụ nữ đã nong buồng tử cung vì tử cung nhi hoá hoặc hình chữ T, nay có thai (tự nhiên hoặc qua IVF), có nguy cơ cao bị tiền sản giật (tiền sử tiền sản giật, tăng huyết áp mạn, đái tháo đường, thai đôi, hoặc tử cung nhỏ kèm tưới máu kém).
+**Tình huống:** Phụ nữ đã nong buồng tử cung vì tử cung nhi hoá hoặc hình chữ T, nay có thai (tự nhiên hoặc qua IVF) VÀ có yếu tố nguy cơ cao tiền sản giật theo tiêu chuẩn USPSTF/ACOG (tiền sử tiền sản giật, tăng huyết áp mạn, đái tháo đường, bệnh thận, bệnh tự miễn, hoặc đa thai). **Tử cung nhi hoá/đã nong buồng đơn thuần không phải chỉ định aspirin đã được xác lập** — không tự suy rộng chỉ định chỉ vì tử cung nhỏ.
 
 **Đơn thuốc:**
 1. Aspirin 81 mg uống mỗi ngày một lần vào buổi tối, bắt đầu sau 12 tuần thai và dùng liên tục đến khi sinh.
@@ -1182,7 +1182,7 @@ Plan B (khi không có siêu âm 3D / MRI tại cơ sở):
   - *Ghi chú:* Guideline không quy định một liều progestogen duy nhất — không tự bịa liều cụ thể.
 - **Aspirin liều thấp:**
   - *Liều & Đường dùng:* 81 mg uống mỗi ngày một lần vào buổi tối, bắt đầu sau 12 tuần thai, dùng đến khi sinh [ABSTRACT VERIFIED].
-  - *Chỉ định:* Dự phòng tiền sản giật ở thai phụ có nguy cơ cao, bao gồm thai kỳ sau nong buồng trên tử cung nhỏ.
+  - *Chỉ định:* Dự phòng tiền sản giật ở thai phụ có nguy cơ cao, chỉ khi đủ yếu tố nguy cơ theo USPSTF/ACOG; tử cung nhi hoá đơn thuần không phải chỉ định.
   - *Chống chỉ định:* Dị ứng aspirin hoặc NSAID, tiền sử xuất huyết tiêu hoá nặng, rối loạn đông máu.
   - *Ghi chú:* Không tự ý tăng liều lên 162 mg — liều cao hơn không có nguồn xác minh trong nghiên cứu lần này.
 
@@ -1198,7 +1198,7 @@ Trước khi kê **estradiol thay thế**, xác nhận:
 
 Trước khi kê **aspirin 81 mg trong thai kỳ**, xác nhận:
 - [ ] Thai đã qua 12 tuần?
-- [ ] Bệnh nhân có nguy cơ cao bị tiền sản giật (tiền sử tiền sản giật, tăng huyết áp mạn, đái tháo đường, thai đôi, hoặc tử cung nhỏ kèm tưới máu kém)?
+- [ ] Bệnh nhân có nguy cơ cao bị tiền sản giật (tiền sử tiền sản giật, tăng huyết áp mạn, đái tháo đường, bệnh thận/tự miễn, đa thai)?
 - [ ] Không dị ứng aspirin/NSAID, không có tiền sử xuất huyết tiêu hoá nặng?
 - [ ] Bệnh nhân hiểu là uống mỗi tối, không tự ý tăng liều?
 
