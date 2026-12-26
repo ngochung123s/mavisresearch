@@ -30,7 +30,7 @@
 
 &emsp;Những ngưỡng chẩn đoán, tiêu chuẩn nặng và liều thuốc cấp cứu nằm trong toàn văn guideline đóng, không nằm trong tóm tắt bằng chứng của bài, sẽ được dạy kèm nhãn [NGOÀI ABSTRACT] ngay tại chỗ dạy để người học biết mức kiểm chứng của từng con số.
 
-![Gánh nặng tiền sản giật toàn cầu theo ISUOG (số liệu dẫn nguồn WHO ghi trên hình): tử vong mẹ và thai/trẻ sơ sinh mỗi năm; magnesium sulfate làm giảm nguy cơ sản giật. Nguồn: ISUOG (hiệp hội siêu âm sản phụ khoa quốc tế).](images/03_ganh_nang_tien_san_giat_isuog.jpg)
+![Gánh nặng tiền sản giật toàn cầu theo ISUOG (số liệu dẫn nguồn WHO ghi trên hình): 46.000 ca tử vong mẹ và 500.000 ca tử vong thai/trẻ sơ sinh mỗi năm; magnesium sulfate làm giảm nguy cơ sản giật. Nguồn: ISUOG (hiệp hội siêu âm sản phụ khoa quốc tế).](images/03_ganh_nang_tien_san_giat_isuog.jpg)
 
 **Mục tiêu của bài:**
 - Chẩn đoán tiền sản giật và nhận diện dấu hiệu nặng ngay cả khi không có protein niệu.
@@ -133,7 +133,7 @@
 
 &emsp;Ở thai phụ nằm viện, tư thế nằm nghiêng trái giúp tránh chèn ép tĩnh mạch chủ dưới bởi tử cung lớn và cho số đo đáng tin hơn.
 
-![Que thử nước tiểu: ô protein (PRO) đọc sau 60 giây, so với bảng màu trên lọ que; LEU = bạch cầu (120 giây), NIT = nitrit (60 giây), pH. Dipstick chỉ là sàng lọc, cần định lượng khi nghi ngờ. Nguồn: The Pharmaceutical Journal.](images/05_que_thu_protein_nieu.jpg)
+![Que thử nước tiểu và bảng màu trên lọ que: ô protein (PRO) đọc sau 60 giây theo hướng dẫn que, LEU = bạch cầu (120 giây), NIT = nitrit (60 giây), pH. Dipstick chỉ là sàng lọc, cần định lượng khi nghi ngờ. Nguồn: The Pharmaceutical Journal.](images/05_que_thu_protein_nieu.jpg)
 
 &emsp;Que thử protein niệu là xét nghiệm sàng lọc nhanh nhưng dễ sai do nước tiểu cô đặc, nhiễm bẩn dịch âm đạo, nhiễm trùng đường tiểu hoặc đọc quá thời gian quy định.
 
@@ -141,7 +141,7 @@
 
 &emsp;Nhưng khi thai phụ có dấu hiệu nặng, không chờ kết quả định lượng protein niệu mới bắt đầu MgSO4 và hạ áp.
 
-![Phù ấn lõm: ấn ngón tay lên mặt trước cẳng chân để lại vết lõm. Phù đơn độc không chẩn đoán tiền sản giật, nhưng phù mặt/tay xuất hiện nhanh là dấu cảnh báo. Nguồn: Wikimedia Commons.](images/06_phu_an_lom.jpg)
+![Phù ấn lõm hai bàn chân và cẳng chân (A), vết lõm còn lại sau ấn ngón tay được đánh dấu mũi tên đen ở mu bàn chân (B) — phù đơn độc không chẩn đoán tiền sản giật, nhưng phù mặt/tay xuất hiện nhanh là dấu cảnh báo. Nguồn: Cureus qua PMC (PMC9433348).](images/06_phu_an_lom.jpg)
 
 &emsp;Phù ấn lõm ở chi dưới rất thường gặp ở thai kỳ bình thường do tử cung chèn ép tĩnh mạch và giữ nước sinh lý.
 
@@ -678,9 +678,11 @@ Cắt chuỗi cơ chế theo tầng:
 
 &emsp;Không dùng diazepam hoặc phenytoin thay MgSO4 cho sản giật khi có MgSO4, vì MgSO4 hiệu quả chống co giật tái phát tốt hơn và an toàn hơn cho mẹ [NGOÀI ABSTRACT].
 
-&emsp;Nếu co giật kéo dài hoặc tái phát dù MgSO4 đủ liều, cho thêm bolus MgSO4 theo phác đồ, bảo vệ đường thở, hội chẩn gây mê hồi sức và cân nhắc chụp sọ tìm nguyên nhân khác.
+&emsp;Nếu co giật tái phát khi đang dùng MgSO4, cho thêm bolus MgSO4 2–4 g tĩnh mạch trong 5 phút [NGOÀI ABSTRACT], chọn đầu thấp 2 g khi cân nặng thấp, suy thận, thiểu niệu hoặc phản xạ/hô hấp đã giảm, đồng thời bảo vệ đường thở và hội chẩn gây mê hồi sức.
 
-![Tư thế nằm nghiêng (recovery position) bảo vệ đường thở sau cơn co giật sản giật: nghiêng người, đầu ngửa nhẹ, tránh hít sặc; ở thai phụ ưu tiên nghiêng trái giảm chèn ép tĩnh mạch chủ. Nguồn: AHA/American Red Cross (Circulation).](images/15_tu_the_nghieng_bao_ve_duong_tho_aha.jpg)
+&emsp;Còn co giật sau bolus bổ sung thì không tự lặp MgSO4 vô hạn, vì nguy cơ độc tính tăng và nguyên nhân có thể không còn là sản giật đơn thuần; ê-kíp hồi sức quyết định thuốc chống co giật hàng hai, thông khí và chụp sọ tìm xuất huyết não hoặc nguyên nhân khác.
+
+![Tư thế nằm nghiêng hồi phục (recovery position, hình minh họa người lớn) bảo vệ đường thở sau cơn co giật: nghiêng người, đầu ngửa nhẹ, tránh hít sặc; ở thai phụ áp dụng nghiêng trái giảm chèn ép tĩnh mạch chủ. Nguồn: AHA/American Red Cross (Circulation).](images/15_tu_the_nghieng_bao_ve_duong_tho_aha.jpg)
 
 &emsp;Tư thế nghiêng bảo vệ đường thở giúp chất nôn và đờm dãi chảy ra ngoài thay vì hít vào phổi, và nghiêng trái còn giảm chèn ép tĩnh mạch chủ dưới bởi tử cung.
 
@@ -689,6 +691,8 @@ Cắt chuỗi cơ chế theo tầng:
 &emsp;Phác đồ tĩnh mạch là liều tải 4 g, tiếp theo truyền duy trì 1–2 g mỗi giờ bằng bơm tiêm điện kiểm soát [ABSTRACT VERIFIED].
 
 &emsp;Liều tải biến thể 4–6 g tĩnh mạch trong 20–30 phút được nhiều guideline dùng, duy trì 1–2 g mỗi giờ và tiếp tục 24 giờ sau sinh hoặc sau cơn co giật cuối [NGOÀI ABSTRACT].
+
+&emsp;MgSO4 chống chỉ định ở nhược cơ (myasthenia gravis), tránh dùng khi phù phổi và thận trọng tối đa khi suy thận theo checklist cấp cứu tăng huyết áp của ACOG cập nhật tháng 3/2025 [GUIDELINE VERIFIED].
 
 &emsp;Phác đồ tiêm bắp Pritchard là 4 g tĩnh mạch tải, ngay sau đó 10 g tiêm bắp, rồi 5 g tiêm bắp mỗi 4 giờ luân phiên hai mông [ABSTRACT VERIFIED].
 
@@ -714,11 +718,11 @@ Cắt chuỗi cơ chế theo tầng:
 
 &emsp;Calcium gluconate 1 g, tức 10 mL dung dịch 10%, tiêm tĩnh mạch chậm là liều giải độc thường dạy khi độc tính nặng kèm suy hô hấp [NGOÀI ABSTRACT].
 
-![Truyền magnesium sulfate tĩnh mạch bằng bơm tiêm điện ở thai phụ tiền sản giật — thuốc chống co giật chính, theo dõi phản xạ gân xương, nhịp thở, nước tiểu. Nguồn: PLOS ONE.](images/16_mgso4_bom_tiem_tinh_mach.jpg)
+![Truyền magnesium sulfate tĩnh mạch qua bơm tiêm gắn ở tay thai phụ tiền sản giật (máy bơm không nằm trong khung hình) — thuốc chống co giật chính, theo dõi phản xạ gân xương, nhịp thở, nước tiểu. Nguồn: PLOS ONE.](images/16_mgso4_bom_tiem_tinh_mach.jpg)
 
 &emsp;Bơm tiêm điện kiểm soát tốc độ truyền MgSO4 giúp tránh truyền quá nhanh gây hạ huyết áp, suy hô hấp và ngừng tim.
 
-![Calcium gluconate tiêm 10% (100 mg/mL) — thuốc giải độc khi ngộ độc magnesium (mất phản xạ, suy hô hấp), phải có sẵn tại giường khi truyền MgSO4. Nguồn: Fresenius Kabi.](images/17_calcium_gluconate.jpg)
+![Nhãn hộp calcium gluconate tiêm 1.000 mg/10 mL (100 mg/mL, For Intravenous Use = dùng tĩnh mạch) — thuốc giải độc khi ngộ độc magnesium (mất phản xạ, suy hô hấp), liều thường dạy 1 g tức 10 mL, phải có sẵn tại giường khi truyền MgSO4. Nguồn: DailyMed (Thư viện Y học Quốc gia Hoa Kỳ/FDA).](images/17_calcium_gluconate.jpg)
 
 &emsp;Calcium gluconate phải nằm trong hộp cấp cứu sản giật tại giường, kiểm tra hạn dùng định kỳ cùng MgSO4 và thuốc hạ áp.
 
@@ -734,15 +738,21 @@ Cắt chuỗi cơ chế theo tầng:
 
 &emsp;Đích hạ áp cấp khoảng 140–150/90–100 mmHg, tránh hạ quá nhanh và quá thấp gây giảm tưới máu bánh nhau và suy thai [NGOÀI ABSTRACT].
 
-&emsp;Labetalol tĩnh mạch liều khởi đầu 20 mg, tăng dần 40 mg rồi 80 mg mỗi 10 phút khi huyết áp vẫn nặng, tối đa tích lũy theo phác đồ cơ sở [NGOÀI ABSTRACT].
+&emsp;Labetalol tĩnh mạch liều khởi đầu 20 mg trong 2 phút, tăng dần 40 mg rồi 80 mg mỗi 10 phút khi huyết áp vẫn nặng, trần tích lũy tĩnh mạch 300 mg theo ACOG cập nhật tháng 3/2025 [GUIDELINE VERIFIED].
 
-&emsp;Hydralazine tĩnh mạch 5–10 mg mỗi 20 phút khi huyết áp vẫn nặng, theo đáp ứng và tác dụng phụ [NGOÀI ABSTRACT].
+&emsp;Sau liều labetalol 80 mg mà huyết áp vẫn từ 160/110 mmHg trở lên, thuật toán ACOG đổi sang hydralazine 10 mg tĩnh mạch và hội chẩn chuyên khoa khẩn, không lặp labetalol vượt trần [GUIDELINE VERIFIED].
 
-&emsp;Nifedipine uống tác dụng nhanh 10 mg, lặp lại 20 mg mỗi 20 phút khi huyết áp vẫn nặng, nuốt nguyên viên, không ngậm dưới lưỡi [NGOÀI ABSTRACT].
+&emsp;Hydralazine tĩnh mạch 5–10 mg trong 2 phút, lặp 10 mg sau 20 phút khi huyết áp vẫn nặng, trần tích lũy tĩnh mạch 20 mg cho đợt cấp theo ACOG cập nhật tháng 3/2025 [GUIDELINE VERIFIED].
+
+&emsp;Sau 2 liều hydralazine mà huyết áp vẫn nặng, đổi sang labetalol 20 mg tĩnh mạch nếu không chống chỉ định và hội chẩn chuyên khoa khẩn, không vượt trần hydralazine [GUIDELINE VERIFIED].
+
+&emsp;Nifedipine uống tác dụng nhanh 10 mg, lặp 20 mg sau 20 phút và thêm 20 mg sau 20 phút nữa khi huyết áp vẫn nặng, tổng 50 mg cho một đợt thuật toán, trần ngày 180 mg theo ACOG cập nhật tháng 3/2025 [GUIDELINE VERIFIED].
+
+&emsp;Sau 3 liều nifedipine uống mà huyết áp vẫn nặng, chuyển labetalol 20 mg tĩnh mạch khi có đường truyền và hội chẩn chuyên khoa khẩn; viên nang nuốt nguyên, không chọc thủng và không ngậm dưới lưỡi [GUIDELINE VERIFIED].
 
 &emsp;Ba thuốc trên là hàng đầu, chọn theo đường truyền sẵn có, chống chỉ định và kinh nghiệm ê-kíp.
 
-&emsp;Labetalol tránh dùng khi hen phế quản, nhịp tim chậm, block tim hoặc suy tim mất bù [NGOÀI ABSTRACT].
+&emsp;Labetalol tránh dùng khi hen đang hoạt động, bệnh tim, suy tim sung huyết, block tim, và giữ liều khi mạch mẹ dưới 60 lần/phút theo ACOG cập nhật tháng 3/2025 [GUIDELINE VERIFIED].
 
 &emsp;Hydralazine có thể gây nhịp tim nhanh phản xạ, đau đầu, đỏ bừng và hạ áp khó dự báo hơn, cần theo dõi huyết áp sát sau mỗi liều [NGOÀI ABSTRACT].
 
@@ -812,7 +822,7 @@ Cắt chuỗi cơ chế theo tầng:
 
 ### 5.6 Corticosteroid trưởng thành phổi và bảo vệ thần kinh thai
 
-&emsp;Betamethasone 12 mg tiêm bắp 2 liều cách 24 giờ hoặc dexamethasone 6 mg tiêm bắp mỗi 12 giờ là phác đồ trưởng thành phổi thường dạy trong ngữ cảnh HELLP 24–34 tuần [ABSTRACT VERIFIED].
+&emsp;Betamethasone 12 mg tiêm bắp 2 liều cách 24 giờ hoặc dexamethasone 6 mg tiêm bắp mỗi 12 giờ, tổng 4 liều [NGOÀI ABSTRACT], là phác đồ trưởng thành phổi thường dạy trong ngữ cảnh HELLP 24–34 tuần [ABSTRACT VERIFIED].
 
 &emsp;Số liều dexamethasone đầy đủ và cửa sổ tuổi thai mở rộng là [NGOÀI ABSTRACT] trong bundle của bài, cần theo phác đồ cơ sở.
 
@@ -984,12 +994,13 @@ Tiền sản giật không nặng
 | Thuốc | Liều dạy trong bài | Cảnh báo chính |
 |---|---|---|
 | MgSO4 tải tĩnh mạch | 4 g, biến thể 4–6 g [NGOÀI ABSTRACT] | Theo dõi phản xạ, nhịp thở, nước tiểu |
-| MgSO4 duy trì | 1–2 g mỗi giờ bơm tiêm điện | Giảm liều khi suy thận [NGOÀI ABSTRACT] |
+| MgSO4 duy trì | 1–2 g mỗi giờ bơm tiêm điện | Giảm liều khi suy thận [NGOÀI ABSTRACT]; chống chỉ định nhược cơ |
+| MgSO4 bolus tái phát | Thêm 2–4 g tĩnh mạch trong 5 phút [NGOÀI ABSTRACT] | Đầu thấp khi suy thận/thiểu niệu; còn giật thì hồi sức + chụp sọ, không lặp vô hạn |
 | MgSO4 tiêm bắp Pritchard | 4 g tĩnh mạch + 10 g bắp, rồi 5 g mỗi 4 giờ | Đau chỗ tiêm, luân phiên mông |
 | Calcium gluconate | 1 g tĩnh mạch chậm [NGOÀI ABSTRACT] | Chỉ khi độc tính nặng, dừng MgSO4 trước |
-| Labetalol tĩnh mạch | 20 mg, rồi 40 mg, rồi 80 mg [NGOÀI ABSTRACT] | Tránh hen, nhịp chậm, suy tim |
-| Hydralazine tĩnh mạch | 5–10 mg mỗi 20 phút [NGOÀI ABSTRACT] | Nhịp nhanh, đau đầu, hạ áp khó đoán |
-| Nifedipine uống nhanh | 10 mg, rồi 20 mg mỗi 20 phút [NGOÀI ABSTRACT] | Nuốt nguyên viên, không ngậm dưới lưỡi |
+| Labetalol tĩnh mạch | 20 mg, rồi 40 mg, rồi 80 mg mỗi 10 phút; trần tích lũy 300 mg [GUIDELINE VERIFIED] | Tránh hen đang hoạt động/bệnh tim/suy tim; giữ khi mạch dưới 60 lần/phút |
+| Hydralazine tĩnh mạch | 5–10 mg, lặp 10 mg sau 20 phút; trần tích lũy đợt cấp 20 mg [GUIDELINE VERIFIED] | Nhịp nhanh, đau đầu, hạ áp khó đoán; còn nặng thì đổi thuốc + hội chẩn |
+| Nifedipine uống nhanh | 10 mg, rồi 20 mg, rồi 20 mg cách 20 phút; trần ngày 180 mg [GUIDELINE VERIFIED] | Nuốt nguyên viên, không chọc/ngậm dưới lưỡi; còn nặng thì đổi labetalol IV + hội chẩn |
 | Betamethasone | 12 mg bắp, 2 liều cách 24 giờ | Không trì hoãn sinh khẩn vì thuốc |
 | Aspirin ASPRE | 150 mg mỗi ngày tới 36 tuần | Sàng lọc nguy cơ cao tam cá đầu |
 | Aspirin ACOG | 81 mg mỗi ngày tới khi sinh | Yếu tố nguy cơ lâm sàng |
@@ -999,7 +1010,7 @@ Tiền sản giật không nặng
 ### 8.1 Checklist an toàn trước khi kê đơn [CỐT LÕI]
 
 - Đã đo lại huyết áp đúng kỹ thuật và xác nhận ngưỡng nặng chưa?
-- Đã hỏi hen, nhịp chậm, suy tim trước labetalol chưa?
+- Đã hỏi hen đang hoạt động, bệnh tim, suy tim và mạch mẹ có từ 60 lần/phút trở lên trước labetalol chưa, tổng liều tích lũy đã chạm trần 300 mg labetalol / 20 mg hydralazine / 180 mg nifedipine trong ngày chưa?
 - Đã kiểm tra phản xạ, nhịp thở, nước tiểu trước MgSO4 duy trì chưa?
 - Calcium gluconate có sẵn tại giường và còn hạn dùng không?
 - Tổng dịch vào mỗi giờ đã tính cả dịch pha MgSO4 chưa?
@@ -1257,7 +1268,7 @@ Tiền sản giật không nặng
 
 ## 13. GIỚI HẠN BẰNG CHỨNG VÀ TÀI LIỆU THAM KHẢO
 
-&emsp;Giới hạn thứ nhất là toàn văn guideline đóng của ACOG, ISSHP và NICE chưa được đối chiếu trong bundle của bài, nên ngưỡng chẩn đoán, tiêu chuẩn nặng, liều hạ áp cấp cứu, liều calcium gluconate, ngưỡng dừng MgSO4, bảng thời điểm chấm dứt thai kỳ và số hạn chế dịch đều dạy kèm nhãn [NGOÀI ABSTRACT] ngay tại chỗ dạy.
+&emsp;Giới hạn thứ nhất là toàn văn guideline đóng của ACOG, ISSHP và NICE chưa được đối chiếu trong bundle của bài, nên ngưỡng chẩn đoán, tiêu chuẩn nặng, liều calcium gluconate, ngưỡng dừng MgSO4, bảng thời điểm chấm dứt thai kỳ và số hạn chế dịch đều dạy kèm nhãn [NGOÀI ABSTRACT] ngay tại chỗ dạy; riêng trần liều hạ áp cấp, điểm đổi thuốc, ngưỡng mạch giữ labetalol và chống chỉ định nhược cơ của MgSO4 đã đối chiếu checklist cấp cứu tăng huyết áp của ACOG cập nhật tháng 3/2025 nên gắn [GUIDELINE VERIFIED], còn bolus MgSO4 tái phát 2–4 g vẫn [NGOÀI ABSTRACT].
 
 &emsp;Giới hạn thứ hai là bài tóm tắt NICE trên BMJ không có abstract, nên mọi số NICE trong bài đều mang nhãn [NGOÀI ABSTRACT] và cần đối chiếu toàn văn guideline trước khi chốt phác đồ cơ sở.
 
