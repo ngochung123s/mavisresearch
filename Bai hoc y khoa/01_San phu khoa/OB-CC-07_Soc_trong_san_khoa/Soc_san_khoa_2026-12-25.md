@@ -17,11 +17,11 @@
 
 &emsp;Sốc giảm thể tích trong sản khoa chủ yếu là mất máu do băng huyết, thai ngoài tử cung vỡ, rau tiền đạo, rau bong non, vỡ tử cung và sót rau, trong đó chi tiết cầm máu từng nguyên nhân thuộc các bài OB-CC-01, OB-CC-04 và OB-CC-05 [NGOÀI ABSTRACT].
 
-&emsp;Sốc phân bố trong sản khoa gồm sốc nhiễm trùng, phản vệ, giãn mạch sau gây tê, tác dụng của oxytocin tiêm bolus và ngộ độc thuốc tê toàn thân ở giai đoạn muộn, trong đó sepsis giờ đầu đã dạy ở OB-CC-06 [NGOÀI ABSTRACT].
+&emsp;Sốc phân bố trong sản khoa gồm sốc nhiễm trùng, phản vệ, giãn mạch sau gây tê và tác dụng của oxytocin tiêm bolus, trong đó sepsis giờ đầu đã dạy ở OB-CC-06; **ngộ độc thuốc tê toàn thân (LAST) xếp riêng vì là độc tính tim/thần kinh trực tiếp, không phải sốc phân bố** [NGOÀI ABSTRACT].
 
 &emsp;Sốc tim trong sản khoa gồm bệnh cơ tim chu sinh, nhồi máu cơ tim thai kỳ, bệnh van tim mất bù và suy tim do quá tải dịch, và nhóm này là nhóm dễ bị hại nhất nếu truyền dịch theo phản xạ của sốc mất máu [NGOÀI ABSTRACT].
 
-&emsp;Sốc tắc nghẽn trong sản khoa gồm thuyên tắc phổi lớn, thuyên tắc ối, chèn ép tĩnh mạch chủ dưới bởi tử cung gravid khi nằm ngửa và chèn ép tim, trong đó thuyên tắc ối đã dạy riêng ở OB-CC-03 [NGOÀI ABSTRACT].
+&emsp;Sốc tắc nghẽn trong sản khoa gồm thuyên tắc phổi lớn, chèn ép tĩnh mạch chủ dưới bởi tử cung gravid khi nằm ngửa và chèn ép tim; **thuyên tắc ối là sốc hỗn hợp tắc nghẽn/suy tim phải kèm đông máu rải rác trong lòng mạch** và đã dạy riêng ở OB-CC-03 [NGOÀI ABSTRACT].
 
 &emsp;Xương sống nhận diện sớm của bài là **chỉ số sốc** (shock index), **bảng cảnh báo sớm sản khoa** (modified early obstetric warning system, MEOWS), lactate, thiếu hụt kiềm và siêu âm tại giường, chứ không chờ huyết áp tụt mới hành động [ABSTRACT VERIFIED].
 
@@ -32,6 +32,8 @@
 &emsp;Không có guideline riêng của ACOG hay RCOG về sốc sản khoa tổng quát trong bộ bằng chứng của bài, nên mọi liều thuốc và ngưỡng guideline đóng không nằm trong abstract đều gắn nhãn [NGOÀI ABSTRACT] ngay tại chỗ dạy.
 
 &emsp;Câu chốt của toàn bài là **gọi tên nhóm sốc trước khi hồi sức máy móc, nhận diện bằng chỉ số sốc và tưới máu mô trước khi huyết áp sụp, và điều trị nguyên nhân gốc song song với khôi phục tưới máu** [ABSTRACT VERIFIED].
+
+&emsp;**Phạm vi bài:** đây là bài nguyên tắc nhận diện và hồi sức theo nhóm sốc, không thay phác đồ liều địa phương; trừ tranexamic acid WOMAN và adrenaline tiêm bắp phản vệ đã đối chiếu toàn văn, mọi liều/thể tích/ngưỡng còn lại — **kể cả số in sẵn trên ảnh lưu đồ** — gắn nhãn [NGOÀI ABSTRACT] (tầng R0) và phải đối chiếu phác đồ địa phương/chuyên khoa trước khi dùng.
 
 **Mục tiêu của bài:**
 - Phân loại 4 nhóm sốc và map nguyên nhân sản khoa theo thời điểm trước, trong và sau sinh.
@@ -53,7 +55,7 @@
 
 &emsp;**Cung lượng tim** (cardiac output) bằng nhịp tim nhân thể tích nhát bóp, nên mạch nhanh đơn thuần không bảo đảm tưới máu tốt nếu mỗi nhát bóp quá nhỏ vì thiếu thể tích hoặc bơm yếu [NGOÀI ABSTRACT].
 
-&emsp;Mô thiếu oxy chuyển sang chuyển hóa yếm khí và sinh **lactate** (lactate), đồng thời acid tích lũy làm **thiếu hụt kiềm** (base deficit) âm hơn và pH giảm, từ đó cơ tim co kém hơn và mạch đáp ứng vận mạch kém hơn [NGOÀI ABSTRACT].
+&emsp;Mô thiếu oxy chuyển sang chuyển hóa yếm khí và sinh **lactate** (lactate), đồng thời acid tích lũy làm **thiếu hụt kiềm** (base deficit) lớn hơn (base excess âm hơn) và pH giảm, từ đó cơ tim co kém hơn và mạch đáp ứng vận mạch kém hơn [NGOÀI ABSTRACT].
 
 &emsp;Vòng xoắn này giải thích vì sao sốc càng để lâu càng khó cứu, vì toan máu, hạ thân nhiệt, rối loạn đông máu và hạ calci cùng phá vỡ cầm máu và co bóp cơ tim [ABSTRACT VERIFIED].
 
@@ -114,7 +116,7 @@
 
 &emsp;**Trong sinh và quanh mổ lấy thai**, sốc giảm thể tích do băng huyết, tổn thương mạch máu, vỡ tử cung và chảy máu vết mổ là nguyên nhân phải loại trừ đầu tiên khi huyết áp tụt kèm tử cung mềm hoặc máu mất nhiều [NGOÀI ABSTRACT].
 
-&emsp;**Trong sinh và quanh gây tê**, sốc phân bố do phong bế giao cảm sau tê tủy sống, phản vệ với kháng sinh dự phòng hoặc latex, oxytocin bolus gây giãn mạch và ngộ độc thuốc tê toàn thân cần được phân biệt theo thời gian khởi phát và dấu hiệu đi kèm [NGOÀI ABSTRACT].
+&emsp;**Trong sinh và quanh gây tê**, sốc phân bố do phong bế giao cảm sau tê tủy sống, phản vệ với kháng sinh dự phòng hoặc latex, oxytocin bolus gây giãn mạch cần được phân biệt; **ngộ độc thuốc tê toàn thân (LAST) không thuộc sốc phân bố mà là độc tính tim/thần kinh trực tiếp gây bơm hỏng/rối loạn nhịp, xếp riêng** theo thời gian khởi phát và dấu hiệu đi kèm [NGOÀI ABSTRACT].
 
 &emsp;**Sau sinh**, sốc giảm thể tích do đờ tử cung, sót rau, rách đường sinh dục, tụ máu và rối loạn đông máu là trục chính của OB-CC-01, và bài này chỉ dạy trụ hồi sức sốc chứ không lặp kỹ thuật cầm máu [NGOÀI ABSTRACT].
 
@@ -125,7 +127,7 @@
 | Thời điểm | Nguyên nhân giảm thể tích và phân bố | Nguyên nhân tim và tắc nghẽn |
 |---|---|---|
 | Trước sinh | Thai ngoài tử cung vỡ, rau tiền đạo, rau bong non, sepsis [NGOÀI ABSTRACT] | Bệnh cơ tim chu sinh, nhồi máu cơ tim, thuyên tắc phổi, chèn ép tĩnh mạch chủ [NGOÀI ABSTRACT] |
-| Trong sinh | Băng huyết, vỡ tử cung, tê tủy sống, phản vệ, oxytocin bolus, ngộ độc thuốc tê [NGOÀI ABSTRACT] | Thuyên tắc ối, thuyên tắc phổi, suy tim cấp [NGOÀI ABSTRACT] |
+| Trong sinh | Băng huyết, vỡ tử cung, tê tủy sống, phản vệ, oxytocin bolus (LAST xếp riêng: độc tính tim/thần kinh) [NGOÀI ABSTRACT] | Thuyên tắc ối, thuyên tắc phổi, suy tim cấp [NGOÀI ABSTRACT] |
 | Sau sinh | Đờ tử cung, sót rau, rách đường sinh dục, sepsis hậu sản [NGOÀI ABSTRACT] | Bệnh cơ tim chu sinh, thuyên tắc phổi hậu sản, phù phổi quá tải dịch [NGOÀI ABSTRACT] |
 
 ### 1.3 Dịch tễ nguyên nhân: dạy con số có mẫu số và có bối cảnh
@@ -189,7 +191,7 @@
 
 &emsp;**Tầng 3 là cung lượng tim và áp lực tưới máu giảm**, cơ thể bù bằng mạch nhanh, co mạch ngoại vi, thở nhanh và giữ nước, nên huyết áp có thể còn giữ trong khi tưới máu mô đã giảm [NGOÀI ABSTRACT].
 
-&emsp;**Tầng 4 là mô thiếu oxy và rối loạn chuyển hóa**, biểu hiện bằng lactate tăng, thiếu hụt kiềm âm hơn, toan máu, rối loạn đông máu, hạ calci, hạ thân nhiệt và suy thận, gan, não, phổi [ABSTRACT VERIFIED].
+&emsp;**Tầng 4 là mô thiếu oxy và rối loạn chuyển hóa**, biểu hiện bằng lactate tăng, thiếu hụt kiềm lớn hơn (base excess âm hơn), toan máu, rối loạn đông máu, hạ calci, hạ thân nhiệt và suy thận, gan, não, phổi [ABSTRACT VERIFIED].
 
 &emsp;**Tầng 5 là suy đa cơ quan và ngừng tim**, khi toan máu làm cơ tim co kém, mạch đáp ứng vận mạch kém, đông máu rối loạn làm chảy máu thêm và vòng xoắn tử vong tự tăng tốc [NGOÀI ABSTRACT].
 
@@ -231,7 +233,7 @@ Tầng 1 Nguyên nhân gốc: mất máu / sepsis / phản vệ / thuốc tê / 
 
 &emsp;Trong ngừng tim thai kỳ, đẩy tử cung sang trái bằng tay phải duy trì liên tục trong lúc ép tim, vì ép tim trên một tĩnh mạch chủ bị chèn ép không tạo được cung lượng tim hiệu quả [NGOÀI ABSTRACT].
 
-![Cắt ngang bụng thai phụ nằm ngửa: tử cung chèn ép động mạch chủ (Aorta) và tĩnh mạch chủ dưới (Inferior vena cava) sát cột sống, điểm dạy là cơ chế tụt huyết áp tư thế ngửa và phải đẩy tử cung sang trái hoặc nghiêng trái. Nguồn: sách giáo khoa gây mê sản khoa qua Anesthesia Key.](images/03_chen_ep_dong_tinh_mach_chu.jpg)
+![Cắt ngang bụng thai phụ nằm ngửa (sơ đồ không ghi hướng nhìn, không dùng vị trí trái/phải trên hình để suy trái/phải của người bệnh): tử cung chèn ép động mạch chủ (Aorta) và tĩnh mạch chủ dưới (Inferior vena cava) sát cột sống, điểm dạy là cơ chế tụt huyết áp tư thế ngửa và phải đẩy tử cung sang trái của sản phụ hoặc nghiêng trái. Nguồn: sách giáo khoa gây mê sản khoa qua Anesthesia Key.](images/03_chen_ep_dong_tinh_mach_chu.jpg)
 
 ### 2.5 Cơ chế riêng từng nhóm và hậu quả lên mẹ, thai
 
@@ -286,7 +288,7 @@ Tầng 1 Nguyên nhân gốc: mất máu / sepsis / phản vệ / thuốc tê / 
 
 &emsp;El Ayadi và cộng sự năm 2016 cũng ghi ngưỡng từ 1,7 trở lên cải thiện độ đặc hiệu lên 80,7–90,8% cho nguy cơ kết cục xấu cao, nên ba mốc 0,9, 1,4 và 1,7 có vai trò khác nhau chứ không trộn thành một mốc duy nhất [ABSTRACT VERIFIED].
 
-&emsp;Nathan và cộng sự năm 2019 tiền cứu ở băng huyết sau sinh và sepsis mẹ ghi chỉ số sốc dưới 0,9 loại trừ tốt, còn 0,9–1,69 và từ 1,7 trở lên đều tăng nguy cơ mọi kết cục ở cả hai đoàn hệ [ABSTRACT VERIFIED].
+&emsp;Nathan và cộng sự năm 2019 tiền cứu ở băng huyết sau sinh và sepsis mẹ ghi chỉ số sốc dưới 0,9 loại trừ tử vong mạnh ở băng huyết nhưng yếu hơn ở sepsis (độ nhạy 80,0%), còn 0,9–1,69 và từ 1,7 trở lên đều tăng nguy cơ mọi kết cục ở cả hai đoàn hệ [ABSTRACT VERIFIED].
 
 &emsp;Nathan và cộng sự năm 2019 ghi ở băng huyết, truyền máu từ 4 đơn vị trở lên có odds ratio 4,24 khi chỉ số sốc từ 1,7 trở lên so với 0,9–1,69, cho thấy mốc cao gắn với nhu cầu truyền máu lớn [ABSTRACT VERIFIED].
 
@@ -296,12 +298,12 @@ Tầng 1 Nguyên nhân gốc: mất máu / sepsis / phản vệ / thuốc tê / 
 
 | Chỉ số sốc | Ý nghĩa dạy tại giường | Hành động |
 |---|---|---|
-| Dưới 0,9 | Loại trừ tốt kết cục xấu trong băng huyết và sepsis [ABSTRACT VERIFIED] | Theo dõi lặp lại, vẫn khám nguyên nhân |
+| Dưới 0,9 | Loại trừ tử vong mạnh ở băng huyết (độ nhạy 100,0%), yếu hơn ở sepsis (độ nhạy 80,0%, giá trị dự báo âm 96,7%) [ABSTRACT VERIFIED] | Theo dõi lặp lại, vẫn khám nguyên nhân; ở sepsis không trấn an chỉ bằng mốc này |
 | 0,9–1,69 | Tăng nguy cơ mọi kết cục [ABSTRACT VERIFIED] | Leo thang, tìm nguyên nhân, chuẩn bị máu và hồi sức |
 | Từ 1,4 trở lên | Cân bằng độ đặc hiệu cho can thiệp khẩn [ABSTRACT VERIFIED] | Can thiệp khẩn, gọi hỗ trợ, kích hoạt truyền máu khi mất máu |
 | Từ 1,7 trở lên | Nguy cơ kết cục xấu cao, truyền máu lớn [ABSTRACT VERIFIED] | Hồi sức tối cấp, kiểm soát nguồn ngay |
 
-![Bảng độ sốc mất máu: bù trừ (mạch 60–90, huyết áp tâm thu trên 90), nhẹ (91–100, 80–90), trung bình (101–120, 70–79), nặng (trên 120, dưới 70 mmHg), điểm dạy là shock index bằng mạch chia huyết áp tâm thu tính từ hai số này và bảng không in sẵn shock index. Nguồn: Revista Colombiana de Obstetricia y Ginecología.](images/04_bang_do_soc_mat_mau.jpg)
+![Bảng độ sốc mất máu: bù trừ (mạch 60–90, huyết áp tâm thu trên 90), nhẹ (91–100, 80–90), trung bình (101–120, 70–79), nặng (trên 120, dưới 70 mmHg), điểm dạy là shock index bằng mạch chia huyết áp tâm thu; **bảng gốc n=35 nhỏ, ô bù trừ mạch 90/huyết áp 91 đã cho chỉ số sốc khoảng 0,99 vượt ngưỡng 0,9 nên bảng phân độ không thay chỉ số sốc và không trấn an ở ô bù trừ**. Nguồn: Revista Colombiana de Obstetricia y Ginecología.](images/04_bang_do_soc_mat_mau.jpg)
 
 ### 3.3 MEOWS, lactate, thiếu hụt kiềm và đổ đầy mao mạch [CỐT LÕI]
 
@@ -309,7 +311,7 @@ Tầng 1 Nguyên nhân gốc: mất máu / sepsis / phản vệ / thuốc tê / 
 
 &emsp;Singh và cộng sự năm 2012 cũng ghi 30% ca kích hoạt MEOWS và 13% ca có bệnh tật mẹ, nên MEOWS là công cụ leo thang nhạy nhưng báo động dương tính giả nhiều và không thay khám nguyên nhân [ABSTRACT VERIFIED].
 
-&emsp;Bảng ngưỡng từng sinh hiệu của MEOWS, gồm cột bình thường, vàng và đỏ cho ý thức, nhịp thở, oxy máu, huyết áp, mạch, nhiệt độ, nước tiểu, sản dịch và tim thai, gắn nhãn [NGOÀI ABSTRACT] vì abstract không chứa chi tiết chart.
+&emsp;Bảng ngưỡng từng sinh hiệu trong hình dưới đây là **chart MOEWS cho sepsis của NHS North Bristol/Sunnybrook, không phải chart MEOWS mà Singh và cộng sự năm 2012 đã kiểm chứng**, nên không gán độ nhạy/đặc hiệu của Singh cho hình này; mọi ngưỡng in trên chart gắn nhãn [NGOÀI ABSTRACT] vì abstract Singh không chứa chi tiết chart.
 
 &emsp;Thang điểm qSOFA đã dạy ở OB-CC-06 với giới hạn nhạy kém ở sản khoa, và ở bài này qSOFA chỉ nhắc chéo chứ không dùng để loại trừ sốc phân bố do sepsis [NGOÀI ABSTRACT].
 
@@ -326,7 +328,7 @@ Tầng 1 Nguyên nhân gốc: mất máu / sepsis / phản vệ / thuốc tê / 
 &emsp;Ngưỡng thiếu hụt kiềm hành động cụ thể ở sản khoa và ngưỡng lactate hành động sản khoa gắn nhãn [NGOÀI ABSTRACT] vì abstract chấn thương và sepsis người lớn không cho mốc cắt sản khoa.
 
 
-![Bảng điểm cảnh báo sớm sản khoa sửa đổi (MOEWS/MEOWS): cột bình thường/vàng/đỏ theo ý thức, nhịp thở, SpO2, huyết áp, mạch, nhiệt độ, nước tiểu, sản dịch, tim thai; 1 đỏ hoặc từ 2 vàng trở lên là báo động can thiệp sớm, điểm dạy là đo đủ, lặp lại và leo thang thật. Nguồn: NHS North Bristol / Sunnybrook.](images/18_bang_meows_canh_bao_som.jpg)
+![Bảng MOEWS cho SEPSIS (Modified Obstetric Early Warning Score chart for sepsis, không phải chart Singh 2012 và không gán độ nhạy/đặc hiệu Singh cho hình này): cột bình thường/vàng/đỏ theo ý thức, nhịp thở, SpO2, nhu cầu oxy, huyết áp, mạch, nhiệt độ, nước tiểu, vẻ ngoài (Looks well), sản dịch (Lochia) và tim thai; 1 đỏ hoặc từ 2 vàng trở lên là báo động can thiệp sớm, **mọi ngưỡng sinh hiệu in trên chart là tầng R0 [NGOÀI ABSTRACT]**, điểm dạy là đo đủ, lặp lại và leo thang thật. Nguồn: NHS North Bristol / Sunnybrook.](images/18_bang_meows_canh_bao_som.jpg)
 
 ### 3.4 Siêu âm tại giường RUSH, tim, tĩnh mạch chủ dưới và FAST
 
@@ -351,7 +353,7 @@ Tầng 1 Nguyên nhân gốc: mất máu / sepsis / phản vệ / thuốc tê / 
 
 ![Siêu âm FAST góc phần tư trên phải: dịch tự do (Free Fluid) đen ở khoang Morrison giữa gan (Liver) và thận (Kidney), bóng sườn (Rib shadow), điểm dạy là dấu hiệu chảy máu trong ổ bụng. Nguồn: Emory School of Medicine.](images/23_fast_morrison_dich_tu_do.jpg)
 
-![X-quang ngực thai phụ phù phổi cấp: mờ lan tỏa hai phổi, bóng tim lớn, điểm dạy là phân biệt phù phổi tim và sốc tim với nguyên nhân khác trong thai kỳ. Nguồn: PMC6293864.](images/20_phu_phoi_thai_ky_xquang.jpg)
+![X-quang ngực tư thế nằm ngửa (SUPINE AP PORTABLE) với mờ lan tỏa hai phổi; chẩn đoán phù phổi cấp ở thai phụ là chẩn đoán của nguồn PMC6293864, thai kỳ và kích thước bóng tim không khẳng định độc lập được từ phim đơn độc này, điểm dạy là mờ phổi lan tỏa cần phân biệt phù phổi tim/sốc tim với nguyên nhân khác. Nguồn: PMC6293864.](images/20_phu_phoi_thai_ky_xquang.jpg)
 
 ### 3.5 Bảng phân biệt 4 nhóm sốc tại giường bệnh
 
@@ -391,11 +393,11 @@ Tầng 1 Nguyên nhân gốc: mất máu / sepsis / phản vệ / thuốc tê / 
 
 &emsp;Dạy thế nào: dùng 0,9 để không bỏ sót, dùng 1,4 và 1,7 để kích hoạt can thiệp khẩn và chuẩn bị truyền máu lớn.
 
-### 4.3 Chỉ số sốc dưới 0,9 loại trừ tốt ở băng huyết và sepsis
+### 4.3 Chỉ số sốc dưới 0,9: loại trừ mạnh ở băng huyết, yếu hơn ở sepsis
 
-&emsp;Nathan và cộng sự năm 2019 ghi chỉ số sốc dưới 0,9 loại trừ tốt, còn 0,9–1,69 và từ 1,7 trở lên tăng nguy cơ mọi kết cục ở băng huyết sau sinh và sepsis mẹ [ABSTRACT VERIFIED].
+&emsp;Nathan và cộng sự năm 2019 ghi chỉ số sốc dưới 0,9 loại trừ tử vong mạnh ở băng huyết (độ nhạy 100,0%) nhưng yếu hơn ở sepsis (độ nhạy 80,0%, 1/5 ca tử vong dưới ngưỡng), còn 0,9–1,69 và từ 1,7 trở lên tăng nguy cơ mọi kết cục ở băng huyết sau sinh và sepsis mẹ [ABSTRACT VERIFIED].
 
-&emsp;Dạy thế nào: chỉ số sốc dưới 0,9 giúp yên tâm tương đối nhưng vẫn đo lặp lại, chỉ số từ 0,9 trở lên bắt buộc leo thang và tìm nguyên nhân.
+&emsp;Dạy thế nào: chỉ số sốc dưới 0,9 giúp yên tâm tương đối ở băng huyết nhưng ở sepsis vẫn còn 1/5 ca tử vong dưới ngưỡng nên không trấn an, vẫn đo lặp lại; chỉ số từ 0,9 trở lên bắt buộc leo thang và tìm nguyên nhân.
 
 ### 4.4 MEOWS nhạy cao, giá trị dự báo dương thấp
 
@@ -423,13 +425,15 @@ Tầng 1 Nguyên nhân gốc: mất máu / sepsis / phản vệ / thuốc tê / 
 
 ### 4.8 Máu cân bằng giảm tử vong do mất máu ở chấn thương
 
-&emsp;Holcomb và cộng sự năm 2015 trong PROPPR ghi tỉ lệ 1:1:1 so với 1:1:2 không khác tử vong chung nhưng tử vong do mất máu 24 giờ thấp hơn và đạt cầm máu cao hơn [ABSTRACT VERIFIED].
+&emsp;Holcomb và cộng sự năm 2015 trong PROPPR ghi tỉ lệ huyết tương : tiểu cầu : hồng cầu 1:1:1 so với 1:1:2 không khác tử vong chung nhưng tử vong do mất máu 24 giờ thấp hơn và đạt cầm máu cao hơn [ABSTRACT VERIFIED].
 
 &emsp;Dạy thế nào: truyền máu cân bằng sớm khi băng huyết nặng, đồng thời ghi rõ bằng chứng gốc là chấn thương và gói truyền máu sản khoa cá thể hóa gắn nhãn [NGOÀI ABSTRACT].
 
 ### 4.9 Tranexamic acid sớm giảm tử vong do chảy máu sau sinh
 
 &emsp;Nhóm WOMAN năm 2017 ghi tranexamic acid 1 g tĩnh mạch giảm tử vong do chảy máu, lợi ích rõ nhất khi cho trong 3 giờ đầu sau sinh và không giảm cắt tử cung [ABSTRACT VERIFIED].
+
+&emsp;**Cảnh báo bối cảnh:** phác đồ truyền máu/tranexamic acid của chấn thương không áp sang băng huyết sau sinh; tranexamic acid sản khoa theo WOMAN là 1 g tĩnh mạch, liều hai 1 g nếu chảy máu tiếp sau 30 phút hoặc tái phát trong 24 giờ [ABSTRACT VERIFIED].
 
 &emsp;Dạy thế nào: cho tranexamic acid càng sớm càng tốt trong băng huyết sau sinh theo liều WOMAN, không dùng tranexamic acid thay cầm máu và truyền máu.
 
@@ -534,14 +538,13 @@ Tầng 1 Nguyên nhân gốc: mất máu / sepsis / phản vệ / thuốc tê / 
 
 &emsp;Dịch không thay máu trong sốc mất máu, vì dịch tinh thể không mang oxy, không chứa yếu tố đông máu và truyền quá nhiều làm pha loãng đông máu, hạ thân nhiệt và phù mô [NGOÀI ABSTRACT].
 
-&emsp;Holcomb và cộng sự năm 2015 ghi truyền máu cân bằng 1:1:1 ở chấn thương nặng giảm tử vong do mất máu và tăng đạt cầm máu so với 1:1:2, dù tử vong chung không khác [ABSTRACT VERIFIED].
+&emsp;Holcomb và cộng sự năm 2015 ghi truyền máu cân bằng huyết tương : tiểu cầu : hồng cầu 1:1:1 ở chấn thương nặng giảm tử vong do mất máu và tăng đạt cầm máu so với 1:1:2, dù tử vong chung không khác [ABSTRACT VERIFIED].
 
 &emsp;Áp dụng tỉ lệ máu cân bằng sang băng huyết sản khoa là suy rộng từ chấn thương, nên gói truyền máu lớn sản khoa, ngưỡng kích hoạt và xét nghiệm đông máu tại giường gắn nhãn [NGOÀI ABSTRACT].
 
 
-![Hệ thống truyền máu nhanh (rapid infuser) với túi máu treo cao và bộ làm ấm/truyền áp lực, điểm dạy là truyền thể tích lớn tốc độ cao trong sốc mất máu đi kèm đường truyền tĩnh mạch khẩu kính lớn. Nguồn: OpenAnesthesia.](images/06_may_truyen_mau_nhanh.jpg)
+![Hệ thống truyền máu nhanh (rapid infuser) với túi máu/dịch treo cao nối vào máy truyền, điểm dạy là truyền thể tích lớn tốc độ cao trong sốc mất máu đi kèm đường truyền tĩnh mạch khẩu kính lớn; chức năng làm ấm/truyền áp lực không đọc được nhãn trên ảnh này. Nguồn: OpenAnesthesia.](images/06_may_truyen_mau_nhanh.jpg)
 
-![Lưu đồ truyền máu ồ ạt: khởi động truyền cân bằng tỉ lệ 1:1 hoặc 1:2 (hồng cầu : huyết tương), tiểu cầu 1:1–2; tranexamic acid sớm, giữ calci ion hóa bình thường, mục tiêu tiểu cầu/fibrinogen/Hb/PT-aPTT, điểm dạy là máu cân bằng và sửa calci, lưu đồ gốc bối cảnh chấn thương nên áp sang sản khoa phải ghi rõ giới hạn. Nguồn: Journal of Clinical Medicine.](images/07_truyen_mau_can_bang_1_1_1.jpg)
 
 ### 5.3 Tranexamic acid, fibrinogen và calci trong sốc mất máu [CỐT LÕI]
 
@@ -560,7 +563,7 @@ Tầng 1 Nguyên nhân gốc: mất máu / sepsis / phản vệ / thuốc tê / 
 &emsp;Liều calci chloride hoặc calci gluconate, lịch đo calci ion hóa và tốc độ tiêm trong truyền máu lớn sản khoa gắn nhãn [NGOÀI ABSTRACT].
 
 
-![Ống tranexamic acid tiêm tĩnh mạch 1000 mg/10 mL (100 mg/mL), điểm dạy là thuốc chống tiêu sợi huyết dùng sớm trong băng huyết sau sinh và sốc mất máu, calci dạy bằng chữ vì chưa có ảnh ống calci riêng đạt chuẩn. Nguồn: Gynecolopedia.](images/08_tranexamic_acid_ong_thuoc.jpg)
+![Ống tranexamic acid tiêm tĩnh mạch 1000 mg/10 mL (100 mg/mL), điểm dạy là thuốc chống tiêu sợi huyết dùng sớm trong băng huyết sau sinh và sốc mất máu, Nguồn: Gynecolopedia.](images/08_tranexamic_acid_ong_thuoc.jpg)
 
 ### 5.4 Vận mạch theo nguyên nhân: noradrenaline, phenylephrine, ephedrine [CỐT LÕI]
 
@@ -591,12 +594,12 @@ Tầng 1 Nguyên nhân gốc: mất máu / sepsis / phản vệ / thuốc tê / 
 
 &emsp;Dừng thuốc nghi ngờ, gọi hỗ trợ, bảo vệ đường thở, oxy, đẩy tử cung sang trái hoặc nghiêng trái khi còn thai lớn và cho adrenaline tiêm bắp mặt ngoài đùi ngay là trục xử trí [NGOÀI ABSTRACT].
 
-&emsp;Liều adrenaline tiêm bắp, khoảng nhắc lại, thể tích dịch, truyền adrenaline tĩnh mạch khi kháng trị và theo dõi thai chi tiết gắn nhãn [NGOÀI ABSTRACT].
+&emsp;**Liều gốc người lớn: adrenaline 500 microgam (0,5 mg = 0,5 mL dung dịch 1 mg/mL) tiêm bắp mặt ngoài đùi, nhắc lại sau 5 phút nếu không cải thiện** (Resuscitation Council UK 2021, toàn văn PMC8139870) [FULL TEXT VERIFIED]. Thể tích dịch, truyền adrenaline tĩnh mạch khi kháng trị và theo dõi thai chi tiết gắn nhãn [NGOÀI ABSTRACT].
 
 &emsp;Thuốc kháng histamine và corticosteroid không thay adrenaline và không được làm chậm adrenaline, dịch hoặc đường thở [NGOÀI ABSTRACT].
 
 
-![Lưu đồ phản vệ kháng trị (Refractory anaphylaxis) của Resuscitation Council UK 2021: khi không cải thiện sau adrenaline tiêm bắp, lập đường truyền lớn, truyền dịch nhanh, truyền adrenaline tĩnh mạch, gọi hỗ trợ sớm, điểm dạy là leo thang sau tiêm bắp và ảnh không phải hình tiêm bắp đùi nên tiêm bắp mặt ngoài đùi dạy bằng chữ kèm lưu đồ này. Nguồn: Resuscitation Council UK.](images/14_phan_ve_adrenaline_rcuk.jpg)
+![Lưu đồ phản vệ kháng trị (Refractory anaphylaxis) của Resuscitation Council UK 2021: khi không cải thiện sau adrenaline tiêm bắp, lập đường truyền lớn, truyền dịch nhanh, truyền adrenaline tĩnh mạch, gọi hỗ trợ sớm, điểm dạy là leo thang sau tiêm bắp; **mọi số in trên ảnh (truyền adrenaline tĩnh mạch, bolus dịch, đích SpO2) là bước kháng trị chuyên sâu tầng R0 [NGOÀI ABSTRACT], không thay liều gốc 500 microgam tiêm bắp** và không tự dùng nếu chưa đối chiếu phác đồ địa phương. Nguồn: Resuscitation Council UK.](images/14_phan_ve_adrenaline_rcuk.jpg)
 
 ### 5.6 Ngộ độc thuốc tê toàn thân và nhũ tương lipid
 
@@ -610,7 +613,7 @@ Tầng 1 Nguyên nhân gốc: mất máu / sepsis / phản vệ / thuốc tê / 
 
 &emsp;Ảnh checklist ASRA trong bài có in liều lipid, và liều in trên ảnh gắn nhãn [NGOÀI ABSTRACT] vì abstract ASRA không chứa liều.
 
-![Checklist xử trí ngộ độc thuốc tê toàn thân (LAST) của ASRA: gọi hỗ trợ, đường thở/oxy 100%, kiểm soát co giật, và nhũ tương lipid 20% (bolus 1,5 mL/kg, truyền 0,25 mL/kg/phút), điểm dạy là lipid là thuốc gốc cạnh hồi sức, liều trên ảnh gắn nhãn ngoài abstract và đối chiếu bản ASRA hiện hành. Nguồn: American Society of Regional Anesthesia and Pain Medicine.](images/19_last_lipid_asra.jpg)
+![Checklist xử trí ngộ độc thuốc tê toàn thân (LAST) của ASRA: gọi hỗ trợ, đường thở/oxy 100%, benzodiazepine ưu tiên chống co giật (tránh propofol khi huyết động không ổn), tránh vasopressin/chẹn kênh calci/chẹn beta/thuốc tê, giảm adrenaline dưới 1 microgam/kg, nhũ tương lipid 20% bolus 1,5 mL/kg rồi truyền 0,25 mL/kg/phút, nhắc bolus/tăng truyền/giới hạn khoảng 10 mL/kg trong 30 phút đều in trên ảnh; **toàn bộ liều in trên ảnh là tầng R0 [NGOÀI ABSTRACT]**, điểm dạy là lipid là thuốc gốc cạnh hồi sức và phải đối chiếu bản ASRA hiện hành/phác đồ địa phương trước khi dùng. Nguồn: American Society of Regional Anesthesia and Pain Medicine.](images/19_last_lipid_asra.jpg)
 
 ### 5.7 Sốc tim và sốc tắc nghẽn: dịch phải khác sốc mất máu
 
@@ -635,16 +638,16 @@ Tầng 1 Nguyên nhân gốc: mất máu / sepsis / phản vệ / thuốc tê / 
 
 &emsp;Katz và cộng sự năm 2005 ghi khuyến cáo mổ lấy thai quanh ngừng tim trong 4 phút từ năm 1986, đồng thời cảnh báo ca báo cáo ủng hộ nhưng xa mới chứng minh được và thiên lệch chọn lọc lớn [ABSTRACT VERIFIED].
 
-&emsp;Quy tắc thực hành bắt đầu mổ ở phút 4 và lấy thai ở phút 5, vị trí ép tim, tuổi thai ngưỡng và kỹ thuật rạch gắn nhãn [NGOÀI ABSTRACT] và đối chiếu toàn văn AHA hiện hành trước khi dạy như chuẩn.
+&emsp;**Mốc vận hành duy nhất: chuẩn bị dao ngay khi nhận diện ngừng tim; nếu đáy tử cung ngang hoặc trên rốn (khoảng từ 20 tuần) và chưa có tuần hoàn tự nhiên, rạch bắt đầu không muộn phút 4, mục tiêu lấy thai trong 5 phút; đáy dưới rốn thì không mổ quanh ngừng tim mà hồi sức chuẩn.** Mốc 4 phút là điểm bắt đầu rạch, 5 phút là mục tiêu lấy thai — không phải chờ đủ 5 phút mới quyết định [NGOÀI ABSTRACT].
 
 &emsp;Mục tiêu mổ lấy thai quanh ngừng tim trước hết là cứu mẹ bằng giải phóng chèn ép tĩnh mạch chủ và tăng cơ hội tuần hoàn tự nhiên, đồng thời cho thai cơ hội sống, nên chuẩn bị dao mổ tại giường hồi sức là yêu cầu hệ thống [NGOÀI ABSTRACT].
 
 
-![Đẩy tử cung sang trái bằng tay (manual left uterine displacement): hai tay đẩy tử cung lên và sang trái (A) hoặc một tay (B) khi ép tim thai phụ, điểm dạy là giải phóng chèn ép tĩnh mạch chủ trong hồi sức. Nguồn: American Heart Association, Circulation.](images/15_day_tu_cung_sang_trai_aha.jpg)
+![Đẩy tử cung sang trái bằng tay (manual left uterine displacement): hai tay đẩy tử cung lên và sang trái của sản phụ (A) hoặc một tay (B) khi ép tim thai phụ — trái ở đây là trái của sản phụ, không suy từ phía trái của hình — điểm dạy là giải phóng chèn ép tĩnh mạch chủ trong hồi sức. Nguồn: American Heart Association, Circulation.](images/15_day_tu_cung_sang_trai_aha.jpg)
 
-![Thuật toán ngừng tim thai kỳ trong bệnh viện (Cardiac Arrest in Pregnancy In-Hospital ACLS Algorithm): ép tim chất lượng cao, đội ngừng tim sản khoa, can thiệp mẹ và sản khoa song song, mổ lấy thai quanh tử vong nếu không có tuần hoàn tự nhiên trong 5 phút, điểm dạy là hồi sức mẹ và sản khoa chạy song song, mốc thời gian trên ảnh gắn nhãn ngoài abstract. Nguồn: American Heart Association.](images/16_ngung_tim_thai_ky_aha.jpg)
+![Thuật toán ngừng tim thai kỳ trong bệnh viện (Cardiac Arrest in Pregnancy In-Hospital ACLS Algorithm): ép tim chất lượng cao, đội ngừng tim sản khoa, can thiệp mẹ và sản khoa song song, mổ lấy thai quanh tử vong nếu không có tuần hoàn tự nhiên trong 5 phút; **hòa giải mốc: chuẩn bị ngay, rạch không muộn phút 4 khi đáy tử cung ngang/trên rốn, 5 phút trên ảnh là mục tiêu lấy thai, không phải mốc chờ quyết định** [NGOÀI ABSTRACT], điểm dạy là hồi sức mẹ và sản khoa chạy song song. Nguồn: American Heart Association.](images/16_ngung_tim_thai_ky_aha.jpg)
 
-![Mổ lấy thai quanh tử vong (Perimortem Cesarean Delivery): A rạch dọc thành bụng từ đáy tử cung tới khớp mu, B bộc lộ tử cung, C rạch nhỏ đoạn dưới tử cung bằng dao mổ, D mở dọc tử cung bằng kéo băng, E lấy thai, hút mũi miệng, kẹp cắt dây rốn, điểm dạy là kỹ thuật lấy thai nhanh tại giường hồi sức. Nguồn: NAEMSP.](images/17_mo_lay_thai_quanh_tu_vong.jpg)
+![Mổ lấy thai quanh tử vong (Perimortem Cesarean Delivery): A rạch dọc thành bụng từ đáy tử cung tới khớp mu, B bộc lộ mặt trước tử cung và đẩy bàng quang xuống dưới, C rạch dọc nhỏ qua đoạn dưới tử cung bằng dao mổ, D mở dọc tử cung tới đáy tử cung bằng kéo băng, E lấy thai, hút mũi miệng, kẹp cắt dây rốn, điểm dạy là kỹ thuật lấy thai nhanh tại giường hồi sức. Nguồn in trên ảnh: sinaem.org/foam/trauma-in-pregnancy.](images/17_mo_lay_thai_quanh_tu_vong.jpg)
 
 ### 5.9 Phác đồ mẫu
 
@@ -662,7 +665,7 @@ Tầng 1 Nguyên nhân gốc: mất máu / sepsis / phản vệ / thuốc tê / 
 #### Phác đồ 2: Sốc phân bố do phản vệ kháng sinh quanh mổ lấy thai
 
 - Dừng kháng sinh nghi ngờ, gọi hỗ trợ, đường thở, oxy và đẩy tử cung sang trái hoặc nghiêng trái khi còn thai lớn [NGOÀI ABSTRACT].
-- Adrenaline tiêm bắp mặt ngoài đùi ngay, liều và nhắc lại theo quy trình phản vệ hiện hành gắn nhãn [NGOÀI ABSTRACT].
+- Adrenaline 500 microgam (0,5 mL dung dịch 1 mg/mL) tiêm bắp mặt ngoài đùi ngay, nhắc lại sau 5 phút nếu không cải thiện [FULL TEXT VERIFIED].
 - Dịch tinh thể cân bằng nhanh khi tụt huyết áp, thể tích gắn nhãn [NGOÀI ABSTRACT], đồng thời theo dõi phổi và oxy máu.
 - Truyền adrenaline tĩnh mạch và hồi sức khi kháng trị theo lưu đồ Resuscitation Council UK, liều gắn nhãn [NGOÀI ABSTRACT].
 - Không để kháng histamine hoặc corticosteroid làm chậm adrenaline, ghi tác nhân dị ứng và theo dõi phản vệ hai pha [NGOÀI ABSTRACT].
@@ -739,7 +742,7 @@ Plan B: phẫu thuật, can thiệp mạch, tái tưới máu hoặc hồi sức
 7. **Bẫy dopamine hoặc vận mạch thay thể tích:** dopamine nhiều rối loạn nhịp hơn noradrenaline, vận mạch trên bể chứa rỗng giữ huyết áp giả tạo [ABSTRACT VERIFIED].
    Noradrenaline cho phân bố, phenylephrine cho tê tủy sống, máu và cầm máu cho mất máu [ABSTRACT VERIFIED].
 8. **Bẫy sợ adrenaline hại thai trong phản vệ:** đa số bài đề xuất xử trí phản vệ thai kỳ như không thai và dùng adrenaline [ABSTRACT VERIFIED].
-   Adrenaline tiêm bắp ngay, liều gắn nhãn [NGOÀI ABSTRACT], không để kháng histamine làm chậm adrenaline.
+   Adrenaline 500 microgam tiêm bắp ngay [FULL TEXT VERIFIED], không để kháng histamine làm chậm adrenaline.
 9. **Bẫy oxytocin bolus nhanh ở người bệnh huyết động kém:** bolus làm huyết áp động mạch trung bình giảm rõ hơn truyền chậm [ABSTRACT VERIFIED].
    Truyền oxytocin chậm khi bệnh tim hoặc huyết áp không ổn định, liều chuẩn gắn nhãn [NGOÀI ABSTRACT].
 10. **Bẫy ngộ độc thuốc tê chỉ nghĩ co giật:** biểu hiện có thể chậm và tiến triển rối loạn nhịp, ngừng tim [ABSTRACT VERIFIED].
@@ -763,8 +766,8 @@ Plan B: phẫu thuật, can thiệp mạch, tái tưới máu hoặc hồi sức
 | Noradrenaline | Vận mạch tuyến đầu sốc phân bố [ABSTRACT VERIFIED] | Liều truyền ngoài abstract [NGOÀI ABSTRACT] |
 | Phenylephrine | Tụt huyết áp tê tủy sống, ít toan thai [ABSTRACT VERIFIED] | Liều ngoài abstract [NGOÀI ABSTRACT] |
 | Ephedrine | Ít chậm nhịp mẹ, nhiều toan thai hơn [ABSTRACT VERIFIED] | Liều ngoài abstract [NGOÀI ABSTRACT] |
-| Adrenaline tiêm bắp | Phản vệ thai kỳ [ABSTRACT VERIFIED] | Liều ngoài abstract [NGOÀI ABSTRACT] |
-| Nhũ tương lipid 20% | Ngộ độc thuốc tê [ABSTRACT VERIFIED] | Liều ngoài abstract [NGOÀI ABSTRACT] |
+| Adrenaline 500 microgam tiêm bắp mặt ngoài đùi, nhắc sau 5 phút | Phản vệ thai kỳ [ABSTRACT VERIFIED] | Liều toàn văn Resuscitation Council UK 2021 [FULL TEXT VERIFIED]; truyền tĩnh mạch kháng trị vẫn [NGOÀI ABSTRACT] |
+| Nhũ tương lipid 20% | Ngộ độc thuốc tê [ABSTRACT VERIFIED] | Liều in trên ảnh ASRA là tầng R0 [NGOÀI ABSTRACT], đối chiếu bản hiện hành |
 | Calci ion hóa từ 0,9 mmol/L | Bảo vệ cầm máu truyền máu lớn [ABSTRACT VERIFIED] | Liều calci ngoài abstract [NGOÀI ABSTRACT] |
 | Oxytocin truyền chậm | Tránh tụt huyết áp bolus [ABSTRACT VERIFIED] | Liều chuẩn ngoài abstract [NGOÀI ABSTRACT] |
 
@@ -825,7 +828,7 @@ Plan B: phẫu thuật, can thiệp mạch, tái tưới máu hoặc hồi sức
 
 &emsp;**Bước 3 — Xét nghiệm quyết định:** ABCDE, oxy máu, mạch, huyết áp, chỉ số sốc, nghe phổi, khám da và đường thở, đồng thời loại trừ chảy máu, tê tủy sống, oxytocin bolus và thuyên tắc ối [NGOÀI ABSTRACT].
 
-&emsp;**Bước 4 — Hướng xử trí:** dừng kháng sinh, gọi hỗ trợ, đẩy tử cung sang trái, adrenaline tiêm bắp mặt ngoài đùi ngay với liều gắn nhãn [NGOÀI ABSTRACT], dịch tinh thể cân bằng và leo thang truyền adrenaline khi kháng trị.
+&emsp;**Bước 4 — Hướng xử trí:** dừng kháng sinh, gọi hỗ trợ, đẩy tử cung sang trái, adrenaline 500 microgam tiêm bắp mặt ngoài đùi ngay, nhắc sau 5 phút nếu không cải thiện [FULL TEXT VERIFIED], dịch tinh thể cân bằng và leo thang truyền adrenaline khi kháng trị.
 
 &emsp;**Bước 5 — Theo dõi và tư vấn:** theo dõi đường thở, huyết áp, oxy máu, tim thai sau khi mẹ ổn định, phản vệ hai pha, ghi dị ứng và hội chẩn dị ứng, gây mê cho lần sau [NGOÀI ABSTRACT].
 
@@ -837,7 +840,7 @@ Plan B: phẫu thuật, can thiệp mạch, tái tưới máu hoặc hồi sức
 
 &emsp;**Bước 3 — Xét nghiệm quyết định:** không chờ xét nghiệm, đánh giá nhịp tim, đường thở, oxy máu, đường truyền trên cơ hoành và nguyên nhân có thể đảo ngược song song ép tim [NGOÀI ABSTRACT].
 
-&emsp;**Bước 4 — Hướng xử trí:** ép tim chất lượng cao, đẩy tử cung sang trái liên tục, sốc điện và thuốc theo thuật toán người lớn gắn nhãn [NGOÀI ABSTRACT], chuẩn bị mổ lấy thai quanh ngừng tim sớm theo mốc 4 phút của Katz và cộng sự năm 2005 [ABSTRACT VERIFIED].
+&emsp;**Bước 4 — Hướng xử trí:** ép tim chất lượng cao, đẩy tử cung sang trái liên tục, sốc điện và thuốc theo thuật toán người lớn gắn nhãn [NGOÀI ABSTRACT], chuẩn bị dao ngay, đáy tử cung ngang/trên rốn và chưa tuần hoàn tự nhiên thì rạch không muộn phút 4, lấy thai mục tiêu trong 5 phút [NGOÀI ABSTRACT].
 
 &emsp;**Bước 5 — Theo dõi và tư vấn:** hồi sức sau tuần hoàn tự nhiên, tìm nguyên nhân, hồi sức tích cực, chăm sóc sơ sinh và tư vấn gia đình về tiên lượng mẹ, thai và thiên lệch bằng chứng mổ quanh ngừng tim [ABSTRACT VERIFIED].
 
@@ -905,10 +908,10 @@ Plan B: phẫu thuật, can thiệp mạch, tái tưới máu hoặc hồi sức
 | Băng huyết sau sinh | Cầm máu, tranexamic acid, máu cân bằng | Tranexamic acid 1 g, trong 3 giờ đầu [ABSTRACT VERIFIED] |
 | Fibrinogen từ 2 g/L trở xuống | Báo động nặng, chuẩn bị thay thế | Dự báo băng huyết nặng [ABSTRACT VERIFIED] |
 | Tụt huyết áp tê tủy sống | Đẩy tử cung trái, phenylephrine | Ít toan thai hơn ephedrine [ABSTRACT VERIFIED] |
-| Mề đay, khò khè, tụt huyết áp sau thuốc | Adrenaline tiêm bắp ngay | Phản vệ, liều ngoài abstract [NGOÀI ABSTRACT] |
-| Co giật sau thuốc tê | Dừng thuốc tê, đường thở, lipid ASRA | LAST, liều ngoài abstract [NGOÀI ABSTRACT] |
+| Mề đay, khò khè, tụt huyết áp sau thuốc | Adrenaline 500 microgam tiêm bắp ngay | Phản vệ [FULL TEXT VERIFIED] |
+| Co giật sau thuốc tê | Dừng thuốc tê, đường thở, lipid ASRA | LAST, liều in trên ảnh tầng R0 [NGOÀI ABSTRACT] |
 | Khó thở, thất phải giãn | Oxy, hội chẩn thuyên tắc phổi, hạn chế dịch | Sốc tắc nghẽn [NGOÀI ABSTRACT] |
-| Ngừng tim thai kỳ | Ép tim, đẩy tử cung trái, chuẩn bị mổ quanh ngừng tim | Mốc 4 phút, bằng chứng thiên lệch [ABSTRACT VERIFIED] |
+| Ngừng tim thai kỳ | Ép tim, đẩy tử cung trái, chuẩn bị dao ngay | Đáy tử cung ngang/trên rốn + chưa tuần hoàn tự nhiên: rạch không muộn phút 4, lấy thai mục tiêu 5 phút [NGOÀI ABSTRACT] |
 
 ---
 
@@ -917,8 +920,8 @@ Plan B: phẫu thuật, can thiệp mạch, tái tưới máu hoặc hồi sức
 1. Sốc là mất cân bằng cung và cầu oxy của mô, phân loại 4 nhóm giảm thể tích, phân bố, tim và tắc nghẽn [ABSTRACT VERIFIED].
 2. Gọi tên nhóm sốc và nguyên nhân gốc trước hồi sức máy móc, vì điều trị gốc từng nhóm khác nhau [ABSTRACT VERIFIED].
 3. Sinh lý thai kỳ che dấu mất máu, huyết áp tụt là dấu muộn và chỉ số sốc cảnh báo sớm hơn [NGOÀI ABSTRACT].
-4. Chỉ số sốc dưới 0,9 loại trừ tốt, 0,9–1,69 tăng nguy cơ, từ 1,4 và 1,7 trở lên leo thang khẩn [ABSTRACT VERIFIED].
-5. MEOWS nhạy 89% và giá trị dự báo âm 98% nhưng giá trị dự báo dương chỉ 39%, nên là công cụ leo thang [ABSTRACT VERIFIED].
+4. Chỉ số sốc dưới 0,9 loại trừ mạnh ở băng huyết nhưng không loại trừ chắc ở sepsis (độ nhạy 80,0%), 0,9–1,69 tăng nguy cơ, từ 1,4 và 1,7 trở lên leo thang khẩn [ABSTRACT VERIFIED].
+5. MEOWS của Singh nhạy 89% và giá trị dự báo âm 98% nhưng giá trị dự báo dương chỉ 39%, nên là công cụ leo thang; chart MOEWS sepsis trong bài không phải chart Singh [ABSTRACT VERIFIED].
 6. Lactate, thiếu hụt kiềm và đổ đầy mao mạch cùng đánh giá tưới máu mô và đáp ứng hồi sức [ABSTRACT VERIFIED].
 7. Dịch tinh thể cân bằng ưu tiên hơn saline, máu cân bằng sớm khi băng huyết nặng và tranexamic acid 1 g trong 3 giờ đầu [ABSTRACT VERIFIED].
 8. Fibrinogen thấp dự báo băng huyết nặng, calci ion hóa từ 0,9 mmol/L trở lên bảo vệ cầm máu [ABSTRACT VERIFIED].
@@ -947,7 +950,7 @@ Plan B: phẫu thuật, can thiệp mạch, tái tưới máu hoặc hồi sức
 
 &emsp;Giới hạn thứ tư là số sinh lý thai kỳ về thể tích máu, cung lượng tim và huyết áp không nằm trong abstract Soma-Pillay và cộng sự, nên bài dạy định tính kèm nhãn [NGOÀI ABSTRACT].
 
-&emsp;Giới hạn thứ năm là liều noradrenaline, phenylephrine, adrenaline phản vệ, lipid LAST, calci và thể tích dịch bolus sản khoa không nằm trong abstract, nên mọi liều thực hành dạy kèm nhãn [NGOÀI ABSTRACT].
+&emsp;Giới hạn thứ năm là liều noradrenaline, phenylephrine, truyền adrenaline tĩnh mạch kháng trị, lipid LAST, calci và thể tích dịch bolus sản khoa không nằm trong abstract nên dạy kèm nhãn [NGOÀI ABSTRACT]; ngoại lệ duy nhất là adrenaline tiêm bắp phản vệ 500 microgam đã đối chiếu toàn văn Resuscitation Council UK 2021 [FULL TEXT VERIFIED], và mọi số in sẵn trên ảnh lưu đồ vẫn là tầng R0 [NGOÀI ABSTRACT].
 
 &emsp;Giới hạn thứ sáu là bằng chứng hồi sức chủ yếu suy rộng từ người lớn không mang thai, chấn thương và sepsis, gồm SMART, PROPPR, SOAP II, VASST, ANDROMEDA-SHOCK và base deficit chấn thương [ABSTRACT VERIFIED].
 
@@ -963,7 +966,7 @@ Plan B: phẫu thuật, can thiệp mạch, tái tưới máu hoặc hồi sức
 
 | Tầng rà | Nội dung rà soát | Trạng thái nguồn |
 |---|---|---|
-| R0 thuốc | Liều noradrenaline, phenylephrine, ephedrine, adrenaline, lipid, calci [NGOÀI ABSTRACT] | Đối chiếu phác đồ địa phương trước dùng |
+| R0 thuốc | Liều noradrenaline, phenylephrine, ephedrine, truyền adrenaline tĩnh mạch, lipid, calci [NGOÀI ABSTRACT] (adrenaline tiêm bắp 500 microgam đã verify toàn văn) | Đối chiếu phác đồ địa phương trước dùng |
 | R0 ngưỡng | Thể tích dịch bolus, mục tiêu huyết áp sản khoa, ngưỡng thay fibrinogen [NGOÀI ABSTRACT] | Không trình bày như số abstract |
 | R0 chống chỉ định | Tranexamic acid chi tiết, chống đông thuyên tắc phổi, thuốc LAST cần tránh [NGOÀI ABSTRACT] | Hội chẩn chuyên khoa |
 | R0 điểm dừng | Dừng dịch khi quá tải, leo thang phẫu thuật, chuyển tuyến, mổ quanh ngừng tim [NGOÀI ABSTRACT] | Dựa xu hướng tưới máu |
@@ -972,7 +975,7 @@ Plan B: phẫu thuật, can thiệp mạch, tái tưới máu hoặc hồi sức
 | R1 máu và cầm máu | Tranexamic acid, fibrinogen dự báo, calci ion hóa [ABSTRACT VERIFIED] | Mốc dự báo khác ngưỡng điều trị |
 | R1 vận mạch | Noradrenaline, vasopressin, phenylephrine so ephedrine [ABSTRACT VERIFIED] | Liều thực hành ngoài abstract |
 
-&emsp;Tầng R0 gồm thuốc, ngưỡng, chống chỉ định và điểm dừng chưa có số nguyên văn abstract, trừ tranexamic acid WOMAN, nên toàn bộ tầng R0 phải đối chiếu phác đồ địa phương và chuyên khoa trước khi dùng tại giường bệnh [NGOÀI ABSTRACT].
+&emsp;Tầng R0 gồm thuốc, ngưỡng, chống chỉ định và điểm dừng chưa có số nguyên văn abstract, trừ tranexamic acid WOMAN và adrenaline tiêm bắp phản vệ đã đối chiếu toàn văn, nên toàn bộ tầng R0 còn lại — kể cả số in trên ảnh — phải đối chiếu phác đồ địa phương và chuyên khoa trước khi dùng tại giường bệnh [NGOÀI ABSTRACT].
 
 &emsp;Tầng R1 gồm chỉ số sốc, tưới máu, máu, cầm máu và vận mạch có mốc nguyên văn abstract, nhưng phải phân biệt mốc dự báo với ngưỡng điều trị và quần thể gốc với sản phụ [ABSTRACT VERIFIED].
 
