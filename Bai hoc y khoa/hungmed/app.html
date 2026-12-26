@@ -487,6 +487,27 @@
       html { scroll-behavior: auto !important; }
       * { transition: none !important; animation: none !important; }
     }
+    #mainTopBar > div:last-child { min-width: 0; }
+    #scrollViewport { scrollbar-gutter: stable; padding-inline: clamp(20px, 3vw, 56px); }
+    #readingWorkspaceWrap { gap: clamp(24px, 3vw, 56px); }
+    #articleContainer:has(#splitArticleWrap.hidden) { max-width: 76ch; }
+    #articleContainer:has(#splitArticleWrap:not(.hidden)) { max-width: none; }
+    body.zen-mode #readingWorkspaceWrap #articleContainer { max-width: 62ch; }
+    #articleLeadHeader { padding-bottom: 1.25rem; border-bottom: 1px solid var(--border); }
+    #articleLeadHeader h1 { font-size: clamp(1.65rem, 2.2vw, 2.25rem); line-height: 1.26; text-wrap: balance; }
+    #stickyRightToc { width: clamp(200px, 16vw, 264px); max-height: calc(100dvh - 160px); }
+    #stickyTocList a { display: block; padding-block: 6px; font-size: 13px; line-height: 1.45; }
+    #studyBar { display: flex; flex: none; align-items: center; justify-content: center; gap: 8px;
+      padding: 5px 24px; border-top: 1px solid var(--border); background: var(--surface); }
+    #studyBar button:is(#bmFab,#npFab,#pomoFab) { position: static; padding: 0 14px; min-height: 36px;
+      border: 0; border-radius: 6px; box-shadow: none; font-size: 13px; font-weight: 600; transform: none; }
+    #studyBar button:is(#bmFab,#npFab,#pomoFab):hover { background: var(--surface-2); color: var(--accent); }
+    #studyBar svg { width: 17px; height: 17px; color: var(--accent); }
+    body.zen-mode #studyBar { display: none; }
+    @media (max-width: 640px) {
+      #studyBar { gap: 0; padding-inline: 0; }
+      #studyBar button:is(#bmFab,#npFab,#pomoFab) { padding-inline: 6px; font-size: 12px; }
+    }
   </style>
 </head>
 <body class="h-screen w-screen flex overflow-hidden select-text bg-[var(--bg)] text-[var(--text)]">
@@ -666,12 +687,6 @@
             </div>
           </div>
         </div>
-        <!-- Nút chuyển sang bản Mobile trực tiếp -->
-        <a href="mobile.html" onclick="localStorage.setItem('ped_viewer_target','mobile')" class="px-2 py-1 rounded border border-[var(--border)] bg-[var(--surface-2)] text-[var(--accent)] font-semibold text-xs flex items-center gap-1 shadow-sm shrink-0" title="Chuyển sang bản Mobile">
-          <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
-          <span class="hidden sm:inline">Bản Mobile</span>
-        </a>
-
         <!-- Zen -->
         <button onclick="toggleZenMode()" id="zenBtn" class="px-2.5 py-1 rounded border border-[var(--border)] bg-[var(--surface)] text-[var(--text-muted)] hover:text-[var(--text)] font-medium transition" title="Chế độ đọc tập trung (Z)" aria-label="Chế độ đọc tập trung">
           Zen
@@ -790,6 +805,21 @@
           <div id="stickyTocList" class="space-y-0.5"></div>
         </aside>
       </div>
+    </div>
+
+    <div id="studyBar" role="group" aria-label="Công cụ học tập">
+      <button id="bmFab" type="button" onclick="bmTogglePanel()">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg>
+        Đọc dở <span id="bmFabCount" class="hidden">0</span>
+      </button>
+      <button id="npFab" type="button" onclick="npTogglePanel()">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 4H4v16h16V10M9 15l1-4 9-9 3 3-9 9z"/></svg>
+        Ghi chú
+      </button>
+      <button id="pomoFab" type="button" onclick="togglePomo()">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="14" r="8"/><path d="M9 2h6m-3 0v4m0 4v5l3 1"/></svg>
+        Pomodoro <span id="pomoFabTime"></span>
+      </button>
     </div>
 
     <!-- DOCK NỔI KHI BẬT ZEN MODE (GÓC DƯỚI PHẢI) -->
@@ -2432,7 +2462,6 @@
 #pomoStartBtn{background:#dc2626;border-color:#dc2626;color:#fff}
 .pomo-note{font-size:12px;color:var(--text-muted);text-align:center;margin-top:8px;line-height:1.5}
 </style>
-<button id="pomoFab" type="button" aria-label="Mở hẹn giờ Pomodoro" onclick="togglePomo()">🍅<span id="pomoFabTime"></span></button>
 <div id="pomoOverlay" onclick="if(event.target===this)togglePomo(false)">
   <div class="pomo-card" role="dialog" aria-label="Hẹn giờ Pomodoro">
     <div class="pomo-head"><span class="pomo-title">🍅 Pomodoro</span><button type="button" class="pomo-x" onclick="togglePomo(false)" aria-label="Đóng">✕</button></div>
@@ -2553,7 +2582,6 @@ render();
 #bmResumePill .bm-pill-x{background:none;border:none;color:#fff;font-size:14px;cursor:pointer;padding:0 2px;flex-shrink:0}
 #bmResumePill .bm-pill-text{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 </style>
-<button id="bmFab" type="button" aria-label="Bài đang đọc dở" onclick="bmTogglePanel()">🔖<span id="bmFabCount" class="hidden">0</span></button>
 <button id="bmResumePill" type="button" onclick="bmResumePillGo()"><span class="bm-pill-text" id="bmResumeText"></span><span class="bm-pill-x" onclick="event.stopPropagation();bmHidePill()">✕</span></button>
 <div id="bmOverlay" onclick="if(event.target===this)bmTogglePanel(false)">
   <div class="bm-card">
@@ -2716,7 +2744,6 @@ body > main{transition:margin-right 200ms ease-out}
    áp dụng ở mọi chiều rộng ≥768px — hai rule lệch phạm vi nhau. */
 body.np-open #stickyRightToc{display:none !important}
 </style>
-<button id="npFab" type="button" aria-label="Mở nháp" onclick="npTogglePanel()">📝</button>
 <aside id="npPanel" aria-label="Nháp">
   <div class="np-panel-body">
     <div class="np-head"><span class="np-title">📝 Nháp</span><button type="button" class="np-x" onclick="npTogglePanel(false)" aria-label="Đóng">✕</button></div>
