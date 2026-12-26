@@ -1015,7 +1015,7 @@ Mẹ GDM → Con gái lập trình chuyển hóa (nhạy insulin ↓)
 
 &emsp;Chỉnh liều mỗi 3 ngày, tăng 2–4 IU mỗi lần cho tới khi glucose lúc đói đạt mục tiêu dưới 95 mg/dL.
 
-&emsp;Insulin bữa ăn (regular hoặc aspart/lispro) khởi đầu 0,1–0,2 IU/kg trước bữa ăn, tăng 1–2 IU mỗi 3 ngày cho tới khi glucose sau ăn 1 giờ đạt mục tiêu dưới 140 mg/dL.
+&emsp;Insulin bữa ăn (regular hoặc aspart/lispro): khi chỉ tăng glucose sau một bữa, khởi đầu liều nhỏ cố định khoảng 2–4 IU trước bữa đó (hoặc theo lượng carbohydrate), tăng 1–2 IU mỗi 3 ngày cho tới khi glucose sau ăn 1 giờ đạt mục tiêu dưới 140 mg/dL. **Đính chính 26/12/2026:** bản trước ghi "0,1–0,2 IU/kg trước bữa ăn" là mơ hồ nhân liều — nếu nhân cho cả 3 bữa rồi cộng insulin nền 0,2 IU/kg sẽ thành 0,5–0,8 IU/kg/ngày ngay từ khởi đầu ở người chỉ tăng sau ăn, nguy cơ hạ đường huyết. Khi cần phác đồ đầy đủ, tổng liều ngày khởi đầu khoảng 0,7–1,0 IU/kg/ngày chia basal khoảng một nửa và prandial khoảng một nửa chia cho các bữa, không phải 0,1–0,2 IU/kg cho mỗi bữa cộng thêm nền. Nguồn: ACOG Practice Bulletin No. 190, Gestational Diabetes Mellitus; ADA Standards of Care [NGOÀI ABSTRACT].
 
 &emsp;Insulin aspart và lispro được ưu tiên hơn regular vì tác dụng nhanh hơn, tiêm ngay trước bữa ăn, và ít gây hạ đường huyết giữa các bữa ăn.
 
@@ -1295,12 +1295,12 @@ Hậu sản 4–12 tuần: OGTT 75 g sàng lọc đái tháo đường type 2 (B
   - *Chống chỉ định:* Hạ đường huyết nặng, dị ứng insulin.
   - *Ghi chú:* Không qua nhau thai; nguy cơ hạ đường huyết qua đêm nếu bỏ bữa sáng.
 - **Insulin regular (insulin bữa ăn, tác dụng ngắn):**
-  - *Liều & Đường dùng:* 0,1–0,2 IU/kg tiêm dưới da trước bữa ăn 30 phút — tăng 1–2 IU mỗi 3 ngày tới khi glucose sau ăn 1 giờ đạt mục tiêu.
+  - *Liều & Đường dùng:* Khởi đầu khoảng 2–4 IU tiêm dưới da trước bữa ăn 30 phút khi chỉ tăng sau bữa đó — tăng 1–2 IU mỗi 3 ngày tới khi glucose sau ăn 1 giờ đạt mục tiêu (đính chính 26/12/2026, bỏ cách ghi 0,1–0,2 IU/kg/bữa gây nhân liều).
   - *Chỉ định:* GDM tăng glucose sau ăn là chính.
   - *Chống chỉ định:* Hạ đường huyết nặng (đặc biệt khi tiêm quá liều hoặc bỏ bữa).
   - *Ghi chú:* Tiêm trước ăn 30 phút; ít được ưu tiên hơn aspart/lispro vì tác dụng chậm hơn.
 - **Insulin aspart / lispro (insulin bữa ăn, tác dụng nhanh):**
-  - *Liều & Đường dùng:* 0,1 IU/kg tiêm dưới da ngay trước bữa ăn — tăng 1–2 IU mỗi 3 ngày.
+  - *Liều & Đường dùng:* Khởi đầu khoảng 2–4 IU tiêm dưới da ngay trước bữa ăn khi chỉ tăng sau bữa đó — tăng 1–2 IU mỗi 3 ngày (đính chính 26/12/2026, bỏ cách ghi 0,1 IU/kg/bữa gây nhân liều khi cộng 3 bữa và insulin nền).
   - *Chỉ định:* GDM tăng glucose sau ăn là chính; ưu tiên hơn regular.
   - *Chống chỉ định:* Tiền sử hạ đường huyết nặng, dị ứng với insulin tác dụng nhanh.
   - *Ghi chú:* Tiêm ngay trước bữa ăn, tiện hơn và ít hạ đường huyết giữa bữa hơn regular.

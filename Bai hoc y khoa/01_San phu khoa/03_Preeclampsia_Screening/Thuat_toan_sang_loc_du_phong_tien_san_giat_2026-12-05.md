@@ -762,6 +762,10 @@ Dạy thế nào: Dạy thai phụ sau tiền sản giật cần theo dõi huy�
 
 &emsp;**Hạ huyết áp nặng:** Khi huyết áp ≥160/110 mmHg, hạ huyết áp trong 30–60 phút bằng labetalol 20 mg tiêm tĩnh mạch, nhắc lại 40 mg rồi 80 mg mỗi 10 phút (tối đa 300 mg), hoặc hydralazine 5–10 mg tiêm tĩnh mạch, hoặc nifedipine 10 mg uống, theo ACOG 2020 [GUIDELINE VERIFIED].
 
+&emsp;**Điểm dừng magnesium sulfate (đính chính 26/12/2026 — bản trước thiếu điểm dừng):** Ngừng hoặc giảm truyền ngay và gọi hồi sức nếu mất phản xạ gân xương, nhịp thở dưới 12 lần mỗi phút, nước tiểu dưới 30 mL mỗi giờ, hoặc suy thận; giải độc bằng canxi gluconate 1 g (10 mL dung dịch 10%) truyền tĩnh mạch chậm trong khoảng 10 phút kèm hỗ trợ hô hấp. Suy thận phải giảm liều duy trì và theo dõi nồng độ magnesium. Tổng thời gian thường không quá 24 giờ sau sinh hoặc sau cơn co giật cuối; co giật tái phát khi đang truyền thì bolus thêm 2–4 g tĩnh mạch chậm theo hội chẩn, đồng thời loại trừ nguyên nhân khác, không tăng truyền vô hạn.
+
+&emsp;**Điểm dừng hạ huyết áp cấp (đính chính 26/12/2026):** Mục tiêu là đưa huyết áp xuống dưới ngưỡng nặng (khoảng 140–150/90–100 mmHg), không hạ về bình thường trong vài phút. Labetalol tĩnh mạch tối đa cộng dồn 300 mg, tránh khi hen, suy tim mất bù, nhịp chậm/block nhĩ thất; hydralazine 5–10 mg tĩnh mạch nhắc lại mỗi 20–40 phút theo đáp ứng, chú ý tụt huyết áp và nhịp tim thai; nifedipine 10 mg uống nhắc lại mỗi 20 phút tối đa 50 mg trong giờ đầu theo phác đồ ACOG, không ngậm dưới lưỡi. Không đáp ứng sau liều tối đa của một thuốc thì đổi thuốc/hội chẩn hồi sức, theo dõi huyết áp mỗi 10–15 phút và tim thai liên tục trong lúc hạ áp.
+
 &emsp;**Corticosteroid trưởng thành phổi thai:** Betamethasone 12 mg tiêm bắp, 2 liều cách nhau 24 giờ, cho thai phụ có nguy cơ sinh non trước 34 tuần.
 
 &emsp;**Thời điểm sinh theo ACOG 2020:** Tiền sản giật không có dấu hiệu nặng ở 37 tuần trở đi thì sinh, tiền sản giật nặng thì sinh ở 34 tuần sau khi đã cho corticosteroid, tiền sản giật nặng trước 34 tuần có thể theo dõi nội trú chặt chẽ nếu mẹ và thai ổn định và không có chống chỉ định [GUIDELINE VERIFIED].
@@ -863,9 +867,9 @@ Dạy thế nào: Dạy thai phụ sau tiền sản giật cần theo dõi huy�
   - *Liều & Đường dùng:* Liều nạp 4 g truyền tĩnh mạch trong 20 phút, duy trì 1 g mỗi giờ
   - *Chỉ định:* Dự phòng và điều trị sản giật ở tiền sản giật nặng
   - *Chống chỉ định:* Nhược cơ nặng, suy thận nặng không theo dõi được
-  - *Ghi chú:* Theo dõi phản xạ gân xương, nhịp thở và lượng nước tiểu; chuẩn bị canxi gluconate giải độc
+  - *Ghi chú:* Theo dõi phản xạ gân xương, nhịp thở và lượng nước tiểu; chuẩn bị canxi gluconate giải độc. Điểm dừng: mất phản xạ, thở dưới 12 lần mỗi phút hoặc nước tiểu dưới 30 mL mỗi giờ thì ngừng/giảm truyền ngay (đính chính 26/12/2026)
 - **Labetalol:**
-  - *Liều & Đường dùng:* 200–2.400 mg mỗi ngày — uống — chia 2–3 lần; cấp cứu: 20 mg tiêm tĩnh mạch, nhắc lại 40 mg rồi 80 mg mỗi 10 phút
+  - *Liều & Đường dùng:* 200–2.400 mg mỗi ngày — uống — chia 2–3 lần; cấp cứu: 20 mg tiêm tĩnh mạch, nhắc lại 40 mg rồi 80 mg mỗi 10 phút, tối đa cộng dồn 300 mg (đính chính 26/12/2026)
   - *Chỉ định:* Hạ huyết áp mạn thai kỳ và tăng huyết áp nặng, ưu tiên khi cần kiểm soát nhịp tim nhanh kèm theo
   - *Chống chỉ định:* Hen phế quản, suy tim mất bù, block nhĩ thất độ 2–3
   - *Ghi chú:* Thuốc đầu tay trong thai kỳ theo ACOG PB 203; liều theo bảng liều đã đối chiếu toàn văn (Park và cộng sự, 2021)

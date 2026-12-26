@@ -1659,6 +1659,8 @@ thêm hormon nếu dùng trước khi tuyến giáp bị chặn.
 Điều trị hỗ trợ gồm cholestyramine, lithium, lọc huyết tương, ECMO, và cắt giáp chọn lọc khi
 kháng trị.
 
+**Liều cụ thể bão giáp trong thai kỳ (đính chính 26/12/2026 — bản trước thiếu liều):** Thuốc kháng giáp trước: PTU nạp 600–1.000 mg uống/qua ống thông dạ dày, rồi 200–250 mg mỗi 4 giờ (ưu tiên PTU trong bão giáp vì ức chế thêm chuyển T4 thành T3; methimazole 20 mg mỗi 6 giờ là lựa chọn thay thế). Chẹn beta: esmolol nạp 250–500 mcg/kg tĩnh mạch rồi truyền 50–100 mcg/kg/phút, hoặc propranolol 60–80 mg uống mỗi 4–6 giờ hay 1 mg tĩnh mạch chậm; tránh atenolol trong thai kỳ và thận trọng khi suy tim/hen. Corticosteroid: hydrocortisone 300 mg tĩnh mạch nạp rồi 100 mg tĩnh mạch mỗi 8 giờ. Iod chỉ cho sau thuốc kháng giáp ít nhất 1 giờ: SSKI 5 giọt (khoảng 250 mg) uống mỗi 6–8 giờ hoặc Lugol 10 giọt mỗi 8 giờ; không dùng lithium trong thai kỳ. Cholestyramine 4 g uống mỗi 6 giờ khi kháng trị. Hạ sốt bằng paracetamol và làm mát, tránh aspirin liều cao; điều trị yếu tố khởi phát, theo dõi tim thai, không mổ lấy thai trong cơn bão giáp trừ chỉ định sản khoa không trì hoãn được. Nguồn: Thyroid storm in pregnancy: a review, Thyroid Research 2024. PMID: 38229163 [NGOÀI ABSTRACT — liều theo bảng toàn văn bài tổng quan].
+
 Sau khi ổn định, cần điều trị dứt điểm cường giáp nền.
 
 Ở phụ nữ mang thai, bão giáp đe dọa cả mẹ và thai nhi, và cần hội chẩn đa chuyên khoa gồm nội
@@ -1672,7 +1674,7 @@ tiết, sản khoa, hồi sức, và nhi sơ sinh.
 >
 > Chẩn đoán là lâm sàng, không phải sinh hóa — thang điểm Burch-Wartofsky hỗ trợ, không thay thế lâm sàng.
 >
-> Điều trị cốt lõi: thuốc chẹn beta, thuốc kháng giáp liều cao, corticosteroid, iod dùng sau thuốc kháng giáp.
+> Điều trị cốt lõi: thuốc chẹn beta, thuốc kháng giáp liều cao, corticosteroid, iod dùng sau thuốc kháng giáp ít nhất 1 giờ. Liều cụ thể ở mục 9.4 (đính chính 26/12/2026).
 >
 > Yếu tố khởi phát: nhiễm trùng, phẫu thuật, chấn thương, ngừng đột ngột thuốc kháng giáp, stress nặng, phơi nhiễm iod.
 >
