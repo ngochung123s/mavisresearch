@@ -274,6 +274,8 @@ Vật chất thai vào máu mẹ
 
 &emsp;Tổng điểm từ 3 trở lên tương thích DIC rõ trong thai kỳ theo Clark [FULL TEXT VERIFIED].
 
+&emsp;Bảng gốc dùng dấu lớn hơn và nhỏ hơn nên giá trị đúng biên như tiểu cầu đúng 100.000 trên microlit hoặc fibrinogen đúng 200 mg/dL không có ô điểm riêng, ca biên phải đọc cùng xu hướng và lâm sàng thay vì chốt máy móc [FULL TEXT VERIFIED].
+
 &emsp;Bản toàn văn mở in đơn vị fibrinogen và tiểu cầu sai lệch, bài dạy đơn vị sinh lý đúng là mg/dL cho fibrinogen và trên microlit cho tiểu cầu kèm cảnh báo đối chiếu bản gốc.
 
 &emsp;Ví dụ: khó thở sau kháng sinh kèm mày đay và co thắt phế quản nghiêng phản vệ, còn khó thở khi sổ rau kèm máu không đông nghiêng AFE.
@@ -360,7 +362,11 @@ Vật chất thai vào máu mẹ
 
 &emsp;SMFM khuyến cáo oxy và thông khí đầy đủ, vận mạch và thuốc tăng co bóp theo huyết động, tránh truyền dịch quá mức, GRADE 1C [ABSTRACT VERIFIED].
 
-&emsp;Dạy thế nào: thất phải suy thì vận mạch sớm và dịch thận trọng, siêu âm tim dẫn đường.
+&emsp;Checklist SMFM cập nhật ghi liều cụ thể trong hình checklist: norepinephrine 0,05–3,3 mcg/kg/phút, dobutamine 2,5–5,0 mcg/kg/phút hoặc milrinone 0,25–0,75 mcg/kg/phút, giãn mạch phổi bằng nitric oxide hít 5–40 ppm, epoprostenol hít 10–50 ng/kg/phút, epoprostenol tĩnh mạch 1–2 ng/kg/phút qua đường trung tâm, hoặc sildenafil 20 mg uống chỉ khi bệnh nhân tỉnh táo [FULL TEXT VERIFIED].
+
+&emsp;Đơn vị là mcg, không phải mg: bản sửa lỗi của bài checklist đã đính chính đơn vị ba thuốc truyền thành mcg/kg/phút, đọc nhầm mg là gấp 1.000 lần [FULL TEXT VERIFIED].
+
+&emsp;Dạy thế nào: thất phải suy thì vận mạch sớm bắt đầu từ đầu thấp của khoảng liều và chỉnh theo huyết áp cùng siêu âm tim, dịch thận trọng từng bolus 500 mL rồi đánh giá lại [FULL TEXT VERIFIED].
 
 ### 4.4 Truyền máu khối lượng lớn và fibrinogen
 
@@ -380,17 +386,23 @@ Vật chất thai vào máu mẹ
 
 ### 4.6 ECMO là cứu hộ chọn lọc
 
-&emsp;Tổng quan báo cáo ca ECMO trong AFE ghi sống mẹ 72%, di chứng thần kinh nhẹ 21,2% và nặng 5,8% [ABSTRACT VERIFIED].
+&emsp;Checklist SMFM cập nhật ghi cân nhắc ECMO nếu hồi sức kéo dài hoặc suy tim phải kháng trị, kể cả trong bối cảnh rối loạn đông máu [FULL TEXT VERIFIED].
 
-&emsp;Hiệu quả ECMO chưa được thiết lập, nhất là trong bối cảnh rối loạn đông máu [ABSTRACT VERIFIED].
+&emsp;Pacheco cũng chỉ cân nhắc ECMO tĩnh mạch động mạch khi hồi sức kéo dài hoặc suy thất nặng kháng điều trị nội khoa sau ngừng tim [ABSTRACT VERIFIED].
 
-&emsp;Dạy thế nào: gọi trung tâm ECMO sớm khi suy tim phổi kháng trị, không trình bày ECMO như điều trị chuẩn mọi ca.
+&emsp;Tổng quan báo cáo ca ECMO trong AFE gồm 33 báo cáo với 79 bệnh nhân chọn lọc, ghi sống mẹ 72%, di chứng thần kinh nhẹ 21,2% và nặng 5,8% [ABSTRACT VERIFIED].
+
+&emsp;Hiệu quả ECMO chưa được thiết lập, nhất là trong bối cảnh rối loạn đông máu, và tỉ lệ sống trên là của ca được báo cáo, không phải mọi ca AFE [ABSTRACT VERIFIED].
+
+&emsp;Gợi ý kích hoạt ECMO sớm ngay khi chẩn đoán là của tác giả tổng quan báo cáo ca, không phải khuyến cáo của guideline SMFM [ABSTRACT VERIFIED].
+
+&emsp;Dạy thế nào: gọi trung tâm ECMO sớm để chuẩn bị khi diễn biến kháng trị là suy luận vận hành, còn quyết định đặt ECMO giữ đúng điều kiện hồi sức kéo dài hoặc suy tim phải kháng trị, không trình bày ECMO như điều trị chuẩn mọi ca.
 
 ### 4.7 A-OK đã bị cảnh báo bằng chứng yếu
 
 &emsp;Phác đồ atropine, ondansetron và ketorolac chỉ dựa trên báo cáo ca và bài cảnh báo khuyên không dùng rộng rãi [ABSTRACT VERIFIED].
 
-&emsp;Ketorolac có thể nặng thêm chảy máu và rối loạn đông máu, atropine gây nhịp nhanh và loạn nhịp trong tim đang suy.
+&emsp;Hại tiềm tàng gồm nặng thêm chảy máu và rối loạn đông máu, suy thận, nhịp nhanh, loạn nhịp và tổn thương cơ tim [ABSTRACT VERIFIED].
 
 &emsp;Dạy thế nào: không dùng A-OK thay hồi sức chuẩn, chỉ bàn như lịch sử bằng chứng yếu khi được hỏi.
 
@@ -416,6 +428,8 @@ Vật chất thai vào máu mẹ
 > - Vận mạch sớm khi tụt huyết áp, tránh dồn dịch tinh thể ồ ạt khi thất phải suy.
 > - Lấy thai cấp cứu khi thai suy hoặc mẹ ngừng tim, mở tử cung hồi sức tại chỗ khi không hồi phục tuần hoàn.
 > - Bổ sung fibrinogen sớm bằng tủa lạnh, kiểm soát đờ tử cung và nguồn chảy máu phẫu thuật.
+> - Tháo monitor thai khi bắt đầu ép tim, chỉ định người bấm giờ gọi thời gian mỗi 1 phút [FULL TEXT VERIFIED].
+> - Sát khuẩn tưới bằng povidone-iodine, không chờ kháng sinh mới mổ [FULL TEXT VERIFIED].
 
 ![Đẩy tử cung sang trái bằng tay với mũi tên xanh: hai tay đẩy tử cung lệch khỏi tĩnh mạch chủ dưới trong hồi sức tim phổi thai phụ, duy trì suốt ép tim và không nghiêng cả người làm giảm chất lượng ép. Nguồn: AAFP, American Academy of Family Physicians.](images/14_nghieng_tu_cung_trai_hoi_suc.jpg)
 
@@ -429,11 +443,21 @@ Vật chất thai vào máu mẹ
 
 &emsp;Thông khí bảo vệ phổi được áp dụng khi phù phổi hoặc hội chứng suy hô hấp cấp, chi tiết thông số máy thở theo hồi sức tích cực [NGOÀI ABSTRACT].
 
-&emsp;Norepinephrine thường là vận mạch nền khi tụt huyết áp kèm thất phải suy, thuốc tăng co bóp và giãn mạch phổi chọn theo siêu âm tim [NGOÀI ABSTRACT].
+&emsp;Norepinephrine là vận mạch trong checklist SMFM khi tụt huyết áp kèm thất phải suy, liều 0,05–3,3 mcg/kg/phút [FULL TEXT VERIFIED].
 
-&emsp;Liều vận mạch và thuốc tăng co bóp cụ thể nằm trong hình checklist SMFM và chưa đối chiếu toàn văn trong bundle, nên bài không dạy liều như đã kiểm chứng [NGOÀI ABSTRACT].
+&emsp;Thuốc tăng co bóp khi cần gồm dobutamine 2,5–5,0 mcg/kg/phút hoặc milrinone 0,25–0,75 mcg/kg/phút, chọn theo siêu âm tim và huyết áp [FULL TEXT VERIFIED].
 
-&emsp;Dịch truyền dùng thận trọng từng lượng nhỏ có đánh giá đáp ứng, ưu tiên chế phẩm máu thay dịch tinh thể khi chảy máu và DIC [FULL TEXT VERIFIED].
+&emsp;Giãn mạch phổi để giảm tải thất phải gồm nitric oxide hít 5–40 ppm, epoprostenol hít 10–50 ng/kg/phút, epoprostenol tĩnh mạch 1–2 ng/kg/phút qua đường trung tâm, hoặc sildenafil 20 mg uống chỉ khi bệnh nhân tỉnh táo [FULL TEXT VERIFIED].
+
+&emsp;Ba thuốc truyền tính bằng mcg/kg/phút theo bản đính chính đơn vị của checklist, tuyệt đối không đọc thành mg/kg/phút [FULL TEXT VERIFIED].
+
+&emsp;Khoảng liều là khoảng chỉnh liều, bắt đầu từ đầu thấp và tăng theo huyết áp, tưới máu và siêu âm tim, không nhắm trần khoảng như đích [NGOÀI ABSTRACT].
+
+&emsp;Milrinone giãn mạch nên có thể làm huyết áp tụt thêm khi chưa có vận mạch nền, và nhu cầu norepinephrine tiến gần trần khoảng là dấu hiệu kháng trị cần hội chẩn hồi sức và cân nhắc ECMO theo điều kiện trên [NGOÀI ABSTRACT].
+
+&emsp;Dịch truyền tránh quá tải, cho từng bolus 500 mL rồi đánh giá lại, ưu tiên chế phẩm máu thay dịch tinh thể hoặc dịch keo cho thể tích khi chảy máu và DIC [FULL TEXT VERIFIED].
+
+&emsp;Sau hồi phục tuần hoàn, giảm oxy hít vào để giữ độ bão hòa oxy 94–98% [FULL TEXT VERIFIED].
 
 &emsp;Siêu âm tim lặp lại giúp phân biệt thất phải suy, thất trái suy, giảm thể tích và chèn ép tim.
 
@@ -445,9 +469,9 @@ Vật chất thai vào máu mẹ
 
 &emsp;SMFM checklist cập nhật ghi bắt đầu mổ lấy thai trong 4 phút sau ngừng tim mẹ nếu tuần hoàn chưa hồi phục [FULL TEXT VERIFIED].
 
-&emsp;Thủ thuật làm ngay tại chỗ, chỉ chuyển phòng mổ nếu thực hiện được trong 1–2 phút [FULL TEXT VERIFIED].
+&emsp;Thủ thuật làm ngay tại chỗ, không chuyển phòng mổ trừ khi chuyển xong trong dưới 2 phút [FULL TEXT VERIFIED].
 
-&emsp;Sinh thủ thuật âm đạo chỉ khi cổ tử cung mở hết và đầu thai thập thò, không làm chậm mở tử cung hồi sức.
+&emsp;Sinh thủ thuật âm đạo chỉ cân nhắc khi cổ tử cung mở hết và đầu thai thập thò, không làm chậm mở tử cung hồi sức [FULL TEXT VERIFIED].
 
 &emsp;Rose lập luận tử cung sờ ngang hoặc trên rốn thì chuẩn bị sinh đồng thời hồi sức, không hồi phục nhanh thì mở tử cung bất kể khả năng sống thai hay thời gian từ ngừng tim [ABSTRACT VERIFIED].
 
@@ -473,7 +497,7 @@ Vật chất thai vào máu mẹ
 
 &emsp;Đích fibrinogen trên 150–200 mg/dL theo Pacheco là mốc thực hành trong AFE [ABSTRACT VERIFIED].
 
-&emsp;Acid tranexamic 1 g tĩnh mạch sớm được cân nhắc khi chảy máu, liều và hiệu quả ngoại suy từ băng huyết sau sinh [ABSTRACT VERIFIED].
+&emsp;Acid tranexamic 1 g tĩnh mạch trong 10 phút khi có DIC hoặc chảy máu theo checklist SMFM [FULL TEXT VERIFIED], hiệu quả trong AFE là ngoại suy từ băng huyết sau sinh và rõ nhất khi dùng trong 3 giờ đầu sau sinh trong thử nghiệm WOMAN [ABSTRACT VERIFIED].
 
 &emsp;Thuốc co tử cung, xoa đáy tử cung, bóng chèn, khâu ép và cắt tử cung theo nguyên tắc băng huyết sau sinh khi đờ tử cung hoặc chảy máu không kiểm soát.
 
@@ -493,9 +517,11 @@ Vật chất thai vào máu mẹ
 
 ### 5.5 ECMO và chuyển tuyến
 
-&emsp;Cân nhắc oxy hóa máu qua màng ngoài cơ thể tĩnh mạch và động mạch khi hồi sức kéo dài hoặc suy thất kháng trị [ABSTRACT VERIFIED].
+&emsp;Cân nhắc ECMO nếu hồi sức kéo dài hoặc suy tim phải kháng trị theo checklist SMFM, kể cả khi đang rối loạn đông máu [FULL TEXT VERIFIED].
 
-&emsp;Quyết định ECMO phải gọi sớm tới trung tâm có khả năng, vì vận chuyển và đặt cannula trong DIC là thách thức lớn.
+&emsp;ECMO tĩnh mạch động mạch là cấu hình Pacheco nêu cho hồi sức kéo dài hoặc suy thất nặng kháng điều trị nội khoa [ABSTRACT VERIFIED].
+
+&emsp;Gọi trung tâm ECMO sớm để chuẩn bị là suy luận vận hành vì vận chuyển và đặt cannula trong DIC là thách thức lớn, nhưng gọi sớm không đồng nghĩa đặt ECMO cho mọi ca ngay khi chẩn đoán.
 
 &emsp;Chống đông cho vòng ECMO xung đột với chảy máu DIC, nên chỉ định là cân bằng nguy cơ cá thể hóa tại trung tâm chuyên sâu.
 
@@ -522,7 +548,7 @@ Vật chất thai vào máu mẹ
 #### Phác đồ 1: Sụp tim hô hấp trong chuyển dạ, thai chưa sinh
 
 - Gọi báo động đỏ, oxy nồng độ cao, đẩy tử cung trái, hai đường truyền lớn.
-- Vận mạch sớm theo huyết động, tránh dồn dịch, siêu âm tim tại giường [NGOÀI ABSTRACT].
+- Norepinephrine 0,05–3,3 mcg/kg/phút khi tụt huyết áp, thêm dobutamine 2,5–5,0 hoặc milrinone 0,25–0,75 mcg/kg/phút khi thất phải suy, tránh dồn dịch, siêu âm tim tại giường [FULL TEXT VERIFIED].
 - Kích hoạt truyền máu khối lượng lớn, gửi fibrinogen và ROTEM, chuẩn bị tủa lạnh.
 - Mổ lấy thai cấp cứu khi thai suy hoặc mẹ không ổn định, mở tử cung hồi sức tại chỗ nếu ngừng tim không hồi phục tuần hoàn.
 
@@ -530,7 +556,7 @@ Vật chất thai vào máu mẹ
 
 - Đo máu mất khách quan, xoa đáy tử cung và thuốc co tử cung theo băng huyết sau sinh.
 - Hồng cầu, tủa lạnh sớm, huyết tương và tiểu cầu theo tỉ lệ nền rồi chỉnh theo xét nghiệm [ABSTRACT VERIFIED].
-- Acid tranexamic 1 g tĩnh mạch sớm khi chảy máu, ngoại suy từ băng huyết sau sinh [ABSTRACT VERIFIED].
+- Acid tranexamic 1 g tĩnh mạch trong 10 phút khi DIC hoặc chảy máu [FULL TEXT VERIFIED], hiệu quả ngoại suy từ băng huyết sau sinh [ABSTRACT VERIFIED].
 - Tìm rách đường sinh dục, sót rau và đờ tử cung, phẫu thuật cầm máu hoặc cắt tử cung khi không kiểm soát.
 
 #### Phác đồ 3: Ngừng tim mẹ thai đủ tháng tại phòng sinh
@@ -601,10 +627,12 @@ Sản phụ chuyển dạ hoặc mới sinh sụp đột ngột
 
 | Thuốc hoặc chế phẩm | Vai trò | Ghi chú bằng chứng |
 |---|---|---|
-| Acid tranexamic 1 g tĩnh mạch | Giảm tiêu sợi huyết khi chảy máu | Ngoại suy WOMAN băng huyết sau sinh [ABSTRACT VERIFIED] |
+| Acid tranexamic 1 g tĩnh mạch trong 10 phút | Giảm tiêu sợi huyết khi DIC hoặc chảy máu | Checklist SMFM [FULL TEXT VERIFIED], hiệu quả ngoại suy WOMAN [ABSTRACT VERIFIED] |
 | Tủa lạnh | Bổ sung fibrinogen đậm đặc | Ưu tiên sớm trong AFE [FULL TEXT VERIFIED] |
 | Hồng cầu, huyết tương, tiểu cầu 1:1:1 | Hồi sức cầm máu | Chỉnh theo xét nghiệm và ROTEM [ABSTRACT VERIFIED] |
-| Vận mạch và tăng co bóp | Hỗ trợ thất phải và huyết áp | Liều cụ thể [NGOÀI ABSTRACT] |
+| Norepinephrine 0,05–3,3 mcg/kg/phút | Vận mạch khi tụt huyết áp, thất phải suy | Checklist SMFM, đơn vị mcg đã đính chính [FULL TEXT VERIFIED] |
+| Dobutamine 2,5–5,0 mcg/kg/phút hoặc milrinone 0,25–0,75 mcg/kg/phút | Tăng co bóp thất phải | Checklist SMFM [FULL TEXT VERIFIED] |
+| Nitric oxide hít 5–40 ppm; epoprostenol hít 10–50 ng/kg/phút; epoprostenol tĩnh mạch 1–2 ng/kg/phút qua đường trung tâm; sildenafil 20 mg uống khi tỉnh táo | Giãn mạch phổi, giảm tải thất phải | Checklist SMFM [FULL TEXT VERIFIED] |
 | Atropine, ondansetron, ketorolac | A-OK lịch sử | Không dùng rộng rãi [ABSTRACT VERIFIED] |
 
 ### 8.1 Checklist an toàn trước khi kê đơn [CỐT LÕI]
@@ -628,15 +656,15 @@ Sản phụ chuyển dạ hoặc mới sinh sụp đột ngột
 
 ## 9. ÁP DỤNG TẠI VIỆT NAM
 
-&emsp;Quyết định 1098/QĐ-BYT ngày 21/4/2026 ban hành hướng dẫn quốc gia về chảy máu sản khoa và có chương tắc mạch ối trong sản khoa, theo bản đăng lại chưa đối chiếu bản chính thức cổng Bộ Y tế.
+&emsp;Quyết định 1098/QĐ-BYT ngày 21/4/2026 ban hành hướng dẫn quốc gia về chảy máu sản khoa và có chương tắc mạch ối trong sản khoa [NGOÀI BUNDLE — bản đăng lại, chưa đối chiếu bản chính thức cổng Bộ Y tế].
 
-&emsp;Điểm khớp với chuẩn quốc tế là báo động đỏ toàn viện và liên viện, hồi sức tích cực, phẫu thuật lấy thai cấp cứu và cắt tử cung nếu đủ điều kiện.
+&emsp;Điểm khớp với chuẩn quốc tế là báo động đỏ toàn viện và liên viện, hồi sức tích cực, phẫu thuật lấy thai cấp cứu và cắt tử cung nếu đủ điều kiện [NGOÀI BUNDLE — bản đăng lại].
 
-&emsp;Chương Việt Nam ghi tỉ lệ 1 trên 80.000 tới 1 trên 8.000 ca sinh, khoảng rộng và cũ hơn số hiện đại 1,7–5,4 trên 100.000 trong bundle.
+&emsp;Chương Việt Nam ghi tỉ lệ 1 trên 80.000 tới 1 trên 8.000 ca sinh, khoảng rộng và cũ hơn số hiện đại 1,7–5,4 trên 100.000 trong bundle [NGOÀI BUNDLE — bản đăng lại].
 
-&emsp;Chương Việt Nam ghi thời gian thromboplastin từng phần hoạt hóa bình thường hoặc giảm, điểm đáng ngờ vì DIC thường kéo dài, bài ghi nguyên văn và bàn thay vì sửa im lặng.
+&emsp;Chương Việt Nam ghi thời gian thromboplastin từng phần hoạt hóa bình thường hoặc giảm, điểm đáng ngờ vì DIC thường kéo dài, bài ghi nguyên văn và bàn thay vì sửa im lặng [NGOÀI BUNDLE — bản đăng lại].
 
-&emsp;Chương Việt Nam chưa có mốc mở tử cung hồi sức, siêu âm tim thất phải, tỉ lệ truyền máu, đích fibrinogen, acid tranexamic, ROTEM, ECMO và cảnh báo A-OK.
+&emsp;Chương Việt Nam chưa có mốc mở tử cung hồi sức, siêu âm tim thất phải, tỉ lệ truyền máu, đích fibrinogen, acid tranexamic, ROTEM, ECMO và cảnh báo A-OK [NGOÀI BUNDLE — bản đăng lại].
 
 &emsp;Bridge the gap tại Việt Nam là giữ báo động đỏ và lấy thai cấp cứu của hướng dẫn quốc gia, bổ sung checklist SMFM về thất phải, fibrinogen và truyền máu khối lượng lớn.
 
@@ -688,7 +716,7 @@ Sản phụ chuyển dạ hoặc mới sinh sụp đột ngột
 
 - Sụp tim hô hấp cộng máu không đông quanh chuyển dạ là AFE cho tới khi chứng minh khác.
 - Fibrinogen tụt trước tiểu cầu, đừng chờ tiểu cầu thấp mới gọi DIC.
-- Thất phải suy thì vận mạch trước, dịch sau và ít.
+- Thất phải suy thì norepinephrine trước, dịch từng bolus 500 mL rồi đánh giá lại, liều truyền tính bằng mcg/kg/phút.
 - Ngừng tim thai phụ chưa sinh, mở tử cung hồi sức là thủ thuật cứu mẹ.
 - Tủa lạnh sớm là điểm khác biệt của truyền máu trong AFE.
 - A-OK không phải phác đồ chuẩn và ketorolac có thể làm chảy máu nặng hơn.
@@ -731,7 +759,7 @@ Sản phụ chuyển dạ hoặc mới sinh sụp đột ngột
 | Máu không đông sau sổ rau | Truyền máu khối lượng lớn, tủa lạnh, tìm nguồn chảy máu |
 | Ngừng tim chưa sinh | Ép tim, đẩy tử cung trái, mở tử cung hồi sức trong 4 phút |
 | Thất phải giãn trên siêu âm tim | Vận mạch sớm, hạn chế dịch |
-| Suy tim phổi kháng trị | Gọi ECMO sớm, không trì hoãn hồi sức chuẩn |
+| Hồi sức kéo dài hoặc suy tim phải kháng trị | Cân nhắc ECMO, gọi trung tâm sớm để chuẩn bị, không trì hoãn hồi sức chuẩn |
 
 ## 11d. SO SÁNH CÁC PHÁC ĐỒ — Khi nào chọn cái nào? [THAM KHẢO]
 
@@ -830,7 +858,7 @@ Sản phụ chuyển dạ hoặc mới sinh sụp đột ngột
 6. Truyền máu khối lượng lớn tỉ lệ nền 1:1:1, chỉnh theo xét nghiệm và ROTEM, đích fibrinogen trên 150–200 mg/dL.
 7. Acid tranexamic sớm là ngoại suy từ băng huyết sau sinh, không thay truyền máu và phẫu thuật cầm máu.
 8. Ngừng tim mẹ chưa sinh, mở tử cung hồi sức tại chỗ bắt đầu trong 4 phút là thủ thuật cứu mẹ.
-9. ECMO là cứu hộ chọn lọc khi kháng trị, hiệu quả chưa thiết lập và cần trung tâm chuyên sâu.
+9. ECMO chỉ cân nhắc khi hồi sức kéo dài hoặc suy tim phải kháng trị, hiệu quả chưa thiết lập, bằng chứng sống sót từ báo cáo ca chọn lọc và cần trung tâm chuyên sâu.
 10. A-OK bằng chứng chỉ báo cáo ca và không dùng rộng rãi, hồi sức chuẩn là điều trị.
 
 ---
@@ -849,13 +877,13 @@ Sản phụ chuyển dạ hoặc mới sinh sụp đột ngột
 
 &emsp;Giới hạn thứ nhất là không có thử nghiệm ngẫu nhiên riêng cho AFE trong bundle, xử trí dựa khuyến cáo GRADE thấp, nghiên cứu quan sát, báo cáo ca và ngoại suy băng huyết sau sinh.
 
-&emsp;Giới hạn thứ hai là toàn văn guideline đóng của RCOG, ACOG và AHA chưa đối chiếu trong bundle, nên mốc và chi tiết của các hệ này gắn nhãn [NGOÀI ABSTRACT] ngay chỗ dạy.
+&emsp;Giới hạn thứ hai là toàn văn checklist SMFM cập nhật và tiêu chuẩn Clark đã đối chiếu trực tiếp qua bản mở PMC ngày 27/12/2026, gồm hình checklist và bản đính chính đơn vị mcg, nên các claim ghi [FULL TEXT VERIFIED] dựa trên lần đối chiếu đó; toàn văn guideline đóng của RCOG, ACOG và AHA vẫn chưa đối chiếu, mốc và chi tiết của các hệ này gắn nhãn [NGOÀI ABSTRACT] ngay chỗ dạy.
 
-&emsp;Giới hạn thứ ba là liều vận mạch, thuốc tăng co bóp và giãn mạch phổi nằm trong hình checklist SMFM, chưa đối chiếu toàn văn nên bài không dạy liều như đã kiểm chứng.
+&emsp;Giới hạn thứ ba là liều vận mạch, tăng co bóp và giãn mạch phổi lấy từ hình checklist SMFM đã đối chiếu, nhưng khoảng liều rộng và là khoảng chỉnh liều theo huyết động, không phải đích liều cố định; đơn vị mcg phải kiểm tra lại trên bơm tiêm điện trước khi truyền.
 
 &emsp;Giới hạn thứ tư là dịch tễ chênh theo định nghĩa ca và yếu tố nguy cơ dễ nhân quả ngược, đặc biệt mổ lấy thai và sinh thủ thuật.
 
-&emsp;Giới hạn thứ năm là ECMO và A-OK dựa báo cáo ca, thiên lệch xuất bản cao, hiệu quả ECMO chưa thiết lập và A-OK đã bị cảnh báo không dùng rộng rãi.
+&emsp;Giới hạn thứ năm là ECMO và A-OK dựa báo cáo ca, thiên lệch xuất bản cao, tỉ lệ sống ECMO từ 79 bệnh nhân được báo cáo không suy ra hiệu quả cho mọi ca, hiệu quả ECMO chưa thiết lập và A-OK đã bị cảnh báo không dùng rộng rãi.
 
 &emsp;Giới hạn thứ sáu là ROTEM, acid tranexamic và truyền máu khối lượng lớn lấy từ băng huyết sản khoa nói chung, ngoại suy sang AFE kèm nhãn rõ.
 
