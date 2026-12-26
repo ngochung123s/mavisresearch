@@ -140,11 +140,15 @@
 
 ### 1.3 Giới hạn dự đoán: dương tính giả và biến thiên giữa người đọc [CỐT LÕI]
 
-&emsp;Nelson và cộng sự năm 1996 nghiên cứu 155.636 trẻ và ghi nhận 95 trẻ bại não mức trung bình hoặc nặng [ABSTRACT VERIFIED].
+&emsp;Nelson và cộng sự năm 1996 nghiên cứu 155.636 trẻ sinh tại 4 quận ở California giai đoạn 1983 đến 1985 và ghi nhận 95 trẻ bại não mức trung bình hoặc nặng [ABSTRACT VERIFIED].
 
-&emsp;Giảm tốc muộn nhiều lần liên quan bại não với OR 3,9, còn giảm dao động liên quan với OR 2,7 trong nghiên cứu đó [ABSTRACT VERIFIED].
+&emsp;Quần thể phân tích của Nelson chỉ gồm đơn thai từ 2.500 g sống tới 3 tuổi, và chỉ 78 trong 95 trẻ bại não được monitoring trong chuyển dạ [ABSTRACT VERIFIED].
 
-&emsp;Tuy vậy, tỉ lệ dương tính giả của các dấu hiệu monitoring đó cho bại não lên tới 99,8% [ABSTRACT VERIFIED].
+&emsp;Giảm tốc muộn nhiều lần liên quan bại não với OR 3,9, khoảng tin cậy 95% từ 1,7 đến 9,3, còn giảm dao động liên quan với OR 2,7, khoảng tin cậy 95% từ 1,1 đến 5,8 [ABSTRACT VERIFIED].
+
+&emsp;OR hiệu chỉnh 2,7, khoảng tin cậy 95% từ 1,4 đến 5,4, là cho hợp bất thường monitoring sau hiệu chỉnh yếu tố khác, không phải OR riêng của từng dấu hiệu [ABSTRACT VERIFIED].
+
+&emsp;Tuy vậy, 21 trẻ bại não có giảm tốc muộn nhiều lần hoặc giảm dao động chỉ chiếm 0,19% số đơn thai từ 2.500 g có các dấu hiệu đó, nên tỉ lệ dương tính giả suy ra lên tới 99,8% [ABSTRACT VERIFIED].
 
 &emsp;Con số 99,8% dương tính giả nghĩa là gần như mọi thai có dấu hiệu bất thường đó vẫn không bị bại não [ABSTRACT VERIFIED].
 
@@ -152,13 +156,15 @@
 
 &emsp;Ngược lại, CTG bình thường tại một thời điểm không bảo đảm thai sẽ an toàn suốt phần chuyển dạ còn lại [NGOÀI ABSTRACT].
 
-&emsp;Santo và cộng sự năm 2017 so sánh trực tiếp ba hệ FIGO, NICE và ACOG trên cùng các tracing [ABSTRACT VERIFIED].
+&emsp;Santo và cộng sự năm 2017 so sánh trực tiếp ba hệ FIGO, NICE và ACOG trên 151 tracing được 27 nhà lâm sàng ở 3 trung tâm đọc [ABSTRACT VERIFIED].
 
 &emsp;Phân bố ba mức tăng dần của FIGO là 9%, 52% và 39%, của NICE là 30%, 33% và 37%, còn của ACOG là 13%, 81% và 6% [ABSTRACT VERIFIED].
 
 &emsp;Độ tin cậy giữa người đọc chỉ ở mức nhẹ đến vừa với kappa FIGO 0,37, NICE 0,33 và ACOG 0,15 [ABSTRACT VERIFIED].
 
-&emsp;Mức nặng nhất của FIGO có độ nhạy 89% và của NICE là 97% cho toan máu sơ sinh, trong khi ACOG chỉ nhạy 32% nhưng đặc hiệu 95% [ABSTRACT VERIFIED].
+&emsp;Mức nặng nhất của FIGO và NICE có xu hướng độ nhạy cao hơn cho toan máu sơ sinh với 89% và 97% so với 32% của ACOG, trong khi ACOG đạt độ đặc hiệu 95% [ABSTRACT VERIFIED].
+
+&emsp;Định nghĩa toan máu sơ sinh và độ đặc hiệu của FIGO, NICE không nằm trong abstract của Santo, nên không suy các con số này thành hằng số cho mọi quần thể [NGOÀI ABSTRACT].
 
 &emsp;Cùng một tracing có thể rơi vào nhóm giữa rất rộng của ACOG nhưng đã là bệnh lý theo FIGO hoặc NICE, nên phải nói rõ đang dùng hệ nào [ABSTRACT VERIFIED].
 
@@ -330,7 +336,7 @@ Thai cạn dự trữ hoặc cơn co quá dày
 
 &emsp;Nguyên nhân hồi phục được gồm tụt huyết áp mẹ, tăng trương lực tử cung, kích thích tử cung quá mức và chèn ép dây rốn bền [ABSTRACT VERIFIED].
 
-![Giảm tốc kéo dài (prolonged deceleration): nhịp tim thai tụt sâu và kéo dài từ 2 phút trở lên (FIGO: trên 3 phút; trên 5 phút kèm dao động giảm và nhịp dưới 80 là cấp cứu). Phải tìm ngay nguyên nhân thảm họa: vỡ tử cung, rau bong non, sa dây rốn, tụt huyết áp mẹ, co tử cung quá mức. Nguồn: AAFP, Am Fam Physician 2020, Figure 7.](images/15_giam_toc_keo_dai_prolonged_aafp.jpg)
+![Giảm tốc kéo dài (prolonged deceleration): nhịp tim thai tụt sâu và kéo dài từ 2 phút trở lên (FIGO: trên 3 phút; trên 5 phút kèm dao động giảm và nhịp dưới 80 là cấp cứu; mốc từ 2 phút là hệ NICHD/AAFP trong ảnh, không thay định nghĩa FIGO trên 3 phút và pathological trên 5 phút trong bảng của bài). Phải tìm ngay nguyên nhân thảm họa: vỡ tử cung, rau bong non, sa dây rốn, tụt huyết áp mẹ, co tử cung quá mức. Nguồn: AAFP, Am Fam Physician 2020, Figure 7.](images/15_giam_toc_keo_dai_prolonged_aafp.jpg)
 
 ### 2.7 Dao động, nhịp hình sin và dao động tăng
 
@@ -348,11 +354,19 @@ Thai cạn dự trữ hoặc cơn co quá dày
 
 &emsp;Dao động tăng kiểu saltatory theo FIGO là biên độ trên 25 lần/phút kéo dài trên 30 phút, cơ chế chưa hiểu đầy đủ và có thể gặp khi thiếu oxy diễn tiến nhanh [FULL TEXT VERIFIED].
 
-&emsp;Tarvonen và cộng sự năm 2021 định nghĩa mẫu zigzag là dao động trên 25 lần/phút trong 2 đến 30 phút, còn saltatory trên 30 phút thì không có ca nào trong 4.988 ca [ABSTRACT VERIFIED].
+&emsp;Tarvonen và cộng sự năm 2021 nghiên cứu hồi cứu 4.988 đơn thai đủ tháng tại một bệnh viện đại học ở Helsinki, đọc tracing 2 giờ cuối chuyển dạ và mù với kết cục [ABSTRACT VERIFIED].
 
-&emsp;Zigzag xuất hiện ở 11,7% ca và liên quan toan máu dây rốn với OR 3,3 cùng biến chứng sơ sinh nặng với OR 3,3 [ABSTRACT VERIFIED].
+&emsp;Mẫu zigzag trong nghiên cứu đó là dao động trên 25 lần/phút trong 2 đến 30 phút, còn saltatory trên 30 phút thì không có ca nào trong 4.988 ca [ABSTRACT VERIFIED].
 
-&emsp;Zigzag đi trước giảm tốc muộn ở 88,7% ca, trước zigzag tracing bình thường ở 90,4% và sau zigzag chỉ 0,9% trở lại bình thường [ABSTRACT VERIFIED].
+&emsp;Zigzag xuất hiện ở 11,7% ca, tức 582 trong 4.988 ca [ABSTRACT VERIFIED].
+
+&emsp;OR 3,3 không phải của zigzag đơn độc, mà của hợp zigzag hoặc giảm tốc muộn hoặc cả hai, cho toan máu dây rốn với khoảng tin cậy 95% từ 2,3 đến 4,7 [ABSTRACT VERIFIED].
+
+&emsp;Cùng hợp phơi nhiễm đó liên quan biến chứng sơ sinh nặng với OR 3,3, khoảng tin cậy 95% từ 2,4 đến 4,9 [ABSTRACT VERIFIED].
+
+&emsp;Zigzag đi kèm giảm tốc muộn ở 531 trong 582 ca zigzag, và trong 531 ca có cả hai mẫu đó zigzag đi trước giảm tốc muộn ở 471 ca, tức 88,7% [ABSTRACT VERIFIED].
+
+&emsp;Trước zigzag tracing bình thường ở 526 trong 582 ca, tức 90,4%, và sau zigzag chỉ 5 trong 582 ca, tức 0,9%, trở lại bình thường [ABSTRACT VERIFIED].
 
 &emsp;Dao động tăng vì vậy không phải dấu hiệu yên tâm, mà có thể là dấu hiệu sớm của thiếu oxy diễn tiến nhanh [ABSTRACT VERIFIED].
 
@@ -374,7 +388,7 @@ Thai cạn dự trữ hoặc cơn co quá dày
 
 &emsp;Cơ chế gây hại là thời gian nghỉ giữa cơn co quá ngắn nên bánh rau không nạp lại đủ oxy, thai cạn dự trữ dần dù mỗi cơn co riêng lẻ không quá mạnh [NGOÀI ABSTRACT].
 
-![Co tử cung quá mức (tachysystole) và giảm co cấp: hàng dưới các cơn co dày liên tiếp (trên 5 cơn trong 10 phút, trung bình 30 phút), hàng trên nhịp tim thai bất thường theo cơn co; mũi tên đánh dấu lúc bắt đầu salbutamol tĩnh mạch (Intravenous salbutamol started = bắt đầu salbutamol đường tĩnh mạch) để giảm co. Bước đầu tiên vẫn là giảm/ngừng oxytocin, đổi tư thế mẹ, bù dịch và sửa tụt huyết áp. Nguồn: FIGO 2015 consensus guidelines.](images/18_co_tu_cung_qua_muc_tachysystole_figo.jpg)
+![Co tử cung quá mức (tachysystole) và giảm co cấp: hàng dưới các cơn co dày liên tiếp (trên 5 cơn trong 10 phút, trung bình 30 phút), hàng trên nhịp tim thai bất thường theo cơn co; mũi tên đánh dấu lúc bắt đầu salbutamol tĩnh mạch (Intravenous salbutamol started = bắt đầu salbutamol đường tĩnh mạch) để giảm co; ảnh không ghi liều hay điểm dừng salbutamol, không dùng độc lập làm chỉ định thuốc. Bước đầu tiên vẫn là giảm/ngừng oxytocin, đổi tư thế mẹ, sửa tụt huyết áp và chuẩn bị sinh nếu không hồi phục. Nguồn: FIGO 2015 consensus guidelines.](images/18_co_tu_cung_qua_muc_tachysystole_figo.jpg)
 
 ### 🛑 DỪNG 1 PHÚT — TỰ KIỂM TRA
 
@@ -434,7 +448,9 @@ Kiểm tra tín hiệu là nhịp thai thật
 
 &emsp;NICE coi nhịp cơ bản ổn định 110 đến 160 là trắng, 100 đến 109 là hổ phách, dưới 100 hoặc trên 160 là đỏ [GUIDELINE VERIFIED].
 
-&emsp;NICE còn coi nhịp cơ bản tăng từ 20 lần/phút trở lên so với đầu chuyển dạ hoặc lần đánh giá 1 giờ trước là hổ phách [GUIDELINE VERIFIED].
+&emsp;Hổ phách nhịp cơ bản của NICE đủ 3 dòng gồm tăng từ 20 lần/phút trở lên so với đầu chuyển dạ hoặc lần đánh giá 1 giờ trước, nhịp cơ bản 100 đến 109 lần/phút, và không xác định được nhịp cơ bản [GUIDELINE VERIFIED].
+
+&emsp;Riêng ở giai đoạn 2 tích cực, NICE nâng tăng nhịp cơ bản từ 20 lần/phút trở lên thành đặc điểm đỏ, không còn là hổ phách [GUIDELINE VERIFIED].
 
 &emsp;Nhịp cơ bản 100 đến 109 ổn định suốt chuyển dạ, dao động bình thường và không giảm tốc biến đổi hay muộn thì NICE cho tiếp tục chăm sóc thường quy [GUIDELINE VERIFIED].
 
@@ -499,7 +515,7 @@ Kiểm tra tín hiệu là nhịp thai thật
 &emsp;**BOX ĐỎ** gồm category III, pathological theo FIGO hoặc NICE, giảm tốc kéo dài không hồi phục, nhịp hình sin thật và mất dao động kèm giảm tốc tái diễn [FULL TEXT VERIFIED].
 
 - **Category III:** mất dao động kèm giảm tốc muộn tái diễn, giảm tốc biến đổi tái diễn hoặc nhịp chậm, hoặc mẫu hình sin [NGOÀI ABSTRACT].
-- **Pathological FIGO:** nhịp cơ bản dưới 100, dao động giảm hoặc tăng, hình sin, giảm tốc muộn hoặc kéo dài tái diễn trên 30 phút, hoặc một giảm tốc kéo dài trên 5 phút [FULL TEXT VERIFIED].
+- **Pathological FIGO:** nhịp cơ bản dưới 100, dao động giảm dưới 5 lần/phút trên 50 phút ở nhịp cơ bản hoặc trên 3 phút trong giảm tốc, dao động tăng trên 25 lần/phút trên 30 phút, hình sin trên 30 phút, giảm tốc muộn hoặc kéo dài tái diễn trên 30 phút hoặc trên 20 phút nếu dao động giảm, hoặc một giảm tốc kéo dài trên 5 phút [FULL TEXT VERIFIED].
 - **Pathological NICE:** bất kỳ đặc điểm đỏ nào hoặc từ 2 đặc điểm hổ phách trở lên [GUIDELINE VERIFIED].
 - **Giảm tốc kéo dài:** trên 5 phút, nhịp dưới 80 lần/phút và dao động giảm trong giảm tốc là cấp cứu thiếu oxy cấp [FULL TEXT VERIFIED].
 - **Hình sin thật:** sóng đều trơn trên 30 phút, không tăng tốc, nghĩ thiếu máu thai nặng do xuất huyết thai mẹ [FULL TEXT VERIFIED].
@@ -671,7 +687,7 @@ Kiểm tra tín hiệu là nhịp thai thật
 |---|---|---|
 | Normal | Nhịp cơ bản 110–160, dao động 5–25, không giảm tốc tái diễn | Không thiếu oxy hoặc toan, không can thiệp |
 | Suspicious | Thiếu ít nhất 1 đặc điểm bình thường, không có đặc điểm bệnh lý | Nguy cơ thấp, sửa nguyên nhân, theo dõi sát |
-| Pathological | Nhịp cơ bản dưới 100, dao động giảm hoặc tăng, hình sin, giảm tốc muộn hoặc kéo dài tái diễn trên 30 phút, hoặc 1 giảm tốc trên 5 phút | Nguy cơ cao, hành động ngay, không sửa được thì sinh nhanh |
+| Pathological | Nhịp cơ bản dưới 100; dao động giảm dưới 5 trên 50 phút hoặc trên 3 phút trong giảm tốc; dao động tăng trên 25 trên 30 phút; hình sin trên 30 phút; giảm tốc muộn hoặc kéo dài tái diễn trên 30 phút, trên 20 phút nếu dao động giảm; hoặc 1 giảm tốc trên 5 phút | Nguy cơ cao, hành động ngay, không sửa được thì sinh nhanh |
 
 &emsp;Giảm tốc tái diễn trong lưới FIGO là giảm tốc đi kèm trên 50% số cơn co [FULL TEXT VERIFIED].
 
@@ -679,7 +695,7 @@ Kiểm tra tín hiệu là nhịp thai thật
 
 &emsp;Tai biến cấp như sa dây rốn, vỡ tử cung và rau bong non phải sinh ngay, không chờ đủ ngưỡng thời gian của lưới [FULL TEXT VERIFIED].
 
-![Bảng phân loại tracing FIGO 2015: Normal (bình thường) — nhịp cơ bản 110–160, dao động 5–25, không giảm tốc tái diễn; Suspicious (nghi ngờ) — thiếu ít nhất một đặc điểm bình thường nhưng chưa có đặc điểm bệnh lý; Pathological (bệnh lý) — nhịp cơ bản dưới 100, dao động giảm/tăng, nhịp hình sin, giảm tốc muộn/kéo dài tái diễn trên 30 phút (trên 20 phút nếu dao động giảm) hoặc một giảm tốc trên 5 phút. Giảm tốc tái diễn là đi kèm trên 50% cơn co. Nguồn: FIGO 2015 consensus guidelines.](images/21_bang_phan_loai_figo_2015.jpg)
+![Bảng phân loại tracing FIGO 2015: Normal (bình thường) — nhịp cơ bản 110–160, dao động 5–25, không giảm tốc tái diễn; Suspicious (nghi ngờ) — thiếu ít nhất một đặc điểm bình thường nhưng chưa có đặc điểm bệnh lý; Pathological (bệnh lý) — nhịp cơ bản dưới 100, dao động giảm/tăng, nhịp hình sin, giảm tốc muộn/kéo dài tái diễn trên 30 phút (trên 20 phút nếu dao động giảm) hoặc một giảm tốc trên 5 phút. Giảm tốc tái diễn là đi kèm trên 50% cơn co. Số nhúng trong bảng ảnh phải đọc cùng duration đầy đủ ở bảng 5.1 của bài, không dùng độc lập. Nguồn: FIGO 2015 consensus guidelines.](images/21_bang_phan_loai_figo_2015.jpg)
 
 ### 5.2 Lưới NICHD category I, II, III [CỐT LÕI]
 
@@ -699,22 +715,24 @@ Kiểm tra tín hiệu là nhịp thai thật
 
 &emsp;Nguyên tắc an toàn rút ra là dao động vừa kèm tăng tốc thì theo dõi tiếp sát, còn vắng mặt cả dao động lẫn tăng tốc thì đánh giá nhanh và chuẩn bị sinh [NGOÀI ABSTRACT].
 
-![Bảng Category I/II/III theo NICHD: Category I (normal = bình thường) phải có nhịp cơ bản 110–160, dao động vừa, không giảm tốc muộn/biến đổi (tăng tốc và giảm tốc sớm có hay không đều được); Category II (indeterminate = không xác định) là mọi tracing không thuộc I cũng không thuộc III, ví dụ nhịp nhanh, dao động tối thiểu/tăng, giảm tốc muộn tái diễn còn dao động vừa, giảm tốc kéo dài; Category III (pathologic = bệnh lý) là nhịp hình sin, hoặc mất dao động kèm giảm tốc muộn/biến đổi tái diễn hay nhịp chậm. Nguồn: AAFP, Am Fam Physician 2020, Table 3 (tiêu chuẩn NICHD).](images/22_bang_category_nichd_aafp.jpg)
+![Bảng Category I/II/III theo NICHD: Category I (normal = bình thường) phải có nhịp cơ bản 110–160, dao động vừa, không giảm tốc muộn/biến đổi (tăng tốc và giảm tốc sớm có hay không đều được); Category II (indeterminate = không xác định) là mọi tracing không thuộc I cũng không thuộc III, ví dụ nhịp nhanh, dao động tối thiểu/tăng, giảm tốc muộn tái diễn còn dao động vừa, giảm tốc kéo dài; Category III (pathologic = bệnh lý) là nhịp hình sin, hoặc mất dao động kèm giảm tốc muộn/biến đổi tái diễn hay nhịp chậm. Ngưỡng nhúng trong bảng ảnh là hệ NICHD/AAFP, không thay lưới FIGO và NICE trong bài. Nguồn: AAFP, Am Fam Physician 2020, Table 3 (tiêu chuẩn NICHD).](images/22_bang_category_nichd_aafp.jpg)
 
 ### 5.3 Lưới NICE trắng, hổ phách, đỏ
 
 | Đặc điểm NICE | Trắng và hổ phách | Đỏ |
 |---|---|---|
 | Cơn co | Trắng dưới 5 cơn/10 phút, hổ phách từ 5 cơn/10 phút hoặc tăng trương lực | Không có mức đỏ riêng cho cơn co |
-| Nhịp cơ bản | Trắng ổn định 110–160, hổ phách 100–109 hoặc tăng từ 20 lần/phút | Dưới 100 hoặc trên 160 |
+| Nhịp cơ bản | Trắng ổn định 110–160; hổ phách đủ 3 dòng gồm tăng từ 20 lần/phút, 100–109, hoặc không xác định được nhịp cơ bản | Dưới 100 hoặc trên 160; giai đoạn 2 tích cực tăng từ 20 lần/phút là đỏ |
 | Dao động | Trắng 5–25, hổ phách dưới 5 trong 30–50 phút hoặc trên 25 tới 10 phút | Dưới 5 trên 50 phút, trên 25 trên 10 phút, hoặc hình sin |
-| Giảm tốc | Trắng không giảm tốc, sớm, hoặc biến đổi không đáng lo, hổ phách biến đổi đáng lo dưới ngưỡng đỏ | Biến đổi đáng lo tái diễn trên 30 phút, giảm tốc muộn, nhịp chậm cấp, hoặc 1 giảm tốc từ 3 phút |
+| Giảm tốc | Trắng không giảm tốc, sớm, hoặc biến đổi không đáng lo; hổ phách biến đổi đáng lo tái diễn dưới 30 phút, hoặc biến đổi đáng lo không tái diễn trên 30 phút | Biến đổi đáng lo tái diễn trên 30 phút, giảm tốc muộn, nhịp chậm cấp, hoặc 1 giảm tốc từ 3 phút |
 
 &emsp;Phân loại tổng NICE là normal khi cả 4 đặc điểm trắng, suspicious khi có 1 đặc điểm hổ phách, pathological khi có 1 đặc điểm đỏ hoặc từ 2 đặc điểm hổ phách [GUIDELINE VERIFIED].
 
 &emsp;Tăng tốc không chấm điểm riêng trong lưới NICE mà xét kèm khi quyết định, có tăng tốc thì toan máu khó xảy ra [GUIDELINE VERIFIED].
 
 &emsp;Đánh giá nguy cơ toàn diện mỗi giờ là điểm NICE khác FIGO và NICHD thuần tracing [GUIDELINE VERIFIED].
+
+&emsp;Không xác định được nhịp cơ bản tự nó đã là 1 đặc điểm hổ phách theo NICE, nên không được chấm trắng chỉ vì chưa đo được [GUIDELINE VERIFIED].
 
 ### 5.4 Bảng đối chiếu ba hệ ở điểm hay lệch nhau
 
@@ -777,9 +795,15 @@ Kiểm tra tín hiệu là nhịp thai thật
 
 &emsp;Mẫu lactate chỉ cần 5 microlit máu, nhỏ hơn nhiều so với mẫu pH truyền thống [ABSTRACT VERIFIED].
 
-&emsp;Phân tầng kinh điển pH da đầu thai từ 7,25 trở lên bình thường, 7,21 đến 7,24 ranh giới lặp lại, từ 7,20 trở xuống bất thường là [NGOÀI ABSTRACT].
+&emsp;Phân tầng kinh điển pH da đầu thai từ 7,25 trở lên bình thường, 7,21 đến 7,24 ranh giới, từ 7,20 trở xuống bất thường vẫn là [NGOÀI ABSTRACT] trong bộ bằng chứng của bài.
 
-&emsp;Ngưỡng lactate bình thường theo từng thiết bị đo cũng là [NGOÀI ABSTRACT] và phải đối chiếu thiết bị tại cơ sở trước khi dùng.
+&emsp;Dấu biên phải đọc cùng ngưỡng can thiệp của thử nghiệm là pH dưới 7,21, nên giá trị nằm giữa 7,20 và 7,21 không được tự làm tròn thành bình thường [ABSTRACT VERIFIED].
+
+&emsp;Khi kết quả ở vùng ranh giới mà tracing còn bất thường, quyết định lặp lại mẫu hay sinh nhanh phải theo phác đồ cơ sở và diễn tiến tracing, không chờ vô định [NGOÀI ABSTRACT].
+
+&emsp;Ngưỡng lactate trên 4,8 mmol/L là ngưỡng can thiệp của thử nghiệm Wiberg-Itzel, không tự chuyển thành ngưỡng bình thường của mọi thiết bị đo [ABSTRACT VERIFIED].
+
+&emsp;Ngưỡng lactate theo từng thiết bị đo tại cơ sở là [NGOÀI ABSTRACT] và phải đối chiếu thiết bị, đơn vị và phác đồ cơ sở trước khi dùng.
 
 &emsp;Chương kỹ thuật bổ trợ của FIGO 2015 không có abstract, nên thứ tự ưu tiên và chống chỉ định lấy máu da đầu thai chi tiết gắn nhãn [NGOÀI ABSTRACT].
 
@@ -956,13 +980,15 @@ Nhánh cấp cứu — giảm tốc kéo dài, nhịp chậm cấp, hình sin th
 |---|---|---|
 | Oxytocin | Giảm hoặc ngừng ngay khi tachysystole kèm giảm tốc | Liều truyền theo phác đồ cơ sở [NGOÀI ABSTRACT] |
 | Prostaglandin | Lấy ra nếu được khi kích thích tử cung quá mức | Tùy dạng thuốc đã đặt [FULL TEXT VERIFIED] |
-| Terbutaline | NICE gợi ý 0,25 mg tiêm dưới da để giảm tần suất cơn co | Đã đối chiếu nice.org.uk [GUIDELINE VERIFIED] |
+| Terbutaline | NICE gợi ý 0,25 mg tiêm dưới da để giảm tần suất cơn co, đánh giá lại cơn co, tracing, mạch và huyết áp mẹ, không tự lặp liều ngoài phác đồ cơ sở | Phác đồ gợi ý của NICE, đã đối chiếu nice.org.uk [GUIDELINE VERIFIED] |
 | Salbutamol, atosiban, nitroglycerin | Giảm co cấp khi tăng trương lực còn giảm tốc | Liều cụ thể [NGOÀI ABSTRACT], theo phác đồ cơ sở |
 | Dịch tĩnh mạch | Chỉ khi mẹ tụt huyết áp hoặc nhiễm trùng | Không dùng thường quy cho tracing xấu [GUIDELINE VERIFIED] |
 | Ephedrine | Vận mạch khi tụt huyết áp sau gây tê | Liều theo gây mê và phác đồ cơ sở [FULL TEXT VERIFIED] |
 | Oxy cho mẹ | Chỉ khi mẹ thiếu oxy hoặc tiền mê | Không dùng thường quy, có thể gây hại [GUIDELINE VERIFIED] |
 
 &emsp;Liều thuốc giảm co cụ thể ngoài terbutaline của NICE không nằm trong abstract bộ bằng chứng, nên bài không bịa liều và gắn nhãn [NGOÀI ABSTRACT].
+
+&emsp;Terbutaline 0,25 mg tiêm dưới da chỉ là phác đồ gợi ý của NICE, điểm dừng là đánh giá lại cơn co, tracing, mạch và huyết áp mẹ, không tự lặp liều và không trì hoãn chuẩn bị sinh khi tracing không hồi phục [GUIDELINE VERIFIED].
 
 &emsp;Cochrane giảm co cấp cho thấy bằng chứng còn ít, nên thuốc giảm co là cầu nối trong lúc chuẩn bị sinh chứ không phải điều trị đích [ABSTRACT VERIFIED].
 
@@ -990,6 +1016,8 @@ Nhánh cấp cứu — giảm tốc kéo dài, nhịp chậm cấp, hình sin th
 &emsp;Thai thiếu máu, tim bẩm sinh hoặc tổn thương thần kinh trung ương có thể cho tracing bất thường không do toan máu [ABSTRACT VERIFIED].
 
 &emsp;Giai đoạn 2 cần phân biệt nhịp mẹ ít nhất mỗi 5 phút theo NICE và ngưỡng xin ý kiến thứ hai thấp hơn [GUIDELINE VERIFIED].
+
+&emsp;Ở giai đoạn 2 tích cực, tăng nhịp cơ bản từ 20 lần/phút trở lên so với đầu chuyển dạ hoặc lần đánh giá 1 giờ trước là đặc điểm đỏ theo NICE [GUIDELINE VERIFIED].
 
 ## 9. ÁP DỤNG TẠI VIỆT NAM
 
@@ -1128,7 +1156,7 @@ Nhánh cấp cứu — giảm tốc kéo dài, nhịp chậm cấp, hình sin th
 
 &emsp;FIGO gọi saltatory khi dao động trên 25 kéo dài trên 30 phút [FULL TEXT VERIFIED].
 
-&emsp;Tarvonen cho thấy zigzag 2 đến 30 phút đã liên quan toan máu và saltatory trên 30 phút không có ca nào [ABSTRACT VERIFIED].
+&emsp;Tarvonen cho thấy hợp zigzag hoặc giảm tốc muộn hoặc cả hai liên quan toan máu, zigzag thường đi trước giảm tốc muộn, và saltatory trên 30 phút không có ca nào [ABSTRACT VERIFIED].
 
 &emsp;Dạy thế nào: dao động tăng ngắn cũng cảnh giác, không chờ đủ 30 phút mới lo [ABSTRACT VERIFIED].
 
@@ -1184,7 +1212,7 @@ Nhánh cấp cứu — giảm tốc kéo dài, nhịp chậm cấp, hình sin th
 
 &emsp;Giới hạn thứ tư là định nghĩa NICHD chi tiết lấy từ bảng tái bản qua nguồn thứ cấp, chưa đối chiếu toàn văn gốc, nên gắn nhãn [NGOÀI ABSTRACT].
 
-&emsp;Giới hạn thứ năm là NICE NG229 không có mã định danh riêng trong bộ bằng chứng, nhưng bảng trắng hổ phách đỏ đã đối chiếu trực tiếp trên nice.org.uk ngày 2026-12-25 [GUIDELINE VERIFIED].
+&emsp;Giới hạn thứ năm là NICE NG229 không có mã định danh riêng trong bộ bằng chứng, nhưng bảng trắng hổ phách đỏ đã đối chiếu trực tiếp trên nice.org.uk ngày 2026-12-25 và đối chiếu lại ngày 2026-12-27 [GUIDELINE VERIFIED].
 
 &emsp;Cờ cập nhật NICE đã được kiểm chứng trực tiếp: giảm tốc muộn là đặc điểm đỏ bất kể thời gian hay tần suất theo sửa đổi năm 2025 trên nice.org.uk [GUIDELINE VERIFIED].
 
@@ -1199,6 +1227,8 @@ Nhánh cấp cứu — giảm tốc kéo dài, nhịp chậm cấp, hình sin th
 &emsp;Giới hạn thứ chín là thuật toán category II chi tiết từng nhánh chưa đối chiếu toàn văn, bài chỉ dạy nguyên tắc an toàn và gắn nhãn [NGOÀI ABSTRACT].
 
 &emsp;Giới hạn thứ mười là bài chưa đối chiếu văn bản Bộ Y tế Việt Nam, ngưỡng lactate theo thiết bị tại Việt Nam và bản FIGO mới hơn nếu có [NGOÀI ABSTRACT].
+
+&emsp;Giới hạn thứ 11 là bản sửa 27/12/2026 đối chiếu lại NICE NG229 trên nice.org.uk, toàn văn Tarvonen và abstract Nelson, Santo, nhưng phân tầng pH da đầu kinh điển vẫn chưa có toàn văn guideline trong bộ bằng chứng [NGOÀI ABSTRACT].
 
 &emsp;Giới hạn thứ 11 là bundle không có bài riêng về CTG thai đôi, rối loạn nhịp thai, nước ối phân su kèm CTG và nhiễm trùng ối chi tiết [NGOÀI ABSTRACT].
 

@@ -138,3 +138,8 @@
 4. **Máy đo lactate/pH máu da đầu thai cận cảnh:** chỉ có bộ dụng cụ lấy máu JFP 1982 (ảnh 24, đã cắt nửa trái); ngưỡng lactate/pH dạy bằng bảng chữ trong bài.
 5. **Ảnh trực tiếp từ ACOG/RCOG/WHO/SMFM:** trang hiệp hội các tổ chức này không cho tải tracing/bảng đạt chuẩn trong đợt tìm này; đã thay bằng FIGO 2015 (5 ảnh) + AAFP/tiêu chuẩn NICHD (10 ảnh) — vẫn là hiệp hội chuyên ngành và đủ hai hệ phân loại FIGO vs NICHD/ACOG.
 6. **Giảm tốc sớm và Category II/III bản hiệp hội:** AAFP/FIGO không có figure riêng tải được cho giảm tốc sớm và ví dụ tracing Category II/III ghi nhãn sẵn; dùng OpenStax (ảnh 11, 19, 20) và đối chiếu tiêu chuẩn bằng bảng AAFP/FIGO (ảnh 21, 22).
+
+## Đính chính bản sửa G 27/12/2026
+- Ảnh 15: mốc từ 2 phút là hệ NICHD/AAFP trong ảnh; định nghĩa FIGO trên 3 phút, pathological một giảm tốc trên 5 phút theo bảng 5.1 của bài. Số nhúng không dùng độc lập.
+- Ảnh 18: salbutamol tĩnh mạch trong ảnh không ghi liều/điểm dừng; không dùng độc lập làm chỉ định thuốc. Terbutaline 0,25 mg tiêm dưới da là phác đồ gợi ý NICE NG229 trong thân bài.
+- Ảnh 21/22: ngưỡng nhúng trong bảng FIGO/NICHD phải đọc cùng duration đầy đủ và lưới NICE amber đủ 3 dòng nhịp cơ bản trong bài.
