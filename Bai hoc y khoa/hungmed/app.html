@@ -741,6 +741,7 @@
               <span class="text-[var(--text-muted)]">·</span>
               <span id="priorityChip" class="hidden px-2 py-0.5 rounded font-medium text-[11px] whitespace-nowrap bg-amber-500/10 text-[var(--warning)] border border-amber-500/20">Ưu tiên P0</span>
               <span id="secondarySourceMeta" class="text-[var(--text-muted)] text-xs font-medium"></span>
+              <a id="learn6Btn" href="#" target="_blank" rel="noopener" class="hidden px-2 py-0.5 rounded font-bold text-[11px] whitespace-nowrap bg-emerald-600 text-white hover:bg-emerald-500">Learn6 · học 6 tầng ↗</a>
             </div>
 
             <h1 id="lessonMainTitle" class="text-[2.125em] font-bold text-[var(--text)] tracking-tight leading-[1.2] text-balance">
@@ -1689,6 +1690,13 @@
     `;
     // Update Reader Header (Lead)
     document.getElementById('lessonBadgeID').textContent = lesson.id;
+    // Learn6: 126 bai SPK (OB/OB-CC/ART da FGA exit 0; SK giu canh bao barem cu trong trang Learn6)
+    const LEARN6_IDS = new Set(["ART-01", "ART-02", "ART-03", "ART-04", "ART-05", "ART-06", "ART-07", "ART-08", "ART-09", "ART-10", "ART-11", "ART-12", "ART-13", "ART-14", "ART-15", "ART-16", "ART-17", "ART-18", "ART-19", "ART-21", "ART-22", "ART-32", "ART-33", "ART-41", "ART-42", "ART-43", "ART-44", "ART-45", "ART-46", "ART-47", "ART-48", "ART-49", "ART-50", "OB-01", "OB-02", "OB-03", "OB-04", "OB-05", "OB-06", "OB-07", "OB-08", "OB-22", "OB-23", "OB-33", "OB-34", "OB-35", "OB-36", "OB-37", "OB-37B", "OB-38", "OB-38B", "OB-39", "OB-40", "OB-40B", "OB-CC-01", "OB-CC-02", "OB-CC-03", "OB-CC-04", "OB-CC-05", "OB-CC-06", "OB-CC-07", "OB-CC-08", "OB-CC-09", "SK-01", "SK-02", "SK-03", "SK-04", "SK-05", "SK-06", "SK-07", "SK-08", "SK-09", "SK-10", "SK-11", "SK-12", "SK-13", "SK-14", "SK-15", "SK-16", "SK-17", "SK-18", "SK-19", "SK-20", "SK-21", "SK-22", "SK-23", "SK-24", "SK-25", "SK-26", "SK-27", "SK-28", "SK-29", "SK-30", "SK-31", "SK-32", "SK-33", "SK-34", "SK-35", "SK-36", "SK-37", "SK-38", "SK-39", "SK-40", "SK-41", "SK-42", "SK-43", "SK-44", "SK-45", "SK-46", "SK-47", "SK-48", "SK-49", "SK-50", "SK-51", "SK-52", "SK-53", "SK-54", "SK-55", "SK-56", "SK-57", "SK-58", "SK-59", "SK-60", "SK-61", "SK-62", "SK-63"]);
+    const l6Btn = document.getElementById('learn6Btn');
+    if (l6Btn) {
+      if (LEARN6_IDS.has(lesson.id)) { l6Btn.href = 'learn6/' + lesson.id + '.html'; l6Btn.classList.remove('hidden'); }
+      else { l6Btn.classList.add('hidden'); }
+    }
     document.getElementById('lessonMainTitle').textContent = lesson.title;
 
     // Priority chip
@@ -2429,6 +2437,7 @@
     document.getElementById('breadcrumbText').textContent = `Tệp nạp ngoài › ${lesson.id}`;
     document.getElementById('priorityChip').classList.add('hidden');
     document.getElementById('keyChipsContainer').classList.add('hidden');
+    document.getElementById('learn6Btn')?.classList.add('hidden');
     document.getElementById('singleArticleBody').innerHTML = parseMarkdownWithKaTeX(lesson.content, lesson.id, false, lesson.folder_rel);
     renderMermaidIn(document.getElementById('singleArticleBody'));
   }
