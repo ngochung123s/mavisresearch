@@ -2,6 +2,9 @@
 
 > **⚠️ HỘP CẢNH BÁO ART — rà soát 27/12/2026 (đọc trước thân bài):** Một số liều nghiên cứu trong thân bài thiếu đơn vị mg trong bản cũ: prednisone 10 mg, aspirin 100 mg và nolasiban 900 mg là liều nghiên cứu, không phải phác đồ chuẩn. Doxycycline, ciprofloxacin và metronidazole cho viêm nội mạc mạn trong bài chỉ ghi số ngày, không ghi liều mg đã kiểm chứng, nên không tự kê theo bài này. PRP, G-CSF, hCG bơm buồng, PBMC, IVIG, truyền lipid và growth hormone không có liều chuẩn và không thường quy trong RIF. Heparin cộng aspirin không dùng cho RIF không có hội chứng kháng phospholipid.
 
+![cơ chế làm tổ — phôi nang bám và xâm nhập biểu mô nội mạc tiếp nhận, với tín hiệu LIF, Wnt, IHH, STAT3 và tiền màng rụng hóa mô đệm. Điểm dạy: làm tổ cần đồng bộ phôi có năng lực và nội mạc tiếp nhận, không phải một xét nghiệm đơn lẻ. Nguồn: Cha, Sun và Dey, Mechanisms of implantation, Nature Medicine 2012, hình 1 (PMID: 23223073). Ảnh bổ sung vào bài ART-45 ngày 27/12/2026.](images/supplement_implantation_mechanisms.jpg)
+
+
 **Mã bài học:** ART-45 | **Chuyên khoa:** Hỗ trợ sinh sản (ART) / Vô sinh - Hiếm muộn  
 **Đối tượng:** Bác sĩ hỗ trợ sinh sản, Bác sĩ sản phụ khoa, Chuyên viên phôi học lâm sàng  
 **Ngày ban hành:** 2026-11-04 | **Cập nhật:** Hướng dẫn thực hành lâm sàng ESHRE 2023 (PMID: 37332387), ESHRE Add-ons Good Practice 2023, ASRM Practice Committee 2020–2024  
@@ -129,7 +132,7 @@
 &emsp;3 con số tỉ lệ mắc phải dạy cùng nhau, mỗi số kèm đúng định nghĩa của nó:
 
 | Tỉ lệ mắc | Định nghĩa RIF đi kèm | Nguồn |
-|---|---|---|
+|----|-----|------|
 | khoảng 10% | Bệnh nhân IVF (ngưỡng 3 lần chuyển, khảo sát thực hành) | Khảo sát ESHRE và tổng quan |
 | dưới 5% | RIF thật (3 phôi nang euploid thất bại) | Đồng thuận Lugano |
 | 2 tới 15% | RIF không rõ nguyên nhân | Phân tích gộp năm 2026 |
@@ -145,7 +148,7 @@
 &emsp;**Bảng so sánh 4 cách gọi tên RIF:**
 
 | Khung | Ngưỡng | Hệ quả |
-|---|---|---|
+|-----|------|---|
 | ESHRE | Xác suất làm tổ tích lũy dự đoán vượt 60% | Khung tư vấn cá thể hóa; chưa có mô hình kiểm chứng |
 | Lugano | Ít nhất 3 lần chuyển phôi nang euploid | Chống chẩn đoán quá mức; RIF thật hiếm |
 | Khảo sát thực hành | 3 lần chuyển phôi, tính cả tươi và đông lạnh | Ngưỡng phổ biến nhất trong thực hành |
@@ -1068,7 +1071,7 @@ CHUYỂN PHÔI THẤT BẠI LẶP LẠI
 &emsp;Con số gộp từ một phân tích gộp năm 2025, với hơn 100 nghiên cứu và hơn 14000 bệnh nhân, cho thấy ở lần chuyển tiếp theo:
 
 | Kết cục ở lần chuyển tiếp theo | Tỉ lệ gộp |
-|---|---|
+|------|---|
 | Làm tổ | khoảng 19% |
 | Thai lâm sàng | khoảng 29% |
 | Thai đang tiếp diễn | khoảng 25% |

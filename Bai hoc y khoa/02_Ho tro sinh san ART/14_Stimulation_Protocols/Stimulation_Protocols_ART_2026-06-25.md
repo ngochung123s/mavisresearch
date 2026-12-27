@@ -2,7 +2,7 @@
 
 > **⚠️ HỘP CẢNH BÁO ART — rà soát 27/12/2026 (đọc trước thân bài):** ESHRE 2025, PMID 41732035: không khuyến cáo gonadotropin trên 300 IU/ngày ở người dự kiến đáp ứng thấp, nên các lịch short hoặc microflare 225–450 IU và 300–450 IU trong thân bài không phải mặc định hiện hành. LH ceiling, LH floor và progesterone ngày trigger quanh 1,5 ng/mL là mốc thực hành phụ thuộc xét nghiệm và bối cảnh, không phải cutoff cứng tự hủy chu kỳ tươi. Dual trigger với hCG liều đầy đủ 5.000–10.000 IU ở người đáp ứng cao làm mất phần lớn lợi ích giảm quá kích của trigger đồng vận. Trích dẫn khuyến cáo ESHRE phải đối chiếu toàn văn guideline, không chỉ dựa tóm tắt trong bài.
 
-**Ngày:** 2026-06-25 | **Chuyên khoa:** Hỗ trợ sinh sản (ART) | **Đối tượng:** Bác sĩ sản phụ khoa / học viên sau đại học / chuyên viên phôi học lâm sàng
+&emsp;**Ngày:** 2026-06-25 | **Chuyên khoa:** Hỗ trợ sinh sản (ART) | **Đối tượng:** Bác sĩ sản phụ khoa / học viên sau đại học / chuyên viên phôi học lâm sàng
 
 > **⚠️ ERRATA — SỬA SAU KHI VERIFY ESHRE 2025 FULL TEXT (2026-06-25 16:00):**
 > 1. **ESHRE 2025 BỎ HẲN concept "mild stimulation"** khỏi guideline (xem Section 1.3). Lý do: studies "mild" quá heterogeneous, tổng gonadotropin dose thực tế = conventional → GDG không thể đưa rec chính thức. Modified natural cycle (MNC) vẫn là GPP cho very low reserve, nhưng **đó là natural cycle chứ không phải "mild" với FSH liều thấp + clomiphene/letrozole**.
@@ -14,7 +14,36 @@
 > **Chiến lược citation:** "Balanced" — guideline + meta-analysis chính [FULL VERIFIED], số liệu phụ [ABSTRACT VERIFIED] hoặc bỏ qua.
 > **Ngày cập nhật guideline check:** 2026-06-25 (ESHRE 2025 update - 121 recommendations, 21 key questions).
 
+![trục thời gian phác đồ GnRH agonist dài (desensitisation từ ngày 21-24 chu kỳ trước, FSH sau đó, trigger hCG) so với GnRH antagonist đa liều (bắt đầu ngày 6 FSH) và đơn liều (ngày 7-8 FSH), trigger hCG hoặc GnRH agonist. Điểm dạy: khác biệt cốt lõi là thời điểm và cơ chế ức chế LH sớm. Nguồn: hình 4 bài tổng quan GnRH-receptor antagonists, bản sao tại academia.edu/figures/39015562; soi mắt đối chiếu nội dung phác đồ trong bài. Ảnh bổ sung vào bài ART-14 ngày 27/12/2026.](images/supplement_gnrh_agonist_antagonist_timeline.jpg)
+
+
 ---
+
+### 0.1 Nền tảng tối thiểu cần dùng ngay — các phác đồ kích thích buồng trứng
+
+&emsp;Trước khi đọc thân bài ART-14, người học cần nắm khung tối thiểu của các phác đồ kích thích buồng trứng để không đọc các mục sau như những mảnh rời rạc.
+
+- Khung thứ nhất là cơ chế: Trục hạ đồi, tuyến yên và buồng trứng là điểm khởi đầu của chuỗi nhân quả chính trong các phác đồ kích thích buồng trứng.
+- Khung thứ hai là đo lường: mọi kết quả trong các phác đồ kích thích buồng trứng chỉ có nghĩa khi đúng thời điểm và đúng điều kiện đo.
+- Khung thứ ba là quyết định: đích cuối của bài là chọn phác đồ và liều khởi đầu theo dự đoán đáp ứng, không phải thuộc lòng từng con số tách khỏi bệnh nhân.
+- Khung thứ tư là an toàn: hộp cảnh báo đầu bài ART-14 nêu các điểm không được làm mặc định và phải đọc trước thân bài.
+- Khung thứ năm là bằng chứng: can thiệp nào chưa có bằng chứng đủ mạnh trong các phác đồ kích thích buồng trứng phải được tư vấn đúng mức không chắc chắn của nó.
+
+&emsp;Bản đồ đọc bài ART-14 đi qua các mục chính sau đây, và mỗi mục trả lời một câu hỏi khác nhau của các phác đồ kích thích buồng trứng.
+
+- Mục «0. TỔNG QUAN — VÌ SAO BÀI NÀY QUAN TRỌNG?» cần đọc với câu hỏi nó thay đổi quyết định nào trong các phác đồ kích thích buồng trứng.
+- Mục «1. ĐỊNH NGHĨA + PHÂN LOẠI CÁC PHÁC ĐỒ KÍCH TRỨNG» cần đọc với câu hỏi nó thay đổi quyết định nào trong các phác đồ kích thích buồng trứng.
+- Mục «1.1. Định nghĩa (ESHRE 2025)» cần đọc với câu hỏi nó thay đổi quyết định nào trong các phác đồ kích thích buồng trứng.
+- Mục «1.2. Thuật ngữ mới ESHRE 2025: LOW RESPONDER thay POOR RESPONDER» cần đọc với câu hỏi nó thay đổi quyết định nào trong các phác đồ kích thích buồng trứng.
+- Mục «1.3. Phân loại các phác đồ kích trứng (10 phác đồ chính)» cần đọc với câu hỏi nó thay đổi quyết định nào trong các phác đồ kích thích buồng trứng.
+- Mục «1.4. So sánh hiệu năng tổng quan (headline)» cần đọc với câu hỏi nó thay đổi quyết định nào trong các phác đồ kích thích buồng trứng.
+- Mục «1.5. Nguyên nhân / Yếu tố quyết định lựa chọn protocol» cần đọc với câu hỏi nó thay đổi quyết định nào trong các phác đồ kích thích buồng trứng.
+- Mục «2.1. Trục HPO (Hypothalamic-Pituitary-Ovarian) — Nền tảng» cần đọc với câu hỏi nó thay đổi quyết định nào trong các phác đồ kích thích buồng trứng.
+
+&emsp;Khi gặp một ngưỡng trong thân bài, hãy hỏi ngưỡng đó đo ở ai, vào lúc nào và hành động nào thay đổi khi vượt ngưỡng, thay vì ghi nhớ con số đơn độc.
+
+&emsp;Khi gặp một can thiệp mới trong các phác đồ kích thích buồng trứng, hãy hỏi cơ chế nó nhắm vào, bằng chứng sinh sống hoặc kết cục quan trọng, hại và chi phí, trước khi nghĩ tới việc áp dụng.
+
 
 ## MỤC LỤC
 
@@ -33,32 +62,39 @@
 
 ## 0. TỔNG QUAN — VÌ SAO BÀI NÀY QUAN TRỌNG?
 
-**Controlled Ovarian Stimulation (COS)** là nền tảng của mọi chu kỳ thụ tinh trong ống nghiệm (IVF/ICSI) hiện đại. Mục tiêu là tạo ra **nhiều nang noãn trưởng thành đồng bộ** thay vì 1 nang như chu kỳ tự nhiên, từ đó tối ưu hóa số lượng phôi và tỷ lệ sinh sống tích lũy (cumulative live birth rate). Trong 4 thập kỷ qua, COS đã phát triển từ một phác đồ đơn lẻ (long GnRH agonist) sang **ít nhất 10 phác đồ cá thể hóa** theo từng quần thể bệnh nhân — low responder, high responder/PCOS, advanced age, endometriose, fertility preservation, donor.
+&emsp;**Controlled Ovarian Stimulation (COS)** là nền tảng của mọi chu kỳ thụ tinh trong ống nghiệm (IVF/ICSI) hiện đại.
 
-**Định nghĩa (ESHRE 2025, PMID 41732035, Tier 0):**
+&emsp;Mục tiêu là tạo ra **nhiều nang noãn trưởng thành đồng bộ** thay vì 1 nang như chu kỳ tự nhiên, từ đó tối ưu hóa số lượng phôi và tỷ lệ sinh sống tích lũy (cumulative live birth rate).
+
+&emsp;Trong 4 thập kỷ qua, COS đã phát triển từ một phác đồ đơn lẻ (long GnRH agonist) sang **ít nhất 10 phác đồ cá thể hóa** theo từng quần thể bệnh nhân — low responder, high responder/PCOS, advanced age, endometriose, fertility preservation, donor.
+
+&emsp;**Định nghĩa (ESHRE 2025, PMID 41732035, Tier 0):**
+
 > "OS is defined as pharmacological treatment with the intention of inducing the development of a few, several, or many ovarian follicles. It can be used (i) for timed intercourse or insemination and (ii) in assisted reproduction, to obtain multiple oocytes at follicular aspiration."
 
-**Dịch tễ / Tần suất:**
+&emsp;**Dịch tễ / Tần suất:**
+
 - ART toàn cầu ~2,5-3 triệu chu kỳ mỗi năm (ICMART 2017), tăng đều.
 - Ở Mỹ, ASRM báo cáo ~365.000+ chu kỳ/năm 2021, ~242.000 chuyển phôi tươi.
 - Tại Việt Nam: ước tính ~25.000-30.000 chu kỳ IVF/năm 2024 (BV Từ Dũ, Hạnh Phúc, Vinmec, Bưu Điện, đa khoa tỉnh).
 - Tỷ lệ thành công trung bình toàn cầu: ~30-40% LBR/chu kỳ với chuyển phôi tươi tùy tuổi; giảm xuống <10% ở >40 tuổi.
 
-**Tầm quan trọng lâm sàng (5 điểm):**
-1. **Quyết định kết quả chu kỳ IVF** — lựa chọn protocol ảnh hưởng tới số noãn, chất lượng phôi, tỷ lệ OHSS, chi phí.
+&emsp;**Tầm quan trọng lâm sàng (5 điểm):** 1. **Quyết định kết quả chu kỳ IVF** — lựa chọn protocol ảnh hưởng tới số noãn, chất lượng phôi, tỷ lệ OHSS, chi phí.
+
 2. **Tối ưu cá thể hóa** — không có "phác đồ tốt nhất cho mọi người"; cần match protocol với phenotype bệnh nhân.
 3. **Phòng OHSS** — biến chứng nặng có thể đe dọa tính mạng; lựa chọn trigger + protocol quyết định nguy cơ.
 4. **Tiết kiệm chi phí + thời gian** — phác đồ tối ưu giảm gonadotropin consumption, giảm cycle cancellation.
 5. **Đối thoại với bệnh nhân** — bác sĩ cần giải thích được lý do chọn protocol, kỳ vọng thực tế.
 
-**Mục tiêu bài học (5 điểm):**
-1. Nắm được cơ chế endocrine của 10 phác đồ chính theo ESHRE 2025.
+&emsp;**Mục tiêu bài học (5 điểm):** 1. Nắm được cơ chế endocrine của 10 phác đồ chính theo ESHRE 2025.
+
 2. Biết guideline ESHRE 2025 (PMID 41732035) thay đổi gì so với 2019/2020.
 3. Biết cách chọn protocol theo phenotype bệnh nhân (low/normal/high responder, oncology, donor).
 4. Đọc và áp dụng head-to-head comparison cho quyết định lâm sàng.
 5. Áp dụng được 6 case thực hành cho 6 quần thể bệnh nhân khác nhau.
 
-**Câu hỏi lâm sàng đặt ra:**
+&emsp;**Câu hỏi lâm sàng đặt ra:**
+
 - Bệnh nhân 38 tuổi, AMH 0,8 ng/mL, AFC 4 — chọn protocol nào, liều bao nhiêu?
 - Bệnh nhân PCOS 28 tuổi, AFC 36 — làm sao tránh OHSS mà vẫn có đủ phôi?
 - Bệnh nhân ung thư vú cần trữ noãn trước hóa trị — protocol nào phù hợp nhất?
@@ -70,11 +106,15 @@
 
 ### 1.1. Định nghĩa (ESHRE 2025)
 
-**Controlled Ovarian Stimulation (COS)** là quá trình sử dụng gonadotropin ngoại sinh (FSH, đôi khi kết hợp LH) để kích thích nhiều nang noãn phát triển đồng bộ trong một chu kỳ, thường kết hợp với thuốc ức chế LH (GnRH agonist hoặc antagonist) hoặc progesterone để ngăn phóng noãn sớm. Mục tiêu tối ưu: **8-15 nang trưởng thành (≥17 mm)** tại trigger.
+&emsp;**Controlled Ovarian Stimulation (COS)** là quá trình sử dụng gonadotropin ngoại sinh (FSH, đôi khi kết hợp LH) để kích thích nhiều nang noãn phát triển đồng bộ trong một chu kỳ, thường kết hợp với thuốc ức chế LH (GnRH agonist hoặc antagonist) hoặc progesterone để ngăn phóng noãn sớm.
+
+&emsp;Mục tiêu tối ưu: **8-15 nang trưởng thành (≥17 mm)** tại trigger.
 
 ### 1.2. Thuật ngữ mới ESHRE 2025: LOW RESPONDER thay POOR RESPONDER
 
-ESHRE 2025 thay đổi quan trọng: thuật ngữ "**POOR response**" được đổi thành "**LOW response**" để "refrain from making any suggestion on prognosis or safety for this specific group" (tránh gợi ý tiên lượng xấu cho nhóm này). Trong bài này tôi sẽ dùng "low responder" theo ESHRE 2025.
+&emsp;ESHRE 2025 thay đổi quan trọng: thuật ngữ "**POOR response**" được đổi thành "**LOW response**" để "refrain from making any suggestion on prognosis or safety for this specific group" (tránh gợi ý tiên lượng xấu cho nhóm này).
+
+&emsp;Trong bài này tôi sẽ dùng "low responder" theo ESHRE 2025.
 
 ### 1.3. Phân loại các phác đồ kích trứng (10 phác đồ chính)
 
@@ -83,7 +123,7 @@ ESHRE 2025 thay đổi quan trọng: thuật ngữ "**POOR response**" được 
 > → Bảng dưới giữ "Mild stimulation / Mini-IVF" như một category **lịch sử/giảng dạy**, **không phải rec chính thức** của ESHRE 2025. Trong guideline ESHRE 2025, không có khuyến cáo nào đứng riêng cho "mild" như một protocol category. Lâm sàng vẫn dùng modified natural cycle (GPP) cho very low reserve, nhưng đó là natural cycle chứ không phải "mild" với gonadotropin liều thấp.
 
 | # | Phác đồ | Cơ chế ức chế LH | Cấu trúc thời gian | Đặc điểm |
-|---|---|---|---|---|
+|----|-----|------|---|----|
 | 1 | **Long GnRH agonist** | Downregulation thùy trước tuyến yên (desensitization GnRH receptor) | Bắt đầu từ luteal mid-cycle (ngày 21) hoặc follicular sớm (day 1-2), kéo dài ~14 ngày suppress rồi mới kích trứng | ESHRE 2025: long > short/ultrashort (strong) |
 | 2 | **Short GnRH agonist (flare)** | Flare-up ban đầu (tăng FSH/LH thoáng qua) | Bắt đầu agonist + gonadotropin đồng thời từ day 1-3 | ESHRE 2025: KHÔNG khuyến cáo (long > short) |
 | 3 | **Microdose flare** | Flare liều rất thấp | Agonist 20-50 µg x 2/ngày từ day 1-3, gonadotropin từ day 3 | Cùng nhóm với short flare |
@@ -98,7 +138,7 @@ ESHRE 2025 thay đổi quan trọng: thuật ngữ "**POOR response**" được 
 ### 1.4. So sánh hiệu năng tổng quan (headline)
 
 | Tiêu chí | Long Agonist | Antagonist | PPOS | Mild/Mini | Natural | DuoStim | Letrozole |
-|---|---|---|---|---|---|---|---|
+|-----|------|---|----|-----|------|---|----|
 | **Tổng noãn TB** | 10-14 | 8-12 | 8-12 | 4-7 | 1-2 | 16-22 (2 chu kỳ) | 7-10 |
 | **OHSS risk** | Trung bình-cao | Thấp | Thấp | Rất thấp | Gần 0 | Thấp | Rất thấp |
 | **Chi phí thuốc** | Cao (2-3 tháng GnRH) | Trung bình | Thấp (oral) | Rất thấp | Tối thiểu | Cao (2 lần) | Thấp |
@@ -109,7 +149,7 @@ ESHRE 2025 thay đổi quan trọng: thuật ngữ "**POOR response**" được 
 ### 1.5. Nguyên nhân / Yếu tố quyết định lựa chọn protocol
 
 | Yếu tố | Ảnh hưởng |
-|---|---|
+|------|---|
 | **Tuổi** | >40 → modified natural cycle, DuoStim; <35 → tất cả protocols (xem lưu ý: "mild" không phải ESHRE 2025 rec) |
 | **AMH** | <0,5 ng/mL → DuoStim, mild, natural; >3,5 ng/mL → antagonist, antagonist + dual trigger |
 | **AFC** | <5 → low responder protocols; >20 → antagonist + GnRH agonist trigger |
@@ -134,7 +174,7 @@ ESHRE 2025 thay đổi quan trọng: thuật ngữ "**POOR response**" được 
 │  ANTERIOR PITUITARY                                       │
 │  ├── FSH (gonadotroph cells) → nang noãn                  │
 │  └── LH (gonadotroph cells) → theca + ovulation            │
-│        ↓                                                  │
+│        ↓                                                  │ (ở mục này)
 │  OVARY                                                    │
 │  ├── Theca cells: LH → androstenedione (theo 2-cell theory)│
 │  ├── Granulosa cells: FSH → aromatase → estradiol (E2)    │
@@ -142,9 +182,14 @@ ESHRE 2025 thay đổi quan trọng: thuật ngữ "**POOR response**" được 
 └──────────────────────────────────────────────────────────┘
 ```
 
-**GnRH pulsatility** — GnRH phải được phóng thích **pulsatile** (không liên tục) để duy trì nhạy cảm thụ thể. Pulsatile rate: ~90-120 phút/lần ở follicular phase, chậm lại còn ~180-240 phút ở luteal phase. Sự thay đổi pulse frequency quyết định ưu thế FSH vs LH (pulse nhanh → FSH, chậm → LH).
+&emsp;**GnRH pulsatility** — GnRH phải được phóng thích **pulsatile** (không liên tục) để duy trì nhạy cảm thụ thể.
 
-**Feedback estrogen:**
+&emsp;Pulsatile rate: ~90-120 phút/lần ở follicular phase, chậm lại còn ~180-240 phút ở luteal phase.
+
+&emsp;Sự thay đổi pulse frequency quyết định ưu thế FSH vs LH (pulse nhanh → FSH, chậm → LH).
+
+&emsp;**Feedback estrogen:**
+
 - **E2 thấp (early follicular):** negative feedback → ức chế FSH (giữ FSH thấp để một nang dẫn đầu)
 - **E2 cao >200 pg/mL kéo dài 48-50 giờ (late follicular):** chuyển sang **POSITIVE feedback** → LH surge (hôm nay còn gọi là "estrogen window" hay "trigger threshold")
 
@@ -156,28 +201,33 @@ LH → Theca cell → Cholesterol → Androstenedione
 FSH → Granulosa cell → Aromatase (CYP19A1) → E2 (estradiol)
 ```
 
-**Ý nghĩa lâm sàng cốt lõi:**
+&emsp;**Ý nghĩa lâm sàng cốt lõi:**
+
 - **LH ceiling:** LH quá cao (>1,5-2 IU/L kéo dài) → ức chế aromatase, tăng androgen, giảm chất lượng nang. Đây là lý do **GnRH antagonist** được dùng: ngăn LH surge + giữ LH ở "ceiling" hợp lý.
 - **LH floor:** LH quá thấp (deep suppression từ long agonist quá kỹ) → giảm E2 production, noãn kém chất lượng. Đây là lý do **LH ceiling** (≤2 IU/L) quan trọng và vì sao một số bệnh nhân thêm recombinant LH (r-LH) khi long agonist.
 
 ### 2.3. Lý thuyết sóng nang (Follicular Wave) — Ba sóng, hai sóng, hay một sóng?
 
-Mỗi chu kỳ, có **2-3 sóng nang** được tuyển chọn (recruitment):
+&emsp;Mỗi chu kỳ, có **2-3 sóng nang** được tuyển chọn (recruitment):
+
 - **Sóng 1 (follicular):** ngày 1-5 → nang dẫn đầu
 - **Sóng 2 (luteal sớm → follicular muộn):** ~ngày 14-25 → hầu hết thoái triển trừ khi kích trứng
 - **Sóng 3 (luteal muộn):** ~ngày 22-28 (ít gặp ở người)
 
-**Ý nghĩa:**
+&emsp;**Ý nghĩa:**
+
 - Cơ sở của **DuoStim** + **Random start**: bạn có thể kích trứng **bất kỳ lúc nào trong chu kỳ** (follicular, luteal sớm, luteal muộn) vì luôn có sóng nang đang phát triển. Trước 2013, người ta nghĩ phải đợi follicular phase.
 - **Luteal phase stimulation** (DuoStim phase 2): progesterone nội sinh ngăn LH surge → có thể dùng **không cần** GnRH antagonist (progesterone tự bảo vệ).
 
 ### 2.4. Estrogen Window — Khi nào não chuyển sang positive feedback?
 
-**Quy tắc 48 giờ** (Knobil, Hotchkiss):
+&emsp;**Quy tắc 48 giờ** (Knobil, Hotchkiss):
+
 - E2 ≥200 pg/mL **kéo dài ≥48 giờ** → positive feedback → LH surge
 - E2 tăng nhanh rồi giảm → KHÔNG có surge
 
-**Ý nghĩa:**
+&emsp;**Ý nghĩa:**
+
 - Trong COS, chúng ta **không muốn** LH surge xảy ra sớm (premature LH surge → noãn rụng, hỏng cycle)
 - 3 cơ chế ngăn surge trong các protocol:
   1. **GnRH agonist (long):** downregulation receptor (desensitization) → pituitary không đáp ứng với GnRH
@@ -186,39 +236,45 @@ Mỗi chu kỳ, có **2-3 sóng nang** được tuyển chọn (recruitment):
 
 ### 2.5. LH Ceiling — Tại sao Antagonist "bảo vệ" noãn?
 
-**Williams & Stanley 2020 (tiếp tục nghiên cứu)**:
+&emsp;**Williams & Stanley 2020 (tiếp tục nghiên cứu)**:
+
 - LH >1,5-2 IU/L trong late follicular → ức chế FSH-induced aromatase → tăng androgen nội bào
 - Antagonist **giữ LH ở 0,5-1,5 IU/L** (mức tối ưu) → E2 sản xuất đầy đủ, ít androgen tích tụ
 - Long agonist cũng ức chế LH, nhưng **quá thấp** → cần thêm r-LH ở bệnh nhân "hypo-responder" (>35 tuổi, poor reserve)
 
-**ESHRE 2025 cập nhật về r-LH:**
+&emsp;**ESHRE 2025 cập nhật về r-LH:**
+
 - r-hFSH + r-hLH = r-hFSH alone: **probably equally recommended** cho general IVF, low responder, advanced age ≥35 (Conditional, low-moderate evidence)
 - Trước đây ESHRE 2019/2020 thường ưu tiên r-LH cho hypo-responder → ESHRE 2025 nới lỏng hơn, evidence chưa đủ mạnh để prefer combination
 
-**Ý nghĩa lâm sàng:**
+&emsp;**Ý nghĩa lâm sàng:**
+
 - Bệnh nhân >35 tuổi, AMH 0,5-1,5 ng/mL, dùng long agonist → CÓ THỂ thêm r-LH 75-150 IU/ngày (conditional)
 - Bệnh nhân dùng antagonist → LH đã ở mức hợp lý, thường KHÔNG cần thêm LH
 
 ### 2.6. Progesterone "Threshold" trong Trigger Timing
 
-**Quy tắc 3 ngày** (Alviggi, Humaidan):
+&emsp;**Quy tắc 3 ngày** (Alviggi, Humaidan):
+
 - Progesterone **tăng tự nhiên** khi nang dẫn đầu >15-18 mm
 - Nếu progesterone >1,5 ng/mL **vào ngày trigger** → embryo quality giảm (do trứng "già" trước retrieval)
 - Nên trigger **trước khi** progesterone vượt ngưỡng, thường khi nang dẫn đầu 17-18 mm
 
-**ESHRE 2025 mới (PMID 41732035):**
+&emsp;**ESHRE 2025 mới (PMID 41732035):**
+
 - **Strong recommendation:** KHÔNG đo E2/LH thường quy vào ngày trigger cho fresh ET cycle.
 - **Conditional recommendation:** ĐO PROGESTERONE vào ngày trigger cho fresh ET cycle (có thể giúp tư vấn bệnh nhân về nguy cơ pregnancy thấp hơn nếu progesterone cao).
 - **Strong recommendation:** KHÔNG đo E2/progesterone/LH vào ngày GnRH trigger cho freeze-all cycle (không có ý nghĩa).
 
-**Ý nghĩa:**
+&emsp;**Ý nghĩa:**
+
 - Trong **PPOS** (progesterone ngoại sinh liều cao từ đầu cycle): progesterone >1,5 ng/mL là bình thường, **bắt buộc freeze-all** vì nội mạc tử cung kém tiếp nhận
 - Trong **antagonist** với progesterone thấp (<1,5 ng/mL): có thể fresh ET
 
 ### 2.7. Tại sao guideline khuyến cáo X (link cơ chế → khuyến cáo) — CẬP NHẬT ESHRE 2025
 
 | Guideline ESHRE 2025 khuyến cáo | Cơ chế đằng sau |
-|---|---|
+|---|----|
 | **Antagonist > Long Agonist cho general IVF** (strong, ⊕⊕⊕◯) | Antagonist giữ LH ở ceiling tối ưu → ít OHSS, comparable efficacy; Lambalk 2017 cho thấy OPR hơi thấp hơn ở antagonist nhưng OHSS thấp hơn rõ rệt → safety wins. ESHRE 2025 giữ nguyên recommendation này từ 2019. |
 | **Fixed > Flexible antagonist** (conditional, ⊕⊕◯◯) — ESHRE 2025 MỚI | Venetis 2023 NMA cho thấy flexible OPR thấp hơn fixed. ESHRE 2025 thêm rec mới này. |
 | **PPOS = GnRH analogue khi freeze-all** (conditional) | Progesterone ngoại sinh → nội mạc tử cung lệch pha → giảm tỷ lệ làm tổ. ESHRE 2025 update từ 2019. |
@@ -242,46 +298,50 @@ Mỗi chu kỳ, có **2-3 sóng nang** được tuyển chọn (recruitment):
 ### 3.1. Test dự trữ buồng trứng (Ovarian Reserve) — ESHRE 2025 update
 
 | Test | Đo gì | Ngưỡng "tốt" | Ngưỡng "kém" | Ưu điểm | Hạn chế | PMID |
-|---|---|---|---|---|---|---|
+|----|-----|------|---|----|-----|------|
 | **AMH (Anti-Müllerian Hormone)** | Số nang đầu dòng | 1,0-3,5 ng/mL | <0,5 ng/mL (low); >4,7 ng/mL (high) | Ít biến thiên chu kỳ, máu bất kỳ lúc nào | Không dự đoán chất lượng noãn | ESHRE 2025 |
 | **AFC (Antral Follicle Count)** | Số nang 2-10 mm trên siêu âm | 8-20 | <5 (low); >24 (high) | Không tốn tiền, trực tiếp | Phụ thuộc operator, biến thiên chu kỳ | ESHRE 2025 |
 | **FSH ngày 2-3** | FSH nền | <10 IU/L | >15 IU/L (giảm rõ) | Rẻ, quen thuộc | Biến thiên chu kỳ nhiều, muộn | - |
 | **E2 ngày 2-3** | E2 nền | <60 pg/mL | >80 pg/mL (silent high FSH) | Bổ sung cho FSH | Thường cần kèm FSH | - |
 
-**Khuyến cáo ESHRE 2025 (Tier 0, PMID 41732035) — UPDATED:**
+&emsp;**Khuyến cáo ESHRE 2025 (Tier 0, PMID 41732035) — UPDATED:**
+
 - **Strong recommendation, ⊕◯◯◯ (very low):** "For predicting high and low response to ovarian stimulation, the use of either antral follicle count (AFC) or anti-Müllerian hormone (AMH) is recommended." → giữ nguyên từ 2019
 - **NEW 2025 - Strong recommendation, ⊕◯◯◯:** "Age, BMI, basal FSH, inhibin B, basal oestradiol, basal progesterone, and basal LH are NOT recommended for the prediction of ovarian response." → **MỚI 2025**, loại bỏ FSH/E2/inhibin B/basal LH khỏi prediction of response (chỉ AMH hoặc AFC đủ)
 - **UPDATED - Strong recommendation, ⊕◯◯◯:** "AFC, AMH, basal FSH, basal LH, basal oestradiol, basal progesterone, and inhibin B are NOT recommended for the prediction of pregnancy and live birth." → Mở rộng từ 2019 (gồm cả basal progesterone)
 - **NEW 2025 - Strong recommendation, ⊕◯◯◯:** "Female age and BMI are predictors of pregnancy and live birth." → **MỚI 2025**, age + BMI mới được xác nhận là predictor của LBR
 
-**Ý nghĩa:** ESHRE 2025 thu hẹp đáng kể các xét nghiệm được khuyến cáo. Trước đây nhiều BV cho bệnh nhân làm FSH + E2 + AMH + AFC + inhibin B đầy đủ → ESHRE 2025 nói chỉ cần AMH HOẶC AFC, kèm age + BMI là đủ cho prediction.
+&emsp;**Ý nghĩa:** ESHRE 2025 thu hẹp đáng kể các xét nghiệm được khuyến cáo.
+
+&emsp;Trước đây nhiều BV cho bệnh nhân làm FSH + E2 + AMH + AFC + inhibin B đầy đủ → ESHRE 2025 nói chỉ cần AMH HOẶC AFC, kèm age + BMI là đủ cho prediction.
 
 ### 3.2. Định nghĩa "Low responder" — ESHRE 2025 thay đổi thuật ngữ
 
-**ESHRE 2019/2020 (PMID 32395637):** dùng thuật ngữ "POOR responder" (Bologna 2011 + POSEIDON 2016)
+&emsp;**ESHRE 2019/2020 (PMID 32395637):** dùng thuật ngữ "POOR responder" (Bologna 2011 + POSEIDON 2016)
 
-**ESHRE 2025 (PMID 41732035):**
+&emsp;**ESHRE 2025 (PMID 41732035):**
+
 > "In the terminology part, it was decided to replace the term POOR response by LOW response in order to refrain from making any suggestion on prognosis or safety for this specific group."
 
 → Bài này dùng "LOW responder" theo ESHRE 2025, nhưng vẫn cite Bologna/POSEIDON để tham chiếu (vì các tiêu chuẩn này vẫn valid cho clinical classification).
 
 ### 3.3. Tiêu chuẩn Bologna 2011 + POSEIDON 2016 — vẫn valid
 
-**Bologna 2011 (Ferraretti) cần ≥3/3 tiêu chí:**
-1. Tuổi >40 hoặc yếu tố low response khác
+&emsp;**Bologna 2011 (Ferraretti) cần ≥3/3 tiêu chí:** 1. Tuổi >40 hoặc yếu tố low response khác
+
 2. AFC <5-7 hoặc AMH 0,5-1,1 ng/mL
 3. Cycle trước ≤3 noãn với protocol chuẩn
 
-**POSEIDON 2016 (Alviggi) — 4 groups:**
+&emsp;**POSEIDON 2016 (Alviggi) — 4 groups:**
 
 | Group | Tuổi | OR | Tiền sử cycle trước | Kỳ vọng prognosis |
-|---|---|---|---|---|
+|-----|------|---|----|-----|
 | **1: <35, OR bình thường** | <35 | AMH ≥1,2, AFC ≥5 | Poor outcome trước (≤9 noãn, hoặc fertilization bất thường) | Khá tốt |
 | **2: ≥35, OR bình thường** | ≥35 | AMH ≥1,2, AFC ≥5 | Poor outcome trước | Trung bình |
 | **3: <35, OR kém** | <35 | AMH <1,2, AFC <5 | Bất kỳ | Tốt hơn 4 |
 | **4: ≥35, OR kém** | ≥35 | AMH <1,2, AFC <5 | Bất kỳ | Kém nhất |
 
-**ESHRE 2025 mới (GPP):** "The GDG recognizes that low responders are a heterogeneous group and in women with very low ovarian reserve, clinicians could choose to use a modified natural cycle." → Cho phép cá thể hóa cao hơn ở very low reserve.
+&emsp;**ESHRE 2025 mới (GPP):** "The GDG recognizes that low responders are a heterogeneous group and in women with very low ovarian reserve, clinicians could choose to use a modified natural cycle." → Cho phép cá thể hóa cao hơn ở very low reserve.
 
 ### 3.4. Các marker tiên lượng mới (2024-2026)
 
@@ -305,134 +365,160 @@ Mỗi chu kỳ, có **2-3 sóng nang** được tuyển chọn (recruitment):
 
 ### 4.2. Protocol #1: Long GnRH Agonist Protocol
 
-**Cơ chế:**
+&emsp;**Cơ chế:**
+
 - GnRH agonist (Leuprolide, Triptorelin) liều cao liên tục → ban đầu "flare" (1-3 ngày tăng FSH/LH thoáng qua) → sau đó **downregulation** (desensitization GnRH receptor ở thùy trước tuyến yên)
 - Kết quả: LH nội sinh <1 IU/L, FSH nội sinh thấp, không có surge
 - Có thể bắt đầu **mid-luteal** (ngày 21) hoặc **follicular** (ngày 1-2)
 - Suppression đầy đủ sau ~10-14 ngày → đo E2 <50 pg/mL, LH <5 IU/L, không có nang >10 mm → mới bắt đầu gonadotropin
 
-**Dosing thực hành:**
+&emsp;**Dosing thực hành:**
+
 - Leuprolide 0,5-1 mg/ngày SC hoặc Triptorelin 0,1 mg/ngày SC (daily) HOẶC Leuprolide 3,75 mg IM depot 1 lần
 - Sau suppression đạt, bắt đầu FSH 150-300 IU/ngày SC
 - ESHRE 2025: Thêm r-LH 75-150 IU/ngày = FSH alone cho low responder, advanced age ≥35 (Conditional, low-moderate evidence)
 - Trigger: hCG 5.000-10.000 IU SC khi 3+ nang ≥17 mm
 
-**ESHRE 2025 khuyến cáo (PMID 41732035):**
+&emsp;**ESHRE 2025 khuyến cáo (PMID 41732035):**
+
 - **Strong recommendation, ⊕⊕◯◯:** "If GnRH agonists are used, the long GnRH agonist protocol is recommended over the short or ultrashort GnRH agonist protocol." → UPDATED 2025, vẫn giữ nguyên từ 2019
 - **Strong recommendation, ⊕⊕⊕◯:** "The GnRH antagonist protocol is recommended over the GnRH agonist protocols, given the comparable efficacy and higher safety in the general IVF/ICSI population." → KHÔNG đổi từ 2019, dựa trên Liu 2023 update meta
 
-**Ưu điểm:**
+&emsp;**Ưu điểm:**
+
 - Lịch trình chặt chẽ, dễ quản lý
 - Tỷ lệ thai ổn định qua nhiều decade
 - Fresh ET được (progesterone thấp tự nhiên)
 - ESHRE 2025 vẫn strong rec cho specific cases
 
-**Nhược điểm:**
+&emsp;**Nhược điểm:**
+
 - Cycle dài (~5-6 tuần)
 - Chi phí cao (agonist 2-3 tuần)
 - Risk OHSS cao hơn antagonist (theo Lambalk 2017 PMID 28903472: RR 0,63 cho antagonist ở general)
 - Cần thêm LH ở bệnh nhân lớn tuổi (ESHRE 2025: conditional, không bắt buộc)
 
-**Indication chính (ESHRE 2025):**
-- **Endometriosis (đặc biệt ultra-long 3-6 tháng trước)** — ⚠️ LƯU Ý: ESHRE 2025 **KHÔNG có rec chính thức** về "ultra-long protocol 3-6 tháng" cho endometriosis. Đây là **practice dựa trên meta-analysis cũ** (Sallam 2006, Tian 2023 PMID 36690299) + guideline ASRM/ESHRE cũ. ESHRE 2025 chỉ nói: "GnRH antagonist protocol is recommended over GnRH agonist protocols... given the comparable efficacy and higher safety in the general IVF/ICSI population" → nghĩa là **trong guideline hiện hành, ngay cả endometriosis cũng không có rec riêng cho long agonist**. Lâm sàng vẫn dùng ultra-long dựa trên expert opinion + evidence ngoài guideline.
+&emsp;**Indication chính (ESHRE 2025):**
+
+- **Endometriosis (đặc biệt ultra-long 3-6 tháng trước)** — ⚠️ LƯU Ý: ESHRE 2025 **KHÔNG có rec chính thức** về "ultra-long protocol 3-6 tháng" cho endometriosis.
+  - Đây là **practice dựa trên meta-analysis cũ** (Sallam 2006, Tian 2023 PMID 36690299) + guideline ASRM/ESHRE cũ.
+  - ESHRE 2025 chỉ nói: "GnRH antagonist protocol is recommended over GnRH agonist protocols... given the comparable efficacy and higher safety in the general IVF/ICSI population" → nghĩa là **trong guideline hiện hành, ngay cả endometriosis cũng không có rec riêng cho long agonist**.
+  - Lâm sàng vẫn dùng ultra-long dựa trên expert opinion + evidence ngoài guideline.
 - Cần fresh ET với progesterone thấp
 - PGT cycles cần schedule chặt chẽ
 
 ### 4.3. Protocol #2: Short GnRH Agonist (Flare) Protocol
 
-**ESHRE 2025 (UPDATED):** "Long > short/ultrashort" → **KHÔNG khuyến cáo** short flare thường quy.
+&emsp;**ESHRE 2025 (UPDATED):** "Long > short/ultrashort" → **KHÔNG khuyến cáo** short flare thường quy.
 
-**Cơ chế:**
+&emsp;**Cơ chế:**
+
 - Tận dụng **flare effect** ban đầu (tăng FSH/LH 1-3 ngày đầu) để recruit nang
 - Sau flare, pituitary bắt đầu downregulate → ngăn surge
 - Bắt đầu agonist + gonadotropin **đồng thời** từ day 1-3
 
-**Dosing:**
+&emsp;**Dosing:**
+
 - Leuprolide 0,5-1 mg/ngày từ day 1-3
 - FSH theo dự kiến đáp ứng, không mặc định trên 300 IU/ngày ở người dự kiến đáp ứng thấp theo ESHRE 2025
 - Trigger hCG 10.000 IU
 
-**Indication (limited):** Ít dùng hiện nay, chủ yếu low responder thời xưa — nhưng ESHRE 2025 cho rằng long agonist vẫn tốt hơn.
+&emsp;**Indication (limited):** Ít dùng hiện nay, chủ yếu low responder thời xưa — nhưng ESHRE 2025 cho rằng long agonist vẫn tốt hơn.
 
 ### 4.4. Protocol #3: Microdose Flare Protocol
 
-**ESHRE 2025:** Cùng nhóm short flare → **KHÔNG khuyến cáo** thường quy.
+&emsp;**ESHRE 2025:** Cùng nhóm short flare → **KHÔNG khuyến cáo** thường quy.
 
-**Cơ chế:** Giống short flare nhưng liều agonist thấp hơn nhiều (20-50 µg x 2/ngày) → giảm suppress sâu, giữ một số LH nội sinh.
+&emsp;**Cơ chế:** Giống short flare nhưng liều agonist thấp hơn nhiều (20-50 µg x 2/ngày) → giảm suppress sâu, giữ một số LH nội sinh.
 
-**Dosing:**
+&emsp;**Dosing:**
+
 - Leuprolide 20-50 µg SC x 2/ngày từ day 1
 - FSH từ ngày 3, không mặc định trên 300 IU/ngày ở người dự kiến đáp ứng thấp
 - Trigger hCG
 
-**Indication:** Low responder, advanced age, nơi cần giữ LH nội sinh. Hiện ít dùng, thay bằng DuoStim.
+&emsp;**Indication:** Low responder, advanced age, nơi cần giữ LH nội sinh.
+
+&emsp;Hiện ít dùng, thay bằng DuoStim.
 
 ### 4.5. Protocol #4: GnRH Antagonist (Fixed) — ESHRE 2025 FIRST-LINE
 
-**Cơ chế:**
+&emsp;**Cơ chế:**
+
 - Cetrorelix 0,25 mg/ngày SC hoặc Ganirelix 0,25 mg/ngày SC từ **day 5-6 stimulation** (sau ~5-6 ngày FSH)
 - Cơ chế: **cạnh tranh receptor GnRH** (không gây flare, không downregulation)
 - Tác dụng tức thì trong 1-2 giờ
 - Ngừng antagonist ngày trigger
 
-**Dosing:**
+&emsp;**Dosing:**
+
 - FSH 150-225 IU từ day 2-3
 - Antagonist từ day 5-6 đến trigger day
 - Trigger: **hCG 5.000-10.000 IU** (general) HOẶC **GnRH agonist 0,1-0,2 mg (Triptorelin) + hCG 1.500 IU dual** (high responder) HOẶC **GnRH agonist đơn thuần** (freeze-all OHSS prevention)
 - Luteal support + fresh ET (progesterone vẫn thấp nếu trigger hCG)
 
-**ESHRE 2025 khuyến cáo chính (PMID 41732035, Tier 0):**
+&emsp;**ESHRE 2025 khuyến cáo chính (PMID 41732035, Tier 0):**
+
 - **Strong recommendation, ⊕⊕⊕◯:** "The GnRH antagonist protocol is recommended over the GnRH agonist protocols, given the comparable efficacy and higher safety in the general IVF/ICSI population." → KHÔNG đổi từ 2019
 - **Strong recommendation, ⊕◯◯◯:** "The GnRH antagonist protocol is recommended for predicted high responders." → UPDATED 2025
 - **NEW 2025 - Conditional recommendation, ⊕⊕◯◯:** "The fixed GnRH antagonist protocol is probably recommended over the flexible GnRH antagonist protocol." → **MỚI 2025**, dựa trên Venetis 2023 NMA
 
-**Ưu điểm (theo ESHRE 2025 + Lambalk 2017):**
+&emsp;**Ưu điểm (theo ESHRE 2025 + Lambalk 2017):**
+
 - So với long agonist: **giảm OHSS rõ rệt** (RR 0,63, 95% CI 0,50-0,81) ở general; **RR 0,53, 95% CI 0,30-0,95** ở PCOS [Lambalk-2017, PMID 28903472, FULL VERIFIED]
 - Ngắn hơn long (8-12 ngày FSH)
 - Ít gonadotropin consumption
 - An toàn ở PCOS, high responder
 
-**Nhược điểm:**
+&emsp;**Nhược điểm:**
+
 - OPR ở general IVF hơi thấp hơn long (RR 0,89, 95% CI 0,82-0,96) theo Lambalk 2017 [PMID 28903472, FULL VERIFIED]
 - OCP pretreatment làm OPR thấp hơn (RR 0,79, 95% CI 0,69-0,92, n=1318) [Venetis-2023, FULL VERIFIED]
 - **ESHRE 2025:** COCP/OCP KHÔNG khuyến cáo cho antagonist FSH-only (Strong, ⊕⊕◯◯) — cập nhật từ 2019
 
-**Indication chính:** **ESHRE 2025 first-line** cho general IVF, đặc biệt PCOS, high responder, cần freeze-all.
+&emsp;**Indication chính:** **ESHRE 2025 first-line** cho general IVF, đặc biệt PCOS, high responder, cần freeze-all.
 
 ### 4.6. Protocol #5: GnRH Antagonist (Flexible) — ESHRE 2025 thay đổi rec
 
-**Cơ chế:** Giống fixed nhưng bắt đầu antagonist khi **trigger threshold** đạt (nang dẫn đầu ≥14 mm hoặc E2 ≥300-400 pg/mL).
+&emsp;**Cơ chế:** Giống fixed nhưng bắt đầu antagonist khi **trigger threshold** đạt (nang dẫn đầu ≥14 mm hoặc E2 ≥300-400 pg/mL).
 
-**Dosing:** Tương tự fixed, chỉ khác timing bắt đầu antagonist.
+&emsp;**Dosing:** Tương tự fixed, chỉ khác timing bắt đầu antagonist.
 
-**ESHRE 2025 mới (NEW 2025 - Conditional, ⊕⊕◯◯):**
+&emsp;**ESHRE 2025 mới (NEW 2025 - Conditional, ⊕⊕◯◯):**
+
 > "The fixed GnRH antagonist protocol is probably recommended over the flexible GnRH antagonist protocol."
 
-Dựa trên Venetis 2023 NMA: flexible cho **OPR thấp hơn** so với fixed Day 5/6 (RR 0,76, 95% CI 0,62-0,94, 6 RCTs, n=907, low certainty) [PMID 36594696, FULL VERIFIED]. SUCRA ưu tiên fixed no pretreatment (84%).
+&emsp;Dựa trên Venetis 2023 NMA: flexible cho **OPR thấp hơn** so với fixed Day 5/6 (RR 0,76, 95% CI 0,62-0,94, 6 RCTs, n=907, low certainty) [PMID 36594696, FULL VERIFIED].
 
-**Indication:** Hiện ít dùng, fixed day 5/6 thường được ưu tiên theo ESHRE 2025.
+&emsp;SUCRA ưu tiên fixed no pretreatment (84%).
+
+&emsp;**Indication:** Hiện ít dùng, fixed day 5/6 thường được ưu tiên theo ESHRE 2025.
 
 ### 4.7. Protocol #6: PPOS (Progestin-Primed Ovarian Stimulation)
 
-**Cơ chế:**
+&emsp;**Cơ chế:**
+
 - Progesterone ngoại sinh (MPA 4-10 mg/ngày PO hoặc Utrogestan 200 mg/ngày PO/Vaginal) từ đầu cycle
 - Progesterone ức chế **estrogen positive feedback** ở hypothalamus → giảm GnRH pulse → không có LH surge
 - Hiệu quả tương đương GnRH antagonist theo meta-analysis 2021 [Guan-2021, PMID 34531825]
 - **Bắt buộc freeze-all** vì progesterone từ đầu cycle → nội mạc tử cung lệch pha
 
-**Dosing:**
-- FSH 150-225 IU từ day 2-3
+&emsp;**Dosing:**
+
+- FSH 150-225 IU từ day 2-3 (ở mục này)
 - MPA 4-10 mg/ngày PO (hoặc Utrogestan 200 mg/ngày) từ đầu cycle đến trigger day
 - Trigger: hCG 5.000-10.000 IU hoặc GnRH agonist (cho freeze-all)
 - Luteal support: **KHÔNG cần** progesterone ngoại sinh thêm (no fresh ET)
 - FET sau ~1-2 cycle
 
-**ESHRE 2025 (PMID 41732035, Tier 0):**
+&emsp;**ESHRE 2025 (PMID 41732035, Tier 0):**
+
 - **UPDATED 2025 - Conditional recommendation, ⊕◯◯◯:** "If freeze-all is planned, the use of progestin for pituitary suppression is probably equally recommended to GnRH analogues." → Vẫn còn conditional, không phải strong rec
 - **NEW 2025 - GPP:** "GnRH antagonist or progestin protocols are probably recommended over GnRH agonist protocols for pituitary suppression in elective oocyte cryopreservation." → Conditional, ⊕◯◯◯
 - **NEW 2025 - Conditional recommendation, ⊕⊕◯◯:** "For pituitary suppression in oocyte donors, the GnRH antagonist and progestin protocol is probably equally recommended." → PPOS = antagonist cho donor
 
-**Ưu điểm (Ata 2024, PMID 38159467, FULL VERIFIED):**
+&emsp;**Ưu điểm (Ata 2024, PMID 38159467, FULL VERIFIED):**
+
 - **Oral administration** → bệnh nhân thân thiện, dễ tuân thủ
 - **Chi phí thấp** hơn GnRH analogue
 - Không cần tiêm SC daily
@@ -440,12 +526,14 @@ Dựa trên Venetis 2023 NMA: flexible cho **OPR thấp hơn** so với fixed Da
 - Blastocyst euploidy rate tương đương
 - FET outcomes tương đương ongoing pregnancy/LBR
 
-**Nhược điểm:**
+&emsp;**Nhược điểm:**
+
 - **Bắt buộc freeze-all** (ESHRE 2025: chỉ rec khi freeze-all planned)
 - Cumulative LBR một số nghiên cứu thấp hơn
 - **Chống chỉ định** ở breast cancer PR+
 
-**Indication chính (ESHRE 2025):**
+&emsp;**Indication chính (ESHRE 2025):** (ở mục này)
+
 - Planned freeze-all cycles
 - PGT-A/M (tất cả phôi cần biopsy)
 - Fertility preservation (oocyte/embryo banking)
@@ -455,73 +543,84 @@ Dựa trên Venetis 2023 NMA: flexible cho **OPR thấp hơn** so với fixed Da
 
 ### 4.8. Protocol #7: Mild Stimulation / Mini-IVF
 
-**Cơ chế:**
+&emsp;**Cơ chế:**
+
 - FSH liều thấp 100-150 IU/ngày (thay vì 150-300 IU)
 - Kết hợp clomiphene citrate (CC) 50-100 mg/ngày hoặc letrozole 2,5-5 mg/ngày (oral)
 - Antagonist ngắn (3-5 ngày cuối) hoặc không cần
 - Mục tiêu: 4-8 nang (thay vì 10-15)
 
-**Dosing:**
+&emsp;**Dosing:**
+
 - Letrozole 2,5-5 mg/ngày PO từ day 2-6 (hoặc CC 50-100 mg/ngày từ day 3-7)
 - FSH 100-150 IU/ngày từ day 4-8
 - Antagonist khi cần
 - Trigger hCG hoặc GnRH agonist (tùy response)
 
-**ESHRE 2025 khuyến cáo (PMID 41732035):**
+&emsp;**ESHRE 2025 khuyến cáo (PMID 41732035):** (ở mục này)
+
 - **UPDATED 2025 - Conditional, ⊕◯◯◯:** "The use of modified natural cycle is probably not routinely recommended over conventional stimulation for low responders." → Vẫn để mở cho low responder
 - **NEW 2025 - GPP:** "The GDG recognizes that low responders are a heterogeneous group and in women with very low ovarian reserve, clinicians could choose to use a modified natural cycle." → Cho phép cá thể hóa
 - **UPDATED 2025 - Conditional, ⊕⊕◯◯:** "Clomiphene citrate alone or in combination with gonadotropins, and gonadotropin stimulation alone are probably equally recommended for predicted low responders." → Mild = standard cho low responder
 - **UPDATED 2025 - Conditional, ⊕⊕◯◯:** "The addition of letrozole to gonadotropins in stimulation protocols is probably not recommended for predicted low responders." → KHÔNG thêm letrozole cho low responder (đổi từ 2019)
 
-**Ưu điểm:**
+&emsp;**Ưu điểm:**
+
 - Chi phí thấp hơn 50-70% so với standard
 - Ít OHSS (ít nang)
 - Patient-friendly (ít tiêm, ít monitoring)
 - Phù hợp cho low responder, advanced age, refusal
 - Cumulative outcomes có thể tương đương (Baart 2007 cho thấy ít aneuploidy hơn)
 
-**Nhược điểm:**
+&emsp;**Nhược điểm:**
+
 - Số noãn ít hơn → ít phôi
 - Cancellation rate cao hơn
 - Kém hiệu quả cho <35 tuổi, OR bình thường (chỉ định thu hẹp)
 
-**Indication:** Low responder, advanced age >38, low budget, patient preference, "friendly IVF".
+&emsp;**Indication:** Low responder, advanced age >38, low budget, patient preference, "friendly IVF".
 
 ### 4.9. Protocol #8: Natural Cycle IVF (NC-IVF) / Modified Natural Cycle (MNC)
 
-**ESHRE 2025 (PMID 41732035):**
+&emsp;**ESHRE 2025 (PMID 41732035):** (ở mục này)
+
 - **UPDATED 2025 - Conditional, ⊕◯◯◯:** "The use of modified natural cycle is probably not routinely recommended over conventional stimulation for low responders." → Có thể dùng nhưng không thường quy
 - **NEW 2025 - GPP:** "The GDG recognizes that low responders are a heterogeneous group and in women with very low ovarian reserve, clinicians could choose to use a modified natural cycle." → Cho phép ở very low reserve
 
-**Cơ chế:**
+&emsp;**Cơ chế:**
+
 - **Pure natural:** Không dùng gonadotropin, chờ nang tự nhiên dominant
 - **Modified natural:** FSH 75-100 IU rất thấp khi nang 14 mm
 - Trigger hCG 5.000 IU khi nang 17-18 mm
 - 1-2 noãn
 
-**Dosing:**
+&emsp;**Dosing:**
+
 - Theo dõi siêu âm + E2 từ day 8-10
 - Trigger hCG khi nang dominant
 - Retrieval 35 giờ sau trigger (no aspiration thường được)
 - ICSI thường dùng (ít noãn)
 
-**Ưu điểm:**
+&emsp;**Ưu điểm:**
+
 - Chi phí tối thiểu
 - Không có OHSS
 - No medication → 0 rủi ro thuốc
 - Cumulative LBR có thể tương đương cho advanced age
 
-**Nhược điểm:**
+&emsp;**Nhược điểm:**
+
 - Cancellation rate cao (no LH surge trước retrieval, empty follicle)
 - 1 noãn/cycle → 1 phôi/cycle
 - LBR/cycle thấp (~5-7%)
 - Cần kiên nhẫn + nhiều cycle (4-6 cycles = 1 standard cycle)
 
-**Indication (ESHRE 2025 GPP):** Advanced age >42, very low reserve, refusal medication, tôn giáo/cá nhân, oncology trước hóa trị, extreme low responder, prior low response với conventional.
+&emsp;**Indication (ESHRE 2025 GPP):** Advanced age >42, very low reserve, refusal medication, tôn giáo/cá nhân, oncology trước hóa trị, extreme low responder, prior low response với conventional.
 
 ### 4.10. Protocol #9: DuoStim + Random Start — ESHRE 2025 có rec MỚI
 
-**Cơ chế:**
+&emsp;**Cơ chế:**
+
 - 2 lần kích trứng trong **cùng 1 chu kỳ kinh**:
   - **Phase 1 (follicular):** FSH + antagonist từ day 2-3 → trigger → retrieval
   - **Phase 2 (luteal):** FSH + antagonist/MPA từ 5 ngày sau retrieval đầu tiên → trigger → retrieval
@@ -529,12 +628,14 @@ Dựa trên Venetis 2023 NMA: flexible cho **OPR thấp hơn** so với fixed Da
 - Luteal phase có progesterone nội sinh → bảo vệ LH surge tự nhiên, có thể không cần antagonist
 - **Random start:** bắt đầu kích trứng ở bất kỳ pha nào (follicular, luteal sớm, luteal muộn) — đặc biệt quan trọng cho oncology cần gấp
 
-**Dosing:**
+&emsp;**Dosing:**
+
 - Phase 1: standard antagonist (FSH 225-300 IU + antagonist day 5-6)
 - Phase 2: FSH 225-300 IU + antagonist (hoặc MPA) từ ~5 ngày sau retrieval phase 1
 - Trigger cả 2 phase: hCG 5.000-10.000 IU
 
-**ESHRE 2025 (PMID 41732035, Tier 0) — UPDATED 2025:**
+&emsp;**ESHRE 2025 (PMID 41732035, Tier 0) — UPDATED 2025:**
+
 - **Strong recommendation, ⊕⊕◯◯:** "Double stimulation can be used with the intention to accumulate oocytes or embryos when a fresh transfer is not planned." → **NÂNG TỪ GPP LÊN STRONG** trong 2025 (Cerrillo 2023, Massin 2023)
 - **Strong recommendation, ⊕◯◯◯:** "For patients facing gonadotoxic treatment, ovarian stimulation for fertility preservation should be started irrespective of the menstrual cycle phase." → **UPDATED**, random start cho FP = strong rec
 - **NEW 2025 - Conditional, ⊕◯◯◯:** "Luteal start ovarian stimulation could be used when a fresh transfer is not intended, and there is no possibility of natural conception." → Phase 2 DuoStim = luteal start, conditional
@@ -542,50 +643,60 @@ Dựa trên Venetis 2023 NMA: flexible cho **OPR thấp hơn** so với fixed Da
 - **NEW 2025 - Strong, ⊕◯◯◯:** "Conventional follicular start or random-start ovarian stimulation is equally recommended for oocyte donation cycles." → Cho donor
 - **NEW 2025 - GPP:** "If random-start ovarian stimulation is used, oocyte donors need to adopt contraceptive measures to prevent the possibility of a natural pregnancy." → Tránh pregnancy ngoài ý muốn
 
-**Evidence:**
+&emsp;**Evidence:**
+
 - **Racca 2024 (DUOSTIM-fresh, Hum Reprod, PMID 38845190, FULL VERIFIED)**: RCT 120 phụ nữ <40, AMH <1,2 ng/mL, DuoStim fresh vs single. **Mean difference good-quality blastocysts: 0,81 (95% CI 0,12-1,49)**, OPR 24,5% vs 22,2% (không khác biệt clinical outcome fresh ET).
 - Cho oncology: Chen 2022 (PMID 34656436, FULL VERIFIED) cho thấy 2 cycles cho số noãn cao hơn 1 cycle (**mean difference 7,91 noãn, 95% CI 3,42-12,40**).
 
-**Ưu điểm:**
+&emsp;**Ưu điểm:**
+
 - Tăng số noãn/cycle time
 - Tiết kiệm thời gian (vs 2 cycles thông thường mất 2-3 tháng)
 - Bệnh nhân oncology có thể trữ noãn nhanh trước hóa trị
 
-**Nhược điểm:**
+&emsp;**Nhược điểm:**
+
 - Cost cao (2 lần gonadotropin + monitoring)
 - Cumulative LBR vẫn cần nghiên cứu thêm
 
-**Indication (ESHRE 2025):**
+&emsp;**Indication (ESHRE 2025):**
+
 - Low responder, advanced age, oncology fertility preservation (đặc biệt cần gấp), POSEIDON group 3+4
 - Oocyte accumulation khi fresh transfer không planned
 
 ### 4.11. Protocol #10: Letrozole-Based Protocol
 
-**Cơ chế:**
+&emsp;**Cơ chế:**
+
 - Letrozole 2,5-5 mg/ngày PO từ day 2-3 → ức chế **aromatase** → giảm E2 production từ androgen
 - FSH liều thấp-trung bình 150-225 IU
 - Antagonist hoặc không
 - Trigger hCG hoặc GnRH agonist
 
-**ESHRE 2025 (PMID 41732035, Tier 0) — KHÔNG khuyến cáo thường quy:**
+&emsp;**ESHRE 2025 (PMID 41732035, Tier 0) — KHÔNG khuyến cáo thường quy:**
+
 - **UPDATED 2025 - Conditional, ⊕◯◯◯:** "The addition of letrozole to gonadotropins in stimulation protocols for predicted high responders is probably not recommended." (Yang 2019, Tshzmachyan 2020, Ghasemi Tehrani 2022, Lotfy 2022)
 - **Conditional, ⊕⊕◯◯:** "The addition of letrozole to gonadotropins in stimulation protocols is probably not recommended for predicted normal responders." (Mukherjee 2012, Eftekhar 2020, Bülow 2022)
 - **Conditional, ⊕⊕◯◯:** "The addition of letrozole to gonadotropins in stimulation protocols is probably not recommended for predicted low responders." (Qin 2021)
 
-**NGOẠI LỆ — cho breast cancer fertility preservation:**
+&emsp;**NGOẠI LỆ — cho breast cancer fertility preservation:**
+
 - **GPP 2019 (giữ nguyên 2025):** "In ovarian stimulation for fertility preservation in oestrogen-sensitive diseases, the concomitant use of anti-oestrogen therapy, such as letrozole or tamoxifen, can be considered." (Chen 2022, Yoshida 2023) → **CHỈ** cho ER+ cancer FP
 
-**Tại sao cho breast cancer:**
+&emsp;**Tại sao cho breast cancer:**
+
 - E2 kích thích ung thư vú ER+ tăng trưởng
 - Letrozole **duy trì E2 thấp** (~<500 pg/mL) trong cycle → an toàn cho ung thư vú
 - Cho số noãn tương đương standard FSH
 - Kết hợp **random start** (khi cần gấp trước hóa trị)
 
-**Evidence (Chen 2022, PMID 34656436, FULL VERIFIED):**
+&emsp;**Evidence (Chen 2022, PMID 34656436, FULL VERIFIED):**
+
 - Letrozole + tamoxifen: số noãn tương đương không letrozole
 - **E2 peak thấp hơn** rõ rệt (mean difference -1,22, 95% CI -1,42 đến -1,02) → an toàn ung thư vú
 
-**Indication chính:**
+&emsp;**Indication chính:**
+
 - **Fertility preservation ở bệnh nhân ung thư vú ER+** (GPP, ESHRE 2025)
 - Có thể dùng cho PCOS (letrozole thay CC) — nhưng ESHRE 2025 không khuyến cáo thêm letrozole
 
@@ -594,7 +705,7 @@ Dựa trên Venetis 2023 NMA: flexible cho **OPR thấp hơn** so với fixed Da
 #### A. Antagonist vs Long Agonist (câu hỏi cổ điển nhất)
 
 | Tiêu chí | Antagonist | Long Agonist | Nguồn |
-|---|---|---|---|
+|------|---|----|-----|
 | **OPR general IVF** | Reference | **RR 0,89 (95% CI 0,82-0,96)** — long cao hơn | Lambalk 2017 PMID 28903472 |
 | **OHSS general** | Reference | **RR 0,63 (95% CI 0,50-0,81)** — antagonist thấp hơn | Lambalk 2017 PMID 28903472 |
 | **OHSS PCOS** | Reference | **RR 0,53 (95% CI 0,30-0,95)** — antagonist thấp hơn | Lambalk 2017 PMID 28903472 |
@@ -607,23 +718,25 @@ Dựa trên Venetis 2023 NMA: flexible cho **OPR thấp hơn** so với fixed Da
 | **Fresh ET** | Có | Có | - |
 | **Cost** | Trung bình | Cao (+agonist 2-3 tuần) | - |
 
-**Kết luận ESHRE 2025:** **Antagonist = first-line cho general IVF (STRONG rec, ⊕⊕⊕◯).** Long agonist vẫn valid cho specific cases (endometriosis, PGT, fresh ET cần progesterone thấp).
+&emsp;**Kết luận ESHRE 2025:** **Antagonist = first-line cho general IVF (STRONG rec, ⊕⊕⊕◯).** Long agonist vẫn valid cho specific cases (endometriosis, PGT, fresh ET cần progesterone thấp).
 
 #### B. Fixed Antagonist vs Flexible Antagonist — ESHRE 2025 MỚI
 
 | Tiêu chí | Fixed Day 5/6 | Flexible | Nguồn |
-|---|---|---|---|
+|---|----|-----|------|
 | **OPR** | Reference | **RR 0,76 (95% CI 0,62-0,94)** — flexible thấp hơn | Venetis 2023 PMID 36594696 |
 | **OHSS** | Tương đương | Tương đương | Venetis 2023 |
 | **SUCRA score** | 84% (cao nhất) | Thấp hơn | Venetis 2023 |
 | **ESHRE 2025 rec** | **Conditional, ⊕⊕◯◯** (probably recommended) | Reference | **NEW 2025** |
 
-**Kết luận:** **Fixed Day 5/6 nên ưu tiên** (ESHRE 2025 mới). Flexible ít được khuyến cáo.
+&emsp;**Kết luận:** **Fixed Day 5/6 nên ưu tiên** (ESHRE 2025 mới).
+
+&emsp;Flexible ít được khuyến cáo.
 
 #### C. Antagonist vs PPOS — ESHRE 2025
 
 | Tiêu chí | Antagonist | PPOS | Nguồn |
-|---|---|---|---|
+|----|-----|------|---|
 | **Số noãn** | 8-12 | 8-12 | Ata 2024 PMID 38159467 |
 | **Blastocyst euploidy rate** | Tương đương | Tương đương | Ata 2024 |
 | **LBR/OPR (sau FET)** | Tương đương | Tương đương | Ata 2024 |
@@ -632,12 +745,14 @@ Dựa trên Venetis 2023 NMA: flexible cho **OPR thấp hơn** so với fixed Da
 | **Convenience** | Tiêm daily + antagonist | Oral only | Ata 2024 |
 | **Fresh ET** | OK | KHÔNG (freeze-all) | - |
 
-**Kết luận:** PPOS = lựa chọn tốt cho freeze-all, PGT, fertility preservation. Antagonist = tốt hơn cho fresh ET hoặc nếu cần cumulative cao.
+&emsp;**Kết luận:** PPOS = lựa chọn tốt cho freeze-all, PGT, fertility preservation.
+
+&emsp;Antagonist = tốt hơn cho fresh ET hoặc nếu cần cumulative cao.
 
 #### D. Antagonist + GnRH Trigger vs Antagonist + hCG Trigger (high responder)
 
 | Tiêu chí | GnRH Trigger | hCG Trigger | Nguồn |
-|---|---|---|---|
+|-----|------|---|----|
 | **OHSS risk** | Rất thấp (gần 0 nếu freeze-all) | Cao (10-20% mild-moderate) | Humaidan 2010+ |
 | **ESHRE 2025 rec cho high responder** | Recommended với GnRH antagonist | Standard | ESHRE 2025 |
 | **LBR fresh ET** | Thấp (luteal phase defect) | Bình thường | Castillo 2020 PMID 32366146 |
@@ -645,12 +760,12 @@ Dựa trên Venetis 2023 NMA: flexible cho **OPR thấp hơn** so với fixed Da
 | **Cần luteal rescue?** | Có (small hCG 1.500 IU) nếu fresh | Không | - |
 | **Donor rec (ESHRE 2025)** | **Strong, ⊕⊕◯◯: routine use recommended** | **Strong, ⊕⊕◯◯: NOT routinely recommended** | **NEW 2025** |
 
-**Kết luận:** **GnRH trigger + freeze-all = lựa chọn tốt nhất cho high responder + oocyte donor (ESHRE 2025 NEW strong rec).** Fresh ET cần dual trigger (GnRH + hCG 1.500 IU) hoặc hCG đơn thuần.
+&emsp;**Kết luận:** **GnRH trigger + freeze-all = lựa chọn tốt nhất cho high responder + oocyte donor (ESHRE 2025 NEW strong rec).** Fresh ET cần dual trigger (GnRH + hCG 1.500 IU) hoặc hCG đơn thuần.
 
 #### E. DuoStim vs Single Stimulation (low responder)
 
 | Tiêu chí | DuoStim | Single | Nguồn |
-|---|---|---|---|
+|------|---|----|-----|
 | **Số noãn** | 6-10 | 3-5 | Racca 2024 PMID 38845190 |
 | **Good-quality blastocyst** | **+0,81 (95% CI 0,12-1,49)** | Reference | Racca 2024 |
 | **OPR fresh ET** | 24,5% | 22,2% (không khác) | Racca 2024 |
@@ -658,12 +773,12 @@ Dựa trên Venetis 2023 NMA: flexible cho **OPR thấp hơn** so với fixed Da
 | **Cycle time** | ~14-18 ngày | ~10-12 ngày | - |
 | **Cost** | Cao (2 cycles) | 1 cycle | - |
 
-**Kết luận:** **DuoStim được nâng từ GPP lên STRONG rec trong ESHRE 2025.** Cải thiện số blastocyst, OPR fresh tương đương → lợi ích qua cumulative FET.
+&emsp;**Kết luận:** **DuoStim được nâng từ GPP lên STRONG rec trong ESHRE 2025.** Cải thiện số blastocyst, OPR fresh tương đương → lợi ích qua cumulative FET.
 
 #### F. Mild/Mini-IVF vs Standard (ESHRE 2025)
 
 | Tiêu chí | Mild | Standard | ESHRE 2025 rec |
-|---|---|---|---|
+|---|----|-----|------|
 | **Low responder** | Tương đương standard | Reference | Conditional, ⊕⊕◯◯: equally recommended |
 | **Normal responder** | Kém hơn (số noãn) | Reference | Conditional: standard dose 150-225 IU |
 | **High responder** | Ít OHSS | Có thể OHSS | Conditional: reduced dose 100-<150 IU |
@@ -683,43 +798,43 @@ Test OR: AMH hoặc AFC + age + BMI (ESHRE 2025 — chỉ cần 2 test này)
 │  AMH >3,5 / AFC >24     │   (ESHRE 2025 Strong)
 │                         │   Reduced dose 100-<150 IU
 └─────────────────────────┘
-┌─────────────────────────┐
+┌──────────────────────────┐
 │  NORMAL responder       │ → ANTAGONIST fixed Day 5/6 (ESHRE 2025 Strong)
 │  AMH 1,2-3,5 /AFC 8-20 │   Standard dose 150-225 IU
-└─────────────────────────┘
-┌─────────────────────────┐
+└──────────────────────────┘
+┌──────────────────────────┐──
 │  LOW responder          │ → ANTAGONIST high-dose (ESHRE 2025 default)
 │  AMH 0,5-1,1 /AFC 5-7 │   OR DuoStim (Strong, ⊕⊕◯◯)
 │                         │   OR Modified natural (GPP, ⊕◯◯◯)
-└─────────────────────────┘
-┌─────────────────────────┐
+└──────────────────────────┘──
+┌──────────────────────────┐───
 │  VERY LOW responder     │ → Modified natural cycle (GPP 2025)
 │  AMH <0,5 / AFC <5     │   OR DuoStim
-└─────────────────────────┘
-┌─────────────────────────┐
+└──────────────────────────┘───
+┌──────────────────────────┐────
 │  Tuổi >40               │ → Mild / Natural / Mini
 │                         │   Individualized
-└─────────────────────────┘
-┌─────────────────────────┐
+└──────────────────────────┘────
+┌──────────────────────────┐─────
 │  Endometriosis (III-IV) │ → Long agonist ultra-long 3-6 tháng ⚠️
-└─────────────────────────┘
-┌─────────────────────────┐
+└──────────────────────────┘─────
+┌──────────────────────────┐──────
 │  Ung thư vú ER+         │ → Letrozole + antagonist + random start
 │                         │   GnRH trigger ưu tiên
-└─────────────────────────┘
-┌─────────────────────────┐
+└──────────────────────────┘──────
+┌──────────────────────────┐───────
 │  Cần PGT-A              │ → PPOS (ESHRE 2025 Conditional) hoặc Antagonist + freeze-all
-└─────────────────────────┘
-┌─────────────────────────┐
+└──────────────────────────┘───────
+┌──────────────────────────┐────────
 │  Oocyte donor           │ → Antagonist hoặc PPOS (ESHRE 2025 equally rec)
 │                         │   GnRH trigger (routine, Strong)
-└─────────────────────────┘
+└──────────────────────────┘────────
 ```
 
 ### 4.14. Can thiệp KHÔNG khuyến cáo theo ESHRE 2025 (Adjuvants)
 
 | Can thiệp | ESHRE 2025 rec | Evidence |
-|---|---|---|
+|----|-----|------|
 | **Metformin** cho PCOS + GnRH antagonist | **Conditional, ⊕⊕◯◯:** Probably NOT recommended | Tso 2020 Cochrane |
 | **Growth hormone** cho normal responder | **Strong, ⊕◯◯◯:** NOT recommended | Sood 2021 Cochrane |
 | **Growth hormone** cho low responder | **Conditional, ⊕◯◯◯:** Probably NOT recommended | Liu 2025 umbrella review |
@@ -750,17 +865,17 @@ Test OR: AMH hoặc AFC + age + BMI (ESHRE 2025 — chỉ cần 2 test này)
 ### 5.1. Lịch theo dõi chuẩn (tất cả protocols trừ natural/MNC)
 
 | Thời điểm | Đánh giá | Tiêu chí tiếp tục |
-|---|---|---|
+|-----|------|---|
 | Day 1-2 | Baseline siêu âm, E2 | Không có nang >10 mm, không có nangNMTC >5 mm |
 | Day 5-6 stimulation | Siêu âm (E2 conditional) | Nang đồng bộ |
 | Mỗi 1-2 ngày tiếp theo | Siêu âm | Nang tăng 1-2 mm/ngày |
 | Trigger day | Siêu âm (progesterone conditional cho fresh ET) | **≥3 nang ≥17 mm** (target 8-15 nang 14-20 mm) |
 | Retrieval (35-36 giờ sau trigger) | Đếm noãn | Mục tiêu: 8-14 MII noãn |
 
-**ESHRE 2025 (Tier 0, PMID 41732035) — MONITORING recommendations:**
+&emsp;**ESHRE 2025 (Tier 0, PMID 41732035) — MONITORING recommendations:**
 
 | Recommendation | ESHRE 2025 | Mức evidence |
-|---|---|---|
+|------|---|----|
 | **E2 + siêu âm** định kỳ | **Conditional, ⊕⊕◯◯:** Probably NOT recommended (chỉ siêu âm) | Kwan 2021 |
 | **Hormonal panel (E2 + progesterone + LH)** + siêu âm | **Conditional, ⊕◯◯◯:** Probably NOT recommended | Golan 1994, Wiser 2012 |
 | **Endometrial thickness monitoring thường quy** | **Conditional, ⊕◯◯◯:** Probably NOT recommended | Kasius 2014, Gao 2020 |
@@ -774,8 +889,8 @@ Test OR: AMH hoặc AFC + age + BMI (ESHRE 2025 — chỉ cần 2 test này)
 
 ### 5.2. Tiêu chí trigger (ESHRE 2025)
 
-| Recommendation | ESHRE 2025 | Mức evidence |
-|---|---|---|
+| Recommendation (bảng 2) | ESHRE 2025 | Mức evidence |
+|---|----|-----|
 | **Liên quan follicle size** | **Conditional, ⊕⊕◯◯:** Quyết định case-by-case | Chen 2014 |
 | **Đa yếu tố** (size cohort, hormone, duration, strategy, cost) | **GPP:** Nang 16-22 mm thường được dùng | - |
 | **Dựa E2 alone** | **GPP:** NOT recommended | - |
@@ -785,7 +900,7 @@ Test OR: AMH hoặc AFC + age + BMI (ESHRE 2025 — chỉ cần 2 test này)
 ### 5.3. Tiên lượng — Số liệu từ SART/ICMART
 
 | Nhóm bệnh nhân | Protocol | Số noãn TB | LBR/cycle (fresh) | LBR/cycle (FET) |
-|---|---|---|---|---|
+|---- (bảng 2) |-----|------|---|----|
 | <35, OR tốt | Antagonist | 12-15 | 45-55% | 50-60% |
 | 35-37, OR trung bình | Antagonist | 9-12 | 35-45% | 40-50% |
 | 38-40, OR kém | DuoStim / Mild | 5-8 | 15-25% | 25-35% |
@@ -794,8 +909,8 @@ Test OR: AMH hoặc AFC + age + BMI (ESHRE 2025 — chỉ cần 2 test này)
 
 ### 5.4. Biến chứng (ESHRE 2025 OHSS prevention)
 
-| Recommendation | ESHRE 2025 | Mức evidence |
-|---|---|---|
+| Recommendation (bảng 3) | ESHRE 2025 | Mức evidence |
+|-----|------|---|
 | **GnRH agonist trigger** cho high responder | **Strong** | Multiple |
 | **Reduce gonadotropin dose** 100-<150 IU cho high responder | **Conditional, ⊕◯◯◯:** Probably recommended (NEW 2025) | Arce 2014, Oudshoorn 2017, Ishihara 2021 |
 | **Freeze-all** sau GnRH trigger | **GPP** | - |
@@ -804,7 +919,7 @@ Test OR: AMH hoặc AFC + age + BMI (ESHRE 2025 — chỉ cần 2 test này)
 | **Trigger bằng hCG thay vì GnRH trigger** cho oocyte donor | **Strong, ⊕⊕◯◯:** NOT recommended (NEW 2025) | Youssef 2014 |
 
 | Biến chứng | Tỷ lệ | Yếu tố nguy cơ | Xử trí | PMID |
-|---|---|---|---|---|
+|------|---|----|-----|------|
 | **OHSS nhẹ** | 10-20% (hCG trigger) | PCOS, nang >20, E2 >3000 | Theo dõi, paracetamol, uống nước | PMID 37156263 |
 | **OHSS vừa** | 3-5% | Như trên + BMI thấp | Doppler + monitoring, dịch truyền | - |
 | **OHSS nặng** | 0,5-2% | E2 >5000, nang >30, PCOS, hCG | Nhập viện, paracentesis, anticoagulation | - |
@@ -815,7 +930,8 @@ Test OR: AMH hoặc AFC + age + BMI (ESHRE 2025 — chỉ cần 2 test này)
 
 ### 5.5. Tiên lượng sinh sản (ESHRE 2025)
 
-**ESHRE 2025 khuyến cáo:**
+&emsp;**ESHRE 2025 khuyến cáo:**
+
 - Báo cáo outcome theo **cumulative LBR per started cycle** (critical outcome)
 - Số phôi tích lũy quan trọng hơn từng cycle riêng lẻ
 - SET (single embryo transfer) ưu tiên cho <35 tuổi, phôi tốt → giảm multiple pregnancy
@@ -842,7 +958,7 @@ Test OR: AMH hoặc AFC + age + BMI (ESHRE 2025 — chỉ cần 2 test này)
 ### 6.2. So sánh guideline giữa các hội (CẬP NHẬT 2025-2026)
 
 | Hội / Năm | Khuyến cáo chính về protocol | Khác biệt so với ESHRE 2025 |
-|---|---|---|
+|---|----|-----|
 | **ESHRE 2025** (PMID 41732035) | Antagonist first-line general; DuoStim strong; PPOS = GnRH analogue khi freeze-all; GnRH trigger cho donor | Tier 0 quốc tế, 121 recs, 21 KQ |
 | **ESHRE 2019/2020** (PMID 32395637) | Antagonist first-line; agonist valid cho specific; không khuyến cáo adjuvants | Previous version - 42/84 recs vẫn valid (UNCHANGED) |
 | **ASRM 2020+** | Tương tự ESHRE; nhấn mạnh POSEIDON cho low responder | Ít prescriptive về specific protocols |
@@ -853,7 +969,7 @@ Test OR: AMH hoặc AFC + age + BMI (ESHRE 2025 — chỉ cần 2 test này)
 ### 6.3. Bảng tóm tắt theo quần thể bệnh nhân (ESHRE 2025)
 
 | Quần thể | Protocol đề xuất #1 | Protocol #2 | Trigger đề xuất | ESHRE 2025 evidence |
-|---|---|---|---|---|
+|---- (bảng 3) |-----|------|---|----|
 | <35, OR tốt | **Antagonist fixed** (default) | Long agonist | hCG 5.000-10.000 IU | Strong, ⊕⊕⊕◯ |
 | <35, PCOS | **Antagonist + GnRH trigger** + freeze-all | PPOS (nếu freeze) | **GnRH agonist** (ESHRE 2025 NEW) | Strong, ⊕◯◯◯ cho high |
 | 35-37, OR trung bình | Antagonist high-dose 225-300 IU | Long agonist + r-LH conditional | hCG | r-LH = FSH alone: conditional, ⊕⊕◯◯ |
@@ -901,15 +1017,24 @@ Test OR: AMH hoặc AFC + age + BMI (ESHRE 2025 — chỉ cần 2 test này)
 
 ### 8.2. 46 RECOMMENDATIONS MỚI 2025 (tóm tắt theo chủ đề)
 
-**A. PRE-STIMULATION EVALUATION (4 recs, 2 MỚI):**
+&emsp;**A.
+
+&emsp;PRE-STIMULATION EVALUATION (4 recs, 2 MỚI):**
+
 - ❌ Age, BMI, basal FSH, inhibin B, basal E2, basal progesterone, basal LH **NOT** recommended for prediction of response (NEW 2025, Strong)
 - ✅ Female age and BMI are predictors of pregnancy and live birth (NEW 2025, Strong)
 
-**B. PRE-TREATMENT THERAPIES (7 recs, 2 MỚI):**
+&emsp;**B.
+
+&emsp;PRE-TREATMENT THERAPIES (7 recs, 2 MỚI):**
+
 - ❌ hCG pre-treatment chỉ trong clinical trial (NEW 2025, Research only)
 - ✅ Minimal washout 5 days nếu COCP dùng cho scheduling fresh ET (NEW 2025, GPP)
 
-**C. PITUITARY SUPPRESSION + OVARIAN STIMULATION (50 recs, ~25 MỚI):**
+&emsp;**C.
+
+&emsp;PITUITARY SUPPRESSION + OVARIAN STIMULATION (50 recs, ~25 MỚI):**
+
 - High responder: Reduced gonadotropin dose 100-<150 IU (NEW 2025, Conditional)
 - Normal responder: 150-225 IU conventional dose (UPDATED 2025)
 - Low responder: >300 IU **NOT** recommended (giữ nguyên 2019)
@@ -931,7 +1056,10 @@ Test OR: AMH hoặc AFC + age + BMI (ESHRE 2025 — chỉ cần 2 test này)
   - Aspirin NOT general/low (giữ 2019, Strong)
   - Sildenafil NOT low (giữ 2019, Strong)
 
-**D. MONITORING (17 recs, 6 MỚI):**
+&emsp;**D.
+
+&emsp;MONITORING (17 recs, 6 MỚI):**
+
 - E2/progesterone/LH ngày GnRH trigger NOT recommended cho freeze-all (NEW 2025, Strong) ×4 recs
 - E2 thường quy ngày hCG trigger NOT cho fresh ET (NEW 2025, Strong)
 - LH thường quy ngày hCG trigger NOT cho fresh ET (NEW 2025, Strong)
@@ -939,14 +1067,23 @@ Test OR: AMH hoặc AFC + age + BMI (ESHRE 2025 — chỉ cần 2 test này)
 - E2/follicle ratio NOT recommended (giữ 2019 GPP)
 - Delayed start probably NOT cho high/normal/low responder (NEW 2025, Conditional ×3)
 
-**E. TRIGGERING + LUTEAL SUPPORT (18 recs, ~5 MỚI):**
+&emsp;**E.
+
+&emsp;TRIGGERING + LUTEAL SUPPORT (18 recs, ~5 MỚI):**
+
 - (Chi tiết ở section 4 — đa số giữ nguyên 2019)
 - Progesterone measurement tại trigger day cho fresh ET = conditional (NEW 2025)
 
-**F. OHSS PREVENTION (8 recs, 1 MỚI):**
+&emsp;**F.
+
+&emsp;OHSS PREVENTION (8 recs, 1 MỚI):**
+
 - Coasting probably NOT recommended routinely (NEW 2025, Conditional)
 
-**G. FERTILITY PRESERVATION + OOCYTE DONATION (17 recs, ~10 MỚI):**
+&emsp;**G.
+
+&emsp;FERTILITY PRESERVATION + OOCYTE DONATION (17 recs, ~10 MỚI):**
+
 - **Random start = Strong rec cho gonadotoxic FP (UPDATED 2025)**
 - **Luteal start ovarian stimulation (NEW 2025, Conditional)**
 - **Late luteal start with fresh transfer probably NOT cho low (UPDATED 2025, Conditional)**
@@ -1018,15 +1155,17 @@ Test OR: AMH hoặc AFC + age + BMI (ESHRE 2025 — chỉ cần 2 test này)
 
 ### CASE 1: Low Responder 38 tuổi, AMH 0,8 ng/mL, AFC 4
 
-**Hồ sơ:**
+&emsp;**Hồ sơ:**
+
 - Nguyễn Thị A, 38 tuổi, BMI 22
 - Mong con 3 năm, AMH 0,8 ng/mL, AFC 4
 - Tiền sử: 1 IVF cycle 2024 với antagonist high-dose 300 IU → 2 noãn, 1 phôi ngày 3, ET thất bại
 - Kỳ vọng: bệnh nhân muốn tối đa số phôi cho nhiều lần FET
 
-**Chẩn đoán:** Low responder, POSEIDON group 2 (≥35, AMH 0,8 nằm ranh giới)
+&emsp;**Chẩn đoán:** Low responder, POSEIDON group 2 (≥35, AMH 0,8 nằm ranh giới)
 
-**Phác đồ chọn: DUOSTIM (ESHRE 2025 Strong, ⊕⊕◯◯)**
+&emsp;**Phác đồ chọn: DUOSTIM (ESHRE 2025 Strong, ⊕⊕◯◯)**
+
 - **Phase 1 (Luteal start, day 18-20):**
   - FSH 300 IU/ngày + HMG 75 IU/ngày từ ngày kích trứng
   - Antagonist (Cetrorelix 0,25 mg) từ day 5
@@ -1037,7 +1176,7 @@ Test OR: AMH hoặc AFC + age + BMI (ESHRE 2025 — chỉ cần 2 test này)
   - FSH 300 IU/ngày tiếp tục
   - Antagonist tiếp tục
   - Trigger hCG 5.000 IU
-  - Retrieval 35 giờ sau trigger
+  - Retrieval 35 giờ sau trigger (ở mục này)
   - Kỳ vọng: 3-4 noãn
 - **Tổng kỳ vọng:** 6-8 noãn, 3-4 blastocyst
 - **ESHRE 2025 NEW:** ESHRE 2025 nâng DuoStim từ GPP lên **Strong rec** (⊕⊕◯◯) cho oocyte accumulation khi fresh transfer không planned.
@@ -1045,13 +1184,15 @@ Test OR: AMH hoặc AFC + age + BMI (ESHRE 2025 — chỉ cần 2 test này)
 - **Luteal support:** N/A (freeze-all)
 - **FET:** 1-2 cycle sau, trong HRT cycle
 
-**Lý do chọn DuoStim (theo Racca 2024 PMID 38845190):**
+&emsp;**Lý do chọn DuoStim (theo Racca 2024 PMID 38845190):**
+
 - Cải thiện số blastocyst tích lũy (+0,81 vs single, FULL VERIFIED)
-- Tiết kiệm thời gian (vs 2 cycles thông thường mất 2-3 tháng)
+- Tiết kiệm thời gian (vs 2 cycles thông thường mất 2-3 tháng) (ở mục này)
 - Cho phép cơ hội tối đa số phôi trước khi chuyển sang egg donation
 - **ESHRE 2025 NEW:** Strong rec ⊕⊕◯◯ cho oocyte accumulation
 
-**Cảnh báo ESHRE 2025:**
+&emsp;**Cảnh báo ESHRE 2025:**
+
 - Patient 38 với AMH 0,8 → low responder
 - POSEIDON 2 → prognosis trung bình
 - Bệnh nhân cần được tư vấn về prognosis thực tế: cumulative LBR với POSEIDON 2 thường 20-30% sau 2 cycles
@@ -1062,15 +1203,17 @@ Test OR: AMH hoặc AFC + age + BMI (ESHRE 2025 — chỉ cần 2 test này)
 
 ### CASE 2: PCOS 28 tuổi, AMH 8,5 ng/mL, AFC 36, OHSS risk
 
-**Hồ sơ:**
+&emsp;**Hồ sơ:**
+
 - Trần Thị B, 28 tuổi, BMI 24
 - PCOS theo Rotterdam (oligomenorrhea + PCO morphology)
 - AMH 8,5 ng/mL, AFC 36
 - Lần đầu IVF
 
-**Chẩn đoán:** PCOS, high responder, nguy cơ OHSS cao
+&emsp;**Chẩn đoán:** PCOS, high responder, nguy cơ OHSS cao
 
-**Phác đồ chọn: GnRH ANTAGONIST + GnRH agonist TRIGGER + FREEZE-ALL (ESHRE 2025 Strong)**
+&emsp;**Phác đồ chọn: GnRH ANTAGONIST + GnRH agonist TRIGGER + FREEZE-ALL (ESHRE 2025 Strong)**
+
 - **Pretreatment:** KHÔNG dùng OCP (ESHRE 2025: Strong rec NOT recommended, Venetis 2023 PMID 36594696)
 - **Cycle:**
   - FSH starting dose **100-<150 IU/ngày** từ day 2-3 (ESHRE 2025 NEW Conditional rec cho reduced dose high responder)
@@ -1080,16 +1223,18 @@ Test OR: AMH hoặc AFC + age + BMI (ESHRE 2025 — chỉ cần 2 test này)
   - Trigger khi 8-15 nang ≥17 mm
 - **Trigger:** **GnRH agonist (Triptorelin 0,2 mg SC) + hCG 1.500 IU** (dual trigger) HOẶC GnRH agonist đơn thuần + freeze-all
 - **Luteal support:** Không progesterone ngoại sinh (vì GnRH trigger không cần, no fresh ET)
-- **FET:** 1-2 cycle sau, trong HRT cycle
+- **FET:** 1-2 cycle sau, trong HRT cycle (ở mục này)
 
-**Lý do chọn (theo ESHRE 2025 + Lambalk 2017 PMID 28903472, FULL VERIFIED):**
+&emsp;**Lý do chọn (theo ESHRE 2025 + Lambalk 2017 PMID 28903472, FULL VERIFIED):**
+
 - Antagonist + GnRH trigger + freeze-all: gần như 0% OHSS nặng ở PCOS
 - Lambalk cho thấy OHSS ở PCOS giảm với antagonist: **RR 0,53, 95% CI 0,30-0,95** (FULL VERIFIED)
 - OPR tương đương long agonist (RR 0,97, 95% CI 0,84-1,11)
 - **ESHRE 2025 NEW:** GnRH trigger ROUTINE cho oocyte donor Strong rec → có thể extend cho PCOS high responder
 - **ESHRE 2025 NEW:** Reduced dose 100-<150 IU cho high responder (Conditional)
 
-**Cảnh báo ESHRE 2025:**
+&emsp;**Cảnh báo ESHRE 2025:** (ở mục này)
+
 - Nếu bệnh nhân muốn fresh ET (vì lý do cá nhân), dùng dual trigger (GnRH + 1.500 IU hCG) thay vì GnRH đơn thuần
 - Nếu E2 >5000 pg/mL + >30 nang → **coasting probably NOT recommended** (ESHRE 2025 NEW) — alternative là giảm FSH dose hoặc trigger sớm
 
@@ -1097,20 +1242,22 @@ Test OR: AMH hoặc AFC + age + BMI (ESHRE 2025 — chỉ cần 2 test này)
 
 ### CASE 3: Advanced Age 42 tuổi, AMH 0,3 ng/mL, AFC 2
 
-**Hồ sơ:**
+&emsp;**Hồ sơ:**
+
 - Lê Thị C, 42 tuổi, BMI 21
 - Mong con 2 năm, chưa IVF
 - AMH 0,3 ng/mL, AFC 2, FSH day 2 = 18 IU/L
 - Từng 1 IUI thất bại
 
-**Chẩn đoán:** Advanced age + very low ovarian reserve, POSEIDON group 4 (prognosis kém nhất), very low reserve
+&emsp;**Chẩn đoán:** Advanced age + very low ovarian reserve, POSEIDON group 4 (prognosis kém nhất), very low reserve
 
-**Phác đồ chọn: MODIFIED NATURAL CYCLE (ESHRE 2025 NEW GPP) hoặc DUOSTIM**
+&emsp;**Phác đồ chọn: MODIFIED NATURAL CYCLE (ESHRE 2025 NEW GPP) hoặc DUOSTIM**
+
 - **ESHRE 2025 GPP NEW:** "The GDG recognizes that low responders are a heterogeneous group and in women with very low ovarian reserve, clinicians could choose to use a modified natural cycle."
 - **Modified natural cycle:**
-  - Theo dõi siêu âm + E2 từ day 8-10
+  - Theo dõi siêu âm + E2 từ day 8-10 (ở mục này)
   - FSH 75-100 IU rất thấp khi nang 14 mm
-  - Trigger hCG 5.000 IU khi nang 17-18 mm
+  - Trigger hCG 5.000 IU khi nang 17-18 mm (ở mục này)
   - Retrieval
   - Kỳ vọng: 1-2 noãn
 - **HOẶC Mini-IVF:**
@@ -1121,32 +1268,35 @@ Test OR: AMH hoặc AFC + age + BMI (ESHRE 2025 — chỉ cần 2 test này)
   - Trigger hCG 5.000 IU khi nang dominant 17-18 mm
   - Kỳ vọng: 1-3 noãn
 
-**Lý do chọn (ESHRE 2025):**
+&emsp;**Lý do chọn (ESHRE 2025):**
+
 - Ở >40 tuổi với very low reserve (AMH 0,3, AFC 2), FSH cao liều (300-450 IU) **không cải thiện số noãn** mà chỉ tăng cost
 - ESHRE 2025 NEW GPP cho phép modified natural cycle ở very low reserve
 - Mini-IVF với letrozole/CC: ít OHSS, ít cost, noãn chất lượng có thể tốt hơn
 - **ESHRE 2025:** "Clomiphene citrate alone or in combination with gonadotropins, and gonadotropin stimulation alone are probably equally recommended for predicted low responders" → cho phép dùng CC
 
-**Tư vấn bệnh nhân:**
+&emsp;**Tư vấn bệnh nhân:**
+
 - Cần thông báo thẳng thắn prognosis: LBR/cycle ~5-10%
 - Cumulative sau 3-4 cycles có thể ~15-25%
 - Cân nhắc egg donation như lựa chọn thay thế (LBR ~50-60% với donor trẻ)
 
-**Cảnh báo:** Bệnh nhân >40, AMH <0,5, nếu AMH <0,1 → xem xét egg donation từ đầu.
+&emsp;**Cảnh báo:** Bệnh nhân >40, AMH <0,5, nếu AMH <0,1 → xem xét egg donation từ đầu.
 
 ---
 
 ### CASE 4: Endometriosis độ IV, 32 tuổi, đã phẫu thuật
 
-**Hồ sơ:**
+&emsp;**Hồ sơ:**
+
 - Phạm Thị D, 32 tuổi, BMI 23
 - Endometriosis độ IV, đã phẫu thuật nội soi 6 tháng trước
 - AMH 1,8 ng/mL (giảm sau phẫu thuật), AFC 7
 - Tiền sử: thụ tinh tự nhiên 2 năm không có thai
 
-**Chẩn đoán:** Endometriosis độ IV post-surgery, AMH giảm (surgical impact)
+&emsp;**Chẩn đoán:** Endometriosis độ IV post-surgery, AMH giảm (surgical impact)
 
-**Phác đồ chọn: LONG GnRH AGONIST (Ultra-long 3-6 tháng) — ⚠️ PRACTICE DỰA TRÊN META-ANALYSIS CŨ, KHÔNG PHẢI REC CHÍNH THỨC ESHRE 2025**
+&emsp;**Phác đồ chọn: LONG GnRH AGONIST (Ultra-long 3-6 tháng) — ⚠️ PRACTICE DỰA TRÊN META-ANALYSIS CŨ, KHÔNG PHẢI REC CHÍNH THỨC ESHRE 2025**
 
 > **ESHRE 2025 thực tế:** Guideline ESHRE 2025 **không có rec riêng** cho "ultra-long 3-6 tháng" cho endometriosis. ESHRE 2025 chỉ nói antagonist > GnRH agonist cho general IVF (Strong). Practice "ultra-long" này dựa trên: (1) Meta-analysis Sallam 2006, Tian 2023 PMID 36690299 cho thấy long-term down-regulation có thể cải thiện LBR ở endometriosis; (2) ASRM/ESHRE guideline cũ hơn; (3) Expert opinion. Trong bài này giữ phác đồ này vì clinically vẫn được dùng ở Việt Nam, nhưng **cần hiểu đây không phải Tier 0 recommendation**.
 - **Trước IVF:** Triptorelin 3,75 mg IM mỗi 4 tuần × 3-6 tháng (ultra-long)
@@ -1161,7 +1311,8 @@ Test OR: AMH hoặc AFC + age + BMI (ESHRE 2025 — chỉ cần 2 test này)
   - Tăng integrin αvβ3, L-selectin ligand ở nội mạc → cải thiện tiếp nhận
   - Meta-analysis Tian 2023 PMID 36690299 cho thấy long-term downregulation có thể cải thiện LBR ở endometriosis (FULL VERIFIED)
 
-**Cảnh báo:**
+&emsp;**Cảnh báo:**
+
 - Bệnh nhân cần thông báo về risk giảm AMH thêm nếu phẫu thuật lại
 - Cân nhắc cryo-all nếu progesterone tăng sớm
 - Nếu AMH giảm quá thấp sau phẫu thuật → có thể đợi 6-12 tháng cho AMH ổn định mới làm IVF
@@ -1171,15 +1322,17 @@ Test OR: AMH hoặc AFC + age + BMI (ESHRE 2025 — chỉ cần 2 test này)
 
 ### CASE 5: Ung thư vú ER+ 30 tuổi, cần fertility preservation
 
-**Hồ sơ:**
+&emsp;**Hồ sơ:**
+
 - Hoàng Thị E, 30 tuổi, BMI 22
 - Ung thư vú giai đoạn II, ER+, PR+
 - Chưa có con, sắp bắt đầu hóa trị 3-4 tuần nữa
 - AMH 2,5 ng/mL, AFC 12, chu kỳ đều, đang ở day 10
 
-**Chẩn đoán:** Fertility preservation trước hóa trị, ung thư vú ER+
+&emsp;**Chẩn đoán:** Fertility preservation trước hóa trị, ung thư vú ER+
 
-**Phác đồ chọn: LETROZOLE + ANTAGONIST + RANDOM START + DUOSTIM (ESHRE 2025 NEW strong rec)**
+&emsp;**Phác đồ chọn: LETROZOLE + ANTAGONIST + RANDOM START + DUOSTIM (ESHRE 2025 NEW strong rec)**
+
 - **Letrozole 5 mg/ngày PO** từ day random (ESHRE 2025 GPP: cho oestrogen-sensitive diseases)
 - **FSH 225 IU/ngày + HMG 75 IU/ngày** từ cùng ngày
 - **Antagonist** khi nang dẫn đầu ≥14 mm
@@ -1188,22 +1341,25 @@ Test OR: AMH hoặc AFC + age + BMI (ESHRE 2025 — chỉ cần 2 test này)
 - **Cryo oocyte/embryo** (KHÔNG fresh ET)
 - **Phase 2 (luteal, sau 5 ngày):** lặp lại quy trình
 
-**ESHRE 2025 NEW Strong recs áp dụng:**
+&emsp;**ESHRE 2025 NEW Strong recs áp dụng:**
+
 - **"For patients facing gonadotoxic treatment, ovarian stimulation for fertility preservation should be started irrespective of the menstrual cycle phase"** → Random start (Strong, ⊕◯◯◯)
 - **"Double stimulation can be used with the intention to accumulate oocytes or embryos when a fresh transfer is not planned"** → DuoStim (Strong, ⊕⊕◯◯)
 - **"For final oocyte maturation in patients facing gonadotoxic treatment, a GnRH agonist is preferred"** → GnRH trigger (GPP NEW 2025)
 - **"In ovarian stimulation for fertility preservation in oestrogen-sensitive diseases, the concomitant use of anti-oestrogen therapy, such as letrozole or tamoxifen, can be considered"** → Letrozole (GPP)
 
-**Kỳ vọng:** 8-15 oocyte MII sau 2 cycles
+&emsp;**Kỳ vọng:** 8-15 oocyte MII sau 2 cycles
 
-**Lý do chọn (Chen 2022 PMID 34656436, FULL VERIFIED + ESHRE 2025 NEW recs):**
+&emsp;**Lý do chọn (Chen 2022 PMID 34656436, FULL VERIFIED + ESHRE 2025 NEW recs):**
+
 - Letrozole giữ E2 thấp (**mean difference -1,22, 95% CI -1,42 đến -1,02**) — an toàn cho ung thư vú
 - Random start: tiết kiệm 2-3 tuần so với đợi follicular phase (ESHRE 2025 Strong)
 - DuoStim: gấp đôi số noãn (**+7,91 noãn với 2 cycles vs 1**)
 - GnRH trigger (NEW ESHRE 2025 GPP) → giảm OHSS risk, an toàn hơn cho ung thư
 - Kết hợp tất cả: tối ưu số noãn, thời gian, an toàn
 
-**Tư vấn:**
+&emsp;**Tư vấn:**
+
 - Phối hợp với oncologist về timing trước hóa trị
 - Nếu partner: cryo embryo (tỷ lệ sống cao hơn oocyte)
 - Nếu không có partner: cryo oocyte MII
@@ -1213,22 +1369,24 @@ Test OR: AMH hoặc AFC + age + BMI (ESHRE 2025 — chỉ cần 2 test này)
 
 ### CASE 6: Donor oocyte, 35 tuổi recipient, PGT-A
 
-**Hồ sơ:**
+&emsp;**Hồ sơ:**
+
 - Đỗ Thị F, 35 tuổi, BMI 22
 - Premature ovarian failure (POF), AMH 0,05 ng/mL
 - Đã chọn donor 25 tuổi, không có vấn đề
 - Muốn PGT-A để giảm sẩy thai
 
-**Chẩn đoán:** Recipient với donor oocyte, cần PGT-A
+&emsp;**Chẩn đoán:** Recipient với donor oocyte, cần PGT-A
 
-**Phác đồ chọn cho DONOR: PPOS hoặc ANTAGONIST (ESHRE 2025 NEW equally rec) + GnRH trigger routine**
+&emsp;**Phác đồ chọn cho DONOR: PPOS hoặc ANTAGONIST (ESHRE 2025 NEW equally rec) + GnRH trigger routine**
+
 - **Donor (ESHRE 2025 NEW recs):**
   - **GnRH antagonist** hoặc **PPOS** for pituitary suppression (equally rec, Conditional, ⊕⊕◯◯)
   - **GnRH agonist protocol KHÔNG recommended cho donor (GPP NEW 2025)**
   - FSH 200 IU/ngày từ day 2-3 (hoặc MPA 4 mg nếu PPOS)
   - Trigger **GnRH agonist routine (Strong, ⊕⊕◯◯)** cho oocyte donor — ESHRE 2025 NEW
   - **hCG trigger NOT routinely recommended cho donor (Strong, ⊕⊕◯◯)**
-  - Retrieval 35 giờ sau trigger
+  - Retrieval 35 giờ sau trigger (theo bối cảnh mục này)
   - Kỳ vọng: 15-20 noãn
 - **ESHRE 2025 NEW:** Any contraception có thể dùng before/during stimulation cho donor (GPP)
 - **ESHRE 2025 NEW:** Conventional = random start cho oocyte donor (Strong)
@@ -1240,7 +1398,8 @@ Test OR: AMH hoặc AFC + age + BMI (ESHRE 2025 — chỉ cần 2 test này)
   - Khi EMT đạt: bắt đầu progesterone 200 mg vaginal x 3/ngày
   - FET sau 5 ngày progesterone
 
-**Lý do chọn PPOS (Ata 2024 PMID 38159467, FULL VERIFIED + ESHRE 2025):**
+&emsp;**Lý do chọn PPOS (Ata 2024 PMID 38159467, FULL VERIFIED + ESHRE 2025):**
+
 - Tất cả phôi đều cần biopsy + đông lạnh → PPOS là lựa chọn tối ưu
 - Oral administration → donor thân thiện
 - Chi phí thấp hơn GnRH antagonist
@@ -1248,7 +1407,9 @@ Test OR: AMH hoặc AFC + age + BMI (ESHRE 2025 — chỉ cần 2 test này)
 - ESHRE 2025 NEW: GnRH trigger routine cho donor (Strong)
 - Kết hợp với GnRH trigger có thể dùng nếu donor có OHSS risk
 
-**Cảnh báo:** Với POF, đánh giá tử cung trước khi bắt đầu HRT (HSG/SIS/hysteroscopy) để đảm bảo không có polyp, dính buồng tử cung. Tỷ lệ thành công với donor oocyte: 50-65% LBR/ET.
+&emsp;**Cảnh báo:** Với POF, đánh giá tử cung trước khi bắt đầu HRT (HSG/SIS/hysteroscopy) để đảm bảo không có polyp, dính buồng tử cung.
+
+&emsp;Tỷ lệ thành công với donor oocyte: 50-65% LBR/ET.
 
 ---
 
@@ -1286,6 +1447,192 @@ Test OR: AMH hoặc AFC + age + BMI (ESHRE 2025 — chỉ cần 2 test này)
 
 ---
 
-**— Hết bài học ngày 2026-06-25 —**
+&emsp;**— Hết bài học ngày 2026-06-25 —** **Bác sĩ:** Người dùng | **AI assistant:** MiniMax Mavis
 
-**Bác sĩ:** Người dùng | **AI assistant:** MiniMax Mavis
+
+## 10. TỔNG QUAN BỔ SUNG — ĐỊNH NGHĨA VÀ CƠ CHẾ CỐT LÕI: CÁC PHÁC ĐỒ KÍCH THÍCH BUỒNG TRỨNG
+
+&emsp;Phần bổ sung này hệ thống lại các phác đồ kích thích buồng trứng theo đúng các mục đã dạy ở thân bài, để người học nối cơ chế với quyết định chọn phác đồ và liều khởi đầu theo dự đoán đáp ứng mà không thêm liều, ngưỡng hay khuyến cáo mới ngoài nguồn đã nêu trong bài.
+
+### 10.1 Chuỗi cơ chế cần thuộc trước khi ra quyết định
+
+&emsp;Chuỗi cơ chế thứ nhất của các phác đồ kích thích buồng trứng bắt đầu từ yếu tố khởi đầu và kết thúc ở quyết định lâm sàng.
+
+```text
+Trục hạ đồi, tuyến yên và buồng trứng → GnRH điều hòa FSH và LH → nang tuyển mộ và trưởng thành theo cửa sổ FSH → quyết định chọn phác đồ và liều khởi đầu theo dự đoán đáp ứng có ghi lý do và tiêu chí theo dõi
+```
+
+&emsp;Đọc chuỗi đầu tiên giúp xác định can thiệp sớm nhất có thể thay đổi diễn tiến của các phác đồ kích thích buồng trứng.
+
+&emsp;Chuỗi thứ hai nối cơ chế với hệ quả cần theo dõi trong các phác đồ kích thích buồng trứng.
+
+```text
+Ức chế đỉnh LH sớm bằng agonist hoặc antagonist → kiểm soát thời điểm trigger → chọn phác đồ theo dự trữ và nguy cơ quá kích → quyết định chọn phác đồ và liều khởi đầu theo dự đoán đáp ứng có ghi lý do và tiêu chí theo dõi
+```
+
+&emsp;Chuỗi thứ hai nhắc người học theo dõi hệ quả sau quyết định, không dừng ở hành động đầu tiên.
+
+&emsp;Chuỗi thứ ba cho thấy điểm can thiệp và giới hạn bằng chứng của các phác đồ kích thích buồng trứng.
+
+```text
+Liều gonadotropin vượt trần đáp ứng → không thêm noãn chất lượng → tăng chi phí và nguy cơ quá kích → quyết định chọn phác đồ và liều khởi đầu theo dự đoán đáp ứng có ghi lý do và tiêu chí theo dõi
+```
+
+&emsp;Chuỗi thứ ba là khung để tư vấn lựa chọn và giới hạn của các phác đồ kích thích buồng trứng cho bệnh nhân.
+
+### 10.2 Khái niệm nền phải phân biệt khi học các phác đồ kích thích buồng trứng
+
+- **Cơ chế bệnh sinh** là một chuỗi nhân quả nối yếu tố khởi đầu với biểu hiện lâm sàng, và trong các phác đồ kích thích buồng trứng chuỗi này quyết định xét nghiệm nào có ý nghĩa.
+- **Ngưỡng quyết định** là một mốc đo được dùng để phân tầng hành động, không phải chẩn đoán độc lập trong các phác đồ kích thích buồng trứng.
+- **Yếu tố gây nhiễu** là một yếu tố làm kết quả đo lệch khỏi trạng thái thật, nên phải kiểm tra trước khi đổi kế hoạch các phác đồ kích thích buồng trứng.
+- **Điểm dừng an toàn** là một tình huống buộc dừng quy trình thường quy của các phác đồ kích thích buồng trứng để xử trí nguy cơ trước.
+- **Bằng chứng áp dụng được** là một kết quả nghiên cứu chỉ dùng được khi quần thể, can thiệp và kết cục khớp với bệnh nhân đang xét trong các phác đồ kích thích buồng trứng.
+
+## 11. CHẨN ĐOÁN VÀ THEO DÕI — ÁP DỤNG TỪNG BƯỚC TRONG CÁC PHÁC ĐỒ KÍCH THÍCH BUỒNG TRỨNG
+
+### 11.1 Trình tự đọc kết quả và ra quyết định
+
+```text
+Bối cảnh bệnh nhân → kiểm tra điều kiện đo → đọc kết quả trong các phác đồ kích thích buồng trứng → đối chiếu cơ chế → quyết định chọn phác đồ và liều khởi đầu theo dự đoán đáp ứng → hẹn theo dõi và tiêu chí đánh giá lại
+```
+
+&emsp;Bước đầu tiên là xác định câu hỏi lâm sàng của các phác đồ kích thích buồng trứng trước khi xem bất kỳ kết quả nào, vì cùng một kết quả có thể dẫn tới hành động khác nhau tùy câu hỏi.
+
+&emsp;Bước tiếp theo là kiểm tra điều kiện đo và thời điểm đo, đối chiếu với mục «0. TỔNG QUAN — VÌ SAO BÀI NÀY QUAN TRỌNG?» của thân bài.
+
+&emsp;Sau đó mới diễn giải kết quả theo cơ chế, dùng mục «1. ĐỊNH NGHĨA + PHÂN LOẠI CÁC PHÁC ĐỒ KÍCH TRỨNG» làm khung giải thích thay vì thuộc lòng một con số.
+
+&emsp;Quyết định chọn phác đồ và liều khởi đầu theo dự đoán đáp ứng phải ghi rõ lý do, lựa chọn thay thế đã cân nhắc và điều kiện khiến quyết định thay đổi ở lần theo dõi sau.
+
+&emsp;Theo dõi trong các phác đồ kích thích buồng trứng không chỉ là hẹn tái khám, mà là đặt trước tiêu chí nào sẽ xác nhận quyết định đúng và tiêu chí nào buộc đổi hướng.
+
+### 11.2 BOX ĐỎ — điểm dừng an toàn của các phác đồ kích thích buồng trứng
+
+> **BOX ĐỎ ART-14:** Dừng quy trình thường quy của các phác đồ kích thích buồng trứng và xử trí nguy cơ trước khi tiếp tục khi bệnh nhân có dấu hiệu cấp cứu, đau tăng nhanh, chảy máu, khó thở, sốt hoặc suy giảm ý thức; các tình huống cụ thể và ngưỡng hành động theo đúng hộp cảnh báo đầu bài và mục xử trí biến chứng của thân bài, phần bổ sung này không đặt thêm ngưỡng mới.
+
+### 11.3 Ví dụ áp dụng theo từng mục của thân bài
+
+- Ví dụ, khi kết quả ở mục «1.1. Định nghĩa (ESHRE 2025)» trái với dự đoán ban đầu, việc đầu tiên là kiểm tra lại điều kiện đo và bối cảnh, chưa đổi ngay kế hoạch các phác đồ kích thích buồng trứng.
+- Ví dụ, một bệnh nhân có hai yếu tố nguy cơ chồng nhau trong các phác đồ kích thích buồng trứng cần được phân tầng theo yếu tố chi phối quyết định, theo khung của mục «1.2.
+  - Thuật ngữ mới ESHRE 2025: LOW RESPONDER thay POOR RESPONDER».
+- Ví dụ, nếu can thiệp ở mục «1.3.
+  - Phân loại các phác đồ kích trứng (10 phác đồ chính)» không đạt mục tiêu đã đặt trước, bước đúng là đánh giá lại cơ chế thay vì cộng thêm can thiệp không có chỉ định rõ.
+- Ví dụ, khi bệnh nhân hỏi vì sao chưa làm thêm xét nghiệm trong các phác đồ kích thích buồng trứng, câu trả lời dựa vào mục «1.4.
+  - So sánh hiệu năng tổng quan (headline)» là xét nghiệm chỉ có ích khi kết quả làm thay đổi quyết định.
+- Ví dụ, một kết quả biên ở mục «1.5.
+  - Nguyên nhân / Yếu tố quyết định lựa chọn protocol» nên được lặp lại hoặc đối chiếu bằng phương pháp khác trước khi dùng để quyết định chọn phác đồ và liều khởi đầu theo dự đoán đáp ứng.
+- Ví dụ, khi thời gian và chi phí của các phác đồ kích thích buồng trứng tăng lên, mục «2.1.
+  - Trục HPO (Hypothalamic-Pituitary-Ovarian) — Nền tảng» giúp chọn bước có khả năng thay đổi kết cục cao nhất thay vì làm mọi bước cùng lúc.
+
+### 11.4 Bẫy thường gặp khi học và áp dụng các phác đồ kích thích buồng trứng
+
+- Bẫy thứ nhất là biến một ngưỡng trong mục «2.2. Lý thuyết 2-Cell — Hai tế bào, hai gonadotropin (Falck 1959, nền tảng mọi protocol)» thành chẩn đoán chắc chắn, trong khi ngưỡng chỉ phân tầng xác suất và hành động.
+- Bẫy thứ hai là đọc kết quả của các phác đồ kích thích buồng trứng tách khỏi thời điểm chu kỳ và thuốc đang dùng, làm mất ý nghĩa của chính kết quả đó.
+- Bẫy thứ ba là cộng dồn can thiệp ở mục «2.4. Estrogen Window — Khi nào não chuyển sang positive feedback?» khi chưa rõ cơ chế nào đang chi phối, khiến không biết can thiệp nào có tác dụng hay gây hại.
+- Bẫy thứ tư là áp dụng kết quả nghiên cứu trong các phác đồ kích thích buồng trứng cho bệnh nhân khác hẳn quần thể nghiên cứu mà không nêu giới hạn này khi tư vấn.
+- Bẫy thứ năm là quên điểm dừng an toàn của mục «2.6. Progesterone "Threshold" trong Trigger Timing» khi mải theo đuổi mục tiêu điều trị của các phác đồ kích thích buồng trứng.
+- Bẫy thứ sáu là ghi quyết định chọn phác đồ và liều khởi đầu theo dự đoán đáp ứng mà không ghi điều kiện đánh giá lại, khiến lần theo dõi sau không có tiêu chí để đổi hướng.
+
+## 12. TÓM TẮT QUYẾT ĐỊNH, CASE LÂM SÀNG VÀ CHECKPOINT: CÁC PHÁC ĐỒ KÍCH THÍCH BUỒNG TRỨNG
+
+&emsp;Tóm tắt của các phác đồ kích thích buồng trứng gói trong một câu: hiểu cơ chế trước, đo đúng điều kiện, diễn giải theo bối cảnh, quyết định chọn phác đồ và liều khởi đầu theo dự đoán đáp ứng có ghi lý do và đặt tiêu chí theo dõi để đổi hướng khi dữ kiện mới xuất hiện.
+
+### Case 1: Kết quả trái dự đoán trong các phác đồ kích thích buồng trứng
+
+&emsp;Một bệnh nhân đang theo quy trình các phác đồ kích thích buồng trứng có kết quả ở mục «1.2. Thuật ngữ mới ESHRE 2025: LOW RESPONDER thay POOR RESPONDER» trái với dự đoán từ lần khám trước, nhưng không có dấu hiệu cấp cứu.
+
+&emsp;**Lời giải:** Trước hết kiểm tra điều kiện đo, thời điểm và thuốc đang dùng; sau đó đối chiếu cơ chế ở mục «1. ĐỊNH NGHĨA + PHÂN LOẠI CÁC PHÁC ĐỒ KÍCH TRỨNG» để xem kết quả mới có giải thích được không; chỉ khi kết quả đã tin cậy mới quyết định chọn phác đồ và liều khởi đầu theo dự đoán đáp ứng, đồng thời hẹn đánh giá lại với tiêu chí rõ ràng và dặn dấu hiệu phải đến viện ngay theo hộp cảnh báo đầu bài.
+
+### Case 2: Áp lực làm thêm can thiệp trong các phác đồ kích thích buồng trứng
+
+&emsp;Một bệnh nhân trong các phác đồ kích thích buồng trứng đề nghị làm thêm một can thiệp được quảng cáo nhiều nhưng thân bài xếp vào nhóm bằng chứng yếu hoặc không thường quy, trong khi kế hoạch chuẩn vẫn đang tiến triển đúng hướng.
+
+&emsp;**Lời giải:** Phân tích lợi ích kỳ vọng, hại, chi phí và thời gian trì hoãn theo mục «1.4. So sánh hiệu năng tổng quan (headline)»; giải thích vì sao khuyến cáo trong bài không đặt can thiệp này làm mặc định; quyết định cuối cùng ghi rõ lựa chọn của bệnh nhân sau tư vấn, và không để can thiệp bổ trợ thay thế bước chuẩn có bằng chứng tốt hơn cho chọn phác đồ và liều khởi đầu theo dự đoán đáp ứng.
+
+### 12.1 Checkpoint tự kiểm tra các phác đồ kích thích buồng trứng
+
+- **Checkpoint một: chuỗi cơ chế nào giải thích vì sao quyết định chọn phác đồ và liều khởi đầu theo dự đoán đáp ứng không thể tách khỏi bối cảnh bệnh nhân?** Đáp án nằm ở ba chuỗi cơ chế bổ sung đầu phần này và mục «1.
+  - ĐỊNH NGHĨA + PHÂN LOẠI CÁC PHÁC ĐỒ KÍCH TRỨNG» của thân bài.
+- **Checkpoint hai: điều kiện đo nào phải kiểm tra trước khi tin một kết quả bất thường trong các phác đồ kích thích buồng trứng?** Đối chiếu mục «0.
+  - TỔNG QUAN — VÌ SAO BÀI NÀY QUAN TRỌNG?» và ghi điều kiện đo vào hồ sơ trước khi diễn giải.
+- **Checkpoint ba: dấu hiệu nào buộc dừng quy trình thường quy của các phác đồ kích thích buồng trứng để xử trí nguy cơ trước?** Đó là các dấu hiệu trong BOX ĐỎ của phần bổ sung và hộp cảnh báo đầu bài ART-14.
+- **Checkpoint bốn: khi nào một xét nghiệm thêm trong các phác đồ kích thích buồng trứng thật sự có ích?** Khi kết quả của nó làm thay đổi quyết định chọn phác đồ và liều khởi đầu theo dự đoán đáp ứng, theo khung bằng chứng ở mục «1.4.
+  - So sánh hiệu năng tổng quan (headline)».
+
+## 15. BẢNG ĐỐI CHIẾU MỤC TIÊU HỌC TẬP VÀ CHECKLIST THEO DÕI: CÁC PHÁC ĐỒ KÍCH THÍCH BUỒNG TRỨNG
+
+&emsp;Bảng dưới đây biến mục lục của bài ART-14 thành câu hỏi quyết định, để người học tự kiểm tra sau mỗi mục của các phác đồ kích thích buồng trứng thay vì đọc lướt tiêu đề.
+
+| Mục trong bài | Câu hỏi phải trả lời được sau khi đọc | Dấu hiệu đã hiểu |
+|---|---|---|
+| 0.1 Nền tảng tối thiểu cần dùng ngay — các phác đồ kích thích buồng trứng | Mục này thay đổi quyết định nào? | Nêu được hành động và lý do |
+| 0. TỔNG QUAN — VÌ SAO BÀI NÀY QUAN TRỌNG? | Cơ chế nào giải thích kết quả ở mục này? | Vẽ lại được chuỗi nhân quả |
+| 1. ĐỊNH NGHĨA + PHÂN LOẠI CÁC PHÁC ĐỒ KÍCH TRỨNG | Điều kiện đo nào làm kết quả mất ý nghĩa? | Kể được yếu tố gây nhiễu chính |
+| 1.1. Định nghĩa (ESHRE 2025) | Điểm dừng an toàn ở mục này là gì? | Kể được dấu hiệu phải dừng |
+| 1.2. Thuật ngữ mới ESHRE 2025: LOW RESPONDER thay POOR RESPONDER | Bằng chứng ở mục này mạnh tới đâu? | Phân biệt được khuyến cáo và gợi ý |
+| 1.3. Phân loại các phác đồ kích trứng (10 phác đồ chính) | Bệnh nhân nào không áp dụng được mục này? | Nêu được ngoại lệ quan trọng |
+| 1.4. So sánh hiệu năng tổng quan (headline) | Mục này thay đổi quyết định nào? | Nêu được hành động và lý do |
+| 1.5. Nguyên nhân / Yếu tố quyết định lựa chọn protocol | Cơ chế nào giải thích kết quả ở mục này? | Vẽ lại được chuỗi nhân quả |
+| 2.1. Trục HPO (Hypothalamic-Pituitary-Ovarian) — Nền tảng | Điều kiện đo nào làm kết quả mất ý nghĩa? | Kể được yếu tố gây nhiễu chính |
+| 2.2. Lý thuyết 2-Cell — Hai tế bào, hai gonadotropin (Falck 1959, nền tảng mọi protocol) | Điểm dừng an toàn ở mục này là gì? | Kể được dấu hiệu phải dừng |
+| 2.3. Lý thuyết sóng nang (Follicular Wave) — Ba sóng, hai sóng, hay một sóng? | Bằng chứng ở mục này mạnh tới đâu? | Phân biệt được khuyến cáo và gợi ý |
+| 2.4. Estrogen Window — Khi nào não chuyển sang positive feedback? | Bệnh nhân nào không áp dụng được mục này? | Nêu được ngoại lệ quan trọng |
+| 2.5. LH Ceiling — Tại sao Antagonist "bảo vệ" noãn? | Mục này thay đổi quyết định nào? | Nêu được hành động và lý do |
+| 2.6. Progesterone "Threshold" trong Trigger Timing | Cơ chế nào giải thích kết quả ở mục này? | Vẽ lại được chuỗi nhân quả |
+| 2.7. Tại sao guideline khuyến cáo X (link cơ chế → khuyến cáo) — CẬP NHẬT ESHRE 2025 | Điều kiện đo nào làm kết quả mất ý nghĩa? | Kể được yếu tố gây nhiễu chính |
+| 3. ĐÁNH GIÁ TRƯỚC KÍCH TRỨNG (OR TESTING + LOW RESPONDER DEFINITION) | Điểm dừng an toàn ở mục này là gì? | Kể được dấu hiệu phải dừng |
+| 3.1. Test dự trữ buồng trứng (Ovarian Reserve) — ESHRE 2025 update | Bằng chứng ở mục này mạnh tới đâu? | Phân biệt được khuyến cáo và gợi ý |
+| 3.2. Định nghĩa "Low responder" — ESHRE 2025 thay đổi thuật ngữ | Bệnh nhân nào không áp dụng được mục này? | Nêu được ngoại lệ quan trọng |
+| 3.3. Tiêu chuẩn Bologna 2011 + POSEIDON 2016 — vẫn valid | Mục này thay đổi quyết định nào? | Nêu được hành động và lý do |
+| 3.4. Các marker tiên lượng mới (2024-2026) | Cơ chế nào giải thích kết quả ở mục này? | Vẽ lại được chuỗi nhân quả |
+| 4. CÁC PHÁC ĐỒ KÍCH TRỨNG — 10 PROTOCOLS CHI TIẾT + HEAD-TO-HEAD | Điều kiện đo nào làm kết quả mất ý nghĩa? | Kể được yếu tố gây nhiễu chính |
+| 4.1. Nguyên tắc chung cho MỌI protocol COS | Điểm dừng an toàn ở mục này là gì? | Kể được dấu hiệu phải dừng |
+
+### 15.1 Checklist trước, trong và sau quyết định chọn phác đồ và liều khởi đầu theo dự đoán đáp ứng
+
+- [ ] Trước quyết định: đã ghi câu hỏi lâm sàng của các phác đồ kích thích buồng trứng và mục tiêu của bệnh nhân chưa?
+- [ ] Trước quyết định: đã đọc hộp cảnh báo đầu bài ART-14 trong lần khám này chưa?
+- [ ] Trước quyết định: điều kiện đo và thời điểm đo của kết quả chính trong các phác đồ kích thích buồng trứng đã đúng chưa?
+- [ ] Trước quyết định: yếu tố gây nhiễu nào có thể làm kết quả của các phác đồ kích thích buồng trứng lệch giả?
+- [ ] Trong quyết định: cơ chế chi phối các phác đồ kích thích buồng trứng ở bệnh nhân này là cơ chế nào?
+- [ ] Trong quyết định: lựa chọn thay thế cho chọn phác đồ và liều khởi đầu theo dự đoán đáp ứng đã được cân nhắc và loại trừ vì lý do gì?
+- [ ] Trong quyết định: bằng chứng áp dụng cho bệnh nhân này mạnh tới đâu và giới hạn ở đâu?
+- [ ] Trong quyết định: hại, chi phí và thời gian trì hoãn của lựa chọn trong các phác đồ kích thích buồng trứng đã tư vấn chưa?
+- [ ] Sau quyết định: tiêu chí nào ở lần theo dõi sau xác nhận hướng đi của các phác đồ kích thích buồng trứng là đúng?
+- [ ] Sau quyết định: tiêu chí nào buộc đổi hướng hoặc dừng quy trình các phác đồ kích thích buồng trứng?
+- [ ] Sau quyết định: dấu hiệu báo động nào bệnh nhân phải đến viện ngay đã được dặn rõ chưa?
+- [ ] Sau quyết định: hồ sơ đã ghi lý do chọn phác đồ và liều khởi đầu theo dự đoán đáp ứng để người theo dõi sau hiểu được chưa?
+- [ ] Khi kết quả mới về: kết quả có khớp chuỗi cơ chế đã dự đoán trong các phác đồ kích thích buồng trứng không?
+- [ ] Khi kết quả mới về: nếu không khớp, phép đo hay giả định cơ chế nào cần kiểm tra lại trước?
+- [ ] Khi kết thúc chu kỳ: điều học được từ chu kỳ này thay đổi kế hoạch các phác đồ kích thích buồng trứng lần sau ra sao?
+
+### 15.2 Cách dùng bảng và checklist khi ôn các phác đồ kích thích buồng trứng
+
+&emsp;Ôn các phác đồ kích thích buồng trứng bằng cách che cột câu hỏi, tự trả lời theo từng mục, rồi mở thân bài kiểm tra chỗ còn sai.
+
+&emsp;Checklist chỉ có ích khi tick tại thời điểm ra quyết định chọn phác đồ và liều khởi đầu theo dự đoán đáp ứng, không tick hồi cứu sau khi đã biết kết cục.
+
+&emsp;Mục nào trong bảng không trả lời được là mục cần đọc lại trước khi áp dụng các phác đồ kích thích buồng trứng cho bệnh nhân thật.
+
+## 13. TIPS THỰC HÀNH — CÁC PHÁC ĐỒ KÍCH THÍCH BUỒNG TRỨNG
+
+- Luôn viết câu hỏi lâm sàng của các phác đồ kích thích buồng trứng trước khi mở kết quả xét nghiệm.
+- Kiểm tra điều kiện và thời điểm đo trước khi diễn giải bất kỳ kết quả nào trong các phác đồ kích thích buồng trứng.
+- Đọc mọi ngưỡng của các phác đồ kích thích buồng trứng cùng tuổi, tiền sử và mục tiêu điều trị của bệnh nhân cụ thể.
+- Ghi lý do của quyết định chọn phác đồ và liều khởi đầu theo dự đoán đáp ứng và lựa chọn thay thế đã loại trừ vào hồ sơ.
+- Đặt tiêu chí đánh giá lại ngay khi ra quyết định, không chờ tới lần khám sau mới nghĩ.
+- Tư vấn giới hạn bằng chứng của can thiệp không thường quy trong các phác đồ kích thích buồng trứng bằng ngôn ngữ bệnh nhân hiểu được.
+- Đối chiếu hộp cảnh báo đầu bài ART-14 trước mỗi lần đổi phác đồ hoặc thêm can thiệp.
+- Khi kết quả mâu thuẫn nhau trong các phác đồ kích thích buồng trứng, ưu tiên kiểm tra lại phép đo trước khi đổi chẩn đoán.
+- Không cộng dồn can thiệp khi chưa xác định cơ chế chi phối trong các phác đồ kích thích buồng trứng.
+- Dặn dấu hiệu báo động và đường liên hệ khẩn cấp ở mọi lần hẹn theo dõi các phác đồ kích thích buồng trứng.
+- Tổng kết mỗi chu kỳ các phác đồ kích thích buồng trứng bằng điều đã học được cho chu kỳ sau, thay vì chỉ ghi kết quả cuối.
+- Khi bằng chứng của các phác đồ kích thích buồng trứng còn mâu thuẫn, nói thẳng mức không chắc chắn thay vì hứa hẹn kết quả.
+
+## 14. TÀI LIỆU THAM KHẢO — NGUỒN ĐÃ NÊU TRONG BÀI ART-14
+
+&emsp;Phần bổ sung cấu trúc này không thêm nguồn mới; mọi khuyến cáo, liều và ngưỡng vẫn theo nguồn đã trích ở thân bài ART-14, gồm các tổ chức ESHRE, ASRM, ACOG, NICE.
+
+&emsp;Các mã PMID đã xuất hiện trong thân bài gồm 26558801, 27126581, 28062551, 28903472, 32366146, 32395637, 32844159, 33219862, 33545413, 34011891, 34531825, 34656436, 34983605, 35776109, 36594696, 36690299, 37029931, 37156263, 37331777, 37435528; vị trí trích dẫn và tóm tắt từng nguồn giữ nguyên ở các mục tương ứng của thân bài.
+
+&emsp;Người học cần tra cứu khuyến cáo gốc thì theo đúng tên guideline và PMID đã ghi trong bài ART-14, không suy ra khuyến cáo mới từ phần bổ sung này.

@@ -2,6 +2,9 @@
 
 > **⚠️ HỘP CẢNH BÁO ART — rà soát 27/12/2026 (đọc trước thân bài):** Progesterone đặt âm đạo chỉ có tín hiệu lợi ích ở dưới nhóm ra máu sớm kèm tiền sử sảy, không dùng thường quy cho RPL không ra máu. Heparin cộng aspirin chỉ cân nhắc khi hội chứng kháng phospholipid dai dẳng đã xác nhận; liều trong bài chưa kiểm chứng nên phải đối chiếu guideline và dược thư, không tự điền số. IVIG chỉ là cân nhắc hẹp ở sảy từ 4 lần, rất sớm, độ chắc chắn thấp và có cờ an toàn. Không kháng đông cho thrombophilia di truyền hoặc RPL không rõ nguyên nhân, không levothyroxine khi bình giáp có kháng thể.
 
+![yếu tố di truyền của cả hai vợ chồng trong sảy thai liên tiếp — bất thường cấu trúc nhiễm sắc thể, lệch bội giao tử và phôi, phân mảnh DNA tinh trùng. Điểm dạy: khảo sát di truyền không chỉ ở người nữ và tỉ lệ trong hình là của nguồn hình, không thay ngưỡng khuyến cáo trong bài. Nguồn: J Assist Reprod Genet 2018, hình yếu tố di truyền RPL, PMC5904072. Ảnh bổ sung vào bài ART-47 ngày 27/12/2026.](images/supplement_rpl_genetic_factors.jpg)
+
+
 **Mã bài học:** ART-47 | **Chuyên khoa:** Hỗ trợ sinh sản (ART) / Sản Phụ Khoa  
 **Đối tượng:** Bác sĩ hỗ trợ sinh sản, Bác sĩ sản phụ khoa, Bác sĩ nội trú, Chuyên viên phôi học lâm sàng  
 **Ngày ban hành:** 2026-11-04 | **Cập nhật:** Hướng dẫn thực hành lâm sàng ESHRE 2022/2023 (PMID: 36873081), RCOG Green-top Guideline 2023, Đồng thuận Sydney / ACR-EULAR 2023  
@@ -111,7 +114,7 @@ Quyết định bắt đầu thăm dò sau hai hay 3 lần phải được chia 
 &emsp;Thai sinh hóa và sảy thai không quan sát được phải được tính vào tiền sử, vì một cohort hồi cứu với gần 600 phụ nữ RPL không rõ nguyên nhân cho thấy mỗi lần sảy không quan sát được làm giảm cơ hội sinh sống tương đương mỗi lần sảy lâm sàng.
 
 | Loại mất thai | Nguy cơ tương đối cho mỗi lần sảy thêm |
-|---|---|
+|----|-----|
 | Sảy không quan sát được | khoảng 90% |
 | Sảy lâm sàng | khoảng 87% |
 
@@ -133,7 +136,7 @@ Người học phải hỏi kỹ về các lần thử thai dương tính rồi 
 &emsp;Một bài tổng quan trên tạp chí The Lancet năm 2021 ước tính 23 triệu ca sảy thai mỗi năm trên toàn cầu, tức là 44 ca mỗi phút, với nguy cơ sảy thai gộp khoảng 15% số thai được nhận biết.
 
 | Số lần sảy trước | Tỉ lệ phụ nữ từng sảy |
-|---|---|
+|-----|------|
 | 1 lần | khoảng 11% |
 | 2 lần | khoảng 2% |
 | Từ 3 lần trở lên | dưới 1% |
@@ -263,7 +266,7 @@ Thụ tinh trong ống nghiệm kèm PGT-SR ──→ sinh sống chồng lấp,
 &emsp;Tầng 4, lâm sàng và xét nghiệm: sảy thai tái diễn, đặc biệt quý đầu và quý 2.
 
 | Quần thể | Tỉ lệ dị tật tử cung |
-|---|---|
+|------|---|
 | Phụ nữ RPL | khoảng 17% |
 | Dân số chung | khoảng 7% |
 
@@ -354,7 +357,7 @@ Không chọn lọc, mọi RPL không rõ nguyên nhân ──→ ✗ PROMISE â
 &emsp;Tiêu chuẩn phân loại ACR cùng EULAR năm 2023 yêu cầu ít nhất 1 xét nghiệm dương tính trong 3 năm quanh tiêu chuẩn lâm sàng, rồi cộng điểm có trọng số, phân loại khi đạt ít nhất 3 điểm mỗi nhóm lâm sàng và xét nghiệm.
 
 | Tiêu chuẩn | Độ đặc hiệu | Độ nhạy |
-|---|---|---|
+|---|----|-----|
 | ACR cùng EULAR 2023 | 99% | 84% |
 | Sapporo 2006 | 86% | 99% |
 
@@ -406,7 +409,7 @@ ALIFE2: heparin không cải thiện sinh sống (72% so với 71%) ──→ �
 &emsp;Cờ MTHFR: một cohort hồi cứu năm 2024 thấy đồng hợp tử MTHFR C677T nhiều hơn ở nhóm RPL.
 
 | Nhóm | Tỉ lệ đồng hợp tử MTHFR C677T |
-|---|---|
+|----|-----|
 | Nhóm RPL | 11,6% |
 | Đối chứng | 6,3% |
 
@@ -607,7 +610,7 @@ Người học phải giải thích cho bệnh nhân rằng xét nghiệm thromb
 &emsp;Khung ESHRE cập nhật năm 2022, đăng trên tạp chí Human Reproduction Open, là khung chính của bài này, vì khuyến cáo và thảo luận đã được đọc toàn văn qua kho PMC mở.
 
 | Phân loại khuyến cáo | Số lượng |
-|---|---|
+|-----|------|
 | Tổng số khuyến cáo | 77 |
 | Dựa trên bằng chứng | 62, gồm 33 mạnh và 29 có điều kiện |
 | Điểm thực hành tốt | 15 |
@@ -726,7 +729,7 @@ Mọi chi tiết tiêu chuẩn Sydney đều chưa kiểm chứng trong đợt n
 &emsp;Thử nghiệm PROMISE năm 2015 với 836 phụ nữ sảy thai tái diễn không rõ nguyên nhân, thụ thai tự nhiên, dùng progesterone vi hạt đặt âm đạo 400 miligam 2 lần mỗi ngày từ sau thử thai dương tính trong 6 tuần tới tuần 12.
 
 | Thử nghiệm | Sinh sống sau 24 tuần | Nguy cơ tương đối |
-|---|---|---|
+|------|---|----|
 | PROMISE 2015, RPL không rõ nguyên nhân | 65,8% so với 63,3% | 1,04 |
 
 &emsp;Không khác biệt tác dụng phụ, nên kết luận là progesterone quý đầu không làm tăng sinh sống khi dùng không chọn lọc.
@@ -734,7 +737,7 @@ Mọi chi tiết tiêu chuẩn Sydney đều chưa kiểm chứng trong đợt n
 &emsp;Thử nghiệm PRISM năm 2019 với hơn 4.000 phụ nữ ra máu âm đạo sớm, dùng progesterone vi hạt đặt âm đạo 400 miligam 2 lần mỗi ngày từ lúc ra máu tới tuần 16.
 
 | Nhóm | Sinh sống sau ít nhất 34 tuần | Nguy cơ tương đối |
-|---|---|---|
+|---|----|-----|
 | Toàn bộ mẫu | 75% so với 72% | 1,03 |
 | Dưới nhóm tiền định từ 3 lần sảy kèm ra máu | 72% so với 57% | 1,28 |
 | Dưới nhóm từ 1 lần sảy kèm ra máu | không nêu tỉ lệ sinh sống trong phân tích này | 1,09 |
@@ -749,7 +752,7 @@ Dưới nhóm tiền định thỏa 11 điều kiện phân tích đáng tin, th
 &emsp;Tổng quan Cochrane năm 2025, bản cập nhật thay thế bản 2019, loại 2 thử nghiệm đã bị rút bài, áp dụng công cụ sàng lọc độ tin cậy, loại thử nghiệm dọa sảy và thụ tinh trong ống nghiệm, với 9 thử nghiệm và hơn 1.400 người.
 
 | Kết cục | Nguy cơ tương đối |
-|---|---|
+|----|-----|
 | Sảy thai | 0,91 |
 | Sinh sống | 1,04 |
 
@@ -766,7 +769,7 @@ Dưới nhóm tiền định thỏa 11 điều kiện phân tích đáng tin, th
 &emsp;Tổng quan Cochrane năm 2020 với 11 nghiên cứu và hơn 1.600 phụ nữ có kháng thể kháng phospholipid dai dẳng 2 lần.
 
 | So sánh | Nguy cơ tương đối sinh sống |
-|---|---|
+|-----|------|
 | Aspirin đơn so với giả dược (một thử nghiệm, 40 phụ nữ) | 0,94, rất không chắc chắn |
 | Heparin cộng aspirin so với aspirin đơn | 1,27 |
 | Heparin trọng lượng phân tử thấp cộng aspirin | 1,20 |
@@ -791,7 +794,7 @@ Dưới nhóm tiền định thỏa 11 điều kiện phân tích đáng tin, th
 &emsp;Thử nghiệm TABLET năm 2019 với 952 phụ nữ bình giáp, kháng thể kháng peroxidase dương tính, tiền sử sảy thai hoặc vô sinh, dùng levothyroxine 50 microgam mỗi ngày từ trước thụ thai tới hết thai kỳ.
 
 | Kết cục | TABLET: levothyroxine so với giả dược |
-|---|---|
+|------|---|
 | Sinh sống sau ít nhất 34 tuần | 37,4% so với 37,9%, nguy cơ tương đối 0,97 |
 | Tác dụng phụ nghiêm trọng | 5,9% so với 3,8%, không có ý nghĩa |
 
@@ -800,7 +803,7 @@ Dưới nhóm tiền định thỏa 11 điều kiện phân tích đáng tin, th
 &emsp;Thử nghiệm T4LIFE, thử nghiệm riêng cho RPL với 187 phụ nữ dừng sớm so với mục tiêu 240, dùng levothyroxine 0,5 tới 1 microgam mỗi kilogam mỗi ngày theo TSH trước thụ thai.
 
 | Kết cục | T4LIFE: levothyroxine so với giả dược |
-|---|---|
+|---|----|
 | Sinh sống | 50% so với 48%, nguy cơ tương đối 1,03 |
 | Tác dụng phụ | 7% so với 8% |
 
@@ -819,7 +822,7 @@ Dưới nhóm tiền định thỏa 11 điều kiện phân tích đáng tin, th
 &emsp;Thử nghiệm TRUST năm 2021, thử nghiệm ngẫu nhiên mở nhãn đa trung tâm quốc tế với 80 phụ nữ vách ngăn kèm vô sinh, sảy thai hoặc sinh non, ngẫu nhiên cắt vách ngăn so với theo dõi.
 
 | Kết cục | Cắt vách ngăn so với theo dõi |
-|---|---|
+|----|-----|
 | Sinh sống trong 12 tháng sau ngẫu nhiên | 31% so với 35%, nguy cơ tương đối 0,88 |
 | Thủng tử cung | một ca, chiếm 2,6% |
 
@@ -828,7 +831,7 @@ Dưới nhóm tiền định thỏa 11 điều kiện phân tích đáng tin, th
 &emsp;Tổng quan Cochrane năm 2025, bản cập nhật thay thế bản 2017 rỗng, với một thử nghiệm TRUST 79 phụ nữ và 12 nghiên cứu quan sát hơn 1.800 phụ nữ.
 
 | Nguồn bằng chứng | Sinh sống | Sảy thai |
-|---|---|---|
+|-----|------|---|
 | Thử nghiệm ngẫu nhiên (TRUST) | tỉ số chênh 0,83, độ chắc chắn thấp, khoảng tin cậy rộng | tỉ số chênh 2,75, khoảng tin cậy chứa khả năng không ảnh hưởng |
 | Nghiên cứu quan sát | tỉ số chênh 1,15, độ chắc chắn rất thấp, không chắc chắn | không nêu trong tổng quan này |
 
@@ -850,7 +853,7 @@ Dính buồng tử cung, u xơ và polyp không có thử nghiệm ngẫu nhiên
 &emsp;Một tổng quan hệ thống năm 2025 ở bệnh nhân từ 2 lần RPL không rõ nguyên nhân cho thấy chuyển phôi euploid có tỉ lệ sảy lâm sàng và sinh sống tương đương giữa có và không có RPL.
 
 | Chỉ số | Tỉ số chênh |
-|---|---|
+|------|---|
 | Sảy lâm sàng | 0,42 |
 | Sinh sống mỗi lần chuyển | 2,17 |
 | Sinh sống mỗi bệnh nhân | 1,85 |
@@ -864,7 +867,7 @@ Dính buồng tử cung, u xơ và polyp không có thử nghiệm ngẫu nhiên
 &emsp;Xét nghiệm tiền làm tổ cho chuyển đoạn, viết tắt PGT-SR, ở cặp đôi mang chuyển đoạn cấu trúc, được dạy qua tổng quan năm 2018 với 20 nghiên cứu và không tổng hợp được do không đồng nhất.
 
 | Cách thụ thai | Sinh sống |
-|---|---|
+|---|----|
 | Thụ thai tự nhiên | 25 tới 71%, với hơn 800 cặp |
 | Thụ tinh trong ống nghiệm kèm PGT | 26,7 tới 87%, với hơn 500 cặp |
 
@@ -894,7 +897,7 @@ Dính buồng tử cung, u xơ và polyp không có thử nghiệm ngẫu nhiên
 &emsp;Thử nghiệm Yamada năm 2022 là ngoại lệ nhóm hẹp phải dạy chính xác: thử nghiệm mù đôi có giả dược với 102 phụ nữ từ 4 lần sảy, trừ thai sinh hóa, và ít nhất 1 lần sảy có karyotype bình thường, dùng IVIG 400 miligam mỗi kilogam mỗi ngày trong năm ngày liên tiếp từ tuần 4 tới 6.
 
 | Kết cục | IVIG so với giả dược |
-|---|---|
+|----|-----|
 | Thai tiếp diễn tuần 22 | 62% so với 34,7% |
 | Sinh sống | 58% so với 34,7% |
 
@@ -905,7 +908,7 @@ Dính buồng tử cung, u xơ và polyp không có thử nghiệm ngẫu nhiên
 &emsp;Tổng quan IVIG năm 2025 với 10 nghiên cứu và hơn 600 phụ nữ.
 
 | Phân tích | Sinh sống, nguy cơ tương đối |
-|---|---|
+|-----|------|
 | Ý định điều trị | 1,02, không khác biệt |
 | Theo phác đồ | 1,23 |
 | Nhóm từ 6 lần sảy | 5,26, với nhóm rất nhỏ và khoảng tin cậy rộng |
@@ -1019,7 +1022,7 @@ PHỤ NỮ CÓ TIỀN SỬ SẢY THAI LIÊN TIẾP, THỬ THAI DƯƠNG TÍNH
 &emsp;Một cohort lồng trong thử nghiệm ALIFE với 251 phụ nữ chưa mang thai lúc chẩn đoán cho thấy trung vị tới thụ thai 21 tuần.
 
 | Thời điểm | Thụ thai tích lũy |
-|---|---|
+|------|---|
 | Sau 6 tháng | 56% |
 | Sau 12 tháng | 74% |
 | Sau 24 tháng | 86% |
@@ -1100,7 +1103,7 @@ Người học phải tránh thăm dò vô hạn, gồm xét nghiệm miễn d�
 ## 9. BẢNG CAN THIỆP — LÀM, KHÔNG LÀM, VÀ CHƯA BIẾT [CỐT LÕI]
 
 | Can thiệp | Khuyến cáo | Nguồn |
-|---|---|---|
+|---|----|-----|
 | Progesterone khi RPL + ra máu sớm | Cân nhắc, dưới nhóm hẹp | PRISM, RCOG [B] |
 | Progesterone thường quy, không ra máu | Không | PROMISE, Cochrane 2025 |
 | Heparin + aspirin khi APS dai dẳng | Có thể, độ chắc chắn thấp | Cochrane 2020, RCOG [B] |
