@@ -1,7 +1,7 @@
 {
   "_meta": {
     "description": "Journal quartile mapping cho OB/GYN + ART + Fetal Ultrasound + Cardiology (fetal echo) + Pediatrics (neonatology). Dùng cho citation_audit.py để phân Tier 1-4.",
-    "version": "v138",
+    "version": "v141",
     "update_log": [
       "2026-06-19 v1: Initial ~50 journal sản phụ khoa + ART + ultrasound",
       "2026-06-19 v2: Add ~50 journal nữa sau khi scan_all_lessons (cardiology for fetal echo, pediatrics, OB/GYN extended, endocrinology, molecular bio)",
@@ -138,7 +138,12 @@
       "2026-12-25 v134: Add Intensive Care Medicine + Obstetrics and Gynecology Clinics of North America + Obstetrical & Gynecological Survey provisional Q3 if 1.5 (OB-CC-06 sepsis hau san, chua doi chieu JCR/SJR); add aliases Intensive Care Med, Obstet Gynecol Clin North Am, Obstet Gynecol Surv, Crit Care Med, Am J Respir Crit Care Med",
       "2026-12-25 v135: Add Acta Anaesthesiologica Scandinavica + Cardiovascular Journal of Africa + Emergency Medicine Clinics of North America + Journal of Allergy and Clinical Immunology: In Practice + Regional Anesthesia and Pain Medicine provisional Q3 if 1.5 (OB-CC-07 soc san khoa, chua doi chieu JCR/SJR); add aliases Acta Anaesthesiol Scand, Cardiovasc J Afr, Emerg Med Clin North Am, J Allergy Clin Immunol Pract, Reg Anesth Pain Med",
       "2026-12-25 v137: Add Journal of the Royal Society of Medicine + The Journal of Physiology provisional Q3 if 1.5 (OB-CC-09 CTG monitoring, chua doi chieu JCR/SJR); add aliases J R Soc Med, J Physiol",
-      "2026-12-27 v138: Add full-name aliases American Family Physician -> Am Fam Physician, Journal of Midwifery & Women's Health -> J Midwifery Womens Health (both existing provisional Q3 if 1.5, chua doi chieu JCR/SJR) for OB-05 Sinh ly chuyen da. Dong bo 4 ban."
+      "2026-12-27 v138: Add full-name aliases American Family Physician -> Am Fam Physician, Journal of Midwifery & Women's Health -> J Midwifery Womens Health (both existing provisional Q3 if 1.5, chua doi chieu JCR/SJR) for OB-05 Sinh ly chuyen da. Dong bo 4 ban.",
+      "2026-12-29 v139: Add Surgery Journal + Turkish Journal of Obstetrics and Gynecology provisional Q3 if 1.5 (OGS-09, chua doi chieu JCR/SJR); add aliases Surg J (N Y), Turk J Obstet Gynecol. Chi dong bo ban custom-skills de khong cham repo live theo lenh khong stage/push.",
+      "2026-12-29 v139: Add Female Pelvic Medicine and Reconstructive Surgery provisional Q3 (OGS-10).",
+      "2026-12-29: Add Breastfeeding Medicine provisional Q3 (unverified JCR/SJR) for OB-45",
+      "2026-12-29 v140: Add full-name alias Ultrasound in obstetrics & gynecology (ISUOG official journal long name) -> Ultrasound in Obstetrics and Gynecology (existing Q1) for OB-44. Chi dong bo ban custom-skills, khong cham repo live.",
+      "2026-12-29 v141: Add Iranian Journal of Public Health, Occupational and Environmental Medicine, Heart Rhythm provisional Q3 (unverified JCR/SJR) for OGS-12. Chi dong bo ban custom-skills, khong cham repo live."
     ],
     "data_source": "JCR 2023/2024 categories (CARDIAC, OB/GYN, PEDIATRICS, ENDOCRINOLOGY), cross-checked với SJR 2024. Một số IF là ước lượng.",
     "tier_definitions": {
@@ -149,7 +154,7 @@
     },
     "how_to_add_journal": "Thêm journal mới khi gặp, đặc biệt journal thường xuyên cite. Nếu không rõ quartile, mặc định Tier 3 (cân nhắc).",
     "coverage": "60+ OB/GYN/ART, 25+ Cardiology (fetal echo), 15+ Pediatrics/Neonatology, 15+ Endocrinology/Molecular, 10+ General medicine, 5+ misc",
-    "updated": "2026-12-27",
+    "updated": "2026-12-29",
     "notes": " v76: +BMJ Sex Reprod Health, Can Fam Physician, Obstet Gynecol Sci (provisional Q3, OB-37B)."
   },
   "Q1": {
@@ -3937,6 +3942,66 @@
       "field": "Physiology",
       "abbr": "J Physiol",
       "notes": "Tier 3 provisional Q3 if 1.5 chua doi chieu JCR/SJR — them 2026-12-25 v137 cho OB-CC-09 CTG (Lear 2016 sinh ly giam toc)."
+    },
+    "Surgery Journal": {
+      "if": 1.5,
+      "field": "Surgery",
+      "abbr": "Surg J (N Y)",
+      "notes": "Provisional Q3 if 1.5 chua doi chieu JCR/SJR — them 2026-12-29 OGS-09 Konishi abdominal hysterectomy."
+    },
+    "Turkish Journal of Obstetrics and Gynecology": {
+      "if": 1.5,
+      "field": "Obstetrics & Gynecology",
+      "abbr": "Turk J Obstet Gynecol",
+      "notes": "Provisional Q3 if 1.5 chua doi chieu JCR/SJR — them 2026-12-29 OGS-09 retroperitoneal anatomy."
+    },
+    "Female Pelvic Medicine and Reconstructive Surgery": {
+      "if": 1.5,
+      "field": "Urogynecology",
+      "abbr": "Female Pelvic Med Reconstr Surg",
+      "notes": "Provisional Q3 if 1.5, chua doi chieu JCR/SJR truc tiep. Them 2026-12-29 cho OGS-10 (Bot F), PMID 30807428."
+    },
+    "Breastfeeding Medicine": {
+      "if": 1.5,
+      "field": "Obstetrics / Lactation",
+      "abbr": "Breastfeed Med",
+      "notes": "Provisional Q3 added 2026-12-29 for OB-45 ABM mastitis protocol; quartile/IF unverified against JCR/SJR."
+    },
+    "Sexually transmitted diseases": {
+      "if": 1.5,
+      "field": "Obstetrics and Gynecology",
+      "abbr": "Sex Transm Dis",
+      "notes": "Q3 provisional unverified JCR/SJR 2026-12-29, if 1.5 provisional. PID PEACH Trent 2011 OB-46"
+    },
+    "Sexually transmitted infections": {
+      "if": 1.5,
+      "field": "Obstetrics and Gynecology",
+      "abbr": "Sex Transm Infect",
+      "notes": "Q3 provisional unverified JCR/SJR 2026-12-29, if 1.5 provisional. Cochrane PID Savaris 2019 OB-46"
+    },
+    "Journal of the Turkish German Gynecological Association": {
+      "if": 1.5,
+      "field": "Obstetrics and Gynecology",
+      "abbr": "J Turk Ger Gynecol Assoc",
+      "notes": "Q3 provisional unverified JCR/SJR 2026-12-29, if 1.5 provisional. TOA Akkurt 2015 OB-46"
+    },
+    "Iranian Journal of Public Health": {
+      "if": 1.5,
+      "field": "Public Health",
+      "abbr": "Iran J Public Health",
+      "notes": "Provisional Q3, unverified against JCR/SJR; added 2026-12-29 for OGS-12 electrosurgery safety (Bot F Dot 1)."
+    },
+    "Occupational and Environmental Medicine": {
+      "if": 1.5,
+      "field": "Occupational Medicine",
+      "abbr": "Occup Environ Med",
+      "notes": "Provisional Q3, unverified against JCR/SJR; added 2026-12-29 for OGS-12 electrosurgery safety (Bot F Dot 1)."
+    },
+    "Heart Rhythm": {
+      "if": 1.5,
+      "field": "Cardiology / Electrophysiology",
+      "abbr": "Heart Rhythm",
+      "notes": "Provisional Q3, unverified against JCR/SJR; added 2026-12-29 for OGS-12 electrosurgery safety (Bot F Dot 1)."
     }
   },
   "Q4_AVOID": {
@@ -4815,7 +4880,18 @@
     "J R Soc Med": "Journal of the Royal Society of Medicine",
     "J Physiol": "The Journal of Physiology",
     "American Family Physician": "Am Fam Physician",
-    "Journal of Midwifery & Women's Health": "J Midwifery Womens Health"
+    "Journal of Midwifery & Women's Health": "J Midwifery Womens Health",
+    "Surg J (N Y)": "Surgery Journal",
+    "Turk J Obstet Gynecol": "Turkish Journal of Obstetrics and Gynecology",
+    "Female Pelvic Med Reconstr Surg": "Female Pelvic Medicine and Reconstructive Surgery",
+    "Breastfeed Med": "Breastfeeding Medicine",
+    "Sex Transm Dis": "Sexually transmitted diseases",
+    "Sex Transm Infect": "Sexually transmitted infections",
+    "J Turk Ger Gynecol Assoc": "Journal of the Turkish German Gynecological Association",
+    "Ultrasound in obstetrics & gynecology : the official journal of the International Society of Ultrasound in Obstetrics and Gynecology": "Ultrasound in Obstetrics and Gynecology",
+    "Iran J Public Health": "Iranian Journal of Public Health",
+    "Occup Environ Med": "Occupational and Environmental Medicine",
+    "Heart Rhythm": "Heart Rhythm"
   },
   "aliases": {
     "Obstet Gynecol": "Obstetrics and Gynecology",
@@ -4925,6 +5001,7 @@
     "Am J Epidemiol": "American Journal of Epidemiology",
     "J Reprod Med": "Journal of Reproductive Medicine",
     "J R Soc Med": "Journal of the Royal Society of Medicine",
-    "J Physiol": "The Journal of Physiology"
+    "J Physiol": "The Journal of Physiology",
+    "Ultrasound in obstetrics & gynecology : the official journal of the International Society of Ultrasound in Obstetrics and Gynecology": "Ultrasound in Obstetrics and Gynecology"
   }
 }
