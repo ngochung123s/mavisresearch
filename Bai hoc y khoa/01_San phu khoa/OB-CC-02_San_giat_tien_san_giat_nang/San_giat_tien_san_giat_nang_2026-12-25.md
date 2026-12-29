@@ -67,6 +67,12 @@
 
 &emsp;Nhưng lấy bánh nhau ra quá sớm khi thai còn non tháng lại gây hại cho trẻ sơ sinh, nên toàn bộ nghệ thuật của bệnh này là cân bằng nguy cơ của mẹ và nguy cơ của thai theo tuổi thai.
 
+&emsp;Huyết áp nặng là huyết áp tâm thu từ 160 mmHg trở lên hoặc huyết áp tâm trương từ 110 mmHg trở lên, và đây là ngưỡng cấp cứu vì mạch não có thể vỡ gây xuất huyết não khi áp lực vượt khả năng tự điều hòa [NGOÀI ABSTRACT].
+
+&emsp;Sản giật là cơn co giật toàn thể ở người có tiền sản giật không giải thích được bằng bệnh thần kinh khác, và co giật có thể xảy ra cả khi huyết áp chưa đạt ngưỡng nặng [NGOÀI ABSTRACT].
+
+&emsp;Ví dụ một thai phụ đau đầu dữ dội, nhìn mờ và huyết áp 150/100 mmHg kèm tiểu cầu giảm vẫn là tiền sản giật có dấu hiệu nặng cần MgSO4 và kế hoạch chấm dứt thai kỳ, dù huyết áp chưa tới 160/110 mmHg [NGOÀI ABSTRACT].
+
 > ⚠️ HỌC VIÊN HAY NHẦM: Tiền sản giật không đồng nghĩa tăng huyết áp cộng phù, vì phù đơn độc rất thường gặp ở thai kỳ bình thường, còn tiền sản giật là bệnh nội mô toàn thân có thể gây co giật và xuất huyết não ngay cả khi phù không rõ.
 
 ### 🛑 DỪNG 1 PHÚT — TỰ KIỂM TRA
@@ -547,9 +553,9 @@ Cắt chuỗi cơ chế theo tầng:
 
 ### 4.2 Hạ áp cấp cứu trong 30–60 phút
 
-&emsp;ACOG khuyến cáo điều trị thuốc hàng đầu càng sớm càng tốt trong 30–60 phút từ khi xác nhận tăng huyết áp nặng để giảm nguy cơ đột quỵ mẹ [ABSTRACT VERIFIED].
+&emsp;Ngưỡng hạ áp cấp cứu là huyết áp tâm thu từ 160 mmHg trở lên hoặc huyết áp tâm trương từ 110 mmHg trở lên, đo lại khẳng định nhanh sau thời gian ngắn, và ACOG khuyến cáo cho thuốc hàng đầu càng sớm càng tốt trong 30–60 phút kể từ khi xác nhận huyết áp nặng để giảm nguy cơ đột quỵ mẹ [ABSTRACT VERIFIED].
 
-&emsp;Labetalol tĩnh mạch và hydralazine tĩnh mạch là thuốc hàng đầu lâu nay, nifedipine uống tác dụng nhanh cũng là hàng đầu đặc biệt khi không có đường tĩnh mạch [ABSTRACT VERIFIED].
+&emsp;Ba thuốc hàng đầu là labetalol 20 mg tĩnh mạch, hydralazine 5–10 mg tĩnh mạch, hoặc nifedipine tác dụng nhanh 10 mg uống nguyên viên khi chưa có đường tĩnh mạch, đo lại huyết áp sau mỗi liều và tăng liều theo thuật toán ở §5.3 nếu huyết áp vẫn từ 160/110 mmHg trở lên [NGOÀI ABSTRACT].
 
 &emsp;Dạy thế nào: xác nhận huyết áp nặng bằng đo lại nhanh đúng kỹ thuật rồi cho thuốc ngay trong cửa sổ 30–60 phút, không chờ xét nghiệm xong.
 
@@ -813,6 +819,8 @@ Cắt chuỗi cơ chế theo tầng:
 &emsp;Gây tê tủy sống thường ưu tiên hơn gây mê toàn thân khi tiểu cầu và đông máu cho phép, vì tránh tăng huyết áp khi đặt nội khí quản và giảm nguy cơ hít sặc [NGOÀI ABSTRACT].
 
 &emsp;Ngưỡng tiểu cầu an toàn cho gây tê trục thần kinh cần quyết định cùng bác sĩ gây mê theo xu hướng tiểu cầu và đông máu, không chỉ một con số đơn lẻ [NGOÀI ABSTRACT].
+
+&emsp;Chấm dứt thai kỳ không kết thúc cấp cứu: nếu hậu sản xuất hiện lần đầu huyết áp tâm thu từ 160 mmHg trở lên hoặc huyết áp tâm trương từ 110 mmHg trở lên, hoặc triệu chứng thần kinh như đau đầu dữ dội, nhìn mờ, co giật, vẫn xử trí như tiền sản giật nặng/sản giật — đo lại khẳng định nhanh, MgSO4 chống co giật, và trong 30–60 phút kể từ khi xác nhận huyết áp nặng cho một thuốc hàng đầu gồm labetalol 20 mg tĩnh mạch, hydralazine 5–10 mg tĩnh mạch hoặc nifedipine tác dụng nhanh 10 mg uống nguyên viên khi chưa có đường tĩnh mạch, kèm hạn chế dịch — không quy đau đầu hậu sản cho gây tê hay mệt sau sinh trước khi đo huyết áp [NGOÀI ABSTRACT].
 
 &emsp;Oxytocin là thuốc co hồi tử cung ưu tiên sau sinh ở tiền sản giật nặng, tránh ergometrine vì co mạch làm tăng huyết áp nguy hiểm [NGOÀI ABSTRACT].
 

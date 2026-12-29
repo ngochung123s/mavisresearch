@@ -775,6 +775,8 @@ Kiểm tra tín hiệu là nhịp thai thật
 
 &emsp;Ngừng rặn ở giai đoạn 2 và ngừng oxytocin giúp thai hồi phục khi có lo ngại, trừ khi sinh đã sắp xảy ra [GUIDELINE VERIFIED].
 
+&emsp;Ở thai non tháng, mẹ sốt/nhiễm trùng, dùng magnesium sulfate hoặc thuốc an thần, dao động giảm và tăng tốc biên độ thấp có thể gặp mà không đồng nghĩa toan máu như ở thai đủ tháng — không áp máy móc ngưỡng thời gian của lưới đủ tháng để quyết định sinh, mà đối chiếu tuổi thai, thuốc đang dùng, nhiễm trùng và diễn tiến tracing cùng bác sĩ sản cấp cao và sơ sinh [NGOÀI ABSTRACT].
+
 &emsp;Nguyên nhân không đảo ngược gồm vỡ tử cung, rau bong non nặng, sa dây rốn và xuất huyết thai, phải sinh khẩn thay vì hồi sức kéo dài [FULL TEXT VERIFIED].
 
 ### 5.6 Kích thích thai và máu da đầu thai

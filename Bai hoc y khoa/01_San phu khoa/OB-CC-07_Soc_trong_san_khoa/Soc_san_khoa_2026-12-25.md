@@ -65,6 +65,16 @@
 
 &emsp;Thai nhi là cơ quan tưới máu phụ thuộc hoàn toàn vào huyết áp và cung lượng tim của mẹ, nên hồi sức mẹ đúng và sớm chính là hồi sức thai, còn trì hoãn hồi sức mẹ để theo dõi thai là đảo ngược ưu tiên [NGOÀI ABSTRACT].
 
+&emsp;**Sốc giảm thể tích** là sốc do mất máu hoặc mất dịch làm tiền tải giảm, và trong sản khoa nguyên nhân điển hình là băng huyết sau sinh [NGOÀI ABSTRACT].
+
+&emsp;**Sốc phân bố** là sốc do mạch giãn rộng và tính thấm mao mạch tăng làm thể tích hiệu dụng giảm dù tổng thể tích máu chưa mất, điển hình là sepsis và phản vệ [NGOÀI ABSTRACT].
+
+&emsp;**Sốc tim** là sốc do bơm tim hỏng không đẩy đủ máu dù tiền tải đủ hoặc thừa, và truyền thêm dịch trong tình huống này có thể làm phù phổi nặng hơn [NGOÀI ABSTRACT].
+
+&emsp;**Sốc tắc nghẽn** là sốc do đường dẫn máu bị chặn như thuyên tắc phổi, chèn ép tĩnh mạch chủ dưới hoặc tràn khí màng phổi áp lực, và điều trị quyết định là giải phóng chỗ tắc [NGOÀI ABSTRACT].
+
+&emsp;Ví dụ sản phụ tụt huyết áp sau gây tê tủy sống kèm mạch chậm gợi ý giãn mạch do phong bế giao cảm, trong khi tụt huyết áp kèm chảy máu âm đạo nhiều và tử cung mềm gợi ý sốc giảm thể tích do đờ tử cung, và hai tình huống này xử trí khác nhau ngay từ phút đầu [NGOÀI ABSTRACT].
+
 ### 🛑 DỪNG 1 PHÚT — TỰ KIỂM TRA
 
 > 1. Sốc được định nghĩa bằng huyết áp hay bằng tưới máu mô?
@@ -561,6 +571,8 @@ Tầng 1 Nguyên nhân gốc: mất máu / sepsis / phản vệ / thuốc tê / 
 &emsp;Lier và cộng sự năm 2008 ghi giữ calci ion hóa từ 0,9 mmol/L trở lên để bảo vệ cầm máu, vì calci là đồng yếu tố đông máu và co bóp cơ tim [ABSTRACT VERIFIED].
 
 &emsp;Liều calci chloride hoặc calci gluconate, lịch đo calci ion hóa và tốc độ tiêm trong truyền máu lớn sản khoa gắn nhãn [NGOÀI ABSTRACT].
+
+&emsp;Hai mốc calci trong hệ bài không mâu thuẫn: từ 0,9 mmol/L trở lên là sàn bảo vệ cầm máu theo Lier và cộng sự năm 2008 [ABSTRACT VERIFIED], còn đích giữ trên 1,0 mmol/L trong OB-CC-01 là đích vận hành của phác đồ truyền máu khối lượng lớn — tại giường nhắm đích trên 1,0 và không để rơi dưới sàn 0,9 [NGOÀI ABSTRACT].
 
 
 ![Ống tranexamic acid tiêm tĩnh mạch 1000 mg/10 mL (100 mg/mL), điểm dạy là thuốc chống tiêu sợi huyết dùng sớm trong băng huyết sau sinh và sốc mất máu, Nguồn: Gynecolopedia.](images/08_tranexamic_acid_ong_thuoc.jpg)

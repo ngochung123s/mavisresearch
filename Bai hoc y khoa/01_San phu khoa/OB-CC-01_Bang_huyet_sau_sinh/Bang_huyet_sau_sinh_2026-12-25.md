@@ -540,6 +540,8 @@ Cắt vòng xoắn: cầm máu + truyền máu ấm + giữ ấm + hồi sức �
 
 &emsp;Acid tranexamic dùng cho mọi ca băng huyết sau sinh bất kể nguyên nhân, kể cả chấn thương đường sinh dục, và không cần chờ xác nhận nguồn chảy máu mới cho thuốc [GUIDELINE VERIFIED].
 
+&emsp;Đồng hồ 3 giờ của acid tranexamic tính từ lúc sinh, không tính từ lúc chẩn đoán băng huyết, và thuốc chỉ dùng đường tĩnh mạch — tuyệt đối không tiêm vào khoang dưới nhện hoặc ngoài màng cứng vì nhầm ống với thuốc tê gây co giật và tử vong [NGOÀI ABSTRACT].
+
 &emsp;Tránh acid tranexamic khi có chống chỉ định rõ với thuốc chống tiêu sợi huyết, ví dụ biến cố thuyên tắc đã biết trong thai kỳ, và không dùng khi đã quá 3 giờ sau sinh vì WHO không ủng hộ dùng muộn [GUIDELINE VERIFIED].
 
 ![Bảng liều thuốc dự phòng và điều trị băng huyết sau sinh của WHO: cột Prevention = dự phòng, Treatment first dose = liều điều trị đầu, Additional doses = liều bổ sung, Max dose = liều tối đa. Điểm chốt: oxytocin 10 IU là thuốc co hồi hàng đầu, trần 60 IU/24 giờ và không quá 3 L dịch chứa oxytocin; carbetocin và carbetocin bền nhiệt chỉ dự phòng, không dùng điều trị, một liều duy nhất không lặp; misoprostol dự phòng 400–600 µg uống, điều trị 800 µg ngậm dưới lưỡi hoặc đặt trực tràng, bổ sung 200–800 µg, tối đa 1.600 µg/24 giờ; ergometrine không dự phòng, điều trị 200 µg tiêm bắp hoặc tĩnh mạch trong 15 phút, bổ sung trong 15 phút mỗi 4 giờ tối đa 5 liều/1 mg/24 giờ, phối hợp cố định ergometrine 500 µg/oxytocin 5 IU không lặp; tranexamic acid (TXA) không dùng dự phòng, điều trị 1 g tĩnh mạch trong 10 phút, tối đa 2 liều. Nguồn: WHO.](images/09_bang_thuoc_who.jpg)

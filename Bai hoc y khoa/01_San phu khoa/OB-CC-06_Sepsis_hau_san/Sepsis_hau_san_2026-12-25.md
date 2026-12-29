@@ -54,6 +54,18 @@
 
 &emsp;Ví dụ ngược lại là sản phụ hậu sản không sốt rõ nhưng thở nhanh, lơ mơ, tiểu ít và đau tầng sinh môn dữ dội vượt mức khám, vì hình ảnh này vẫn phải xử trí như sepsis có thể do GAS và mô hoại tử cho tới khi chứng minh ngược lại [ABSTRACT VERIFIED].
 
+&emsp;**Viêm nội mạc tử cung hậu sản** (postpartum endometritis) là nhiễm trùng niêm mạc và cơ tử cung sau sinh, thường biểu hiện sốt, đau tử cung và sản dịch hôi, và là nguồn sepsis hậu sản cần nghĩ tới đầu tiên [NGOÀI ABSTRACT].
+
+&emsp;**Sót rau** là mô rau còn lưu trong buồng tử cung sau sinh, vừa gây chảy máu vừa là ổ nuôi vi khuẩn, nên kháng sinh đơn thuần không khỏi nếu mô sót chưa được lấy ra [NGOÀI ABSTRACT].
+
+&emsp;**Lactate** là sản phẩm chuyển hóa yếm khí của mô thiếu oxy, và lactate tăng trong sepsis cho thấy tưới máu mô không đủ dù huyết áp có thể chưa tụt [NGOÀI ABSTRACT].
+
+&emsp;**Huyết áp động mạch trung bình** là áp lực tưới máu trung bình trong một chu chuyển tim, và khi áp lực này giảm kéo dài thì thận, não và ruột là các cơ quan suy sớm [NGOÀI ABSTRACT].
+
+&emsp;**Noradrenaline** là thuốc vận mạch co mạch chủ yếu qua thụ thể alpha, dùng để khôi phục áp lực tưới máu khi dịch truyền không đủ giữ huyết áp trong sốc nhiễm trùng [NGOÀI ABSTRACT].
+
+&emsp;Ví dụ sản phụ hậu sản sốt cao, rét run, mạch nhanh và đau tử cung sau mổ lấy thai cần kháng sinh phổ rộng ngay trong giờ đầu kèm tìm sót rau và áp xe, không chờ kết quả cấy máu mới bắt đầu điều trị [NGOÀI ABSTRACT].
+
 ![Sơ đồ sepsis mẹ: vi khuẩn từ đường sinh dục vào máu và lan toàn thân, điểm dạy là ổ khu trú hậu sản có thể chuyển thành bệnh toàn thân đe dọa tính mạng. Nguồn: FIGO — GLOWM (Global Library of Women's Medicine), bài Maternal Sepsis.](images/02_sepsis_me_loan_truyen_mau.jpg)
 
 ### 🛑 DỪNG 1 PHÚT — TỰ KIỂM TRA
@@ -511,6 +523,7 @@ Tầng 1 ổ nhiễm trùng hậu sản
 - **Gọi hỗ trợ ngay:** bác sĩ sản, gây mê hồi sức, hồi sức tích cực, vi sinh và ngoại khoa hoặc phẫu thuật liên quan khi nghi áp xe, hoại tử, sót rau hoặc nguồn tử cung [NGOÀI ABSTRACT].
 - **ABCDE và theo dõi:** đường thở, oxy khi giảm oxy máu, hai đường truyền tĩnh mạch, monitor sinh hiệu, ống thông tiểu theo dõi nước tiểu khi nặng và giữ ấm [NGOÀI ABSTRACT].
 - **Cấy và lactate song song:** cấy máu và cấy theo nguồn trước kháng sinh nếu không chậm đáng kể, đo lactate huyết thanh [ABSTRACT VERIFIED].
+- **Không để cấy làm chậm kháng sinh:** lấy cấy máu/cấy nguồn song song; nếu lấy cấy gây chậm đáng kể thì cho kháng sinh trước rồi cấy ngay sau, và không chờ kết quả cấy mới kiểm soát nguồn [NGOÀI ABSTRACT].
 - **Kháng sinh phổ rộng tĩnh mạch trong 1 giờ:** áp dụng khi sốc nhiễm trùng hoặc khả năng sepsis cao, chọn phác đồ theo nguồn nghi ngờ, dị ứng, kháng thuốc địa phương và chức năng thận [ABSTRACT VERIFIED].
 - **Dịch tinh thể cân bằng 1–2 L trong 3 giờ đầu:** áp dụng khi tụt huyết áp hoặc nghi giảm tưới máu cơ quan, đánh giá đáp ứng và dấu quá tải dịch liên tục [ABSTRACT VERIFIED].
 - **Noradrenaline tuyến đầu:** bắt đầu khi tụt huyết áp hoặc giảm tưới máu kéo dài, nhắm **MAP từ 65 mmHg trở lên** thống nhất trong toàn bài theo mốc định nghĩa sốc nhiễm trùng của Sepsis-3 [ABSTRACT VERIFIED], lưu ý bài so sánh guideline của Giouleka và cộng sự năm 2023 ghi trên 65 mmHg nên không đọc hai cách ghi thành hai mục tiêu khác nhau [ABSTRACT VERIFIED].
