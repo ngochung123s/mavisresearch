@@ -854,7 +854,7 @@
       if (savedFont) applyFontSize(Number(savedFont));
 
       const savedSpec = localStorage.getItem('hungmed_specialty');
-      if (savedSpec && ['faq', 'ngoai', 'chanthuong', 'ped', 'obgyn', 'hoasinh', 'sinhly', 'giaiphau', 'san', 'art', 'fus'].includes(savedSpec)) currentSpecialty = savedSpec;
+      if (savedSpec && ['faq', 'ngoai', 'chanthuong', 'ped', 'obgyn', 'hoasinh', 'sinhly', 'giaiphau', 'san', 'ogs', 'art', 'fus'].includes(savedSpec)) currentSpecialty = savedSpec;
     } catch(e) {}
 
     // 2. Setup IntersectionObserver cho H1
@@ -1106,6 +1106,7 @@
         sinhly: { icon: '🫀', name: 'Sinh lý học Y Hà Nội', desc: 'Giáo trình ĐHYHN 2025 (GS. Phạm Thị Minh Đức)', unit: 'bài' },
           giaiphau: { icon: '🩻', name: 'Giải phẫu học Y Hà Nội', desc: 'Giáo trình ĐHYHN 2025 (PGS. Nguyễn Văn Huy)', unit: 'bài' },
     san: { icon: '🤰', name: 'Sản phụ khoa', desc: 'Chuyên đề lâm sàng & điều trị Sản Phụ khoa', unit: 'bài' },
+    ogs: { icon: '🩺', name: 'Kỹ thuật & Phẫu thuật Sản Phụ khoa', desc: 'Quan sát phẫu thuật có giám sát', unit: 'bài' },
     art: { icon: '🧬', name: 'Hỗ trợ sinh sản (ART)', desc: 'Chuyên đề IVF, IUI, kích trứng & phôi học', unit: 'bài' },
     fus: { icon: '🔊', name: 'Siêu âm thai', desc: 'Chẩn đoán trước sinh & siêu âm hình thái thai', unit: 'bài' },
     obgyn: { icon: '📖', name: 'Giáo trình Sản khoa', desc: 'Giáo trình ĐHYD Thái Bình 2021 (Sách trường)', unit: 'bài' }
@@ -1114,7 +1115,7 @@
   function renderSpecialtyMenu() {
     const menu = document.getElementById('specialtyMenu');
     if (!menu) return;
-    const order = ['faq', 'ngoai', 'chanthuong', 'ped', 'hoasinh', 'sinhly', 'giaiphau', 'san', 'art', 'fus', 'obgyn'];
+    const order = ['faq', 'ngoai', 'chanthuong', 'ped', 'hoasinh', 'sinhly', 'giaiphau', 'san', 'ogs', 'art', 'fus', 'obgyn'];
     menu.innerHTML = order.map(s => {
       const meta = SPECIALTY_META[s];
       if (!meta) return '';
@@ -1305,7 +1306,7 @@
     const container = document.getElementById('homeViewContent');
     if (!container) return;
     const data = getUnifiedData();
-    const specialties = ['faq', 'ngoai', 'chanthuong', 'ped', 'hoasinh', 'sinhly', 'giaiphau', 'san', 'art', 'fus', 'obgyn'];
+    const specialties = ['faq', 'ngoai', 'chanthuong', 'ped', 'hoasinh', 'sinhly', 'giaiphau', 'san', 'ogs', 'art', 'fus', 'obgyn'];
 
     const specialtyCardsHtml = specialties.map(s => {
       const meta = SPECIALTY_META[s];
@@ -1578,7 +1579,7 @@
   // Tìm kiếm xuyên chuyên khoa (Fix 4): data.js chỉ là chỉ mục, nội dung từng môn nằm ở
   // data-<môn>.js và được tải nền dần (kickBackgroundPreload). Tìm trong các môn đã tải;
   // môn chưa tải thì kích hoạt tải nền rồi lọc lại khi xong.
-  const SPECS_ORDER = ['faq', 'ngoai', 'chanthuong', 'ped', 'hoasinh', 'sinhly', 'giaiphau', 'san', 'art', 'fus', 'obgyn'];
+  const SPECS_ORDER = ['faq', 'ngoai', 'chanthuong', 'ped', 'hoasinh', 'sinhly', 'giaiphau', 'san', 'ogs', 'art', 'fus', 'obgyn'];
   function lessonMatchesQuery(l, q) {
     return !q ||
       l.id.toLowerCase().includes(q) ||
