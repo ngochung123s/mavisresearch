@@ -268,7 +268,7 @@ MSF mô tả sốc không tương xứng với mạch nhanh/yếu/không bắt �
 
 ## 2.7. Tử cung Couvelaire
 
-![Tử cung Couvelaire tím sẫm do máu thấm cơ tử cung trong rau bong non. Điểm dạy: màu tím không tự đồng nghĩa cắt tử cung; sửa đông máu và đánh giá co hồi/chảy máu. Nguồn: ảnh tử cung Couvelaire trong OB-CC-07 HungMed, đối chiếu Brandt–Ananth 2023 https://pmc.ncbi.nlm.nih.gov/articles/PMC10176440/](images/06_couvelaire.jpg)
+![Tử cung Couvelaire tím sẫm do máu thấm cơ tử cung trong rau bong non. Điểm dạy: màu tím không tự đồng nghĩa cắt tử cung; sửa đông máu và đánh giá co hồi/chảy máu. Nguồn: ảnh tử cung Couvelaire trong OB-CC-07 HungMed, đối chiếu Brandt–Ananth 2023 https://pmc.ncbi.nlm.nih.gov/articles/PMC10176440/](san_khoa_media/13_Rau_bong_non/images/06_couvelaire.jpg)
 
 **Tử cung Couvelaire** (đột quỵ tử cung–rau, uteroplacental apoplexy) là máu sau rau thấm vào cơ tử cung ([Brandt–Ananth 2023, Diagnosis; đoạn Couvelaire uterus](https://pmc.ncbi.nlm.nih.gov/articles/PMC10176440/)).
 
@@ -457,11 +457,11 @@ Bỏ sót thường vì dấu hiệu bị giải thích bằng chẩn đoán hi�
 
 ## 3.5. Chẩn đoán phân biệt
 
-![Phân loại rau bám thấp/tiền đạo, nhãn dịch: Normal = bình thường, Low-lying <20 mm = bám thấp dưới 20 mm, Placenta praevia completely covering = tiền đạo che hoàn toàn lỗ trong, placenta = bánh rau, cervix = cổ tử cung. Điểm dạy: tiền đạo chảy máu không đau, đối lập đau/cứng bong non. Nguồn: RCOG https://www.rcog.org.uk/media/siyhwkoa/pi-placenta-praevia-placenta-accreta-and-vasa-praevia-large-print.pdf](images/02_rau_tien_dao_rcog.jpg)
+![Phân loại rau bám thấp/tiền đạo, nhãn dịch: Normal = bình thường, Low-lying <20 mm = bám thấp dưới 20 mm, Placenta praevia completely covering = tiền đạo che hoàn toàn lỗ trong, placenta = bánh rau, cervix = cổ tử cung. Điểm dạy: tiền đạo chảy máu không đau, đối lập đau/cứng bong non. Nguồn: RCOG https://www.rcog.org.uk/media/siyhwkoa/pi-placenta-praevia-placenta-accreta-and-vasa-praevia-large-print.pdf](san_khoa_media/13_Rau_bong_non/images/02_rau_tien_dao_rcog.jpg)
 
-![Vasa praevia Type 1: Umbilical cord = dây rốn, Velamentous cord insertion = dây rốn bám màng; Type 2: Bilobed placenta = rau hai thùy; Internal os = lỗ trong cổ tử cung. Điểm dạy: chảy máu không đau, máu thai, nhịp chậm/hình sin sau vỡ ối. Nguồn: Obstetrics & Gynecology/ACOG https://journals.lww.com/greenjournal/fulltext/10.1097/aog.0000000000005287~vasa-previa](images/04_vasa_previa.jpg)
+![Vasa praevia Type 1: Umbilical cord = dây rốn, Velamentous cord insertion = dây rốn bám màng; Type 2: Bilobed placenta = rau hai thùy; Internal os = lỗ trong cổ tử cung. Điểm dạy: chảy máu không đau, máu thai, nhịp chậm/hình sin sau vỡ ối. Nguồn: Obstetrics & Gynecology/ACOG https://journals.lww.com/greenjournal/fulltext/10.1097/aog.0000000000005287~vasa-previa](san_khoa_media/13_Rau_bong_non/images/04_vasa_previa.jpg)
 
-![Rau bong non: máu tụ sau bánh rau ở vị trí bình thường, nhãn Placenta = bánh rau, Blood = máu tụ sau rau. Điểm dạy: máu ẩn sau rau có thể không ra âm đạo tương xứng mức mất máu. Nguồn: Mayo Clinic https://www.mayoclinic.org/diseases-conditions/placental-abruption/symptoms-causes/syc-20376458](images/01_rau_bong_non_mayo.jpg)
+![Rau bong non: máu tụ sau bánh rau ở vị trí bình thường, nhãn Placenta = bánh rau, Blood = máu tụ sau rau. Điểm dạy: máu ẩn sau rau có thể không ra âm đạo tương xứng mức mất máu. Nguồn: Mayo Clinic https://www.mayoclinic.org/diseases-conditions/placental-abruption/symptoms-causes/syc-20376458](san_khoa_media/13_Rau_bong_non/images/01_rau_bong_non_mayo.jpg)
 
 
 Đối chiếu **cơ chế chảy máu, đau, trương lực, thai, sẹo/vị trí bánh rau, thời điểm**; các bệnh **cùng tồn tại** được: rau tiền đạo kèm bong non, PAS với tiền đạo/sẹo, vỡ tử cung gây tách rau, bong non kích hoạt chuyển dạ. Bảng xếp khả năng, chọn bước an toàn — không loại trừ cứng nhắc.
