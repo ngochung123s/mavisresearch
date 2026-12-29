@@ -86,9 +86,9 @@ Chuyển đánh giá lâm sàng tại đơn vị thai sớm trong 24 giờ. Ngu�
 
 Nhóm này gồm thai ngoài, thai trong tử cung bất thường, sẩy thai chưa hoàn toàn hoặc PUL kéo dài; cần bác sĩ cấp cao quyết định siêu âm lại, theo dõi thêm, hút buồng tử cung, thuốc hoặc phẫu thuật theo bối cảnh. Bài này không tự cấp phác đồ can thiệp.
 
-#### Trường hợp biên đúng +63%, đúng −50% hoặc đi ngang
+#### Trường hợp biên đúng +63% hoặc đúng −50%
 
-NICE viết tăng **trên** 63%, giảm **trên** 50%, và nhánh còn lại là giảm **dưới** 50% hoặc tăng **dưới** 63%; đúng +63%, đúng −50% và đi ngang không tự đổi dấu bất đẳng thức để xếp vào nhánh nguy cơ thấp. Nhận định an toàn của bài: báo bác sĩ phụ trách và xử lý theo quy trình cơ sở, đồng thời hướng dẫn quay lại. Đây là nhận định an toàn, không phải trích dẫn NICE.
+NICE viết tăng **trên** 63%, giảm **trên** 50%, và nhánh còn lại là giảm **dưới** 50% hoặc tăng **dưới** 63% (khuyến cáo 1.8.9). Đi ngang (thay đổi 0%) thuộc nhánh còn lại này vì 0% là tăng dưới 63% và giảm dưới 50%, nên chuyển đánh giá lâm sàng trong 24 giờ. Chỉ đúng +63% và đúng −50% là không nằm trong bất đẳng thức nào của NICE; không tự đổi dấu bất đẳng thức để xếp hai trường hợp biên này vào nhánh nguy cơ thấp. Nhận định an toàn của bài: báo bác sĩ phụ trách và xử lý theo quy trình cơ sở, đồng thời hướng dẫn quay lại. Đây là nhận định an toàn, không phải trích dẫn NICE.
 
 ### Bước 5 — Xác nhận kết cục
 
@@ -158,7 +158,7 @@ Thông tin bàn giao cho người bệnh cần có tên đơn vị thai sớm/s�
 - □ Nêu vai trò và giới hạn TVS.
 - □ Không kết luận vị trí bằng một β-hCG.
 - □ Lập kế hoạch β-hCG 48 giờ và siêu âm lại theo nhánh.
-- □ Giải thích ba nhánh song song tăng trên 63%, giảm trên 50%, vùng trung gian và trường hợp biên đúng +63%/−50%/đi ngang.
+- □ Giải thích ba nhánh song song tăng trên 63%, giảm trên 50%, vùng trung gian (gồm đi ngang) và trường hợp biên đúng +63%/−50%.
 - □ Hướng dẫn quay lại và liên hệ cấp cứu 24 giờ.
 - □ Có kế hoạch khi mất theo dõi.
 - □ Liên kết cấp cứu thai ngoài khi bất ổn.

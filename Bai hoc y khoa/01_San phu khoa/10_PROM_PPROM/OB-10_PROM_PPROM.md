@@ -14,7 +14,7 @@ Sau bài này, người học có thể phân biệt PROM đủ tháng với PPR
 
 ACOG ghi PPROM complicates khoảng 2–3% thai kỳ tại Hoa Kỳ và PROM đủ tháng khoảng 8%; quyết định xử trí phụ thuộc tuổi thai và cân bằng nguy cơ sinh sớm với nguy cơ chờ đợi như nhiễm trùng, rau bong non và tai biến dây rốn. Nguồn: ACOG Practice Bulletin No. 217, *Prelabor Rupture of Membranes*, xuất bản 01/03/2020, tóm tắt công khai, https://www.acog.org/clinical/guidance/practice-bulletin/2020/03/prelabor-rupture-of-membranes/ (truy cập 29/12/2026).
 
-NICE định nghĩa P-PROM là vỡ màng trước 37+0 tuần nhưng chưa chuyển dạ xác lập. Nguồn: NICE Guideline NG25, *Preterm labour and birth*, xuất bản 20/11/2015, cập nhật 10/06/2022, mục Terms used in this guideline, https://Www.Nice.Org.uk/guidance/ng25/chapter/Update-information (truy cập 29/12/2026).
+NICE định nghĩa P-PROM là vỡ màng trước 37+0 tuần nhưng chưa chuyển dạ xác lập. Nguồn: NICE Guideline NG25, *Preterm labour and birth*, xuất bản 20/11/2015, cập nhật 10/06/2022, mục Terms used in this guideline, https://www.nice.org.uk/guidance/ng25 (truy cập 29/12/2026).
 
 ## 2. Sàng lọc cấp cứu trước thuật toán tuổi thai
 
@@ -36,7 +36,7 @@ Hỏi thời điểm bắt đầu ra dịch, lượng, màu, mùi, có máu/phâ
 
 Khám bằng mỏ vịt vô khuẩn tìm dịch đọng trong âm đạo hoặc dịch chảy từ cổ tử cung. Tránh khám âm đạo bằng tay lặp lại khi chưa chuyển dạ, đặc biệt PPROM, trừ khi cần đánh giá chuyển dạ/sa dây rốn và bác sĩ phụ trách quyết định.
 
-NICE NG25 mục 1.3 hướng dẫn khám mỏ vịt tìm dịch đọng; nếu thấy dịch đọng thì chăm sóc như P-PROM và không cần thêm xét nghiệm chẩn đoán. Nếu không thấy dịch đọng, xét nghiệm IGFBP-1 hoặc PAMG-1 dịch âm đạo có thể hỗ trợ, nhưng kết quả dương tính không dùng đơn độc để quyết định chăm sóc. Không dùng nitrazine để chẩn đoán P-PROM. Nguồn: NICE NG25, mục 1.3 Diagnosing preterm prelabour rupture of membranes, bản cập nhật 10/06/2022, https://Www.Nice.Org.uk/guidance/ng25/chapter/Update-information (truy cập 29/12/2026).
+NICE NG25 mục 1.3 hướng dẫn khám mỏ vịt tìm dịch đọng; nếu thấy dịch đọng thì chăm sóc như P-PROM và không cần thêm xét nghiệm chẩn đoán. Nếu không thấy dịch đọng, xét nghiệm IGFBP-1 hoặc PAMG-1 dịch âm đạo có thể hỗ trợ, nhưng kết quả dương tính không dùng đơn độc để quyết định chăm sóc. Không dùng nitrazine để chẩn đoán P-PROM. Nguồn: NICE NG25, mục 1.3 Diagnosing preterm prelabour rupture of membranes, bản cập nhật 10/06/2022, https://www.nice.org.uk/guidance/ng25 (truy cập 29/12/2026).
 
 Siêu âm đánh giá ngôi, nước ối, rau, tăng trưởng và bất thường thai; nước ối ít hỗ trợ nhưng không tự xác nhận vỡ ối. Phân biệt nước tiểu, khí hư, dịch viêm, máu và dịch ối.
 
@@ -51,7 +51,7 @@ Siêu âm đánh giá ngôi, nước ối, rau, tăng trưởng và bất thư�
 - Tiền sử mổ tử cung, rau tiền đạo/PAS, ngôi thai, đa thai, thai chậm tăng trưởng, tiền sản giật, đái tháo đường.
 - Khả năng theo dõi nội trú, chuyển tuyến và chăm sóc sơ sinh.
 
-NICE NG25 mục 1.5 yêu cầu nhận diện nhiễm trùng trong P-PROM bằng kết hợp đánh giá lâm sàng và xét nghiệm như CRP, bạch cầu, nhịp tim thai trên CTG, không dựa vào một yếu tố đơn độc. Nguồn: NICE NG25, mục 1.5 Identifying infection in women with P-PROM, cập nhật 10/06/2022, https://Www.Nice.Org.uk/guidance/ng25/chapter/Update-information (truy cập 29/12/2026).
+NICE NG25 mục 1.5 yêu cầu nhận diện nhiễm trùng trong P-PROM bằng kết hợp đánh giá lâm sàng và xét nghiệm như CRP, bạch cầu, nhịp tim thai trên CTG, không dựa vào một yếu tố đơn độc. Nguồn: NICE NG25, mục 1.5 Identifying infection in women with P-PROM, cập nhật 10/06/2022, https://www.nice.org.uk/guidance/ng25 (truy cập 29/12/2026).
 
 ## 5. Thuật toán theo tuổi thai
 
@@ -84,9 +84,9 @@ Thành phần thường gồm:
 - Theo dõi mẹ/thai, dấu hiệu nhiễm trùng, co tử cung, chảy máu và nước ối.
 - Hội chẩn sơ sinh, gây mê và kế hoạch sinh.
 
-NICE NG25 mục 1.4.1: erythromycin uống 250 mg, 4 lần/ngày, tối đa 10 ngày hoặc tới chuyển dạ xác lập, tùy mốc nào sớm hơn. Mục 1.4.2: không dung nạp/chống chỉ định erythromycin thì cân nhắc penicillin uống tối đa 10 ngày hoặc tới chuyển dạ xác lập. Mục 1.4.3: không dùng co-amoxiclav dự phòng nhiễm trùng trong tử cung ở P-PROM. Nguồn: NICE NG25, mục 1.4 Antenatal prophylactic antibiotics for women with P-PROM, cập nhật 10/06/2022, https://Www.Nice.Org.uk/guidance/ng25/chapter/Update-information (truy cập 29/12/2026); BNF NICE, Erythromycin, prophylaxis of intrauterine infection in preterm prelabour rupture of membranes, https://bnf.nice.org.uk/drugs/erythromycin/?ref=switch (truy cập 29/12/2026).
+NICE NG25 mục 1.4.1: erythromycin uống 250 mg, 4 lần/ngày, tối đa 10 ngày hoặc tới chuyển dạ xác lập, tùy mốc nào sớm hơn. Mục 1.4.2: không dung nạp/chống chỉ định erythromycin thì cân nhắc penicillin uống tối đa 10 ngày hoặc tới chuyển dạ xác lập. Mục 1.4.3: không dùng co-amoxiclav dự phòng nhiễm trùng trong tử cung ở P-PROM. Nguồn: NICE NG25, mục 1.4 Antenatal prophylactic antibiotics for women with P-PROM, cập nhật 10/06/2022, https://www.nice.org.uk/guidance/ng25 (truy cập 29/12/2026); BNF NICE, Erythromycin, prophylaxis of intrauterine infection in preterm prelabour rupture of membranes, https://bnf.nice.org.uk/drugs/erythromycin/?ref=switch (truy cập 29/12/2026).
 
-Phạm vi/ngoại lệ: phác đồ NICE là hệ thống Anh; dị ứng, tương tác QT, kháng thuốc địa phương và quy trình Việt Nam/cơ sở có thể khác. Không trộn đồng thời phác đồ NICE với phác đồ ACOG nếu chưa có chỉ định bác sĩ phụ trách.
+Phạm vi/ngoại lệ: khuyến cáo NICE NG25 mục 1.4 viết cho P-PROM (vỡ màng trước 37+0 tuần, chưa chuyển dạ xác lập), không tự giới hạn ở 24 0/7–33 6/7 tuần; đặt liều erythromycin trong mục này không có nghĩa NICE loại trừ nhóm 34 0/7–36 6/7 tuần. Nhóm 34 0/7–36 6/7 tuần ở mục 5.2 đi theo hướng tổng hợp/ACOG (không kháng sinh kéo dài thường quy), khác hệ thống với NICE — cơ sở phải chọn một hệ thống, không trộn. Phác đồ NICE là hệ thống Anh; dị ứng, tương tác QT, kháng thuốc địa phương và quy trình Việt Nam/cơ sở có thể khác. Không trộn đồng thời phác đồ NICE với phác đồ ACOG nếu chưa có chỉ định bác sĩ phụ trách.
 
 ### 5.4. Dưới 24 0/7 tuần hoặc quanh ngưỡng sống
 
@@ -178,4 +178,4 @@ Phương thức sinh theo ngôi, cổ tử cung, tiền sử mổ, tình trạng
 
 ## 13. Giới hạn nguồn
 
-ACOG PB 217 chỉ đọc được tóm tắt công khai trực tiếp trong lượt này; các chi tiết toàn văn về liều corticosteroid/magnesium, kháng sinh kéo dài thời gian chờ đợi và mốc giờ chờ PROM đủ tháng ghi **CHƯA KIỂM CHỨNG** nếu không có quy trình cơ sở đối chiếu. NICE NG25 là tham khảo hệ thống Anh, cập nhật 10/06/2022. Quy trình Việt Nam/cơ sở về kháng sinh, GBS, chuyển tuyến và PPROM quanh ngưỡng sống cần xác minh riêng trước áp dụng.
+ACOG PB 217 chỉ đọc được tóm tắt công khai trực tiếp trong lượt này; các chi tiết toàn văn về liều corticosteroid/magnesium, kháng sinh kéo dài thời gian chờ đợi và mốc giờ chờ PROM đủ tháng ghi **CHƯA KIỂM CHỨNG** nếu không có quy trình cơ sở đối chiếu. NICE NG25 là tham khảo hệ thống Anh, cập nhật bằng chứng 10/06/2022 và có thay đổi nhỏ tháng 02/2026 theo trang Update information của NICE. Trang ACOG PB 217 ghi Published 01/03/2020, Updated 07/08/2026; bài chỉ đọc tóm tắt công khai nên không suy ra nội dung toàn văn từ ngày cập nhật này. Quy trình Việt Nam/cơ sở về kháng sinh, GBS, chuyển tuyến và PPROM quanh ngưỡng sống cần xác minh riêng trước áp dụng.
