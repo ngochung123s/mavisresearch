@@ -1,7 +1,7 @@
 {
  "_meta": {
   "description": "Journal quartile mapping cho OB/GYN + ART + Fetal Ultrasound + Cardiology (fetal echo) + Pediatrics (neonatology). Dùng cho citation_audit.py để phân Tier 1-4.",
-  "version": "v142",
+  "version": "v150",
   "update_log": [
    "2026-06-19 v1: Initial ~50 journal sản phụ khoa + ART + ultrasound",
    "2026-06-19 v2: Add ~50 journal nữa sau khi scan_all_lessons (cardiology for fetal echo, pediatrics, OB/GYN extended, endocrinology, molecular bio)",
@@ -144,7 +144,15 @@
    "2026-12-29: Add Breastfeeding Medicine provisional Q3 (unverified JCR/SJR) for OB-45",
    "2026-12-29 v140: Add full-name alias Ultrasound in obstetrics & gynecology (ISUOG official journal long name) -> Ultrasound in Obstetrics and Gynecology (existing Q1) for OB-44. Chi dong bo ban custom-skills, khong cham repo live.",
    "2026-12-29 v141: Add Iranian Journal of Public Health, Occupational and Environmental Medicine, Heart Rhythm provisional Q3 (unverified JCR/SJR) for OGS-12. Chi dong bo ban custom-skills, khong cham repo live.",
-   "2026-12-29 v142: +1 journal provisional Q3 Anesthesiology (if 1.5, chua doi chieu JCR/SJR) cho OGS-12 ASA 2020 PMID 31939838."
+   "2026-12-29 v142: +1 journal provisional Q3 Anesthesiology (if 1.5, chua doi chieu JCR/SJR) cho OGS-12 ASA 2020 PMID 31939838.",
+   "2026-12-29 v143: Add Journal of Clinical Anesthesia provisional Q3 if 1.5 unverified JCR/SJR for OGS Dot 2",
+   "2026-12-29 v144: Add Europe PMC full journal name aliases for OGS Dot 2 (Int Urogynecol J, Int J Gynecol Cancer, Obstet Gynecol Sci)",
+   "2026-12-29 v145: Add Blood Advances provisional Q3 if 1.5 for OB-47 ASH guideline, unverified JCR/SJR.",
+   "2026-12-29 v146: BJOG Q1 long alias; Revista Brasileira and Surgery Journal provisional Q3 if 1.5 unverified for OB-48/49.",
+   "2026-12-29 v147: Alias The Journal of clinical endocrinology and metabolism + MMWR long name; provisional Q3 JAMA internal medicine + Clinical infectious diseases long name (chua doi chieu JCR/SJR) cho OB-57/58/59 dot2.",
+   "2026-12-29 v148: Alias British journal of obstetrics and gynaecology -> BJOG cho OB-57 dot2.",
+   "2026-12-29 v149: Add JOGC long name + Hematology/oncology clinics of North America provisional Q3 if 1.5 unverified JCR/SJR for OB-54/OB-63 dot3. Chi dong bo ban custom-skills, khong cham repo live.",
+   "2026-12-29 v150: Provisional Q3 if 1.5 unverified JCR/SJR: Mayo Clin Proc Innov Qual Outcomes, Hum Reprod long name, Neurourol Urodyn, Urogynecology, Menopause long name, Eur J Endocrinol for OB-66/67/70/71 OGS-18 dot3 expansion. Chi dong bo ban custom-skills, khong cham repo live."
   ],
   "data_source": "JCR 2023/2024 categories (CARDIAC, OB/GYN, PEDIATRICS, ENDOCRINOLOGY), cross-checked với SJR 2024. Một số IF là ước lượng.",
   "tier_definitions": {
@@ -1208,6 +1216,12 @@
    "field": "Emergency Medicine / Resuscitation",
    "abbr": "Resuscitation",
    "notes": "Elsevier, European Resuscitation Council journal, provisional Q1 (Tier 3, chua doi chieu JCR/SJR), CT-51 Guly 2008 neurogenic shock."
+  },
+  "BJOG": {
+   "abbr": "BJOG",
+   "field": "Obstetrics and Gynecology",
+   "if": 5.8,
+   "note": "RCOG journal; long Europe PMC name alias added 2026-12-29."
   }
  },
  "Q2": {
@@ -3945,10 +3959,10 @@
    "notes": "Tier 3 provisional Q3 if 1.5 chua doi chieu JCR/SJR — them 2026-12-25 v137 cho OB-CC-09 CTG (Lear 2016 sinh ly giam toc)."
   },
   "Surgery Journal": {
-   "if": 1.5,
+   "abbr": "Surg J",
    "field": "Surgery",
-   "abbr": "Surg J (N Y)",
-   "notes": "Provisional Q3 if 1.5 chua doi chieu JCR/SJR — them 2026-12-29 OGS-09 Konishi abdominal hysterectomy."
+   "if": 1.5,
+   "note": "Provisional Q3 2026-12-29 OB-49, unverified JCR/SJR."
   },
   "Turkish Journal of Obstetrics and Gynecology": {
    "if": 1.5,
@@ -4009,6 +4023,84 @@
    "field": "Anesthesiology",
    "abbr": "Anesthesiology",
    "notes": "Provisional Q3, unverified against JCR/SJR; added 2026-12-29 for OGS-12 ASA 2020 practice advisory PMID 31939838 (P1 fix)."
+  },
+  "Journal of Clinical Anesthesia": {
+   "if": 1.5,
+   "field": "Anesthesiology",
+   "abbr": "J Clin Anesth",
+   "notes": "Provisional Q3 if 1.5, unverified against JCR/SJR, added 2026-12-29 for OGS Dot 2 impacted fetal head review."
+  },
+  "Blood Advances": {
+   "abbr": "Blood Adv",
+   "field": "Hematology",
+   "if": 1.5,
+   "note": "Provisional Q3 2026-12-29 for OB-47 ASH guideline; unverified against JCR/SJR, do not upgrade without lookup."
+  },
+  "Revista Brasileira de Ginecologia e Obstetrícia": {
+   "abbr": "Rev Bras Ginecol Obstet",
+   "field": "Obstetrics and Gynecology",
+   "if": 1.5,
+   "note": "Provisional Q3 2026-12-29 OB-48, unverified JCR/SJR."
+  },
+  "JAMA internal medicine": {
+   "if": 1.5,
+   "field": "General Medicine",
+   "abbr": "JAMA Intern Med",
+   "notes": "Tier 3 provisional Q3 if 1.5 chua doi chieu JCR/SJR — them 2026-12-29 cho OB-57 (Bot F dot2)."
+  },
+  "Clinical infectious diseases : an official publication of the Infectious Diseases Society of America": {
+   "if": 1.5,
+   "field": "Infectious Diseases",
+   "abbr": "Clin Infect Dis",
+   "notes": "Tier 3 provisional Q3 if 1.5 chua doi chieu JCR/SJR — them 2026-12-29 cho OB-58 (Bot F dot2)."
+  },
+  "Journal of obstetrics and gynaecology Canada : JOGC = Journal d'obstetrique et gynecologie du Canada : JOGC": {
+   "if": 1.5,
+   "field": "Obstetrics and Gynecology",
+   "abbr": "J Obstet Gynaecol Can",
+   "notes": "Tier 3 provisional Q3 if 1.5 chua doi chieu JCR/SJR — them 2026-12-29 cho OB-54 dot3 (Bot F)."
+  },
+  "Hematology/oncology clinics of North America": {
+   "if": 1.5,
+   "field": "Hematology Oncology",
+   "abbr": "Hematol Oncol Clin North Am",
+   "notes": "Tier 3 provisional Q3 if 1.5 chua doi chieu JCR/SJR — them 2026-12-29 cho OB-63 dot3 (Bot F)."
+  },
+  "Mayo Clinic proceedings. Innovations, quality & outcomes": {
+   "if": 1.5,
+   "field": "Internal Medicine",
+   "abbr": "Mayo Clin Proc Innov Qual Outcomes",
+   "notes": "Provisional Q3 2026-12-29 dot3 expansion OB-64..72/OGS-18/19, chua doi chieu JCR/SJR."
+  },
+  "Human reproduction (Oxford, England)": {
+   "if": 1.5,
+   "field": "Reproductive Medicine",
+   "abbr": "Hum Reprod",
+   "notes": "Provisional Q3 2026-12-29 dot3 expansion OB-64..72/OGS-18/19, chua doi chieu JCR/SJR."
+  },
+  "Neurourology and urodynamics": {
+   "if": 1.5,
+   "field": "Urogynecology",
+   "abbr": "Neurourol Urodyn",
+   "notes": "Provisional Q3 2026-12-29 dot3 expansion OB-64..72/OGS-18/19, chua doi chieu JCR/SJR."
+  },
+  "Urogynecology (Philadelphia, Pa.)": {
+   "if": 1.5,
+   "field": "Urogynecology",
+   "abbr": "Urogynecology",
+   "notes": "Provisional Q3 2026-12-29 dot3 expansion OB-64..72/OGS-18/19, chua doi chieu JCR/SJR."
+  },
+  "Menopause (New York, N.Y.)": {
+   "if": 1.5,
+   "field": "Menopause",
+   "abbr": "Menopause",
+   "notes": "Provisional Q3 2026-12-29 dot3 expansion OB-64..72/OGS-18/19, chua doi chieu JCR/SJR."
+  },
+  "European journal of endocrinology": {
+   "if": 1.5,
+   "field": "Endocrinology",
+   "abbr": "Eur J Endocrinol",
+   "notes": "Provisional Q3 2026-12-29 dot3 expansion OB-64..72/OGS-18/19, chua doi chieu JCR/SJR."
   }
  },
  "Q4_AVOID": {
@@ -4114,7 +4206,7 @@
   "UOG": "Ultrasound in Obstetrics and Gynecology",
   "Ultrasound Obstet Gynecol": "Ultrasound in Obstetrics and Gynecology",
   "Fertil Steril": "Fertility and Sterility",
-  "Hum Reprod": "Human Reproduction",
+  "Hum Reprod": "Human reproduction (Oxford, England)",
   "Hum Reprod Update": "Human Reproduction Update",
   "Human Reproduction Update": "Human Reproduction Update",
   "NEJM": "New England Journal of Medicine",
@@ -4175,7 +4267,7 @@
   "Front Endocrinol (Lausanne)": "Frontiers in Endocrinology",
   "Front Endocrinol": "Frontiers in Endocrinology",
   "Semin Fetal Neonatal Med": "Seminars in Fetal and Neonatal Medicine",
-  "J Obstet Gynaecol Can": "Journal of Obstetrics and Gynaecology Canada",
+  "J Obstet Gynaecol Can": "Journal of obstetrics and gynaecology Canada : JOGC = Journal d'obstetrique et gynecologie du Canada : JOGC",
   "J Obstet Gynaecol": "Journal of Obstetrics and Gynaecology",
   "J Obstet Gynaecol (Lahore)": "Journal of Obstetrics and Gynaecology",
   "Med Ultrason": "Medical Ultrasonography",
@@ -4898,7 +4990,24 @@
   "Ultrasound in obstetrics & gynecology : the official journal of the International Society of Ultrasound in Obstetrics and Gynecology": "Ultrasound in Obstetrics and Gynecology",
   "Iran J Public Health": "Iranian Journal of Public Health",
   "Occup Environ Med": "Occupational and Environmental Medicine",
-  "Heart Rhythm": "Heart Rhythm"
+  "Heart Rhythm": "Heart Rhythm",
+  "J Clin Anesth": "Journal of Clinical Anesthesia",
+  "International urogynecology journal": "Int Urogynecol J",
+  "International journal of gynecological cancer : official journal of the International Gynecological Cancer Society": "Int J Gynecol Cancer",
+  "Obstetrics & gynecology science": "Obstet Gynecol Sci",
+  "Blood Adv": "Blood Advances",
+  "BJOG : an international journal of obstetrics and gynaecology": "BJOG",
+  "Revista brasileira de ginecologia e obstetricia : revista da Federacao Brasileira das Sociedades de Ginecologia e Obstetricia": "Revista Brasileira de Ginecologia e Obstetrícia",
+  "Surgery journal (New York, N.Y.)": "Surgery Journal",
+  "The Journal of clinical endocrinology and metabolism": "Journal of Clinical Endocrinology and Metabolism",
+  "MMWR. Recommendations and reports : Morbidity and mortality weekly report. Recommendations and reports": "MMWR Recomm Rep",
+  "British journal of obstetrics and gynaecology": "BJOG",
+  "Hematol Oncol Clin North Am": "Hematology/oncology clinics of North America",
+  "Mayo Clin Proc Innov Qual Outcomes": "Mayo Clinic proceedings. Innovations, quality & outcomes",
+  "Neurourol Urodyn": "Neurourology and urodynamics",
+  "Urogynecology": "Urogynecology (Philadelphia, Pa.)",
+  "Menopause": "Menopause (New York, N.Y.)",
+  "Eur J Endocrinol": "European journal of endocrinology"
  },
  "aliases": {
   "Obstet Gynecol": "Obstetrics and Gynecology",
@@ -5009,6 +5118,10 @@
   "J Reprod Med": "Journal of Reproductive Medicine",
   "J R Soc Med": "Journal of the Royal Society of Medicine",
   "J Physiol": "The Journal of Physiology",
-  "Ultrasound in obstetrics & gynecology : the official journal of the International Society of Ultrasound in Obstetrics and Gynecology": "Ultrasound in Obstetrics and Gynecology"
+  "Ultrasound in obstetrics & gynecology : the official journal of the International Society of Ultrasound in Obstetrics and Gynecology": "Ultrasound in Obstetrics and Gynecology",
+  "Blood Adv": "Blood Advances",
+  "BJOG : an international journal of obstetrics and gynaecology": "BJOG",
+  "Revista brasileira de ginecologia e obstetricia : revista da Federacao Brasileira das Sociedades de Ginecologia e Obstetricia": "Revista Brasileira de Ginecologia e Obstetrícia",
+  "Surgery journal (New York, N.Y.)": "Surgery Journal"
  }
 }
