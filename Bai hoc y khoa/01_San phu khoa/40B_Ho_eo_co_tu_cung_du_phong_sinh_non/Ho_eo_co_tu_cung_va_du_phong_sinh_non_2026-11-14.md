@@ -116,9 +116,7 @@ Cách thứ nhất là chẩn đoán theo tiền sử kinh điển: thai phụ �
 Hai cách này bổ sung cho nhau, không thay thế nhau.
 Một thai phụ có thể chưa từng sảy thai nhưng siêu âm đã thấy cổ tử cung ngắn nhanh, và ngược lại một thai phụ có tiền sử sảy thai điển hình thì không cần đợi siêu âm mới nghĩ tới hở eo.
 
-![Minh họa giải phẫu cổ tử cung bình thường trong thai kỳ, lỗ trong và lỗ ngoài đóng kín, thai nằm trong buồng tử cung](images/giai-phau-co-tu-cung.png)
-
-Nguồn ảnh: Wikimedia Commons (UNIGE 2019, CC BY-SA 4.0) — sơ đồ mặt cắt dọc giữa hệ sinh dục nữ, cổ tử cung không mang thai, nhãn tiếng Anh.
+![Sơ đồ mặt cắt dọc giữa hệ sinh dục nữ không mang thai, nhãn tiếng Anh: tử cung (uterus), cổ tử cung (cervix) nối buồng tử cung với âm đạo (vagina), bàng quang (bladder) ở trước; điểm dạy là vị trí cổ tử cung giữa lỗ trong và lỗ ngoài, nền giải phẫu trước khi học hở eo. Nguồn: Wikimedia Commons, UNIGE 2019, CC BY-SA 4.0.](images/giai-phau-co-tu-cung.png)
 
 &emsp;**Ví dụ:** thai phụ 30 tuổi, mang thai lần 3, 2 lần trước đều sảy ở tuần 19 và tuần 21 mà không đau bụng, không ra máu nhiều, chỉ thấy nặng vùng chậu rồi vỡ ối.
 Tiền sử này rất điển hình cho hở eo cổ tử cung.
@@ -202,9 +200,7 @@ Tiền sử can thiệp cổ tử cung như khoét chóp (cone biopsy) hoặc c�
 Điều này có nghĩa là cùng một độ dài cổ tử cung, người có tiền sử phẫu thuật cổ tử cung có nguy cơ cao hơn người không có tiền sử.
 Yếu tố di truyền như đa hình thụ thể beta-2 adrenergic và tiền sử phơi nhiễm DES hoặc dị tật Müllerian bẩm sinh cũng được ghi nhận, nhưng bằng chứng còn ít và không thay đổi quyết định điều trị trong bài này.
 
-![Minh họa hở eo cổ tử cung, cổ tử cung mở không đau, màng ối lồi qua lỗ trong](images/ho-eo-co-tu-cung-mo-khong-dau.png)
-
-Nguồn ảnh: Zagdon Keidar và cộng sự, Case Reports in Obstetrics and Gynecology 2026, Hình 1 (PMC, CC-BY 4.0) — siêu âm màng ối lồi tới lỗ ngoài, đo 2,31 cm.
+![Siêu âm hở eo cổ tử cung: màng ối lồi qua ống cổ tử cung đã mở tới lỗ ngoài, caliper đo 2,31 cm trên hình; điểm dạy là mở cổ tử cung không đau kèm màng ối lồi là hình ảnh cấp cứu cerclage cần loại trừ nhiễm trùng và cơn co. Nguồn: Zagdon Keidar và cộng sự, Case Reports in Obstetrics and Gynecology 2026, Hình 1, PMC, CC-BY 4.0.](images/ho-eo-co-tu-cung-mo-khong-dau.png)
 
 ### 1.5. Phân biệt hở eo với sinh non do cơn co [CỐT LÕI]
 
@@ -271,9 +267,9 @@ Cổ tử cung dưới 15 mm là nguy cơ rất cao, cần can thiệp ngay và 
 Cổ tử cung từ 35 mm trở lên thường được coi là bình thường, nguy cơ sinh non thấp.
 Cổ tử cung từ 40 mm trở lên gần như không còn giá trị tiên lượng thêm, nghĩa là dài hơn 40 mm cũng không giảm nguy cơ thêm bao nhiêu.
 
-![Hình siêu âm qua ngã âm đạo, cổ tử cung ngắn kèm hình phễu hóa ở lỗ trong](images/sieu-am-co-tu-cung-ngan-phieu-hoa.png)
+![Siêu âm qua ngã âm đạo cho thấy lỗ trong giãn thành hình phễu (funneling), không có vạch đo chiều dài trên hình; điểm dạy là phễu hóa kèm cổ tử cung ngắn tăng nguy cơ sinh non, nhưng quyết định điều trị dựa trên chiều dài ống còn đóng đo chuẩn. Nguồn: Malik và cộng sự, Clinical Case Reports 2026, Hình 1, PMC, CC BY-NC-ND 4.0.](images/sieu-am-co-tu-cung-ngan-phieu-hoa.png)
 
-Nguồn ảnh: Malik và cộng sự, Clinical Case Reports 2026, Hình 1 (PMC, CC BY-NC-ND 4.0, chỉ dùng phi thương mại) — siêu âm lỗ trong giãn (phễu hóa), không có vạch đo chiều dài.
+![Siêu âm âm đạo tiến triển phễu hóa lỗ trong theo ISUOG: (a) phễu chữ Y, (b) phễu chữ V kèm tách màng ối và cặn ối, (c) phễu chữ U kèm mở lỗ ngoài; điểm dạy là hình phễu càng mở tiên lượng càng xấu, nhưng chiều dài ống còn đóng mới là số quyết định. Nguồn: ISUOG Practice Guidelines, Ultrasound Obstet Gynecol 2022;60:435–456, Hình 8.](images/ob40b_isuog_pheu_hoa_y_v_u.jpg)
 
 &emsp;**Ví dụ:** thai phụ 26 tuổi, con so, siêu âm hình thái lúc 20 tuần đo CL 32 mm.
 Con số này nằm trong vùng trung gian, chưa đủ để can thiệp ngay.
@@ -437,9 +433,7 @@ Bắt đầu progesterone đặt âm đạo ngay, không cần chờ thêm.
 Thai phụ này thuộc nhóm cân nhắc (CL 21 tới 25 mm), cần giải thích lợi ích và bất tiện rồi quyết định chung.
 Không có đáp án duy nhất đúng cho nhóm này, quyết định chung là chính xác.
 
-![Minh họa viên vi hạt progesterone 200 mg dùng đặt âm đạo, dạng bào chế dùng trong dự phòng sinh non](images/progesterone-dat-am-dao.png)
-
-Nguồn ảnh: Wikimedia Commons (CC BY-SA 4.0) — hộp và vỉ viên nang mềm progesterone vi hạt 200 mg (nhãn hiệu Hungary, dạng bào chế giống loại dùng ở Việt Nam).
+![Hộp và vỉ viên nang mềm progesterone vi hạt 200 mg, nhãn hiệu Hungary, dạng bào chế đặt âm đạo dùng trong dự phòng sinh non; điểm dạy là liều dạy trong bài là 200 mg đặt âm đạo mỗi tối, khác dạng gel 90 mg. Nguồn: Wikimedia Commons, CC BY-SA 4.0.](images/progesterone-dat-am-dao.png)
 
 ### 3.3. Bằng chứng — Fonseca, Hassan, OPPTIMUM và EPPPIC [CỐT LÕI]
 
@@ -663,9 +657,11 @@ Trial C-STICH cho thấy chỉ monofilament và chỉ bện cho kết quả tư�
 Một mũi khâu là chuẩn, không có lợi ích nhất quán từ việc khâu 2 mũi.
 Không khâu tăng cường (reinforcing cerclage) sau khi đã đặt 1 mũi.
 
-![Minh họa vòng khâu quanh cổ tử cung (nguyên lý mũi túi McDonald), vị trí chỉ khâu quanh cổ tử cung](images/cerclage-mcdonald-vs-shirodkar.png)
+![Sơ đồ cerclage quanh cổ tử cung: thai và rau trong buồng tử cung, vòng khâu (cerclage band) siết quanh cổ tử cung, hình phóng to bên phải; điểm dạy là nguyên lý mũi túi McDonald, hình không so sánh với Shirodkar nên khác biệt hai kỹ thuật học trong chữ của bài. Nguồn: Wikimedia Commons, BruceBlaus, CC BY-SA 4.0.](images/cerclage-mcdonald-vs-shirodkar.png)
 
-Nguồn ảnh: Wikimedia Commons (BruceBlaus, CC BY-SA 4.0) — hình chỉ vẽ 1 vòng khâu chung quanh cổ tử cung (nguyên lý McDonald), không so sánh với Shirodkar; điểm khác nhau giữa 2 kỹ thuật nằm trong chữ của bài.
+![Cerclage qua âm đạo theo FIGO — GLOWM: bên trái vòng chỉ túi quanh cổ tử cung trước khi thắt, bên phải sau khi thắt ống cổ tử cung đóng lại; điểm dạy là chỉ khâu cơ học giữ cổ tử cung đóng, không điều trị nhiễm trùng hay cơn co. Nguồn: FIGO — GLOWM, chương Diagnosis and Management of Preterm Labor, Hình 4.](images/ob40b_cerclage_figo_glowm.jpg)
+
+![Siêu âm âm đạo tuần tự trong cerclage cấp cứu theo ISUOG: (a) trước khâu phễu chữ U, (b) phễu chữ Y sau mũi chỉ đầu, (c) sau hai mũi chỉ; điểm dạy là cerclage cấp cứu chỉ cân nhắc khi chưa nhiễm trùng, chưa cơn co và màng ối nguyên. Nguồn: ISUOG Practice Guidelines, Ultrasound Obstet Gynecol 2022;60:435–456, Hình 10.](images/ob40b_isuog_cerclage_cap_cuu.jpg)
 
 &emsp;Cerclage bụng (transabdominal cerclage, TAC) là lựa chọn khi cerclage đường âm đạo đã thất bại.
 Theo ACOG 2026, sau 1 lần cerclage đường âm đạo (theo tiền sử hoặc theo siêu âm) kết thúc bằng sinh trước 28 tuần thì cerclage bụng được khuyến cáo mạnh, chất lượng bằng chứng cao [NGOÀI ABSTRACT].
@@ -675,9 +671,7 @@ Trial MAVRIC cho thấy cerclage bụng làm giảm sinh trước 32 tuần từ
 RCOG 2022 cũng nói rằng ở thai phụ đã thất bại cerclage đường âm đạo trước đó, có thể thảo luận và cân nhắc cerclage bụng, mức khuyến cáo A [GUIDELINE VERIFIED].
 Khác với cerclage đường âm đạo, cerclage bụng thường được giữ nguyên tới lúc sinh mổ, không tháo ra trước sinh.
 
-![Minh họa cerclage bụng đặt qua nội soi ổ bụng, vị trí vòng khâu giữa cổ tử cung và thân tử cung](images/cerclage-bung-tac.png)
-
-Nguồn ảnh: Vijay, Cureus 2026, Hình 1 (PMC, CC-BY 4.0) — nội soi băng Mersilene ở chỗ nối cổ–eo tử cung.
+![Nội soi ổ bụng cerclage bụng: băng Mersilene đặt ở chỗ nối cổ–eo tử cung, cao hơn vị trí khâu qua âm đạo; điểm dạy là cerclage bụng dành cho trường hợp khâu âm đạo thất bại hoặc cổ tử cung quá ngắn, và sinh phải mổ lấy thai. Nguồn: Vijay, Cureus 2026, Hình 1, PMC, CC-BY 4.0.](images/cerclage-bung-tac.png)
 
 ### 4.4. Bằng chứng — Owen và 2 phân tích gộp Berghella [CỐT LÕI]
 
@@ -893,9 +887,7 @@ Tỉ lệ sinh non tự phát không khác nhau có ý nghĩa giữa 2 nhóm.
 Nguồn gốc viết pessary ở song thai "hiệu quả không rõ, không thay progesterone" là đúng hướng nhưng chưa đủ mạnh.
 Bài này nâng lên thành không khuyến cáo, theo đúng SMFM và ACOG 2026.
 
-![Minh họa vòng pessary Arabin đặt quanh cổ tử cung, vị trí vòng nâng đỡ cổ tử cung](images/pessary-arabin.png)
-
-Nguồn ảnh: Garg và cộng sự, J South Asian Feder Obst Gynae 2020, Hình 6 (CC BY-NC 4.0, chỉ dùng phi thương mại) — vòng pessary silicon có lỗ Arabin, chụp rời chưa đặt.
+![Vòng pessary Arabin bằng silicon có lỗ, chụp rời chưa đặt vào âm đạo: vòng hình chuông úp quanh cổ tử cung để đổi trục và giảm áp lực lên lỗ trong; điểm dạy là bằng chứng pessary đơn thai mâu thuẫn PECEP và TOPS nên không dùng thường quy. Nguồn: Garg và cộng sự, J South Asian Feder Obst Gynae 2020, Hình 6, CC BY-NC 4.0.](images/pessary-arabin.png)
 
 ### 5.4. Vị trí của pessary trong thực hành hiện nay [CỐT LÕI]
 
@@ -948,9 +940,11 @@ Chiến lược cứu vãn này khác với việc bắt đầu 2 biện pháp c
 > &emsp;NICE dùng 2 cửa sổ riêng: mất thai từ 16+0 tuần trở đi, và sinh non tự phát tới 34+0 tuần.
 > &emsp;Bài này dạy tách 2 cửa sổ, không dạy gộp thành "giữa 16 tới 34 tuần".
 
-![Minh họa tóm tắt thuật toán chọn biện pháp dự phòng sinh non theo tiền sử và chiều dài cổ tử cung](images/thuat-toan-chon-bien-phap.png)
+![Thuật toán quản lý phổ hở eo cổ tử cung theo tiền sử và chiều dài cổ tử cung; lưu ý ô cerclage theo tiền sử trong hình ghi từ 2 lần sảy thai theo chuẩn cũ, trong khi bài dạy theo ACOG là từ 1 lần, nên đọc hình phải đối chiếu chữ của bài. Nguồn: Baroutis và cộng sự, J Clin Med 2025, Hình 1, PMC, CC-BY 4.0.](images/thuat-toan-chon-bien-phap.png)
 
-Nguồn ảnh: Baroutis và cộng sự, J Clin Med 2025, Hình 1 (PMC, CC-BY 4.0) — thuật toán quản lý phổ hở eo; lưu ý ô cerclage theo tiền sử trong hình ghi từ 2 lần sảy thai theo chuẩn cũ, bài dạy theo ACOG 2026 là từ 1 lần.
+![Thuật toán FIGO — GLOWM đo chiều dài cổ tử cung qua siêu âm âm đạo ở đơn thai: không tiền sử sinh non thì đo 19–23+6 tuần, từ 25 mm trở xuống dùng progesterone; có tiền sử thì đo sớm và lặp lại, từ 25 mm trở xuống chọn progesterone hoặc cerclage; điểm dạy là tiền sử đổi lịch đo và lựa chọn can thiệp. Nguồn: FIGO — GLOWM, chương Prevention of Preterm Birth, Hình 1.](images/ob40b_figo_thuat_toan_co_ngan.jpg)
+
+![Lưu đồ sàng lọc chiều dài cổ tử cung qua siêu âm âm đạo ở đơn thai không tiền sử sinh non tự phát theo ISUOG: đo một lần 18–24 tuần, từ 25 mm trở xuống dùng progesterone đặt âm đạo hằng ngày và đo lại, dưới 10 mm cân nhắc cerclage; điểm dạy là ngưỡng và lịch đo lại quyết định can thiệp. Nguồn: ISUOG Practice Guidelines, Ultrasound Obstet Gynecol 2022;60:435–456, Hình 11.](images/ob40b_isuog_luu_do_sang_loc_cl.jpg)
 
 ### 6.2. Lưu đồ quyết định lâm sàng [CỐT LÕI]
 
@@ -1029,9 +1023,7 @@ Sau đó tái khám định kỳ như thai kỳ nguy cơ cao, siêu âm thai đ�
 Kế hoạch tháo chỉ đã được ghi vào hồ sơ từ lúc đặt, tháo lúc 36 0/7 tới 37 6/7 tuần hoặc tháo ngay nếu chuyển dạ thật.
 Thai phụ cần biết rằng sau tháo chỉ theo kế hoạch, trung bình khoảng 13 ngày mới sinh và chỉ 11% sinh trong 48 giờ, nên không cần hoảng sợ khi tháo chỉ [NGOÀI ABSTRACT].
 
-![Minh họa theo dõi sau can thiệp, thăm khám cổ tử cung và kiểm tra vị trí chỉ khâu cerclage](images/theo-doi-sau-cerclage.png)
-
-Nguồn ảnh: Zagdon Keidar và cộng sự, Case Reports in Obstetrics and Gynecology 2026, Hình 4 (PMC, CC-BY 4.0) — siêu âm theo dõi 23+3 tuần, chỉ khâu tại chỗ.
+![Siêu âm theo dõi sau cerclage ở 23+3 tuần, chỉ khâu còn tại chỗ quanh cổ tử cung; điểm dạy là theo dõi sau đặt gồm vị trí chỉ, chiều dài cổ tử cung, dấu hiệu nhiễm trùng và cơn co. Nguồn: Zagdon Keidar và cộng sự, Case Reports in Obstetrics and Gynecology 2026, Hình 4, PMC, CC-BY 4.0.](images/theo-doi-sau-cerclage.png)
 
 ### 7.3. Theo dõi sau pessary [CỐT LÕI]
 
@@ -1054,8 +1046,10 @@ Khi đó, việc đầu tiên là đánh giá tuổi thai, tình trạng thai, d
 Nếu cerclage còn nguyên mà xuất hiện cơn co thật sự thì tháo chỉ ngay, vì giữ chỉ khi tử cung đang co có thể gây rách cổ tử cung.
 
 &emsp;Nếu vỡ ối sớm mà chỉ khâu còn nguyên thì quyết định giữ hay tháo chỉ được cá thể hóa theo ACOG 2026, như đã dạy ở §4.5.
-Sau khi chuyển sang quản lý doạ đẻ non, mọi quyết định về thuốc giảm co, corticosteroid, magie sulfat, kháng sinh và chuyển viện đều theo bài OB40.
-Bài OB40 cũng đã ghi rõ ranh giới này: bài đó không dạy siêu âm cổ tử cung, không dạy progesterone, cerclage hay pessary, mà chỉ gắn chéo sang bài siêu âm FUS-09A và chuyên đề OB-GAP-04 này.
+Sau khi chuyển sang quản lý doạ đẻ non, mọi quyết định về thuốc giảm co, corticosteroid, magie sulfat, kháng sinh và chuyển viện đều theo bài OB-40; nếu màng ối đã vỡ thì thuật toán tuổi thai, nhiễm trùng và điểm dừng chờ đợi theo bài OB-10, không tự kéo dài dự phòng.
+
+&emsp;Khi chuyển giai đoạn phải bàn giao cho sơ sinh: tuổi thai, thời gian vỡ ối nếu có, sốt/viêm màng ối, GBS, kháng sinh mẹ đã nhận và giờ cho, corticosteroid/magnesium đã đủ chưa, cerclage/pessary còn hay đã tháo — vì các dữ kiện này đổi quyết định theo dõi nhiễm trùng sơ sinh sau sinh.
+Bài OB40 cũng đã ghi rõ ranh giới này: bài đó không dạy siêu âm cổ tử cung, không dạy progesterone, cerclage hay pessary, mà chỉ gắn chéo sang bài siêu âm FUS-09A và chuyên đề OB-40B này.
 
 ---
 
@@ -1136,7 +1130,7 @@ Ghi chú NICE 2019 và 2022 cho phép cân nhắc là chuẩn cũ hơn, chưa c�
 &emsp;Phía ACOG: Practice Bulletin số 234 năm 2021 ủng hộ đo CL qua ngã âm đạo cho đơn thai không tiền sử, theo tóm tắt thứ cấp [NGOÀI ABSTRACT].
 Phía nguồn gốc: nguồn ghi "USPSTF 2023 I-statement" chống sàng lọc đại trà, nhưng tìm kiếm ngày 2026-11-14 không tìm thấy tuyên bố nào như vậy.
 Kết luận: chỉ ghi "đang tranh cãi".
-Phần sàng lọc thuộc bài FUS-09A, bài OB-GAP-04 này chỉ nhắc 1 dòng.
+Phần sàng lọc thuộc bài FUS-09A, bài OB-40B này chỉ nhắc 1 dòng.
 Không dạy tuyên bố USPSTF 2023 I-statement cho tới khi tìm được văn bản gốc.
 
 ---
@@ -1422,14 +1416,11 @@ Khuyến cáo chính của RCOG Green-top Guideline số 75 năm 2022 được �
 Khuyến cáo FIGO về progestogen năm 2021 chưa được tra cứu, bài này không dạy điểm nào từ FIGO.
 Liều gel progesterone 90 mg mỗi ngày trong thực hành không có trong abstract của Hassan, bài này ghi nhãn ngoài abstract khi dạy liều này.
 
-&emsp;Kết quả kiểm tra trích dẫn của bài này có 4 cảnh báo, tất cả đều là tạp chí chưa có trong bảng phân hạng của hệ thống kiểm tra, không phải lỗi về chủ đề hay số liệu.
+&emsp;Kết quả kiểm tra trích dẫn của bài này có đúng 1 cảnh báo (1 WARN, 0 BLOCK), là tạp chí chưa có trong bảng phân hạng của hệ thống kiểm tra, không phải lỗi về chủ đề hay số liệu.
 
-&emsp;Danh sách đầy đủ 4 cảnh báo:
-- Cảnh báo 1: Hughes và cộng sự, PLoS Medicine 2026 — WARN (Unknown journal - verify relevance).
-- Cảnh báo 2: Hughes và cộng sự, BMJ Medicine 2025 — WARN (Unknown journal - verify relevance).
-- Cảnh báo 3: van Dijk và cộng sự, PLoS Medicine 2025 — WARN (Unknown journal - verify relevance).
-- Cảnh báo 4: Blackwell và cộng sự, American Journal of Perinatology 2020 — WARN (Unknown journal - verify relevance).
-&emsp;Cả 4 bài đều đã được xác minh đúng chủ đề và đúng số liệu qua abstract, chỉ là tên tạp chí chưa có trong bảng phân hạng nên hệ thống kiểm tra gắn cảnh báo.
+&emsp;Danh sách đầy đủ 1 cảnh báo:
+- Cảnh báo 1: Hughes và cộng sự, BMJ Medicine 2025 — WARN (Unknown journal - verify relevance), xem mục 16 ở §14.
+&emsp;Bài này đã được xác minh đúng chủ đề và đúng số liệu qua abstract, chỉ là tên tạp chí chưa có trong bảng phân hạng nên hệ thống kiểm tra gắn cảnh báo. Ba mục từng bị gắn cảnh báo ở bản trước (Hughes và cộng sự, PLoS Medicine 2026; van Dijk và cộng sự, PLoS Medicine 2025; Blackwell và cộng sự, American Journal of Perinatology 2020) nay đã có trong bảng phân hạng ở mức Q3 và qua kiểm tra, không còn là WARN.
 
 &emsp;Không có cảnh báo nào ở mức chặn, và không có mã số PubMed nào trong bài trỏ sai chủ đề hay không tồn tại.
 
