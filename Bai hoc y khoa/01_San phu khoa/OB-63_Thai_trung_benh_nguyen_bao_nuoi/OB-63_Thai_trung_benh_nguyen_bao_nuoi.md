@@ -1,0 +1,1024 @@
+# OB-63 — THAI TRỨNG VÀ BỆNH NGUYÊN BÀO NUÔI — CHẨN ĐOÁN, HÚT NẠO AN TOÀN, THEO DÕI hCG VÀ HÓA TRỊ THEO FIGO
+
+**Ngày:** 2026-12-29 | **Chuyên khoa:** Sản phụ khoa | **Đối tượng:** Bác sĩ, học viên sau đại học và người học mất gốc cần học từ nền tảng
+
+---
+
+## 0. TỔNG QUAN — VÌ SAO BÀI NÀY QUAN TRỌNG?
+
+&emsp;Thai trứng (hydatidiform mole) là thai kỳ bất thường do nguyên bào nuôi tăng sinh và gai nhau phù nề
+
+&emsp;Biểu hiện ra huyết
+
+&emsp;Tử cung lớn hơn tuổi thai
+
+&emsp;Nôn nghén nặng và hCG rất cao
+
+&emsp;Và là bệnh có thể chữa khỏi gần như hoàn toàn nếu theo dõi hCG đúng.
+
+&emsp;Bệnh nguyên bào nuôi thai kỳ (gestational trophoblastic disease
+
+&emsp;GTD) gồm thai trứng toàn phần
+
+&emsp;Bán phần
+
+&emsp;Thai trứng xâm lấn
+
+&emsp;Ung thư nguyên bào nuôi (choriocarcinoma) và u nguyên bào nuôi vị trí bánh nhau
+
+&emsp;Phân biệt bằng mô bệnh học
+
+&emsp;Chỉ số hCG và di căn.
+
+&emsp;Sai lầm nguy hiểm là hút nạo thai trứng xong cho về không theo dõi hCG
+
+&emsp;Hoặc mang thai lại trong thời gian theo dõi làm hCG tăng không phân biệt được thai mới và bệnh tồn lưu ác tính.
+
+&emsp;Bài này dạy chẩn đoán phân biệt toàn phần bán phần
+
+&emsp;Chuẩn bị hút nạo an toàn
+
+&emsp;Theo dõi hCG và tránh thai
+
+&emsp;Tiêu chuẩn chẩn đoán tân sinh nguyên bào nuôi (gestational trophoblastic neoplasia
+
+&emsp;GTN), phân giai đoạn và điểm FIGO
+
+&emsp;Hóa trị nguy cơ thấp và cao.
+
+**Mục tiêu của bài:**
+- Chẩn đoán thai trứng toàn phần (complete hydatidiform mole) và bán phần (partial hydatidiform mole) bằng lâm sàng, siêu âm, hCG, mô bệnh học.
+- Chuẩn bị hút nạo an toàn: máu, tuyến giáp, tiền sản giật, dự phòng băng huyết và thuyên tắc nguyên bào nuôi.
+- Theo dõi hCG sau hút nạo, tránh thai và nhận diện GTN theo tiêu chuẩn FIGO.
+- Phân tầng nguy cơ GTN và nguyên tắc hóa trị, chuyển trung tâm nguyên bào nuôi.
+
+### 0.1. Nền tảng tối thiểu cần dùng ngay
+
+&emsp;Nguyên bào nuôi là tế bào bánh nhau xâm lấn nội mạc tử cung và sản xuất hCG
+
+&emsp;Bình thường tăng sinh có kiểm soát
+
+&emsp;Trong thai trứng nguyên bào nuôi tăng sinh quá mức và gai nhau phù nề thành nang nước.
+
+&emsp;Chỉ số hCG là hormone do nguyên bào nuôi tiết
+
+&emsp;Thai trứng hCG thường rất cao gây nôn nghén nặng
+
+&emsp;Cường giáp do hCG kích thích thụ thể TSH
+
+&emsp;Và nang hoàng tuyến buồng trứng hai bên.
+
+&emsp;Thai trứng toàn phần thường bộ gen lưỡng bội toàn từ cha
+
+&emsp;Không có mô thai
+
+&emsp;Tử cung lớn
+
+&emsp;Chỉ số hCG rất cao
+
+&emsp;Nguy cơ tiến triển GTN cao hơn bán phần.
+
+&emsp;Thai trứng bán phần thường tam bội
+
+&emsp;Có mô thai hoặc thai dị tật
+
+&emsp;Chỉ số hCG tăng ít hơn
+
+&emsp;Siêu âm dễ nhầm thai lưu hoặc thai dị tật
+
+&emsp;Mô bệnh học quyết định chẩn đoán.
+
+&emsp;Hút nạo bằng ống hút chân không là phương pháp lấy thai trứng thường quy
+
+&emsp;Cần chuẩn bị máu
+
+&emsp;Thuốc co tử cung sau khi hút phần lớn mô
+
+&emsp;Và gửi toàn bộ mô làm mô bệnh học.
+
+&emsp;Không khởi phát lấy thai trứng bằng thuốc; truyền oxytocin tĩnh mạch có thể bắt đầu ngay khi hút nạo bắt đầu và tiếp tục vài giờ sau theo toàn văn FIGO 2025, tránh gây co mạnh trước khi cổ tử cung mở và hút được mô
+
+&emsp;Thời điểm dùng theo phác đồ phẫu thuật.
+
+&emsp;Theo dõi hCG serial sau hút nạo là xét nghiệm quyết định: hCG giảm về âm tính là khỏi
+
+&emsp;Chỉ số hCG bình nguyên hoặc tăng theo tiêu chuẩn FIGO là GTN cần hóa trị dù không có khối u thấy được.
+
+&emsp;Ví dụ
+
+&emsp;Sau hút nạo hCG giảm đều về âm tính trong vài tháng là diễn tiến tốt
+
+&emsp;Còn hCG bình nguyên, tức thay đổi dưới 10% tăng hoặc giảm qua 4 lần đo trong ít nhất 3 tuần, hoặc tăng trên 10% qua 3 lần đo hàng tuần trong ít nhất 2 tuần là GTN cần đánh giá giai đoạn và hóa trị, số lần đo và mốc ngày theo toàn văn FIGO 2025, ngưỡng % là vận hành thường dùng [NGOÀI ABSTRACT].
+
+&emsp;Tránh thai trong thời gian theo dõi hCG là bắt buộc vì thai mới làm hCG tăng
+
+&emsp;Không phân biệt được bệnh tồn lưu
+
+&emsp;Phương pháp tránh thai hiệu quả chọn theo mong muốn và bệnh kèm.
+
+&emsp;GTN gồm thai trứng xâm lấn và choriocarcinoma
+
+&emsp;Chẩn đoán chủ yếu bằng hCG và hình ảnh
+
+&emsp;Mô bệnh học không bắt buộc khi tiêu chuẩn hCG FIGO đã đạt và đã loại trừ thai mới.
+
+&emsp;FIGO phân giai đoạn theo vị trí bệnh và điểm nguy cơ theo tuổi
+
+&emsp;Thai kỳ trước
+
+&emsp;Khoảng cách
+
+&emsp;Chỉ số hCG, kích thước u
+
+&emsp;Vị trí và số di căn
+
+&emsp;Hóa trị trước
+
+&emsp;Điểm quyết định đơn hóa trị hay đa hóa trị.
+
+&emsp;GTN nguy cơ thấp nhạy methotrexate hoặc actinomycin D đơn chất
+
+&emsp;Nguy cơ cao cần đa hóa trị EMA-CO tại trung tâm chuyên sâu
+
+&emsp;Tiên lượng khỏi bệnh rất cao khi điều trị đúng và đủ.
+
+&emsp;U nguyên bào nuôi vị trí bánh nhau (placental site trophoblastic tumor
+
+&emsp;PSTT) hCG thấp
+
+&emsp;Ít nhạy hóa trị hơn
+
+&emsp;Phẫu thuật cắt tử cung thường là điều trị chính
+
+&emsp;Cần phân biệt với GTN thường.
+
+&emsp;Choriocarcinoma có thể xuất hiện sau thai trứng
+
+&emsp;Sảy thai
+
+&emsp;Thai ngoài tử cung hoặc sinh thường
+
+&emsp;Ra huyết bất thường kèm hCG dương tính sau bất kỳ thai kỳ nào đều phải nghĩ tới.
+
+&emsp;Di căn GTN thường tới phổi
+
+&emsp;Âm đạo
+
+&emsp;Não và gan
+
+&emsp;Khám âm đạo thấy nhân di căn tím dễ chảy máu
+
+&emsp;Không sinh thiết nhân âm đạo vì nguy cơ băng huyết.
+
+## 1. ĐỊNH NGHĨA VÀ PHÂN LOẠI [CỐT LÕI]
+
+### 1.1. Thai trứng toàn phần và bán phần [CỐT LÕI]
+
+&emsp;Toàn phần không mô thai
+
+&emsp;Chỉ số hCG rất cao
+
+&emsp;Tử cung lớn
+
+&emsp;Nguy cơ GTN cao hơn; bán phần có mô thai tam bội
+
+&emsp;Chỉ số hCG thấp hơn
+
+&emsp;Nguy cơ GTN thấp hơn
+
+&emsp;Mô bệnh học và di truyền phân biệt chắc chắn.
+
+### 1.2. GTN chẩn đoán bằng hCG theo FIGO
+
+&emsp;Tiêu chuẩn FIGO chẩn đoán GTN sau thai trứng, sau khi loại trừ thai mới:
+
+- Bình nguyên: hCG bình nguyên qua 4 lần đo trong ít nhất 3 tuần, tức ngày 1, 7, 14 và 21, theo toàn văn FIGO 2025.
+- Tăng: hCG tăng qua 3 lần đo hàng tuần liên tiếp trong ít nhất 2 tuần, tức ngày 1, 7 và 14, theo toàn văn FIGO 2025.
+- Ngưỡng vận hành thường dùng để gọi bình nguyên là thay đổi trong khoảng 10% và tăng là trên 10% [NGOÀI ABSTRACT].
+- Mô bệnh học: choriocarcinoma, u nguyên bào nuôi vị trí bánh nhau hoặc u nguyên bào nuôi dạng biểu mô.
+
+&emsp;Chỉ số hCG còn phát hiện được kéo dài tới gần 6 tháng không còn là tiêu chuẩn chẩn đoán độc lập trong hệ FIGO hiện hành, nhưng là mốc bắt buộc chuyển hoặc hội chẩn trung tâm nguyên bào nuôi để quyết định, không tự chờ thêm tại cơ sở [NGOÀI ABSTRACT].
+
+&emsp;Giai đoạn FIGO: I bệnh khu trú tử cung, II lan tới cấu trúc sinh dục ngoài tử cung, III di căn phổi có hoặc không kèm đường sinh dục, IV mọi vị trí di căn xa khác.
+
+&emsp;Điểm nguy cơ FIGO cộng từ tuổi, thai kỳ trước, khoảng cách từ thai kỳ chỉ số, hCG trước điều trị, kích thước u lớn nhất, vị trí di căn, số di căn và hóa trị thất bại trước đó.
+
+&emsp;Ngưỡng điều trị có trong abstract FIGO 2025: giai đoạn I đến III điểm dưới 7 là nguy cơ thấp, đơn hóa trị, điểm 5 đến 6 kháng thuốc nhiều hơn; giai đoạn II đến III điểm từ 7 trở lên và mọi giai đoạn IV là nguy cơ cao, đa hóa trị.
+
+### 1.3. Thai trứng xâm lấn và choriocarcinoma
+
+&emsp;Thai trứng xâm lấn là gai nhau xâm lấn cơ tử cung
+
+&emsp;Choriocarcinoma là ung thư nguyên bào nuôi không còn gai nhau
+
+&emsp;Di căn sớm
+
+&emsp;Cả hai đều thuộc GTN và điều trị hóa trị theo nguy cơ.
+
+### 1.4. PSTT là thể riêng hCG thấp
+
+&emsp;U nguyên bào nuôi vị trí bánh nhau tiết hCG thấp
+
+&emsp;Tăng trưởng chậm
+
+&emsp;Ít nhạy hóa trị
+
+&emsp;Cắt tử cung thường quyết định
+
+&emsp;Không áp phác đồ GTN thường máy móc.
+
+### 1.5. Khỏi bệnh định nghĩa bằng hCG âm tính bền vững
+
+&emsp;Sau hút nạo hoặc hóa trị
+
+&emsp;Chỉ số hCG âm tính liên tiếp theo lịch theo dõi mới kết luận khỏi và cho phép mang thai lại
+
+&emsp;Một giá trị hCG thấp đơn độc chưa đủ.
+
+![Siêu âm 2 ô A và B buồng tử cung chứa nhiều nang nhỏ, ngôi sao xanh chỉ vùng nang nước — điểm dạy: hình chùm nho gợi ý thai trứng, mô bệnh học khẳng định. Nguồn: Healthcare, MDPI.](images/01_molar_us_mdpi.jpg)
+
+
+### 🛑 DỪNG 1 PHÚT — TỰ KIỂM TRA
+
+> 1. Tiêu chuẩn FIGO hCG bình nguyên và tăng?
+>
+> *(Đáp án: Bình nguyên thay đổi dưới 10% qua 4 lần đo ngày 1, 7, 14, 21; tăng trên 10% qua 3 lần đo ngày 1, 7, 14 [NGOÀI ABSTRACT].)*
+
+## 2. CƠ CHẾ — TỪ SINH LÝ BÌNH THƯỜNG ĐẾN BIẾN CHỨNG [CỐT LÕI]
+
+&emsp;Năm chuỗi dưới đây đi từ thụ tinh bất thường tới thai trứng toàn phần, bán phần, biến chứng do hCG cao, GTN tồn lưu và kháng hóa trị.
+
+&emsp;Chỉ số hCG là sợi chỉ xuyên suốt: gây triệu chứng lúc đầu, chẩn đoán GTN khi bình nguyên hoặc tăng, và quyết định thời gian tránh thai sau điều trị.
+
+&emsp;Mỗi chuỗi kết bằng lịch theo dõi hoặc ngưỡng hóa trị riêng theo toàn phần, bán phần và điểm nguy cơ.
+
+### 2.1. Chuỗi cơ chế 1: thụ tinh bất thường và thai trứng toàn phần [CỐT LÕI]
+
+```text
+Trứng mất nhân thụ tinh bởi tinh trùng nhân đôi hoặc 2 tinh trùng
+→ Bộ gen toàn từ cha, nguyên bào nuôi tăng sinh, không phát triển phôi
+→ Gai nhau phù nề nang nước, hCG rất cao
+→ Ra huyết, tử cung lớn, nôn nặng, cường giáp, nang hoàng tuyến
+→ Hút nạo, mô bệnh học, theo dõi hCG đến âm tính
+```
+
+&emsp;Nguồn gốc gen toàn từ cha giải thích vì sao thai trứng toàn phần không có thai và nguyên bào nuôi tăng sinh mạnh
+
+&emsp;Nguy cơ GTN cao hơn bán phần có gen mẹ tham gia.
+
+&emsp;Ví dụ: thai trứng toàn phần hCG rất cao, tử cung lớn và nang hoàng tuyến hai bên khác thai thường.
+
+```text
+Thai trứng toàn phần, hCG rất cao, tử cung lớn, nang hoàng tuyến hai bên
+→ Hút nạo chân không chuẩn bị máu, gửi toàn bộ mô bệnh học
+→ hCG mỗi 1 đến 2 tuần tới bình thường, rồi hàng tháng 6 tháng sau bình thường theo toàn văn FIGO 2025
+→ Tránh thai hiệu quả suốt thời gian theo dõi, bình nguyên hoặc tăng là GTN
+```
+
+![Vi thể thai trứng toàn phần: gai nhau phù nề dạng nang lớn, nguyên bào nuôi tăng sinh quanh gai — điểm dạy: không có mô thai, nguy cơ GTN cao hơn bán phần. Nguồn: Wikimedia Commons.](images/02_complete_mole.jpg)
+
+### 2.2. Chuỗi cơ chế 2: tam bội và thai trứng bán phần
+
+```text
+Trứng bình thường thụ tinh bởi 2 tinh trùng
+→ Thai tam bội, mô thai dị tật, gai nhau phù nề không đều
+→ Thai lưu hoặc dị tật, hCG tăng vừa
+→ Chẩn đoán dễ bỏ sót nếu chỉ siêu âm thai lưu
+→ Gửi mô bệnh học mọi thai lưu và hút nạo, theo dõi hCG khi mô là thai trứng
+```
+
+&emsp;Gửi mô bệnh học sau sảy thai và thai lưu là cách phát hiện thai trứng bán phần bị bỏ sót lâm sàng
+
+&emsp;Bỏ qua mô bệnh học là bỏ qua theo dõi hCG phòng GTN.
+
+&emsp;Ví dụ: thai trứng bán phần có mô thai tam bội dễ nhầm thai lưu, mô bệnh học và p57 quyết định.
+
+```text
+Thai trứng bán phần có mô thai tam bội, hCG tăng vừa
+→ Dễ nhầm thai lưu thường, mô bệnh học và p57 quyết định chẩn đoán
+→ hCG mỗi 1 đến 2 tuần tới bình thường, một lần khẳng định sau 1 tháng theo toàn văn FIGO 2025
+→ Tránh thai tới khi lần khẳng định bình thường, không áp lịch 6 tháng của toàn phần
+```
+
+### 2.3. Chuỗi cơ chế 3: hCG cao, cường giáp và tiền sản giật sớm
+
+```text
+Nguyên bào nuôi tiết hCG rất cao
+→ hCG kích thích thụ thể TSH và hoàng thể buồng trứng
+→ Cường giáp, nhịp nhanh, run, nang hoàng tuyến lớn
+→ Suy tim, bão giáp khi gây mê hút nạo, tiền sản giật trước 20 tuần
+→ Đánh giá tuyến giáp, chẹn beta khi cần, gây mê và hồi sức chuẩn bị trước hút nạo
+```
+
+&emsp;Tiền sản giật trước 20 tuần và cường giáp trong thai kỳ gợi ý thai trứng
+
+&emsp;Chuẩn bị trước hút nạo quan trọng như bản thân thủ thuật hút.
+
+&emsp;Ví dụ: nôn nặng, mạch nhanh, run tay ở thai trứng là cường giáp do hCG, chuẩn bị trước gây mê.
+
+```text
+Nôn nặng, mạch nhanh, run tay ở thai trứng hCG rất cao
+→ Cường giáp do hCG và tiền sản giật sớm, chuẩn bị gây mê và dự trù máu trước hút nạo
+→ Oxytocin truyền từ khi hút bắt đầu theo toàn văn FIGO 2025, theo dõi chảy máu và hô hấp
+→ Bão giáp, suy tim hoặc băng huyết thì hồi sức tích cực và hút nạo tại phòng mổ
+```
+
+&emsp;Chốt cơ chế nguyên bào nuôi: mô trứng càng giống thai thường càng dễ bị bỏ sót, còn GTN được nhận diện bằng xu hướng hCG hơn là triệu chứng.
+
+### 2.4. Chuỗi cơ chế 4: nguyên bào nuôi tồn lưu và GTN
+
+```text
+Nguyên bào nuôi còn lại sau hút nạo xâm lấn cơ tử cung hoặc di căn
+→ hCG bình nguyên hoặc tăng thay vì giảm về âm tính
+→ Chảy máu tử cung, di căn phổi âm đạo não gan
+→ Băng huyết, suy hô hấp, xuất huyết não nếu không hóa trị
+→ Theo dõi hCG serial, phân giai đoạn FIGO, hóa trị theo điểm nguy cơ
+```
+
+&emsp;Chỉ số hCG là dấu ấn khối u gần như hoàn hảo của GTN
+
+&emsp;Điều trị quyết định bởi xu hướng hCG và điểm FIGO chứ không chờ khối u lớn hay triệu chứng nặng.
+
+&emsp;Ví dụ: hCG bình nguyên sau hút nạo là GTN dù siêu âm không thấy khối u.
+
+```text
+hCG bình nguyên 4 lần đo ngày 1, 7, 14, 21 hoặc tăng 3 lần đo ngày 1, 7, 14 theo toàn văn FIGO 2025
+→ Chẩn đoán GTN, phân giai đoạn và điểm FIGO trước hóa trị
+→ Điểm dưới 7 đơn hóa trị, điểm từ 7 hoặc giai đoạn IV đa hóa trị tại trung tâm nguyên bào nuôi
+→ Sau điều trị GTN, hCG hàng tháng ít nhất 12 tháng và tránh thai suốt kỳ theo toàn văn FIGO 2025
+```
+
+### 2.5. Chuỗi cơ chế 5: hóa trị nhạy cảm và kháng thuốc
+
+```text
+Tế bào nguyên bào nuôi phân chia nhanh, nhạy methotrexate và actinomycin D
+→ hCG giảm nhanh khi đáp ứng, bình nguyên khi kháng thuốc
+→ Đổi phác đồ hoặc đa hóa trị khi hCG không giảm đủ
+→ Khỏi bệnh cao kể cả di căn khi điều trị trung tâm chuyên sâu
+→ Theo dõi hCG mỗi chu kỳ, củng cố sau âm tính, tránh thai trong và sau hóa trị theo hướng dẫn
+```
+
+&emsp;GTN là ung thư nhạy hóa trị bậc nhất
+
+&emsp;Tiên lượng xấu chủ yếu do chẩn đoán muộn
+
+&emsp;Theo dõi hCG đứt đoạn hoặc hóa trị không đủ tại nơi thiếu kinh nghiệm.
+
+&emsp;Ví dụ: điểm FIGO từ 7 trở lên hoặc giai đoạn IV cần đa hóa trị, không đơn methotrexate.
+
+```text
+Điểm FIGO từ 7 trở lên, giai đoạn IV hoặc di căn não, gan
+→ Đa hóa trị EMA-CO tại trung tâm chuyên sâu, không đơn methotrexate
+→ Củng cố sau hCG bình thường theo nguy cơ, siêu nguy cơ cao cân nhắc củng cố dài hơn theo toàn văn FIGO 2025
+→ hCG bình nguyên hoặc tăng qua các chu kỳ là kháng thuốc, đổi phác đồ tại trung tâm
+→ Tránh thai trong hóa trị và ít nhất 12 tháng sau điều trị GTN theo toàn văn FIGO 2025
+```
+
+
+### 🛑 DỪNG 1 PHÚT — TỰ KIỂM TRA
+
+> 1. Theo dõi hCG sau hút nạo thế nào?
+>
+> *(Đáp án: Mỗi 1 đến 2 tuần tới khi hCG bình thường; toàn phần đo hàng tháng 6 tháng sau bình thường, bán phần 1 lần khẳng định sau 1 tháng, theo toàn văn FIGO 2025.)*
+
+## 3. CHẨN ĐOÁN VÀ PHÂN LUỒNG [CỐT LÕI]
+
+### 3.1. Lâm sàng và siêu âm thai trứng [CỐT LÕI]
+
+- **Ra huyết âm đạo:** thường quý đầu, có thể kèm mô dạng chùm nho.
+
+- **Tử cung lớn hơn tuổi thai:** toàn phần, kèm nôn nghén nặng, đau bụng, nang hoàng tuyến.
+
+- **Siêu âm:** khối nang nhỏ chùm nho bão tuyết, không thai toàn phần, nang hoàng tuyến hai bên, bán phần có thai dị tật và bánh nhau nang.
+
+- **hCG:** rất cao toàn phần, tăng vừa bán phần, một giá trị không tự nó chẩn đoán mà kết hợp siêu âm và mô bệnh học.
+
+- **Biến chứng:** thiếu máu, cường giáp, tiền sản giật sớm, suy hô hấp do thuyên tắc nguyên bào nuôi hiếm gặp.
+
+### 3.2. Chuẩn bị trước hút nạo
+
+&emsp;Xét nghiệm công thức máu
+
+&emsp;Nhóm máu Rh kháng thể
+
+&emsp;Đông máu
+
+&emsp;Chức năng gan thận
+
+&emsp;Tuyến giáp khi triệu chứng
+
+&emsp;Dự trù máu
+
+&emsp;Đánh giá huyết áp và tiền sản giật
+
+&emsp;Gây mê đánh giá cường giáp và nguy cơ băng huyết.
+
+&emsp;Tư vấn hút nạo
+
+&emsp;Mô bệnh học
+
+&emsp;Theo dõi hCG nhiều tháng
+
+&emsp;Tránh thai
+
+&emsp;Nguy cơ GTN và hóa trị
+
+&emsp;Khả năng cắt tử cung hiếm khi chảy máu không kiểm soát hoặc đủ con và nguy cơ cao chọn lọc.
+
+> 🚨 **BOX ĐỎ — CẤP CỨU THAI TRỨNG VÀ GTN:** chảy máu nhiều, mạch nhanh huyết áp tụt → sốc mất máu → hồi sức truyền máu, hút nạo cấp cứu tại phòng mổ. Khó thở, đau ngực, nhịp nhanh sau hút nạo → thuyên tắc nguyên bào nuôi hoặc phù phổi → oxy, hồi sức, hình ảnh phổi. Huyết áp nặng, đau đầu mờ mắt trước 20 tuần → tiền sản giật do thai trứng → điều trị và lấy thai trứng nhanh. Ra huyết bất thường hCG dương tính sau sinh hoặc sảy thai, ho ra máu, nhân âm đạo tím → choriocarcinoma di căn → không sinh thiết nhân âm đạo, chuyển trung tâm nguyên bào nuôi ngay.
+
+### 3.3. Mô bệnh học và di truyền
+
+&emsp;Toàn bộ mô hút nạo gửi mô bệnh học
+
+&emsp;Nhuộm p57 và xét nghiệm di truyền phân biệt toàn phần bán phần khi hình thái không rõ
+
+&emsp;Kết quả quyết định lịch theo dõi hCG và tư vấn nguy cơ GTN.
+
+&emsp;Thai lưu và sảy thai cũng gửi mô bệnh học theo quy trình cơ sở
+
+&emsp;Đặc biệt thai lưu quý đầu và bánh nhau bất thường
+
+&emsp;Để không bỏ sót thai trứng bán phần.
+
+### 3.4. Chẩn đoán phân biệt thai trứng
+
+| Tình huống | Giống | Khác — điểm quyết định |
+
+|---|---|---|
+
+| **Thai trứng toàn phần** | Ra huyết, tử cung lớn | Không mô thai, hCG rất cao, siêu âm chùm nho, mô bệnh học gai phù nề tăng sinh |
+
+| **Thai trứng bán phần** | Thai lưu, ra huyết | Mô thai tam bội, hCG tăng vừa, gai phù nề không đều |
+
+| **Thai lưu thường** | Ra huyết, không tim thai | hCG giảm, mô bệnh học không tăng sinh nguyên bào nuôi kiểu thai trứng |
+
+| **Choriocarcinoma sau sinh** | Ra huyết hậu sản | hCG dương tính tăng, di căn phổi âm đạo, mô bệnh học ung thư nguyên bào nuôi |
+
+![Vi thể thai trứng bán phần: gai nhau phù nề không đều, bờ gai scalloped và tăng sinh nguyên bào nuôi khu trú — điểm dạy: có thể có mô thai tam bội, vẫn phải theo dõi hCG. Nguồn: PathologyOutlines.](images/03_partial_mole.jpg)
+
+
+### 🛑 DỪNG 1 PHÚT — TỰ KIỂM TRA
+
+> 1. Tránh thai bao lâu ở toàn phần, bán phần và GTN đã điều trị?
+>
+> *(Đáp án: Toàn phần suốt 6 tháng hCG hàng tháng sau bình thường, bán phần tới lần khẳng định sau 1 tháng, GTN đã điều trị suốt ít nhất 12 tháng hCG hàng tháng sau điều trị, theo toàn văn FIGO 2025.)*
+
+## 4. BẰNG CHỨNG & GUIDELINES — CHỈ GIỮ ĐIỂM ĐỔI QUYẾT ĐỊNH [CỐT LÕI]
+
+### 4.1. Diagnosis and management of gestational trophoblastic disease: 2025 update.
+
+&emsp;FIGO cập nhật chẩn đoán và quản lý bệnh nguyên bào nuôi nhấn mạnh hút nạo
+
+&emsp;Theo dõi hCG
+
+&emsp;Tiêu chuẩn GTN
+
+&emsp;Phân giai đoạn điểm nguy cơ và hóa trị theo nguy cơ. (PMID: 40631439).
+
+&emsp;Điểm đổi quyết định: theo dõi hCG sau hút nạo là điều trị phòng GTN
+
+&emsp;Không phải xét nghiệm phụ.
+
+### 4.2. Diagnosis and management of gestational trophoblastic disease: 2021 update.
+
+&emsp;FIGO 2021 update là nền tảng phân loại
+
+&emsp;Theo dõi hCG và hóa trị GTN nguy cơ thấp cao được cập nhật bởi bản 2025. (PMID: 34669197).
+
+&emsp;Điểm đổi quyết định: dùng tiêu chuẩn hCG FIGO chẩn đoán GTN
+
+&emsp;Không chờ mô bệnh học khi hCG đã đạt tiêu chuẩn.
+
+### 4.3. Diagnosis and Management of Molar Pregnancies.
+
+&emsp;Tổng quan quản lý thai trứng nhấn mạnh chuẩn bị hút nạo
+
+&emsp;Biến chứng cường giáp tiền sản giật băng huyết và theo dõi hCG tránh thai. (PMID: 39242292).
+
+&emsp;Điểm đổi quyết định: chuẩn bị trước hút nạo quyết định an toàn thủ thuật.
+
+## 5. ĐIỀU TRỊ, QUẢN LÝ VÀ THEO DÕI [CỐT LÕI]
+
+### 5.1. Hút nạo thai trứng an toàn [CỐT LÕI]
+
+&emsp;Hút chân không dưới gây mê hoặc giảm đau
+
+&emsp;Nong cổ tử cung nhẹ nhàng
+
+&emsp;Hút mô
+
+&emsp;Thuốc co tử cung theo thời điểm phác đồ sau khi lấy phần lớn mô
+
+&emsp;Kiểm tra mô
+
+&emsp;Gửi mô bệnh học toàn bộ
+
+&emsp;Theo dõi chảy máu và hô hấp sau thủ thuật.
+
+&emsp;Cắt tử cung không thường quy
+
+&emsp;Cân nhắc khi đủ con
+
+&emsp;Tuổi cao
+
+&emsp;Chảy máu không kiểm soát hoặc nguy cơ GTN cao chọn lọc sau tư vấn
+
+&emsp;Cắt tử cung không loại bỏ nhu cầu theo dõi hCG vì di căn vẫn có thể xảy ra.
+
+### 5.2. Theo dõi hCG và tránh thai sau hút nạo
+
+&emsp;Chỉ số hCG định lượng mỗi 1 đến 2 tuần đến khi bình thường, cùng một phương pháp xét nghiệm, theo toàn văn FIGO 2025.
+
+&emsp;Thai trứng toàn phần chưa hóa trị: hCG hàng tháng 6 tháng sau khi hCG bình thường, tránh thai hiệu quả suốt 6 tháng đó, theo toàn văn FIGO 2025.
+
+&emsp;Thai trứng bán phần chưa hóa trị: một lần hCG khẳng định 1 tháng sau khi hCG bình thường, tránh thai tới khi lần khẳng định bình thường, theo toàn văn FIGO 2025.
+
+&emsp;Tránh thai nội tiết được coi là an toàn trong thời gian theo dõi sau thai trứng theo toàn văn FIGO 2025; chọn phương pháp theo mong muốn và bệnh kèm, không đặt vòng trong tử cung khi còn chảy máu hoặc nghi mô tồn lưu tại cơ sở chưa đánh giá [NGOÀI ABSTRACT].
+
+&emsp;GTN đã điều trị, nguy cơ thấp hay nguy cơ cao: hCG hàng tháng ít nhất 12 tháng sau điều trị GTN và tránh thai tin cậy suốt 12 tháng đó, theo toàn văn FIGO 2025.
+
+&emsp;Mốc 12 tháng tính sau điều trị GTN, gồm cả củng cố sau hCG bình thường, không tính từ lần hCG âm tính đầu tiên trong lúc còn hóa trị; trung tâm nguyên bào nuôi chốt ngày kết thúc điều trị để đếm mốc.
+
+&emsp;FIGO 2025 không rút ngắn mốc 12 tháng cho GTN nguy cơ thấp và không đặt mốc dài hơn riêng cho giai đoạn IV; PSTT và ETT theo dõi tại trung tâm chuyên sâu vì ít nhạy hóa trị và phẫu thuật giữ vai trò lớn.
+
+&emsp;Quay lại ngay khi ra huyết bất thường, ho ra máu, đau đầu, yếu liệt hoặc khó thở, kể cả khi hCG lần trước đã bình thường.
+
+&emsp;Chỉ số hCG bình nguyên dưới 10% thay đổi qua 4 lần đo trong 3 tuần, hoặc tăng trên 10% qua 3 lần đo trong 2 tuần, là GTN theo FIGO [NGOÀI ABSTRACT].
+
+&emsp;Mô bệnh học choriocarcinoma là tiêu chuẩn GTN theo FIGO dù hCG chưa đạt ngưỡng xu hướng; u nguyên bào nuôi vị trí bánh nhau (PSTT) và u nguyên bào nuôi dạng biểu mô (ETT) là thể GTN riêng, ít nhạy hóa trị và không chấm điểm FIGO như GTN thường.
+
+&emsp;Chuyển trung tâm nguyên bào nuôi đánh giá giai đoạn
+
+&emsp;Hình ảnh ngực bụng não khi chỉ định và điểm nguy cơ trước hóa trị.
+
+### 5.3. Phác đồ mẫu 1: thai trứng toàn phần 12 tuần, tử cung lớn, nôn nặng
+
+**Kế hoạch:**
+
+1. Hồi sức dịch, chống nôn
+  - Xét nghiệm máu nhóm máu tuyến giáp huyết áp
+  - Dự trù máu, siêu âm và hCG nền.
+
+2. Hút nạo chân không tại phòng mổ
+  - Thuốc co tử cung theo phác đồ
+  - Gửi mô bệnh học và p57 khi cần
+  - Anti-D cho mẹ RhD âm chưa đồng miễn dịch theo tuổi thai và phác đồ cơ sở, ghi rõ liều đã dùng.
+
+3. Theo dõi hCG mỗi 1 đến 2 tuần đến bình thường rồi theo lịch toàn phần hoặc bán phần
+  - Tránh thai hiệu quả suốt 6 tháng theo dõi hàng tháng sau hCG bình thường vì đây là thai trứng toàn phần chưa hóa trị, theo toàn văn FIGO 2025
+  - Tư vấn nguy cơ GTN và dấu hiệu quay lại.
+
+**Giải thích:**
+
+- **Tại sao chuẩn bị kỹ:** tử cung lớn, hCG cao gây cường giáp, tiền sản giật và băng huyết khi hút nạo.
+
+- **Theo dõi đặc biệt:** chảy máu, hô hấp, nhịp tim, huyết áp và hCG serial cùng một phương pháp xét nghiệm.
+
+- **Mốc chẩn đoán GTN:** hCG bình nguyên hoặc tăng theo tiêu chuẩn FIGO, không chờ triệu chứng di căn.
+
+### 5.4. Phác đồ mẫu 2: GTN nguy cơ thấp sau thai trứng
+
+**Kế hoạch:**
+
+1. Loại trừ thai mới
+  - Đánh giá giai đoạn FIGO
+  - Hình ảnh di căn
+  - Xét nghiệm gan thận máu, điểm nguy cơ.
+
+2. Đơn hóa trị methotrexate hoặc actinomycin D tại trung tâm nguyên bào nuôi
+  - Theo dõi hCG mỗi chu kỳ và độc tính.
+
+3. Đổi phác đồ khi hCG bình nguyên kháng thuốc
+  - Củng cố thêm 2 đến 3 chu kỳ sau hCG bình thường ở nguy cơ thấp theo toàn văn FIGO 2025
+  - Tránh thai trong hóa trị và suốt ít nhất 12 tháng hCG hàng tháng sau điều trị GTN theo toàn văn FIGO 2025.
+
+**Giải thích:**
+
+- **Tại sao hóa trị dù không thấy khối lớn:** hCG bình nguyên là bệnh tồn lưu ác tính, hóa trị sớm khi gánh nặng bệnh thấp cho khỏi bệnh cao.
+
+- **Theo dõi đặc biệt:** công thức máu, gan thận, viêm niêm mạc, hCG xu hướng sau mỗi chu kỳ.
+
+- **Tiêu chí đổi phác đồ:** hCG không giảm đủ, tăng, di căn mới hoặc độc tính không chấp nhận được.
+
+### 5.5. GTN nguy cơ cao và PSTT
+
+&emsp;GTN điểm nguy cơ cao
+
+&emsp;Di căn não gan
+
+&emsp;Chỉ số hCG rất cao hoặc kháng đơn hóa trị cần đa hóa trị EMA-CO tại trung tâm chuyên sâu
+
+&emsp;Hỗ trợ truyền máu
+
+&emsp;Điều trị di căn não và phẫu thuật chọn lọc khi chảy máu hoặc kháng thuốc khu trú.
+
+&emsp;PSTT hCG thấp
+
+&emsp;Ít nhạy hóa trị
+
+&emsp;Cắt tử cung thường là điều trị chính khi bệnh khu trú
+
+&emsp;Đánh giá di căn và theo dõi hCG lâu dài tại trung tâm nguyên bào nuôi.
+
+![Vi thể choriocarcinoma độ phóng đại cao: tế bào nguyên bào nuôi ác tính hai dạng kèm xuất huyết — điểm dạy: mô bệnh học choriocarcinoma là GTN cần hóa trị theo giai đoạn và điểm FIGO. Nguồn: Wikimedia Commons.](images/04_choriocarcinoma.jpg)
+
+
+
+### 🛑 DỪNG 1 PHÚT — TỰ KIỂM TRA
+
+> 1. Ngưỡng điểm FIGO chọn đơn hay đa hóa trị?
+>
+> *(Đáp án: Dưới 7 đơn hóa trị, từ 7 trở lên và giai đoạn IV đa hóa trị EMA-CO.)*
+
+### 5.6. Tình huống đổi kế hoạch và mốc đánh giá lại — thai trứng và GTN
+
+- Ví dụ: thai trứng bán phần hCG về âm tính nhanh vẫn cần theo dõi đủ lịch trung tâm, không tự ngừng.
+- Ví dụ: PSTT hCG thấp nhưng khối tử cung xâm lấn cần phẫu thuật và trung tâm chuyên sâu.
+- Bẫy hay nhầm: hCG bình nguyên là lỗi xét nghiệm hẹn lại xa.
+- Bẫy hay nhầm: hút nạo xong là khỏi, không cần tránh thai và theo dõi hCG.
+- Bẫy hay nhầm: điểm FIGO dưới 7 vẫn dùng đa hóa trị thường quy.
+- Mốc đánh giá lại: hCG mỗi 1 đến 2 tuần tới bình thường theo toàn văn FIGO 2025.
+- Mốc đánh giá lại: hóa trị hCG mỗi 1 đến 2 tuần và độc tính mỗi chu kỳ [NGOÀI ABSTRACT].
+- Điểm dừng: chảy máu ồ ạt, di căn não gan hoặc kháng thuốc chuyển trung tâm nguyên bào nuôi ngay.
+
+| Mốc | Việc phải làm | Ngưỡng đổi quyết định |
+|---|---|---|
+| Trước hút nạo | hCG, nhóm máu, đông máu, tuyến giáp, dự trù máu | Cường giáp và tiền sản giật chuẩn bị gây mê |
+| Ngày hút nạo | Hút chân không, gửi mô bệnh học | Oxytocin truyền từ khi hút bắt đầu theo FIGO 2025 |
+| Lúc hút nạo, trong 72 giờ | Anti-D cho mẹ RhD âm chưa đồng miễn dịch | 300 microgam trong 72 giờ theo chế phẩm cơ sở [NGOÀI ABSTRACT] |
+| Mỗi 1 đến 2 tuần | hCG tới bình thường | Bình nguyên hoặc tăng chẩn đoán GTN |
+| Ngày 1, 7, 14, 21 | Đánh giá bình nguyên dưới 10% | Đủ tiêu chuẩn FIGO hóa trị [NGOÀI ABSTRACT] |
+| Ngày 1, 7, 14 | Đánh giá tăng trên 10% | Đủ tiêu chuẩn FIGO hóa trị [NGOÀI ABSTRACT] |
+| Hàng tháng 6 tháng sau hCG bình thường | Thai trứng toàn phần chưa hóa trị theo toàn văn FIGO 2025 | Tránh thai suốt 6 tháng theo dõi |
+| Một lần sau 1 tháng từ hCG bình thường | Thai trứng bán phần chưa hóa trị theo toàn văn FIGO 2025 | Tránh thai tới khi lần khẳng định bình thường |
+| Hàng tháng ít nhất 12 tháng sau điều trị GTN | GTN nguy cơ thấp và nguy cơ cao đã hóa trị theo toàn văn FIGO 2025 | Tránh thai tin cậy suốt 12 tháng, tính sau điều trị gồm củng cố |
+| Mỗi chu kỳ hóa trị | hCG, công thức máu, gan, thận | Độc tính trì hoãn hoặc đổi phác đồ |
+| Sau hCG bình thường trong hóa trị | Nguy cơ thấp củng cố 2 đến 3 chu kỳ theo toàn văn FIGO 2025 | Chưa tính mốc 12 tháng từ lần hCG âm tính đầu tiên |
+
+## 6. LƯU ĐỒ QUYẾT ĐỊNH LÂM SÀNG [CỐT LÕI]
+
+```text
+**Ra huyết quý đầu, tử cung lớn, hCG cao, siêu âm chùm nho**
+**Bước 1: Mẹ có sốc, cường giáp nặng hoặc tiền sản giật không?**
+├── CÓ → 🛑 Hồi sức, dự trù máu, hút nạo cấp cứu tại phòng mổ
+└── KHÔNG → **Bước 2: Chuẩn bị hút nạo và mô bệnh học đã đủ chưa?**
+    ├── RỒI → Hút chân không, gửi mô, anti-D khi RhD âm, hCG nền
+    └── CHƯA → Xét nghiệm máu tuyến giáp huyết áp, tư vấn theo dõi hCG tránh thai
+**Bước 3: hCG sau hút nạo giảm về âm tính hay bình nguyên tăng?**
+├── Giảm âm tính, toàn phần → hCG hàng tháng 6 tháng sau bình thường, tránh thai suốt kỳ
+├── Giảm âm tính, bán phần → hCG khẳng định sau 1 tháng, tránh thai tới khi khẳng định bình thường
+└── Bình nguyên tăng → GTN, phân giai đoạn điểm FIGO, hóa trị; sau điều trị hCG hàng tháng ít nhất 12 tháng và tránh thai suốt kỳ
+**Giải thích từng bước:**
+1. **Bước 1 — Biến chứng mẹ trước thủ thuật:** cường giáp, tiền sản giật và băng huyết quyết định chuẩn bị gây mê hồi sức.
+2. **Bước 2 — Mô bệnh học quyết định loại thai trứng:** toàn phần bán phần khác nguy cơ và lịch theo dõi.
+3. **Bước 3 — hCG quyết định GTN:** xu hướng hCG là tiêu chuẩn chẩn đoán và đáp ứng hóa trị.
+```
+
+&emsp;**Kế hoạch đầy đủ:** trung tâm nguyên bào nuôi có mô bệnh học, hCG định lượng chuẩn, hóa trị và hồi sức thì phân giai đoạn, chấm điểm FIGO và điều trị GTN theo nguy cơ.
+
+&emsp;**Kế hoạch tối thiểu tuyến cơ sở:** hút nạo an toàn, gửi mô bệnh học, theo dõi hCG cùng một phương pháp, tránh thai đúng lịch toàn phần, bán phần hoặc GTN và chuyển trung tâm khi hCG bình nguyên hoặc tăng.
+
+## 7. SAI LẦM THƯỜNG GẶP — LÂM SÀNG [CỐT LÕI]
+
+&emsp;Bẫy riêng của thai trứng là hút nạo không dự trù máu và không chuẩn bị cường giáp, dùng oxytocin mạnh trước khi lấy mô, hoặc cho mang thai lại khi hCG chưa âm tính bền vững.
+
+&emsp;Bẫy thứ hai là coi hCG bình nguyên là xét nghiệm lỗi và hẹn lại xa, trong khi đó là tiêu chuẩn GTN cần hóa trị.
+
+| Sai lầm | Hậu quả | Cách tránh |
+|---|---|---|
+| Hút nạo xong không theo dõi hCG | GTN di căn phát hiện muộn | Lịch hCG mỗi 1 đến 2 tuần đến bình thường rồi theo lịch, nhắc hẹn chủ động |
+| Mang thai lại trong thời gian theo dõi | hCG thai mới che GTN tồn lưu | Tránh thai hiệu quả đến khi được phép |
+| Không gửi mô bệnh học thai lưu | Bỏ sót thai trứng bán phần | Gửi mô thai lưu và hút nạo theo quy trình |
+| Sinh thiết nhân di căn âm đạo | Băng huyết ồ ạt | Không sinh thiết, chẩn đoán hCG và hình ảnh, chuyển trung tâm |
+| Cắt tử cung rồi ngừng theo dõi hCG | Di căn GTN bỏ sót | Theo dõi hCG sau mọi điều trị thai trứng và GTN |
+| Hóa trị GTN tại nơi không theo dõi hCG chuẩn | Kháng thuốc và độc tính không nhận diện | Trung tâm nguyên bào nuôi, hCG mỗi chu kỳ |
+| Nhầm PSTT với GTN thường | Hóa trị kém hiệu quả, chậm phẫu thuật | hCG thấp, mô bệnh học, cắt tử cung khi khu trú |
+
+## 8. BẢNG THUỐC, LIỀU, MỐC VÀ ĐIỂM DỪNG [THAM KHẢO]
+
+&emsp;Quy ước nhãn: liều và lịch đối chiếu toàn văn FIGO 2025 ghi rõ nguồn đó; số còn lại chưa có trong abstract đã fetch gắn [NGOÀI ABSTRACT] ngay tại chỗ, hóa trị chỉ tại trung tâm nguyên bào nuôi.
+
+- **Chẩn đoán GTN bằng hCG:**
+  - *Bình nguyên:* 4 lần đo ngày 1, 7, 14, 21 trong ít nhất 3 tuần theo toàn văn FIGO 2025; vận hành thường là thay đổi trong khoảng 10% [NGOÀI ABSTRACT].
+  - *Tăng:* 3 lần đo hàng tuần ngày 1, 7, 14 trong ít nhất 2 tuần theo toàn văn FIGO 2025; vận hành thường là tăng trên 10% [NGOÀI ABSTRACT].
+  - *Mô bệnh học:* choriocarcinoma là tiêu chuẩn GTN theo FIGO; PSTT và ETT là thể riêng không chấm điểm như GTN thường; mốc 6 tháng không còn tiêu chuẩn độc lập [NGOÀI ABSTRACT].
+- **Theo dõi sau hút nạo:**
+  - *Lịch:* hCG mỗi 1 đến 2 tuần tới bình thường; toàn phần hàng tháng 6 tháng sau bình thường, bán phần 1 lần khẳng định sau 1 tháng, theo toàn văn FIGO 2025.
+  - *Tránh thai thai trứng chưa hóa trị:* toàn phần suốt 6 tháng hCG hàng tháng sau bình thường, bán phần tới lần khẳng định sau 1 tháng, theo toàn văn FIGO 2025.
+  - *Tránh thai sau GTN:* tránh thai tin cậy trong hóa trị và suốt ít nhất 12 tháng hCG hàng tháng sau điều trị GTN, nguy cơ thấp và nguy cơ cao cùng mốc tối thiểu, theo toàn văn FIGO 2025.
+  - *Cách tính mốc:* 12 tháng tính sau điều trị GTN gồm củng cố, không tính từ lần hCG âm tính đầu tiên; PSTT và ETT do trung tâm nguyên bào nuôi chốt lịch.
+  - *Anti-D:* mẹ RhD âm chưa đồng miễn dịch nhận anti-D ngay lúc hút nạo thai trứng theo toàn văn FIGO 2025, không áp mốc bỏ qua dưới 12 tuần của phá thai hoặc mất thai thường và không chờ mô bệnh học toàn phần hay bán phần.
+  - *Liều anti-D:* 300 microgam, tương đương 1.500 IU, trong 72 giờ là liều chuẩn tại nhiều cơ sở; một số hệ thống dùng 250 IU trước 20 tuần, dùng đúng chế phẩm và phác đồ máu tại cơ sở [NGOÀI ABSTRACT].
+- **Methotrexate nguy cơ thấp, điểm dưới 7:**
+  - *Liều:* 50 mg tiêm bắp ngày 1, 3, 5, 7 xen folinic acid 15 mg uống ngày 2, 4, 6, 8, lặp mỗi 2 tuần, theo toàn văn FIGO 2025.
+  - *Thay thế:* 0,4 mg/kg, tối đa 25 mg, tiêm bắp hoặc tĩnh mạch mỗi ngày trong 5 ngày, lặp mỗi 2 tuần, theo toàn văn FIGO 2025.
+  - *Điểm dừng:* độc tính gan, tủy, niêm mạc hoặc hCG bình nguyên tăng qua 2 đến 3 chu kỳ thì đổi phác đồ [NGOÀI ABSTRACT].
+- **Actinomycin D:**
+  - *Liều:* 1,25 mg/m2 tĩnh mạch mỗi 2 tuần hoặc 0,5 mg tĩnh mạch mỗi ngày trong 5 ngày, lặp mỗi 2 tuần, theo toàn văn FIGO 2025.
+  - *Điểm dừng:* thoát mạch hoại tử mô, ức chế tủy và gan cần theo dõi sát.
+- **EMA-CO nguy cơ cao, điểm từ 7 hoặc giai đoạn IV:**
+  - *Liều:* ngày 1 và 2 etoposide 100 mg/m2 và actinomycin D 0,5 mg; ngày 1 methotrexate 100 mg/m2 tiêm tĩnh mạch rồi 200 mg/m2 truyền 12 giờ, folinic acid cứu 15 mg mỗi 12 giờ 4 liều từ 24 giờ sau bắt đầu truyền; ngày 8 cyclophosphamide 600 mg/m2 và vincristine 1 mg/m2 tối đa 2 mg, theo toàn văn FIGO 2025.
+  - *Củng cố:* nguy cơ thấp thêm 2 đến 3 chu kỳ sau hCG bình thường theo toàn văn FIGO 2025; nguy cơ cao củng cố theo trung tâm nguyên bào nuôi [NGOÀI ABSTRACT].
+  - *R0:* di căn não gan hoặc điểm từ 13 cân nhắc cảm ứng etoposide cisplatin liều thấp trước EMA-CO.
+
+### 8.1. Checklist an toàn trước khi kê đơn
+
+- [ ] Giai đoạn, điểm FIGO, hCG nền và hình ảnh di căn đã đủ chưa?
+- [ ] Công thức máu, gan, thận và tránh thai đã kiểm tra chưa?
+- [ ] Trung tâm nguyên bào nuôi đã hội chẩn phác đồ chưa?
+- [ ] Người bệnh biết lịch hCG mỗi 1 đến 2 tuần và dấu hiệu chảy máu chưa?
+
+### 8.2. Bảng quyết định R1 và R0
+
+| Tầng | Quyết định, liều, mốc và ngưỡng | Điểm dừng hoặc leo thang |
+|---|---|---|
+| R1 theo dõi hCG | Mỗi 1 đến 2 tuần tới bình thường; toàn phần hàng tháng 6 tháng, bán phần khẳng định sau 1 tháng theo FIGO 2025 | Bình nguyên hoặc tăng theo FIGO chẩn đoán GTN |
+| R1 sau điều trị GTN | hCG hàng tháng ít nhất 12 tháng sau điều trị và tránh thai suốt kỳ theo FIGO 2025 | Mang thai trong kỳ làm hCG thai mới che tái phát |
+| R1 methotrexate | 50 mg tiêm bắp ngày 1, 3, 5, 7 xen folinic acid theo FIGO 2025 | Kháng thuốc đổi actinomycin D hoặc EMA-CO |
+| R1 actinomycin D | 1,25 mg/m2 tĩnh mạch mỗi 2 tuần theo FIGO 2025 | Độc tính tủy gan trì hoãn chu kỳ |
+| R0 EMA-CO | Điểm từ 7 hoặc giai đoạn IV theo abstract và toàn văn FIGO 2025 | Di căn não gan hội chẩn cảm ứng liều thấp |
+| R0 PSTT và ETT | hCG thấp, hóa trị kém nhạy hơn, phẫu thuật giữ vai trò lớn | Chuyển trung tâm chuyên sâu ngay |
+
+## 9. ÁP DỤNG TẠI VIỆT NAM [CỐT LÕI]
+
+&emsp;Tại Việt Nam
+
+&emsp;Theo dõi hCG nhiều tháng và tránh thai là khâu dễ đứt đoạn nhất do chi phí đi lại và mong muốn có thai lại sớm
+
+&emsp;Hệ thống nhắc hẹn
+
+&emsp;Xét nghiệm cùng phương pháp và tư vấn gia đình quyết định phát hiện GTN sớm.
+
+&emsp;Mô bệnh học và p57
+
+&emsp;Hóa trị GTN tập trung ở trung tâm ung bướu và sản khoa lớn
+
+&emsp;Tuyến cơ sở hút nạo an toàn
+
+&emsp;Gửi mô và chuyển khi hCG bình nguyên tăng thay vì tự hóa trị không đủ phác đồ.
+
+&emsp;Thai trứng gặp ở tuổi mẹ rất trẻ và lớn tuổi nhiều hơn
+
+&emsp;Tư vấn tránh thai và kế hoạch sinh con sau theo dõi cần tôn trọng áp lực gia đình nhưng không rút ngắn theo dõi hCG an toàn.
+
+&emsp;**Tuyến cơ sở:** chuẩn bị máu, hút nạo an toàn, gửi mô bệnh học, theo dõi hCG cùng phương pháp và tránh thai đúng lịch, chuyển trung tâm nguyên bào nuôi khi hCG bình nguyên hoặc tăng.
+
+### 9.1. Checklist chuyển tuyến và nguồn lực tại Việt Nam
+
+- [ ] Hút nạo thai trứng tại phòng mổ có dự trù máu.
+- [ ] Gửi toàn bộ mô bệnh học, ghi hCG nền trước hút.
+- [ ] Theo dõi hCG hàng tuần tại cùng một xét nghiệm nếu có thể.
+- [ ] Tránh thai hiệu quả trong thời gian theo dõi hCG.
+- [ ] GTN chuyển trung tâm nguyên bào nuôi, không hóa trị lẻ tại tuyến thiếu theo dõi.
+- [ ] Điểm FIGO và hình ảnh di căn hoàn thiện trước hóa trị.
+- [ ] Methotrexate kiểm tra gan, thận, công thức máu mỗi chu kỳ.
+- [ ] EMA-CO cần hỗ trợ truyền máu và chống nhiễm trùng.
+- [ ] Ho ra máu, đau đầu, yếu liệt khám cấp cứu di căn.
+- [ ] Anti-D cho mẹ RhD âm chưa đồng miễn dịch ngay lúc hút nạo, đã ghi liều và thời gian chưa?
+- [ ] Tư vấn mốc mang thai lại theo toàn phần, bán phần hay GTN đã điều trị, ghi ngày kết thúc tránh thai vào hồ sơ.
+- [ ] Ghi lịch hCG và người chịu trách nhiệm gọi lại khi bỏ hẹn.
+
+## 10. CASE LÂM SÀNG — CA DIỄN TIẾN [NÂNG CAO]
+
+### Case 1: thai trứng toàn phần nôn nặng cường giáp
+
+&emsp;Thai phụ 24 tuổi 12 tuần
+
+&emsp;Ra huyết
+
+&emsp;Nôn nhiều
+
+
+&emsp;Mạch 122
+
+&emsp;Run tay
+
+&emsp;Chỉ số hCG rất cao
+
+&emsp;Siêu âm chùm nho không thai
+
+&emsp;Nang hoàng tuyến hai bên.
+
+**Mốc 1 — dữ kiện đầu — thai trứng toàn phần**
+
+&emsp;Thai trứng toàn phần kèm cường giáp do hCG
+
+&emsp;Nguy cơ băng huyết
+
+&emsp;Tiền sản giật và bão giáp khi gây mê hút nạo.
+
+**Mốc 2 — dữ kiện mới đổi quyết định — thai trứng toàn phần**
+
+&emsp;Huyết áp 158/102 mmHg
+
+&emsp;Đạm niệu dương tính
+
+&emsp;Hemoglobin giảm do ra huyết.
+
+**Mốc 3 — hành động ngay — thai trứng toàn phần**
+
+&emsp;Hồi sức
+
+&emsp;Điều trị huyết áp và cường giáp theo hội chẩn
+
+&emsp;Dự trù máu
+
+&emsp;Hút nạo chân không tại phòng mổ
+
+&emsp;Gửi mô bệnh học
+
+&emsp;Anti-D cho mẹ RhD âm chưa đồng miễn dịch theo tuổi thai và phác đồ cơ sở.
+
+**Mốc 4 — theo dõi và chuyển tuyến — thai trứng toàn phần**
+
+&emsp;Theo dõi chảy máu hô hấp huyết áp sau hút
+
+&emsp;Chỉ số hCG mỗi 1 đến 2 tuần đến bình thường rồi theo lịch
+
+&emsp;Tránh thai hiệu quả
+
+&emsp;Tư vấn GTN.
+
+**Mốc 5 — vì sao phương án sai không phù hợp — thai trứng toàn phần**
+
+&emsp;Hút nạo ngay không chuẩn bị cường giáp tiền sản giật và máu có thể gây bão giáp băng huyết
+
+&emsp;Còn cho về theo dõi tự nhiên thai trứng không tự khỏi an toàn.
+
+### Case 2: hCG bình nguyên sau hút nạo, muốn mang thai lại
+
+&emsp;Sau hút nạo thai trứng toàn phần 8 tuần
+
+&emsp;Chỉ số hCG bình nguyên thay đổi dưới 10% qua 4 lần đo ngày 1, 7, 14 và 21
+
+&emsp;Không ra huyết
+
+&emsp;Gia đình xin ngừng theo dõi để mang thai lại.
+
+**Mốc 1 — dữ kiện đầu — hCG bình nguyên sau**
+
+&emsp;Chỉ số hCG bình nguyên đủ 4 lần đo trong 3 tuần với thay đổi dưới 10% là GTN theo FIGO dù không triệu chứng
+
+&emsp;Cần loại trừ thai mới và đánh giá giai đoạn.
+
+**Mốc 2 — dữ kiện mới đổi quyết định — hCG bình nguyên sau**
+
+&emsp;Hình ảnh ngực có nốt di căn phổi nhỏ
+
+&emsp;Điểm FIGO nguy cơ thấp.
+
+**Mốc 3 — hành động ngay — hCG bình nguyên sau**
+
+&emsp;Chuyển trung tâm nguyên bào nuôi
+
+&emsp;Đơn hóa trị methotrexate hoặc actinomycin D
+
+&emsp;Theo dõi hCG mỗi chu kỳ
+
+&emsp;Tránh thai trong hóa trị.
+
+**Mốc 4 — theo dõi và chuyển tuyến — hCG bình nguyên sau**
+
+&emsp;Củng cố thêm 2 đến 3 chu kỳ sau hCG bình thường vì GTN nguy cơ thấp, theo toàn văn FIGO 2025.
+
+&emsp;Sau điều trị GTN, hCG hàng tháng ít nhất 12 tháng và tránh thai tin cậy suốt 12 tháng đó, theo toàn văn FIGO 2025.
+
+&emsp;Chỉ mang thai lại sau khi hết 12 tháng theo dõi sau điều trị và trung tâm xác nhận không tái phát.
+
+**Mốc 5 — vì sao phương án sai không phù hợp — hCG bình nguyên sau**
+
+&emsp;Ngừng theo dõi và mang thai lại làm hCG thai mới che GTN di căn
+
+&emsp;Bệnh tiến triển trong lúc tưởng là thai khỏe.
+
+### Case 3: Biến thể đổi một dữ kiện — GTN nguy cơ cao, ho ra máu và hCG rất cao
+
+&emsp;Sau thai trứng toàn phần 4 tháng, hCG tăng trên 10% qua 3 lần đo ngày 1, 7, 14, ho ra máu, X-quang nhiều nốt phổi, điểm FIGO 9.
+
+**Mốc 1 — dữ kiện đầu: — GTN nguy cơ cao**
+
+&emsp;GTN nguy cơ cao di căn phổi, đơn methotrexate không đủ.
+
+**Mốc 2 — dữ kiện mới đổi quyết định: — GTN nguy cơ cao**
+
+&emsp;Đau đầu và yếu tay phải, MRI nghi di căn não.
+
+**Mốc 3 — hành động ngay: — GTN nguy cơ cao**
+
+&emsp;Chuyển trung tâm nguyên bào nuôi khẩn, chụp CT ngực bụng chậu và MRI não, cân nhắc hóa trị cảm ứng liều thấp etoposide cisplatin trước EMA-CO khi nguy cơ chảy máu cao.
+
+**Mốc 4 — theo dõi và điểm dừng: — GTN nguy cơ cao**
+
+&emsp;Chỉ số hCG mỗi chu kỳ, công thức máu gan thận mỗi chu kỳ, củng cố sau hCG bình thường theo nguy cơ; sau điều trị GTN nguy cơ cao vẫn hCG hàng tháng ít nhất 12 tháng và tránh thai suốt kỳ theo toàn văn FIGO 2025.
+
+**Mốc 5 — vì sao phương án sai không phù hợp: — GTN nguy cơ cao**
+
+&emsp;Đơn hóa trị tại cơ sở không chuyên sâu làm chậm kiểm soát di căn; phẫu thuật cắt khối phổi thường quy không thay hóa trị.
+
+
+## 11. TIPS THỰC HÀNH (CLINICAL PEARLS) [THAM KHẢO]
+
+1. **Thai trứng chẩn đoán siêu âm hCG và mô bệnh học.**
+2. **Chuẩn bị cường giáp tiền sản giật băng huyết trước hút nạo.**
+3. **Gửi toàn bộ mô hút nạo làm mô bệnh học.**
+4. **Theo dõi hCG là điều trị phòng GTN
+  - Không phải xét nghiệm phụ.**
+5. **Tránh thai trong toàn bộ thời gian theo dõi hCG.**
+6. **hCG bình nguyên tăng theo FIGO là GTN.**
+7. **Không sinh thiết nhân di căn âm đạo.**
+8. **GTN nguy cơ thấp đơn hóa trị
+  - Nguy cơ cao đa hóa trị trung tâm chuyên sâu.**
+9. **PSTT hCG thấp, phẫu thuật thường quyết định.**
+10. **Chỉ mang thai lại khi hCG âm tính bền vững và được phép.**
+11. **Sau điều trị GTN: hCG hàng tháng ít nhất 12 tháng và tránh thai suốt kỳ theo toàn văn FIGO 2025.**
+
+12. **Toàn phần theo dõi 6 tháng sau hCG bình thường, bán phần khẳng định sau 1 tháng, không áp lịch GTN cho thai trứng chưa hóa trị.**
+
+### 11b. MÂU THUẪN VÀ GIỚI HẠN THỰC HÀNH [NÂNG CAO]
+
+- Lịch theo dõi hCG sau thai trứng bán phần ngắn hơn toàn phần và khác nhau giữa hướng dẫn, đối chiếu FIGO hiện hành.
+  - Chốt áp dụng: toàn phần 6 tháng sau hCG bình thường, bán phần khẳng định sau 1 tháng, còn GTN đã điều trị là hCG hàng tháng ít nhất 12 tháng sau điều trị và tránh thai suốt kỳ, theo toàn văn FIGO 2025.
+- Hóa trị dự phòng sau hút nạo thai trứng nguy cơ cao còn tranh luận, không thay theo dõi hCG.
+  - Chốt áp dụng: không hóa trị dự phòng thường quy thay theo dõi hCG, chỉ cân nhắc chọn lọc nguy cơ cao không theo dõi được.
+- Methotrexate so actinomycin D nguy cơ thấp cân bằng hiệu quả độc tính và khả năng theo dõi.
+  - Chốt áp dụng: methotrexate ít độc hơn nhưng kháng nhiều hơn ở điểm 5 đến 6, actinomycin D cân nhắc khi kháng hoặc chống chỉ định.
+
+### 11c. BẢNG TRA NHANH — 1 PHÚT TẠI PHÒNG KHÁM [THAM KHẢO]
+
+| Câu hỏi lâm sàng | Trả lời nhanh |
+|---|---|
+| **Thai trứng toàn phần khác bán phần?** | Toàn phần không mô thai hCG rất cao, bán phần tam bội có mô thai |
+| **Điều trị thai trứng chính?** | Hút nạo chân không, mô bệnh học, theo dõi hCG |
+| **GTN chẩn đoán khi nào?** | hCG bình nguyên tăng theo FIGO, di căn hoặc choriocarcinoma |
+| **Vì sao tránh thai khi theo dõi?** | Thai mới làm hCG tăng che GTN tồn lưu hoặc tái phát |
+| **Sau GTN bao lâu mới có thai lại?** | Ít nhất 12 tháng hCG hàng tháng sau điều trị GTN, tránh thai suốt kỳ theo FIGO 2025 |
+| **GTN nguy cơ cao điều trị gì?** | Đa hóa trị EMA-CO trung tâm chuyên sâu |
+
+### 11d. CÂU HỎI NGƯỜI BỆNH THƯỜNG HỎI [THAM KHẢO]
+
+**"Hút nạo thai trứng xong bao lâu có thai lại được?"**
+
+&emsp;Thai trứng toàn phần chưa hóa trị chờ hết 6 tháng hCG hàng tháng sau khi hCG bình thường; bán phần chờ lần hCG khẳng định sau 1 tháng bình thường, theo toàn văn FIGO 2025.
+
+&emsp;Nếu đã hóa trị GTN, chờ ít nhất 12 tháng hCG hàng tháng sau điều trị và tránh thai suốt kỳ đó, theo toàn văn FIGO 2025.
+
+&emsp;Mang thai sớm làm hCG thai mới che bệnh tồn lưu hoặc tái phát.
+
+**"Thai trứng có phải ung thư không?"**
+
+&emsp;Thai trứng là bệnh nguyên bào nuôi lành tính nhưng một phần tiến triển GTN ác tính
+
+&emsp;Theo dõi hCG phát hiện sớm và hóa trị khỏi bệnh rất cao.
+
+**"hCG bình nguyên nhưng không triệu chứng có cần hóa trị không?"**
+
+&emsp;Có, hCG bình nguyên theo tiêu chuẩn FIGO là GTN tồn lưu
+
+&emsp;Hóa trị sớm khi gánh nặng bệnh thấp hiệu quả nhất.
+
+## 12. TÓM TẮT — 10 ĐIỂM CẦN NHỚ [CỐT LÕI]
+
+1. Thai trứng toàn phần không mô thai
+  - Bán phần tam bội có mô thai.
+2. hCG rất cao gây nôn nặng
+  - Cường giáp, nang hoàng tuyến
+  - Tiền sản giật sớm.
+3. Hút nạo chuẩn bị máu
+  - Tuyến giáp, huyết áp và mô bệnh học.
+4. Theo dõi hCG serial và tránh thai là cốt lõi sau hút nạo.
+5. hCG bình nguyên tăng theo FIGO chẩn đoán GTN.
+6. Phân giai đoạn và điểm FIGO quyết định đơn hay đa hóa trị.
+7. GTN nhạy hóa trị
+  - Khỏi bệnh cao tại trung tâm chuyên sâu.
+8. Không sinh thiết nhân di căn âm đạo dễ băng huyết.
+9. PSTT hCG thấp, phẫu thuật thường quyết định.
+10. Mang thai lại sau khi hết lịch theo dõi: toàn phần 6 tháng, bán phần khẳng định sau 1 tháng, GTN đã điều trị ít nhất 12 tháng sau điều trị.
+
+
+### 🛑 DỪNG 1 PHÚT — TỰ KIỂM TRA
+
+> 1. Khi nào đổi phác đồ vì kháng thuốc?
+>
+> *(Đáp án: hCG bình nguyên hoặc tăng qua 2 đến 3 chu kỳ điều trị, đánh giá lại giai đoạn và điểm tại trung tâm nguyên bào nuôi [NGOÀI ABSTRACT].)*
+
+## 13. GIỚI HẠN BẰNG CHỨNG
+
+- Lịch theo dõi hCG và hóa trị dự phòng còn khác nhau giữa hướng dẫn, đối chiếu FIGO hiện hành.
+- Mô bệnh học và p57 cần trung tâm có kinh nghiệm phân biệt toàn phần bán phần.
+- GTN nguy cơ cao và PSTT cần trung tâm nguyên bào nuôi chuyên sâu.
+- Liều hóa trị, lịch hCG và chỉ định anti-D lúc hút nạo đã đối chiếu toàn văn FIGO cập nhật mới nhất; các nguồn còn lại chỉ đọc abstract và metadata, liều anti-D cụ thể theo chế phẩm và phác đồ máu tại cơ sở.
+- WARN citation audit của bài này: 0 WARN, 0 BLOCK (gate lại sau sửa, xem audit_report.md kèm bài). Journal Hematology/Oncology Clinics of North America là provisional Q3 chưa đối chiếu JCR/SJR.
+- FIGO 2025 yêu cầu hCG hàng tháng ít nhất 12 tháng sau điều trị GTN và tránh thai suốt kỳ, không phân biệt nguy cơ thấp hay cao cho mốc tối thiểu này; PSTT và ETT theo dõi tại trung tâm chuyên sâu.
+- Lịch thai trứng chưa hóa trị ngắn hơn lịch GTN: toàn phần 6 tháng sau hCG bình thường, bán phần một lần khẳng định sau 1 tháng theo toàn văn FIGO 2025.
+
+## 14. TÀI LIỆU THAM KHẢO
+
+1. **Ngan HYS, Seckl MJ, Berkowitz RS (2025)** "Diagnosis and management of gestational trophoblastic disease: 2025 update." *International journal of gynaecology and obstetrics: the official organ of the International Federation of Gynaecology and Obstetrics.* PMID: 40631439. [TOÀN VĂN ĐÃ ĐỌC qua PubMed Central]
+&emsp;Tóm tắt định tính: Diagnosis and management of gestational trophoblastic disease: 2025 update.
+
+2. **Ngan HYS, Seckl MJ, Berkowitz RS (2021)** "Diagnosis and management of gestational trophoblastic disease: 2021 update." *International journal of gynaecology and obstetrics: the official organ of the International Federation of Gynaecology and Obstetrics.* PMID: 34669197. [FETCHED — chỉ abstract/metadata PubMed, chưa đọc toàn văn]
+&emsp;Tóm tắt định tính: Diagnosis and management of gestational trophoblastic disease: 2021 update.
+
+3. **Braga A, Paiva G, Barcellos M (2024)** "Diagnosis and Management of Molar Pregnancies." *Hematology/oncology clinics of North America.* PMID: 39242292. [FETCHED — chỉ abstract/metadata PubMed, chưa đọc toàn văn]
+&emsp;Tóm tắt định tính: Diagnosis and Management of Molar Pregnancies.
