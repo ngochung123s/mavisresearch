@@ -1,9 +1,9 @@
-/* HungMed UI next — opt-in only (?ui=next). Classic remains default. */
+/* HungMed UI next — official default. Classic fallback via ?ui=classic. */
 (function(){
 'use strict';
 var params=new URLSearchParams(location.search);
 var ui=params.get('ui');
-window.HM_UI_NEXT=(ui==='next');
+window.HM_UI_NEXT=(ui!=='classic');
 function withUi(url,next){var u=new URL(url,location.href);u.searchParams.set('ui',next?'next':'classic');return u.pathname.split('/').pop()+u.search+u.hash;}
 window.HM_UI={next:window.HM_UI_NEXT,classicUrl:function(){return withUi(location.href,false);},nextUrl:function(){return withUi(location.href,true);}};
 /* Valid UI-switch position handoff wins over the article #hash scroll in

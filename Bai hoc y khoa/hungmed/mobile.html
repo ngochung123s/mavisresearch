@@ -767,7 +767,7 @@
 
   <!-- NẠP DỮ LIỆU ĐÃ ĐÓNG GÓI SẴN -->
   <script src="data.js?v=20261230_021754"></script>
-  <script src="hungmed-library.js?v=20261230_ui_next4"></script>
+  <script src="hungmed-library.js?v=20261230_ui_next5"></script>
 
   <!-- APPLICATION SCRIPT LOGIC -->
   <script>
@@ -1036,7 +1036,7 @@
       if (homeWrap) homeWrap.scrollTop = 0;
 
       const kVal = currentSpecialty === 'ped' ? 'nhi' : currentSpecialty;
-      history.replaceState(null, '', `?k=${kVal}`+(window.HM_UI_NEXT?'&ui=next':''));
+      history.replaceState(null, '', `?k=${kVal}`+(window.HM_UI_NEXT?'&ui=next':'&ui=classic'));
     }
 
     function openSpecialtyFromMobileHome(spec) {
@@ -1268,7 +1268,7 @@
 
         items.forEach(l => {
           const row = document.createElement('a');
-          row.href = `?k=${currentSpecialty}&bai=${l.id}`;
+          row.href = `?k=${currentSpecialty}&bai=${l.id}${window.HM_UI_NEXT?'&ui=next':'&ui=classic'}`;
           row.id = `drawer-item-${l.id}`;
           row.className = 'lesson-row';
           row.title = l.title;
@@ -1321,7 +1321,7 @@
           itemsWrap.className = 'space-y-0.5 mt-0.5';
           items.forEach(function(l){
             const row = document.createElement('a');
-            row.href = `?k=${spec}&bai=${l.id}`;
+            row.href = `?k=${spec}&bai=${l.id}${window.HM_UI_NEXT?'&ui=next':'&ui=classic'}`;
             row.id = `drawer-cross-${l.id}`;
             row.className = 'lesson-row';
             row.title = l.title;
@@ -1875,7 +1875,7 @@
         listEl.appendChild(header);
         groups[groupTitle].forEach(l => {
           const row = document.createElement('a');
-          row.href = `?k=${currentSpecialty}&bai=${l.id}`;
+          row.href = `?k=${currentSpecialty}&bai=${l.id}${window.HM_UI_NEXT?'&ui=next':'&ui=classic'}`;
           row.className = 'lesson-row';
           row.title = l.title;
           const isCurrent = currentLesson && currentLesson.id === l.id;
@@ -2057,7 +2057,7 @@
     function updateUrlState(isNewHistoryItem = false) {
       if (isMobileHomeView || !currentLesson) {
         const kVal = currentSpecialty === 'ped' ? 'nhi' : currentSpecialty;
-        const newUrl = `?k=${kVal}`+(window.HM_UI_NEXT?'&ui=next':'');
+        const newUrl = `?k=${kVal}`+(window.HM_UI_NEXT?'&ui=next':'&ui=classic');
         if (isNewHistoryItem) history.pushState(null, '', newUrl);
         else history.replaceState(null, '', newUrl);
         return;
@@ -2066,7 +2066,7 @@
       // Chỉ gắn &xem= khi đang ở Nhi khoa (nguồn PED / Sách YTB); các môn khác không thêm.
       const xemPart = currentSpecialty === 'ped' ? `&xem=${mobileSource}` : '';
       const hashVal = window.location.hash || '';
-      const newUrl = `?k=${kVal}&bai=${currentLesson.id}${xemPart}`+(window.HM_UI_NEXT?'&ui=next':'')+hashVal;
+      const newUrl = `?k=${kVal}&bai=${currentLesson.id}${xemPart}`+(window.HM_UI_NEXT?'&ui=next':'&ui=classic')+hashVal;
       if (isNewHistoryItem) {
         history.pushState(null, '', newUrl);
       } else {
