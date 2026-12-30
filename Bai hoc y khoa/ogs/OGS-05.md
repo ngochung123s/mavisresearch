@@ -32,7 +32,9 @@ Hàm mới cho biết dụng cụ được thiết kế để kẹp cái gì.
 
 ### 1.1 Kẹp kim — hàm ngắn, rộng, giữ kim không quay
 
-![Kẹp kim Mayo-Hegar nhìn nghiêng: hàm ngắn và tù ở đầu trái, thân dài, hai vòng tay cầm và khóa răng cưa gần vòng ở đầu phải. Điểm dạy: hàm ngắn, rộng so với thân là dấu hiệu đầu tiên của kẹp kim, phân biệt với kẹp cầm máu hàm dài thon. Nguồn: Rschiedon, Wikimedia Commons, CC BY-SA 3.0, trang file https://commons.wikimedia.org/wiki/File:Naaldvoerder_Mayo-hegar.jpg , giấy phép https://creativecommons.org/licenses/by-sa/3.0/ , ảnh đã thu nhỏ từ 1596×850 xuống 1100×586, không cắt nội dung.](images/06_kep_kim_mayo_hegar.jpg)
+![Kẹp kim Mayo-Hegar nhìn nghiêng: hàm ngắn và tù ở đầu trái, thân dài, hai vòng tay cầm và khóa răng cưa gần vòng ở đầu phải. Điểm dạy: hàm ngắn, rộng so với thân là dấu hiệu đầu tiên của kẹp kim, phân biệt với kẹp cầm máu hàm dài thon. Nguồn: Rschiedon, Wikimedia Commons, CC BY-SA 3.0, trang file https://commons.wikimedia.org/wiki/File:Naaldvoerder_Mayo-hegar.jpg , giấy phép https://creativecommons.org/licenses/by-sa/3.0/ , ảnh đã thu nhỏ từ 1596×850 xuống 1100×586, không cắt nội dung.)](images/06_kep_kim_mayo_hegar.jpg)
+
+*Ảnh 06 — Rschiedon, [trang file Commons](https://commons.wikimedia.org/wiki/File:Naaldvoerder_Mayo-hegar.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/); thu nhỏ 1596×850 → 1100×586.*
 
 Kẹp kim giữ kim cong và đầu chỉ, không kẹp mô để cầm máu.
 
@@ -54,7 +56,9 @@ Cỡ kẹp kim phải hợp cỡ kim: kim lớn làm hỏng hàm mảnh, hàm l�
 
 ### 1.2 Kẹp cầm máu — hàm dài, khía ngang, khóa giữ lực kẹp
 
-![Kẹp cầm máu Kelly nằm ngang trên nền xám: hàm thon ở đầu trái có khía ngang, thân dài, khóa răng cưa thấy rõ trên thân dưới gần vòng tay cầm. Điểm dạy: hàm dài thon có khía ngang để kẹp mạch và mô chảy máu, khác hàm ngắn rộng của kẹp kim. Nguồn: Dan Bollinger, Wikimedia Commons, CC BY-SA 4.0, trang file https://commons.wikimedia.org/wiki/File:Circumcision_instrument_on_gray_background_-_Kelly_forceps.jpg , giấy phép https://creativecommons.org/licenses/by-sa/4.0 , ảnh đã thu nhỏ từ 4608×3456 xuống 1100×825, không cắt nội dung.](images/07_kep_cam_mau_kelly.jpg)
+![Kẹp cầm máu Kelly nằm ngang trên nền xám: hàm thon ở đầu trái có khía ngang, thân dài, khóa răng cưa thấy rõ trên thân dưới gần vòng tay cầm. Điểm dạy: hàm dài thon có khía ngang để kẹp mạch và mô chảy máu, khác hàm ngắn rộng của kẹp kim. Nguồn: Dan Bollinger, Wikimedia Commons, CC BY-SA 4.0, trang file https://commons.wikimedia.org/wiki/File:Circumcision_instrument_on_gray_background_-_Kelly_forceps.jpg , giấy phép https://creativecommons.org/licenses/by-sa/4.0 , ảnh đã thu nhỏ từ 4608×3456 xuống 1100×825, không cắt nội dung.)](images/07_kep_cam_mau_kelly.jpg)
+
+*Ảnh 07 — Dan Bollinger, [trang file Commons](https://commons.wikimedia.org/wiki/File:Circumcision_instrument_on_gray_background_-_Kelly_forceps.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); thu nhỏ và nén còn 900×675, dưới 150 KB.*
 
 Kẹp cầm máu kẹp mạch hoặc mô chảy máu tạm thời để buộc, đốt hoặc khâu tiếp.
 
@@ -78,7 +82,9 @@ Ba điểm kiểm này cũng ghi trong mục Basics của nguồn Saskatchewan �
 
 ### 1.3 Kẹp giữ mô — nhíp không khóa và kẹp có khóa
 
-![Bốn nhíp giữ mô Adson đặt song song trên khăn xanh: thân rộng có rãnh ngang ở giữa để cầm, đầu thuôn nhỏ; ảnh này không đủ rõ để khẳng định mọi đầu nhíp trong hình đều có răng. Điểm dạy: nhíp giữ mô không có vòng tay cầm và không có khóa, lực kẹp hoàn toàn do ngón tay, khác hẳn hai họ kẹp có khóa ở trên. Nguồn: SnowBink, Wikimedia Commons, CC0, trang file https://commons.wikimedia.org/wiki/File:Adson_00.jpg , giấy phép https://creativecommons.org/publicdomain/zero/1.0/ , ảnh đã thu nhỏ từ 1917×1371 xuống 960×687, không cắt nội dung.](images/08_nhip_giu_mo_adson.jpg)
+![Bốn nhíp giữ mô Adson đặt song song trên khăn xanh: thân rộng có rãnh ngang ở giữa để cầm, đầu thuôn nhỏ; ảnh này không đủ rõ để khẳng định mọi đầu nhíp trong hình đều có răng. Điểm dạy: nhíp giữ mô không có vòng tay cầm và không có khóa, lực kẹp hoàn toàn do ngón tay, khác hẳn hai họ kẹp có khóa ở trên. Nguồn: SnowBink, Wikimedia Commons, CC0, trang file https://commons.wikimedia.org/wiki/File:Adson_00.jpg , giấy phép https://creativecommons.org/publicdomain/zero/1.0/ , ảnh đã thu nhỏ từ 1917×1371 xuống 960×687, không cắt nội dung.)](images/08_nhip_giu_mo_adson.jpg)
+
+*Ảnh 08 — SnowBink, [trang file Commons](https://commons.wikimedia.org/wiki/File:Adson_00.jpg), [CC0](https://creativecommons.org/publicdomain/zero/1.0/); thu nhỏ và nén còn 900×644, dưới 150 KB.*
 
 Nhíp giữ mô dạng nhíp thường không có vòng và không có khóa.
 
@@ -363,7 +369,9 @@ Sai kiểu gì: kẹp sát mũi kim thì kim lắc và mất lực xuyên; kẹp
 
 Gỡ lỗi: đặt kim xuống pad, mở khóa, dùng nhíp xoay kim về đúng vị trí rồi nạp lại, không vừa cầm kim lơ lửng vừa sửa bằng ngón tay.
 
-![Chuỗi ảnh 1/3 nạp kim: kẹp kim cong giữ thân kim cong, mũi kim hướng sang trái, đầu gắn chỉ và sợi chỉ ở phía trên phải. Điểm dạy: nhìn rõ mũi kim, thân kim và đầu gắn chỉ trước khi quyết định hướng đưa; đây là hình minh họa nạp kim cho tay phải trong bối cảnh vi phẫu, không phải tỷ lệ kẹp bắt buộc cho mọi ca. Nguồn: Jacqueline Newton, Community Eye Health Journal 2023, CC BY-NC-SA 4.0, https://pmc.ncbi.nlm.nih.gov/articles/PMC10762700/ , ảnh giữ nguyên kích thước gốc 516×361.](images/09_nap_kim_huong_mui.jpg)
+![Chuỗi ảnh 1/3 nạp kim: kẹp kim cong giữ thân kim cong, mũi kim hướng sang trái, đầu gắn chỉ và sợi chỉ ở phía trên phải. Điểm dạy: nhìn rõ mũi kim, thân kim và đầu gắn chỉ trước khi quyết định hướng đưa; đây là hình minh họa nạp kim cho tay phải trong bối cảnh vi phẫu, không phải tỷ lệ kẹp bắt buộc cho mọi ca. Ảnh vi phẫu mắt, tách nhãn khỏi chuỗi pad. Nguồn: Figure 2, Newton và Jones, Community Eye Health Journal 2023.](images/09_nap_kim_huong_mui.jpg)
+
+*Ảnh 09 — Figure 2, Newton & Jones, [Community Eye Health Journal 2023, PMC10762700](https://pmc.ncbi.nlm.nih.gov/articles/PMC10762700/), [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) — chỉ dùng phi thương mại, chia sẻ tương tự; ảnh giữ nguyên 516×361.*
 
 ### 4.3 Điều khiển kim qua pad bằng xoay cổ tay, hai tay phối hợp
 
@@ -381,7 +389,9 @@ Bước 5: mở khóa, rút kẹp kim ra theo chiều ngược lại mà không 
 
 Bước 6: kéo chỉ qua tới khi còn đuôi ngắn đủ để thắt nút theo hướng dẫn của trạm, không kéo giật làm rách pad.
 
-![Chuỗi ảnh 2/3 đầu kim qua pad: tay trái dưới cầm kẹp kim, tay trên cầm nhíp đỡ gần điểm ra, đầu kim cong vừa lộ khỏi mặt pad, sợi chỉ xanh nằm trên pad. Điểm dạy: chỉ mở khóa và kẹp lại thân kim khi đã nhìn thấy đầu kim; tay giữ nhíp ở ngoài đường kim. Nguồn: Fine Touch Academy, trang e-learning https://www.finetouch.academy/e-learning , giấy phép chưa rõ, ảnh thu nhỏ từ 3200×1800 xuống 1100×619.](images/10_dau_kim_qua_pad.jpg)
+![Chuỗi ảnh 2/3 đầu kim qua mô hình: kẹp kim giữ thân kim ở phía trên vết rạch mô hình, nhíp ở phía dưới đỡ mép, đầu kim cong và sợi chỉ tím đã qua mô hình. Điểm dạy: chỉ mở khóa và kẹp lại thân kim khi đã nhìn thấy đầu kim; tay giữ nhíp ở ngoài đường kim. Khung hình trích tại giây 45 từ video khâu mũi rời trên mô hình.](images/10_dau_kim_qua_pad.jpg)
+
+*Ảnh 10 — Arif Alper Çevik, [trang file Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Simple_interrupted_stitch_suture_technique.webm), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/); khung hình trích từ video, không cắt nội dung.*
 
 Bước 7, kiểm soát kim còn gắn chỉ trước khi thắt nút: kim vẫn còn gắn với đầu chỉ dài, nên trước khi dùng kẹp kim để quấn chỉ thắt nút phải đưa kim về vùng giữ kim của trạm.
 
@@ -423,7 +433,9 @@ Kéo hai đầu chỉ ngược chiều nhau với lực đều, tay giữ thấp
 
 Nguồn đối chiếu tại chỗ: University of Saskatchewan, *How to Tie Knots*, mục Instrument Ties — “tighten both strands with even tension keeping hands down near ‘patient’” và các vòng sau “continue to alternate the throws… check that each throw and your completed knot is ‘square’ and the ends lie flat”, https://wcvm.usask.ca/vsac205/Lab2/how-to-tie-knots.php (truy cập 30/12/2026).
 
-![Chuỗi ảnh 3/3 quấn chỉ quanh đầu kẹp kim trên pad: tay trái giữ đầu chỉ dài, đầu kẹp kim nằm trên pad với một vòng chỉ quấn quanh đầu kẹp, đầu chỉ ngắn ở phía phải. Điểm dạy: ảnh chỉ cho thấy một vòng quấn; vòng tiếp theo phải quấn ngược chiều vòng này thì nút mới thành nút vuông nằm phẳng. Nguồn: Exmed, trang sản phẩm bàn tập khâu https://www.exmed.no/produkt/hudsuturtrener-7060 , giấy phép chưa rõ, ảnh thu nhỏ xuống 1100×825.](images/11_quan_chi_kep_kim_pad.jpg)
+![Chuỗi ảnh 3/3 nút dụng cụ trên mô hình: nút chỉ tím đã nằm phẳng ở đầu trên vết rạch, hai đầu chỉ chạy ngang, kẹp kim ở phía phải vừa kéo vòng nút xuống. Điểm dạy: vòng quấn tiếp theo phải ngược chiều vòng trước để nút vuông nằm phẳng như hình, không xoắn trượt. Khung hình trích tại giây 40 từ video thắt nút vuông bằng dụng cụ trên mô hình.](images/11_quan_chi_kep_kim_pad.jpg)
+
+*Ảnh 11 — Arif Alper Çevik, [trang file Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Square_knot_suture_technique_with_instruments.webm), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/); khung hình trích từ video, không cắt nội dung.*
 
 Vòng quấn tiếp theo đổi chiều quấn so với vòng trước, để nút thành nút vuông nằm phẳng thay vì nút xoắn trượt.
 
@@ -651,7 +663,7 @@ Lỗi hay mắc là sợ làm chậm ca nên nói giảm nhẹ mức độ lệc
 - MD0574, *Surgical Methods*, mục Technique of suture placement — chỉ đọc đoạn nạp kim qua bản lưu trữ, PARTIAL_ACCESS. https://armymedical.tpub.com/MD0574/Grasping-the-suture-needle-with-the-suture-holder-Surgical-Methods-45.htm
 - RCOG, *OSATS* — đọc toàn văn trang web, chỉ mượn cách tổ chức đánh giá và phản hồi, không nhập quota hay chứng nhận. https://www.rcog.org.uk/careers-and-training/training/assessment-and-progression-through-training/workplace-based-assessments-wpbas/osats/
 - CDC 2008 và WHO 2009 — giữ từ bản cũ, mục Sterilization và Surgical Safety Checklist, địa chỉ ở mục 3.2 và 3.3.
-- Ảnh: Wikimedia Commons và các nguồn giáo dục ghi trong từng chú thích ảnh kèm link trang file, link giấy phép khi có và xử lý thu nhỏ; đã soi mắt đối chiếu nội dung ảnh với điểm dạy của chú thích. Hai ảnh pad của Fine Touch Academy và Exmed chưa rõ giấy phép, ghi rõ trong chú thích.
+- Ảnh: Wikimedia Commons và các nguồn giáo dục ghi trong từng chú thích ảnh kèm link trang file, link giấy phép khi có và xử lý thu nhỏ; đã soi mắt đối chiếu nội dung ảnh với điểm dạy của chú thích. Hai ảnh pad 10/11 là khung hình trích từ video Wikimedia Commons CC BY 3.0 của Arif Alper Çevik, ghi công link bấm được dưới từng ảnh; ảnh Fine Touch Academy và Exmed chưa rõ quyền đã gỡ khỏi bản này.
 
 ## Giới hạn
 
