@@ -32,7 +32,7 @@ Hàm mới cho biết dụng cụ được thiết kế để kẹp cái gì.
 
 ### 1.1 Kẹp kim — hàm ngắn, rộng, giữ kim không quay
 
-![Kẹp kim Mayo-Hegar nhìn nghiêng: hàm ngắn và tù ở đầu trái, thân dài, hai vòng tay cầm và khóa răng cưa gần vòng ở đầu phải. Điểm dạy: hàm ngắn, rộng so với thân là dấu hiệu đầu tiên của kẹp kim, phân biệt với kẹp cầm máu hàm dài thon. Nguồn: Rschiedon, Wikimedia Commons, CC BY-SA 3.0.](images/06_kep_kim_mayo_hegar.jpg)
+![Kẹp kim Mayo-Hegar nhìn nghiêng: hàm ngắn và tù ở đầu trái, thân dài, hai vòng tay cầm và khóa răng cưa gần vòng ở đầu phải. Điểm dạy: hàm ngắn, rộng so với thân là dấu hiệu đầu tiên của kẹp kim, phân biệt với kẹp cầm máu hàm dài thon. Nguồn: Rschiedon, Wikimedia Commons, CC BY-SA 3.0, trang file https://commons.wikimedia.org/wiki/File:Naaldvoerder_Mayo-hegar.jpg , giấy phép https://creativecommons.org/licenses/by-sa/3.0/ , ảnh đã thu nhỏ từ 1596×850 xuống 1100×586, không cắt nội dung.](images/06_kep_kim_mayo_hegar.jpg)
 
 Kẹp kim giữ kim cong và đầu chỉ, không kẹp mô để cầm máu.
 
@@ -54,7 +54,7 @@ Cỡ kẹp kim phải hợp cỡ kim: kim lớn làm hỏng hàm mảnh, hàm l�
 
 ### 1.2 Kẹp cầm máu — hàm dài, khía ngang, khóa giữ lực kẹp
 
-![Kẹp cầm máu Kelly nằm ngang trên nền xám: hàm thon ở đầu trái có khía ngang, thân dài, khóa răng cưa thấy rõ trên thân dưới gần vòng tay cầm. Điểm dạy: hàm dài thon có khía ngang để kẹp mạch và mô chảy máu, khác hàm ngắn rộng của kẹp kim. Nguồn: Dan Bollinger, Wikimedia Commons, CC BY-SA 4.0.](images/07_kep_cam_mau_kelly.jpg)
+![Kẹp cầm máu Kelly nằm ngang trên nền xám: hàm thon ở đầu trái có khía ngang, thân dài, khóa răng cưa thấy rõ trên thân dưới gần vòng tay cầm. Điểm dạy: hàm dài thon có khía ngang để kẹp mạch và mô chảy máu, khác hàm ngắn rộng của kẹp kim. Nguồn: Dan Bollinger, Wikimedia Commons, CC BY-SA 4.0, trang file https://commons.wikimedia.org/wiki/File:Circumcision_instrument_on_gray_background_-_Kelly_forceps.jpg , giấy phép https://creativecommons.org/licenses/by-sa/4.0 , ảnh đã thu nhỏ từ 4608×3456 xuống 1100×825, không cắt nội dung.](images/07_kep_cam_mau_kelly.jpg)
 
 Kẹp cầm máu kẹp mạch hoặc mô chảy máu tạm thời để buộc, đốt hoặc khâu tiếp.
 
@@ -78,7 +78,7 @@ Ba điểm kiểm này cũng ghi trong mục Basics của nguồn Saskatchewan �
 
 ### 1.3 Kẹp giữ mô — nhíp không khóa và kẹp có khóa
 
-![Bốn nhíp giữ mô Adson đặt song song trên khăn xanh: thân rộng có rãnh ngang ở giữa để cầm, đầu thuôn nhỏ có răng mịn. Điểm dạy: nhíp giữ mô không có vòng tay cầm và không có khóa, lực kẹp hoàn toàn do ngón tay, khác hẳn hai họ kẹp có khóa ở trên. Nguồn: SnowBink, Wikimedia Commons, CC0.](images/08_nhip_giu_mo_adson.jpg)
+![Bốn nhíp giữ mô Adson đặt song song trên khăn xanh: thân rộng có rãnh ngang ở giữa để cầm, đầu thuôn nhỏ; ảnh này không đủ rõ để khẳng định mọi đầu nhíp trong hình đều có răng. Điểm dạy: nhíp giữ mô không có vòng tay cầm và không có khóa, lực kẹp hoàn toàn do ngón tay, khác hẳn hai họ kẹp có khóa ở trên. Nguồn: SnowBink, Wikimedia Commons, CC0, trang file https://commons.wikimedia.org/wiki/File:Adson_00.jpg , giấy phép https://creativecommons.org/publicdomain/zero/1.0/ , ảnh đã thu nhỏ từ 1917×1371 xuống 960×687, không cắt nội dung.](images/08_nhip_giu_mo_adson.jpg)
 
 Nhíp giữ mô dạng nhíp thường không có vòng và không có khóa.
 
@@ -170,15 +170,19 @@ Giây 0–5: người chuyển gọi tên dụng cụ và chiều hàm, ví dụ
 
 Giây 5–10: người chuyển cầm phần thân gần khóa, chừa trống vòng tay cầm cho ngón người nhận.
 
-Giây 10–15: đặt vòng tay cầm vào lòng bàn tay người nhận, đủ chắc để người nhận cảm nhận được dụng cụ đã tới tay.
+Giây 10–15: với dụng cụ không sắc, đặt vòng tay cầm vào lòng bàn tay người nhận, đủ chắc để người nhận cảm nhận được dụng cụ đã tới tay. Với vật sắc, không quay cảnh đưa tay sang tay làm mẫu mặc định: đặt vào vùng trung gian đã thỏa thuận và báo thành lời.
 
 Giây 15–20: người nhận nói “Đã nhận”, người chuyển mới buông tay.
 
-Giây 20–30: quay lại một lần chuyển sai, ngón người chuyển che mất vòng tay cầm, rồi dừng hình và hỏi người học lỗi ở đâu.
+Giây 20–30: quay lại một lần chuyển sai, ngón người chuyển che mất vòng tay cầm, rồi dừng hình và hỏi người học lỗi ở đâu. Thêm một lượt vật sắc: người chuyển đặt kẹp đã nạp kim vào vùng trung gian, nói “Kim ở khay trung gian, mũi hướng ra xa”, rút tay ra rồi người nhận mới cầm lên.
 
 Một ảnh tĩnh không chứng minh được cả chuỗi chuyển, nên khi chấm phải xem thao tác thật trên mô hình.
 
-### 2.2 Từng động tác chuyển dụng cụ vòng tay cầm
+### 2.2 Từng động tác chuyển dụng cụ vòng tay cầm không sắc
+
+Mục này chỉ áp dụng cho dụng cụ không sắc, ví dụ kẹp cầm máu chưa kẹp kim và kẹp giữ mô có khóa.
+
+Vật sắc và kẹp đã nạp kim đi theo mục 2.3, không đưa vào lòng bàn tay theo mặc định.
 
 Ai: người chuyển đứng đối diện chéo với người nhận khi bàn mổ cho phép.
 
@@ -194,6 +198,8 @@ Chiều dụng cụ: hàm hướng về phía sẽ dùng, đầu cong của kẹ
 
 Cùng nguồn trên ghi: “Place the instrument in the hands of the surgeon at the correct angle and position… so that the instrument can be used immediately, without the need to adjust it.”
 
+Nguồn CEH này viết cho bối cảnh vi phẫu mắt và minh họa thao tác cùng ngoại lệ chuyển trực tiếp trong bối cảnh đó; bài này không lấy chuyển trực tiếp vật sắc làm mặc định cho OGS.
+
 Xác nhận: nói tên dụng cụ, chờ người nhận nói đã nhận hoặc siết tay giữ, rồi mới buông.
 
 Sai kiểu gì: buông trước khi người nhận giữ chắc, đưa ngược chiều hàm, che vòng tay cầm, đưa khi chưa được yêu cầu.
@@ -202,17 +208,23 @@ Dừng và nói gì: chưa rõ người nhận muốn dụng cụ nào thì hỏ
 
 Người thuận tay trái cần chiều nạp kim và chiều đưa ngược lại, phải hỏi hoặc quan sát từ đầu ca.
 
-### 2.3 Chuyển vật sắc — kim đã nạp và dao
+### 2.3 Chuyển vật sắc — vùng trung gian là mặc định
 
-Kim đã nạp vào kẹp kim là vật sắc đang mở.
+Kim đã nạp vào kẹp kim, dao và mọi vật sắc đang mở không chuyển tay sang tay theo mặc định.
 
-Không đưa đầu kim hướng về tay người nhận.
+Mặc định là vùng trung gian (neutral zone) đã thỏa thuận trước trong ê-kíp: một khay, khăn, bàn Mayo hoặc đệm nam châm cố định mà cả hai người đều nhìn thấy.
 
-Cách an toàn tùy quy trình cơ sở: đặt vào khay trung gian đã thỏa thuận, hoặc đưa cán kẹp kim trước với đầu kim hướng ra xa hai bàn tay.
+Nguồn đối chiếu tại chỗ: CDC/NIOSH, *Bloodborne Pathogen Exposures Continue in Operating Room Settings*, mục 3 “The Neutral Zone or Hands-Free Technique” — ê-kíp chỉ định một vùng trung gian cho vật sắc như kẹp kim và dao, ví dụ khăn, bàn Mayo hoặc đệm nam châm, và hai người không đưa vật sắc trực tiếp qua lại, https://cdc.gov/niosh/bulletin/2023/sharps-or.html (truy cập 30/12/2026).
 
-Chưa thỏa thuận cách chuyển vật sắc trong ê-kíp thì hỏi trước khi đưa, không tự sáng tạo giữa ca.
+Từng động tác: người chuyển đặt vật sắc vào vùng trung gian với mũi hoặc lưỡi hướng ra xa vùng tay sẽ tới, nói rõ tên vật sắc, vị trí và hướng mũi, ví dụ “Kim đã nạp ở khay trung gian, mũi hướng ra xa anh”, rồi rút tay ra khỏi vùng trung gian.
 
-Nhận lại dụng cụ đã dùng cũng phải gọi tên và xác nhận như lúc đưa.
+Người nhận chỉ cầm lên sau khi tay người chuyển đã rời vùng trung gian và đã nghe rõ hướng mũi.
+
+Nhận lại vật sắc đã dùng cũng đi qua vùng trung gian và báo thành lời như lúc đưa.
+
+Chuyển trực tiếp tay sang tay chỉ là nhánh ngoại lệ khi ê-kíp đã thống nhất trước theo SOP cơ sở và nguồn áp dụng cho bối cảnh đó; ngoại lệ phải được nói rõ trước, không tự quyết giữa ca vì phẫu thuật viên đang chìa tay.
+
+Chưa thỏa thuận vùng trung gian hoặc chưa rõ ngoại lệ thì hỏi trước khi đưa, không tự sáng tạo giữa ca.
 
 Dụng cụ bẩn, hỏng hoặc rơi khỏi vùng vô khuẩn phải báo ngay và để riêng, không lặng lẽ đặt lại lên khay.
 
@@ -224,21 +236,25 @@ Bạn đang phụ, phẫu thuật viên chìa tay phải ra và nói “Kim.”
 
 Kẹp kim trong tay bạn đã nạp kim, đầu kim hướng về phía bạn.
 
+Ê-kíp chưa thỏa thuận ngoại lệ chuyển trực tiếp vật sắc.
+
 Bạn chọn bước nào?
 
 A. Xoay nhanh kẹp kim trong tay rồi đưa đầu kim về phía phẫu thuật viên cho dễ nhìn.
 
-B. Giữ nguyên chiều an toàn, đưa cán kẹp vào lòng bàn tay phẫu thuật viên, đầu kim hướng ra xa hai bàn tay, nói “Kim đã nạp” và chờ xác nhận.
+B. Đặt kẹp đã nạp kim vào vùng trung gian đã thỏa thuận, báo “Kim đã nạp ở khay trung gian, mũi hướng ra xa”, rút tay ra để phẫu thuật viên cầm lên.
 
-C. Đặt kẹp kim xuống khăn gần tay phẫu thuật viên mà không nói gì.
+C. Giữ nguyên chiều hiện tại và đưa cán kẹp vào lòng bàn tay phẫu thuật viên, đầu kim vẫn hướng về phía bạn.
 
 **Lời giải: B.**
 
+Vật sắc mặc định đi qua vùng trung gian kèm báo thành lời, không đưa tay sang tay khi chưa có ngoại lệ được ê-kíp thống nhất theo SOP.
+
+Đáp án C sai hai lớp: chuyển trực tiếp không phải mặc định, và đầu kim đang hướng về người chuyển nên không thể gọi đó là chiều an toàn.
+
 Xoay dụng cụ sắc trong tay gần người khác làm đầu kim quét qua vùng tay của cả hai người.
 
-Đặt xuống không nói khiến người nhận không biết kim ở đâu và chiều nào.
-
-Lỗi hay mắc là chỉ nghĩ tới tốc độ, quên xác nhận đã nhận trước khi buông tay.
+Lỗi hay mắc là thấy phẫu thuật viên chìa tay thì tự coi đó là thỏa thuận chuyển trực tiếp.
 
 ## 3. Nhóm dụng cụ, vô khuẩn, đếm và bệnh phẩm
 
@@ -327,7 +343,11 @@ Người thuận tay trái đổi vai hai tay tương ứng, nguyên tắc ba đ
 
 Bước 1: dùng nhíp hoặc để kim nằm yên trên pad, không dùng ngón tay giữ thân kim khi kẹp kim đang mở gần đó.
 
-Bước 2: đưa hàm kẹp kim tới thân kim, kẹp ở đoạn khoảng một phần ba từ đầu gắn chỉ về phía mũi kim, không kẹp ngay đầu gắn chỉ và không kẹp sát mũi.
+Bước 2: đưa hàm kẹp kim tới thân kim, kẹp ở đoạn khoảng một phần ba từ đầu gắn chỉ về phía mũi kim trong setup pad minh họa của trạm này, không kẹp ngay đầu gắn chỉ và không kẹp sát mũi.
+
+Tỷ lệ một phần ba ở đây là điểm bắt đầu để tập trên pad và để nhìn hình kim minh họa, không phải tỷ lệ bắt buộc cho mọi ca, mọi cỡ kim hay mọi đường vào.
+
+Nguồn Saskatchewan ghi vị trí kẹp kim thay đổi theo tình huống; giảng viên trạm phải nói rõ khi nào setup pad này không áp dụng.
 
 Nguồn đối chiếu tại chỗ: tài liệu huấn luyện MD0574, *Surgical Methods*, mục Technique of suture placement — “Grasp the needle with the needle holder one-third to one-half way down the needle from the point where the needle attaches”, bản lưu trữ tại https://armymedical.tpub.com/MD0574/Grasping-the-suture-needle-with-the-suture-holder-Surgical-Methods-45.htm (truy cập 30/12/2026; chỉ đọc đoạn này, phạm vi PARTIAL_ACCESS).
 
@@ -342,6 +362,8 @@ Dấu xác nhận đạt: giảng viên nhìn thấy điểm kẹp nằm ở đo
 Sai kiểu gì: kẹp sát mũi kim thì kim lắc và mất lực xuyên; kẹp ngay đầu gắn chỉ thì kim dễ cong, gãy hoặc tuột chỉ; kẹp xiên góc thì đường kim đi lệch khỏi đường cong của kim.
 
 Gỡ lỗi: đặt kim xuống pad, mở khóa, dùng nhíp xoay kim về đúng vị trí rồi nạp lại, không vừa cầm kim lơ lửng vừa sửa bằng ngón tay.
+
+![Chuỗi ảnh 1/3 nạp kim: kẹp kim cong giữ thân kim cong, mũi kim hướng sang trái, đầu gắn chỉ và sợi chỉ ở phía trên phải. Điểm dạy: nhìn rõ mũi kim, thân kim và đầu gắn chỉ trước khi quyết định hướng đưa; đây là hình minh họa nạp kim cho tay phải trong bối cảnh vi phẫu, không phải tỷ lệ kẹp bắt buộc cho mọi ca. Nguồn: Jacqueline Newton, Community Eye Health Journal 2023, CC BY-NC-SA 4.0, https://pmc.ncbi.nlm.nih.gov/articles/PMC10762700/ , ảnh giữ nguyên kích thước gốc 516×361.](images/09_nap_kim_huong_mui.jpg)
 
 ### 4.3 Điều khiển kim qua pad bằng xoay cổ tay, hai tay phối hợp
 
@@ -359,17 +381,37 @@ Bước 5: mở khóa, rút kẹp kim ra theo chiều ngược lại mà không 
 
 Bước 6: kéo chỉ qua tới khi còn đuôi ngắn đủ để thắt nút theo hướng dẫn của trạm, không kéo giật làm rách pad.
 
+![Chuỗi ảnh 2/3 đầu kim qua pad: tay trái dưới cầm kẹp kim, tay trên cầm nhíp đỡ gần điểm ra, đầu kim cong vừa lộ khỏi mặt pad, sợi chỉ xanh nằm trên pad. Điểm dạy: chỉ mở khóa và kẹp lại thân kim khi đã nhìn thấy đầu kim; tay giữ nhíp ở ngoài đường kim. Nguồn: Fine Touch Academy, trang e-learning https://www.finetouch.academy/e-learning , giấy phép chưa rõ, ảnh thu nhỏ từ 3200×1800 xuống 1100×619.](images/10_dau_kim_qua_pad.jpg)
+
+Bước 7, kiểm soát kim còn gắn chỉ trước khi thắt nút: kim vẫn còn gắn với đầu chỉ dài, nên trước khi dùng kẹp kim để quấn chỉ thắt nút phải đưa kim về vùng giữ kim của trạm.
+
+Vùng giữ kim của trạm là một góc pad hoặc khay nhỏ cố định, xa đường rạch và xa hai tay, do giảng viên chỉ định trước khi bắt đầu.
+
+Đặt kim nằm yên trong vùng giữ kim bằng kẹp kim hoặc nhíp, mũi kim hướng ra xa hai tay và hướng ra xa mép pad, rồi nói to “Kim ở vùng giữ” trước khi mở khóa thả kẹp kim ra để thắt nút.
+
+Không để kim treo lơ lửng theo sợi chỉ, không kẹp kim vào khăn cạnh tay, không đặt kim lẫn trong vòng chỉ trên pad.
+
+Trong lúc thắt nút, mắt phải quay lại kiểm kim còn nằm trong vùng giữ sau mỗi vòng quấn; kim xê dịch khỏi vùng giữ thì dừng thắt, kiểm soát lại kim rồi mới tiếp tục.
+
+Nếu kim còn nhìn thấy trên pad nhưng ngoài vùng giữ: dừng tay, báo người chấm, dùng nhíp hoặc kẹp kim đưa kim về vùng giữ, đối chiếu đủ một kim rồi mới học tiếp.
+
+Nếu mất dấu kim, không còn nhìn thấy kim: dừng ngay, giữ hai tay yên ngoài pad, không mò bằng ngón tay, không quét tay trên pad, báo người chấm ngay, cùng tìm bằng mắt và đối chiếu số kim trước khi học tiếp.
+
+Chưa tìm thấy và chưa đối chiếu xong thì không nạp kim khác, không thắt tiếp và không cắt chỉ.
+
 Dấu xác nhận đạt: điểm vào và điểm ra đối xứng qua đường rạch, pad không rách thêm, kim không quay trong hàm suốt đường đi.
 
 Sai kiểu gì: đẩy thẳng làm kim xé pad thành đường thẳng; tay giữ nhíp nằm trên đường kim; mở khóa khi chưa thấy mũi kim; kéo chỉ quá tay làm đuôi chỉ biến mất vào pad.
 
-Điểm dừng của trạm: kim quay hoặc trượt trong hàm, pad bị kéo rách, hoặc mất dấu đầu kim thì dừng ngay, đặt dụng cụ xuống pad và nạp lại từ đầu.
+Điểm dừng của trạm: kim quay hoặc trượt trong hàm, pad bị kéo rách, kim rời vùng giữ, hoặc mất dấu đầu kim thì dừng ngay theo bước 7 ở trên; chỉ nạp lại từ đầu sau khi đã tìm thấy kim và đối chiếu đủ số kim.
 
 Đây là điểm dừng mô phỏng để sửa động tác, không phải chỉ dẫn xử trí trên người bệnh.
 
 ### 4.4 Khâu rời và thắt nút bằng dụng cụ
 
 Một mũi khâu rời gồm một lần qua kim và một nút thắt riêng cho mũi đó.
+
+Trước vòng quấn đầu tiên, kiểm lại kim còn gắn chỉ đã nằm trong vùng giữ kim theo bước 7 mục 4.3; chưa kiểm soát được kim thì chưa thắt nút.
 
 Sau khi kéo chỉ qua, tay không thuận giữ đầu chỉ dài, tay thuận giữ kẹp kim.
 
@@ -380,6 +422,8 @@ Quấn đầu chỉ dài quanh đầu kẹp kim theo số vòng giảng viên qu
 Kéo hai đầu chỉ ngược chiều nhau với lực đều, tay giữ thấp gần mặt pad, để vòng nút nằm phẳng xuống pad.
 
 Nguồn đối chiếu tại chỗ: University of Saskatchewan, *How to Tie Knots*, mục Instrument Ties — “tighten both strands with even tension keeping hands down near ‘patient’” và các vòng sau “continue to alternate the throws… check that each throw and your completed knot is ‘square’ and the ends lie flat”, https://wcvm.usask.ca/vsac205/Lab2/how-to-tie-knots.php (truy cập 30/12/2026).
+
+![Chuỗi ảnh 3/3 quấn chỉ quanh đầu kẹp kim trên pad: tay trái giữ đầu chỉ dài, đầu kẹp kim nằm trên pad với một vòng chỉ quấn quanh đầu kẹp, đầu chỉ ngắn ở phía phải. Điểm dạy: ảnh chỉ cho thấy một vòng quấn; vòng tiếp theo phải quấn ngược chiều vòng này thì nút mới thành nút vuông nằm phẳng. Nguồn: Exmed, trang sản phẩm bàn tập khâu https://www.exmed.no/produkt/hudsuturtrener-7060 , giấy phép chưa rõ, ảnh thu nhỏ xuống 1100×825.](images/11_quan_chi_kep_kim_pad.jpg)
 
 Vòng quấn tiếp theo đổi chiều quấn so với vòng trước, để nút thành nút vuông nằm phẳng thay vì nút xoắn trượt.
 
@@ -404,7 +448,8 @@ Không mang số vòng của pad sang áp cho mọi mô thật.
 | Nút xoắn, không nằm phẳng | Quấn cùng chiều mọi vòng, hoặc kéo lệch một đầu chỉ | Cắt bỏ nút trên pad, thắt lại với chiều quấn luân phiên và lực kéo đều hai tay |
 | Nút tuột khi kiểm | Thiếu vòng theo quy định của trạm, hoặc vòng đầu lỏng | Thắt lại đủ vòng của trạm, giữ lực đều, kiểm lại trước khi cắt chỉ |
 | Đuôi chỉ quá ngắn, không thắt được | Kéo chỉ qua quá tay ở bước kéo kim | Rút mũi khâu trên pad và làm lại, chừa đuôi theo hướng dẫn trạm |
-| Mất dấu đầu kim | Mở khóa trước khi thấy mũi kim, tay che phẫu trường mô hình | Dừng, không mò bằng ngón tay; báo giảng viên, tìm kim trên pad bằng mắt và nhíp |
+| Kim rời vùng giữ nhưng còn nhìn thấy | Thả kim theo sợi chỉ, đặt kim lẫn vòng chỉ trên pad | Dừng thắt, báo người chấm, đưa kim về vùng giữ bằng nhíp hoặc kẹp kim, đối chiếu đủ một kim rồi mới tiếp tục |
+| Mất dấu kim, không còn nhìn thấy | Mở khóa trước khi thấy mũi kim, tay che phẫu trường mô hình, kim rơi khỏi pad | Dừng, hai tay yên ngoài pad, không mò bằng ngón tay; báo người chấm, tìm bằng mắt và đối chiếu số kim; chưa tìm thấy thì không nạp kim khác, không thắt tiếp |
 
 ### Tự chọn bước kế tiếp 3 — kim quay giữa pad
 
@@ -440,13 +485,21 @@ Chặng 1, chọn dụng cụ: khay có kẹp kim, kẹp cầm máu, nhíp giữ
 
 Chặng 2, đặt tay: người học đặt tay ba điểm tựa, tay kia cầm nhíp, giảng viên làm mẫu nạp kim một lần.
 
-Chặng 3, thực hiện: nạp kim, qua một mũi khâu rời trên pad, thắt nút bằng dụng cụ.
+Chặng 3, giao dụng cụ: người chấm đóng vai phẫu thuật viên, yêu cầu lần lượt một kẹp thường không sắc rồi một kẹp đã nạp kim.
 
-Chặng 4, nhận lỗi: người chấm chỉ một kết quả cụ thể, ví dụ kim quay, nút xoắn hoặc pad rách, và hỏi nguyên nhân.
+Với kẹp thường, người học chuyển vào lòng bàn tay người chấm đúng chiều dùng ngay và chờ xác nhận mới buông.
 
-Chặng 5, sửa: người học làm lại đúng đoạn lỗi, không làm lại toàn bộ nếu lỗi khu trú.
+Với kẹp đã nạp kim, người học không đưa tay sang tay: đặt vào vùng trung gian đã chỉ định trên bàn trạm, báo tên, vị trí và hướng mũi thành lời, rút tay ra rồi người chấm mới cầm lên.
 
-Chặng 6, chấm và phản hồi: người chấm ghi mức từng tiêu chí và một việc phải sửa cho lần sau.
+Tiêu chí nhìn thấy được: vật sắc không đi qua lòng bàn tay, mũi kim hướng ra xa vùng tay sẽ tới, có câu báo thành lời, hai tay không cùng chạm vật sắc một lúc.
+
+Chặng 4, thực hiện: nạp kim, qua một mũi khâu rời trên pad, đưa kim về vùng giữ và báo thành lời, rồi thắt nút bằng dụng cụ.
+
+Chặng 5, nhận lỗi: người chấm chỉ một kết quả cụ thể, ví dụ kim quay, nút xoắn hoặc pad rách, và hỏi nguyên nhân.
+
+Chặng 6, sửa: người học làm lại đúng đoạn lỗi, không làm lại toàn bộ nếu lỗi khu trú.
+
+Chặng 7, chấm và phản hồi: người chấm ghi mức từng tiêu chí và một việc phải sửa cho lần sau.
 
 Tốc độ chỉ ghi nhận sau khi kiểm soát và an toàn đã đạt, không chấm nhanh mà sai.
 
@@ -455,15 +508,19 @@ Tốc độ chỉ ghi nhận sau khi kiểm soát và an toàn đã đạt, khô
 | Tiêu chí | Làm được | Được gợi ý | Chưa đạt |
 |---|---|---|---|
 | Chọn đúng họ kẹp và nói dấu hiệu hàm | □ | □ | □ |
+| Chuyển kẹp thường đúng chiều, chờ xác nhận mới buông | □ | □ | □ |
+| Vật sắc qua vùng trung gian, báo thành lời, rút tay trước khi người nhận cầm | □ | □ | □ |
 | Đặt tay ba điểm tựa, mở đóng khóa một tay | □ | □ | □ |
 | Nạp kim đúng đoạn, vuông góc với hàm | □ | □ | □ |
 | Tay giữ nhíp ngoài đường kim, nâng mép pad vừa đủ | □ | □ | □ |
 | Xoay cổ tay theo cong kim, điểm vào và ra đúng mốc | □ | □ | □ |
 | Thắt nút chiều quấn luân phiên, lực đều, nút nằm phẳng | □ | □ | □ |
 | Nhận ra lỗi của mình và nói cách sửa | □ | □ | □ |
+| Đưa kim còn gắn chỉ về vùng giữ và báo thành lời trước khi thắt nút | □ | □ | □ |
+| Kiểm soát và đếm kim trong trạm: kim luôn có vị trí biết rõ, mất dấu thì dừng và đối chiếu | □ | □ | □ |
 | Đếm lại kim và dụng cụ cuối trạm, báo thiếu hỏng | □ | □ | □ |
 
-Lỗi nặng, dừng trạm ngay: đầu kim hướng vào tay người khác, mò kim bằng ngón tay khi mất dấu đầu kim, cố ép kim đã quay qua pad, hoặc chạm vùng vô khuẩn mô phỏng rồi không báo.
+Lỗi nặng, dừng trạm ngay: đưa vật sắc tay sang tay ngoài ngoại lệ đã thống nhất, đầu kim hướng vào tay người khác, thắt nút khi kim chưa về vùng giữ, mò kim bằng ngón tay khi mất dấu kim, nạp kim khác khi chưa đối chiếu kim mất dấu, cố ép kim đã quay qua pad, hoặc chạm vùng vô khuẩn mô phỏng rồi không báo.
 
 Một lỗi nặng làm trạm chưa đạt bất kể các tiêu chí khác, và người học tập lại đoạn lỗi trước khi chấm lại.
 
@@ -473,11 +530,13 @@ Hoàn thành trạm khi không có lỗi nặng và mọi tiêu chí ở mức l
 
 Chuẩn bị: một pad có đường rạch, một kẹp kim, một kẹp cầm máu, một nhíp Adson, một sợi chỉ có kim cong do giảng viên chọn cho pad.
 
-Đề bài đọc to: “Hãy chọn dụng cụ giữ kim, nạp kim, khâu một mũi rời và thắt nút; trong lúc làm hãy nói to điểm vào, điểm ra và lúc bạn kiểm nút.”
+Đề bài đọc to: “Hãy chọn dụng cụ giữ kim, chuyển cho tôi một kẹp thường, xử lý yêu cầu đưa kẹp đã nạp kim, rồi nạp kim, khâu một mũi rời, đưa kim về vùng giữ và thắt nút; trong lúc làm hãy nói to điểm vào, điểm ra, vị trí kim và lúc bạn kiểm nút.”
 
 Người chấm cố ý đặt kẹp cầm máu nằm trên cùng khay để kiểm bước chọn.
 
-Kết quả mong đợi: người học loại kẹp cầm máu bằng dấu hiệu hàm dài khía ngang, nạp kim đúng đoạn, qua kim bằng xoay cổ tay, nút nằm phẳng và không tuột khi kiểm.
+Kết quả mong đợi: người học loại kẹp cầm máu bằng dấu hiệu hàm dài khía ngang, chuyển kẹp thường đúng chiều, đặt vật sắc vào vùng trung gian kèm báo thành lời, nạp kim đúng đoạn setup pad, qua kim bằng xoay cổ tay, đưa kim về vùng giữ trước khi thắt, nút nằm phẳng và không tuột khi kiểm.
+
+Trạng thái thử trạm: chưa có lượt người khác làm thử trạm bản sửa này; kịch bản trên không tự tuyên bố pass, cần một lượt thử thật với người chấm khác ghi kết quả từng tiêu chí.
 
 Nếu kim quay, người chấm không sửa hộ ngay mà hỏi: “Kim quay ở đoạn nào, bạn sẽ nạp lại ra sao?”
 
@@ -541,6 +600,8 @@ Lỗi hay mắc là sợ làm chậm ca nên nói giảm nhẹ mức độ lệc
 - Chạm vùng vô khuẩn khi chỉ tay.
 - Mở bao bì nghi ngờ vì sắp mổ.
 - Đưa dụng cụ khi chưa được yêu cầu, hoặc buông trước khi người nhận giữ chắc.
+- Đưa vật sắc tay sang tay vì thấy phẫu thuật viên chìa tay, chưa có ngoại lệ thống nhất.
+- Thắt nút khi kim còn gắn chỉ chưa về vùng giữ, hoặc nạp kim khác khi kim mất dấu chưa đối chiếu.
 - Đếm thầm một mình, không đọc to và đối chiếu.
 - Nhãn bệnh phẩm viết sau, không đọc lại.
 - Giấu thiết bị hỏng vì sợ bị trách.
@@ -563,7 +624,9 @@ Lỗi hay mắc là sợ làm chậm ca nên nói giảm nhẹ mức độ lệc
 - □ Phân nhóm dụng cụ theo chức năng và gọi tên theo hàm.
 - □ Kiểm bao bì, chỉ thị và báo bất thường đúng câu.
 - □ Không chạm vùng vô khuẩn.
-- □ Nhận và chuyển dụng cụ đúng chiều, chờ xác nhận mới buông.
+- □ Nhận và chuyển dụng cụ không sắc đúng chiều, chờ xác nhận mới buông.
+- □ Vật sắc qua vùng trung gian đã thỏa thuận, báo thành lời, rút tay trước khi người nhận cầm.
+- □ Kim còn gắn chỉ về vùng giữ trước khi thắt nút; mất dấu kim thì dừng, không mò, đối chiếu rồi mới tiếp tục.
 - □ Nạp kim đúng đoạn, vuông góc với hàm.
 - □ Qua kim bằng xoay cổ tay, tay giữ nhíp ngoài đường kim.
 - □ Thắt nút chiều quấn luân phiên, lực đều, kiểm nút nằm phẳng.
@@ -582,16 +645,20 @@ Lỗi hay mắc là sợ làm chậm ca nên nói giảm nhẹ mức độ lệc
 ## Nguồn và phạm vi đọc
 
 - University of Saskatchewan, VSAC Lab 1–2: *Needle Holders*, *Hemostatic Forceps*, *Tissue Forceps*, *How to Tie Knots* — đọc toàn văn trang web, kỹ năng nền trên mô hình, không phải guideline Sản Phụ khoa. https://wcvm.usask.ca/vsac205/Lab1/needle-holders.php
-- *Community Eye Health Journal*, “Assisting during microsurgery: tips for success”, mục Passing instruments và Handling sharps safely — đọc toàn văn trang web; bối cảnh vi phẫu, nguyên tắc chuyển dụng cụ áp dụng chung, chi tiết theo SOP cơ sở. https://cehjournal.org/articles/10.56920/cehj.760
+- CDC/NIOSH 2023, *Bloodborne Pathogen Exposures Continue in Operating Room Settings*, mục 3 “The Neutral Zone or Hands-Free Technique” — đọc toàn văn trang web; căn cứ mặc định vùng trung gian cho vật sắc. https://cdc.gov/niosh/bulletin/2023/sharps-or.html
+- *Community Eye Health Journal*, “Assisting during microsurgery: tips for success”, mục Passing instruments và Handling sharps safely — đọc toàn văn trang web; bối cảnh vi phẫu, chỉ minh họa thao tác và ngoại lệ chuyển trực tiếp trong bối cảnh đó, không làm mặc định OGS. https://cehjournal.org/articles/10.56920/cehj.760
+- Newton và Jones 2023, *Passing sutures*, Community Eye Health Journal, PMC10762700, CC BY-NC-SA 4.0 — hình nạp kim và hướng mũi. https://pmc.ncbi.nlm.nih.gov/articles/PMC10762700/
 - MD0574, *Surgical Methods*, mục Technique of suture placement — chỉ đọc đoạn nạp kim qua bản lưu trữ, PARTIAL_ACCESS. https://armymedical.tpub.com/MD0574/Grasping-the-suture-needle-with-the-suture-holder-Surgical-Methods-45.htm
 - RCOG, *OSATS* — đọc toàn văn trang web, chỉ mượn cách tổ chức đánh giá và phản hồi, không nhập quota hay chứng nhận. https://www.rcog.org.uk/careers-and-training/training/assessment-and-progression-through-training/workplace-based-assessments-wpbas/osats/
 - CDC 2008 và WHO 2009 — giữ từ bản cũ, mục Sterilization và Surgical Safety Checklist, địa chỉ ở mục 3.2 và 3.3.
-- Ảnh: Wikimedia Commons, giấy phép ghi trong từng chú thích ảnh; đã soi mắt đối chiếu hàm dụng cụ trong ảnh với điểm dạy của chú thích.
+- Ảnh: Wikimedia Commons và các nguồn giáo dục ghi trong từng chú thích ảnh kèm link trang file, link giấy phép khi có và xử lý thu nhỏ; đã soi mắt đối chiếu nội dung ảnh với điểm dạy của chú thích. Hai ảnh pad của Fine Touch Academy và Exmed chưa rõ giấy phép, ghi rõ trong chú thích.
 
 ## Giới hạn
 
 Danh mục dụng cụ, cỡ chỉ và kim, số vòng nút theo mô, quy trình đếm và vùng trung gian chuyển vật sắc cụ thể theo viện chưa xác minh; SOP viện chưa xác minh phải đối chiếu tại cơ sở trước khi phụ ca.
 
-Chưa có clip chuyển dụng cụ có phép dùng rõ ràng để nhúng, mục 2.1 là kịch bản quay tại trạm thay cho clip.
+Chưa có clip chuyển dụng cụ có phép dùng rõ ràng để nhúng, mục 2.1 là kịch bản quay tại trạm thay cho clip; chuỗi ba ảnh nạp kim, đầu kim qua pad và quấn chỉ ở mục 4.2–4.4 là ảnh nối bước, không thay lượt thử trạm thật.
+
+Trạm bản sửa chưa có người khác làm thử; chưa tuyên bố pass cho tới khi có lượt thử thật được ghi kết quả.
 
 Bài tập trên pad không thay đào tạo chính quy và không cấp quyền thao tác trên người bệnh.
