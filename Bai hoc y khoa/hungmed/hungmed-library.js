@@ -6,6 +6,14 @@ var ui=params.get('ui');
 window.HM_UI_NEXT=(ui==='next');
 function withUi(url,next){var u=new URL(url,location.href);u.searchParams.set('ui',next?'next':'classic');return u.pathname.split('/').pop()+u.search+u.hash;}
 window.HM_UI={next:window.HM_UI_NEXT,classicUrl:function(){return withUi(location.href,false);},nextUrl:function(){return withUi(location.href,true);}};
+/* Valid UI-switch position handoff wins over the article #hash scroll in
+   app/mobile init. Evaluated synchronously at script load (before init),
+   kept for this page load even after hmRestorePos consumes the session
+   entry, so the delayed hash timer cannot pull the reader back. Direct
+   #section links have no handoff and keep hash scrolling. */
+window.HM_POS_HANDOFF=(function(){try{var pos=JSON.parse(sessionStorage.getItem('hm_ui_pos')||'null');
+ if(!pos)return false;var q=new URLSearchParams(location.search);
+ return pos.k===q.get('k')&&pos.bai===q.get('bai')&&!!pos.bai&&Date.now()-pos.ts<=120000;}catch(e){return false;}})();
 function hmScrollEl(){var ids=['scrollViewport','mobileScrollViewport','homeViewWrap','mobileHomeViewWrap'];for(var i=0;i<ids.length;i++){var e=document.getElementById(ids[i]);if(e&&e.offsetParent!==null&&e.scrollHeight>e.clientHeight)return e;}return document.scrollingElement;}
 function hmCapturePos(){var vp=hmScrollEl(),top=vp===document.scrollingElement?window.scrollY:vp.scrollTop,head=null,off=0;
  var hs=document.querySelectorAll('#singleArticleBody h1,#singleArticleBody h2,#singleArticleBody h3,#mobileArticleBody h1,#mobileArticleBody h2,#mobileArticleBody h3');
@@ -138,9 +146,15 @@ window.HM_togglePin=function(spec){
   else btn.setAttribute('aria-label',(nowPinned?'Bỏ ghim ':'Ghim ')+spec);});
  var box=document.getElementById('hmPinnedList');
  if(box){var ctx=window.HM_ctx;
+  var ae=document.activeElement,focusIdx=-1;
+  if(ae&&box.contains(ae)){var rows=box.querySelectorAll('.hm-pinrow');
+   for(var r=0;r<rows.length;r++)if(rows[r].contains(ae)){focusIdx=r;break;}}
   box.innerHTML=p.length?p.map(function(sp){
    return '<div class="hm-pinrow"><a href="?k='+sp+'&ui=next">'+esc(ctx&&ctx.meta[sp]?ctx.meta[sp].name:sp)+'</a><button class="hm-pin" aria-pressed="true" aria-label="Bỏ ghim '+esc(ctx&&ctx.meta[sp]?ctx.meta[sp].name:sp)+'" data-pin="'+sp+'" onclick="HM_togglePin(\''+sp+'\')">\u{1F4CC}</button></div>';}).join('')
-   :'<p style="padding:14px" class="hm-sub">Chưa ghim bộ nào. Mở một bộ và bấm ghim.</p>';}};
+   :'<p style="padding:14px" class="hm-sub">Chưa ghim bộ nào. Mở một bộ và bấm ghim.</p>';
+  if(focusIdx>=0){var btns=box.querySelectorAll('.hm-pinrow button');
+   var tgt=btns[Math.min(focusIdx,btns.length-1)]||document.getElementById('hmPinnedHeading');
+   if(tgt)tgt.focus();}}};
 function lessonHref(spec,id){return '?k='+encodeURIComponent(spec)+'&bai='+encodeURIComponent(id)+'&ui=next';}
 function searchHtml(){return '<section class="hm-search" aria-label="Tra cứu"><input id="hmSearch" type="search" placeholder="Tìm bài, mã bài hoặc từ khóa…" aria-label="Tìm bài, mã bài hoặc từ khóa" autocomplete="off"><div id="hmResults" class="hm-results" hidden></div></section>';}
 function bindSearch(ctx){
@@ -172,7 +186,7 @@ window.HM_renderHome=function(container,ctx){window.HM_ctx=ctx;
  var bm=(typeof bmLoad==='function')?bmLoad():[];
  var resume=bm.length?'<section><h2>Tiếp tục học</h2><a class="hm-resume" href="'+lessonHref(bm[0].spec,bm[0].id)+'"><span class="hm-code">'+esc(bm[0].id)+'</span><strong style="display:block;margin:4px 0">'+esc(bm[0].title)+'</strong><span class="hm-sub">Đọc tiếp từ '+esc(bm[0].pct)+'% · '+esc(bm[0].specName||bm[0].spec)+'</span></a></section>':'';
  var p=pins();
- var pinned='<section><h2>Đã ghim</h2><div class="hm-pinned">'+(p.length?p.map(function(s){
+ var pinned='<section><h2 id="hmPinnedHeading" tabindex="-1">Đã ghim</h2><div class="hm-pinned" id="hmPinnedList">'+(p.length?p.map(function(s){
    return '<div class="hm-pinrow"><a href="?k='+s+'&ui=next">'+esc(ctx.meta[s].name)+'</a><button class="hm-pin" aria-pressed="true" aria-label="Bỏ ghim '+esc(ctx.meta[s].name)+'" data-pin="'+s+'" onclick="HM_togglePin(\''+s+'\')">📌</button></div>';}).join('')
    :'<p style="padding:14px" class="hm-sub">Chưa ghim bộ nào. Mở một bộ và bấm ghim.</p>')+'</div></section>';
  var cols=LIBRARY.map(function(col){return '<section><h3 class="hm-eyebrow">'+col[0]+'</h3>'+col[1].map(function(s){

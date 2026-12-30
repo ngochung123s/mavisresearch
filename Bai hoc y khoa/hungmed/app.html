@@ -834,7 +834,7 @@
 
 <!-- NẠP DỮ LIỆU ĐÃ ĐÓNG GÓI SẴN -->
 <script src="data.js?v=20261230_021754"></script>
-<script src="hungmed-library.js?v=20261230_ui_next3"></script>
+<script src="hungmed-library.js?v=20261230_ui_next4"></script>
 
 <!-- APPLICATION SCRIPT LOGIC -->
 <script>
@@ -1093,7 +1093,7 @@
       showHomeView();
     }
 
-    if (window.location.hash) {
+    if (window.location.hash && !window.HM_POS_HANDOFF) {
       setTimeout(() => {
         const target = document.getElementById(window.location.hash.slice(1));
         if (target) target.scrollIntoView({ behavior: 'smooth' });
