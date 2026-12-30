@@ -1,0 +1,43 @@
+{
+ "code": "OB-57",
+ "topic": "Khối phần phụ phân tầng nguy cơ",
+ "lesson": "OB-57_Khoi_phan_phu_phan_tang_nguy_co.md",
+ "words": 14444,
+ "images": [
+  "02_sieu_am_nang_don_gian.png",
+  "03_nang_xuat_huyet.jpg",
+  "04_nang_bi.jpg",
+  "05_u_lac_noi_mac.jpg",
+  "07_nang_lanh_tinh.jpg",
+  "08_rcog_gtg34_thuat_toan.png",
+  "09_sieu_am_khoi_ac_tinh.jpg"
+ ],
+ "image_count": 7,
+ "pmids": [
+  "2223684",
+  "25320247",
+  "27776072",
+  "30419112",
+  "31348225",
+  "31687921",
+  "32080051",
+  "35350465",
+  "38307807"
+ ],
+ "bundle_records": 9,
+ "gates": {
+  "citation": "24 occurrence, 0 BLOCK, 1 WARN",
+  "depth": "PASS",
+  "predelivery": "PASS 0 FAIL 0 WARN"
+ },
+ "push": false,
+ "stage": false,
+ "apkg": false,
+ "ngoai_abstract_labels": 142,
+ "abstract_verified_labels": 20,
+ "sources_file": "images/SOURCES.md",
+ "non_pmid_sources": [
+  "RCOG Green-top Guideline No. 62, 2011",
+  "RCOG Green-top Guideline No. 34, 2016, cập nhật nhỏ cuối năm 2025"
+ ]
+}

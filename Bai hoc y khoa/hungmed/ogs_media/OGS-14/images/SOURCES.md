@@ -1,0 +1,10 @@
+# Nguồn ảnh — đã soi mắt và truy URL gốc 29/12/2026
+
+| File | Lớp | URL gốc/media | Trang nguồn | SHA256 | Caption/điểm dạy |
+|---|---|---|---|---|---|
+| 01_toronto_camera_dung_cu.png | fallback | https://pie.med.utoronto.ca/TVASurg/pe/laparoscopy/assets/images/procedure-laparoscopy.png | https://pie.med.utoronto.ca/TVASurg/pe/laparoscopy/procedures.html | 63cc3ea686d34cf66d82d7d599955cf48df42a2d170e04110062c84be58284a5 | Sơ đồ cắt dọc ổ bụng khi nội soi, nhãn Camera là ống soi và Instrument là dụng cụ, ruột nằm trên tử cung, hình nhỏ góc trên cho thấy tư thế người bệnh — điểm dạy: camera, dụng cụ, ruột và tử cung phải cùng nằm trong một bản đồ định hướng trước khi thao tác. Nguồn: Đại học Toronto, TVASurg. |
+| 05_don_cuc.jpg | fallback | https://www.mdpi.com/bioengineering/bioengineering-10-01363/article_deploy/html/images/bioengineering-10-01363-g004-550.jpg | https://www.mdpi.com/2577094 | 5e875483131325399a69d220dc4591d2062a7b6a7d4f6dcc44678e0a31f59f9c | Sơ đồ mạch điện đơn cực phía trên và lưỡng cực phía dưới kèm tay cầm — điểm dạy: đơn cực dòng qua cơ thể tới bản cực, lưỡng cực dòng chủ yếu giữa hai hàm. Nguồn: Bioengineering, MDPI. |
+| 07_aagl_mo_phong_noi_soi.jpg | association | https://photos.aagl.org/img/s/v-10/p3455244961-3.jpg | https://photos.aagl.org/ | 722f68206cc47cba8adc28422a41f38e18977056a50c79399b29b26c954b9968 | Học viên luyện hộp mô phỏng nội soi tại hội nghị — điểm dạy: mô phỏng đo thời gian, lỗi và chất lượng nút, không chỉ tốc độ. Nguồn: AAGL. |
+| 08_esge_geesea_hop_mo_phong.jpg | association | http://esge-services.org/files/2025/03/GESEA-Pelvictrainer-1.jpg | https://gesea.eu/ | f84db1d0b8a1b160ed2c4622dd139192c77d5d5cb4021aea3cfd5417c617c69c | Hộp luyện nội soi GESEA Pelvic Trainer — điểm dạy: luyện camera, phối hợp hai tay và khâu trong môi trường an toàn trước ca thật. Nguồn: ESGE, GESEA. |
+
+Ghi chú: association = ảnh do hiệp hội/tổ chức chuyên ngành phát hành trực tiếp; fallback = tạp chí, đại học, bệnh viện, PMC hoặc sách giáo khoa. Ảnh không truy được URL gốc đã bị thay. Giấy phép không dùng làm tiêu chí loại ảnh theo luật hiện hành; nguồn vẫn ghi rõ và nội dung đã soi mắt.

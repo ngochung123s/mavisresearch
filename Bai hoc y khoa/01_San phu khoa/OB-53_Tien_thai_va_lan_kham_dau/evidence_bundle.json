@@ -1,0 +1,1296 @@
+{
+ "schema_version": "1.0",
+ "created_at": "2026-12-29T18:01:57.037045+00:00",
+ "records": {
+  "pmid:30575679": {
+   "id": "pmid:30575679",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1097/AOG.0000000000003013"
+   },
+   "title": "ACOG Committee Opinion No. 762: Prepregnancy Counseling.",
+   "abstract": "The goal of prepregnancy care is to reduce the risk of adverse health effects for the woman, fetus, and neonate by working with the woman to optimize health, address modifiable risk factors, and provide education about healthy pregnancy. All those planning to initiate a pregnancy should be counseled, including heterosexual, lesbian, gay, bisexual, transgender, queer, intersex, asexual, and gender nonconforming individuals. Counseling can begin with the following question: \"Would you like to become pregnant in the next year?\" Prepregnancy counseling is appropriate whether the reproductive-aged patient is currently using contraception or planning pregnancy. Because health status and risk factors can change over time, prepregnancy counseling should occur several times during a woman's reproductive lifespan, increasing her opportunity for education and potentially maximizing her reproductive and pregnancy outcomes. Many chronic medical conditions such as diabetes, hypertension, psychiatric illness, and thyroid disease have implications for pregnancy outcomes and should be optimally managed before pregnancy. Counseling patients about optimal intervals between pregnancies may be helpful to reduce future complications. Assessment of the need for sexually transmitted infection screening should be performed at the time of prepregnancy counseling. Women who present for prepregnancy counseling should be offered screening for the same genetic conditions as recommended for pregnant women. All patients should be routinely asked about their use of alcohol, nicotine products, and drugs, including prescription opioids and other medications used for nonmedical reasons. Screening for intimate partner violence should occur during prepregnancy counseling. Female prepregnancy folic acid supplementation should be encouraged to reduce the risk of neural tube defects.",
+   "topics": [
+    "tiền thai",
+    "tư vấn trước mang thai",
+    "tối ưu hóa",
+    "kế hoạch sinh sản",
+    "prepregnancy",
+    "counseling"
+   ],
+   "journal": "Obstetrics and gynecology",
+   "year": 2019,
+   "publication_types": [
+    "Journal Article",
+    "Practice Guideline"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T16:17:04.168663+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed_efetch"
+   ],
+   "metadata_checked_at": "2026-12-29T16:17:04.168663+00:00",
+   "raw_sha256": [
+    "33d87969480d4111dea641623c104d22d99f648aa66c1c4f221c7ddf4afc1764"
+   ],
+   "official_source": {
+    "authority_verified": true,
+    "document_type": "Practice Guideline",
+    "current_version": true
+   },
+   "verification_label": "ABSTRACT VERIFIED — abstract PubMed, chưa đọc toàn văn",
+   "verification_scope": "claim gắn PMID trong thân bài đối chiếu abstract raw PubMed; liều/ngưỡng/mốc ngoài abstract gắn [NGOÀI ABSTRACT] tại chỗ"
+  },
+  "pmid:37526713": {
+   "id": "pmid:37526713",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1001/jama.2023.12876"
+   },
+   "title": "Folic Acid Supplementation to Prevent Neural Tube Defects: US Preventive Services Task Force Reaffirmation Recommendation Statement.",
+   "abstract": "Neural tube defects are among the most common congenital malformations in the US, with an estimated 3000 pregnancies affected each year. Many of these neural tube defects are caused by low folate levels in the body. The US Preventive Services Task Force (USPSTF) commissioned a reaffirmation evidence update on the benefits and harms of folic acid supplementation. Persons who are planning to or could become pregnant. The USPSTF concludes that, for persons who are planning to or could become pregnant, there is high certainty that folic acid supplementation has a substantial net benefit to prevent neural tube defects in their offspring. The USPSTF recommends that all persons planning to or who could become pregnant take a daily supplement containing 0.4 to 0.8 mg (400 to 800 μg) of folic acid. (A recommendation).",
+   "topics": [
+    "acid folic",
+    "folic",
+    "dị tật ống thần kinh",
+    "bổ sung",
+    "thụ thai",
+    "neural tube"
+   ],
+   "journal": "JAMA",
+   "year": 2023,
+   "publication_types": [
+    "Journal Article",
+    "Research Support, U.S. Gov't, P.H.S."
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T16:17:04.168663+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed_efetch"
+   ],
+   "metadata_checked_at": "2026-12-29T16:17:04.168663+00:00",
+   "raw_sha256": [
+    "6d1e5d715a95011b2541f66bf6326d542c2ed413446f63eeb7a02728c5df0123"
+   ],
+   "official_source": {
+    "authority_verified": false,
+    "document_type": "Journal Article",
+    "current_version": true
+   },
+   "verification_label": "ABSTRACT VERIFIED — abstract PubMed, chưa đọc toàn văn",
+   "verification_scope": "claim gắn PMID trong thân bài đối chiếu abstract raw PubMed; liều/ngưỡng/mốc ngoài abstract gắn [NGOÀI ABSTRACT] tại chỗ"
+  },
+  "pmid:30575676": {
+   "id": "pmid:30575676",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1097/AOG.0000000000003020"
+   },
+   "title": "ACOG Practice Bulletin No. 203: Chronic Hypertension in Pregnancy.",
+   "abstract": "Chronic hypertension is present in 0.9-1.5% of pregnant women () and may result in significant maternal, fetal, and neonatal morbidity and mortality. The rate of maternal chronic hypertension increased by 67% from 2000 to 2009, with the largest increase (87%) among African American women. This increase is largely secondary to the obesity epidemic and increasing maternal age (). The trend is expected to continue.The purpose of this document is to clarify the criteria used to define and diagnose chronic hypertension before or during pregnancy, to review the effects of chronic hypertension on pregnancy and vice versa, and to appraise the available evidence for management options. The purpose of these revised best practice recommendations is to provide a rational approach to chronic hypertension in pregnancy based on new research data and relevant pathophysiologic and pharmacologic considerations.",
+   "topics": [
+    "tăng huyết áp mạn",
+    "thai kỳ",
+    "huyết áp",
+    "tiền sản giật",
+    "chronic hypertension"
+   ],
+   "journal": "Obstetrics and gynecology",
+   "year": 2019,
+   "publication_types": [
+    "Journal Article",
+    "Practice Guideline"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T16:17:04.168663+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed_efetch"
+   ],
+   "metadata_checked_at": "2026-12-29T16:17:04.168663+00:00",
+   "raw_sha256": [
+    "dc420e92276fdf76afc168cf220e7df4dd906178609fcb5e188bc732b824f00f"
+   ],
+   "official_source": {
+    "authority_verified": true,
+    "document_type": "Practice Guideline",
+    "current_version": true
+   },
+   "verification_label": "ABSTRACT VERIFIED — abstract PubMed, chưa đọc toàn văn",
+   "verification_scope": "claim gắn PMID trong thân bài đối chiếu abstract raw PubMed; liều/ngưỡng/mốc ngoài abstract gắn [NGOÀI ABSTRACT] tại chỗ"
+  },
+  "pmid:34011882": {
+   "id": "pmid:34011882",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1097/AOG.0000000000004396"
+   },
+   "title": "Obesity in Pregnancy: ACOG Practice Bulletin Summary, Number 230.",
+   "abstract": "Obstetrician-gynecologists are the leading experts in the health care of women, and obesity is the most common medical condition in women of reproductive age. Obesity in women is such a common condition that the implications relative to pregnancy often are unrecognized, overlooked, or ignored because of the lack of specific evidence-based treatment options. The management of obesity requires long-term approaches ranging from population-based public health and economic initiatives to individual nutritional, behavioral, or surgical interventions. Therefore, an understanding of the management of obesity during pregnancy is essential, and management should begin before pregnancy and continue through the postpartum period. Although the care of the obese woman during pregnancy requires the involvement of the obstetrician or other obstetric care professional, additional health care professionals, such as nutritionists, can offer specific expertise related to management depending on the comfort level of the obstetric care professional. The purpose of this Practice Bulletin is to offer an integrated approach to the management of obesity in women of reproductive age who are planning a pregnancy.",
+   "topics": [
+    "béo phì",
+    "thai kỳ",
+    "kỳ thị",
+    "tư vấn",
+    "obesity"
+   ],
+   "journal": "Obstetrics and gynecology",
+   "year": 2021,
+   "publication_types": [
+    "Journal Article"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T16:17:04.168663+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed_efetch"
+   ],
+   "metadata_checked_at": "2026-12-29T16:17:04.168663+00:00",
+   "raw_sha256": [
+    "88e4ccbfbb56f5fa7213ad7de0d5007caea483014a70a264d60c4521bbce1a24"
+   ],
+   "official_source": {
+    "authority_verified": false,
+    "document_type": "Journal Article",
+    "current_version": true
+   },
+   "verification_label": "ABSTRACT VERIFIED — abstract PubMed, chưa đọc toàn văn",
+   "verification_scope": "claim gắn PMID trong thân bài đối chiếu abstract raw PubMed; liều/ngưỡng/mốc ngoài abstract gắn [NGOÀI ABSTRACT] tại chỗ"
+  },
+  "pmid:32332417": {
+   "id": "pmid:32332417",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1097/AOG.0000000000003822"
+   },
+   "title": "Tobacco and Nicotine Cessation During Pregnancy: ACOG Committee Opinion, Number 807.",
+   "abstract": "Pregnant women should be advised of the significant perinatal risks associated with tobacco use, including orofacial clefts, fetal growth restriction, placenta previa, abruptio placentae, preterm prelabor rupture of membranes, low birth weight, increased perinatal mortality, ectopic pregnancy, and decreased maternal thyroid function. Children born to women who smoke during pregnancy are at an increased risk of respiratory infections, asthma, infantile colic, bone fractures, and childhood obesity. Pregnancy influences many women to stop smoking, and approximately 54% of women who smoke before pregnancy quit smoking directly before or during pregnancy. Smoking cessation at any point in gestation benefits the pregnant woman and her fetus. The greatest benefit is observed with cessation before 15 weeks of gestation. Although cigarettes are the most commonly used tobacco product in pregnancy, alternative forms of tobacco use, such as e-cigarettes or vaping products, hookahs, and cigars, are increasingly common. Clinicians should advise cessation of tobacco products used in any form and provide motivational feedback. Although counseling and pregnancy-specific materials are effective cessation aids for many pregnant women, some women continue to use tobacco products. Clinicians should individualize care by offering psychosocial, behavioral, and pharmacotherapy interventions. Available cessation-aid services and resources, including digital resources, should be discussed and documented regularly at prenatal and postpartum follow-up visits.",
+   "topics": [
+    "thuốc lá",
+    "nicotine",
+    "cai thuốc",
+    "hút thuốc",
+    "tobacco"
+   ],
+   "journal": "Obstetrics and gynecology",
+   "year": 2020,
+   "publication_types": [
+    "Journal Article"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T16:17:04.168663+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed_efetch"
+   ],
+   "metadata_checked_at": "2026-12-29T16:17:04.168663+00:00",
+   "raw_sha256": [
+    "75a2a636da8dcd1356fd18fa1df643112831af9a04c5514c6eb5bc5274bf9f34"
+   ],
+   "official_source": {
+    "authority_verified": false,
+    "document_type": "Journal Article",
+    "current_version": true
+   },
+   "verification_label": "ABSTRACT VERIFIED — abstract PubMed, chưa đọc toàn văn",
+   "verification_scope": "claim gắn PMID trong thân bài đối chiếu abstract raw PubMed; liều/ngưỡng/mốc ngoài abstract gắn [NGOÀI ABSTRACT] tại chỗ"
+  },
+  "pmid:37486660": {
+   "id": "pmid:37486660",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1097/AOG.0000000000005200"
+   },
+   "title": "Screening and Diagnosis of Mental Health Conditions During Pregnancy and Postpartum: ACOG Clinical Practice Guideline No. 4.",
+   "abstract": "To review evidence on the current understanding of mental health conditions in pregnancy and postpartum, with a focus on mood and anxiety disorders, and to outline guidelines for screening and diagnosis that are consistent with best available scientific evidence. The conditions or symptoms reviewed include depression, anxiety and anxiety-related disorders, bipolar disorder, suicidality, and postpartum psychosis. For information on psychopharmacologic treatment and management, refer to American College of Obstetricians and Gynecologists (ACOG) Clinical Practice Guideline Number 5, \"Treatment and Management of Mental Health Conditions During Pregnancy and Postpartum\" (1). Pregnant or postpartum individuals with mental health conditions. Onset of these conditions may have predated the perinatal period or may have occurred for the first time in pregnancy or the first year postpartum or may have been exacerbated in that time. This guideline was developed using an a priori protocol in conjunction with a writing team consisting of one specialist in obstetrics and gynecology and one maternal-fetal medicine subspecialist appointed by the ACOG Committee on Clinical Practice Guidelines-Obstetrics and two external subject matter experts. ACOG medical librarians completed a comprehensive literature search for primary literature within Cochrane Library, Cochrane Collaboration Registry of Controlled Trials, EMBASE, PubMed, and MEDLINE. Studies that moved forward to the full-text screening stage were assessed by two authors from the writing team based on standardized inclusion and exclusion criteria. Included studies underwent quality assessment, and a modified GRADE (Grading of Recommendations Assessment, Development and Evaluation) evidence-to-decision framework was applied to interpret and translate the evidence into recommendation statements. This Clinical Practice Guideline includes recommendations on the screening and diagnosis of perinatal mental health conditions including depression, anxiety, bipolar disorder, acute postpartum psychosis, and the symptom of suicidality. Recommendations are classified by strength and evidence quality. Ungraded Good Practice Points are included to provide guidance when a formal recommendation could not be made because of inadequate or nonexistent evidence.",
+   "topics": [
+    "sức khỏe tâm thần",
+    "trầm cảm",
+    "lo âu",
+    "sàng lọc",
+    "sau sinh",
+    "mental health"
+   ],
+   "journal": "Obstetrics and gynecology",
+   "year": 2023,
+   "publication_types": [
+    "Journal Article",
+    "Practice Guideline"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T16:17:04.168663+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed_efetch"
+   ],
+   "metadata_checked_at": "2026-12-29T16:17:04.168663+00:00",
+   "raw_sha256": [
+    "5cc436791a166b48cf505162c5f74f6a48d43dbef56a68d76e8bb2b1a68165ca"
+   ],
+   "official_source": {
+    "authority_verified": true,
+    "document_type": "Practice Guideline",
+    "current_version": true
+   },
+   "verification_label": "ABSTRACT VERIFIED — abstract PubMed, chưa đọc toàn văn",
+   "verification_scope": "claim gắn PMID trong thân bài đối chiếu abstract raw PubMed; liều/ngưỡng/mốc ngoài abstract gắn [NGOÀI ABSTRACT] tại chỗ"
+  },
+  "pmid:28190290": {
+   "id": "pmid:28190290",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1111/1471-0528.14599"
+   },
+   "title": "WHO recommendations on antenatal care for a positive pregnancy experience-going beyond survival.",
+   "abstract": "",
+   "topics": [
+    "chăm sóc thai kỳ",
+    "trải nghiệm tích cực",
+    "khám thai",
+    "antenatal care",
+    "who"
+   ],
+   "journal": "BJOG : an international journal of obstetrics and gynaecology",
+   "year": 2017,
+   "publication_types": [
+    "Journal Article"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T16:17:04.168663+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed_efetch"
+   ],
+   "metadata_checked_at": "2026-12-29T16:17:04.168663+00:00",
+   "raw_sha256": [
+    "8c74f97b68a60c94975e5b3f969e9c025257254bf99e1d2b46035b0c5aa0dfd5"
+   ],
+   "official_source": {
+    "authority_verified": false,
+    "document_type": "Journal Article",
+    "current_version": true
+   },
+   "verification_label": "FETCHED — metadata PubMed, abstract trống, chưa đọc toàn văn",
+   "verification_scope": "claim gắn PMID trong thân bài đối chiếu abstract raw PubMed; liều/ngưỡng/mốc ngoài abstract gắn [NGOÀI ABSTRACT] tại chỗ"
+  },
+  "pmid:32976375": {
+   "id": "pmid:32976375",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1097/AOG.0000000000004107"
+   },
+   "title": "Screening for Fetal Chromosomal Abnormalities: ACOG Practice Bulletin Summary, Number 226.",
+   "abstract": "Prenatal testing for chromosomal abnormalities is designed to provide an accurate assessment of a patient's risk of carrying a fetus with a chromosomal disorder. A wide variety of prenatal screening and diagnostic tests are available; each offers varying levels of information and performance, and each has relative advantages and limitations. When considering screening test characteristics, no one test is superior in all circumstances, which results in the need for nuanced, patient-centered counseling from the obstetric care professional and complex decision making by the patient. Each patient should be counseled in each pregnancy about options for testing for fetal chromosomal abnormalities. It is important that obstetric care professionals be prepared to discuss not only the risk of fetal chromosomal abnormalities but also the relative benefits and limitations of the available screening and diagnostic tests. Testing for chromosomal abnormalities should be an informed patient choice based on provision of adequate and accurate information, the patient's clinical context, accessible health care resources, values, interests, and goals. All patients should be offered both screening and diagnostic tests, and all patients have the right to accept or decline testing after counseling.The purpose of this Practice Bulletin is to provide current information regarding the available screening test options available for fetal chromosomal abnormalities and to review their benefits, performance characteristics, and limitations. For information regarding prenatal diagnostic testing for genetic disorders, refer to Practice Bulletin No. 162, Prenatal Diagnostic Testing for Genetic Disorders. For additional information regarding counseling about genetic testing and communicating test results, refer to Committee Opinion No. 693, Counseling About Genetic Testing and Communication of Genetic Test Results. For information regarding carrier screening for genetic conditions, refer to Committee Opinion No. 690, Carrier Screening in the Age of Genomic Medicine, and Committee Opinion No. 691, Carrier Screening for Genetic Conditions. This Practice Bulletin has been revised to further clarify methods of screening for fetal chromosomal abnormalities, including expanded information regarding the use of cell-free DNA in all patients regardless of maternal age or baseline risk, and to add guidance related to patient counseling.",
+   "topics": [
+    "sàng lọc nhiễm sắc thể",
+    "thai",
+    "xét nghiệm sàng lọc",
+    "chẩn đoán",
+    "chromosomal"
+   ],
+   "journal": "Obstetrics and gynecology",
+   "year": 2020,
+   "publication_types": [
+    "Journal Article"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T16:17:04.168663+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed_efetch"
+   ],
+   "metadata_checked_at": "2026-12-29T16:17:04.168663+00:00",
+   "raw_sha256": [
+    "e4e8d6bd2fc5b7c58ca71d6b547efb4cee53a31538baaf68e8fc4284e2ba857e"
+   ],
+   "official_source": {
+    "authority_verified": false,
+    "document_type": "Journal Article",
+    "current_version": true
+   },
+   "verification_label": "ABSTRACT VERIFIED — abstract PubMed, chưa đọc toàn văn",
+   "verification_scope": "claim gắn PMID trong thân bài đối chiếu abstract raw PubMed; liều/ngưỡng/mốc ngoài abstract gắn [NGOÀI ABSTRACT] tại chỗ"
+  },
+  "pmid:32443079": {
+   "id": "pmid:32443079",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1097/AOG.0000000000003891"
+   },
+   "title": "Gestational Hypertension and Preeclampsia: ACOG Practice Bulletin, Number 222.",
+   "abstract": "Hypertensive disorders of pregnancy constitute one of the leading causes of maternal and perinatal mortality worldwide. It has been estimated that preeclampsia complicates 2-8% of pregnancies globally (). In Latin America and the Caribbean, hypertensive disorders are responsible for almost 26% of maternal deaths, whereas in Africa and Asia they contribute to 9% of deaths. Although maternal mortality is much lower in high-income countries than in developing countries, 16% of maternal deaths can be attributed to hypertensive disorders (). In the United States, the rate of preeclampsia increased by 25% between 1987 and 2004 (). Moreover, in comparison with women giving birth in 1980, those giving birth in 2003 were at 6.7-fold increased risk of severe preeclampsia (). This complication is costly: one study reported that in 2012 in the United States, the estimated cost of preeclampsia within the first 12 months of delivery was $2.18 billion ($1.03 billion for women and $1.15 billion for infants), which was disproportionately borne by premature births (). This Practice Bulletin will provide guidelines for the diagnosis and management of gestational hypertension and preeclampsia.",
+   "topics": [
+    "tăng huyết áp thai kỳ",
+    "tiền sản giật",
+    "huyết áp",
+    "gestational hypertension",
+    "preeclampsia"
+   ],
+   "journal": "Obstetrics and gynecology",
+   "year": 2020,
+   "publication_types": [
+    "Journal Article",
+    "Practice Guideline"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T16:17:04.168663+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed_efetch"
+   ],
+   "metadata_checked_at": "2026-12-29T16:17:04.168663+00:00",
+   "raw_sha256": [
+    "89ec26d59456cc467761278d7948ee3c6d7a84cf572d990ae66bee1f460e1920"
+   ],
+   "official_source": {
+    "authority_verified": true,
+    "document_type": "Practice Guideline",
+    "current_version": true
+   },
+   "verification_label": "ABSTRACT VERIFIED — abstract PubMed, chưa đọc toàn văn",
+   "verification_scope": "claim gắn PMID trong thân bài đối chiếu abstract raw PubMed; liều/ngưỡng/mốc ngoài abstract gắn [NGOÀI ABSTRACT] tại chỗ"
+  },
+  "pmid:34293770": {
+   "id": "pmid:34293770",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1097/AOG.0000000000004477"
+   },
+   "title": "Anemia in Pregnancy: ACOG Practice Bulletin, Number 233.",
+   "abstract": "Anemia, the most common hematologic abnormality, is a reduction in the concentration of erythrocytes or hemoglobin in blood. The two most common causes of anemia in pregnancy and the puerperium are iron deficiency and acute blood loss. Iron requirements increase during pregnancy, and a failure to maintain sufficient levels of iron may result in adverse maternal-fetal consequences. The purpose of this document is to provide a brief overview of the causes of anemia in pregnancy, review iron requirements, and provide recommendations for screening and clinical management of anemia during pregnancy.",
+   "topics": [
+    "thiếu máu",
+    "thai kỳ",
+    "sắt",
+    "hemoglobin",
+    "anemia"
+   ],
+   "journal": "Obstetrics and gynecology",
+   "year": 2021,
+   "publication_types": [
+    "Journal Article"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T16:17:04.168663+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed_efetch"
+   ],
+   "metadata_checked_at": "2026-12-29T16:17:04.168663+00:00",
+   "raw_sha256": [
+    "4c32842952bd3a7fe8debfcd04d62813390e1ebc8c5ef03791fee6c6c063ef7b"
+   ],
+   "official_source": {
+    "authority_verified": false,
+    "document_type": "Journal Article",
+    "current_version": true
+   },
+   "verification_label": "ABSTRACT VERIFIED — abstract PubMed, chưa đọc toàn văn",
+   "verification_scope": "claim gắn PMID trong thân bài đối chiếu abstract raw PubMed; liều/ngưỡng/mốc ngoài abstract gắn [NGOÀI ABSTRACT] tại chỗ"
+  },
+  "pmid:35363951": {
+   "id": "pmid:35363951",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1056/NEJMoa2201295"
+   },
+   "title": "Treatment for Mild Chronic Hypertension during Pregnancy.",
+   "abstract": "The benefits and safety of the treatment of mild chronic hypertension (blood pressure, <160/100 mm Hg) during pregnancy are uncertain. Data are needed on whether a strategy of targeting a blood pressure of less than 140/90 mm Hg reduces the incidence of adverse pregnancy outcomes without compromising fetal growth. In this open-label, multicenter, randomized trial, we assigned pregnant women with mild chronic hypertension and singleton fetuses at a gestational age of less than 23 weeks to receive antihypertensive medications recommended for use in pregnancy (active-treatment group) or to receive no such treatment unless severe hypertension (systolic pressure, ≥160 mm Hg; or diastolic pressure, ≥105 mm Hg) developed (control group). The primary outcome was a composite of preeclampsia with severe features, medically indicated preterm birth at less than 35 weeks' gestation, placental abruption, or fetal or neonatal death. The safety outcome was small-for-gestational-age birth weight below the 10th percentile for gestational age. Secondary outcomes included composites of serious neonatal or maternal complications, preeclampsia, and preterm birth. A total of 2408 women were enrolled in the trial. The incidence of a primary-outcome event was lower in the active-treatment group than in the control group (30.2% vs. 37.0%), for an adjusted risk ratio of 0.82 (95% confidence interval [CI], 0.74 to 0.92; P<0.001). The percentage of small-for-gestational-age birth weights below the 10th percentile was 11.2% in the active-treatment group and 10.4% in the control group (adjusted risk ratio, 1.04; 95% CI, 0.82 to 1.31; P = 0.76). The incidence of serious maternal complications was 2.1% and 2.8%, respectively (risk ratio, 0.75; 95% CI, 0.45 to 1.26), and the incidence of severe neonatal complications was 2.0% and 2.6% (risk ratio, 0.77; 95% CI, 0.45 to 1.30). The incidence of any preeclampsia in the two groups was 24.4% and 31.1%, respectively (risk ratio, 0.79; 95% CI, 0.69 to 0.89), and the incidence of preterm birth was 27.5% and 31.4% (risk ratio, 0.87; 95% CI, 0.77 to 0.99). In pregnant women with mild chronic hypertension, a strategy of targeting a blood pressure of less than 140/90 mm Hg was associated with better pregnancy outcomes than a strategy of reserving treatment only for severe hypertension, with no increase in the risk of small-for-gestational-age birth weight. (Funded by the National Heart, Lung, and Blood Institute; CHAP ClinicalTrials.gov number, NCT02299414.).\n\n[VI] Điều trị tăng huyết áp mạn nhẹ trong thai tới đích thấp hơn giúp giảm kết cục bất lợi gộp mà không làm tăng rõ thai nhỏ so với tuổi thai trong quần thể nghiên cứu.\n\nQuote used: Target blood pressure <140/90 mmHg in mild chronic hypertension during pregnancy; control group received treatment only for severe hypertension at >=160/105 mmHg.",
+   "topics": [
+    "tăng huyết áp mạn",
+    "huyết áp mục tiêu",
+    "chronic hypertension",
+    "blood pressure target"
+   ],
+   "journal": "The New England journal of medicine",
+   "year": 2022,
+   "publication_types": [
+    "Journal Article",
+    "Multicenter Study",
+    "Randomized Controlled Trial"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:49:18.033801+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed_efetch",
+    "pmc_full_text"
+   ],
+   "metadata_checked_at": "2026-12-29T17:49:18.033801+00:00",
+   "raw_sha256": [
+    "272e1533c8aa09efb22cc382562e49e2d8329e36abf31ead472f1472981b922f",
+    "30542312dcbfdcb54761e1ac15e7ceb4092869ead2337476e1257fb6bd5cf263"
+   ],
+   "official_source": {
+    "authority_verified": true,
+    "document_type": "Practice Guideline",
+    "current_version": true
+   },
+   "verification_label": "ABSTRACT VERIFIED — abstract PubMed chứa ngưỡng đích và ngưỡng điều trị nhóm chứng, chưa dùng làm ngưỡng cấp cứu",
+   "verification_scope": "abstract chứa target <140/90 và severe threshold của nhóm chứng; toàn văn PMC lưu raw",
+   "claim_quote": "Target blood pressure <140/90 mmHg in mild chronic hypertension during pregnancy; control group received treatment only for severe hypertension at >=160/105 mmHg.",
+   "full_text": {
+    "available": false,
+    "reuse_suitable": false,
+    "scope": "abstract chứa target <140/90 và severe threshold của nhóm chứng; toàn văn PMC lưu raw"
+   }
+  },
+  "pmid:29939940": {
+   "id": "pmid:29939940",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1097/AOG.0000000000002708"
+   },
+   "title": "ACOG Committee Opinion No. 743: Low-Dose Aspirin Use During Pregnancy.",
+   "abstract": "Low-dose aspirin has been used during pregnancy, most commonly to prevent or delay the onset of preeclampsia. The American College of Obstetricians and Gynecologists issued the Hypertension in Pregnancy Task Force Report recommending daily low-dose aspirin beginning in the late first trimester for women with a history of early-onset preeclampsia and preterm delivery at less than 34 0/7 weeks of gestation, or for women with more than one prior pregnancy complicated by preeclampsia. The U.S. Preventive Services Task Force published a similar guideline, although the list of indications for low-dose aspirin use was more expansive. Daily low-dose aspirin use in pregnancy is considered safe and is associated with a low likelihood of serious maternal, or fetal complications, or both, related to use. The American College of Obstetricians and Gynecologists and the Society for Maternal-Fetal Medicine support the U.S. Preventive Services Task Force guideline criteria for prevention of preeclampsia. Low-dose aspirin (81 mg/day) prophylaxis is recommended in women at high risk of preeclampsia and should be initiated between 12 weeks and 28 weeks of gestation (optimally before 16 weeks) and continued daily until delivery. Low-dose aspirin prophylaxis should be considered for women with more than one of several moderate risk factors for preeclampsia. Women at risk of preeclampsia are defined based on the presence of one or more high-risk factors (history of preeclampsia, multifetal gestation, renal disease, autoimmune disease, type 1 or type 2 diabetes, and chronic hypertension) or more than one of several moderate-risk factors (first pregnancy, maternal age of 35 years or older, a body mass index greater than 30, family history of preeclampsia, sociodemographic characteristics, and personal history factors). In the absence of high risk factors for preeclampsia, current evidence does not support the use of prophylactic low-dose aspirin for the prevention of early pregnancy loss, fetal growth restriction, stillbirth, or preterm birth.\n\n[VI] Aspirin liều thấp dự phòng tiền sản giật dành cho nhóm nguy cơ cao hoặc nhiều yếu tố nguy cơ trung bình, bắt đầu trong thai kỳ và dùng hằng ngày tới sinh.\n\nQuote used: Low-dose aspirin (81 mg/day) prophylaxis is recommended in women at high risk of preeclampsia and should be initiated between 12 weeks and 28 weeks of gestation (optimally before 16 weeks) and continued daily until delivery. High-risk factors include history of preeclampsia, multifetal gestation, renal disease, autoimmune disease, type 1 or type 2 diabetes, and chronic hypertension.",
+   "topics": [
+    "aspirin",
+    "tiền sản giật",
+    "dự phòng",
+    "preeclampsia prevention"
+   ],
+   "journal": "Obstetrics and gynecology",
+   "year": 2018,
+   "publication_types": [
+    "Journal Article"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:49:18.033801+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed_efetch"
+   ],
+   "metadata_checked_at": "2026-12-29T17:49:18.033801+00:00",
+   "raw_sha256": [
+    "ac04eef7bfef1c99145a0a083f88df2f72453b2d4e1e0e0f8c7d535041f7dda6"
+   ],
+   "official_source": {
+    "authority_verified": true,
+    "document_type": "Practice Guideline",
+    "current_version": true
+   },
+   "verification_label": "ABSTRACT VERIFIED — abstract PubMed chứa liều, cửa sổ bắt đầu và nhóm nguy cơ",
+   "verification_scope": "abstract chứa 81 mg/day, 12-28 tuần, tối ưu trước 16 tuần, hằng ngày tới sinh; không ghi buổi tối",
+   "claim_quote": "Low-dose aspirin (81 mg/day) prophylaxis is recommended in women at high risk of preeclampsia and should be initiated between 12 weeks and 28 weeks of gestation (optimally before 16 weeks) and continued daily until delivery. High-risk factors include history of preeclampsia, multifetal gestation, renal disease, autoimmune disease, type 1 or type 2 diabetes, and chronic hypertension.",
+   "full_text": {
+    "available": false,
+    "reuse_suitable": false,
+    "scope": "abstract chứa 81 mg/day, 12-28 tuần, tối ưu trước 16 tuần, hằng ngày tới sinh; không ghi buổi tối"
+   }
+  },
+  "pmid:41358885": {
+   "id": "pmid:41358885",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.2337/dc26-S015"
+   },
+   "title": "15. Management of Diabetes in Pregnancy: Standards of Care in Diabetes-2026.",
+   "abstract": "The American Diabetes Association (ADA) \"Standards of Care in Diabetes\" includes the ADA's current clinical practice recommendations and is intended to provide the components of diabetes care, general treatment goals and guidelines, and tools to evaluate quality of care. Members of the ADA Professional Practice Committee for Diabetes, an interprofessional expert committee, are responsible for updating the Standards of Care annually, or more frequently as warranted. For a detailed description of ADA standards, statements, and reports, as well as the evidence-grading system for ADA's clinical practice recommendations and a full list of Professional Practice Committee members, please refer to Introduction and Methodology. Readers who wish to comment on the Standards of Care are invited to do so at professional.diabetes.org/SOC.\n\n[VI] Tối ưu hóa đái tháo đường trước thụ thai gồm kiểm soát đường huyết an toàn và bổ sung folat quanh thụ thai để giảm dị tật bẩm sinh.\n\nQuote used: Preconception A1C <6.5% if it can be achieved without significant hypoglycemia. Prenatal vitamin with folic acid 400-800 micrograms/day before conception.",
+   "topics": [
+    "đái tháo đường",
+    "HbA1c",
+    "tiền thai",
+    "diabetes pregnancy"
+   ],
+   "journal": "Diabetes care",
+   "year": 2026,
+   "publication_types": [
+    "Journal Article",
+    "Review"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:49:18.033801+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed_efetch",
+    "pmc_full_text"
+   ],
+   "metadata_checked_at": "2026-12-29T17:49:18.033801+00:00",
+   "raw_sha256": [
+    "850dcd344d5aee986d09f8c2b06b121766b544d8ef8c5a5f98f246e44a6ecb89",
+    "b1824e937b214583766ff81abbe9028b8f4ffd33cef323b56b8c1eef82e705f2"
+   ],
+   "official_source": {
+    "authority_verified": true,
+    "document_type": "Practice Guideline",
+    "current_version": true
+   },
+   "verification_label": "FULL TEXT VERIFIED — toàn văn PMC của Standards of Care, mục quản lý đái tháo đường trong thai",
+   "verification_scope": "toàn văn PMC12690181 chứa A1C <6,5% nếu an toàn và folic 400-800 microgam/ngày",
+   "claim_quote": "Preconception A1C <6.5% if it can be achieved without significant hypoglycemia. Prenatal vitamin with folic acid 400-800 micrograms/day before conception.",
+   "full_text": {
+    "available": true,
+    "reuse_suitable": true,
+    "scope": "toàn văn PMC12690181 chứa A1C <6,5% nếu an toàn và folic 400-800 microgam/ngày"
+   }
+  },
+  "pmid:10429019": {
+   "id": "pmid:10429019",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1542/peds.104.2.325"
+   },
+   "title": "Folic acid for the prevention of neural tube defects. American Academy of Pediatrics. Committee on Genetics.",
+   "abstract": "The American Academy of Pediatrics endorses the US Public Health Service (USPHS) recommendation that all women capable of becoming pregnant consume 400 microgram of folic acid daily to prevent neural tube defects (NTDs). Studies have demonstrated that periconceptional folic acid supplementation can prevent 50% or more of NTDs such as spina bifida and anencephaly. For women who have previously had an NTD-affected pregnancy, the Centers for Disease Control and Prevention (CDC) recommends increasing the intake of folic acid to 4000 microgram per day beginning at least 1 month before conception and continuing through the first trimester. Implementation of these recommendations is essential for the primary prevention of these serious and disabling birth defects. Because fewer than 1 in 3 women consume the amount of folic acid recommended by the USPHS, the Academy notes that the prevention of NTDs depends on an urgent and effective campaign to close this prevention gap.\n\n[VI] Acid folic quanh thụ thai phòng dị tật ống thần kinh, và người từng có thai dị tật ống thần kinh cần liều cao hơn dưới giám sát chuyên khoa.\n\nQuote used: All women capable of becoming pregnant consume 400 microgram of folic acid daily. For women who have previously had an NTD-affected pregnancy, CDC recommends 4000 microgram per day beginning at least 1 month before conception and continuing through the first trimester.",
+   "topics": [
+    "acid folic",
+    "dị tật ống thần kinh",
+    "folic acid",
+    "neural tube defect"
+   ],
+   "journal": "Pediatrics",
+   "year": 1999,
+   "publication_types": [
+    "Guideline",
+    "Journal Article",
+    "Practice Guideline"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:49:18.033801+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed_efetch"
+   ],
+   "metadata_checked_at": "2026-12-29T17:49:18.033801+00:00",
+   "raw_sha256": [
+    "f5d4cd5fa7c94c6855cbd9aa00388800003d6efe53d9572966912f1224c17c0a"
+   ],
+   "official_source": {
+    "authority_verified": true,
+    "document_type": "Practice Guideline",
+    "current_version": true
+   },
+   "verification_label": "ABSTRACT VERIFIED — abstract PubMed chứa liều folat thường và liều cao sau thai dị tật ống thần kinh",
+   "verification_scope": "abstract chứa 400 microgam/ngày và 4000 microgam/ngày từ ít nhất 1 tháng trước thụ thai qua quý đầu sau thai NTD",
+   "claim_quote": "All women capable of becoming pregnant consume 400 microgram of folic acid daily. For women who have previously had an NTD-affected pregnancy, CDC recommends 4000 microgram per day beginning at least 1 month before conception and continuing through the first trimester.",
+   "full_text": {
+    "available": false,
+    "reuse_suitable": false,
+    "scope": "abstract chứa 400 microgam/ngày và 4000 microgam/ngày từ ít nhất 1 tháng trước thụ thai qua quý đầu sau thai NTD"
+   }
+  },
+  "pmid:29375183": {
+   "id": "pmid:29375183",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.18773/austprescr.2017.066"
+   },
+   "title": "Thyroid disorders in pregnancy and postpartum.",
+   "abstract": "[VI] Suy giáp đã biết cần tăng liều thyroxine khi xác nhận có thai và theo dõi chức năng tuyến giáp sát trong thai kỳ, rồi giảm liều sau sinh theo xét nghiệm.\n\nQuote used: For women known to have hypothyroidism, an increase in thyroxine dose by 20-40% when pregnancy is confirmed usually ensures they remain euthyroid. Figure summary: increase thyroxine by 30% once pregnancy confirmed; check TFTs 4 weekly in first trimester and 6-8 weekly thereafter; reduce dose postpartum and check TFTs at 6 weeks postpartum.",
+   "topics": [
+    "levothyroxine",
+    "suy giáp",
+    "thyroid pregnancy",
+    "hypothyroidism"
+   ],
+   "journal": "Australian prescriber",
+   "year": 2017,
+   "publication_types": [
+    "Journal Article",
+    "Review"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:49:18.033801+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed_efetch",
+    "publisher_full_text"
+   ],
+   "metadata_checked_at": "2026-12-29T17:49:18.033801+00:00",
+   "raw_sha256": [
+    "e2f7b683c60667d7b932d527c5214a97508036ffafe9a434784725649aacddf2",
+    "0a89b19cb61dafebc9819e90b9556c592b5671d7714dbc726875b88eca48505d"
+   ],
+   "official_source": {
+    "authority_verified": true,
+    "document_type": "Practice Guideline",
+    "current_version": true
+   },
+   "verification_label": "FULL TEXT VERIFIED — toàn văn PDF Australian Prescriber đã fetch từ nhà xuất bản",
+   "verification_scope": "toàn văn chứa tăng thyroxine 20-40%, hình tóm tắt tăng 30%, TFT mỗi 4 tuần quý đầu rồi 6-8 tuần",
+   "claim_quote": "For women known to have hypothyroidism, an increase in thyroxine dose by 20-40% when pregnancy is confirmed usually ensures they remain euthyroid. Figure summary: increase thyroxine by 30% once pregnancy confirmed; check TFTs 4 weekly in first trimester and 6-8 weekly thereafter; reduce dose postpartum and check TFTs at 6 weeks postpartum.",
+   "full_text": {
+    "available": true,
+    "reuse_suitable": true,
+    "scope": "toàn văn chứa tăng thyroxine 20-40%, hình tóm tắt tăng 30%, TFT mỗi 4 tuần quý đầu rồi 6-8 tuần"
+   }
+  },
+  "pmid:28426621": {
+   "id": "pmid:28426621",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1097/AOG.0000000000002046"
+   },
+   "title": "Committee Opinion No 700: Methods for Estimating the Due Date.",
+   "abstract": "Accurate dating of pregnancy is important to improve outcomes and is a research and public health imperative. As soon as data from the last menstrual period, the first accurate ultrasound examination, or both are obtained, the gestational age and the estimated due date (EDD) should be determined, discussed with the patient, and documented clearly in the medical record. Subsequent changes to the EDD should be reserved for rare circumstances, discussed with the patient, and documented clearly in the medical record. A pregnancy without an ultrasound examination that confirms or revises the EDD before 22 0/7 weeks of gestational age should be considered suboptimally dated. When determined from the methods outlined in this document for estimating the due date, gestational age at delivery represents the best obstetric estimate for the purpose of clinical care and should be recorded on the birth certificate. For the purposes of research and surveillance, the best obstetric estimate, rather than estimates based on the last menstrual period alone, should be used as the measure for gestational age.\n\n[VI] Định tuổi thai bằng chiều dài đầu mông quý đầu chính xác hơn các mốc muộn hơn, và chỉ định lại ngày dự sinh khi chênh lệch vượt ngưỡng theo tuổi thai.\n\nQuote used: Crown-rump length accuracy is +/-5-7 days. If CRL is >84 mm, accuracy decreases and second-trimester biometry should be used. Redating thresholds include >5 days up to 8 6/7 weeks and >7 days at 9 0/7 to 13 6/7 weeks.",
+   "topics": [
+    "CRL",
+    "định tuổi thai",
+    "ngày dự sinh",
+    "due date"
+   ],
+   "journal": "Obstetrics and gynecology",
+   "year": 2017,
+   "publication_types": [
+    "Journal Article",
+    "Practice Guideline"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:49:18.033801+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed_efetch",
+    "official_guideline_copy"
+   ],
+   "metadata_checked_at": "2026-12-29T17:49:18.033801+00:00",
+   "raw_sha256": [
+    "4d2f740ad6f133ae283272595bf90cc8de591e987c67238dd94d7afe38448559",
+    "9239b4616fce656010941017e27b59205fb85f36b3e602980d51dc5619337160"
+   ],
+   "official_source": {
+    "authority_verified": true,
+    "document_type": "Practice Guideline",
+    "current_version": true
+   },
+   "verification_label": "FULL TEXT VERIFIED — bản toàn văn ACOG lưu raw, host copy ghi rõ trong raw và ledger",
+   "verification_scope": "toàn văn bản copy host https://snmfmrp.com/wp-content/uploads/2018/04/methods-for-estimating-the-due-date-acog-2017.pdf chứa CRL +/-5-7 ngày, >84 mm và ngưỡng định lại",
+   "claim_quote": "Crown-rump length accuracy is +/-5-7 days. If CRL is >84 mm, accuracy decreases and second-trimester biometry should be used. Redating thresholds include >5 days up to 8 6/7 weeks and >7 days at 9 0/7 to 13 6/7 weeks.",
+   "full_text": {
+    "available": true,
+    "reuse_suitable": true,
+    "scope": "toàn văn bản copy host https://snmfmrp.com/wp-content/uploads/2018/04/methods-for-estimating-the-due-date-acog-2017.pdf chứa CRL +/-5-7 ngày, >84 mm và ngưỡng định lại"
+   }
+  },
+  "pmid:31977795": {
+   "id": "pmid:31977795",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1097/AOG.0000000000003644"
+   },
+   "title": "Prevention of Group B Streptococcal Early-Onset Disease in Newborns: ACOG Committee Opinion, Number 797.",
+   "abstract": "Group B streptococcus (GBS) is the leading cause of newborn infection. The primary risk factor for neonatal GBS early-onset disease (EOD) is maternal colonization of the genitourinary and gastrointestinal tracts. Approximately 50% of women who are colonized with GBS will transmit the bacteria to their newborns. Vertical transmission usually occurs during labor or after rupture of membranes. In the absence of intrapartum antibiotic prophylaxis, 1-2% of those newborns will develop GBS EOD. Other risk factors include gestational age of less than 37 weeks, very low birth weight, prolonged rupture of membranes, intraamniotic infection, young maternal age, and maternal black race. The key obstetric measures necessary for effective prevention of GBS EOD continue to include universal prenatal screening by vaginal-rectal culture, correct specimen collection and processing, appropriate implementation of intrapartum antibiotic prophylaxis, and coordination with pediatric care providers. The American College of Obstetricians and Gynecologists now recommends performing universal GBS screening between 36 0/7 and 37 6/7 weeks of gestation. All women whose vaginal-rectal cultures at 36 0/7-37 6/7 weeks of gestation are positive for GBS should receive appropriate intrapartum antibiotic prophylaxis unless a prelabor cesarean birth is performed in the setting of intact membranes. Although a shorter duration of recommended intrapartum antibiotics is less effective than 4 or more hours of prophylaxis, 2 hours of antibiotic exposure has been shown to reduce GBS vaginal colony counts and decrease the frequency of a clinical neonatal sepsis diagnosis. Obstetric interventions, when necessary, should not be delayed solely to provide 4 hours of antibiotic administration before birth. This Committee Opinion, including , , and , updates and replaces the obstetric components of the CDC 2010 guidelines, \"Prevention of Perinatal Group B Streptococcal Disease: Revised Guidelines From CDC, 2010.\"\n\n[VI] Sàng lọc liên cầu nhóm B cuối thai kỳ xác định người cần kháng sinh dự phòng khi chuyển dạ để phòng bệnh khởi phát sớm ở trẻ sơ sinh.\n\nQuote used: Universal screening at 36 0/7 to 37 6/7 weeks of gestation; intrapartum antibiotic prophylaxis for positive screening.",
+   "topics": [
+    "GBS",
+    "liên cầu nhóm B",
+    "sàng lọc",
+    "group B streptococcus"
+   ],
+   "journal": "Obstetrics and gynecology",
+   "year": 2020,
+   "publication_types": [
+    "Journal Article",
+    "Practice Guideline"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:49:18.033801+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed_efetch"
+   ],
+   "metadata_checked_at": "2026-12-29T17:49:18.033801+00:00",
+   "raw_sha256": [
+    "4c0c125a97367c362dade48c632afd6cddbba2d610bee384633e12e82d51a64f"
+   ],
+   "official_source": {
+    "authority_verified": true,
+    "document_type": "Practice Guideline",
+    "current_version": true
+   },
+   "verification_label": "ABSTRACT VERIFIED — abstract PubMed chứa cửa sổ sàng lọc và kháng sinh khi chuyển dạ",
+   "verification_scope": "abstract chứa sàng lọc 36 0/7-37 6/7 tuần và kháng sinh khi chuyển dạ nếu dương tính",
+   "claim_quote": "Universal screening at 36 0/7 to 37 6/7 weeks of gestation; intrapartum antibiotic prophylaxis for positive screening.",
+   "full_text": {
+    "available": false,
+    "reuse_suitable": false,
+    "scope": "abstract chứa sàng lọc 36 0/7-37 6/7 tuần và kháng sinh khi chuyển dạ nếu dương tính"
+   }
+  },
+  "official:cdc-vaccines-pregnancy": {
+   "id": "official:cdc-vaccines-pregnancy",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "official_id": "cdc-vaccines-pregnancy",
+    "url": "https://www.cdc.gov/vaccines-pregnancy/hcp/vaccination-guidelines/index.html"
+   },
+   "title": "Guidelines for Vaccinating Pregnant Women",
+   "abstract": "Influenza IIV/RIV recommended seasonally; LAIV contraindicated. RSV Abrysvo single dose at 32 weeks 0 days to 36 weeks 6 days seasonally, additional doses not recommended in subsequent pregnancies. Tdap during each pregnancy preferably early in 27-36 weeks. MMR contraindicated in pregnancy, vaccinate after pregnancy if indicated, avoid pregnancy for 28 days after MMR.\n\n[VI] Tiêm chủng trong thai ưu tiên cúm bất hoạt theo mùa, Tdap mỗi thai kỳ, RSV theo mùa và tuổi thai, tránh vắc xin sống trong thai và tiêm sau sinh khi có chỉ định.\n\nQuote used: Influenza IIV/RIV recommended seasonally; LAIV contraindicated. RSV Abrysvo single dose at 32 weeks 0 days to 36 weeks 6 days seasonally, additional doses not recommended in subsequent pregnancies. Tdap during each pregnancy preferably early in 27-36 weeks. MMR contraindicated in pregnancy, vaccinate after pregnancy if indicated, avoid pregnancy for 28 days after MMR.",
+   "topics": [
+    "tiêm chủng",
+    "Tdap",
+    "RSV",
+    "MMR",
+    "vaccines pregnancy"
+   ],
+   "journal": "CDC",
+   "year": 2026,
+   "publication_types": [
+    "Practice Guideline"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:49:18.033801+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "official_source"
+   ],
+   "metadata_checked_at": "2026-12-29T17:49:18.033801+00:00",
+   "raw_sha256": [
+    "9348c92f78e515e2cb2af18f6f084d34ed63fef42ffad2a76f30b93bcf29c834"
+   ],
+   "official_source": {
+    "authority_verified": true,
+    "document_type": "Practice Guideline",
+    "current_version": true
+   },
+   "verification_label": "FULL TEXT VERIFIED — trang guideline CDC đã fetch, quote lưu raw",
+   "verification_scope": "trang CDC chứa cúm IIV/RIV theo mùa, LAIV chống chỉ định, RSV 32+0-36+6 theo mùa không nhắc thai sau, Tdap mỗi thai kỳ ưu tiên sớm 27-36 tuần, MMR sau sinh và tránh thai 28 ngày",
+   "claim_quote": "Influenza IIV/RIV recommended seasonally; LAIV contraindicated. RSV Abrysvo single dose at 32 weeks 0 days to 36 weeks 6 days seasonally, additional doses not recommended in subsequent pregnancies. Tdap during each pregnancy preferably early in 27-36 weeks. MMR contraindicated in pregnancy, vaccinate after pregnancy if indicated, avoid pregnancy for 28 days after MMR.",
+   "full_text": {
+    "available": true,
+    "reuse_suitable": true,
+    "scope": "trang CDC chứa cúm IIV/RIV theo mùa, LAIV chống chỉ định, RSV 32+0-36+6 theo mùa không nhắc thai sau, Tdap mỗi thai kỳ ưu tiên sớm 27-36 tuần, MMR sau sinh và tránh thai 28 ngày"
+   }
+  },
+  "official:dailymed-rhogam": {
+   "id": "official:dailymed-rhogam",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "official_id": "dailymed-rhogam",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=d87e4d0b-2442-4135-b3f9-5c4f74845b87&type=pdf"
+   },
+   "title": "RhoGAM RhD Immune Globulin label",
+   "abstract": "RhoGAM 300 micrograms (1500 IU). Antepartum prophylaxis at 26-28 weeks. Within 72 hours after delivery of RhD-positive infant or after RhD-positive exposure. Additional dose when exposure exceeds 15 mL RhD-positive red blood cells. Antepartum dose does not replace postpartum dose if infant is RhD-positive.\n\n[VI] Anti-D dự phòng dùng cho mẹ RhD âm chưa đồng miễn dịch trước sinh, sau sinh trẻ RhD dương và sau sự kiện phơi nhiễm máu RhD dương, bổ sung theo thể tích hồng cầu thai.\n\nQuote used: RhoGAM 300 micrograms (1500 IU). Antepartum prophylaxis at 26-28 weeks. Within 72 hours after delivery of RhD-positive infant or after RhD-positive exposure. Additional dose when exposure exceeds 15 mL RhD-positive red blood cells. Antepartum dose does not replace postpartum dose if infant is RhD-positive.",
+   "topics": [
+    "anti-D",
+    "RhoGAM",
+    "RhD",
+    "immune globulin"
+   ],
+   "journal": "DailyMed",
+   "year": 2026,
+   "publication_types": [
+    "Practice Guideline"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:49:18.033801+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "official_label"
+   ],
+   "metadata_checked_at": "2026-12-29T17:49:18.033801+00:00",
+   "raw_sha256": [
+    "f406f9e5b628e257eb33465912e6b90bdc13cdb8f59e89c17d508b29c1d609dc"
+   ],
+   "official_source": {
+    "authority_verified": true,
+    "document_type": "Practice Guideline",
+    "current_version": true
+   },
+   "verification_label": "FULL TEXT VERIFIED — nhãn thuốc DailyMed đã fetch, quote lưu raw",
+   "verification_scope": "DailyMed setid d87e4d0b-2442-4135-b3f9-5c4f74845b87 chứa 300 microgam/1500 IU, 26-28 tuần, trong 72 giờ sau sinh/phơi nhiễm, bổ sung khi >15 mL hồng cầu RhD dương",
+   "claim_quote": "RhoGAM 300 micrograms (1500 IU). Antepartum prophylaxis at 26-28 weeks. Within 72 hours after delivery of RhD-positive infant or after RhD-positive exposure. Additional dose when exposure exceeds 15 mL RhD-positive red blood cells. Antepartum dose does not replace postpartum dose if infant is RhD-positive.",
+   "full_text": {
+    "available": true,
+    "reuse_suitable": true,
+    "scope": "DailyMed setid d87e4d0b-2442-4135-b3f9-5c4f74845b87 chứa 300 microgam/1500 IU, 26-28 tuần, trong 72 giờ sau sinh/phơi nhiễm, bổ sung khi >15 mL hồng cầu RhD dương"
+   }
+  },
+  "official:queensland-hypertension-pregnancy": {
+   "id": "official:queensland-hypertension-pregnancy",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "official_id": "queensland-hypertension-pregnancy",
+    "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0024/144168/f-hdp-summary.pdf"
+   },
+   "title": "Hypertension and pregnancy flowchart",
+   "abstract": "Severe hypertension sBP >=160 mmHg and/or dBP >=110 mmHg, treat to target BP <160/110 mmHg. Initial oral doses: labetalol 100 mg BD, nifedipine SR 30 mg once daily, methyldopa 125-250 mg BD. Hydralazine 5-10 mg IV bolus over 3-10 minutes every 20 minutes, maximum 30 mg. Non-severe target BP <=135/85 mmHg in Queensland system.\n\n[VI] Tăng huyết áp trong thai cần thuốc uống tuyến đầu an toàn, ngưỡng nặng xử trí khẩn và mục tiêu huyết áp theo hệ guideline đang dùng.\n\nQuote used: Severe hypertension sBP >=160 mmHg and/or dBP >=110 mmHg, treat to target BP <160/110 mmHg. Initial oral doses: labetalol 100 mg BD, nifedipine SR 30 mg once daily, methyldopa 125-250 mg BD. Hydralazine 5-10 mg IV bolus over 3-10 minutes every 20 minutes, maximum 30 mg. Non-severe target BP <=135/85 mmHg in Queensland system.",
+   "topics": [
+    "tăng huyết áp",
+    "labetalol",
+    "methyldopa",
+    "nifedipine",
+    "hydralazine"
+   ],
+   "journal": "Queensland Health",
+   "year": 2026,
+   "publication_types": [
+    "Practice Guideline"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:49:18.033801+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "official_source"
+   ],
+   "metadata_checked_at": "2026-12-29T17:49:18.033801+00:00",
+   "raw_sha256": [
+    "357484f0b8a28e097cf64e082dd97fbaad5023a7027901b13487c9f923062e16"
+   ],
+   "official_source": {
+    "authority_verified": true,
+    "document_type": "Practice Guideline",
+    "current_version": true
+   },
+   "verification_label": "FULL TEXT VERIFIED — flowchart guideline Queensland đã fetch qua trang chính thức, quote lưu raw",
+   "verification_scope": "flowchart Queensland F26.13-2-V10-R31 chứa ngưỡng nặng >=160/110, liều uống khởi đầu labetalol 100 mg BD, nifedipine SR 30 mg/ngày, methyldopa 125-250 mg BD, hydralazine 5-10 mg IV; target không nặng <=135/85 khác CHAP",
+   "claim_quote": "Severe hypertension sBP >=160 mmHg and/or dBP >=110 mmHg, treat to target BP <160/110 mmHg. Initial oral doses: labetalol 100 mg BD, nifedipine SR 30 mg once daily, methyldopa 125-250 mg BD. Hydralazine 5-10 mg IV bolus over 3-10 minutes every 20 minutes, maximum 30 mg. Non-severe target BP <=135/85 mmHg in Queensland system.",
+   "full_text": {
+    "available": true,
+    "reuse_suitable": true,
+    "scope": "flowchart Queensland F26.13-2-V10-R31 chứa ngưỡng nặng >=160/110, liều uống khởi đầu labetalol 100 mg BD, nifedipine SR 30 mg/ngày, methyldopa 125-250 mg BD, hydralazine 5-10 mg IV; target không nặng <=135/85 khác CHAP"
+   }
+  },
+  "official:dailymed-levothyroxine": {
+   "id": "official:dailymed-levothyroxine",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "official_id": "dailymed-levothyroxine",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=levothyroxine"
+   },
+   "title": "Levothyroxine sodium label",
+   "abstract": "Administer levothyroxine at least 4 hours before or after drugs known to interfere with absorption, including iron and calcium supplements.\n\n[VI] Levothyroxine hấp thu giảm bởi sắt, canxi và thuốc cản trở hấp thu, cần tách thời gian dùng.\n\nQuote used: Administer levothyroxine at least 4 hours before or after drugs known to interfere with absorption, including iron and calcium supplements.",
+   "topics": [
+    "levothyroxine",
+    "sắt",
+    "canxi",
+    "hấp thu"
+   ],
+   "journal": "DailyMed",
+   "year": 2026,
+   "publication_types": [
+    "Practice Guideline"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:49:18.033801+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "official_label"
+   ],
+   "metadata_checked_at": "2026-12-29T17:49:18.033801+00:00",
+   "raw_sha256": [
+    "7de4b04e0c598fb8ea97d856dfef71c29b93d9b6f43874204a9372e8c0d3bf7d"
+   ],
+   "official_source": {
+    "authority_verified": true,
+    "document_type": "Practice Guideline",
+    "current_version": true
+   },
+   "verification_label": "FULL TEXT VERIFIED — nhãn thuốc DailyMed đã fetch, quote lưu raw",
+   "verification_scope": "DailyMed setid 8849620a-5e8d-4031-884f-9a2817b050f2 chứa tách ít nhất 4 giờ khỏi thuốc cản trở hấp thu",
+   "claim_quote": "Administer levothyroxine at least 4 hours before or after drugs known to interfere with absorption, including iron and calcium supplements.",
+   "full_text": {
+    "available": true,
+    "reuse_suitable": true,
+    "scope": "DailyMed setid 8849620a-5e8d-4031-884f-9a2817b050f2 chứa tách ít nhất 4 giờ khỏi thuốc cản trở hấp thu"
+   }
+  },
+  "pmid:33496086": {
+   "id": "pmid:33496086",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.3346/jkms.2021.36.e27"
+   },
+   "title": "Clinical Practice Guidelines for Prenatal Aneuploidy Screening and Diagnostic Testing from Korean Society of Maternal-Fetal Medicine: (1) Prenatal Aneuploidy Screening.",
+   "abstract": "In 2019, the Korean Society of Maternal-Fetal Medicine developed the first Korean clinical practice guidelines for prenatal aneuploidy screening and diagnostic testing. These guidelines were developed by adapting established clinical practice guidelines in other countries that were searched systematically, and the guidelines aim to assist in decision making of healthcare providers providing prenatal care and to be used as a source for education and communication with pregnant women in Korea. This article delineates clinical practice guidelines specifically for maternal serum screening for fetal aneuploidy and cell-free DNA (cfDNA) screening. A total of 19 key questions (12 for maternal serum and 7 for cfDNA screening) were defined. The main recommendations are: 1) Pregnant women should be informed of common fetal aneuploidy that can be detected, risks for chromosomal abnormality according to the maternal age, detection rate and false positive rate for common fetal aneuploidy with each screening test, limitations, as well as the benefits and risks of invasive diagnostic testing, 2) It is ideal to give counseling about prenatal aneuploidy screening and diagnostic testing at the first prenatal visit, and counseling is recommended to be given early in pregnancy, 3) All pregnant women should be informed about maternal serum screening regardless of their age, 4) cfDNA screening can be used for the screening of trisomy 21, 18, 13 and sex-chromosome aneuploidy. It is not recommended for the screening of microdeletion, 5) The optimal timing of cfDNA screening is 10 weeks of gestation and beyond, and 6) cfDNA screening is not recommended for women with multiple gestations. The guideline was reviewed and approved by the Korean Academy of Medical Sciences.\n\n[VI] Sàng lọc cfDNA dùng cho trisomy phổ biến, thời điểm tối ưu từ mười tuần thai trở đi, kết quả dương tính cần tư vấn xét nghiệm chẩn đoán.\n\nQuote used: The optimal timing of cfDNA screening is 10 weeks of gestation and beyond",
+   "topics": [
+    "cfDNA",
+    "sàng lọc trước sinh",
+    "trisomy",
+    "cell-free DNA screening"
+   ],
+   "journal": "Journal of Korean medical science",
+   "year": 2021,
+   "publication_types": [
+    "Journal Article",
+    "Practice Guideline"
+   ],
+   "providers": [
+    "pubmed_efetch"
+   ],
+   "official_source": {
+    "authority_verified": true,
+    "document_type": "Practice Guideline",
+    "current_version": true
+   },
+   "verification_label": "ABSTRACT VERIFIED — abstract PubMed chứa thời điểm cfDNA từ mười tuần",
+   "verification_scope": "abstract chứa cfDNA screening optimal timing 10 weeks and beyond, trisomy 21/18/13",
+   "claim_quote": "The optimal timing of cfDNA screening is 10 weeks of gestation and beyond",
+   "full_text": {
+    "available": false,
+    "reuse_suitable": false,
+    "scope": "abstract chứa cfDNA screening optimal timing 10 weeks and beyond, trisomy 21/18/13"
+   },
+   "raw_sha256": [
+    "60a8b3d455d6c942d6899b7614844ba52e87bfccc648e8a3210030019d9645ec"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T18:01:57.037045+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "metadata_checked_at": "2026-12-29T18:01:57.037045+00:00"
+  },
+  "official:nice-ng201": {
+   "id": "official:nice-ng201",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "official_id": "nice-ng201",
+    "url": "https://www.nice.org.uk/guidance/ng201"
+   },
+   "title": "Antenatal care, NICE guideline NG201",
+   "abstract": "Offer pregnant women an ultrasound scan to take place between 18+0 weeks and 20+6 weeks to screen for fetal anomalies and determine placental location. Offer an ultrasound scan between 11+2 weeks and 14+1 weeks to determine gestational age, detect multiple pregnancy and screen for Down, Edwards and Patau syndromes if opted for.\n\n[VI] Siêu âm hình thái giữa thai kỳ theo cửa sổ NICE để sàng lọc dị tật và xác định vị trí bánh nhau; siêu âm quý đầu định tuổi và phát hiện đa thai.\n\nQuote used: Offer pregnant women an ultrasound scan to take place between 18+0 weeks and 20+6 weeks to screen for fetal anomalies and determine placental location.",
+   "topics": [
+    "antenatal care",
+    "siêu âm hình thái",
+    "NICE NG201",
+    "fetal anomaly scan"
+   ],
+   "journal": "NICE",
+   "year": 2021,
+   "publication_types": [
+    "Practice Guideline"
+   ],
+   "providers": [
+    "official_source"
+   ],
+   "official_source": {
+    "authority_verified": true,
+    "document_type": "Practice Guideline",
+    "current_version": true
+   },
+   "verification_label": "FULL TEXT VERIFIED — toàn văn HTML NICE NG201 đã fetch, quote lưu raw",
+   "verification_scope": "NICE NG201 mục 1.2.15 siêu âm 18+0 đến 20+6 tuần sàng lọc dị tật, mục 1.2.14 siêu âm 11+2 đến 14+1 tuần",
+   "claim_quote": "Offer pregnant women an ultrasound scan to take place between 18+0 weeks and 20+6 weeks to screen for fetal anomalies and determine placental location.",
+   "full_text": {
+    "available": true,
+    "reuse_suitable": true,
+    "scope": "NICE NG201 mục 1.2.15 siêu âm 18+0 đến 20+6 tuần sàng lọc dị tật, mục 1.2.14 siêu âm 11+2 đến 14+1 tuần"
+   },
+   "raw_sha256": [
+    "d3c34c4d4740bd79d82ea1d1b7f6970c17e1e7dd37dce554f6cb2d40d7450b19"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T18:01:57.037045+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "metadata_checked_at": "2026-12-29T18:01:57.037045+00:00"
+  }
+ },
+ "raw_objects": [
+  {
+   "provider": "official_source",
+   "retrieved_at": "2026-12-29T16:17:04.168663+00:00",
+   "sha256": "33d87969480d4111dea641623c104d22d99f648aa66c1c4f221c7ddf4afc1764",
+   "path": "raw/pubmed_30575679.json",
+   "media_type": "application/json",
+   "license": "public-domain"
+  },
+  {
+   "provider": "official_source",
+   "retrieved_at": "2026-12-29T16:17:04.168663+00:00",
+   "sha256": "6d1e5d715a95011b2541f66bf6326d542c2ed413446f63eeb7a02728c5df0123",
+   "path": "raw/pubmed_37526713.json",
+   "media_type": "application/json",
+   "license": "public-domain"
+  },
+  {
+   "provider": "official_source",
+   "retrieved_at": "2026-12-29T16:17:04.168663+00:00",
+   "sha256": "dc420e92276fdf76afc168cf220e7df4dd906178609fcb5e188bc732b824f00f",
+   "path": "raw/pubmed_30575676.json",
+   "media_type": "application/json",
+   "license": "public-domain"
+  },
+  {
+   "provider": "official_source",
+   "retrieved_at": "2026-12-29T16:17:04.168663+00:00",
+   "sha256": "88e4ccbfbb56f5fa7213ad7de0d5007caea483014a70a264d60c4521bbce1a24",
+   "path": "raw/pubmed_34011882.json",
+   "media_type": "application/json",
+   "license": "public-domain"
+  },
+  {
+   "provider": "official_source",
+   "retrieved_at": "2026-12-29T16:17:04.168663+00:00",
+   "sha256": "75a2a636da8dcd1356fd18fa1df643112831af9a04c5514c6eb5bc5274bf9f34",
+   "path": "raw/pubmed_32332417.json",
+   "media_type": "application/json",
+   "license": "public-domain"
+  },
+  {
+   "provider": "official_source",
+   "retrieved_at": "2026-12-29T16:17:04.168663+00:00",
+   "sha256": "5cc436791a166b48cf505162c5f74f6a48d43dbef56a68d76e8bb2b1a68165ca",
+   "path": "raw/pubmed_37486660.json",
+   "media_type": "application/json",
+   "license": "public-domain"
+  },
+  {
+   "provider": "official_source",
+   "retrieved_at": "2026-12-29T16:17:04.168663+00:00",
+   "sha256": "8c74f97b68a60c94975e5b3f969e9c025257254bf99e1d2b46035b0c5aa0dfd5",
+   "path": "raw/pubmed_28190290.json",
+   "media_type": "application/json",
+   "license": "public-domain"
+  },
+  {
+   "provider": "official_source",
+   "retrieved_at": "2026-12-29T16:17:04.168663+00:00",
+   "sha256": "e4e8d6bd2fc5b7c58ca71d6b547efb4cee53a31538baaf68e8fc4284e2ba857e",
+   "path": "raw/pubmed_32976375.json",
+   "media_type": "application/json",
+   "license": "public-domain"
+  },
+  {
+   "provider": "official_source",
+   "retrieved_at": "2026-12-29T16:17:04.168663+00:00",
+   "sha256": "89ec26d59456cc467761278d7948ee3c6d7a84cf572d990ae66bee1f460e1920",
+   "path": "raw/pubmed_32443079.json",
+   "media_type": "application/json",
+   "license": "public-domain"
+  },
+  {
+   "provider": "official_source",
+   "retrieved_at": "2026-12-29T16:17:04.168663+00:00",
+   "sha256": "4c32842952bd3a7fe8debfcd04d62813390e1ebc8c5ef03791fee6c6c063ef7b",
+   "path": "raw/pubmed_34293770.json",
+   "media_type": "application/json",
+   "license": "public-domain"
+  },
+  {
+   "provider": "pubmed_efetch",
+   "retrieved_at": "2026-12-29T17:49:18.033801+00:00",
+   "sha256": "272e1533c8aa09efb22cc382562e49e2d8329e36abf31ead472f1472981b922f",
+   "path": "raw/pubmed_35363951.json",
+   "media_type": "application/json",
+   "license": "public-domain"
+  },
+  {
+   "provider": "pmc_full_text",
+   "retrieved_at": "2026-12-29T17:49:18.033801+00:00",
+   "sha256": "30542312dcbfdcb54761e1ac15e7ceb4092869ead2337476e1257fb6bd5cf263",
+   "path": "raw/chap_pmc9575330.txt",
+   "media_type": "text/plain",
+   "license": "open-access"
+  },
+  {
+   "provider": "pubmed_efetch",
+   "retrieved_at": "2026-12-29T17:49:18.033801+00:00",
+   "sha256": "ac04eef7bfef1c99145a0a083f88df2f72453b2d4e1e0e0f8c7d535041f7dda6",
+   "path": "raw/pubmed_29939940.json",
+   "media_type": "application/json",
+   "license": "public-domain"
+  },
+  {
+   "provider": "pubmed_efetch",
+   "retrieved_at": "2026-12-29T17:49:18.033801+00:00",
+   "sha256": "850dcd344d5aee986d09f8c2b06b121766b544d8ef8c5a5f98f246e44a6ecb89",
+   "path": "raw/pubmed_41358885.json",
+   "media_type": "application/json",
+   "license": "public-domain"
+  },
+  {
+   "provider": "pmc_full_text",
+   "retrieved_at": "2026-12-29T17:49:18.033801+00:00",
+   "sha256": "b1824e937b214583766ff81abbe9028b8f4ffd33cef323b56b8c1eef82e705f2",
+   "path": "raw/ada2026_pmc12690181.txt",
+   "media_type": "text/plain",
+   "license": "open-access"
+  },
+  {
+   "provider": "pubmed_efetch",
+   "retrieved_at": "2026-12-29T17:49:18.033801+00:00",
+   "sha256": "f5d4cd5fa7c94c6855cbd9aa00388800003d6efe53d9572966912f1224c17c0a",
+   "path": "raw/pubmed_10429019.json",
+   "media_type": "application/json",
+   "license": "public-domain"
+  },
+  {
+   "provider": "pubmed_efetch",
+   "retrieved_at": "2026-12-29T17:49:18.033801+00:00",
+   "sha256": "e2f7b683c60667d7b932d527c5214a97508036ffafe9a434784725649aacddf2",
+   "path": "raw/pubmed_29375183.json",
+   "media_type": "application/json",
+   "license": "public-domain"
+  },
+  {
+   "provider": "publisher_full_text",
+   "retrieved_at": "2026-12-29T17:49:18.033801+00:00",
+   "sha256": "0a89b19cb61dafebc9819e90b9556c592b5671d7714dbc726875b88eca48505d",
+   "path": "raw/australian_prescriber_thyroid_pregnancy.txt",
+   "media_type": "text/plain",
+   "license": "publisher-open"
+  },
+  {
+   "provider": "pubmed_efetch",
+   "retrieved_at": "2026-12-29T17:49:18.033801+00:00",
+   "sha256": "4d2f740ad6f133ae283272595bf90cc8de591e987c67238dd94d7afe38448559",
+   "path": "raw/pubmed_28426621.json",
+   "media_type": "application/json",
+   "license": "public-domain"
+  },
+  {
+   "provider": "official_guideline_copy",
+   "retrieved_at": "2026-12-29T17:49:18.033801+00:00",
+   "sha256": "9239b4616fce656010941017e27b59205fb85f36b3e602980d51dc5619337160",
+   "path": "raw/acog700_due_date_full_text.txt",
+   "media_type": "text/plain",
+   "license": "host-copy"
+  },
+  {
+   "provider": "pubmed_efetch",
+   "retrieved_at": "2026-12-29T17:49:18.033801+00:00",
+   "sha256": "4c0c125a97367c362dade48c632afd6cddbba2d610bee384633e12e82d51a64f",
+   "path": "raw/pubmed_31977795.json",
+   "media_type": "application/json",
+   "license": "public-domain"
+  },
+  {
+   "provider": "official_source",
+   "retrieved_at": "2026-12-29T17:49:18.033801+00:00",
+   "sha256": "9348c92f78e515e2cb2af18f6f084d34ed63fef42ffad2a76f30b93bcf29c834",
+   "path": "raw/cdc_vaccines_pregnancy.html",
+   "media_type": "text/html",
+   "license": "official"
+  },
+  {
+   "provider": "official_label",
+   "retrieved_at": "2026-12-29T17:49:18.033801+00:00",
+   "sha256": "f406f9e5b628e257eb33465912e6b90bdc13cdb8f59e89c17d508b29c1d609dc",
+   "path": "raw/dailymed_rhogam_label.txt",
+   "media_type": "text/plain",
+   "license": "official-label"
+  },
+  {
+   "provider": "official_source",
+   "retrieved_at": "2026-12-29T17:49:18.033801+00:00",
+   "sha256": "357484f0b8a28e097cf64e082dd97fbaad5023a7027901b13487c9f923062e16",
+   "path": "raw/queensland_hypertension_flowchart_quote.txt",
+   "media_type": "text/plain",
+   "license": "official"
+  },
+  {
+   "provider": "official_label",
+   "retrieved_at": "2026-12-29T17:49:18.033801+00:00",
+   "sha256": "7de4b04e0c598fb8ea97d856dfef71c29b93d9b6f43874204a9372e8c0d3bf7d",
+   "path": "raw/dailymed_levothyroxine_label.txt",
+   "media_type": "text/plain",
+   "license": "official-label"
+  },
+  {
+   "provider": "pubmed_efetch",
+   "retrieved_at": "2026-12-29T18:01:57.037045+00:00",
+   "sha256": "60a8b3d455d6c942d6899b7614844ba52e87bfccc648e8a3210030019d9645ec",
+   "path": "raw/pubmed_33496086.json",
+   "media_type": "application/json",
+   "license": "public-domain"
+  },
+  {
+   "provider": "official_source",
+   "retrieved_at": "2026-12-29T18:01:57.037045+00:00",
+   "sha256": "d3c34c4d4740bd79d82ea1d1b7f6970c17e1e7dd37dce554f6cb2d40d7450b19",
+   "path": "raw/nice_ng201_antenatal.txt",
+   "media_type": "text/plain",
+   "license": "official-source"
+  }
+ ],
+ "providers": [
+  "pubmed_efetch",
+  "pmc_full_text",
+  "publisher_full_text",
+  "official_guideline_copy",
+  "official_source",
+  "official_label"
+ ],
+ "content_hash": "cfbb460c5ca13b47b0309a178b70124033e928e7bef0bc1e3d59338f116b19b5"
+}

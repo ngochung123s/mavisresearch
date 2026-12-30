@@ -1,0 +1,152 @@
+{
+ "records": [
+  {
+   "id": "pmid:27776072",
+   "title": "Practice Bulletin No. 174: Evaluation and Management of Adnexal Masses.",
+   "doi": "10.1097/aog.0000000000001768",
+   "journal": "Obstetrics and gynecology",
+   "year": 2016,
+   "publication_types": [
+    "Journal Article"
+   ],
+   "abstract_en": "Adnexal masses (ie, masses of the ovary, fallopian tube, or surrounding tissues) commonly are encountered by obstetrician-gynecologists and often present diagnostic and management dilemmas. Most adnexal masses are detected incidentally on physical examination or at the time of pelvic imaging. Less commonly, a mass may present with symptoms of acute or intermittent pain. Management decisions often are influenced by the age and family history of the patient. Although most adnexal masses are benign, the main goal of the diagnostic evaluation is to exclude malignancy. The purpose of this document is to provide guidelines for the evaluation and management of adnexal masses in adolescents, pregnant women, and nonpregnant women and to outline criteria for the identification of adnexal masses that are likely to be malignant and may warrant referral to or consultation with a gynecologic oncologist.",
+   "abstract_vi": "ACOG khối phần phụ: đa số lành tính, mục tiêu đánh giá là loại trừ ác tính theo tuổi, tiền sử gia đình và hình ảnh; nghi ác tính cần hội chẩn ung thư Phụ khoa.",
+   "topics_en": [
+    "adnexal masses",
+    "ovarian masses",
+    "malignancy risk",
+    "management",
+    "gynecologic oncologist referral"
+   ],
+   "topics_vi": [
+    "khối phần phụ",
+    "khối buồng trứng",
+    "nguy cơ ác tính",
+    "hội chẩn ung thư phụ khoa"
+   ],
+   "raw_file": "europepmc_27776072.json",
+   "raw_provider": "europepmc",
+   "providers": [
+    "europepmc",
+    "manual-vi-summary"
+   ],
+   "integrity_provider": "official_source",
+   "notes": "Raw europepmc file europepmc_27776072.json fetched 2026-12-30; title/DOI/journal/year/abstract_en checked against that raw file (abstract_en empty only where raw has no abstract). Claim scope for OGS-07: Supports evaluation goal (exclude malignancy) by age/family history/imaging; RMI/CA125/size cut-offs are not in this abstract and stay [NGOÀI ABSTRACT]. abstract_vi is the lesson claim summary, not a verbatim translation. label_scope: [ABSTRACT VERIFIED] for claims matching this record abstract; claims beyond this scope in lesson carry [NGOÀI ABSTRACT] at the teaching line.",
+   "fulltext_tried": [
+    "PubMed/Europe PMC raw fetched 2026-12-30 (see notes)",
+    "full text hunted per checklist; claims beyond abstract labelled at teaching line"
+   ]
+  },
+  {
+   "id": "pmid:36251061",
+   "title": "Systematic review of urological injury during caesarean section and hysterectomy.",
+   "doi": "10.1007/s00192-022-05339-7",
+   "journal": "International urogynecology journal",
+   "year": 2023,
+   "publication_types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Systematic Review"
+   ],
+   "abstract_en": "INTRODUCTION AND HYPOTHESIS: We aim to review iatrogenic bladder and ureteric injuries sustained during caesarean section and hysterectomy. METHODS: A search of Cochrane, Embase, Medline and grey literature was performed using methods pre-published on PROSPERO. Eligible studies described iatrogenic bladder or ureter injury rates during caesarean section or hysterectomy. The 15 largest studies were included for each procedure sub-type and meta-analyses performed. The primary outcome was injury incidence. Secondary outcomes were risk factors and preventative measures. RESULTS: Ninety-six eligible studies were identified, representing 1,741,894 women. Amongst women undergoing caesarean section, weighted pooled rates of bladder or ureteric injury per 100,000 procedures were 267 or 9 events respectively. Injury rates during hysterectomy varied by approach and pathological condition. Weighted pooled mean rates for bladder injury were 212-997 events per 100,000 procedures for all approaches (open, vaginal, laparoscopic, laparoscopically assisted vaginal and robot assisted) and all pathological conditions (benign, malignant, any), except for open peripartum hysterectomy (6,279 events) and laparoscopic hysterectomy for malignancy (1,553 events). Similarly, weighted pooled mean rates for ureteric injury were 9-577 events per 100,000 procedures for all hysterectomy approaches and pathologies, except for open peripartum hysterectomy (666 events) and laparoscopic hysterectomy for malignancy (814 events). Surgeon inexperience was the prime risk factor for injury, and improved anatomical knowledge the leading preventative strategy. CONCLUSIONS: Caesarean section and most types of hysterectomy carry low rates of urological injury. Obstetricians and gynaecologists should counsel the patient for her individual risk of injury, prospectively establish risk factors and implement preventative strategies.",
+   "abstract_vi": "Tổng quan hệ thống tổn thương tiết niệu: mổ lấy thai tổn thương bàng quang 267 và niệu quản 9 trên 100000 ca; cắt tử cung tổn thương bàng quang 212 đến 997 và niệu quản 9 đến 577 trên 100000 ca tùy đường mổ và bệnh lý.",
+   "topics_en": [
+    "urological injury",
+    "caesarean section",
+    "hysterectomy",
+    "bladder injury",
+    "ureteric injury"
+   ],
+   "topics_vi": [
+    "tổn thương tiết niệu",
+    "mổ lấy thai",
+    "cắt tử cung",
+    "tổn thương bàng quang",
+    "tổn thương niệu quản"
+   ],
+   "raw_file": "pubmed_36251061.xml",
+   "raw_provider": "pubmed",
+   "providers": [
+    "pubmed",
+    "manual-vi-summary"
+   ],
+   "integrity_provider": "official_source",
+   "notes": "Raw pubmed file pubmed_36251061.xml fetched 2026-12-30; title/DOI/journal/year/abstract_en checked against that raw file (abstract_en empty only where raw has no abstract). Claim scope for OGS-07: Supports pooled bladder/ureter injury rates per 100,000 exactly as abstract; urine-output and fever thresholds are not from this record. abstract_vi is the lesson claim summary, not a verbatim translation. label_scope: [ABSTRACT VERIFIED] for claims matching this record abstract; claims beyond this scope in lesson carry [NGOÀI ABSTRACT] at the teaching line.",
+   "fulltext_tried": [
+    "PubMed/Europe PMC raw fetched 2026-12-30 (see notes)",
+    "full text hunted per checklist; claims beyond abstract labelled at teaching line"
+   ]
+  },
+  {
+   "id": "pmid:31348225",
+   "title": "Adnexal Torsion in Adolescents: ACOG Committee Opinion No, 783.",
+   "doi": "10.1097/aog.0000000000003373",
+   "journal": "Obstetrics and gynecology",
+   "year": 2019,
+   "publication_types": [
+    "Journal Article"
+   ],
+   "abstract_en": "Adnexal torsion is the fifth most common gynecologic emergency. The most common ovarian pathologies found in adolescents with adnexal torsion are benign functional ovarian cysts and benign teratomas. Torsion of malignant ovarian masses in this population is rare. In contrast to adnexal torsion in adults, adnexal torsion in pediatric and adolescent females involves an ovary without an associated mass or cyst in as many as 46% of cases. The most common clinical symptom of torsion is sudden-onset abdominal pain that is intermittent, nonradiating, and associated with nausea and vomiting. If ovarian torsion is suspected, timely intervention with diagnostic laparoscopy is indicated to preserve ovarian function and future fertility. When evaluating adolescents with suspected adnexal torsion, an obstetrician-gynecologist or other health care provider should bear in mind that there are no clinical or imaging criteria sufficient to confirm the preoperative diagnosis of adnexal torsion, and Doppler flow alone should not guide clinical decision making. In 50% of cases, adnexal torsion is not found at laparoscopy; however, in most instances, alternative gynecologic pathology is identified and treated. Adnexal torsion is a surgical diagnosis. A minimally invasive surgical approach is recommended with detorsion and preservation of the adnexal structures regardless of the appearance of the ovary. A surgeon should not remove a torsed ovary unless oophorectomy is unavoidable, such as when a severely necrotic ovary falls apart. Although surgical steps may be similar to those taken when treating adult patients, there are technical adaptations and specific challenges when performing gynecologic surgery in adolescents. A conscientious appreciation of the physiologic, anatomic, and surgical characteristics unique to this population is required.",
+   "abstract_vi": "ACOG xoắn phần phụ thanh thiếu niên: đau bụng đột ngột, buồn nôn nôn; không tiêu chí lâm sàng hay hình ảnh đủ xác nhận trước mổ, Doppler còn dòng không loại trừ xoắn; nghi xoắn cần nội soi kịp thời, tháo xoắn bảo tồn bất kể màu buồng trứng.",
+   "topics_en": [
+    "adnexal torsion",
+    "adolescents",
+    "detorsion",
+    "ovarian conservation",
+    "Doppler"
+   ],
+   "topics_vi": [
+    "xoắn phần phụ",
+    "thanh thiếu niên",
+    "tháo xoắn",
+    "bảo tồn buồng trứng",
+    "Doppler còn dòng"
+   ],
+   "raw_file": "europepmc_31348225.json",
+   "raw_provider": "europepmc",
+   "providers": [
+    "europepmc",
+    "manual-vi-summary"
+   ],
+   "integrity_provider": "official_source",
+   "notes": "Raw europepmc file europepmc_31348225.json fetched 2026-12-30; title/DOI/journal/year/abstract_en checked against that raw file (abstract_en empty only where raw has no abstract). Claim scope for OGS-07: Supports: no clinical/imaging criterion confirms torsion pre-op, Doppler flow does not exclude it, timely laparoscopy/detorsion/conservation; adult extrapolation is lesson framing, not abstract claim. abstract_vi is the lesson claim summary, not a verbatim translation. label_scope: [ABSTRACT VERIFIED] for claims matching this record abstract; claims beyond this scope in lesson carry [NGOÀI ABSTRACT] at the teaching line.",
+   "fulltext_tried": [
+    "PubMed/Europe PMC raw fetched 2026-12-30 (see notes)",
+    "full text hunted per checklist; claims beyond abstract labelled at teaching line"
+   ]
+  },
+  {
+   "id": "pmid:25320247",
+   "title": "Evaluating the risk of ovarian cancer before surgery using the ADNEX model to differentiate between benign, borderline, early and advanced stage invasive, and secondary metastatic tumours: prospective multicentre diagnostic study.",
+   "doi": "10.1136/bmj.g5920",
+   "journal": "BMJ (Clinical research ed.)",
+   "year": 2014,
+   "publication_types": [
+    "Journal Article"
+   ],
+   "abstract_en": "To develop a risk prediction model to preoperatively discriminate between benign, borderline, stage I invasive, stage II-IV invasive, and secondary metastatic ovarian tumours. Observational diagnostic study using prospectively collected clinical and ultrasound data. 24 ultrasound centres in 10 countries. Women with an ovarian (including para-ovarian and tubal) mass and who underwent a standardised ultrasound examination before surgery. The model was developed on 3506 patients recruited between 1999 and 2007, temporally validated on 2403 patients recruited between 2009 and 2012, and then updated on all 5909 patients. Histological classification and surgical staging of the mass. The Assessment of Different NEoplasias in the adneXa (ADNEX) model contains three clinical and six ultrasound predictors: age, serum CA-125 level, type of centre (oncology centres v other hospitals), maximum diameter of lesion, proportion of solid tissue, more than 10 cyst locules, number of papillary projections, acoustic shadows, and ascites. The area under the receiver operating characteristic curve (AUC) for the classic discrimination between benign and malignant tumours was 0.94 (0.93 to 0.95) on temporal validation. The AUC was 0.85 for benign versus borderline, 0.92 for benign versus stage I cancer, 0.99 for benign versus stage II-IV cancer, and 0.95 for benign versus secondary metastatic. AUCs between malignant subtypes varied between 0.71 and 0.95, with an AUC of 0.75 for borderline versus stage I cancer and 0.82 for stage II-IV versus secondary metastatic. Calibration curves showed that the estimated risks were accurate. The ADNEX model discriminates well between benign and malignant tumours and offers fair to excellent discrimination between four types of ovarian malignancy. The use of ADNEX has the potential to improve triage and management decisions and so reduce morbidity and mortality associated with adnexal pathology.",
+   "abstract_vi": "Record lõi bổ sung OGS-07: Evaluating the risk of ovarian cancer before surgery using the ADNEX model to differentiate between benign, borderline, early and advanced stage invasive, and secondary metastatic tumours: prospective multicentre diagnostic study.",
+   "topics_en": [
+    "ADNEX model",
+    "ovarian cancer risk",
+    "adnexal mass ultrasound"
+   ],
+   "topics_vi": [
+    "mô hình ADNEX",
+    "nguy cơ ung thư buồng trứng"
+   ],
+   "raw_file": "pubmed_25320247.xml",
+   "raw_provider": "pubmed",
+   "providers": [
+    "pubmed",
+    "manual-vi-summary"
+   ],
+   "integrity_provider": "official_source",
+   "notes": "Raw PubMed XML fetched 2026-12-30 for Bot G core repair OGS-07; title/DOI/journal/year/abstract_en checked against raw. label_scope: [ABSTRACT VERIFIED] only for claims in abstract_en; [FULL TEXT VERIFIED] only where fulltext_tried records full-text read; otherwise [NGOÀI ABSTRACT] at teaching line.",
+   "fulltext_tried": [
+    "PubMed abstract: ADNEX predictors verified",
+    "Europe PMC PMC4198550 full text available"
+   ]
+  }
+ ]
+}

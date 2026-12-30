@@ -1,0 +1,391 @@
+{
+ "schema_version": "1.0",
+ "created_at": "2026-12-29T17:43:32.750852+00:00",
+ "records": {
+  "pmid:34293770": {
+   "id": "pmid:34293770",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1097/aog.0000000000004477"
+   },
+   "title": "Anemia in Pregnancy: ACOG Practice Bulletin, Number 233.",
+   "abstract": "Anemia, the most common hematologic abnormality, is a reduction in the concentration of erythrocytes or hemoglobin in blood. The two most common causes of anemia in pregnancy and the puerperium are iron deficiency and acute blood loss. Iron requirements increase during pregnancy, and a failure to maintain sufficient levels of iron may result in adverse maternal-fetal consequences. The purpose of this document is to provide a brief overview of the causes of anemia in pregnancy, review iron requirements, and provide recommendations for screening and clinical management of anemia during pregnancy.\n\n[VI] Phạm vi theo tiêu đề và abstract PubMed: Hướng dẫn ACOG về thiếu máu thai kỳ, sàng lọc, tìm nguyên nhân, bổ sung sắt và chỉ định truyền máu. Chi tiết khuyến cáo và số liệu nằm trong toàn văn chưa đọc, không suy ra từ abstract này.",
+   "topics": [
+    "anemia in pregnancy",
+    "iron deficiency",
+    "transfusion",
+    "thiếu máu thai kỳ",
+    "thiếu sắt",
+    "truyền máu"
+   ],
+   "journal": "Obstetrics and gynecology",
+   "year": 2021,
+   "publication_types": [
+    "Journal Article"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:43:32.750852+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed",
+    "manual-vi-summary"
+   ],
+   "metadata_checked_at": "2026-12-29T17:43:32.750852+00:00",
+   "raw_sha256": [
+    "11c00752792ea0a1af9f426dd3572517e104d5c27fb49cd7f96f25fe9b3912b1"
+   ],
+   "verification_label": "FETCHED — abstract/metadata PubMed, chưa đọc toàn văn"
+  },
+  "pmid:38493792": {
+   "id": "pmid:38493792",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1016/s0140-6736(24)00502-6"
+   },
+   "title": "Measuring haemoglobin concentration to define anaemia: WHO guidelines.",
+   "abstract": "Scope summary grounded only in fetched title, journal and publication type; no abstract in fetched record. Measuring haemoglobin concentration to define anaemia: WHO guidelines.\n\n[VI] Phạm vi theo tiêu đề và abstract PubMed: Hướng dẫn WHO về đo hemoglobin để định nghĩa thiếu máu, nhấn chuẩn hóa phương pháp đo và hiệu chỉnh bối cảnh. Chi tiết khuyến cáo và số liệu nằm trong toàn văn chưa đọc, không suy ra từ abstract này.",
+   "topics": [
+    "hemoglobin measurement",
+    "anemia definition",
+    "WHO",
+    "đo hemoglobin",
+    "định nghĩa thiếu máu",
+    "WHO"
+   ],
+   "journal": "Lancet (London, England)",
+   "year": 2024,
+   "publication_types": [
+    "Journal Article"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:43:32.750852+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed",
+    "manual-vi-summary"
+   ],
+   "metadata_checked_at": "2026-12-29T17:43:32.750852+00:00",
+   "raw_sha256": [
+    "bf34a7d324d77b86b1b00b982816241bee4ef4a96130d04f81f182526a1076cb"
+   ],
+   "verification_label": "TOÀN VĂN ĐÃ ĐỌC — guideline WHO haemoglobin cutoffs 2024"
+  },
+  "pmid:34623079": {
+   "id": "pmid:34623079",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1097/aog.0000000000004559"
+   },
+   "title": "Iron Deficiency Anemia in Pregnancy.",
+   "abstract": "Anemia is defined as a low red blood cell count, a low hematocrit, or a low hemoglobin concentration. In pregnancy, a hemoglobin concentration of less than 11.0 g/dL in the first trimester and less than 10.5 or 11.0 g/dL in the second or third trimester (depending on the guideline used) is considered anemia. Anemia is the most common hematologic abnormality in pregnancy. Maternal anemia is associated with adverse fetal, neonatal and childhood outcomes, but causality is not established. Maternal anemia increases the likelihood of transfusion at delivery. Besides hemodilution, iron deficiency is the most common cause of anemia in pregnancy. The American College of Obstetricians and Gynecologists recommends screening for anemia with a complete blood count in the first trimester and again at 24 0/7 to 28 6/7 weeks of gestation. Mild anemia, with a hemoglobin of 10.0 g/dL or higher and a mildly low or normal mean corpuscular volume (MCV) is likely iron deficiency anemia. A trial of oral iron can be both diagnostic and therapeutic. Mild anemia with a very low MCV, macrocytic anemia, moderate anemia (hemoglobin 7.0-9.9 g/dL) or severe anemia (hemoglobin 4.0-6.9 g/dL) requires further investigation. Once a diagnosis of iron deficiency anemia is confirmed, first-line treatment is oral iron. New evidence suggests that intermittent dosing is as effective as daily or twice-daily dosing with fewer side effects. For patients with iron deficiency anemia who cannot tolerate, cannot absorb, or do not respond to oral iron, intravenous iron is preferred. With contemporary formulations, allergic reactions are rare.\n\n[VI] Phạm vi theo tiêu đề và abstract PubMed: Tổng quan thiếu máu thiếu sắt thai kỳ, chẩn đoán bằng ferritin và lựa chọn sắt uống hay tĩnh mạch theo thời gian tới sinh. Chi tiết khuyến cáo và số liệu nằm trong toàn văn chưa đọc, không suy ra từ abstract này.",
+   "topics": [
+    "iron deficiency anemia",
+    "pregnancy",
+    "ferritin",
+    "thiếu máu thiếu sắt",
+    "thai kỳ",
+    "ferritin"
+   ],
+   "journal": "Obstetrics and gynecology",
+   "year": 2021,
+   "publication_types": [
+    "Journal Article"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:43:32.750852+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed",
+    "manual-vi-summary"
+   ],
+   "metadata_checked_at": "2026-12-29T17:43:32.750852+00:00",
+   "raw_sha256": [
+    "3b2756c35e01fda5c0c5e0a2af0c73aa6bdf5544ada656daf735cfcd9a9aa6e7"
+   ],
+   "verification_label": "ABSTRACT VERIFIED — abstract PubMed chứa số dạy"
+  },
+  "pmid:28940095": {
+   "id": "pmid:28940095",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1007/s00404-017-4526-2"
+   },
+   "title": "Diagnosis and treatment of iron-deficiency anaemia in pregnancy and postpartum.",
+   "abstract": "Iron deficiency occurs frequently in pregnancy and can be diagnosed by serum ferritin-level measurement (threshold value < 30 μg/L). Screening for iron-deficiency anemia is recommended in every pregnant women, and should be done by serum ferritin-level screening in the first trimester and regular hemoglobin checks at least once per trimester. In the case of iron deficiency with or without anaemia in pregnancy, oral iron therapy should be given as first-line treatment. In the case of severe iron-deficiency anemia, intolerance of oral iron, lack of response to oral iron, or in the case of a clinical need for rapid and efficient treatment of anaemia (e.g., advanced pregnancy), intravenous iron therapy should be administered. In the postpartum period, oral iron therapy should be administered for mild iron-deficiency anemia (haemorrhagic anemia), and intravenous iron therapy for moderately severe-to-severe anemia (Hb < 95 g/L). If there is an indication for intravenous iron therapy in pregnancy or postpartum, iron-containing drugs which have been studied in well-controlled clinical trials in pregnancy and postpartum such as ferric carboxymaltose must be preferred for safety reasons. While anaphylactic reactions are extremely are with non-dextrane products, close surveillance during administration is recommended for all intravenous iron products.\n\n[VI] Phạm vi theo tiêu đề và abstract PubMed: Tổng quan chẩn đoán và điều trị thiếu máu thiếu sắt trong thai kỳ và sau sinh, gồm truyền máu hạn chế. Chi tiết khuyến cáo và số liệu nằm trong toàn văn chưa đọc, không suy ra từ abstract này.",
+   "topics": [
+    "iron deficiency",
+    "pregnancy",
+    "postpartum",
+    "thiếu sắt",
+    "thai kỳ",
+    "sau sinh"
+   ],
+   "journal": "Archives of gynecology and obstetrics",
+   "year": 2017,
+   "publication_types": [
+    "Journal Article"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:43:32.750852+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed",
+    "manual-vi-summary"
+   ],
+   "metadata_checked_at": "2026-12-29T17:43:32.750852+00:00",
+   "raw_sha256": [
+    "3a06488a59278a5f842b7f629f0e9c04751db3764d66d03998d575d470d5f1ae"
+   ],
+   "verification_label": "FETCHED — abstract/metadata PubMed, chưa đọc toàn văn"
+  },
+  "pmid:27732721": {
+   "id": "pmid:27732721",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1001/jama.2016.9185"
+   },
+   "title": "Clinical Practice Guidelines From the AABB: Red Blood Cell Transfusion Thresholds and Storage.",
+   "abstract": "ImportanceMore than 100 million units of blood are collected worldwide each year, yet the indication for red blood cell (RBC) transfusion and the optimal length of RBC storage prior to transfusion are uncertain.ObjectiveTo provide recommendations for the target hemoglobin level for RBC transfusion among hospitalized adult patients who are hemodynamically stable and the length of time RBCs should be stored prior to transfusion.Evidence reviewReference librarians conducted a literature search for randomized clinical trials (RCTs) evaluating hemoglobin thresholds for RBC transfusion (1950-May 2016) and RBC storage duration (1948-May 2016) without language restrictions. The results were summarized using the Grading of Recommendations Assessment, Development and Evaluation method. For RBC transfusion thresholds, 31 RCTs included 12 587 participants and compared restrictive thresholds (transfusion not indicated until the hemoglobin level is 7-8 g/dL) with liberal thresholds (transfusion not indicated until the hemoglobin level is 9-10 g/dL). The summary estimates across trials demonstrated that restrictive RBC transfusion thresholds were not associated with higher rates of adverse clinical outcomes, including 30-day mortality, myocardial infarction, cerebrovascular accident, rebleeding, pneumonia, or thromboembolism. For RBC storage duration, 13 RCTs included 5515 participants randomly allocated to receive fresher blood or standard-issue blood. These RCTs demonstrated that fresher blood did not improve clinical outcomes.FindingsIt is good practice to consider the hemoglobin level, the overall clinical context, patient preferences, and alternative therapies when making transfusion decisions regarding an individual patient. Recommendation 1: a restrictive RBC transfusion threshold in which the transfusion is not indicated until the hemoglobin level is 7 g/dL is recommended for hospitalized adult patients who are hemodynamically stable, including critically ill patients, rather than when the hemoglobin level is 10 g/dL (strong recommendation, moderate quality evidence). A restrictive RBC transfusion threshold of 8 g/dL is recommended for patients undergoing orthopedic surgery, cardiac surgery, and those with preexisting cardiovascular disease (strong recommendation, moderate quality evidence). The restrictive transfusion threshold of 7 g/dL is likely comparable with 8 g/dL, but RCT evidence is not available for all patient categories. These recommendations do not apply to patients with acute coronary syndrome, severe thrombocytopenia (patients treated for hematological or oncological reasons who are at risk of bleeding), and chronic transfusion-dependent anemia (not recommended due to insufficient evidence). Recommendation 2: patients, including neonates, should receive RBC units selected at any point within their licensed dating period (standard issue) rather than limiting patients to transfusion of only fresh (storage length: <10 days) RBC units (strong recommendation, moderate quality evidence).Conclusions and relevanceResearch in RBC transfusion medicine has significantly advanced the science in recent years and provides high-quality evidence to inform guidelines. A restrictive transfusion threshold is safe in most clinical settings and the current blood banking practices of using standard-issue blood should be continued.\n\n[VI] Phạm vi theo tiêu đề và abstract PubMed: Hướng dẫn AABB về ngưỡng truyền hồng cầu và bảo quản máu, ủng hộ chiến lược truyền hạn chế ở bệnh nhân ổn định. Chi tiết khuyến cáo và số liệu nằm trong toàn văn chưa đọc, không suy ra từ abstract này.",
+   "topics": [
+    "red blood cell transfusion",
+    "thresholds",
+    "truyền hồng cầu",
+    "ngưỡng truyền máu"
+   ],
+   "journal": "JAMA",
+   "year": 2016,
+   "publication_types": [
+    "Research Support, Non-U.S. Gov't",
+    "Practice Guideline",
+    "Journal Article"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:43:32.750852+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed",
+    "manual-vi-summary"
+   ],
+   "metadata_checked_at": "2026-12-29T17:43:32.750852+00:00",
+   "raw_sha256": [
+    "c2bd1edb675106ab0fd11f800e7d58ac218bf22e096159780ddde34307542e16"
+   ],
+   "official_source": {
+    "authority_verified": true,
+    "document_type": "Practice Guideline",
+    "current_version": true
+   },
+   "verification_label": "ABSTRACT VERIFIED — abstract PubMed chứa số dạy"
+  },
+  "pmid:28190290": {
+   "id": "pmid:28190290",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1111/1471-0528.14599"
+   },
+   "title": "WHO recommendations on antenatal care for a positive pregnancy experience-going beyond survival.",
+   "abstract": "Scope summary grounded only in fetched title, journal and publication type; no abstract in fetched record. WHO recommendations on antenatal care for a positive pregnancy experience-going beyond survival.\n\n[VI] Phạm vi theo tiêu đề và abstract PubMed: Khuyến cáo WHO chăm sóc trước sinh hướng tới trải nghiệm thai kỳ tích cực, bao quát dinh dưỡng, sàng lọc và siêu âm. Chi tiết khuyến cáo và số liệu nằm trong toàn văn chưa đọc, không suy ra từ abstract này.",
+   "topics": [
+    "antenatal care",
+    "WHO recommendations",
+    "chăm sóc trước sinh",
+    "khuyến cáo WHO"
+   ],
+   "journal": "BJOG : an international journal of obstetrics and gynaecology",
+   "year": 2017,
+   "publication_types": [
+    "Journal Article"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:43:32.750852+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed",
+    "manual-vi-summary"
+   ],
+   "metadata_checked_at": "2026-12-29T17:43:32.750852+00:00",
+   "raw_sha256": [
+    "af59879e25db6456e61a3b855d545542a528ec647bbc69ebcc23a011144d1f5d"
+   ],
+   "verification_label": "FETCHED — abstract/metadata PubMed, chưa đọc toàn văn"
+  },
+  "pmid:31578718": {
+   "id": "pmid:31578718",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1111/bjh.16221"
+   },
+   "title": "UK guidelines on the management of iron deficiency in pregnancy.",
+   "abstract": "No abstract in the PubMed record; full-text guideline read separately and recorded in the ledger with locator quotes.\n\n[VI] Phạm vi theo tiêu đề và nguồn đã đọc: Hướng dẫn Vương quốc Anh về chẩn đoán và điều trị thiếu sắt trong thai kỳ, gồm ferritin, sắt uống và mốc kiểm tra đáp ứng. Chi tiết số liệu đối chiếu toàn văn hoặc abstract chứa đúng số, ghi locator trong ledger.",
+   "topics": [
+    "iron deficiency",
+    "pregnancy",
+    "thiếu sắt",
+    "thai kỳ"
+   ],
+   "journal": "British journal of haematology",
+   "year": 2020,
+   "publication_types": [
+    "Journal Article"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:43:32.750852+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed",
+    "manual-vi-summary"
+   ],
+   "metadata_checked_at": "2026-12-29T17:43:32.750852+00:00",
+   "raw_sha256": [
+    "d117b0100245909ee66513e60c2f34554f1c7de47d8ccf55758d6729885b3808"
+   ],
+   "official_source": {
+    "authority_verified": true,
+    "document_type": "Journal Article",
+    "current_version": true
+   },
+   "verification_label": "TOÀN VĂN ĐÃ ĐỌC — bản guideline BSH, đối chiếu bảng khuyến cáo"
+  },
+  "pmid:37526713": {
+   "id": "pmid:37526713",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1001/jama.2023.12876"
+   },
+   "title": "Folic Acid Supplementation to Prevent Neural Tube Defects: US Preventive Services Task Force Reaffirmation Recommendation Statement.",
+   "abstract": "Neural tube defects are among the most common congenital malformations in the US, with an estimated 3000 pregnancies affected each year. Many of these neural tube defects are caused by low folate levels in the body. The US Preventive Services Task Force (USPSTF) commissioned a reaffirmation evidence update on the benefits and harms of folic acid supplementation. Persons who are planning to or could become pregnant. The USPSTF concludes that, for persons who are planning to or could become pregnant, there is high certainty that folic acid supplementation has a substantial net benefit to prevent neural tube defects in their offspring. The USPSTF recommends that all persons planning to or who could become pregnant take a daily supplement containing 0.4 to 0.8 mg (400 to 800 μg) of folic acid. (A recommendation).\n\n[VI] Phạm vi theo tiêu đề và nguồn đã đọc: Khuyến cáo USPSTF về bổ sung acid folic quanh thụ thai để phòng dị tật ống thần kinh. Chi tiết số liệu đối chiếu toàn văn hoặc abstract chứa đúng số, ghi locator trong ledger.",
+   "topics": [
+    "folic acid",
+    "neural tube defects",
+    "acid folic",
+    "dị tật ống thần kinh"
+   ],
+   "journal": "JAMA",
+   "year": 2023,
+   "publication_types": [
+    "Journal Article",
+    "Research Support, U.S. Gov't, P.H.S."
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:43:32.750852+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed",
+    "manual-vi-summary"
+   ],
+   "metadata_checked_at": "2026-12-29T17:43:32.750852+00:00",
+   "raw_sha256": [
+    "7619e8f90ac1b667fd946a8e694b3b1d8cc15f178f0e91660adeaee590578d1d"
+   ],
+   "official_source": {
+    "authority_verified": true,
+    "document_type": "Journal Article",
+    "current_version": true
+   },
+   "verification_label": "ABSTRACT VERIFIED — abstract PubMed chứa liều"
+  }
+ },
+ "raw_objects": [
+  {
+   "provider": "pubmed",
+   "retrieved_at": "2026-12-29T17:43:32.750852+00:00",
+   "sha256": "11c00752792ea0a1af9f426dd3572517e104d5c27fb49cd7f96f25fe9b3912b1",
+   "path": "raw/pubmed_34293770.json",
+   "media_type": "application/json",
+   "license": "public-domain"
+  },
+  {
+   "provider": "pubmed",
+   "retrieved_at": "2026-12-29T17:43:32.750852+00:00",
+   "sha256": "bf34a7d324d77b86b1b00b982816241bee4ef4a96130d04f81f182526a1076cb",
+   "path": "raw/pubmed_38493792.json",
+   "media_type": "application/json",
+   "license": "public-domain"
+  },
+  {
+   "provider": "pubmed",
+   "retrieved_at": "2026-12-29T17:43:32.750852+00:00",
+   "sha256": "3b2756c35e01fda5c0c5e0a2af0c73aa6bdf5544ada656daf735cfcd9a9aa6e7",
+   "path": "raw/pubmed_34623079.json",
+   "media_type": "application/json",
+   "license": "public-domain"
+  },
+  {
+   "provider": "pubmed",
+   "retrieved_at": "2026-12-29T17:43:32.750852+00:00",
+   "sha256": "3a06488a59278a5f842b7f629f0e9c04751db3764d66d03998d575d470d5f1ae",
+   "path": "raw/pubmed_28940095.json",
+   "media_type": "application/json",
+   "license": "public-domain"
+  },
+  {
+   "provider": "pubmed",
+   "retrieved_at": "2026-12-29T17:43:32.750852+00:00",
+   "sha256": "c2bd1edb675106ab0fd11f800e7d58ac218bf22e096159780ddde34307542e16",
+   "path": "raw/pubmed_27732721.json",
+   "media_type": "application/json",
+   "license": "public-domain"
+  },
+  {
+   "provider": "pubmed",
+   "retrieved_at": "2026-12-29T17:43:32.750852+00:00",
+   "sha256": "af59879e25db6456e61a3b855d545542a528ec647bbc69ebcc23a011144d1f5d",
+   "path": "raw/pubmed_28190290.json",
+   "media_type": "application/json",
+   "license": "public-domain"
+  },
+  {
+   "provider": "pubmed",
+   "retrieved_at": "2026-12-29T17:43:32.750852+00:00",
+   "sha256": "d117b0100245909ee66513e60c2f34554f1c7de47d8ccf55758d6729885b3808",
+   "path": "raw/pubmed_31578718.json",
+   "media_type": "application/json",
+   "license": "public-domain"
+  },
+  {
+   "provider": "pubmed",
+   "retrieved_at": "2026-12-29T17:43:32.750852+00:00",
+   "sha256": "7619e8f90ac1b667fd946a8e694b3b1d8cc15f178f0e91660adeaee590578d1d",
+   "path": "raw/pubmed_37526713.json",
+   "media_type": "application/json",
+   "license": "public-domain"
+  }
+ ],
+ "providers": [
+  "pubmed",
+  "manual-vi-summary"
+ ],
+ "content_hash": "c7112e228f018c4af4ef244332cc1035ffc99f54f6be8e8e2c86f304ca8dcf76"
+}

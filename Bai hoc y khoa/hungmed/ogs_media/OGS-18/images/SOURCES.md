@@ -1,0 +1,6 @@
+# Nguồn ảnh OGS-18
+
+- 02_perineum_muscle.jpg — class=fallback; nguồn: Wikimedia Commons giáo dục y tế; trang gốc: https://commons.wikimedia.org/wiki/File:Levator_ani.png; file gốc: https://upload.wikimedia.org/wikipedia/commons/7/7d/Levator_ani.png; caption: Sơ đồ tầng sinh môn nữ ghi nhãn tiếng Anh gồm âm đạo, cơ nâng hậu môn tô đỏ hai bên và cơ thắt hậu môn ngoài ghi chữ trên hình — điểm dạy: sửa tầng sinh môn và cơ thắt quyết định són phân và đau giao hợp; nguồn ảnh giáo dục y tế Wikimedia Commons; đã soi mắt contact sheet 2026-12-29, caption khớp nội dung nhìn thấy.
+- 04_rcog_tear.jpg — class=association; nguồn: RCOG, patient information types of perineal tears, độ ghi bằng chữ tiếng Anh first, second, third, fourth; trang gốc: https://www.rcog.org.uk/for-the-public/perineal-tears-and-episiotomies-in-childbirth/perineal-tears-during-childbirth; file gốc: https://www.rcog.org.uk/media/avrnlqlb/types-of-tears.jpg; caption: Sơ đồ phân độ rách tầng sinh môn ghi nhãn tiếng Anh từ độ một tới độ bốn kèm cơ thắt, niêm mạc ruột và đường cắt tầng sinh môn (episiotomy) — điểm dạy: rách độ ba và độ bốn cần sửa cơ thắt đúng lớp và theo dõi són phân; nguồn ảnh hiệp hội RCOG; đã soi mắt contact sheet 2026-12-29, caption khớp nội dung nhìn thấy.
+
+Tổng: 2 ảnh còn lại sau gỡ 2 ảnh trùng byte OB-70/OB-72; lớp từng ảnh ghi ở dòng trên.

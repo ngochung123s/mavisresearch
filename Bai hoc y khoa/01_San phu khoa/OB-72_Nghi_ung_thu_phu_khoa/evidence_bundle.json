@@ -1,0 +1,304 @@
+{
+ "schema_version": "1.0",
+ "created_at": "2026-12-29T17:43:33.421816+00:00",
+ "records": {
+  "pmid:29683909": {
+   "id": "pmid:29683909",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1097/aog.0000000000002631"
+   },
+   "title": "ACOG Committee Opinion No. 734: The Role of Transvaginal Ultrasonography in Evaluating the Endometrium of Women With Postmenopausal Bleeding.",
+   "abstract": "Cancer of the endometrium is the most common type of gynecologic cancer in the United States. Vaginal bleeding is the presenting sign in more than 90% of postmenopausal women with endometrial carcinoma. Clinical risk factors for endometrial cancer, including but not limited to age, obesity, use of unopposed estrogen, specific medical comorbidities (eg, polycystic ovary syndrome, type 2 diabetes mellitus, atypical glandular cells on screening cervical cytology), and family history of gynecologic malignancy also should be considered when evaluating postmenopausal bleeding. The clinical approach to postmenopausal bleeding requires prompt and efficient evaluation to exclude or diagnose endometrial carcinoma and endometrial intraepithelial neoplasia. Transvaginal ultrasonography usually is sufficient for an initial evaluation of postmenopausal bleeding if the ultrasound images reveal a thin endometrial echo (less than or equal to 4 mm), given that an endometrial thickness of 4 mm or less has a greater than 99% negative predictive value for endometrial cancer. Transvaginal ultrasonography is a reasonable alternative to endometrial sampling as a first approach in evaluating a postmenopausal woman with an initial episode of bleeding. If blind sampling does not reveal endometrial hyperplasia or malignancy, further testing, such as hysteroscopy with dilation and curettage, is warranted in the evaluation of women with persistent or recurrent bleeding. An endometrial measurement greater than 4 mm that is incidentally discovered in a postmenopausal patient without bleeding need not routinely trigger evaluation, although an individualized assessment based on patient characteristics and risk factors is appropriate. Transvaginal ultrasonography is not an appropriate screening tool for endometrial cancer in postmenopausal women without bleeding.\n\n[VI] Phạm vi theo tiêu đề và abstract PubMed: Ý kiến ủy ban ACOG vai trò siêu âm qua âm đạo đánh giá nội mạc khi ra huyết sau mãn kinh. Chi tiết khuyến cáo và số liệu nằm trong toàn văn chưa đọc, không suy ra từ abstract này.",
+   "topics": [
+    "postmenopausal bleeding",
+    "transvaginal ultrasound",
+    "endometrium",
+    "ra huyết sau mãn kinh",
+    "siêu âm qua âm đạo",
+    "nội mạc tử cung"
+   ],
+   "journal": "Obstetrics and gynecology",
+   "year": 2018,
+   "publication_types": [
+    "Journal Article"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:43:33.421816+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed",
+    "manual-vi-summary"
+   ],
+   "metadata_checked_at": "2026-12-29T17:43:33.421816+00:00",
+   "raw_sha256": [
+    "48a3faa466b3ddafbf8d695a78139ca4bc94d126030214e1a455762f2e9d024b"
+   ],
+   "verification_label": "ABSTRACT VERIFIED — abstract PubMed chứa số dạy"
+  },
+  "pmid:25798986": {
+   "id": "pmid:25798986",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1097/01.aog.0000462977.61229.de"
+   },
+   "title": "Practice Bulletin No. 149: Endometrial cancer.",
+   "abstract": "Scope summary grounded only in fetched title, journal and publication type; no abstract in fetched record. Practice Bulletin No. 149: Endometrial cancer.\n\n[VI] Phạm vi theo tiêu đề và abstract PubMed: Hướng dẫn ACOG ung thư nội mạc tử cung, đánh giá ra huyết, phân giai đoạn và điều trị. Chi tiết khuyến cáo và số liệu nằm trong toàn văn chưa đọc, không suy ra từ abstract này.",
+   "topics": [
+    "endometrial cancer",
+    "staging",
+    "ung thư nội mạc tử cung",
+    "phân giai đoạn"
+   ],
+   "journal": "Obstetrics and gynecology",
+   "year": 2015,
+   "publication_types": [
+    "Practice Guideline",
+    "Journal Article"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:43:33.421816+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed",
+    "manual-vi-summary"
+   ],
+   "metadata_checked_at": "2026-12-29T17:43:33.421816+00:00",
+   "raw_sha256": [
+    "df3d7d4b86111d9bb71aef0bbb96c96fc797c6280c57075fe168d282ba5dda86"
+   ],
+   "official_source": {
+    "authority_verified": true,
+    "document_type": "Practice Guideline",
+    "current_version": true
+   },
+   "verification_label": "FETCHED — abstract/metadata PubMed, chưa đọc toàn văn"
+  },
+  "pmid:40744042": {
+   "id": "pmid:40744042",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1016/s1470-2045(25)00167-6"
+   },
+   "title": "ESGO-ESTRO-ESP guidelines for the management of patients with endometrial carcinoma: update 2025.",
+   "abstract": "In 2023, based on advances in the understanding of the pathological and molecular features of endometrial carcinoma, an updated International Federation of Gynaecology and Obstetrics (FIGO) staging system was published, aiming to better define prognostic groups and identify relevant treatment subgroups by including factors reflecting tumour biology (histological subtypes, lymphovascular space invasion, and molecular classification) alongside refinements of anatomical factors (peritoneal carcinomatosis and lymph node metastasis). As part of its mission to improve the quality of care for people with gynaecological cancers, the European Society of Gynaecological Oncology (ESGO), European Society for Radiotherapy and Oncology (ESTRO), and the European Society of Pathology (ESP) updated the ESGO-ESTRO-ESP evidence-based guidelines published in 2021 by incorporating this revised FIGO staging and the large body of new evidence addressing the management of endometrial carcinoma. The development process of these guidelines was based on a systematic literature review and critical appraisal process involving an international multidisciplinary development group consisting of 30 experts from relevant disciplines (gynaecological oncology, radiation oncology, medical oncology, and pathology). A patient representative was also included. Before publication, the guidelines were reviewed by 225 independent international practitioners in cancer care delivery and three patient representatives from Asia, Europe, North Africa, North America, the Middle East, and South America to ensure a global perspective. These guidelines comprehensively cover diagnosis, management, follow-up, and patient education. Management includes surgical and adjuvant therapy according to the stage of the disease, and metastatic and recurrent disease. The management algorithms and the principles of radiotherapy and pathological evaluation are also defined.\n\n[VI] Phạm vi theo tiêu đề và abstract PubMed: Hướng dẫn ESGO ESTRO ESP ung thư nội mạc tử cung cập nhật, phân loại nguy cơ và điều trị bổ trợ. Chi tiết khuyến cáo và số liệu nằm trong toàn văn chưa đọc, không suy ra từ abstract này.",
+   "topics": [
+    "endometrial carcinoma",
+    "ESGO guideline",
+    "ung thư nội mạc tử cung",
+    "hướng dẫn ESGO"
+   ],
+   "journal": "The Lancet. Oncology",
+   "year": 2025,
+   "publication_types": [
+    "Practice Guideline",
+    "Journal Article"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:43:33.421816+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed",
+    "manual-vi-summary"
+   ],
+   "metadata_checked_at": "2026-12-29T17:43:33.421816+00:00",
+   "raw_sha256": [
+    "58476ffbd3391cbf042dc11ac6a803004c0a2e043e5d77a47d95d564b949a62a"
+   ],
+   "official_source": {
+    "authority_verified": true,
+    "document_type": "Practice Guideline",
+    "current_version": true
+   },
+   "verification_label": "FETCHED — abstract/metadata PubMed, chưa đọc toàn văn"
+  },
+  "pmid:37337978": {
+   "id": "pmid:37337978",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1002/ijgo.14923"
+   },
+   "title": "FIGO staging of endometrial cancer: 2023.",
+   "abstract": "IntroductionMany advances in the understanding of the pathologic and molecular features of endometrial cancer have occurred since the FIGO staging was last updated in 2009. Substantially more outcome and biological behavior data are now available regarding the several histological types. Molecular and genetic findings have accelerated since the publication of The Cancer Genome Atlas (TCGA) data and provide improved clarity on the diverse biological nature of this collection of endometrial cancers and their differing prognostic outcomes. The goals of the new staging system are to better define these prognostic groups and create substages that indicate more appropriate surgical, radiation, and systemic therapies.MethodsThe FIGO Women's Cancer Committee appointed a Subcommittee on Endometrial Cancer Staging in October 2021, represented by the authors. Since then, the committee members have met frequently and reviewed new and established evidence on the treatment, prognosis, and survival of endometrial cancer. Based on these data, opportunities for improvements in the categorization and stratification of these factors were identified in each of the four stages. Data and analyses from the molecular and histological classifications performed and published in the recently developed ESGO/ESTRO/ESP guidelines were used as a template for adding the new subclassifications to the proposed molecular and histological staging system.ResultsBased on the existing evidence, the substages were defined as follows: Stage I (IA1): non-aggressive histological type of endometrial carcinoma limited to a polyp or confined to the endometrium; (IA2) non-aggressive histological types of endometrium involving less than 50% of the myometrium with no or focal lymphovascular space invasion (LVSI) as defined by WHO criteria; (IA3) low-grade endometrioid carcinomas limited to the uterus with simultaneous low-grade endometrioid ovarian involvement; (IB) non-aggressive histological types involving 50% or more of the myometrium with no LVSI or focal LVSI; (IC) aggressive histological types, i.e. serous, high-grade endometrioid, clear cell, carcinosarcomas, undifferentiated, mixed, and other unusual types without any myometrial invasion. Stage II (IIA): non-aggressive histological types that infiltrate the cervical stroma; (IIB) non-aggressive histological types that have substantial LVSI; or (IIC) aggressive histological types with any myometrial invasion. Stage III (IIIA): differentiating between adnexal versus uterine serosa infiltration; (IIIB) infiltration of vagina/parametria and pelvic peritoneal metastasis; and (IIIC) refinements for lymph node metastasis to pelvic and para-aortic lymph nodes, including micrometastasis and macrometastasis. Stage IV (IVA): locally advanced disease infiltrating the bladder or rectal mucosa; (IVB) extrapelvic peritoneal metastasis; and (IVC) distant metastasis. The performance of complete molecular classification (POLEmut, MMRd, NSMP, p53abn) is encouraged in all endometrial cancers. If the molecular subtype is known, this is recorded in the FIGO stage by the addition of \"m\" for molecular classification, and a subscript indicating the specific molecular subtype. When molecular classification reveals p53abn or POLEmut status in Stages I and II, this results in upstaging or downstaging of the disease (IICm<sub>p53abn</sub> or IAm<sub>POLEmut</sub> ).SummaryThe updated 2023 staging of endometrial cancer includes the various histological types, tumor patterns, and molecular classification to better reflect the improved understanding of the complex nature of the several types of endometrial carcinoma and their underlying biologic behavior. The changes incorporated in the 2023 staging system should provide a more evidence-based context for treatment recommendations and for the more refined future collection of outcome and survival data.\n\n[VI] Phạm vi theo tiêu đề và abstract PubMed: Phân giai đoạn FIGO ung thư nội mạc tử cung tích hợp mô học và phân tử. Chi tiết khuyến cáo và số liệu nằm trong toàn văn chưa đọc, không suy ra từ abstract này.",
+   "topics": [
+    "FIGO staging",
+    "endometrial cancer",
+    "phân giai đoạn FIGO",
+    "ung thư nội mạc"
+   ],
+   "journal": "International journal of gynaecology and obstetrics: the official organ of the International Federation of Gynaecology and Obstetrics",
+   "year": 2023,
+   "publication_types": [
+    "Journal Article"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:43:33.421816+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed",
+    "manual-vi-summary"
+   ],
+   "metadata_checked_at": "2026-12-29T17:43:33.421816+00:00",
+   "raw_sha256": [
+    "8bb63a77aebcabc3bf248aa757bfe99f1233108edd3d7a793681c250f05c3977"
+   ],
+   "verification_label": "FETCHED — abstract/metadata PubMed, chưa đọc toàn văn"
+  },
+  "pmid:37369376": {
+   "id": "pmid:37369376",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1136/ijgc-2023-004486"
+   },
+   "title": "European Society of Gynaecological Oncology Guidelines for the Management of Patients with Vulvar Cancer - Update 2023.",
+   "abstract": "BackgroundAs part of its mission to improve the quality of care for women with gynecological cancers across Europe, the European Society of Gynaecological Oncology (ESGO) first published in 2017 evidence-based guidelines for the management of patients with vulvar cancer.ObjectiveTo update the ESGO guidelines based on the new evidence addressing the management of vulvar cancer and to cover new topics in order to provide comprehensive guidelines on all relevant issues of diagnosis and treatment of vulvar cancer.MethodsThe ESGO Council nominated an international development group comprised of practicing clinicians who provide care to vulvar cancer patients and have demonstrated leadership through their expertize in clinical care and research, national and international engagement and profile as well as dedication to the topics addressed to serve on the expert panel (18 experts across Europe). To ensure that the statements were evidence-based, new data identified from a systematic search were reviewed and critically appraised. In the absence of any clear scientific evidence, judgment was based on the professional experience and consensus of the international development group. Prior to publication, the guidelines were reviewed by 206 international practitioners in cancer care delivery and patient representatives.ResultsThe updated guidelines cover comprehensively diagnosis and referral, staging, pathology, pre-operative investigations, surgical management (local treatment, groin treatment, sentinel lymph node procedure, reconstructive surgery), (chemo)radiotherapy, systemic treatment, treatment of recurrent disease (vulvar, inguinal, pelvic, and distant recurrences), and follow-up. Management algorithms are also defined.\n\n[VI] Phạm vi theo tiêu đề và abstract PubMed: Hướng dẫn ESGO ung thư âm hộ, sinh thiết, hạch bẹn và điều trị theo giai đoạn. Chi tiết khuyến cáo và số liệu nằm trong toàn văn chưa đọc, không suy ra từ abstract này.",
+   "topics": [
+    "vulvar cancer",
+    "ESGO guideline",
+    "ung thư âm hộ",
+    "hướng dẫn ESGO"
+   ],
+   "journal": "International journal of gynecological cancer : official journal of the International Gynecological Cancer Society",
+   "year": 2023,
+   "publication_types": [
+    "research-article",
+    "Practice Guideline",
+    "Journal Article"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:43:33.421816+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed",
+    "manual-vi-summary"
+   ],
+   "metadata_checked_at": "2026-12-29T17:43:33.421816+00:00",
+   "raw_sha256": [
+    "97b0d530ccd9ffc0390dc8755e1ed3f84204e4f6ec8f77db580d6305f6b0c5b5"
+   ],
+   "official_source": {
+    "authority_verified": true,
+    "document_type": "Practice Guideline",
+    "current_version": true
+   },
+   "verification_label": "TOÀN VĂN ĐÃ ĐỌC — PMC10359596"
+  },
+  "pmid:17601923": {
+   "id": "pmid:17601923",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1097/01.aog.0000263913.92942.40"
+   },
+   "title": "ACOG Practice Bulletin. Management of adnexal masses.",
+   "abstract": "Scope summary grounded only in fetched title, journal and publication type; no abstract in fetched record. ACOG Practice Bulletin. Management of adnexal masses.\n\n[VI] Phạm vi theo tiêu đề và abstract PubMed: Hướng dẫn ACOG cũ về khối phần phụ, phân tầng nguy cơ ác tính và chỉ định phẫu thuật, cần đối chiếu bản hiện hành. Chi tiết khuyến cáo và số liệu nằm trong toàn văn chưa đọc, không suy ra từ abstract này.",
+   "topics": [
+    "adnexal masses",
+    "malignancy risk",
+    "khối phần phụ",
+    "nguy cơ ác tính"
+   ],
+   "journal": "Obstetrics and gynecology",
+   "year": 2007,
+   "publication_types": [
+    "Practice Guideline",
+    "Journal Article"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:43:33.421816+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed",
+    "manual-vi-summary"
+   ],
+   "metadata_checked_at": "2026-12-29T17:43:33.421816+00:00",
+   "raw_sha256": [
+    "bafb69508941b089064512661be2517a403572131a380ba25380c4e3bf0351e8"
+   ],
+   "official_source": {
+    "authority_verified": true,
+    "document_type": "Practice Guideline",
+    "current_version": true
+   },
+   "verification_label": "FETCHED — abstract/metadata PubMed, chưa đọc toàn văn"
+  }
+ },
+ "raw_objects": [
+  {
+   "provider": "pubmed",
+   "retrieved_at": "2026-12-29T17:43:33.421816+00:00",
+   "sha256": "48a3faa466b3ddafbf8d695a78139ca4bc94d126030214e1a455762f2e9d024b",
+   "path": "raw/pubmed_29683909.json",
+   "media_type": "application/json",
+   "license": "public-domain"
+  },
+  {
+   "provider": "pubmed",
+   "retrieved_at": "2026-12-29T17:43:33.421816+00:00",
+   "sha256": "df3d7d4b86111d9bb71aef0bbb96c96fc797c6280c57075fe168d282ba5dda86",
+   "path": "raw/pubmed_25798986.json",
+   "media_type": "application/json",
+   "license": "public-domain"
+  },
+  {
+   "provider": "pubmed",
+   "retrieved_at": "2026-12-29T17:43:33.421816+00:00",
+   "sha256": "58476ffbd3391cbf042dc11ac6a803004c0a2e043e5d77a47d95d564b949a62a",
+   "path": "raw/pubmed_40744042.json",
+   "media_type": "application/json",
+   "license": "public-domain"
+  },
+  {
+   "provider": "pubmed",
+   "retrieved_at": "2026-12-29T17:43:33.421816+00:00",
+   "sha256": "8bb63a77aebcabc3bf248aa757bfe99f1233108edd3d7a793681c250f05c3977",
+   "path": "raw/pubmed_37337978.json",
+   "media_type": "application/json",
+   "license": "public-domain"
+  },
+  {
+   "provider": "pubmed",
+   "retrieved_at": "2026-12-29T17:43:33.421816+00:00",
+   "sha256": "97b0d530ccd9ffc0390dc8755e1ed3f84204e4f6ec8f77db580d6305f6b0c5b5",
+   "path": "raw/pubmed_37369376.json",
+   "media_type": "application/json",
+   "license": "public-domain"
+  },
+  {
+   "provider": "pubmed",
+   "retrieved_at": "2026-12-29T17:43:33.421816+00:00",
+   "sha256": "bafb69508941b089064512661be2517a403572131a380ba25380c4e3bf0351e8",
+   "path": "raw/pubmed_17601923.json",
+   "media_type": "application/json",
+   "license": "public-domain"
+  }
+ ],
+ "providers": [
+  "pubmed",
+  "manual-vi-summary"
+ ],
+ "content_hash": "2786654d3ced2ab72f5b75a7a3251ac14a7770987f1d52822cfec852ef286c8b"
+}

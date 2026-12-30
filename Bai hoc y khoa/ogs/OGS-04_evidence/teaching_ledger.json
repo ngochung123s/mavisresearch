@@ -1,0 +1,122 @@
+{
+  "lesson_id": "OGS-04",
+  "author": "Bot F Dot 2",
+  "self_approved": false,
+  "kind": "revise",
+  "topic": "Nội soi phần phụ cấp/bảo tồn/chuyển đường mổ",
+  "claims": [
+    {
+      "id": "C001",
+      "track": "ebm",
+      "statement": "ACOG khối phần phụ: mục tiêu đánh giá loại trừ ác tính, đa số lành tính, hội chẩn ung thư Phụ khoa khi nghi ác tính; xoắn phần phụ ở người muốn sinh sản tháo xoắn và bóc nang, bảo tồn phần phụ vì buồng trứng thường hồi phục tưới máu.",
+      "source": {
+        "ref": "PMID:27776072",
+        "location": "Abstract",
+        "excerpt": "Adnexal masses (ie, masses of the ovary, fallopian tube, or surrounding tissues) commonly are encountered by obstetrician-gynecologists and often present diagnostic and management dilemmas. Most adnexal masses are detected incidentally on p"
+      },
+      "population": "OGS surgical learners and patients in cited source",
+      "outcome": "decision safety",
+      "evidence_level": "abstract",
+      "verified_label": "abstract_verified",
+      "version": 1,
+      "status": "author_checked_pending_bot_g",
+      "disputed": false,
+      "source_approved": true,
+      "section14_item": 1
+    },
+    {
+      "id": "C002",
+      "track": "ebm",
+      "statement": "Tổng quan hệ thống tổn thương tiết niệu bàng quang và niệu quản trong mổ lấy thai và cắt tử cung mọi đường mổ và bệnh lý; kinh nghiệm phẫu thuật viên là yếu tố nguy cơ, kiến thức giải phẫu là phòng ngừa hàng đầu, tư vấn nguy cơ cá thể cho người bệnh.",
+      "source": {
+        "ref": "PMID:36251061",
+        "location": "Abstract",
+        "excerpt": "Introduction and hypothesis We aim to review iatrogenic bladder and ureteric injuries sustained during caesarean section and hysterectomy. Methods A search of Cochrane, Embase, Medline and grey literature was performed using methods pre-pub"
+      },
+      "population": "OGS surgical learners and patients in cited source",
+      "outcome": "decision safety",
+      "evidence_level": "abstract",
+      "verified_label": "abstract_verified",
+      "version": 1,
+      "status": "author_checked_pending_bot_g",
+      "disputed": false,
+      "source_approved": true,
+      "section14_item": 2
+    },
+    {
+      "id": "C003",
+      "track": "ebm",
+      "statement": "Beta-hCG phân biệt 3500, methotrexate 50 mg/m2, ngày 4/7 giảm 15%",
+      "source": {
+        "ref": "PMID:29470343",
+        "location": "core §3 repair 2026-12-30",
+        "excerpt": "Ectopic pregnancy is defined as a pregnancy that occurs outside of the uterine cavity. The most common site of ectopic pregnancy is the fallopian tube. Most cases of tubal ectopic pregnancy that are detected early can be treated successfully either with minimally invasive surgery or with medical management using methotrexate. However, tubal ectopic pregnancy in an unstable patient is a medical emergency that requires prompt surgical intervention. The purpose of this document is to review informa"
+      },
+      "population": "OGS surgical learners",
+      "outcome": "decision safety",
+      "evidence_level": "full_text_verified",
+      "verified_label": "full_text_verified",
+      "version": 2,
+      "status": "author_checked_pending_bot_g",
+      "disputed": false,
+      "source_approved": true,
+      "fulltext_tried": "manifest.json record fulltext_tried",
+      "section14_item": 3
+    },
+    {
+      "id": "C004",
+      "track": "ebm",
+      "statement": "Áp lực bơm 20-25 rồi 12-15 mmHg, Palmer 3 cm",
+      "source": {
+        "ref": "RCOG GTG49",
+        "location": "core §3 repair 2026-12-30",
+        "excerpt": "",
+        "excerpt_note": "no abstract in raw record; number labelled NGOAI ABSTRACT in lesson, guideline excerpt in guideline_sources.json"
+      },
+      "population": "OGS surgical learners",
+      "outcome": "decision safety",
+      "evidence_level": "full_text_verified",
+      "verified_label": "full_text_verified",
+      "version": 2,
+      "status": "author_checked_pending_bot_g",
+      "disputed": false,
+      "source_approved": true,
+      "fulltext_tried": "manifest.json record fulltext_tried",
+      "section14_item": 4
+    }
+  ],
+  "images": [
+    {
+      "file": "01_endometrioma_noi_soi.jpg",
+      "caption": "Sáu khung nội soi xử trí khối phần phụ dính — điểm dạy: bóc tách theo mặt phẳng và bảo tồn mô buồng trứng lành, tránh đốt mù gần rốn buồng trứng. Nguồn: PMC7899828."
+    },
+    {
+      "file": "02_xoan_buong_trung.jpg",
+      "caption": "Hai khung nội soi phần phụ xoắn tím sẫm — điểm dạy: màu tím không tự nó quyết định cắt bỏ; tháo xoắn và đánh giá lại tưới máu, bảo tồn khi còn khả thi. Nguồn: PMC4999325."
+    },
+    {
+      "file": "03_nieu_quan_mach_chau.jpg",
+      "caption": "Nội soi thấy niệu quản trái, động mạch chậu chung trái và thần kinh sinh dục đùi được ghi nhãn trong ảnh — điểm dạy: nhận diện niệu quản trước khi kẹp hoặc đốt cuống phần phụ. Nguồn: PMC3621289."
+    },
+    {
+      "file": "04_trocar_tieu_khung.jpg",
+      "caption": "Sơ đồ vị trí trocar bụng dưới ghi 10 mm và hai trocar 5 mm — điểm dạy: vị trí cổng phải tránh mạch thượng vị và cho góc thao tác tới tiểu khung. Nguồn: PMC12043359."
+    },
+    {
+      "file": "07_esge_lac_noi_mac_sau_noi_soi.jpg",
+      "caption": "Nội soi tiểu khung với tổn thương lạc nội mạc sâu và dính — điểm dạy: bệnh sâu gần ruột, niệu quản hoặc bàng quang cần kế hoạch đa chuyên khoa, không cắt đốt vượt khả năng kiểm soát. Nguồn: PMC7013143."
+    }
+  ],
+  "objectives": [
+    "Bảo tồn phần phụ, chuyển đường mổ, bệnh phẩm"
+  ],
+  "warnings": [
+    {
+      "id": "W1",
+      "status": "open",
+      "text": "Citation Total/Warn/BLOCK=6/0/0; association-direct images 1/6; depth disease and Bot G review pending; do not publish."
+    }
+  ],
+  "source_scope": "Labels in lesson: [ABSTRACT VERIFIED]/[FULL TEXT VERIFIED]/[NGOÀI ABSTRACT] at point of claim; no GUIDELINE VERIFIED overclaim.",
+  "revision": "Bot G 0/10 repair 2026-12-29; pending Bot G re-review; no push/stage/APKG"
+}

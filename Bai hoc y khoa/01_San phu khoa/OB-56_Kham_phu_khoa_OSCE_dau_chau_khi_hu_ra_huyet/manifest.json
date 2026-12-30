@@ -1,0 +1,55 @@
+{
+ "code": "OB-56",
+ "topic": "Khám phụ khoa OSCE + đau chậu/khí hư/ra huyết",
+ "lesson": "OB-56_Kham_phu_khoa_OSCE_dau_chau_khi_hu_ra_huyet.md",
+ "words": 15036,
+ "images": [
+  "01_kham_chau_nci.jpg",
+  "02_mo_vit_cusco.jpg",
+  "03_tu_the_kham.jpg",
+  "04_co_tu_cung_ectropion.jpg",
+  "05_ghe_kham.jpg",
+  "06_mo_vit_simms.jpg",
+  "07_giai_phau_sinh_duc_nu.png",
+  "08_asccp_vung_chuyen_tiep.jpg",
+  "09_cdc_co_tu_cung_binh_thuong.jpg",
+  "10_acog_kham_chau_vi_thanh_nien.png",
+  "11_figo_ban_kham_tiep_can.jpg",
+  "12_viem_co_tu_cung_cdc.jpg",
+  "13_polyp_co_tu_cung.jpg",
+  "14_naat_mau_am_dao.jpg",
+  "15_acog_sa_tang_chau.png"
+ ],
+ "image_count": 15,
+ "pmids": [
+  "22914421",
+  "27661651",
+  "27776072",
+  "30247363",
+  "30247364",
+  "31348225",
+  "31856123",
+  "32080051",
+  "34292926",
+  "37158417"
+ ],
+ "bundle_records": 10,
+ "gates": {
+  "citation": "24 occurrence, 0 BLOCK, 0 WARN",
+  "depth": "PASS",
+  "predelivery": "PASS 0 FAIL 0 WARN"
+ },
+ "push": false,
+ "stage": false,
+ "apkg": false,
+ "ngoai_abstract_labels": 83,
+ "abstract_verified_labels": 12,
+ "sources_file": "images/SOURCES.md",
+ "non_pmid_sources": [
+  "FIGO Menstrual Disorders Committee (Munro et al., Int J Gynaecol Obstet)",
+  "RCOG Green-top Guideline No. 41",
+  "ACOG FAQ150",
+  "ACOG Committee Opinion No. 825",
+  "Welner SL, GLOWM/FIGO"
+ ]
+}

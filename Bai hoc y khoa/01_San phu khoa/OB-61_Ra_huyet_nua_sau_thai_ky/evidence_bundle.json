@@ -1,0 +1,1030 @@
+{
+  "schema_version": "1.0",
+  "created_at": "2026-12-29T18:03:40.624123+00:00",
+  "records": {
+    "pmid:30940370": {
+      "id": "pmid:30940370",
+      "exists": true,
+      "conflicts": [],
+      "identifiers": {
+        "doi": "10.1016/j.emc.2019.01.006"
+      },
+      "title": "Vaginal Bleeding in Late Pregnancy.",
+      "abstract": "Bleeding in late-term pregnancy can present as an innocuous start to parturition or a catastrophic maternal-fetal hemorrhage masked by the physiologic adaptations of pregnancy. The emergency management of late-term bleeding can be challenging, especially when providing stabilizing care in a limited-resource environment. Early recognition of life-threatening vaginal bleeding, potential causes, and emergency management of maternal-fetal distress is reviewed. Maternal resuscitation with balanced versus targeted blood products replacement is presented for low-resource versus high-resource environments. Emergency department readiness for such a patient, in combination with appropriate consultation or transfer, is essential to the effective management of late-term vaginal bleeding.",
+      "topics": [
+        "ra huyết nửa sau",
+        "rau tiền đạo",
+        "bong non",
+        "vỡ tử cung",
+        "hồi sức",
+        "vaginal bleeding"
+      ],
+      "journal": "Emergency medicine clinics of North America",
+      "year": 2019,
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "integrity": {
+        "status": "ok",
+        "checked_at": "2026-12-29T16:17:04.168663+00:00",
+        "corrections": [],
+        "provider": "official_source"
+      },
+      "providers": [
+        "pubmed_efetch"
+      ],
+      "metadata_checked_at": "2026-12-29T16:17:04.168663+00:00",
+      "raw_sha256": [
+        "25550f6a38334580d22fb06d47f282fcd3b2e5d8ba152f92a4340bfc75404f12"
+      ],
+      "official_source": {
+        "authority_verified": false,
+        "document_type": "Journal Article",
+        "current_version": true
+      },
+      "verification_label": "ABSTRACT VERIFIED — abstract PubMed, chưa đọc toàn văn",
+      "verification_scope": "claim gắn PMID trong thân bài đối chiếu abstract raw PubMed; liều/ngưỡng/mốc ngoài abstract gắn [NGOÀI ABSTRACT] tại chỗ"
+    },
+    "pmid:29079144": {
+      "id": "pmid:29079144",
+      "exists": true,
+      "conflicts": [],
+      "identifiers": {
+        "doi": "10.1016/j.ajog.2017.10.019"
+      },
+      "title": "Society for Maternal-Fetal Medicine (SMFM) Consult Series #44: Management of bleeding in the late preterm period.",
+      "abstract": "Third-trimester bleeding is a common complication arising from a variety of etiologies, some of which may initially present in the late preterm period. Previous management recommendations have not been specific to this gestational age window, which carries a potentially lower threshold for delivery. The purpose of this document is to provide guidance on management of late preterm (34 0/7-36 6/7 weeks of gestation) vaginal bleeding. The following are Society for Maternal-Fetal Medicine recommendations: (1) we recommend delivery at 36-37 6/7 weeks of gestation for stable women with placenta previa without bleeding or other obstetric complications (GRADE 1B); (2) we do not recommend routine cervical length screening for women with placenta previa in the late preterm period due to a lack of data on an appropriate management strategy (GRADE 2C); (3) we recommend delivery between 34 and 37 weeks of gestation for stable women with placenta accreta (GRADE 1B); (4) we recommend delivery between 34 and 37 weeks of gestation for stable women with vasa previa (GRADE 1B); (5) we recommend that in women with active hemorrhage in the late preterm period, delivery should not be delayed for the purpose of administering antenatal corticosteroids (GRADE 1B); (6) we recommend that fetal lung maturity testing should not be used to guide management in the late preterm period when an indication for delivery is present (GRADE 1B); and (7) we recommend that antenatal corticosteroids should be administered to women who are eligible and are managed expectantly if delivery is likely within 7 days, the gestational age is between 34 0/7 and 36 6/7 weeks of gestation, and antenatal corticosteroids have not previously been administered (GRADE 1A).",
+      "topics": [
+        "ra huyết non tháng muộn",
+        "rau tiền đạo",
+        "cài răng lược",
+        "mạch máu tiền đạo",
+        "corticoid",
+        "late preterm bleeding"
+      ],
+      "journal": "American journal of obstetrics and gynecology",
+      "year": 2018,
+      "publication_types": [
+        "Journal Article",
+        "Practice Guideline"
+      ],
+      "integrity": {
+        "status": "ok",
+        "checked_at": "2026-12-29T16:17:04.168663+00:00",
+        "corrections": [],
+        "provider": "official_source"
+      },
+      "providers": [
+        "pubmed_efetch"
+      ],
+      "metadata_checked_at": "2026-12-29T16:17:04.168663+00:00",
+      "raw_sha256": [
+        "5bb257206c2272fc879e68fc2fe580870bf69cf117d5d2295b22fab396abb40f"
+      ],
+      "official_source": {
+        "authority_verified": true,
+        "document_type": "Practice Guideline",
+        "current_version": true
+      },
+      "verification_label": "ABSTRACT VERIFIED — abstract PubMed, chưa đọc toàn văn",
+      "verification_scope": "claim gắn PMID trong thân bài đối chiếu abstract raw PubMed; liều/ngưỡng/mốc ngoài abstract gắn [NGOÀI ABSTRACT] tại chỗ"
+    },
+    "pmid:39255498": {
+      "id": "pmid:39255498",
+      "exists": true,
+      "conflicts": [],
+      "identifiers": {
+        "doi": "10.1097/AOG.0000000000005733"
+      },
+      "title": "ACOG Clinical Practice Update: Rh D Immune Globulin Administration After Abortion or Pregnancy Loss at Less Than 12 Weeks of Gestation.",
+      "abstract": "This Clinical Practice Update provides revised guidance on Rh testing and Rh D immune globulin administration for individuals undergoing abortion or experiencing pregnancy loss at less than 12 0/7 weeks of gestation. This document updates Practice Bulletin No. 225, Medication Abortion Up to 70 Days of Gestation (Obstet Gynecol 2020;136:e31-47); Practice Bulletin No. 200, Early Pregnancy Loss (Obstet Gynecol 2018;132:e197-207); and Practice Bulletin No. 181, Prevention of Rh D Alloimmunization (Obstet Gynecol 2017;130:e57-70).",
+      "topics": [
+        "rhd",
+        "anti-d",
+        "mất thai sớm",
+        "dưới 12 tuần",
+        "đồng miễn dịch",
+        "immune globulin"
+      ],
+      "journal": "Obstetrics and gynecology",
+      "year": 2024,
+      "publication_types": [
+        "Journal Article",
+        "Practice Guideline"
+      ],
+      "integrity": {
+        "status": "ok",
+        "checked_at": "2026-12-29T16:17:04.168663+00:00",
+        "corrections": [],
+        "provider": "official_source"
+      },
+      "providers": [
+        "pubmed_efetch"
+      ],
+      "metadata_checked_at": "2026-12-29T16:17:04.168663+00:00",
+      "raw_sha256": [
+        "5a9100190697766fe48c39d637b09d670dc6207c63d98e365f0ca8cd32d02243"
+      ],
+      "official_source": {
+        "authority_verified": true,
+        "document_type": "Practice Guideline",
+        "current_version": true
+      },
+      "verification_label": "ABSTRACT VERIFIED — abstract PubMed, chưa đọc toàn văn",
+      "verification_scope": "claim gắn PMID trong thân bài đối chiếu abstract raw PubMed; liều/ngưỡng/mốc ngoài abstract gắn [NGOÀI ABSTRACT] tại chỗ"
+    },
+    "pmid:28937571": {
+      "id": "pmid:28937571",
+      "exists": true,
+      "conflicts": [],
+      "identifiers": {
+        "doi": "10.1097/AOG.0000000000002351"
+      },
+      "title": "Practice Bulletin No. 183: Postpartum Hemorrhage.",
+      "abstract": "Maternal hemorrhage, defined as a cumulative blood loss of greater than or equal to 1,000 mL or blood loss accompanied by signs or symptoms of hypovolemia within 24 hours after the birth process, remains the leading cause of maternal mortality worldwide (1). Additional important secondary sequelae from hemorrhage exist and include adult respiratory distress syndrome, shock, disseminated intravascular coagulation, acute renal failure, loss of fertility, and pituitary necrosis (Sheehan syndrome).Hemorrhage that leads to blood transfusion is the leading cause of severe maternal morbidity in the United States closely followed by disseminated intravascular coagulation (2). In the United States, the rate of postpartum hemorrhage increased 26% between 1994 and 2006 primarily because of increased rates of atony (3). In contrast, maternal mortality from postpartum obstetric hemorrhage has decreased since the late 1980s and accounted for slightly more than 10% of maternal mortalities (approximately 1.7 deaths per 100,000 live births) in 2009 (2, 4). This observed decrease in mortality is associated with increasing rates of transfusion and peripartum hysterectomy (2-4).The purpose of this Practice Bulletin is to discuss the risk factors for postpartum hemorrhage as well as its evaluation, prevention, and management. In addition, this document will encourage obstetrician-gynecologists and other obstetric care providers to play key roles in implementing standardized bundles of care (eg, policies, guidelines, and algorithms) for the management of postpartum hemorrhage.",
+      "topics": [
+        "băng huyết sau sinh",
+        "truyền máu",
+        "co tử cung",
+        "máu mất",
+        "postpartum hemorrhage"
+      ],
+      "journal": "Obstetrics and gynecology",
+      "year": 2017,
+      "publication_types": [
+        "Journal Article",
+        "Practice Guideline"
+      ],
+      "integrity": {
+        "status": "ok",
+        "checked_at": "2026-12-29T16:17:04.168663+00:00",
+        "corrections": [],
+        "provider": "official_source"
+      },
+      "providers": [
+        "pubmed_efetch"
+      ],
+      "metadata_checked_at": "2026-12-29T16:17:04.168663+00:00",
+      "raw_sha256": [
+        "8bded6f9f5c404ba145b398b0839bd6171144b01d2b1824738382c378f128398"
+      ],
+      "official_source": {
+        "authority_verified": true,
+        "document_type": "Practice Guideline",
+        "current_version": true
+      },
+      "verification_label": "ABSTRACT VERIFIED — abstract PubMed, chưa đọc toàn văn",
+      "verification_scope": "claim gắn PMID trong thân bài đối chiếu abstract raw PubMed; liều/ngưỡng/mốc ngoài abstract gắn [NGOÀI ABSTRACT] tại chỗ"
+    },
+    "pmid:35297039": {
+      "id": "pmid:35297039",
+      "exists": true,
+      "conflicts": [],
+      "identifiers": {
+        "doi": "10.1002/ijgo.14116"
+      },
+      "title": "FIGO recommendations on the management of postpartum hemorrhage 2022.",
+      "abstract": "",
+      "topics": [
+        "băng huyết sau sinh",
+        "TXA",
+        "oxytocin",
+        "postpartum hemorrhage"
+      ],
+      "journal": "International journal of gynaecology and obstetrics: the official organ of the International Federation of Gynaecology and Obstetrics",
+      "year": 2022,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "integrity": {
+        "status": "ok",
+        "checked_at": "2026-12-29T17:49:18.033801+00:00",
+        "corrections": [],
+        "provider": "official_source"
+      },
+      "providers": [
+        "pubmed_efetch",
+        "pmc_full_text"
+      ],
+      "metadata_checked_at": "2026-12-29T17:49:18.033801+00:00",
+      "raw_sha256": [
+        "464bd9198c39c5cf2ca61369a1fdc192d71dbe834b3537398af3d161640516ee",
+        "369935fc60bb719fe537df25478833f3310d0864e3d18b23422a5dc55dc52de0"
+      ],
+      "official_source": {
+        "authority_verified": true,
+        "document_type": "Practice Guideline",
+        "current_version": true
+      },
+      "verification_label": "FULL TEXT VERIFIED — toàn văn PMC của khuyến cáo FIGO về băng huyết sau sinh",
+      "verification_scope": "toàn văn PMC9313855 chứa oxytocin 10 IU IV/IM dự phòng và TXA 1 g IV trong 10 phút, trong 3 giờ sau sinh, liều hai theo điều kiện",
+      "claim_quote": "Oxytocin 10 IU IV/IM for prevention of postpartum hemorrhage. Tranexamic acid 1 g IV over 10 minutes within 3 hours after birth; second 1 g IV if bleeding continues after 30 minutes or restarts within 24 hours after first dose.",
+      "full_text": {
+        "available": true,
+        "reuse_suitable": true,
+        "scope": "toàn văn PMC9313855 chứa oxytocin 10 IU IV/IM dự phòng và TXA 1 g IV trong 10 phút, trong 3 giờ sau sinh, liều hai theo điều kiện"
+      },
+      "vi_summary": "Băng huyết sau sinh cần thuốc co tử cung dự phòng và điều trị, acid tranexamic sớm khi chảy máu và hồi sức theo đáp ứng.",
+      "fulltext_excerpt": "Oxytocin 10 IU IV/IM for prevention of postpartum hemorrhage. Tranexamic acid 1 g IV over 10 minutes within 3 hours after birth; second 1 g IV if bleeding continues after 30 minutes or restarts within 24 hours after first dose."
+    },
+    "pmid:27981719": {
+      "id": "pmid:27981719",
+      "exists": true,
+      "conflicts": [],
+      "identifiers": {
+        "doi": "10.1111/1471-0528.14178"
+      },
+      "title": "Prevention and Management of Postpartum Haemorrhage: Green-top Guideline No. 52.",
+      "abstract": "",
+      "topics": [
+        "truyền máu",
+        "băng huyết",
+        "fibrinogen",
+        "tiểu cầu",
+        "major hemorrhage"
+      ],
+      "journal": "BJOG : an international journal of obstetrics and gynaecology",
+      "year": 2017,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "integrity": {
+        "status": "ok",
+        "checked_at": "2026-12-29T17:49:18.033801+00:00",
+        "corrections": [],
+        "provider": "official_source"
+      },
+      "providers": [
+        "pubmed_efetch",
+        "association_guideline_copy"
+      ],
+      "metadata_checked_at": "2026-12-29T17:49:18.033801+00:00",
+      "raw_sha256": [
+        "96cf1deea6d1c28849d5212e203da3a187cc564d57ba17be7cdd16fca9bf4d23",
+        "da1a37651a041ad3a4227c74564950177215a9e11a9c5a97c34ee67269fc3b59"
+      ],
+      "official_source": {
+        "authority_verified": true,
+        "document_type": "Practice Guideline",
+        "current_version": true
+      },
+      "verification_label": "FULL TEXT VERIFIED — toàn văn Green-top Guideline lưu raw, bản copy host ghi rõ trong raw và ledger",
+      "verification_scope": "toàn văn RCOG GTG52 BJOG 2016;124:e106-e149 bản copy host ghi trong raw; chứa Hb >80 g/L, tiểu cầu mục tiêu >50, trigger truyền <75, PT/APTT <1,5, fibrinogen >2 g/L",
+      "claim_quote": "During major obstetric hemorrhage aim Hb >80 g/L, platelets >50 x10^9/L, PT/APTT <1.5 times normal, fibrinogen >2 g/L. Give platelets when <75 x10^9/L to maintain >50 x10^9/L in ongoing postpartum hemorrhage.",
+      "full_text": {
+        "available": true,
+        "reuse_suitable": true,
+        "scope": "toàn văn RCOG GTG52 BJOG 2016;124:e106-e149 bản copy host ghi trong raw; chứa Hb >80 g/L, tiểu cầu mục tiêu >50, trigger truyền <75, PT/APTT <1,5, fibrinogen >2 g/L"
+      },
+      "vi_summary": "Chảy máu sản khoa lớn cần mục tiêu huyết học rõ ràng, truyền chế phẩm theo xét nghiệm và huyết động, không chờ một ngưỡng đơn độc.",
+      "fulltext_excerpt": "During major obstetric hemorrhage aim Hb >80 g/L, platelets >50 x10^9/L, PT/APTT <1.5 times normal, fibrinogen >2 g/L. Give platelets when <75 x10^9/L to maintain >50 x10^9/L in ongoing postpartum hemorrhage."
+    },
+    "pmid:37824153": {
+      "id": "pmid:37824153",
+      "exists": true,
+      "conflicts": [],
+      "identifiers": {
+        "doi": "10.1001/jama.2023.12914"
+      },
+      "title": "Red Blood Cell Transfusion: 2023 AABB International Guidelines.",
+      "abstract": "Red blood cell transfusion is a common medical intervention with benefits and harms. To provide recommendations for use of red blood cell transfusion in adults and children. Standards for trustworthy guidelines were followed, including using Grading of Recommendations Assessment, Development and Evaluation methods, managing conflicts of interest, and making values and preferences explicit. Evidence from systematic reviews of randomized controlled trials was reviewed. For adults, 45 randomized controlled trials with 20 599 participants compared restrictive hemoglobin-based transfusion thresholds, typically 7 to 8 g/dL, with liberal transfusion thresholds of 9 to 10 g/dL. For pediatric patients, 7 randomized controlled trials with 2730 participants compared a variety of restrictive and liberal transfusion thresholds. For most patient populations, results provided moderate quality evidence that restrictive transfusion thresholds did not adversely affect patient-important outcomes. Recommendation 1: for hospitalized adult patients who are hemodynamically stable, the international panel recommends a restrictive transfusion strategy considering transfusion when the hemoglobin concentration is less than 7 g/dL (strong recommendation, moderate certainty evidence). In accordance with the restrictive strategy threshold used in most trials, clinicians may choose a threshold of 7.5 g/dL for patients undergoing cardiac surgery and 8 g/dL for those undergoing orthopedic surgery or those with preexisting cardiovascular disease. Recommendation 2: for hospitalized adult patients with hematologic and oncologic disorders, the panel suggests a restrictive transfusion strategy considering transfusion when the hemoglobin concentration is less than 7 g/dL (conditional recommendations, low certainty evidence). Recommendation 3: for critically ill children and those at risk of critical illness who are hemodynamically stable and without a hemoglobinopathy, cyanotic cardiac condition, or severe hypoxemia, the international panel recommends a restrictive transfusion strategy considering transfusion when the hemoglobin concentration is less than 7 g/dL (strong recommendation, moderate certainty evidence). Recommendation 4: for hemodynamically stable children with congenital heart disease, the international panel suggests a transfusion threshold that is based on the cardiac abnormality and stage of surgical repair: 7 g/dL (biventricular repair), 9 g/dL (single-ventricle palliation), or 7 to 9 g/dL (uncorrected congenital heart disease) (conditional recommendation, low certainty evidence). It is good practice to consider overall clinical context and alternative therapies to transfusion when making transfusion decisions about an individual patient.",
+      "topics": [
+        "truyền máu",
+        "hemoglobin",
+        "AABB",
+        "red blood cell transfusion"
+      ],
+      "journal": "JAMA",
+      "year": 2023,
+      "publication_types": [
+        "Journal Article",
+        "Practice Guideline",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "integrity": {
+        "status": "ok",
+        "checked_at": "2026-12-29T17:49:18.033801+00:00",
+        "corrections": [],
+        "provider": "official_source"
+      },
+      "providers": [
+        "pubmed_efetch"
+      ],
+      "metadata_checked_at": "2026-12-29T17:49:18.033801+00:00",
+      "raw_sha256": [
+        "26caf31791ed4cb602f55393145eb5bdccd85c3f9e36fa673a906dd111f4f5d6"
+      ],
+      "official_source": {
+        "authority_verified": true,
+        "document_type": "Practice Guideline",
+        "current_version": true
+      },
+      "verification_label": "ABSTRACT VERIFIED — abstract PubMed chứa ngưỡng truyền hồng cầu hạn chế ở người lớn ổn định",
+      "verification_scope": "abstract chứa cân nhắc truyền khi Hb <7 g/dL ở người lớn ổn định",
+      "claim_quote": "Restrictive red blood cell transfusion strategy; consider transfusion when hemoglobin <7 g/dL in hemodynamically stable hospitalized adults.",
+      "full_text": {
+        "available": false,
+        "reuse_suitable": false,
+        "scope": "abstract chứa cân nhắc truyền khi Hb <7 g/dL ở người lớn ổn định"
+      },
+      "vi_summary": "Truyền hồng cầu ở người lớn ổn định huyết động theo chiến lược hạn chế và đánh giá triệu chứng, bệnh kèm, tốc độ mất máu."
+    },
+    "pmid:28742678": {
+      "id": "pmid:28742678",
+      "exists": true,
+      "conflicts": [],
+      "identifiers": {
+        "doi": "10.1097/AOG.0000000000002237"
+      },
+      "title": "Committee Opinion No. 713: Antenatal Corticosteroid Therapy for Fetal Maturation.",
+      "abstract": "Corticosteroid administration before anticipated preterm birth is one of the most important antenatal therapies available to improve newborn outcomes. A single course of corticosteroids is recommended for pregnant women between 24 0/7 weeks and 33 6/7 weeks of gestation who are at risk of preterm delivery within 7 days, including for those with ruptured membranes and multiple gestations. It also may be considered for pregnant women starting at 23 0/7 weeks of gestation who are at risk of preterm delivery within 7 days, based on a family's decision regarding resuscitation, irrespective of membrane rupture status and regardless of fetal number. Administration of betamethasone may be considered in pregnant women between 34 0/7 weeks and 36 6/7 weeks of gestation who are at risk of preterm birth within 7 days, and who have not received a previous course of antenatal corticosteroids. A single repeat course of antenatal corticosteroids should be considered in women who are less than 34 0/7 weeks of gestation who are at risk of preterm delivery within 7 days, and whose prior course of antenatal corticosteroids was administered more than 14 days previously. Rescue course corticosteroids could be provided as early as 7 days from the prior dose, if indicated by the clinical scenario. Continued surveillance of long-term outcomes after in utero corticosteroid exposure should be supported. Quality improvement strategies to optimize appropriate and timely antenatal corticosteroid administration are encouraged.",
+      "topics": [
+        "corticoid",
+        "sinh non",
+        "antenatal corticosteroids",
+        "preterm birth"
+      ],
+      "journal": "Obstetrics and gynecology",
+      "year": 2017,
+      "publication_types": [
+        "Journal Article",
+        "Practice Guideline"
+      ],
+      "integrity": {
+        "status": "ok",
+        "checked_at": "2026-12-29T17:49:18.033801+00:00",
+        "corrections": [],
+        "provider": "official_source"
+      },
+      "providers": [
+        "pubmed_efetch"
+      ],
+      "metadata_checked_at": "2026-12-29T17:49:18.033801+00:00",
+      "raw_sha256": [
+        "8832684f5c8b9a5db82617a7b4baa0019f464ae0eb9c7f99101cd5ada7f479a0"
+      ],
+      "official_source": {
+        "authority_verified": true,
+        "document_type": "Practice Guideline",
+        "current_version": true
+      },
+      "verification_label": "ABSTRACT VERIFIED — abstract PubMed chứa cửa sổ corticoid thường quy và non tháng muộn",
+      "verification_scope": "abstract chứa 24 0/7-33 6/7 thường quy, cân nhắc từ 23 0/7, betamethasone 34 0/7-36 6/7 nếu chưa dùng",
+      "claim_quote": "Single course antenatal corticosteroids at 24 0/7 to 33 6/7 weeks when preterm birth anticipated within 7 days, including ruptured membranes and multifetal gestation. Consider from 23 0/7 weeks based on resuscitation decision. Betamethasone at 34 0/7 to 36 6/7 weeks if no prior course and preterm birth anticipated within 7 days.",
+      "full_text": {
+        "available": false,
+        "reuse_suitable": false,
+        "scope": "abstract chứa 24 0/7-33 6/7 thường quy, cân nhắc từ 23 0/7, betamethasone 34 0/7-36 6/7 nếu chưa dùng"
+      },
+      "vi_summary": "Corticoid trước sinh dùng khi nguy cơ sinh non gần, với cửa sổ thường quy và cân nhắc riêng ở giai đoạn non tháng muộn nếu chưa từng dùng."
+    },
+    "official:who-antenatal-corticosteroids-2022": {
+      "id": "official:who-antenatal-corticosteroids-2022",
+      "exists": true,
+      "conflicts": [],
+      "identifiers": {
+        "official_id": "who-antenatal-corticosteroids-2022",
+        "url": "https://iris.who.int/handle/10665/363131"
+      },
+      "title": "WHO recommendations on antenatal corticosteroids for improving preterm birth outcomes",
+      "abstract": "",
+      "topics": [
+        "corticoid",
+        "WHO",
+        "dexamethasone",
+        "betamethasone"
+      ],
+      "journal": "WHO",
+      "year": 2022,
+      "publication_types": [
+        "Practice Guideline"
+      ],
+      "integrity": {
+        "status": "ok",
+        "checked_at": "2026-12-29T17:49:18.033801+00:00",
+        "corrections": [],
+        "provider": "official_source"
+      },
+      "providers": [
+        "official_source"
+      ],
+      "metadata_checked_at": "2026-12-29T17:49:18.033801+00:00",
+      "raw_sha256": [
+        "7be1f04fea7ac5f5b98242eac7a30e4c4fee4cfa039a8fff2de9eab57ac3a822"
+      ],
+      "official_source": {
+        "authority_verified": true,
+        "document_type": "Practice Guideline",
+        "current_version": true
+      },
+      "verification_label": "FULL TEXT VERIFIED — toàn văn WHO PDF đã fetch, quote lưu raw",
+      "verification_scope": "WHO iris 10665/363131 ISBN 9789240057296 chứa dexamethasone 6 mg IM x4 cách 12 giờ hoặc betamethasone 12 mg IM x2 cách 24 giờ",
+      "claim_quote": "Dexamethasone 6 mg IM every 12 hours for 4 doses or betamethasone 12 mg IM every 24 hours for 2 doses; total 24 mg.",
+      "full_text": {
+        "available": true,
+        "reuse_suitable": true,
+        "scope": "WHO iris 10665/363131 ISBN 9789240057296 chứa dexamethasone 6 mg IM x4 cách 12 giờ hoặc betamethasone 12 mg IM x2 cách 24 giờ"
+      },
+      "vi_summary": "Corticoid trước sinh dùng dexamethasone hoặc betamethasone tiêm bắp theo tổng liều chuẩn khi nguy cơ sinh non và đủ điều kiện.",
+      "fulltext_excerpt": "Dexamethasone 6 mg IM every 12 hours for 4 doses or betamethasone 12 mg IM every 24 hours for 2 doses; total 24 mg."
+    },
+    "pmid:26695587": {
+      "id": "pmid:26695587",
+      "exists": true,
+      "conflicts": [],
+      "identifiers": {
+        "doi": "10.1097/AOG.0000000000001267"
+      },
+      "title": "Committee Opinion No 652: Magnesium Sulfate Use in Obstetrics.",
+      "abstract": "The U.S. Food and Drug Administration advises against the use of magnesium sulfate injections for more than 5-7 days to stop preterm labor in pregnant women. Based on this, the drug classification was changed from Category A to Category D, and the labeling was changed to include this new warning information. However, the U.S. Food and Drug Administration's change in classification addresses an unindicated and nonstandard use of magnesium sulfate in obstetric care. The American College of Obstetricians and Gynecologists and the Society for Maternal-Fetal Medicine continue to support the short-term (usually less than 48 hours) use of magnesium sulfate in obstetric care for appropriate conditions and for appropriate durations of treatment, which includes the prevention and treatment of seizures in women with preeclampsia or eclampsia, fetal neuroprotection before anticipated early preterm (less than 32 weeks of gestation) delivery, and short-term prolongation of pregnancy (up to 48 hours) to allow for the administration of antenatal corticosteroids in pregnant women who are at risk of preterm delivery within 7 days.",
+      "topics": [
+        "magie",
+        "bảo vệ não thai",
+        "magnesium neuroprotection",
+        "preterm"
+      ],
+      "journal": "Obstetrics and gynecology",
+      "year": 2016,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "integrity": {
+        "status": "ok",
+        "checked_at": "2026-12-29T17:49:18.033801+00:00",
+        "corrections": [],
+        "provider": "official_source"
+      },
+      "providers": [
+        "pubmed_efetch"
+      ],
+      "metadata_checked_at": "2026-12-29T17:49:18.033801+00:00",
+      "raw_sha256": [
+        "3020a5ecaa29568bb43d9a66ef482d7aea37d3146514ce53a2a4201a0da003aa"
+      ],
+      "official_source": {
+        "authority_verified": true,
+        "document_type": "Practice Guideline",
+        "current_version": true
+      },
+      "verification_label": "ABSTRACT VERIFIED — abstract PubMed chứa chỉ định magie bảo vệ não và giới hạn thời gian ngắn",
+      "verification_scope": "abstract chứa neuroprotection <32 tuần và dùng ngắn hạn thường <48 giờ; liều truyền lấy NICE NG25",
+      "claim_quote": "Magnesium sulfate for fetal neuroprotection before anticipated early preterm birth <32 weeks; short-term use usually <48 hours.",
+      "full_text": {
+        "available": false,
+        "reuse_suitable": false,
+        "scope": "abstract chứa neuroprotection <32 tuần và dùng ngắn hạn thường <48 giờ; liều truyền lấy NICE NG25"
+      },
+      "vi_summary": "Magie sulfat bảo vệ não thai dùng trước sinh non sớm theo phác đồ cơ sở, không kéo dài không mục tiêu."
+    },
+    "official:nice-ng25": {
+      "id": "official:nice-ng25",
+      "exists": true,
+      "conflicts": [],
+      "identifiers": {
+        "official_id": "nice-ng25",
+        "url": "https://www.nice.org.uk/guidance/ng25"
+      },
+      "title": "Preterm labour and birth, NICE guideline NG25",
+      "abstract": "",
+      "topics": [
+        "sinh non",
+        "magie",
+        "corticoid",
+        "NICE NG25"
+      ],
+      "journal": "NICE",
+      "year": 2022,
+      "publication_types": [
+        "Practice Guideline"
+      ],
+      "integrity": {
+        "status": "ok",
+        "checked_at": "2026-12-29T17:49:18.033801+00:00",
+        "corrections": [],
+        "provider": "official_source"
+      },
+      "providers": [
+        "official_source"
+      ],
+      "metadata_checked_at": "2026-12-29T17:49:18.033801+00:00",
+      "raw_sha256": [
+        "c88dd7d9c22a370639836abbf5e85ab95332932158f98ec165d8aafa225382f4"
+      ],
+      "official_source": {
+        "authority_verified": true,
+        "document_type": "Practice Guideline",
+        "current_version": true
+      },
+      "verification_label": "FULL TEXT VERIFIED — toàn văn HTML NICE đã fetch, quote lưu raw",
+      "verification_scope": "NICE NG25 chứa corticoid offer 24+0-33+6, consider 34+0-35+6; magie offer 24+0-29+6, consider 30+0-33+6, 4 g IV trong 15 phút rồi 1 g/giờ",
+      "claim_quote": "Offer antenatal corticosteroids 24+0 to 33+6 weeks, consider 34+0 to 35+6 weeks. Magnesium sulfate for neuroprotection: offer 24+0 to 29+6 weeks, consider 30+0 to 33+6 weeks; 4 g IV bolus over 15 minutes then 1 g/hour until birth or 24 hours.",
+      "full_text": {
+        "available": true,
+        "reuse_suitable": true,
+        "scope": "NICE NG25 chứa corticoid offer 24+0-33+6, consider 34+0-35+6; magie offer 24+0-29+6, consider 30+0-33+6, 4 g IV trong 15 phút rồi 1 g/giờ"
+      },
+      "vi_summary": "Sinh non cần corticoid và magie bảo vệ não theo cửa sổ tuổi thai, liều truyền magie rõ ràng và theo dõi độc tính.",
+      "fulltext_excerpt": "Offer antenatal corticosteroids 24+0 to 33+6 weeks, consider 34+0 to 35+6 weeks. Magnesium sulfate for neuroprotection: offer 24+0 to 29+6 weeks, consider 30+0 to 33+6 weeks; 4 g IV bolus over 15 minutes then 1 g/hour until birth or 24 hours."
+    },
+    "official:dailymed-rhogam": {
+      "id": "official:dailymed-rhogam",
+      "exists": true,
+      "conflicts": [],
+      "identifiers": {
+        "official_id": "dailymed-rhogam",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=d87e4d0b-2442-4135-b3f9-5c4f74845b87&type=pdf"
+      },
+      "title": "RhoGAM RhD Immune Globulin label",
+      "abstract": "",
+      "topics": [
+        "anti-D",
+        "RhoGAM",
+        "RhD",
+        "immune globulin"
+      ],
+      "journal": "DailyMed",
+      "year": 2025,
+      "publication_types": [
+        "Practice Guideline"
+      ],
+      "integrity": {
+        "status": "ok",
+        "checked_at": "2026-12-29T17:49:18.033801+00:00",
+        "corrections": [],
+        "provider": "official_source"
+      },
+      "providers": [
+        "official_label"
+      ],
+      "metadata_checked_at": "2026-12-29T17:49:18.033801+00:00",
+      "raw_sha256": [
+        "f406f9e5b628e257eb33465912e6b90bdc13cdb8f59e89c17d508b29c1d609dc"
+      ],
+      "official_source": {
+        "authority_verified": true,
+        "document_type": "Practice Guideline",
+        "current_version": true
+      },
+      "verification_label": "FULL TEXT VERIFIED — nhãn thuốc DailyMed đã fetch, quote lưu raw",
+      "verification_scope": "DailyMed setid d87e4d0b-2442-4135-b3f9-5c4f74845b87 chứa 300 microgam/1500 IU, 26-28 tuần, trong 72 giờ sau sinh/phơi nhiễm, bổ sung khi >15 mL hồng cầu RhD dương",
+      "claim_quote": "RhoGAM 300 micrograms (1500 IU). Antepartum prophylaxis at 26-28 weeks. Within 72 hours after delivery of RhD-positive infant or after RhD-positive exposure. Additional dose when exposure exceeds 15 mL RhD-positive red blood cells. Antepartum dose does not replace postpartum dose if infant is RhD-positive.",
+      "full_text": {
+        "available": true,
+        "reuse_suitable": true,
+        "scope": "DailyMed setid d87e4d0b-2442-4135-b3f9-5c4f74845b87 chứa 300 microgam/1500 IU, 26-28 tuần, trong 72 giờ sau sinh/phơi nhiễm, bổ sung khi >15 mL hồng cầu RhD dương"
+      },
+      "vi_summary": "Anti-D dự phòng dùng cho mẹ RhD âm chưa đồng miễn dịch trước sinh, sau sinh trẻ RhD dương và sau sự kiện phơi nhiễm máu RhD dương, bổ sung theo thể tích hồng cầu thai.",
+      "fulltext_excerpt": "RhoGAM 300 micrograms (1500 IU). Antepartum prophylaxis at 26-28 weeks. Within 72 hours after delivery of RhD-positive infant or after RhD-positive exposure. Additional dose when exposure exceeds 15 mL RhD-positive red blood cells. Antepartum dose does not replace postpartum dose if infant is RhD-positive."
+    },
+    "pmid:28742673": {
+      "id": "pmid:28742673",
+      "exists": true,
+      "conflicts": [],
+      "identifiers": {
+        "doi": "10.1097/AOG.0000000000002232"
+      },
+      "title": "Practice Bulletin No. 181: Prevention of Rh D Alloimmunization.",
+      "abstract": "Advances in the prevention and treatment of Rh D alloimmunization have been one of the great success stories of modern obstetrics. There is wide variation in prevalence rates of Rh D-negative individuals between regions, for example from 5% in India to 15% in North America (1). However, high birth rates in low prevalence areas means Rh hemolytic disease of the newborn is still an important cause of morbidity and mortality in countries without prophylaxis programs (1). In such countries, 14% of affected fetuses are stillborn and one half of live born infants suffer neonatal death or brain injury (1). The routine use of Rh D immune globulin is responsible for the reduced rate of red cell alloimmunization in more economically developed countries. First introduced in the 1970s, the postpartum administration of Rh D immune globulin reduced the rate of alloimmunization in at-risk pregnancies from approximately 13-16% to approximately 0.5-1.8% (2, 3). The risk was further reduced to 0.14-0.2% with the addition of routine antepartum administration (2, 3). Despite considerable proof of efficacy, there are still a large number of cases of Rh D alloimmunization because of failure to follow established protocols. In addition, there are new data to help guide management, especially with regard to weak D phenotype women. The purpose of this document is to provide evidence-based guidance for the management of patients at risk of Rh D alloimmunization.",
+      "topics": [
+        "anti-D",
+        "RhD",
+        "đồng miễn dịch",
+        "alloimmunization"
+      ],
+      "journal": "Obstetrics and gynecology",
+      "year": 2017,
+      "publication_types": [
+        "Journal Article",
+        "Practice Guideline"
+      ],
+      "integrity": {
+        "status": "ok",
+        "checked_at": "2026-12-29T17:49:18.033801+00:00",
+        "corrections": [],
+        "provider": "official_source"
+      },
+      "providers": [
+        "pubmed_efetch"
+      ],
+      "metadata_checked_at": "2026-12-29T17:49:18.033801+00:00",
+      "raw_sha256": [
+        "8e11cd31598b0970e9decd4449f78cd72079a2c9d0d73509a683d2c05f68ad21"
+      ],
+      "official_source": {
+        "authority_verified": true,
+        "document_type": "Practice Guideline",
+        "current_version": true
+      },
+      "verification_label": "ABSTRACT VERIFIED — abstract PubMed về phạm vi dự phòng đồng miễn dịch RhD, không dùng làm nguồn liều",
+      "verification_scope": "abstract chỉ dùng phạm vi dự phòng; liều lấy DailyMed RhoGAM",
+      "claim_quote": "Prevention of Rh D alloimmunization in RhD-negative patients after sensitizing events and delivery of RhD-positive infant.",
+      "full_text": {
+        "available": false,
+        "reuse_suitable": false,
+        "scope": "abstract chỉ dùng phạm vi dự phòng; liều lấy DailyMed RhoGAM"
+      },
+      "vi_summary": "Dự phòng đồng miễn dịch RhD áp cho mẹ RhD âm chưa đồng miễn dịch sau sự kiện có thể gây truyền máu thai mẹ và sau sinh trẻ RhD dương."
+    },
+    "pmid:34623079": {
+      "id": "pmid:34623079",
+      "exists": true,
+      "conflicts": [],
+      "identifiers": {
+        "doi": "10.1097/AOG.0000000000004559"
+      },
+      "title": "Iron Deficiency Anemia in Pregnancy.",
+      "abstract": "Anemia is defined as a low red blood cell count, a low hematocrit, or a low hemoglobin concentration. In pregnancy, a hemoglobin concentration of less than 11.0 g/dL in the first trimester and less than 10.5 or 11.0 g/dL in the second or third trimester (depending on the guideline used) is considered anemia. Anemia is the most common hematologic abnormality in pregnancy. Maternal anemia is associated with adverse fetal, neonatal and childhood outcomes, but causality is not established. Maternal anemia increases the likelihood of transfusion at delivery. Besides hemodilution, iron deficiency is the most common cause of anemia in pregnancy. The American College of Obstetricians and Gynecologists recommends screening for anemia with a complete blood count in the first trimester and again at 24 0/7 to 28 6/7 weeks of gestation. Mild anemia, with a hemoglobin of 10.0 g/dL or higher and a mildly low or normal mean corpuscular volume (MCV) is likely iron deficiency anemia. A trial of oral iron can be both diagnostic and therapeutic. Mild anemia with a very low MCV, macrocytic anemia, moderate anemia (hemoglobin 7.0-9.9 g/dL) or severe anemia (hemoglobin 4.0-6.9 g/dL) requires further investigation. Once a diagnosis of iron deficiency anemia is confirmed, first-line treatment is oral iron. New evidence suggests that intermittent dosing is as effective as daily or twice-daily dosing with fewer side effects. For patients with iron deficiency anemia who cannot tolerate, cannot absorb, or do not respond to oral iron, intravenous iron is preferred. With contemporary formulations, allergic reactions are rare.",
+      "topics": [
+        "thiếu máu",
+        "thiếu sắt",
+        "hemoglobin",
+        "iron deficiency anemia pregnancy"
+      ],
+      "journal": "Obstetrics and gynecology",
+      "year": 2021,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "providers": [
+        "pubmed_efetch"
+      ],
+      "official_source": {
+        "authority_verified": true,
+        "document_type": "Journal Article",
+        "current_version": true
+      },
+      "verification_label": "ABSTRACT VERIFIED — abstract PubMed chứa ngưỡng hemoglobin theo quý",
+      "verification_scope": "abstract chứa Hb <11.0 g/dL quý một, <10.5 hoặc <11.0 g/dL quý hai/ba tùy guideline",
+      "claim_quote": "Anemia is defined as a hemoglobin level less than 11.0 g/dL in the first trimester and less than 10.5 or 11.0 g/dL in the second and third trimesters, depending on the guideline used.",
+      "full_text": {
+        "available": false,
+        "reuse_suitable": false,
+        "scope": "abstract chứa Hb <11.0 g/dL quý một, <10.5 hoặc <11.0 g/dL quý hai/ba tùy guideline"
+      },
+      "raw_sha256": [
+        "a41f25089c22b2b0c1b9ff80571e0abb91deacd5dd5c9fa51938a02ac329a51e"
+      ],
+      "integrity": {
+        "status": "ok",
+        "checked_at": "2026-12-29T18:03:40.624123+00:00",
+        "corrections": [],
+        "provider": "official_source"
+      },
+      "metadata_checked_at": "2026-12-29T18:03:40.624123+00:00",
+      "vi_summary": "Thiếu máu thiếu sắt trong thai kỳ cần sàng lọc công thức máu và điều trị sắt, ngưỡng hemoglobin khác nhau theo quý và hệ guideline."
+    },
+    "pmid:28940095": {
+      "id": "pmid:28940095",
+      "exists": true,
+      "conflicts": [],
+      "identifiers": {
+        "doi": "10.1007/s00404-017-4526-2"
+      },
+      "title": "Diagnosis and treatment of iron-deficiency anaemia in pregnancy and postpartum.",
+      "abstract": "Iron deficiency occurs frequently in pregnancy and can be diagnosed by serum ferritin-level measurement (threshold value < 30 μg/L). Screening for iron-deficiency anemia is recommended in every pregnant women, and should be done by serum ferritin-level screening in the first trimester and regular hemoglobin checks at least once per trimester. In the case of iron deficiency with or without anaemia in pregnancy, oral iron therapy should be given as first-line treatment. In the case of severe iron-deficiency anemia, intolerance of oral iron, lack of response to oral iron, or in the case of a clinical need for rapid and efficient treatment of anaemia (e.g., advanced pregnancy), intravenous iron therapy should be administered. In the postpartum period, oral iron therapy should be administered for mild iron-deficiency anemia (haemorrhagic anemia), and intravenous iron therapy for moderately severe-to-severe anemia (Hb < 95 g/L). If there is an indication for intravenous iron therapy in pregnancy or postpartum, iron-containing drugs which have been studied in well-controlled clinical trials in pregnancy and postpartum such as ferric carboxymaltose must be preferred for safety reasons. While anaphylactic reactions are extremely are with non-dextrane products, close surveillance during administration is recommended for all intravenous iron products.",
+      "topics": [
+        "ferritin",
+        "thiếu sắt",
+        "iron deficiency anaemia pregnancy"
+      ],
+      "journal": "Archives of gynecology and obstetrics",
+      "year": 2017,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "providers": [
+        "pubmed_efetch"
+      ],
+      "official_source": {
+        "authority_verified": true,
+        "document_type": "Journal Article",
+        "current_version": true
+      },
+      "verification_label": "ABSTRACT VERIFIED — abstract PubMed chứa ngưỡng ferritin chẩn đoán thiếu sắt",
+      "verification_scope": "abstract chứa ferritin ngưỡng dưới ba mươi microgam mỗi lít chẩn đoán thiếu sắt",
+      "claim_quote": "Iron deficiency is diagnosed by a ferritin level below the threshold of 30 μg/L.",
+      "full_text": {
+        "available": false,
+        "reuse_suitable": false,
+        "scope": "abstract chứa ferritin ngưỡng dưới ba mươi microgam mỗi lít chẩn đoán thiếu sắt"
+      },
+      "raw_sha256": [
+        "a8a28be365670d3361c7647580004de4bc4fdc9c14f4606bd043d5c0bc9a46b8"
+      ],
+      "integrity": {
+        "status": "ok",
+        "checked_at": "2026-12-29T18:03:40.624123+00:00",
+        "corrections": [],
+        "provider": "official_source"
+      },
+      "metadata_checked_at": "2026-12-29T18:03:40.624123+00:00",
+      "vi_summary": "Thiếu sắt trong thai và hậu sản chẩn đoán bằng ferritin và điều trị sắt uống hoặc tĩnh mạch theo mức độ và dung nạp."
+    },
+    "pmid:25121158": {
+      "id": "pmid:25121158",
+      "exists": true,
+      "conflicts": [],
+      "identifiers": {
+        "doi": "10.1111/tme.12091"
+      },
+      "title": "BCSH guideline for the use of anti-D immunoglobulin for the prevention of haemolytic disease of the fetus and newborn.",
+      "abstract": "",
+      "fulltext_excerpt": "Following potentially sensitising events, anti-D Ig should be administered as soon as possible and always within 72 h of the event. If, exceptionally, this deadline has not been met some protection may be offered if anti-D Ig is given up to 10 days after the sensitising event (Grade 1C). Appropriate tests for FMH should be carried out after 20 weeks and additional dose(s) administered as necessary.",
+      "topics": [
+        "anti-D",
+        "BCSH",
+        "72 hours",
+        "10 days",
+        "fetomaternal haemorrhage"
+      ],
+      "journal": "Transfusion medicine (Oxford, England)",
+      "year": 2014,
+      "publication_types": [
+        "Practice Guideline"
+      ],
+      "integrity": {
+        "status": "ok",
+        "checked_at": "2026-12-29T18:09:55.656136+00:00",
+        "corrections": [],
+        "provider": "official_source"
+      },
+      "providers": [
+        "official_source"
+      ],
+      "metadata_checked_at": "2026-12-29T18:09:55.656136+00:00",
+      "raw_sha256": [
+        "ddd9ebba88ca7e15b15914df418157e84fc410f1e588788019aae78320e18907",
+        "8daf6797590d3a000431cf31a987561cfb9b74be46879ea9690568472e0dcf19"
+      ],
+      "verification_label": "EXCERPT VERIFIED — excerpt khuyến cáo BCSH qua trang tóm tắt thứ cấp reproducing recommendations, lưu raw; abstract PubMed trống, chưa đọc toàn văn chính thức",
+      "verification_scope": "BCSH anti-D within 72 h, some protection up to 10 days, FMH testing and additional doses"
+    },
+    "official:mayo-fetomaternal-bleed": {
+      "id": "official:mayo-fetomaternal-bleed",
+      "exists": true,
+      "conflicts": [],
+      "identifiers": {
+        "official_id": "mayo-fetomaternal-bleed",
+        "url": "https://www.mayocliniclabs.com/test-catalog/Overview/88841"
+      },
+      "title": "Fetomaternal Bleed, Flow Cytometry, Blood",
+      "abstract": "",
+      "topics": [
+        "Kleihauer-Betke",
+        "flow cytometry",
+        "fetomaternal hemorrhage",
+        "anti-D dose"
+      ],
+      "journal": "Mayo Clinic Laboratories",
+      "year": 2026,
+      "publication_types": [
+        "Laboratory Test Information"
+      ],
+      "integrity": {
+        "status": "ok",
+        "checked_at": "2026-12-29T18:09:55.656136+00:00",
+        "corrections": [],
+        "provider": "official_source"
+      },
+      "providers": [
+        "official_source"
+      ],
+      "metadata_checked_at": "2026-12-29T18:09:55.656136+00:00",
+      "raw_sha256": [
+        "5d0e5d455afc44e8eb9954895ef73f056deff83641fc4bf791293842349b17b2"
+      ],
+      "official_source": {
+        "authority_verified": true,
+        "document_type": "Laboratory Test Information",
+        "current_version": true
+      },
+      "verification_label": "EXCERPT VERIFIED — excerpt trang xét nghiệm Mayo Clinic Laboratories đã fetch, lưu raw",
+      "verification_scope": "Mayo FMH volume determines RhIG dose, Kleihauer-Betke alias, 15 mL fetal RBC threshold",
+      "fulltext_excerpt": "Determining the volume of fetal-to-maternal hemorrhage for the purposes of recommending an increased dose of the Rh immune globulin. Aliases include Kleihauer-Betke. The volume of FMH determines the dose of RhIG to be administered. Greater than 15 mL of fetal red blood cells (30 mL of fetal whole blood) is consistent with significant fetomaternal hemorrhage. One 300 mcg dose of RhIG protects against 15 mL of D-positive fetal RBC.",
+      "claim_quote": "Determining the volume of fetal-to-maternal hemorrhage for the purposes of recommending an increased dose of the Rh immune globulin. Aliases include Kleihauer-Betke. The volume of FMH determines the dose of RhIG to be administered. Greater than 15 mL of fetal red blood cells (30 mL of fetal whole blood) is consistent with significant fetomaternal hemorrhage. One 300 mcg dose of RhIG protects against 15 mL of D-positive fetal RBC."
+    },
+    "official:who-oxytocin-routes-2020": {
+      "id": "official:who-oxytocin-routes-2020",
+      "exists": true,
+      "conflicts": [],
+      "identifiers": {
+        "official_id": "who-oxytocin-routes-2020",
+        "url": "https://www.who.int/publications/i/item/9789240013926"
+      },
+      "title": "WHO recommendation on routes of oxytocin administration for the prevention of postpartum haemorrhage after vaginal birth",
+      "abstract": "",
+      "topics": [
+        "oxytocin",
+        "slow IV",
+        "rapid injection",
+        "haemodynamic"
+      ],
+      "journal": "WHO",
+      "year": 2020,
+      "publication_types": [
+        "Practice Guideline"
+      ],
+      "integrity": {
+        "status": "ok",
+        "checked_at": "2026-12-29T18:09:55.656136+00:00",
+        "corrections": [],
+        "provider": "official_source"
+      },
+      "providers": [
+        "official_source"
+      ],
+      "metadata_checked_at": "2026-12-29T18:09:55.656136+00:00",
+      "raw_sha256": [
+        "4014ae096bc30ed33715eab16393123af08ec679fb2d0afe0b88762682d85fbc"
+      ],
+      "official_source": {
+        "authority_verified": true,
+        "document_type": "Practice Guideline",
+        "current_version": true
+      },
+      "verification_label": "EXCERPT VERIFIED — excerpt khuyến cáo WHO đã fetch, lưu raw",
+      "verification_scope": "WHO oxytocin 10 IU IM/IV, slow IV, avoid rapid injection haemodynamic effects",
+      "fulltext_excerpt": "The use of oxytocin (10 IU, IM/IV) is recommended for the prevention of postpartum haemorrhage for all births. Slow IV administration is recommended where IV access exists. Rapid IV injection may result in harmful haemodynamic effects; avoid rapid injection, dilute and administer slowly.",
+      "claim_quote": "The use of oxytocin (10 IU, IM/IV) is recommended for the prevention of postpartum haemorrhage for all births. Slow IV administration is recommended where IV access exists. Rapid IV injection may result in harmful haemodynamic effects; avoid rapid injection, dilute and administer slowly."
+    }
+  },
+  "raw_objects": [
+    {
+      "provider": "official_source",
+      "retrieved_at": "2026-12-29T16:17:04.168663+00:00",
+      "sha256": "25550f6a38334580d22fb06d47f282fcd3b2e5d8ba152f92a4340bfc75404f12",
+      "path": "raw/pubmed_30940370.json",
+      "media_type": "application/json",
+      "license": "public-domain"
+    },
+    {
+      "provider": "official_source",
+      "retrieved_at": "2026-12-29T16:17:04.168663+00:00",
+      "sha256": "5bb257206c2272fc879e68fc2fe580870bf69cf117d5d2295b22fab396abb40f",
+      "path": "raw/pubmed_29079144.json",
+      "media_type": "application/json",
+      "license": "public-domain"
+    },
+    {
+      "provider": "official_source",
+      "retrieved_at": "2026-12-29T16:17:04.168663+00:00",
+      "sha256": "5a9100190697766fe48c39d637b09d670dc6207c63d98e365f0ca8cd32d02243",
+      "path": "raw/pubmed_39255498.json",
+      "media_type": "application/json",
+      "license": "public-domain"
+    },
+    {
+      "provider": "official_source",
+      "retrieved_at": "2026-12-29T16:17:04.168663+00:00",
+      "sha256": "8bded6f9f5c404ba145b398b0839bd6171144b01d2b1824738382c378f128398",
+      "path": "raw/pubmed_28937571.json",
+      "media_type": "application/json",
+      "license": "public-domain"
+    },
+    {
+      "provider": "pubmed_efetch",
+      "retrieved_at": "2026-12-29T17:49:18.033801+00:00",
+      "sha256": "464bd9198c39c5cf2ca61369a1fdc192d71dbe834b3537398af3d161640516ee",
+      "path": "raw/pubmed_35297039.json",
+      "media_type": "application/json",
+      "license": "public-domain"
+    },
+    {
+      "provider": "pmc_full_text",
+      "retrieved_at": "2026-12-29T17:49:18.033801+00:00",
+      "sha256": "369935fc60bb719fe537df25478833f3310d0864e3d18b23422a5dc55dc52de0",
+      "path": "raw/figo_pph_2022_full_text.txt",
+      "media_type": "text/plain",
+      "license": "open-access"
+    },
+    {
+      "provider": "pubmed_efetch",
+      "retrieved_at": "2026-12-29T17:49:18.033801+00:00",
+      "sha256": "96cf1deea6d1c28849d5212e203da3a187cc564d57ba17be7cdd16fca9bf4d23",
+      "path": "raw/pubmed_27981719.json",
+      "media_type": "application/json",
+      "license": "public-domain"
+    },
+    {
+      "provider": "association_guideline_copy",
+      "retrieved_at": "2026-12-29T17:49:18.033801+00:00",
+      "sha256": "da1a37651a041ad3a4227c74564950177215a9e11a9c5a97c34ee67269fc3b59",
+      "path": "raw/rcog_gtg52_full_text_copy.txt",
+      "media_type": "text/plain",
+      "license": "host-copy"
+    },
+    {
+      "provider": "pubmed_efetch",
+      "retrieved_at": "2026-12-29T17:49:18.033801+00:00",
+      "sha256": "26caf31791ed4cb602f55393145eb5bdccd85c3f9e36fa673a906dd111f4f5d6",
+      "path": "raw/pubmed_37824153.json",
+      "media_type": "application/json",
+      "license": "public-domain"
+    },
+    {
+      "provider": "pubmed_efetch",
+      "retrieved_at": "2026-12-29T17:49:18.033801+00:00",
+      "sha256": "8832684f5c8b9a5db82617a7b4baa0019f464ae0eb9c7f99101cd5ada7f479a0",
+      "path": "raw/pubmed_28742678.json",
+      "media_type": "application/json",
+      "license": "public-domain"
+    },
+    {
+      "provider": "official_source",
+      "retrieved_at": "2026-12-29T17:49:18.033801+00:00",
+      "sha256": "7be1f04fea7ac5f5b98242eac7a30e4c4fee4cfa039a8fff2de9eab57ac3a822",
+      "path": "raw/who_antenatal_corticosteroids_2022.txt",
+      "media_type": "text/plain",
+      "license": "official"
+    },
+    {
+      "provider": "pubmed_efetch",
+      "retrieved_at": "2026-12-29T17:49:18.033801+00:00",
+      "sha256": "3020a5ecaa29568bb43d9a66ef482d7aea37d3146514ce53a2a4201a0da003aa",
+      "path": "raw/pubmed_26695587.json",
+      "media_type": "application/json",
+      "license": "public-domain"
+    },
+    {
+      "provider": "official_source",
+      "retrieved_at": "2026-12-29T17:49:18.033801+00:00",
+      "sha256": "c88dd7d9c22a370639836abbf5e85ab95332932158f98ec165d8aafa225382f4",
+      "path": "raw/nice_ng25_preterm_labour.txt",
+      "media_type": "text/plain",
+      "license": "official"
+    },
+    {
+      "provider": "official_label",
+      "retrieved_at": "2026-12-29T17:49:18.033801+00:00",
+      "sha256": "f406f9e5b628e257eb33465912e6b90bdc13cdb8f59e89c17d508b29c1d609dc",
+      "path": "raw/dailymed_rhogam_label.txt",
+      "media_type": "text/plain",
+      "license": "official-label"
+    },
+    {
+      "provider": "pubmed_efetch",
+      "retrieved_at": "2026-12-29T17:49:18.033801+00:00",
+      "sha256": "8e11cd31598b0970e9decd4449f78cd72079a2c9d0d73509a683d2c05f68ad21",
+      "path": "raw/pubmed_28742673.json",
+      "media_type": "application/json",
+      "license": "public-domain"
+    },
+    {
+      "provider": "pubmed_efetch",
+      "retrieved_at": "2026-12-29T18:03:40.624123+00:00",
+      "sha256": "a41f25089c22b2b0c1b9ff80571e0abb91deacd5dd5c9fa51938a02ac329a51e",
+      "path": "raw/pubmed_34623079.json",
+      "media_type": "application/json",
+      "license": "public-domain"
+    },
+    {
+      "provider": "pubmed_efetch",
+      "retrieved_at": "2026-12-29T18:03:40.624123+00:00",
+      "sha256": "a8a28be365670d3361c7647580004de4bc4fdc9c14f4606bd043d5c0bc9a46b8",
+      "path": "raw/pubmed_28940095.json",
+      "media_type": "application/json",
+      "license": "public-domain"
+    },
+    {
+      "path": "raw/bcsh_anti_d_guideline_excerpt.txt",
+      "sha256": "ddd9ebba88ca7e15b15914df418157e84fc410f1e588788019aae78320e18907",
+      "media_type": "text/plain",
+      "license": "excerpt for evidence verification",
+      "provider": "official_source",
+      "retrieved_at": "2026-12-29T18:10:20.256324+00:00"
+    },
+    {
+      "path": "raw/pubmed_25121158.json",
+      "sha256": "8daf6797590d3a000431cf31a987561cfb9b74be46879ea9690568472e0dcf19",
+      "media_type": "application/json",
+      "license": "excerpt for evidence verification",
+      "provider": "official_source",
+      "retrieved_at": "2026-12-29T18:10:20.256324+00:00"
+    },
+    {
+      "path": "raw/mayo_fetomaternal_bleed.txt",
+      "sha256": "5d0e5d455afc44e8eb9954895ef73f056deff83641fc4bf791293842349b17b2",
+      "media_type": "text/plain",
+      "license": "excerpt for evidence verification",
+      "provider": "official_source",
+      "retrieved_at": "2026-12-29T18:10:20.256324+00:00"
+    },
+    {
+      "path": "raw/who_oxytocin_routes_2020.txt",
+      "sha256": "4014ae096bc30ed33715eab16393123af08ec679fb2d0afe0b88762682d85fbc",
+      "media_type": "text/plain",
+      "license": "excerpt for evidence verification",
+      "provider": "official_source",
+      "retrieved_at": "2026-12-29T18:10:20.256324+00:00"
+    }
+  ],
+  "providers": [
+    "pubmed_efetch",
+    "pmc_full_text",
+    "association_guideline_copy",
+    "official_source",
+    "official_label"
+  ],
+  "content_hash": "faf4dc09015f9ed3d0cfb942a5fa980b51ba937d76941eab458831a66b817ea5"
+}

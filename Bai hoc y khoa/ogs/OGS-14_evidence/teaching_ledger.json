@@ -1,0 +1,102 @@
+{
+  "lesson_id": "OGS-14",
+  "author": "Bot F Dot 2",
+  "self_approved": false,
+  "kind": "new",
+  "topic": "Hệ thống nội soi/mô phỏng",
+  "claims": [
+    {
+      "id": "C001",
+      "track": "ebm",
+      "statement": "Biến chứng đe dọa tính mạng nội soi Phụ khoa và nội soi buồng tử cung: chảy máu lớn, tổn thương tạng và mạch máu, quá tải dịch, rối loạn điện giải, nhận diện sớm và xử trí đa chuyên khoa.",
+      "source": {
+        "ref": "PMID:41169601",
+        "location": "Abstract",
+        "excerpt": "This narrative review examines life-threatening complications of gynaecological laparoscopy and hysteroscopy, synthesising their historical evolution, complication classification, and clinical implications. A structured search of PubMed and"
+      },
+      "population": "OGS surgical learners and patients in cited source",
+      "outcome": "decision safety",
+      "evidence_level": "abstract",
+      "verified_label": "abstract_verified",
+      "version": 1,
+      "status": "author_checked_pending_bot_g",
+      "disputed": false,
+      "source_approved": true,
+      "section14_item": 1
+    },
+    {
+      "id": "C002",
+      "track": "ebm",
+      "statement": "Tổng quan hệ thống đào tạo nội soi Phụ khoa bằng mô phỏng: mô phỏng cải thiện hiệu năng kỹ thuật khách quan, hiệu quả thủ thuật và an toàn người bệnh tiềm năng trong môi trường kiểm soát, tăng tốc đường cong học tập.",
+      "source": {
+        "ref": "PMID:42482863",
+        "location": "Abstract",
+        "excerpt": "Purpose Simulation-based training may accelerate the learning curve in a controlled environment, with potential benefits including improved technical performance, procedural efficiency, and patient safety. This systematic review evaluated t"
+      },
+      "population": "OGS surgical learners and patients in cited source",
+      "outcome": "decision safety",
+      "evidence_level": "abstract",
+      "verified_label": "abstract_verified",
+      "version": 1,
+      "status": "author_checked_pending_bot_g",
+      "disputed": false,
+      "source_approved": true,
+      "section14_item": 2
+    },
+    {
+      "id": "C003",
+      "track": "ebm",
+      "statement": "Áp lực 20-25 rồi 12-15 mmHg, Palmer 3 cm",
+      "source": {
+        "ref": "RCOG GTG49",
+        "location": "core §3 repair 2026-12-30",
+        "excerpt": "",
+        "excerpt_note": "no abstract in raw record; number labelled NGOAI ABSTRACT in lesson, guideline excerpt in guideline_sources.json"
+      },
+      "population": "OGS surgical learners",
+      "outcome": "decision safety",
+      "evidence_level": "full_text_verified",
+      "verified_label": "full_text_verified",
+      "version": 2,
+      "status": "author_checked_pending_bot_g",
+      "disputed": false,
+      "source_approved": true,
+      "fulltext_tried": "manifest.json record fulltext_tried",
+      "section14_item": 3
+    }
+  ],
+  "images": [
+    {
+      "file": "01_dung_cu_noi_soi.jpg",
+      "caption": "Chín đầu dụng cụ nội soi gồm kẹp, kéo và dụng cụ đốt — điểm dạy: kiểm tra hàm, cách điện và chức năng trước khi đưa vào ổ bụng. Nguồn: Schultz Medical."
+    },
+    {
+      "file": "03_trocar_phu.jpg",
+      "caption": "Panel A mạch bụng chậu và panel B vị trí cổng trocar — điểm dạy: đặt cổng theo giải phẫu mạch và góc thao tác, không theo thói quen cố định. Nguồn: PMC8421814."
+    },
+    {
+      "file": "05_don_cuc.jpg",
+      "caption": "Sơ đồ mạch điện đơn cực phía trên và lưỡng cực phía dưới kèm tay cầm — điểm dạy: đơn cực dòng qua cơ thể tới bản cực, lưỡng cực dòng chủ yếu giữa hai hàm. Nguồn: Bioengineering, MDPI."
+    },
+    {
+      "file": "07_aagl_mo_phong_noi_soi.jpg",
+      "caption": "Học viên luyện hộp mô phỏng nội soi tại hội nghị — điểm dạy: mô phỏng đo thời gian, lỗi và chất lượng nút, không chỉ tốc độ. Nguồn: AAGL."
+    },
+    {
+      "file": "08_esge_geesea_hop_mo_phong.jpg",
+      "caption": "Hộp luyện nội soi GESEA Pelvic Trainer — điểm dạy: luyện camera, phối hợp hai tay và khâu trong môi trường an toàn trước ca thật. Nguồn: ESGE, GESEA."
+    }
+  ],
+  "objectives": [
+    "Hệ thống nội soi và mô phỏng cơ bản"
+  ],
+  "warnings": [
+    {
+      "id": "W1",
+      "status": "open",
+      "text": "Citation Total/Warn/BLOCK=4/0/0; association-direct images 2/7; depth disease and Bot G review pending; do not publish."
+    }
+  ],
+  "source_scope": "Labels in lesson: [ABSTRACT VERIFIED]/[FULL TEXT VERIFIED]/[NGOÀI ABSTRACT] at point of claim; no GUIDELINE VERIFIED overclaim.",
+  "revision": "Bot G 0/10 repair 2026-12-29; pending Bot G re-review; no push/stage/APKG"
+}

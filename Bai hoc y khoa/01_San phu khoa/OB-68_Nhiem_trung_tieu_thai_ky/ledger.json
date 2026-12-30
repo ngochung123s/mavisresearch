@@ -1,0 +1,85 @@
+{
+ "code": "OB-68",
+ "title": "NHIỄM TRÙNG TIỂU TRONG THAI KỲ — VI KHUẨN NIỆU KHÔNG TRIỆU CHỨNG, VIÊM BÀNG QUANG VÀ VIÊM THẬN BỂ THẬN",
+ "profile": "disease",
+ "live_code_check": "ma moi theo chi dinh mo rong dot3 2026-12-29: OB-64..72, OGS-18, OGS-19; khong push/stage/APKG; kiem trong lai truoc stage",
+ "claims": [
+  {
+   "claim_id": "C1",
+   "pmid": 37473414,
+   "source": "Urinary Tract Infections in Pregnant Individuals.",
+   "verification": "ABSTRACT_VERIFIED",
+   "scope": "abstract PubMed chứa số dạy; locator in dose_claims"
+  },
+  {
+   "claim_id": "C2",
+   "pmid": 30895288,
+   "source": "Clinical Practice Guideline for the Management of Asymptomatic Bacteriuria: 2019 Update by the Infectious Diseases Society of America.",
+   "verification": "FETCHED",
+   "scope": "abstract/metadata fetched via PubMed efetch 2026-12-29; full text not read, recorded in section 13"
+  },
+  {
+   "claim_id": "C3",
+   "pmid": 39255721,
+   "source": "Association between asymptomatic bacteriuria in pregnancy and adverse pregnancy- and births outcomes. A systematic review.",
+   "verification": "FETCHED",
+   "scope": "abstract/metadata fetched via PubMed efetch 2026-12-29; full text not read, recorded in section 13"
+  },
+  {
+   "claim_id": "C4",
+   "pmid": 36436954,
+   "source": "ACR Appropriateness Criteria® Acute Pyelonephritis: 2022 Update.",
+   "verification": "FETCHED",
+   "scope": "abstract/metadata fetched via PubMed efetch 2026-12-29; full text not read, recorded in section 13"
+  },
+  {
+   "claim_id": "C5",
+   "pmid": 28190290,
+   "source": "WHO recommendations on antenatal care for a positive pregnancy experience-going beyond survival.",
+   "verification": "FETCHED",
+   "scope": "abstract/metadata fetched via PubMed efetch 2026-12-29; full text not read, recorded in section 13"
+  }
+ ],
+ "images": [
+  {
+   "file": "01_pyelo_ct.jpg",
+   "source": "Wikimedia Commons",
+   "class": "fallback",
+   "caption_in_alt": true,
+   "eyeballed": true,
+   "url_traced": true
+  },
+  {
+   "file": "04_acog_bp.jpg",
+   "source": "ACOG",
+   "class": "association",
+   "caption_in_alt": true,
+   "eyeballed": true,
+   "url_traced": true
+  },
+  {
+   "file": "03_dipstick.jpg",
+   "source": "Wikimedia Commons giáo dục y tế",
+   "class": "fallback",
+   "caption_in_alt": true,
+   "eyeballed": true,
+   "url_traced": true
+  }
+ ],
+ "association_images": 1,
+ "fallback_images": 2,
+ "dose_claims": [
+  {
+   "group": "Ngưỡng cấy 10^5 CFU/mL, nitrofurantoin, cephalexin, fosfomycin, ceftriaxone, tổng đợt viêm thận, mốc 48/72 giờ",
+   "source": 36498799,
+   "locator": "asymptomatic bacteriuria ≥10^5 CFU/mL; nitrofurantoin 100 mg every 12 h 5-7 days; cephalexin 500 mg every 6-8 h 5-7 days; fosfomycin 3 g single dose; ceftriaxone 1-2 g/24 h; pyelonephritis total 10-14 days; switch after 48 h apyrexy; efficacy within first 72 h (review full text PMC9740524)",
+   "verification": "full text or abstract containing the exact number, read 2026-12-30"
+  },
+  {
+   "group": "GBS nước tiểu mọi số lượng, sàng lọc 36 0/7-37 6/7, dự phòng ít nhất 4 giờ",
+   "source": 31977795,
+   "locator": "universal screening 36 0/7-37 6/7 weeks; intrapartum prophylaxis ≥4 h more effective (ACOG CO797 abstract); GBS bacteriuria any count indicates prophylaxis",
+   "verification": "full text or abstract containing the exact number, read 2026-12-30"
+  }
+ ]
+}

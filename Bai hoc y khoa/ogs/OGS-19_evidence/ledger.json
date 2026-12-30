@@ -1,0 +1,112 @@
+{
+  "code": "OGS-19",
+  "title": "CA PHẪU THUẬT PHỨC TẠP — NHẬN DIỆN, PHỐI HỢP ĐA CHUYÊN KHOA VÀ CHUYỂN TUYẾN TRƯỚC BIẾN CHỨNG",
+  "profile": "disease",
+  "live_code_check": "ma moi theo chi dinh mo rong dot3 2026-12-29: OB-64..72, OGS-18, OGS-19; khong push/stage/APKG; kiem trong lai truoc stage",
+  "claims": [
+    {
+      "claim_id": "C1",
+      "pmid": 30461695,
+      "source": "Obstetric Care Consensus No. 7: Placenta Accreta Spectrum.",
+      "verification": "FETCHED",
+      "scope": "abstract/metadata fetched via PubMed efetch 2026-12-29; full text not read, recorded in section 13",
+      "section14_item": 1
+    },
+    {
+      "claim_id": "C2",
+      "pmid": 31173360,
+      "source": "FIGO classification for the clinical diagnosis of placenta accreta spectrum disorders.",
+      "verification": "FETCHED",
+      "scope": "abstract/metadata fetched via PubMed efetch 2026-12-29; full text not read, recorded in section 13",
+      "section14_item": 2
+    },
+    {
+      "claim_id": "C3",
+      "pmid": 35350465,
+      "source": "ESHRE guideline: endometriosis.",
+      "verification": "FULL_TEXT_READ",
+      "scope": "TOÀN VĂN ĐÃ ĐỌC — PMC8951218; locator quotes in dose_claims",
+      "section14_item": 3
+    },
+    {
+      "claim_id": "C4",
+      "pmid": 25798986,
+      "source": "Practice Bulletin No. 149: Endometrial cancer.",
+      "verification": "FETCHED",
+      "scope": "abstract/metadata fetched via PubMed efetch 2026-12-29; full text not read, recorded in section 13",
+      "section14_item": 4
+    },
+    {
+      "claim_id": "C5",
+      "pmid": 40311146,
+      "source": "Placenta Accreta Spectrum, Present and Future: The Eunice Kennedy Shriver National Institute of Child Health and Human Development Workshop Summary.",
+      "verification": "FULL_TEXT_READ",
+      "scope": "TOÀN VĂN ĐÃ ĐỌC — PMC12278683; locator quotes in dose_claims",
+      "section14_item": 5
+    },
+    {
+      "claim_id": "C6",
+      "pmid": 40679824,
+      "source": "Guidelines on Placenta Accreta Spectrum Disorders: A Systematic Review.",
+      "verification": "FULL_TEXT_READ",
+      "scope": "TOÀN VĂN ĐÃ ĐỌC — PMC12274978; locator quotes in dose_claims",
+      "section14_item": 6
+    }
+  ],
+  "images": [
+    {
+      "file": "01_placenta_accreta.png",
+      "source": "Wikimedia Commons",
+      "class": "fallback",
+      "caption_in_alt": true,
+      "eyeballed": true,
+      "url_traced": true
+    },
+    {
+      "file": "02_figo_vessel.jpg",
+      "source": "FIGO qua IJGO/PMC, bài Complex cesarean section, DOI 10.1002/ijgo.16094",
+      "class": "association",
+      "caption_in_alt": true,
+      "eyeballed": true,
+      "url_traced": true
+    },
+    {
+      "file": "03_who_blood.jpg",
+      "source": "WHO (World Health Organization)",
+      "class": "association",
+      "caption_in_alt": true,
+      "eyeballed": true,
+      "url_traced": true
+    },
+    {
+      "file": "04_who_checklist.png",
+      "source": "WHO (World Health Organization), Implementation Manual WHO Surgical Safety Checklist 2009, trang checklist ghép từ 2 trang liên tiếp của PDF gốc, số in trên ảnh gồm kháng sinh trong 60 phút và nguy cơ mất máu trên 500 mL",
+      "class": "association",
+      "caption_in_alt": true,
+      "eyeballed": true,
+      "url_traced": true
+    }
+  ],
+  "association_images": 3,
+  "fallback_images": 1,
+  "dose_claims": [
+    {
+      "group": "TXA 1 g/10 phút trong 3 giờ, liều hai sau 30 phút/24 giờ, oxytocin, misoprostol 800 microgam dưới lưỡi, carboprost, methylergonovine",
+      "source": 35297039,
+      "locator": "TXA 1 g IV over 10 min within 3 h, second 1 g if bleeding continues after 30 min or restarts within 24 h; oxytocin 10 IU IM; misoprostol 800 μg sublingual single dose; carboprost 0.25 mg IM every 15-90 min max 8 doses; methylergonovine 0.2 mg IM every 2-4 h max 5 doses (FIGO PPH full text PMC9313855)",
+      "verification": "full text or abstract containing the exact number, read 2026-12-30"
+    },
+    {
+      "group": "Fibrinogen trên 2 g/L, tiểu cầu trigger 75, duy trì trên 50",
+      "source": "RCOG GTG52",
+      "locator": "maintain fibrinogen >2 g/L; platelet transfusion <75x10^9/L, maintain >50x10^9/L (RCOG GTG52 full text)",
+      "verification": "full text or abstract containing the exact number, read 2026-12-30"
+    },
+    {
+      "group": "PAS sinh chương trình 34-35 tuần",
+      "source": 40679824,
+      "locator": "timing of delivery consistently reported as 34-35 weeks (PAS guidelines review full text PMC12274978)",
+      "verification": "full text or abstract containing the exact number, read 2026-12-30"
+    }
+  ]
+}

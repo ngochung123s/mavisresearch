@@ -1,0 +1,14 @@
+{
+ "code": "OB-70",
+ "sections": "0-14",
+ "case_evolving": 2,
+ "mechanism_chains": 5,
+ "images_per_visual_section": true,
+ "gates": [
+  "citation_audit 0 BLOCK, WARN listed",
+  "depth_check",
+  "pre_delivery_check"
+ ],
+ "no_push_no_stage_no_apkg": true,
+ "deepening_2026_12_30": "Bo sau loi rieng tung bai: co che can thiep 5 chuoi, bang nguong phan luong muc 3, leo thang ha bac diem dung 5.7, lieu thieu muc 8, nhanh dung luu do muc 6, 4 bay lam sang muc 7; cat intro template muc 2/7, khoi co che trung lap, checklist trung 8.1, dong template muc 13; nhan [NGOAI ABSTRACT] tai cho tung lieu ke ca muc 13; khong push/stage/APKG"
+}

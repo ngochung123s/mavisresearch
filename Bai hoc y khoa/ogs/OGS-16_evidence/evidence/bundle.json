@@ -1,0 +1,308 @@
+{
+ "schema_version": "1.0",
+ "created_at": "2026-12-29T18:06:33.364046+00:00",
+ "records": {
+  "pmid:28538495": {
+   "id": "pmid:28538495",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1097/aog.0000000000002112"
+   },
+   "title": "Committee Opinion No 701: Choosing the Route of Hysterectomy for Benign Disease.",
+   "abstract": "Hysterectomy is one of the most frequently performed surgical procedures in the United States. Selection of the route of hysterectomy for benign causes can be influenced by the size and shape of the vagina and uterus; accessibility to the uterus; extent of extrauterine disease; the need for concurrent procedures; surgeon training and experience; average case volume; available hospital technology, devices, and support; whether the case is emergent or scheduled; and preference of the informed patient. Vaginal and laparoscopic procedures are considered \"minimally invasive\" surgical approaches because they do not require a large abdominal incision and, thus, typically are associated with shortened hospitalization and postoperative recovery times compared with open abdominal hysterectomy. Minimally invasive approaches to hysterectomy should be performed, whenever feasible, based on their well-documented advantages over abdominal hysterectomy. The vaginal approach is preferred among the minimally invasive approaches. Laparoscopic hysterectomy is a preferable alternative to open abdominal hysterectomy for those patients in whom a vaginal hysterectomy is not indicated or feasible. Although minimally invasive approaches to hysterectomy are the preferred route, open abdominal hysterectomy remains an important surgical option for some patients. The obstetrician-gynecologist should discuss the options with patients and make clear recommendations on which route of hysterectomy will maximize benefits and minimize risks given the specific clinical situation. The relative advantages and disadvantages of the approaches to hysterectomy should be discussed in the context of the patient's values and preferences, and the patient and health care provider should together determine the best course of action after this discussion.",
+   "topics": [
+    "route of hysterectomy",
+    "benign disease",
+    "vaginal hysterectomy",
+    "laparoscopic hysterectomy",
+    "abdominal hysterectomy",
+    "đường cắt tử cung",
+    "bệnh lành tính",
+    "cắt tử cung âm đạo",
+    "cắt tử cung nội soi",
+    "cắt tử cung đường bụng"
+   ],
+   "journal": "Obstetrics and gynecology",
+   "year": 2017,
+   "publication_types": [
+    "Practice Guideline",
+    "Journal Article"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:36:29.759795+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "europepmc",
+    "manual-vi-summary"
+   ],
+   "metadata_checked_at": "2026-12-29T17:36:29.759795+00:00",
+   "raw_sha256": [
+    "b65c5c6d4f81fcc338bcd828961b235a7a0dd1fd28c4463810f1824fe75fe094"
+   ]
+  },
+  "pmid:30913199": {
+   "id": "pmid:30913199",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1097/aog.0000000000003164"
+   },
+   "title": "ACOG Committee Opinion No. 774: Opportunistic Salpingectomy as a Strategy for Epithelial Ovarian Cancer Prevention.",
+   "abstract": "Opportunistic salpingectomy may offer obstetrician-gynecologists and other health care providers the opportunity to decrease the risk of ovarian cancer in their patients who are already undergoing pelvic surgery for benign disease. By performing salpingectomy when patients undergo an operation during which the fallopian tubes could be removed in addition to the primary surgical procedure (eg, hysterectomy), the risk of ovarian cancer is reduced. Although opportunistic salpingectomy offers the opportunity to significantly decrease the risk of ovarian cancer, it does not eliminate the risk of ovarian cancer entirely. Counseling women who are undergoing routine pelvic surgery about the risks and benefits of salpingectomy should include an informed consent discussion about the role of oophorectomy and bilateral salpingo-oophorectomy. Bilateral salpingo-oophorectomy that causes surgical menopause reduces the risk of ovarian cancer but may increase the risk of cardiovascular disease, cancer other than ovarian cancer, osteoporosis, cognitive impairment, and all-cause mortality. Salpingectomy at the time of hysterectomy or as a means of tubal sterilization appears to be safe and does not increase the risk of complications such as blood transfusions, readmissions, postoperative complications, infections, or fever compared with hysterectomy alone or tubal ligation. The risks and benefits of salpingectomy should be discussed with patients who desire permanent sterilization. Additionally, ovarian function does not appear to be affected by salpingectomy at the time of hysterectomy based on surrogate serum markers or response to in vitro fertilization. Plans to perform an opportunistic salpingectomy should not alter the intended route of hysterectomy. Obstetrician-gynecologists should continue to observe and practice minimally invasive techniques. This Committee Opinion has been updated to include new information on the benefit of salpingectomy for cancer reduction, the feasibility of salpingectomy during vaginal hysterectomy, and long-term follow-up of women after salpingectomy.",
+   "topics": [
+    "opportunistic salpingectomy",
+    "hysterectomy",
+    "ovarian cancer risk",
+    "sterilization",
+    "cắt vòi dự phòng",
+    "cắt tử cung",
+    "nguy cơ ung thư buồng trứng",
+    "triệt sản"
+   ],
+   "journal": "Obstetrics and gynecology",
+   "year": 2019,
+   "publication_types": [
+    "Journal Article"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:36:29.759795+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "europepmc",
+    "manual-vi-summary"
+   ],
+   "metadata_checked_at": "2026-12-29T17:36:29.759795+00:00",
+   "raw_sha256": [
+    "331e3cb5f4f4079cec35916feeabb75bfa3f43089c35799500596ec1a8c4994a"
+   ]
+  },
+  "pmid:36251061": {
+   "id": "pmid:36251061",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1007/s00192-022-05339-7"
+   },
+   "title": "Systematic review of urological injury during caesarean section and hysterectomy.",
+   "abstract": "INTRODUCTION AND HYPOTHESIS: We aim to review iatrogenic bladder and ureteric injuries sustained during caesarean section and hysterectomy. METHODS: A search of Cochrane, Embase, Medline and grey literature was performed using methods pre-published on PROSPERO. Eligible studies described iatrogenic bladder or ureter injury rates during caesarean section or hysterectomy. The 15 largest studies were included for each procedure sub-type and meta-analyses performed. The primary outcome was injury incidence. Secondary outcomes were risk factors and preventative measures. RESULTS: Ninety-six eligible studies were identified, representing 1,741,894 women. Amongst women undergoing caesarean section, weighted pooled rates of bladder or ureteric injury per 100,000 procedures were 267 or 9 events respectively. Injury rates during hysterectomy varied by approach and pathological condition. Weighted pooled mean rates for bladder injury were 212-997 events per 100,000 procedures for all approaches (open, vaginal, laparoscopic, laparoscopically assisted vaginal and robot assisted) and all pathological conditions (benign, malignant, any), except for open peripartum hysterectomy (6,279 events) and laparoscopic hysterectomy for malignancy (1,553 events). Similarly, weighted pooled mean rates for ureteric injury were 9-577 events per 100,000 procedures for all hysterectomy approaches and pathologies, except for open peripartum hysterectomy (666 events) and laparoscopic hysterectomy for malignancy (814 events). Surgeon inexperience was the prime risk factor for injury, and improved anatomical knowledge the leading preventative strategy. CONCLUSIONS: Caesarean section and most types of hysterectomy carry low rates of urological injury. Obstetricians and gynaecologists should counsel the patient for her individual risk of injury, prospectively establish risk factors and implement preventative strategies.",
+   "topics": [
+    "urological injury",
+    "caesarean section",
+    "hysterectomy",
+    "bladder injury",
+    "ureteric injury",
+    "tổn thương tiết niệu",
+    "mổ lấy thai",
+    "cắt tử cung",
+    "tổn thương bàng quang",
+    "tổn thương niệu quản"
+   ],
+   "journal": "International urogynecology journal",
+   "year": 2023,
+   "publication_types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Systematic Review"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:36:29.759795+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed",
+    "manual-vi-summary"
+   ],
+   "metadata_checked_at": "2026-12-29T17:36:29.759795+00:00",
+   "raw_sha256": [
+    "a33403c5178da4a893f1a6bac73d93e2b591856552a6f2e01bcdd84e1902f4f5"
+   ]
+  },
+  "pmid:33595252": {
+   "id": "pmid:33595252",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1097/aog.0000000000004291"
+   },
+   "title": "Uterine Morcellation for Presumed Leiomyomas: ACOG Committee Opinion, Number 822.",
+   "abstract": "<h4>Abstract</h4>Morcellation is a surgical technique used to reduce the size of the uterus or myomas by creating smaller pieces to allow the tissue to be removed through small incisions or with laparoscopic instruments. Open (uncontained) morcellation of the uterus and myomas has been scrutinized because of the possible spread of an unsuspected leiomyosarcoma while using a power morcellator during a hysterectomy or myomectomy for presumed symptomatic uterine leiomyomas. Before considering morcellation of the uterus, a woman should be evaluated to determine if she is at increased risk of malignancy of the uterine corpus. Morcellation of a malignancy is contraindicated and women should be evaluated preoperatively to identify malignancy. However, leiomyosarcoma cannot be reliably diagnosed preoperatively; thus, there is a risk that a woman with a presumed leiomyoma may have a malignancy that may be spread through morcellation, leading to a potentially worsened prognosis. Although an abdominal hysterectomy or myomectomy may reduce the chance of spreading cancer cells in women with undiagnosed leiomyosarcoma, it is associated with increased morbidity when compared with minimally invasive approaches. The obstetrician-gynecologist and patient should engage in shared decision making, including informed consent, explaining the risks and benefits of each approach to surgery for presumed leiomyomas, the risks and benefits of morcellation, and alternatives to morcellation.",
+   "topics": [
+    "morcellation",
+    "presumed leiomyomas",
+    "malignancy risk",
+    "occult cancer",
+    "contained extraction",
+    "cắt nhỏ mô",
+    "u xơ nghi lành tính",
+    "nguy cơ ác tính",
+    "ung thư ẩn",
+    "lấy bệnh phẩm bao chứa"
+   ],
+   "journal": "Obstetrics and gynecology",
+   "year": 2021,
+   "publication_types": [
+    "Practice Guideline",
+    "Journal Article"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:36:29.759795+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "europepmc",
+    "manual-vi-summary"
+   ],
+   "metadata_checked_at": "2026-12-29T17:36:29.759795+00:00",
+   "raw_sha256": [
+    "a81993bd3f164df77ecaed92228aeca9f1c02fbc52a57d448526e673350c203b"
+   ]
+  },
+  "pmid:29794678": {
+   "id": "pmid:29794678",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1097/aog.0000000000002670"
+   },
+   "title": "ACOG Practice Bulletin No. 195: Prevention of Infection After Gynecologic Procedures.",
+   "abstract": "Surgical site infection remains the most common complication of gynecologic procedures. Reducing surgical site infections has become a priority in the United States as part of a strong national commitment to measuring processes and improving outcomes of care for surgery. Implementing programs to reduce surgical site infections requires a collaborative approach that involves clinicians, nurses, and staff. The purpose of this document is to review the recommended interventions, including antibiotic prophylaxis, used to prevent infection after gynecologic procedures.",
+   "topics": [
+    "surgical site infection",
+    "antibiotic prophylaxis",
+    "gynecologic procedures",
+    "infection prevention",
+    "nhiễm trùng vết mổ",
+    "kháng sinh dự phòng",
+    "thủ thuật phụ khoa",
+    "phòng nhiễm trùng"
+   ],
+   "journal": "Obstetrics and gynecology",
+   "year": 2018,
+   "publication_types": [
+    "Practice Guideline",
+    "Journal Article"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:36:29.759795+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "europepmc",
+    "manual-vi-summary"
+   ],
+   "metadata_checked_at": "2026-12-29T17:36:29.759795+00:00",
+   "raw_sha256": [
+    "de4997ccb15173678aeb5c9f60b68d22c045f5b20666c04664cc3eb5c8c3715a"
+   ]
+  },
+  "pmid:34259490": {
+   "id": "pmid:34259490",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1097/aog.0000000000004445"
+   },
+   "title": "Prevention of Venous Thromboembolism in Gynecologic Surgery: ACOG Practice Bulletin, Number 232.",
+   "abstract": "Deep vein thrombosis (DVT) and pulmonary embolism (PE) are collectively referred to as \"venous thromboembolic events\" (VTE). Despite advances in prophylaxis, diagnosis, and treatment, VTE remains a leading cause of cost, disability, and death in postoperative and hospitalized patients (1, 2). Beyond the acute sequelae of leg pain, edema, and respiratory distress, VTE may result in chronic conditions, including postthrombotic syndrome (3), venous insufficiency, and pulmonary hypertension. This Practice Bulletin has been revised to reflect updated literature on the prevention of VTE in patients undergoing gynecologic surgery and the current surgical thromboprophylaxis guidelines from the American College of Chest Physicians (4). Discussion of gynecologic surgery and chronic antithrombotic therapy is beyond the scope of this document.",
+   "topics": [
+    "venous thromboembolism",
+    "gynecologic surgery",
+    "thromboprophylaxis",
+    "deep vein thrombosis",
+    "pulmonary embolism",
+    "huyết khối tĩnh mạch",
+    "phẫu thuật phụ khoa",
+    "dự phòng huyết khối",
+    "thuyên tắc phổi"
+   ],
+   "journal": "Obstetrics and gynecology",
+   "year": 2021,
+   "publication_types": [
+    "Journal Article"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:36:29.759795+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "europepmc",
+    "manual-vi-summary"
+   ],
+   "metadata_checked_at": "2026-12-29T17:36:29.759795+00:00",
+   "raw_sha256": [
+    "d4be1936d5ba7f6f9cc4cec94ce5aa2d85bc9edc234b1ff884cf686a0d41a427"
+   ]
+  }
+ },
+ "raw_objects": [
+  {
+   "provider": "europepmc",
+   "retrieved_at": "2026-12-29T17:36:29.759795+00:00",
+   "sha256": "b65c5c6d4f81fcc338bcd828961b235a7a0dd1fd28c4463810f1824fe75fe094",
+   "path": "raw/europepmc_28538495.json",
+   "media_type": "application/json",
+   "license": "not stated in raw record"
+  },
+  {
+   "provider": "europepmc",
+   "retrieved_at": "2026-12-29T17:36:29.759795+00:00",
+   "sha256": "331e3cb5f4f4079cec35916feeabb75bfa3f43089c35799500596ec1a8c4994a",
+   "path": "raw/europepmc_30913199.json",
+   "media_type": "application/json",
+   "license": "not stated in raw record"
+  },
+  {
+   "provider": "pubmed",
+   "retrieved_at": "2026-12-29T17:36:29.759795+00:00",
+   "sha256": "a33403c5178da4a893f1a6bac73d93e2b591856552a6f2e01bcdd84e1902f4f5",
+   "path": "raw/pubmed_36251061.xml",
+   "media_type": "application/xml",
+   "license": "not stated in raw record"
+  },
+  {
+   "provider": "europepmc",
+   "retrieved_at": "2026-12-29T17:36:29.759795+00:00",
+   "sha256": "a81993bd3f164df77ecaed92228aeca9f1c02fbc52a57d448526e673350c203b",
+   "path": "raw/europepmc_33595252.json",
+   "media_type": "application/json",
+   "license": "not stated in raw record"
+  },
+  {
+   "provider": "europepmc",
+   "retrieved_at": "2026-12-29T17:36:29.759795+00:00",
+   "sha256": "de4997ccb15173678aeb5c9f60b68d22c045f5b20666c04664cc3eb5c8c3715a",
+   "path": "raw/europepmc_29794678.json",
+   "media_type": "application/json",
+   "license": "not stated in raw record"
+  },
+  {
+   "provider": "europepmc",
+   "retrieved_at": "2026-12-29T17:36:29.759795+00:00",
+   "sha256": "d4be1936d5ba7f6f9cc4cec94ce5aa2d85bc9edc234b1ff884cf686a0d41a427",
+   "path": "raw/europepmc_34259490.json",
+   "media_type": "application/json",
+   "license": "not stated in raw record"
+  }
+ ],
+ "providers": [
+  "europepmc",
+  "manual-vi-summary",
+  "pubmed"
+ ],
+ "content_hash": "4b1ebf35e861b849b68815811ea72c894f8816d7ef4ed2af4fe07c7cdfaf47b8"
+}

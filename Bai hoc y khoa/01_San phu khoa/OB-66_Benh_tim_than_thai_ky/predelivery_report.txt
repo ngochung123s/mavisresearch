@@ -1,0 +1,18 @@
+PRE-DELIVERY CHECK: OB-66_Benh_tim_than_thai_ky.md (1047 lines)
+
+[PASS] 1. number_words: 0
+
+[PASS] 2. lowercase_start: 0
+
+[PASS] 3. long_prose: no block > 120 words
+
+[PASS] 4. long_list_item: no item > 80 words
+
+[PASS] 5. diagrams_per_chain: 5 chain(s), 10 diagram(s), every chain >= 2
+
+[PASS] 6. s14_numbers: 0 (or no section 14)
+
+[PASS] 7. fence_balance: all fences close with bare ```
+
+SUMMARY: 0 FAIL, 0 WARN
+RESULT: PASS -- safe to deliver (review WARNs if time allows).

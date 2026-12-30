@@ -1,0 +1,112 @@
+{
+ "code": "OB-71",
+ "title": "TIỀN MÃN KINH VÀ MÃN KINH — TRIỆU CHỨNG VẬN MẠCH, HORMONE VÀ SÀNG LỌC TUỔI TRUNG NIÊN",
+ "profile": "disease",
+ "live_code_check": "ma moi theo chi dinh mo rong dot3 2026-12-29: OB-64..72, OGS-18, OGS-19; khong push/stage/APKG; kiem trong lai truoc stage",
+ "claims": [
+  {
+   "claim_id": "C1",
+   "pmid": 35797481,
+   "source": "The 2022 hormone therapy position statement of The North American Menopause Society.",
+   "verification": "FETCHED",
+   "scope": "abstract/metadata fetched via PubMed efetch 2026-12-29; full text not read, recorded in section 13"
+  },
+  {
+   "claim_id": "C2",
+   "pmid": 32852449,
+   "source": "The 2020 genitourinary syndrome of menopause position statement of The North American Menopause Society.",
+   "verification": "FETCHED",
+   "scope": "abstract/metadata fetched via PubMed efetch 2026-12-29; full text not read, recorded in section 13"
+  },
+  {
+   "claim_id": "C3",
+   "pmid": 34448749,
+   "source": "Management of osteoporosis in postmenopausal women: the 2021 position statement of The North American Menopause Society.",
+   "verification": "FETCHED",
+   "scope": "abstract/metadata fetched via PubMed efetch 2026-12-29; full text not read, recorded in section 13"
+  },
+  {
+   "claim_id": "C4",
+   "pmid": 24463691,
+   "source": "ACOG Practice Bulletin No. 141: management of menopausal symptoms.",
+   "verification": "FETCHED",
+   "scope": "abstract/metadata fetched via PubMed efetch 2026-12-29; full text not read, recorded in section 13"
+  },
+  {
+   "claim_id": "C5",
+   "pmid": 41082911,
+   "source": "European society of endocrinology clinical practice guideline for evaluation and management of menopause and the perimenopause.",
+   "verification": "FETCHED",
+   "scope": "abstract/metadata fetched via PubMed efetch 2026-12-29; full text not read, recorded in section 13"
+  },
+  {
+   "claim_id": "C6",
+   "pmid": 29683909,
+   "source": "ACOG Committee Opinion No. 734: The Role of Transvaginal Ultrasonography in Evaluating the Endometrium of Women With Postmenopausal Bleeding.",
+   "verification": "ABSTRACT_VERIFIED",
+   "scope": "abstract PubMed chứa số dạy; locator in dose_claims"
+  }
+ ],
+ "images": [
+  {
+   "file": "01_vaginal_menopause.png",
+   "source": "Wikimedia Commons",
+   "class": "fallback",
+   "caption_in_alt": true,
+   "eyeballed": true,
+   "url_traced": true
+  },
+  {
+   "file": "02_osteoporosis.jpg",
+   "source": "Wikimedia Commons giáo dục y tế",
+   "class": "fallback",
+   "caption_in_alt": true,
+   "eyeballed": true,
+   "url_traced": true
+  },
+  {
+   "file": "03_bone_scanner.jpg",
+   "source": "Wikimedia Commons giáo dục y tế",
+   "class": "fallback",
+   "caption_in_alt": true,
+   "eyeballed": true,
+   "url_traced": true
+  },
+  {
+   "file": "04_acog_hotflash.png",
+   "source": "ACOG",
+   "class": "association",
+   "caption_in_alt": true,
+   "eyeballed": true,
+   "url_traced": true
+  }
+ ],
+ "association_images": 1,
+ "fallback_images": 3,
+ "dose_claims": [
+  {
+   "group": "Estradiol uống/patch, progesterone vi hạt, vô kinh 1 năm, tăng liều sau khoảng 3 tháng",
+   "source": "BMS factsheet",
+   "locator": "oral estradiol 0.5 mg low, 1.0 mg medium; patch 25/50 μg/day; micronised progesterone 200 mg/day 12-14 days sequential or 100 mg/day continuous; menopause after at least 1 year without periods; dose increase not sooner than 3 months (BMS factsheet)",
+   "verification": "full text or abstract containing the exact number, read 2026-12-30"
+  },
+  {
+   "group": "Suy buồng trứng sớm trước 40 tuổi",
+   "source": 39660328,
+   "locator": "loss of ovarian activity before age 40 (ESHRE POI guideline full text PMC11631070)",
+   "verification": "full text or abstract containing the exact number, read 2026-12-30"
+  },
+  {
+   "group": "Tránh thai 12 tháng nếu từ 50 tuổi, 24 tháng nếu dưới 50",
+   "source": "FSRH/AMS",
+   "locator": "12 months after last period if ≥50 years, 24 months if <50 years (FSRH via AMS sheet)",
+   "verification": "full text or abstract containing the exact number, read 2026-12-30"
+  },
+  {
+   "group": "Nội mạc tử cung 4 mm ra huyết sau mãn kinh",
+   "source": 29683909,
+   "locator": "endometrial thickness ≤4 mm high negative predictive value (ACOG CO734 abstract)",
+   "verification": "full text or abstract containing the exact number, read 2026-12-30"
+  }
+ ]
+}

@@ -1,0 +1,606 @@
+{
+ "schema_version": "1.0",
+ "created_at": "2026-12-29T16:07:48.729727+00:00",
+ "records": {
+  "pmid:30247363": {
+   "id": "pmid:30247363",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1097/AOG.0000000000002895"
+   },
+   "title": "ACOG Committee Opinion No. 754: The Utility of and Indications for Routine Pelvic Examination.",
+   "abstract": "The pelvic examination has long been considered a fundamental component of the well-woman visit, and many women and gynecologic care providers view this visit as an opportunity to discuss sexual and reproductive health issues. Traditionally, a pelvic examination is performed for asymptomatic women as a screening tool for gynecologic cancer, infection, and asymptomatic pelvic inflammatory disease; some obstetrician-gynecologists and patients consider it important in detecting subclinical disease, despite evidence to the contrary. Given changes in screening recommendations and the ability to screen for sexually transmitted infections using less-invasive methods, reevaluation of the role of the pelvic examination for asymptomatic, nonpregnant women is warranted. A limited number of studies have evaluated the benefits and harms of a screening pelvic examination for detection of ovarian cancer, bacterial vaginosis, trichomoniasis, and genital herpes. Data from these studies are inadequate to support a recommendation for or against performing a routine screening pelvic examination among asymptomatic, nonpregnant women who are not at increased risk of any specific gynecologic condition. It is recommended by the American College of Obstetricians and Gynecologists that pelvic examinations be performed when indicated by medical history or symptoms. Women with current or a history of cervical dysplasia, gynecologic malignancy, or in utero diethylstilbestrol exposure should be screened and managed according to guidelines specific to those gynecologic conditions. Based on the current limited data on potential benefits and harms and expert opinion, the decision to perform a pelvic examination should be a shared decision between the patient and her obstetrician-gynecologist or other gynecologic care provider.\n\n[VI] khám chậu thường quy chỉ định mỏ vịt hai tay đồng thuận người chứng kiến pelvic examination indications",
+   "topics": [
+    "khám",
+    "chậu",
+    "thường",
+    "quy",
+    "chỉ",
+    "định",
+    "mỏ",
+    "vịt",
+    "hai",
+    "tay",
+    "đồng",
+    "thuận",
+    "người",
+    "chứng",
+    "kiến",
+    "pelvic",
+    "examination",
+    "indications"
+   ],
+   "journal": "Obstetrics and gynecology",
+   "year": 2018,
+   "author": "",
+   "publication_types": [
+    "Journal Article",
+    "Practice Guideline"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T16:07:48.729727+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "ncbi-eutils",
+    "manual-vi-summary"
+   ],
+   "metadata_checked_at": "2026-12-29T16:07:48.729727+00:00",
+   "raw_sha256": [
+    "bc6b9e5a1feb245b9676ab695eba0c3576b6a5ef8c94cfbfa26885ea2065d6fd"
+   ],
+   "official_source": {
+    "authority_verified": true,
+    "document_type": "Practice Guideline",
+    "current_version": true
+   }
+  },
+  "pmid:30247364": {
+   "id": "pmid:30247364",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1097/AOG.0000000000002897"
+   },
+   "title": "ACOG Committee Opinion No. 755: Well-Woman Visit.",
+   "abstract": "A well-woman visit provides an excellent opportunity to counsel patients about maintaining a healthy lifestyle and minimizing health risks. Given the shifting and complex landscape of care, in which many women may not receive all the recommended preventive services, obstetrician-gynecologists have an opportunity to contribute to the overall health and well-being of women throughout the lifespan by providing recommended preventive services and counseling. Taking a comprehensive history (specifically obtaining detailed information on symptoms and past medical and gynecologic history) will inform if certain components of the physical examination, including breast or pelvic examination, are indicated at that visit and will inform shared decision making for these examinations. Family history should be used as a risk assessment tool and should be completed and updated regularly to ensure the most comprehensive assessment of a woman's personal risk factors. Another key component of a well-woman visit for a reproductive-aged woman is the development and discussion of her reproductive life plan to ensure that medical testing and treatments provided are aligned with her current and future plans. Obstetrician-gynecologists provide care for women across the lifespan, and periodic well-woman visits are appropriate and necessary for perimenopausal women and postmenopausal women as well. This Committee Opinion has been revised to reflect updated guidance on components of the physical examination and new sources for well-woman preventive services.\n\n[VI] khám sức khỏe phụ nữ định kỳ well woman visit sàng lọc tư vấn",
+   "topics": [
+    "khám",
+    "sức",
+    "khỏe",
+    "phụ",
+    "nữ",
+    "định",
+    "kỳ",
+    "well",
+    "woman",
+    "visit",
+    "sàng",
+    "lọc",
+    "tư",
+    "vấn"
+   ],
+   "journal": "Obstetrics and gynecology",
+   "year": 2018,
+   "author": "",
+   "publication_types": [
+    "Journal Article",
+    "Practice Guideline"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T16:07:48.729727+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "ncbi-eutils",
+    "manual-vi-summary"
+   ],
+   "metadata_checked_at": "2026-12-29T16:07:48.729727+00:00",
+   "raw_sha256": [
+    "5d81a2c62e0913738b3e88a7f2fed02286a0b116a64dc8cd82694cadacb76def"
+   ],
+   "official_source": {
+    "authority_verified": true,
+    "document_type": "Practice Guideline",
+    "current_version": true
+   }
+  },
+  "pmid:32080051": {
+   "id": "pmid:32080051",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1097/AOG.0000000000003716"
+   },
+   "title": "Chronic Pelvic Pain: ACOG Practice Bulletin, Number 218.",
+   "abstract": "Chronic pelvic pain is a common, burdensome, and costly condition that disproportionately affects women. Diagnosis and initial management of chronic pelvic pain in women are within the scope of practice of specialists in obstetrics and gynecology. The challenging complexity of chronic pelvic pain care can be addressed by increased visit time using appropriate coding modifiers, as well as identification of multidisciplinary team members within the practice or by facilitated referral. This Practice Bulletin addresses the diagnosis and management of chronic pelvic pain that is not completely explained by identifiable pathology of the gynecologic, urologic, or gastrointestinal organ systems. When evidence on chronic pelvic pain treatment is limited, recommendations are extrapolated from treatment of other chronic pain conditions to help guide management. The evaluation and management of potential gynecologic etiologies of pelvic pain (ie, endometriosis, adenomyosis, leiomyomas, adnexal pathology, vulvar disorders) are discussed in other publications of the American College of Obstetricians and Gynecologists ().\n\n[VI] đau vùng chậu mạn tính chronic pelvic pain nguyên nhân đánh giá điều trị",
+   "topics": [
+    "đau",
+    "vùng",
+    "chậu",
+    "mạn",
+    "tính",
+    "chronic",
+    "pelvic",
+    "pain",
+    "nguyên",
+    "nhân",
+    "đánh",
+    "giá",
+    "điều",
+    "trị"
+   ],
+   "journal": "Obstetrics and gynecology",
+   "year": 2020,
+   "author": "",
+   "publication_types": [
+    "Journal Article",
+    "Practice Guideline"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T16:07:48.729727+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "ncbi-eutils",
+    "manual-vi-summary"
+   ],
+   "metadata_checked_at": "2026-12-29T16:07:48.729727+00:00",
+   "raw_sha256": [
+    "5441f0bf4021d01ec8c4babc6e7737f174ec91f8162850f1991ef66f4af88367"
+   ],
+   "official_source": {
+    "authority_verified": true,
+    "document_type": "Practice Guideline",
+    "current_version": true
+   }
+  },
+  "pmid:22914421": {
+   "id": "pmid:22914421",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1097/AOG.0b013e318262e320"
+   },
+   "title": "Practice bulletin no. 128: diagnosis of abnormal uterine bleeding in reproductive-aged women.",
+   "abstract": "\n\n[VI] ra huyết tử cung bất thường abnormal uterine bleeding PALM COEIN chẩn đoán",
+   "topics": [
+    "ra",
+    "huyết",
+    "tử",
+    "cung",
+    "bất",
+    "thường",
+    "abnormal",
+    "uterine",
+    "bleeding",
+    "PALM",
+    "COEIN",
+    "chẩn",
+    "đoán"
+   ],
+   "journal": "Obstetrics and gynecology",
+   "year": 2012,
+   "author": "",
+   "publication_types": [
+    "Journal Article",
+    "Practice Guideline"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T16:07:48.729727+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "ncbi-eutils",
+    "manual-vi-summary"
+   ],
+   "metadata_checked_at": "2026-12-29T16:07:48.729727+00:00",
+   "raw_sha256": [
+    "a81dc706d5968e076a4e243c5850b26da65289c79a9998c3d317d77fa78b0fa3"
+   ],
+   "official_source": {
+    "authority_verified": true,
+    "document_type": "Practice Guideline",
+    "current_version": true
+   }
+  },
+  "pmid:27661651": {
+   "id": "pmid:27661651",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1097/AOG.0000000000001708"
+   },
+   "title": "Practice Bulletin No. 168: Cervical Cancer Screening and Prevention.",
+   "abstract": "The incidence of cervical cancer in the United States has decreased more than 50% in the past 30 years because of widespread screening. In 1975, the rate was 14.8 per 100,000 women. By 2011, it decreased to 6.7 per 100,000 women. Mortality from the disease has undergone a similar decrease from 5.55 per 100,000 women in 1975 to 2.3 per 100,000 women in 2011 (1). The American Cancer Society (ACS) estimated that there would be 12,900 new cases of cervical cancer in the United States in 2015, with 4,100 deaths from the disease (2). Cervical cancer is much more common worldwide, particularly in countries without screening programs, with an estimated 527,624 new cases of the disease and 265,672 resultant deaths each year (3). When cervical cancer screening programs have been introduced into communities, marked reductions in cervical cancer incidence have followed (4, 5).New technologies for cervical cancer screening continue to evolve, as do recommendations for managing the results. In addition, there are different risk-benefit considerations for women at different ages, as reflected in age-specific screening recommendations. In 2011, the ACS, the American Society for Colposcopy and Cervical Pathology (ASCCP), and the American Society for Clinical Pathology (ASCP) updated their joint guidelines for cervical cancer screening (6), as did the U.S. Preventive Services Task Force (USPSTF) (7). Subsequently, in 2015, ASCCP and the Society of Gynecologic Oncology (SGO) issued interim guidance for the use of a human papillomavirus (HPV) test for primary screening for cervical cancer that was approved in 2014 by the U.S. Food and Drug Administration (FDA) (8). The purpose of this document is to provide a review of the best available evidence regarding the prevention and early detection of cervical cancer.\n\n[VI] tầm soát ung thư cổ tử cung cervical cancer screening Pap HPV",
+   "topics": [
+    "tầm",
+    "soát",
+    "ung",
+    "thư",
+    "cổ",
+    "tử",
+    "cung",
+    "cervical",
+    "cancer",
+    "screening",
+    "Pap",
+    "HPV"
+   ],
+   "journal": "Obstetrics and gynecology",
+   "year": 2016,
+   "author": "",
+   "publication_types": [
+    "Journal Article",
+    "Practice Guideline",
+    "Review"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T16:07:48.729727+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "ncbi-eutils",
+    "manual-vi-summary"
+   ],
+   "metadata_checked_at": "2026-12-29T16:07:48.729727+00:00",
+   "raw_sha256": [
+    "6747b4566c0fdf2e658e3fa6eb1613bb3ed6f0ff1ffc5be9533af378727e3731"
+   ],
+   "official_source": {
+    "authority_verified": true,
+    "document_type": "Practice Guideline",
+    "current_version": true
+   }
+  },
+  "pmid:34292926": {
+   "id": "pmid:34292926",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.15585/mmwr.rr7004a1"
+   },
+   "title": "Sexually Transmitted Infections Treatment Guidelines, 2021.",
+   "abstract": "These guidelines for the treatment of persons who have or are at risk for sexually transmitted infections (STIs) were updated by CDC after consultation with professionals knowledgeable in the field of STIs who met in Atlanta, Georgia, June 11-14, 2019. The information in this report updates the 2015 guidelines. These guidelines discuss 1) updated recommendations for treatment of Neisseria gonorrhoeae, Chlamydia trachomatis, and Trichomonas vaginalis; 2) addition of metronidazole to the recommended treatment regimen for pelvic inflammatory disease; 3) alternative treatment options for bacterial vaginosis; 4) management of Mycoplasma genitalium; 5) human papillomavirus vaccine recommendations and counseling messages; 6) expanded risk factors for syphilis testing among pregnant women; 7) one-time testing for hepatitis C infection; 8) evaluation of men who have sex with men after sexual assault; and 9) two-step testing for serologic diagnosis of genital herpes simplex virus. Physicians and other health care providers can use these guidelines to assist in prevention and treatment of STIs.\n\n[VI] bệnh lây truyền qua đường tình dục sexually transmitted infections điều trị chlamydia lậu giang mai HIV",
+   "topics": [
+    "bệnh",
+    "lây",
+    "truyền",
+    "qua",
+    "đường",
+    "tình",
+    "dục",
+    "sexually",
+    "transmitted",
+    "infections",
+    "điều",
+    "trị",
+    "chlamydia",
+    "lậu",
+    "giang",
+    "mai",
+    "HIV"
+   ],
+   "journal": "MMWR. Recommendations and reports : Morbidity and mortality weekly report. Recommendations and reports",
+   "year": 2021,
+   "author": "Workowski KA, Bachmann LH, Chan PA",
+   "publication_types": [
+    "Journal Article",
+    "Practice Guideline"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T16:07:48.729727+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "ncbi-eutils",
+    "manual-vi-summary"
+   ],
+   "metadata_checked_at": "2026-12-29T16:07:48.729727+00:00",
+   "raw_sha256": [
+    "6b4dafee541822d940509fc4a266eee67c97595885fcb94471b23266aae59187"
+   ],
+   "official_source": {
+    "authority_verified": true,
+    "document_type": "Practice Guideline",
+    "current_version": true
+   }
+  },
+  "pmid:31856123": {
+   "id": "pmid:31856123",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1097/AOG.0000000000003604"
+   },
+   "title": "Vaginitis in Nonpregnant Patients: ACOG Practice Bulletin, Number 215.",
+   "abstract": "Vaginitis is defined as inflammation or infection of the vagina and is associated with a spectrum of symptoms, including vulvovaginal itching, burning, irritation, dyspareunia, \"fishy\" vaginal odor, and abnormal vaginal discharge. Vaginal symptoms are some of the most frequent reasons for patient visits to obstetrician-gynecologists () and may have important consequences in terms of discomfort and pain, days lost from school or work, sexual functioning, and self-image (). Distinguishing vaginal from vulvar symptoms is important to direct evaluation and treatment. The purpose of this document is to provide updated evidence-based guidance for the diagnosis and treatment of the common causes of vaginitis in nonpregnant patients. Information on the treatment of vaginitis in patients with human immunodeficiency virus (HIV) is covered elsewhere (). Guidelines are subject to change. For the most up-to-date information on vaginitis diagnosis and treatment, see the Centers for Disease Control and Prevention (CDC) Sexually Transmitted Diseases webpage, which is available at https://www.cdc.gov/std/.\n\n[VI] viêm âm đạo vaginitis khí hư bacterial vaginosis candida trichomonas chẩn đoán",
+   "topics": [
+    "viêm",
+    "âm",
+    "đạo",
+    "vaginitis",
+    "khí",
+    "hư",
+    "bacterial",
+    "vaginosis",
+    "candida",
+    "trichomonas",
+    "chẩn",
+    "đoán"
+   ],
+   "journal": "Obstetrics and gynecology",
+   "year": 2020,
+   "author": "",
+   "publication_types": [
+    "Journal Article",
+    "Practice Guideline"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T16:07:48.729727+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "ncbi-eutils",
+    "manual-vi-summary"
+   ],
+   "metadata_checked_at": "2026-12-29T16:07:48.729727+00:00",
+   "raw_sha256": [
+    "af0f1065b9d2cd2739e1dd351163bd244523f51727ee9458b529a82268c9e536"
+   ],
+   "official_source": {
+    "authority_verified": true,
+    "document_type": "Practice Guideline",
+    "current_version": true
+   }
+  },
+  "pmid:27776072": {
+   "id": "pmid:27776072",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": ""
+   },
+   "title": "Practice Bulletin No. 174: Evaluation and Management of Adnexal Masses.",
+   "abstract": "Adnexal masses (ie, masses of the ovary, fallopian tube, or surrounding tissues) commonly are encountered by obstetrician-gynecologists and often present diagnostic and management dilemmas. Most adnexal masses are detected incidentally on physical examination or at the time of pelvic imaging. Less commonly, a mass may present with symptoms of acute or intermittent pain. Management decisions often are influenced by the age and family history of the patient. Although most adnexal masses are benign, the main goal of the diagnostic evaluation is to exclude malignancy. The purpose of this document is to provide guidelines for the evaluation and management of adnexal masses in adolescents, pregnant women, and nonpregnant women and to outline criteria for the identification of adnexal masses that are likely to be malignant and may warrant referral to or consultation with a gynecologic oncologist.\n\n[VI] khối phần phụ adnexal masses nang buồng trứng đánh giá ác tính chuyển tuyến",
+   "topics": [
+    "khối",
+    "phần",
+    "phụ",
+    "adnexal",
+    "masses",
+    "nang",
+    "buồng",
+    "trứng",
+    "đánh",
+    "giá",
+    "ác",
+    "tính",
+    "chuyển",
+    "tuyến"
+   ],
+   "journal": "Obstetrics and gynecology",
+   "year": 2016,
+   "author": "",
+   "publication_types": [
+    "Journal Article",
+    "Practice Guideline"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T16:07:48.729727+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "ncbi-eutils",
+    "manual-vi-summary"
+   ],
+   "metadata_checked_at": "2026-12-29T16:07:48.729727+00:00",
+   "raw_sha256": [
+    "950e8eb953ada5ac13740d5017cc09fb57d76ae7dcf1063c5e50df483051a9b4"
+   ],
+   "official_source": {
+    "authority_verified": true,
+    "document_type": "Practice Guideline",
+    "current_version": true
+   }
+  },
+  "pmid:31348225": {
+   "id": "pmid:31348225",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1097/AOG.0000000000003373"
+   },
+   "title": "Adnexal Torsion in Adolescents: ACOG Committee Opinion No, 783.",
+   "abstract": "Adnexal torsion is the fifth most common gynecologic emergency. The most common ovarian pathologies found in adolescents with adnexal torsion are benign functional ovarian cysts and benign teratomas. Torsion of malignant ovarian masses in this population is rare. In contrast to adnexal torsion in adults, adnexal torsion in pediatric and adolescent females involves an ovary without an associated mass or cyst in as many as 46% of cases. The most common clinical symptom of torsion is sudden-onset abdominal pain that is intermittent, nonradiating, and associated with nausea and vomiting. If ovarian torsion is suspected, timely intervention with diagnostic laparoscopy is indicated to preserve ovarian function and future fertility. When evaluating adolescents with suspected adnexal torsion, an obstetrician-gynecologist or other health care provider should bear in mind that there are no clinical or imaging criteria sufficient to confirm the preoperative diagnosis of adnexal torsion, and Doppler flow alone should not guide clinical decision making. In 50% of cases, adnexal torsion is not found at laparoscopy; however, in most instances, alternative gynecologic pathology is identified and treated. Adnexal torsion is a surgical diagnosis. A minimally invasive surgical approach is recommended with detorsion and preservation of the adnexal structures regardless of the appearance of the ovary. A surgeon should not remove a torsed ovary unless oophorectomy is unavoidable, such as when a severely necrotic ovary falls apart. Although surgical steps may be similar to those taken when treating adult patients, there are technical adaptations and specific challenges when performing gynecologic surgery in adolescents. A conscientious appreciation of the physiologic, anatomic, and surgical characteristics unique to this population is required.\n\n[VI] xoắn phần phụ adnexal torsion đau cấp bảo tồn buồng trứng",
+   "topics": [
+    "xoắn",
+    "phần",
+    "phụ",
+    "adnexal",
+    "torsion",
+    "đau",
+    "cấp",
+    "bảo",
+    "tồn",
+    "buồng",
+    "trứng"
+   ],
+   "journal": "Obstetrics and gynecology",
+   "year": 2019,
+   "author": "",
+   "publication_types": [
+    "Journal Article",
+    "Practice Guideline"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T16:07:48.729727+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "ncbi-eutils",
+    "manual-vi-summary"
+   ],
+   "metadata_checked_at": "2026-12-29T16:07:48.729727+00:00",
+   "raw_sha256": [
+    "54d5f04599632680b98ab8284231ca47bc2082aa09b0c01bd8c56495e9ba94a7"
+   ],
+   "official_source": {
+    "authority_verified": true,
+    "document_type": "Practice Guideline",
+    "current_version": true
+   }
+  },
+  "pmid:37158417": {
+   "id": "pmid:37158417",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1002/ijgo.14828"
+   },
+   "title": "Danish women's preferences regarding gynecological examination support international recommendations: A cross-sectional study.",
+   "abstract": "Gynecological examinations (GEs) are challenging for many women. Several recommendations and guidelines have emerged, partly based on common sense and clinicians' consensus. However, there is a lack of knowledge regarding women's opinions. Therefore, this study aimed to describe women's preferences and experiences in relation to GEs and investigate whether they are dependent on their socioeconomic status. In Denmark, GEs are typically performed by general practitioners or resident specialists in gynecology (RSGs) in gynecological hospital departments. This cross-sectional questionnaire and register study included approximately 3000 randomly selected patients who visited six RSGs from January 1, 2020, to March 1, 2021. The main outcome measurement involved women's preferences and experiences regarding GEs. Overall, 37% of the women thought that a changing room was important, 20% preferred a garment to cover themselves, 18% preferred a separate examination room, and 13% thought that the presence of a chaperone was important. Compared with working and retired women, more women outside the workforce felt insufficiently informed, considered their experience with RSGs unprofessional, and found GEs painful. Our results support existing recommendations regarding GEs and the related environment, confirming that privacy and modesty are factors to take into consideration as they are of concern for a relatively large group of women. Thus, providers should focus on women outside the workforce, because this group appears to feel vulnerable in this environment.\n\n[VI] người chứng kiến chaperone khám phụ khoa lựa chọn người bệnh đồng thuận",
+   "topics": [
+    "người",
+    "chứng",
+    "kiến",
+    "chaperone",
+    "khám",
+    "phụ",
+    "khoa",
+    "lựa",
+    "chọn",
+    "người",
+    "bệnh",
+    "đồng",
+    "thuận"
+   ],
+   "journal": "International journal of gynaecology and obstetrics: the official organ of the International Federation of Gynaecology and Obstetrics",
+   "year": 2023,
+   "author": "Laschke A, Blaakaer J, Jensen CF",
+   "publication_types": [
+    "Journal Article"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T16:07:48.729727+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "ncbi-eutils",
+    "manual-vi-summary"
+   ],
+   "metadata_checked_at": "2026-12-29T16:07:48.729727+00:00",
+   "raw_sha256": [
+    "9e2586982bca0f15c3ba5bc4ad9c56ae476b5f1017fe91b2596ecb67754132a4"
+   ]
+  }
+ },
+ "raw_objects": [
+  {
+   "provider": "ncbi-eutils",
+   "retrieved_at": "2026-12-29T16:07:48.729727+00:00",
+   "sha256": "bc6b9e5a1feb245b9676ab695eba0c3576b6a5ef8c94cfbfa26885ea2065d6fd",
+   "path": "raw/pubmed_30247363.xml",
+   "media_type": "application/xml",
+   "license": "public-domain"
+  },
+  {
+   "provider": "ncbi-eutils",
+   "retrieved_at": "2026-12-29T16:07:48.729727+00:00",
+   "sha256": "5d81a2c62e0913738b3e88a7f2fed02286a0b116a64dc8cd82694cadacb76def",
+   "path": "raw/pubmed_30247364.xml",
+   "media_type": "application/xml",
+   "license": "public-domain"
+  },
+  {
+   "provider": "ncbi-eutils",
+   "retrieved_at": "2026-12-29T16:07:48.729727+00:00",
+   "sha256": "5441f0bf4021d01ec8c4babc6e7737f174ec91f8162850f1991ef66f4af88367",
+   "path": "raw/pubmed_32080051.xml",
+   "media_type": "application/xml",
+   "license": "public-domain"
+  },
+  {
+   "provider": "ncbi-eutils",
+   "retrieved_at": "2026-12-29T16:07:48.729727+00:00",
+   "sha256": "a81dc706d5968e076a4e243c5850b26da65289c79a9998c3d317d77fa78b0fa3",
+   "path": "raw/pubmed_22914421.xml",
+   "media_type": "application/xml",
+   "license": "public-domain"
+  },
+  {
+   "provider": "ncbi-eutils",
+   "retrieved_at": "2026-12-29T16:07:48.729727+00:00",
+   "sha256": "6747b4566c0fdf2e658e3fa6eb1613bb3ed6f0ff1ffc5be9533af378727e3731",
+   "path": "raw/pubmed_27661651.xml",
+   "media_type": "application/xml",
+   "license": "public-domain"
+  },
+  {
+   "provider": "ncbi-eutils",
+   "retrieved_at": "2026-12-29T16:07:48.729727+00:00",
+   "sha256": "6b4dafee541822d940509fc4a266eee67c97595885fcb94471b23266aae59187",
+   "path": "raw/pubmed_34292926.xml",
+   "media_type": "application/xml",
+   "license": "public-domain"
+  },
+  {
+   "provider": "ncbi-eutils",
+   "retrieved_at": "2026-12-29T16:07:48.729727+00:00",
+   "sha256": "af0f1065b9d2cd2739e1dd351163bd244523f51727ee9458b529a82268c9e536",
+   "path": "raw/pubmed_31856123.xml",
+   "media_type": "application/xml",
+   "license": "public-domain"
+  },
+  {
+   "provider": "ncbi-eutils",
+   "retrieved_at": "2026-12-29T16:07:48.729727+00:00",
+   "sha256": "950e8eb953ada5ac13740d5017cc09fb57d76ae7dcf1063c5e50df483051a9b4",
+   "path": "raw/pubmed_27776072.xml",
+   "media_type": "application/xml",
+   "license": "public-domain"
+  },
+  {
+   "provider": "ncbi-eutils",
+   "retrieved_at": "2026-12-29T16:07:48.729727+00:00",
+   "sha256": "54d5f04599632680b98ab8284231ca47bc2082aa09b0c01bd8c56495e9ba94a7",
+   "path": "raw/pubmed_31348225.xml",
+   "media_type": "application/xml",
+   "license": "public-domain"
+  },
+  {
+   "provider": "ncbi-eutils",
+   "retrieved_at": "2026-12-29T16:07:48.729727+00:00",
+   "sha256": "9e2586982bca0f15c3ba5bc4ad9c56ae476b5f1017fe91b2596ecb67754132a4",
+   "path": "raw/pubmed_37158417.xml",
+   "media_type": "application/xml",
+   "license": "public-domain"
+  }
+ ],
+ "providers": [
+  "ncbi-eutils",
+  "manual-vi-summary"
+ ],
+ "content_hash": "62d73e92a51f29f888866abc05b5670b4517d3238e1878db7ab4e286ee3fc9ff"
+}

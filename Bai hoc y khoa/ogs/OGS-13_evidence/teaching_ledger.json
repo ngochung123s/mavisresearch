@@ -1,0 +1,121 @@
+{
+  "lesson_id": "OGS-13",
+  "author": "Bot F Dot 2",
+  "self_approved": false,
+  "kind": "new",
+  "topic": "Mạch chậu/bàng quang–tử cung/khoang nguy cơ",
+  "claims": [
+    {
+      "id": "C001",
+      "track": "ebm",
+      "statement": "Tổng quan hệ thống tổn thương tiết niệu bàng quang và niệu quản trong mổ lấy thai và cắt tử cung mọi đường mổ và bệnh lý; kinh nghiệm phẫu thuật viên là yếu tố nguy cơ, kiến thức giải phẫu là phòng ngừa hàng đầu, tư vấn nguy cơ cá thể cho người bệnh.",
+      "source": {
+        "ref": "PMID:36251061",
+        "location": "Abstract",
+        "excerpt": "Introduction and hypothesis We aim to review iatrogenic bladder and ureteric injuries sustained during caesarean section and hysterectomy. Methods A search of Cochrane, Embase, Medline and grey literature was performed using methods pre-pub"
+      },
+      "population": "OGS surgical learners and patients in cited source",
+      "outcome": "decision safety",
+      "evidence_level": "abstract",
+      "verified_label": "abstract_verified",
+      "version": 1,
+      "status": "author_checked_pending_bot_g",
+      "disputed": false,
+      "source_approved": true,
+      "section14_item": 1
+    },
+    {
+      "id": "C002",
+      "track": "ebm",
+      "statement": "Atlas phẫu tích xác giải phẫu sau phúc mạc và khoang ít mạch tiểu khung: hành lang phẫu thuật theo lớp gồm khoang trước xương cùng, cạnh trực tràng, cạnh bàng quang, giúp định hướng phẫu thuật tiểu khung nâng cao và bảo vệ niệu quản, mạch chậu.",
+      "source": {
+        "ref": "PMID:42171596",
+        "location": "Abstract",
+        "excerpt": "This paper presents a comprehensive cadaveric dissection atlas detailing the retroperitoneal anatomy essential to advanced pelvic surgery. Developed by a multidisciplinary team of anatomists, gynecologists, and gynecologic oncologists, the "
+      },
+      "population": "OGS surgical learners and patients in cited source",
+      "outcome": "decision safety",
+      "evidence_level": "abstract",
+      "verified_label": "abstract_verified",
+      "version": 1,
+      "status": "author_checked_pending_bot_g",
+      "disputed": false,
+      "source_approved": true,
+      "section14_item": 2
+    },
+    {
+      "id": "C003",
+      "track": "ebm",
+      "statement": "Giải phẫu thần kinh mạch máu tiểu khung và khoang ít mạch: khoang quanh động mạch chủ, trước xương cùng, cạnh trực tràng, cạnh bàng quang, trước bàng quang và cạnh mạch là mốc phẫu thuật, bóc tách sau phúc mạc cần hiểu quan hệ mạch máu, thần kinh và cân.",
+      "source": {
+        "ref": "PMID:42227558",
+        "location": "Abstract",
+        "excerpt": "A precise understanding of pelvic neurovascular anatomy is essential for minimizing complications during advanced gynecological and pelvic surgery. Retroperitoneal dissection requires a clear appreciation of spatial relationships between va"
+      },
+      "population": "OGS surgical learners and patients in cited source",
+      "outcome": "decision safety",
+      "evidence_level": "abstract",
+      "verified_label": "abstract_verified",
+      "version": 1,
+      "status": "author_checked_pending_bot_g",
+      "disputed": false,
+      "source_approved": true,
+      "section14_item": 3
+    },
+    {
+      "id": "C004",
+      "track": "ebm",
+      "statement": "Bảng ngoại lệ khoang ít mạch: lạc nội mạc sâu, ung thư xâm lấn, xạ trị, mổ lại, đám rối trước xương cùng, bàng quang dính",
+      "source": {
+        "ref": "synthesis",
+        "location": "core §3 repair 2026-12-30",
+        "excerpt": "",
+        "excerpt_note": "no abstract in raw record; number labelled NGOAI ABSTRACT in lesson, guideline excerpt in guideline_sources.json"
+      },
+      "population": "OGS surgical learners",
+      "outcome": "decision safety",
+      "evidence_level": "pedagogical",
+      "verified_label": "pedagogical",
+      "version": 2,
+      "status": "author_checked_pending_bot_g",
+      "disputed": false,
+      "source_approved": true,
+      "fulltext_tried": "manifest.json record fulltext_tried",
+      "section14_item": 4
+    }
+  ],
+  "images": [
+    {
+      "file": "01_noi_soi_tieu_khung.jpg",
+      "caption": "Bốn panel A đến D nội soi thành chậu với mạch và thần kinh được đánh dấu — điểm dạy: bóc tách thành chậu bắt đầu bằng nhận diện niệu quản, mạch chậu và thần kinh bịt. Nguồn: PMC10238457."
+    },
+    {
+      "file": "02_ba_vung_nguy_co.jpg",
+      "caption": "Sơ đồ tử cung, bàng quang, niệu quản và các mạch ghi SUV, UA, DUV, EIV, IIA — điểm dạy: động mạch tử cung bắt chéo trên niệu quản nên kẹp cuống phải nhìn rõ cả hai cấu trúc. Nguồn: PMC3249183."
+    },
+    {
+      "file": "03_khoang_canh_bang_quang.jpg",
+      "caption": "Thiết đồ ngang tiểu khung ghi khoang sau xương mu, cạnh bàng quang, cạnh cổ tử cung, cạnh trực tràng và sau trực tràng — điểm dạy: vào đúng khoang ít mạch giúp tách bàng quang và trực tràng an toàn hơn. Nguồn: Jaypee, sách phẫu thuật phụ khoa."
+    },
+    {
+      "file": "07_mach_tu_cung_atlas.jpg",
+      "caption": "Sơ đồ thận, niệu quản, mạch chậu, động mạch tử cung và buồng trứng hai bên — điểm dạy: truy niệu quản từ chỗ bắt chéo mạch chậu chung xuống tới bàng quang trước khi cắt cuống. Nguồn: Medscape."
+    },
+    {
+      "file": "09_thanh_chau_mach_nieu_quan.jpg",
+      "caption": "Nội soi bóc tách giải phóng niệu quản trong bệnh lạc nội mạc sâu — điểm dạy: truy niệu quản từ vùng lành và giữ lớp áo ngoài, tránh đốt sát thành niệu quản. Nguồn: PMC7013143."
+    }
+  ],
+  "objectives": [
+    "Mạch chậu, bàng quang–tử cung và khoang nguy cơ"
+  ],
+  "warnings": [
+    {
+      "id": "W1",
+      "status": "open",
+      "text": "Citation Total/Warn/BLOCK=6/0/0; association-direct images 1/9; depth disease and Bot G review pending; do not publish."
+    }
+  ],
+  "source_scope": "Labels in lesson: [ABSTRACT VERIFIED]/[FULL TEXT VERIFIED]/[NGOÀI ABSTRACT] at point of claim; no GUIDELINE VERIFIED overclaim.",
+  "revision": "Bot G 0/10 repair 2026-12-29; pending Bot G re-review; no push/stage/APKG"
+}

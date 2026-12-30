@@ -1,0 +1,20 @@
+PRE-DELIVERY CHECK: OB-54_Da_thai.md (1064 lines)
+
+[PASS] 1. number_words: 0
+
+[PASS] 2. lowercase_start: 0
+
+[WARN] 3. long_prose: 1 block(s) > 120 words -- nen tach doan ngan hon
+    L404: 121 words / 1 lines -- &emsp;Thai chậm tăng trưởng chọn lọc (selective fetal growth restriction, sFGR) theo đồng thuận Delp
+
+[WARN] 4. long_list_item: 1 item(s) > 80 words -- nen tach thanh nhieu muc
+    L700: 84 words -- - *Liều và mốc:* betamethasone 12 mg tiêm bắp 2 liều cách 24 giờ hoặc dexamethasone 6 mg tiêm bắp 4 
+
+[PASS] 5. diagrams_per_chain: 5 chain(s), 10 diagram(s), every chain >= 2
+
+[PASS] 6. s14_numbers: 0 (or no section 14)
+
+[PASS] 7. fence_balance: all fences close with bare ```
+
+SUMMARY: 0 FAIL, 2 WARN
+RESULT: PASS -- safe to deliver (review WARNs if time allows).

@@ -92,7 +92,7 @@
 
 &emsp;Cần chuẩn bị máu
 
-&emsp;Thuốc co tử cung sau khi hút phần lớn mô
+&emsp;Oxytocin truyền tĩnh mạch có thể bắt đầu ngay khi hút nạo bắt đầu (sau khi cổ tử cung đã mở và bắt đầu hút được mô) theo toàn văn FIGO 2025, không chờ hút xong phần lớn mô mới bắt đầu; tránh gây co mạnh trước khi cổ tử cung mở và hút được mô
 
 &emsp;Và gửi toàn bộ mô làm mô bệnh học.
 
@@ -203,7 +203,7 @@
 
 &emsp;Điểm nguy cơ FIGO cộng từ tuổi, thai kỳ trước, khoảng cách từ thai kỳ chỉ số, hCG trước điều trị, kích thước u lớn nhất, vị trí di căn, số di căn và hóa trị thất bại trước đó.
 
-&emsp;Ngưỡng điều trị có trong abstract FIGO 2025: giai đoạn I đến III điểm dưới 7 là nguy cơ thấp, đơn hóa trị, điểm 5 đến 6 kháng thuốc nhiều hơn; giai đoạn II đến III điểm từ 7 trở lên và mọi giai đoạn IV là nguy cơ cao, đa hóa trị.
+&emsp;Ngưỡng điều trị theo FIGO: giai đoạn I đến III điểm dưới 7 là nguy cơ thấp, đơn hóa trị, điểm 5 đến 6 kháng thuốc nhiều hơn; **điểm từ 7 trở lên ở bất kỳ giai đoạn I, II hay III nào** (kể cả giai đoạn I điểm ≥7) và mọi giai đoạn IV là nguy cơ cao, đa hóa trị tại trung tâm nguyên bào nuôi. Không để trống giai đoạn I điểm ≥7: nhóm này đi nhánh nguy cơ cao như điểm ≥7 chung.
 
 ### 1.3. Thai trứng xâm lấn và choriocarcinoma
 
@@ -289,7 +289,7 @@ Trứng bình thường thụ tinh bởi 2 tinh trùng
 
 &emsp;Gửi mô bệnh học sau sảy thai và thai lưu là cách phát hiện thai trứng bán phần bị bỏ sót lâm sàng
 
-&emsp;Bỏ qua mô bệnh học là bỏ qua theo dõi hCG phòng GTN.
+&emsp;Bỏ qua mô bệnh học là bỏ qua theo dõi hCG để phát hiện sớm GTN.
 
 &emsp;Ví dụ: thai trứng bán phần có mô thai tam bội dễ nhầm thai lưu, mô bệnh học và p57 quyết định.
 
@@ -476,7 +476,7 @@ Tế bào nguyên bào nuôi phân chia nhanh, nhạy methotrexate và actinomyc
 
 &emsp;Phân giai đoạn điểm nguy cơ và hóa trị theo nguy cơ. (PMID: 40631439).
 
-&emsp;Điểm đổi quyết định: theo dõi hCG sau hút nạo là điều trị phòng GTN
+&emsp;Điểm đổi quyết định: theo dõi hCG sau hút nạo là để **phát hiện sớm** GTN, không phải điều trị hay hóa trị dự phòng GTN
 
 &emsp;Không phải xét nghiệm phụ.
 
@@ -508,7 +508,7 @@ Tế bào nguyên bào nuôi phân chia nhanh, nhạy methotrexate và actinomyc
 
 &emsp;Hút mô
 
-&emsp;Thuốc co tử cung theo thời điểm phác đồ sau khi lấy phần lớn mô
+&emsp;Oxytocin truyền tĩnh mạch bắt đầu ngay khi hút nạo bắt đầu (cổ tử cung đã mở, đang hút được mô) và tiếp tục vài giờ sau theo toàn văn FIGO 2025; không khởi phát lấy thai trứng bằng thuốc co trước khi mở cổ tử cung/hút mô
 
 &emsp;Kiểm tra mô
 
@@ -561,9 +561,9 @@ Tế bào nguyên bào nuôi phân chia nhanh, nhạy methotrexate và actinomyc
   - Dự trù máu, siêu âm và hCG nền.
 
 2. Hút nạo chân không tại phòng mổ
-  - Thuốc co tử cung theo phác đồ
+  - Oxytocin truyền từ khi hút bắt đầu theo FIGO 2025 (sau khi cổ tử cung đã mở và đang hút mô)
   - Gửi mô bệnh học và p57 khi cần
-  - Anti-D cho mẹ RhD âm chưa đồng miễn dịch theo tuổi thai và phác đồ cơ sở, ghi rõ liều đã dùng.
+  - Anti-D cho mẹ RhD âm chưa đồng miễn dịch **ngay lúc hút nạo thai trứng, không áp ngoại lệ bỏ qua dưới 12 tuần** của phá thai/mất thai thường; liều theo chế phẩm và phác đồ máu cơ sở, ghi rõ liều đã dùng.
 
 3. Theo dõi hCG mỗi 1 đến 2 tuần đến bình thường rồi theo lịch toàn phần hoặc bán phần
   - Tránh thai hiệu quả suốt 6 tháng theo dõi hàng tháng sau hCG bình thường vì đây là thai trứng toàn phần chưa hóa trị, theo toàn văn FIGO 2025
@@ -828,7 +828,7 @@ Tế bào nguyên bào nuôi phân chia nhanh, nhạy methotrexate và actinomyc
 
 &emsp;Gửi mô bệnh học
 
-&emsp;Anti-D cho mẹ RhD âm chưa đồng miễn dịch theo tuổi thai và phác đồ cơ sở.
+&emsp;Anti-D cho mẹ RhD âm chưa đồng miễn dịch **ngay lúc hút nạo thai trứng, không áp ngoại lệ bỏ qua dưới 12 tuần**; liều theo chế phẩm và phác đồ máu cơ sở.
 
 **Mốc 4 — theo dõi và chuyển tuyến — thai trứng toàn phần**
 
@@ -922,7 +922,7 @@ Tế bào nguyên bào nuôi phân chia nhanh, nhạy methotrexate và actinomyc
 1. **Thai trứng chẩn đoán siêu âm hCG và mô bệnh học.**
 2. **Chuẩn bị cường giáp tiền sản giật băng huyết trước hút nạo.**
 3. **Gửi toàn bộ mô hút nạo làm mô bệnh học.**
-4. **Theo dõi hCG là điều trị phòng GTN
+4. **Theo dõi hCG là để phát hiện sớm GTN, không phải điều trị/hóa trị dự phòng
   - Không phải xét nghiệm phụ.**
 5. **Tránh thai trong toàn bộ thời gian theo dõi hCG.**
 6. **hCG bình nguyên tăng theo FIGO là GTN.**

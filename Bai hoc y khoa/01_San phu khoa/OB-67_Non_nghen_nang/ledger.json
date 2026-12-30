@@ -1,0 +1,79 @@
+{
+ "code": "OB-67",
+ "title": "NÔN NGHÉN NẶNG — MẤT NƯỚC, ĐIỆN GIẢI, THIAMINE VÀ LOẠI TRỪ NGUYÊN NHÂN KHÁC",
+ "profile": "disease",
+ "live_code_check": "ma moi theo chi dinh mo rong dot3 2026-12-29: OB-64..72, OGS-18, OGS-19; khong push/stage/APKG; kiem trong lai truoc stage",
+ "claims": [
+  {
+   "claim_id": "C1",
+   "pmid": 29266076,
+   "source": "ACOG Practice Bulletin No. 189: Nausea And Vomiting Of Pregnancy.",
+   "verification": "FETCHED",
+   "scope": "abstract/metadata fetched via PubMed efetch 2026-12-29; full text not read, recorded in section 13"
+  },
+  {
+   "claim_id": "C2",
+   "pmid": 38311315,
+   "source": "The Management of Nausea and Vomiting in Pregnancy and Hyperemesis Gravidarum (Green-top Guideline No. 69).",
+   "verification": "FULL_TEXT_READ",
+   "scope": "TOÀN VĂN ĐÃ ĐỌC — BJOG, DOI 10.1111/1471-0528.17739; locator quotes in dose_claims"
+  },
+  {
+   "claim_id": "C3",
+   "pmid": 27251205,
+   "source": "Hospital admission for hyperemesis gravidarum: a nationwide study of occurrence, reoccurrence and risk factors among 8.2 million pregnancies.",
+   "verification": "FETCHED",
+   "scope": "abstract/metadata fetched via PubMed efetch 2026-12-29; full text not read, recorded in section 13"
+  },
+  {
+   "claim_id": "C4",
+   "pmid": 37473414,
+   "source": "Urinary Tract Infections in Pregnant Individuals.",
+   "verification": "ABSTRACT_VERIFIED",
+   "scope": "abstract PubMed chứa số dạy; locator in dose_claims"
+  },
+  {
+   "claim_id": "C5",
+   "pmid": 28190290,
+   "source": "WHO recommendations on antenatal care for a positive pregnancy experience-going beyond survival.",
+   "verification": "FETCHED",
+   "scope": "abstract/metadata fetched via PubMed efetch 2026-12-29; full text not read, recorded in section 13"
+  }
+ ],
+ "images": [
+  {
+   "file": "01_iv_pump.jpg",
+   "source": "Wikimedia Commons giáo dục y tế",
+   "class": "fallback",
+   "caption_in_alt": true,
+   "eyeballed": true,
+   "url_traced": true
+  },
+  {
+   "file": "03_acog_nausea.jpg",
+   "source": "ACOG",
+   "class": "association",
+   "caption_in_alt": true,
+   "eyeballed": true,
+   "url_traced": true
+  },
+  {
+   "file": "04_acog_bp.jpg",
+   "source": "ACOG",
+   "class": "association",
+   "caption_in_alt": true,
+   "eyeballed": true,
+   "url_traced": true
+  }
+ ],
+ "association_images": 2,
+ "fallback_images": 1,
+ "dose_claims": [
+  {
+   "group": "PUQE, doxylamine/pyridoxine, cyclizine, prochlorperazine, promethazine, metoclopramide, ondansetron, thiamine 100 mg x3",
+   "source": 38311315,
+   "locator": "PUQE mild ≤6, moderate 7-12, severe 13-15; doxylamine/pyridoxine 20/20 mg at night plus 10/10 mg morning and midday; cyclizine 50 mg every 8 h; prochlorperazine 5-10 mg every 6-8 h or 12.5 mg every 8 h IM/IV; promethazine 12.5-25 mg every 4-8 h; metoclopramide 5-10 mg every 8 h, max 30 mg/24 h, max 5 days; ondansetron 4 mg every 8 h; oral thiamine 100 mg three times daily before dextrose/parenteral nutrition (RCOG GTG69 full text)",
+   "verification": "full text or abstract containing the exact number, read 2026-12-30"
+  }
+ ]
+}

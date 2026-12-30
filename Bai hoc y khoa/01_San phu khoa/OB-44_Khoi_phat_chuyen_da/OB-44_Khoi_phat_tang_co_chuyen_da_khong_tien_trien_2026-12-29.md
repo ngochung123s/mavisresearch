@@ -255,7 +255,7 @@ Liều quá: cơn co quá dày, mất khoảng nghỉ, thai thiếu oxy
 
 &emsp;**Tầng 4 — Đáp ứng tim thai:** Thiếu oxy làm nhịp tim thai giảm, ban đầu là nhịp giảm muộn hoặc biến đổi, nặng hơn là mất dao động và nhịp chậm kéo dài.
 
-&emsp;**Tầng 5 — Hệ quả lâm sàng:** Giảm hoặc dừng thuốc gây co, đổi tư thế mẹ, truyền dịch và xử trí hạ huyết áp là cách khôi phục tưới máu, trước khi nghĩ tới mổ cấp cứu nếu nhịp tim thai không hồi phục.
+&emsp;**Tầng 5 — Hệ quả lâm sàng:** Dừng ngay thuốc gây co khi nhịp tim thai bất thường, giảm liều khi cơn co dày nhưng nhịp tim thai còn bình thường; đổi tư thế mẹ, truyền dịch và xử trí hạ huyết áp là cách khôi phục tưới máu, trước khi nghĩ tới mổ cấp cứu nếu nhịp tim thai không hồi phục.
 
 ```text
 Cơn co ép mạch máu tử cung
@@ -743,7 +743,7 @@ ACOG 2024: pha hoạt động bắt đầu ở 6 cm
 
 &emsp;Nhận diện cơn co quá mức dựa trên tần số hơn 5 cơn trong 10 phút tính trung bình 30 phút, cơn co kéo dài trên 2 phút, hoặc trương lực nền cao không giãn hết giữa các cơn.
 
-&emsp;Bước xử trí đầu tiên là giảm hoặc dừng oxytocin ngay, và rút dụng cụ đặt dinoprostone nếu đang dùng.
+&emsp;Bước xử trí đầu tiên tách hai nhánh: **cơn co quá mức kèm nhịp tim thai bất thường (ví dụ giảm muộn lặp lại) thì dừng oxytocin ngay**, không chỉ giảm liều; cơn co dày nhưng nhịp tim thai còn bình thường thì giảm liều hoặc tạm dừng và đánh giá lại sát. Cả hai nhánh đều rút dụng cụ đặt dinoprostone nếu đang dùng.
 
 &emsp;Bước thứ hai là đổi tư thế mẹ sang nghiêng trái, truyền dịch nếu không chống chỉ định, và xử trí hạ huyết áp nếu có.
 
@@ -824,7 +824,7 @@ ACOG 2024: pha hoạt động bắt đầu ở 6 cm
 2. Oxytocin pha chuẩn, bắt đầu 1 đến 2 miliđơn vị mỗi phút qua bơm tiêm điện.
 3. Tăng 1 đến 2 miliđơn vị mỗi phút mỗi 30 phút tới 3 đến 5 cơn trong 10 phút.
 4. Đánh giá lại cổ tử cung sau khi cơn co đủ, thường sau 2 đến 4 giờ tùy diễn tiến.
-5. Giảm hoặc dừng oxytocin ngay nếu hơn 5 cơn trong 10 phút kèm nhịp tim thai bất thường.
+5. **Dừng oxytocin ngay** nếu hơn 5 cơn trong 10 phút kèm nhịp tim thai bất thường; chỉ giảm liều khi cơn co dày nhưng nhịp tim thai còn bình thường.
 6. Nếu mở không đổi đủ 4 giờ cơn co đủ, chẩn đoán ngừng tiến triển và chuẩn bị mổ.
 
 &emsp;Đơn mẫu này nhấn mạnh điểm dừng và đồng hồ đánh giá lại, không chỉ liều bắt đầu.
@@ -867,7 +867,8 @@ Có chỉ định kết thúc thai kỳ?
 ```text
 Chuyển dạ đã bắt đầu, tiến triển chậm
 → Khám lại mở, lọt, ngôi, thế, ối, bàng quang, giảm đau
-→ Nhịp tim thai bất thường? Có: hồi sức, giảm/dừng thuốc, chuẩn bị mổ
+→ Nhịp tim thai bất thường? Có: hồi sức, DỪNG thuốc gây co ngay (không chỉ giảm liều), chuẩn bị mổ
+→ Cơn co quá dày nhưng nhịp tim thai bình thường? Có: giảm liều/tạm dừng thuốc, đánh giá lại sát
 → Cơn co chưa đủ và không bế tắc? Có: tăng co oxytocin liều thấp
 → Cơn co đã đủ: tính đồng hồ từ lúc cơn co đủ
    → Pha tiềm thời: hỗ trợ, chờ, không mổ chỉ vì chậm
@@ -1025,7 +1026,7 @@ Chuyển dạ đã bắt đầu, tiến triển chậm
 
 &emsp;**Mốc 1, 8 giờ sáng:** Con so 29 tuổi, thai 41 tuần 3 ngày theo siêu âm quý 1, ngôi đầu, ước lượng thai 3.400 g, nước ối giảm nhẹ, nhịp tim thai bình thường.
 
-&emsp;Khám cổ tử cung mở 1 cm, xóa 30%, độ lọt -2, mật độ trung bình, vị trí sau, tổng Bishop 4 điểm.
+&emsp;Khám cổ tử cung mở 1 cm (1 điểm), xóa 30% (0 điểm), độ lọt -2 (1 điểm), mật độ trung bình (1 điểm), vị trí sau (0 điểm), tổng Bishop **3 điểm** (1 + 0 + 1 + 1 + 0).
 
 &emsp;Không có sẹo tử cung, huyết áp bình thường, không đái tháo đường.
 
@@ -1172,7 +1173,7 @@ Chuyển dạ đã bắt đầu, tiến triển chậm
 
 | Biến cố cần nhớ | Mốc cảnh báo | Việc làm ngay |
 |---|---|---|
-| Cơn co quá mức | Hơn 5 cơn trong 10 phút | Giảm hoặc dừng thuốc, hồi sức, đánh giá nhịp tim thai |
+| Cơn co quá mức | Hơn 5 cơn trong 10 phút | **CTG bất thường (giảm muộn lặp lại): dừng thuốc ngay**; CTG còn bình thường: giảm liều/tạm dừng; cả hai nhánh hồi sức và đánh giá lại nhịp tim thai |
 | Giai đoạn 2 kéo dài | Rặn hơn 3 giờ con so, hơn 2 giờ con rạ | Khám cấp cao, xét thủ thuật hoặc mổ |
 | Bishop chưa thuận lợi | Từ 6 điểm trở xuống | Làm chín cổ tử cung trước |
 

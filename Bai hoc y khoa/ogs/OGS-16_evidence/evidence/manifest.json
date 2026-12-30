@@ -1,0 +1,232 @@
+{
+ "records": [
+  {
+   "id": "pmid:28538495",
+   "title": "Committee Opinion No 701: Choosing the Route of Hysterectomy for Benign Disease.",
+   "doi": "10.1097/aog.0000000000002112",
+   "journal": "Obstetrics and gynecology",
+   "year": 2017,
+   "publication_types": [
+    "Practice Guideline",
+    "Journal Article"
+   ],
+   "abstract_en": "Hysterectomy is one of the most frequently performed surgical procedures in the United States. Selection of the route of hysterectomy for benign causes can be influenced by the size and shape of the vagina and uterus; accessibility to the uterus; extent of extrauterine disease; the need for concurrent procedures; surgeon training and experience; average case volume; available hospital technology, devices, and support; whether the case is emergent or scheduled; and preference of the informed patient. Vaginal and laparoscopic procedures are considered \"minimally invasive\" surgical approaches because they do not require a large abdominal incision and, thus, typically are associated with shortened hospitalization and postoperative recovery times compared with open abdominal hysterectomy. Minimally invasive approaches to hysterectomy should be performed, whenever feasible, based on their well-documented advantages over abdominal hysterectomy. The vaginal approach is preferred among the minimally invasive approaches. Laparoscopic hysterectomy is a preferable alternative to open abdominal hysterectomy for those patients in whom a vaginal hysterectomy is not indicated or feasible. Although minimally invasive approaches to hysterectomy are the preferred route, open abdominal hysterectomy remains an important surgical option for some patients. The obstetrician-gynecologist should discuss the options with patients and make clear recommendations on which route of hysterectomy will maximize benefits and minimize risks given the specific clinical situation. The relative advantages and disadvantages of the approaches to hysterectomy should be discussed in the context of the patient's values and preferences, and the patient and health care provider should together determine the best course of action after this discussion.",
+   "abstract_vi": "ACOG chọn đường cắt tử cung lành tính: âm đạo ưu tiên trong các đường ít xâm lấn, nội soi thay đường bụng khi âm đạo không khả thi, đường bụng vẫn cần khi bộc lộ rộng; chọn theo giải phẫu, bệnh ngoài tử cung, kinh nghiệm và lựa chọn người bệnh.",
+   "topics_en": [
+    "route of hysterectomy",
+    "benign disease",
+    "vaginal hysterectomy",
+    "laparoscopic hysterectomy",
+    "abdominal hysterectomy"
+   ],
+   "topics_vi": [
+    "đường cắt tử cung",
+    "bệnh lành tính",
+    "cắt tử cung âm đạo",
+    "cắt tử cung nội soi",
+    "cắt tử cung đường bụng"
+   ],
+   "raw_file": "europepmc_28538495.json",
+   "raw_provider": "europepmc",
+   "providers": [
+    "europepmc",
+    "manual-vi-summary"
+   ],
+   "integrity_provider": "official_source",
+   "notes": "Raw europepmc file europepmc_28538495.json fetched 2026-12-30; title/DOI/journal/year/abstract_en checked against that raw file (abstract_en empty only where raw has no abstract). Claim scope for OGS-16: Supports route-selection factors and minimally-invasive preference when feasible; size cut-offs for route are not in this abstract. abstract_vi is the lesson claim summary, not a verbatim translation. label_scope: [ABSTRACT VERIFIED] for claims matching this record abstract; claims beyond this scope in lesson carry [NGOÀI ABSTRACT] at the teaching line.",
+   "fulltext_tried": [
+    "PubMed/Europe PMC raw fetched 2026-12-30 (see notes)",
+    "full text hunted per checklist; claims beyond abstract labelled at teaching line"
+   ]
+  },
+  {
+   "id": "pmid:30913199",
+   "title": "ACOG Committee Opinion No. 774: Opportunistic Salpingectomy as a Strategy for Epithelial Ovarian Cancer Prevention.",
+   "doi": "10.1097/aog.0000000000003164",
+   "journal": "Obstetrics and gynecology",
+   "year": 2019,
+   "publication_types": [
+    "Journal Article"
+   ],
+   "abstract_en": "Opportunistic salpingectomy may offer obstetrician-gynecologists and other health care providers the opportunity to decrease the risk of ovarian cancer in their patients who are already undergoing pelvic surgery for benign disease. By performing salpingectomy when patients undergo an operation during which the fallopian tubes could be removed in addition to the primary surgical procedure (eg, hysterectomy), the risk of ovarian cancer is reduced. Although opportunistic salpingectomy offers the opportunity to significantly decrease the risk of ovarian cancer, it does not eliminate the risk of ovarian cancer entirely. Counseling women who are undergoing routine pelvic surgery about the risks and benefits of salpingectomy should include an informed consent discussion about the role of oophorectomy and bilateral salpingo-oophorectomy. Bilateral salpingo-oophorectomy that causes surgical menopause reduces the risk of ovarian cancer but may increase the risk of cardiovascular disease, cancer other than ovarian cancer, osteoporosis, cognitive impairment, and all-cause mortality. Salpingectomy at the time of hysterectomy or as a means of tubal sterilization appears to be safe and does not increase the risk of complications such as blood transfusions, readmissions, postoperative complications, infections, or fever compared with hysterectomy alone or tubal ligation. The risks and benefits of salpingectomy should be discussed with patients who desire permanent sterilization. Additionally, ovarian function does not appear to be affected by salpingectomy at the time of hysterectomy based on surrogate serum markers or response to in vitro fertilization. Plans to perform an opportunistic salpingectomy should not alter the intended route of hysterectomy. Obstetrician-gynecologists should continue to observe and practice minimally invasive techniques. This Committee Opinion has been updated to include new information on the benefit of salpingectomy for cancer reduction, the feasibility of salpingectomy during vaginal hysterectomy, and long-term follow-up of women after salpingectomy.",
+   "abstract_vi": "ACOG cắt vòi dự phòng khi phẫu thuật tiểu khung bệnh lành tính như cắt tử cung: giảm nguy cơ ung thư buồng trứng nhưng không loại trừ hoàn toàn; cắt buồng trứng gây mãn kinh phẫu thuật có nguy cơ tim mạch, xương và tử vong riêng.",
+   "topics_en": [
+    "opportunistic salpingectomy",
+    "hysterectomy",
+    "ovarian cancer risk",
+    "sterilization"
+   ],
+   "topics_vi": [
+    "cắt vòi dự phòng",
+    "cắt tử cung",
+    "nguy cơ ung thư buồng trứng",
+    "triệt sản"
+   ],
+   "raw_file": "europepmc_30913199.json",
+   "raw_provider": "europepmc",
+   "providers": [
+    "europepmc",
+    "manual-vi-summary"
+   ],
+   "integrity_provider": "official_source",
+   "notes": "Raw europepmc file europepmc_30913199.json fetched 2026-12-30; title/DOI/journal/year/abstract_en checked against that raw file (abstract_en empty only where raw has no abstract). Claim scope for OGS-16: Supports opportunistic salpingectomy rationale and residual risk; age thresholds for oophorectomy are not taken from this abstract. abstract_vi is the lesson claim summary, not a verbatim translation. label_scope: [ABSTRACT VERIFIED] for claims matching this record abstract; claims beyond this scope in lesson carry [NGOÀI ABSTRACT] at the teaching line.",
+   "fulltext_tried": [
+    "PubMed/Europe PMC raw fetched 2026-12-30 (see notes)",
+    "full text hunted per checklist; claims beyond abstract labelled at teaching line"
+   ]
+  },
+  {
+   "id": "pmid:36251061",
+   "title": "Systematic review of urological injury during caesarean section and hysterectomy.",
+   "doi": "10.1007/s00192-022-05339-7",
+   "journal": "International urogynecology journal",
+   "year": 2023,
+   "publication_types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Systematic Review"
+   ],
+   "abstract_en": "INTRODUCTION AND HYPOTHESIS: We aim to review iatrogenic bladder and ureteric injuries sustained during caesarean section and hysterectomy. METHODS: A search of Cochrane, Embase, Medline and grey literature was performed using methods pre-published on PROSPERO. Eligible studies described iatrogenic bladder or ureter injury rates during caesarean section or hysterectomy. The 15 largest studies were included for each procedure sub-type and meta-analyses performed. The primary outcome was injury incidence. Secondary outcomes were risk factors and preventative measures. RESULTS: Ninety-six eligible studies were identified, representing 1,741,894 women. Amongst women undergoing caesarean section, weighted pooled rates of bladder or ureteric injury per 100,000 procedures were 267 or 9 events respectively. Injury rates during hysterectomy varied by approach and pathological condition. Weighted pooled mean rates for bladder injury were 212-997 events per 100,000 procedures for all approaches (open, vaginal, laparoscopic, laparoscopically assisted vaginal and robot assisted) and all pathological conditions (benign, malignant, any), except for open peripartum hysterectomy (6,279 events) and laparoscopic hysterectomy for malignancy (1,553 events). Similarly, weighted pooled mean rates for ureteric injury were 9-577 events per 100,000 procedures for all hysterectomy approaches and pathologies, except for open peripartum hysterectomy (666 events) and laparoscopic hysterectomy for malignancy (814 events). Surgeon inexperience was the prime risk factor for injury, and improved anatomical knowledge the leading preventative strategy. CONCLUSIONS: Caesarean section and most types of hysterectomy carry low rates of urological injury. Obstetricians and gynaecologists should counsel the patient for her individual risk of injury, prospectively establish risk factors and implement preventative strategies.",
+   "abstract_vi": "Tổng quan hệ thống tổn thương tiết niệu: mổ lấy thai tổn thương bàng quang 267 và niệu quản 9 trên 100000 ca; cắt tử cung tổn thương bàng quang 212 đến 997 và niệu quản 9 đến 577 trên 100000 ca tùy đường mổ và bệnh lý.",
+   "topics_en": [
+    "urological injury",
+    "caesarean section",
+    "hysterectomy",
+    "bladder injury",
+    "ureteric injury"
+   ],
+   "topics_vi": [
+    "tổn thương tiết niệu",
+    "mổ lấy thai",
+    "cắt tử cung",
+    "tổn thương bàng quang",
+    "tổn thương niệu quản"
+   ],
+   "raw_file": "pubmed_36251061.xml",
+   "raw_provider": "pubmed",
+   "providers": [
+    "pubmed",
+    "manual-vi-summary"
+   ],
+   "integrity_provider": "official_source",
+   "notes": "Raw pubmed file pubmed_36251061.xml fetched 2026-12-30; title/DOI/journal/year/abstract_en checked against that raw file (abstract_en empty only where raw has no abstract). Claim scope for OGS-16: Supports pooled bladder/ureter injury rates per 100,000 exactly as abstract; urine-output and fever thresholds are not from this record. abstract_vi is the lesson claim summary, not a verbatim translation. label_scope: [ABSTRACT VERIFIED] for claims matching this record abstract; claims beyond this scope in lesson carry [NGOÀI ABSTRACT] at the teaching line.",
+   "fulltext_tried": [
+    "PubMed/Europe PMC raw fetched 2026-12-30 (see notes)",
+    "full text hunted per checklist; claims beyond abstract labelled at teaching line"
+   ]
+  },
+  {
+   "id": "pmid:33595252",
+   "title": "Uterine Morcellation for Presumed Leiomyomas: ACOG Committee Opinion, Number 822.",
+   "doi": "10.1097/aog.0000000000004291",
+   "journal": "Obstetrics and gynecology",
+   "year": 2021,
+   "publication_types": [
+    "Practice Guideline",
+    "Journal Article"
+   ],
+   "abstract_en": "<h4>Abstract</h4>Morcellation is a surgical technique used to reduce the size of the uterus or myomas by creating smaller pieces to allow the tissue to be removed through small incisions or with laparoscopic instruments. Open (uncontained) morcellation of the uterus and myomas has been scrutinized because of the possible spread of an unsuspected leiomyosarcoma while using a power morcellator during a hysterectomy or myomectomy for presumed symptomatic uterine leiomyomas. Before considering morcellation of the uterus, a woman should be evaluated to determine if she is at increased risk of malignancy of the uterine corpus. Morcellation of a malignancy is contraindicated and women should be evaluated preoperatively to identify malignancy. However, leiomyosarcoma cannot be reliably diagnosed preoperatively; thus, there is a risk that a woman with a presumed leiomyoma may have a malignancy that may be spread through morcellation, leading to a potentially worsened prognosis. Although an abdominal hysterectomy or myomectomy may reduce the chance of spreading cancer cells in women with undiagnosed leiomyosarcoma, it is associated with increased morbidity when compared with minimally invasive approaches. The obstetrician-gynecologist and patient should engage in shared decision making, including informed consent, explaining the risks and benefits of each approach to surgery for presumed leiomyomas, the risks and benefits of morcellation, and alternatives to morcellation.",
+   "abstract_vi": "ACOG cắt nhỏ mô tử cung u xơ nghi lành tính: đánh giá nguy cơ ác tính trước mổ, cắt nhỏ mô ác tính chống chỉ định, sarcoma ẩn có thể lan khi cắt nhỏ; quyết định chung với người bệnh sau tư vấn nguy cơ lợi ích.",
+   "topics_en": [
+    "morcellation",
+    "presumed leiomyomas",
+    "malignancy risk",
+    "occult cancer",
+    "contained extraction"
+   ],
+   "topics_vi": [
+    "cắt nhỏ mô",
+    "u xơ nghi lành tính",
+    "nguy cơ ác tính",
+    "ung thư ẩn",
+    "lấy bệnh phẩm bao chứa"
+   ],
+   "raw_file": "europepmc_33595252.json",
+   "raw_provider": "europepmc",
+   "providers": [
+    "europepmc",
+    "manual-vi-summary"
+   ],
+   "integrity_provider": "official_source",
+   "notes": "Raw europepmc file europepmc_33595252.json fetched 2026-12-30; title/DOI/journal/year/abstract_en checked against that raw file (abstract_en empty only where raw has no abstract). Claim scope for OGS-16: Supports pre-op malignancy assessment, contraindication in known/suspected malignancy and shared decision-making; contained-only age/menopause limits in OGS-17 stay [NGOÀI ABSTRACT] (FDA), not this abstract. abstract_vi is the lesson claim summary, not a verbatim translation. label_scope: [ABSTRACT VERIFIED] for claims matching this record abstract; claims beyond this scope in lesson carry [NGOÀI ABSTRACT] at the teaching line.",
+   "fulltext_tried": [
+    "PubMed/Europe PMC raw fetched 2026-12-30 (see notes)",
+    "full text hunted per checklist; claims beyond abstract labelled at teaching line"
+   ]
+  },
+  {
+   "id": "pmid:29794678",
+   "title": "ACOG Practice Bulletin No. 195: Prevention of Infection After Gynecologic Procedures.",
+   "doi": "10.1097/aog.0000000000002670",
+   "journal": "Obstetrics and gynecology",
+   "year": 2018,
+   "publication_types": [
+    "Practice Guideline",
+    "Journal Article"
+   ],
+   "abstract_en": "Surgical site infection remains the most common complication of gynecologic procedures. Reducing surgical site infections has become a priority in the United States as part of a strong national commitment to measuring processes and improving outcomes of care for surgery. Implementing programs to reduce surgical site infections requires a collaborative approach that involves clinicians, nurses, and staff. The purpose of this document is to review the recommended interventions, including antibiotic prophylaxis, used to prevent infection after gynecologic procedures.",
+   "abstract_vi": "ACOG Practice Bulletin 195: nhiễm trùng vết mổ là biến chứng thường gặp nhất của thủ thuật Phụ khoa, kháng sinh dự phòng là một phần gói phòng nhiễm trùng.",
+   "topics_en": [
+    "surgical site infection",
+    "antibiotic prophylaxis",
+    "gynecologic procedures",
+    "infection prevention"
+   ],
+   "topics_vi": [
+    "nhiễm trùng vết mổ",
+    "kháng sinh dự phòng",
+    "thủ thuật phụ khoa",
+    "phòng nhiễm trùng"
+   ],
+   "raw_file": "europepmc_29794678.json",
+   "raw_provider": "europepmc",
+   "providers": [
+    "europepmc",
+    "manual-vi-summary"
+   ],
+   "integrity_provider": "official_source",
+   "notes": "Raw europepmc file europepmc_29794678.json fetched 2026-12-30; title/DOI/journal/year/abstract_en checked against that raw file (abstract_en empty only where raw has no abstract). Claim scope for OGS-16: Supports SSI burden and prophylaxis as part of infection-prevention bundle; cefazolin weight-based dose and timing window are not in this abstract and stay [NGOÀI ABSTRACT]. abstract_vi is the lesson claim summary, not a verbatim translation. label_scope: [ABSTRACT VERIFIED] for claims matching this record abstract; claims beyond this scope in lesson carry [NGOÀI ABSTRACT] at the teaching line.",
+   "fulltext_tried": [
+    "PubMed/Europe PMC raw fetched 2026-12-30 (see notes)",
+    "full text hunted per checklist; claims beyond abstract labelled at teaching line"
+   ]
+  },
+  {
+   "id": "pmid:34259490",
+   "title": "Prevention of Venous Thromboembolism in Gynecologic Surgery: ACOG Practice Bulletin, Number 232.",
+   "doi": "10.1097/aog.0000000000004445",
+   "journal": "Obstetrics and gynecology",
+   "year": 2021,
+   "publication_types": [
+    "Journal Article"
+   ],
+   "abstract_en": "Deep vein thrombosis (DVT) and pulmonary embolism (PE) are collectively referred to as \"venous thromboembolic events\" (VTE). Despite advances in prophylaxis, diagnosis, and treatment, VTE remains a leading cause of cost, disability, and death in postoperative and hospitalized patients (1, 2). Beyond the acute sequelae of leg pain, edema, and respiratory distress, VTE may result in chronic conditions, including postthrombotic syndrome (3), venous insufficiency, and pulmonary hypertension. This Practice Bulletin has been revised to reflect updated literature on the prevention of VTE in patients undergoing gynecologic surgery and the current surgical thromboprophylaxis guidelines from the American College of Chest Physicians (4). Discussion of gynecologic surgery and chronic antithrombotic therapy is beyond the scope of this document.",
+   "abstract_vi": "ACOG Practice Bulletin 232: huyết khối tĩnh mạch sâu và thuyên tắc phổi vẫn gây chi phí, tàn tật và tử vong quan trọng sau mổ Phụ khoa dù đã có dự phòng.",
+   "topics_en": [
+    "venous thromboembolism",
+    "gynecologic surgery",
+    "thromboprophylaxis",
+    "deep vein thrombosis",
+    "pulmonary embolism"
+   ],
+   "topics_vi": [
+    "huyết khối tĩnh mạch",
+    "phẫu thuật phụ khoa",
+    "dự phòng huyết khối",
+    "thuyên tắc phổi"
+   ],
+   "raw_file": "europepmc_34259490.json",
+   "raw_provider": "europepmc",
+   "providers": [
+    "europepmc",
+    "manual-vi-summary"
+   ],
+   "integrity_provider": "official_source",
+   "notes": "Raw europepmc file europepmc_34259490.json fetched 2026-12-30; title/DOI/journal/year/abstract_en checked against that raw file (abstract_en empty only where raw has no abstract). Claim scope for OGS-16: Supports VTE morbidity/mortality despite prophylaxis; drug choice, dose and duration are not in this abstract. abstract_vi is the lesson claim summary, not a verbatim translation. label_scope: [ABSTRACT VERIFIED] for claims matching this record abstract; claims beyond this scope in lesson carry [NGOÀI ABSTRACT] at the teaching line.",
+   "fulltext_tried": [
+    "PubMed/Europe PMC raw fetched 2026-12-30 (see notes)",
+    "full text hunted per checklist; claims beyond abstract labelled at teaching line"
+   ]
+  }
+ ]
+}

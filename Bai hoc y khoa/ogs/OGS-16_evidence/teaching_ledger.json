@@ -1,0 +1,116 @@
+{
+  "lesson_id": "OGS-16",
+  "author": "Bot F Dot 2",
+  "self_approved": false,
+  "kind": "new",
+  "topic": "Đường cắt tử cung lành tính",
+  "claims": [
+    {
+      "id": "C001",
+      "track": "ebm",
+      "statement": "ACOG chọn đường cắt tử cung lành tính: kích thước hình dạng âm đạo và tử cung, tiếp cận tử cung, bệnh ngoài tử cung, thủ thuật kèm theo, đào tạo kinh nghiệm phẫu thuật viên, công nghệ hỗ trợ bệnh viện, cấp cứu và lựa chọn người bệnh đã tư vấn.",
+      "source": {
+        "ref": "PMID:28538495",
+        "location": "Abstract",
+        "excerpt": "Hysterectomy is one of the most frequently performed surgical procedures in the United States. Selection of the route of hysterectomy for benign causes can be influenced by the size and shape of the vagina and uterus; accessibility to the u"
+      },
+      "population": "OGS surgical learners and patients in cited source",
+      "outcome": "decision safety",
+      "evidence_level": "abstract",
+      "verified_label": "abstract_verified",
+      "version": 1,
+      "status": "author_checked_pending_bot_g",
+      "disputed": false,
+      "source_approved": true,
+      "section14_item": 1
+    },
+    {
+      "id": "C002",
+      "track": "ebm",
+      "statement": "ACOG cắt vòi trứng dự phòng khi phẫu thuật tiểu khung bệnh lành tính như cắt tử cung: giảm nguy cơ ung thư buồng trứng biểu mô ở người hoàn thành sinh sản, tư vấn lợi ích, thời gian mổ và nguy cơ tổn thương buồng trứng.",
+      "source": {
+        "ref": "PMID:30913199",
+        "location": "Abstract",
+        "excerpt": "Opportunistic salpingectomy may offer obstetrician-gynecologists and other health care providers the opportunity to decrease the risk of ovarian cancer in their patients who are already undergoing pelvic surgery for benign disease. By perfo"
+      },
+      "population": "OGS surgical learners and patients in cited source",
+      "outcome": "decision safety",
+      "evidence_level": "abstract",
+      "verified_label": "abstract_verified",
+      "version": 1,
+      "status": "author_checked_pending_bot_g",
+      "disputed": false,
+      "source_approved": true,
+      "section14_item": 2
+    },
+    {
+      "id": "C003",
+      "track": "ebm",
+      "statement": "Tổng quan hệ thống tổn thương tiết niệu bàng quang và niệu quản trong mổ lấy thai và cắt tử cung mọi đường mổ và bệnh lý; kinh nghiệm phẫu thuật viên là yếu tố nguy cơ, kiến thức giải phẫu là phòng ngừa hàng đầu, tư vấn nguy cơ cá thể cho người bệnh.",
+      "source": {
+        "ref": "PMID:36251061",
+        "location": "Abstract",
+        "excerpt": "Introduction and hypothesis We aim to review iatrogenic bladder and ureteric injuries sustained during caesarean section and hysterectomy. Methods A search of Cochrane, Embase, Medline and grey literature was performed using methods pre-pub"
+      },
+      "population": "OGS surgical learners and patients in cited source",
+      "outcome": "decision safety",
+      "evidence_level": "abstract",
+      "verified_label": "abstract_verified",
+      "version": 1,
+      "status": "author_checked_pending_bot_g",
+      "disputed": false,
+      "source_approved": true,
+      "section14_item": 3
+    },
+    {
+      "id": "C004",
+      "track": "ebm",
+      "statement": "Cefazolin 2g/3g trên 120kg trong 60 phút; VTE kéo dài 28 ngày ung thư nguy cơ cao",
+      "source": {
+        "ref": "PMID:29794678",
+        "location": "core §3 repair 2026-12-30",
+        "excerpt": "Surgical site infection remains the most common complication of gynecologic procedures. Reducing surgical site infections has become a priority in the United States as part of a strong national commitment to measuring processes and improving outcomes of care for surgery. Implementing programs to reduce surgical site infections requires a collaborative approach that involves clinicians, nurses, and staff. The purpose of this document is to review the recommended interventions, including antibioti"
+      },
+      "population": "OGS surgical learners",
+      "outcome": "decision safety",
+      "evidence_level": "ngoai_abstract",
+      "verified_label": "ngoai_abstract",
+      "version": 2,
+      "status": "author_checked_pending_bot_g",
+      "disputed": false,
+      "source_approved": true,
+      "fulltext_tried": "manifest.json record fulltext_tried",
+      "section14_item": 4
+    }
+  ],
+  "images": [
+    {
+      "file": "01_loai_cat_tu_cung.png",
+      "caption": "Sơ đồ ba mức cắt tử cung bán phần, toàn phần và triệt căn — điểm dạy: tên phẫu thuật phải nói rõ cổ tử cung, phần phụ và mô cạnh tử cung có lấy hay không. Nguồn: Nalini Speciality Hospital."
+    },
+    {
+      "file": "02_day_chang_cung_tu_cung.jpg",
+      "caption": "Sơ đồ cắt tử cung đường bụng ghi tử cung, bàng quang, niệu quản, dây chằng chính và kẹp đặt trên dây chằng chính — điểm dạy: kẹp cuống cạnh cổ tử cung phải tránh niệu quản chạy phía dưới ngoài. Nguồn: Khoa Sản phụ khoa, Đại học Chiang Mai."
+    },
+    {
+      "file": "05_dong_mom_am_dao.jpg",
+      "caption": "Bốn panel A đến D khâu mỏm âm đạo qua nội soi — điểm dạy: lấy đủ mô khỏe, cầm máu mép mỏm và tránh kẹp bàng quang hoặc trực tràng. Nguồn: PMC5265943."
+    },
+    {
+      "file": "07_rcog_hoi_phuc_cat_tu_cung_duong_bung.png",
+      "caption": "Bảng hồi phục RCOG sau cắt tử cung đường bụng theo tuần — điểm dạy: tư vấn vận động và dấu hiệu báo động phải cụ thể theo thời gian và chức năng. Nguồn: RCOG."
+    }
+  ],
+  "objectives": [
+    "Lựa chọn đường cắt tử cung lành tính"
+  ],
+  "warnings": [
+    {
+      "id": "W1",
+      "status": "open",
+      "text": "Citation Total/Warn/BLOCK=8/0/0; association-direct images 1/5; depth disease and Bot G review pending; do not publish."
+    }
+  ],
+  "source_scope": "Labels in lesson: [ABSTRACT VERIFIED]/[FULL TEXT VERIFIED]/[NGOÀI ABSTRACT] at point of claim; no GUIDELINE VERIFIED overclaim.",
+  "revision": "Bot G 0/10 repair 2026-12-29; pending Bot G re-review; no push/stage/APKG"
+}

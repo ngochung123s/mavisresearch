@@ -1,0 +1,163 @@
+{
+ "schema_version": "1.0",
+ "created_at": "2026-12-29T18:06:33.351304+00:00",
+ "records": {
+  "pmid:36251061": {
+   "id": "pmid:36251061",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1007/s00192-022-05339-7"
+   },
+   "title": "Systematic review of urological injury during caesarean section and hysterectomy.",
+   "abstract": "INTRODUCTION AND HYPOTHESIS: We aim to review iatrogenic bladder and ureteric injuries sustained during caesarean section and hysterectomy. METHODS: A search of Cochrane, Embase, Medline and grey literature was performed using methods pre-published on PROSPERO. Eligible studies described iatrogenic bladder or ureter injury rates during caesarean section or hysterectomy. The 15 largest studies were included for each procedure sub-type and meta-analyses performed. The primary outcome was injury incidence. Secondary outcomes were risk factors and preventative measures. RESULTS: Ninety-six eligible studies were identified, representing 1,741,894 women. Amongst women undergoing caesarean section, weighted pooled rates of bladder or ureteric injury per 100,000 procedures were 267 or 9 events respectively. Injury rates during hysterectomy varied by approach and pathological condition. Weighted pooled mean rates for bladder injury were 212-997 events per 100,000 procedures for all approaches (open, vaginal, laparoscopic, laparoscopically assisted vaginal and robot assisted) and all pathological conditions (benign, malignant, any), except for open peripartum hysterectomy (6,279 events) and laparoscopic hysterectomy for malignancy (1,553 events). Similarly, weighted pooled mean rates for ureteric injury were 9-577 events per 100,000 procedures for all hysterectomy approaches and pathologies, except for open peripartum hysterectomy (666 events) and laparoscopic hysterectomy for malignancy (814 events). Surgeon inexperience was the prime risk factor for injury, and improved anatomical knowledge the leading preventative strategy. CONCLUSIONS: Caesarean section and most types of hysterectomy carry low rates of urological injury. Obstetricians and gynaecologists should counsel the patient for her individual risk of injury, prospectively establish risk factors and implement preventative strategies.",
+   "topics": [
+    "urological injury",
+    "caesarean section",
+    "hysterectomy",
+    "bladder injury",
+    "ureteric injury",
+    "tổn thương tiết niệu",
+    "mổ lấy thai",
+    "cắt tử cung",
+    "tổn thương bàng quang",
+    "tổn thương niệu quản"
+   ],
+   "journal": "International urogynecology journal",
+   "year": 2023,
+   "publication_types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Systematic Review"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:36:29.452097+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed",
+    "manual-vi-summary"
+   ],
+   "metadata_checked_at": "2026-12-29T17:36:29.452097+00:00",
+   "raw_sha256": [
+    "a33403c5178da4a893f1a6bac73d93e2b591856552a6f2e01bcdd84e1902f4f5"
+   ]
+  },
+  "pmid:42171596": {
+   "id": "pmid:42171596",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.4274/tjod.galenos.2026.57142"
+   },
+   "title": "Retroperitoneal anatomy and avascular spaces for pelvic surgery: Cadaveric dissection atlas.",
+   "abstract": "This paper presents a comprehensive cadaveric dissection atlas detailing the retroperitoneal anatomy essential to advanced pelvic surgery. Developed by a multidisciplinary team of anatomists, gynecologists, and gynecologic oncologists, the study provides a systematic, layer-by-layer guide for navigating the pelvic avascular spaces. It details five critical surgical corridors: the presacral (retrorectal) space, the pararectal space (divided into the Latzko and Okabayashi compartments), the paravesical space (medial and lateral compartments), the prevesical (retropubic/Retzius) space, and the medial psoas space (laterovascular plane). This atlas emphasizes the use of reliable landmarks, such as the sacral promontory, the obliterated umbilical artery, and the ureter, to define anatomical boundaries and ensure safe surgical practice. The primary objective is to maintain adequate exposure after retroperitoneal entry and to perform layer-by-layer surgical dissection to identify critical anatomical structures. The superior hypogastric plexus; hypogastric nerve; pelvic splanchnic nerves; inferior hypogastric plexus with its vesical and rectal branches; the internal iliac artery with its posterior and anterior trunk branches (including the superior gluteal, iliolumbar, lateral sacral, uterine, inferior gluteal, pudendal, obturator, middle rectal, and inferior and superior vesical arteries, and the obliterated umbilical artery); the external iliac artery; and the corresponding internal and external iliac veins were discussed. Additionally, the somatic nerves, obturator nerve, lumbosacral trunk, sacral nerves, sciatic nerve, genitofemoral nerve, and femoral nerve were reviewed. The parietal fascial planes, pubocervical fascial structure, and visceral compartments were evaluated as part of the whole. Respecting fascial planes-particularly the presacral fascia-is mandatory to avoid catastrophic hemorrhage and autonomic nerve injury. These spaces serve as the \"neurovascular roadmap\" for complex procedures, including radical hysterectomy, nerve-sparing pelvic surgery, pelvic lymphadenectomy, and hemorrhage control. Mastery of these interconnected retroperitoneal compartments facilitates a transition from organ-based to space-oriented surgery, significantly reducing morbidity while maintaining oncologic radicality.",
+   "topics": [
+    "retroperitoneal anatomy",
+    "avascular spaces",
+    "pelvic surgery",
+    "cadaveric atlas",
+    "ureter",
+    "umbilical artery",
+    "giải phẫu sau phúc mạc",
+    "khoang ít mạch",
+    "phẫu tích tử thi",
+    "niệu quản",
+    "động mạch rốn tắc"
+   ],
+   "journal": "Turkish journal of obstetrics and gynecology",
+   "year": 2026,
+   "publication_types": [
+    "Journal Article"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:36:29.452097+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed",
+    "manual-vi-summary"
+   ],
+   "metadata_checked_at": "2026-12-29T17:36:29.452097+00:00",
+   "raw_sha256": [
+    "9980b2ac37138ecef3c45a7c4749111f352af0be181168dacd2af86fc1d03b3c"
+   ]
+  },
+  "pmid:42227558": {
+   "id": "pmid:42227558",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.4274/jtgga.galenos.2026.2026-2-14"
+   },
+   "title": "Pelvic neurovascular anatomy and avascular spaces: a pictorial essay of key surgical landmarks.",
+   "abstract": "A precise understanding of pelvic neurovascular anatomy is essential for minimizing complications during advanced gynecological and pelvic surgery. Retroperitoneal dissection requires a clear appreciation of spatial relationships between vascular, neural, and fascial structures. This pictorial essay provides an anatomically oriented overview of key pelvic compartments and pelvic avascular spaces, including the paraaortic, presacral, pararectal, paravesical, prevesical, and laterovascular spaces, through a curated series of our high-resolution intraoperative and cadaveric dissections. These illustrations emphasize surgical landmarks and neurovascular trajectories that are critical during radical hysterectomy, pelvic lymphadenectomy, deep endometriosis surgery, and other pelvic procedures. The anatomical content correlates with practical surgical applications, including the identification of danger zones, safe dissection planes, and routes for nerve-sparing techniques. Autonomic plexuses, somatic nerves, and vascular variants are also highlighted to support accurate and reproducible dissection. In particular, visual representations of the hypogastric nerve, pelvic splanchnic nerves, and inferior hypogastric plexus aid understanding of the pelvic autonomic pathways involved in continence and sexual function. The presented illustrations offer an operative roadmap that supports surgical planning, enhances intraoperative orientation, and promotes the preservation of neurovascular integrity. This visual anatomical reference aims to improve both surgical safety and functional outcomes in advanced gynecological procedures.",
+   "topics": [
+    "pelvic neurovascular anatomy",
+    "avascular spaces",
+    "pictorial essay",
+    "radical hysterectomy",
+    "deep endometriosis",
+    "thần kinh mạch tiểu khung",
+    "khoang ít mạch",
+    "cắt tử cung triệt căn",
+    "bóc hạch",
+    "lạc nội mạc sâu"
+   ],
+   "journal": "Journal of the Turkish German Gynecological Association",
+   "year": 2026,
+   "publication_types": [
+    "Journal Article"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:36:29.452097+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed",
+    "manual-vi-summary"
+   ],
+   "metadata_checked_at": "2026-12-29T17:36:29.452097+00:00",
+   "raw_sha256": [
+    "0f11ede8ec6db622664d8133481db5c9849da7c6a5a4050707b9b6e7f98f79cc"
+   ]
+  }
+ },
+ "raw_objects": [
+  {
+   "provider": "pubmed",
+   "retrieved_at": "2026-12-29T17:36:29.452097+00:00",
+   "sha256": "a33403c5178da4a893f1a6bac73d93e2b591856552a6f2e01bcdd84e1902f4f5",
+   "path": "raw/pubmed_36251061.xml",
+   "media_type": "application/xml",
+   "license": "not stated in raw record"
+  },
+  {
+   "provider": "pubmed",
+   "retrieved_at": "2026-12-29T17:36:29.452097+00:00",
+   "sha256": "9980b2ac37138ecef3c45a7c4749111f352af0be181168dacd2af86fc1d03b3c",
+   "path": "raw/pubmed_42171596.xml",
+   "media_type": "application/xml",
+   "license": "not stated in raw record"
+  },
+  {
+   "provider": "pubmed",
+   "retrieved_at": "2026-12-29T17:36:29.452097+00:00",
+   "sha256": "0f11ede8ec6db622664d8133481db5c9849da7c6a5a4050707b9b6e7f98f79cc",
+   "path": "raw/pubmed_42227558.xml",
+   "media_type": "application/xml",
+   "license": "not stated in raw record"
+  }
+ ],
+ "providers": [
+  "pubmed",
+  "manual-vi-summary"
+ ],
+ "content_hash": "6ace9c7c804e44b93a5460812b67f99fe1d77c8d3e6d828d8c1e0886c7390d89"
+}

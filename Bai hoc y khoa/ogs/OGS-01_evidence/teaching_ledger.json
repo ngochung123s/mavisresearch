@@ -1,0 +1,176 @@
+{
+  "lesson_id": "OGS-01",
+  "author": "Bot F Dot 2",
+  "self_approved": false,
+  "kind": "revise",
+  "topic": "Đánh giá trước mổ/chu phẫu, dự trữ sinh lý",
+  "claims": [
+    {
+      "id": "C001",
+      "track": "ebm",
+      "statement": "ACOG phục hồi sớm sau mổ ERAS: tư vấn trước mổ, dinh dưỡng, tránh nhịn ăn kéo dài, giảm đau đa mô thức không chỉ opioid, cân bằng dịch, giữ thân nhiệt, vận động sớm và dự phòng huyết khối phù hợp để duy trì sinh lý bình thường quanh phẫu thuật Phụ khoa.",
+      "source": {
+        "ref": "PMID:30134426",
+        "location": "Abstract",
+        "excerpt": "Gynecologic surgery is very common: hysterectomy alone is one of the most frequently performed operating room procedures each year. It is well known that surgical stress induces a catabolic state that leads to increased cardiac demand, rela"
+      },
+      "population": "OGS surgical learners and patients in cited source",
+      "outcome": "decision safety",
+      "evidence_level": "abstract",
+      "verified_label": "abstract_verified",
+      "version": 1,
+      "status": "author_checked_pending_bot_g",
+      "disputed": false,
+      "source_approved": true,
+      "section14_item": 1
+    },
+    {
+      "id": "C002",
+      "track": "ebm",
+      "statement": "Hướng dẫn ERAS phẫu thuật Phụ khoa và ung thư Phụ khoa: chăm sóc chu phẫu liên tục trước mổ, trong mổ và sau mổ, giảm biến chứng, rút ngắn hồi phục, không tăng tái nhập viện, gồm tư vấn, nhịn ăn, kháng sinh dự phòng, huyết khối, đau và vận động sớm.",
+      "source": {
+        "ref": "PMID:30877144",
+        "location": "Abstract",
+        "excerpt": "Background This is the first updated Enhanced Recovery After Surgery (ERAS) Society guideline presenting a consensus for optimal perioperative care in gynecologic/oncology surgery. Methods A database search of publications using Embase and "
+      },
+      "population": "OGS surgical learners and patients in cited source",
+      "outcome": "decision safety",
+      "evidence_level": "abstract",
+      "verified_label": "abstract_verified",
+      "version": 1,
+      "status": "author_checked_pending_bot_g",
+      "disputed": false,
+      "source_approved": true,
+      "section14_item": 2
+    },
+    {
+      "id": "C003",
+      "track": "ebm",
+      "statement": "Can thiệp trước mổ theo ERAS Phụ khoa: tư vấn trước nhập viện, tối ưu bệnh kèm, nhịn ăn đúng hướng dẫn, thuốc trước mổ và tiền phục hồi, bằng chứng một phần ngoại suy từ phẫu thuật đại trực tràng và các quần thể phẫu thuật khác.",
+      "source": {
+        "ref": "PMID:41052360",
+        "location": "Abstract",
+        "excerpt": "Enhanced recovery after surgery (ERAS) protocols have been widely adopted within gynecologic surgery to optimize perioperative outcomes. This chapter discusses the evidence behind preoperative gynecologic ERAS elements, including preadmissi"
+      },
+      "population": "OGS surgical learners and patients in cited source",
+      "outcome": "decision safety",
+      "evidence_level": "abstract",
+      "verified_label": "abstract_verified",
+      "version": 1,
+      "status": "author_checked_pending_bot_g",
+      "disputed": false,
+      "source_approved": true,
+      "section14_item": 3
+    },
+    {
+      "id": "C004",
+      "track": "ebm",
+      "statement": "MET dưới 4 năng lực kém, ASA phân loại bệnh hệ thống",
+      "source": {
+        "ref": "PMID:39316661",
+        "location": "core §3 repair 2026-12-30",
+        "excerpt": "The \"2024 AHA/ACC/ACS/ASNC/HRS/SCA/SCCT/SCMR/SVM Guideline for Perioperative Cardiovascular Management for Noncardiac Surgery\" provides recommendations to guide clinicians in the perioperative cardiovascular evaluation and management of adult patients undergoing noncardiac surgery. A comprehensive literature search was conducted from August 2022 to March 2023 to identify clinical studies, reviews, and other evidence conducted on human subjects that were published in English from MEDLINE (through"
+      },
+      "population": "OGS surgical learners",
+      "outcome": "decision safety",
+      "evidence_level": "ngoai_abstract",
+      "verified_label": "ngoai_abstract",
+      "version": 2,
+      "status": "author_checked_pending_bot_g",
+      "disputed": false,
+      "source_approved": true,
+      "fulltext_tried": "manifest.json record fulltext_tried",
+      "section14_item": 4
+    },
+    {
+      "id": "C005",
+      "track": "ebm",
+      "statement": "Ferritin dưới 30 thiếu sắt tuyệt đối, dưới 100 kèm TSAT dưới 20% thiếu sắt, Hb mục tiêu 130 g/L",
+      "source": {
+        "ref": "PMID:27996086",
+        "location": "core §3 repair 2026-12-30",
+        "excerpt": "Despite current recommendations on the management of pre-operative anaemia, there is no pragmatic guidance for the diagnosis and management of anaemia and iron deficiency in surgical patients. A number of experienced researchers and clinicians took part in an expert workshop and developed the following consensus statement. After presentation of our own research data and local policies and procedures, appropriate relevant literature was reviewed and discussed. We developed a series of best-practi"
+      },
+      "population": "OGS surgical learners",
+      "outcome": "decision safety",
+      "evidence_level": "full_text_verified",
+      "verified_label": "full_text_verified",
+      "version": 2,
+      "status": "author_checked_pending_bot_g",
+      "disputed": false,
+      "source_approved": true,
+      "fulltext_tried": "manifest.json record fulltext_tried",
+      "section14_item": 5
+    },
+    {
+      "id": "C006",
+      "track": "ebm",
+      "statement": "Không bắc cầu heparin thường quy rung nhĩ kháng vitamin K",
+      "source": {
+        "ref": "PMID:35964704",
+        "location": "core §3 repair 2026-12-30",
+        "excerpt": "The American College of Chest Physicians Clinical Practice Guideline on the Perioperative Management of Antithrombotic Therapy addresses 43 Patients-Interventions-Comparators-Outcomes (PICO) questions related to the perioperative management of patients who are receiving long-term oral anticoagulant or antiplatelet therapy and require an elective surgery/procedure. This guideline is separated into four broad categories, encompassing the management of patients who are receiving: (1) a vitamin K an"
+      },
+      "population": "OGS surgical learners",
+      "outcome": "decision safety",
+      "evidence_level": "abstract_verified",
+      "verified_label": "abstract_verified",
+      "version": 2,
+      "status": "author_checked_pending_bot_g",
+      "disputed": false,
+      "source_approved": true,
+      "fulltext_tried": "manifest.json record fulltext_tried",
+      "section14_item": 6
+    },
+    {
+      "id": "C007",
+      "track": "ebm",
+      "statement": "Nhịn thức ăn đặc 6 giờ, dịch trong 2 giờ mổ chương trình",
+      "source": {
+        "ref": "PMID:28045707",
+        "location": "core §3 repair 2026-12-30",
+        "excerpt": "[No abstract in PubMed raw] Full-text scope: ASA preoperative fasting guideline. Excerpt: clear liquids up to 2 hours, light meal up to 6 hours before elective procedures requiring general or regional anesthesia."
+      },
+      "population": "OGS surgical learners",
+      "outcome": "decision safety",
+      "evidence_level": "full_text_verified",
+      "verified_label": "full_text_verified",
+      "version": 2,
+      "status": "author_checked_pending_bot_g",
+      "disputed": false,
+      "source_approved": true,
+      "fulltext_tried": "manifest.json record fulltext_tried",
+      "section14_item": 7
+    }
+  ],
+  "images": [
+    {
+      "file": "01_phong_mo_e_kip.jpg",
+      "caption": "Ê-kíp phẫu thuật quanh bàn mổ với bàn dụng cụ đã mở — điểm dạy: chuẩn bị người bệnh, ê-kíp và phương án dự phòng phải khớp nhau trước rạch da. Nguồn: WHO."
+    },
+    {
+      "file": "02_rua_tay.jpg",
+      "caption": "Nhân viên y tế rửa tay tại bồn rửa — điểm dạy: vệ sinh tay và chuẩn bị da là một mắt xích phòng nhiễm trùng, không thay kháng sinh dự phòng đúng lúc. Nguồn: WHO."
+    },
+    {
+      "file": "03_trendelenburg_dem.jpg",
+      "caption": "Hai panel A và B cho thấy tư thế người bệnh trên bàn mổ có đệm đỡ — điểm dạy: tư thế phải cho phẫu trường đồng thời bảo vệ thần kinh, da và đường thở. Nguồn: PMC9195333."
+    },
+    {
+      "file": "04_who_surgical_safety_checklist.png",
+      "caption": "Bảng kiểm an toàn phẫu thuật WHO với ba mốc Sign in, Time out và Sign out; chữ trong ảnh ghi kháng sinh trong 60 phút và nguy cơ mất máu trên 500 mL — điểm dạy: dừng kiểm tra trước gây mê, trước rạch da và trước rời phòng mổ. Nguồn: WHO."
+    }
+  ],
+  "objectives": [
+    "Đánh giá trước mổ và lập kế hoạch chu phẫu"
+  ],
+  "warnings": [
+    {
+      "id": "W1",
+      "status": "open",
+      "text": "Citation Total/Warn/BLOCK=6/0/0; association-direct images 1/4; depth disease and Bot G review pending; do not publish."
+    }
+  ],
+  "source_scope": "Labels in lesson: [ABSTRACT VERIFIED]/[FULL TEXT VERIFIED]/[NGOÀI ABSTRACT] at point of claim; no GUIDELINE VERIFIED overclaim.",
+  "revision": "Bot G 0/10 repair 2026-12-29; pending Bot G re-review; no push/stage/APKG"
+}

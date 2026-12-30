@@ -1,0 +1,101 @@
+{
+  "lesson_id": "OGS-15",
+  "author": "Bot F Dot 2",
+  "self_approved": false,
+  "kind": "new",
+  "topic": "Nội soi buồng tử cung/thâm hụt dịch",
+  "claims": [
+    {
+      "id": "C001",
+      "track": "ebm",
+      "statement": "ESGE khuyến cáo bóc u xơ dưới niêm qua nội soi buồng tử cung: u xơ dưới niêm gây chảy máu bất thường, vô sinh và sẩy thai, bóc u xơ khôi phục cấu trúc buồng tử cung, đánh giá độ sâu và nguy cơ thủng, quá tải dịch.",
+      "source": {
+        "ref": "PMID:39718323",
+        "location": "Abstract",
+        "excerpt": "Submucosal uterine fibroids are the rarest type of fibroids. They can lead to abnormal uterine bleeding and may play a role in infertility and miscarriage. Hysteroscopic myomectomy is the preferred treatment to relieve bleeding caused by th"
+      },
+      "population": "OGS surgical learners and patients in cited source",
+      "outcome": "decision safety",
+      "evidence_level": "abstract",
+      "verified_label": "abstract_verified",
+      "version": 1,
+      "status": "author_checked_pending_bot_g",
+      "disputed": false,
+      "source_approved": true,
+      "section14_item": 1
+    },
+    {
+      "id": "C002",
+      "track": "ebm",
+      "statement": "Biến chứng đe dọa tính mạng nội soi Phụ khoa và nội soi buồng tử cung: chảy máu lớn, tổn thương tạng và mạch máu, quá tải dịch, rối loạn điện giải, nhận diện sớm và xử trí đa chuyên khoa.",
+      "source": {
+        "ref": "PMID:41169601",
+        "location": "Abstract",
+        "excerpt": "This narrative review examines life-threatening complications of gynaecological laparoscopy and hysteroscopy, synthesising their historical evolution, complication classification, and clinical implications. A structured search of PubMed and"
+      },
+      "population": "OGS surgical learners and patients in cited source",
+      "outcome": "decision safety",
+      "evidence_level": "abstract",
+      "verified_label": "abstract_verified",
+      "version": 1,
+      "status": "author_checked_pending_bot_g",
+      "disputed": false,
+      "source_approved": true,
+      "section14_item": 2
+    },
+    {
+      "id": "C003",
+      "track": "ebm",
+      "statement": "Thâm hụt dịch 1000/2500, bệnh kèm 750/1500 là điểm dừng",
+      "source": {
+        "ref": "PMID:28003797",
+        "location": "core §3 repair 2026-12-30",
+        "excerpt": "[TITLE] BSGE/ESGE guideline on management of fluid distension media in operative hysteroscopy. Gynecological surgery. [FULL TEXT EXCERPT PMC5133285; no abstract in raw record] A fluid deficit of more than 1000 ml should be used as threshold to define fluid overload when using hypotonic solutions in healthy women of reproductive age. A fluid deficit of 2500 ml should be used as threshold to define fluid overload when using isotonic solutions in healthy women of reproductive age. Lower thresholds "
+      },
+      "population": "OGS surgical learners",
+      "outcome": "decision safety",
+      "evidence_level": "full_text_verified",
+      "verified_label": "full_text_verified",
+      "version": 2,
+      "status": "author_checked_pending_bot_g",
+      "disputed": false,
+      "source_approved": true,
+      "fulltext_tried": "manifest.json record fulltext_tried",
+      "section14_item": 3
+    }
+  ],
+  "images": [
+    {
+      "file": "01_polyp_noi_soi.jpg",
+      "caption": "Sơ đồ ống soi buồng tử cung hướng tới polyp nội mạc được ghi nhãn Endometrial polyp — điểm dạy: xác định chân polyp và lấy trọn mô để mô bệnh học. Nguồn: Đại học Toronto, TVASurg."
+    },
+    {
+      "file": "02_mo_vit_cusco.jpg",
+      "caption": "Mỏ vịt Cusco kim loại hai van có vít cố định — điểm dạy: bộc lộ cổ tử cung nhẹ nhàng và kiểm tra hướng kênh cổ trước nong. Nguồn: AS ONE."
+    },
+    {
+      "file": "04_cat_polyp_noi_soi_buong.jpg",
+      "caption": "Sáu panel cắt polyp qua nội soi buồng tử cung — điểm dạy: cắt dưới quan sát trực tiếp đồng thời theo dõi thâm hụt dịch liên tục. Nguồn: PMC5806908."
+    },
+    {
+      "file": "05_esge_buong_tu_cung_sau_boc_u_xo.jpg",
+      "caption": "Buồng tử cung sau cắt nhân xơ dưới niêm mạc, giường nhân xơ lộ rõ — điểm dạy: kiểm tra cầm máu, mô còn sót và thâm hụt dịch trước kết thúc. Nguồn: PMC11819789."
+    },
+    {
+      "file": "06_bsge_ong_soi_buong_tu_cung.jpg",
+      "caption": "Bộ ống soi, vỏ cắt, điện cực và dụng cụ phụ nội soi buồng tử cung — điểm dạy: kiểm tra quang học, dòng vào ra và điện cực trước khi vào buồng. Nguồn: MedGrasper."
+    }
+  ],
+  "objectives": [
+    "Nội soi buồng tử cung"
+  ],
+  "warnings": [
+    {
+      "id": "W1",
+      "status": "open",
+      "text": "Citation Total/Warn/BLOCK=8/0/0; association-direct images 1/5; depth disease and Bot G review pending; do not publish."
+    }
+  ],
+  "source_scope": "Labels in lesson: [ABSTRACT VERIFIED]/[FULL TEXT VERIFIED]/[NGOÀI ABSTRACT] at point of claim; no GUIDELINE VERIFIED overclaim.",
+  "revision": "Bot G 0/10 repair 2026-12-29; pending Bot G re-review; no push/stage/APKG"
+}

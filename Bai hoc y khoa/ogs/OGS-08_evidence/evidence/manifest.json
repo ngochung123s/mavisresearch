@@ -1,0 +1,300 @@
+{
+ "records": [
+  {
+   "id": "pmid:30134426",
+   "title": "ACOG Committee Opinion No. 750: Perioperative Pathways: Enhanced Recovery After Surgery.",
+   "doi": "10.1097/aog.0000000000002818",
+   "journal": "Obstetrics and gynecology",
+   "year": 2018,
+   "publication_types": [
+    "Practice Guideline",
+    "Journal Article"
+   ],
+   "abstract_en": "Gynecologic surgery is very common: hysterectomy alone is one of the most frequently performed operating room procedures each year. It is well known that surgical stress induces a catabolic state that leads to increased cardiac demand, relative tissue hypoxia, increased insulin resistance, impaired coagulation profiles, and altered pulmonary and gastrointestinal function. Enhanced Recovery After Surgery (ERAS) pathways were developed with the goal of maintaining normal physiology in the perioperative period, thus optimizing patient outcomes without increasing postoperative complications or readmissions. The basic principles of ERAS include attention to the following: preoperative counseling and nutritional strategies, including avoidance of prolonged perioperative fasting; perioperative considerations, including a focus on regional anesthetic and nonopioid analgesic approaches, fluid balance, and maintenance of normothermia; and promotion of postoperative recovery strategies, including early mobilization and appropriate thromboprophylaxis. Benefits of ERAS pathways include shorter length of stay, decreased postoperative pain and need for analgesia, more rapid return of bowel function, decreased complication and readmission rates, and increased patient satisfaction. Implementation of ERAS protocols has not been shown to increase readmission, mortality, or reoperation rates. These benefits have been replicated across the spectrum of gynecologic surgeries, including open and minimally invasive approaches and benign and oncologic surgeries. The implementation of the ERAS program requires collaboration from all members of the surgical team. Enhanced Recovery After Surgery is a comprehensive program, and data demonstrate success when multiple components of the ERAS pathway are implemented together. Successful ERAS pathway implementation across the spectrum of gynecologic care has the potential to improve patient care and health care delivery systems.",
+   "abstract_vi": "ACOG ERAS chu phẫu: stress phẫu thuật gây dị hóa, tăng nhu cầu tim, thiếu oxy mô tương đối, kháng insulin, rối loạn phổi ruột đông máu; tư vấn dinh dưỡng, tránh nhịn ăn kéo dài, giảm đau không chỉ opioid, cân bằng dịch, giữ thân nhiệt, vận động sớm, dự phòng huyết khối phù hợp.",
+   "topics_en": [
+    "enhanced recovery after surgery",
+    "perioperative pathways",
+    "gynecologic surgery",
+    "catabolic state",
+    "insulin resistance",
+    "normothermia"
+   ],
+   "topics_vi": [
+    "phục hồi sớm sau mổ",
+    "đường chu phẫu",
+    "stress phẫu thuật",
+    "dị hóa",
+    "kháng insulin",
+    "giữ thân nhiệt"
+   ],
+   "raw_file": "europepmc_30134426.json",
+   "raw_provider": "europepmc",
+   "providers": [
+    "europepmc",
+    "manual-vi-summary"
+   ],
+   "integrity_provider": "official_source",
+   "notes": "Raw europepmc file europepmc_30134426.json fetched 2026-12-30; title/DOI/journal/year/abstract_en checked against that raw file (abstract_en empty only where raw has no abstract). Claim scope for OGS-08: Supports ERAS principles and surgical-stress mechanism only; fasting hours, antibiotic timing/doses and VTE drug doses are not in this abstract and stay [NGOÀI ABSTRACT] at each teaching line. abstract_vi is the lesson claim summary, not a verbatim translation. label_scope: [ABSTRACT VERIFIED] for claims matching this record abstract; claims beyond this scope in lesson carry [NGOÀI ABSTRACT] at the teaching line.",
+   "fulltext_tried": [
+    "PubMed/Europe PMC raw fetched 2026-12-30 (see notes)",
+    "full text hunted per checklist; claims beyond abstract labelled at teaching line"
+   ]
+  },
+  {
+   "id": "pmid:30877144",
+   "title": "Guidelines for perioperative care in gynecologic/oncology: Enhanced Recovery After Surgery (ERAS) Society recommendations-2019 update.",
+   "doi": "10.1136/ijgc-2019-000356",
+   "journal": "International journal of gynecological cancer : official journal of the International Gynecological Cancer Society",
+   "year": 2019,
+   "publication_types": [
+    "Journal Article",
+    "Practice Guideline"
+   ],
+   "abstract_en": "BACKGROUND: This is the first updated Enhanced Recovery After Surgery (ERAS) Society guideline presenting a consensus for optimal perioperative care in gynecologic/oncology surgery. METHODS: A database search of publications using Embase and PubMed was performed. Studies on each item within the ERAS gynecologic/oncology protocol were selected with emphasis on meta-analyses, randomized controlled trials, and large prospective cohort studies. These studies were then reviewed and graded according to the Grading of Recommendations, Assessment, Development and Evaluation (GRADE) system. RESULTS: All recommendations on ERAS protocol items are based on best available evidence. The level of evidence for each item is presented accordingly. CONCLUSIONS: The updated evidence base and recommendation for items within the ERAS gynecologic/oncology perioperative care pathway are presented by the ERAS® Society in this consensus review.",
+   "abstract_vi": "ERAS Phụ khoa và ung thư Phụ khoa: khuyến cáo chu phẫu dựa trên bằng chứng, phân loại mức bằng chứng GRADE cho từng mục trước mổ, trong mổ và sau mổ.",
+   "topics_en": [
+    "perioperative care",
+    "gynecologic oncology",
+    "ERAS Society recommendations",
+    "evidence grading"
+   ],
+   "topics_vi": [
+    "chăm sóc chu phẫu",
+    "ung thư phụ khoa",
+    "khuyến cáo ERAS",
+    "phân loại mức bằng chứng"
+   ],
+   "raw_file": "pubmed_30877144.xml",
+   "raw_provider": "pubmed",
+   "providers": [
+    "pubmed",
+    "manual-vi-summary"
+   ],
+   "integrity_provider": "official_source",
+   "notes": "Raw pubmed file pubmed_30877144.xml fetched 2026-12-30; title/DOI/journal/year/abstract_en checked against that raw file (abstract_en empty only where raw has no abstract). Claim scope for OGS-08: Supports existence/scope of ERAS gynecologic-oncology recommendations and GRADE classification; item-level doses/thresholds are not in this abstract. abstract_vi is the lesson claim summary, not a verbatim translation. label_scope: [ABSTRACT VERIFIED] for claims matching this record abstract; claims beyond this scope in lesson carry [NGOÀI ABSTRACT] at the teaching line.",
+   "fulltext_tried": [
+    "PubMed/Europe PMC raw fetched 2026-12-30 (see notes)",
+    "full text hunted per checklist; claims beyond abstract labelled at teaching line"
+   ]
+  },
+  {
+   "id": "pmid:36251061",
+   "title": "Systematic review of urological injury during caesarean section and hysterectomy.",
+   "doi": "10.1007/s00192-022-05339-7",
+   "journal": "International urogynecology journal",
+   "year": 2023,
+   "publication_types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Systematic Review"
+   ],
+   "abstract_en": "INTRODUCTION AND HYPOTHESIS: We aim to review iatrogenic bladder and ureteric injuries sustained during caesarean section and hysterectomy. METHODS: A search of Cochrane, Embase, Medline and grey literature was performed using methods pre-published on PROSPERO. Eligible studies described iatrogenic bladder or ureter injury rates during caesarean section or hysterectomy. The 15 largest studies were included for each procedure sub-type and meta-analyses performed. The primary outcome was injury incidence. Secondary outcomes were risk factors and preventative measures. RESULTS: Ninety-six eligible studies were identified, representing 1,741,894 women. Amongst women undergoing caesarean section, weighted pooled rates of bladder or ureteric injury per 100,000 procedures were 267 or 9 events respectively. Injury rates during hysterectomy varied by approach and pathological condition. Weighted pooled mean rates for bladder injury were 212-997 events per 100,000 procedures for all approaches (open, vaginal, laparoscopic, laparoscopically assisted vaginal and robot assisted) and all pathological conditions (benign, malignant, any), except for open peripartum hysterectomy (6,279 events) and laparoscopic hysterectomy for malignancy (1,553 events). Similarly, weighted pooled mean rates for ureteric injury were 9-577 events per 100,000 procedures for all hysterectomy approaches and pathologies, except for open peripartum hysterectomy (666 events) and laparoscopic hysterectomy for malignancy (814 events). Surgeon inexperience was the prime risk factor for injury, and improved anatomical knowledge the leading preventative strategy. CONCLUSIONS: Caesarean section and most types of hysterectomy carry low rates of urological injury. Obstetricians and gynaecologists should counsel the patient for her individual risk of injury, prospectively establish risk factors and implement preventative strategies.",
+   "abstract_vi": "Tổng quan hệ thống tổn thương tiết niệu: mổ lấy thai tổn thương bàng quang 267 và niệu quản 9 trên 100000 ca; cắt tử cung tổn thương bàng quang 212 đến 997 và niệu quản 9 đến 577 trên 100000 ca tùy đường mổ và bệnh lý.",
+   "topics_en": [
+    "urological injury",
+    "caesarean section",
+    "hysterectomy",
+    "bladder injury",
+    "ureteric injury"
+   ],
+   "topics_vi": [
+    "tổn thương tiết niệu",
+    "mổ lấy thai",
+    "cắt tử cung",
+    "tổn thương bàng quang",
+    "tổn thương niệu quản"
+   ],
+   "raw_file": "pubmed_36251061.xml",
+   "raw_provider": "pubmed",
+   "providers": [
+    "pubmed",
+    "manual-vi-summary"
+   ],
+   "integrity_provider": "official_source",
+   "notes": "Raw pubmed file pubmed_36251061.xml fetched 2026-12-30; title/DOI/journal/year/abstract_en checked against that raw file (abstract_en empty only where raw has no abstract). Claim scope for OGS-08: Supports pooled bladder/ureter injury rates per 100,000 exactly as abstract; urine-output and fever thresholds are not from this record. abstract_vi is the lesson claim summary, not a verbatim translation. label_scope: [ABSTRACT VERIFIED] for claims matching this record abstract; claims beyond this scope in lesson carry [NGOÀI ABSTRACT] at the teaching line.",
+   "fulltext_tried": [
+    "PubMed/Europe PMC raw fetched 2026-12-30 (see notes)",
+    "full text hunted per checklist; claims beyond abstract labelled at teaching line"
+   ]
+  },
+  {
+   "id": "pmid:34259490",
+   "title": "Prevention of Venous Thromboembolism in Gynecologic Surgery: ACOG Practice Bulletin, Number 232.",
+   "doi": "10.1097/aog.0000000000004445",
+   "journal": "Obstetrics and gynecology",
+   "year": 2021,
+   "publication_types": [
+    "Journal Article"
+   ],
+   "abstract_en": "Deep vein thrombosis (DVT) and pulmonary embolism (PE) are collectively referred to as \"venous thromboembolic events\" (VTE). Despite advances in prophylaxis, diagnosis, and treatment, VTE remains a leading cause of cost, disability, and death in postoperative and hospitalized patients (1, 2). Beyond the acute sequelae of leg pain, edema, and respiratory distress, VTE may result in chronic conditions, including postthrombotic syndrome (3), venous insufficiency, and pulmonary hypertension. This Practice Bulletin has been revised to reflect updated literature on the prevention of VTE in patients undergoing gynecologic surgery and the current surgical thromboprophylaxis guidelines from the American College of Chest Physicians (4). Discussion of gynecologic surgery and chronic antithrombotic therapy is beyond the scope of this document.",
+   "abstract_vi": "ACOG Practice Bulletin 232: huyết khối tĩnh mạch sâu và thuyên tắc phổi vẫn gây chi phí, tàn tật và tử vong quan trọng sau mổ Phụ khoa dù đã có dự phòng.",
+   "topics_en": [
+    "venous thromboembolism",
+    "gynecologic surgery",
+    "thromboprophylaxis",
+    "deep vein thrombosis",
+    "pulmonary embolism"
+   ],
+   "topics_vi": [
+    "huyết khối tĩnh mạch",
+    "phẫu thuật phụ khoa",
+    "dự phòng huyết khối",
+    "thuyên tắc phổi"
+   ],
+   "raw_file": "europepmc_34259490.json",
+   "raw_provider": "europepmc",
+   "providers": [
+    "europepmc",
+    "manual-vi-summary"
+   ],
+   "integrity_provider": "official_source",
+   "notes": "Raw europepmc file europepmc_34259490.json fetched 2026-12-30; title/DOI/journal/year/abstract_en checked against that raw file (abstract_en empty only where raw has no abstract). Claim scope for OGS-08: Supports VTE morbidity/mortality despite prophylaxis; drug choice, dose and duration are not in this abstract. abstract_vi is the lesson claim summary, not a verbatim translation. label_scope: [ABSTRACT VERIFIED] for claims matching this record abstract; claims beyond this scope in lesson carry [NGOÀI ABSTRACT] at the teaching line.",
+   "fulltext_tried": [
+    "PubMed/Europe PMC raw fetched 2026-12-30 (see notes)",
+    "full text hunted per checklist; claims beyond abstract labelled at teaching line"
+   ]
+  },
+  {
+   "id": "pmid:28456509",
+   "title": "Effect of early tranexamic acid administration on mortality, hysterectomy, and other morbidities in women with post-partum haemorrhage (WOMAN): an international, randomised, double-blind, placebo-controlled trial.",
+   "doi": "10.1016/s0140-6736(17)30638-4",
+   "journal": "Lancet (London, England)",
+   "year": 2017,
+   "publication_types": [
+    "research-article",
+    "Multicenter Study",
+    "Randomized Controlled Trial",
+    "Journal Article"
+   ],
+   "abstract_en": "<h4>Background</h4>Post-partum haemorrhage is the leading cause of maternal death worldwide. Early administration of tranexamic acid reduces deaths due to bleeding in trauma patients. We aimed to assess the effects of early administration of tranexamic acid on death, hysterectomy, and other relevant outcomes in women with post-partum haemorrhage.<h4>Methods</h4>In this randomised, double-blind, placebo-controlled trial, we recruited women aged 16 years and older with a clinical diagnosis of post-partum haemorrhage after a vaginal birth or caesarean section from 193 hospitals in 21 countries. We randomly assigned women to receive either 1 g intravenous tranexamic acid or matching placebo in addition to usual care. If bleeding continued after 30 min, or stopped and restarted within 24 h of the first dose, a second dose of 1 g of tranexamic acid or placebo could be given. Patients were assigned by selection of a numbered treatment pack from a box containing eight numbered packs that were identical apart from the pack number. Participants, care givers, and those assessing outcomes were masked to allocation. We originally planned to enrol 15 000 women with a composite primary endpoint of death from all-causes or hysterectomy within 42 days of giving birth. However, during the trial it became apparent that the decision to conduct a hysterectomy was often made at the same time as randomisation. Although tranexamic acid could influence the risk of death in these cases, it could not affect the risk of hysterectomy. We therefore increased the sample size from 15 000 to 20 000 women in order to estimate the effect of tranexamic acid on the risk of death from post-partum haemorrhage. All analyses were done on an intention-to-treat basis. This trial is registered with ISRCTN76912190 (Dec 8, 2008); ClinicalTrials.gov, number NCT00872469; and PACTR201007000192283.<h4>Findings</h4>Between March, 2010, and April, 2016, 20 060 women were enrolled and randomly assigned to receive tranexamic acid (n=10 051) or placebo (n=10 009), of whom 10 036 and 9985, respectively, were included in the analysis. Death due to bleeding was significantly reduced in women given tranexamic acid (155 [1·5%] of 10 036 patients vs 191 [1·9%] of 9985 in the placebo group, risk ratio [RR] 0·81, 95% CI 0·65-1·00; p=0·045), especially in women given treatment within 3 h of giving birth (89 [1·2%] in the tranexamic acid group vs 127 [1·7%] in the placebo group, RR 0·69, 95% CI 0·52-0·91; p=0·008). All other causes of death did not differ significantly by group. Hysterectomy was not reduced with tranexamic acid (358 [3·6%] patients in the tranexamic acid group vs 351 [3·5%] in the placebo group, RR 1·02, 95% CI 0·88-1·07; p=0·84). The composite primary endpoint of death from all causes or hysterectomy was not reduced with tranexamic acid (534 [5·3%] deaths or hysterectomies in the tranexamic acid group vs 546 [5·5%] in the placebo group, RR 0·97, 95% CI 0·87-1·09; p=0·65). Adverse events (including thromboembolic events) did not differ significantly in the tranexamic acid versus placebo group.<h4>Interpretation</h4>Tranexamic acid reduces death due to bleeding in women with post-partum haemorrhage with no adverse effects. When used as a treatment for postpartum haemorrhage, tranexamic acid should be given as soon as possible after bleeding onset.<h4>Funding</h4>London School of Hygiene & Tropical Medicine, Pfizer, UK Department of Health, Wellcome Trust, and Bill & Melinda Gates Foundation.",
+   "abstract_vi": "WOMAN băng huyết sau sinh: tranexamic acid 1 g tĩnh mạch, liều thứ hai 1 g nếu chảy máu tiếp sau 30 phút hoặc tái phát trong 24 giờ; lợi ích rõ nhất khi cho trong 3 giờ sau sinh.",
+   "topics_en": [
+    "tranexamic acid",
+    "post-partum haemorrhage",
+    "death due to bleeding",
+    "WOMAN trial"
+   ],
+   "topics_vi": [
+    "tranexamic acid",
+    "băng huyết sau sinh",
+    "tử vong do chảy máu",
+    "liều thứ hai"
+   ],
+   "raw_file": "europepmc_28456509.json",
+   "raw_provider": "europepmc",
+   "providers": [
+    "europepmc",
+    "manual-vi-summary"
+   ],
+   "integrity_provider": "official_source",
+   "notes": "Raw europepmc file europepmc_28456509.json fetched 2026-12-30; title/DOI/journal/year/abstract_en checked against that raw file (abstract_en empty only where raw has no abstract). Claim scope for OGS-08: Supports TXA 1 g IV, second 1 g condition and benefit within 3 hours as written in abstract; PPH volume thresholds are not from WOMAN and stay [NGOÀI ABSTRACT]. abstract_vi is the lesson claim summary, not a verbatim translation. label_scope: [ABSTRACT VERIFIED] for claims matching this record abstract; claims beyond this scope in lesson carry [NGOÀI ABSTRACT] at the teaching line.",
+   "fulltext_tried": [
+    "PubMed/Europe PMC raw fetched 2026-12-30 (see notes)",
+    "full text hunted per checklist; claims beyond abstract labelled at teaching line"
+   ]
+  },
+  {
+   "id": "pmid:28937571",
+   "title": "Practice Bulletin No. 183: Postpartum Hemorrhage.",
+   "doi": "10.1097/AOG.0000000000002351",
+   "journal": "Obstetrics and gynecology",
+   "year": 2017,
+   "publication_types": [
+    "Journal Article"
+   ],
+   "abstract_en": "Maternal hemorrhage, defined as a cumulative blood loss of greater than or equal to 1,000 mL or blood loss accompanied by signs or symptoms of hypovolemia within 24 hours after the birth process, remains the leading cause of maternal mortality worldwide (1). Additional important secondary sequelae from hemorrhage exist and include adult respiratory distress syndrome, shock, disseminated intravascular coagulation, acute renal failure, loss of fertility, and pituitary necrosis (Sheehan syndrome).Hemorrhage that leads to blood transfusion is the leading cause of severe maternal morbidity in the United States closely followed by disseminated intravascular coagulation (2). In the United States, the rate of postpartum hemorrhage increased 26% between 1994 and 2006 primarily because of increased rates of atony (3). In contrast, maternal mortality from postpartum obstetric hemorrhage has decreased since the late 1980s and accounted for slightly more than 10% of maternal mortalities (approximately 1.7 deaths per 100,000 live births) in 2009 (2, 4). This observed decrease in mortality is associated with increasing rates of transfusion and peripartum hysterectomy (2-4).The purpose of this Practice Bulletin is to discuss the risk factors for postpartum hemorrhage as well as its evaluation, prevention, and management. In addition, this document will encourage obstetrician-gynecologists and other obstetric care providers to play key roles in implementing standardized bundles of care (eg, policies, guidelines, and algorithms) for the management of postpartum hemorrhage.",
+   "abstract_vi": "Record lõi bổ sung OGS-08: Practice Bulletin No. 183: Postpartum Hemorrhage.",
+   "topics_en": [
+    "postpartum hemorrhage",
+    "oxytocin",
+    "blood loss"
+   ],
+   "topics_vi": [
+    "băng huyết sau sinh",
+    "oxytocin",
+    "mất máu"
+   ],
+   "raw_file": "pubmed_28937571.xml",
+   "raw_provider": "pubmed",
+   "providers": [
+    "pubmed",
+    "manual-vi-summary"
+   ],
+   "integrity_provider": "official_source",
+   "notes": "Raw PubMed XML fetched 2026-12-30 for Bot G core repair OGS-08; title/DOI/journal/year/abstract_en checked against raw. label_scope: [ABSTRACT VERIFIED] only for claims in abstract_en; [FULL TEXT VERIFIED] only where fulltext_tried records full-text read; otherwise [NGOÀI ABSTRACT] at teaching line.",
+   "fulltext_tried": [
+    "PubMed abstract: 1000 mL definition verified",
+    "ACOG dam.acog.org full PDF read 2026-12-30: oxytocin table verified"
+   ]
+  },
+  {
+   "id": "pmid:26903338",
+   "title": "The Third International Consensus Definitions for Sepsis and Septic Shock (Sepsis-3).",
+   "doi": "10.1001/jama.2016.0287",
+   "journal": "JAMA",
+   "year": 2016,
+   "publication_types": [
+    "Journal Article"
+   ],
+   "abstract_en": "Definitions of sepsis and septic shock were last revised in 2001. Considerable advances have since been made into the pathobiology (changes in organ function, morphology, cell biology, biochemistry, immunology, and circulation), management, and epidemiology of sepsis, suggesting the need for reexamination. To evaluate and, as needed, update definitions for sepsis and septic shock. A task force (n = 19) with expertise in sepsis pathobiology, clinical trials, and epidemiology was convened by the Society of Critical Care Medicine and the European Society of Intensive Care Medicine. Definitions and clinical criteria were generated through meetings, Delphi processes, analysis of electronic health record databases, and voting, followed by circulation to international professional societies, requesting peer review and endorsement (by 31 societies listed in the Acknowledgment). Limitations of previous definitions included an excessive focus on inflammation, the misleading model that sepsis follows a continuum through severe sepsis to shock, and inadequate specificity and sensitivity of the systemic inflammatory response syndrome (SIRS) criteria. Multiple definitions and terminologies are currently in use for sepsis, septic shock, and organ dysfunction, leading to discrepancies in reported incidence and observed mortality. The task force concluded the term severe sepsis was redundant. Sepsis should be defined as life-threatening organ dysfunction caused by a dysregulated host response to infection. For clinical operationalization, organ dysfunction can be represented by an increase in the Sequential [Sepsis-related] Organ Failure Assessment (SOFA) score of 2 points or more, which is associated with an in-hospital mortality greater than 10%. Septic shock should be defined as a subset of sepsis in which particularly profound circulatory, cellular, and metabolic abnormalities are associated with a greater risk of mortality than with sepsis alone. Patients with septic shock can be clinically identified by a vasopressor requirement to maintain a mean arterial pressure of 65 mm Hg or greater and serum lactate level greater than 2 mmol/L (>18 mg/dL) in the absence of hypovolemia. This combination is associated with hospital mortality rates greater than 40%. In out-of-hospital, emergency department, or general hospital ward settings, adult patients with suspected infection can be rapidly identified as being more likely to have poor outcomes typical of sepsis if they have at least 2 of the following clinical criteria that together constitute a new bedside clinical score termed quickSOFA (qSOFA): respiratory rate of 22/min or greater, altered mentation, or systolic blood pressure of 100 mm Hg or less. These updated definitions and clinical criteria should replace previous definitions, offer greater consistency for epidemiologic studies and clinical trials, and facilitate earlier recognition and more timely management of patients with sepsis or at risk of developing sepsis.",
+   "abstract_vi": "Record lõi bổ sung OGS-08: The Third International Consensus Definitions for Sepsis and Septic Shock (Sepsis-3).",
+   "topics_en": [
+    "sepsis definitions",
+    "qSOFA",
+    "septic shock"
+   ],
+   "topics_vi": [
+    "nhiễm khuẩn huyết",
+    "qSOFA"
+   ],
+   "raw_file": "pubmed_26903338.xml",
+   "raw_provider": "pubmed",
+   "providers": [
+    "pubmed",
+    "manual-vi-summary"
+   ],
+   "integrity_provider": "official_source",
+   "notes": "Raw PubMed XML fetched 2026-12-30 for Bot G core repair OGS-08; title/DOI/journal/year/abstract_en checked against raw. label_scope: [ABSTRACT VERIFIED] only for claims in abstract_en; [FULL TEXT VERIFIED] only where fulltext_tried records full-text read; otherwise [NGOÀI ABSTRACT] at teaching line.",
+   "fulltext_tried": [
+    "PubMed abstract",
+    "Europe PMC PMC4968574 fullTextXML 500 on 2026-12-30; qSOFA components kept [NGOÀI ABSTRACT] with PMID"
+   ]
+  },
+  {
+   "id": "pmid:34605781",
+   "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021.",
+   "doi": "10.1097/CCM.0000000000005337",
+   "journal": "Critical care medicine",
+   "year": 2021,
+   "publication_types": [
+    "Journal Article"
+   ],
+   "abstract_en": "",
+   "abstract_vi": "Record lõi bổ sung OGS-08: Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021.",
+   "topics_en": [
+    "surviving sepsis campaign",
+    "lactate",
+    "septic shock bundle"
+   ],
+   "topics_vi": [
+    "nhiễm khuẩn huyết",
+    "lactate",
+    "hồi sức"
+   ],
+   "raw_file": "pubmed_34605781.xml",
+   "raw_provider": "pubmed",
+   "providers": [
+    "pubmed",
+    "manual-vi-summary"
+   ],
+   "integrity_provider": "official_source",
+   "notes": "Raw PubMed XML fetched 2026-12-30 for Bot G core repair OGS-08; title/DOI/journal/year/abstract_en checked against raw. label_scope: [ABSTRACT VERIFIED] only for claims in abstract_en; [FULL TEXT VERIFIED] only where fulltext_tried records full-text read; otherwise [NGOÀI ABSTRACT] at teaching line.",
+   "fulltext_tried": [
+    "PubMed record, abstract empty in raw",
+    "SCCM Hour-1 bundle toolkit PDF: lactate >2 remeasure, 30 mL/kg, MAP 65 verified"
+   ],
+   "fulltext_excerpt": "[No abstract in PubMed raw] Full-text scope: Surviving Sepsis Campaign 2021 Hour-1 bundle. Excerpt: measure lactate, remeasure if initial lactate greater than 2 mmol/L; 30 mL/kg crystalloid for hypotension or lactate at least 4 mmol/L; vasopressors for MAP at least 65 mm Hg."
+  }
+ ]
+}

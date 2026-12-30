@@ -1,0 +1,20 @@
+PRE-DELIVERY CHECK: OB-60_Thai_chet_trong_tu_cung.md (1110 lines)
+
+[PASS] 1. number_words: 0
+
+[PASS] 2. lowercase_start: 0
+
+[WARN] 3. long_prose: 1 block(s) > 120 words -- nen tach doan ngan hon
+    L937: 129 words / 1 lines -- &emsp;Ở 24 tuần, liều thường quy theo chart FIGO và abstract RCOG GTG55 là misoprostol 400 microgam 
+
+[WARN] 4. long_list_item: 1 item(s) > 80 words -- nen tach thanh nhieu muc
+    L954: 101 words -- 13. **Misoprostol thai chết theo FIGO: mifepristone 200 mg chờ 1 đến 2 ngày, rồi 18 đến 24 tuần miso
+
+[PASS] 5. diagrams_per_chain: 5 chain(s), 10 diagram(s), every chain >= 2
+
+[PASS] 6. s14_numbers: 0 (or no section 14)
+
+[PASS] 7. fence_balance: all fences close with bare ```
+
+SUMMARY: 0 FAIL, 2 WARN
+RESULT: PASS -- safe to deliver (review WARNs if time allows).

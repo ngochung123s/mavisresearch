@@ -257,7 +257,7 @@ NICE NG25 mục 1.4.1: erythromycin uống 250 mg, 4 lần/ngày, tối đa 10 n
 
 &emsp;Phạm vi/ngoại lệ: khuyến cáo NICE NG25 mục 1.4 viết cho P-PROM (vỡ màng trước 37+0 tuần, chưa chuyển dạ xác lập), không tự giới hạn ở 24 0/7–33 6/7 tuần; đặt liều erythromycin trong mục này không có nghĩa NICE loại trừ nhóm 34 0/7–36 6/7 tuần.
 
-&emsp;Nhóm 34 0/7–36 6/7 tuần ở mục 5.2 đi theo hướng tổng hợp/ACOG (không kháng sinh kéo dài thường quy), khác hệ thống với NICE — cơ sở phải chọn một hệ thống, không trộn.
+&emsp;Nhóm 34 0/7–36 6/7 tuần ở **mục 5.3** (PPROM non tháng muộn; mục 5.2 là PROM đủ tháng từ 37 0/7 tuần, không áp cho nhóm này) đi theo hướng tổng hợp/ACOG (không kháng sinh kéo dài thường quy), khác hệ thống với NICE — cơ sở phải chọn một hệ thống, không trộn.
 
 &emsp;Phác đồ NICE là hệ thống Anh; dị ứng, tương tác QT, kháng thuốc địa phương và quy trình Việt Nam/cơ sở có thể khác.
 

@@ -1,0 +1,887 @@
+{
+ "schema_version": "1.0",
+ "created_at": "2026-12-29T18:03:40.624123+00:00",
+ "records": {
+  "pmid:25050770": {
+   "id": "pmid:25050770",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1097/01.AOG.0000452744.06088.48"
+   },
+   "title": "Practice bulletin no. 146: Management of late-term and postterm pregnancies.",
+   "abstract": "Postterm pregnancy refers to a pregnancy that has reached or extended beyond 42 0/7 weeks of gestation from the last menstrual period (LMP), whereas a late-term pregnancy is defined as one that has reached between 41 0/7 weeks and 41 6/7 weeks of gestation (). In 2011, the overall incidence of postterm pregnancy in the United States was 5.5% (). The incidence of postterm pregnancies may vary by population, in part as a result of differences in regional management practices for pregnancies that go beyond the estimated date of delivery. Accurate determination of gestational age is essential to accurate diagnosis and appropriate management of late-term and postterm pregnancies. Antepartum fetal surveillance and induction of labor have been evaluated as strategies to decrease the risks of perinatal morbidity and mortality associated with late-term and postterm pregnancies. The purpose of this document is to review the current understanding of late-term and postterm pregnancies and provide guidelines for management that have been validated by appropriately conducted outcome-based research when available. Additional guidelines on the basis of consensus and expert opinion also are presented.",
+   "topics": [
+    "thai quá ngày",
+    "đủ tháng muộn",
+    "khởi phát",
+    "theo dõi thai",
+    "postterm",
+    "late-term"
+   ],
+   "journal": "Obstetrics and gynecology",
+   "year": 2014,
+   "publication_types": [
+    "Journal Article",
+    "Practice Guideline"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T16:17:04.168663+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed_efetch"
+   ],
+   "metadata_checked_at": "2026-12-29T16:17:04.168663+00:00",
+   "raw_sha256": [
+    "6251c5b65e70b3603b9ff9a5069480b50a75ea20cfa682692e6189afa8312832"
+   ],
+   "official_source": {
+    "authority_verified": true,
+    "document_type": "Practice Guideline",
+    "current_version": true
+   },
+   "verification_label": "ABSTRACT VERIFIED — abstract PubMed, chưa đọc toàn văn",
+   "verification_scope": "claim gắn PMID trong thân bài đối chiếu abstract raw PubMed; liều/ngưỡng/mốc ngoài abstract gắn [NGOÀI ABSTRACT] tại chỗ"
+  },
+  "pmid:31748223": {
+   "id": "pmid:31748223",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1136/bmj.l6131"
+   },
+   "title": "Induction of labour at 41 weeks versus expectant management and induction of labour at 42 weeks (SWEdish Post-term Induction Study, SWEPIS): multicentre, open label, randomised, superiority trial.",
+   "abstract": "To evaluate if induction of labour at 41 weeks improves perinatal and maternal outcomes in women with a low risk pregnancy compared with expectant management and induction of labour at 42 weeks. Multicentre, open label, randomised controlled superiority trial. 14 hospitals in Sweden, 2016-18. 2760 women with a low risk uncomplicated singleton pregnancy randomised (1:1) by the Swedish Pregnancy Register. 1381 women were assigned to the induction group and 1379 were assigned to the expectant management group. Induction of labour at 41 weeks and expectant management and induction of labour at 42 weeks. The primary outcome was a composite perinatal outcome including one or more of stillbirth, neonatal mortality, Apgar score less than 7 at five minutes, pH less than 7.00 or metabolic acidosis (pH <7.05 and base deficit >12 mmol/L) in the umbilical artery, hypoxic ischaemic encephalopathy, intracranial haemorrhage, convulsions, meconium aspiration syndrome, mechanical ventilation within 72 hours, or obstetric brachial plexus injury. Primary analysis was by intention to treat. The study was stopped early owing to a significantly higher rate of perinatal mortality in the expectant management group. The composite primary perinatal outcome did not differ between the groups: 2.4% (33/1381) in the induction group and 2.2% (31/1379) in the expectant management group (relative risk 1.06, 95% confidence interval 0.65 to 1.73; P=0.90). No perinatal deaths occurred in the induction group but six (five stillbirths and one early neonatal death) occurred in the expectant management group (P=0.03). The proportion of caesarean delivery, instrumental vaginal delivery, or any major maternal morbidity did not differ between the groups. This study comparing induction of labour at 41 weeks with expectant management and induction at 42 weeks does not show any significant difference in the primary composite adverse perinatal outcome. However, a reduction of the secondary outcome perinatal mortality is observed without increasing adverse maternal outcomes. Although these results should be interpreted cautiously, induction of labour ought to be offered to women no later than at 41 weeks and could be one (of few) interventions that reduces the rate of stillbirths. Current Controlled Trials ISRCTN26113652.",
+   "topics": [
+    "khởi phát chuyển dạ",
+    "41 tuần",
+    "chờ đợi",
+    "tử vong chu sinh",
+    "swepis",
+    "induction"
+   ],
+   "journal": "BMJ (Clinical research ed.)",
+   "year": 2019,
+   "publication_types": [
+    "Journal Article",
+    "Multicenter Study",
+    "Randomized Controlled Trial",
+    "Research Support, Non-U.S. Gov't",
+    "Equivalence Trial"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T16:17:04.168663+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed_efetch"
+   ],
+   "metadata_checked_at": "2026-12-29T16:17:04.168663+00:00",
+   "raw_sha256": [
+    "815437e08a1f067005b38ec238030063817995d85608aec222a195d02913ff4a"
+   ],
+   "official_source": {
+    "authority_verified": false,
+    "document_type": "Journal Article",
+    "current_version": true
+   },
+   "verification_label": "ABSTRACT VERIFIED — abstract PubMed, chưa đọc toàn văn",
+   "verification_scope": "claim gắn PMID trong thân bài đối chiếu abstract raw PubMed; liều/ngưỡng/mốc ngoài abstract gắn [NGOÀI ABSTRACT] tại chỗ"
+  },
+  "pmid:30089070": {
+   "id": "pmid:30089070",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1056/NEJMoa1800566"
+   },
+   "title": "Labor Induction versus Expectant Management in Low-Risk Nulliparous Women.",
+   "abstract": "The perinatal and maternal consequences of induction of labor at 39 weeks among low-risk nulliparous women are uncertain. In this multicenter trial, we randomly assigned low-risk nulliparous women who were at 38 weeks 0 days to 38 weeks 6 days of gestation to labor induction at 39 weeks 0 days to 39 weeks 4 days or to expectant management. The primary outcome was a composite of perinatal death or severe neonatal complications; the principal secondary outcome was cesarean delivery. A total of 3062 women were assigned to labor induction, and 3044 were assigned to expectant management. The primary outcome occurred in 4.3% of neonates in the induction group and in 5.4% in the expectant-management group (relative risk, 0.80; 95% confidence interval [CI], 0.64 to 1.00). The frequency of cesarean delivery was significantly lower in the induction group than in the expectant-management group (18.6% vs. 22.2%; relative risk, 0.84; 95% CI, 0.76 to 0.93). Induction of labor at 39 weeks in low-risk nulliparous women did not result in a significantly lower frequency of a composite adverse perinatal outcome, but it did result in a significantly lower frequency of cesarean delivery. (Funded by the Eunice Kennedy Shriver National Institute of Child Health and Human Development; ARRIVE ClinicalTrials.gov number, NCT01990612 .).",
+   "topics": [
+    "khởi phát chuyển dạ",
+    "con so",
+    "nguy cơ thấp",
+    "mổ lấy thai",
+    "arrive",
+    "induction"
+   ],
+   "journal": "The New England journal of medicine",
+   "year": 2018,
+   "publication_types": [
+    "Comparative Study",
+    "Journal Article",
+    "Multicenter Study",
+    "Randomized Controlled Trial",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T16:17:04.168663+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed_efetch"
+   ],
+   "metadata_checked_at": "2026-12-29T16:17:04.168663+00:00",
+   "raw_sha256": [
+    "ee02b3ba64dfcff41ba659da6bdab1d4738bbf72919552e50eabdcaa6fa3e9ee"
+   ],
+   "official_source": {
+    "authority_verified": false,
+    "document_type": "Journal Article",
+    "current_version": true
+   },
+   "verification_label": "ABSTRACT VERIFIED — abstract PubMed, chưa đọc toàn văn",
+   "verification_scope": "claim gắn PMID trong thân bài đối chiếu abstract raw PubMed; liều/ngưỡng/mốc ngoài abstract gắn [NGOÀI ABSTRACT] tại chỗ"
+  },
+  "official:who-induction-term-2022": {
+   "id": "official:who-induction-term-2022",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "official_id": "who-induction-term-2022",
+    "url": "https://iris.who.int/handle/10665/364436"
+   },
+   "title": "WHO recommendations on induction of labour at or beyond term",
+   "abstract": "Induction of labour is recommended when gestational age is certain to have reached 41 weeks (>=41+0). Routine induction before 41 weeks is not recommended in uncomplicated pregnancy.\n\n[VI] Khởi phát chuyển dạ khi thai đạt mốc đủ tháng muộn được đề nghị, không khởi phát thường quy sớm hơn ở thai không biến chứng.\n\nQuote used: Induction of labour is recommended when gestational age is certain to have reached 41 weeks (>=41+0). Routine induction before 41 weeks is not recommended in uncomplicated pregnancy.",
+   "topics": [
+    "khởi phát",
+    "thai quá ngày",
+    "WHO induction",
+    "postterm"
+   ],
+   "journal": "WHO",
+   "year": 2022,
+   "publication_types": [
+    "Practice Guideline"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:49:18.033801+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "official_source"
+   ],
+   "metadata_checked_at": "2026-12-29T17:49:18.033801+00:00",
+   "raw_sha256": [
+    "a53d5efae38fcb424ac89c8b12aa7b28044136b6aa48197ef6fdedb5e9a11b8c"
+   ],
+   "official_source": {
+    "authority_verified": true,
+    "document_type": "Practice Guideline",
+    "current_version": true
+   },
+   "verification_label": "FULL TEXT VERIFIED — toàn văn WHO PDF đã fetch, quote lưu raw",
+   "verification_scope": "WHO 2022 chứa đề nghị khởi phát khi chắc chắn đạt 41 tuần (>=41+0), không thường quy trước 41 tuần thai không biến chứng",
+   "claim_quote": "Induction of labour is recommended when gestational age is certain to have reached 41 weeks (>=41+0). Routine induction before 41 weeks is not recommended in uncomplicated pregnancy.",
+   "full_text": {
+    "available": true,
+    "reuse_suitable": true,
+    "scope": "WHO 2022 chứa đề nghị khởi phát khi chắc chắn đạt 41 tuần (>=41+0), không thường quy trước 41 tuần thai không biến chứng"
+   }
+  },
+  "official:nice-ng207": {
+   "id": "official:nice-ng207",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "official_id": "nice-ng207",
+    "url": "https://www.nice.org.uk/guidance/ng207"
+   },
+   "title": "Inducing labour, NICE guideline NG207",
+   "abstract": "Discuss increased risks after 41+0 weeks. Bishop score <=6 offer dinoprostone or low-dose oral misoprostol 25 micrograms, consider mechanical method. Bishop score >6 offer amniotomy and IV oxytocin.\n\n[VI] Khởi phát chuyển dạ chọn phương pháp theo Bishop, thảo luận nguy cơ tăng sau mốc đủ tháng muộn và tôn trọng lựa chọn của thai phụ.\n\nQuote used: Discuss increased risks after 41+0 weeks. Bishop score <=6 offer dinoprostone or low-dose oral misoprostol 25 micrograms, consider mechanical method. Bishop score >6 offer amniotomy and IV oxytocin.",
+   "topics": [
+    "khởi phát",
+    "Bishop",
+    "NICE NG207",
+    "inducing labour"
+   ],
+   "journal": "NICE",
+   "year": 2021,
+   "publication_types": [
+    "Practice Guideline"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:49:18.033801+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "official_source"
+   ],
+   "metadata_checked_at": "2026-12-29T17:49:18.033801+00:00",
+   "raw_sha256": [
+    "ad3e254fd6a782420f710228c02746c47ada8d0805536fed36b42644ed41a81d"
+   ],
+   "official_source": {
+    "authority_verified": true,
+    "document_type": "Practice Guideline",
+    "current_version": true
+   },
+   "verification_label": "FULL TEXT VERIFIED — toàn văn HTML NICE đã fetch, quote lưu raw",
+   "verification_scope": "NICE NG207 chứa thảo luận sau 41+0, Bishop <=6 dinoprostone hoặc misoprostol uống 25 microgam/cân nhắc cơ học, Bishop >6 phá ối + oxytocin IV",
+   "claim_quote": "Discuss increased risks after 41+0 weeks. Bishop score <=6 offer dinoprostone or low-dose oral misoprostol 25 micrograms, consider mechanical method. Bishop score >6 offer amniotomy and IV oxytocin.",
+   "full_text": {
+    "available": true,
+    "reuse_suitable": true,
+    "scope": "NICE NG207 chứa thảo luận sau 41+0, Bishop <=6 dinoprostone hoặc misoprostol uống 25 microgam/cân nhắc cơ học, Bishop >6 phá ối + oxytocin IV"
+   }
+  },
+  "official:who-induction-2011": {
+   "id": "official:who-induction-2011",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "official_id": "who-induction-2011",
+    "url": "https://iris.who.int/handle/10665/44531"
+   },
+   "title": "WHO recommendations for induction of labour",
+   "abstract": "Oral misoprostol 25 micrograms every 2 hours. Vaginal misoprostol 25 micrograms every 6 hours. Misoprostol is not recommended in women with previous caesarean section. Balloon catheter is recommended for induction.\n\n[VI] Misoprostol khởi phát thai sống dùng liều thấp, khoảng cách liều rõ và tránh khi có sẹo mổ lấy thai.\n\nQuote used: Oral misoprostol 25 micrograms every 2 hours. Vaginal misoprostol 25 micrograms every 6 hours. Misoprostol is not recommended in women with previous caesarean section. Balloon catheter is recommended for induction.",
+   "topics": [
+    "misoprostol",
+    "khởi phát",
+    "WHO induction",
+    "Foley"
+   ],
+   "journal": "WHO",
+   "year": 2011,
+   "publication_types": [
+    "Practice Guideline"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:49:18.033801+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "official_source"
+   ],
+   "metadata_checked_at": "2026-12-29T17:49:18.033801+00:00",
+   "raw_sha256": [
+    "8a27f3ae120830ed0b1446e2239f6f288eebc5c9cf92f3fc9f1eb9b581c0efb8"
+   ],
+   "official_source": {
+    "authority_verified": true,
+    "document_type": "Practice Guideline",
+    "current_version": true
+   },
+   "verification_label": "FULL TEXT VERIFIED — toàn văn WHO PDF đã fetch, quote lưu raw",
+   "verification_scope": "WHO iris 10665/44531 chứa misoprostol uống 25 microgam mỗi 2 giờ, âm đạo 25 microgam mỗi 6 giờ, không dùng khi tiền sử mổ lấy thai, bóng catheter",
+   "claim_quote": "Oral misoprostol 25 micrograms every 2 hours. Vaginal misoprostol 25 micrograms every 6 hours. Misoprostol is not recommended in women with previous caesarean section. Balloon catheter is recommended for induction.",
+   "full_text": {
+    "available": true,
+    "reuse_suitable": true,
+    "scope": "WHO iris 10665/44531 chứa misoprostol uống 25 microgam mỗi 2 giờ, âm đạo 25 microgam mỗi 6 giờ, không dùng khi tiền sử mổ lấy thai, bóng catheter"
+   }
+  },
+  "official:dailymed-dinoprostone": {
+   "id": "official:dailymed-dinoprostone",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "official_id": "dailymed-dinoprostone",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=dinoprostone"
+   },
+   "title": "Dinoprostone vaginal insert and gel labels",
+   "abstract": "Cervidil insert 10 mg, use up to 12 hours, remove with active labour, tachysystole or fetal distress, remove at least 30 minutes before oxytocic drugs. Prepidil gel 0.5 mg, repeat after 6 hours, maximum cumulative 1.5 mg in 24 hours.\n\n[VI] Dinoprostone làm chín cổ tử cung có dạng insert tháo được và gel, cần tháo hoặc ngừng khi chuyển dạ hoạt động, co quá mức hoặc suy thai.\n\nQuote used: Cervidil insert 10 mg, use up to 12 hours, remove with active labour, tachysystole or fetal distress, remove at least 30 minutes before oxytocic drugs. Prepidil gel 0.5 mg, repeat after 6 hours, maximum cumulative 1.5 mg in 24 hours.",
+   "topics": [
+    "dinoprostone",
+    "Cervidil",
+    "Prepidil",
+    "làm chín cổ tử cung"
+   ],
+   "journal": "DailyMed",
+   "year": 2026,
+   "publication_types": [
+    "Practice Guideline"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:49:18.033801+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "official_label"
+   ],
+   "metadata_checked_at": "2026-12-29T17:49:18.033801+00:00",
+   "raw_sha256": [
+    "e6d4d5f1ab5aa40949aa87e866dfa2305587d7d7a74f9b4cfc318dc731c2fb63",
+    "88bc01c978a71cd19bbcaffc031cf6c6095ebc0f8e4e72cf3def7cb4b2f00967"
+   ],
+   "official_source": {
+    "authority_verified": true,
+    "document_type": "Practice Guideline",
+    "current_version": true
+   },
+   "verification_label": "FULL TEXT VERIFIED — nhãn thuốc DailyMed đã fetch, quote lưu raw",
+   "verification_scope": "DailyMed Cervidil setid f3bc9031-0620-4a50-b440-f661cadfeb1d và Prepidil setid ab03de5b-782c-4f81-a8dc-7ef9969dd0cf chứa liều/thời gian/tháo insert",
+   "claim_quote": "Cervidil insert 10 mg, use up to 12 hours, remove with active labour, tachysystole or fetal distress, remove at least 30 minutes before oxytocic drugs. Prepidil gel 0.5 mg, repeat after 6 hours, maximum cumulative 1.5 mg in 24 hours.",
+   "full_text": {
+    "available": true,
+    "reuse_suitable": true,
+    "scope": "DailyMed Cervidil setid f3bc9031-0620-4a50-b440-f661cadfeb1d và Prepidil setid ab03de5b-782c-4f81-a8dc-7ef9969dd0cf chứa liều/thời gian/tháo insert"
+   }
+  },
+  "pmid:28260689": {
+   "id": "pmid:28260689",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1016/j.ejogrb.2017.02.019"
+   },
+   "title": "Foley catheter for induction of labour filled with 30mL or 60mL: A randomized controlled trial.",
+   "abstract": "One of the methods used to induce labour is the placement of a transcervical Foley catheter (FC). The aim of this randomized controlled study was to assess in term pregnant women with an unfavourable cervix, whether there is a difference in efficacy between the two most commonly used insufflation volumes of FC (30mL and 60mL). Randomized controlled trial. Women were randomized to induction of labour with a Foley catheter filled with 30mL or with 60mL. Primary outcome was delivery within eight hours after amniotomy. Secondary outcomes included the time interval between placement of the Foley and amniotomy, the mode of delivery, complications and neonatal outcomes. In total, 174 women (87 in each arm) were randomized. The number of deliveries within eight hours after amniotomy was not significantly different between the two groups (40.7% versus 48.83%, OR=0.71(CI; 0.39-1.3)). Sub-analysis showed that more multiparous women in the 60mL group delivered within eight hours (93.10% versus 65.22%, OR=7.2 (CI; 1.35-38.37)). For the nulliparous, the 30mL Foley catheter was associated with a higher caesarean section rate (31.75% versus 15.52% (OR 2.53; CI; 1.1-6.2)). The 60mL Foley catheter was also associated with a higher chance of spontaneous labour after placement (OR 2.35; CI; 1.1-5.1), a shorter time interval for cervical ripening (OR=4.5; CI: 1.2-16.7) and less blood loss. (p=0.002). The Foley catheter ruptured twelve times in the 60mL group whereas this did not happen once in the 30mL group. One case of umbilical cord prolapse was observed in the 60mL group. No differences in neonatal outcomes and patient satisfaction were seen. For our primary outcome, no difference was observed between the Foley catheter balloon filled with 60mL and the one filled with 30mL. Yet, a Foley catheter filled with 60mL was associated in multiparous women with a higher rate of deliveries within eight hours after amniotomy and in nulliparous with a significantly lower caesarean section rate. These latest findings should be interpreted with cautious as underpowered.\n\n[VI] Bóng Foley làm chín cổ tử cung là phương pháp cơ học, thể tích bóng chọn theo phác đồ và đáp ứng cổ tử cung.\n\nQuote used: Foley catheter for induction of labour filled with 30 mL or 60 mL, described as the two most commonly used volumes.",
+   "topics": [
+    "Foley",
+    "khởi phát chuyển dạ",
+    "làm chín cổ tử cung",
+    "induction"
+   ],
+   "journal": "European journal of obstetrics, gynecology, and reproductive biology",
+   "year": 2017,
+   "publication_types": [
+    "Journal Article",
+    "Randomized Controlled Trial"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:49:18.033801+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed_efetch"
+   ],
+   "metadata_checked_at": "2026-12-29T17:49:18.033801+00:00",
+   "raw_sha256": [
+    "0162f495b8a665c4ee2a500f03d9fc144e2a2e56db08e2db6dad9ae5eb979f20"
+   ],
+   "official_source": {
+    "authority_verified": true,
+    "document_type": "Practice Guideline",
+    "current_version": true
+   },
+   "verification_label": "ABSTRACT VERIFIED — abstract PubMed chứa hai thể tích bóng Foley thường dùng",
+   "verification_scope": "abstract chứa Foley 30 mL so với 60 mL",
+   "claim_quote": "Foley catheter for induction of labour filled with 30 mL or 60 mL, described as the two most commonly used volumes.",
+   "full_text": {
+    "available": false,
+    "reuse_suitable": false,
+    "scope": "abstract chứa Foley 30 mL so với 60 mL"
+   }
+  },
+  "official:dailymed-oxytocin": {
+   "id": "official:dailymed-oxytocin",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "official_id": "dailymed-oxytocin",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=18fe8365-86e3-414e-84dc-c98e097a2f36&type=pdf"
+   },
+   "title": "Oxytocin injection label",
+   "abstract": "Initial oxytocin infusion not more than 1-2 mU/minute, increase in increments of not more than 1-2 mU/minute until contraction pattern similar to normal labour; discontinue immediately for uterine hyperactivity or fetal distress.\n\n[VI] Oxytocin truyền khởi phát bắt đầu liều thấp, tăng từng bước nhỏ tới cơn co giống chuyển dạ thường và ngừng ngay khi co quá mức hoặc suy thai.\n\nQuote used: Initial oxytocin infusion not more than 1-2 mU/minute, increase in increments of not more than 1-2 mU/minute until contraction pattern similar to normal labour; discontinue immediately for uterine hyperactivity or fetal distress.",
+   "topics": [
+    "oxytocin",
+    "khởi phát",
+    "co quá mức",
+    "induction"
+   ],
+   "journal": "DailyMed",
+   "year": 2026,
+   "publication_types": [
+    "Practice Guideline"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:49:18.033801+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "official_label"
+   ],
+   "metadata_checked_at": "2026-12-29T17:49:18.033801+00:00",
+   "raw_sha256": [
+    "20f0d39310141f56d54b9a402d1c767e961ef728bffb56728ff65f02b48b1524"
+   ],
+   "official_source": {
+    "authority_verified": true,
+    "document_type": "Practice Guideline",
+    "current_version": true
+   },
+   "verification_label": "FULL TEXT VERIFIED — nhãn thuốc DailyMed đã fetch, quote lưu raw",
+   "verification_scope": "DailyMed setid 18fe8365-86e3-414e-84dc-c98e097a2f36 chứa liều đầu 1-2 mU/phút, tăng từng bước 1-2 mU/phút, ngừng khi co quá mức/suy thai",
+   "claim_quote": "Initial oxytocin infusion not more than 1-2 mU/minute, increase in increments of not more than 1-2 mU/minute until contraction pattern similar to normal labour; discontinue immediately for uterine hyperactivity or fetal distress.",
+   "full_text": {
+    "available": true,
+    "reuse_suitable": true,
+    "scope": "DailyMed setid 18fe8365-86e3-414e-84dc-c98e097a2f36 chứa liều đầu 1-2 mU/phút, tăng từng bước 1-2 mU/phút, ngừng khi co quá mức/suy thai"
+   }
+  },
+  "pmid:35297039": {
+   "id": "pmid:35297039",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1002/ijgo.14116"
+   },
+   "title": "FIGO recommendations on the management of postpartum hemorrhage 2022.",
+   "abstract": "[VI] Băng huyết sau sinh cần thuốc co tử cung dự phòng và điều trị, acid tranexamic sớm khi chảy máu và hồi sức theo đáp ứng.\n\nQuote used: Oxytocin 10 IU IV/IM for prevention of postpartum hemorrhage. Tranexamic acid 1 g IV over 10 minutes within 3 hours after birth; second 1 g IV if bleeding continues after 30 minutes or restarts within 24 hours after first dose.",
+   "topics": [
+    "băng huyết sau sinh",
+    "TXA",
+    "oxytocin",
+    "postpartum hemorrhage"
+   ],
+   "journal": "International journal of gynaecology and obstetrics: the official organ of the International Federation of Gynaecology and Obstetrics",
+   "year": 2022,
+   "publication_types": [
+    "Journal Article"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:49:18.033801+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed_efetch",
+    "pmc_full_text"
+   ],
+   "metadata_checked_at": "2026-12-29T17:49:18.033801+00:00",
+   "raw_sha256": [
+    "464bd9198c39c5cf2ca61369a1fdc192d71dbe834b3537398af3d161640516ee",
+    "369935fc60bb719fe537df25478833f3310d0864e3d18b23422a5dc55dc52de0"
+   ],
+   "official_source": {
+    "authority_verified": true,
+    "document_type": "Practice Guideline",
+    "current_version": true
+   },
+   "verification_label": "FULL TEXT VERIFIED — toàn văn PMC của khuyến cáo FIGO về băng huyết sau sinh",
+   "verification_scope": "toàn văn PMC9313855 chứa oxytocin 10 IU IV/IM dự phòng và TXA 1 g IV trong 10 phút, trong 3 giờ sau sinh, liều hai theo điều kiện",
+   "claim_quote": "Oxytocin 10 IU IV/IM for prevention of postpartum hemorrhage. Tranexamic acid 1 g IV over 10 minutes within 3 hours after birth; second 1 g IV if bleeding continues after 30 minutes or restarts within 24 hours after first dose.",
+   "full_text": {
+    "available": true,
+    "reuse_suitable": true,
+    "scope": "toàn văn PMC9313855 chứa oxytocin 10 IU IV/IM dự phòng và TXA 1 g IV trong 10 phút, trong 3 giờ sau sinh, liều hai theo điều kiện"
+   }
+  },
+  "pmid:27981719": {
+   "id": "pmid:27981719",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1111/1471-0528.14178"
+   },
+   "title": "Prevention and Management of Postpartum Haemorrhage: Green-top Guideline No. 52.",
+   "abstract": "[VI] Chảy máu sản khoa lớn cần mục tiêu huyết học rõ ràng, truyền chế phẩm theo xét nghiệm và huyết động, không chờ một ngưỡng đơn độc.\n\nQuote used: During major obstetric hemorrhage aim Hb >80 g/L, platelets >50 x10^9/L, PT/APTT <1.5 times normal, fibrinogen >2 g/L. Give platelets when <75 x10^9/L to maintain >50 x10^9/L in ongoing postpartum hemorrhage.",
+   "topics": [
+    "truyền máu",
+    "băng huyết",
+    "fibrinogen",
+    "tiểu cầu",
+    "major hemorrhage"
+   ],
+   "journal": "BJOG : an international journal of obstetrics and gynaecology",
+   "year": 2017,
+   "publication_types": [
+    "Journal Article"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:49:18.033801+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed_efetch",
+    "association_guideline_copy"
+   ],
+   "metadata_checked_at": "2026-12-29T17:49:18.033801+00:00",
+   "raw_sha256": [
+    "96cf1deea6d1c28849d5212e203da3a187cc564d57ba17be7cdd16fca9bf4d23",
+    "da1a37651a041ad3a4227c74564950177215a9e11a9c5a97c34ee67269fc3b59"
+   ],
+   "official_source": {
+    "authority_verified": true,
+    "document_type": "Practice Guideline",
+    "current_version": true
+   },
+   "verification_label": "FULL TEXT VERIFIED — toàn văn Green-top Guideline lưu raw, bản copy host ghi rõ trong raw và ledger",
+   "verification_scope": "toàn văn RCOG GTG52 BJOG 2016;124:e106-e149 bản copy host ghi trong raw; chứa Hb >80 g/L, tiểu cầu mục tiêu >50, trigger truyền <75, PT/APTT <1,5, fibrinogen >2 g/L",
+   "claim_quote": "During major obstetric hemorrhage aim Hb >80 g/L, platelets >50 x10^9/L, PT/APTT <1.5 times normal, fibrinogen >2 g/L. Give platelets when <75 x10^9/L to maintain >50 x10^9/L in ongoing postpartum hemorrhage.",
+   "full_text": {
+    "available": true,
+    "reuse_suitable": true,
+    "scope": "toàn văn RCOG GTG52 BJOG 2016;124:e106-e149 bản copy host ghi trong raw; chứa Hb >80 g/L, tiểu cầu mục tiêu >50, trigger truyền <75, PT/APTT <1,5, fibrinogen >2 g/L"
+   }
+  },
+  "pmid:37824153": {
+   "id": "pmid:37824153",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1001/jama.2023.12914"
+   },
+   "title": "Red Blood Cell Transfusion: 2023 AABB International Guidelines.",
+   "abstract": "Red blood cell transfusion is a common medical intervention with benefits and harms. To provide recommendations for use of red blood cell transfusion in adults and children. Standards for trustworthy guidelines were followed, including using Grading of Recommendations Assessment, Development and Evaluation methods, managing conflicts of interest, and making values and preferences explicit. Evidence from systematic reviews of randomized controlled trials was reviewed. For adults, 45 randomized controlled trials with 20 599 participants compared restrictive hemoglobin-based transfusion thresholds, typically 7 to 8 g/dL, with liberal transfusion thresholds of 9 to 10 g/dL. For pediatric patients, 7 randomized controlled trials with 2730 participants compared a variety of restrictive and liberal transfusion thresholds. For most patient populations, results provided moderate quality evidence that restrictive transfusion thresholds did not adversely affect patient-important outcomes. Recommendation 1: for hospitalized adult patients who are hemodynamically stable, the international panel recommends a restrictive transfusion strategy considering transfusion when the hemoglobin concentration is less than 7 g/dL (strong recommendation, moderate certainty evidence). In accordance with the restrictive strategy threshold used in most trials, clinicians may choose a threshold of 7.5 g/dL for patients undergoing cardiac surgery and 8 g/dL for those undergoing orthopedic surgery or those with preexisting cardiovascular disease. Recommendation 2: for hospitalized adult patients with hematologic and oncologic disorders, the panel suggests a restrictive transfusion strategy considering transfusion when the hemoglobin concentration is less than 7 g/dL (conditional recommendations, low certainty evidence). Recommendation 3: for critically ill children and those at risk of critical illness who are hemodynamically stable and without a hemoglobinopathy, cyanotic cardiac condition, or severe hypoxemia, the international panel recommends a restrictive transfusion strategy considering transfusion when the hemoglobin concentration is less than 7 g/dL (strong recommendation, moderate certainty evidence). Recommendation 4: for hemodynamically stable children with congenital heart disease, the international panel suggests a transfusion threshold that is based on the cardiac abnormality and stage of surgical repair: 7 g/dL (biventricular repair), 9 g/dL (single-ventricle palliation), or 7 to 9 g/dL (uncorrected congenital heart disease) (conditional recommendation, low certainty evidence). It is good practice to consider overall clinical context and alternative therapies to transfusion when making transfusion decisions about an individual patient.\n\n[VI] Truyền hồng cầu ở người lớn ổn định huyết động theo chiến lược hạn chế và đánh giá triệu chứng, bệnh kèm, tốc độ mất máu.\n\nQuote used: Restrictive red blood cell transfusion strategy; consider transfusion when hemoglobin <7 g/dL in hemodynamically stable hospitalized adults.",
+   "topics": [
+    "truyền máu",
+    "hemoglobin",
+    "AABB",
+    "red blood cell transfusion"
+   ],
+   "journal": "JAMA",
+   "year": 2023,
+   "publication_types": [
+    "Journal Article",
+    "Practice Guideline",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:49:18.033801+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed_efetch"
+   ],
+   "metadata_checked_at": "2026-12-29T17:49:18.033801+00:00",
+   "raw_sha256": [
+    "26caf31791ed4cb602f55393145eb5bdccd85c3f9e36fa673a906dd111f4f5d6"
+   ],
+   "official_source": {
+    "authority_verified": true,
+    "document_type": "Practice Guideline",
+    "current_version": true
+   },
+   "verification_label": "ABSTRACT VERIFIED — abstract PubMed chứa ngưỡng truyền hồng cầu hạn chế ở người lớn ổn định",
+   "verification_scope": "abstract chứa cân nhắc truyền khi Hb <7 g/dL ở người lớn ổn định",
+   "claim_quote": "Restrictive red blood cell transfusion strategy; consider transfusion when hemoglobin <7 g/dL in hemodynamically stable hospitalized adults.",
+   "full_text": {
+    "available": false,
+    "reuse_suitable": false,
+    "scope": "abstract chứa cân nhắc truyền khi Hb <7 g/dL ở người lớn ổn định"
+   }
+  },
+  "pmid:28426621": {
+   "id": "pmid:28426621",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1097/AOG.0000000000002046"
+   },
+   "title": "Committee Opinion No 700: Methods for Estimating the Due Date.",
+   "abstract": "Accurate dating of pregnancy is important to improve outcomes and is a research and public health imperative. As soon as data from the last menstrual period, the first accurate ultrasound examination, or both are obtained, the gestational age and the estimated due date (EDD) should be determined, discussed with the patient, and documented clearly in the medical record. Subsequent changes to the EDD should be reserved for rare circumstances, discussed with the patient, and documented clearly in the medical record. A pregnancy without an ultrasound examination that confirms or revises the EDD before 22 0/7 weeks of gestational age should be considered suboptimally dated. When determined from the methods outlined in this document for estimating the due date, gestational age at delivery represents the best obstetric estimate for the purpose of clinical care and should be recorded on the birth certificate. For the purposes of research and surveillance, the best obstetric estimate, rather than estimates based on the last menstrual period alone, should be used as the measure for gestational age.\n\n[VI] Định tuổi thai bằng chiều dài đầu mông quý đầu chính xác hơn các mốc muộn hơn, và chỉ định lại ngày dự sinh khi chênh lệch vượt ngưỡng theo tuổi thai.\n\nQuote used: Crown-rump length accuracy is +/-5-7 days. If CRL is >84 mm, accuracy decreases and second-trimester biometry should be used. Redating thresholds include >5 days up to 8 6/7 weeks and >7 days at 9 0/7 to 13 6/7 weeks.",
+   "topics": [
+    "CRL",
+    "định tuổi thai",
+    "ngày dự sinh",
+    "due date"
+   ],
+   "journal": "Obstetrics and gynecology",
+   "year": 2017,
+   "publication_types": [
+    "Journal Article",
+    "Practice Guideline"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:49:18.033801+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed_efetch",
+    "official_guideline_copy"
+   ],
+   "metadata_checked_at": "2026-12-29T17:49:18.033801+00:00",
+   "raw_sha256": [
+    "4d2f740ad6f133ae283272595bf90cc8de591e987c67238dd94d7afe38448559",
+    "9239b4616fce656010941017e27b59205fb85f36b3e602980d51dc5619337160"
+   ],
+   "official_source": {
+    "authority_verified": true,
+    "document_type": "Practice Guideline",
+    "current_version": true
+   },
+   "verification_label": "FULL TEXT VERIFIED — bản toàn văn ACOG lưu raw, host copy ghi rõ trong raw và ledger",
+   "verification_scope": "toàn văn bản copy host https://snmfmrp.com/wp-content/uploads/2018/04/methods-for-estimating-the-due-date-acog-2017.pdf chứa CRL +/-5-7 ngày, >84 mm và ngưỡng định lại",
+   "claim_quote": "Crown-rump length accuracy is +/-5-7 days. If CRL is >84 mm, accuracy decreases and second-trimester biometry should be used. Redating thresholds include >5 days up to 8 6/7 weeks and >7 days at 9 0/7 to 13 6/7 weeks.",
+   "full_text": {
+    "available": true,
+    "reuse_suitable": true,
+    "scope": "toàn văn bản copy host https://snmfmrp.com/wp-content/uploads/2018/04/methods-for-estimating-the-due-date-acog-2017.pdf chứa CRL +/-5-7 ngày, >84 mm và ngưỡng định lại"
+   }
+  },
+  "pmid:34623079": {
+   "id": "pmid:34623079",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1097/AOG.0000000000004559"
+   },
+   "title": "Iron Deficiency Anemia in Pregnancy.",
+   "abstract": "Anemia is defined as a low red blood cell count, a low hematocrit, or a low hemoglobin concentration. In pregnancy, a hemoglobin concentration of less than 11.0 g/dL in the first trimester and less than 10.5 or 11.0 g/dL in the second or third trimester (depending on the guideline used) is considered anemia. Anemia is the most common hematologic abnormality in pregnancy. Maternal anemia is associated with adverse fetal, neonatal and childhood outcomes, but causality is not established. Maternal anemia increases the likelihood of transfusion at delivery. Besides hemodilution, iron deficiency is the most common cause of anemia in pregnancy. The American College of Obstetricians and Gynecologists recommends screening for anemia with a complete blood count in the first trimester and again at 24 0/7 to 28 6/7 weeks of gestation. Mild anemia, with a hemoglobin of 10.0 g/dL or higher and a mildly low or normal mean corpuscular volume (MCV) is likely iron deficiency anemia. A trial of oral iron can be both diagnostic and therapeutic. Mild anemia with a very low MCV, macrocytic anemia, moderate anemia (hemoglobin 7.0-9.9 g/dL) or severe anemia (hemoglobin 4.0-6.9 g/dL) requires further investigation. Once a diagnosis of iron deficiency anemia is confirmed, first-line treatment is oral iron. New evidence suggests that intermittent dosing is as effective as daily or twice-daily dosing with fewer side effects. For patients with iron deficiency anemia who cannot tolerate, cannot absorb, or do not respond to oral iron, intravenous iron is preferred. With contemporary formulations, allergic reactions are rare.\n\n[VI] Thiếu máu thiếu sắt trong thai kỳ cần sàng lọc công thức máu và điều trị sắt, ngưỡng hemoglobin khác nhau theo quý và hệ guideline.\n\nQuote used: Anemia is defined as a hemoglobin level less than 11.0 g/dL in the first trimester and less than 10.5 or 11.0 g/dL in the second and third trimesters, depending on the guideline used.",
+   "topics": [
+    "thiếu máu",
+    "thiếu sắt",
+    "hemoglobin",
+    "iron deficiency anemia pregnancy"
+   ],
+   "journal": "Obstetrics and gynecology",
+   "year": 2021,
+   "publication_types": [
+    "Journal Article"
+   ],
+   "providers": [
+    "pubmed_efetch"
+   ],
+   "official_source": {
+    "authority_verified": true,
+    "document_type": "Journal Article",
+    "current_version": true
+   },
+   "verification_label": "ABSTRACT VERIFIED — abstract PubMed chứa ngưỡng hemoglobin theo quý",
+   "verification_scope": "abstract chứa Hb <11.0 g/dL quý một, <10.5 hoặc <11.0 g/dL quý hai/ba tùy guideline",
+   "claim_quote": "Anemia is defined as a hemoglobin level less than 11.0 g/dL in the first trimester and less than 10.5 or 11.0 g/dL in the second and third trimesters, depending on the guideline used.",
+   "full_text": {
+    "available": false,
+    "reuse_suitable": false,
+    "scope": "abstract chứa Hb <11.0 g/dL quý một, <10.5 hoặc <11.0 g/dL quý hai/ba tùy guideline"
+   },
+   "raw_sha256": [
+    "a41f25089c22b2b0c1b9ff80571e0abb91deacd5dd5c9fa51938a02ac329a51e"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T18:03:40.624123+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "metadata_checked_at": "2026-12-29T18:03:40.624123+00:00"
+  },
+  "pmid:28940095": {
+   "id": "pmid:28940095",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1007/s00404-017-4526-2"
+   },
+   "title": "Diagnosis and treatment of iron-deficiency anaemia in pregnancy and postpartum.",
+   "abstract": "Iron deficiency occurs frequently in pregnancy and can be diagnosed by serum ferritin-level measurement (threshold value < 30 μg/L). Screening for iron-deficiency anemia is recommended in every pregnant women, and should be done by serum ferritin-level screening in the first trimester and regular hemoglobin checks at least once per trimester. In the case of iron deficiency with or without anaemia in pregnancy, oral iron therapy should be given as first-line treatment. In the case of severe iron-deficiency anemia, intolerance of oral iron, lack of response to oral iron, or in the case of a clinical need for rapid and efficient treatment of anaemia (e.g., advanced pregnancy), intravenous iron therapy should be administered. In the postpartum period, oral iron therapy should be administered for mild iron-deficiency anemia (haemorrhagic anemia), and intravenous iron therapy for moderately severe-to-severe anemia (Hb < 95 g/L). If there is an indication for intravenous iron therapy in pregnancy or postpartum, iron-containing drugs which have been studied in well-controlled clinical trials in pregnancy and postpartum such as ferric carboxymaltose must be preferred for safety reasons. While anaphylactic reactions are extremely are with non-dextrane products, close surveillance during administration is recommended for all intravenous iron products.\n\n[VI] Thiếu sắt trong thai và hậu sản chẩn đoán bằng ferritin và điều trị sắt uống hoặc tĩnh mạch theo mức độ và dung nạp.\n\nQuote used: Iron deficiency is diagnosed by a ferritin level below the threshold of 30 μg/L.",
+   "topics": [
+    "ferritin",
+    "thiếu sắt",
+    "iron deficiency anaemia pregnancy"
+   ],
+   "journal": "Archives of gynecology and obstetrics",
+   "year": 2017,
+   "publication_types": [
+    "Journal Article"
+   ],
+   "providers": [
+    "pubmed_efetch"
+   ],
+   "official_source": {
+    "authority_verified": true,
+    "document_type": "Journal Article",
+    "current_version": true
+   },
+   "verification_label": "ABSTRACT VERIFIED — abstract PubMed chứa ngưỡng ferritin chẩn đoán thiếu sắt",
+   "verification_scope": "abstract chứa ferritin ngưỡng dưới ba mươi microgam mỗi lít chẩn đoán thiếu sắt",
+   "claim_quote": "Iron deficiency is diagnosed by a ferritin level below the threshold of 30 μg/L.",
+   "full_text": {
+    "available": false,
+    "reuse_suitable": false,
+    "scope": "abstract chứa ferritin ngưỡng dưới ba mươi microgam mỗi lít chẩn đoán thiếu sắt"
+   },
+   "raw_sha256": [
+    "a8a28be365670d3361c7647580004de4bc4fdc9c14f4606bd043d5c0bc9a46b8"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T18:03:40.624123+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "metadata_checked_at": "2026-12-29T18:03:40.624123+00:00"
+  }
+ },
+ "raw_objects": [
+  {
+   "provider": "official_source",
+   "retrieved_at": "2026-12-29T16:17:04.168663+00:00",
+   "sha256": "6251c5b65e70b3603b9ff9a5069480b50a75ea20cfa682692e6189afa8312832",
+   "path": "raw/pubmed_25050770.json",
+   "media_type": "application/json",
+   "license": "public-domain"
+  },
+  {
+   "provider": "official_source",
+   "retrieved_at": "2026-12-29T16:17:04.168663+00:00",
+   "sha256": "815437e08a1f067005b38ec238030063817995d85608aec222a195d02913ff4a",
+   "path": "raw/pubmed_31748223.json",
+   "media_type": "application/json",
+   "license": "public-domain"
+  },
+  {
+   "provider": "official_source",
+   "retrieved_at": "2026-12-29T16:17:04.168663+00:00",
+   "sha256": "ee02b3ba64dfcff41ba659da6bdab1d4738bbf72919552e50eabdcaa6fa3e9ee",
+   "path": "raw/pubmed_30089070.json",
+   "media_type": "application/json",
+   "license": "public-domain"
+  },
+  {
+   "provider": "official_source",
+   "retrieved_at": "2026-12-29T17:49:18.033801+00:00",
+   "sha256": "a53d5efae38fcb424ac89c8b12aa7b28044136b6aa48197ef6fdedb5e9a11b8c",
+   "path": "raw/who_induction_at_beyond_term_2022.txt",
+   "media_type": "text/plain",
+   "license": "official"
+  },
+  {
+   "provider": "official_source",
+   "retrieved_at": "2026-12-29T17:49:18.033801+00:00",
+   "sha256": "ad3e254fd6a782420f710228c02746c47ada8d0805536fed36b42644ed41a81d",
+   "path": "raw/nice_ng207_inducing_labour.txt",
+   "media_type": "text/plain",
+   "license": "official"
+  },
+  {
+   "provider": "official_source",
+   "retrieved_at": "2026-12-29T17:49:18.033801+00:00",
+   "sha256": "8a27f3ae120830ed0b1446e2239f6f288eebc5c9cf92f3fc9f1eb9b581c0efb8",
+   "path": "raw/who_induction_2011.txt",
+   "media_type": "text/plain",
+   "license": "official"
+  },
+  {
+   "provider": "official_label",
+   "retrieved_at": "2026-12-29T17:49:18.033801+00:00",
+   "sha256": "e6d4d5f1ab5aa40949aa87e866dfa2305587d7d7a74f9b4cfc318dc731c2fb63",
+   "path": "raw/dailymed_cervidil_label.txt",
+   "media_type": "text/plain",
+   "license": "official-label"
+  },
+  {
+   "provider": "official_label",
+   "retrieved_at": "2026-12-29T17:49:18.033801+00:00",
+   "sha256": "88bc01c978a71cd19bbcaffc031cf6c6095ebc0f8e4e72cf3def7cb4b2f00967",
+   "path": "raw/dailymed_prepidil_label.txt",
+   "media_type": "text/plain",
+   "license": "official-label"
+  },
+  {
+   "provider": "pubmed_efetch",
+   "retrieved_at": "2026-12-29T17:49:18.033801+00:00",
+   "sha256": "0162f495b8a665c4ee2a500f03d9fc144e2a2e56db08e2db6dad9ae5eb979f20",
+   "path": "raw/pubmed_28260689.json",
+   "media_type": "application/json",
+   "license": "public-domain"
+  },
+  {
+   "provider": "official_label",
+   "retrieved_at": "2026-12-29T17:49:18.033801+00:00",
+   "sha256": "20f0d39310141f56d54b9a402d1c767e961ef728bffb56728ff65f02b48b1524",
+   "path": "raw/dailymed_oxytocin_label.txt",
+   "media_type": "text/plain",
+   "license": "official-label"
+  },
+  {
+   "provider": "pubmed_efetch",
+   "retrieved_at": "2026-12-29T17:49:18.033801+00:00",
+   "sha256": "464bd9198c39c5cf2ca61369a1fdc192d71dbe834b3537398af3d161640516ee",
+   "path": "raw/pubmed_35297039.json",
+   "media_type": "application/json",
+   "license": "public-domain"
+  },
+  {
+   "provider": "pmc_full_text",
+   "retrieved_at": "2026-12-29T17:49:18.033801+00:00",
+   "sha256": "369935fc60bb719fe537df25478833f3310d0864e3d18b23422a5dc55dc52de0",
+   "path": "raw/figo_pph_2022_full_text.txt",
+   "media_type": "text/plain",
+   "license": "open-access"
+  },
+  {
+   "provider": "pubmed_efetch",
+   "retrieved_at": "2026-12-29T17:49:18.033801+00:00",
+   "sha256": "96cf1deea6d1c28849d5212e203da3a187cc564d57ba17be7cdd16fca9bf4d23",
+   "path": "raw/pubmed_27981719.json",
+   "media_type": "application/json",
+   "license": "public-domain"
+  },
+  {
+   "provider": "association_guideline_copy",
+   "retrieved_at": "2026-12-29T17:49:18.033801+00:00",
+   "sha256": "da1a37651a041ad3a4227c74564950177215a9e11a9c5a97c34ee67269fc3b59",
+   "path": "raw/rcog_gtg52_full_text_copy.txt",
+   "media_type": "text/plain",
+   "license": "host-copy"
+  },
+  {
+   "provider": "pubmed_efetch",
+   "retrieved_at": "2026-12-29T17:49:18.033801+00:00",
+   "sha256": "26caf31791ed4cb602f55393145eb5bdccd85c3f9e36fa673a906dd111f4f5d6",
+   "path": "raw/pubmed_37824153.json",
+   "media_type": "application/json",
+   "license": "public-domain"
+  },
+  {
+   "provider": "pubmed_efetch",
+   "retrieved_at": "2026-12-29T17:49:18.033801+00:00",
+   "sha256": "4d2f740ad6f133ae283272595bf90cc8de591e987c67238dd94d7afe38448559",
+   "path": "raw/pubmed_28426621.json",
+   "media_type": "application/json",
+   "license": "public-domain"
+  },
+  {
+   "provider": "official_guideline_copy",
+   "retrieved_at": "2026-12-29T17:49:18.033801+00:00",
+   "sha256": "9239b4616fce656010941017e27b59205fb85f36b3e602980d51dc5619337160",
+   "path": "raw/acog700_due_date_full_text.txt",
+   "media_type": "text/plain",
+   "license": "host-copy"
+  },
+  {
+   "provider": "pubmed_efetch",
+   "retrieved_at": "2026-12-29T18:03:40.624123+00:00",
+   "sha256": "a41f25089c22b2b0c1b9ff80571e0abb91deacd5dd5c9fa51938a02ac329a51e",
+   "path": "raw/pubmed_34623079.json",
+   "media_type": "application/json",
+   "license": "public-domain"
+  },
+  {
+   "provider": "pubmed_efetch",
+   "retrieved_at": "2026-12-29T18:03:40.624123+00:00",
+   "sha256": "a8a28be365670d3361c7647580004de4bc4fdc9c14f4606bd043d5c0bc9a46b8",
+   "path": "raw/pubmed_28940095.json",
+   "media_type": "application/json",
+   "license": "public-domain"
+  }
+ ],
+ "providers": [
+  "pubmed_efetch",
+  "official_source",
+  "official_label",
+  "pmc_full_text",
+  "association_guideline_copy",
+  "official_guideline_copy"
+ ],
+ "content_hash": "c6dc81540158381a188fd5dea7ca26bcba3cd3d8c4927ace0f39b9e992bd76a8"
+}

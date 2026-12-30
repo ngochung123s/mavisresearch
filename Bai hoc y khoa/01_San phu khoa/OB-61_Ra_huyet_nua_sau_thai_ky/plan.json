@@ -1,0 +1,13 @@
+{
+ "code": "OB-61",
+ "sections": "0-14",
+ "case_evolving": 2,
+ "mechanism_chains": 5,
+ "images_per_visual_section": true,
+ "gates": [
+  "citation_audit 0 BLOCK, WARN listed",
+  "depth_check",
+  "pre_delivery_check"
+ ],
+ "no_push_no_stage_no_apkg": true
+}

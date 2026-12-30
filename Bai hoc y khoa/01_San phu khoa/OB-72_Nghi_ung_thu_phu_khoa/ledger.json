@@ -1,0 +1,92 @@
+{
+ "code": "OB-72",
+ "title": "KHI NGHI UNG THƯ PHỤ KHOA — RA HUYẾT SAU MÃN KINH, KHỐI NGHI ÁC VÀ TỔN THƯƠNG ÂM HỘ ÂM ĐẠO",
+ "profile": "disease",
+ "live_code_check": "ma moi theo chi dinh mo rong dot3 2026-12-29: OB-64..72, OGS-18, OGS-19; khong push/stage/APKG; kiem trong lai truoc stage",
+ "claims": [
+  {
+   "claim_id": "C1",
+   "pmid": 29683909,
+   "source": "ACOG Committee Opinion No. 734: The Role of Transvaginal Ultrasonography in Evaluating the Endometrium of Women With Postmenopausal Bleeding.",
+   "verification": "ABSTRACT_VERIFIED",
+   "scope": "abstract PubMed chứa số dạy; locator in dose_claims"
+  },
+  {
+   "claim_id": "C2",
+   "pmid": 25798986,
+   "source": "Practice Bulletin No. 149: Endometrial cancer.",
+   "verification": "FETCHED",
+   "scope": "abstract/metadata fetched via PubMed efetch 2026-12-29; full text not read, recorded in section 13"
+  },
+  {
+   "claim_id": "C3",
+   "pmid": 40744042,
+   "source": "ESGO-ESTRO-ESP guidelines for the management of patients with endometrial carcinoma: update 2025.",
+   "verification": "FETCHED",
+   "scope": "abstract/metadata fetched via PubMed efetch 2026-12-29; full text not read, recorded in section 13"
+  },
+  {
+   "claim_id": "C4",
+   "pmid": 37337978,
+   "source": "FIGO staging of endometrial cancer: 2023.",
+   "verification": "FETCHED",
+   "scope": "abstract/metadata fetched via PubMed efetch 2026-12-29; full text not read, recorded in section 13"
+  },
+  {
+   "claim_id": "C5",
+   "pmid": 37369376,
+   "source": "European Society of Gynaecological Oncology Guidelines for the Management of Patients with Vulvar Cancer - Update 2023.",
+   "verification": "FULL_TEXT_READ",
+   "scope": "TOÀN VĂN ĐÃ ĐỌC — PMC10359596; locator quotes in dose_claims"
+  },
+  {
+   "claim_id": "C6",
+   "pmid": 17601923,
+   "source": "ACOG Practice Bulletin. Management of adnexal masses.",
+   "verification": "FETCHED",
+   "scope": "abstract/metadata fetched via PubMed efetch 2026-12-29; full text not read, recorded in section 13"
+  }
+ ],
+ "images": [
+  {
+   "file": "01_ovarian_gross.jpg",
+   "source": "Wikimedia Commons",
+   "class": "fallback",
+   "caption_in_alt": true,
+   "eyeballed": true,
+   "url_traced": true
+  },
+  {
+   "file": "02_rcog_perineum.jpg",
+   "source": "RCOG (Royal College of Obstetricians and Gynaecologists), patient information perineal tears",
+   "class": "association",
+   "caption_in_alt": true,
+   "eyeballed": true,
+   "url_traced": true
+  },
+  {
+   "file": "03_acog_endometrial.jpg",
+   "source": "ACOG",
+   "class": "association",
+   "caption_in_alt": true,
+   "eyeballed": true,
+   "url_traced": true
+  }
+ ],
+ "association_images": 2,
+ "fallback_images": 1,
+ "dose_claims": [
+  {
+   "group": "Nội mạc 4 mm",
+   "source": 29683909,
+   "locator": "≤4 mm (ACOG CO734 abstract)",
+   "verification": "full text or abstract containing the exact number, read 2026-12-30"
+  },
+  {
+   "group": "CA125 ngưỡng 35 IU/mL",
+   "source": "RCOG GTG34",
+   "locator": "routinely used cut-off value of 35 iu/ml (RCOG GTG34 full text); NICE NG12 age-stratified thresholds",
+   "verification": "full text or abstract containing the exact number, read 2026-12-30"
+  }
+ ]
+}

@@ -798,7 +798,7 @@ Trên lý thuyết, điều này giống như đổi hướng của một cái p
 Việc đặt pessary không cần phẫu thuật, không cần gây mê, có thể làm ngoại trú và tháo ra dễ dàng.
 Đây là những ưu điểm khiến pessary từng được kỳ vọng nhiều.
 
-&emsp;**Tầng 4 — Quyết định:** Pessary được cân nhắc khi thai phụ từ chối hoặc không thể dùng progesterone và cerclage.
+&emsp;**Tầng 4 — Quyết định:** Từ chối hoặc không thể dùng progesterone và cerclage **không** làm pessary thành biện pháp thay thế được khuyến cáo; không đặt pessary thường quy, chỉ xét trong trial lâm sàng (xem §5.4).
 Tuy nhiên quyết định này phải dựa trên bằng chứng, không dựa trên sự tiện lợi của thủ thuật.
 
 &emsp;**Tầng 5 — Phản chứng:** Cơ chế nghe hợp lý không đồng nghĩa với hiệu quả thực tế.
@@ -896,11 +896,10 @@ Bài này nâng lên thành không khuyến cáo, theo đúng SMFM và ACOG 2026
 ACOG 2026 khuyến cáo mạnh chống pessary, bằng chứng chất lượng cao [NGOÀI ABSTRACT].
 NICE NG25 không khuyến cáo pessary ở bất kỳ chỗ nào trong guideline.
 ISUOG 2022 qua tóm tắt thứ cấp cũng chỉ cho pessary trong nghiên cứu [NGOÀI ABSTRACT].
-Pessary chỉ còn vai trò khi thai phụ từ chối cả progesterone và cerclage, hoặc khi cả 2 biện pháp đều không khả thi, và thai phụ đã được giải thích đầy đủ bằng chứng mâu thuẫn.
+Từ chối progesterone và cerclage **không** biến pessary thành biện pháp thay thế được khuyến cáo: bằng chứng TOPS và khuyến cáo SMFM/ACOG ở trên vẫn áp dụng, nên không đặt pessary thường quy kể cả khi thai phụ từ chối hai biện pháp kia; pessary chỉ xét trong bối cảnh trial lâm sàng nếu có.
 
 &emsp;**Ví dụ:** thai phụ 28 tuổi, đơn thai, CL 16 mm lúc 21 tuần, không tiền sử, từ chối dùng thuốc đặt âm đạo mỗi tối vì khó chịu và từ chối thủ thuật khâu vì sợ đau.
-Sau khi giải thích PECEP và TOPS, thai phụ vẫn muốn thử pessary.
-Đây là trường hợp duy nhất có thể cân nhắc pessary, với ghi chú rõ trong hồ sơ rằng thai phụ đã được tư vấn đầy đủ và tự nguyện lựa chọn.
+Sau khi giải thích PECEP và TOPS, vẫn **không** đặt pessary làm Plan B; thay vào đó theo dõi sát, tư vấn dấu hiệu báo động, hẹn đo lại CL và mở lại quyết định chung về progesterone ở mỗi lần khám, ghi rõ trong hồ sơ rằng thai phụ đã được tư vấn đầy đủ và tự nguyện từ chối.
 
 ---
 
@@ -985,7 +984,7 @@ Thai phụ đơn thai, 16 tới 24 tuần, đã đo CL qua ngã âm đạo
 
 2. **Bước 2 — Hỏi tiền sử:** Tiền sử quyết định thai phụ thuộc nhóm nào. Tiền sử sảy quý 2 do mở không đau dẫn tới nhánh cerclage theo tiền sử, tiền sử sinh non dẫn tới nhánh lựa chọn ngang nhau, không có tiền sử thì chỉ dựa vào CL.
 
-3. **Bước 3 — Đọc CL:** CL là con số quyết định biện pháp và thời điểm. Dưới 20 mm thì khuyến cáo mạnh, 21 tới 25 mm thì cân nhắc, trên 25 mm kèm tiền sử thì chọn giữa 2 biện pháp.
+3. **Bước 3 — Đọc CL:** CL là con số quyết định biện pháp và thời điểm. Không tiền sử: CL từ 20 mm trở xuống thì khuyến cáo mạnh progesterone, 21 tới 25 mm thì cân nhắc progesterone. **Có tiền sử sinh non tự phát và CL từ 25 mm trở xuống** (đo trong cửa sổ 16 tới 24 tuần) thì chọn giữa progesterone đặt âm đạo và cerclage theo siêu âm — hai lựa chọn ngang nhau, quyết định chung. CL trên 25 mm không tự nó kích hoạt lựa chọn progesterone/cerclage này. Lưu ý biên: một số guideline viết ngưỡng cerclage là CL **dưới** 25 mm; đúng 25 mm là điểm biên, quyết định chung theo phác đồ cơ sở đã chọn, không suy ngược thành trên 25 mm.
 
 4. **Bước 4 — Cổ tử cung đã mở chưa:** Nếu đã mở và màng ối lộ thì đây là nhánh cấp cứu, không còn là dự phòng thường quy nữa.
 
@@ -1023,9 +1022,11 @@ Sau đó tái khám định kỳ như thai kỳ nguy cơ cao, siêu âm thai đ�
 Kế hoạch tháo chỉ đã được ghi vào hồ sơ từ lúc đặt, tháo lúc 36 0/7 tới 37 6/7 tuần hoặc tháo ngay nếu chuyển dạ thật.
 Thai phụ cần biết rằng sau tháo chỉ theo kế hoạch, trung bình khoảng 13 ngày mới sinh và chỉ 11% sinh trong 48 giờ, nên không cần hoảng sợ khi tháo chỉ [NGOÀI ABSTRACT].
 
-![Siêu âm theo dõi sau cerclage ở 23+3 tuần, chỉ khâu còn tại chỗ quanh cổ tử cung; điểm dạy là theo dõi sau đặt gồm vị trí chỉ, chiều dài cổ tử cung, dấu hiệu nhiễm trùng và cơn co. Nguồn: Zagdon Keidar và cộng sự, Case Reports in Obstetrics and Gynecology 2026, Hình 4, PMC, CC-BY 4.0.](images/theo-doi-sau-cerclage.png)
+![Siêu âm theo dõi sau cerclage ở 23+3 tuần, chỉ khâu còn tại chỗ quanh cổ tử cung; điểm dạy là theo dõi sau đặt gồm vị trí chỉ, dấu hiệu nhiễm trùng và cơn co; không đo chiều dài cổ tử cung thường quy sau khâu, chỉ đo khi có chỉ định cụ thể. Nguồn: Zagdon Keidar và cộng sự, Case Reports in Obstetrics and Gynecology 2026, Hình 4, PMC, CC-BY 4.0.](images/theo-doi-sau-cerclage.png)
 
 ### 7.3. Theo dõi sau pessary [CỐT LÕI]
+
+&emsp;Mục này chỉ áp dụng cho người **đã** đặt pessary từ trước hoặc trong trial lâm sàng; nó không phải chỉ định đặt pessary mới, vì §5.4 và lưu đồ §6 đã bỏ pessary khỏi Plan B thường quy.
 
 &emsp;Sau khi đặt pessary, thai phụ được hướng dẫn cách nhận biết vòng bị lệch hoặc rơi ra.
 Tái khám sau 1 tới 2 tuần để kiểm tra vị trí vòng và loại trừ viêm âm đạo.

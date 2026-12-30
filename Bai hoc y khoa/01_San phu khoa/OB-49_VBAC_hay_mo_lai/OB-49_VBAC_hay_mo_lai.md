@@ -444,7 +444,7 @@ Rau tiền đạo + sẹo mổ cũ
 
 &emsp;Mổ lại chủ động khi sẹo cổ điển, tiền sử vỡ, rau tiền đạo hoặc cài răng lược, ngôi ngang, người bệnh chọn mổ lại sau tư vấn hoặc cơ sở không đủ điều kiện TOLAC.
 
-&emsp;Mốc mổ lại chủ động không biến chứng là sau 39 tuần 0 ngày [NGOÀI ABSTRACT] theo RCOG Green-top Guideline No. 45, để giảm bệnh hô hấp sơ sinh do mổ trước chuyển dạ, và chỉ mổ sớm hơn khi có chỉ định mẹ hoặc thai.
+&emsp;Mốc mổ lại chủ động không biến chứng là **không sớm hơn 39 tuần 0 ngày** (từ 39 tuần 0 ngày trở đi) [NGOÀI ABSTRACT] theo RCOG Green-top Guideline No. 45, để giảm bệnh hô hấp sơ sinh do mổ trước chuyển dạ, và chỉ mổ sớm hơn khi có chỉ định mẹ hoặc thai.
 
 &emsp;Sẹo cổ điển hoặc tiền sử vỡ tử cung là ngoại lệ không chờ mốc 39 tuần: ACOG Practice Bulletin No. 205 nêu cân nhắc sinh mổ chủ động ở 36 tuần 0 ngày đến 37 tuần 0 ngày [NGOÀI ABSTRACT], cá thể hóa theo lâm sàng, vì vỡ có thể xảy ra trước chuyển dạ (PMID: 30681543).
 
@@ -803,7 +803,7 @@ Sẹo cổ điển, chữ T/J, tiền sử vỡ, rau tiền đạo/cài răng l�
 - [ ] Vỡ ối trước lịch mổ: xác nhận với ê kíp liên quan.
 - [ ] Ra huyết trước lịch mổ: kiểm tra và ghi hồ sơ.
 - [ ] Giảm cử động thai: đánh giá lại khi diễn tiến đổi.
-- [ ] Lịch mổ quanh 39 tuần [NGOÀI ABSTRACT]: bàn giao rõ cho ca sau theo mốc đã ghi ở mục 5.
+- [ ] Lịch mổ lại chủ động không biến chứng: **không sớm hơn 39 tuần 0 ngày** [NGOÀI ABSTRACT], trừ khi có chỉ định mẹ/thai hoặc ngoại lệ sẹo cổ điển/tiền sử vỡ ở mục 5.5; bàn giao rõ mốc đã chốt cho ca sau.
 - [ ] Mổ sớm sẹo cổ điển: tư vấn người bệnh bằng ngôn ngữ dễ hiểu.
 - [ ] Hai sẹo đoạn dưới: đối chiếu kế hoạch đã chốt.
 - [ ] Sẹo dọc đoạn dưới: ghi mốc đổi kế hoạch.
@@ -905,7 +905,7 @@ Sẹo cổ điển, chữ T/J, tiền sử vỡ, rau tiền đạo/cài răng l�
 
 &emsp;Nhãn kiểm chứng ở mục 14 đã hạ xuống đúng phạm vi đã đọc: ACOG Practice Bulletin No. 205 là NGOÀI ABSTRACT vì chưa đọc toàn văn guideline, nên các ngưỡng và điều kiện lấy từ nguồn này phải đối chiếu toàn văn hoặc phác đồ cơ sở trước khi áp dụng.
 
-&emsp;Từ vòng sửa 3, nhãn [NGOÀI ABSTRACT] được gắn ngay tại chỗ tỉ lệ thành công 60 đến 80 trong 100, cấm misoprostol, mốc mổ sẹo cổ điển 36 tuần 0 ngày đến 37 tuần 0 ngày, khoảng cách sinh dưới 18 tháng và nhận định ACOG chưa chốt trần oxytocin; mốc mổ lại sau 39 tuần 0 ngày và mốc cảnh báo oxytocin 20 miliđơn vị mỗi phút theo RCOG Green-top Guideline No. 45 cũng gắn nhãn tại chỗ vì hồ sơ bài chưa ghi nhận đã đọc toàn văn guideline này. Số Landon không gắn nhãn này vì có trong abstract.
+&emsp;Từ vòng sửa 3, nhãn [NGOÀI ABSTRACT] được gắn ngay tại chỗ tỉ lệ thành công 60 đến 80 trong 100, cấm misoprostol, mốc mổ sẹo cổ điển 36 tuần 0 ngày đến 37 tuần 0 ngày, khoảng cách sinh dưới 18 tháng và nhận định ACOG chưa chốt trần oxytocin; mốc mổ lại không sớm hơn 39 tuần 0 ngày và mốc cảnh báo oxytocin 20 miliđơn vị mỗi phút theo RCOG Green-top Guideline No. 45 cũng gắn nhãn tại chỗ vì hồ sơ bài chưa ghi nhận đã đọc toàn văn guideline này. Số Landon không gắn nhãn này vì có trong abstract.
 
 &emsp;Citation audit của bản này có 0 BLOCK và 6 WARN, liệt kê đầy đủ từng occurrence như sau.
 

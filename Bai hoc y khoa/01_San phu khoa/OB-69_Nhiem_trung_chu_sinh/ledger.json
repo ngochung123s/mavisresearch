@@ -1,0 +1,116 @@
+{
+ "code": "OB-69",
+ "title": "NHIỄM TRÙNG CHU SINH — SÀNG LỌC, PHÒNG LÂY TRUYỀN MẸ CON VÀ KẾ HOẠCH SƠ SINH",
+ "profile": "disease",
+ "live_code_check": "ma moi theo chi dinh mo rong dot3 2026-12-29: OB-64..72, OGS-18, OGS-19; khong push/stage/APKG; kiem trong lai truoc stage",
+ "claims": [
+  {
+   "claim_id": "C1",
+   "pmid": 21088663,
+   "source": "Prevention of perinatal group B streptococcal disease--revised guidelines from CDC, 2010.",
+   "verification": "FETCHED",
+   "scope": "abstract/metadata fetched via PubMed efetch 2026-12-29; full text not read, recorded in section 13"
+  },
+  {
+   "claim_id": "C2",
+   "pmid": 34259475,
+   "source": "Considerations and Recommendations for Pregnancy and Postpartum Care for People Living With Human Immunodeficiency Virus.",
+   "verification": "FETCHED",
+   "scope": "abstract/metadata fetched via PubMed efetch 2026-12-29; full text not read, recorded in section 13"
+  },
+  {
+   "claim_id": "C3",
+   "pmid": 37590986,
+   "source": "Viral Hepatitis in Pregnancy: ACOG Clinical Practice Guideline No. 6.",
+   "verification": "FETCHED",
+   "scope": "abstract/metadata fetched via PubMed efetch 2026-12-29; full text not read, recorded in section 13"
+  },
+  {
+   "claim_id": "C4",
+   "pmid": 26902990,
+   "source": "Diagnosis and antenatal management of congenital cytomegalovirus infection.",
+   "verification": "ABSTRACT_VERIFIED",
+   "scope": "abstract PubMed chứa số dạy; locator in dose_claims"
+  },
+  {
+   "claim_id": "C5",
+   "pmid": 14551005,
+   "source": "Prenatal screening for infectious diseases and opportunities for prevention.",
+   "verification": "FETCHED",
+   "scope": "abstract/metadata fetched via PubMed efetch 2026-12-29; full text not read, recorded in section 13"
+  },
+  {
+   "claim_id": "C6",
+   "pmid": 28190290,
+   "source": "WHO recommendations on antenatal care for a positive pregnancy experience-going beyond survival.",
+   "verification": "FETCHED",
+   "scope": "abstract/metadata fetched via PubMed efetch 2026-12-29; full text not read, recorded in section 13"
+  }
+ ],
+ "images": [
+  {
+   "file": "01_gbs_agar.jpg",
+   "source": "Wikimedia Commons giáo dục y tế",
+   "class": "fallback",
+   "caption_in_alt": true,
+   "eyeballed": true,
+   "url_traced": true
+  },
+  {
+   "file": "02_hiv_nih.png",
+   "source": "NIH BioArt qua Wikimedia Commons",
+   "class": "association",
+   "caption_in_alt": true,
+   "eyeballed": true,
+   "url_traced": true
+  },
+  {
+   "file": "03_immunization.jpg",
+   "source": "Wikimedia Commons giáo dục y tế",
+   "class": "fallback",
+   "caption_in_alt": true,
+   "eyeballed": true,
+   "url_traced": true
+  }
+ ],
+ "association_images": 1,
+ "fallback_images": 2,
+ "dose_claims": [
+  {
+   "group": "Benzathine penicillin 2,4 triệu, liều hai cách 1 tuần, 3 liều cách 1 tuần, mốc 30 ngày, aciclovir 400 mg x3 từ 36 tuần",
+   "source": 34292926,
+   "locator": "benzathine penicillin G 2.4 million units IM; second dose 1 week after initial in early syphilis pregnancy; late latent 3 doses at 1-week intervals; treatment <30 days before delivery high risk; acyclovir 400 mg orally 3 times/day starting at 36 weeks (CDC STI full text PMC8344968)",
+   "verification": "full text or abstract containing the exact number, read 2026-12-30"
+  },
+  {
+   "group": "GBS sàng lọc 36 0/7-37 6/7, dự phòng ít nhất 4 giờ",
+   "source": 31977795,
+   "locator": "screening 36 0/7-37 6/7 weeks; prophylaxis ≥4 h (ACOG CO797 abstract)",
+   "verification": "full text or abstract containing the exact number, read 2026-12-30"
+  },
+  {
+   "group": "Penicillin G/ampicillin/cefazolin/clindamycin/vancomycin dự phòng GBS",
+   "source": "CDC GBS tool",
+   "locator": "penicillin G 5 million units IV then 2.5-3.0 million units every 4 h; ampicillin 2 g then 1 g every 4 h; cefazolin 2 g then 1 g every 8 h; clindamycin 900 mg every 8 h; vancomycin 20 mg/kg every 8 h max 2 g (CDC clinical tool)",
+   "verification": "full text or abstract containing the exact number, read 2026-12-30"
+  },
+  {
+   "group": "Vắc xin + HBIG trong 12 giờ đầu",
+   "source": 29939980,
+   "locator": "HepB vaccine + HBIG within 12 hours of birth for infants of HBsAg-positive mothers (ACIP full text PMC5837403)",
+   "verification": "full text or abstract containing the exact number, read 2026-12-30"
+  },
+  {
+   "group": "CMV chọc ối từ 21 tuần và ít nhất 6 tuần sau nhiễm",
+   "source": 26902990,
+   "locator": "amniocentesis from 21 weeks and 6 weeks after infection (abstract)",
+   "verification": "full text or abstract containing the exact number, read 2026-12-30"
+  },
+  {
+   "group": "HIV RNA trên 1.000 bản sao/mL bàn mổ chương trình",
+   "source": "clinicalinfo.hiv.gov",
+   "locator": "HIV RNA >1,000 copies/mL or unknown near delivery: scheduled cesarean at 38 weeks (HHS perinatal guidelines, clinicalinfo.hiv.gov)",
+   "verification": "full text or abstract containing the exact number, read 2026-12-30"
+  }
+ ]
+}

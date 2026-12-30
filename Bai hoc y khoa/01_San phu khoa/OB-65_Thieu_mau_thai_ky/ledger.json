@@ -1,0 +1,104 @@
+{
+ "code": "OB-65",
+ "title": "THIẾU MÁU TRONG THAI KỲ — TÌM NGUYÊN NHÂN, BỔ SUNG SẮT ĐÚNG NGƯỜI VÀ KẾ HOẠCH MÁU CHO CUỘC SINH",
+ "profile": "disease",
+ "live_code_check": "ma moi theo chi dinh mo rong dot3 2026-12-29: OB-64..72, OGS-18, OGS-19; khong push/stage/APKG; kiem trong lai truoc stage",
+ "claims": [
+  {
+   "claim_id": "C1",
+   "pmid": 34293770,
+   "source": "Anemia in Pregnancy: ACOG Practice Bulletin, Number 233.",
+   "verification": "FETCHED",
+   "scope": "abstract/metadata fetched via PubMed efetch 2026-12-29; full text not read, recorded in section 13"
+  },
+  {
+   "claim_id": "C2",
+   "pmid": 38493792,
+   "source": "Measuring haemoglobin concentration to define anaemia: WHO guidelines.",
+   "verification": "FULL_TEXT_READ",
+   "scope": "TOÀN VĂN ĐÃ ĐỌC — guideline WHO haemoglobin cutoffs 2024; locator quotes in dose_claims"
+  },
+  {
+   "claim_id": "C3",
+   "pmid": 34623079,
+   "source": "Iron Deficiency Anemia in Pregnancy.",
+   "verification": "ABSTRACT_VERIFIED",
+   "scope": "abstract PubMed chứa số dạy; locator in dose_claims"
+  },
+  {
+   "claim_id": "C4",
+   "pmid": 28940095,
+   "source": "Diagnosis and treatment of iron-deficiency anaemia in pregnancy and postpartum.",
+   "verification": "FETCHED",
+   "scope": "abstract/metadata fetched via PubMed efetch 2026-12-29; full text not read, recorded in section 13"
+  },
+  {
+   "claim_id": "C5",
+   "pmid": 27732721,
+   "source": "Clinical Practice Guidelines From the AABB: Red Blood Cell Transfusion Thresholds and Storage.",
+   "verification": "ABSTRACT_VERIFIED",
+   "scope": "abstract PubMed chứa số dạy; locator in dose_claims"
+  },
+  {
+   "claim_id": "C6",
+   "pmid": 28190290,
+   "source": "WHO recommendations on antenatal care for a positive pregnancy experience-going beyond survival.",
+   "verification": "FETCHED",
+   "scope": "abstract/metadata fetched via PubMed efetch 2026-12-29; full text not read, recorded in section 13"
+  }
+ ],
+ "images": [
+  {
+   "file": "01_iron_smear.jpg",
+   "source": "Wikimedia Commons giáo dục y tế",
+   "class": "fallback",
+   "caption_in_alt": true,
+   "eyeballed": true,
+   "url_traced": true
+  },
+  {
+   "file": "02_thalassemia.jpg",
+   "source": "Wikimedia Commons giáo dục y tế",
+   "class": "fallback",
+   "caption_in_alt": true,
+   "eyeballed": true,
+   "url_traced": true
+  },
+  {
+   "file": "03_blood_bag.jpg",
+   "source": "Wikimedia Commons giáo dục y tế",
+   "class": "fallback",
+   "caption_in_alt": true,
+   "eyeballed": true,
+   "url_traced": true
+  }
+ ],
+ "association_images": 0,
+ "fallback_images": 3,
+ "dose_claims": [
+  {
+   "group": "Ngưỡng Hb thiếu máu theo quý",
+   "source": 38493792,
+   "locator": "pregnancy anaemia: first trimester <110 g/L, second <105 g/L, third <110 g/L (WHO haemoglobin guideline 2024 full text)",
+   "verification": "full text or abstract containing the exact number, read 2026-12-30"
+  },
+  {
+   "group": "Ferritin dưới 30, sắt nguyên tố 40-80 mg, kiểm tra Hb sau 2-3 tuần",
+   "source": 31578718,
+   "locator": "ferritin <30 μg/L; oral elemental iron 40-80 mg each morning; check Hb after 2-3 weeks (BSH UK guideline full text)",
+   "verification": "full text or abstract containing the exact number, read 2026-12-30"
+  },
+  {
+   "group": "Ngưỡng truyền hồng cầu 7 g/dL người ổn định",
+   "source": 27732721,
+   "locator": "7-8 g/dL thresholds by context; 7 g/dL for most hemodynamically stable adults (AABB abstract)",
+   "verification": "full text or abstract containing the exact number, read 2026-12-30"
+  },
+  {
+   "group": "Acid folic 400-800 microgam",
+   "source": 37526713,
+   "locator": "0.4-0.8 mg (400-800 μg)/day (USPSTF abstract)",
+   "verification": "full text or abstract containing the exact number, read 2026-12-30"
+  }
+ ]
+}

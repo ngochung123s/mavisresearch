@@ -1,0 +1,453 @@
+{
+ "schema_version": "1.0",
+ "created_at": "2026-12-29T17:43:32.849748+00:00",
+ "records": {
+  "pmid:40878294": {
+   "id": "pmid:40878294",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1093/eurheartj/ehaf193"
+   },
+   "title": "2025 ESC Guidelines for the management of cardiovascular disease and pregnancy.",
+   "abstract": "Scope summary grounded only in fetched title, journal and publication type; no abstract in fetched record. 2025 ESC Guidelines for the management of cardiovascular disease and pregnancy.\n\n[VI] Phạm vi theo tiêu đề và abstract PubMed: Hướng dẫn ESC về bệnh tim mạch trong thai kỳ, phân tầng nguy cơ, thuốc, kế hoạch sinh và theo dõi sau sinh. Chi tiết khuyến cáo và số liệu nằm trong toàn văn chưa đọc, không suy ra từ abstract này.",
+   "topics": [
+    "cardiovascular disease",
+    "pregnancy",
+    "ESC guideline",
+    "bệnh tim mạch",
+    "thai kỳ",
+    "hướng dẫn ESC"
+   ],
+   "journal": "European heart journal",
+   "year": 2025,
+   "publication_types": [
+    "Journal Article"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:43:32.849748+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed",
+    "manual-vi-summary"
+   ],
+   "metadata_checked_at": "2026-12-29T17:43:32.849748+00:00",
+   "raw_sha256": [
+    "2d9f7b542f1ccaea8b17368f9cd6f79d0bc916c90dee83e09d68f763b00523c8"
+   ],
+   "verification_label": "FETCHED — abstract/metadata PubMed, chưa đọc toàn văn"
+  },
+  "pmid:31022123": {
+   "id": "pmid:31022123",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1097/aog.0000000000003243"
+   },
+   "title": "ACOG Practice Bulletin No. 212: Pregnancy and Heart Disease.",
+   "abstract": "Maternal heart disease has emerged as a major threat to safe motherhood and women's long-term cardiovascular health. In the United States, disease and dysfunction of the heart and vascular system as \"cardiovascular disease\" is now the leading cause of death in pregnant women and women in the postpartum period () accounting for 4.23 deaths per 100,000 live births, a rate almost twice that of the United Kingdom (). The most recent data indicate that cardiovascular diseases constitute 26.5% of U.S. pregnancy-related deaths (). Of further concern are the disparities in cardiovascular disease outcomes, with higher rates of morbidity and mortality among nonwhite and lower-income women. Contributing factors include barriers to prepregnancy cardiovascular disease assessment, missed opportunities to identify cardiovascular disease risk factors during prenatal care, gaps in high-risk intrapartum care, and delays in recognition of cardiovascular disease symptoms during the puerperium. The purpose of this document is to 1) describe the prevalence and effect of heart disease among pregnant and postpartum women; 2) provide guidance for early antepartum and postpartum risk factor identification and modification; 3) outline common cardiovascular disorders that cause morbidity and mortality during pregnancy and the puerperium; 4) describe recommendations for care for pregnant and postpartum women with preexisting or new-onset acquired heart disease; and 5) present a comprehensive interpregnancy care plan for women with heart disease.\n\n[VI] Phạm vi theo tiêu đề và abstract PubMed: Hướng dẫn ACOG về thai kỳ và bệnh tim, phân tầng nguy cơ và quản lý đa chuyên khoa. Chi tiết khuyến cáo và số liệu nằm trong toàn văn chưa đọc, không suy ra từ abstract này.",
+   "topics": [
+    "heart disease",
+    "pregnancy",
+    "bệnh tim",
+    "thai kỳ"
+   ],
+   "journal": "Obstetrics and gynecology",
+   "year": 2019,
+   "publication_types": [
+    "Practice Guideline",
+    "Journal Article"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:43:32.849748+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed",
+    "manual-vi-summary"
+   ],
+   "metadata_checked_at": "2026-12-29T17:43:32.849748+00:00",
+   "raw_sha256": [
+    "75c5e249f8d4d446eb43b57a66470daee26ecebde69d1eb958f13ae7988d1b2f"
+   ],
+   "official_source": {
+    "authority_verified": true,
+    "document_type": "Practice Guideline",
+    "current_version": true
+   },
+   "verification_label": "FETCHED — abstract/metadata PubMed, chưa đọc toàn văn"
+  },
+  "pmid:30575676": {
+   "id": "pmid:30575676",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1097/aog.0000000000003020"
+   },
+   "title": "ACOG Practice Bulletin No. 203: Chronic Hypertension in Pregnancy.",
+   "abstract": "Chronic hypertension is present in 0.9-1.5% of pregnant women () and may result in significant maternal, fetal, and neonatal morbidity and mortality. The rate of maternal chronic hypertension increased by 67% from 2000 to 2009, with the largest increase (87%) among African American women. This increase is largely secondary to the obesity epidemic and increasing maternal age (). The trend is expected to continue.The purpose of this document is to clarify the criteria used to define and diagnose chronic hypertension before or during pregnancy, to review the effects of chronic hypertension on pregnancy and vice versa, and to appraise the available evidence for management options. The purpose of these revised best practice recommendations is to provide a rational approach to chronic hypertension in pregnancy based on new research data and relevant pathophysiologic and pharmacologic considerations.\n\n[VI] Phạm vi theo tiêu đề và abstract PubMed: Hướng dẫn ACOG về tăng huyết áp mạn trong thai, mục tiêu huyết áp, thuốc an toàn và dự phòng tiền sản giật chồng thêm. Chi tiết khuyến cáo và số liệu nằm trong toàn văn chưa đọc, không suy ra từ abstract này.",
+   "topics": [
+    "chronic hypertension",
+    "pregnancy",
+    "tăng huyết áp mạn",
+    "thai kỳ"
+   ],
+   "journal": "Obstetrics and gynecology",
+   "year": 2019,
+   "publication_types": [
+    "Practice Guideline",
+    "Journal Article"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:43:32.849748+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed",
+    "manual-vi-summary"
+   ],
+   "metadata_checked_at": "2026-12-29T17:43:32.849748+00:00",
+   "raw_sha256": [
+    "1fb882eab9dfd963268b6fd3dc44f0a1ed3d71646ab5ca9167085082df66e413"
+   ],
+   "official_source": {
+    "authority_verified": true,
+    "document_type": "Practice Guideline",
+    "current_version": true
+   },
+   "verification_label": "FETCHED — abstract/metadata PubMed, chưa đọc toàn văn"
+  },
+  "pmid:32443079": {
+   "id": "pmid:32443079",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1097/aog.0000000000003891"
+   },
+   "title": "Gestational Hypertension and Preeclampsia: ACOG Practice Bulletin, Number 222.",
+   "abstract": "Hypertensive disorders of pregnancy constitute one of the leading causes of maternal and perinatal mortality worldwide. It has been estimated that preeclampsia complicates 2-8% of pregnancies globally (). In Latin America and the Caribbean, hypertensive disorders are responsible for almost 26% of maternal deaths, whereas in Africa and Asia they contribute to 9% of deaths. Although maternal mortality is much lower in high-income countries than in developing countries, 16% of maternal deaths can be attributed to hypertensive disorders (). In the United States, the rate of preeclampsia increased by 25% between 1987 and 2004 (). Moreover, in comparison with women giving birth in 1980, those giving birth in 2003 were at 6.7-fold increased risk of severe preeclampsia (). This complication is costly: one study reported that in 2012 in the United States, the estimated cost of preeclampsia within the first 12 months of delivery was $2.18 billion ($1.03 billion for women and $1.15 billion for infants), which was disproportionately borne by premature births (). This Practice Bulletin will provide guidelines for the diagnosis and management of gestational hypertension and preeclampsia.\n\n[VI] Phạm vi theo tiêu đề và abstract PubMed: Hướng dẫn ACOG về tăng huyết áp thai kỳ và tiền sản giật, phân biệt mạn tính với mới khởi phát và xử trí dấu nặng. Chi tiết khuyến cáo và số liệu nằm trong toàn văn chưa đọc, không suy ra từ abstract này.",
+   "topics": [
+    "gestational hypertension",
+    "preeclampsia",
+    "tăng huyết áp thai kỳ",
+    "tiền sản giật"
+   ],
+   "journal": "Obstetrics and gynecology",
+   "year": 2020,
+   "publication_types": [
+    "Practice Guideline",
+    "Journal Article"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:43:32.849748+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed",
+    "manual-vi-summary"
+   ],
+   "metadata_checked_at": "2026-12-29T17:43:32.849748+00:00",
+   "raw_sha256": [
+    "6d0ca535adc21d2c0c81fef1a1e9acde1668e9e26a6d7f613bf0e507299faf49"
+   ],
+   "official_source": {
+    "authority_verified": true,
+    "document_type": "Practice Guideline",
+    "current_version": true
+   },
+   "verification_label": "FETCHED — abstract/metadata PubMed, chưa đọc toàn văn"
+  },
+  "pmid:34585084": {
+   "id": "pmid:34585084",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1016/j.mayocpiqo.2021.08.004"
+   },
+   "title": "Interconception Care for Primary Care Providers: Consensus Recommendations on Preconception and Postpartum Management of Reproductive-Age Patients With Medical Comorbidities.",
+   "abstract": "Severe maternal morbidity and mortality continue to increase in the United States, largely owing to chronic and newly diagnosed medical comorbidities. Interconception care, or care and management of medical conditions between pregnancies, can improve chronic disease control before, during, and after pregnancy. It is a crucial and time-sensitive intervention that can decrease maternal morbidity and mortality and improve overall health. Despite these potential benefits, interconception care has not been well implemented by the primary care community. Furthermore, there is a lack of guidelines for optimizing preconception chronic disease, risk stratifying postpartum chronic diseases, and recommending general collaborative management principles for reproductive-age patients in the period between pregnancies. As a result, many primary care providers, especially those without obstetric training, are unclear about their specific role in interconception care and may be unsure of effective methods for collaborating with obstetric care providers. In particular, internal medicine physicians, the largest group of primary care physicians, may lack sufficient clinical exposure to medical conditions in the obstetric population during their residency training and may feel uncomfortable in caring for these patients in their subsequent practice. The objective of this article is to review concepts around interconception care, focusing specifically on preconception care for patients with chronic medical conditions (eg, chronic hypertension, chronic diabetes mellitus, chronic kidney disease, venous thromboembolism, and obesity) and postpartum care for those with medically complicated pregnancies (eg, hypertensive disorders of pregnancy, gestational diabetes mellitus, excessive gestational weight gain, peripartum cardiomyopathy, and peripartum mood disorders). We also provide a pragmatic checklist for preconception and postpartum management.\n\n[VI] Phạm vi theo tiêu đề và abstract PubMed: Đồng thuận chăm sóc giữa các thai kỳ cho người có bệnh mạn, tối ưu trước thụ thai và sau sinh ở tuyến chăm sóc ban đầu. Chi tiết khuyến cáo và số liệu nằm trong toàn văn chưa đọc, không suy ra từ abstract này.",
+   "topics": [
+    "interconception care",
+    "medical comorbidities",
+    "chăm sóc giữa thai kỳ",
+    "bệnh kèm"
+   ],
+   "journal": "Mayo Clinic proceedings. Innovations, quality & outcomes",
+   "year": 2021,
+   "publication_types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:43:32.849748+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed",
+    "manual-vi-summary"
+   ],
+   "metadata_checked_at": "2026-12-29T17:43:32.849748+00:00",
+   "raw_sha256": [
+    "ffefefd34dabcd19a094820e984ad11dd59132c1811817b1844b276aeddf74ba"
+   ],
+   "verification_label": "TOÀN VĂN ĐÃ ĐỌC — PMC8452893"
+  },
+  "pmid:34293770": {
+   "id": "pmid:34293770",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1097/aog.0000000000004477"
+   },
+   "title": "Anemia in Pregnancy: ACOG Practice Bulletin, Number 233.",
+   "abstract": "Anemia, the most common hematologic abnormality, is a reduction in the concentration of erythrocytes or hemoglobin in blood. The two most common causes of anemia in pregnancy and the puerperium are iron deficiency and acute blood loss. Iron requirements increase during pregnancy, and a failure to maintain sufficient levels of iron may result in adverse maternal-fetal consequences. The purpose of this document is to provide a brief overview of the causes of anemia in pregnancy, review iron requirements, and provide recommendations for screening and clinical management of anemia during pregnancy.\n\n[VI] Phạm vi theo tiêu đề và abstract PubMed: Hướng dẫn ACOG về thiếu máu thai kỳ, sàng lọc, tìm nguyên nhân, bổ sung sắt và chỉ định truyền máu. Chi tiết khuyến cáo và số liệu nằm trong toàn văn chưa đọc, không suy ra từ abstract này.",
+   "topics": [
+    "anemia in pregnancy",
+    "iron deficiency",
+    "transfusion",
+    "thiếu máu thai kỳ",
+    "thiếu sắt",
+    "truyền máu"
+   ],
+   "journal": "Obstetrics and gynecology",
+   "year": 2021,
+   "publication_types": [
+    "Journal Article"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:43:32.849748+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed",
+    "manual-vi-summary"
+   ],
+   "metadata_checked_at": "2026-12-29T17:43:32.849748+00:00",
+   "raw_sha256": [
+    "11c00752792ea0a1af9f426dd3572517e104d5c27fb49cd7f96f25fe9b3912b1"
+   ],
+   "verification_label": "FETCHED — abstract/metadata PubMed, chưa đọc toàn văn"
+  },
+  "pmid:35363951": {
+   "id": "pmid:35363951",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1056/NEJMoa2201295"
+   },
+   "title": "Treatment for Mild Chronic Hypertension during Pregnancy.",
+   "abstract": "The benefits and safety of the treatment of mild chronic hypertension (blood pressure, <160/100 mm Hg) during pregnancy are uncertain. Data are needed on whether a strategy of targeting a blood pressure of less than 140/90 mm Hg reduces the incidence of adverse pregnancy outcomes without compromising fetal growth. In this open-label, multicenter, randomized trial, we assigned pregnant women with mild chronic hypertension and singleton fetuses at a gestational age of less than 23 weeks to receive antihypertensive medications recommended for use in pregnancy (active-treatment group) or to receive no such treatment unless severe hypertension (systolic pressure, ≥160 mm Hg; or diastolic pressure, ≥105 mm Hg) developed (control group). The primary outcome was a composite of preeclampsia with severe features, medically indicated preterm birth at less than 35 weeks' gestation, placental abruption, or fetal or neonatal death. The safety outcome was small-for-gestational-age birth weight below the 10th percentile for gestational age. Secondary outcomes included composites of serious neonatal or maternal complications, preeclampsia, and preterm birth. A total of 2408 women were enrolled in the trial. The incidence of a primary-outcome event was lower in the active-treatment group than in the control group (30.2% vs. 37.0%), for an adjusted risk ratio of 0.82 (95% confidence interval [CI], 0.74 to 0.92; P<0.001). The percentage of small-for-gestational-age birth weights below the 10th percentile was 11.2% in the active-treatment group and 10.4% in the control group (adjusted risk ratio, 1.04; 95% CI, 0.82 to 1.31; P = 0.76). The incidence of serious maternal complications was 2.1% and 2.8%, respectively (risk ratio, 0.75; 95% CI, 0.45 to 1.26), and the incidence of severe neonatal complications was 2.0% and 2.6% (risk ratio, 0.77; 95% CI, 0.45 to 1.30). The incidence of any preeclampsia in the two groups was 24.4% and 31.1%, respectively (risk ratio, 0.79; 95% CI, 0.69 to 0.89), and the incidence of preterm birth was 27.5% and 31.4% (risk ratio, 0.87; 95% CI, 0.77 to 0.99). In pregnant women with mild chronic hypertension, a strategy of targeting a blood pressure of less than 140/90 mm Hg was associated with better pregnancy outcomes than a strategy of reserving treatment only for severe hypertension, with no increase in the risk of small-for-gestational-age birth weight. (Funded by the National Heart, Lung, and Blood Institute; CHAP ClinicalTrials.gov number, NCT02299414.).\n\n[VI] Phạm vi theo tiêu đề và nguồn đã đọc: Thử nghiệm điều trị tăng huyết áp mạn nhẹ trong thai kỳ so sánh mục tiêu huyết áp chặt hơn với chờ ngưỡng nặng. Chi tiết số liệu đối chiếu toàn văn hoặc abstract chứa đúng số, ghi locator trong ledger.",
+   "topics": [
+    "chronic hypertension",
+    "pregnancy trial",
+    "tăng huyết áp mạn",
+    "thử nghiệm thai kỳ"
+   ],
+   "journal": "The New England journal of medicine",
+   "year": 2022,
+   "publication_types": [
+    "Journal Article",
+    "Multicenter Study",
+    "Randomized Controlled Trial"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:43:32.849748+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed",
+    "manual-vi-summary"
+   ],
+   "metadata_checked_at": "2026-12-29T17:43:32.849748+00:00",
+   "raw_sha256": [
+    "d771b1f19ddc7ea93ec93764bbea0bae41c07aa268aa1a76df192e8ae943237a"
+   ],
+   "official_source": {
+    "authority_verified": true,
+    "document_type": "Journal Article",
+    "current_version": true
+   },
+   "verification_label": "TOÀN VĂN ĐÃ ĐỌC — PMC9575330"
+  },
+  "pmid:39225514": {
+   "id": "pmid:39225514",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1080/14656566.2024.2398602"
+   },
+   "title": "Pharmacotherapeutic options for the treatment of hypertension in pregnancy.",
+   "abstract": "Hypertensive disorders of pregnancy affect approximately one in 10 pregnancies and are associated with increased risk of adverse fetal, neonatal and maternal outcomes. There is strong evidence that effective treatment of hypertension (blood pressure ≥ 140/90 mmHg), and enhanced monitoring throughout pregnancy reduces these risks. This article provides a contemporaneous review of treatment of hypertension in pregnancy with antihypertensive agents. We completed a systematic search and review of all meta-analyses and systematic reviews of studies comparing antihypertensives for treatment of pregnancy hypertension in the last five years. We provide a clinically focused summary of when to treat hypertension in pregnancy and which antihypertensive agents can be offered. Special scenarios reviewed include treatment-resistant hypertension and pre-pregnancy antihypertensive optimization. Several antihypertensives are considered safe and are known to be effective for treatment of hypertension in pregnancy. Given the current uncertainty as to which antihypertensive(s) are superior for treatment of hypertension in pregnancy, women should be counselled and offered a range of antihypertensive options in keeping with evidence on clinical effectiveness, local context and availability of antihypertensive(s), potential side effect profile, and women's preference. Further research is required to help guide clinical decision making, and move toward personalized treatment.\n\n[VI] Phạm vi theo tiêu đề và nguồn đã đọc: Tổng quan thuốc điều trị tăng huyết áp trong thai kỳ, phân biệt ngưỡng chẩn đoán, ngưỡng nặng và lựa chọn thuốc duy trì. Chi tiết số liệu đối chiếu toàn văn hoặc abstract chứa đúng số, ghi locator trong ledger.",
+   "topics": [
+    "hypertension",
+    "pregnancy pharmacotherapy",
+    "tăng huyết áp",
+    "thuốc thai kỳ"
+   ],
+   "journal": "Expert opinion on pharmacotherapy",
+   "year": 2024,
+   "publication_types": [
+    "Journal Article",
+    "Review"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:43:32.849748+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed",
+    "manual-vi-summary"
+   ],
+   "metadata_checked_at": "2026-12-29T17:43:32.849748+00:00",
+   "raw_sha256": [
+    "34855419a5f40f1c046311417c982c797081475869890f94547b0e148f6ba61a"
+   ],
+   "official_source": {
+    "authority_verified": true,
+    "document_type": "Journal Article",
+    "current_version": true
+   },
+   "verification_label": "TOÀN VĂN ĐÃ ĐỌC — PMC11881908"
+  },
+  "pmid:34581729": {
+   "id": "pmid:34581729",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1001/jama.2021.14781"
+   },
+   "title": "Aspirin Use to Prevent Preeclampsia and Related Morbidity and Mortality: US Preventive Services Task Force Recommendation Statement.",
+   "abstract": "Preeclampsia is one of the most serious health problems that affect pregnant persons. It is a complication in approximately 4% of pregnancies in the US and contributes to both maternal and infant morbidity and mortality. Preeclampsia also accounts for 6% of preterm births and 19% of medically indicated preterm births in the US. There are racial and ethnic disparities in the prevalence of and mortality from preeclampsia. Non-Hispanic Black women are at greater risk for developing preeclampsia than other women and experience higher rates of maternal and infant morbidity and perinatal mortality. To update its 2014 recommendation, the USPSTF commissioned a systematic review to evaluate the effectiveness of low-dose aspirin use to prevent preeclampsia. Pregnant persons at high risk for preeclampsia who have no prior adverse effects with or contraindications to low-dose aspirin. The USPSTF concludes with moderate certainty that there is a substantial net benefit of daily low-dose aspirin use to reduce the risk for preeclampsia, preterm birth, small for gestational age/intrauterine growth restriction, and perinatal mortality in pregnant persons at high risk for preeclampsia. The USPSTF recommends the use of low-dose aspirin (81 mg/d) as preventive medication for preeclampsia after 12 weeks of gestation in persons who are at high risk for preeclampsia. (B recommendation).\n\n[VI] Phạm vi theo tiêu đề và nguồn đã đọc: Khuyến cáo USPSTF về aspirin liều thấp dự phòng tiền sản giật ở người nguy cơ cao, cân bằng lợi ích và nguy cơ chảy máu. Chi tiết số liệu đối chiếu toàn văn hoặc abstract chứa đúng số, ghi locator trong ledger.",
+   "topics": [
+    "aspirin",
+    "preeclampsia prevention",
+    "aspirin",
+    "dự phòng tiền sản giật"
+   ],
+   "journal": "JAMA",
+   "year": 2021,
+   "publication_types": [
+    "Journal Article",
+    "Practice Guideline",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:43:32.849748+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed",
+    "manual-vi-summary"
+   ],
+   "metadata_checked_at": "2026-12-29T17:43:32.849748+00:00",
+   "raw_sha256": [
+    "f7c826a5bdece81f8b6662e692e1f8b198b19430847e0e29c43c201749ae1e4a"
+   ],
+   "official_source": {
+    "authority_verified": true,
+    "document_type": "Journal Article",
+    "current_version": true
+   },
+   "verification_label": "ABSTRACT VERIFIED — abstract PubMed chứa liều và mốc bắt đầu"
+  }
+ },
+ "raw_objects": [
+  {
+   "provider": "pubmed",
+   "retrieved_at": "2026-12-29T17:43:32.849748+00:00",
+   "sha256": "2d9f7b542f1ccaea8b17368f9cd6f79d0bc916c90dee83e09d68f763b00523c8",
+   "path": "raw/pubmed_40878294.json",
+   "media_type": "application/json",
+   "license": "public-domain"
+  },
+  {
+   "provider": "pubmed",
+   "retrieved_at": "2026-12-29T17:43:32.849748+00:00",
+   "sha256": "75c5e249f8d4d446eb43b57a66470daee26ecebde69d1eb958f13ae7988d1b2f",
+   "path": "raw/pubmed_31022123.json",
+   "media_type": "application/json",
+   "license": "public-domain"
+  },
+  {
+   "provider": "pubmed",
+   "retrieved_at": "2026-12-29T17:43:32.849748+00:00",
+   "sha256": "1fb882eab9dfd963268b6fd3dc44f0a1ed3d71646ab5ca9167085082df66e413",
+   "path": "raw/pubmed_30575676.json",
+   "media_type": "application/json",
+   "license": "public-domain"
+  },
+  {
+   "provider": "pubmed",
+   "retrieved_at": "2026-12-29T17:43:32.849748+00:00",
+   "sha256": "6d0ca535adc21d2c0c81fef1a1e9acde1668e9e26a6d7f613bf0e507299faf49",
+   "path": "raw/pubmed_32443079.json",
+   "media_type": "application/json",
+   "license": "public-domain"
+  },
+  {
+   "provider": "pubmed",
+   "retrieved_at": "2026-12-29T17:43:32.849748+00:00",
+   "sha256": "ffefefd34dabcd19a094820e984ad11dd59132c1811817b1844b276aeddf74ba",
+   "path": "raw/pubmed_34585084.json",
+   "media_type": "application/json",
+   "license": "public-domain"
+  },
+  {
+   "provider": "pubmed",
+   "retrieved_at": "2026-12-29T17:43:32.849748+00:00",
+   "sha256": "11c00752792ea0a1af9f426dd3572517e104d5c27fb49cd7f96f25fe9b3912b1",
+   "path": "raw/pubmed_34293770.json",
+   "media_type": "application/json",
+   "license": "public-domain"
+  },
+  {
+   "provider": "pubmed",
+   "retrieved_at": "2026-12-29T17:43:32.849748+00:00",
+   "sha256": "d771b1f19ddc7ea93ec93764bbea0bae41c07aa268aa1a76df192e8ae943237a",
+   "path": "raw/pubmed_35363951.json",
+   "media_type": "application/json",
+   "license": "public-domain"
+  },
+  {
+   "provider": "pubmed",
+   "retrieved_at": "2026-12-29T17:43:32.849748+00:00",
+   "sha256": "34855419a5f40f1c046311417c982c797081475869890f94547b0e148f6ba61a",
+   "path": "raw/pubmed_39225514.json",
+   "media_type": "application/json",
+   "license": "public-domain"
+  },
+  {
+   "provider": "pubmed",
+   "retrieved_at": "2026-12-29T17:43:32.849748+00:00",
+   "sha256": "f7c826a5bdece81f8b6662e692e1f8b198b19430847e0e29c43c201749ae1e4a",
+   "path": "raw/pubmed_34581729.json",
+   "media_type": "application/json",
+   "license": "public-domain"
+  }
+ ],
+ "providers": [
+  "pubmed",
+  "manual-vi-summary"
+ ],
+ "content_hash": "50a4c35269918ff2b43c61b1ce0bd8a39948f9b72e08dea13de7765bdba63e03"
+}

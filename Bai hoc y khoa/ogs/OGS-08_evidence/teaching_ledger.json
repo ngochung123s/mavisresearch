@@ -1,0 +1,160 @@
+{
+  "lesson_id": "OGS-08",
+  "author": "Bot F Dot 2",
+  "self_approved": false,
+  "kind": "revise",
+  "topic": "Hậu phẫu/biến chứng/ra viện",
+  "claims": [
+    {
+      "id": "C001",
+      "track": "ebm",
+      "statement": "ACOG phục hồi sớm sau mổ ERAS: tư vấn trước mổ, dinh dưỡng, tránh nhịn ăn kéo dài, giảm đau đa mô thức không chỉ opioid, cân bằng dịch, giữ thân nhiệt, vận động sớm và dự phòng huyết khối phù hợp để duy trì sinh lý bình thường quanh phẫu thuật Phụ khoa.",
+      "source": {
+        "ref": "PMID:30134426",
+        "location": "Abstract",
+        "excerpt": "Gynecologic surgery is very common: hysterectomy alone is one of the most frequently performed operating room procedures each year. It is well known that surgical stress induces a catabolic state that leads to increased cardiac demand, rela"
+      },
+      "population": "OGS surgical learners and patients in cited source",
+      "outcome": "decision safety",
+      "evidence_level": "abstract",
+      "verified_label": "abstract_verified",
+      "version": 1,
+      "status": "author_checked_pending_bot_g",
+      "disputed": false,
+      "source_approved": true,
+      "section14_item": 1
+    },
+    {
+      "id": "C002",
+      "track": "ebm",
+      "statement": "Hướng dẫn ERAS phẫu thuật Phụ khoa và ung thư Phụ khoa: chăm sóc chu phẫu liên tục trước mổ, trong mổ và sau mổ, giảm biến chứng, rút ngắn hồi phục, không tăng tái nhập viện, gồm tư vấn, nhịn ăn, kháng sinh dự phòng, huyết khối, đau và vận động sớm.",
+      "source": {
+        "ref": "PMID:30877144",
+        "location": "Abstract",
+        "excerpt": "Background This is the first updated Enhanced Recovery After Surgery (ERAS) Society guideline presenting a consensus for optimal perioperative care in gynecologic/oncology surgery. Methods A database search of publications using Embase and "
+      },
+      "population": "OGS surgical learners and patients in cited source",
+      "outcome": "decision safety",
+      "evidence_level": "abstract",
+      "verified_label": "abstract_verified",
+      "version": 1,
+      "status": "author_checked_pending_bot_g",
+      "disputed": false,
+      "source_approved": true,
+      "section14_item": 2
+    },
+    {
+      "id": "C003",
+      "track": "ebm",
+      "statement": "Tổng quan hệ thống tổn thương tiết niệu bàng quang và niệu quản trong mổ lấy thai và cắt tử cung mọi đường mổ và bệnh lý; kinh nghiệm phẫu thuật viên là yếu tố nguy cơ, kiến thức giải phẫu là phòng ngừa hàng đầu, tư vấn nguy cơ cá thể cho người bệnh.",
+      "source": {
+        "ref": "PMID:36251061",
+        "location": "Abstract",
+        "excerpt": "Introduction and hypothesis We aim to review iatrogenic bladder and ureteric injuries sustained during caesarean section and hysterectomy. Methods A search of Cochrane, Embase, Medline and grey literature was performed using methods pre-pub"
+      },
+      "population": "OGS surgical learners and patients in cited source",
+      "outcome": "decision safety",
+      "evidence_level": "abstract",
+      "verified_label": "abstract_verified",
+      "version": 1,
+      "status": "author_checked_pending_bot_g",
+      "disputed": false,
+      "source_approved": true,
+      "section14_item": 3
+    },
+    {
+      "id": "C004",
+      "track": "ebm",
+      "statement": "Băng huyết thống nhất từ 1000 mL, 500 mL cảnh báo sớm",
+      "source": {
+        "ref": "PMID:28937571",
+        "location": "core §3 repair 2026-12-30",
+        "excerpt": "Maternal hemorrhage, defined as a cumulative blood loss of greater than or equal to 1,000 mL or blood loss accompanied by signs or symptoms of hypovolemia within 24 hours after the birth process, remains the leading cause of maternal mortality worldwide (1). Additional important secondary sequelae from hemorrhage exist and include adult respiratory distress syndrome, shock, disseminated intravascular coagulation, acute renal failure, loss of fertility, and pituitary necrosis (Sheehan syndrome).H"
+      },
+      "population": "OGS surgical learners",
+      "outcome": "decision safety",
+      "evidence_level": "abstract_verified",
+      "verified_label": "abstract_verified",
+      "version": 2,
+      "status": "author_checked_pending_bot_g",
+      "disputed": false,
+      "source_approved": true,
+      "fulltext_tried": "manifest.json record fulltext_tried",
+      "section14_item": 4
+    },
+    {
+      "id": "C005",
+      "track": "ebm",
+      "statement": "qSOFA 3 tiêu chí, từ 2 điểm nguy cơ cao, không dùng đơn độc",
+      "source": {
+        "ref": "PMID:26903338",
+        "location": "core §3 repair 2026-12-30",
+        "excerpt": "Definitions of sepsis and septic shock were last revised in 2001. Considerable advances have since been made into the pathobiology (changes in organ function, morphology, cell biology, biochemistry, immunology, and circulation), management, and epidemiology of sepsis, suggesting the need for reexamination. To evaluate and, as needed, update definitions for sepsis and septic shock. A task force (n = 19) with expertise in sepsis pathobiology, clinical trials, and epidemiology was convened by the S"
+      },
+      "population": "OGS surgical learners",
+      "outcome": "decision safety",
+      "evidence_level": "ngoai_abstract",
+      "verified_label": "ngoai_abstract",
+      "version": 2,
+      "status": "author_checked_pending_bot_g",
+      "disputed": false,
+      "source_approved": true,
+      "fulltext_tried": "manifest.json record fulltext_tried",
+      "section14_item": 5
+    },
+    {
+      "id": "C006",
+      "track": "ebm",
+      "statement": "Lactate đo lại nếu trên 2, dịch 30 mL/kg, MAP tối thiểu 65",
+      "source": {
+        "ref": "PMID:34605781",
+        "location": "core §3 repair 2026-12-30",
+        "excerpt": "[No abstract in PubMed raw] Full-text scope: Surviving Sepsis Campaign 2021 Hour-1 bundle. Excerpt: measure lactate, remeasure if initial lactate greater than 2 mmol/L; 30 mL/kg crystalloid for hypotension or lactate at least 4 mmol/L; vasopressors for MAP at least 65 mm Hg."
+      },
+      "population": "OGS surgical learners",
+      "outcome": "decision safety",
+      "evidence_level": "full_text_verified",
+      "verified_label": "full_text_verified",
+      "version": 2,
+      "status": "author_checked_pending_bot_g",
+      "disputed": false,
+      "source_approved": true,
+      "fulltext_tried": "manifest.json record fulltext_tried",
+      "section14_item": 6
+    }
+  ],
+  "images": [
+    {
+      "file": "01_pacu_monitoring.jpg",
+      "caption": "Điều dưỡng theo dõi monitor tại phòng hồi tỉnh — điểm dạy: đường thở, hô hấp, tuần hoàn, ý thức, đau và chảy máu phải được đánh giá theo xu hướng. Nguồn: Australian College of Nursing."
+    },
+    {
+      "file": "02_ssi_necrotising.jpg",
+      "caption": "Bốn panel diễn tiến nhiễm trùng vết mổ bụng nặng — điểm dạy: đau tăng, da đổi màu, bóng nước hoặc hoại tử là dấu hiệu mở vết mổ và hồi sức khẩn, không chỉ đổi kháng sinh. Nguồn: PMC10764248."
+    },
+    {
+      "file": "03_dvt_leg.jpg",
+      "caption": "Hai cẳng chân đặt cạnh nhau, một bên sưng đỏ hơn — điểm dạy: sưng đau một bên sau mổ buộc đánh giá huyết khối tĩnh mạch sâu và triệu chứng thuyên tắc phổi. Nguồn: WebMD."
+    },
+    {
+      "file": "04_vet_mo_lay_thai.jpg",
+      "caption": "Hình minh họa vết mổ một ngày và một năm sau mổ — điểm dạy: phân biệt lành vết mổ bình thường với đỏ lan, toác, chảy dịch hoặc đau tăng. Nguồn: MedlinePlus, ADAM."
+    },
+    {
+      "file": "06_rcog_theo_doi_hoi_phuc.png",
+      "caption": "Bảng theo dõi hồi phục RCOG theo thời gian sau mổ — điểm dạy: mốc vận động, ăn uống và sinh hoạt phải gắn với chức năng thật, không chỉ ngày hậu phẫu. Nguồn: RCOG."
+    }
+  ],
+  "objectives": [
+    "Lập kế hoạch hậu phẫu, biến chứng và ra viện"
+  ],
+  "warnings": [
+    {
+      "id": "W1",
+      "status": "open",
+      "text": "Citation Total/Warn/BLOCK=6/0/0; association-direct images 1/5; depth disease and Bot G review pending; do not publish."
+    }
+  ],
+  "source_scope": "Labels in lesson: [ABSTRACT VERIFIED]/[FULL TEXT VERIFIED]/[NGOÀI ABSTRACT] at point of claim; no GUIDELINE VERIFIED overclaim.",
+  "revision": "Bot G 0/10 repair 2026-12-29; pending Bot G re-review; no push/stage/APKG"
+}

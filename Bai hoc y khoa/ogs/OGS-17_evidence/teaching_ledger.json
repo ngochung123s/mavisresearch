@@ -1,0 +1,116 @@
+{
+  "lesson_id": "OGS-17",
+  "author": "Bot F Dot 2",
+  "self_approved": false,
+  "kind": "new",
+  "topic": "Bóc nhân xơ bảo tồn sinh sản",
+  "claims": [
+    {
+      "id": "C001",
+      "track": "ebm",
+      "statement": "ESGE khuyến cáo bóc u xơ dưới niêm qua nội soi buồng tử cung: u xơ dưới niêm gây chảy máu bất thường, vô sinh và sẩy thai, bóc u xơ khôi phục cấu trúc buồng tử cung, đánh giá độ sâu và nguy cơ thủng, quá tải dịch.",
+      "source": {
+        "ref": "PMID:39718323",
+        "location": "Abstract",
+        "excerpt": "Submucosal uterine fibroids are the rarest type of fibroids. They can lead to abnormal uterine bleeding and may play a role in infertility and miscarriage. Hysteroscopic myomectomy is the preferred treatment to relieve bleeding caused by th"
+      },
+      "population": "OGS surgical learners and patients in cited source",
+      "outcome": "decision safety",
+      "evidence_level": "abstract",
+      "verified_label": "abstract_verified",
+      "version": 1,
+      "status": "author_checked_pending_bot_g",
+      "disputed": false,
+      "source_approved": true,
+      "section14_item": 1
+    },
+    {
+      "id": "C002",
+      "track": "ebm",
+      "statement": "FIGO phẫu thuật u xơ tử cung có triệu chứng: cắt tử cung điều trị dứt điểm, bóc nhân xơ ưu tiên chưa hoàn thành sinh sản hoặc muốn giữ tử cung, kỹ thuật ít xâm lấn thường ưu tiên khi phù hợp, mổ mở vẫn khả thi.",
+      "source": {
+        "ref": "PMID:42311201",
+        "location": "Abstract",
+        "excerpt": "Surgery continues to be a mainstay of treatment for patients with symptomatic fibroids. Hysterectomy is an option for those desiring definitive treatment and myomectomy is preferred for those that have not yet completed childbearing or wish"
+      },
+      "population": "OGS surgical learners and patients in cited source",
+      "outcome": "decision safety",
+      "evidence_level": "abstract",
+      "verified_label": "abstract_verified",
+      "version": 1,
+      "status": "author_checked_pending_bot_g",
+      "disputed": false,
+      "source_approved": true,
+      "section14_item": 2
+    },
+    {
+      "id": "C003",
+      "track": "ebm",
+      "statement": "Biến chứng sản khoa sau bóc nhân xơ và bóc lạc nội mạc cơ tử cung bảo tồn sinh sản: vỡ tử cung và rau cài răng lược là biến chứng nghiêm trọng trong thai kỳ, cần tư vấn sẹo cơ tử cung và kế hoạch sinh.",
+      "source": {
+        "ref": "PMID:42893824",
+        "location": "Abstract",
+        "excerpt": "Over the past 20 years, as the number of women of reproductive age in Korea diagnosed with uterine leiomyoma and adenomyosis prior to pregnancy has increased, fertility-preserving uterine surgeries such as myomectomy and adenomyomectomy hav"
+      },
+      "population": "OGS surgical learners and patients in cited source",
+      "outcome": "decision safety",
+      "evidence_level": "abstract",
+      "verified_label": "abstract_verified",
+      "version": 1,
+      "status": "author_checked_pending_bot_g",
+      "disputed": false,
+      "source_approved": true,
+      "section14_item": 3
+    },
+    {
+      "id": "C004",
+      "track": "ebm",
+      "statement": "Morcellation contained-only, không cắt nhỏ mô nghi ác tính",
+      "source": {
+        "ref": "PMID:33595252",
+        "location": "core §3 repair 2026-12-30",
+        "excerpt": "<h4>Abstract</h4>Morcellation is a surgical technique used to reduce the size of the uterus or myomas by creating smaller pieces to allow the tissue to be removed through small incisions or with laparoscopic instruments. Open (uncontained) morcellation of the uterus and myomas has been scrutinized because of the possible spread of an unsuspected leiomyosarcoma while using a power morcellator during a hysterectomy or myomectomy for presumed symptomatic uterine leiomyomas. Before considering morce"
+      },
+      "population": "OGS surgical learners",
+      "outcome": "decision safety",
+      "evidence_level": "abstract_verified",
+      "verified_label": "abstract_verified",
+      "version": 2,
+      "status": "author_checked_pending_bot_g",
+      "disputed": false,
+      "source_approved": true,
+      "fulltext_tried": "manifest.json record fulltext_tried",
+      "section14_item": 4
+    }
+  ],
+  "images": [
+    {
+      "file": "01_figo_u_xo.png",
+      "caption": "Sơ đồ phân loại nhân xơ FIGO 0, 1, 2, 3, 4, 5, 6, 7, 8 và 2–5 — điểm dạy: vị trí quyết định đường bóc và nguy cơ vào buồng tử cung. Nguồn: Đại học Unicamp, sơ đồ FIGO."
+    },
+    {
+      "file": "02_mri_u_xo.jpg",
+      "caption": "Năm panel a đến e gồm MRI tử cung nhiều nhân xơ và bệnh phẩm — điểm dạy: bản đồ MRI giúp chọn đường rạch cơ và số nhân cần bóc. Nguồn: PMC12151628."
+    },
+    {
+      "file": "04_bao_chua_cat_nho_benh_pham.png",
+      "caption": "Hệ thống bao chứa và dụng cụ cắt nhỏ bệnh phẩm trên khăn vô khuẩn — điểm dạy: chỉ cắt nhỏ trong bao chứa ở người bệnh chọn lọc, không cắt nhỏ mô nghi ác tính. Nguồn: PMC10531049."
+    },
+    {
+      "file": "05_esge_giuong_boc_nhan_xo.jpg",
+      "caption": "Tử cung sau bóc nhân xơ đã khâu lớp thanh mạc — điểm dạy: khâu nhiều lớp xóa khoảng chết và ghi rõ có vào buồng tử cung hay không. Nguồn: PMC11569431."
+    }
+  ],
+  "objectives": [
+    "Bóc nhân xơ bảo tồn sinh sản"
+  ],
+  "warnings": [
+    {
+      "id": "W1",
+      "status": "open",
+      "text": "Citation Total/Warn/BLOCK=9/0/0; association-direct images 2/6; depth disease and Bot G review pending; do not publish."
+    }
+  ],
+  "source_scope": "Labels in lesson: [ABSTRACT VERIFIED]/[FULL TEXT VERIFIED]/[NGOÀI ABSTRACT] at point of claim; no GUIDELINE VERIFIED overclaim.",
+  "revision": "Bot G 0/10 repair 2026-12-29; pending Bot G re-review; no push/stage/APKG"
+}

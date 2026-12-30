@@ -1,0 +1,643 @@
+{
+  "schema_version": "1.0",
+  "created_at": "2026-12-29T17:36:12.389972+00:00",
+  "records": {
+    "pmid:34292926": {
+      "id": "pmid:34292926",
+      "exists": true,
+      "conflicts": [],
+      "identifiers": {
+        "doi": "10.15585/mmwr.rr7004a1"
+      },
+      "title": "Sexually Transmitted Infections Treatment Guidelines, 2021.",
+      "abstract": "These guidelines for the treatment of persons who have or are at risk for sexually transmitted infections (STIs) were updated by CDC after consultation with professionals knowledgeable in the field of STIs who met in Atlanta, Georgia, June 11-14, 2019. The information in this report updates the 2015 guidelines. These guidelines discuss 1) updated recommendations for treatment of Neisseria gonorrhoeae, Chlamydia trachomatis, and Trichomonas vaginalis; 2) addition of metronidazole to the recommended treatment regimen for pelvic inflammatory disease; 3) alternative treatment options for bacterial vaginosis; 4) management of Mycoplasma genitalium; 5) human papillomavirus vaccine recommendations and counseling messages; 6) expanded risk factors for syphilis testing among pregnant women; 7) one-time testing for hepatitis C infection; 8) evaluation of men who have sex with men after sexual assault; and 9) two-step testing for serologic diagnosis of genital herpes simplex virus. Physicians and other health care providers can use these guidelines to assist in prevention and treatment of STIs.\n\n[VI] bệnh lây truyền qua đường tình dục sexually transmitted infections điều trị chlamydia lậu giang mai HIV",
+      "topics": [
+        "bệnh",
+        "lây",
+        "truyền",
+        "qua",
+        "đường",
+        "tình",
+        "dục",
+        "sexually",
+        "transmitted",
+        "infections",
+        "điều",
+        "trị",
+        "chlamydia",
+        "lậu",
+        "giang",
+        "mai",
+        "HIV",
+        "bệnh",
+        "lây",
+        "truyền",
+        "qua",
+        "đường",
+        "tình",
+        "dục",
+        "sexually",
+        "transmitted",
+        "infections",
+        "điều",
+        "trị",
+        "chlamydia",
+        "lậu",
+        "giang",
+        "mai",
+        "HIV"
+      ],
+      "journal": "MMWR. Recommendations and reports : Morbidity and mortality weekly report. Recommendations and reports",
+      "year": 2021,
+      "publication_types": [
+        "Journal Article",
+        "Practice Guideline"
+      ],
+      "integrity": {
+        "status": "ok",
+        "checked_at": "2026-12-29T17:36:12.389972+00:00",
+        "corrections": [],
+        "provider": "official_source"
+      },
+      "providers": [
+        "pubmed",
+        "manual-vi-summary"
+      ],
+      "metadata_checked_at": "2026-12-29T17:36:12.389972+00:00",
+      "raw_sha256": [
+        "6b4dafee541822d940509fc4a266eee67c97595885fcb94471b23266aae59187"
+      ],
+      "official_source": {
+        "authority_verified": true,
+        "document_type": "Practice Guideline",
+        "current_version": true
+      }
+    },
+    "pmid:31856123": {
+      "id": "pmid:31856123",
+      "exists": true,
+      "conflicts": [],
+      "identifiers": {
+        "doi": "10.1097/AOG.0000000000003604"
+      },
+      "title": "Vaginitis in Nonpregnant Patients: ACOG Practice Bulletin, Number 215.",
+      "abstract": "Vaginitis is defined as inflammation or infection of the vagina and is associated with a spectrum of symptoms, including vulvovaginal itching, burning, irritation, dyspareunia, \"fishy\" vaginal odor, and abnormal vaginal discharge. Vaginal symptoms are some of the most frequent reasons for patient visits to obstetrician-gynecologists () and may have important consequences in terms of discomfort and pain, days lost from school or work, sexual functioning, and self-image (). Distinguishing vaginal from vulvar symptoms is important to direct evaluation and treatment. The purpose of this document is to provide updated evidence-based guidance for the diagnosis and treatment of the common causes of vaginitis in nonpregnant patients. Information on the treatment of vaginitis in patients with human immunodeficiency virus (HIV) is covered elsewhere (). Guidelines are subject to change. For the most up-to-date information on vaginitis diagnosis and treatment, see the Centers for Disease Control and Prevention (CDC) Sexually Transmitted Diseases webpage, which is available at https://www.cdc.gov/std/.\n\n[VI] viêm âm đạo vaginitis khí hư bacterial vaginosis candida trichomonas chẩn đoán",
+      "topics": [
+        "viêm",
+        "âm",
+        "đạo",
+        "vaginitis",
+        "khí",
+        "hư",
+        "bacterial",
+        "vaginosis",
+        "candida",
+        "trichomonas",
+        "chẩn",
+        "đoán",
+        "viêm",
+        "âm",
+        "đạo",
+        "vaginitis",
+        "khí",
+        "hư",
+        "bacterial",
+        "vaginosis",
+        "candida",
+        "trichomonas",
+        "chẩn",
+        "đoán"
+      ],
+      "journal": "Obstetrics and gynecology",
+      "year": 2020,
+      "publication_types": [
+        "Journal Article",
+        "Practice Guideline"
+      ],
+      "integrity": {
+        "status": "ok",
+        "checked_at": "2026-12-29T17:36:12.389972+00:00",
+        "corrections": [],
+        "provider": "official_source"
+      },
+      "providers": [
+        "pubmed",
+        "manual-vi-summary"
+      ],
+      "metadata_checked_at": "2026-12-29T17:36:12.389972+00:00",
+      "raw_sha256": [
+        "af0f1065b9d2cd2739e1dd351163bd244523f51727ee9458b529a82268c9e536"
+      ],
+      "official_source": {
+        "authority_verified": true,
+        "document_type": "Practice Guideline",
+        "current_version": true
+      }
+    },
+    "pmid:30297322": {
+      "id": "pmid:30297322",
+      "exists": true,
+      "conflicts": [],
+      "identifiers": {
+        "doi": "10.1016/S1473-3099(18)30423-7"
+      },
+      "title": "Single-dose versus 7-day-dose metronidazole for the treatment of trichomoniasis in women: an open-label, randomised controlled trial.",
+      "abstract": "Among women, trichomoniasis is the most common non-viral sexually transmitted infection worldwide, and is associated with serious reproductive morbidity, poor birth outcomes, and amplified HIV transmission. Single-dose metronidazole is the first-line treatment for trichomoniasis. However, bacterial vaginosis can alter treatment efficacy in HIV-infected women, and single-dose metronidazole treatment might not always clear infection. We compared single-dose metronidazole with a 7-day dose for the treatment of trichomoniasis among HIV-uninfected, non-pregnant women and tested whether efficacy was modified by bacterial vaginosis. In this multicentre, open-label, randomised controlled trial, participants were recruited at three sexual health clinics in the USA. We included women positive for Trichomonas vaginalis infection according to clinical screening. Participants were randomly assigned (1:1) to receive either a single dose of 2 g of metronidazole (single-dose group) or 500 mg of metronidazole twice daily for 7 days (7-day-dose group). The randomisation was done by blocks of four or six for each site. Patients and investigators were aware of treatment assignment. The primary outcome was T vaginalis infection by intention to treat, at test-of-cure 4 weeks after completion of treatment. The analysis of the primary outcome per nucleic acid amplification test or culture was also stratified by bacterial vaginosis status. This trial is registered with ClinicalTrials.gov, number NCT01018095, and with the US Food and Drug Administration, number IND118276, and is closed to accrual. Participants were recruited from Oct 6, 2014, to April 26, 2017. Of the 1028 patients assessed for eligibility, 623 women were randomly assigned to treatment groups (311 women in the single-dose group and 312 women in the 7-day-dose group; intention-to-treat population). Although planned enrolment had been 1664 women, the study was stopped early because of funding limitations. Patients in the 7-day-dose group were less likely to be T vaginalis positive at test-of-cure than those in the single-dose group (34 [11%] of 312 vs 58 [19%] of 311, relative risk 0·55, 95% CI 0·34-0·70; p<0·0001). Bacterial vaginosis status had no significant effect on relative risk (p=0·17). Self-reported adherence was 96% in the 7-day-dose group and 99% in the single-dose group. Side-effects were similar by group; the most common side-effect was nausea (124 [23%]), followed by headache (38 [7%]) and vomiting (19 [4%]). The 7-day-dose metronidazole should be the preferred treatment for trichomoniasis among women. National Institutes of Health.\n\n[VI] trichomoniasis metronidazole liều đơn bảy ngày phụ nữ điều trị",
+      "topics": [
+        "trichomoniasis",
+        "metronidazole",
+        "liều",
+        "đơn",
+        "bảy",
+        "ngày",
+        "phụ",
+        "nữ",
+        "điều",
+        "trị",
+        "trichomoniasis",
+        "metronidazole",
+        "liều",
+        "đơn",
+        "bảy",
+        "ngày",
+        "phụ",
+        "nữ",
+        "điều",
+        "trị"
+      ],
+      "journal": "The Lancet. Infectious diseases",
+      "year": 2018,
+      "publication_types": [
+        "Comparative Study",
+        "Journal Article",
+        "Multicenter Study",
+        "Randomized Controlled Trial",
+        "Research Support, N.I.H., Extramural"
+      ],
+      "integrity": {
+        "status": "ok",
+        "checked_at": "2026-12-29T17:36:12.389972+00:00",
+        "corrections": [],
+        "provider": "official_source"
+      },
+      "providers": [
+        "pubmed",
+        "manual-vi-summary"
+      ],
+      "metadata_checked_at": "2026-12-29T17:36:12.389972+00:00",
+      "raw_sha256": [
+        "da742845d9c1ec29e93674d5b2f7dbaadf7af2f65239726ea9786ed01832ab01"
+      ],
+      "official_source": {
+        "authority_verified": true,
+        "document_type": "Journal Article",
+        "current_version": true
+      }
+    },
+    "pmid:35416973": {
+      "id": "pmid:35416973",
+      "exists": true,
+      "conflicts": [],
+      "identifiers": {
+        "doi": "10.1093/cid/ciac030"
+      },
+      "title": "Diagnosis and Management of Trichomonas vaginalis: Summary of Evidence Reviewed for the 2021 Centers for Disease Control and Prevention Sexually Transmitted Infections Treatment Guidelines.",
+      "abstract": "Trichomonas vaginalis is likely the most prevalent nonviral sexually transmitted infection, affecting an estimated 3.7 million women and men in the United States. Health disparities are prominent in the epidemiology of trichomoniasis, as African Americans are >4 times more likely to be infected than persons of other races. Since publication of the 2015 Centers for Disease Control and Prevention sexually transmitted diseases treatment guidelines, additional data have bolstered the importance of T. vaginalis infection sequelae in women, including increased risk of human immunodeficiency virus (HIV) acquisition, cervical cancer, preterm birth, and other adverse pregnancy outcomes. Less is known about the clinical significance of infection in men. Newly available diagnostic methods, including point-of-care assays and multiple nucleic acid amplification tests, can be performed on a variety of genital specimens in women and men, including urine, allowing more accurate and convenient testing and screening of those at risk for infection. Repeat and persistent infections are common in women; thus, rescreening at 3 months after treatment is recommended. In vitro antibiotic resistance to 5-nitroimidazole in T. vaginalis remains low (4.3%) but should be monitored. High rates of T. vaginalis among sexual partners of infected persons suggest a role for expedited partner treatment. A randomized controlled trial in HIV-uninfected women demonstrated that multidose metronidazole 500 mg twice daily for 7 days reduced the proportion of women with Trichomonas infection at 1 month test of cure compared with women receiving single-dose therapy (2 g). The 2-g single-dose oral metronidazole regimen remains the preferred treatment in men.\n\n[VI] Trichomonas vaginalis chẩn đoán điều trị CDC",
+      "topics": [
+        "Trichomonas",
+        "vaginalis",
+        "chẩn",
+        "đoán",
+        "điều",
+        "trị",
+        "CDC",
+        "Trichomonas",
+        "vaginalis",
+        "chẩn",
+        "đoán",
+        "điều",
+        "trị",
+        "CDC"
+      ],
+      "journal": "Clinical infectious diseases : an official publication of the Infectious Diseases Society of America",
+      "year": 2022,
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, U.S. Gov't, P.H.S.",
+        "Practice Guideline"
+      ],
+      "integrity": {
+        "status": "ok",
+        "checked_at": "2026-12-29T17:36:12.389972+00:00",
+        "corrections": [],
+        "provider": "official_source"
+      },
+      "providers": [
+        "pubmed",
+        "manual-vi-summary"
+      ],
+      "metadata_checked_at": "2026-12-29T17:36:12.389972+00:00",
+      "raw_sha256": [
+        "dfa58acf4422540a535d700b9c6c2dcc9a4b96830bb57889b7d6392c9e88fd8c"
+      ],
+      "official_source": {
+        "authority_verified": true,
+        "document_type": "Practice Guideline",
+        "current_version": true
+      }
+    },
+    "pmid:27661651": {
+      "id": "pmid:27661651",
+      "exists": true,
+      "conflicts": [],
+      "identifiers": {
+        "doi": "10.1097/AOG.0000000000001708"
+      },
+      "title": "Practice Bulletin No. 168: Cervical Cancer Screening and Prevention.",
+      "abstract": "The incidence of cervical cancer in the United States has decreased more than 50% in the past 30 years because of widespread screening. In 1975, the rate was 14.8 per 100,000 women. By 2011, it decreased to 6.7 per 100,000 women. Mortality from the disease has undergone a similar decrease from 5.55 per 100,000 women in 1975 to 2.3 per 100,000 women in 2011 (1). The American Cancer Society (ACS) estimated that there would be 12,900 new cases of cervical cancer in the United States in 2015, with 4,100 deaths from the disease (2). Cervical cancer is much more common worldwide, particularly in countries without screening programs, with an estimated 527,624 new cases of the disease and 265,672 resultant deaths each year (3). When cervical cancer screening programs have been introduced into communities, marked reductions in cervical cancer incidence have followed (4, 5).New technologies for cervical cancer screening continue to evolve, as do recommendations for managing the results. In addition, there are different risk-benefit considerations for women at different ages, as reflected in age-specific screening recommendations. In 2011, the ACS, the American Society for Colposcopy and Cervical Pathology (ASCCP), and the American Society for Clinical Pathology (ASCP) updated their joint guidelines for cervical cancer screening (6), as did the U.S. Preventive Services Task Force (USPSTF) (7). Subsequently, in 2015, ASCCP and the Society of Gynecologic Oncology (SGO) issued interim guidance for the use of a human papillomavirus (HPV) test for primary screening for cervical cancer that was approved in 2014 by the U.S. Food and Drug Administration (FDA) (8). The purpose of this document is to provide a review of the best available evidence regarding the prevention and early detection of cervical cancer.\n\n[VI] tầm soát ung thư cổ tử cung cervical cancer screening Pap HPV",
+      "topics": [
+        "tầm",
+        "soát",
+        "ung",
+        "thư",
+        "cổ",
+        "tử",
+        "cung",
+        "cervical",
+        "cancer",
+        "screening",
+        "Pap",
+        "HPV",
+        "tầm",
+        "soát",
+        "ung",
+        "thư",
+        "cổ",
+        "tử",
+        "cung",
+        "cervical",
+        "cancer",
+        "screening",
+        "Pap",
+        "HPV"
+      ],
+      "journal": "Obstetrics and gynecology",
+      "year": 2016,
+      "publication_types": [
+        "Journal Article",
+        "Practice Guideline",
+        "Review"
+      ],
+      "integrity": {
+        "status": "ok",
+        "checked_at": "2026-12-29T17:36:12.389972+00:00",
+        "corrections": [],
+        "provider": "official_source"
+      },
+      "providers": [
+        "pubmed",
+        "manual-vi-summary"
+      ],
+      "metadata_checked_at": "2026-12-29T17:36:12.389972+00:00",
+      "raw_sha256": [
+        "6747b4566c0fdf2e658e3fa6eb1613bb3ed6f0ff1ffc5be9533af378727e3731"
+      ],
+      "official_source": {
+        "authority_verified": true,
+        "document_type": "Practice Guideline",
+        "current_version": true
+      }
+    },
+    "pmid:30247363": {
+      "id": "pmid:30247363",
+      "exists": true,
+      "conflicts": [],
+      "identifiers": {
+        "doi": "10.1097/AOG.0000000000002895"
+      },
+      "title": "ACOG Committee Opinion No. 754: The Utility of and Indications for Routine Pelvic Examination.",
+      "abstract": "The pelvic examination has long been considered a fundamental component of the well-woman visit, and many women and gynecologic care providers view this visit as an opportunity to discuss sexual and reproductive health issues. Traditionally, a pelvic examination is performed for asymptomatic women as a screening tool for gynecologic cancer, infection, and asymptomatic pelvic inflammatory disease; some obstetrician-gynecologists and patients consider it important in detecting subclinical disease, despite evidence to the contrary. Given changes in screening recommendations and the ability to screen for sexually transmitted infections using less-invasive methods, reevaluation of the role of the pelvic examination for asymptomatic, nonpregnant women is warranted. A limited number of studies have evaluated the benefits and harms of a screening pelvic examination for detection of ovarian cancer, bacterial vaginosis, trichomoniasis, and genital herpes. Data from these studies are inadequate to support a recommendation for or against performing a routine screening pelvic examination among asymptomatic, nonpregnant women who are not at increased risk of any specific gynecologic condition. It is recommended by the American College of Obstetricians and Gynecologists that pelvic examinations be performed when indicated by medical history or symptoms. Women with current or a history of cervical dysplasia, gynecologic malignancy, or in utero diethylstilbestrol exposure should be screened and managed according to guidelines specific to those gynecologic conditions. Based on the current limited data on potential benefits and harms and expert opinion, the decision to perform a pelvic examination should be a shared decision between the patient and her obstetrician-gynecologist or other gynecologic care provider.\n\n[VI] khám chậu thường quy chỉ định mỏ vịt hai tay đồng thuận người chứng kiến pelvic examination indications",
+      "topics": [
+        "khám",
+        "chậu",
+        "thường",
+        "quy",
+        "chỉ",
+        "định",
+        "mỏ",
+        "vịt",
+        "hai",
+        "tay",
+        "đồng",
+        "thuận",
+        "người",
+        "chứng",
+        "kiến",
+        "pelvic",
+        "examination",
+        "indications",
+        "khám",
+        "chậu",
+        "thường",
+        "quy",
+        "chỉ",
+        "định",
+        "mỏ",
+        "vịt",
+        "hai",
+        "tay",
+        "đồng",
+        "thuận",
+        "người",
+        "chứng",
+        "kiến",
+        "pelvic",
+        "examination",
+        "indications"
+      ],
+      "journal": "Obstetrics and gynecology",
+      "year": 2018,
+      "publication_types": [
+        "Journal Article",
+        "Practice Guideline"
+      ],
+      "integrity": {
+        "status": "ok",
+        "checked_at": "2026-12-29T17:36:12.389972+00:00",
+        "corrections": [],
+        "provider": "official_source"
+      },
+      "providers": [
+        "pubmed",
+        "manual-vi-summary"
+      ],
+      "metadata_checked_at": "2026-12-29T17:36:12.389972+00:00",
+      "raw_sha256": [
+        "bc6b9e5a1feb245b9676ab695eba0c3576b6a5ef8c94cfbfa26885ea2065d6fd"
+      ],
+      "official_source": {
+        "authority_verified": true,
+        "document_type": "Practice Guideline",
+        "current_version": true
+      }
+    },
+    "pmid:22914421": {
+      "id": "pmid:22914421",
+      "exists": true,
+      "conflicts": [],
+      "identifiers": {
+        "doi": "10.1097/AOG.0b013e318262e320"
+      },
+      "title": "Practice bulletin no. 128: diagnosis of abnormal uterine bleeding in reproductive-aged women.",
+      "abstract": "Practice bulletin on diagnosis of abnormal uterine bleeding in reproductive-aged women; no abstract text is provided in PubMed.\n\n[VI] ra huyết tử cung bất thường abnormal uterine bleeding PALM COEIN chẩn đoán",
+      "topics": [
+        "ra",
+        "huyết",
+        "tử",
+        "cung",
+        "bất",
+        "thường",
+        "abnormal",
+        "uterine",
+        "bleeding",
+        "PALM",
+        "COEIN",
+        "chẩn",
+        "đoán",
+        "ra",
+        "huyết",
+        "tử",
+        "cung",
+        "bất",
+        "thường",
+        "abnormal",
+        "uterine",
+        "bleeding",
+        "PALM",
+        "COEIN",
+        "chẩn",
+        "đoán"
+      ],
+      "journal": "Obstetrics and gynecology",
+      "year": 2012,
+      "publication_types": [
+        "Journal Article",
+        "Practice Guideline"
+      ],
+      "integrity": {
+        "status": "ok",
+        "checked_at": "2026-12-29T17:36:12.389972+00:00",
+        "corrections": [],
+        "provider": "official_source"
+      },
+      "providers": [
+        "pubmed",
+        "manual-vi-summary"
+      ],
+      "metadata_checked_at": "2026-12-29T17:36:12.389972+00:00",
+      "raw_sha256": [
+        "a81dc706d5968e076a4e243c5850b26da65289c79a9998c3d317d77fa78b0fa3"
+      ],
+      "official_source": {
+        "authority_verified": true,
+        "document_type": "Practice Guideline",
+        "current_version": true
+      }
+    },
+    "pmid:40043236": {
+      "id": "pmid:40043236",
+      "exists": true,
+      "conflicts": [],
+      "identifiers": {
+        "doi": "10.1056/NEJMoa2405404"
+      },
+      "title": "Male-Partner Treatment to Prevent Recurrence of Bacterial Vaginosis.",
+      "abstract": "Bacterial vaginosis affects one third of reproductive-aged women, and recurrence is common. Evidence of sexual exchange of bacterial vaginosis-associated organisms between partners suggests that male-partner treatment may increase the likelihood of cure. This open-label, randomized, controlled trial involved couples in which a woman had bacterial vaginosis and was in a monogamous relationship with a male partner. In the partner-treatment group, the woman received first-line recommended antimicrobial agents and the male partner received oral and topical antimicrobial treatment (metronidazole 400-mg tablets and 2% clindamycin cream applied to penile skin, both twice daily for 7 days). In the control group, the woman received first-line treatment and the male partner received no treatment (standard care). The primary outcome was recurrence of bacterial vaginosis within 12 weeks. A total of 81 couples were assigned to the partner-treatment group, and 83 couples were assigned to the control group. The trial was stopped by the data and safety monitoring board after 150 couples had completed the 12-week follow-up period because treatment of the woman only was inferior to treatment of both the woman and her male partner. In the modified intention-to-treat population, recurrence occurred in 24 of 69 women (35%) in the partner-treatment group (recurrence rate, 1.6 per person-year; 95% confidence interval [CI], 1.1 to 2.4) and in 43 of 68 women (63%) in the control group (recurrence rate, 4.2 per person-year; 95% CI, 3.2 to 5.7), which corresponded to an absolute risk difference of -2.6 recurrences per person-year (95% CI, -4.0 to -1.2; P<0.001). Adverse events in treated men included nausea, headache, and metallic taste. The addition of combined oral and topical antimicrobial therapy for male partners to treatment of women for bacterial vaginosis resulted in a lower rate of recurrence of bacterial vaginosis within 12 weeks than standard care. (Funded by the National Health and Medical Research Council of Australia; StepUp Australian New Zealand Clinical Trials Registry number, ACTRN12619000196145.).\n\n[VI] viêm âm đạo do vi khuẩn bacterial vaginosis điều trị bạn tình nam StepUp tái phát",
+      "topics": [
+        "viêm",
+        "âm",
+        "đạo",
+        "do",
+        "vi",
+        "khuẩn",
+        "bacterial",
+        "vaginosis",
+        "điều",
+        "trị",
+        "bạn",
+        "tình",
+        "nam",
+        "StepUp",
+        "tái",
+        "phát",
+        "viêm",
+        "âm",
+        "đạo",
+        "do",
+        "vi",
+        "khuẩn",
+        "bacterial",
+        "vaginosis",
+        "điều",
+        "trị",
+        "bạn",
+        "tình",
+        "nam",
+        "StepUp",
+        "tái",
+        "phát"
+      ],
+      "journal": "The New England journal of medicine",
+      "year": 2025,
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "integrity": {
+        "status": "ok",
+        "checked_at": "2026-12-29T17:36:12.389972+00:00",
+        "corrections": [],
+        "provider": "official_source"
+      },
+      "providers": [
+        "pubmed",
+        "manual-vi-summary"
+      ],
+      "metadata_checked_at": "2026-12-29T17:36:12.389972+00:00",
+      "raw_sha256": [
+        "7e5524022e562e3d4089494a12d7f82f37f5e3a92dae98cf3c53d00825e37788"
+      ],
+      "official_source": {
+        "authority_verified": true,
+        "document_type": "Journal Article",
+        "current_version": true
+      }
+    },
+    "pmid:38833414": {
+      "id": "pmid:38833414",
+      "exists": true,
+      "conflicts": [],
+      "identifiers": {
+        "doi": "10.15585/mmwr.rr7302a1"
+      },
+      "title": "CDC Clinical Guidelines on the Use of Doxycycline Postexposure Prophylaxis for Bacterial Sexually Transmitted Infection Prevention, United States, 2024.",
+      "abstract": "No vaccines and few chemoprophylaxis options exist for the prevention of bacterial sexually transmitted infections (STIs) (specifically syphilis, chlamydia, and gonorrhea). These infections have increased in the United States and disproportionately affect gay, bisexual, and other men who have sex with men (MSM) and transgender women (TGW). In three large randomized controlled trials, 200 mg of doxycycline taken within 72 hours after sex has been shown to reduce syphilis and chlamydia infections by >70% and gonococcal infections by approximately 50%. This report outlines CDC's recommendation for the use of doxycycline postexposure prophylaxis (doxy PEP), a novel, ongoing, patient-managed biomedical STI prevention strategy for a selected population. CDC recommends that MSM and TGW who have had a bacterial STI (specifically syphilis, chlamydia, or gonorrhea) diagnosed in the past 12 months should receive counseling that doxy PEP can be used as postexposure prophylaxis to prevent these infections. Following shared decision-making with their provider, CDC recommends that providers offer persons in this group a prescription for doxy PEP to be self-administered within 72 hours after having oral, vaginal, or anal sex. The recommended dose of doxy PEP is 200 mg and should not exceed a maximum dose of 200 mg every 24 hours.Doxy PEP, when offered, should be implemented in the context of a comprehensive sexual health approach, including risk reduction counseling, STI screening and treatment, recommended vaccination and linkage to HIV PrEP, HIV care, or other services as appropriate. Persons who are prescribed doxy PEP should undergo bacterial STI testing at anatomic sites of exposure at baseline and every 3-6 months thereafter. Ongoing need for doxy PEP should be assessed every 3-6 months as well. HIV screening should be performed for HIV-negative MSM and TGW according to current recommendations.\n\n[VI] CDC khuyến cáo tư vấn và đề nghị doxycycline dự phòng sau phơi nhiễm cho nam quan hệ tình dục với nam và phụ nữ chuyển giới từng mắc bệnh lây truyền qua đường tình dục do vi khuẩn trong thời gian gần đây, uống sớm sau quan hệ không dùng bao cao su và không vượt quá liều tối đa mỗi ngày. Người dùng cần xét nghiệm bệnh lây truyền qua đường tình dục tại vị trí phơi nhiễm ban đầu và định kỳ, đánh giá nhu cầu tiếp tục, sàng lọc HIV và tư vấn giảm nguy cơ. Bằng chứng chưa đủ để khuyến cáo thường quy cho các nhóm khác.",
+      "topics": [
+        "doxycycline postexposure prophylaxis",
+        "doxy PEP",
+        "sexually transmitted infections",
+        "CDC guideline",
+        "doxycycline dự phòng sau phơi nhiễm",
+        "doxy PEP",
+        "bệnh lây truyền qua đường tình dục",
+        "hướng dẫn CDC"
+      ],
+      "journal": "MMWR. Recommendations and reports",
+      "year": 2024,
+      "publication_types": [
+        "Journal Article",
+        "Practice Guideline"
+      ],
+      "integrity": {
+        "status": "ok",
+        "checked_at": "2026-12-29T17:36:12.389972+00:00",
+        "corrections": [],
+        "provider": "official_source"
+      },
+      "providers": [
+        "pubmed",
+        "manual-vi-summary"
+      ],
+      "metadata_checked_at": "2026-12-29T17:36:12.389972+00:00",
+      "raw_sha256": [
+        "b238b38f7ebae2256b8d9d035807888770a1893c83d8a81529e1db140aac4823"
+      ],
+      "official_source": {
+        "authority_verified": true,
+        "document_type": "Practice Guideline",
+        "current_version": true
+      }
+    }
+  },
+  "raw_objects": [
+    {
+      "provider": "pubmed",
+      "retrieved_at": "2026-12-29T17:36:12.389972+00:00",
+      "sha256": "6b4dafee541822d940509fc4a266eee67c97595885fcb94471b23266aae59187",
+      "path": "raw/pubmed_34292926.xml",
+      "media_type": "application/json",
+      "license": "public-domain"
+    },
+    {
+      "provider": "pubmed",
+      "retrieved_at": "2026-12-29T17:36:12.389972+00:00",
+      "sha256": "af0f1065b9d2cd2739e1dd351163bd244523f51727ee9458b529a82268c9e536",
+      "path": "raw/pubmed_31856123.xml",
+      "media_type": "application/json",
+      "license": "public-domain"
+    },
+    {
+      "provider": "pubmed",
+      "retrieved_at": "2026-12-29T17:36:12.389972+00:00",
+      "sha256": "da742845d9c1ec29e93674d5b2f7dbaadf7af2f65239726ea9786ed01832ab01",
+      "path": "raw/pubmed_30297322.xml",
+      "media_type": "application/json",
+      "license": "public-domain"
+    },
+    {
+      "provider": "pubmed",
+      "retrieved_at": "2026-12-29T17:36:12.389972+00:00",
+      "sha256": "dfa58acf4422540a535d700b9c6c2dcc9a4b96830bb57889b7d6392c9e88fd8c",
+      "path": "raw/pubmed_35416973.xml",
+      "media_type": "application/json",
+      "license": "public-domain"
+    },
+    {
+      "provider": "pubmed",
+      "retrieved_at": "2026-12-29T17:36:12.389972+00:00",
+      "sha256": "6747b4566c0fdf2e658e3fa6eb1613bb3ed6f0ff1ffc5be9533af378727e3731",
+      "path": "raw/pubmed_27661651.xml",
+      "media_type": "application/json",
+      "license": "public-domain"
+    },
+    {
+      "provider": "pubmed",
+      "retrieved_at": "2026-12-29T17:36:12.389972+00:00",
+      "sha256": "bc6b9e5a1feb245b9676ab695eba0c3576b6a5ef8c94cfbfa26885ea2065d6fd",
+      "path": "raw/pubmed_30247363.xml",
+      "media_type": "application/json",
+      "license": "public-domain"
+    },
+    {
+      "provider": "pubmed",
+      "retrieved_at": "2026-12-29T17:36:12.389972+00:00",
+      "sha256": "a81dc706d5968e076a4e243c5850b26da65289c79a9998c3d317d77fa78b0fa3",
+      "path": "raw/pubmed_22914421.xml",
+      "media_type": "application/json",
+      "license": "public-domain"
+    },
+    {
+      "provider": "pubmed",
+      "retrieved_at": "2026-12-29T17:36:12.389972+00:00",
+      "sha256": "7e5524022e562e3d4089494a12d7f82f37f5e3a92dae98cf3c53d00825e37788",
+      "path": "raw/pubmed_40043236.xml",
+      "media_type": "application/json",
+      "license": "public-domain"
+    },
+    {
+      "provider": "pubmed",
+      "retrieved_at": "2026-12-29T17:36:12.389972+00:00",
+      "sha256": "b238b38f7ebae2256b8d9d035807888770a1893c83d8a81529e1db140aac4823",
+      "path": "raw/pubmed_38833414.xml",
+      "media_type": "application/json",
+      "license": "public-domain"
+    }
+  ],
+  "providers": [
+    "pubmed",
+    "manual-vi-summary"
+  ],
+  "content_hash": "391e609104669c40259ecaefa5e1bc10d3e9eba46de8d094b55b45534c4e5ccd"
+}

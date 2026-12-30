@@ -1,0 +1,445 @@
+{
+ "schema_version": "1.0",
+ "created_at": "2026-12-29T17:43:33.135627+00:00",
+ "records": {
+  "pmid:21088663": {
+   "id": "pmid:21088663",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.15585/mmwr.rr5910a1"
+   },
+   "title": "Prevention of perinatal group B streptococcal disease--revised guidelines from CDC, 2010.",
+   "abstract": "Despite substantial progress in prevention of perinatal group B streptococcal (GBS) disease since the 1990s, GBS remains the leading cause of early-onset neonatal sepsis in the United States. In 1996, CDC, in collaboration with relevant professional societies, published guidelines for the prevention of perinatal group B streptococcal disease (CDC. Prevention of perinatal group B streptococcal disease: a public health perspective. MMWR 1996;45[No. RR-7]); those guidelines were updated and republished in 2002 (CDC. Prevention of perinatal group B streptococcal disease: revised guidelines from CDC. MMWR 2002;51[No. RR-11]). In June 2009, a meeting of clinical and public health representatives was held to reevaluate prevention strategies on the basis of data collected after the issuance of the 2002 guidelines. This report presents CDC's updated guidelines, which have been endorsed by the American College of Obstetricians and Gynecologists, the American Academy of Pediatrics, the American College of Nurse-Midwives, the American Academy of Family Physicians, and the American Society for Microbiology. The recommendations were made on the basis of available evidence when such evidence was sufficient and on expert opinion when available evidence was insufficient. The key changes in the 2010 guidelines include the following: • expanded recommendations on laboratory methods for the identification of GBS, • clarification of the colony-count threshold required for reporting GBS detected in the urine of pregnant women, • updated algorithms for GBS screening and intrapartum chemoprophylaxis for women with preterm labor or preterm premature rupture of membranes, • a change in the recommended dose of penicillin-G for chemoprophylaxis, • updated prophylaxis regimens for women with penicillin allergy, and • a revised algorithm for management of newborns with respect to risk for early-onset GBS disease. Universal screening at 35-37 weeks' gestation for maternal GBS colonization and use of intrapartum antibiotic prophylaxis has resulted in substantial reductions in the burden of early-onset GBS disease among newborns. Although early-onset GBS disease has become relatively uncommon in recent years, the rates of maternal GBS colonization (and therefore the risk for early-onset GBS disease in the absence of intrapartum antibiotic prophylaxis) remain unchanged since the 1970s. Continued efforts are needed to sustain and improve on the progress achieved in the prevention of GBS disease. There also is a need to monitor for potential adverse consequences of intrapartum antibiotic prophylaxis (e.g., emergence of bacterial antimicrobial resistance or increased incidence or severity of non-GBS neonatal pathogens). In the absence of a licensed GBS vaccine, universal screening and intrapartum antibiotic prophylaxis continue to be the cornerstones of early-onset GBS disease prevention.\n\n[VI] Phạm vi theo tiêu đề và abstract PubMed: Hướng dẫn CDC phòng bệnh liên cầu nhóm B chu sinh bằng sàng lọc và kháng sinh dự phòng trong chuyển dạ. Chi tiết khuyến cáo và số liệu nằm trong toàn văn chưa đọc, không suy ra từ abstract này.",
+   "topics": [
+    "group B streptococcus",
+    "perinatal prevention",
+    "CDC",
+    "liên cầu nhóm B",
+    "dự phòng chu sinh",
+    "CDC"
+   ],
+   "journal": "MMWR. Recommendations and reports : Morbidity and mortality weekly report. Recommendations and reports",
+   "year": 2010,
+   "publication_types": [
+    "Practice Guideline",
+    "Journal Article"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:43:33.135627+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed",
+    "manual-vi-summary"
+   ],
+   "metadata_checked_at": "2026-12-29T17:43:33.135627+00:00",
+   "raw_sha256": [
+    "86c76f5dd4a60d4c4c0a8654fd9c9345c03982516d3323a1bc424fe71b59fdcc"
+   ],
+   "official_source": {
+    "authority_verified": true,
+    "document_type": "Practice Guideline",
+    "current_version": true
+   },
+   "verification_label": "FETCHED — abstract/metadata PubMed, chưa đọc toàn văn"
+  },
+  "pmid:34259475": {
+   "id": "pmid:34259475",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1097/aog.0000000000004441"
+   },
+   "title": "Considerations and Recommendations for Pregnancy and Postpartum Care for People Living With Human Immunodeficiency Virus.",
+   "abstract": "Considerable strides have been made in reducing the rate of perinatal human immunodeficiency virus (HIV) transmission within the United States and around the globe. Despite this progress, preventable perinatal HIV transmission continues to occur. Adherence to HIV screening and treatment recommendations preconception and during pregnancy can greatly reduce the risk of perinatal HIV transmission. Early and consistent usage of highly active antiretroviral therapy (ART) can greatly lower the HIV viral load, thus minimizing HIV transmission risk. Additional intrapartum interventions can further reduce the risk of HIV transmission. Although the current standard is to recommend abstinence from breastfeeding for individuals living with HIV in settings where there is safe access to breast milk alternatives (such as in the United States), there is guidance available on counseling and risk-reduction strategies for individuals on ART with an undetectable viral load who elect to breastfeed.\n\n[VI] Phạm vi theo tiêu đề và abstract PubMed: Khuyến cáo chăm sóc thai kỳ và sau sinh cho người sống với HIV, kháng virus, tải lượng và kế hoạch sinh. Chi tiết khuyến cáo và số liệu nằm trong toàn văn chưa đọc, không suy ra từ abstract này.",
+   "topics": [
+    "HIV",
+    "pregnancy",
+    "postpartum care",
+    "HIV",
+    "thai kỳ",
+    "chăm sóc sau sinh"
+   ],
+   "journal": "Obstetrics and gynecology",
+   "year": 2021,
+   "publication_types": [
+    "Journal Article"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:43:33.135627+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed",
+    "manual-vi-summary"
+   ],
+   "metadata_checked_at": "2026-12-29T17:43:33.135627+00:00",
+   "raw_sha256": [
+    "511c61a170e716c930b0af96c04e5748d2f2a2aa60ff461982ba4ec682ed3f3f"
+   ],
+   "verification_label": "FETCHED — abstract/metadata PubMed, chưa đọc toàn văn"
+  },
+  "pmid:37590986": {
+   "id": "pmid:37590986",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1097/aog.0000000000005300"
+   },
+   "title": "Viral Hepatitis in Pregnancy: ACOG Clinical Practice Guideline No. 6.",
+   "abstract": "PurposeThe purpose of this document is to describe the specific types of viral hepatitis, their implications during pregnancy, the risk of perinatal transmission, and issues related to both treatment and prevention of infection.Target populationPregnant or postpartum women and individuals who screen positive for viral hepatitis infection. The onset of these conditions may have predated the perinatal period or may have occurred for the first time in pregnancy or the first year postpartum.MethodsThis guideline was developed using an a priori protocol in conjunction with a writing team consisting of one specialist in obstetrics and gynecology appointed by the ACOG Committee on Clinical Practice Guidelines-Obstetrics and one external subject matter expert. ACOG medical librarians completed a comprehensive literature search for primary literature within Cochrane Library, Cochrane Collaboration Registry of Controlled Trials, EMBASE, PubMed, and MEDLINE. Studies that moved forward to the full-text screening stage were assessed by two authors from the writing team based on standardized inclusion and exclusion criteria. Included studies underwent quality assessment, and a modified GRADE (Grading of Recommendations Assessment, Development, and Evaluation) evidence-to-decision framework was applied to interpret and translate the evidence into recommendation statements.RecommendationsThis Clinical Practice Guideline includes recommendations on hepatitis B virus and hepatitis C virus screening in pregnancy; prepregnancy, antepartum, intrapartum, and postpartum management for patients with hepatitis B virus infection or hepatitis C virus infection; management of accidental and occupational exposure to hepatitis B virus or hepatitis C virus in pregnant health care workers; and hepatitis A virus and hepatitis B virus vaccination in pregnancy. Recommendations are classified by strength and evidence quality. Ungraded Good Practice Points are included to provide guidance when a formal recommendation could not be made because of inadequate or nonexistent evidence.\n\n[VI] Phạm vi theo tiêu đề và abstract PubMed: Hướng dẫn ACOG viêm gan virus trong thai kỳ, sàng lọc, điều trị và dự phòng lây truyền cho trẻ. Chi tiết khuyến cáo và số liệu nằm trong toàn văn chưa đọc, không suy ra từ abstract này.",
+   "topics": [
+    "viral hepatitis",
+    "pregnancy",
+    "viêm gan virus",
+    "thai kỳ"
+   ],
+   "journal": "Obstetrics and gynecology",
+   "year": 2023,
+   "publication_types": [
+    "Practice Guideline",
+    "Journal Article"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:43:33.135627+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed",
+    "manual-vi-summary"
+   ],
+   "metadata_checked_at": "2026-12-29T17:43:33.135627+00:00",
+   "raw_sha256": [
+    "f786a2080ba7c71240c1e20c221f1936daa8428f9b64ad077a22149b4538b8da"
+   ],
+   "official_source": {
+    "authority_verified": true,
+    "document_type": "Practice Guideline",
+    "current_version": true
+   },
+   "verification_label": "FETCHED — abstract/metadata PubMed, chưa đọc toàn văn"
+  },
+  "pmid:26902990": {
+   "id": "pmid:26902990",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1016/j.ajog.2016.02.042"
+   },
+   "title": "Diagnosis and antenatal management of congenital cytomegalovirus infection.",
+   "abstract": "Congenital cytomegalovirus (CMV) is the most common viral infection, affecting nearly 40,000 infants each year in the United States. Of seronegative women, 1-4% will acquire a primary infection during pregnancy, and the majority of these women will be asymptomatic. Prior maternal exposure to CMV does not preclude neonatal infection. The purpose of this document is to review diagnosis of primary maternal CMV infection, diagnosis of fetal CMV infection, and whether antenatal therapy is warranted. We recommend the following: (1) that women with a diagnosis of primary CMV infection in pregnancy be advised that the risk of congenital infection is 30-50%, on average, and that the severity of infection varies widely (Best Practice); (2) for women suspected of having primary CMV infection in pregnancy, we recommend that diagnosis should be either by IgG seroconversion or with positive CMV IgM, positive IgG, and low IgG avidity (grade 1B); (3) amniocentesis is the best option as a prenatal diagnostic tool to detect fetal congenital CMV infection, performed >21 weeks of gestation and >6 weeks from maternal infection (grade 1C); (4) we do not recommend routine screening of all pregnant women for evidence of primary CMV infection at this time (grade 1B); and (5) we do not recommend antenatal treatment with ganciclovir or valacyclovir; and we recommend that any antenatal therapy, either with antivirals or CMV hyperimmune globulin, should only be offered as part of a research protocol (Best Practice).\n\n[VI] Phạm vi theo tiêu đề và abstract PubMed: Hướng dẫn SMFM chẩn đoán và quản lý trước sinh nhiễm cytomegalovirus bẩm sinh, huyết thanh, chọc ối và siêu âm. Chi tiết khuyến cáo và số liệu nằm trong toàn văn chưa đọc, không suy ra từ abstract này.",
+   "topics": [
+    "congenital cytomegalovirus",
+    "antenatal diagnosis",
+    "cytomegalovirus bẩm sinh",
+    "chẩn đoán trước sinh"
+   ],
+   "journal": "American journal of obstetrics and gynecology",
+   "year": 2016,
+   "publication_types": [
+    "Review",
+    "Journal Article"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:43:33.135627+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed",
+    "manual-vi-summary"
+   ],
+   "metadata_checked_at": "2026-12-29T17:43:33.135627+00:00",
+   "raw_sha256": [
+    "19775b544f4f867c7dc835654c7575d7fb6c25d5b4caae27784d1b22d94c321d"
+   ],
+   "verification_label": "ABSTRACT VERIFIED — abstract PubMed chứa số dạy"
+  },
+  "pmid:14551005": {
+   "id": "pmid:14551005",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1016/s0029-7844(03)00671-9"
+   },
+   "title": "Prenatal screening for infectious diseases and opportunities for prevention.",
+   "abstract": "ObjectiveTo characterize adherence with recommendations for prenatal infectious disease screening and missed opportunities for prevention of congenital and perinatal infections.MethodsDemographic, prenatal, and peripartum information was abstracted from labor and delivery records of a random, stratified sample of live births in 1998 and 1999 to residents of eight active surveillance areas. Adherence with prenatal screening recommendations was evaluated for hepatitis B, syphilis, rubella, human immunodeficiency virus (HIV), and group B streptococcus (GBS). Characteristics of missed opportunities for disease prevention were assessed by univariate and multivariable analysis to account for survey design.ResultsPrenatal screening rates for hepatitis B surface antigen (HBsAg) (96.5%), syphilis (98.2%), and rubella (97.3%) were high. Areas of excess syphilis morbidity did not adhere to recommendations for third-trimester retesting. Testing rates for HIV (57.2%) and GBS (52.0%) were lower and had wide geographic variation. Postpartum rubella vaccination was documented for only 65.7% of rubella-susceptible women. Inadequate prenatal care was the single strongest predictor of missed opportunities for prenatal testing (relative risk 14.6; 95% confidence interval 6.3, 33.7). Blacks were less likely than whites to receive adequate prenatal care and prenatal tests, more likely to test positive for HBsAg and syphilis, and less likely to receive recommended prevention interventions such as postpartum rubella vaccination for susceptible women.ConclusionsAdherence to both long-standing and more recent recommendations for congenital and perinatal disease prevention can be improved, thus perhaps reducing racial disparities in the use of prenatal screening and appropriate prevention interventions.\n\n[VI] Phạm vi theo tiêu đề và abstract PubMed: Nghiên cứu sàng lọc trước sinh bệnh nhiễm trùng và cơ hội phòng ngừa lây truyền mẹ con. Chi tiết khuyến cáo và số liệu nằm trong toàn văn chưa đọc, không suy ra từ abstract này.",
+   "topics": [
+    "prenatal screening",
+    "infectious diseases",
+    "sàng lọc trước sinh",
+    "bệnh nhiễm trùng"
+   ],
+   "journal": "Obstetrics and gynecology",
+   "year": 2003,
+   "publication_types": [
+    "Research Support, U.S. Gov't, P.H.S.",
+    "Journal Article"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:43:33.135627+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed",
+    "manual-vi-summary"
+   ],
+   "metadata_checked_at": "2026-12-29T17:43:33.135627+00:00",
+   "raw_sha256": [
+    "1e7f118011c2fe6e1c778f18764d94f8110e565ccbc48df5e35635b4da28904f"
+   ],
+   "verification_label": "FETCHED — abstract/metadata PubMed, chưa đọc toàn văn"
+  },
+  "pmid:28190290": {
+   "id": "pmid:28190290",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1111/1471-0528.14599"
+   },
+   "title": "WHO recommendations on antenatal care for a positive pregnancy experience-going beyond survival.",
+   "abstract": "Scope summary grounded only in fetched title, journal and publication type; no abstract in fetched record. WHO recommendations on antenatal care for a positive pregnancy experience-going beyond survival.\n\n[VI] Phạm vi theo tiêu đề và abstract PubMed: Khuyến cáo WHO chăm sóc trước sinh hướng tới trải nghiệm thai kỳ tích cực, bao quát dinh dưỡng, sàng lọc và siêu âm. Chi tiết khuyến cáo và số liệu nằm trong toàn văn chưa đọc, không suy ra từ abstract này.",
+   "topics": [
+    "antenatal care",
+    "WHO recommendations",
+    "chăm sóc trước sinh",
+    "khuyến cáo WHO"
+   ],
+   "journal": "BJOG : an international journal of obstetrics and gynaecology",
+   "year": 2017,
+   "publication_types": [
+    "Journal Article"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:43:33.135627+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed",
+    "manual-vi-summary"
+   ],
+   "metadata_checked_at": "2026-12-29T17:43:33.135627+00:00",
+   "raw_sha256": [
+    "af59879e25db6456e61a3b855d545542a528ec647bbc69ebcc23a011144d1f5d"
+   ],
+   "verification_label": "FETCHED — abstract/metadata PubMed, chưa đọc toàn văn"
+  },
+  "pmid:34292926": {
+   "id": "pmid:34292926",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.15585/mmwr.rr7004a1"
+   },
+   "title": "Sexually Transmitted Infections Treatment Guidelines, 2021.",
+   "abstract": "These guidelines for the treatment of persons who have or are at risk for sexually transmitted infections (STIs) were updated by CDC after consultation with professionals knowledgeable in the field of STIs who met in Atlanta, Georgia, June 11-14, 2019. The information in this report updates the 2015 guidelines. These guidelines discuss 1) updated recommendations for treatment of Neisseria gonorrhoeae, Chlamydia trachomatis, and Trichomonas vaginalis; 2) addition of metronidazole to the recommended treatment regimen for pelvic inflammatory disease; 3) alternative treatment options for bacterial vaginosis; 4) management of Mycoplasma genitalium; 5) human papillomavirus vaccine recommendations and counseling messages; 6) expanded risk factors for syphilis testing among pregnant women; 7) one-time testing for hepatitis C infection; 8) evaluation of men who have sex with men after sexual assault; and 9) two-step testing for serologic diagnosis of genital herpes simplex virus. Physicians and other health care providers can use these guidelines to assist in prevention and treatment of STIs.\n\n[VI] Phạm vi theo tiêu đề và nguồn đã đọc: Hướng dẫn CDC điều trị nhiễm trùng lây truyền qua đường tình dục, gồm giang mai và herpes sinh dục trong thai kỳ. Chi tiết số liệu đối chiếu toàn văn hoặc abstract chứa đúng số, ghi locator trong ledger.",
+   "topics": [
+    "sexually transmitted infections",
+    "syphilis herpes pregnancy",
+    "nhiễm trùng lây truyền qua đường tình dục",
+    "giang mai herpes thai kỳ"
+   ],
+   "journal": "MMWR. Recommendations and reports : Morbidity and mortality weekly report. Recommendations and reports",
+   "year": 2021,
+   "publication_types": [
+    "Journal Article",
+    "Practice Guideline"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:43:33.135627+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed",
+    "manual-vi-summary"
+   ],
+   "metadata_checked_at": "2026-12-29T17:43:33.135627+00:00",
+   "raw_sha256": [
+    "0ee2cd592399454118485835ffc310aac6e9700c3b5f660cdca7e5b91ab923f2"
+   ],
+   "official_source": {
+    "authority_verified": true,
+    "document_type": "Journal Article",
+    "current_version": true
+   },
+   "verification_label": "TOÀN VĂN ĐÃ ĐỌC — PMC8344968"
+  },
+  "pmid:31977795": {
+   "id": "pmid:31977795",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1097/AOG.0000000000003668"
+   },
+   "title": "Prevention of Group B Streptococcal Early-Onset Disease in Newborns: ACOG Committee Opinion, Number 797.",
+   "abstract": "Group B streptococcus (GBS) is the leading cause of newborn infection. The primary risk factor for neonatal GBS early-onset disease (EOD) is maternal colonization of the genitourinary and gastrointestinal tracts. Approximately 50% of women who are colonized with GBS will transmit the bacteria to their newborns. Vertical transmission usually occurs during labor or after rupture of membranes. In the absence of intrapartum antibiotic prophylaxis, 1-2% of those newborns will develop GBS EOD. Other risk factors include gestational age of less than 37 weeks, very low birth weight, prolonged rupture of membranes, intraamniotic infection, young maternal age, and maternal black race. The key obstetric measures necessary for effective prevention of GBS EOD continue to include universal prenatal screening by vaginal-rectal culture, correct specimen collection and processing, appropriate implementation of intrapartum antibiotic prophylaxis, and coordination with pediatric care providers. The American College of Obstetricians and Gynecologists now recommends performing universal GBS screening between 36 0/7 and 37 6/7 weeks of gestation. All women whose vaginal-rectal cultures at 36 0/7-37 6/7 weeks of gestation are positive for GBS should receive appropriate intrapartum antibiotic prophylaxis unless a prelabor cesarean birth is performed in the setting of intact membranes. Although a shorter duration of recommended intrapartum antibiotics is less effective than 4 or more hours of prophylaxis, 2 hours of antibiotic exposure has been shown to reduce GBS vaginal colony counts and decrease the frequency of a clinical neonatal sepsis diagnosis. Obstetric interventions, when necessary, should not be delayed solely to provide 4 hours of antibiotic administration before birth. This Committee Opinion, including , , and , updates and replaces the obstetric components of the CDC 2010 guidelines, \"Prevention of Perinatal Group B Streptococcal Disease: Revised Guidelines From CDC, 2010.\"\n\n[VI] Phạm vi theo tiêu đề và nguồn đã đọc: Ý kiến ủy ban ACOG về phòng bệnh liên cầu nhóm B khởi phát sớm ở trẻ sơ sinh, gồm sàng lọc cuối thai và kháng sinh dự phòng trong chuyển dạ. Chi tiết số liệu đối chiếu toàn văn hoặc abstract chứa đúng số, ghi locator trong ledger.",
+   "topics": [
+    "group B streptococcus",
+    "newborn prevention",
+    "liên cầu nhóm B",
+    "dự phòng sơ sinh"
+   ],
+   "journal": "Obstetrics and gynecology",
+   "year": 2020,
+   "publication_types": [
+    "Journal Article",
+    "Practice Guideline"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:43:33.135627+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed",
+    "manual-vi-summary"
+   ],
+   "metadata_checked_at": "2026-12-29T17:43:33.135627+00:00",
+   "raw_sha256": [
+    "63393ed36aa01038143621a0a04f7b4215786d308193bd254ada051189b5b047"
+   ],
+   "official_source": {
+    "authority_verified": true,
+    "document_type": "Journal Article",
+    "current_version": true
+   },
+   "verification_label": "ABSTRACT VERIFIED — abstract PubMed chứa mốc sàng lọc và thời gian dự phòng"
+  },
+  "pmid:29939980": {
+   "id": "pmid:29939980",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.15585/mmwr.rr6701a1"
+   },
+   "title": "Prevention of Hepatitis B Virus Infection in the United States: Recommendations of the Advisory Committee on Immunization Practices.",
+   "abstract": "HEPATITIS B VIRUS (HBV) IS TRANSMITTED VIA BLOOD OR SEXUAL CONTACT. PERSONS WITH CHRONIC HBV INFECTION ARE AT INCREASED RISK FOR CIRRHOSIS AND LIVER CANCER AND REQUIRE MEDICAL CARE. THIS REPORT UPDATES AND SUMMARIZES PREVIOUSLY PUBLISHED RECOMMENDATIONS FROM THE ADVISORY COMMITTEE ON IMMUNIZATION PRACTICES (ACIP) AND CDC REGARDING THE PREVENTION OF HBV INFECTION IN THE UNITED STATES. ACIP RECOMMENDS TESTING ALL PREGNANT WOMEN FOR HEPATITIS B SURFACE ANTIGEN (HBSAG), AND TESTING HBSAG-POSITIVE PREGNANT WOMEN FOR HEPATITIS B VIRUS DEOXYRIBONUCLEIC ACID (HBV DNA); ADMINISTRATION OF HEPB VACCINE AND HEPATITIS B IMMUNE GLOBULIN (HBIG) FOR INFANTS BORN TO HBV-INFECTED WOMEN WITHIN 12 HOURS OF BIRTH, FOLLOWED BY COMPLETION OF THE VACCINE SERIES AND POSTVACCINATION SEROLOGIC TESTING; UNIVERSAL HEPATITIS B VACCINATION WITHIN 24 HOURS OF BIRTH, FOLLOWED BY COMPLETION OF THE VACCINE SERIES; AND VACCINATION OF CHILDREN AND ADOLESCENTS AGED <19 YEARS WHO HAVE NOT BEEN VACCINATED PREVIOUSLY. ACIP RECOMMENDS VACCINATION OF ADULTS AT RISK FOR HBV INFECTION, INCLUDING UNIVERSAL VACCINATION OF ADULTS IN SETTINGS IN WHICH A HIGH PROPORTION HAVE RISK FACTORS FOR HBV INFECTION AND VACCINATION OF ADULTS REQUESTING PROTECTION FROM HBV WITHOUT ACKNOWLEDGMENT OF A SPECIFIC RISK FACTOR. THESE RECOMMENDATIONS ALSO PROVIDE CDC GUIDANCE FOR POSTEXPOSURE PROPHYLAXIS FOLLOWING OCCUPATIONAL AND OTHER EXPOSURES. THIS REPORT ALSO BRIEFLY SUMMARIZES PREVIOUSLY PUBLISHED AMERICAN ASSOCIATION FOR THE STUDY OF LIVER DISEASEST GUIDELINES FOR MATERNAL ANTIVIRAL THERAPY TO REDUCE PERINATAL HBV TRANSMISSION.\n\n[VI] Phạm vi theo tiêu đề và nguồn đã đọc: Khuyến cáo ACIP phòng viêm gan B, gồm dự phòng cho trẻ sinh từ mẹ dương tính và hoàn thành lịch tiêm. Chi tiết số liệu đối chiếu toàn văn hoặc abstract chứa đúng số, ghi locator trong ledger.",
+   "topics": [
+    "hepatitis B",
+    "perinatal prevention",
+    "viêm gan B",
+    "dự phòng chu sinh"
+   ],
+   "journal": "MMWR. Recommendations and reports : Morbidity and mortality weekly report. Recommendations and reports",
+   "year": 2018,
+   "publication_types": [
+    "Journal Article",
+    "Practice Guideline"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:43:33.135627+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed",
+    "manual-vi-summary"
+   ],
+   "metadata_checked_at": "2026-12-29T17:43:33.135627+00:00",
+   "raw_sha256": [
+    "99c131412f7726b935a924078959c506cf56a2010a681d2b4c6f7e7c256f229f"
+   ],
+   "official_source": {
+    "authority_verified": true,
+    "document_type": "Journal Article",
+    "current_version": true
+   },
+   "verification_label": "TOÀN VĂN ĐÃ ĐỌC — PMC5837403"
+  }
+ },
+ "raw_objects": [
+  {
+   "provider": "pubmed",
+   "retrieved_at": "2026-12-29T17:43:33.135627+00:00",
+   "sha256": "86c76f5dd4a60d4c4c0a8654fd9c9345c03982516d3323a1bc424fe71b59fdcc",
+   "path": "raw/pubmed_21088663.json",
+   "media_type": "application/json",
+   "license": "public-domain"
+  },
+  {
+   "provider": "pubmed",
+   "retrieved_at": "2026-12-29T17:43:33.135627+00:00",
+   "sha256": "511c61a170e716c930b0af96c04e5748d2f2a2aa60ff461982ba4ec682ed3f3f",
+   "path": "raw/pubmed_34259475.json",
+   "media_type": "application/json",
+   "license": "public-domain"
+  },
+  {
+   "provider": "pubmed",
+   "retrieved_at": "2026-12-29T17:43:33.135627+00:00",
+   "sha256": "f786a2080ba7c71240c1e20c221f1936daa8428f9b64ad077a22149b4538b8da",
+   "path": "raw/pubmed_37590986.json",
+   "media_type": "application/json",
+   "license": "public-domain"
+  },
+  {
+   "provider": "pubmed",
+   "retrieved_at": "2026-12-29T17:43:33.135627+00:00",
+   "sha256": "19775b544f4f867c7dc835654c7575d7fb6c25d5b4caae27784d1b22d94c321d",
+   "path": "raw/pubmed_26902990.json",
+   "media_type": "application/json",
+   "license": "public-domain"
+  },
+  {
+   "provider": "pubmed",
+   "retrieved_at": "2026-12-29T17:43:33.135627+00:00",
+   "sha256": "1e7f118011c2fe6e1c778f18764d94f8110e565ccbc48df5e35635b4da28904f",
+   "path": "raw/pubmed_14551005.json",
+   "media_type": "application/json",
+   "license": "public-domain"
+  },
+  {
+   "provider": "pubmed",
+   "retrieved_at": "2026-12-29T17:43:33.135627+00:00",
+   "sha256": "af59879e25db6456e61a3b855d545542a528ec647bbc69ebcc23a011144d1f5d",
+   "path": "raw/pubmed_28190290.json",
+   "media_type": "application/json",
+   "license": "public-domain"
+  },
+  {
+   "provider": "pubmed",
+   "retrieved_at": "2026-12-29T17:43:33.135627+00:00",
+   "sha256": "0ee2cd592399454118485835ffc310aac6e9700c3b5f660cdca7e5b91ab923f2",
+   "path": "raw/pubmed_34292926.json",
+   "media_type": "application/json",
+   "license": "public-domain"
+  },
+  {
+   "provider": "pubmed",
+   "retrieved_at": "2026-12-29T17:43:33.135627+00:00",
+   "sha256": "63393ed36aa01038143621a0a04f7b4215786d308193bd254ada051189b5b047",
+   "path": "raw/pubmed_31977795.json",
+   "media_type": "application/json",
+   "license": "public-domain"
+  },
+  {
+   "provider": "pubmed",
+   "retrieved_at": "2026-12-29T17:43:33.135627+00:00",
+   "sha256": "99c131412f7726b935a924078959c506cf56a2010a681d2b4c6f7e7c256f229f",
+   "path": "raw/pubmed_29939980.json",
+   "media_type": "application/json",
+   "license": "public-domain"
+  }
+ ],
+ "providers": [
+  "pubmed",
+  "manual-vi-summary"
+ ],
+ "content_hash": "857bcaf2f097f3cebb229ffa48fc4c9644bb5333d22b7cfcefe9f13f6e41112d"
+}

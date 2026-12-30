@@ -407,7 +407,7 @@ Cắt vòng xoắn: cầm máu + truyền máu ấm + giữ ấm + hồi sức �
 
 ### 4.3 Dự phòng thuốc co hồi cho mọi ca sinh
 
-&emsp;Chuẩn WHO hiện hành là oxytocin 10 IU tiêm bắp hoặc tĩnh mạch dự phòng băng huyết cho mọi ca sinh [DATA VERIFIED].
+&emsp;Chuẩn WHO hiện hành dự phòng băng huyết cho mọi ca sinh là oxytocin 10 IU tiêm bắp, hoặc — khi sinh ngả âm đạo và **đã có sẵn đường truyền tĩnh mạch** — **pha loãng và tiêm tĩnh mạch chậm trong 1–2 phút** (WHO 2025 khuyến cáo 8, ưu tiên hơn tiêm bắp trong điều kiện đã có đường truyền; pha loãng và tiêm chậm là một phần của y lệnh, không phải tùy chọn, và không đặt đường truyền chỉ để cho oxytocin dự phòng) [GUIDELINE VERIFIED]; không tiêm tĩnh mạch nhanh, và điều kiện đã có đường truyền này phân biệt với liều điều trị ở §5.2.
 
 &emsp;Oxytocin dự phòng so với không thuốc co hồi giảm mất máu từ 500 ml và từ 1.000 ml trong tổng quan Cochrane, với bằng chứng chất lượng thấp [DATA VERIFIED].
 
@@ -425,7 +425,7 @@ Cắt vòng xoắn: cầm máu + truyền máu ấm + giữ ấm + hồi sức �
 
 &emsp;Xoa tử cung duy trì thường quy không thay thuốc dự phòng khi đã cho oxytocin dự phòng [GUIDELINE VERIFIED].
 
-&emsp;Dạy thế nào: dự phòng mặc định là oxytocin 10 IU, carbetocin bền nhiệt khi chuỗi lạnh yếu, misoprostol uống khi không có thuốc tiêm, và không dùng ergometrine dự phòng.
+&emsp;Dạy thế nào: dự phòng mặc định là oxytocin 10 IU tiêm bắp, hoặc — khi sinh ngả âm đạo và **đã có sẵn đường truyền tĩnh mạch** — **pha loãng và tiêm tĩnh mạch chậm trong 1–2 phút** (WHO 2025 khuyến cáo 8, ưu tiên hơn tiêm bắp trong điều kiện đã có đường truyền; pha loãng và tiêm chậm là một phần của y lệnh, không phải tùy chọn, và không đặt đường truyền chỉ để cho oxytocin dự phòng); carbetocin bền nhiệt khi chuỗi lạnh yếu, misoprostol uống khi không có thuốc tiêm, và không dùng ergometrine dự phòng.
 
 ### 4.4 Bóng chèn và phẫu thuật bảo tồn tử cung
 
@@ -508,7 +508,7 @@ Cắt vòng xoắn: cầm máu + truyền máu ấm + giữ ấm + hồi sức �
 
 &emsp;Ergometrine là thuốc co hồi hàng hai khi oxytocin không có hoặc không đáp ứng, theo khuyến cáo WHO 2025 về ergometrine tĩnh mạch, phối hợp oxytocin và ergometrine, hoặc prostaglandin [GUIDELINE VERIFIED].
 
-&emsp;Liều ergometrine điều trị đầu là 200 μg (0,2 mg) tiêm bắp hoặc tĩnh mạch trong 15 phút theo bảng liều WHO Provider Guide 2025 và Quyết định 1098/QĐ-BYT mục xử trí giai đoạn 1 ghi 1 ống ở giai đoạn này [GUIDELINE VERIFIED].
+&emsp;Liều ergometrine điều trị đầu là 200 μg (0,2 mg) tiêm bắp hoặc tĩnh mạch trong 15 phút theo bảng liều WHO Provider Guide 2025 [GUIDELINE VERIFIED]; bản đối chiếu Quyết định 1098/QĐ-BYT (chưa kiểm chứng bản chính thức kèm mục/trang, xem mục đối chiếu Việt Nam) ghi 1 ống ở giai đoạn 1.
 
 &emsp;Bảng liều WHO cho liều bổ sung ergometrine 200 μg tiêm bắp hoặc tĩnh mạch trong 15 phút, mỗi 4 giờ, tối đa 5 liều trong 24 giờ, tổng 1 mg, nên lặp liều chỉ trong trần này, theo phác đồ cơ sở và quyết định cấp cao, không lặp không trần [GUIDELINE VERIFIED].
 
@@ -546,9 +546,12 @@ Cắt vòng xoắn: cầm máu + truyền máu ấm + giữ ấm + hồi sức �
 
 ![Bảng liều thuốc dự phòng và điều trị băng huyết sau sinh của WHO: cột Prevention = dự phòng, Treatment first dose = liều điều trị đầu, Additional doses = liều bổ sung, Max dose = liều tối đa. Điểm chốt: oxytocin 10 IU là thuốc co hồi hàng đầu, trần 60 IU/24 giờ và không quá 3 L dịch chứa oxytocin; carbetocin và carbetocin bền nhiệt chỉ dự phòng, không dùng điều trị, một liều duy nhất không lặp; misoprostol dự phòng 400–600 µg uống, điều trị 800 µg ngậm dưới lưỡi hoặc đặt trực tràng, bổ sung 200–800 µg, tối đa 1.600 µg/24 giờ; ergometrine không dự phòng, điều trị 200 µg tiêm bắp hoặc tĩnh mạch trong 15 phút, bổ sung trong 15 phút mỗi 4 giờ tối đa 5 liều/1 mg/24 giờ, phối hợp cố định ergometrine 500 µg/oxytocin 5 IU không lặp; tranexamic acid (TXA) không dùng dự phòng, điều trị 1 g tĩnh mạch trong 10 phút, tối đa 2 liều. Nguồn: WHO.](images/09_bang_thuoc_who.jpg)
 
+&emsp;Đọc cột dự phòng trong bảng ảnh trên cùng điều kiện của bài: oxytocin dự phòng 10 IU tiêm bắp, hoặc sinh ngả âm đạo và đã có sẵn đường truyền tĩnh mạch thì pha loãng, tiêm tĩnh mạch chậm trong 1–2 phút; pha loãng không phải tùy chọn và không đặt đường truyền chỉ để dự phòng [GUIDELINE VERIFIED].
+
 | Thuốc | Liều quyết định | Chống chỉ định hoặc bẫy |
 |---|---|---|
-| Oxytocin điều trị | 10 IU tĩnh mạch chậm, rồi truyền duy trì 10–20 IU trong 4 giờ; trần 60 IU/24 giờ, không quá 3 L dịch chứa oxytocin | Tiêm nhanh gây hạ huyết áp; truyền kéo dài nguy cơ ngộ độc nước |
+| Oxytocin dự phòng | 10 IU tiêm bắp, hoặc khi sinh ngả âm đạo và **đã có sẵn đường truyền tĩnh mạch**: **pha loãng, tiêm tĩnh mạch chậm trong 1–2 phút** (WHO 2025 khuyến cáo 8; không đặt đường truyền chỉ để dự phòng) | Pha loãng + tiêm chậm 1–2 phút là bắt buộc trong y lệnh tĩnh mạch, không tiêm nhanh, không coi pha loãng là tùy chọn |
+| Oxytocin điều trị | 10 IU tĩnh mạch chậm pha loãng trong 1–2 phút, rồi truyền duy trì 10–20 IU trong 4 giờ; trần 60 IU/24 giờ, không quá 3 L dịch chứa oxytocin | Tiêm nhanh gây hạ huyết áp; truyền kéo dài nguy cơ ngộ độc nước |
 | Acid tranexamic | 1 g tĩnh mạch trong 10 phút, trong 3 giờ sau sinh, liều hai 1 g nếu chảy tiếp sau 30 phút hoặc tái phát trong 24 giờ sau liều đầu | Chống chỉ định rõ với thuốc chống tiêu sợi huyết; quá 3 giờ không dùng; không dùng dự phòng |
 | Misoprostol điều trị | 800 μg ngậm dưới lưỡi hoặc đặt trực tràng khi không có hoặc không đáp ứng oxytocin; bổ sung 200–800 μg, trần 1.600 μg/24 giờ | Sốt, run, kém oxytocin |
 | Ergometrine | 200 μg (0,2 mg) tiêm bắp hoặc tĩnh mạch trong 15 phút; bổ sung trong 15 phút mỗi 4 giờ, trần 5 liều/1 mg/24 giờ theo bảng WHO | Tăng huyết áp hoặc chưa loại trừ được tăng huyết áp, tiền sản giật, rau chưa sổ |
@@ -647,7 +650,7 @@ Cắt vòng xoắn: cầm máu + truyền máu ấm + giữ ấm + hồi sức �
 | Canxi ion hóa | Đo lặp lại, giữ trên 1,0 mmol/L theo phác đồ truyền máu khối lượng lớn | Bổ sung canxi vì citrate trong chế phẩm máu gắn canxi |
 | Nhiệt độ | Giữ ấm chủ động, tránh hạ thân nhiệt, mục tiêu trên 36 °C theo phác đồ truyền máu khối lượng lớn | Làm ấm dịch máu, chăn ấm, đo nhiệt độ lặp lại |
 
-&emsp;Ví dụ ca biên fibrinogen 1,6 g/L và tiểu cầu 68×10⁹/L còn chảy máu là chưa đạt đích, cần bù fibrinogen và truyền tiểu cầu theo bảng trên đồng thời cầm máu cơ học, không chờ thêm [GUIDELINE VERIFIED].
+&emsp;Ví dụ ca biên fibrinogen 1,6 g/L và tiểu cầu 68×10⁹/L còn chảy máu: fibrinogen chưa đạt đích duy trì trên 2 g/L nên cần bù; tiểu cầu 68×10⁹/L **đã trên đích duy trì** trên 50×10⁹/L nhưng **dưới ngưỡng kích hoạt truyền** dưới 75×10⁹/L khi còn chảy máu, nên vẫn truyền tiểu cầu theo bảng trên đồng thời cầm máu cơ học, không chờ thêm. Đích duy trì và ngưỡng kích hoạt truyền là hai con số khác nhau, không gộp thành một [GUIDELINE VERIFIED].
 
 &emsp;Giữ ấm người mẹ và làm ấm dịch máu truyền, vì hạ thân nhiệt làm rối loạn đông máu nặng thêm.
 
@@ -716,7 +719,7 @@ Bước 1: Máu đo khách quan ≥300 ml kèm dấu hiệu huyết động, ho�
 │                 └── Thrombin → truyền máu cân bằng, đích fibrinogen trên 2 g/L theo RCOG
 │         → Huyết động không ổn định bất kỳ lúc nào?
 │             └── CÓ → 🛑 Phòng mổ + truyền máu khối lượng lớn, không trì hoãn cắt tử cung
-└── KHÔNG → ✅ Dự phòng oxytocin 10 IU, đo máu khách quan, đánh giá trương lực
+└── KHÔNG → ✅ Dự phòng oxytocin 10 IU tiêm bắp, hoặc đã có sẵn đường truyền khi sinh ngả âm đạo thì pha loãng tiêm tĩnh mạch chậm 1–2 phút; đo máu khách quan, đánh giá trương lực
             Cảnh giác đặc biệt 2 giờ đầu, đo lại liên tục
 Plan B thiếu máu/phẫu thuật: ép tử cung hai tay + thuốc co hồi + acid tranexamic
   + dịch truyền + chuyển tuyến ngay, thông báo trước cơ sở nhận
@@ -759,7 +762,7 @@ Plan B thiếu máu/phẫu thuật: ép tử cung hai tay + thuốc co hồi + a
 ## 8. BẢNG THUỐC VÀ LIỀU DÙNG [THAM KHẢO]
 
 - **Oxytocin:**
-  - *Liều & Đường dùng:* Dự phòng 10 IU tiêm bắp hoặc tĩnh mạch; điều trị 10 IU tĩnh mạch chậm pha loãng, rồi truyền duy trì 10–20 IU trong 4 giờ; trần 60 IU/24 giờ và không quá 3 L dịch chứa oxytocin.
+  - *Liều & Đường dùng:* Dự phòng 10 IU tiêm bắp, hoặc sinh ngả âm đạo và **đã có sẵn đường truyền tĩnh mạch** thì **pha loãng, tiêm tĩnh mạch chậm trong 1–2 phút** (WHO 2025 khuyến cáo 8; không đặt đường truyền chỉ để dự phòng, pha loãng không phải tùy chọn); điều trị 10 IU tĩnh mạch chậm pha loãng trong 1–2 phút, rồi truyền duy trì 10–20 IU trong 4 giờ; trần 60 IU/24 giờ và không quá 3 L dịch chứa oxytocin.
   - *Chỉ định:* Dự phòng và điều trị đầu tay băng huyết do đờ tử cung.
   - *Chống chỉ định:* Không có chống chỉ định tuyệt đối trong băng huyết, tránh tiêm tĩnh mạch nhanh.
   - *Ghi chú:* Cần bảo quản lạnh để giữ hoạt lực.
@@ -774,7 +777,7 @@ Plan B thiếu máu/phẫu thuật: ép tử cung hai tay + thuốc co hồi + a
   - *Chống chỉ định:* Dị ứng prostaglandin theo tờ hướng dẫn chế phẩm; sốt và run là tác dụng phụ thường gặp.
   - *Ghi chú:* 400 μg dự phòng hiệu quả tương đương 600 μg và ít sốt hơn trong nghiên cứu liều [DATA VERIFIED].
 - **Ergometrine:**
-  - *Liều & Đường dùng:* 200 μg (0,2 mg) tiêm bắp hoặc tĩnh mạch trong 15 phút; bổ sung trong 15 phút mỗi 4 giờ, trần 5 liều/1 mg/24 giờ theo bảng WHO, Quyết định 1098/QĐ-BYT ghi 1 ống ở giai đoạn 1.
+  - *Liều & Đường dùng:* 200 μg (0,2 mg) tiêm bắp hoặc tĩnh mạch trong 15 phút; bổ sung trong 15 phút mỗi 4 giờ, trần 5 liều/1 mg/24 giờ theo bảng WHO; bản đối chiếu Quyết định 1098/QĐ-BYT chưa chốt ghi 1 ống ở giai đoạn 1.
   - *Chỉ định:* Điều trị hàng hai khi oxytocin không có hoặc không đáp ứng.
   - *Chống chỉ định:* Tăng huyết áp hoặc chưa loại trừ được tăng huyết áp, tiền sản giật, bệnh tim mạch nặng do co mạch và tăng huyết áp, rau chưa sổ.
   - *Ghi chú:* Không dùng dự phòng theo WHO 2025.
@@ -824,11 +827,11 @@ Trước khi dùng thuốc hàng hai, xác nhận:
 
 &emsp;Oxytocin cần chuỗi lạnh 2–8 °C để giữ hoạt lực, và cơ sở không bảo đảm chuỗi lạnh cần cân nhắc carbetocin bền nhiệt hoặc misoprostol theo phác đồ.
 
-&emsp;Chuẩn quốc gia hiện hành là Quyết định 1098/QĐ-BYT ngày 21/4/2026 ban hành tài liệu chuyên môn Hướng dẫn Quốc gia các dịch vụ chăm sóc sức khỏe sinh sản về nội dung Chảy máu sản khoa, áp dụng tại các cơ sở khám bệnh, chữa bệnh trong phạm vi toàn quốc và thay thế các nội dung chảy máu, gồm Chảy máu sau đẻ, của Quyết định 4128/QĐ-BYT ngày 29/7/2016.
+&emsp;**⚠️ TRẠNG THÁI KIỂM CHỨNG QUYẾT ĐỊNH 1098/QĐ-BYT:** bản đối chiếu dùng cho mục này **chưa kiểm chứng lại với bản chính thức của Bộ Y tế kèm mục/trang**; các dòng so sánh phác đồ Việt Nam dưới đây là bản đối chiếu **chưa chốt**, không dùng độc lập để kê đơn cho tới khi có bản chính thức. Chuẩn quốc gia được nêu là Quyết định 1098/QĐ-BYT ngày 21/4/2026 ban hành tài liệu chuyên môn Hướng dẫn Quốc gia các dịch vụ chăm sóc sức khỏe sinh sản về nội dung Chảy máu sản khoa, áp dụng tại các cơ sở khám bệnh, chữa bệnh trong phạm vi toàn quốc và thay thế các nội dung chảy máu, gồm Chảy máu sau đẻ, của Quyết định 4128/QĐ-BYT ngày 29/7/2016.
 
 &emsp;Quyết định 1098 định nghĩa băng huyết sau đẻ trong 24 giờ khi máu mất đo bằng túi đong từ 500 ml, hoặc từ 300 ml kèm dấu hiệu huyết động bất thường gồm mạch trên 100 lần/phút, chỉ số sốc từ 1 trở lên, huyết áp tâm thu dưới 100 mmHg hoặc huyết áp tâm trương dưới 60 mmHg, và chia xử trí theo giai đoạn 0 đến 3.
 
-| Điểm đối chiếu | WHO/FIGO/ICM 2025 | Quyết định 1098/QĐ-BYT | Dạy thế nào |
+| Điểm đối chiếu | WHO/FIGO/ICM 2025 | Quyết định 1098/QĐ-BYT (bản đối chiếu chưa chốt) | Dạy thế nào |
 |---|---|---|---|
 | Ergometrine điều trị | 200 μg tiêm bắp hoặc tĩnh mạch trong 15 phút theo bảng liều Provider Guide, bổ sung mỗi 4 giờ, trần 5 liều/1 mg/24 giờ, không dự phòng | Methyl ergometrin 0,2 mg tiêm bắp hoặc tĩnh mạch chậm, không dùng khi tăng huyết áp; Quyết định 1098 không ghi trần lặp ergometrine | Hai nguồn khớp ở 0,2 mg; trần lặp lấy theo bảng WHO, không suy trần từ Quyết định 1098; không dạy khoảng 200–500 μg thành liều điều trị |
 | Carboprost điều trị | RCOG Green-top Guideline 52: 250 μg tiêm bắp sâu, cách nhau không dưới 15 phút, tối đa 8 liều, tổng 2 mg, tránh khi hen | Quyết định 1098 không có carboprost trong đoạn băng huyết sau đẻ đã đối chiếu | Carboprost là thuốc hàng hai theo RCOG khi cơ sở có thuốc và không hen, trần 8 liều/2 mg, không gán cho Quyết định 1098 |
@@ -936,7 +939,8 @@ Trước khi dùng thuốc hàng hai, xác nhận:
 | Câu hỏi lâm sàng | Trả lời nhanh |
 |---|---|
 | **Kích hoạt khi nào?** | Máu đo được từ 300 ml kèm dấu hiệu huyết động, hoặc từ 500 ml |
-| **Thuốc đầu tay?** | Oxytocin 10 IU tĩnh mạch chậm, rồi truyền duy trì |
+| **Dự phòng?** | Oxytocin 10 IU tiêm bắp, hoặc đã có sẵn đường truyền khi sinh ngả âm đạo thì pha loãng tiêm tĩnh mạch chậm 1–2 phút |
+| **Thuốc đầu tay điều trị?** | Oxytocin 10 IU tĩnh mạch chậm pha loãng 1–2 phút, rồi truyền duy trì |
 | **Acid tranexamic?** | 1 g tĩnh mạch trong 3 giờ, liều hai 1 g khi cần |
 | **Chống chỉ định ergometrine?** | Tăng huyết áp, tiền sản giật |
 | **Chống chỉ định carboprost?** | Hen phế quản |
@@ -949,7 +953,7 @@ Trước khi dùng thuốc hàng hai, xác nhận:
 
 | Tiêu chí | Oxytocin | Misoprostol | Carbetocin |
 |---|---|---|---|
-| **Vai trò chính** | Dự phòng và điều trị đầu tay | Dự phòng thay thế, điều trị hàng hai | Dự phòng |
+| **Vai trò chính** | Dự phòng (tiêm bắp, hoặc đã có đường truyền khi sinh ngả âm đạo thì pha loãng tiêm tĩnh mạch chậm 1–2 phút) và điều trị đầu tay | Dự phòng thay thế, điều trị hàng hai | Dự phòng |
 | **Chuỗi lạnh** | Cần 2–8 °C | Không cần chuỗi lạnh chặt | Dạng bền nhiệt không cần chuỗi lạnh |
 | **Bẫy chính** | Tiêm nhanh hạ huyết áp | Sốt, run, kém oxytocin điều trị | Không dùng điều trị, một liều dự phòng duy nhất |
 
@@ -996,7 +1000,7 @@ Trước khi dùng thuốc hàng hai, xác nhận:
 2. Đo máu khách quan và đánh giá trương lực tử cung cho mọi ca sinh, đặc biệt 2 giờ đầu.
 3. Gói đáp ứng đầu tiên làm đồng thời: gọi hỗ trợ, xoa tử cung, làm rỗng bàng quang, oxytocin, acid tranexamic, dịch truyền, thăm khám và nâng mức; lộn tử cung là ngoại lệ phải ngừng thuốc co hồi và không bóc rau trước khi đẩy lại.
 4. Khung 4T quyết định hành động: Tone co hồi, Tissue lấy sót rau, Trauma khâu rách, Thrombin bù đông máu.
-5. Oxytocin 10 IU tĩnh mạch chậm là điều trị đầu tay, rồi truyền duy trì 10–20 IU trong 4 giờ.
+5. Dự phòng oxytocin 10 IU tiêm bắp, hoặc đã có sẵn đường truyền khi sinh ngả âm đạo thì pha loãng tiêm tĩnh mạch chậm 1–2 phút; điều trị đầu tay oxytocin 10 IU tĩnh mạch chậm pha loãng 1–2 phút, rồi truyền duy trì 10–20 IU trong 4 giờ.
 6. Acid tranexamic 1 g tĩnh mạch trong 3 giờ giảm tử vong do chảy máu, không dùng dự phòng.
 7. Ergometrine chống chỉ định tăng huyết áp và tiền sản giật, carboprost chống chỉ định hen.
 8. Bóng chèn, khâu ép và thắt mạch giữ tử cung khi huyết động cho phép, không trì hoãn cắt tử cung khi sốc.
@@ -1021,7 +1025,7 @@ Trước khi dùng thuốc hàng hai, xác nhận:
 
 &emsp;Giới hạn thứ hai là FIGO năm 2022 có số định danh PubMed nhưng không có tóm tắt trong bundle; RCOG Green-top Guideline 52 đã đối chiếu toàn văn cho đích truyền máu, liều carboprost, làm rỗng bàng quang và định nghĩa băng huyết thứ phát trong đợt sửa này.
 
-&emsp;Liều carboprost đã đối chiếu toàn văn RCOG Green-top Guideline 52, trong đó hen phế quản ghi thận trọng còn tờ hướng dẫn chế phẩm chống chỉ định bệnh phổi đang hoạt động, nên bài dạy tránh carboprost khi có hen; tốc độ truyền acid tranexamic trong 10 phút và chống chỉ định ergometrine ở tăng huyết áp đã đối chiếu toàn văn WHO 2025 và Quyết định 1098/QĐ-BYT nên gắn nhãn guideline verified.
+&emsp;Liều carboprost đã đối chiếu toàn văn RCOG Green-top Guideline 52, trong đó hen phế quản ghi thận trọng còn tờ hướng dẫn chế phẩm chống chỉ định bệnh phổi đang hoạt động, nên bài dạy tránh carboprost khi có hen; tốc độ truyền acid tranexamic trong 10 phút và chống chỉ định ergometrine ở tăng huyết áp đã đối chiếu toàn văn WHO 2025 nên gắn nhãn guideline verified; phần đối chiếu Quyết định 1098/QĐ-BYT chưa kiểm chứng bản chính thức kèm mục/trang nên không gắn nhãn verified cho các dòng Việt Nam.
 
 &emsp;Thông số bóng Bakri lấy từ hướng dẫn sử dụng của nhà sản xuất, đích canxi ion hóa và nhiệt độ lấy từ thực hành phác đồ truyền máu khối lượng lớn, không gán cho WHO 2025 hay RCOG, và phác đồ cơ sở vẫn quyết định khi khác nhau.
 
@@ -1076,7 +1080,7 @@ Trước khi dùng thuốc hàng hai, xác nhận:
 
 21. World Health Organization, FIGO, ICM (2025), guideline hợp nhất phòng ngừa, chẩn đoán và điều trị băng huyết sau sinh, toàn văn đã đọc, không có số định danh PubMed trong bundle.
 
-22. Bộ Y tế (2026), Quyết định 1098/QĐ-BYT ngày 21/4/2026 ban hành Hướng dẫn Quốc gia các dịch vụ chăm sóc sức khỏe sinh sản về nội dung Chảy máu sản khoa, chương Băng huyết sau đẻ; bản đọc đối chiếu ngày 26/12/2026 cần kiểm chứng lại với bản chính thức của Bộ Y tế trước phát hành.
+22. Bộ Y tế (2026), Quyết định 1098/QĐ-BYT ngày 21/4/2026 ban hành Hướng dẫn Quốc gia các dịch vụ chăm sóc sức khỏe sinh sản về nội dung Chảy máu sản khoa, chương Băng huyết sau đẻ; bản đọc đối chiếu ngày 26/12/2026 **chưa kiểm chứng lại với bản chính thức kèm mục/trang — các dòng so sánh trong bài gắn trạng thái chưa chốt, không dùng độc lập cho tới khi có bản chính thức**.
 
 ---
 

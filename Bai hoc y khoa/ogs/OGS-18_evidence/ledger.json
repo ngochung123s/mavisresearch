@@ -1,0 +1,118 @@
+{
+  "code": "OGS-18",
+  "title": "PHẪU THUẬT SÀN CHẬU, TẦNG SINH MÔN VÀ TIẾT NIỆU PHỤ KHOA — CHỌN KHOANG, VẬT LIỆU VÀ PHÒNG BIẾN CHỨNG",
+  "profile": "disease",
+  "live_code_check": "ma moi theo chi dinh mo rong dot3 2026-12-29: OB-64..72, OGS-18, OGS-19; khong push/stage/APKG; kiem trong lai truoc stage",
+  "claims": [
+    {
+      "claim_id": "C1",
+      "pmid": 31651832,
+      "source": "Pelvic Organ Prolapse: ACOG Practice Bulletin, Number 214.",
+      "verification": "FETCHED",
+      "scope": "abstract/metadata fetched via PubMed efetch 2026-12-29; full text not read, recorded in section 13",
+      "section14_item": 1
+    },
+    {
+      "claim_id": "C2",
+      "pmid": 33548503,
+      "source": "Guideline No. 413: Surgical Management of Apical Pelvic Organ Prolapse in Women.",
+      "verification": "FETCHED",
+      "scope": "abstract/metadata fetched via PubMed efetch 2026-12-29; full text not read, recorded in section 13",
+      "section14_item": 2
+    },
+    {
+      "claim_id": "C3",
+      "pmid": 28625508,
+      "source": "Surgical Treatment of Female Stress Urinary Incontinence: AUA/SUFU Guideline.",
+      "verification": "FETCHED",
+      "scope": "abstract/metadata fetched via PubMed efetch 2026-12-29; full text not read, recorded in section 13",
+      "section14_item": 3
+    },
+    {
+      "claim_id": "C4",
+      "pmid": 38683201,
+      "source": "Restriction of Surgical Options for Pelvic Floor Disorders.",
+      "verification": "FETCHED",
+      "scope": "abstract/metadata fetched via PubMed efetch 2026-12-29; full text not read, recorded in section 13",
+      "section14_item": 4
+    },
+    {
+      "claim_id": "C5",
+      "pmid": 42324994,
+      "source": "UK Clinical Guideline for Best Practice in the Use of Vaginal Pessaries for Pelvic Organ Prolapse.",
+      "verification": "FULL_TEXT_READ",
+      "scope": "TOÀN VĂN ĐÃ ĐỌC — PMC13387979; locator quotes in dose_claims",
+      "section14_item": 5
+    },
+    {
+      "claim_id": "C6",
+      "pmid": 26488524,
+      "source": "ACOG Practice Bulletin No. 155: Urinary Incontinence in Women.",
+      "verification": "FETCHED",
+      "scope": "abstract/metadata fetched via PubMed efetch 2026-12-29; full text not read, recorded in section 13",
+      "section14_item": 6
+    }
+  ],
+  "images": [
+    {
+      "file": "01_pelvic_floor.jpg",
+      "source": "Wikimedia Commons, OpenStax Anatomy",
+      "class": "fallback",
+      "caption_in_alt": true,
+      "eyeballed": true,
+      "url_traced": true
+    },
+    {
+      "file": "02_perineum_muscle.jpg",
+      "source": "Wikimedia Commons giáo dục y tế",
+      "class": "fallback",
+      "caption_in_alt": true,
+      "eyeballed": true,
+      "url_traced": true
+    },
+    {
+      "file": "03_rcog_perineum.jpg",
+      "source": "RCOG, patient information perineal tears",
+      "class": "association",
+      "caption_in_alt": true,
+      "eyeballed": true,
+      "url_traced": true
+    },
+    {
+      "file": "04_rcog_tear.jpg",
+      "source": "RCOG, patient information types of perineal tears, độ ghi bằng chữ tiếng Anh first, second, third, fourth",
+      "class": "association",
+      "caption_in_alt": true,
+      "eyeballed": true,
+      "url_traced": true
+    }
+  ],
+  "association_images": 2,
+  "fallback_images": 2,
+  "dose_claims": [
+    {
+      "group": "Cefazolin 2 g, 3 g khi trên 120 kg, liều lại, mất máu trên 1.500 mL",
+      "source": 28467526,
+      "locator": "cefazolin 2.0 g, 3.0 g if >120 kg; redosing prolonged procedures 3-4 h and major blood loss >1,500 ml (CDC SSI guideline supplement full text)",
+      "verification": "full text or abstract containing the exact number, read 2026-12-30"
+    },
+    {
+      "group": "Tháo ống thông trong 24 giờ",
+      "source": 30877144,
+      "locator": "urinary catheter preferably <24 hours (ERAS gynecologic/oncology guideline)",
+      "verification": "full text or abstract containing the exact number, read 2026-12-30"
+    },
+    {
+      "group": "Pessary kiểm tra mỗi 6 tháng",
+      "source": "NICE NG123",
+      "locator": "pessary removal/review at least every 6 months (NICE NG123)",
+      "verification": "full text or abstract containing the exact number, read 2026-12-30"
+    },
+    {
+      "group": "Enoxaparin 40 mg/ngày, paracetamol tối đa 4 g/ngày",
+      "source": "DailyMed labels",
+      "locator": "enoxaparin 40 mg once daily prophylaxis; acetaminophen maximum 4 g/day adults (FDA labels)",
+      "verification": "full text or abstract containing the exact number, read 2026-12-30"
+    }
+  ]
+}

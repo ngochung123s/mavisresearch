@@ -1,0 +1,41 @@
+{
+ "code": "OB-58",
+ "topic": "Khí hư/viêm âm đạo-cổ tử cung/STI",
+ "lesson": "OB-58_Khi_hu_viem_am_dao_co_tu_cung_STI.md",
+ "words": 12797,
+ "images": [
+  "02_clue_cells_bv.jpg",
+  "03_trichomonas_pap.jpg",
+  "04_candida_cdc_phil.jpg",
+  "05_viem_co_tu_cung_cdc.jpg",
+  "06_lau_gram.jpg",
+  "07_chlamydia.jpg",
+  "09_cdc_trichomonas_co_tu_cung.jpg",
+  "10_ucsf_bang_mau_ph_am_dao.png"
+ ],
+ "image_count": 8,
+ "pmids": [
+  "22914421",
+  "27661651",
+  "30247363",
+  "30297322",
+  "31856123",
+  "34292926",
+  "35416973",
+  "38833414",
+  "40043236"
+ ],
+ "bundle_records": 9,
+ "gates": {
+  "citation": "22 occurrence, 0 BLOCK, 5 WARN",
+  "depth": "PASS",
+  "predelivery": "PASS 0 FAIL 0 WARN"
+ },
+ "push": false,
+ "stage": false,
+ "apkg": false,
+ "ngoai_abstract_labels": 135,
+ "abstract_verified_labels": 20,
+ "sources_file": "images/SOURCES.md",
+ "non_pmid_sources": []
+}

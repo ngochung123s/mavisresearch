@@ -1,0 +1,21 @@
+PRE-DELIVERY CHECK: OB-55_Thai_qua_ngay.md (1077 lines)
+
+[PASS] 1. number_words: 0
+
+[PASS] 2. lowercase_start: 0
+
+[PASS] 3. long_prose: no block > 120 words
+
+[WARN] 4. long_list_item: 3 item(s) > 80 words -- nen tach thanh nhieu muc
+    L537: 88 words -- 2. Làm chín cổ tử cung: misoprostol 25 microgam âm đạo mỗi 6 giờ hoặc 25 microgam uống mỗi 2 giờ, ho
+    L546: 83 words -- - **Tại sao khởi phát:** nguy cơ thai chết lưu và biến chứng tăng sau 41 tuần 0 ngày, khởi phát là l
+    L690: 84 words -- - *Khởi phát:* cân nhắc và đề nghị khởi phát từ 41 tuần 0 ngày, khuyến cáo khởi phát từ 42 tuần 0 ng
+
+[PASS] 5. diagrams_per_chain: 5 chain(s), 10 diagram(s), every chain >= 2
+
+[PASS] 6. s14_numbers: 0 (or no section 14)
+
+[PASS] 7. fence_balance: all fences close with bare ```
+
+SUMMARY: 0 FAIL, 1 WARN
+RESULT: PASS -- safe to deliver (review WARNs if time allows).

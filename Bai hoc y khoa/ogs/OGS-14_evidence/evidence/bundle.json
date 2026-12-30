@@ -1,0 +1,113 @@
+{
+ "schema_version": "1.0",
+ "created_at": "2026-12-29T18:06:33.354887+00:00",
+ "records": {
+  "pmid:41169601": {
+   "id": "pmid:41169601",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.7759/cureus.95649"
+   },
+   "title": "From Theatre to Intensive Care: A Narrative Review of Life-Threatening Complications in Gynaecological Laparoscopy and Hysteroscopy.",
+   "abstract": "This narrative review examines life-threatening complications of gynaecological laparoscopy and hysteroscopy, synthesising their historical evolution, complication classification, and clinical implications. A structured search of PubMed and EMBASE (from January 2000 to August 2025), supplemented by guidance from international surgical and anaesthetic societies, identifies studies reporting catastrophic events, including major haemorrhage, visceral and vascular injury, fluid overload, electrolyte imbalance, gas embolism, thromboembolism, and pneumoperitoneum-related cardiopulmonary instability. Because of heterogeneity and frequent case-based evidence, the PRISMA (Preferred Reporting Items for Systematic Reviews and Meta-Analyses) methodology and meta-analysis are not applied. The review explores how patient, procedure, and operator factors can cause rapid deterioration from intraoperative incident to critical illness requiring intensive care. It summarises prevention and management strategies from current guidelines, emphasising careful patient selection, robust perioperative monitoring, anaesthetic vigilance, protocolised escalation pathways, and simulation-based team training, particularly relevant to outpatient hysteroscopy. Timely recognition and effective multidisciplinary coordination are key factors in ensuring patient survival and recovery. The review also discusses technological innovations, such as fluorescence-guided imaging, safer distension and insufflation systems, and predictive analytics, combined with the requirement for institutional adoption of safety culture, structured escalation frameworks, and continuous education. Persistent challenges include under-reporting, variability in definitions, and scarce long-term outcome data, which obscure true incidence and limit comparative analyses. By combining historical and recent evidence within a pragmatic clinical framework, this review provides clinicians with an integrated approach to anticipate, recognise, and manage life-threatening complications effectively. Future progress depends on standardised reporting, multicentre collaboration, and the evaluation of emerging monitoring technologies to ensure that minimally invasive gynaecology continues to advance while safeguarding patient safety.",
+   "topics": [
+    "life-threatening complications",
+    "laparoscopy",
+    "hysteroscopy",
+    "vascular injury",
+    "bowel injury",
+    "gas embolism",
+    "fluid overload",
+    "biến chứng đe dọa tính mạng",
+    "nội soi ổ bụng",
+    "nội soi buồng tử cung",
+    "thuyên tắc khí",
+    "quá tải dịch"
+   ],
+   "journal": "Cureus",
+   "year": 2025,
+   "publication_types": [
+    "Journal Article",
+    "Review"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:36:29.553412+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed",
+    "manual-vi-summary"
+   ],
+   "metadata_checked_at": "2026-12-29T17:36:29.553412+00:00",
+   "raw_sha256": [
+    "8c0b7840c828669bc9c42e3912df307443403783667f067724d81bb3f44aae09"
+   ]
+  },
+  "pmid:42482863": {
+   "id": "pmid:42482863",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.2147/ijwh.s594332"
+   },
+   "title": "Effectiveness of Simulation-Based Gynecologic Endoscopy Training: A Systematic Review Comparing Objective Technical Skill Performance.",
+   "abstract": "PURPOSE: Simulation-based training may accelerate the learning curve in a controlled environment, with potential benefits including improved technical performance, procedural efficiency, and patient safety. This systematic review evaluated the effectiveness of simulation-based training, using standardized assessment measures, in gynecologic endoscopy. METHODS: We conducted an electronic database search of PubMed, Scopus and ScienceDirect from inception to November 2024. The study was designed, conducted, and reported in accordance with the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) 2020 guidelines. Eligible studies provided data on participant characteristics, simulation modality, training duration, intervention, and standardized assessment measures for simulation-based gynecologic endoscopy training. Risk of bias was assessed using the Joanna Briggs Institute tool. RESULTS: Nine studies involving 342 participants were included, comprising 206 trainees in intervention-control comparisons and 136 participants in proficiency-level comparisons. Simulation modalities included box trainers, virtual reality simulators, and high-fidelity models, with training durations ranging from 90 minutes to 12 months. Overall, simulation-based training and higher proficiency levels were associated with superior objective technical performance in gynecologic endoscopy. CONCLUSION: This systematic review demonstrates that simulation-based training is associated with improved objective technical performance as measured by standardized assessment tools in gynecologic endoscopy.",
+   "topics": [
+    "simulation-based training",
+    "gynecologic endoscopy",
+    "technical skills",
+    "competency assessment",
+    "đào tạo mô phỏng",
+    "nội soi phụ khoa",
+    "kỹ năng kỹ thuật",
+    "đánh giá năng lực"
+   ],
+   "journal": "International journal of women's health",
+   "year": 2026,
+   "publication_types": [
+    "Journal Article",
+    "Review"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:36:29.553412+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed",
+    "manual-vi-summary"
+   ],
+   "metadata_checked_at": "2026-12-29T17:36:29.553412+00:00",
+   "raw_sha256": [
+    "636e8965a4ebb8ed89180f637925af842cd8b7cce598b2bfe4d605354a33af33"
+   ]
+  }
+ },
+ "raw_objects": [
+  {
+   "provider": "pubmed",
+   "retrieved_at": "2026-12-29T17:36:29.553412+00:00",
+   "sha256": "8c0b7840c828669bc9c42e3912df307443403783667f067724d81bb3f44aae09",
+   "path": "raw/pubmed_41169601.xml",
+   "media_type": "application/xml",
+   "license": "not stated in raw record"
+  },
+  {
+   "provider": "pubmed",
+   "retrieved_at": "2026-12-29T17:36:29.553412+00:00",
+   "sha256": "636e8965a4ebb8ed89180f637925af842cd8b7cce598b2bfe4d605354a33af33",
+   "path": "raw/pubmed_42482863.xml",
+   "media_type": "application/xml",
+   "license": "not stated in raw record"
+  }
+ ],
+ "providers": [
+  "pubmed",
+  "manual-vi-summary"
+ ],
+ "content_hash": "d6acc75ce9da5aef9cb0f9fa579b2d301ec5cd2ea24a8766b5257a5d9a993c44"
+}

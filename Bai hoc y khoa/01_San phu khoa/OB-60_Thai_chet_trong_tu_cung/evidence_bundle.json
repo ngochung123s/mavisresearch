@@ -1,0 +1,1078 @@
+{
+ "schema_version": "1.0",
+ "created_at": "2026-12-29T18:03:40.624123+00:00",
+ "records": {
+  "pmid:32080052": {
+   "id": "pmid:32080052",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1097/AOG.0000000000003719"
+   },
+   "title": "Management of Stillbirth: Obstetric Care Consensus No, 10.",
+   "abstract": "Stillbirth is one of the most common adverse pregnancy outcomes, occurring in 1 in 160 deliveries in the United States. In developed countries, the most prevalent risk factors associated with stillbirth are non-Hispanic black race, nulliparity, advanced maternal age, obesity, preexisting diabetes, chronic hypertension, smoking, alcohol use, having a pregnancy using assisted reproductive technology, multiple gestation, male fetal sex, unmarried status, and past obstetric history. Although some of these factors may be modifiable (such as smoking), many are not. The study of specific causes of stillbirth has been hampered by the lack of uniform protocols to evaluate and classify stillbirths and by decreasing autopsy rates. In any specific case, it may be difficult to assign a definite cause to a stillbirth. A significant proportion of stillbirths remains unexplained even after a thorough evaluation. Evaluation of a stillbirth should include fetal autopsy; gross and histologic examination of the placenta, umbilical cord, and membranes; and genetic evaluation. The method and timing of delivery after a stillbirth depend on the gestational age at which the death occurred, maternal obstetric history (eg, previous hysterotomy), and maternal preference. Health care providers should weigh the risks and benefits of each strategy in a given clinical scenario and consider available institutional expertise. Patient support should include emotional support and clear communication of test results. Referral to a bereavement counselor, peer support group, or mental health professional may be advisable for management of grief and depression.",
+   "topics": [
+    "thai chết",
+    "thai chết lưu",
+    "nguyên nhân",
+    "sinh",
+    "mất mát",
+    "stillbirth"
+   ],
+   "journal": "Obstetrics and gynecology",
+   "year": 2020,
+   "publication_types": [
+    "Journal Article",
+    "Consensus Statement"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T16:17:04.168663+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed_efetch"
+   ],
+   "metadata_checked_at": "2026-12-29T16:17:04.168663+00:00",
+   "raw_sha256": [
+    "5ee32d2408194c09e15bd53c2222b125f155c3c2805a8e9ab9c491ea0ff4e95e"
+   ],
+   "official_source": {
+    "authority_verified": true,
+    "document_type": "Practice Guideline",
+    "current_version": true
+   },
+   "verification_label": "ABSTRACT VERIFIED — abstract PubMed, chưa đọc toàn văn",
+   "verification_scope": "claim gắn PMID trong thân bài đối chiếu abstract raw PubMed; liều/ngưỡng/mốc ngoài abstract gắn [NGOÀI ABSTRACT] tại chỗ"
+  },
+  "pmid:32004519": {
+   "id": "pmid:32004519",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1016/j.ajog.2020.01.017"
+   },
+   "title": "Obstetric Care Consensus #10: Management of Stillbirth: (Replaces Practice Bulletin Number 102, March 2009).",
+   "abstract": "Stillbirth is one of the most common adverse pregnancy outcomes, occurring in 1 in 160 deliveries in the United States. In developed countries, the most prevalent risk factors associated with stillbirth are non-Hispanic black race, nulliparity, advanced maternal age, obesity, preexisting diabetes, chronic hypertension, smoking, alcohol use, having a pregnancy using assisted reproductive technology, multiple gestation, male fetal sex, unmarried status, and past obstetric history. Although some of these factors may be modifiable (such as smoking), many are not. The study of specific causes of stillbirth has been hampered by the lack of uniform protocols to evaluate and classify stillbirths and by decreasing autopsy rates. In any specific case, it may be difficult to assign a definite cause to a stillbirth. A significant proportion of stillbirths remains unexplained, even after a thorough evaluation. Evaluation of a stillbirth should include fetal autopsy; gross and histologic examination of the placenta, umbilical cord, and membranes; and genetic evaluation. The method and timing of delivery after a stillbirth depend on the gestational age at which the death occurred, maternal obstetric history (eg, previous hysterotomy), and maternal preference. Health care providers should weigh the risks and benefits of each strategy in a given clinical scenario and consider available institutional expertise. Patient support should include emotional support and clear communication of test results. Referral to a bereavement counselor, peer support group, or mental health professional may be advisable for management of grief and depression.",
+   "topics": [
+    "thai chết",
+    "thai chết lưu",
+    "nguyên nhân",
+    "sinh",
+    "mất mát",
+    "stillbirth"
+   ],
+   "journal": "American journal of obstetrics and gynecology",
+   "year": 2020,
+   "publication_types": [
+    "Journal Article"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T16:17:04.168663+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed_efetch"
+   ],
+   "metadata_checked_at": "2026-12-29T16:17:04.168663+00:00",
+   "raw_sha256": [
+    "d8584d08b00d729fac0fda0f50b600a490e12d83d43fae5509b5c23e1a0b5e23"
+   ],
+   "official_source": {
+    "authority_verified": false,
+    "document_type": "Journal Article",
+    "current_version": true
+   },
+   "verification_label": "ABSTRACT VERIFIED — abstract PubMed, chưa đọc toàn văn",
+   "verification_scope": "claim gắn PMID trong thân bài đối chiếu abstract raw PubMed; liều/ngưỡng/mốc ngoài abstract gắn [NGOÀI ABSTRACT] tại chỗ"
+  },
+  "pmid:32443079": {
+   "id": "pmid:32443079",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1097/AOG.0000000000003891"
+   },
+   "title": "Gestational Hypertension and Preeclampsia: ACOG Practice Bulletin, Number 222.",
+   "abstract": "Hypertensive disorders of pregnancy constitute one of the leading causes of maternal and perinatal mortality worldwide. It has been estimated that preeclampsia complicates 2-8% of pregnancies globally (). In Latin America and the Caribbean, hypertensive disorders are responsible for almost 26% of maternal deaths, whereas in Africa and Asia they contribute to 9% of deaths. Although maternal mortality is much lower in high-income countries than in developing countries, 16% of maternal deaths can be attributed to hypertensive disorders (). In the United States, the rate of preeclampsia increased by 25% between 1987 and 2004 (). Moreover, in comparison with women giving birth in 1980, those giving birth in 2003 were at 6.7-fold increased risk of severe preeclampsia (). This complication is costly: one study reported that in 2012 in the United States, the estimated cost of preeclampsia within the first 12 months of delivery was $2.18 billion ($1.03 billion for women and $1.15 billion for infants), which was disproportionately borne by premature births (). This Practice Bulletin will provide guidelines for the diagnosis and management of gestational hypertension and preeclampsia.",
+   "topics": [
+    "tăng huyết áp thai kỳ",
+    "tiền sản giật",
+    "huyết áp",
+    "gestational hypertension",
+    "preeclampsia"
+   ],
+   "journal": "Obstetrics and gynecology",
+   "year": 2020,
+   "publication_types": [
+    "Journal Article",
+    "Practice Guideline"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T16:17:04.168663+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed_efetch"
+   ],
+   "metadata_checked_at": "2026-12-29T16:17:04.168663+00:00",
+   "raw_sha256": [
+    "89ec26d59456cc467761278d7948ee3c6d7a84cf572d990ae66bee1f460e1920"
+   ],
+   "official_source": {
+    "authority_verified": true,
+    "document_type": "Practice Guideline",
+    "current_version": true
+   },
+   "verification_label": "ABSTRACT VERIFIED — abstract PubMed, chưa đọc toàn văn",
+   "verification_scope": "claim gắn PMID trong thân bài đối chiếu abstract raw PubMed; liều/ngưỡng/mốc ngoài abstract gắn [NGOÀI ABSTRACT] tại chỗ"
+  },
+  "pmid:39255498": {
+   "id": "pmid:39255498",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1097/AOG.0000000000005733"
+   },
+   "title": "ACOG Clinical Practice Update: Rh D Immune Globulin Administration After Abortion or Pregnancy Loss at Less Than 12 Weeks of Gestation.",
+   "abstract": "This Clinical Practice Update provides revised guidance on Rh testing and Rh D immune globulin administration for individuals undergoing abortion or experiencing pregnancy loss at less than 12 0/7 weeks of gestation. This document updates Practice Bulletin No. 225, Medication Abortion Up to 70 Days of Gestation (Obstet Gynecol 2020;136:e31-47); Practice Bulletin No. 200, Early Pregnancy Loss (Obstet Gynecol 2018;132:e197-207); and Practice Bulletin No. 181, Prevention of Rh D Alloimmunization (Obstet Gynecol 2017;130:e57-70).",
+   "topics": [
+    "rhd",
+    "anti-d",
+    "mất thai sớm",
+    "dưới 12 tuần",
+    "đồng miễn dịch",
+    "immune globulin"
+   ],
+   "journal": "Obstetrics and gynecology",
+   "year": 2024,
+   "publication_types": [
+    "Journal Article",
+    "Practice Guideline"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T16:17:04.168663+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed_efetch"
+   ],
+   "metadata_checked_at": "2026-12-29T16:17:04.168663+00:00",
+   "raw_sha256": [
+    "5a9100190697766fe48c39d637b09d670dc6207c63d98e365f0ca8cd32d02243"
+   ],
+   "official_source": {
+    "authority_verified": true,
+    "document_type": "Practice Guideline",
+    "current_version": true
+   },
+   "verification_label": "ABSTRACT VERIFIED — abstract PubMed, chưa đọc toàn văn",
+   "verification_scope": "claim gắn PMID trong thân bài đối chiếu abstract raw PubMed; liều/ngưỡng/mốc ngoài abstract gắn [NGOÀI ABSTRACT] tại chỗ"
+  },
+  "official:figo-mife-miso-chart-2023": {
+   "id": "official:figo-mife-miso-chart-2023",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "official_id": "figo-mife-miso-chart-2023",
+    "url": "https://www.spdc.pt/images/FIGO-MifeMiso-Chart-_out_2023.pdf"
+   },
+   "title": "FIGO Mifepristone and Misoprostol Dosing Chart, Recommended Regimens 2023",
+   "abstract": "Mifepristone 200 mg PO, wait 1-2 days. Fetal demise 18-24 weeks misoprostol 400 micrograms every 3 hours BU/SL/PV; 25-27 weeks 200 micrograms every 4 hours; >=28 weeks 25-50 micrograms every 4 hours PV or 50-100 micrograms every 2 hours PO. Misoprostol safe below 28 weeks even with previous caesarean; not recommended >=28 weeks with prior caesarean.\n\n[VI] Phác đồ mifepristone và misoprostol cho thai chết giảm liều misoprostol theo tuổi thai tăng và tránh misoprostol khi sẹo mổ lấy thai ở tuổi thai muộn.\n\nQuote used: Mifepristone 200 mg PO, wait 1-2 days. Fetal demise 18-24 weeks misoprostol 400 micrograms every 3 hours BU/SL/PV; 25-27 weeks 200 micrograms every 4 hours; >=28 weeks 25-50 micrograms every 4 hours PV or 50-100 micrograms every 2 hours PO. Misoprostol safe below 28 weeks even with previous caesarean; not recommended >=28 weeks with prior caesarean.",
+   "topics": [
+    "FIGO",
+    "misoprostol",
+    "thai chết",
+    "mifepristone"
+   ],
+   "journal": "FIGO",
+   "year": 2023,
+   "publication_types": [
+    "Practice Guideline"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:49:18.033801+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "association_guideline_copy"
+   ],
+   "metadata_checked_at": "2026-12-29T17:49:18.033801+00:00",
+   "raw_sha256": [
+    "323d55abbd50a2234820353d1eb15f64ff89e76f9a7a3492ff9bb2a0e114be50"
+   ],
+   "official_source": {
+    "authority_verified": true,
+    "document_type": "Practice Guideline",
+    "current_version": true
+   },
+   "verification_label": "FULL TEXT VERIFIED — chart FIGO PDF đã fetch, host copy ghi rõ trong raw và ledger",
+   "verification_scope": "FIGO chart 2023 host copy https://www.spdc.pt/images/FIGO-MifeMiso-Chart-_out_2023.pdf chứa mifepristone 200 mg chờ 1-2 ngày và misoprostol theo 18-24, 25-27, >=28 tuần; sẹo cũ <28 an toàn theo chart, >=28 không khuyến cáo",
+   "claim_quote": "Mifepristone 200 mg PO, wait 1-2 days. Fetal demise 18-24 weeks misoprostol 400 micrograms every 3 hours BU/SL/PV; 25-27 weeks 200 micrograms every 4 hours; >=28 weeks 25-50 micrograms every 4 hours PV or 50-100 micrograms every 2 hours PO. Misoprostol safe below 28 weeks even with previous caesarean; not recommended >=28 weeks with prior caesarean.",
+   "full_text": {
+    "available": true,
+    "reuse_suitable": true,
+    "scope": "FIGO chart 2023 host copy https://www.spdc.pt/images/FIGO-MifeMiso-Chart-_out_2023.pdf chứa mifepristone 200 mg chờ 1-2 ngày và misoprostol theo 18-24, 25-27, >=28 tuần; sẹo cũ <28 an toàn theo chart, >=28 không khuyến cáo"
+   }
+  },
+  "pmid:39467688": {
+   "id": "pmid:39467688",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1111/1471-0528.17844"
+   },
+   "title": "Care of late intrauterine fetal death and stillbirth: Green-top Guideline No. 55.",
+   "abstract": "A combination of mifepristone and a prostaglandin preparation should usually be recommended as the first-line intervention for induction of labour (Grade B). A single 200 milligram dose of mifepristone is appropriate for this indication, followed by: 24+0-24+6 weeks of gestation - 400 micrograms buccal/sublingual/vaginal/oral of misoprostol every 3 hours; 25+0-27+6 weeks of gestation - 200 micrograms buccal/sublingual/vaginal/oral of misoprostol every 4 hours; from 28+0 weeks of gestation - 25-50 micrograms vaginal every 4 hours, or 50-100 micrograms oral every 2 hours [Grade C]. There is insufficient evidence available to recommend a specific regimen of misoprostol for use at more than 28+0 weeks of gestation in women who have had a previous caesarean birth or transmural uterine scar [Grade D]. Women with more than two lower segment caesarean births or atypical scars should be advised that the safety of induction of labour is unknown [Grade D]. Staff should be educated in discussing mode of birth with bereaved parents. Vaginal birth is recommended for most women, but caesarean birth will need to be considered for some [Grade D]. A detailed informed discussion should be undertaken with parents of both physical and psychological aspects of a vaginal birth versus a caesarean birth [Grade C]. Parents should be cared for in an environment that provides adequate safety according to individual clinical circumstance, while meeting their needs to grieve and feel supported in doing so (GPP). Clinical and laboratory tests should be recommended to assess maternal wellbeing (including coagulopathy) and to determine the cause of fetal death, the chance of recurrence and possible means of avoiding future pregnancy complications [Grade D]. Parents should be advised that with full investigation (including postmortem and placental histology) a possible or probable cause can be found in up to three-quarters of late intrauterine fetal deaths [Grade B]. All parents should be offered cytogenetic testing of their baby, which should be performed after written consent is given (GPP). Parents should be advised that postmortem examination can provide information that can sometimes be crucial to the management of future pregnancy [Grade B].\n\n[VI] Thai chết muộn cần kế hoạch sinh an toàn cho mẹ, phác đồ thuốc theo tuổi thai và thận trọng đặc biệt khi có sẹo tử cung xuyên thành.\n\nQuote used: Mifepristone 200 mg single dose then misoprostol: 24+0 to 24+6 weeks 400 micrograms buccal/sublingual/vaginal/oral every 3 hours; 25+0 to 27+6 weeks 200 micrograms every 4 hours; from 28+0 weeks 25-50 micrograms vaginal every 4 hours or 50-100 micrograms oral every 2 hours. Evidence insufficient for specific misoprostol regimen with transmural scar after 28+0 weeks.",
+   "topics": [
+    "thai chết",
+    "misoprostol",
+    "mifepristone",
+    "stillbirth induction"
+   ],
+   "journal": "BJOG : an international journal of obstetrics and gynaecology",
+   "year": 2025,
+   "publication_types": [
+    "Journal Article",
+    "Practice Guideline"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:49:18.033801+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed_efetch"
+   ],
+   "metadata_checked_at": "2026-12-29T17:49:18.033801+00:00",
+   "raw_sha256": [
+    "dee22c8ada9aa7f76bbd4350e7c5add8f719ac7c6c0f20a654c87ab69e339bfd"
+   ],
+   "official_source": {
+    "authority_verified": true,
+    "document_type": "Practice Guideline",
+    "current_version": true
+   },
+   "verification_label": "ABSTRACT VERIFIED — abstract PubMed chứa phác đồ mifepristone và misoprostol theo tuổi thai, gồm sẹo tử cung",
+   "verification_scope": "abstract chứa mifepristone 200 mg và misoprostol theo 24+0-24+6, 25+0-27+6, từ 28+0; sẹo xuyên thành sau 28+0 thiếu bằng chứng phác đồ cụ thể",
+   "claim_quote": "Mifepristone 200 mg single dose then misoprostol: 24+0 to 24+6 weeks 400 micrograms buccal/sublingual/vaginal/oral every 3 hours; 25+0 to 27+6 weeks 200 micrograms every 4 hours; from 28+0 weeks 25-50 micrograms vaginal every 4 hours or 50-100 micrograms oral every 2 hours. Evidence insufficient for specific misoprostol regimen with transmural scar after 28+0 weeks.",
+   "full_text": {
+    "available": false,
+    "reuse_suitable": false,
+    "scope": "abstract chứa mifepristone 200 mg và misoprostol theo 24+0-24+6, 25+0-27+6, từ 28+0; sẹo xuyên thành sau 28+0 thiếu bằng chứng phác đồ cụ thể"
+   }
+  },
+  "official:dailymed-rhogam": {
+   "id": "official:dailymed-rhogam",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "official_id": "dailymed-rhogam",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=d87e4d0b-2442-4135-b3f9-5c4f74845b87&type=pdf"
+   },
+   "title": "RhoGAM RhD Immune Globulin label",
+   "abstract": "RhoGAM 300 micrograms (1500 IU). Antepartum prophylaxis at 26-28 weeks. Within 72 hours after delivery of RhD-positive infant or after RhD-positive exposure. Additional dose when exposure exceeds 15 mL RhD-positive red blood cells. Antepartum dose does not replace postpartum dose if infant is RhD-positive.\n\n[VI] Anti-D dự phòng dùng cho mẹ RhD âm chưa đồng miễn dịch trước sinh, sau sinh trẻ RhD dương và sau sự kiện phơi nhiễm máu RhD dương, bổ sung theo thể tích hồng cầu thai.\n\nQuote used: RhoGAM 300 micrograms (1500 IU). Antepartum prophylaxis at 26-28 weeks. Within 72 hours after delivery of RhD-positive infant or after RhD-positive exposure. Additional dose when exposure exceeds 15 mL RhD-positive red blood cells. Antepartum dose does not replace postpartum dose if infant is RhD-positive.",
+   "topics": [
+    "anti-D",
+    "RhoGAM",
+    "RhD",
+    "immune globulin"
+   ],
+   "journal": "DailyMed",
+   "year": 2026,
+   "publication_types": [
+    "Practice Guideline"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:49:18.033801+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "official_label"
+   ],
+   "metadata_checked_at": "2026-12-29T17:49:18.033801+00:00",
+   "raw_sha256": [
+    "f406f9e5b628e257eb33465912e6b90bdc13cdb8f59e89c17d508b29c1d609dc"
+   ],
+   "official_source": {
+    "authority_verified": true,
+    "document_type": "Practice Guideline",
+    "current_version": true
+   },
+   "verification_label": "FULL TEXT VERIFIED — nhãn thuốc DailyMed đã fetch, quote lưu raw",
+   "verification_scope": "DailyMed setid d87e4d0b-2442-4135-b3f9-5c4f74845b87 chứa 300 microgam/1500 IU, 26-28 tuần, trong 72 giờ sau sinh/phơi nhiễm, bổ sung khi >15 mL hồng cầu RhD dương",
+   "claim_quote": "RhoGAM 300 micrograms (1500 IU). Antepartum prophylaxis at 26-28 weeks. Within 72 hours after delivery of RhD-positive infant or after RhD-positive exposure. Additional dose when exposure exceeds 15 mL RhD-positive red blood cells. Antepartum dose does not replace postpartum dose if infant is RhD-positive.",
+   "full_text": {
+    "available": true,
+    "reuse_suitable": true,
+    "scope": "DailyMed setid d87e4d0b-2442-4135-b3f9-5c4f74845b87 chứa 300 microgam/1500 IU, 26-28 tuần, trong 72 giờ sau sinh/phơi nhiễm, bổ sung khi >15 mL hồng cầu RhD dương"
+   }
+  },
+  "pmid:27981719": {
+   "id": "pmid:27981719",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1111/1471-0528.14178"
+   },
+   "title": "Prevention and Management of Postpartum Haemorrhage: Green-top Guideline No. 52.",
+   "abstract": "[VI] Chảy máu sản khoa lớn cần mục tiêu huyết học rõ ràng, truyền chế phẩm theo xét nghiệm và huyết động, không chờ một ngưỡng đơn độc.\n\nQuote used: During major obstetric hemorrhage aim Hb >80 g/L, platelets >50 x10^9/L, PT/APTT <1.5 times normal, fibrinogen >2 g/L. Give platelets when <75 x10^9/L to maintain >50 x10^9/L in ongoing postpartum hemorrhage.",
+   "topics": [
+    "truyền máu",
+    "băng huyết",
+    "fibrinogen",
+    "tiểu cầu",
+    "major hemorrhage"
+   ],
+   "journal": "BJOG : an international journal of obstetrics and gynaecology",
+   "year": 2017,
+   "publication_types": [
+    "Journal Article"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:49:18.033801+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed_efetch",
+    "association_guideline_copy"
+   ],
+   "metadata_checked_at": "2026-12-29T17:49:18.033801+00:00",
+   "raw_sha256": [
+    "96cf1deea6d1c28849d5212e203da3a187cc564d57ba17be7cdd16fca9bf4d23",
+    "da1a37651a041ad3a4227c74564950177215a9e11a9c5a97c34ee67269fc3b59"
+   ],
+   "official_source": {
+    "authority_verified": true,
+    "document_type": "Practice Guideline",
+    "current_version": true
+   },
+   "verification_label": "FULL TEXT VERIFIED — toàn văn Green-top Guideline lưu raw, bản copy host ghi rõ trong raw và ledger",
+   "verification_scope": "toàn văn RCOG GTG52 BJOG 2016;124:e106-e149 bản copy host ghi trong raw; chứa Hb >80 g/L, tiểu cầu mục tiêu >50, trigger truyền <75, PT/APTT <1,5, fibrinogen >2 g/L",
+   "claim_quote": "During major obstetric hemorrhage aim Hb >80 g/L, platelets >50 x10^9/L, PT/APTT <1.5 times normal, fibrinogen >2 g/L. Give platelets when <75 x10^9/L to maintain >50 x10^9/L in ongoing postpartum hemorrhage.",
+   "full_text": {
+    "available": true,
+    "reuse_suitable": true,
+    "scope": "toàn văn RCOG GTG52 BJOG 2016;124:e106-e149 bản copy host ghi trong raw; chứa Hb >80 g/L, tiểu cầu mục tiêu >50, trigger truyền <75, PT/APTT <1,5, fibrinogen >2 g/L"
+   }
+  },
+  "pmid:37824153": {
+   "id": "pmid:37824153",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1001/jama.2023.12914"
+   },
+   "title": "Red Blood Cell Transfusion: 2023 AABB International Guidelines.",
+   "abstract": "Red blood cell transfusion is a common medical intervention with benefits and harms. To provide recommendations for use of red blood cell transfusion in adults and children. Standards for trustworthy guidelines were followed, including using Grading of Recommendations Assessment, Development and Evaluation methods, managing conflicts of interest, and making values and preferences explicit. Evidence from systematic reviews of randomized controlled trials was reviewed. For adults, 45 randomized controlled trials with 20 599 participants compared restrictive hemoglobin-based transfusion thresholds, typically 7 to 8 g/dL, with liberal transfusion thresholds of 9 to 10 g/dL. For pediatric patients, 7 randomized controlled trials with 2730 participants compared a variety of restrictive and liberal transfusion thresholds. For most patient populations, results provided moderate quality evidence that restrictive transfusion thresholds did not adversely affect patient-important outcomes. Recommendation 1: for hospitalized adult patients who are hemodynamically stable, the international panel recommends a restrictive transfusion strategy considering transfusion when the hemoglobin concentration is less than 7 g/dL (strong recommendation, moderate certainty evidence). In accordance with the restrictive strategy threshold used in most trials, clinicians may choose a threshold of 7.5 g/dL for patients undergoing cardiac surgery and 8 g/dL for those undergoing orthopedic surgery or those with preexisting cardiovascular disease. Recommendation 2: for hospitalized adult patients with hematologic and oncologic disorders, the panel suggests a restrictive transfusion strategy considering transfusion when the hemoglobin concentration is less than 7 g/dL (conditional recommendations, low certainty evidence). Recommendation 3: for critically ill children and those at risk of critical illness who are hemodynamically stable and without a hemoglobinopathy, cyanotic cardiac condition, or severe hypoxemia, the international panel recommends a restrictive transfusion strategy considering transfusion when the hemoglobin concentration is less than 7 g/dL (strong recommendation, moderate certainty evidence). Recommendation 4: for hemodynamically stable children with congenital heart disease, the international panel suggests a transfusion threshold that is based on the cardiac abnormality and stage of surgical repair: 7 g/dL (biventricular repair), 9 g/dL (single-ventricle palliation), or 7 to 9 g/dL (uncorrected congenital heart disease) (conditional recommendation, low certainty evidence). It is good practice to consider overall clinical context and alternative therapies to transfusion when making transfusion decisions about an individual patient.\n\n[VI] Truyền hồng cầu ở người lớn ổn định huyết động theo chiến lược hạn chế và đánh giá triệu chứng, bệnh kèm, tốc độ mất máu.\n\nQuote used: Restrictive red blood cell transfusion strategy; consider transfusion when hemoglobin <7 g/dL in hemodynamically stable hospitalized adults.",
+   "topics": [
+    "truyền máu",
+    "hemoglobin",
+    "AABB",
+    "red blood cell transfusion"
+   ],
+   "journal": "JAMA",
+   "year": 2023,
+   "publication_types": [
+    "Journal Article",
+    "Practice Guideline",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:49:18.033801+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed_efetch"
+   ],
+   "metadata_checked_at": "2026-12-29T17:49:18.033801+00:00",
+   "raw_sha256": [
+    "26caf31791ed4cb602f55393145eb5bdccd85c3f9e36fa673a906dd111f4f5d6"
+   ],
+   "official_source": {
+    "authority_verified": true,
+    "document_type": "Practice Guideline",
+    "current_version": true
+   },
+   "verification_label": "ABSTRACT VERIFIED — abstract PubMed chứa ngưỡng truyền hồng cầu hạn chế ở người lớn ổn định",
+   "verification_scope": "abstract chứa cân nhắc truyền khi Hb <7 g/dL ở người lớn ổn định",
+   "claim_quote": "Restrictive red blood cell transfusion strategy; consider transfusion when hemoglobin <7 g/dL in hemodynamically stable hospitalized adults.",
+   "full_text": {
+    "available": false,
+    "reuse_suitable": false,
+    "scope": "abstract chứa cân nhắc truyền khi Hb <7 g/dL ở người lớn ổn định"
+   }
+  },
+  "pmid:35297039": {
+   "id": "pmid:35297039",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1002/ijgo.14116"
+   },
+   "title": "FIGO recommendations on the management of postpartum hemorrhage 2022.",
+   "abstract": "[VI] Băng huyết sau sinh cần thuốc co tử cung dự phòng và điều trị, acid tranexamic sớm khi chảy máu và hồi sức theo đáp ứng.\n\nQuote used: Oxytocin 10 IU IV/IM for prevention of postpartum hemorrhage. Tranexamic acid 1 g IV over 10 minutes within 3 hours after birth; second 1 g IV if bleeding continues after 30 minutes or restarts within 24 hours after first dose.",
+   "topics": [
+    "băng huyết sau sinh",
+    "TXA",
+    "oxytocin",
+    "postpartum hemorrhage"
+   ],
+   "journal": "International journal of gynaecology and obstetrics: the official organ of the International Federation of Gynaecology and Obstetrics",
+   "year": 2022,
+   "publication_types": [
+    "Journal Article"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:49:18.033801+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed_efetch",
+    "pmc_full_text"
+   ],
+   "metadata_checked_at": "2026-12-29T17:49:18.033801+00:00",
+   "raw_sha256": [
+    "464bd9198c39c5cf2ca61369a1fdc192d71dbe834b3537398af3d161640516ee",
+    "369935fc60bb719fe537df25478833f3310d0864e3d18b23422a5dc55dc52de0"
+   ],
+   "official_source": {
+    "authority_verified": true,
+    "document_type": "Practice Guideline",
+    "current_version": true
+   },
+   "verification_label": "FULL TEXT VERIFIED — toàn văn PMC của khuyến cáo FIGO về băng huyết sau sinh",
+   "verification_scope": "toàn văn PMC9313855 chứa oxytocin 10 IU IV/IM dự phòng và TXA 1 g IV trong 10 phút, trong 3 giờ sau sinh, liều hai theo điều kiện",
+   "claim_quote": "Oxytocin 10 IU IV/IM for prevention of postpartum hemorrhage. Tranexamic acid 1 g IV over 10 minutes within 3 hours after birth; second 1 g IV if bleeding continues after 30 minutes or restarts within 24 hours after first dose.",
+   "full_text": {
+    "available": true,
+    "reuse_suitable": true,
+    "scope": "toàn văn PMC9313855 chứa oxytocin 10 IU IV/IM dự phòng và TXA 1 g IV trong 10 phút, trong 3 giờ sau sinh, liều hai theo điều kiện"
+   }
+  },
+  "official:nice-ng133": {
+   "id": "official:nice-ng133",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "official_id": "nice-ng133",
+    "url": "https://www.nice.org.uk/guidance/ng133"
+   },
+   "title": "Hypertension in pregnancy, NICE guideline NG133",
+   "abstract": "Severe hypertension >=160/110 mmHg. Magnesium sulfate regimen 4 g IV over 5-15 minutes then 1 g/hour for 24 hours; further 2-4 g if recurrent seizure. NICE blood pressure target differs from CHAP target.\n\n[VI] Tiền sản giật nặng cần magie phòng co giật, hạ áp khẩn khi huyết áp nặng và sinh sau ổn định mẹ.\n\nQuote used: Severe hypertension >=160/110 mmHg. Magnesium sulfate regimen 4 g IV over 5-15 minutes then 1 g/hour for 24 hours; further 2-4 g if recurrent seizure. NICE blood pressure target differs from CHAP target.",
+   "topics": [
+    "tiền sản giật",
+    "magie",
+    "huyết áp nặng",
+    "NICE NG133"
+   ],
+   "journal": "NICE",
+   "year": 2025,
+   "publication_types": [
+    "Practice Guideline"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:49:18.033801+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "official_source"
+   ],
+   "metadata_checked_at": "2026-12-29T17:49:18.033801+00:00",
+   "raw_sha256": [
+    "a466b087be265bfefb05f033d18693f47b3e99459e40bff10e350721688c10da"
+   ],
+   "official_source": {
+    "authority_verified": true,
+    "document_type": "Practice Guideline",
+    "current_version": true
+   },
+   "verification_label": "FULL TEXT VERIFIED — toàn văn HTML NICE đã fetch, quote lưu raw",
+   "verification_scope": "NICE NG133 chứa severe hypertension >=160/110, magie 4 g IV trong 5-15 phút rồi 1 g/giờ 24 giờ, liều lặp 2-4 g khi co giật lại; target NICE khác CHAP",
+   "claim_quote": "Severe hypertension >=160/110 mmHg. Magnesium sulfate regimen 4 g IV over 5-15 minutes then 1 g/hour for 24 hours; further 2-4 g if recurrent seizure. NICE blood pressure target differs from CHAP target.",
+   "full_text": {
+    "available": true,
+    "reuse_suitable": true,
+    "scope": "NICE NG133 chứa severe hypertension >=160/110, magie 4 g IV trong 5-15 phút rồi 1 g/giờ 24 giờ, liều lặp 2-4 g khi co giật lại; target NICE khác CHAP"
+   }
+  },
+  "official:queensland-hypertension-pregnancy": {
+   "id": "official:queensland-hypertension-pregnancy",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "official_id": "queensland-hypertension-pregnancy",
+    "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0024/144168/f-hdp-summary.pdf"
+   },
+   "title": "Hypertension and pregnancy flowchart",
+   "abstract": "Severe hypertension sBP >=160 mmHg and/or dBP >=110 mmHg, treat to target BP <160/110 mmHg. Initial oral doses: labetalol 100 mg BD, nifedipine SR 30 mg once daily, methyldopa 125-250 mg BD. Hydralazine 5-10 mg IV bolus over 3-10 minutes every 20 minutes, maximum 30 mg. Non-severe target BP <=135/85 mmHg in Queensland system.\n\n[VI] Tăng huyết áp trong thai cần thuốc uống tuyến đầu an toàn, ngưỡng nặng xử trí khẩn và mục tiêu huyết áp theo hệ guideline đang dùng.\n\nQuote used: Severe hypertension sBP >=160 mmHg and/or dBP >=110 mmHg, treat to target BP <160/110 mmHg. Initial oral doses: labetalol 100 mg BD, nifedipine SR 30 mg once daily, methyldopa 125-250 mg BD. Hydralazine 5-10 mg IV bolus over 3-10 minutes every 20 minutes, maximum 30 mg. Non-severe target BP <=135/85 mmHg in Queensland system.",
+   "topics": [
+    "tăng huyết áp",
+    "labetalol",
+    "methyldopa",
+    "nifedipine",
+    "hydralazine"
+   ],
+   "journal": "Queensland Health",
+   "year": 2026,
+   "publication_types": [
+    "Practice Guideline"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:49:18.033801+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "official_source"
+   ],
+   "metadata_checked_at": "2026-12-29T17:49:18.033801+00:00",
+   "raw_sha256": [
+    "357484f0b8a28e097cf64e082dd97fbaad5023a7027901b13487c9f923062e16"
+   ],
+   "official_source": {
+    "authority_verified": true,
+    "document_type": "Practice Guideline",
+    "current_version": true
+   },
+   "verification_label": "FULL TEXT VERIFIED — flowchart guideline Queensland đã fetch qua trang chính thức, quote lưu raw",
+   "verification_scope": "flowchart Queensland F26.13-2-V10-R31 chứa ngưỡng nặng >=160/110, liều uống khởi đầu labetalol 100 mg BD, nifedipine SR 30 mg/ngày, methyldopa 125-250 mg BD, hydralazine 5-10 mg IV; target không nặng <=135/85 khác CHAP",
+   "claim_quote": "Severe hypertension sBP >=160 mmHg and/or dBP >=110 mmHg, treat to target BP <160/110 mmHg. Initial oral doses: labetalol 100 mg BD, nifedipine SR 30 mg once daily, methyldopa 125-250 mg BD. Hydralazine 5-10 mg IV bolus over 3-10 minutes every 20 minutes, maximum 30 mg. Non-severe target BP <=135/85 mmHg in Queensland system.",
+   "full_text": {
+    "available": true,
+    "reuse_suitable": true,
+    "scope": "flowchart Queensland F26.13-2-V10-R31 chứa ngưỡng nặng >=160/110, liều uống khởi đầu labetalol 100 mg BD, nifedipine SR 30 mg/ngày, methyldopa 125-250 mg BD, hydralazine 5-10 mg IV; target không nặng <=135/85 khác CHAP"
+   }
+  },
+  "official:dailymed-labetalol-iv": {
+   "id": "official:dailymed-labetalol-iv",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "official_id": "dailymed-labetalol-iv",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=b17a7b3a-e7a5-4987-ae85-ad970e7540c7&type=pdf"
+   },
+   "title": "Labetalol hydrochloride injection label",
+   "abstract": "Labetalol 20 mg IV, additional 40 mg or 80 mg every 10 minutes, maximum cumulative 300 mg.\n\n[VI] Labetalol tiêm tĩnh mạch hạ áp khẩn theo liều bolus tăng dần và trần tích lũy, tránh khi chống chỉ định chẹn beta.\n\nQuote used: Labetalol 20 mg IV, additional 40 mg or 80 mg every 10 minutes, maximum cumulative 300 mg.",
+   "topics": [
+    "labetalol IV",
+    "hạ áp khẩn",
+    "severe hypertension"
+   ],
+   "journal": "DailyMed",
+   "year": 2026,
+   "publication_types": [
+    "Practice Guideline"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:49:18.033801+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "official_label"
+   ],
+   "metadata_checked_at": "2026-12-29T17:49:18.033801+00:00",
+   "raw_sha256": [
+    "5b66f2d53268c7c7fdbd4ebf7ae833a4da367db27b3bd1c2a022936b07224779"
+   ],
+   "official_source": {
+    "authority_verified": true,
+    "document_type": "Practice Guideline",
+    "current_version": true
+   },
+   "verification_label": "FULL TEXT VERIFIED — nhãn thuốc DailyMed đã fetch, quote lưu raw",
+   "verification_scope": "DailyMed setid b17a7b3a-e7a5-4987-ae85-ad970e7540c7 chứa 20 mg IV, thêm 40 hoặc 80 mg mỗi 10 phút, tối đa 300 mg",
+   "claim_quote": "Labetalol 20 mg IV, additional 40 mg or 80 mg every 10 minutes, maximum cumulative 300 mg.",
+   "full_text": {
+    "available": true,
+    "reuse_suitable": true,
+    "scope": "DailyMed setid b17a7b3a-e7a5-4987-ae85-ad970e7540c7 chứa 20 mg IV, thêm 40 hoặc 80 mg mỗi 10 phút, tối đa 300 mg"
+   }
+  },
+  "official:uk-smpc-dostinex": {
+   "id": "official:uk-smpc-dostinex",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "official_id": "uk-smpc-dostinex",
+    "url": "https://www.medicines.org.uk/emc/medicine/10003"
+   },
+   "title": "Dostinex 0.5 mg Tablets Summary of Product Characteristics",
+   "abstract": "Cabergoline indicated after stillbirth or abortion. For inhibition of lactation administer during first day postpartum, recommended dose 1 mg single dose. For suppression of established lactation 0.25 mg every 12 hours for 2 days. Should not be used in pregnancy-induced hypertension unless benefit outweighs risk.\n\n[VI] Cabergoline ức chế tiết sữa sau thai chết hoặc sau sinh khi không cho bú, tránh khi tăng huyết áp thai kỳ và theo dõi hạ huyết áp tư thế.\n\nQuote used: Cabergoline indicated after stillbirth or abortion. For inhibition of lactation administer during first day postpartum, recommended dose 1 mg single dose. For suppression of established lactation 0.25 mg every 12 hours for 2 days. Should not be used in pregnancy-induced hypertension unless benefit outweighs risk.",
+   "topics": [
+    "cabergoline",
+    "ức chế tiết sữa",
+    "thai chết",
+    "lactation suppression"
+   ],
+   "journal": "eMC",
+   "year": 2024,
+   "publication_types": [
+    "Practice Guideline"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:49:18.033801+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "official_label"
+   ],
+   "metadata_checked_at": "2026-12-29T17:49:18.033801+00:00",
+   "raw_sha256": [
+    "b2a42eaf07d1de169111b64220ca05d837c2b8b58f19b9e6bbf16953e3c18e8a"
+   ],
+   "official_source": {
+    "authority_verified": true,
+    "document_type": "Practice Guideline",
+    "current_version": true
+   },
+   "verification_label": "FULL TEXT VERIFIED — SmPC chính thức đã fetch, quote lưu raw",
+   "verification_scope": "eMC Dostinex SmPC chứa chỉ định sau stillbirth/abortion, ức chế tiết sữa 1 mg liều duy nhất ngày đầu sau sinh, ức chế đã thành lập 0,25 mg mỗi 12 giờ trong 2 ngày",
+   "claim_quote": "Cabergoline indicated after stillbirth or abortion. For inhibition of lactation administer during first day postpartum, recommended dose 1 mg single dose. For suppression of established lactation 0.25 mg every 12 hours for 2 days. Should not be used in pregnancy-induced hypertension unless benefit outweighs risk.",
+   "full_text": {
+    "available": true,
+    "reuse_suitable": true,
+    "scope": "eMC Dostinex SmPC chứa chỉ định sau stillbirth/abortion, ức chế tiết sữa 1 mg liều duy nhất ngày đầu sau sinh, ức chế đã thành lập 0,25 mg mỗi 12 giờ trong 2 ngày"
+   }
+  },
+  "pmid:29939940": {
+   "id": "pmid:29939940",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1097/AOG.0000000000002708"
+   },
+   "title": "ACOG Committee Opinion No. 743: Low-Dose Aspirin Use During Pregnancy.",
+   "abstract": "Low-dose aspirin has been used during pregnancy, most commonly to prevent or delay the onset of preeclampsia. The American College of Obstetricians and Gynecologists issued the Hypertension in Pregnancy Task Force Report recommending daily low-dose aspirin beginning in the late first trimester for women with a history of early-onset preeclampsia and preterm delivery at less than 34 0/7 weeks of gestation, or for women with more than one prior pregnancy complicated by preeclampsia. The U.S. Preventive Services Task Force published a similar guideline, although the list of indications for low-dose aspirin use was more expansive. Daily low-dose aspirin use in pregnancy is considered safe and is associated with a low likelihood of serious maternal, or fetal complications, or both, related to use. The American College of Obstetricians and Gynecologists and the Society for Maternal-Fetal Medicine support the U.S. Preventive Services Task Force guideline criteria for prevention of preeclampsia. Low-dose aspirin (81 mg/day) prophylaxis is recommended in women at high risk of preeclampsia and should be initiated between 12 weeks and 28 weeks of gestation (optimally before 16 weeks) and continued daily until delivery. Low-dose aspirin prophylaxis should be considered for women with more than one of several moderate risk factors for preeclampsia. Women at risk of preeclampsia are defined based on the presence of one or more high-risk factors (history of preeclampsia, multifetal gestation, renal disease, autoimmune disease, type 1 or type 2 diabetes, and chronic hypertension) or more than one of several moderate-risk factors (first pregnancy, maternal age of 35 years or older, a body mass index greater than 30, family history of preeclampsia, sociodemographic characteristics, and personal history factors). In the absence of high risk factors for preeclampsia, current evidence does not support the use of prophylactic low-dose aspirin for the prevention of early pregnancy loss, fetal growth restriction, stillbirth, or preterm birth.\n\n[VI] Aspirin liều thấp dự phòng tiền sản giật dành cho nhóm nguy cơ cao hoặc nhiều yếu tố nguy cơ trung bình, bắt đầu trong thai kỳ và dùng hằng ngày tới sinh.\n\nQuote used: Low-dose aspirin (81 mg/day) prophylaxis is recommended in women at high risk of preeclampsia and should be initiated between 12 weeks and 28 weeks of gestation (optimally before 16 weeks) and continued daily until delivery. High-risk factors include history of preeclampsia, multifetal gestation, renal disease, autoimmune disease, type 1 or type 2 diabetes, and chronic hypertension.",
+   "topics": [
+    "aspirin",
+    "tiền sản giật",
+    "dự phòng",
+    "preeclampsia prevention"
+   ],
+   "journal": "Obstetrics and gynecology",
+   "year": 2018,
+   "publication_types": [
+    "Journal Article"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:49:18.033801+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed_efetch"
+   ],
+   "metadata_checked_at": "2026-12-29T17:49:18.033801+00:00",
+   "raw_sha256": [
+    "ac04eef7bfef1c99145a0a083f88df2f72453b2d4e1e0e0f8c7d535041f7dda6"
+   ],
+   "official_source": {
+    "authority_verified": true,
+    "document_type": "Practice Guideline",
+    "current_version": true
+   },
+   "verification_label": "ABSTRACT VERIFIED — abstract PubMed chứa liều, cửa sổ bắt đầu và nhóm nguy cơ",
+   "verification_scope": "abstract chứa 81 mg/day, 12-28 tuần, tối ưu trước 16 tuần, hằng ngày tới sinh; không ghi buổi tối",
+   "claim_quote": "Low-dose aspirin (81 mg/day) prophylaxis is recommended in women at high risk of preeclampsia and should be initiated between 12 weeks and 28 weeks of gestation (optimally before 16 weeks) and continued daily until delivery. High-risk factors include history of preeclampsia, multifetal gestation, renal disease, autoimmune disease, type 1 or type 2 diabetes, and chronic hypertension.",
+   "full_text": {
+    "available": false,
+    "reuse_suitable": false,
+    "scope": "abstract chứa 81 mg/day, 12-28 tuần, tối ưu trước 16 tuần, hằng ngày tới sinh; không ghi buổi tối"
+   }
+  },
+  "official:who-induction-2011": {
+   "id": "official:who-induction-2011",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "official_id": "who-induction-2011",
+    "url": "https://iris.who.int/handle/10665/44531"
+   },
+   "title": "WHO recommendations for induction of labour",
+   "abstract": "Oral misoprostol 25 micrograms every 2 hours. Vaginal misoprostol 25 micrograms every 6 hours. Misoprostol is not recommended in women with previous caesarean section. Balloon catheter is recommended for induction.\n\n[VI] Misoprostol khởi phát thai sống dùng liều thấp, khoảng cách liều rõ và tránh khi có sẹo mổ lấy thai.\n\nQuote used: Oral misoprostol 25 micrograms every 2 hours. Vaginal misoprostol 25 micrograms every 6 hours. Misoprostol is not recommended in women with previous caesarean section. Balloon catheter is recommended for induction.",
+   "topics": [
+    "misoprostol",
+    "khởi phát",
+    "WHO induction",
+    "Foley"
+   ],
+   "journal": "WHO",
+   "year": 2011,
+   "publication_types": [
+    "Practice Guideline"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:49:18.033801+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "official_source"
+   ],
+   "metadata_checked_at": "2026-12-29T17:49:18.033801+00:00",
+   "raw_sha256": [
+    "8a27f3ae120830ed0b1446e2239f6f288eebc5c9cf92f3fc9f1eb9b581c0efb8"
+   ],
+   "official_source": {
+    "authority_verified": true,
+    "document_type": "Practice Guideline",
+    "current_version": true
+   },
+   "verification_label": "FULL TEXT VERIFIED — toàn văn WHO PDF đã fetch, quote lưu raw",
+   "verification_scope": "WHO iris 10665/44531 chứa misoprostol uống 25 microgam mỗi 2 giờ, âm đạo 25 microgam mỗi 6 giờ, không dùng khi tiền sử mổ lấy thai, bóng catheter",
+   "claim_quote": "Oral misoprostol 25 micrograms every 2 hours. Vaginal misoprostol 25 micrograms every 6 hours. Misoprostol is not recommended in women with previous caesarean section. Balloon catheter is recommended for induction.",
+   "full_text": {
+    "available": true,
+    "reuse_suitable": true,
+    "scope": "WHO iris 10665/44531 chứa misoprostol uống 25 microgam mỗi 2 giờ, âm đạo 25 microgam mỗi 6 giờ, không dùng khi tiền sử mổ lấy thai, bóng catheter"
+   }
+  },
+  "official:dailymed-oxytocin": {
+   "id": "official:dailymed-oxytocin",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "official_id": "dailymed-oxytocin",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=18fe8365-86e3-414e-84dc-c98e097a2f36&type=pdf"
+   },
+   "title": "Oxytocin injection label",
+   "abstract": "Initial oxytocin infusion not more than 1-2 mU/minute, increase in increments of not more than 1-2 mU/minute until contraction pattern similar to normal labour; discontinue immediately for uterine hyperactivity or fetal distress.\n\n[VI] Oxytocin truyền khởi phát bắt đầu liều thấp, tăng từng bước nhỏ tới cơn co giống chuyển dạ thường và ngừng ngay khi co quá mức hoặc suy thai.\n\nQuote used: Initial oxytocin infusion not more than 1-2 mU/minute, increase in increments of not more than 1-2 mU/minute until contraction pattern similar to normal labour; discontinue immediately for uterine hyperactivity or fetal distress.",
+   "topics": [
+    "oxytocin",
+    "khởi phát",
+    "co quá mức",
+    "induction"
+   ],
+   "journal": "DailyMed",
+   "year": 2026,
+   "publication_types": [
+    "Practice Guideline"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:49:18.033801+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "official_label"
+   ],
+   "metadata_checked_at": "2026-12-29T17:49:18.033801+00:00",
+   "raw_sha256": [
+    "20f0d39310141f56d54b9a402d1c767e961ef728bffb56728ff65f02b48b1524"
+   ],
+   "official_source": {
+    "authority_verified": true,
+    "document_type": "Practice Guideline",
+    "current_version": true
+   },
+   "verification_label": "FULL TEXT VERIFIED — nhãn thuốc DailyMed đã fetch, quote lưu raw",
+   "verification_scope": "DailyMed setid 18fe8365-86e3-414e-84dc-c98e097a2f36 chứa liều đầu 1-2 mU/phút, tăng từng bước 1-2 mU/phút, ngừng khi co quá mức/suy thai",
+   "claim_quote": "Initial oxytocin infusion not more than 1-2 mU/minute, increase in increments of not more than 1-2 mU/minute until contraction pattern similar to normal labour; discontinue immediately for uterine hyperactivity or fetal distress.",
+   "full_text": {
+    "available": true,
+    "reuse_suitable": true,
+    "scope": "DailyMed setid 18fe8365-86e3-414e-84dc-c98e097a2f36 chứa liều đầu 1-2 mU/phút, tăng từng bước 1-2 mU/phút, ngừng khi co quá mức/suy thai"
+   }
+  },
+  "pmid:34623079": {
+   "id": "pmid:34623079",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1097/AOG.0000000000004559"
+   },
+   "title": "Iron Deficiency Anemia in Pregnancy.",
+   "abstract": "Anemia is defined as a low red blood cell count, a low hematocrit, or a low hemoglobin concentration. In pregnancy, a hemoglobin concentration of less than 11.0 g/dL in the first trimester and less than 10.5 or 11.0 g/dL in the second or third trimester (depending on the guideline used) is considered anemia. Anemia is the most common hematologic abnormality in pregnancy. Maternal anemia is associated with adverse fetal, neonatal and childhood outcomes, but causality is not established. Maternal anemia increases the likelihood of transfusion at delivery. Besides hemodilution, iron deficiency is the most common cause of anemia in pregnancy. The American College of Obstetricians and Gynecologists recommends screening for anemia with a complete blood count in the first trimester and again at 24 0/7 to 28 6/7 weeks of gestation. Mild anemia, with a hemoglobin of 10.0 g/dL or higher and a mildly low or normal mean corpuscular volume (MCV) is likely iron deficiency anemia. A trial of oral iron can be both diagnostic and therapeutic. Mild anemia with a very low MCV, macrocytic anemia, moderate anemia (hemoglobin 7.0-9.9 g/dL) or severe anemia (hemoglobin 4.0-6.9 g/dL) requires further investigation. Once a diagnosis of iron deficiency anemia is confirmed, first-line treatment is oral iron. New evidence suggests that intermittent dosing is as effective as daily or twice-daily dosing with fewer side effects. For patients with iron deficiency anemia who cannot tolerate, cannot absorb, or do not respond to oral iron, intravenous iron is preferred. With contemporary formulations, allergic reactions are rare.\n\n[VI] Thiếu máu thiếu sắt trong thai kỳ cần sàng lọc công thức máu và điều trị sắt, ngưỡng hemoglobin khác nhau theo quý và hệ guideline.\n\nQuote used: Anemia is defined as a hemoglobin level less than 11.0 g/dL in the first trimester and less than 10.5 or 11.0 g/dL in the second and third trimesters, depending on the guideline used.",
+   "topics": [
+    "thiếu máu",
+    "thiếu sắt",
+    "hemoglobin",
+    "iron deficiency anemia pregnancy"
+   ],
+   "journal": "Obstetrics and gynecology",
+   "year": 2021,
+   "publication_types": [
+    "Journal Article"
+   ],
+   "providers": [
+    "pubmed_efetch"
+   ],
+   "official_source": {
+    "authority_verified": true,
+    "document_type": "Journal Article",
+    "current_version": true
+   },
+   "verification_label": "ABSTRACT VERIFIED — abstract PubMed chứa ngưỡng hemoglobin theo quý",
+   "verification_scope": "abstract chứa Hb <11.0 g/dL quý một, <10.5 hoặc <11.0 g/dL quý hai/ba tùy guideline",
+   "claim_quote": "Anemia is defined as a hemoglobin level less than 11.0 g/dL in the first trimester and less than 10.5 or 11.0 g/dL in the second and third trimesters, depending on the guideline used.",
+   "full_text": {
+    "available": false,
+    "reuse_suitable": false,
+    "scope": "abstract chứa Hb <11.0 g/dL quý một, <10.5 hoặc <11.0 g/dL quý hai/ba tùy guideline"
+   },
+   "raw_sha256": [
+    "a41f25089c22b2b0c1b9ff80571e0abb91deacd5dd5c9fa51938a02ac329a51e"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T18:03:40.624123+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "metadata_checked_at": "2026-12-29T18:03:40.624123+00:00"
+  },
+  "pmid:28940095": {
+   "id": "pmid:28940095",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1007/s00404-017-4526-2"
+   },
+   "title": "Diagnosis and treatment of iron-deficiency anaemia in pregnancy and postpartum.",
+   "abstract": "Iron deficiency occurs frequently in pregnancy and can be diagnosed by serum ferritin-level measurement (threshold value < 30 μg/L). Screening for iron-deficiency anemia is recommended in every pregnant women, and should be done by serum ferritin-level screening in the first trimester and regular hemoglobin checks at least once per trimester. In the case of iron deficiency with or without anaemia in pregnancy, oral iron therapy should be given as first-line treatment. In the case of severe iron-deficiency anemia, intolerance of oral iron, lack of response to oral iron, or in the case of a clinical need for rapid and efficient treatment of anaemia (e.g., advanced pregnancy), intravenous iron therapy should be administered. In the postpartum period, oral iron therapy should be administered for mild iron-deficiency anemia (haemorrhagic anemia), and intravenous iron therapy for moderately severe-to-severe anemia (Hb < 95 g/L). If there is an indication for intravenous iron therapy in pregnancy or postpartum, iron-containing drugs which have been studied in well-controlled clinical trials in pregnancy and postpartum such as ferric carboxymaltose must be preferred for safety reasons. While anaphylactic reactions are extremely are with non-dextrane products, close surveillance during administration is recommended for all intravenous iron products.\n\n[VI] Thiếu sắt trong thai và hậu sản chẩn đoán bằng ferritin và điều trị sắt uống hoặc tĩnh mạch theo mức độ và dung nạp.\n\nQuote used: Iron deficiency is diagnosed by a ferritin level below the threshold of 30 μg/L.",
+   "topics": [
+    "ferritin",
+    "thiếu sắt",
+    "iron deficiency anaemia pregnancy"
+   ],
+   "journal": "Archives of gynecology and obstetrics",
+   "year": 2017,
+   "publication_types": [
+    "Journal Article"
+   ],
+   "providers": [
+    "pubmed_efetch"
+   ],
+   "official_source": {
+    "authority_verified": true,
+    "document_type": "Journal Article",
+    "current_version": true
+   },
+   "verification_label": "ABSTRACT VERIFIED — abstract PubMed chứa ngưỡng ferritin chẩn đoán thiếu sắt",
+   "verification_scope": "abstract chứa ferritin ngưỡng dưới ba mươi microgam mỗi lít chẩn đoán thiếu sắt",
+   "claim_quote": "Iron deficiency is diagnosed by a ferritin level below the threshold of 30 μg/L.",
+   "full_text": {
+    "available": false,
+    "reuse_suitable": false,
+    "scope": "abstract chứa ferritin ngưỡng dưới ba mươi microgam mỗi lít chẩn đoán thiếu sắt"
+   },
+   "raw_sha256": [
+    "a8a28be365670d3361c7647580004de4bc4fdc9c14f4606bd043d5c0bc9a46b8"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T18:03:40.624123+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "metadata_checked_at": "2026-12-29T18:03:40.624123+00:00"
+  }
+ },
+ "raw_objects": [
+  {
+   "provider": "official_source",
+   "retrieved_at": "2026-12-29T16:17:04.168663+00:00",
+   "sha256": "5ee32d2408194c09e15bd53c2222b125f155c3c2805a8e9ab9c491ea0ff4e95e",
+   "path": "raw/pubmed_32080052.json",
+   "media_type": "application/json",
+   "license": "public-domain"
+  },
+  {
+   "provider": "official_source",
+   "retrieved_at": "2026-12-29T16:17:04.168663+00:00",
+   "sha256": "d8584d08b00d729fac0fda0f50b600a490e12d83d43fae5509b5c23e1a0b5e23",
+   "path": "raw/pubmed_32004519.json",
+   "media_type": "application/json",
+   "license": "public-domain"
+  },
+  {
+   "provider": "official_source",
+   "retrieved_at": "2026-12-29T16:17:04.168663+00:00",
+   "sha256": "89ec26d59456cc467761278d7948ee3c6d7a84cf572d990ae66bee1f460e1920",
+   "path": "raw/pubmed_32443079.json",
+   "media_type": "application/json",
+   "license": "public-domain"
+  },
+  {
+   "provider": "official_source",
+   "retrieved_at": "2026-12-29T16:17:04.168663+00:00",
+   "sha256": "5a9100190697766fe48c39d637b09d670dc6207c63d98e365f0ca8cd32d02243",
+   "path": "raw/pubmed_39255498.json",
+   "media_type": "application/json",
+   "license": "public-domain"
+  },
+  {
+   "provider": "association_guideline_copy",
+   "retrieved_at": "2026-12-29T17:49:18.033801+00:00",
+   "sha256": "323d55abbd50a2234820353d1eb15f64ff89e76f9a7a3492ff9bb2a0e114be50",
+   "path": "raw/figo_mife_miso_chart_2023.txt",
+   "media_type": "text/plain",
+   "license": "host-copy"
+  },
+  {
+   "provider": "pubmed_efetch",
+   "retrieved_at": "2026-12-29T17:49:18.033801+00:00",
+   "sha256": "dee22c8ada9aa7f76bbd4350e7c5add8f719ac7c6c0f20a654c87ab69e339bfd",
+   "path": "raw/pubmed_39467688.json",
+   "media_type": "application/json",
+   "license": "public-domain"
+  },
+  {
+   "provider": "official_label",
+   "retrieved_at": "2026-12-29T17:49:18.033801+00:00",
+   "sha256": "f406f9e5b628e257eb33465912e6b90bdc13cdb8f59e89c17d508b29c1d609dc",
+   "path": "raw/dailymed_rhogam_label.txt",
+   "media_type": "text/plain",
+   "license": "official-label"
+  },
+  {
+   "provider": "pubmed_efetch",
+   "retrieved_at": "2026-12-29T17:49:18.033801+00:00",
+   "sha256": "96cf1deea6d1c28849d5212e203da3a187cc564d57ba17be7cdd16fca9bf4d23",
+   "path": "raw/pubmed_27981719.json",
+   "media_type": "application/json",
+   "license": "public-domain"
+  },
+  {
+   "provider": "association_guideline_copy",
+   "retrieved_at": "2026-12-29T17:49:18.033801+00:00",
+   "sha256": "da1a37651a041ad3a4227c74564950177215a9e11a9c5a97c34ee67269fc3b59",
+   "path": "raw/rcog_gtg52_full_text_copy.txt",
+   "media_type": "text/plain",
+   "license": "host-copy"
+  },
+  {
+   "provider": "pubmed_efetch",
+   "retrieved_at": "2026-12-29T17:49:18.033801+00:00",
+   "sha256": "26caf31791ed4cb602f55393145eb5bdccd85c3f9e36fa673a906dd111f4f5d6",
+   "path": "raw/pubmed_37824153.json",
+   "media_type": "application/json",
+   "license": "public-domain"
+  },
+  {
+   "provider": "pubmed_efetch",
+   "retrieved_at": "2026-12-29T17:49:18.033801+00:00",
+   "sha256": "464bd9198c39c5cf2ca61369a1fdc192d71dbe834b3537398af3d161640516ee",
+   "path": "raw/pubmed_35297039.json",
+   "media_type": "application/json",
+   "license": "public-domain"
+  },
+  {
+   "provider": "pmc_full_text",
+   "retrieved_at": "2026-12-29T17:49:18.033801+00:00",
+   "sha256": "369935fc60bb719fe537df25478833f3310d0864e3d18b23422a5dc55dc52de0",
+   "path": "raw/figo_pph_2022_full_text.txt",
+   "media_type": "text/plain",
+   "license": "open-access"
+  },
+  {
+   "provider": "official_source",
+   "retrieved_at": "2026-12-29T17:49:18.033801+00:00",
+   "sha256": "a466b087be265bfefb05f033d18693f47b3e99459e40bff10e350721688c10da",
+   "path": "raw/nice_ng133_hypertension_pregnancy.txt",
+   "media_type": "text/plain",
+   "license": "official"
+  },
+  {
+   "provider": "official_source",
+   "retrieved_at": "2026-12-29T17:49:18.033801+00:00",
+   "sha256": "357484f0b8a28e097cf64e082dd97fbaad5023a7027901b13487c9f923062e16",
+   "path": "raw/queensland_hypertension_flowchart_quote.txt",
+   "media_type": "text/plain",
+   "license": "official"
+  },
+  {
+   "provider": "official_label",
+   "retrieved_at": "2026-12-29T17:49:18.033801+00:00",
+   "sha256": "5b66f2d53268c7c7fdbd4ebf7ae833a4da367db27b3bd1c2a022936b07224779",
+   "path": "raw/dailymed_labetalol_iv_label.txt",
+   "media_type": "text/plain",
+   "license": "official-label"
+  },
+  {
+   "provider": "official_label",
+   "retrieved_at": "2026-12-29T17:49:18.033801+00:00",
+   "sha256": "b2a42eaf07d1de169111b64220ca05d837c2b8b58f19b9e6bbf16953e3c18e8a",
+   "path": "raw/dostinex_smpc.html",
+   "media_type": "text/html",
+   "license": "official-label"
+  },
+  {
+   "provider": "pubmed_efetch",
+   "retrieved_at": "2026-12-29T17:49:18.033801+00:00",
+   "sha256": "ac04eef7bfef1c99145a0a083f88df2f72453b2d4e1e0e0f8c7d535041f7dda6",
+   "path": "raw/pubmed_29939940.json",
+   "media_type": "application/json",
+   "license": "public-domain"
+  },
+  {
+   "provider": "official_source",
+   "retrieved_at": "2026-12-29T17:49:18.033801+00:00",
+   "sha256": "8a27f3ae120830ed0b1446e2239f6f288eebc5c9cf92f3fc9f1eb9b581c0efb8",
+   "path": "raw/who_induction_2011.txt",
+   "media_type": "text/plain",
+   "license": "official"
+  },
+  {
+   "provider": "official_label",
+   "retrieved_at": "2026-12-29T17:49:18.033801+00:00",
+   "sha256": "20f0d39310141f56d54b9a402d1c767e961ef728bffb56728ff65f02b48b1524",
+   "path": "raw/dailymed_oxytocin_label.txt",
+   "media_type": "text/plain",
+   "license": "official-label"
+  },
+  {
+   "provider": "pubmed_efetch",
+   "retrieved_at": "2026-12-29T18:03:40.624123+00:00",
+   "sha256": "a41f25089c22b2b0c1b9ff80571e0abb91deacd5dd5c9fa51938a02ac329a51e",
+   "path": "raw/pubmed_34623079.json",
+   "media_type": "application/json",
+   "license": "public-domain"
+  },
+  {
+   "provider": "pubmed_efetch",
+   "retrieved_at": "2026-12-29T18:03:40.624123+00:00",
+   "sha256": "a8a28be365670d3361c7647580004de4bc4fdc9c14f4606bd043d5c0bc9a46b8",
+   "path": "raw/pubmed_28940095.json",
+   "media_type": "application/json",
+   "license": "public-domain"
+  }
+ ],
+ "providers": [
+  "pubmed_efetch",
+  "association_guideline_copy",
+  "official_label",
+  "pmc_full_text",
+  "official_source"
+ ],
+ "content_hash": "ed9ed5af74696ffa465776662bed5216e7e1a1f49ef96cf6182aba0e1bddc073"
+}

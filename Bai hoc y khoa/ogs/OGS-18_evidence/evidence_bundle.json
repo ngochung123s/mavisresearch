@@ -1,0 +1,425 @@
+{
+ "schema_version": "1.0",
+ "created_at": "2026-12-29T18:06:33.400205+00:00",
+ "records": {
+  "pmid:31651832": {
+   "id": "pmid:31651832",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1097/aog.0000000000003519"
+   },
+   "title": "Pelvic Organ Prolapse: ACOG Practice Bulletin, Number 214.",
+   "abstract": "Pelvic organ prolapse (POP) is a common, benign condition in women. For many women it can cause vaginal bulge and pressure, voiding dysfunction, defecatory dysfunction, and sexual dysfunction, which may adversely affect quality of life. Women in the United States have a 13% lifetime risk of undergoing surgery for POP (). Although POP can occur in younger women, the peak incidence of POP symptoms is in women aged 70-79 years (). Given the aging population in the United States, it is anticipated that by 2050 the number of women experiencing POP will increase by approximately 50% (). The purpose of this joint document of the American College of Obstetricians and Gynecologists and the American Urogynecologic Society is to review information on the current understanding of POP in women and to outline guidelines for diagnosis and management that are consistent with the best available scientific evidence.",
+   "topics": [
+    "pelvic organ prolapse",
+    "pessary",
+    "surgery",
+    "sa tạng chậu",
+    "vòng nâng",
+    "phẫu thuật"
+   ],
+   "journal": "Obstetrics and gynecology",
+   "year": 2019,
+   "publication_types": [
+    "Practice Guideline",
+    "Journal Article"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:43:33.520213+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed",
+    "manual-vi-summary"
+   ],
+   "metadata_checked_at": "2026-12-29T17:43:33.520213+00:00",
+   "raw_sha256": [
+    "970f85a5cf96b69f327c2ff169c08318cf7b0afafa01920a6cd3d5a7e041b5be"
+   ],
+   "official_source": {
+    "authority_verified": true,
+    "document_type": "Practice Guideline",
+    "current_version": false,
+    "current_version_note": "reaffirmation not verified in this package; check issuing body for current version"
+   },
+   "verification_label": "FETCHED — abstract/metadata PubMed, chưa đọc toàn văn"
+  },
+  "pmid:33548503": {
+   "id": "pmid:33548503",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1016/j.jogc.2021.02.001"
+   },
+   "title": "Guideline No. 413: Surgical Management of Apical Pelvic Organ Prolapse in Women.",
+   "abstract": "ObjectiveTo compare success and complication rates of apical suspension procedures for the surgical management of symptomatic uterine or vaginal vault prolapse.Target populationWomen with symptomatic uterine or vaginal vault prolapse seeking surgical correction.OptionsInterventions included abdominal apical reconstructive repairs (sacrocolpopexy, sacrohysteropexy, or uterosacral hysteropexy) via open, laparoscopic, or robotic approaches; vaginal apical reconstructive repairs (vault suspensions or hysteropexy, sacrospinous, uterosacral, iliococcygeus, McCall's, or Manchester types); and vaginal obliterative procedures (with or without uterus in situ). Individual procedures or broad categories of procedures were compared: (1) vaginal versus abdominal routes for reconstruction, (2) abdominal procedures for reconstruction, (3) vaginal procedures for reconstruction, (4) hysterectomy and suspension versus hysteropexy for reconstruction, and (5) reconstructive versus obliterative options.OutcomesThe Urogynaecology Committee selected outcomes of interest: objective failure (obtained via validated pelvic organ prolapse [POP] quantification systems and defined as overall objective failure as well as failure rate by compartment); subjective failure (recurrence of bulge symptoms determined subjectively, with or without use of a validated questionnaire); reoperation for POP recurrence; complications of postoperative lower urinary tract symptoms (de novo or postoperative stress urinary incontinence; reoperation for persistent, recurrent, or de novo stress urinary incontinence; urge urinary incontinence; and voiding dysfunction); perioperatively recognized urinary tract injury (bladder or ureter); other complications (mesh exposure, defined as mesh being visible and exposed in the vagina, and non-sexual pelvic pain); and sexual function (de novo dyspareunia and sexual function score according to a validated questionnaire).Benefits, harms, and costsThis guideline will benefit patients seeking surgical correction of apical POP by improving counselling on surgical treatment options and possible outcomes. It will also benefit surgical providers by improving their knowledge of various surgical approaches. Data presented could be used to develop frameworks and tools for shared decision-making.EvidenceWe searched Medline, the Cochrane Central Register of Controlled Trials (CENTRAL), and Embase from 2002 to 2019. The search included multiple terms for apical POP surgical procedures, approaches, and complications. We excluded POP repairs using transvaginal mesh and studies that compared procedures without apical suspension. We included randomized controlled trials and prospective or retrospective comparative studies. We limited language of publication to English and French and accessibility to full text. A systematic review and meta-analysis was performed.Validation methodsThe authors rated the quality of evidence and strength of recommendations using the Grading of Recommendations Assessment, Development, and Evaluation (GRADE) approach. See online Appendix A (Tables A1 for definitions and A2 for interpretations of strong and weak recommendations).Intended usersGynaecologists, urologists, urogynaecologists, and other health care providers who assess, counsel, and care for women with POP.Summary statementsAll statements refer to correction of apical vaginal prolapse in the short and medium term (up to 5 years), except when otherwise specified.Recommendations",
+   "topics": [
+    "apical prolapse surgery",
+    "sacrocolpopexy",
+    "phẫu thuật sa đỉnh",
+    "cố định đỉnh âm đạo"
+   ],
+   "journal": "Journal of obstetrics and gynaecology Canada : JOGC = Journal d'obstetrique et gynecologie du Canada : JOGC",
+   "year": 2021,
+   "publication_types": [
+    "Meta-Analysis",
+    "Systematic Review",
+    "Practice Guideline",
+    "Journal Article"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:43:33.520213+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed",
+    "manual-vi-summary"
+   ],
+   "metadata_checked_at": "2026-12-29T17:43:33.520213+00:00",
+   "raw_sha256": [
+    "4149e0405f2ca01ff7f002b223b5d6fa1824b1f0e6c21a0cb8e7764f7b849997"
+   ],
+   "official_source": {
+    "authority_verified": true,
+    "document_type": "Practice Guideline",
+    "current_version": false,
+    "current_version_note": "reaffirmation not verified in this package; check issuing body for current version"
+   },
+   "verification_label": "FETCHED — abstract/metadata PubMed, chưa đọc toàn văn"
+  },
+  "pmid:28625508": {
+   "id": "pmid:28625508",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1016/j.juro.2017.06.061"
+   },
+   "title": "Surgical Treatment of Female Stress Urinary Incontinence: AUA/SUFU Guideline.",
+   "abstract": "PurposeStress urinary incontinence is a common problem experienced by many women that can have a significant negative impact on the quality of life of those who suffer from the condition and potentially those friends and family members whose lives and activities may also be limited.Materials and methodsA comprehensive search of the literature was performed by ECRI Institute. This search included articles published between January 2005 and December 2015 with an updated abstract search conducted through September 2016. When sufficient evidence existed, the body of evidence for a particular treatment was assigned a strength rating of A (high), B (moderate), or C (low) for support of Strong, Moderate, or Conditional Recommendations. In the absence of sufficient evidence, additional information is provided as Clinical Principles and Expert Opinions.ResultsThe AUA (American Urological Association) and SUFU (Society of Urodynamics, Female Pelvic Medicine & Urogenital Reconstruction) have formulated an evidence-based guideline focused on the surgical treatment of female stress urinary incontinence in both index and non-index patients.ConclusionsThe surgical options for the treatment of stress urinary incontinence continue to evolve; as such, this guideline and the associated algorithm aim to outline the currently available treatment techniques as well as the data associated with each treatment. Indeed, the Panel recognizes that this guideline will require continued literature review and updating as further knowledge regarding current and future options continues to grow.",
+   "topics": [
+    "stress urinary incontinence surgery",
+    "AUA SUFU",
+    "phẫu thuật tiểu gắng sức",
+    "AUA SUFU"
+   ],
+   "journal": "The Journal of urology",
+   "year": 2017,
+   "publication_types": [
+    "Practice Guideline",
+    "Journal Article"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:43:33.520213+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed",
+    "manual-vi-summary"
+   ],
+   "metadata_checked_at": "2026-12-29T17:43:33.520213+00:00",
+   "raw_sha256": [
+    "7ccbfea42fcc3d6f9205960a1df27ec5c3d7c7dc380dced17400f2e7d42ab1bb"
+   ],
+   "official_source": {
+    "authority_verified": true,
+    "document_type": "Practice Guideline",
+    "current_version": false,
+    "current_version_note": "reaffirmation not verified in this package; check issuing body for current version"
+   },
+   "verification_label": "FETCHED — abstract/metadata PubMed, chưa đọc toàn văn"
+  },
+  "pmid:38683201": {
+   "id": "pmid:38683201",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1097/spv.0000000000001507"
+   },
+   "title": "Restriction of Surgical Options for Pelvic Floor Disorders.",
+   "abstract": "AbstractThe purpose of this document is to update the 2013 AUGS Position Statement based on subsequent decisions made by the U.S. Food and Drug Administration, published clinical data, and relevant society and national guidelines related to the use of surgical mesh. Urogynecologists specialize in treating pelvic floor disorders, such as pelvic organ prolapse (POP) and urinary incontinence, and have been actively involved and engaged in the national and international discussions and research on the use of surgical mesh in the treatment of POP and stress urinary incontinence. In 2019, the U.S. Food and Drug Administration ordered manufacturers of transvaginally placed mesh kits for prolapse to stop selling and distributing their devices, stating that the data submitted did not provide a reasonable assurance of safety and effectiveness. Evidence supports the use of mesh in synthetic midurethral sling and abdominal sacrocolpopexy. The American Urogynecologic Society (AUGS) remains opposed to any restrictions that ban currently available surgical options performed by qualified and credentialed surgeons on appropriately informed patients with pelvic floor disorders. The AUGS supports the U.S. Food and Drug Administration's recommendations that surgeons thoroughly inform patients seeking treatment for POP about the risks and benefits of all potential treatment options, including nonsurgical options, native tissue vaginal repairs, or abdominally placed mesh. There are certain clinical situations where surgeons may assert that the use and potential benefit of transvaginal mesh for prolapse outweighs the risk of other routes/types of surgery or of not using mesh. The AUGS recommends that surgeons utilize a shared decision-making model in the decision-making process regarding surgical options, including use of transvaginally placed mesh.",
+   "topics": [
+    "surgical mesh",
+    "pelvic floor disorders",
+    "AUGS",
+    "lưới phẫu thuật",
+    "rối loạn sàn chậu",
+    "AUGS"
+   ],
+   "journal": "Urogynecology (Philadelphia, Pa.)",
+   "year": 2024,
+   "publication_types": [
+    "Practice Guideline",
+    "Journal Article"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:43:33.520213+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed",
+    "manual-vi-summary"
+   ],
+   "metadata_checked_at": "2026-12-29T17:43:33.520213+00:00",
+   "raw_sha256": [
+    "711a01dc0c1f9abf3d3f5fc9133885bf736ab0ea59401f3c21ca037e48dadad7"
+   ],
+   "official_source": {
+    "authority_verified": true,
+    "document_type": "Practice Guideline",
+    "current_version": false,
+    "current_version_note": "reaffirmation not verified in this package; check issuing body for current version"
+   },
+   "verification_label": "FETCHED — abstract/metadata PubMed, chưa đọc toàn văn"
+  },
+  "pmid:42324994": {
+   "id": "pmid:42324994",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1002/nau.70306"
+   },
+   "title": "UK Clinical Guideline for Best Practice in the Use of Vaginal Pessaries for Pelvic Organ Prolapse.",
+   "abstract": "",
+   "topics": [
+    "vaginal pessary",
+    "pelvic organ prolapse",
+    "vòng nâng âm đạo",
+    "sa tạng chậu"
+   ],
+   "journal": "Neurourology and urodynamics",
+   "year": 2026,
+   "publication_types": [
+    "research-article",
+    "Journal Article"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:43:33.520213+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed",
+    "manual-vi-summary"
+   ],
+   "metadata_checked_at": "2026-12-29T17:43:33.520213+00:00",
+   "raw_sha256": [
+    "17986bd369ef516a663fd3963db70bdf239367b7478a43f4604d2761cd24e853"
+   ],
+   "verification_label": "TOÀN VĂN ĐÃ ĐỌC — PMC13387979",
+   "fulltext_excerpt": "Scope summary grounded only in fetched title, journal and publication type; no abstract in fetched record. UK Clinical Guideline for Best Practice in the Use of Vaginal Pessaries for Pelvic Organ Prolapse."
+  },
+  "pmid:26488524": {
+   "id": "pmid:26488524",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1097/aog.0000000000001148"
+   },
+   "title": "ACOG Practice Bulletin No. 155: Urinary Incontinence in Women.",
+   "abstract": "",
+   "topics": [
+    "urinary incontinence",
+    "women",
+    "stress urgency",
+    "tiểu không tự chủ",
+    "phụ nữ",
+    "gắng sức gấp"
+   ],
+   "journal": "Obstetrics and gynecology",
+   "year": 2015,
+   "publication_types": [
+    "Practice Guideline",
+    "Journal Article"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:43:33.520213+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed",
+    "manual-vi-summary"
+   ],
+   "metadata_checked_at": "2026-12-29T17:43:33.520213+00:00",
+   "raw_sha256": [
+    "872b1ed19bf7eed859a423809b8c4407659fa31398699bc19b38da0c414204ca"
+   ],
+   "official_source": {
+    "authority_verified": true,
+    "document_type": "Practice Guideline",
+    "current_version": false,
+    "current_version_note": "reaffirmation not verified in this package; check issuing body for current version"
+   },
+   "verification_label": "FETCHED — abstract/metadata PubMed, chưa đọc toàn văn",
+   "fulltext_excerpt": "Scope summary grounded only in fetched title, journal and publication type; no abstract in fetched record. ACOG Practice Bulletin No. 155: Urinary Incontinence in Women."
+  },
+  "pmid:28467526": {
+   "id": "pmid:28467526",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1001/jamasurg.2017.0904"
+   },
+   "title": "Centers for Disease Control and Prevention Guideline for the Prevention of Surgical Site Infection, 2017.",
+   "abstract": "The human and financial costs of treating surgical site infections (SSIs) are increasing. The number of surgical procedures performed in the United States continues to rise, and surgical patients are initially seen with increasingly complex comorbidities. It is estimated that approximately half of SSIs are deemed preventable using evidence-based strategies. To provide new and updated evidence-based recommendations for the prevention of SSI. A targeted systematic review of the literature was conducted in MEDLINE, EMBASE, CINAHL, and the Cochrane Library from 1998 through April 2014. A modified Grading of Recommendations, Assessment, Development, and Evaluation (GRADE) approach was used to assess the quality of evidence and the strength of the resulting recommendation and to provide explicit links between them. Of 5759 titles and abstracts screened, 896 underwent full-text review by 2 independent reviewers. After exclusions, 170 studies were extracted into evidence tables, appraised, and synthesized. Before surgery, patients should shower or bathe (full body) with soap (antimicrobial or nonantimicrobial) or an antiseptic agent on at least the night before the operative day. Antimicrobial prophylaxis should be administered only when indicated based on published clinical practice guidelines and timed such that a bactericidal concentration of the agents is established in the serum and tissues when the incision is made. In cesarean section procedures, antimicrobial prophylaxis should be administered before skin incision. Skin preparation in the operating room should be performed using an alcohol-based agent unless contraindicated. For clean and clean-contaminated procedures, additional prophylactic antimicrobial agent doses should not be administered after the surgical incision is closed in the operating room, even in the presence of a drain. Topical antimicrobial agents should not be applied to the surgical incision. During surgery, glycemic control should be implemented using blood glucose target levels less than 200 mg/dL, and normothermia should be maintained in all patients. Increased fraction of inspired oxygen should be administered during surgery and after extubation in the immediate postoperative period for patients with normal pulmonary function undergoing general anesthesia with endotracheal intubation. Transfusion of blood products should not be withheld from surgical patients as a means to prevent SSI. This guideline is intended to provide new and updated evidence-based recommendations for the prevention of SSI and should be incorporated into comprehensive surgical quality improvement programs to improve patient safety.",
+   "topics": [
+    "surgical site infection",
+    "antibiotic prophylaxis",
+    "nhiễm trùng vị trí phẫu thuật",
+    "kháng sinh dự phòng"
+   ],
+   "journal": "JAMA surgery",
+   "year": 2017,
+   "publication_types": [
+    "Journal Article",
+    "Practice Guideline"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:43:33.520213+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed",
+    "manual-vi-summary"
+   ],
+   "metadata_checked_at": "2026-12-29T17:43:33.520213+00:00",
+   "raw_sha256": [
+    "3d618fbbfc145ec9676edc5aebe46132df2ae2e785931f15020b5e9b3f2791dd"
+   ],
+   "official_source": {
+    "authority_verified": true,
+    "document_type": "Journal Article",
+    "current_version": false,
+    "current_version_note": "reaffirmation not verified in this package; check issuing body for current version"
+   },
+   "verification_label": "TOÀN VĂN ĐÃ ĐỌC — phụ lục guideline CDC trên JAMA Surgery"
+  },
+  "pmid:30877144": {
+   "id": "pmid:30877144",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1136/ijgc-2019-000356"
+   },
+   "title": "Guidelines for perioperative care in gynecologic/oncology: Enhanced Recovery After Surgery (ERAS) Society recommendations-2019 update.",
+   "abstract": "This is the first updated Enhanced Recovery After Surgery (ERAS) Society guideline presenting a consensus for optimal perioperative care in gynecologic/oncology surgery. A database search of publications using Embase and PubMed was performed. Studies on each item within the ERAS gynecologic/oncology protocol were selected with emphasis on meta-analyses, randomized controlled trials, and large prospective cohort studies. These studies were then reviewed and graded according to the Grading of Recommendations, Assessment, Development and Evaluation (GRADE) system. All recommendations on ERAS protocol items are based on best available evidence. The level of evidence for each item is presented accordingly. The updated evidence base and recommendation for items within the ERAS gynecologic/oncology perioperative care pathway are presented by the ERAS® Society in this consensus review.",
+   "topics": [
+    "enhanced recovery",
+    "gynecologic surgery",
+    "hồi phục tăng cường",
+    "phẫu thuật phụ khoa"
+   ],
+   "journal": "International journal of gynecological cancer : official journal of the International Gynecological Cancer Society",
+   "year": 2019,
+   "publication_types": [
+    "Journal Article",
+    "Practice Guideline"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:43:33.520213+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed",
+    "manual-vi-summary"
+   ],
+   "metadata_checked_at": "2026-12-29T17:43:33.520213+00:00",
+   "raw_sha256": [
+    "9572c070ca4cee71bc8c631b6b4739455591ac89d8f704f30134cb1d5ec3da52"
+   ],
+   "official_source": {
+    "authority_verified": true,
+    "document_type": "Journal Article",
+    "current_version": false,
+    "current_version_note": "reaffirmation not verified in this package; check issuing body for current version"
+   },
+   "verification_label": "ABSTRACT VERIFIED — abstract PubMed; mốc ống thông đối chiếu toàn văn ERAS"
+  }
+ },
+ "raw_objects": [
+  {
+   "provider": "pubmed",
+   "retrieved_at": "2026-12-29T17:43:33.520213+00:00",
+   "sha256": "970f85a5cf96b69f327c2ff169c08318cf7b0afafa01920a6cd3d5a7e041b5be",
+   "path": "raw/pubmed_31651832.json",
+   "media_type": "application/json",
+   "license": "not stated in raw record"
+  },
+  {
+   "provider": "pubmed",
+   "retrieved_at": "2026-12-29T17:43:33.520213+00:00",
+   "sha256": "4149e0405f2ca01ff7f002b223b5d6fa1824b1f0e6c21a0cb8e7764f7b849997",
+   "path": "raw/pubmed_33548503.json",
+   "media_type": "application/json",
+   "license": "not stated in raw record"
+  },
+  {
+   "provider": "pubmed",
+   "retrieved_at": "2026-12-29T17:43:33.520213+00:00",
+   "sha256": "7ccbfea42fcc3d6f9205960a1df27ec5c3d7c7dc380dced17400f2e7d42ab1bb",
+   "path": "raw/pubmed_28625508.json",
+   "media_type": "application/json",
+   "license": "not stated in raw record"
+  },
+  {
+   "provider": "pubmed",
+   "retrieved_at": "2026-12-29T17:43:33.520213+00:00",
+   "sha256": "711a01dc0c1f9abf3d3f5fc9133885bf736ab0ea59401f3c21ca037e48dadad7",
+   "path": "raw/pubmed_38683201.json",
+   "media_type": "application/json",
+   "license": "not stated in raw record"
+  },
+  {
+   "provider": "pubmed",
+   "retrieved_at": "2026-12-29T17:43:33.520213+00:00",
+   "sha256": "17986bd369ef516a663fd3963db70bdf239367b7478a43f4604d2761cd24e853",
+   "path": "raw/pubmed_42324994.json",
+   "media_type": "application/json",
+   "license": "not stated in raw record"
+  },
+  {
+   "provider": "pubmed",
+   "retrieved_at": "2026-12-29T17:43:33.520213+00:00",
+   "sha256": "872b1ed19bf7eed859a423809b8c4407659fa31398699bc19b38da0c414204ca",
+   "path": "raw/pubmed_26488524.json",
+   "media_type": "application/json",
+   "license": "not stated in raw record"
+  },
+  {
+   "provider": "pubmed",
+   "retrieved_at": "2026-12-29T17:43:33.520213+00:00",
+   "sha256": "3d618fbbfc145ec9676edc5aebe46132df2ae2e785931f15020b5e9b3f2791dd",
+   "path": "raw/pubmed_28467526.json",
+   "media_type": "application/json",
+   "license": "not stated in raw record"
+  },
+  {
+   "provider": "pubmed",
+   "retrieved_at": "2026-12-29T17:43:33.520213+00:00",
+   "sha256": "9572c070ca4cee71bc8c631b6b4739455591ac89d8f704f30134cb1d5ec3da52",
+   "path": "raw/pubmed_30877144.json",
+   "media_type": "application/json",
+   "license": "not stated in raw record"
+  }
+ ],
+ "providers": [
+  "pubmed",
+  "manual-vi-summary"
+ ],
+ "content_hash": "1d731e13f438a6a82ddf64ed6826c23bd598c70a83930f683dac9b89bd7b46e9"
+}

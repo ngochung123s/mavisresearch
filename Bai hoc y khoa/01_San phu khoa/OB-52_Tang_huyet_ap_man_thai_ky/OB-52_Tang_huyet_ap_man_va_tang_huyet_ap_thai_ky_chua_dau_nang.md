@@ -39,7 +39,7 @@
 
 &emsp;Ngưỡng tăng huyết áp trong thai kỳ thường dùng là từ 140/90 mmHg trở lên đo lặp lại đúng kỹ thuật [NGOÀI ABSTRACT] (PMID: 32443079).
 
-&emsp;Huyết áp nặng là từ 160/110 mmHg trở lên và cần điều trị khẩn khi khẳng định [NGOÀI ABSTRACT] (PMID: 30575639).
+&emsp;Huyết áp nặng là tâm thu từ 160 mmHg trở lên **hoặc** tâm trương từ 110 mmHg trở lên (chỉ cần một trong hai) và cần điều trị khẩn khi khẳng định [NGOÀI ABSTRACT] (PMID: 30575639).
 
 &emsp;Protein niệu là đạm trong nước tiểu do cầu thận bị tổn thương, một dấu hiệu của tiền sản giật nhưng không bắt buộc nếu đã có tổn thương cơ quan khác [NGOÀI ABSTRACT] (PMID: 32443079).
 
@@ -49,7 +49,7 @@
 
 > **BOX ĐỎ — CHUYỂN SANG ĐƯỜNG CẤP CỨU NGAY:**
 >
-> - Huyết áp từ 160/110 mmHg trở lên đo lặp lại.
+> - Huyết áp tâm thu từ 160 mmHg trở lên **hoặc** tâm trương từ 110 mmHg trở lên, đo lặp lại.
 > - Đau đầu dữ dội, nhìn mờ, co giật hoặc rối loạn ý thức.
 > - Đau thượng vị hoặc hạ sườn phải dữ dội.
 > - Khó thở, phù phổi hoặc đau ngực.
@@ -226,7 +226,7 @@ Sổ nhau xong
 
 &emsp;Huyết áp từ 140/90 mmHg trở lên cần đo lặp lại đúng kỹ thuật trong cùng lần khám hoặc khoảng ngắn theo mức cao [NGOÀI ABSTRACT] (PMID: 32443079).
 
-&emsp;Huyết áp từ 160/110 mmHg trở lên cần đo lặp lại nhanh và điều trị khẩn nếu khẳng định [NGOÀI ABSTRACT] (PMID: 30575639).
+&emsp;Huyết áp tâm thu từ 160 mmHg trở lên **hoặc** tâm trương từ 110 mmHg trở lên cần đo lặp lại nhanh và điều trị khẩn nếu khẳng định [NGOÀI ABSTRACT] (PMID: 30575639).
 
 &emsp;ACOG khuyên điều trị thuốc hàng đầu càng sớm càng tốt trong 30 đến 60 phút sau khi khẳng định tăng huyết áp nặng để giảm nguy cơ đột quỵ mẹ [DATA VERIFIED] (PMID: 30575639).
 
@@ -248,7 +248,7 @@ Sổ nhau xong
 
 ### 3.3. Dấu hiệu nặng cần nhận diện
 
-- Huyết áp từ 160/110 mmHg trở lên.
+- Huyết áp tâm thu từ 160 mmHg trở lên **hoặc** tâm trương từ 110 mmHg trở lên.
 - Tiểu cầu giảm rõ hoặc tan máu.
 - Men gan tăng rõ kèm đau thượng vị hoặc hạ sườn phải.
 - Creatinine tăng hoặc thiểu niệu.
@@ -297,7 +297,7 @@ Sổ nhau xong
 
 &emsp;Thai nhỏ dưới bách phân vị 10 là 11,2% nhóm tích cực và 10,4% nhóm chứng, không khác biệt rõ [DATA VERIFIED] (PMID: 35363951).
 
-&emsp;Dạy thế nào: tăng huyết áp mạn nhẹ nên điều trị tới đích dưới 140/90 mmHg bằng thuốc dùng được trong thai kỳ, không chờ tới 160/105 mmHg mới bắt đầu.
+&emsp;Dạy thế nào: tăng huyết áp mạn nhẹ nên điều trị tới đích dưới 140/90 mmHg bằng thuốc dùng được trong thai kỳ, không chờ tới ngưỡng chờ của nhóm chứng trong CHAP (huyết áp nặng từ 160/105 mmHg trong thiết kế thử nghiệm) mới bắt đầu. Ngưỡng 160/105 này là **ngưỡng so sánh của thử nghiệm**, không phải ngưỡng cấp cứu hiện hành.
 
 ### 4.2. ACOG tăng huyết áp thai kỳ và tiền sản giật
 
@@ -350,9 +350,9 @@ Sổ nhau xong
 - **Labetalol uống duy trì:** bắt đầu 100 đến 200 mg uống 2 lần mỗi ngày, chỉnh liều theo huyết áp, tổng liều thường dùng 200 đến 2400 mg mỗi ngày chia 2 đến 3 lần; thận trọng hen, nhịp tim chậm và suy tim [NGOÀI ABSTRACT] (PMID: 32443079).
 - **Nifedipine tác dụng kéo dài uống duy trì tăng huyết áp thai kỳ và tiền sản giật:** bắt đầu 30 đến 60 mg uống mỗi ngày, tổng liều 30 đến 120 mg mỗi ngày; tránh dạng tác dụng nhanh cho duy trì dài hạn và thận trọng nhịp tim nhanh [NGOÀI ABSTRACT] (PMID: 32443079).
 - **Methyldopa uống duy trì:** bắt đầu 250 mg uống 2 đến 3 lần mỗi ngày, tổng liều 500 đến 3000 mg mỗi ngày chia nhiều lần; hiệu quả yếu hơn, gây buồn ngủ và trầm cảm [NGOÀI ABSTRACT] (PMID: 32443079).
-- **Hydralazine:** chủ yếu cấp cứu tĩnh mạch, ít dùng duy trì đơn độc vì tác dụng phụ; liều cấp cứu ghi ở bảng thuốc mục 8.
+- **Hydralazine:** chủ yếu cấp cứu tĩnh mạch, ít dùng duy trì đơn độc vì tác dụng phụ; liều cấp cứu theo thuật toán duy nhất ở OB-CC-02, bài này không in lại bảng liều cấp cứu riêng.
 
-&emsp;Ngưỡng bắt đầu hoặc tăng thuốc ở tăng huyết áp mạn nhẹ là huyết áp từ 140/90 mmHg trở lên, đích điều trị dưới 140/90 mmHg theo chiến lược CHAP, không chờ tới 160/110 mmHg mới điều trị duy trì [DATA VERIFIED] (PMID: 35363951).
+&emsp;Ngưỡng bắt đầu hoặc tăng thuốc ở tăng huyết áp mạn nhẹ là huyết áp từ 140/90 mmHg trở lên, đích điều trị dưới 140/90 mmHg theo chiến lược CHAP, không chờ huyết áp nặng mới điều trị duy trì [DATA VERIFIED] (PMID: 35363951). Phân biệt ba mốc: đích CHAP dưới 140/90 mmHg; ngưỡng chờ của nhóm chứng CHAP là 160/105 mmHg trong thử nghiệm; ngưỡng cấp cứu hiện hành là tâm thu từ 160 mmHg trở lên **hoặc** tâm trương từ 110 mmHg trở lên, xử trí theo OB-CC-02.
 
 &emsp;Liều khởi đầu phía trên phải chỉnh theo huyết áp đáp ứng, bệnh nền và thuốc sẵn có tại cơ sở; bài này không thay đơn thuốc cá thể.
 
@@ -378,7 +378,7 @@ Sổ nhau xong
 
 ### 5.4. Lịch theo dõi mẹ–thai
 
-1. Huyết áp tại nhà theo lịch cơ sở, ghi sổ và mang theo mỗi lần khám; huyết áp từ 160/110 mmHg trở lên hoặc triệu chứng nặng là đi cấp cứu ngay, không chờ lịch tái khám [NGOÀI ABSTRACT] (PMID: 30575639).
+1. Huyết áp tại nhà theo lịch cơ sở, ghi sổ và mang theo mỗi lần khám; huyết áp tâm thu từ 160 mmHg trở lên **hoặc** tâm trương từ 110 mmHg trở lên, hoặc triệu chứng nặng, là đi cấp cứu ngay, không chờ lịch tái khám [NGOÀI ABSTRACT] (PMID: 30575639).
 2. Tái khám sản khoa sát hơn thai nguy cơ thấp, rút ngắn khoảng tái khám khi huyết áp tăng dần, đặc biệt sau 20 tuần khi tiền sản giật có thể xuất hiện.
 3. Xét nghiệm tiểu cầu, men gan, creatinine và protein niệu lặp lại theo diễn biến và mỗi khi huyết áp hoặc triệu chứng xấu đi.
 4. Siêu âm tăng trưởng thai lặp lại cách 2 đến 3 tuần khi đã có thai nhỏ hoặc nguy cơ suy bánh nhau, để thay đổi vượt sai số đo [NGOÀI ABSTRACT] (PMID: 32443079).
@@ -437,7 +437,7 @@ Sổ nhau xong
 
 ```text
 Huyết áp từ 140/90 mmHg đo lặp lại
-→ Có dấu hiệu nặng hoặc huyết áp từ 160/110?
+→ Có dấu hiệu nặng, hoặc tâm thu ≥160 mmHg HOẶC tâm trương ≥110 mmHg?
    → Có: đường cấp cứu OB-CC-02
    → Không: phân loại mạn / thai kỳ / tiền sản giật
       → Xét nghiệm mẹ + protein niệu + đánh giá thai
@@ -477,9 +477,7 @@ Huyết áp từ 140/90 mmHg đo lặp lại
 | Labetalol uống | Bắt đầu 100 đến 200 mg, 2 lần mỗi ngày; tổng 200 đến 2400 mg mỗi ngày | Hen, nhịp tim chậm, suy tim |
 | Nifedipine kéo dài uống | Bắt đầu 30 đến 60 mg mỗi ngày; tổng 30 đến 120 mg mỗi ngày | Đau đầu, phù, nhịp tim nhanh |
 | Methyldopa uống | Bắt đầu 250 mg, 2 đến 3 lần mỗi ngày; tổng 500 đến 3000 mg mỗi ngày | Buồn ngủ, trầm cảm, hiệu quả yếu |
-| Labetalol tĩnh mạch cấp cứu | 20 mg tĩnh mạch, lặp lại 40 đến 80 mg mỗi 10 phút khi cần, tối đa 300 mg | Huyết áp nặng từ 160/110 mmHg, điều trị trong 30 đến 60 phút; hen, nhịp tim chậm |
-| Hydralazine tĩnh mạch cấp cứu | 5 đến 10 mg tĩnh mạch, lặp lại mỗi 20 phút khi cần, tối đa 20 mg | Nhịp tim nhanh, hạ áp khó dự đoán |
-| Nifedipine tác dụng nhanh uống cấp cứu | 10 đến 20 mg uống, lặp lại sau 20 phút khi cần | Khi không có đường tĩnh mạch; không dùng dạng này cho duy trì dài hạn |
+| Thuốc cấp cứu huyết áp nặng (labetalol / hydralazine / nifedipine tác dụng nhanh) | **Không in liều tại bài này** — dùng thuật toán cấp cứu đầy đủ duy nhất ở OB-CC-02 | Kích hoạt khi tâm thu từ 160 mmHg trở lên **hoặc** tâm trương từ 110 mmHg trở lên; một bảng liều duy nhất để tránh hai bảng lệch nhau |
 | Aspirin ACOG | 81 mg uống mỗi tối, bắt đầu 12 đến 28 tuần, tối ưu trước 16 tuần, tới khi sinh | Chỉ chọn một phác đồ aspirin theo cơ sở |
 | Aspirin FIGO | Khoảng 150 mg uống mỗi tối, bắt đầu 11 tuần đến 14 tuần 6 ngày, dừng ở 36 tuần | Nhóm nguy cơ cao được sàng lọc; không cộng dồn với phác đồ ACOG |
 
@@ -623,7 +621,7 @@ Huyết áp từ 140/90 mmHg đo lặp lại
 | Cao trước 20 tuần | Tăng huyết áp mạn | Điều trị đích, aspirin dự phòng |
 | Cao sau 20 tuần, chưa tổn thương cơ quan | Tăng huyết áp thai kỳ | Theo dõi sát chuyển tiền sản giật |
 | Cao kèm protein niệu mới | Tiền sản giật | Giám sát sát, bàn thời điểm sinh |
-| Từ 160/110 mmHg | Huyết áp nặng | Đường cấp cứu OB-CC-02 |
+| Tâm thu ≥160 mmHg **hoặc** tâm trương ≥110 mmHg | Huyết áp nặng | Đường cấp cứu OB-CC-02 |
 | Đau đầu, nhìn mờ hậu sản | Nghi chuyển nặng hậu sản | Quay lại viện ngay |
 
 ## 11d. SO SÁNH CÁC PHÁC ĐỒ — KHI NÀO CHỌN CÁI NÀO?

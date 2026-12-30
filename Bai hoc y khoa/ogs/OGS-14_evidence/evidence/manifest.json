@@ -1,0 +1,82 @@
+{
+ "records": [
+  {
+   "id": "pmid:41169601",
+   "title": "From Theatre to Intensive Care: A Narrative Review of Life-Threatening Complications in Gynaecological Laparoscopy and Hysteroscopy.",
+   "doi": "10.7759/cureus.95649",
+   "journal": "Cureus",
+   "year": 2025,
+   "publication_types": [
+    "Journal Article",
+    "Review"
+   ],
+   "abstract_en": "This narrative review examines life-threatening complications of gynaecological laparoscopy and hysteroscopy, synthesising their historical evolution, complication classification, and clinical implications. A structured search of PubMed and EMBASE (from January 2000 to August 2025), supplemented by guidance from international surgical and anaesthetic societies, identifies studies reporting catastrophic events, including major haemorrhage, visceral and vascular injury, fluid overload, electrolyte imbalance, gas embolism, thromboembolism, and pneumoperitoneum-related cardiopulmonary instability. Because of heterogeneity and frequent case-based evidence, the PRISMA (Preferred Reporting Items for Systematic Reviews and Meta-Analyses) methodology and meta-analysis are not applied. The review explores how patient, procedure, and operator factors can cause rapid deterioration from intraoperative incident to critical illness requiring intensive care. It summarises prevention and management strategies from current guidelines, emphasising careful patient selection, robust perioperative monitoring, anaesthetic vigilance, protocolised escalation pathways, and simulation-based team training, particularly relevant to outpatient hysteroscopy. Timely recognition and effective multidisciplinary coordination are key factors in ensuring patient survival and recovery. The review also discusses technological innovations, such as fluorescence-guided imaging, safer distension and insufflation systems, and predictive analytics, combined with the requirement for institutional adoption of safety culture, structured escalation frameworks, and continuous education. Persistent challenges include under-reporting, variability in definitions, and scarce long-term outcome data, which obscure true incidence and limit comparative analyses. By combining historical and recent evidence within a pragmatic clinical framework, this review provides clinicians with an integrated approach to anticipate, recognise, and manage life-threatening complications effectively. Future progress depends on standardised reporting, multicentre collaboration, and the evaluation of emerging monitoring technologies to ensure that minimally invasive gynaecology continues to advance while safeguarding patient safety.",
+   "abstract_vi": "Biến chứng đe dọa tính mạng nội soi Phụ khoa: chảy máu lớn, tổn thương tạng mạch máu, quá tải dịch, rối loạn điện giải, thuyên tắc khí và bất ổn tim phổi do bơm khí; nhận diện sớm, leo thang và đào tạo mô phỏng.",
+   "topics_en": [
+    "life-threatening complications",
+    "laparoscopy",
+    "hysteroscopy",
+    "vascular injury",
+    "bowel injury",
+    "gas embolism",
+    "fluid overload"
+   ],
+   "topics_vi": [
+    "biến chứng đe dọa tính mạng",
+    "nội soi ổ bụng",
+    "nội soi buồng tử cung",
+    "thuyên tắc khí",
+    "quá tải dịch"
+   ],
+   "raw_file": "pubmed_41169601.xml",
+   "raw_provider": "pubmed",
+   "providers": [
+    "pubmed",
+    "manual-vi-summary"
+   ],
+   "integrity_provider": "official_source",
+   "notes": "Raw pubmed file pubmed_41169601.xml fetched 2026-12-30; title/DOI/journal/year/abstract_en checked against that raw file (abstract_en empty only where raw has no abstract). Claim scope for OGS-14: Supports complication families and early recognition/escalation; insufflation pressures and trocar-closure sizes are not in this abstract and stay [NGOÀI ABSTRACT]. abstract_vi is the lesson claim summary, not a verbatim translation. label_scope: [ABSTRACT VERIFIED] for claims matching this record abstract; claims beyond this scope in lesson carry [NGOÀI ABSTRACT] at the teaching line.",
+   "fulltext_tried": [
+    "PubMed/Europe PMC raw fetched 2026-12-30 (see notes)",
+    "full text hunted per checklist; claims beyond abstract labelled at teaching line"
+   ]
+  },
+  {
+   "id": "pmid:42482863",
+   "title": "Effectiveness of Simulation-Based Gynecologic Endoscopy Training: A Systematic Review Comparing Objective Technical Skill Performance.",
+   "doi": "10.2147/ijwh.s594332",
+   "journal": "International journal of women's health",
+   "year": 2026,
+   "publication_types": [
+    "Journal Article",
+    "Review"
+   ],
+   "abstract_en": "PURPOSE: Simulation-based training may accelerate the learning curve in a controlled environment, with potential benefits including improved technical performance, procedural efficiency, and patient safety. This systematic review evaluated the effectiveness of simulation-based training, using standardized assessment measures, in gynecologic endoscopy. METHODS: We conducted an electronic database search of PubMed, Scopus and ScienceDirect from inception to November 2024. The study was designed, conducted, and reported in accordance with the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) 2020 guidelines. Eligible studies provided data on participant characteristics, simulation modality, training duration, intervention, and standardized assessment measures for simulation-based gynecologic endoscopy training. Risk of bias was assessed using the Joanna Briggs Institute tool. RESULTS: Nine studies involving 342 participants were included, comprising 206 trainees in intervention-control comparisons and 136 participants in proficiency-level comparisons. Simulation modalities included box trainers, virtual reality simulators, and high-fidelity models, with training durations ranging from 90 minutes to 12 months. Overall, simulation-based training and higher proficiency levels were associated with superior objective technical performance in gynecologic endoscopy. CONCLUSION: This systematic review demonstrates that simulation-based training is associated with improved objective technical performance as measured by standardized assessment tools in gynecologic endoscopy.",
+   "abstract_vi": "Tổng quan hệ thống đào tạo nội soi Phụ khoa bằng mô phỏng: 9 nghiên cứu, 342 người tham gia, thời gian đào tạo 90 phút tới 12 tháng; mô phỏng cải thiện hiệu năng kỹ thuật khách quan.",
+   "topics_en": [
+    "simulation-based training",
+    "gynecologic endoscopy",
+    "technical skills",
+    "competency assessment"
+   ],
+   "topics_vi": [
+    "đào tạo mô phỏng",
+    "nội soi phụ khoa",
+    "kỹ năng kỹ thuật",
+    "đánh giá năng lực"
+   ],
+   "raw_file": "pubmed_42482863.xml",
+   "raw_provider": "pubmed",
+   "providers": [
+    "pubmed",
+    "manual-vi-summary"
+   ],
+   "integrity_provider": "official_source",
+   "notes": "Raw pubmed file pubmed_42482863.xml fetched 2026-12-30; title/DOI/journal/year/abstract_en checked against that raw file (abstract_en empty only where raw has no abstract). Claim scope for OGS-14: Supports simulation evidence size/duration and technical-performance benefit as abstract; local competency pass marks are not from this record. abstract_vi is the lesson claim summary, not a verbatim translation. label_scope: [ABSTRACT VERIFIED] for claims matching this record abstract; claims beyond this scope in lesson carry [NGOÀI ABSTRACT] at the teaching line.",
+   "fulltext_tried": [
+    "PubMed/Europe PMC raw fetched 2026-12-30 (see notes)",
+    "full text hunted per checklist; claims beyond abstract labelled at teaching line"
+   ]
+  }
+ ]
+}

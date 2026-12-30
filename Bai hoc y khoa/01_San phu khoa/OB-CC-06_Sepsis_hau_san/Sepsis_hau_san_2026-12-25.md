@@ -287,6 +287,8 @@ Tầng 1 ổ nhiễm trùng hậu sản
 
 &emsp;Nước tiểu theo giờ, ý thức, nhịp thở và lactate là bốn cửa sổ nhìn tưới máu cơ quan, và bất thường ở bất kỳ cửa sổ nào cũng phải kéo theo tìm nguồn và leo thang chăm sóc [NGOÀI ABSTRACT].
 
+> **⚠️ CẢNH BÁO TRƯỚC KHI ĐỌC SƠ ĐỒ DƯỚI — ẢNH CŨ CHƯA THAY, cảnh báo này nằm sát ảnh và phải đọc trước ảnh:** sơ đồ gốc xếp *septic pelvic thrombophlebitis* (viêm tắc tĩnh mạch chậu nhiễm trùng) dưới nhánh **Non-Infectious → Thrombotic**. Cách xếp đó **sai về bản chất**: đây là biến chứng của nhiễm trùng chậu, thuộc nhóm nguyên nhân nhiễm trùng, không phải nguyên nhân không nhiễm trùng. Khi tra nhanh, đọc mục này như một nguyên nhân nhiễm trùng và xử trí theo §5.5, không theo vị trí của nó trong sơ đồ.
+
 ![Sơ đồ sốt hậu sản trong 6 tuần: nhiễm trùng gồm phổi, tử cung và sót rau, vú, tiết niệu, vết mổ và tầng sinh môn, so với không nhiễm trùng gồm xẹp phổi và thuyên tắc phổi, đồng thời cảnh báo sơ đồ gốc xếp viêm tắc tĩnh mạch chậu nhiễm trùng vào nhánh huyết khối không nhiễm trùng là cách xếp gây hiểu lầm vì đây là biến chứng của nhiễm trùng chậu, điểm dạy là sốt hậu sản phải phân biệt nguồn. Nguồn: University of Calgary — Black Book.](images/06_sot_hau_san_phan_biet_nguon.jpg)
 
 ### 3.2 Thang điểm cảnh báo sớm, qSOFA và SOFA: dùng đúng giới hạn [CỐT LÕI]
@@ -641,6 +643,8 @@ Tầng 1 ổ nhiễm trùng hậu sản
 &emsp;Smaill và Grivell năm 2014 ghi dự phòng kháng sinh mổ lấy thai giảm nhiễm vết mổ, viêm nội mạc và biến chứng nhiễm trùng nặng, nên dự phòng áp dụng cho mọi mổ lấy thai [ABSTRACT VERIFIED].
 
 &emsp;ACOG Practice Bulletin 199 năm 2018 bàn sát khuẩn da và âm đạo, cefazolin theo cân nặng, azithromycin bổ trợ và chọn thuốc khi dị ứng penicillin ở mức nguyên tắc trong abstract, liều chi tiết gắn nhãn [NGOÀI ABSTRACT].
+
+> **⚠️ MỐC CÂN NẶNG CHUẨN CỦA BÀI — ẢNH BẢNG CŨ CHƯA THAY, cảnh báo này nằm sát ảnh và phải đọc trước ảnh:** cefazolin dự phòng 3 g khi cân nặng **từ 120 kg trở lên (≥120 kg)** — người bệnh đúng 120 kg nhận 3 g. Chữ in trong bảng ảnh dưới ghi ">120 kg"; tại đúng 120 kg **không** theo chữ trong ảnh, theo mốc ≥120 kg của thân bài.
 
 ![Bảng kháng sinh dự phòng phẫu thuật với liều khuyến cáo cefazolin 2 g, 3 g nếu từ 120 kg trở lên theo chuẩn dạy của bài, trong khi chữ in trong ảnh ghi trên 120 kg, thời gian bán thải và khoảng liều lặp trong mổ, điểm dạy là liều dự phòng theo cân nặng và liều lặp, đồng thời Bot F đối chiếu liều với guideline hiện hành và brief trước khi dạy số nên các liều trong ảnh gắn nhãn ngoài abstract. Nguồn: bài Consensus Bundle phòng nhiễm trùng vết mổ phụ khoa của ACOG đăng tạp chí.](images/21_du_phong_khang_sinh_mo_lay_thai.jpg)
 

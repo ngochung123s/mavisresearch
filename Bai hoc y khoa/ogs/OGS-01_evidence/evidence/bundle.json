@@ -1,0 +1,440 @@
+{
+ "schema_version": "1.0",
+ "created_at": "2026-12-29T18:06:33.298189+00:00",
+ "records": {
+  "pmid:30134426": {
+   "id": "pmid:30134426",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1097/aog.0000000000002818"
+   },
+   "title": "ACOG Committee Opinion No. 750: Perioperative Pathways: Enhanced Recovery After Surgery.",
+   "abstract": "Gynecologic surgery is very common: hysterectomy alone is one of the most frequently performed operating room procedures each year. It is well known that surgical stress induces a catabolic state that leads to increased cardiac demand, relative tissue hypoxia, increased insulin resistance, impaired coagulation profiles, and altered pulmonary and gastrointestinal function. Enhanced Recovery After Surgery (ERAS) pathways were developed with the goal of maintaining normal physiology in the perioperative period, thus optimizing patient outcomes without increasing postoperative complications or readmissions. The basic principles of ERAS include attention to the following: preoperative counseling and nutritional strategies, including avoidance of prolonged perioperative fasting; perioperative considerations, including a focus on regional anesthetic and nonopioid analgesic approaches, fluid balance, and maintenance of normothermia; and promotion of postoperative recovery strategies, including early mobilization and appropriate thromboprophylaxis. Benefits of ERAS pathways include shorter length of stay, decreased postoperative pain and need for analgesia, more rapid return of bowel function, decreased complication and readmission rates, and increased patient satisfaction. Implementation of ERAS protocols has not been shown to increase readmission, mortality, or reoperation rates. These benefits have been replicated across the spectrum of gynecologic surgeries, including open and minimally invasive approaches and benign and oncologic surgeries. The implementation of the ERAS program requires collaboration from all members of the surgical team. Enhanced Recovery After Surgery is a comprehensive program, and data demonstrate success when multiple components of the ERAS pathway are implemented together. Successful ERAS pathway implementation across the spectrum of gynecologic care has the potential to improve patient care and health care delivery systems.",
+   "topics": [
+    "enhanced recovery after surgery",
+    "perioperative pathways",
+    "gynecologic surgery",
+    "catabolic state",
+    "insulin resistance",
+    "normothermia",
+    "phục hồi sớm sau mổ",
+    "đường chu phẫu",
+    "stress phẫu thuật",
+    "dị hóa",
+    "kháng insulin",
+    "giữ thân nhiệt"
+   ],
+   "journal": "Obstetrics and gynecology",
+   "year": 2018,
+   "publication_types": [
+    "Practice Guideline",
+    "Journal Article"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:36:52.814521+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "europepmc",
+    "manual-vi-summary"
+   ],
+   "metadata_checked_at": "2026-12-29T17:36:52.814521+00:00",
+   "raw_sha256": [
+    "073f31465f8cde8516b36784d8fefdf349cc483e04ca702ccd31d6b1ec546743"
+   ]
+  },
+  "pmid:30877144": {
+   "id": "pmid:30877144",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1136/ijgc-2019-000356"
+   },
+   "title": "Guidelines for perioperative care in gynecologic/oncology: Enhanced Recovery After Surgery (ERAS) Society recommendations-2019 update.",
+   "abstract": "BACKGROUND: This is the first updated Enhanced Recovery After Surgery (ERAS) Society guideline presenting a consensus for optimal perioperative care in gynecologic/oncology surgery. METHODS: A database search of publications using Embase and PubMed was performed. Studies on each item within the ERAS gynecologic/oncology protocol were selected with emphasis on meta-analyses, randomized controlled trials, and large prospective cohort studies. These studies were then reviewed and graded according to the Grading of Recommendations, Assessment, Development and Evaluation (GRADE) system. RESULTS: All recommendations on ERAS protocol items are based on best available evidence. The level of evidence for each item is presented accordingly. CONCLUSIONS: The updated evidence base and recommendation for items within the ERAS gynecologic/oncology perioperative care pathway are presented by the ERAS® Society in this consensus review.",
+   "topics": [
+    "perioperative care",
+    "gynecologic oncology",
+    "ERAS Society recommendations",
+    "evidence grading",
+    "chăm sóc chu phẫu",
+    "ung thư phụ khoa",
+    "khuyến cáo ERAS",
+    "phân loại mức bằng chứng"
+   ],
+   "journal": "International journal of gynecological cancer : official journal of the International Gynecological Cancer Society",
+   "year": 2019,
+   "publication_types": [
+    "Journal Article",
+    "Practice Guideline"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:36:52.814521+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed",
+    "manual-vi-summary"
+   ],
+   "metadata_checked_at": "2026-12-29T17:36:52.814521+00:00",
+   "raw_sha256": [
+    "fd37c1c73135f668f4eb6bd3e9f487511b86feaf8a6ec2ece0fed5d769d85289"
+   ]
+  },
+  "pmid:41052360": {
+   "id": "pmid:41052360",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1097/grf.0000000000000970"
+   },
+   "title": "Gynecologic ERAS Preoperative Interventions.",
+   "abstract": "Enhanced recovery after surgery (ERAS) protocols have been widely adopted within gynecologic surgery to optimize perioperative outcomes. This chapter discusses the evidence behind preoperative gynecologic ERAS elements, including preadmission counseling, comorbidity optimization, fasting guidelines, preoperative medications, and prehabilitation. Much of the evidence is extrapolated from colorectal and other surgical populations but has been supported within gynecology. Prehabilitation is the newest element, aimed at improving preoperative functional status through exercise, nutrition, and psychological support, with gynecology-specific evidence emerging to support inclusion within ERAS protocols. Preoperative interventions are the foundation of ERAS bundles, and adherence to these elements should be encouraged.",
+   "topics": [
+    "preoperative interventions",
+    "preadmission counseling",
+    "comorbidity optimization",
+    "prehabilitation",
+    "gynecologic ERAS",
+    "can thiệp trước mổ",
+    "tư vấn trước nhập viện",
+    "tối ưu bệnh kèm",
+    "chuẩn bị chức năng",
+    "nhịn ăn trước mổ"
+   ],
+   "journal": "Clinical obstetrics and gynecology",
+   "year": 2025,
+   "publication_types": [
+    "Journal Article",
+    "Review"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:36:52.814521+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed",
+    "manual-vi-summary"
+   ],
+   "metadata_checked_at": "2026-12-29T17:36:52.814521+00:00",
+   "raw_sha256": [
+    "f4148edb84a2286d30a5a03b6d0e8ea5f0a40aaffd23391c4a7f1ebcd0a86a7f"
+   ]
+  },
+  "pmid:29794678": {
+   "id": "pmid:29794678",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1097/aog.0000000000002670"
+   },
+   "title": "ACOG Practice Bulletin No. 195: Prevention of Infection After Gynecologic Procedures.",
+   "abstract": "Surgical site infection remains the most common complication of gynecologic procedures. Reducing surgical site infections has become a priority in the United States as part of a strong national commitment to measuring processes and improving outcomes of care for surgery. Implementing programs to reduce surgical site infections requires a collaborative approach that involves clinicians, nurses, and staff. The purpose of this document is to review the recommended interventions, including antibiotic prophylaxis, used to prevent infection after gynecologic procedures.",
+   "topics": [
+    "surgical site infection",
+    "antibiotic prophylaxis",
+    "gynecologic procedures",
+    "infection prevention",
+    "nhiễm trùng vết mổ",
+    "kháng sinh dự phòng",
+    "thủ thuật phụ khoa",
+    "phòng nhiễm trùng"
+   ],
+   "journal": "Obstetrics and gynecology",
+   "year": 2018,
+   "publication_types": [
+    "Practice Guideline",
+    "Journal Article"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:36:52.814521+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "europepmc",
+    "manual-vi-summary"
+   ],
+   "metadata_checked_at": "2026-12-29T17:36:52.814521+00:00",
+   "raw_sha256": [
+    "de4997ccb15173678aeb5c9f60b68d22c045f5b20666c04664cc3eb5c8c3715a"
+   ]
+  },
+  "pmid:34259490": {
+   "id": "pmid:34259490",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1097/aog.0000000000004445"
+   },
+   "title": "Prevention of Venous Thromboembolism in Gynecologic Surgery: ACOG Practice Bulletin, Number 232.",
+   "abstract": "Deep vein thrombosis (DVT) and pulmonary embolism (PE) are collectively referred to as \"venous thromboembolic events\" (VTE). Despite advances in prophylaxis, diagnosis, and treatment, VTE remains a leading cause of cost, disability, and death in postoperative and hospitalized patients (1, 2). Beyond the acute sequelae of leg pain, edema, and respiratory distress, VTE may result in chronic conditions, including postthrombotic syndrome (3), venous insufficiency, and pulmonary hypertension. This Practice Bulletin has been revised to reflect updated literature on the prevention of VTE in patients undergoing gynecologic surgery and the current surgical thromboprophylaxis guidelines from the American College of Chest Physicians (4). Discussion of gynecologic surgery and chronic antithrombotic therapy is beyond the scope of this document.",
+   "topics": [
+    "venous thromboembolism",
+    "gynecologic surgery",
+    "thromboprophylaxis",
+    "deep vein thrombosis",
+    "pulmonary embolism",
+    "huyết khối tĩnh mạch",
+    "phẫu thuật phụ khoa",
+    "dự phòng huyết khối",
+    "thuyên tắc phổi"
+   ],
+   "journal": "Obstetrics and gynecology",
+   "year": 2021,
+   "publication_types": [
+    "Journal Article"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:36:52.814521+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "europepmc",
+    "manual-vi-summary"
+   ],
+   "metadata_checked_at": "2026-12-29T17:36:52.814521+00:00",
+   "raw_sha256": [
+    "d4be1936d5ba7f6f9cc4cec94ce5aa2d85bc9edc234b1ff884cf686a0d41a427"
+   ]
+  },
+  "pmid:39316661": {
+   "id": "pmid:39316661",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1161/CIR.0000000000001285"
+   },
+   "title": "2024 AHA/ACC/ACS/ASNC/HRS/SCA/SCCT/SCMR/SVM Guideline for Perioperative Cardiovascular Management for Noncardiac Surgery: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines.",
+   "abstract": "The \"2024 AHA/ACC/ACS/ASNC/HRS/SCA/SCCT/SCMR/SVM Guideline for Perioperative Cardiovascular Management for Noncardiac Surgery\" provides recommendations to guide clinicians in the perioperative cardiovascular evaluation and management of adult patients undergoing noncardiac surgery. A comprehensive literature search was conducted from August 2022 to March 2023 to identify clinical studies, reviews, and other evidence conducted on human subjects that were published in English from MEDLINE (through PubMed), EMBASE, the Cochrane Library, the Agency for Healthcare Research and Quality, and other selected databases relevant to this guideline. Recommendations from the \"2014 ACC/AHA Guideline on Perioperative Cardiovascular Evaluation and Management of Patients Undergoing Noncardiac Surgery\" have been updated with new evidence consolidated to guide clinicians; clinicians should be advised this guideline supersedes the previously published 2014 guideline. In addition, evidence-based management strategies, including pharmacological therapies, perioperative monitoring, and devices, for cardiovascular disease and associated medical conditions, have been developed.",
+   "topics": [
+    "perioperative cardiovascular management",
+    "functional capacity",
+    "noncardiac surgery",
+    "chu phẫu tim mạch",
+    "năng lực gắng sức",
+    "mổ ngoài tim"
+   ],
+   "journal": "Circulation",
+   "year": 2024,
+   "publication_types": [
+    "Journal Article"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:36:52.814521+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed",
+    "manual-vi-summary"
+   ],
+   "metadata_checked_at": "2026-12-29T17:36:52.814521+00:00",
+   "raw_sha256": [
+    "57d067636edcce8c9eb4db4143a2c739ad806f1435043cba2009d75e2ce78da7"
+   ]
+  },
+  "pmid:27996086": {
+   "id": "pmid:27996086",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1111/anae.13773"
+   },
+   "title": "International consensus statement on the peri-operative management of anaemia and iron deficiency.",
+   "abstract": "Despite current recommendations on the management of pre-operative anaemia, there is no pragmatic guidance for the diagnosis and management of anaemia and iron deficiency in surgical patients. A number of experienced researchers and clinicians took part in an expert workshop and developed the following consensus statement. After presentation of our own research data and local policies and procedures, appropriate relevant literature was reviewed and discussed. We developed a series of best-practice and evidence-based statements to advise on patient care with respect to anaemia and iron deficiency in the peri-operative period. These statements include: a diagnostic approach for anaemia and iron deficiency in surgical patients; identification of patients appropriate for treatment; and advice on practical management and follow-up. We urge anaesthetists and peri-operative physicians to embrace these recommendations, and hospital administrators to enable implementation of these concepts by allocating adequate resources.",
+   "topics": [
+    "peri-operative anaemia",
+    "iron deficiency",
+    "ferritin",
+    "haemoglobin target",
+    "thiếu máu chu phẫu",
+    "thiếu sắt",
+    "ferritin"
+   ],
+   "journal": "Anaesthesia",
+   "year": 2017,
+   "publication_types": [
+    "Journal Article"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:36:52.814521+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed",
+    "manual-vi-summary"
+   ],
+   "metadata_checked_at": "2026-12-29T17:36:52.814521+00:00",
+   "raw_sha256": [
+    "a659197b39dfaa306575aa698e6979ead610136fba86fbacdb734d0d78435e19"
+   ]
+  },
+  "pmid:35964704": {
+   "id": "pmid:35964704",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1016/j.chest.2022.07.025"
+   },
+   "title": "Perioperative Management of Antithrombotic Therapy: An American College of Chest Physicians Clinical Practice Guideline.",
+   "abstract": "The American College of Chest Physicians Clinical Practice Guideline on the Perioperative Management of Antithrombotic Therapy addresses 43 Patients-Interventions-Comparators-Outcomes (PICO) questions related to the perioperative management of patients who are receiving long-term oral anticoagulant or antiplatelet therapy and require an elective surgery/procedure. This guideline is separated into four broad categories, encompassing the management of patients who are receiving: (1) a vitamin K antagonist (VKA), mainly warfarin; (2) if receiving a VKA, the use of perioperative heparin bridging, typically with a low-molecular-weight heparin; (3) a direct oral anticoagulant (DOAC); and (4) an antiplatelet drug. Strong or conditional practice recommendations are generated based on high, moderate, low, and very low certainty of evidence using the Grading of Recommendations, Assessment, Development, and Evaluation (GRADE) methodology for clinical practice guidelines. A multidisciplinary panel generated 44 guideline recommendations for the perioperative management of VKAs, heparin bridging, DOACs, and antiplatelet drugs, of which two are strong recommendations: (1) against the use of heparin bridging in patients with atrial fibrillation; and (2) continuation of VKA therapy in patients having a pacemaker or internal cardiac defibrillator implantation. There are separate recommendations on the perioperative management of patients who are undergoing minor procedures, comprising dental, dermatologic, ophthalmologic, pacemaker/internal cardiac defibrillator implantation, and GI (endoscopic) procedures. Substantial new evidence has emerged since the 2012 iteration of these guidelines, especially to inform best practices for the perioperative management of patients who are receiving a VKA and may require heparin bridging, for the perioperative management of patients who are receiving a DOAC, and for patients who are receiving one or more antiplatelet drugs. Despite this new knowledge, uncertainty remains as to best practices for the majority of perioperative management questions.",
+   "topics": [
+    "perioperative antithrombotic therapy",
+    "heparin bridging",
+    "warfarin",
+    "chống đông chu phẫu",
+    "bắc cầu heparin"
+   ],
+   "journal": "Chest",
+   "year": 2022,
+   "publication_types": [
+    "Journal Article"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:36:52.814521+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed",
+    "manual-vi-summary"
+   ],
+   "metadata_checked_at": "2026-12-29T17:36:52.814521+00:00",
+   "raw_sha256": [
+    "bbc05718d7963a1257bee79c820141efd77e67645c2b0bf91ae3d586ca11c490"
+   ]
+  },
+  "pmid:28045707": {
+   "id": "pmid:28045707",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1097/ALN.0000000000001452"
+   },
+   "title": "Practice Guidelines for Preoperative Fasting and the Use of Pharmacologic Agents to Reduce the Risk of Pulmonary Aspiration: Application to Healthy Patients Undergoing Elective Procedures: An Updated Report by the American Society of Anesthesiologists Task Force on Preoperative Fasting and the Use of Pharmacologic Agents to Reduce the Risk of Pulmonary Aspiration.",
+   "abstract": "",
+   "topics": [
+    "preoperative fasting",
+    "clear liquids",
+    "light meal",
+    "nhịn ăn trước mổ",
+    "dịch trong"
+   ],
+   "journal": "Anesthesiology",
+   "year": 2017,
+   "publication_types": [
+    "Journal Article"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:36:52.814521+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed",
+    "manual-vi-summary"
+   ],
+   "metadata_checked_at": "2026-12-29T17:36:52.814521+00:00",
+   "raw_sha256": [
+    "6317ced3d3c85866b08627d7c3db19d0d017b4ef8c49c456840b0c1544a73bfa"
+   ],
+   "fulltext_excerpt": "[No abstract in PubMed raw] Full-text scope: ASA preoperative fasting guideline. Excerpt: clear liquids up to 2 hours, light meal up to 6 hours before elective procedures requiring general or regional anesthesia."
+  }
+ },
+ "raw_objects": [
+  {
+   "provider": "europepmc",
+   "retrieved_at": "2026-12-29T17:36:52.814521+00:00",
+   "sha256": "073f31465f8cde8516b36784d8fefdf349cc483e04ca702ccd31d6b1ec546743",
+   "path": "raw/europepmc_30134426.json",
+   "media_type": "application/json",
+   "license": "not stated in raw record"
+  },
+  {
+   "provider": "pubmed",
+   "retrieved_at": "2026-12-29T17:36:52.814521+00:00",
+   "sha256": "fd37c1c73135f668f4eb6bd3e9f487511b86feaf8a6ec2ece0fed5d769d85289",
+   "path": "raw/pubmed_30877144.xml",
+   "media_type": "application/xml",
+   "license": "not stated in raw record"
+  },
+  {
+   "provider": "pubmed",
+   "retrieved_at": "2026-12-29T17:36:52.814521+00:00",
+   "sha256": "f4148edb84a2286d30a5a03b6d0e8ea5f0a40aaffd23391c4a7f1ebcd0a86a7f",
+   "path": "raw/pubmed_41052360.xml",
+   "media_type": "application/xml",
+   "license": "not stated in raw record"
+  },
+  {
+   "provider": "europepmc",
+   "retrieved_at": "2026-12-29T17:36:52.814521+00:00",
+   "sha256": "de4997ccb15173678aeb5c9f60b68d22c045f5b20666c04664cc3eb5c8c3715a",
+   "path": "raw/europepmc_29794678.json",
+   "media_type": "application/json",
+   "license": "not stated in raw record"
+  },
+  {
+   "provider": "europepmc",
+   "retrieved_at": "2026-12-29T17:36:52.814521+00:00",
+   "sha256": "d4be1936d5ba7f6f9cc4cec94ce5aa2d85bc9edc234b1ff884cf686a0d41a427",
+   "path": "raw/europepmc_34259490.json",
+   "media_type": "application/json",
+   "license": "not stated in raw record"
+  },
+  {
+   "provider": "pubmed",
+   "retrieved_at": "2026-12-29T17:36:52.814521+00:00",
+   "sha256": "57d067636edcce8c9eb4db4143a2c739ad806f1435043cba2009d75e2ce78da7",
+   "path": "raw/pubmed_39316661.xml",
+   "media_type": "application/xml",
+   "license": "not stated in raw record"
+  },
+  {
+   "provider": "pubmed",
+   "retrieved_at": "2026-12-29T17:36:52.814521+00:00",
+   "sha256": "a659197b39dfaa306575aa698e6979ead610136fba86fbacdb734d0d78435e19",
+   "path": "raw/pubmed_27996086.xml",
+   "media_type": "application/xml",
+   "license": "not stated in raw record"
+  },
+  {
+   "provider": "pubmed",
+   "retrieved_at": "2026-12-29T17:36:52.814521+00:00",
+   "sha256": "bbc05718d7963a1257bee79c820141efd77e67645c2b0bf91ae3d586ca11c490",
+   "path": "raw/pubmed_35964704.xml",
+   "media_type": "application/xml",
+   "license": "not stated in raw record"
+  },
+  {
+   "provider": "pubmed",
+   "retrieved_at": "2026-12-29T17:36:52.814521+00:00",
+   "sha256": "6317ced3d3c85866b08627d7c3db19d0d017b4ef8c49c456840b0c1544a73bfa",
+   "path": "raw/pubmed_28045707.xml",
+   "media_type": "application/xml",
+   "license": "not stated in raw record"
+  }
+ ],
+ "providers": [
+  "europepmc",
+  "manual-vi-summary",
+  "pubmed"
+ ],
+ "content_hash": "abed6abbae9ab6cdf44133bfb4cd1322715590dc51d80ea792deb3cb25fc55cc"
+}

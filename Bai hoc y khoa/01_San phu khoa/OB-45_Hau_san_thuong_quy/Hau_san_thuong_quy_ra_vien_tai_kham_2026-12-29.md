@@ -663,8 +663,8 @@ Bước 1: Có cờ đỏ cấp cứu không?
   - *Liều và đường dùng:* 400 mg uống mỗi 8 giờ sau ăn khi đau [NGOÀI ABSTRACT].
   - *Chỉ định:* Đau viêm tầng sinh môn, vết mổ, cương vú và viêm vú.
   - *Chống chỉ định:* Loét dạ dày đang hoạt động, bệnh thận, hen nhạy cảm thuốc kháng viêm, chảy máu đang hoạt động, thận trọng tăng huyết áp.
-- **Dicloxacillin hoặc flucloxacillin:**
-  - *Liều và đường dùng:* Dicloxacillin 500 mg uống 4 lần mỗi ngày trong 10–14 ngày cho viêm vú do vi khuẩn [NGOÀI ABSTRACT].
+- **Dicloxacillin hoặc flucloxacillin (chọn một thuốc theo sẵn có tại cơ sở, không dùng cả hai):**
+  - *Liều và đường dùng:* **Dicloxacillin** 500 mg uống 4 lần mỗi ngày trong 10–14 ngày, **hoặc flucloxacillin** 500 mg uống 4 lần mỗi ngày trong 10–14 ngày, cho viêm vú do vi khuẩn [NGOÀI ABSTRACT]; liều hai thuốc ghi đầy đủ như phác đồ mẫu §5.9, không suy liều flucloxacillin từ tiêu đề.
   - *Chống chỉ định:* Dị ứng penicillin nặng.
 - **Cephalexin:**
   - *Liều và đường dùng:* Cephalexin 500 mg uống 4 lần mỗi ngày trong 10–14 ngày cho viêm vú do vi khuẩn [NGOÀI ABSTRACT].

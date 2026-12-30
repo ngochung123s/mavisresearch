@@ -1,0 +1,28 @@
+
+============================================================
+DEPTH CHECK: OB-53_Tien_thai_va_lan_kham_dau.md
+============================================================
+  [OK] Profile structural markers (foundation)  0 issues             (need 0 issues)
+  [OK] Main sections count (##) & keywords      15 sections (8/8 keywords) (need ≥10 sections (8 keywords))
+  [OK] Subsections (### X.Y)                    44                   (need 12)
+  [OK] Total size (words / nonblank lines)      13815 words / 664 lines (need 5000 words / 500 lines)
+  [OK] Mechanism chains (→ / Tầng 1..5)         11                   (need 3)
+  [OK] Examples (ví dụ / VD)                    8                    (need 6)
+  [OK] Misconceptions / traps (bẫy / hay nhầm)  8                    (need 6)
+  [OK] Self-check checkpoints                   5                    (need 4)
+  [OK] Clinical cases with solutions            3                    (need 2)
+  [OK] Tips bullets (Section 7)                 16                   (need 10)
+  [OK] Markdown tables (informational)          5                    (need 2)
+  [OK] Guideline mentions (informational)       109                  (need 0)
+  [OK] Unique PMIDs (informational)             18                   (need 1)
+  [OK] Papers in References (informational)     23                   (need 1)
+  [OK] Vietnamese diacritics ratio              100.00%              (need 80%)
+  [INFO] Specific claims have PMID nearby (informational) 0 covered / 8 uncovered (need ≥55% covered)
+  [OK] No leftover placeholders                 0 found              (need 0 found)
+  [OK] No padding or duplicated sections        0 issues             (need 0 issues)
+  [OK] Basic concepts explained                 15                   (need 5)
+  [OK] Section 0.1 depth (foundation primer ≥15 lines) 62                   (need 15)
+============================================================
+RESULT: PASS
+============================================================
+

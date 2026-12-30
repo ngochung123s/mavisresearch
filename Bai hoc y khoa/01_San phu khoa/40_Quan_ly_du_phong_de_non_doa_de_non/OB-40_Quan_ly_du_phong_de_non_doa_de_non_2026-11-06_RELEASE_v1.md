@@ -82,7 +82,7 @@ Doạ đẻ non là tình trạng có cơn co tử cung kèm thay đổi cổ t�
 
 Chẩn đoán doạ đẻ non theo NICE NG25 (từ 30+0 tuần): chiều dài cổ tử cung trên 15 mm thì khó là đẻ non; từ 15 mm trở xuống thì coi là đẻ non đã chẩn đoán.
 
-Fetal fibronectin: nồng độ từ 50 ng/ml trở xuống là âm tính, khó là đẻ non; trên 50 ng/ml là dương tính, coi là đẻ non đã chẩn đoán.
+Fetal fibronectin theo NICE NG25 (**chỉ từ 30+0 tuần**): nồng độ từ 50 ng/ml trở xuống là âm tính, khó là đẻ non; trên 50 ng/ml là dương tính, coi là đẻ non đã chẩn đoán. Dưới 30+0 tuần không dùng ngưỡng CL 15 mm/fFN 50 ng/ml này để loại trừ đẻ non hay cho xuất viện.
 
 Không bao giờ kết hợp cả 2 test để chẩn đoán — NICE cấm.
 
@@ -330,7 +330,7 @@ Nếu nghi ngờ vỡ ối, soi mỏ vịt tìm ối đọng trong cùng đồ s
 Cơn co đều → cổ tử cung xoá/mở + collagen bị phá vỡ → cổ tử cung ngắn lại, fetal fibronectin rò vào dịch âm đạo → đo chiều dài cổ tử cung/test fibronectin
 ```
 ```text
-Test dương tính/ngưỡng cao → điều trị như đẻ non (corticosteroid, MgSO4, giảm co, chuyển viện); test âm tính → theo dõi, tránh điều trị thừa
+Từ 30+0 tuần: test dương tính/ngưỡng cao → điều trị như đẻ non (corticosteroid, MgSO4, giảm co, chuyển viện); test âm tính → theo dõi, tránh điều trị thừa. Dưới 30+0 tuần không dùng ngưỡng test này để loại trừ/xuất viện
 ```
 
 **Tầng 1 — Cơn co:** tử cung co đều, canxi nội bào tăng, prostaglandin và oxytocin tăng, cơ tử cung co bóp có tổ chức thay vì co rời rạc.
@@ -339,9 +339,9 @@ Test dương tính/ngưỡng cao → điều trị như đẻ non (corticosteroi
 
 **Tầng 3 — Dấu ấn sinh học:** khi cổ tử cung thay đổi, fetal fibronectin — một glycoprotein gắn màng rụng với màng ối — rò rỉ vào dịch âm đạo; siêu âm đo chiều dài cổ tử cung thấy cổ tử cung ngắn lại.
 
-**Tầng 4 — Ngưỡng quyết định:** chiều dài cổ tử cung từ 15 mm trở xuống, hoặc fetal fibronectin trên 50 ng/ml, nghĩa là màng rụng đã tách khỏi màng ối ở mức đáng kể — khả năng sinh non trong thời gian tới cao, phải điều trị như đẻ non đã chẩn đoán.
+**Tầng 4 — Ngưỡng quyết định (chỉ từ 30+0 tuần theo NICE NG25):** chiều dài cổ tử cung từ 15 mm trở xuống, hoặc fetal fibronectin trên 50 ng/ml, nghĩa là màng rụng đã tách khỏi màng ối ở mức đáng kể — khả năng sinh non trong thời gian tới cao, phải điều trị như đẻ non đã chẩn đoán.
 
-**Tầng 5 — Quyết định điều trị:** cho corticosteroid, magnesium sulfate, thuốc giảm co và chuyển viện — hoặc giải thích là khó phải đẻ non và theo dõi, nếu test âm tính.
+**Tầng 5 — Quyết định điều trị:** cho corticosteroid, magnesium sulfate, thuốc giảm co và chuyển viện — hoặc, khi tuổi thai từ 30+0 tuần và test âm tính, giải thích là khó phải đẻ non và theo dõi; dưới 30+0 tuần quyết định theo lâm sàng/tuổi thai, không dựa ngưỡng test ở tầng 4.
 
 ### §3.3. Chẩn đoán bằng chiều dài cổ tử cung — ngưỡng NICE NG25
 
@@ -387,7 +387,7 @@ Chọn một test — siêu âm đo chiều dài cổ tử cung là ưu tiên kh
 
 ### §3.6. Test fetal fibronectin có giúp cải thiện kết cục không? — KHÔNG
 
-Fetal fibronectin có giá trị dự báo âm tốt — test âm tính giúp loại trừ đẻ non, cho phép xuất viện và tránh can thiệp không cần thiết.
+Fetal fibronectin có giá trị dự báo âm tốt — ở tuổi thai từ 30+0 tuần, test âm tính giúp loại trừ đẻ non, cho phép cân nhắc xuất viện và tránh can thiệp không cần thiết; dưới 30+0 tuần không dùng ngưỡng này để loại trừ hay cho xuất viện.
 
 Nhưng dùng fetal fibronectin để QUẢN LÝ — tức ra quyết định điều trị dựa trên kết quả test — không cải thiện kết cục.
 
@@ -475,7 +475,16 @@ NGHI NGỜ DOẠ ĐẺ NON (< 37 tuần, cơn co + thay đổi cổ tử cung)
     |
     +-- Màng ối còn nguyên, không nhiễm trùng
         |
-        +-- Chẩn đoán: chiều dài cổ tử cung HOẶC fetal fibronectin
+        +-- TUỔI THAI < 30+0 tuần:
+        |   KHÔNG dùng ngưỡng CL 15 mm / fFN 50 ng/ml của NICE NG25
+        |   để loại trừ đẻ non hoặc cho xuất viện (ngưỡng chỉ áp dụng
+        |   từ 30+0 tuần, xem §3.3-§3.4)
+        |   -> Đánh giá lâm sàng + cổ tử cung, theo dõi, hội chẩn/
+        |      chuyển tuyến theo tuổi thai và diễn tiến; quyết định
+        |      corticosteroid/MgSO4/giảm co theo §4.2, §9, §10
+        |
+        +-- TUỔI THAI >= 30+0 tuần:
+        |   Chẩn đoán: chiều dài cổ tử cung HOẶC fetal fibronectin
         |   (chỉ 1 test, không kết hợp)
         |   CL > 15 mm hoặc fFN âm tính -> khó là đẻ non
         |   -> Giải thích, theo dõi, xuất viện nếu ổn định
@@ -736,7 +745,7 @@ NICE khớp với hồ sơ tác dụng phụ của betamimetics trong phân tíc
 Chỉ định: phụ nữ nghi ngờ hoặc đã chẩn đoán chuyển dạ non tự phát, tuổi thai 24 tuần 0 ngày đến
 33 tuần 6 ngày, màng ối còn nguyên, không có chống chỉ định giảm co (ra máu âm đạo, nhau bong non, nhiễm trùng trong tử cung).
 
-Liều: nifedipine tác dụng nhanh, uống — liều đầu 20 mg, sau đó 10 mg mỗi 6 giờ, trong 3–7 ngày hoặc tới khi hoàn thành chuyển viện, tùy cái nào đến trước.
+Liều theo hệ WHO 2022: nifedipine tác dụng nhanh, uống — liều đầu 20 mg, sau đó 10 mg mỗi 6 giờ. Khoảng 3–7 ngày trong phác đồ WHO được bài này vận hành như **cửa sổ tối đa của đợt cấp** (cách cơ sở giới hạn thời gian dùng, không phải mặc định duy trì), không phải thời gian mặc định phải dùng đủ: ngừng sớm hơn ngay khi đã hoàn thành corticosteroid và/hoặc chuyển viện xong, và không kéo dài chỉ vì chưa hết 7 ngày.
 
 Mục tiêu: trì hoãn sinh đủ lâu để hoàn thành 1 liệu trình corticosteroid trước sinh và/hoặc chuyển mẹ tới cơ sở có khả năng chăm sóc trẻ non tháng đầy đủ.
 
@@ -751,6 +760,8 @@ Lưu ý riêng của phác đồ này: liều WHO 2022 (20 mg rồi 10 mg mỗi 
 Không phối hợp nifedipine với thuốc giảm co khác.
 
 Không duy trì nifedipine sau khi đợt cấp đã qua nếu không còn mục tiêu rõ ràng — bằng chứng duy trì không có lợi ích, xem §5.10.
+
+**Tách hai hệ, không trộn thành một y lệnh:** hệ WHO 2022 ở trên được bài/cơ sở vận hành với cửa sổ đợt cấp tối đa 3–7 ngày và điều kiện ngừng khi mục tiêu đã xong; hộp FIGO ở hình dưới giới hạn giảm co **48 giờ**. Cơ sở chọn một hệ và ghi rõ trong hồ sơ. Dù theo hệ nào cũng phải **đánh giá lại tại mốc 48 giờ** (cơn co, cổ tử cung, nhiễm trùng, huyết áp mẹ, tình trạng thai, corticosteroid đã đủ chưa, chuyển viện đã xong chưa): mục tiêu đã đạt thì ngừng; còn tiếp tục quá 48 giờ theo hệ WHO thì phải ghi rõ mục tiêu còn lại và mốc ngừng dự kiến, không tự động chạy hết 7 ngày; xuất hiện chống chỉ định hoặc chuyển dạ tiến triển không kiểm soát được thì ngừng ngay. Tiếp tục thuốc sau khi đợt cấp đã qua mà không còn mục tiêu corticosteroid/chuyển viện là **duy trì kéo dài** — bị cấm ở §5.15, khác hẳn cửa sổ đợt cấp của WHO.
 
 ![Hộp khuyến cáo giảm co trong chuyển dạ non đã xác định hoặc PPROM của FIGO: giảm co dưới 34 tuần kèm corticosteroid và chuyển tuyến khi màng ối còn nguyên, không giảm co khi PPROM có nguy cơ viêm màng ối cao, chỉ dùng 48 giờ, một thuốc duy nhất, nifedipine đầu tay và atosiban khi nifedipine chống chỉ định, không dùng betamimetics. Điểm dạy là liều nifedipine và mốc 48 giờ trong hộp FIGO khác phác đồ WHO 2022 ở mục 5.14, cơ sở chọn một hệ thống và ghi rõ, không trộn hai hệ. Nguồn: FIGO, Prep-for-Labor triage, Int J Gynecol Obstet 2023;163(Suppl. 2):40–50, Box 5.](images/ob40_figo_box5_giam_co.jpg)
 
@@ -1920,7 +1931,7 @@ Trả lời: erythromycin 250 mg uống 4 lần mỗi ngày, tối đa 10 ngày.
 
 ### §15.1. Tóm tắt 10 điểm
 
-1. Đẻ non là trẻ sinh trước 37 tuần thai hoàn chỉnh; năm 2020 toàn cầu có khoảng 13,4 triệu trẻ đẻ non, chiếm 9,9% tổng số sinh, và tỉ lệ này gần như không thay đổi trong 1 thập kỷ. 2. Thuốc giảm co không ngăn được đẻ non — chúng chỉ mua khoảng 48 giờ để hoàn thành liệu trình corticosteroid và/hoặc chuyển viện tới nơi có hồi sức sơ sinh đầy đủ. 3. Nifedipine là thuốc giảm co đầu tay (liều đầu 20 mg uống, sau đó 10 mg mỗi 6 giờ, trong 3–7 ngày); betamimetics bị
+1. Đẻ non là trẻ sinh trước 37 tuần thai hoàn chỉnh; năm 2020 toàn cầu có khoảng 13,4 triệu trẻ đẻ non, chiếm 9,9% tổng số sinh, và tỉ lệ này gần như không thay đổi trong 1 thập kỷ. 2. Thuốc giảm co không ngăn được đẻ non — chúng chỉ mua khoảng 48 giờ để hoàn thành liệu trình corticosteroid và/hoặc chuyển viện tới nơi có hồi sức sơ sinh đầy đủ. 3. Nifedipine là thuốc giảm co đầu tay (liều đầu 20 mg uống, sau đó 10 mg mỗi 6 giờ; 3–7 ngày là cửa sổ tối đa của đợt cấp theo cách bài/cơ sở vận hành giới hạn phác đồ WHO, ngừng khi xong corticosteroid/chuyển viện và đánh giá lại tại 48 giờ, xem §5.14); betamimetics bị
 NICE cấm dùng; không duy trì thuốc giảm co sau đợt cấp; không phối hợp nhiều thuốc giảm co. 4.
 Corticosteroid trước sinh giảm tử vong chu sinh (RR 0,85), tử vong sơ sinh (RR 0,78), hội chứng suy hô hấp (RR 0,71) và xuất huyết não thất (RR 0,58) — liều chuẩn là betamethasone 12 mg tiêm bắp mỗi 24 giờ, 2 liều, hoặc dexamethasone 6 mg tiêm bắp mỗi 12 giờ, 4 liều. 5. Không cho corticosteroid khi viêm màng ối; không cho khi mổ lấy thai chủ động 34+0–36+6 tuần; tối đa 2 liệu trình; 1 liều lặp lại duy nhất nếu đã nhận liệu trình trước ít nhất 7 ngày và có khả năng cao sinh trong 7 ngày tới. 6. Dexamethasone và betamethasone tương đương nhau — chọn thuốc nào cũng được, quan trọng là cho đúng lúc. 7. Magnesium sulfate bảo vệ thần kinh giảm bại não (RR
 0,71, số cần điều trị 60) — liều NICE là bolus 4 g trong 15 phút, sau đó 1 g/giờ; theo dõi độc tính mỗi 4 giờ; lợi ích tới tuổi đi học không chắc chắn. 8. Kháng sinh: erythromycin 250 mg, 4 lần mỗi ngày, tối đa 10 ngày — chỉ cho vỡ ối sớm non tháng; không cho thường quy khi màng ối còn nguyên (tăng bại não lúc 7 tuổi, OR 1,93); tuyệt đối không dùng co-amoxiclav (tăng viêm ruột hoại tử, RR 4,72). 9. Vỡ ối ở 34–36+6 tuần, không nhiễm trùng, thai không suy: chờ đợi có giám sát tốt hơn sinh ngay — sinh ngay tăng hội chứng suy hô hấp (RR 1,6) và thở máy (RR 1,4).

@@ -346,7 +346,7 @@ Thai cạn dự trữ hoặc cơn co quá dày
 
 &emsp;Dao động giảm do thiếu oxy rất khó xuất hiện đơn độc mà không kèm giảm tốc hoặc nhịp cơ bản tăng [FULL TEXT VERIFIED].
 
-&emsp;Nhịp hình sin thật là sóng đều, trơn, giống sóng sin, biên độ 5 đến 15 lần/phút, tần số 3 đến 5 chu kỳ/phút, kéo dài trên 30 phút và không có tăng tốc [FULL TEXT VERIFIED].
+&emsp;Nhịp hình sin thật theo **FIGO** là sóng đều, trơn, giống sóng sin, biên độ 5 đến 15 lần/phút, tần số 3 đến 5 chu kỳ/phút, kéo dài trên 30 phút và không có tăng tốc [FULL TEXT VERIFIED]; mốc thời gian khác theo hệ (NICHD từ 20 phút, NICE là đỏ) xem §5.4.
 
 &emsp;Giả hình sin có sóng răng cưa, hiếm khi kéo dài trên 30 phút, trước và sau vẫn bình thường, thường sau thuốc giảm đau hoặc khi thai mút miệng [FULL TEXT VERIFIED].
 
@@ -518,7 +518,7 @@ Kiểm tra tín hiệu là nhịp thai thật
 - **Pathological FIGO:** nhịp cơ bản dưới 100, dao động giảm dưới 5 lần/phút trên 50 phút ở nhịp cơ bản hoặc trên 3 phút trong giảm tốc, dao động tăng trên 25 lần/phút trên 30 phút, hình sin trên 30 phút, giảm tốc muộn hoặc kéo dài tái diễn trên 30 phút hoặc trên 20 phút nếu dao động giảm, hoặc một giảm tốc kéo dài trên 5 phút [FULL TEXT VERIFIED].
 - **Pathological NICE:** bất kỳ đặc điểm đỏ nào hoặc từ 2 đặc điểm hổ phách trở lên [GUIDELINE VERIFIED].
 - **Giảm tốc kéo dài:** trên 5 phút, nhịp dưới 80 lần/phút và dao động giảm trong giảm tốc là cấp cứu thiếu oxy cấp [FULL TEXT VERIFIED].
-- **Hình sin thật:** sóng đều trơn trên 30 phút, không tăng tốc, nghĩ thiếu máu thai nặng do xuất huyết thai mẹ [FULL TEXT VERIFIED].
+- **Hình sin thật (FIGO trên 30 phút; NICHD từ 20 phút; NICE là đỏ):** sóng đều trơn, không tăng tốc, nghĩ thiếu máu thai nặng do xuất huyết thai mẹ [FULL TEXT VERIFIED].
 - **Tai biến cấp:** sa dây rốn, rau bong non nặng và vỡ tử cung phải sinh ngay, không chờ tracing tự hồi phục [FULL TEXT VERIFIED].
 
 &emsp;Hành động BOX ĐỎ là gọi hỗ trợ, loại trừ tai biến cấp, hồi sức trong tử cung và chuẩn bị sinh nhanh song song, không làm tuần tự chậm chạp [GUIDELINE VERIFIED].
@@ -1172,14 +1172,18 @@ Nhánh cấp cứu — giảm tốc kéo dài, nhịp chậm cấp, hình sin th
 
 ## 11c. BẢNG TRA NHANH — 1 PHÚT TẠI PHÒNG SINH [THAM KHẢO]
 
-| Tình huống | Nhận diện nhanh | Hành động ngay |
-|---|---|---|
-| Normal hoặc category I | Nhịp 110–160, dao động 5–25, không giảm tốc tái diễn | Tiếp tục theo dõi, đánh giá lại |
-| Suspicious hoặc category II | Thiếu 1 đặc điểm bình thường, chưa bệnh lý | Hồi sức nguyên nhân, kích thích thai |
-| Pathological hoặc category III | Mất dao động kèm giảm tốc tái diễn, hình sin, nhịp dưới 100 | BOX ĐỎ, chuẩn bị sinh nhanh |
-| Tachysystole | Trên 5 cơn/10 phút kèm giảm tốc | Ngừng oxytocin, giảm co cấp |
-| Giảm tốc kéo dài | Trên 3 phút, trên 5 phút là cấp cứu | Loại trừ tai biến, bấm giờ, sinh nhanh |
-| Hình sin thật | Sóng đều trơn trên 30 phút, không tăng tốc | Nghĩ thiếu máu thai, sinh nhanh |
+Ba hệ **không** gộp thành một hàng: cùng một tracing có thể khác mức giữa FIGO, NICE và NICHD (xem bảng đối chiếu §5.4). Khi tra nhanh phải gọi tên hệ đang dùng.
+
+| Hệ | Tình huống | Nhận diện nhanh | Hành động ngay |
+|---|---|---|---|
+| FIGO 2015 | Normal | Nhịp 110–160, dao động 5–25, không giảm tốc tái diễn | Tiếp tục theo dõi, đánh giá lại |
+| FIGO 2015 | Suspicious | Thiếu 1 đặc điểm normal, chưa pathological | Hồi sức nguyên nhân, kích thích thai |
+| FIGO 2015 | Pathological (Bảng 1 FIGO 2015, đủ tiêu chí — chỉ cần **một** đặc điểm bệnh lý) | Nhịp cơ bản dưới 100; **hoặc** dao động giảm dưới 5 lần/phút trên 50 phút ở nhịp cơ bản hoặc trên 3 phút trong giảm tốc; **hoặc** dao động tăng trên 25 lần/phút trên 30 phút; **hoặc** hình sin trên 30 phút; **hoặc** giảm tốc muộn/kéo dài tái diễn (trên 50% cơn co) trên 30 phút, trên 20 phút nếu dao động giảm; **hoặc** một giảm tốc kéo dài trên 5 phút | BOX ĐỎ, chuẩn bị sinh nhanh; không rút gọn thành “mất dao động kèm giảm tốc” |
+| NICE | Normal / suspicious / pathological | Chấm 4 đặc điểm trắng–hổ phách–đỏ (§5.3); nhịp cơ bản dưới 100 là đỏ, hình sin là đỏ | Pathological: BOX ĐỎ, chuẩn bị sinh nhanh |
+| NICHD | Category I / II / III | Nhịp cơ bản dưới 100 còn dao động là category II, mất dao động mới là category III; hình sin từ 20 phút | Category III: BOX ĐỎ; category II: hồi sức nguyên nhân, đánh giá lại sát |
+| Chung | Tachysystole | Trên 5 cơn/10 phút kèm giảm tốc | Ngừng oxytocin, giảm co cấp |
+| Chung | Giảm tốc kéo dài | FIGO trên 3 phút, bệnh lý khi trên 5 phút; NICHD từ 2 phút; NICE đỏ từ 3 phút | Loại trừ tai biến, bấm giờ, sinh nhanh |
+| Chung | Hình sin thật | Sóng đều trơn, không tăng tốc; mốc thời gian theo hệ: FIGO trên 30 phút, NICHD từ 20 phút, NICE là đỏ | Nghĩ thiếu máu thai, sinh nhanh; không chờ đủ mốc của hệ khác mới hành động |
 
 ## 12. TÓM TẮT TỔNG KẾT — 10 ĐIỂM CẦN NHỚ
 

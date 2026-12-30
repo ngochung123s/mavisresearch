@@ -1,0 +1,26 @@
+
+============================================================
+DEPTH CHECK: OB-66/OB-66_Benh_tim_than_thai_ky.md
+============================================================
+  [OK] Profile structural markers (disease)     0 issues             (need 0 issues)
+  [OK] Main sections count (##) & keywords      15 sections (10/10 keywords) (need ≥10 sections (10 keywords))
+  [OK] Subsections (### X.Y)                    43                   (need 14)
+  [OK] Total size (words / nonblank lines)      9461 words / 636 lines (need 6000 words / 600 lines)
+  [OK] Mechanism chains (→ / Tầng 1..5)         7                    (need 4)
+  [OK] Examples (ví dụ / VD)                    10                   (need 8)
+  [OK] Misconceptions / traps (bẫy / hay nhầm)  12                   (need 8)
+  [OK] Self-check checkpoints                   5                    (need 5)
+  [OK] Clinical cases with solutions            3                    (need 3)
+  [OK] Tips bullets (Section 7)                 15                   (need 12)
+  [OK] Markdown tables (informational)          5                    (need 2)
+  [OK] Guideline mentions (informational)       28                   (need 0)
+  [OK] Unique PMIDs (informational)             9                    (need 1)
+  [OK] Papers in References (informational)     10                   (need 1)
+  [OK] Vietnamese diacritics ratio              99.96%               (need 80%)
+  [OK] Specific claims have PMID nearby (informational) 0 covered / 0 uncovered (need ≥55% covered)
+  [OK] No leftover placeholders                 0 found              (need 0 found)
+  [OK] No padding or duplicated sections        0 issues             (need 0 issues)
+============================================================
+RESULT: PASS
+============================================================
+

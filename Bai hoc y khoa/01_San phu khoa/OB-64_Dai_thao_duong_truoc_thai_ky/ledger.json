@@ -1,0 +1,118 @@
+{
+ "code": "OB-64",
+ "title": "ĐÁI THÁO ĐƯỜNG CÓ TRƯỚC THAI KỲ — KIỂM SOÁT TRƯỚC THỤ THAI, BIẾN CHỨNG CƠ QUAN VÀ KẾ HOẠCH SINH",
+ "profile": "disease",
+ "live_code_check": "ma moi theo chi dinh mo rong dot3 2026-12-29: OB-64..72, OGS-18, OGS-19; khong push/stage/APKG; kiem trong lai truoc stage",
+ "claims": [
+  {
+   "claim_id": "C1",
+   "pmid": 30461693,
+   "source": "ACOG Practice Bulletin No. 201: Pregestational Diabetes Mellitus.",
+   "verification": "FETCHED",
+   "scope": "abstract/metadata fetched via PubMed efetch 2026-12-29; full text not read, recorded in section 13"
+  },
+  {
+   "claim_id": "C2",
+   "pmid": 41358885,
+   "source": "15. Management of Diabetes in Pregnancy: Standards of Care in Diabetes-2026.",
+   "verification": "FULL_TEXT_READ",
+   "scope": "TOÀN VĂN ĐÃ ĐỌC — PMC12690181; locator quotes in dose_claims"
+  },
+  {
+   "claim_id": "C3",
+   "pmid": 42131962,
+   "source": "ACOG Clinical Practice Update: Screening for Gestational and Pregestational Diabetes in Pregnancy and Postpartum.",
+   "verification": "FETCHED",
+   "scope": "abstract/metadata fetched via PubMed efetch 2026-12-29; full text not read, recorded in section 13"
+  },
+  {
+   "claim_id": "C4",
+   "pmid": 30575679,
+   "source": "ACOG Committee Opinion No. 762: Prepregnancy Counseling.",
+   "verification": "FETCHED",
+   "scope": "abstract/metadata fetched via PubMed efetch 2026-12-29; full text not read, recorded in section 13"
+  },
+  {
+   "claim_id": "C5",
+   "pmid": 32443079,
+   "source": "Gestational Hypertension and Preeclampsia: ACOG Practice Bulletin, Number 222.",
+   "verification": "FETCHED",
+   "scope": "abstract/metadata fetched via PubMed efetch 2026-12-29; full text not read, recorded in section 13"
+  },
+  {
+   "claim_id": "C6",
+   "pmid": 23466141,
+   "source": "Endocrine emergencies.",
+   "verification": "FETCHED",
+   "scope": "abstract/metadata fetched via PubMed efetch 2026-12-29; full text not read, recorded in section 13"
+  }
+ ],
+ "images": [
+  {
+   "file": "01_acog_glucose.jpg",
+   "source": "ACOG (American College of Obstetricians and Gynecologists)",
+   "class": "association",
+   "caption_in_alt": true,
+   "eyeballed": true,
+   "url_traced": true
+  },
+  {
+   "file": "02_acog_bp.jpg",
+   "source": "ACOG",
+   "class": "association",
+   "caption_in_alt": true,
+   "eyeballed": true,
+   "url_traced": true
+  },
+  {
+   "file": "04_kidney.png",
+   "source": "Wikimedia Commons, Blausen Medical",
+   "class": "fallback",
+   "caption_in_alt": true,
+   "eyeballed": true,
+   "url_traced": true
+  },
+  {
+   "file": "03_ketone_strip.jpg",
+   "source": "Wikimedia Commons giáo dục y tế",
+   "class": "fallback",
+   "caption_in_alt": true,
+   "eyeballed": true,
+   "url_traced": true
+  }
+ ],
+ "association_images": 2,
+ "fallback_images": 2,
+ "dose_claims": [
+  {
+   "group": "HbA1c tiền thai, glucose đói/sau ăn, aspirin ADA, folic thường quy, huyết áp 140/90",
+   "source": 41358885,
+   "locator": "A1C <6.5%; fasting <95 mg/dL; 1-h <140 or 2-h <120 mg/dL; aspirin 100-150 mg/day starting at 12-16 weeks; folic acid 400-800 μg/day; BP threshold <140/90 mmHg (ADA 2026 full text PMC12690181)",
+   "verification": "full text or abstract containing the exact number, read 2026-12-30"
+  },
+  {
+   "group": "Hạ đường huyết 70 mg/dL, 15 g carbohydrate, đo lại 15 phút, glucagon",
+   "source": 39651981,
+   "locator": "glucose <70 mg/dL; 15 g carbohydrates; recheck glucose 15 min after ingesting carbohydrates; glucagon formulations listed 1 mg (ADA 2025 full text PMC11635034)",
+   "verification": "full text or abstract containing the exact number, read 2026-12-30"
+  },
+  {
+   "group": "Aspirin 81 mg sau 12 tuần nguy cơ cao",
+   "source": 34581729,
+   "locator": "81 mg/day after 12 weeks in persons at high risk (USPSTF abstract)",
+   "verification": "full text or abstract containing the exact number, read 2026-12-30"
+  },
+  {
+   "group": "Acid folic 400-800 microgam",
+   "source": 37526713,
+   "locator": "0.4-0.8 mg (400-800 μg)/day (USPSTF abstract)",
+   "verification": "full text or abstract containing the exact number, read 2026-12-30"
+  },
+  {
+   "group": "Acid folic 5 mg tới 12 tuần ở đái tháo đường; sinh chương trình 37 đến 38 tuần 6 ngày; tăng trưởng từ 28 tuần",
+   "source": "NICE NG3",
+   "locator": "folic acid (5 mg/day) until 12 weeks; elective birth between 37 weeks and 38 weeks plus 6 days; ultrasound monitoring of fetal growth from 28 weeks (NICE NG3 recommendations)",
+   "verification": "full text or abstract containing the exact number, read 2026-12-30"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+
+============================================================
+DEPTH CHECK: OB-60_Thai_chet_trong_tu_cung.md
+============================================================
+  [OK] Profile structural markers (foundation)  0 issues             (need 0 issues)
+  [OK] Main sections count (##) & keywords      15 sections (8/8 keywords) (need ≥10 sections (8 keywords))
+  [OK] Subsections (### X.Y)                    40                   (need 12)
+  [OK] Total size (words / nonblank lines)      12513 words / 655 lines (need 5000 words / 500 lines)
+  [OK] Mechanism chains (→ / Tầng 1..5)         11                   (need 3)
+  [OK] Examples (ví dụ / VD)                    8                    (need 6)
+  [OK] Misconceptions / traps (bẫy / hay nhầm)  8                    (need 6)
+  [OK] Self-check checkpoints                   7                    (need 4)
+  [OK] Clinical cases with solutions            3                    (need 2)
+  [OK] Tips bullets (Section 7)                 16                   (need 10)
+  [OK] Markdown tables (informational)          6                    (need 2)
+  [OK] Guideline mentions (informational)       122                  (need 0)
+  [OK] Unique PMIDs (informational)             11                   (need 1)
+  [OK] Papers in References (informational)     19                   (need 1)
+  [OK] Vietnamese diacritics ratio              100.00%              (need 80%)
+  [OK] Specific claims have PMID nearby (informational) 0 covered / 0 uncovered (need ≥55% covered)
+  [OK] No leftover placeholders                 0 found              (need 0 found)
+  [OK] No padding or duplicated sections        0 issues             (need 0 issues)
+  [OK] Basic concepts explained                 5                    (need 5)
+  [OK] Section 0.1 depth (foundation primer ≥15 lines) 60                   (need 15)
+============================================================
+RESULT: PASS
+============================================================
+

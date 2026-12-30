@@ -1,0 +1,47 @@
+{
+ "code": "OB-59",
+ "topic": "Vô kinh + PCOS",
+ "lesson": "OB-59_Vo_kinh_va_PCOS.md",
+ "words": 15845,
+ "images": [
+  "02_ro_loan_long.png",
+  "03_gai_den.jpg",
+  "04_nang_noan.jpg",
+  "06_chu_ky_kinh.png",
+  "07_rcog_buong_trung_da_nang.png",
+  "08_eshre_sieu_am_pcos.jpg",
+  "09_mun_pcos.jpg",
+  "10_rung_toc_androgen.jpg",
+  "11_u_tuyen_yen_mri.jpg",
+  "12_dinh_buong_tu_cung.jpg"
+ ],
+ "image_count": 10,
+ "pmids": [
+  "14711538",
+  "21296991",
+  "25006718",
+  "26595586",
+  "28368518",
+  "29794677",
+  "37589624",
+  "38456861",
+  "39660328"
+ ],
+ "bundle_records": 9,
+ "gates": {
+  "citation": "29 occurrence, 0 BLOCK, 3 WARN",
+  "depth": "PASS",
+  "predelivery": "PASS 0 FAIL 0 WARN"
+ },
+ "push": false,
+ "stage": false,
+ "apkg": false,
+ "ngoai_abstract_labels": 161,
+ "abstract_verified_labels": 13,
+ "sources_file": "images/SOURCES.md",
+ "non_pmid_sources": [
+  "RCOG Green-top Guideline No. 33 (đã lưu trữ)",
+  "DailyMed medroxyprogesterone acetate",
+  "DailyMed cabergoline"
+ ]
+}

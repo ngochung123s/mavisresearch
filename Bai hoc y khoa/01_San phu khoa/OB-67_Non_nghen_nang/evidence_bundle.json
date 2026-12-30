@@ -1,0 +1,247 @@
+{
+ "schema_version": "1.0",
+ "created_at": "2026-12-29T17:43:32.947450+00:00",
+ "records": {
+  "pmid:29266076": {
+   "id": "pmid:29266076",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1097/aog.0000000000002456"
+   },
+   "title": "ACOG Practice Bulletin No. 189: Nausea And Vomiting Of Pregnancy.",
+   "abstract": "Nausea and vomiting of pregnancy is a common condition that affects the health of a pregnant woman and her fetus. It can diminish a woman's quality of life and also significantly contributes to health care costs and time lost from work (1, 2). Because morning sickness is common in early pregnancy, the presence of nausea and vomiting of pregnancy may be minimized by obstetricians, other obstetric care providers, and pregnant women and, thus, undertreated (1). Furthermore, some women do not seek treatment because of concerns about the safety of medications (3). Once nausea and vomiting of pregnancy progresses, it can become more difficult to control symptoms. Treatment in the early stages may prevent more serious complications, including hospitalization (4). Safe and effective treatments are available for more severe cases, and mild cases of nausea and vomiting of pregnancy may be resolved with lifestyle and dietary changes. The woman's perception of the severity of her symptoms plays a critical role in the decision of whether, when, and how to treat nausea and vomiting of pregnancy. Nausea and vomiting of pregnancy should be distinguished from nausea and vomiting related to other causes. The purpose of this document is to review the best available evidence about the diagnosis and management of nausea and vomiting of pregnancy.\n\n[VI] Phạm vi theo tiêu đề và abstract PubMed: Hướng dẫn ACOG về buồn nôn và nôn thai kỳ, tăng bậc chống nôn và nhận diện nôn nghén nặng. Chi tiết khuyến cáo và số liệu nằm trong toàn văn chưa đọc, không suy ra từ abstract này.",
+   "topics": [
+    "nausea vomiting pregnancy",
+    "hyperemesis",
+    "nôn thai kỳ",
+    "nôn nghén nặng"
+   ],
+   "journal": "Obstetrics and gynecology",
+   "year": 2018,
+   "publication_types": [
+    "Review",
+    "Journal Article"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:43:32.947450+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed",
+    "manual-vi-summary"
+   ],
+   "metadata_checked_at": "2026-12-29T17:43:32.947450+00:00",
+   "raw_sha256": [
+    "eaca580407a2000b2141ca6100a31560bab0d5beb1e3b9e90f6623023060f1c4"
+   ],
+   "verification_label": "FETCHED — abstract/metadata PubMed, chưa đọc toàn văn"
+  },
+  "pmid:38311315": {
+   "id": "pmid:38311315",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1111/1471-0528.17739"
+   },
+   "title": "The Management of Nausea and Vomiting in Pregnancy and Hyperemesis Gravidarum (Green-top Guideline No. 69).",
+   "abstract": "An objective and validated index of nausea and vomiting such as the Pregnancy-Unique Quantification of Emesis (PUQE) and HyperEmesis Level Prediction (HELP) tools can be used to classify the severity of NVP and HG. [Grade C] Ketonuria is not an indicator of dehydration and should not be used to assess severity. [Grade A] There are safety and efficacy data for first line antiemetics such as anti (H1) histamines, phenothiazines and doxylamine/pyridoxine (Xonvea®) and they should be prescribed initially when required for NVP and HG (Appendix III). [Grade A] There is evidence that ondansetron is safe and effective. Its use as a second line antiemetic should not be discouraged if first line antiemetics are ineffective. Women can be reassured regarding a very small increase in the absolute risk of orofacial clefting with ondansetron use in the first trimester, which should be balanced with the risks of poorly managed HG. [Grade B] Metoclopramide is safe and effective and can be used alone or in combination with other antiemetics. [Grade B] Because of the risk of extrapyramidal effects metoclopramide should be used as second-line therapy. Intravenous doses should be administered by slow bolus injection over at least 3 minutes to help minimise these. [Grade C] Women should be asked about previous adverse reactions to antiemetic therapies. If adverse reactions occur, there should be prompt cessation of the medications. [GPP] Normal saline (0.9% NaCl) with additional potassium chloride in each bag, with administration guided by daily monitoring of electrolytes, is the most appropriate intravenous hydration. [Grade C] Combinations of different drugs should be used in women who do not respond to a single antiemetic. Suggested antiemetics for UK use are given in Appendix III. [GPP] Thiamine supplementation (either oral 100 mg tds or intravenous as part of vitamin B complex (Pabrinex®)) should be given to all women admitted with vomiting, or severely reduced dietary intake, especially before administration of dextrose or parenteral nutrition. [Grade D] All therapeutic measures should have been tried before considering termination of pregnancy. [Grade C].\n\n[VI] Phạm vi theo tiêu đề và abstract PubMed: Hướng dẫn RCOG về nôn thai kỳ và nôn nghén nặng, phân độ, bù dịch điện giải, thiamine và dự phòng huyết khối. Chi tiết khuyến cáo và số liệu nằm trong toàn văn chưa đọc, không suy ra từ abstract này.",
+   "topics": [
+    "hyperemesis gravidarum",
+    "RCOG guideline",
+    "thiamine",
+    "nôn nghén nặng",
+    "hướng dẫn RCOG",
+    "thiamine"
+   ],
+   "journal": "BJOG : an international journal of obstetrics and gynaecology",
+   "year": 2024,
+   "publication_types": [
+    "Practice Guideline",
+    "Journal Article"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:43:32.947450+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed",
+    "manual-vi-summary"
+   ],
+   "metadata_checked_at": "2026-12-29T17:43:32.947450+00:00",
+   "raw_sha256": [
+    "819b99a977b8f76ca858211c93f23901d646d735a7cc49b14d88cb49382892fc"
+   ],
+   "official_source": {
+    "authority_verified": true,
+    "document_type": "Practice Guideline",
+    "current_version": true
+   },
+   "verification_label": "TOÀN VĂN ĐÃ ĐỌC — BJOG, DOI 10.1111/1471-0528.17739"
+  },
+  "pmid:27251205": {
+   "id": "pmid:27251205",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1093/humrep/dew128"
+   },
+   "title": "Hospital admission for hyperemesis gravidarum: a nationwide study of occurrence, reoccurrence and risk factors among 8.2 million pregnancies.",
+   "abstract": "Study questionWhat are the maternal risk factors for hyperemesis gravidarum (HG) hospital admission, readmission and reoccurrence in a following pregnancy?Summary answerYoung age, less socioeconomic deprivation, nulliparity, Asian or Black ethnicity, female fetus, multiple pregnancy, history of HG in a previous pregnancy, thyroid and parathyroid dysfunction, hypercholesterolemia and Type 1 diabetes are all risk factors for HG.What is known alreadyWomen with Black or Asian ethnicity, of young age, carrying multiple babies or singleton females, with Type 1 diabetes or with a history of HG were previously reported to be at higher risk of developing HG; however, most evidence is from small studies. Little is known about associations with other comorbidities and there is controversy over other risk factors such as parity. Estimates of HG prevalence vary and there is a little understanding of the risks of HG readmission in a current pregnancy and reoccurrence rates in subsequent pregnancies, all of which are needed for planning measures to reduce onset or worsening of the condition.Study design, size, durationWe performed a population-based cohort study of pregnancies ending in live births and stillbirths using prospectively recorded secondary care records (Hospital Episode Statistics) from England. We analysed those computerized and anonymized clinical records from over 5.3 million women who had one or more pregnancies between 1997 and 2012.Participants/materials, setting, methodsWe obtained 8 215 538 pregnancies from 5 329 101 women of reproductive age, with a total of 186 800 HG admissions occurring during 121 885 pregnancies. Multivariate logistic regression with generalized estimating equations was employed to estimate odds ratios (aOR) to assess sociodemographic, pregnancy and comorbidity risk factors for HG onset, HG readmission within a pregnancy and reoccurrence in a subsequent pregnancy.Main results and the role of chanceBeing younger, from a less socioeconomically deprived status, of Asian or Black ethnicity, carrying a female fetus or having a multiple pregnancy all significantly increased HG and readmission risk but only ethnicity increased reoccurrence. Comorbidities most strongly associated with HG were parathyroid dysfunction (aOR = 3.83, 95% confidence interval 2.28-6.44), hypercholesterolemia (aOR = 2.54, 1.88-3.44), Type 1 diabetes (aOR = 1.95, 1.82-2.09), and thyroid dysfunction (aOR = 1.85, 1.74-1.96). History of HG was the strongest independent risk factor (aOR = 4.74, 4.46-5.05). Women with higher parity had a lower risk of HG compared with nulliparous women (aOR = 0.90, 0.89-0.91), which was not explained by women with HG curtailing further pregnancies.Limitations, reasons for cautionAlthough this represents the largest population-based study worldwide on the topic, the results could have been biased by residual and unmeasured confounding considering that some potential important risk factors such as smoking, BMI or prenatal care could not be measured with these data. Underestimation of non-routinely screened comorbidities such as hypercholesterolemia or thyroid dysfunction could also be a cause of selection bias.Wider implications of the findingsThe estimated prevalence of 1.5% from our study was similar to the average prevalence reported in the literature and the representativeness of our data has been validated by comparison to national statistics. Also the prevalence of comorbidities was mostly similar to other studies estimating these in the UK and other developed countries. Women with Black or Asian ethnicity, of young age, carrying multiple babies or singleton females, with Type 1 diabetes or with history of HG were confirmed to be at higher risk of HG with an unprecedented higher statistical power. We showed for the first time that socioeconomic status interacts with maternal age, that hypercholesterolemia is a potential risk factor for HG and that carrying multiple females increases risk of hyperemesis compared with multiple males. We also provided robust evidence for the association of parity with HG. Earlier recognition and management of symptoms via gynaecology day-case units or general practitioner services can inform prevention and control of consequent hospital admissions.Study funding/competing interestsThe work was founded by The Rosetrees Trust and the Stoneygate Trust. The funders had no role in study design, data collection and analysis, decision to publish, or preparation of the manuscript. C.N.-P. reports personal fees from Sanofi Aventis, Warner Chilcott, Leo Pharma, UCB and Falk, outside the submitted work and she is one of the co-developers of the RCOG Green Top Guideline on HG; all other authors did not report any potential conflicts of interest.Trial registration numberNot applicable.\n\n[VI] Phạm vi theo tiêu đề và abstract PubMed: Nghiên cứu quốc gia về nhập viện vì nôn nghén nặng, tái phát ở thai kỳ sau và yếu tố nguy cơ. Chi tiết khuyến cáo và số liệu nằm trong toàn văn chưa đọc, không suy ra từ abstract này.",
+   "topics": [
+    "hyperemesis admission",
+    "recurrence",
+    "risk factors",
+    "nhập viện nôn nghén nặng",
+    "tái phát",
+    "yếu tố nguy cơ"
+   ],
+   "journal": "Human reproduction (Oxford, England)",
+   "year": 2016,
+   "publication_types": [
+    "Research Support, Non-U.S. Gov't",
+    "Journal Article"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:43:32.947450+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed",
+    "manual-vi-summary"
+   ],
+   "metadata_checked_at": "2026-12-29T17:43:32.947450+00:00",
+   "raw_sha256": [
+    "0d5e187788700c3959b529aed3e5d1eb491f77a4947465d0c0503cb3a1c5f973"
+   ],
+   "verification_label": "FETCHED — abstract/metadata PubMed, chưa đọc toàn văn"
+  },
+  "pmid:37473414": {
+   "id": "pmid:37473414",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1097/aog.0000000000005269"
+   },
+   "title": "Urinary Tract Infections in Pregnant Individuals.",
+   "abstract": "SummaryUrinary tract infection (UTI) is one of the more common perinatal complications, affecting approximately 8% of pregnancies (1, 2). These infections represent a spectrum, from asymptomatic bacteriuria, to symptomatic acute cystitis, to the most serious, pyelonephritis. The presence of UTIs has been associated with adverse pregnancy outcomes, including increased rates of preterm delivery and low birth weight. Screening for and treating asymptomatic bacteriuria have been shown in multiple studies to reduce the incidence of pyelonephritis in pregnancy (3-5). Given the frequency at which UTIs are encountered in pregnancy, the ability to recognize, diagnose, and treat them is essential for those providing care to pregnant individuals. This Clinical Consensus document was developed using an established protocol in conjunction with the authors listed.\n\n[VI] Phạm vi theo tiêu đề và abstract PubMed: Hướng dẫn ACOG về nhiễm trùng tiểu ở người mang thai, từ vi khuẩn niệu không triệu chứng tới viêm thận bể thận. Chi tiết khuyến cáo và số liệu nằm trong toàn văn chưa đọc, không suy ra từ abstract này.",
+   "topics": [
+    "urinary tract infection",
+    "pregnancy",
+    "pyelonephritis",
+    "nhiễm trùng tiểu",
+    "thai kỳ",
+    "viêm thận bể thận"
+   ],
+   "journal": "Obstetrics and gynecology",
+   "year": 2023,
+   "publication_types": [
+    "Journal Article"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:43:32.947450+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed",
+    "manual-vi-summary"
+   ],
+   "metadata_checked_at": "2026-12-29T17:43:32.947450+00:00",
+   "raw_sha256": [
+    "a2e2edbb00714eaab42ca57de1777601d126d64387bbbe5baace2992f9f2698b"
+   ],
+   "verification_label": "ABSTRACT VERIFIED — abstract PubMed chứa số dạy"
+  },
+  "pmid:28190290": {
+   "id": "pmid:28190290",
+   "exists": true,
+   "conflicts": [],
+   "identifiers": {
+    "doi": "10.1111/1471-0528.14599"
+   },
+   "title": "WHO recommendations on antenatal care for a positive pregnancy experience-going beyond survival.",
+   "abstract": "Scope summary grounded only in fetched title, journal and publication type; no abstract in fetched record. WHO recommendations on antenatal care for a positive pregnancy experience-going beyond survival.\n\n[VI] Phạm vi theo tiêu đề và abstract PubMed: Khuyến cáo WHO chăm sóc trước sinh hướng tới trải nghiệm thai kỳ tích cực, bao quát dinh dưỡng, sàng lọc và siêu âm. Chi tiết khuyến cáo và số liệu nằm trong toàn văn chưa đọc, không suy ra từ abstract này.",
+   "topics": [
+    "antenatal care",
+    "WHO recommendations",
+    "chăm sóc trước sinh",
+    "khuyến cáo WHO"
+   ],
+   "journal": "BJOG : an international journal of obstetrics and gynaecology",
+   "year": 2017,
+   "publication_types": [
+    "Journal Article"
+   ],
+   "integrity": {
+    "status": "ok",
+    "checked_at": "2026-12-29T17:43:32.947450+00:00",
+    "corrections": [],
+    "provider": "official_source"
+   },
+   "providers": [
+    "pubmed",
+    "manual-vi-summary"
+   ],
+   "metadata_checked_at": "2026-12-29T17:43:32.947450+00:00",
+   "raw_sha256": [
+    "af59879e25db6456e61a3b855d545542a528ec647bbc69ebcc23a011144d1f5d"
+   ],
+   "verification_label": "FETCHED — abstract/metadata PubMed, chưa đọc toàn văn"
+  }
+ },
+ "raw_objects": [
+  {
+   "provider": "pubmed",
+   "retrieved_at": "2026-12-29T17:43:32.947450+00:00",
+   "sha256": "eaca580407a2000b2141ca6100a31560bab0d5beb1e3b9e90f6623023060f1c4",
+   "path": "raw/pubmed_29266076.json",
+   "media_type": "application/json",
+   "license": "public-domain"
+  },
+  {
+   "provider": "pubmed",
+   "retrieved_at": "2026-12-29T17:43:32.947450+00:00",
+   "sha256": "819b99a977b8f76ca858211c93f23901d646d735a7cc49b14d88cb49382892fc",
+   "path": "raw/pubmed_38311315.json",
+   "media_type": "application/json",
+   "license": "public-domain"
+  },
+  {
+   "provider": "pubmed",
+   "retrieved_at": "2026-12-29T17:43:32.947450+00:00",
+   "sha256": "0d5e187788700c3959b529aed3e5d1eb491f77a4947465d0c0503cb3a1c5f973",
+   "path": "raw/pubmed_27251205.json",
+   "media_type": "application/json",
+   "license": "public-domain"
+  },
+  {
+   "provider": "pubmed",
+   "retrieved_at": "2026-12-29T17:43:32.947450+00:00",
+   "sha256": "a2e2edbb00714eaab42ca57de1777601d126d64387bbbe5baace2992f9f2698b",
+   "path": "raw/pubmed_37473414.json",
+   "media_type": "application/json",
+   "license": "public-domain"
+  },
+  {
+   "provider": "pubmed",
+   "retrieved_at": "2026-12-29T17:43:32.947450+00:00",
+   "sha256": "af59879e25db6456e61a3b855d545542a528ec647bbc69ebcc23a011144d1f5d",
+   "path": "raw/pubmed_28190290.json",
+   "media_type": "application/json",
+   "license": "public-domain"
+  }
+ ],
+ "providers": [
+  "pubmed",
+  "manual-vi-summary"
+ ],
+ "content_hash": "21027ca17d11f978a7ead098d051d18452992a0aa77e0f03b4daec669139941d"
+}

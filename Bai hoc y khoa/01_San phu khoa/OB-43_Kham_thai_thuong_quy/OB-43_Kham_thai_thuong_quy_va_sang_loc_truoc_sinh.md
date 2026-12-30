@@ -608,13 +608,13 @@ ghi rõ xét nghiệm còn thiếu, hẹn mốc bổ sung hoặc chuyển nơi c
 
 ## 8. BẢNG THUỐC VÀ LIỀU DÙNG
 
-- **Acid folic (folic acid):**
+- **Acid folic (folic acid) — một nguồn folate duy nhất:** mục này và mục Sắt dưới đây là **hai cách chọn thay thế nhau**, không kê cộng dồn: hoặc acid folic riêng kèm sắt đơn độc, hoặc viên phối hợp sắt–folate (khi đó không thêm acid folic riêng).
   - *Mục tiêu:* dự phòng dị tật ống thần kinh khi dùng trước thụ thai và trong 3 tháng đầu.
   - *Liều thường quy:* 400–800 mcg uống 1 lần/ngày, bắt đầu ít nhất 1 tháng trước thụ thai và tiếp tục qua 2–3 tháng đầu thai kỳ (PMID: 37526713) [DATA VERIFIED cho liều 400–800 mcg/ngày; mốc bắt đầu là NGOÀI ABSTRACT].
   - *Lưu ý:* người có tiền sử con dị tật ống thần kinh, dùng thuốc chống động kinh hoặc nguy cơ rất cao cần tư vấn liều cao riêng ở tuyến chuyên sâu, thường 4–5 mg/ngày trước thụ thai đến 12 tuần theo hướng dẫn cơ sở, không tự dùng liều cao cho mọi thai phụ [NGOÀI ABSTRACT].
 - **Sắt (iron):**
   - *Mục tiêu:* dự phòng và điều trị thiếu sắt, thiếu máu thiếu sắt; FIGO và WHO khuyến cáo bổ sung sắt và acid folic thường quy trong thai kỳ (PMID: 41031541) [ABSTRACT VERIFIED].
-  - *Liều dự phòng:* sắt nguyên tố 30–60 mg uống 1 lần/ngày kèm acid folic 400 mcg/ngày trong thai kỳ, ưu tiên 60 mg khi thiếu máu là vấn đề sức khỏe cộng đồng nặng hoặc thai phụ nguy cơ thiếu sắt cao [NGOÀI ABSTRACT].
+  - *Liều dự phòng:* sắt nguyên tố 30–60 mg uống 1 lần/ngày; folate lấy từ **một nguồn duy nhất** — hoặc viên phối hợp sắt–folate chứa acid folic 400 mcg/ngày (không thêm acid folic riêng), hoặc sắt đơn độc cộng acid folic riêng ở mục trên — trong thai kỳ, ưu tiên 60 mg khi thiếu máu là vấn đề sức khỏe cộng đồng nặng hoặc thai phụ nguy cơ thiếu sắt cao [NGOÀI ABSTRACT].
   - *Liều điều trị thiếu máu thiếu sắt:* sắt nguyên tố 60–120 mg uống 1 lần/ngày đến khi hemoglobin về ≥11 g/dL, sau đó giảm về liều dự phòng và tiếp tục bổ sung dự trữ theo hướng dẫn cơ sở; kiểm tra lại hemoglobin sau 2–4 tuần để đánh giá đáp ứng [NGOÀI ABSTRACT].
   - *Cách dùng:* uống xa trà, cà phê và calci để tăng hấp thu; táo bón và phân đen là tác dụng phụ thường gặp.
   - *Lưu ý:* thiếu máu không đáp ứng phải tìm nguyên nhân khác, không tăng liều mù quáng; hemoglobin <11 g/dL là ngưỡng thiếu máu thai kỳ theo FIGO (PMID: 41031541) [DATA VERIFIED].
@@ -634,8 +634,7 @@ ghi rõ xét nghiệm còn thiếu, hẹn mốc bổ sung hoặc chuyển nơi c
 
 **Đơn và kế hoạch mẫu:**
 
-1. Acid folic 400–800 mcg uống 1 lần/ngày, bắt đầu ít nhất 1 tháng trước thụ thai nếu có thể và tiếp tục qua 2–3 tháng đầu thai kỳ.
-2. Sắt nguyên tố 30–60 mg uống 1 lần/ngày kèm acid folic 400 mcg/ngày để dự phòng; thiếu máu thiếu sắt thì 60–120 mg/ngày và kiểm tra lại hemoglobin sau 2–4 tuần.
+1. **Một nguồn folate dự phòng duy nhất, chọn một trong hai cách và ghi rõ trong đơn, không kê cả hai dòng rồi cộng dồn:** hoặc (a) viên phối hợp sắt–folate chứa sắt nguyên tố 30–60 mg kèm acid folic 400 mcg uống 1 lần/ngày, khi đó không thêm viên acid folic riêng; hoặc (b) sắt nguyên tố 30–60 mg uống 1 lần/ngày dạng viên sắt đơn độc **cộng** acid folic 400–800 mcg uống 1 lần/ngày. Acid folic bắt đầu ít nhất 1 tháng trước thụ thai nếu có thể và tiếp tục qua 2–3 tháng đầu thai kỳ; thiếu máu thiếu sắt thì sắt 60–120 mg/ngày và kiểm tra lại hemoglobin sau 2–4 tuần, vẫn tính tổng folate từ mọi viên đang dùng.
 3. Lịch hẹn tiếp xúc theo mốc 8 lần, kèm ngày siêu âm hình thái và mốc sàng lọc đái tháo đường thai kỳ.
 4. Dặn dấu hiệu quay lại ngay: ra huyết, đau bụng, đau đầu, nhìn mờ, giảm cử động thai, vỡ ối, sốt.
 
@@ -783,7 +782,7 @@ ghi rõ xét nghiệm còn thiếu, hẹn mốc bổ sung hoặc chuyển nơi c
 | **GBS?** | Cấy âm đạo trực tràng 36 0/7–37 6/7 tuần; dự phòng penicillin G 5 triệu đơn vị rồi 2,5–3 triệu đơn vị mỗi 4 giờ trong chuyển dạ |
 | **Rh âm?** | Globulin miễn dịch Rh D 300 mcg tiêm bắp ở 28 tuần, trong 72 giờ sau sinh con Rh dương và sau biến cố nhạy cảm từ 12 tuần |
 | **Tiền sản giật?** | Huyết áp ≥140/90 mmHg 2 lần cách ≥4 giờ sau 20 tuần kèm đạm niệu ≥300 mg/24 giờ hoặc tỉ số đạm/creatinin ≥0,3 hoặc tổn thương cơ quan đích; ≥160/110 mmHg là nặng |
-| **Aspirin, acid folic, sắt?** | Aspirin 81 mg/ngày buổi tối sau 12 tuần đến sinh khi nguy cơ cao; acid folic 400–800 mcg/ngày trước thụ thai qua 2–3 tháng đầu; sắt nguyên tố dự phòng 30–60 mg/ngày, điều trị thiếu máu 60–120 mg/ngày |
+| **Aspirin, acid folic, sắt?** | Aspirin 81 mg/ngày buổi tối sau 12 tuần đến sinh khi nguy cơ cao; **một nguồn folate duy nhất** (viên phối hợp sắt–folate hoặc sắt đơn + acid folic 400–800 mcg/ngày trước thụ thai qua 2–3 tháng đầu, không cộng dồn hai nguồn); sắt nguyên tố dự phòng 30–60 mg/ngày, điều trị thiếu máu 60–120 mg/ngày |
 | **Tiêm chủng?** | Cúm bất hoạt mọi tam cá nguyệt trong mùa cúm; Tdap 27–36 tuần mọi thai kỳ; RSV 32 0/7–36 6/7 tuần trong mùa RSV theo ACOG/CDC, đối chiếu lịch Việt Nam |
 | **Khi nào chuyển tuyến?** | Cờ đỏ, huyết áp tăng, thai nhỏ, bất thường cấu trúc, giảm cử động thai |
 

@@ -1,0 +1,101 @@
+{
+ "code": "OB-70",
+ "title": "SA TẠNG CHẬU VÀ TIỂU KHÔNG TỰ CHỦ — PHÂN KHOANG, CHỨC NĂNG VÀ ĐIỀU TRỊ BẢO TỒN TRƯỚC PHẪU THUẬT",
+ "profile": "disease",
+ "live_code_check": "ma moi theo chi dinh mo rong dot3 2026-12-29: OB-64..72, OGS-18, OGS-19; khong push/stage/APKG; kiem trong lai truoc stage",
+ "claims": [
+  {
+   "claim_id": "C1",
+   "pmid": 31651832,
+   "source": "Pelvic Organ Prolapse: ACOG Practice Bulletin, Number 214.",
+   "verification": "FETCHED",
+   "scope": "abstract/metadata fetched via PubMed efetch 2026-12-29; full text not read, recorded in section 13"
+  },
+  {
+   "claim_id": "C2",
+   "pmid": 26488524,
+   "source": "ACOG Practice Bulletin No. 155: Urinary Incontinence in Women.",
+   "verification": "FETCHED",
+   "scope": "abstract/metadata fetched via PubMed efetch 2026-12-29; full text not read, recorded in section 13"
+  },
+  {
+   "claim_id": "C3",
+   "pmid": 42324994,
+   "source": "UK Clinical Guideline for Best Practice in the Use of Vaginal Pessaries for Pelvic Organ Prolapse.",
+   "verification": "FULL_TEXT_READ",
+   "scope": "TOÀN VĂN ĐÃ ĐỌC — PMC13387979; locator quotes in dose_claims"
+  },
+  {
+   "claim_id": "C4",
+   "pmid": 38078194,
+   "source": "Clinical effectiveness of vaginal pessary self-management vs clinic-based care for pelvic organ prolapse (TOPSY): a randomised controlled superiority trial.",
+   "verification": "FULL_TEXT_READ",
+   "scope": "TOÀN VĂN ĐÃ ĐỌC — PMC10701109; locator quotes in dose_claims"
+  },
+  {
+   "claim_id": "C5",
+   "pmid": 38683201,
+   "source": "Restriction of Surgical Options for Pelvic Floor Disorders.",
+   "verification": "FETCHED",
+   "scope": "abstract/metadata fetched via PubMed efetch 2026-12-29; full text not read, recorded in section 13"
+  }
+ ],
+ "images": [
+  {
+   "file": "01_uterine_prolapse.png",
+   "source": "Wikimedia Commons giáo dục y tế",
+   "class": "fallback",
+   "caption_in_alt": true,
+   "eyeballed": true,
+   "url_traced": true
+  },
+  {
+   "file": "05_acog_prolapse.png",
+   "source": "ACOG",
+   "class": "association",
+   "caption_in_alt": true,
+   "eyeballed": true,
+   "url_traced": true
+  },
+  {
+   "file": "02_pelvic_floor.jpg",
+   "source": "Wikimedia Commons, OpenStax Anatomy",
+   "class": "fallback",
+   "caption_in_alt": true,
+   "eyeballed": true,
+   "url_traced": true
+  },
+  {
+   "file": "03_cystocele.png",
+   "source": "Wikimedia Commons giáo dục y tế",
+   "class": "fallback",
+   "caption_in_alt": true,
+   "eyeballed": true,
+   "url_traced": true
+  },
+  {
+   "file": "06_acog_pelvic_support.jpg",
+   "source": "ACOG",
+   "class": "association",
+   "caption_in_alt": true,
+   "eyeballed": true,
+   "url_traced": true
+  }
+ ],
+ "association_images": 2,
+ "fallback_images": 3,
+ "dose_claims": [
+  {
+   "group": "PFMT ít nhất 3 tháng 8 lần co 3 lần/ngày, bladder training ít nhất 6 tuần, review thuốc 4 tuần, pessary mỗi 6 tháng",
+   "source": "NICE NG123",
+   "locator": "supervised PFMT at least 3 months, at least 8 contractions 3 times/day; bladder training minimum 6 weeks; OAB drug review 4 weeks; pessary removal/review at least every 6 months (NICE NG123 full text)",
+   "verification": "full text or abstract containing the exact number, read 2026-12-30"
+  },
+  {
+   "group": "Mirabegron/oxybutynin ER/solifenacin liều",
+   "source": "DailyMed labels",
+   "locator": "mirabegron 25 mg titrated to 50 mg; oxybutynin ER 5-10 mg daily; solifenacin 5-10 mg daily; avoid mirabegron in severe uncontrolled hypertension (FDA labels)",
+   "verification": "full text or abstract containing the exact number, read 2026-12-30"
+  }
+ ]
+}
