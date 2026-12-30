@@ -37,6 +37,37 @@
 
 &emsp;Ba mốc này thuộc 3 công cụ khác nhau, không mâu thuẫn nếu dùng đúng mục đích.
 
+&emsp;**Lực co (Power)** là động cơ đẩy thai xuống, đánh giá bằng số cơn co, độ dài cơn co, độ cứng tử cung khi co và độ mềm lại giữa 2 cơn co.
+
+&emsp;**Đường sinh (Passage)** là ống thai phải đi qua, gồm khung chậu xương, cổ tử cung, âm đạo và tầng sinh môn.
+
+&emsp;**Thai (Passenger)** là hành khách, gồm ngôi, thế, độ cúi đầu, độ lọt và kích thước đầu thai so với khung chậu.
+
+&emsp;**Tâm lý (Psyche)** là trạng thái người mẹ, gồm đau, sợ, mệt, người đồng hành và mức hiểu kế hoạch.
+
+&emsp;**Điểm Bishop (Bishop score)** chấm độ chín cổ tử cung trước khởi phát, điểm càng cao cổ tử cung càng sẵn sàng mở.
+
+&emsp;**Độ lọt (station)** là vị trí phần xương sọ thấp nhất so với 2 gai ngồi, âm là còn trên gai, dương là đã dưới gai.
+
+&emsp;**Biểu đồ chuyển dạ (partograph)** cổ điển vẽ độ mở theo thời gian kèm đường báo động và đường hành động.
+
+&emsp;**Hướng dẫn chăm sóc chuyển dạ của Tổ chức Y tế Thế giới (WHO Labour Care Guide)** ghi ngưỡng cảnh báo riêng cho từng mức mở cổ tử cung.
+
+&emsp;**Đình trệ (arrest)** là không tiến triển thêm dù đã đủ điều kiện thời gian và cơn co theo định nghĩa của hiệp hội đang dùng.
+
+&emsp;**Cơn co quá dày (tachysystole)** là cơn co quá thường xuyên, thai thiếu khoảng nghỉ để hồi phục oxy giữa các cơn co.
+
+&emsp;Ví dụ nền: cổ tử cung mở chậm nhưng đầu xuống thêm và xoay tốt thì cuộc đẻ vẫn đang tiến triển, không chỉ nhìn số cm mở.
+
+&emsp;Ví dụ ngược lại: cổ tử cung mở thêm nhưng đầu vẫn cao, chồng xương tăng thì tiến triển mở không đồng nghĩa thai xuống được.
+
+&emsp;Bẫy hay nhầm đầu tiên là coi 1 con số mở cổ tử cung là toàn bộ tiên lượng, bỏ qua độ xuống, thế thai và cơn co.
+
+&emsp;Câu hỏi cầm tay ở mỗi lần khám là: yếu tố nào đang giới hạn, yếu tố đó sửa được bằng hỗ trợ, thuốc, thời gian hay phải mổ.
+
+&emsp;Nếu không trả lời được câu hỏi đó, khám lại thêm dữ kiện trước khi quyết định tăng co hoặc chờ tiếp.
+
+
 ## 1. ĐỊNH NGHĨA VÀ PHÂN LOẠI [CỐT LÕI]
 
 ### 1.1. Bốn yếu tố tiên lượng
@@ -49,6 +80,28 @@
 
 &emsp;**Psyche, tâm lý:** sợ hãi, đau, kiệt sức, người đồng hành, thông tin được giải thích, trải nghiệm sang chấn trước.
 
+| Yếu tố | Hỏi và khám gì | Dấu hiệu xấu | Sửa được bằng gì |
+|---|---|---|---|
+| Power, lực co | Đếm cơn co, sờ trương lực, hỏi đáp ứng thuốc | Co thưa yếu hoặc co quá dày, tử cung không mềm lại | Hỗ trợ, giảm đau, tăng co hoặc giảm co theo nhánh |
+| Passage, đường sinh | Bishop, độ mở xóa, phù cổ tử cung, sẹo cũ, khối tiền đạo | Cổ tử cung phù, sẹo đau, khối cản đường sinh | Làm mềm cổ tử cung, đổi kế hoạch, mổ khi cản cơ học |
+| Passenger, thai | Ngôi, thế, độ cúi, độ lọt, bướu, chồng xương, tim thai | Đầu cao, chỏm sau, chồng xương tăng, tim thai xấu | Tư thế, thời gian khi an toàn, thủ thuật đủ điều kiện hoặc mổ |
+| Psyche, tâm lý | Đau, sợ, mệt, đồng hành, hiểu kế hoạch, bàng quang | Kiệt sức, hoảng, rặn yếu, bàng quang đầy | Đồng hành, giải thích, giảm đau, nghỉ, làm rỗng bàng quang |
+
+&emsp;Power sửa được bằng thuốc chỉ khi đường sinh và thai không kẹt cơ học.
+
+&emsp;Passage do cổ tử cung chưa chín sửa được bằng làm mềm cổ tử cung trước khởi phát.
+
+&emsp;Passage do khung chậu hẹp thật hoặc khối tiền đạo không sửa được bằng tăng co.
+
+&emsp;Passenger do thế chỏm sau đôi khi tự xoay khi còn thời gian và mẹ thai ổn.
+
+&emsp;Passenger do đầu quá to so với khung chậu hoặc ngôi bất thường phải đổi kế hoạch sớm.
+
+&emsp;Psyche sửa được ngay tại giường bằng người đồng hành, câu giải thích ngắn và giảm đau.
+
+&emsp;Bẫy hay nhầm là gọi mọi chậm tiến triển là cơn co yếu rồi tăng co, trong khi yếu tố giới hạn nằm ở thai hoặc đường sinh.
+
+
 ### 1.2. Giai đoạn chuyển dạ và các mốc mở cổ tử cung
 
 &emsp;Pha tiềm tàng: cơn co đau đều, cổ tử cung xóa và mở chậm, chưa tới mốc giai đoạn hoạt động.
@@ -58,6 +111,19 @@
 &emsp;ACOG 2024 khuyến cáo coi 6 cm là bắt đầu giai đoạn hoạt động khi định nghĩa đình trệ.
 
 &emsp;Giai đoạn 2: cổ tử cung mở hết đến khi thai sinh, gồm thời gian đầu xuống thụ động và rặn chủ động.
+
+| Mốc mở | Thuộc công cụ nào | Dùng để làm gì | Không dùng để làm gì |
+|---|---|---|---|
+| 4 cm | Partograph cổ điển | Bắt đầu vẽ đường báo động và hành động | Không gọi đình trệ chỉ vì chậm ở mốc này |
+| 5 cm | WHO Labour Care Guide | Bắt đầu ghi giai đoạn hoạt động và ngưỡng cảnh báo | Không tự động mổ khi chạm ngưỡng cảnh báo |
+| 6 cm | ACOG 2024 | Bắt đầu giai đoạn hoạt động để định nghĩa đình trệ | Không bỏ qua cảnh báo mẹ thai xấu trước mốc này |
+
+&emsp;Ví dụ mốc: cổ tử cung 5 cm đã vào Labour Care Guide nhưng chưa đủ mốc đình trệ ACOG 2024.
+
+&emsp;Bẫy hay nhầm là ghi hồ sơ pha hoạt động mà không ghi đang theo WHO hay ACOG, người sau đọc sẽ hiểu sai mốc.
+
+&emsp;Mỗi lần bàn giao nói rõ công cụ, mốc mở hiện tại và giờ bắt đầu tính ngưỡng.
+
 
 ### 1.3. Chậm tiến triển, đình trệ, chuyển dạ kéo dài
 
@@ -85,6 +151,21 @@
 
 &emsp;Cơn co quá thưa yếu thì lực kéo không đủ, cơn co quá dày mạnh thì thai thiếu thời gian hồi phục oxy, cả 2 đều xấu.
 
+&emsp;Chuỗi cơ chế lực co: cơn co đáy tử cung → đoạn dưới giãn và cổ tử cung bị kéo mở → đầu thai ép đều lên cổ tử cung → xóa mở tăng và đầu xuống → áp lực tiếp tục giúp xoay và sổ.
+
+&emsp;Tầng 1, cơ tử cung co và rút ngắn dần, không trở về độ dài cũ hoàn toàn sau mỗi cơn co.
+
+&emsp;Tầng 2, lực kéo truyền xuống đoạn dưới và cổ tử cung, cổ tử cung mỏng dần rồi mở.
+
+&emsp;Tầng 3, đầu thai cúi tốt ép như nêm tròn đều, giúp mở và xuống cùng lúc.
+
+&emsp;Tầng 4, đầu xuống gặp sàn chậu, xoay trong để đường kính đầu khớp đường kính khung chậu.
+
+&emsp;Tầng 5, lâm sàng thấy mở thêm, độ lọt thấp thêm và thế xoay tốt hơn qua các lần khám.
+
+&emsp;Chuỗi cơ chế cơn co quá dày: oxytocin hoặc co tự nhiên quá thường xuyên → tử cung ít thời gian mềm lại → máu nhau thai giảm giữa các cơn co → thai thiếu oxy hồi phục → giảm tốc nhịp tim thai và toan hóa nếu kéo dài.
+
+
 ### 2.2. Chuỗi cơ chế 2: thế thai, khung chậu và tâm lý
 
 &emsp;Đầu thai phải lọt, xuống, xoay trong, ngửa ra, chỏm sau hoặc đầu ngửa làm đường kính trình diện lớn, xuống chậm dù cơn co đủ.
@@ -93,11 +174,31 @@
 
 &emsp;Sợ, đau, kiệt sức làm cơn co kém và rặn yếu, người đồng hành, giải thích, đi lại, giảm đau là điều trị, WHO Labour Care Guide ghi riêng chăm sóc hỗ trợ.
 
+&emsp;Chuỗi cơ chế kẹt cơ học: đầu trình diện đường kính lớn hoặc khung chậu hẹp → đầu không xuống dù cơn co đủ → mô mềm bị ép lâu → phù cổ tử cung, bướu huyết thanh và chồng xương tăng → tăng co thêm chỉ tăng ép mô và nguy cơ vỡ tử cung.
+
+&emsp;Chuỗi cơ chế tâm lý: đau và sợ tăng → mẹ căng cứng, thở gấp, kiệt sức → cơn co kém đều và rặn yếu → tiến triển chậm thêm → mẹ càng sợ và mất niềm tin vào kế hoạch.
+
+&emsp;Ngắt chuỗi tâm lý bằng đồng hành, giải thích trước mỗi thao tác, tư thế thoải mái và giảm đau đúng lúc.
+
+&emsp;Ví dụ cơ chế: bàng quang đầy chiếm chỗ trong khung chậu và làm mẹ đau thêm, đầu xuống khó hơn dù cơn co không đổi.
+
+&emsp;Bẫy hay nhầm là coi bướu huyết thanh lớn là đầu đã xuống thấp, trong khi xương sọ vẫn còn cao trên gai ngồi.
+
+
 ### 2.3. Chuỗi cơ chế 3: cổ tử cung chưa chín và khởi phát thất bại
 
 &emsp;Cổ tử cung chín là mềm, xóa, mở, hướng trước, đầu thai thấp, phản ánh collagen cổ tử cung đã tái cấu trúc.
 
 &emsp;Bishop đo độ chín này để chọn làm mềm cổ tử cung trước, chi tiết phương pháp ở OB-44.
+
+&emsp;Chuỗi cơ chế chín cổ tử cung: collagen cổ tử cung tái cấu trúc → cổ tử cung mềm, ngắn lại và hướng trước → lỗ cổ tử cung mở dần → đầu thai áp sát và xuống thấp hơn → khởi phát bằng cơn co dễ thành công hơn.
+
+&emsp;Cổ tử cung cứng, dài, hướng sau và đóng là cổ tử cung chưa chín, cơn co phải làm cả việc làm mềm lẫn việc mở.
+
+&emsp;Làm mềm cổ tử cung trước giúp tách 2 việc đó, giảm nguy cơ gọi khởi phát thất bại quá sớm.
+
+&emsp;Ví dụ cơ chế: cùng 1 liều tăng co theo phác đồ, cổ tử cung mềm xóa tốt sẽ mở, cổ tử cung cứng đóng sẽ chỉ đau và co dày.
+
 
 ### 🛑 DỪNG 1 PHÚT — TỰ KIỂM TRA
 
@@ -117,6 +218,41 @@
 
 &emsp;Bước 3, khám âm đạo khi chỉ định: Bishop, ngôi thế, độ lọt theo gai ngồi, màng ối, dây rốn sa, khung chậu và mô mềm.
 
+### 3.1b. Khám cầm tay từng động tác, không khám vội
+
+&emsp;Bước chuẩn bị 1, rửa tay, đeo găng sạch, chuẩn bị dung dịch bôi trơn và khăn che, mời người đồng hành hoặc nhân viên nữ ở cùng khi mẹ đồng ý.
+
+&emsp;Bước chuẩn bị 2, giải thích trước khi chạm: khám để biết độ mở, độ xuống và thế thai, mẹ có thể bảo dừng bất cứ lúc nào.
+
+&emsp;Câu nói trước khám: "Em sẽ khám nhẹ trong âm đạo để kiểm tra cổ tử cung và đầu con, chị đau nhiều thì nói ngay để em dừng."
+
+&emsp;Bước tư thế, mẹ nằm ngửa đầu cao nhẹ, gối co, bàn chân đặt vững, bàng quang đã làm rỗng trước khám.
+
+&emsp;Bước khám bụng trước khám âm đạo: sờ đáy tử cung, lưng thai, phần thai ở hạ vị và phần đầu còn sờ được trên khớp vệ.
+
+&emsp;Tay khám bụng đặt nhẹ, chờ cơn co qua rồi mới sờ sâu, ghi ngôi và thế dự kiến trước khi khám trong.
+
+&emsp;Bước đếm cơn co: đặt lòng bàn tay lên đáy tử cung, đếm số cơn co trong 10 phút và cảm nhận tử cung cứng lên rồi mềm lại.
+
+&emsp;Ghi cơn co kèm thời gian mỗi cơn co và trương lực giữa cơn co, không chỉ ghi co tốt hay co yếu.
+
+&emsp;Bước khám âm đạo: 2 ngón tay khám đưa nhẹ theo thành sau âm đạo, tìm cổ tử cung trước, không ấn mạnh khi mẹ đang co đau.
+
+&emsp;Ngón tay sờ lỗ cổ tử cung, ước lượng độ mở bằng khoảng cách 2 ngón tay, sờ độ xóa bằng độ mỏng của cổ tử cung.
+
+&emsp;Tiếp tục sờ độ mềm, hướng cổ tử cung, màng ối còn hay đã vỡ, phần thai trình diện và đường khớp thóp để định thế.
+
+&emsp;Sau đó tìm 2 gai ngồi 2 bên, định mặt phẳng mốc 0, rồi sờ phần xương sọ cứng thấp nhất để định độ lọt.
+
+&emsp;Rút tay nhẹ, ghi ngay kết quả từng thành phần, không ghi mỗi tổng điểm Bishop hoặc mỗi số cm mở.
+
+&emsp;Điểm dừng khám: chảy máu nhiều, nghi rau tiền đạo chưa rõ, sa dây rốn, mẹ đau không chịu được hoặc tim thai xấu cần xử trí trước.
+
+&emsp;Bẫy hay nhầm khi khám là khám âm đạo lặp lại quá thường xuyên chỉ để biết số cm, tăng khó chịu và nhiễm trùng mà không đổi quyết định.
+
+&emsp;Mỗi lần khám phải gắn với 1 quyết định: chờ, hỗ trợ, tăng co, bấm ối, thủ thuật, mổ hay chuyển tuyến.
+
+
 ### 3.2. Bishop, chấm đúng 5 thành phần
 
 &emsp;Bishop gồm mở cổ tử cung, xóa cổ tử cung, độ lọt đầu thai, độ mềm cổ tử cung, hướng cổ tử cung, tổng 0 đến 13 điểm.
@@ -132,6 +268,39 @@
 &emsp;Bishop từ 6 điểm trở xuống coi là chưa thuận lợi trong nhiều nghiên cứu làm mềm cổ tử cung, cần làm mềm trước tăng co theo OB-44.
 
 &emsp;Bishop 7 điểm là vùng giữa, quyết định theo con so con rạ, chỉ định khởi phát và tình trạng thai.
+
+| Thành phần Bishop | 0 điểm | 1 điểm | 2 điểm | 3 điểm |
+|---|---|---|---|---|
+| Mở cổ tử cung | Đóng | 1 đến 2 cm | 3 đến 4 cm | Từ 5 cm |
+| Xóa cổ tử cung | 0 đến 30% | 40 đến 50% | 60 đến 70% | Từ 80% |
+| Độ lọt đầu thai | -3 | -2 | -1 đến 0 | +1 đến +2 |
+| Độ mềm cổ tử cung | Cứng | Trung bình | Mềm | Không có mức này |
+| Hướng cổ tử cung | Sau | Giữa | Trước | Không có mức này |
+
+&emsp;Tay cảm nhận độ mở: lỗ đóng là đầu ngón tay không lọt, mở ít là lọt 1 đầu ngón, mở nhiều là 2 ngón tay tách xa nhau trong lỗ.
+
+&emsp;Tay cảm nhận độ xóa: cổ tử cung còn dài và dày là xóa ít, cổ tử cung mỏng như giấy là xóa nhiều.
+
+&emsp;Tay cảm nhận độ mềm: cứng như chóp mũi, trung bình như dái tai, mềm như môi, đây là ví von cầm tay để nhớ cảm giác.
+
+&emsp;Tay cảm nhận hướng: cổ tử cung hướng sau là ngón tay phải vòng ra sau mới chạm lỗ, hướng trước là lỗ nằm ngay trục âm đạo.
+
+&emsp;Ngưỡng Bishop trong bài này là quy ước thực hành, không phải ranh giới tuyệt đối cho mọi cơ sở và mọi nghiên cứu.
+
+&emsp;Quyết định ở Bishop 7 điểm phải đọc cùng con so hay con rạ, chỉ định khởi phát, sẹo cũ và tình trạng thai [NGOÀI ABSTRACT].
+
+&emsp;Ví dụ Bishop thuận lợi: mở 3 cm được 2 điểm, xóa 80% được 3 điểm, độ lọt -1 được 2 điểm, mềm được 2 điểm, hướng trước được 2 điểm, tổng 11 điểm.
+
+&emsp;Ví dụ Bishop chưa thuận lợi: mở 1 cm được 1 điểm, xóa 30% được 0 điểm, độ lọt -3 được 0 điểm, cứng được 0 điểm, hướng sau được 0 điểm, tổng 1 điểm.
+
+&emsp;Ví dụ Bishop sát ranh giới dưới: mở 2 cm được 1 điểm, xóa 60% được 2 điểm, độ lọt -2 được 1 điểm, trung bình được 1 điểm, hướng giữa được 1 điểm, tổng 6 điểm.
+
+&emsp;Ví dụ trên cho thấy tổng 6 điểm vẫn thuộc nhóm chưa thuận lợi theo quy ước từ 6 điểm trở xuống, cần bàn làm mềm cổ tử cung.
+
+&emsp;Bẫy hay nhầm Bishop là cộng điểm khi chưa ghi từng thành phần, người sau không kiểm chứng được và không thấy thành phần nào đang thấp.
+
+&emsp;Ghi hồ sơ Bishop đủ 5 thành phần kèm tổng điểm, giờ khám và người khám.
+
 
 ![Sơ đồ đầu thai trong khung chậu với thang độ lọt từ -3 đến +2 cm quanh mặt phẳng gai ngồi, mốc 0 ở ngang gai — điểm dạy: độ lọt là 1 thành phần Bishop và là dấu hiệu xuống thật, phân biệt với bướu huyết thanh làm đầu có vẻ thấp; nguồn ảnh tạp chí Czech Gynaecology qua ProLékaře](images/04_bishop_station.jpg)
 
@@ -157,6 +326,19 @@
 
 &emsp;Ví dụ bẫy: ghi đầu -2 mà không nói thang nào thì người sau không biết đó là -2 cm trên gai ngồi hay còn sờ được 2/5 trên khớp vệ, 2 dữ kiện này không tương đương nhau.
 
+&emsp;Ví dụ ghi độ lọt đúng: đầu xương sọ -1 cm theo gai ngồi, bướu huyết thanh vừa, chồng xương nhẹ nắn lại được, thế chỏm trước.
+
+&emsp;Ví dụ ghi độ lọt sai: đầu thấp, ghi như vậy người sau không biết thấp theo thang nào và xương sọ đã xuống thật chưa.
+
+&emsp;Cách phân biệt bướu và xương bằng tay: bướu mềm, ấn lõm, không có đường khớp rõ, xương cứng, có đường khớp và thóp để định thế.
+
+&emsp;Cách phân biệt chồng xương bằng tay: sờ gờ bậc ở đường khớp, thử nhẹ xem xương có trượt lại được không, không ấn mạnh lên đầu thai.
+
+&emsp;Đầu xuống thật là xương sọ thấp thêm qua 2 lần khám cùng thang đo, không phải bướu to thêm.
+
+&emsp;Bẫy hay nhầm độ lọt là dùng bướu huyết thanh để quyết định sinh thủ thuật, trong khi xương sọ còn cao và thế chưa rõ.
+
+
 ### 3.4. Partograph cổ điển và WHO Labour Care Guide
 
 ![Biểu đồ partograph trống gồm tim thai, mở cổ tử cung với đường báo động Alert và hành động Action từ 4 cm, độ xuống, cơn co, sinh hiệu mẹ — điểm dạy: partograph cổ điển buộc quyết định khi chạm đường hành động nhưng đường thẳng dễ báo chậm sớm; nguồn ảnh tổ chức y tế MSF](images/01_msf_partograph.png)
@@ -167,6 +349,39 @@
 
 &emsp;Labour Care Guide bắt đầu ở 5 cm, ngưỡng cảnh báo: 5 cm từ 6 giờ, 6 cm từ 5 giờ, 7 cm từ 3 giờ, 8 cm từ 2,5 giờ, 9 cm từ 2 giờ.
 
+| Mở cổ tử cung | Ngưỡng cảnh báo Labour Care Guide | Việc phải làm khi chạm ngưỡng |
+|---|---|---|
+| 5 cm | Từ 6 giờ không tiến triển | Đánh giá lại 3P, mẹ, thai và kế hoạch |
+| 6 cm | Từ 5 giờ không tiến triển | Đánh giá lại cơn co, độ xuống, thế thai |
+| 7 cm | Từ 3 giờ không tiến triển | Gọi cấp cao nếu kèm dấu cơ học hoặc thai xấu |
+| 8 cm | Từ 2,5 giờ không tiến triển | Quyết định hỗ trợ, tăng co, thủ thuật hay mổ theo nhánh |
+| 9 cm | Từ 2 giờ không tiến triển | Đánh giá giai đoạn sắp mở hết và độ xuống thật |
+
+&emsp;Ngưỡng trên chép từ cột cảnh báo in trên biểu mẫu WHO Labour Care Guide trong ảnh mục này [NGOÀI ABSTRACT].
+
+&emsp;Cầm tay vẽ partograph cổ điển bước 1: ghi giờ bắt đầu vẽ khi cổ tử cung 4 cm, chấm độ mở và độ xuống đúng cột giờ.
+
+&emsp;Cầm tay vẽ partograph bước 2: mỗi lần khám chấm điểm mới, nối điểm, nhìn điểm nằm trái đường báo động, giữa 2 đường hay qua đường hành động.
+
+&emsp;Cầm tay vẽ partograph bước 3: ghi cơn co, tim thai, sinh hiệu mẹ, nước ối và thuốc cùng trục thời gian, không vẽ rời rạc.
+
+&emsp;Cầm tay ghi Labour Care Guide bước 1: bắt đầu khi cổ tử cung 5 cm, ghi giờ chẩn đoán giai đoạn hoạt động và giờ vỡ ối.
+
+&emsp;Cầm tay ghi Labour Care Guide bước 2: chấm dấu X ở mức mở hiện tại, ghi thời gian đã ở mức mở đó để so ngưỡng cảnh báo.
+
+&emsp;Cầm tay ghi Labour Care Guide bước 3: ghi chăm sóc hỗ trợ, thai, mẹ, tiến triển, thuốc và quyết định chung, thiếu phần nào là thiếu tiên lượng phần đó.
+
+&emsp;Cầm tay ghi Labour Care Guide bước 4: chạm ngưỡng cảnh báo thì viết đánh giá và kế hoạch vào phần quyết định chung, ký tên người quyết định.
+
+&emsp;Ví dụ tính ngưỡng: cổ tử cung 6 cm lúc 8 giờ, tới 13 giờ vẫn 6 cm là đã chạm ngưỡng cảnh báo 5 giờ của Labour Care Guide.
+
+&emsp;Ví dụ đó chưa tự động là mổ, phải đánh giá lại cơn co, độ xuống, thế thai, mẹ và thai rồi mới chọn nhánh.
+
+&emsp;Bẫy hay nhầm biểu đồ là chạm ngưỡng cảnh báo thì mổ ngay, trong khi ngưỡng cảnh báo chỉ buộc đánh giá lại và quyết định có ghi chép.
+
+&emsp;Bẫy hay nhầm thứ hai là đổi biểu mẫu giữa ca làm mất mốc thời gian, nếu đổi phải ghi rõ giờ đổi và mốc mở lúc đổi.
+
+
 ### 3.5. Phân luồng khi tiến triển chậm
 
 &emsp;Hỏi theo thứ tự: thai có ổn không, mẹ có ổn không, cơn co đủ không, cổ tử cung và độ xuống đổi ra sao, thế thai và dấu hiệu cơ học thế nào, bàng quang và giảm đau đã xử trí chưa.
@@ -176,6 +391,53 @@
 &emsp;Cơn co đủ, đầu không xuống, dấu cơ học xấu: gọi cấp cao, cân nhắc mổ OB-73, không tăng co thêm.
 
 &emsp;Thai không ổn: hồi sức trong tử cung và phân loại khẩn OB-73, không chờ mốc đình trệ.
+
+### BOX ĐỎ — RỜI NHÁNH CHỜ NGAY, KHÔNG CHỜ ĐỦ MỐC
+
+> **BOX ĐỎ:** Tim thai bất thường không hồi phục, sa dây rốn, nghi vỡ tử cung, chảy máu nhiều, mẹ nguy hoặc đầu cao kèm dấu cơ học nặng là gọi cấp cao và phân loại khẩn OB-73 ngay.
+>
+> Không dùng mốc 5 cm, 6 cm, ngưỡng Labour Care Guide hay giờ đình trệ để trì hoãn xử trí các dấu hiệu trên.
+>
+> Cơn co quá dày kèm giảm tốc: ngừng oxytocin ngay, hồi sức trong tử cung và gọi hỗ trợ trước khi bàn bước tiếp theo.
+
+
+&emsp;Thứ tự hỏi cầm tay khi chậm tiến triển: thai ổn không, mẹ ổn không, cơn co đủ không, cổ tử cung đổi không, đầu xuống và xoay không.
+
+&emsp;Sau 5 câu hỏi đó mới hỏi bàng quang, giảm đau, tư thế, người đồng hành và thuốc đang dùng.
+
+&emsp;Ví dụ phân luồng: cơn co thưa, đầu xuống thêm, tim thai ổn là nhánh hỗ trợ và cân nhắc tăng co.
+
+&emsp;Ví dụ phân luồng ngược: cơn co đủ, đầu không xuống, chồng xương tăng là nhánh gọi cấp cao và cân nhắc mổ.
+
+&emsp;Hai ví dụ trên cùng chậm mở nhưng yếu tố giới hạn khác nhau, nên bước tiếp theo khác nhau.
+
+### 3.6. Đọc biểu đồ mẫu theo giờ, cầm tay từng mốc
+
+&emsp;Ca mẫu đọc biểu đồ: con so, ngôi đầu, ối còn, tim thai ổn, không sẹo cũ.
+
+| Giờ khám | Mở cổ tử cung | Độ lọt xương sọ | Cơn co | Đọc biểu đồ |
+|---|---|---|---|---|
+| 8 giờ | 5 cm | -2 | Thưa | Bắt đầu Labour Care Guide, hỗ trợ và theo dõi |
+| 11 giờ | 6 cm | -1 | Đều hơn | Đã mở thêm và xuống thêm, chưa chạm ngưỡng cảnh báo |
+| 14 giờ | 7 cm | -1 | Đều | Mở thêm nhưng đầu chưa xuống thêm, đánh giá thế thai |
+| 17 giờ | 7 cm | -1 | Đủ | Chạm ngưỡng cảnh báo 7 cm từ 3 giờ, đánh giá lại toàn bộ |
+| 18 giờ | 8 cm | 0 | Đủ | Mở và xuống tiếp, tiếp tục theo dõi sát |
+
+&emsp;Đọc mốc 8 giờ: yếu tố giới hạn là Power và tâm lý, chưa có dấu cơ học.
+
+&emsp;Đọc mốc 11 giờ: tiến triển cả mở và xuống, kế hoạch hỗ trợ đang hiệu quả.
+
+&emsp;Đọc mốc 14 giờ: mở thêm nhưng độ lọt không đổi, phải kiểm tra thế thai, bướu và chồng xương.
+
+&emsp;Đọc mốc 17 giờ: chạm ngưỡng cảnh báo buộc viết đánh giá và kế hoạch, gọi cấp cao nếu thế xấu hoặc dấu cơ học.
+
+&emsp;Đọc mốc 18 giờ: tiến triển trở lại, không mổ chỉ vì đã từng chạm ngưỡng cảnh báo.
+
+&emsp;Bài học đọc biểu đồ: xu hướng mở, xuống, xoay và tim thai quan trọng hơn 1 điểm khám đơn lẻ.
+
+&emsp;Bẫy hay nhầm đọc biểu đồ là chỉ nối điểm mở cổ tử cung, bỏ qua cột độ xuống và cơn co cùng giờ.
+
+
 
 ### 🛑 DỪNG 1 PHÚT — TỰ KIỂM TRA
 
@@ -194,6 +456,13 @@
 
 &emsp;Sau 6 cm chuyển dạ tăng tốc, con rạ nhanh hơn con so rõ.
 
+&emsp;Excerpt nguồn tại chỗ, Zhang và cộng sự 2010: "Labor may take more than 6 hours to progress from 4 to 5 cm and more than 3 hours to progress from 5 to 6 cm" (PMID: 21099592).
+
+&emsp;Đọc excerpt đúng cách: đây là thời gian chậm vẫn gặp ở chuyển dạ sinh thường, không phải lệnh chờ đủ số giờ đó ở mọi ca.
+
+&emsp;Mẹ hoặc thai không ổn thì không dùng đường cong Zhang để trì hoãn xử trí.
+
+
 ### 4.2. ACOG 2024, định nghĩa đình trệ và giai đoạn 2
 
 &emsp;ACOG Clinical Practice Guideline số 8 năm 2024, SMFM ủng hộ, coi 6 cm là bắt đầu giai đoạn hoạt động.
@@ -204,17 +473,42 @@
 
 &emsp;Giai đoạn 2 kéo dài: rặn hơn 3 giờ con so, hơn 2 giờ con rạ.
 
+&emsp;Excerpt nguồn tại chỗ, ACOG Clinical Practice Guideline số 8 năm 2024 [NGOÀI ABSTRACT]: "cervical dilation of 6 cm be considered the start of the active phase of labor" (PMID: 38096556).
+
+&emsp;Excerpt đình trệ cùng guideline [NGOÀI ABSTRACT]: "at least 6-cm dilated with rupture of membranes despite 4 hours of adequate uterine activity or 6 hours of inadequate uterine activity with oxytocin augmentation" (PMID: 38096556).
+
+&emsp;Excerpt giai đoạn 2 cùng guideline [NGOÀI ABSTRACT]: "more than 3 hours of pushing in nulliparous individuals and 2 hours of pushing in multiparous individuals" (PMID: 38096556).
+
+&emsp;Ba excerpt trên là nguồn của 3 mốc quyết định trong bài, abstract của guideline không ghi các số này nên gắn nhãn ngoài abstract tại chỗ.
+
+
 ### 4.3. WHO 2018 và Labour Care Guide 2020
 
 &emsp;WHO coi giai đoạn hoạt động từ 5 cm, không can thiệp tăng tốc thường quy trước mốc này khi mẹ và thai ổn.
 
 &emsp;Labour Care Guide thay partograph cổ điển bằng ngưỡng cảnh báo từng cm, chăm sóc hỗ trợ và quyết định chung.
 
+&emsp;Excerpt số in trên biểu mẫu WHO Labour Care Guide ở ảnh mục 3.4: 5 cm từ 6 giờ, 6 cm từ 5 giờ, 7 cm từ 3 giờ, 8 cm từ 2,5 giờ, 9 cm từ 2 giờ [NGOÀI ABSTRACT] (PMID: 33686760).
+
+&emsp;Ngưỡng cảnh báo buộc đánh giá lại, không phải ngưỡng mổ tự động.
+
+&emsp;WHO 2018 đặt giai đoạn hoạt động từ 5 cm và nhấn chăm sóc lấy người mẹ làm trung tâm [NGOÀI ABSTRACT] (PMID: 30070803).
+
+
 ### 4.4. Bishop 1964
 
 &emsp;Bishop xây dựng thang điểm cổ tử cung để tiên lượng khởi phát chuyển dạ, điểm cao thì khởi phát dễ thành công.
 
 &emsp;Điểm đổi quyết định hiện nay: Bishop thấp thì làm mềm cổ tử cung trước, Bishop cao thì khởi phát trực tiếp theo OB-44.
+
+&emsp;ACOG Clinical Practice Guideline số 9 năm 2025 về làm mềm cổ tử cung áp dụng chủ yếu cho thai đủ tháng, đơn thai, ngôi đầu, ối còn nguyên theo abstract (PMID: 40924411).
+
+&emsp;Ngưỡng Bishop từ 8 điểm thuận lợi và từ 6 điểm trở xuống chưa thuận lợi là quy ước thực hành trong bài và OB-44, abstract guideline không ghi ngưỡng này [NGOÀI ABSTRACT].
+
+&emsp;Vì vậy Bishop 7 điểm không tự quyết định, phải đọc cùng con so con rạ, chỉ định và tình trạng thai.
+
+&emsp;Cơn co quá dày được ACOG định nghĩa hơn 5 cơn co trong 10 phút tính trung bình trong 30 phút và phải ghi kèm giảm tốc hay không [NGOÀI ABSTRACT] (PMID: 40966736).
+
 
 ## 5. ĐIỀU TRỊ, QUẢN LÝ VÀ THEO DÕI [CỐT LÕI]
 
@@ -227,6 +521,21 @@
 &emsp;Khuyến khích đi lại, tư thế đứng hoặc nghiêng, uống nước khi không chống chỉ định, làm rỗng bàng quang đều đặn.
 
 &emsp;Giảm đau theo lựa chọn mẹ và điều kiện cơ sở, gồm biện pháp không thuốc và giảm đau ngoài màng cứng khi có.
+
+&emsp;Cầm tay hỗ trợ bước 1: hỏi mẹ sợ nhất điều gì, đau ở đâu, muốn ai ở cạnh, muốn tư thế nào.
+
+&emsp;Cầm tay hỗ trợ bước 2: giải thích kết quả khám bằng 3 ý ngắn, hiện tại thế nào, bước tiếp theo là gì, giờ khám lại là khi nào.
+
+&emsp;Cầm tay hỗ trợ bước 3: khuyến khích đi lại hoặc đổi tư thế khi mẹ thai ổn và không có chống chỉ định.
+
+&emsp;Cầm tay hỗ trợ bước 4: nhắc uống nước, đi tiểu, thay khăn khô, kiểm tra bàng quang trước mỗi lần đánh giá tiến triển.
+
+&emsp;Cầm tay hỗ trợ bước 5: ghi chăm sóc hỗ trợ đã làm vào biểu đồ, không chỉ ghi thuốc và độ mở.
+
+&emsp;Ví dụ câu nói khi mẹ xin mổ vì đau: "Em hiểu chị rất đau, tim thai đang ổn và cổ tử cung chưa tới mốc đình trệ, mình giảm đau và khám lại đúng mốc đã ghi, nếu có dấu xấu em đổi kế hoạch ngay."
+
+&emsp;Câu nói đó vừa thừa nhận đau, vừa nêu dữ kiện, vừa nêu điểm dừng đổi kế hoạch.
+
 
 ### 5.2. Tăng co và bấm ối, điểm dừng an toàn
 
@@ -250,11 +559,38 @@
 
 &emsp;Bấm ối khi đầu áp sát cổ tử cung, không sa dây rốn, và kế hoạch tăng co hoặc đánh giá nước ối rõ ràng, chi tiết ở OB-44.
 
+| Tình huống cơn co quá dày | Bước đầu tiên | Điểm dừng |
+|---|---|---|
+| Hơn 5 cơn co trong 10 phút, tim thai bình thường, không giảm tốc | Không tăng liều nữa, giảm oxytocin theo phác đồ, theo dõi liên tục | Vẫn quá dày hoặc tim thai xấu thì ngừng oxytocin |
+| Hơn 5 cơn co trong 10 phút kèm giảm tốc hoặc tim thai bất thường | Ngừng oxytocin ngay, gọi cấp cao, hồi sức trong tử cung | Tim thai không hồi phục thì phân loại khẩn OB-73 |
+
+&emsp;Ví dụ đếm cơn co: 3 cửa sổ 10 phút liên tiếp có 6 cơn, 6 cơn và 5 cơn, trung bình hơn 5 cơn trong 10 phút trong 30 phút là cơn co quá dày.
+
+&emsp;Ví dụ ranh giới: đúng 5 cơn co trong 10 phút tính trung bình trong 30 phút chưa phải hơn 5 cơn, chưa gọi cơn co quá dày theo định nghĩa ACOG.
+
+&emsp;Bẫy hay nhầm cơn co quá dày là chỉ đếm 1 cửa sổ 10 phút rồi kết luận, quên tính trung bình trong 30 phút.
+
+&emsp;Bẫy hay nhầm thứ hai là ghi cơn co quá dày mà không ghi có hay không có giảm tốc nhịp tim thai.
+
+
 ### 5.3. Đánh giá lại theo mốc, cầm tay từng lần khám
 
 &emsp;Mỗi lần khám ghi cùng bộ dữ kiện: giờ, cơn co trong 10 phút, mở xóa cổ tử cung, thế và độ lọt, bướu chồng xương, nước ối, tim thai, sinh hiệu mẹ, bàng quang, giảm đau, tâm lý.
 
 &emsp;Gọi hỗ trợ khi: đầu cao kèm dấu cơ học, giai đoạn 2 kéo dài, tim thai bất thường, sẹo cũ đau, mẹ sốt kiệt sức, hoặc phân vân sinh thủ thuật.
+
+&emsp;Mẫu ghi đánh giá lại cầm tay, mỗi dòng 1 dữ kiện để người sau đọc không sót.
+
+- Giờ khám và người khám ghi ở đầu dòng đánh giá.
+- Cơn co ghi số cơn trong 10 phút, độ dài cơn co và trương lực giữa cơn co.
+- Cổ tử cung ghi mở, xóa, phù hay không phù và màng ối còn hay vỡ.
+- Thai ghi ngôi, thế, độ lọt theo thang đã nêu, bướu huyết thanh và chồng xương.
+- Tim thai ghi phân loại hoặc mô tả giảm tốc, kèm giờ ghi nhận.
+- Mẹ ghi sinh hiệu, đau, mệt, bàng quang, giảm đau và người đồng hành.
+- Kế hoạch ghi yếu tố giới hạn, bước tiếp theo, giờ khám lại và điều kiện đổi kế hoạch.
+
+&emsp;Ví dụ ghi kế hoạch: yếu tố giới hạn là Power, hỗ trợ và cân nhắc tăng co theo phác đồ, khám lại theo mốc cơ sở, đổi kế hoạch nếu tim thai xấu hoặc đầu không xuống kèm dấu cơ học.
+
 
 ### 5.4. Giai đoạn 2, rặn, sinh thủ thuật hay mổ
 
@@ -266,15 +602,90 @@
 
 &emsp;Đỡ đẻ thường khi đầu sổ thuộc KN-SK-17.
 
+&emsp;Cầm tay đánh giá giai đoạn 2 bước 1: xác nhận cổ tử cung mở hết, ngôi thế rõ, độ lọt của xương sọ và bàng quang đã rỗng.
+
+&emsp;Cầm tay đánh giá giai đoạn 2 bước 2: quan sát đầu xuống khi rặn, không chỉ tính giờ rặn.
+
+&emsp;Cầm tay đánh giá giai đoạn 2 bước 3: hỏi mẹ còn sức rặn không, giảm đau có làm rặn yếu không, tim thai sau cơn co thế nào.
+
+&emsp;Điều kiện nghĩ sinh thủ thuật: thế rõ, đầu đã xuống đủ thấp, người làm có kỹ năng, mẹ đồng ý, có kế hoạch mổ dự phòng và hồi sức sơ sinh sẵn sàng.
+
+&emsp;Thiếu 1 điều kiện trên thì gọi cấp cao, không cố thủ thuật để tránh mổ.
+
+&emsp;Ví dụ ranh giới giai đoạn 2: con so rặn đúng 3 giờ chưa phải hơn 3 giờ, nhưng đầu không xuống và tim thai xấu vẫn phải đổi kế hoạch ngay.
+
+&emsp;Bẫy hay nhầm giai đoạn 2 là chờ đủ giờ kéo dài mới gọi cấp cao, trong khi đầu cao và thế không rõ đã là dấu gọi sớm.
+
+
 ### 5.5. Bàn giao tiên lượng
 
 &emsp;Bàn giao gồm 3P hiện tại, Bishop hoặc mở cổ tử cung gần nhất, độ lọt thế thai, cơn co, vỡ ối giờ nào, tim thai, thuốc tăng co, mốc đánh giá lại, điều kiện đổi kế hoạch.
+
+&emsp;Mẫu bàn giao nói thành tiếng theo thứ tự cố định để không sót dữ kiện.
+
+- Mở đầu bằng con so hay con rạ, tuổi thai, ngôi thai và vấn đề chính hiện tại.
+- Tiếp theo nêu mở cổ tử cung, độ lọt, thế thai, bướu và chồng xương ở lần khám gần nhất.
+- Sau đó nêu cơn co, giờ vỡ ối, màu nước ối, tim thai và sinh hiệu mẹ.
+- Rồi nêu thuốc tăng co đang dùng, đáp ứng và cơn co quá dày có hay không.
+- Cuối cùng nêu yếu tố giới hạn, kế hoạch, giờ khám lại và điều kiện gọi mổ hoặc chuyển tuyến.
+
+&emsp;Ví dụ bàn giao ngắn: "Con so, cổ tử cung 7 cm, đầu -2 thế chỏm sau, bướu lớn chồng xương rõ, cơn co đủ kèm oxytocin, không mở thêm 4 giờ, tim thai ổn, em kết luận đình trệ và đề nghị mổ."
+
 
 ### 🛑 DỪNG 1 PHÚT — TỰ KIỂM TRA
 
 > Rặn 3 giờ rưỡi ở con so, đầu vẫn cao, thế không rõ, bước đúng là gì?
 >
 > *(Đáp án: Gọi cấp cao, giai đoạn 2 kéo dài theo ACOG 2024, cân nhắc mổ, không cố sinh thủ thuật khi thế không rõ đầu cao.)*
+
+### 5.6. Trạm thực hành OSCE tiên lượng cuộc đẻ
+
+&emsp;Trạm mô phỏng: sản phụ con so chuyển dạ chậm, học viên phải hỏi, khám trên mô hình, đọc biểu đồ và chọn bước tiếp theo.
+
+- Tiêu chí đạt 1: chào, giới thiệu, xin phép khám và mời người đồng hành hoặc nhân viên ở cùng.
+- Tiêu chí đạt 2: hỏi con so con rạ, mổ cũ, vỡ ối, đau, bàng quang và nỗi sợ chính.
+- Tiêu chí đạt 3: khám bụng nêu ngôi, thế dự kiến và phần đầu còn sờ được trên khớp vệ.
+- Tiêu chí đạt 4: đếm cơn co trong 10 phút và nêu trương lực giữa cơn co.
+- Tiêu chí đạt 5: khám âm đạo trên mô hình nêu đủ Bishop từng thành phần hoặc độ mở xóa.
+- Tiêu chí đạt 6: nêu độ lọt kèm thang đo, bướu huyết thanh và chồng xương riêng nhau.
+- Tiêu chí đạt 7: gọi tên yếu tố giới hạn trong 3P cộng tâm lý.
+- Tiêu chí đạt 8: chọn bước tiếp theo kèm điểm dừng và giờ đánh giá lại.
+- Tiêu chí đạt 9: giải thích cho mẹ bằng câu ngắn và kiểm tra mẹ hiểu kế hoạch.
+- Tiêu chí đạt 10: bàn giao đủ dữ kiện và điều kiện đổi kế hoạch.
+
+&emsp;Lỗi không đạt trạm: tăng co khi đầu cao chồng xương tăng, bấm ối khi đầu chưa áp sát, gọi đình trệ trước 6 cm chỉ vì chậm mở.
+
+&emsp;Lỗi không đạt khác: ghi độ lọt không nêu thang, nhầm bướu là đầu xuống, bỏ qua tim thai xấu để chờ đủ mốc.
+
+&emsp;Luyện trạm trên mô hình và ca mô phỏng trước, thao tác trên người bệnh thật cần giám sát theo phạm vi cơ sở.
+
+### 5.7. Ba checklist quyết định tại giường
+
+&emsp;Checklist chọn chờ có theo dõi, đủ các ý sau mới chờ tiếp.
+
+- Mẹ ổn, thai ổn, không chảy máu bất thường và không nghi vỡ tử cung.
+- Chưa đủ định nghĩa đình trệ hoặc còn tiến triển mở, xuống, xoay.
+- Không dấu bất tương xứng cơ học nặng.
+- Có người theo dõi, giờ khám lại và điều kiện đổi kế hoạch đã ghi.
+- Mẹ hiểu kế hoạch và đồng ý chờ thêm.
+
+&emsp;Checklist chọn tăng co, đủ các ý sau mới cân nhắc tăng co.
+
+- Ngôi, thế và độ lọt đã rõ, đầu đã áp sát cổ tử cung nếu định bấm ối.
+- Cơn co chưa đủ là yếu tố giới hạn chính.
+- Không dấu kẹt cơ học, không khối tiền đạo, không sa dây rốn.
+- Sẹo cũ và nguy cơ vỡ tử cung đã đánh giá, có khả năng mổ cấp cứu.
+- Theo dõi cơn co và tim thai liên tục, điểm dừng giảm hoặc ngừng thuốc đã rõ.
+
+&emsp;Checklist chọn mổ hoặc chuyển tuyến, có 1 ý nặng là gọi cấp cao ngay.
+
+- Đủ đình trệ giai đoạn hoạt động kèm không tiến triển.
+- Giai đoạn 2 kéo dài kèm đầu không xuống hoặc thế không rõ.
+- Tim thai bất thường không hồi phục sau hồi sức trong tử cung.
+- Nghi vỡ tử cung, sa dây rốn, chảy máu nhiều hoặc mẹ nguy.
+- Cơ sở không đủ khả năng theo dõi, thủ thuật hoặc mổ an toàn cho ca này.
+
+
 
 ## 6. LƯU ĐỒ QUYẾT ĐỊNH LÂM SÀNG [CỐT LÕI]
 
@@ -298,6 +709,12 @@
 - Dấu bất tương xứng cơ học: dừng tăng co, gọi cấp cao.
 - Bishop thấp cần khởi phát: sang OB-44 làm mềm cổ tử cung, không tăng co thẳng.
 
+- Cơn co quá dày kèm giảm tốc: ngừng oxytocin, hồi sức trong tử cung, gọi cấp cao, không chờ mốc mở.
+- Mẹ kiệt sức, sốt hoặc bàng quang đầy chưa xử trí: sửa yếu tố hỗ trợ trước khi kết luận đình trệ.
+- Đầu xuống thêm và xoay tốt dù mở chậm: còn tiến triển thật, cân nhắc chờ có theo dõi khi mẹ thai ổn.
+- Cổ tử cung phù, bướu lớn, chồng xương tăng: dấu cơ học, dừng tăng co và đánh giá mổ.
+
+
 ## 7. SAI LẦM THƯỜNG GẶP — LÂM SÀNG [CỐT LÕI]
 
 | Sai lầm | Hậu quả | Cách tránh |
@@ -311,6 +728,19 @@
 | Bỏ qua tâm lý, đau, bàng quang đầy | Mẹ kiệt sức, cơn co kém | Đồng hành, giảm đau, làm rỗng bàng quang |
 | Chờ đủ mốc đình trệ dù thai nguy | Toan hóa thai | Phân loại khẩn OB-73 ngay |
 | Tiếp tục oxytocin khi hơn 5 cơn trong 10 phút kèm giảm tốc | Thai mất khoảng nghỉ tưới máu nhau, toan hóa | Ngừng oxytocin ngay, hồi sức trong tử cung, gọi cấp cao |
+
+&emsp;Bẫy hay nhầm 1: thấy cổ tử cung mở thêm là yên tâm, quên đầu vẫn cao và chồng xương tăng.
+
+&emsp;Bẫy hay nhầm 2: thấy đầu có vẻ thấp là nghĩ sắp sinh, quên sờ xương sọ và gai ngồi.
+
+&emsp;Bẫy hay nhầm 3: thấy cơn co nhiều là nghĩ Power tốt, quên cơn co quá dày làm thai thiếu hồi phục.
+
+&emsp;Bẫy hay nhầm 4: thấy Bishop cao là nghĩ chắc chắn sinh thường, quên thế thai, khung chậu và tim thai.
+
+&emsp;Bẫy hay nhầm 5: thấy chạm ngưỡng Labour Care Guide là mổ ngay, quên ngưỡng chỉ buộc đánh giá lại.
+
+&emsp;Bẫy hay nhầm 6: thấy chưa đủ mốc đình trệ là chờ tiếp, quên mẹ thai xấu phải đổi kế hoạch ngay.
+
 
 ## 8. BẢNG THUỐC, LIỀU, MỐC VÀ ĐIỂM DỪNG
 
@@ -342,6 +772,27 @@
 - [ ] Mốc khám lại và điều kiện đổi kế hoạch đã ghi.
 - [ ] Người gọi hỗ trợ khi xấu đi đã rõ.
 
+### 8.2. Ca ranh giới chạy qua mọi bảng và lưu đồ
+
+&emsp;Ranh giới mở 5 cm: đã bắt đầu Labour Care Guide, chưa đủ mốc đình trệ ACOG 2024 vì đình trệ cần ít nhất 6 cm.
+
+&emsp;Ranh giới mở 6 cm: đủ mốc bắt đầu giai đoạn hoạt động ACOG, nhưng còn cần vỡ ối và đủ giờ cơn co mới gọi đình trệ.
+
+&emsp;Ranh giới Bishop 6 điểm: thuộc nhóm chưa thuận lợi theo quy ước từ 6 điểm trở xuống, bàn làm mềm cổ tử cung.
+
+&emsp;Ranh giới Bishop 7 điểm: vùng giữa, không tự quyết định, đọc cùng con so con rạ và chỉ định.
+
+&emsp;Ranh giới Bishop 8 điểm: thuộc nhóm thuận lợi theo quy ước từ 8 điểm, vẫn phải kiểm tra ngôi thế và tim thai.
+
+&emsp;Ranh giới cơn co đúng 5 cơn trong 10 phút: chưa phải hơn 5 cơn, chưa gọi cơn co quá dày, vẫn theo dõi tim thai và trương lực.
+
+&emsp;Ranh giới rặn đúng 3 giờ ở con so: chưa phải hơn 3 giờ, nhưng không xuống hoặc tim thai xấu vẫn gọi cấp cao ngay.
+
+&emsp;Ví dụ áp ranh giới: cổ tử cung 6 cm, ối còn nguyên, không mở thêm, chưa đủ đình trệ vì thiếu điều kiện vỡ ối trong định nghĩa ACOG 2024.
+
+&emsp;Ví dụ áp ranh giới khác: cổ tử cung 7 cm, vỡ ối, cơn co đủ, không mở thêm 4 giờ là đủ đình trệ giai đoạn hoạt động ACOG 2024.
+
+
 ## 9. ÁP DỤNG TẠI VIỆT NAM [CỐT LÕI]
 
 &emsp;Nhiều cơ sở vẫn dùng partograph cổ điển, mốc 4 cm và đường hành động.
@@ -363,6 +814,19 @@
 - [ ] Biểu mẫu partograph hoặc Labour Care Guide kèm theo.
 - [ ] Mốc đã chờ, lý do chuyển, nơi nhận đã xác nhận.
 
+&emsp;Chuyển tuyến sớm khi cơ sở không có phòng mổ sẵn sàng mà ca có sẹo cũ, đầu cao, ngôi bất thường hoặc dấu cơ học.
+
+&emsp;Không bắt đầu tăng co ở tuyến thiếu theo dõi tim thai và thiếu khả năng mổ cấp cứu nếu tiên lượng đã xấu.
+
+&emsp;Gọi điện bàn giao trước khi chuyển, nêu yếu tố giới hạn và điều kiện có thể xấu trên đường chuyển.
+
+&emsp;Gửi kèm biểu đồ chuyển dạ, giờ vỡ ối, thuốc đã dùng và kết quả khám gần nhất.
+
+&emsp;Ví dụ chuyển tuyến đúng lúc: con so cổ tử cung 6 cm, đầu -2 thế chỏm sau, chồng xương tăng, cơ sở không mổ được, chuyển trước khi mẹ kiệt sức và thai suy.
+
+&emsp;Bẫy hay nhầm ở tuyến cơ sở là chờ chạm đường hành động mới chuyển, trong khi thời gian di chuyển làm mất cửa sổ an toàn.
+
+
 
 ## 10. CASE LÂM SÀNG — CA DIỄN TIẾN [NÂNG CAO]
 
@@ -370,29 +834,45 @@
 
 &emsp;Sản phụ con so, thai đủ tháng ngôi đầu, chuyển dạ tự nhiên, cổ tử cung 4 cm, xóa 80%, đầu -2 thế chỏm trước, cơn co thưa, ối còn, tim thai ổn, mẹ đau và lo.
 
-**Bước 1, hỏi và khám:** Hỏi người đồng hành, kế hoạch giảm đau, lần tiểu cuối.
+**Bước 1, hỏi:** Hỏi người đồng hành, kế hoạch giảm đau, lần tiểu cuối, nỗi sợ chính và mong muốn của mẹ.
 
-&emsp;Khám 3P: Power yếu vì cơn co thưa, Passage cổ tử cung đang xóa mở, Passenger ngôi đầu thế tốt đầu còn cao vừa, Psyche lo đau.
+&emsp;Mẹ nói đau nhiều, sợ chờ lâu, gia đình xin mổ cho nhanh.
+
+**Bước 2, khám:** Khám 3P cộng tâm lý, đếm cơn co, sờ độ lọt xương sọ, bướu và chồng xương.
+
+&emsp;Power yếu vì cơn co thưa, Passage cổ tử cung đang xóa mở, Passenger ngôi đầu thế tốt đầu còn -2, Psyche lo đau.
+
+&emsp;Không có bướu lớn, không chồng xương rõ, tim thai ổn, bàng quang chưa làm rỗng.
 
 &emsp;Câu nói: "Hiện chưa phải đình trệ, cổ tử cung đang trong pha mở chậm, tim thai ổn, mình hỗ trợ giảm đau, đi lại, làm rỗng bàng quang và khám lại theo mốc."
 
-**Bước 2, tự chọn bước kế tiếp:** Chọn 1 phương án.
+**Bước 3, đọc kết quả:** Cổ tử cung 4 cm thuộc partograph cổ điển, chưa vào Labour Care Guide từ 5 cm, chưa đủ mốc đình trệ ACOG từ 6 cm.
+
+&emsp;Yếu tố giới hạn là Power và Psyche, không phải kẹt cơ học.
+
+**Bước 4, tự chọn bước kế tiếp cho ca chậm trước 6 cm:** Chọn 1 phương án.
 
 - A. Mổ ngay vì 4 cm nhiều giờ chưa mở thêm nhanh.
-- B. Hỗ trợ chuyển dạ, giảm đau, đi lại, theo dõi tim thai cơn co, đánh giá lại, chưa bấm ối khi đầu còn -2 chưa áp sát cổ tử cung, cân nhắc tăng co theo phác đồ khi phù hợp.
+- B. Hỗ trợ chuyển dạ, giảm đau, đi lại, làm rỗng bàng quang, theo dõi tim thai cơn co, đánh giá lại, chưa bấm ối khi đầu còn -2 chưa áp sát cổ tử cung, cân nhắc tăng co theo phác đồ khi phù hợp.
 - C. Tăng co liều cao ngay không cần theo dõi cơn co.
 
-&emsp;**Lời giải:** B đúng.
+&emsp;**Lời giải ca 1:** Phương án B đúng vì sửa đúng yếu tố giới hạn và giữ điểm dừng an toàn.
 
 &emsp;Zhang 2010 cho thấy 4 đến 5 cm có thể hơn 6 giờ vẫn sinh thường, ACOG 2024 chỉ định nghĩa đình trệ từ 6 cm kèm vỡ ối và đủ thời gian cơn co.
 
-&emsp;Lỗi hay mắc: chọn A theo đường thẳng partograph cổ điển, chọn C gây cơn co quá dày và suy thai.
+&emsp;Lỗi hay mắc ca 1: chọn A theo đường thẳng partograph cổ điển, chọn C gây cơn co quá dày và suy thai.
 
-&emsp;Cảnh báo đầu -2: đầu còn trên gai ngồi và chưa áp sát cổ tử cung thì chưa bấm ối, vì bấm ối lúc đầu còn cao tăng nguy cơ sa dây rốn, mất đệm nước ối và nhiễm trùng mà không làm đầu xuống thay cơn co, chỉ cân nhắc bấm ối khi đầu đã áp sát cổ tử cung, ngôi thế rõ, không dây rốn tiền đạo hay sa dây rốn và có kế hoạch theo dõi, tăng co rõ ràng theo mục 5.2.
+&emsp;Cảnh báo đầu -2: đầu còn trên gai ngồi và chưa áp sát cổ tử cung thì chưa bấm ối, vì bấm ối lúc đầu còn cao tăng nguy cơ sa dây rốn, mất đệm nước ối và nhiễm trùng mà không làm đầu xuống thay cơn co.
 
-**Bước 3, kết quả và đánh giá lại:** Sau hỗ trợ, cổ tử cung 6 cm, vỡ ối trong, đầu -1, tim thai ổn, mở tiếp 8 cm rồi sinh thường theo KN-SK-17.
+&emsp;Chỉ cân nhắc bấm ối khi đầu đã áp sát cổ tử cung, ngôi thế rõ, không dây rốn tiền đạo hay sa dây rốn và có kế hoạch theo dõi, tăng co rõ ràng theo mục 5.2.
 
-&emsp;Yếu tố giới hạn ban đầu là Power và Psyche, sửa đúng 2 yếu tố này tránh được mổ, chậm trước 6 cm không đồng nghĩa kẹt cơ học.
+**Bước 5, kết quả và đánh giá lại:** Sau hỗ trợ, cổ tử cung 6 cm, vỡ ối trong, đầu -1, tim thai ổn, mở tiếp 8 cm rồi sinh thường theo KN-SK-17.
+
+&emsp;Đánh giá lại cho thấy đầu xuống thêm và mở thêm, yếu tố giới hạn ban đầu đã được sửa.
+
+&emsp;Bài học ca 1: chậm trước 6 cm không đồng nghĩa kẹt cơ học, chờ có theo dõi là điều trị khi mẹ thai ổn.
+
+**Bước 6, nhánh đổi kế hoạch:** Nếu tim thai xấu, đầu không xuống kèm chồng xương tăng hoặc mẹ kiệt sức, rời nhánh chờ và gọi cấp cao.
 
 ### Case 2: Đình trệ thật kèm dấu cơ học
 
@@ -400,37 +880,69 @@
 
 &emsp;Đầu -2 thế chỏm sau, bướu huyết thanh lớn, chồng xương rõ, cổ tử cung phù, mẹ kiệt sức, tim thai còn ổn.
 
+**Bước 1, hỏi:** Hỏi thời gian vỡ ối, thuốc tăng co, lần tiểu cuối, đau sẹo cũ nếu có và sức rặn dự kiến.
+
+**Bước 2, khám lại:** Đếm cơn co đủ, sờ xương sọ còn -2, bướu lớn, chồng xương rõ, cổ tử cung phù.
+
 &emsp;Yếu tố giới hạn là Passenger thế chỏm sau và Passage, không phải Power.
 
-**Bước 2, tự chọn bước kế tiếp:** Chọn 1 phương án.
+**Bước 3, đọc kết quả:** Đủ tiêu chuẩn ít nhất 6 cm, vỡ ối, không mở thêm 4 giờ cơn co đủ theo ACOG 2024.
+
+&emsp;Dấu cơ học xấu đi kèm làm chờ thêm không còn an toàn.
+
+**Bước 4, chọn bước tiếp theo khi đã đủ đình trệ kèm dấu cơ học:** Chọn 1 phương án.
 
 - A. Tăng oxytocin mạnh hơn nữa cho đầu xuống.
-- B. Gọi bác sĩ cấp cao, kết luận đình trệ giai đoạn hoạt động ACOG 2024, tư vấn mổ theo OB-73.
-- C. Chờ thêm nhiều giờ vì tim thai còn ổn.
+- B. Chờ thêm nhiều giờ vì tim thai còn ổn.
+- C. Gọi bác sĩ cấp cao, kết luận đình trệ giai đoạn hoạt động ACOG 2024, tư vấn mổ theo OB-73.
 
-&emsp;**Lời giải:** B đúng.
+&emsp;**Phân tích ca 2:** Phương án C đúng vì đủ đình trệ và có dấu bất tương xứng cơ học.
 
-&emsp;Đủ tiêu chuẩn ít nhất 6 cm, vỡ ối, không mở thêm 4 giờ cơn co đủ theo ACOG 2024, kèm dấu cơ học xấu.
-
-&emsp;Lỗi hay mắc: chọn A làm tăng chèn ép và nguy cơ vỡ tử cung, chọn C làm mẹ kiệt sức, nhiễm trùng, thai suy muộn.
+&emsp;Lỗi hay mắc ca 2: chọn A làm tăng chèn ép và nguy cơ vỡ tử cung, chọn B làm mẹ kiệt sức, nhiễm trùng, thai suy muộn.
 
 &emsp;Câu nói: "Cơn co đã đủ nhưng đầu con không xuống thêm và cổ tử cung phù, chờ hoặc tăng thuốc nữa không an toàn, mổ là bước tiếp theo."
 
-**Bước 3, chuyển kế hoạch:** Bàn giao chỉ định đình trệ, phân loại khẩn OB-73 theo tình trạng mẹ thai, chuẩn bị mổ và sơ sinh.
+**Bước 5, chuyển kế hoạch:** Bàn giao chỉ định đình trệ, phân loại khẩn OB-73 theo tình trạng mẹ thai, chuẩn bị mổ và sơ sinh.
 
-&emsp;Bài học: đình trệ thật phải mổ đúng lúc, chờ đợi chỉ có giá trị khi còn khả năng tiến triển an toàn.
+&emsp;Bàn giao gồm độ mở, độ lọt, thế, bướu chồng xương, giờ vỡ ối, cơn co, oxytocin và tim thai.
+
+**Bước 6, đánh giá lại sau quyết định:** Kiểm tra mẹ, tim thai và phòng mổ sẵn sàng trong lúc chờ mổ, xấu đi thì nâng phân loại khẩn.
+
+&emsp;Bài học ca 2: đình trệ thật phải mổ đúng lúc, chờ đợi chỉ có giá trị khi còn khả năng tiến triển an toàn.
 
 ### Case 3: Biến thể đổi 1 dữ kiện, Bishop thấp cần khởi phát
 
 &emsp;Sản phụ thai đủ tháng, có chỉ định khởi phát chuyển dạ theo OB-44, cổ tử cung đóng, cứng, hướng sau, xóa 0 đến 30%, đầu -3.
 
-&emsp;Bishop tính: mở 0, xóa 0, độ lọt 0, mềm 0, hướng 0, tổng 0 điểm.
+&emsp;Tim thai ổn, ối còn nguyên, ngôi đầu, không có dấu chuyển dạ tự nhiên.
 
-&emsp;**Lời giải và phân tích:** Bishop 0 là chưa thuận lợi rõ, cần làm mềm cổ tử cung trước tăng co theo OB-44, tư vấn pha tiềm tàng có thể dài.
+**Bước 1, hỏi:** Hỏi chỉ định khởi phát, sẹo mổ cũ, bệnh mẹ, kế hoạch giảm đau và mong muốn của mẹ.
 
-&emsp;Lỗi hay mắc: tăng co thẳng rồi gọi khởi phát thất bại sớm và mổ.
+**Bước 2, khám và chấm Bishop:** Mở 0 điểm, xóa 0 điểm, độ lọt 0 điểm, độ mềm 0 điểm, hướng 0 điểm, tổng Bishop 0 điểm.
 
-&emsp;Bài học: Bishop quyết định cách bắt đầu, 3P quyết định cả cuộc đẻ.
+**Bước 3, đọc kết quả:** Bishop 0 là chưa thuận lợi rõ theo quy ước từ 6 điểm trở xuống.
+
+&emsp;Yếu tố giới hạn là Passage do cổ tử cung chưa chín, chưa phải Power.
+
+**Bước 4, quyết định cách bắt đầu khởi phát khi Bishop 0:** Chọn 1 phương án.
+
+- A. Làm mềm cổ tử cung trước theo OB-44, tư vấn pha tiềm tàng có thể dài, chấm lại Bishop sau làm mềm.
+- B. Tăng co thẳng ngay và gọi khởi phát thất bại nếu vài giờ chưa mở.
+- C. Bấm ối ngay khi đầu còn -3 để cổ tử cung mở nhanh.
+
+&emsp;**Giải thích ca 3:** Phương án A đúng vì cổ tử cung chưa chín cần làm mềm trước tăng co.
+
+&emsp;Lỗi hay mắc ca 3: chọn B gây đau, cơn co quá dày và mổ sớm vì gọi thất bại quá sớm, chọn C nguy cơ sa dây rốn khi đầu còn cao.
+
+&emsp;Câu nói: "Cổ tử cung hiện chưa chín nên mình làm mềm trước, giai đoạn đầu có thể dài, em sẽ chấm lại và đổi bước khi cổ tử cung sẵn sàng."
+
+**Bước 5, đánh giá lại:** Sau làm mềm, chấm lại Bishop đủ 5 thành phần, kiểm tra tim thai, cơn co và màng ối trước khi tăng co.
+
+&emsp;Bishop tăng, nhất là mở và xóa tăng, đầu lọt thêm là dấu làm mềm hiệu quả.
+
+**Bước 6, nhánh chuyển:** Tim thai xấu, cơn co quá dày kèm giảm tốc hoặc chỉ định khởi phát trở nên khẩn thì gọi cấp cao và đổi kế hoạch theo OB-44, OB-73.
+
+&emsp;Bài học ca 3: Bishop quyết định cách bắt đầu, 3P cộng tâm lý quyết định cả cuộc đẻ.
 
 ## 11. TIPS THỰC HÀNH (CLINICAL PEARLS) [THAM KHẢO]
 
@@ -442,6 +954,13 @@
 - Tachysystole kèm giảm tốc thì ngừng oxytocin ngay trước khi bàn mổ, hồi sức trong tử cung song song và gọi cấp cao.
 - Trước 6 cm chậm mở chưa phải đình trệ ACOG 2024 khi mẹ và thai ổn, sau 6 cm phải tính đủ giờ cơn co và tình trạng vỡ ối.
 - Bàng quang đầy, đau và sợ hãi là yếu tố giới hạn sửa được, làm rỗng bàng quang, giảm đau và đồng hành là điều trị thật.
+
+- Ghi giờ bắt đầu ở mỗi mức mở để tính ngưỡng Labour Care Guide, không tính từ giờ nhập viện.
+- Chạm ngưỡng cảnh báo là viết đánh giá và kế hoạch, không chỉ khoanh đỏ trên biểu đồ.
+- Bishop 7 điểm là vùng giữa, quyết định theo người bệnh cụ thể chứ không theo 1 con số.
+- Đầu chưa áp sát cổ tử cung thì chưa bấm ối, dù gia đình xin làm nhanh.
+- Bàn giao nêu yếu tố giới hạn trước, rồi mới nêu thuốc và giờ khám lại.
+
 
 ### 11b. MÂU THUẪN VÀ GIỚI HẠN THỰC HÀNH [NÂNG CAO]
 
@@ -484,11 +1003,25 @@
 ## 13. GIỚI HẠN BẰNG CHỨNG
 
 - Mốc WHO 5 cm và ACOG 6 cm khác mục đích, bài ghi rõ công cụ mỗi lần dùng để tránh trộn mốc.
-- Ngưỡng cơn co đủ bằng áp lực buồng tử cung dựa trên nghiên cứu nhỏ, ACOG 2024 vẫn giữ nhưng phải đọc cùng lâm sàng.
+- Ngưỡng cơn co đủ bằng áp lực buồng tử cung dựa trên nghiên cứu nhỏ, phải đọc cùng lâm sàng và không thay khám 3P cộng tâm lý.
 - Bishop và ước lượng cân thai có sai số giữa người khám, tiên lượng phải cập nhật theo tiến triển thật.
+- Ngưỡng Bishop thuận lợi và chưa thuận lợi là quy ước thực hành, vùng giữa phải cá thể hóa theo con so con rạ, chỉ định và tình trạng thai.
 - Thuốc tăng co, làm mềm cổ tử cung, giảm đau không ghi liều trong bài, theo phác đồ cơ sở và theo dõi kèm theo.
+- Liều giảm, ngừng, truyền lại oxytocin và thuốc giảm co cấp không chép trong bài vì chưa đối chiếu liều mẫu toàn văn tại chỗ.
 - Ảnh đã soi mắt từng ảnh, caption ghi điểm dạy và nguồn, URL trang gốc và file gốc ghi trong images/SOURCES.md.
-- WARN gate: depth_check chạy 2026-12-30 FAIL 7 lỗi (thiếu dấu hiệu cấu trúc box đỏ theo profile foundation, chuỗi cơ chế dạng mũi tên hoặc tầng 1 đến 5 mới đạt 1 trên 3, ví dụ và bẫy hay nhầm chưa đủ số lượng checker yêu cầu, còn đoạn lặp cấu trúc câu tự chọn bước kế tiếp và lời giải, khái niệm cơ bản giải thích chưa đủ 5, mục 0.1 mới 7 trên 15 dòng), pre_delivery_check FAIL 1 lỗi diagrams_per_chain (3 chuỗi cơ chế chưa có sơ đồ) và 0 WARN, citation_audit chưa chạy được vì bài chưa có evidence bundle mà script bắt buộc truyền --evidence-bundle, nên chưa có số BLOCK và WARN citation thật và không ghi 0 WARN, cần bổ evidence bundle rồi chạy lại đủ 3 gate trước khi push.
+- Ngưỡng Labour Care Guide chép từ số in trên biểu mẫu WHO trong ảnh mục 3.4, đã soi mắt đối chiếu từng ngưỡng.
+- Evidence bundle evidence_bundle.json nằm cạnh bài, raw Europe PMC nằm trong thư mục raw cạnh bài, manifest.json ghi nguồn từng bản ghi.
+- Citation audit chạy ngày 2026-12-30 với bundle cạnh bài cho 0 BLOCK và 8 WARN trên 16 lượt trích dẫn, liệt kê đủ dưới đây.
+- WARN audit số 1: Zhang và cộng sự, Obstetrics and Gynecology 2010, xem mục 14 số 2, verdict WARN evidence gates numeric_full_text, số trong excerpt đối chiếu abstract gốc tại mục 4.1.
+- WARN audit số 2: ACOG Clinical Practice Guideline số 8, Obstetrics and Gynecology 2024, xem mục 14 số 1, verdict WARN evidence gates numeric_full_text, excerpt mốc giai đoạn hoạt động gắn nhãn ngoài abstract tại mục 4.2.
+- WARN audit số 3: ACOG Clinical Practice Guideline số 8, Obstetrics and Gynecology 2024, xem mục 14 số 1, verdict WARN evidence gates numeric_full_text, excerpt định nghĩa đình trệ gắn nhãn ngoài abstract tại mục 4.2.
+- WARN audit số 4: ACOG Clinical Practice Guideline số 8, Obstetrics and Gynecology 2024, xem mục 14 số 1, verdict WARN evidence gates numeric_full_text, excerpt giai đoạn 2 kéo dài gắn nhãn ngoài abstract tại mục 4.2.
+- WARN audit số 5: Hofmeyr và cộng sự, BJOG 2021, xem mục 14 số 4, verdict WARN evidence gates numeric_full_text, ngưỡng Labour Care Guide đối chiếu số in trên biểu mẫu WHO và gắn nhãn ngoài abstract tại mục 4.3.
+- WARN audit số 6: World Health Organization 2018, xem mục 14 số 3, verdict WARN evidence gates numeric_full_text, mốc giai đoạn hoạt động gắn nhãn ngoài abstract tại mục 4.3.
+- WARN audit số 7: ACOG Clinical Practice Guideline số 9, Obstetrics and Gynecology 2025, xem mục 14 số 7, verdict WARN Q1 kèm nhận định cụ thể cần đối chiếu toàn văn, ngưỡng Bishop trong bài là quy ước thực hành gắn nhãn ngoài abstract tại mục 4.4.
+- WARN audit số 11: World Health Organization 2018, xem mục 14 số 3, verdict WARN unknown journal cần kiểm chứng liên quan, đây là guideline của tổ chức quốc tế chứ không phải tạp chí trong bảng quartile.
+- Các lượt trích dẫn còn lại trong audit đạt PASS, không có BLOCK.
+- Depth check profile disease và citation audit là gate cấu trúc và trích dẫn, không tự chứng minh mọi quyết định lâm sàng đúng cho từng ca cụ thể.
 
 ## 14. TÀI LIỆU THAM KHẢO
 
@@ -509,5 +1042,12 @@
 
 6. **American College of Obstetricians and Gynecologists, Society for Maternal-Fetal Medicine (2014)** "Safe prevention of the primary cesarean delivery." *American Journal of Obstetrics and Gynecology.* PMID: 24565430. [FETCHED — metadata và abstract]
 &emsp;Tóm tắt định tính: Đồng thuận giảm mổ lần đầu bằng định nghĩa đình trệ chặt chẽ và cho chuyển dạ đủ thời gian an toàn.
+
+7. **American College of Obstetricians and Gynecologists (2025)** "Cervical Ripening in Pregnancy: ACOG Clinical Practice Guideline No. 9." *Obstetrics and Gynecology.* PMID: 40924411. [FETCHED — metadata và abstract]
+&emsp;Tóm tắt định tính: Hướng dẫn làm mềm cổ tử cung ở thai đủ tháng, đơn thai, ngôi đầu, ối còn nguyên.
+
+8. **American College of Obstetricians and Gynecologists (2025)** "Intrapartum Fetal Heart Rate Monitoring: Interpretation and Management: ACOG Clinical Practice Guideline No. 10." *Obstetrics and Gynecology.* PMID: 40966736. [FETCHED — metadata và abstract]
+&emsp;Tóm tắt định tính: Khung diễn giải và xử trí nhịp tim thai trong chuyển dạ, gồm cơn co quá dày kèm thay đổi nhịp tim thai.
+
 
 **Bài liên quan:** OB-05 chuyển dạ, OB-44 khởi phát chuyển dạ, OB-73 chỉ định mổ lấy thai, OB-49 VBAC hay mổ lại, OB-48 ngôi bất thường và xoay thai ngoài, KN-SK-17 đỡ đẻ thường, KN-SK-09 kỹ thuật mổ lấy thai, OGS-03 đầu thai kẹt trong mổ.

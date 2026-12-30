@@ -51,6 +51,20 @@
 
 &emsp;Kết quả lành tính chỉ yên tâm khi khớp khám và hình ảnh.
 
+### 0.2. BOX ĐỎ — không trấn an, vào đường chẩn đoán khẩn
+
+> **BOX ĐỎ:** khối cứng bờ không đều hoặc cố định; da cam, da lõm, loét da vú; núm tụt mới hoặc tổn thương chàm loét một bên ở núm; tiết dịch một bên tự chảy lẫn máu; đỏ vú lan nhanh kèm phù da cam; hạch nách cứng cố định.
+>
+> Gặp một dấu trong BOX ĐỎ thì khám hệ thống, chụp hình ảnh chẩn đoán đích và chuyển chuyên khoa vú, không hẹn theo dõi thường và không chờ lịch tầm soát.
+>
+> Câu nói mẫu khi gặp cờ đỏ: “Dấu hiệu này chưa khẳng định ung thư, nhưng đủ để mình kiểm tra nhanh bằng hình ảnh và lấy mẫu mô nếu cần.”
+
+**Checkpoint 1 — tự kiểm tra nhanh:** người bệnh có khối sờ thấy nhưng chưa đến tuổi tầm soát, đi đường nào?
+
+&emsp;Đáp án checkpoint 1: đường chẩn đoán, vì có triệu chứng thì tuổi tầm soát không còn là mốc chờ.
+
+&emsp;Bẫy hay nhầm ở checkpoint 1 là hẹn chụp tầm soát khi đủ tuổi, làm chậm chẩn đoán khối đã sờ thấy.
+
 ## 1. ĐỊNH NGHĨA VÀ PHÂN LOẠI [CỐT LÕI]
 
 ### 1.1. Ba nhóm trình bày
@@ -87,6 +101,44 @@
 
 &emsp;Đau vú đơn thuần thường lành, nhưng đau khu trú kéo dài kèm khối hoặc hình ảnh bất thường vẫn cần đánh giá.
 
+&emsp;Đau vú theo chu kỳ hai bên, không khối khu trú và không cờ đỏ thường thuộc nhóm theo dõi, tư vấn.
+
+&emsp;Đau khu trú một điểm kéo dài cần khám đích và hình ảnh đích tại đúng điểm đau.
+
+&emsp;Khối mới sau mãn kinh luôn cần đánh giá chẩn đoán, không quy cho thay đổi hormone.
+
+&emsp;Khối ở nam giới cần đánh giá chẩn đoán vì ung thư vú nam tuy ít gặp nhưng thường phát hiện muộn.
+
+&emsp;Ví dụ: nam giới có khối cứng sau núm kèm tiết dịch máu thuộc đường chẩn đoán khẩn như nữ giới.
+
+&emsp;Bẫy hay nhầm: nghĩ nam giới không mắc ung thư vú nên chỉ theo dõi khối cứng ở nam.
+
+### 1.4. Phân biệt nhanh các tổn thương hay gặp
+
+| Tổn thương | Gợi ý lâm sàng | Hình ảnh và mô học quyết định gì |
+|---|---|---|
+| U xơ tuyến | Người trẻ, khối tròn, bờ rõ, di động, không đau | Siêu âm khối đặc bờ rõ; lớn nhanh hoặc bờ không rõ thì sinh thiết lõi |
+| Nang đơn thuần | Khối căng, đau thay đổi theo chu kỳ | Siêu âm dịch trống âm, thành mỏng; không cần chọc nếu không đau |
+| Nang phức tạp | Khối còn lại sau chọc hoặc dịch lẫn máu | Cần đánh giá thêm và mô học, không trấn an bằng siêu âm đơn thuần |
+| Thay đổi sợi bọc | Đau, lợn cợn hai bên, thay đổi theo chu kỳ | Hình ảnh loại trừ khối khu trú; đau khu trú kéo dài vẫn đánh giá đích |
+| Viêm, áp xe | Đỏ, nóng, đau, sốt, hay gặp khi cho bú | Siêu âm tìm ổ dịch; dẫn lưu khi có mủ, đánh giá lại sau điều trị |
+| U diệp thể | Khối lớn nhanh, có thể giống u xơ tuyến | Mô học quyết định, vì hình ảnh khó phân biệt chắc với u xơ tuyến |
+| Ung thư biểu mô xâm lấn | Khối cứng, bờ không đều, cố định, có thể kèm hạch | Sinh thiết lõi cho loại mô, độ và thụ thể để lập kế hoạch điều trị |
+| Bệnh Paget núm vú | Đỏ, vảy, loét một bên ở núm và quầng giống chàm | Sinh thiết da núm và hình ảnh tìm ung thư bên dưới |
+| Ung thư viêm | Đỏ lan nhanh, phù da cam, có thể không sờ thấy khối | Sinh thiết lõi mô vú kèm punch da, chuyển chuyên khoa khẩn |
+
+&emsp;Ví dụ: khối tròn di động ở người trẻ gợi u xơ tuyến, nhưng khối lớn nhanh vẫn cần mô học để loại trừ u diệp thể.
+
+&emsp;Ví dụ: khối căng đau trước kinh rồi nhỏ lại sau kinh gợi nang, siêu âm dịch trống âm giúp khẳng định hướng lành.
+
+&emsp;Bẫy hay nhầm: khối đau thường lành nên bỏ qua khối đau khu trú kéo dài kèm hình ảnh bất thường.
+
+&emsp;Bẫy hay nhầm: khối di động là lành tuyệt đối, trong khi ung thư giai đoạn sớm vẫn có thể di động.
+
+**Checkpoint 2 — tự kiểm tra nhanh:** tổn thương núm giống chàm một bên kéo dài, bước quyết định là gì?
+
+&emsp;Đáp án checkpoint 2: sinh thiết da núm kèm hình ảnh vú, vì bệnh Paget giống chàm nhưng là ung thư biểu bì núm.
+
 ## 2. CƠ CHẾ — TỪ SINH LÝ BÌNH THƯỜNG ĐẾN BIẾN CHỨNG [CỐT LÕI]
 
 ### 2.1. Mô vú và hormone
@@ -121,7 +173,23 @@
 
 &emsp;Không đáp ứng ít nhất 1 tuần kháng sinh phù hợp, hoặc đỏ chiếm ít nhất 1/3 vú kèm da cam, là điểm dừng để sinh thiết lõi mô vú, punch da và đánh giá chuyên khoa khẩn, chi tiết ở mục 5.5.
 
-### 2.3. Vì sao cần ba chân?
+### 2.3. Chuỗi cơ chế cần thuộc
+
+&emsp;Chuỗi da cam: tế bào ung thư xâm nhập mạch bạch huyết da → dẫn lưu bạch huyết bị tắc → da phù quanh lỗ chân lông → bề mặt da lõm lỗ chỗ như vỏ cam.
+
+&emsp;Chuỗi núm tụt mới: khối sau núm hoặc xơ hóa ống dẫn → ống dẫn bị co kéo ngắn lại → núm bị kéo vào trong → bất đối xứng núm mới xuất hiện.
+
+&emsp;Chuỗi vú đặc che khối: mô tuyến đặc trắng trên nhũ ảnh → khối cũng trắng trên phim → tương phản khối với nền thấp → nhũ ảnh âm tính vẫn có thể sót khối sờ thấy.
+
+&emsp;Chuỗi viêm che ung thư: viêm và phù mô vú → đau và đỏ chiếm ưu thế → khối thật bị che trong mô phù → hết viêm mà khối còn tồn tại thì phải đánh giá lại như bệnh vú.
+
+&emsp;Chuỗi tiết dịch bệnh lý: tổn thương trong một ống dẫn → dịch tiết vào lòng ống → dịch tự chảy ra một núm, một ống → màu trong như nước hoặc lẫn máu gợi tổn thương cần hình ảnh và mô học.
+
+&emsp;Ví dụ: đỏ vú kèm da cam không cải thiện sau kháng sinh phù hợp gợi tắc bạch huyết da do ung thư viêm hơn là viêm nhiễm khuẩn đơn thuần.
+
+&emsp;Bẫy hay nhầm: da cam chỉ gặp khi có khối lớn, trong khi ung thư viêm có thể không sờ thấy khối rõ.
+
+### 2.4. Vì sao cần ba chân?
 
 &emsp;Khám cho vị trí và tính chất khối.
 
@@ -177,7 +245,91 @@
 
 &emsp;Điểm dừng: khối cứng cố định, da cam, núm tụt mới, tiết dịch máu hoặc hạch cứng thì vào đường chẩn đoán khẩn, không hẹn theo dõi thường.
 
-### 3.3. Chọn hình ảnh
+### 3.3. Cầm tay khám vú — từng động tác, mốc và điểm dừng
+
+&emsp;Chuẩn bị phòng riêng, ánh sáng đủ, giường khám và gối kê vai.
+
+&emsp;Câu nói mẫu mở đầu: “Mình sẽ khám cả hai vú và hai nách, chị thấy đau chỗ nào cứ nói ngay để mình dừng tay.”
+
+&emsp;Hỏi người bệnh có muốn người chứng kiến trong lúc khám không và ghi nhận lựa chọn đó.
+
+&emsp;Tư thế ngồi thứ nhất: hai tay thả lỏng dọc thân, quan sát kích thước, hình dạng và mức đối xứng hai vú.
+
+&emsp;Tư thế ngồi thứ hai: giơ hai tay qua đầu, quan sát da lõm, núm tụt và vùng dưới vú bị kéo căng.
+
+&emsp;Tư thế ngồi thứ ba: hai tay chống hông, ép cơ ngực lớn, quan sát khối cố định vào cơ và da bị co kéo.
+
+&emsp;Nhìn da theo thứ tự: màu da, phù da cam, lõm da, loét, sẹo cũ và vùng đỏ lan.
+
+&emsp;Nhìn núm theo thứ tự: hướng núm, tụt núm mới, vảy, loét, nứt và dịch tự chảy khi chưa bóp.
+
+&emsp;Chuyển sang tư thế nằm ngửa, tay cùng bên đặt sau đầu để mô vú trải phẳng trên thành ngực.
+
+&emsp;Vú lớn thì kê gối mỏng dưới vai cùng bên để mô vú không trượt sang bên.
+
+&emsp;Dùng mặt phẳng ba ngón giữa, không dùng đầu ngón tay chọc vào mô vú.
+
+&emsp;Ấn ba mức lực tại mỗi điểm: nhẹ cho mô nông, vừa cho mô giữa và sâu sát thành ngực.
+
+&emsp;Di chuyển tay theo dải dọc từ xương đòn xuống nếp dưới vú, rồi dịch ngang từng dải cho đến hết vú.
+
+&emsp;Không bỏ đuôi nách chạy về phía nách, vùng sau núm và quầng vú.
+
+&emsp;So sánh hai bên tại cùng vị trí để phân biệt lợn cợn sinh lý hai bên với khối khu trú một bên.
+
+&emsp;Khi sờ thấy khối, dừng lại và mô tả đủ bảy mục: vị trí, kích thước, hình dạng, bờ, mật độ, di động và đau.
+
+&emsp;Vị trí ghi theo giờ đồng hồ và khoảng cách từ núm, ví dụ khối ở vị trí 2 giờ, cách núm 3 cm.
+
+&emsp;Đo kích thước bằng thước hoặc ước lượng bằng hai ngón tay, ghi đơn vị cm rõ ràng.
+
+&emsp;Thử di động khối theo hai chiều vuông góc trên mặt phẳng thành ngực.
+
+&emsp;Thử cố định vào cơ ngực bằng cách yêu cầu người bệnh chống hông ép cơ rồi sờ lại khối.
+
+&emsp;Thử cố định vào da bằng cách véo nhẹ da trên khối xem da có bị kéo lõm theo khối không.
+
+&emsp;Khám hạch nách bằng cách đỡ tay người bệnh thả lỏng, luồn ngón tay vào hõm nách và vuốt dọc thành ngực.
+
+&emsp;Khám hạch dưới đòn và trên đòn hai bên, ghi kích thước, mật độ và cố định của hạch sờ thấy.
+
+&emsp;Chỉ bóp nhẹ núm một lần khi cần xác nhận tiết dịch, ghi bên, số ống và màu dịch.
+
+&emsp;Không bóp lặp lại nhiều lần vì làm đau và tạo dịch nhân tạo gây nhầm lẫn.
+
+&emsp;Kết thúc khám bằng câu tóm tắt cho người bệnh nghe: vị trí khối, dấu cờ đỏ có hay không và bước hình ảnh tiếp theo.
+
+&emsp;Ghi hồ sơ ngay sau khám, không ghi chung chung “vú bình thường” khi đã sờ thấy khối.
+
+&emsp;Ví dụ ghi hồ sơ đúng: khối vú trái vị trí 2 giờ cách núm 3 cm, kích thước 2 cm, cứng, bờ không đều, di động hạn chế, không da cam, hạch nách không sờ thấy.
+
+&emsp;Bẫy hay nhầm: chỉ khám bên có khối mà bỏ bên đối diện và hai nách, làm sót tổn thương đồng thời.
+
+&emsp;Bẫy hay nhầm: khám khi ngồi duy nhất, mô vú sa xuống làm sót khối ở phần trên và đuôi nách.
+
+&emsp;Điểm dừng khám: đau nhiều, da loét chảy máu hoặc áp xe căng thì dừng sờ nắn mạnh, chuyển siêu âm và xử trí cấp tính.
+
+**Checkpoint 3 — tự kiểm tra nhanh:** khối cứng cố định nhưng nhũ ảnh âm tính, kết luận được chưa?
+
+&emsp;Đáp án checkpoint 3: chưa, vì khám nghi ngờ là một chân dương tính, cần siêu âm đích và sinh thiết hoặc chuyển chuyên khoa.
+
+&emsp;OSCE khám vú chấm các mốc: giải thích và xin phép, ba tư thế quan sát, khám nằm đủ toàn bộ vú và đuôi nách, mô tả khối bảy mục, khám hạch hai bên, tóm tắt và hẹn bước tiếp theo.
+
+### 3.4. Bảng chấm OSCE khám vú
+
+| Mốc OSCE | Đạt khi | Chưa đạt khi |
+|---|---|---|
+| Giải thích, xin phép | Nói rõ khám hai vú, hai nách và hỏi người chứng kiến | Khám ngay không giải thích |
+| Quan sát ba tư thế | Tay thả lỏng, giơ cao và chống hông ép cơ ngực | Chỉ nhìn một tư thế ngồi |
+| Khám nằm hệ thống | Tay sau đầu, ba ngón giữa, ba mức lực, đủ đuôi nách | Chọc đầu ngón tay, bỏ đuôi nách |
+| Mô tả khối | Đủ vị trí, kích thước, bờ, mật độ, di động, đau, cố định | Chỉ ghi có khối |
+| Khám hạch | Nách, dưới đòn và trên đòn hai bên | Chỉ khám bên có khối |
+| Tiết dịch núm | Bóp nhẹ một lần, ghi bên, ống và màu dịch | Bóp lặp lại nhiều lần |
+| Kết luận, hẹn | Tóm tắt cờ đỏ, bước hình ảnh và ngày hẹn | Trấn an khi ba chân chưa khớp |
+
+&emsp;Điểm dừng OSCE: bỏ sót cờ đỏ trong BOX ĐỎ hoặc trấn an sai là lỗi nặng dù thao tác tay đúng.
+
+### 3.5. Chọn hình ảnh
 
 ![Kỹ thuật viên đặt vú vào máy nhũ ảnh để ép chụp — điểm dạy: ép vú đúng giúp tách mô và giảm mờ, tầm soát khác nhũ ảnh chẩn đoán tập trung vùng có triệu chứng; nguồn ảnh cơ sở y tế qua Wikimedia Commons](images/01_chup_nhu_anh.jpg)
 
@@ -201,7 +353,7 @@
 
 &emsp;MRI dùng khi nguy cơ cao, ung thư đã biết cần lập kế hoạch, hoặc hình ảnh thường quy không giải quyết được mâu thuẫn.
 
-### 3.4. BI-RADS
+### 3.6. BI-RADS
 
 | BI-RADS | Ý nghĩa | Bước thường gặp |
 |---|---|---|
@@ -221,7 +373,17 @@
 
 &emsp;Không đọc BI-RADS tách khỏi triệu chứng và khám.
 
-### 3.5. U xơ tuyến, nang và viêm áp xe
+&emsp;Ví dụ: BI-RADS 0 chưa phải kết quả cuối, người bệnh cần chụp thêm hoặc siêu âm trước khi kết luận.
+
+&emsp;Ví dụ: BI-RADS 3 ở khối khớp khám thì theo dõi hình ảnh ngắn hạn có hẹn, không sinh thiết ngay và không bỏ hẹn.
+
+&emsp;Bẫy hay nhầm: đọc BI-RADS 1 hoặc 2 là yên tâm tuyệt đối dù khối cứng vẫn sờ thấy rõ.
+
+**Checkpoint 4 — tự kiểm tra nhanh:** BI-RADS 4 và BI-RADS 5 khác nhau ở bước xử trí nào?
+
+&emsp;Đáp án checkpoint 4: cả hai đều cần sinh thiết, BI-RADS 5 kèm chuyển chuyên khoa sớm vì nguy cơ ác tính rất cao.
+
+### 3.7. U xơ tuyến, nang và viêm áp xe
 
 ![Siêu âm vú thấy khối giảm âm bầu dục, bờ không rõ hoàn toàn, trong u xơ tuyến — điểm dạy: bờ không sắc nét là điểm không điển hình, không tự kết luận lành; khối lớn nhanh, không khớp khám hoặc BI-RADS nghi ngờ vẫn cần mô học; nguồn ảnh giáo dục y tế Wikimedia Commons](images/03_sieu_am_u_xo_tuyen.jpg)
 
@@ -241,7 +403,7 @@
 
 ![MRI hai vú, mũi tên chỉ vùng tổn thương ở vú trái trong viêm hạt — điểm dạy: viêm hạt có thể giống ung thư trên khám và hình ảnh, mô học giúp phân biệt khi tổn thương không điển hình hoặc không đáp ứng; nguồn ảnh giáo dục y tế Wikimedia Commons](images/04_mri_viem_hat.jpg)
 
-### 3.6. Tiết dịch núm
+### 3.8. Tiết dịch núm
 
 &emsp;Tiết dịch sinh lý thường hai bên, nhiều ống, chỉ ra khi bóp, màu trắng sữa, vàng hoặc xanh.
 
@@ -259,7 +421,7 @@
 
 &emsp;Tiết sữa ngoài thai kỳ và cho bú cần hỏi thuốc, kinh nguyệt, thai và prolactin theo bối cảnh nội tiết.
 
-### 3.7. Vú thai kỳ và hậu sản
+### 3.9. Vú thai kỳ và hậu sản
 
 &emsp;Vú thai kỳ lớn và đặc, khối dễ bị bỏ qua vì nghĩ thay đổi sinh lý.
 
@@ -278,13 +440,43 @@
 &emsp;Câu nói mẫu: “Đang cho bú vẫn khám và siêu âm được, mình không chờ cai sữa mới đánh giá khối.”
 
 
+### 3.10. Đọc kết quả hình ảnh theo trình tự cầm tay
+
+&emsp;Bước một: kiểm tra đúng người bệnh, đúng bên vú và đúng ngày chụp trên kết quả.
+
+&emsp;Bước hai: đối chiếu vị trí tổn thương trên hình ảnh với vị trí khối ghi khi khám.
+
+&emsp;Bước ba: đọc mô tả tổn thương gồm kích thước, bờ, mật độ, vôi hóa và biến dạng cấu trúc.
+
+&emsp;Bước bốn: đọc phân loại BI-RADS cuối cùng và khuyến cáo bước tiếp theo của bác sĩ hình ảnh.
+
+&emsp;Bước năm: so với phim cũ nếu có, ghi tổn thương mới, ổn định hay lớn lên.
+
+&emsp;Bước sáu: quyết định khớp hay không khớp với khám trước khi thông báo kết luận cho người bệnh.
+
+&emsp;Khối khám rõ mà hình ảnh không thấy tổn thương tương ứng là không khớp, cần siêu âm đích lại.
+
+&emsp;Tổn thương hình ảnh nghi ngờ ở vị trí khác khối khám cần đánh giá cả hai vị trí, không gộp làm một.
+
+&emsp;Vôi hóa nghi ngờ không sờ thấy vẫn cần sinh thiết định vị theo hình ảnh.
+
+&emsp;Hạch nách bất thường trên hình ảnh cần ghi kích thước và cân nhắc lấy mẫu theo chuyên khoa.
+
+&emsp;Ví dụ: khối khám ở vị trí 2 giờ nhưng kết quả chỉ mô tả nang ở vị trí 9 giờ là chưa giải thích được khối khám.
+
+&emsp;Bẫy hay nhầm: chỉ đọc dòng BI-RADS cuối, bỏ mô tả vị trí nên sinh thiết nhầm tổn thương lành bên cạnh.
+
+**Checkpoint 7 — tự kiểm tra nhanh:** hình ảnh lành tính ở vị trí khác khối cứng sờ thấy, đã yên tâm chưa?
+
+&emsp;Đáp án checkpoint 7: chưa, vì tổn thương lành đó không giải thích khối khám, ba chân chưa khớp vị trí.
+
 ## 4. BẰNG CHỨNG & GUIDELINES — CHỈ GIỮ ĐIỂM ĐỔI QUYẾT ĐỊNH [CỐT LÕI]
 
 &emsp;USPSTF 2024 khuyến cáo nhũ ảnh tầm soát mỗi 2 năm cho phụ nữ 40 đến 74 tuổi, mức khuyến cáo B. PMID: 38687503
 
 &emsp;USPSTF kết luận bằng chứng chưa đủ cho tầm soát từ 75 tuổi và cho siêu âm hoặc MRI bổ sung chỉ vì vú đặc.
 
-&emsp;ACOG Clinical Practice Update năm 2025, cập nhật tập trung của Practice Bulletin 179, khuyến cáo người nguy cơ trung bình bắt đầu nhũ ảnh tầm soát ở tuổi 40. PMID: 39388713
+&emsp;ACOG Clinical Practice Update năm 2025, cập nhật tập trung của Practice Bulletin 179, khuyến cáo người nguy cơ trung bình bắt đầu nhũ ảnh tầm soát ở tuổi 40 [NGOÀI ABSTRACT]. PMID: 39388713
 
 &emsp;ACOG tiếp tục khuyến cáo chụp mỗi 1 hoặc 2 năm theo quyết định chung có thông tin, cân lợi ích và hại của chụp hằng năm so với mỗi 2 năm cùng mong muốn của người bệnh.
 
@@ -302,7 +494,51 @@
 
 &emsp;ACR hướng dẫn đánh giá tiết dịch núm bằng hình ảnh theo tính chất dịch và nguy cơ. PMID: 36436958
 
+&emsp;Ví dụ: tiết dịch sinh lý hai bên nhiều ống thường không cần hình ảnh chẩn đoán, tiết dịch bệnh lý một bên tự chảy thì cần hình ảnh theo ACR.
+
+&emsp;Bẫy hay nhầm: dùng xét nghiệm tế bào dịch núm âm tính để loại trừ ung thư ở tiết dịch máu một bên.
+
+**Checkpoint 5 — tự kiểm tra nhanh:** USPSTF 2024 và ACOG 2025 khác nhau chính ở điểm nào?
+
+&emsp;Đáp án checkpoint 5: USPSTF chốt nhũ ảnh mỗi 2 năm ở 40 đến 74 tuổi, ACOG bắt đầu ở 40 tuổi và để khoảng mỗi 1 đến 2 năm qua quyết định chung [NGOÀI ABSTRACT].
+
 &emsp;ACR Appropriateness Criteria về khối vú sờ thấy, cập nhật 2022, đặt ngưỡng hình ảnh chẩn đoán đầu tiên: dưới 30 tuổi siêu âm, 30 đến 39 tuổi siêu âm hoặc nhũ ảnh chẩn đoán, từ 40 tuổi nhũ ảnh chẩn đoán và thường thêm siêu âm đích. PMID: 37236740
+
+### 4.1. Nhận diện nguy cơ cao, không áp lịch trung bình
+
+&emsp;Hỏi tiền sử ung thư vú hoặc buồng trứng ở người thân gần và tuổi khởi phát của họ.
+
+&emsp;Hỏi đột biến gen đã biết trong gia đình và kết quả xét nghiệm gen của chính người bệnh.
+
+&emsp;Hỏi xạ trị vùng ngực khi còn trẻ và sinh thiết vú trước đây có tổn thương không điển hình không.
+
+&emsp;Người nguy cơ cao cần chương trình theo dõi chuyên khoa, không tự áp lịch tầm soát nguy cơ trung bình.
+
+&emsp;MRI vú trong chương trình nguy cơ cao do chuyên khoa chỉ định, kèm tư vấn dương tính giả.
+
+&emsp;Ví dụ: người có đột biến gen nguy cơ cao đã biết cần tư vấn di truyền và kế hoạch theo dõi riêng.
+
+&emsp;Bẫy hay nhầm: áp lịch mỗi 2 năm của nguy cơ trung bình cho người nguy cơ cao chưa được đánh giá chuyên khoa.
+
+&emsp;Ghi rõ yếu tố nguy cơ đã hỏi trong hồ sơ, kể cả khi câu trả lời là không có.
+
+### 4.2. Lợi ích và hại của tầm soát khi tư vấn
+
+&emsp;Lợi ích chính của nhũ ảnh tầm soát là phát hiện ung thư sớm hơn và giảm tử vong ung thư vú.
+
+&emsp;Hại thứ nhất là dương tính giả: bị gọi lại chụp thêm hoặc sinh thiết nhưng kết quả cuối lành tính.
+
+&emsp;Hại thứ hai là chẩn đoán quá mức: phát hiện tổn thương tiến triển rất chậm có thể không gây hại trong đời.
+
+&emsp;Hại thứ ba là lo âu trong thời gian chờ chụp bổ sung và chờ kết quả mô học.
+
+&emsp;Phơi nhiễm tia của nhũ ảnh cần nêu khi tư vấn nhưng không dùng để trì hoãn đường chẩn đoán khi có cờ đỏ.
+
+&emsp;Tư vấn quyết định chung ghi lại lựa chọn của người bệnh sau khi đã nghe cả lợi ích và hại.
+
+&emsp;Ví dụ: người bệnh chọn chụp hằng năm sau khi hiểu gọi lại nhiều hơn là quyết định chung hợp lệ theo lịch ACOG [NGOÀI ABSTRACT].
+
+&emsp;Bẫy hay nhầm: chỉ nói lợi ích, giấu hại dương tính giả, làm người bệnh mất niềm tin khi bị gọi lại.
 
 ## 5. ĐIỀU TRỊ, QUẢN LÝ VÀ THEO DÕI [CỐT LÕI]
 
@@ -325,6 +561,21 @@
 &emsp;Vú đặc cần tư vấn nguy cơ và giới hạn nhũ ảnh, quyết định bổ sung theo chuyên khoa và quy định cơ sở.
 
 &emsp;Từ 75 tuổi, quyết định dựa sức khỏe, tuổi thọ kỳ vọng, bệnh kèm và mong muốn, không tự động dừng hoặc tiếp tục.
+
+
+&emsp;Trước khi hẹn chụp, hỏi người bệnh có khối, tiết dịch, thay đổi da núm hoặc hạch mới không.
+
+&emsp;Có một triệu chứng khu trú mới thì hủy lịch tầm soát thường và chuyển đường chẩn đoán đích.
+
+&emsp;Dặn mang phim và kết quả chụp cũ để bác sĩ hình ảnh so sánh tổn thương ổn định hay mới.
+
+&emsp;Giải thích khả năng bị gọi lại chụp bổ sung ngay từ đầu để giảm lo âu khi nhận thư gọi lại.
+
+&emsp;Ghi nơi nhận kết quả, thời gian dự kiến có kết quả và cách liên lạc khi quá hẹn chưa nhận được.
+
+&emsp;Ví dụ: kết quả BI-RADS 0 cần chụp thêm không đồng nghĩa ung thư, nhưng phải hoàn chỉnh đánh giá đúng hẹn.
+
+&emsp;Bẫy hay nhầm: hẹn tầm soát cho người đang có tiết dịch máu vì nghĩ nhũ ảnh tầm soát cũng chụp được vú.
 
 ### 5.2. Tự nhận biết vú, không tự khám thay tầm soát
 
@@ -393,7 +644,29 @@
 
 &emsp;Viêm hạt, lao vú và viêm quanh ống có thể giống ung thư, cần mô học và nuôi cấy khi không điển hình.
 
-### 5.6. Chuyển tuyến khẩn
+### 5.6. Đánh giá lại sau mỗi bước xử trí
+
+&emsp;Sau chọc hút nang, sờ lại xem khối còn tồn tại không và ghi màu dịch hút ra.
+
+&emsp;Ví dụ: nang xẹp hoàn toàn sau chọc, dịch trong và không còn khối thì theo dõi thường quy kèm dặn dấu quay lại.
+
+&emsp;Ví dụ: dịch hút lẫn máu hoặc khối còn lại sau chọc thì không kết thúc, cần hình ảnh bổ sung và mô học.
+
+&emsp;Sau dẫn lưu áp xe, hẹn đánh giá lại gần để kiểm tra ổ dịch còn lại và vùng đỏ thu hẹp hay lan thêm.
+
+&emsp;Sau sinh thiết lõi, ghi ngày trả kết quả, người thông báo và cách liên lạc trước khi người bệnh rời cơ sở.
+
+&emsp;Khi kết quả mô học về, đối chiếu ba chân một lần nữa trước khi thông báo kết luận cuối.
+
+&emsp;Bẫy hay nhầm: trả kết quả sinh thiết lành tính qua điện thoại mà không đối chiếu vị trí lấy mẫu với hình ảnh nghi ngờ.
+
+&emsp;Bẫy hay nhầm: hẹn theo dõi BI-RADS 3 nhưng không ghi ngày cụ thể và không dặn dấu quay lại sớm.
+
+**Checkpoint 6 — tự kiểm tra nhanh:** sinh thiết lõi lành tính nhưng hình ảnh BI-RADS 5, bước tiếp theo là gì?
+
+&emsp;Đáp án checkpoint 6: hội chẩn hình ảnh và bệnh học, xem lại vị trí lấy mẫu và lấy mẫu lại, vì ba chân không khớp.
+
+### 5.7. Chuyển tuyến khẩn
 
 &emsp;Chuyển khẩn khi khối cứng cố định, da cam, loét, núm tụt mới, tiết dịch máu, Paget nghi ngờ, hạch cứng hoặc BI-RADS 4, 5.
 
@@ -408,6 +681,34 @@
 &emsp;Không nói “chắc chắn lành” khi chưa đủ ba chân.
 
 &emsp;Không nói “chắc chắn ung thư” trước mô bệnh học.
+
+### 5.8. Hồ sơ chuyển tuyến và bàn giao không sót
+
+&emsp;Ghi lý do chuyển tuyến bằng một câu rõ: khối cứng, tiết dịch máu, da cam, Paget nghi ngờ hay BI-RADS nghi ngờ.
+
+&emsp;Ghi thời gian phát hiện triệu chứng và thay đổi kích thước khối theo lời người bệnh.
+
+&emsp;Ghi mô tả khám đầy đủ bảy mục của khối và tình trạng hạch hai bên.
+
+&emsp;Ghi thai kỳ, cho bú, mãn kinh, thuốc hormone và thuốc chống đông đang dùng.
+
+&emsp;Ghi dị ứng thuốc tê và bệnh kèm ảnh hưởng thủ thuật sinh thiết.
+
+&emsp;Đính kèm hình ảnh gốc, kết quả đọc BI-RADS và kết quả mô học nếu đã có.
+
+&emsp;Ghi rõ đã thông báo gì cho người bệnh và điều gì chưa khẳng định được.
+
+&emsp;Ghi ngày hẹn tại cơ sở nhận và số liên lạc khi người bệnh không đến đúng hẹn.
+
+&emsp;Người chuyển tuyến chịu trách nhiệm kiểm tra người bệnh đã đến nơi nhận hay chưa.
+
+&emsp;Ví dụ: giấy chuyển chỉ ghi “khối vú, xin khám” là thiếu vị trí, cờ đỏ và hình ảnh, làm chậm phân luồng.
+
+&emsp;Bẫy hay nhầm: chuyển tuyến xong là hết trách nhiệm, trong khi kết quả sinh thiết chưa có người thông báo.
+
+**Checkpoint 8 — tự kiểm tra nhanh:** hồ sơ chuyển tuyến khối vú tối thiểu phải có những mục nào?
+
+&emsp;Đáp án checkpoint 8: lý do chuyển, mô tả khám và vị trí khối, hình ảnh gốc kèm BI-RADS, mô học nếu có, thai kỳ và cho bú, thuốc chống đông, ngày hẹn và người liên lạc.
 
 ## 6. LƯU ĐỒ QUYẾT ĐỊNH LÂM SÀNG [CỐT LÕI]
 
@@ -438,6 +739,16 @@ Người bệnh đến vì vú
 - Dùng siêu âm hoặc tự khám thay nhũ ảnh tầm soát.
 - Không thông báo kết quả sinh thiết và không ghi người chịu trách nhiệm.
 
+- Sai lầm đưa khối vào lịch tầm soát làm chậm chẩn đoán vì tầm soát dành cho người không triệu chứng.
+- Sai lầm trấn an vì trẻ tuổi bỏ qua cờ đỏ khám và hình ảnh nghi ngờ.
+- Sai lầm tin nhũ ảnh âm tính tuyệt đối bỏ qua khối cứng và vú đặc che khối.
+- Sai lầm bỏ hẹn BI-RADS 3 biến theo dõi ngắn hạn thành bỏ sót tổn thương tiến triển.
+- Sai lầm bôi thuốc chàm kéo dài làm chậm sinh thiết bệnh Paget núm vú.
+- Sai lầm lặp kháng sinh cho đỏ vú tồn tại làm chậm chẩn đoán ung thư viêm.
+- Sai lầm tin tế bào học âm tính bỏ qua giới hạn không thấy cấu trúc mô.
+- Sai lầm mổ rộng trước sinh thiết làm khó đánh giá bờ, hạch và điều trị bổ trợ.
+- Sai lầm dùng tự khám thay nhũ ảnh làm người bệnh tưởng đã được tầm soát đầy đủ.
+
 ## 8. BẢNG THUỐC, LIỀU, MỐC VÀ ĐIỂM DỪNG
 
 | Mốc | Hành động | Điểm dừng |
@@ -453,6 +764,24 @@ Người bệnh đến vì vú
 &emsp;Thuốc giảm đau, kháng sinh viêm vú và thuốc nội tiết phải theo chẩn đoán, dị ứng, thai kỳ, cho bú và phác đồ cơ sở.
 
 &emsp;Không dùng hormone hoặc thuốc bôi da kéo dài để che tổn thương chưa chẩn đoán.
+
+### 8.1. Cách dùng bảng mốc tại phòng khám
+
+&emsp;Đọc bảng mốc theo thứ tự: triệu chứng trước, tuổi tầm soát sau.
+
+&emsp;Có triệu chứng khu trú thì mốc tuổi tầm soát không còn quyết định bước đi.
+
+&emsp;BI-RADS quyết định bước hình ảnh tiếp theo nhưng không xóa dấu cờ đỏ khi khám.
+
+&emsp;Mốc sinh thiết ung thư viêm tính từ đáp ứng kháng sinh phù hợp và mức lan đỏ, da cam.
+
+&emsp;Ngưỡng tuổi hình ảnh khối sờ thấy là điểm bắt đầu, chuyên khoa hình ảnh quyết định phối hợp thêm.
+
+&emsp;Ghi mốc đã áp dụng vào hồ sơ để người khám sau hiểu lý do hẹn hoặc chuyển tuyến.
+
+&emsp;Ví dụ: ghi “BI-RADS 3, khớp khám, hẹn hình ảnh sau 6 tháng, đã dặn dấu quay lại” rõ hơn ghi “theo dõi” chung chung.
+
+&emsp;Bẫy hay nhầm: dùng bảng mốc như lệnh cứng cho mọi người, bỏ qua thai kỳ, nguy cơ cao và không khớp ba chân.
 
 ## 9. ÁP DỤNG TẠI VIỆT NAM [CỐT LÕI]
 
@@ -470,55 +799,177 @@ Người bệnh đến vì vú
 
 &emsp;Không hứa tầm soát miễn phí hoặc lịch chụp nếu chưa xác nhận chương trình địa phương.
 
+### 9.1. Lộ trình thực tế theo tuyến cơ sở
+
+&emsp;Tuyến chưa có nhũ ảnh: khám hệ thống, siêu âm nếu có và chuyển cơ sở có nhũ ảnh chẩn đoán khi có cờ đỏ.
+
+&emsp;Không giữ người bệnh cờ đỏ tại tuyến thiếu hình ảnh chỉ để theo dõi thêm nhiều đợt.
+
+&emsp;Giấy chuyển ghi vị trí khối theo giờ đồng hồ, khoảng cách núm, kích thước và dấu cờ đỏ.
+
+&emsp;Kèm theo hình ảnh đã chụp và kết quả sinh thiết nếu có, tránh chụp lại không cần thiết.
+
+&emsp;Tuyến có nhũ ảnh nhưng chưa có sinh thiết lõi: chụp chẩn đoán, phân loại BI-RADS và hẹn sinh thiết tại cơ sở thực hiện được.
+
+&emsp;BI-RADS 4 hoặc 5 cần lịch sinh thiết cụ thể, không trả người bệnh về chờ không hẹn.
+
+&emsp;Người bệnh ở xa cần gộp khám, hình ảnh và sinh thiết trong cùng đợt đi khi cơ sở sắp xếp được.
+
+&emsp;Ghi số điện thoại liên lạc được và người thân dự phòng trước khi người bệnh rời phòng khám.
+
+&emsp;Ví dụ: người bệnh BI-RADS 0 cần chụp bổ sung, hẹn ngày cụ thể và giải thích đây là bước hoàn chỉnh đánh giá, chưa phải kết luận ung thư.
+
+&emsp;Bẫy hay nhầm: hứa lịch chụp hoặc miễn phí chương trình địa phương khi chưa xác nhận thực tế tại cơ sở.
+
+### 9.2. Giải thích sinh thiết cho người bệnh sợ hãi
+
+&emsp;Giải thích sinh thiết lõi dùng kim lấy mẫu mô nhỏ dưới gây tê tại chỗ và hướng dẫn hình ảnh.
+
+&emsp;Mẫu mô giúp biết bản chất khối, loại ung thư và thụ thể nếu ác tính, để lập kế hoạch đúng.
+
+&emsp;Nói rõ sinh thiết không làm ung thư lan theo cách người bệnh thường lo sợ.
+
+&emsp;Dặn sau thủ thuật: chườm lạnh, theo dõi chảy máu, bầm, sốt và đau tăng.
+
+&emsp;Hẹn ngày trả kết quả và tên người thông báo ngay tại buổi sinh thiết.
+
+&emsp;Ví dụ: người bệnh từ chối sinh thiết vì sợ lan bệnh cần được nghe giải thích, gặp chuyên khoa và ghi nhận quyết định sau tư vấn.
+
+&emsp;Bẫy hay nhầm: mổ lấy toàn bộ khối nghi ung thư thay sinh thiết lõi vì người bệnh muốn lấy hết một lần.
+
 ## 10. CASE LÂM SÀNG — CA DIỄN TIẾN [NÂNG CAO]
 
-### 10.1. Khối không đau ở phụ nữ 46 tuổi
+### Case 1 — Khối không đau ở phụ nữ 46 tuổi
 
-&emsp;Bệnh nhân 46 tuổi sờ thấy khối vú trái 2 cm, cứng, bờ không đều, di động hạn chế.
+&emsp;Hỏi bệnh: bệnh nhân 46 tuổi tự sờ thấy khối vú trái khoảng 2 tháng, khối lớn dần, không đau.
 
-&emsp;Không đau, không tiết dịch, chưa chụp nhũ ảnh.
+&emsp;Không tiết dịch núm, không sốt, không chấn thương, chưa từng chụp nhũ ảnh.
 
-&emsp;Khám không thấy da cam, hạch nách không rõ.
+&emsp;Kinh nguyệt còn đều, không dùng thuốc hormone, gia đình không ghi nhận ung thư vú.
 
-**Tự chọn bước kế tiếp:**
-- A. Hẹn nhũ ảnh tầm soát sau 1 năm.
-- B. Khám hệ thống, nhũ ảnh chẩn đoán và siêu âm đích, sinh thiết lõi nếu nghi ngờ.
-- C. Kháng sinh 2 tuần.
-- D. Tự khám lại sau 3 chu kỳ kinh.
+&emsp;Khám: khối vú trái vị trí 2 giờ cách núm 3 cm, kích thước khoảng 2 cm.
 
-&emsp;Lời giải: B.
+&emsp;Khối cứng, bờ không đều, di động hạn chế, không da cam, núm không tụt.
 
-&emsp;Có triệu chứng và cờ đỏ nên vào đường chẩn đoán, không phải tầm soát.
+&emsp;Hạch nách hai bên không sờ thấy rõ, vú phải không sờ thấy khối khu trú.
 
-&emsp;Lỗi hay mắc là trấn an vì không đau và chưa có hạch.
+**Tự chọn bước kế tiếp — khối cứng không đau:**
+- A. Hẹn nhũ ảnh tầm soát sau 1 năm khi đến lịch thường quy.
+- B. Khám hệ thống đã xong, chụp nhũ ảnh chẩn đoán kèm siêu âm đích và sinh thiết lõi nếu hình ảnh nghi ngờ.
+- C. Kê kháng sinh 2 tuần rồi khám lại xem khối có nhỏ không.
+- D. Dặn tự khám lại sau 3 chu kỳ kinh rồi mới quyết định.
 
-### 10.2. Kết quả hình ảnh và mô học
+&emsp;Lời giải Case 1: đáp án B, vì có triệu chứng kèm cờ đỏ nên vào đường chẩn đoán, không phải tầm soát.
 
-&emsp;Nhũ ảnh và siêu âm cho tổn thương BI-RADS 4C.
+&emsp;Phân tích lựa chọn sai: hẹn tầm soát và chờ chu kỳ đều trì hoãn chẩn đoán khối cứng bờ không đều.
 
-&emsp;Sinh thiết lõi cho ung thư biểu mô xâm lấn.
+&emsp;Kháng sinh không có chỉ định vì không có dấu viêm nhiễm khuẩn.
 
-&emsp;Bước tiếp theo là chuyển chuyên khoa vú, đánh giá hạch, giai đoạn và thụ thể, không mổ rộng ngay tại tuyến không có kế hoạch.
+&emsp;Lỗi hay mắc ở Case 1 là trấn an vì khối không đau và chưa sờ thấy hạch.
 
-&emsp;Thông báo tin rõ ràng, cho bệnh nhân thời gian hỏi và người thân tham gia nếu bệnh nhân muốn.
+&emsp;Kết quả diễn tiến: nhũ ảnh và siêu âm cho tổn thương BI-RADS 4C tại đúng vị trí khối sờ thấy.
 
-### 10.3. Ca đối chứng tiết dịch núm
+&emsp;Sinh thiết lõi dưới siêu âm cho ung thư biểu mô xâm lấn, ba chân khám, hình ảnh và mô học khớp nhau.
 
-&emsp;Bệnh nhân 38 tuổi tiết dịch máu một bên, tự chảy, không sờ thấy khối.
+&emsp;Bước tiếp theo là chuyển chuyên khoa vú đánh giá hạch, giai đoạn và thụ thể, không mổ rộng tại tuyến chưa có kế hoạch.
 
-&emsp;Siêu âm chưa thấy tổn thương rõ.
+&emsp;Đánh giá lại: ghi người thông báo kết quả, hẹn chuyên khoa cụ thể và dặn người bệnh mang theo hình ảnh gốc.
 
-**Tự chọn bước kế tiếp:**
-- A. Trấn an vì không có khối.
-- B. Xét nghiệm tế bào dịch âm tính thì kết thúc.
-- C. Hình ảnh chẩn đoán bổ sung và chuyển chuyên khoa vú đánh giá ống dẫn, sinh thiết khi chỉ định.
-- D. Bóp núm mỗi ngày để dịch thoát ra.
+&emsp;Câu nói mẫu thông báo: “Kết quả mô học cho thấy ung thư vú, mình sẽ chuyển chị đến chuyên khoa vú để đánh giá giai đoạn và bàn kế hoạch điều trị.”
 
-&emsp;Lời giải: C.
+### Case 2 — Tiết dịch máu một bên, không sờ thấy khối
 
-&emsp;Tiết dịch máu một bên tự chảy là bệnh lý dù không sờ thấy khối.
+&emsp;Hỏi bệnh: bệnh nhân 38 tuổi thấy vết máu trên áo lót bên phải khoảng 1 tháng.
 
-&emsp;Lỗi hay mắc là dùng tế bào dịch âm tính để loại trừ ung thư.
+&emsp;Dịch tự chảy, không cần bóp, chỉ một bên và dường như một ống.
+
+&emsp;Không đau vú, không sốt, không đang cho bú, kinh nguyệt đều.
+
+&emsp;Khám: hai vú không sờ thấy khối khu trú, núm phải có dịch hồng lẫn máu khi bóp nhẹ một lần.
+
+&emsp;Da và núm không loét, không tụt núm mới, hạch nách không sờ thấy.
+
+**Tự chọn bước kế tiếp — tiết dịch máu một bên:**
+- A. Trấn an vì không sờ thấy khối và tuổi còn trẻ.
+- B. Xét nghiệm tế bào dịch núm, nếu âm tính thì kết thúc đánh giá.
+- C. Chụp hình ảnh chẩn đoán đích vùng sau quầng và chuyển chuyên khoa vú đánh giá ống dẫn, sinh thiết khi có chỉ định.
+- D. Dặn bóp núm mỗi ngày để dịch thoát hết rồi theo dõi tại nhà.
+
+&emsp;Lời giải Case 2: đáp án C, vì tiết dịch máu một bên tự chảy là tiết dịch bệnh lý dù không sờ thấy khối.
+
+&emsp;Phân tích lựa chọn sai: tế bào dịch âm tính không loại trừ ung thư và bóp núm lặp lại làm đau, tạo dịch nhân tạo.
+
+&emsp;Lỗi hay mắc ở Case 2 là dùng tuổi trẻ và khám không khối để trấn an sai.
+
+&emsp;Kết quả diễn tiến: siêu âm sau quầng thấy giãn ống kèm tổn thương nhỏ trong ống, hình ảnh được phân loại nghi ngờ.
+
+&emsp;Chuyên khoa vú sinh thiết tổn thương dưới hướng dẫn hình ảnh để có mô học khẳng định bản chất.
+
+&emsp;Đánh giá lại: nếu mô học lành nhưng tiết dịch máu vẫn tiếp diễn, vẫn cần chuyên khoa quyết định lấy thêm mô hoặc phẫu thuật ống dẫn.
+
+&emsp;Điểm chuyển tuyến của Case 2 là ngay khi xác định tiết dịch bệnh lý, không chờ dịch tự hết.
+
+### Case 3 — Đỏ vú khi cho bú không cải thiện
+
+&emsp;Hỏi bệnh: bệnh nhân 29 tuổi, hậu sản 6 tuần, đang cho bú, vú trái đỏ đau kèm sốt nhẹ.
+
+&emsp;Đã uống kháng sinh phù hợp tại cơ sở ban đầu nhưng sau 1 tuần vùng đỏ không thu hẹp.
+
+&emsp;Khám: đỏ lan hơn một phần ba bề mặt vú trái, da phù kiểu da cam, núm dẹt hơn bên phải.
+
+&emsp;Sờ không rõ khối khu trú vì mô vú phù, hạch nách trái sờ thấy, cứng vừa.
+
+&emsp;Siêu âm không thấy ổ áp xe khu trú để dẫn lưu.
+
+**Tự chọn bước kế tiếp — đỏ vú cho bú không cải thiện:**
+- A. Chuyển chuyên khoa vú khẩn, sinh thiết lõi mô vú kèm punch da vùng đỏ để loại trừ ung thư viêm.
+- B. Đổi kháng sinh đợt nữa và hẹn 2 tuần sau khám lại.
+- C. Dặn ngừng cho bú hoàn toàn rồi theo dõi tại nhà.
+- D. Chườm ấm và xoa bóp mạnh vùng đỏ cho tan sữa.
+
+&emsp;Lời giải Case 3: đáp án A, vì đỏ kèm da cam không đáp ứng ít nhất 1 tuần kháng sinh phù hợp là mốc sinh thiết loại trừ ung thư viêm [NGOÀI ABSTRACT].
+
+&emsp;Phân tích lựa chọn sai: lặp kháng sinh chờ đợi làm chậm chẩn đoán ung thư viêm, xoa bóp mạnh gây đau và tổn thương mô phù.
+
+&emsp;Lỗi hay mắc ở Case 3 là nghĩ đang cho bú thì đỏ vú luôn là viêm nhiễm khuẩn.
+
+&emsp;Kết quả diễn tiến: sinh thiết lõi và punch da được lấy tại chuyên khoa, hình ảnh vú được chụp bổ sung theo chỉ định.
+
+&emsp;Nếu mô học khẳng định ung thư viêm, người bệnh vào đường điều trị đa mô thức tại chuyên khoa ung thư vú.
+
+&emsp;Nếu mô học không thấy ung thư nhưng lâm sàng vẫn điển hình, punch da âm tính không loại trừ và cần hội chẩn lấy mẫu lại.
+
+&emsp;Đánh giá lại hằng ngày trong lúc chờ mô học: vùng đỏ lan thêm, sốt cao hoặc đau tăng thì quay lại cấp cứu ngay.
+
+### Case 4 — Người không triệu chứng hỏi lịch tầm soát
+
+&emsp;Hỏi bệnh: bệnh nhân 42 tuổi, không khối, không tiết dịch, không thay đổi da núm.
+
+&emsp;Gia đình không có ung thư vú hoặc buồng trứng, chưa biết đột biến gen, không xạ trị ngực khi trẻ.
+
+&emsp;Khám vú và hạch hai bên không ghi nhận khối khu trú hay cờ đỏ.
+
+&emsp;Người bệnh lo lắng và hỏi có nên siêu âm toàn vú mỗi 6 tháng thay nhũ ảnh không.
+
+**Tự chọn bước kế tiếp — hỏi lịch tầm soát:**
+- A. Siêu âm toàn vú mỗi 6 tháng thay nhũ ảnh vì sợ tia xạ.
+- B. Không tầm soát gì vì khám tay bình thường.
+- C. MRI vú hằng năm vì lo lắng nhiều.
+- D. Tư vấn nhũ ảnh tầm soát theo USPSTF 2024 mỗi 2 năm ở 40 đến 74 tuổi, hoặc lịch ACOG 2025 bắt đầu ở 40 tuổi mỗi 1 đến 2 năm qua quyết định chung.
+
+&emsp;Lời giải Case 4: đáp án D, vì người không triệu chứng nguy cơ trung bình thuộc đường tầm soát và nhũ ảnh là phương tiện chính.
+
+&emsp;Phân tích lựa chọn sai: siêu âm thay nhũ ảnh và MRI thường quy không phải khuyến cáo cho nguy cơ trung bình, khám tay bình thường không thay tầm soát.
+
+&emsp;Lỗi hay mắc ở Case 4 là hứa nhũ ảnh phát hiện mọi ung thư hoặc bỏ qua hại dương tính giả khi tư vấn.
+
+&emsp;Kết quả diễn tiến: người bệnh chọn lịch chụp sau khi nghe lợi ích giảm tử vong và hại gọi lại, sinh thiết lành, chẩn đoán quá mức.
+
+&emsp;Ghi quyết định chung, ngày chụp, nơi nhận kết quả và cách liên lạc khi kết quả cần chụp bổ sung.
+
+&emsp;Đánh giá lại: xuất hiện khối mới, tiết dịch máu hoặc da thay đổi trước lịch chụp thì chuyển ngay đường chẩn đoán.
+
+&emsp;Câu nói mẫu tư vấn: “Chụp mỗi 2 năm cân bằng lợi ích và dương tính giả, chụp hằng năm có thể phát hiện sớm hơn một số ca nhưng gọi lại nhiều hơn.”
 
 ## 11. TIPS THỰC HÀNH (CLINICAL PEARLS) [THAM KHẢO]
 
@@ -533,6 +984,30 @@ Người bệnh đến vì vú
 - Ghi người thông báo kết quả sinh thiết.
 - Không trấn an sai và không khẳng định ung thư trước mô học.
 
+- Ghi vị trí khối theo giờ đồng hồ và khoảng cách núm để hình ảnh đích đúng chỗ.
+- Đỏ vú không cải thiện sau kháng sinh phù hợp là mốc sinh thiết, không lặp kháng sinh chờ đợi.
+- Mang phim cũ khi chụp lại giúp so sánh và giảm gọi lại không cần thiết.
+
+### 11.1. Câu nói mẫu dùng ngay tại phòng khám
+
+&emsp;Khi giải thích ba chân: “Khám, hình ảnh và mô học phải khớp nhau mình mới kết luận chắc được.”
+
+&emsp;Khi hẹn theo dõi BI-RADS 3: “Tổn thương nhiều khả năng lành, mình hẹn chụp lại đúng ngày và chị quay lại sớm nếu khối lớn lên.”
+
+&emsp;Khi chỉ định sinh thiết: “Lấy mẫu mô nhỏ giúp biết bản chất khối, kết quả này quyết định hướng điều trị.”
+
+&emsp;Khi gặp tiết dịch máu: “Dịch máu một bên cần kiểm tra ống dẫn bằng hình ảnh, mình không chờ dịch tự hết.”
+
+&emsp;Khi gặp đỏ vú không cải thiện: “Vùng đỏ chưa đáp ứng thuốc, mình cần sinh thiết để loại trừ nguyên nhân nguy hiểm.”
+
+&emsp;Khi tư vấn tầm soát: “Chụp tầm soát giúp phát hiện sớm, nhưng cũng có thể bị gọi lại chụp thêm dù cuối cùng lành tính.”
+
+&emsp;Khi chưa có mô học: “Mình chưa khẳng định lành hay ung thư cho đến khi có kết quả mô học khớp với hình ảnh.”
+
+&emsp;Ví dụ: câu nói mẫu ngắn, rõ bước tiếp theo và ngày hẹn giúp người bệnh không tự diễn giải kết quả một mình.
+
+&emsp;Bẫy hay nhầm: nói “không sao đâu” trước khi ba chân khớp, tạo trấn an sai khó sửa về sau.
+
 ## 12. TÓM TẮT — 10 ĐIỂM CẦN NHỚ [CỐT LÕI]
 
 1. Đánh giá vú bằng ba chân khám, hình ảnh và mô bệnh học.
@@ -545,6 +1020,26 @@ Người bệnh đến vì vú
 8. USPSTF 2024: nhũ ảnh mỗi 2 năm ở 40 đến 74 tuổi nguy cơ trung bình.
 9. ACOG 2025: bắt đầu tầm soát ở 40 tuổi, chụp mỗi 1 đến 2 năm theo quyết định chung lợi ích, hại.
 10. Tự khám không thay tầm soát và không trấn an khi ba chân không khớp.
+11. Đỏ vú kèm da cam không đáp ứng kháng sinh phù hợp là mốc sinh thiết loại trừ ung thư viêm.
+12. Hồ sơ chuyển tuyến ghi đủ vị trí khối, BI-RADS, mô học, ngày hẹn và người thông báo kết quả.
+
+### 12.1. Tự kiểm tra cuối bài trước khi áp dụng
+
+&emsp;Người bệnh có triệu chứng hay không triệu chứng, đường chẩn đoán hay tầm soát đã chọn đúng chưa.
+
+&emsp;Khám đã đủ ba tư thế quan sát, khám nằm toàn bộ vú, đuôi nách và hạch hai bên chưa.
+
+&emsp;Khối đã được mô tả đủ vị trí, kích thước, bờ, mật độ, di động, đau và cố định chưa.
+
+&emsp;Hình ảnh đã đúng đích vị trí khám và đã đọc BI-RADS kèm khuyến cáo chưa.
+
+&emsp;Ba chân khám, hình ảnh và mô học đã khớp vị trí và bản chất chưa.
+
+&emsp;Kết quả sinh thiết đã có người thông báo và ngày hẹn cụ thể chưa.
+
+&emsp;Dấu quay lại sớm đã dặn bằng lời rõ ràng cho người bệnh chưa.
+
+&emsp;Ví dụ: thiếu một mục trong danh sách tự kiểm tra cuối bài là điểm dừng để bổ sung trước khi kết thúc buổi khám.
 
 ## 13. GIỚI HẠN BẰNG CHỨNG
 
@@ -557,6 +1052,26 @@ Người bệnh đến vì vú
 &emsp;WARN 4 — Nguy cơ ác tính theo BI-RADS là khoảng nguy cơ của hệ thống phân loại, nguy cơ cá nhân còn phụ thuộc khám, tiền sử và chất lượng lấy mẫu sinh thiết.
 
 &emsp;Ảnh nhũ ảnh, siêu âm và MRI là ảnh giáo dục y tế, không thay đọc phim gốc và hội chẩn chuyên khoa.
+
+&emsp;WARN 5 — Chi tiết tuổi bắt đầu và khoảng chụp của ACOG 2025 không nằm trong abstract PubMed đã đối chiếu nên đã gắn nhãn [NGOÀI ABSTRACT] tại chỗ dạy.
+
+&emsp;WARN 6 — Tiêu chí định lượng của ung thư viêm gồm mức lan đỏ, thời gian khởi phát và mốc đáp ứng kháng sinh không nằm trong abstract đồng thuận đã đối chiếu nên đã gắn nhãn [NGOÀI ABSTRACT] tại chỗ dạy.
+
+&emsp;WARN 7 — Ngưỡng nguy cơ ác tính theo BI-RADS lấy từ hệ thống phân loại của ACR, không kèm PMID trong bài, nguy cơ cá nhân còn phụ thuộc khám và chất lượng lấy mẫu.
+
+&emsp;Bài không dạy liều kháng sinh, giảm đau hay nội tiết cụ thể vì lựa chọn thuốc phụ thuộc chẩn đoán, dị ứng, thai kỳ, cho bú và phác đồ cơ sở.
+
+&emsp;Kết quả citation_audit ngày 2026-12-30: 10 lượt trích dẫn, 5 đạt, 5 WARN, 0 BLOCK; toàn bộ WARN liệt kê ngay dưới đây.
+
+&emsp;WARN audit 1 — USPSTF, JAMA 2024, xem §14 mục 1: Q1 kèm nhận định cụ thể theo năm, cần đối chiếu toàn văn khi dùng số chi tiết ngoài abstract.
+
+&emsp;WARN audit 2 — ACOG Clinical Practice Update, Obstetrics and Gynecology 2025, xem §14 mục 3: Q1 kèm nhận định cụ thể theo năm, chi tiết tuổi bắt đầu ngoài abstract đã gắn nhãn tại chỗ dạy.
+
+&emsp;WARN audit 3 — ACR khối vú sờ thấy, Journal of the American College of Radiology 2023, xem §14 mục 4: Q2 kèm nhận định cụ thể theo năm, ngưỡng tuổi đối chiếu abstract và cần bảng biến thể đầy đủ cho tình huống sau hình ảnh đầu tiên.
+
+&emsp;WARN audit 4 — ACOG Clinical Practice Update, Obstetrics and Gynecology 2025, xem §14 mục 3, lượt trích dẫn thứ hai trong §14: cùng giới hạn ngoài abstract như WARN audit 2.
+
+&emsp;WARN audit 5 — ACR khối vú sờ thấy, Journal of the American College of Radiology 2023, xem §14 mục 4, lượt trích dẫn thứ hai trong §14: cùng giới hạn bảng biến thể như WARN audit 3.
 
 ## 14. TÀI LIỆU THAM KHẢO
 

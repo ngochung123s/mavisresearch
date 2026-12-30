@@ -1,0 +1,436 @@
+{
+  "schema_version": "1.0",
+  "created_at": "2026-12-30T15:17:55.520983+00:00",
+  "records": {
+    "pmid:38096556": {
+      "id": "pmid:38096556",
+      "exists": true,
+      "conflicts": [],
+      "identifiers": {
+        "doi": "10.1097/aog.0000000000005447"
+      },
+      "title": "First and Second Stage Labor Management: ACOG Clinical Practice Guideline No. 8.",
+      "abstract": "Purpose The purpose of this document is to define labor and labor arrest and provide recommendations for the management of dystocia in the first and second stage of labor and labor arrest. Target population Pregnant individuals in the first or second stage of labor. Methods This guideline was developed using an a priori protocol in conjunction with a writing team consisting of one maternal-fetal medicine subspecialist appointed by the ACOG Committee on Clinical Practice Guidelines-Obstetrics and two external subject matter experts. ACOG medical librarians completed a comprehensive literature search for primary literature within Cochrane Library, Cochrane Collaboration Registry of Controlled Trials, EMBASE, PubMed, and MEDLINE. Studies that moved forward to the full-text screening stage were assessed by the writing team based on standardized inclusion and exclusion criteria. Included studies underwent quality assessment, and a modified GRADE (Grading of Recommendations Assessment, Development, and Evaluation) evidence-to-decision framework was applied to interpret and translate the evidence into recommendation statements. Recommendations This Clinical Practice Guideline includes definitions of labor and labor arrest, along with recommendations for the management of dystocia in the first and second stages of labor and labor arrest. Recommendations are classified by strength and evidence quality. Ungraded Good Practice Points are included to provide guidance when a formal recommendation could not be made because of inadequate or nonexistent evidence.\n\n[VI] ACOG Clinical Practice Guideline số 8 năm 2024 định nghĩa chuyển dạ, giai đoạn hoạt động từ 6 cm, đình trệ giai đoạn hoạt động khi cổ tử cung ít nhất 6 cm, đã vỡ ối, không mở thêm dù 4 giờ cơn co đủ hoặc 6 giờ cơn co chưa đủ kèm oxytocin tăng co, giai đoạn 2 kéo dài khi rặn hơn 3 giờ ở con so và hơn 2 giờ ở con rạ, cơn co đủ hơn 200 đơn vị Montevideo khi đo áp lực buồng tử cung, quản lý rối loạn chuyển dạ giai đoạn đầu và giai đoạn sau.",
+      "topics": [
+        "labor arrest",
+        "active phase",
+        "second stage",
+        "dystocia",
+        "oxytocin",
+        "đình trệ",
+        "giai đoạn hoạt động",
+        "giai đoạn 2",
+        "cơn co",
+        "oxytocin",
+        "cổ tử cung",
+        "rặn",
+        "con so",
+        "con rạ",
+        "vỡ ối"
+      ],
+      "journal": "Obstetrics and gynecology",
+      "year": 2024,
+      "publication_types": [
+        "Practice Guideline",
+        "Journal Article"
+      ],
+      "integrity": {
+        "status": "ok",
+        "checked_at": "2026-12-30T15:17:55.520983+00:00",
+        "corrections": [],
+        "provider": "official_source"
+      },
+      "providers": [
+        "europe_pmc_metadata",
+        "manual-vi-summary"
+      ],
+      "metadata_checked_at": "2026-12-30T15:17:55.520983+00:00",
+      "raw_sha256": [
+        "f20a1bd46315be88a2c476bf79b0bd45819a96513ddba87f34b45f9eddc2b7c3"
+      ],
+      "official_source": {
+        "authority_verified": true,
+        "document_type": "Practice Guideline",
+        "current_version": true
+      }
+    },
+    "pmid:21099592": {
+      "id": "pmid:21099592",
+      "exists": true,
+      "conflicts": [],
+      "identifiers": {
+        "doi": "10.1097/aog.0b013e3181fdef6e"
+      },
+      "title": "Contemporary patterns of spontaneous labor with normal neonatal outcomes.",
+      "abstract": "Objective To use contemporary labor data to examine the labor patterns in a large, modern obstetric population in the United States. Methods Data were from the Consortium on Safe Labor, a multicenter retrospective study that abstracted detailed labor and delivery information from electronic medical records in 19 hospitals across the United States. A total of 62,415 parturients were selected who had a singleton term gestation, spontaneous onset of labor, vertex presentation, vaginal delivery, and a normal perinatal outcome. A repeated-measures analysis was used to construct average labor curves by parity. An interval-censored regression was used to estimate duration of labor, stratified by cervical dilation at admission and centimeter by centimeter. Results Labor may take more than 6 hours to progress from 4 to 5 cm and more than 3 hours to progress from 5 to 6 cm of dilation. Nulliparous and multiparous women appeared to progress at a similar pace before 6 cm. However, after 6 cm, labor accelerated much faster in multiparous than in nulliparous women. The 95 percentiles of the second stage of labor in nulliparous women with and without epidural analgesia were 3.6 and 2.8 hours, respectively. A partogram for nulliparous women is proposed. Conclusion In a large, contemporary population, the rate of cervical dilation accelerated after 6 cm, and progress from 4 cm to 6 cm was far slower than previously described. Allowing labor to continue for a longer period before 6 cm of cervical dilation may reduce the rate of intrapartum and subsequent repeat cesarean deliveries in the United States.\n\n[VI] Zhang và cộng sự phân tích chuyển dạ tự nhiên thai đủ tháng ngôi đầu sinh thường, chuyển từ 4 đến 5 cm có thể hơn 6 giờ và từ 5 đến 6 cm hơn 3 giờ, sau 6 cm chuyển dạ tăng tốc, con rạ nhanh hơn con so, mở cổ tử cung trước 6 cm chậm hơn mô tả cổ điển.",
+      "topics": [
+        "labor curve",
+        "cervical dilation",
+        "spontaneous labor",
+        "parity",
+        "chuyển dạ",
+        "mở cổ tử cung",
+        "con so",
+        "con rạ",
+        "sinh thường",
+        "giai đoạn hoạt động"
+      ],
+      "journal": "Obstetrics and gynecology",
+      "year": 2010,
+      "publication_types": [
+        "Research Support, N.I.H., Intramural",
+        "research-article",
+        "Multicenter Study",
+        "Journal Article",
+        "Research Support, N.I.H., Extramural"
+      ],
+      "integrity": {
+        "status": "ok",
+        "checked_at": "2026-12-30T15:17:55.520983+00:00",
+        "corrections": [],
+        "provider": "official_source"
+      },
+      "providers": [
+        "europe_pmc_metadata",
+        "manual-vi-summary"
+      ],
+      "metadata_checked_at": "2026-12-30T15:17:55.520983+00:00",
+      "raw_sha256": [
+        "93e549e46f9035d105fb10161a7058b8caae867dd95ca12ab61fb6dccdf49753"
+      ]
+    },
+    "pmid:30070803": {
+      "id": "pmid:30070803",
+      "exists": true,
+      "conflicts": [],
+      "identifiers": {},
+      "title": "WHO recommendations: Intrapartum care for a positive childbirth experience",
+      "abstract": "This up-to-date, comprehensive and consolidated guideline on essential intrapartum care brings together new and existing WHO recommendations that, when delivered as a package, will ensure good-quality and evidence-based care irrespective of the setting or level of health care. The recommendations presented in this guideline are neither country nor region specific and acknowledge the variations that exist globally as to the level of available health services within and between countries. The guideline highlights the importance of woman-centred care to optimize the experience of labour and childbirth for women and their babies through a holistic, human rights-based approach. It introduces a global model of intrapartum care, which takes into account the complexity and diverse nature of prevailing models of care and contemporary practice. The recommendations in this guideline are intended to inform the development of relevant national- and local-level health policies and clinical protocols. Therefore, the target audience includes national and local public health policy-makers, implementers and managers of maternal and child health programmes, health care facility managers, nongovernmental organizations (NGOs), professional societies involved in the planning and management of maternal and child health services, health care professionals (including nurses, midwives, general medical practitioners and obstetricians) and academic staff involved in training health care professionals.\n\n[VI] WHO 2018 khuyến cáo chăm sóc trong chuyển dạ lấy người mẹ làm trung tâm, giai đoạn hoạt động từ 5 cm, chăm sóc hỗ trợ, người đồng hành, giảm đau, tư thế và quyết định chung, trải nghiệm sinh tích cực.",
+      "topics": [
+        "intrapartum care",
+        "WHO",
+        "active phase",
+        "supportive care",
+        "chuyển dạ",
+        "giai đoạn hoạt động",
+        "chăm sóc hỗ trợ",
+        "người đồng hành",
+        "giảm đau",
+        "quyết định chung"
+      ],
+      "journal": "World Health Organization",
+      "year": 2018,
+      "publication_types": [
+        "Practice Guideline",
+        "Review"
+      ],
+      "integrity": {
+        "status": "ok",
+        "checked_at": "2026-12-30T15:17:55.520983+00:00",
+        "corrections": [],
+        "provider": "official_source"
+      },
+      "providers": [
+        "europe_pmc_metadata",
+        "manual-vi-summary"
+      ],
+      "metadata_checked_at": "2026-12-30T15:17:55.520983+00:00",
+      "raw_sha256": [
+        "b52758cc60dba27be97d5614296945fa795fc24d811d504d45383b80a1fab7b7"
+      ],
+      "official_source": {
+        "authority_verified": true,
+        "document_type": "Practice Guideline",
+        "current_version": true
+      }
+    },
+    "pmid:33686760": {
+      "id": "pmid:33686760",
+      "exists": true,
+      "conflicts": [],
+      "identifiers": {
+        "doi": "10.1111/1471-0528.16694"
+      },
+      "title": "WHO next-generation partograph: revolutionary steps towards individualised labour care.",
+      "abstract": "No abstract in the Europe PMC record. The article presents the WHO next-generation partograph, the Labour Care Guide, for individualised labour care, with alert thresholds by cervical dilation and supportive care sections as printed on the WHO Labour Care Guide form.\n\n[VI] WHO Labour Care Guide thay partograph cổ điển, bắt đầu ghi ở 5 cm, ngưỡng cảnh báo 5 cm từ 6 giờ, 6 cm từ 5 giờ, 7 cm từ 3 giờ, 8 cm từ 2,5 giờ, 9 cm từ 2 giờ, ghi chăm sóc hỗ trợ, thai, mẹ, tiến triển chuyển dạ, thuốc và quyết định chung, cảnh báo buộc đánh giá lại không tự động mổ.",
+      "topics": [
+        "Labour Care Guide",
+        "partograph",
+        "alert threshold",
+        "cervical dilation",
+        "Labour Care Guide",
+        "partograph",
+        "ngưỡng cảnh báo",
+        "mở cổ tử cung",
+        "chăm sóc hỗ trợ",
+        "quyết định chung",
+        "đánh giá lại"
+      ],
+      "journal": "BJOG : an international journal of obstetrics and gynaecology",
+      "year": 2021,
+      "publication_types": [
+        "article-commentary",
+        "Journal Article"
+      ],
+      "integrity": {
+        "status": "ok",
+        "checked_at": "2026-12-30T15:17:55.520983+00:00",
+        "corrections": [],
+        "provider": "official_source"
+      },
+      "providers": [
+        "europe_pmc_metadata",
+        "manual-vi-summary"
+      ],
+      "metadata_checked_at": "2026-12-30T15:17:55.520983+00:00",
+      "raw_sha256": [
+        "493f5b3d93391aaf429bb7230f97af63b5d5adbc969c1beeff361dccc5868dd7"
+      ]
+    },
+    "pmid:14199536": {
+      "id": "pmid:14199536",
+      "exists": true,
+      "conflicts": [],
+      "identifiers": {},
+      "title": "PELVIC SCORING FOR ELECTIVE INDUCTION.",
+      "abstract": "No abstract in the Europe PMC record. The article presents pelvic scoring for elective induction, the original Bishop score of cervical dilation, effacement, station, consistency and position.\n\n[VI] Bishop xây dựng thang điểm khung chậu và cổ tử cung để tiên lượng khởi phát chuyển dạ chọn lọc, gồm mở cổ tử cung, xóa cổ tử cung, độ lọt đầu thai, độ mềm cổ tử cung và hướng cổ tử cung, bản ghi Europe PMC không có abstract.",
+      "topics": [
+        "Bishop score",
+        "pelvic scoring",
+        "induction",
+        "cervical ripeness",
+        "Bishop",
+        "cổ tử cung",
+        "khởi phát chuyển dạ",
+        "độ lọt",
+        "xóa cổ tử cung",
+        "độ mềm",
+        "hướng cổ tử cung"
+      ],
+      "journal": "Obstetrics and gynecology",
+      "year": 1964,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "integrity": {
+        "status": "ok",
+        "checked_at": "2026-12-30T15:17:55.520983+00:00",
+        "corrections": [],
+        "provider": "official_source"
+      },
+      "providers": [
+        "europe_pmc_metadata",
+        "manual-vi-summary"
+      ],
+      "metadata_checked_at": "2026-12-30T15:17:55.520983+00:00",
+      "raw_sha256": [
+        "142d2ed9c48f06b2bc7eb47bf1e932b0def3b229137fe5ac9a94d4d22cc3bd45"
+      ]
+    },
+    "pmid:24565430": {
+      "id": "pmid:24565430",
+      "exists": true,
+      "conflicts": [],
+      "identifiers": {
+        "doi": "10.1016/j.ajog.2014.01.026"
+      },
+      "title": "Safe prevention of the primary cesarean delivery.",
+      "abstract": "In 2011, 1 in 3 women who gave birth in the United States did so by cesarean delivery. Cesarean birth can be lifesaving for the fetus, the mother, or both in certain cases. However, the rapid increase in cesarean birth rates from 1996 through 2011 without clear evidence of concomitant decreases in maternal or neonatal morbidity or mortality raises significant concern that cesarean delivery is overused. Variation in the rates of nulliparous, term, singleton, vertex cesarean births also indicates that clinical practice patterns affect the number of cesarean births performed. The most common indications for primary cesarean delivery include, in order of frequency, labor dystocia, abnormal or indeterminate (formerly, nonreassuring) fetal heart rate tracing, fetal malpresentation, multiple gestation, and suspected fetal macrosomia. Safe reduction of the rate of primary cesarean deliveries will require different approaches for each of these, as well as other, indications. For example, it may be necessary to revisit the definition of labor dystocia because recent data show that contemporary labor progresses at a rate substantially slower than what was historically taught. Additionally, improved and standardized fetal heart rate interpretation and management may have an effect. Increasing women's access to nonmedical interventions during labor, such as continuous labor and delivery support, also has been shown to reduce cesarean birth rates. External cephalic version for breech presentation and a trial of labor for women with twin gestations when the first twin is in cephalic presentation are other of several examples of interventions that can contribute to the safe lowering of the primary cesarean delivery rate.\n\n[VI] ACOG và SMFM đồng thuận phòng mổ lấy thai lần đầu an toàn, định nghĩa rối loạn chuyển dạ cần xét lại vì chuyển dạ hiện đại chậm hơn mô tả lịch sử, hỗ trợ chuyển dạ liên tục giúp giảm mổ, chỉ định mổ thường gặp gồm rối loạn chuyển dạ và nhịp tim thai bất thường.",
+      "topics": [
+        "primary cesarean",
+        "labor dystocia",
+        "continuous support",
+        "mổ lấy thai lần đầu",
+        "rối loạn chuyển dạ",
+        "hỗ trợ chuyển dạ",
+        "đình trệ",
+        "nhịp tim thai"
+      ],
+      "journal": "American journal of obstetrics and gynecology",
+      "year": 2014,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "integrity": {
+        "status": "ok",
+        "checked_at": "2026-12-30T15:17:55.520983+00:00",
+        "corrections": [],
+        "provider": "official_source"
+      },
+      "providers": [
+        "europe_pmc_metadata",
+        "manual-vi-summary"
+      ],
+      "metadata_checked_at": "2026-12-30T15:17:55.520983+00:00",
+      "raw_sha256": [
+        "c32147dfdd0ac892d4e4838f682ba3ef80f5753fc44f07b00eba00ea92440e9f"
+      ]
+    },
+    "pmid:40924411": {
+      "id": "pmid:40924411",
+      "exists": true,
+      "conflicts": [],
+      "identifiers": {
+        "doi": "10.1097/aog.0000000000005951"
+      },
+      "title": "Cervical Ripening in Pregnancy: ACOG Clinical Practice Guideline No. 9.",
+      "abstract": "Purpose The purpose of this document is to review current methods for cervical ripening and to summarize the effectiveness of these approaches based on appropriately conducted outcomes-based research. This document focuses on cervical ripening in individuals with term, singleton, vertex pregnancies with membranes intact, because this is the population in whom most studies were conducted. For more information on recommended timing of delivery based on maternal, fetal, and obstetric conditions and on labor management, refer to: American College of Obstetricians and Gynecologists (ACOG) Committee Opinion No. 831, Medically Indicated Late-Preterm and Early-Term Deliveries (1); Practice Bulletin No. 217, Prelabor Rupture of Membranes (2); Obstetric Care Consensus No. 10, Management of Stillbirth (3); Practice Bulletin No. 205, Vaginal Birth After Cesarean Delivery (4); and Clinical Practice Guideline No. 8, First and Second Stage Labor Management (5). Target population Individuals with term, singleton, vertex pregnancies with membranes intact. Methods This guideline was developed using an a priori protocol in conjunction with a writing team consisting of two maternal-fetal medicine subspecialists and one specialist in obstetrics and gynecology appointed by the ACOG Committee on Clinical Practice Guidelines-Obstetrics. ACOG medical librarians completed a comprehensive literature search for primary literature within the Cochrane Library, Cochrane Database of Systematic Reviews, ClinicalTrials.gov, Ovid MEDLINE, and PubMed and searched for guidelines from ACOG and other organizations. Studies that moved forward to the full-text screening stage were assessed by the writing team based on standardized inclusion and exclusion criteria. Included studies underwent quality assessment, and a modified GRADE (Grading of Recommendations Assessment, Development and Evaluation) evidence-to-decision framework was applied to interpret and translate the evidence into recommendation statements. Recommendations This Clinical Practice Guideline includes an overview of cervical ripening indications, contraindications, and methods and provides recommendations for pharmacologic, mechanical, and combination method cervical ripening in individuals with term, singleton, vertex pregnancies with membranes intact. Recommendations are classified by strength and evidence quality.\n\n[VI] ACOG Clinical Practice Guideline số 9 năm 2025 về làm mềm cổ tử cung ở thai đủ tháng, đơn thai, ngôi đầu, ối còn nguyên, tổng quan chỉ định, chống chỉ định và phương pháp làm mềm cổ tử cung bằng thuốc, cơ học và phối hợp trước khởi phát chuyển dạ.",
+      "topics": [
+        "cervical ripening",
+        "induction",
+        "term pregnancy",
+        "vertex",
+        "làm mềm cổ tử cung",
+        "khởi phát chuyển dạ",
+        "thai đủ tháng",
+        "ngôi đầu",
+        "ối còn nguyên",
+        "Bishop"
+      ],
+      "journal": "Obstetrics and gynecology",
+      "year": 2025,
+      "publication_types": [
+        "Practice Guideline",
+        "Journal Article"
+      ],
+      "integrity": {
+        "status": "ok",
+        "checked_at": "2026-12-30T15:17:55.520983+00:00",
+        "corrections": [],
+        "provider": "official_source"
+      },
+      "providers": [
+        "europe_pmc_metadata",
+        "manual-vi-summary"
+      ],
+      "metadata_checked_at": "2026-12-30T15:17:55.520983+00:00",
+      "raw_sha256": [
+        "a9c399fe547e86447b6c5bbb9929e4880a282923d25b0fbb6da37734c19870bc"
+      ],
+      "official_source": {
+        "authority_verified": true,
+        "document_type": "Practice Guideline",
+        "current_version": true
+      }
+    },
+    "pmid:40966736": {
+      "id": "pmid:40966736",
+      "exists": true,
+      "conflicts": [],
+      "identifiers": {
+        "doi": "10.1097/aog.0000000000006049"
+      },
+      "title": "ACOG Clinical Practice Guideline No. 10:Intrapartum Fetal Heart Rate Monitoring: Interpretation and Management.",
+      "abstract": "Purpose The purpose of this document is to provide an evidence-based framework for the evaluation and management of intrapartum fetal heart rate (FHR) patterns. Target population Pregnant individuals in the first or second stage of labor. Methods This guideline was developed using an a priori protocol in conjunction with a writing team consisting of three maternal-fetal medicine subspecialists and one specialist in obstetrics and gynecology appointed by the American College of Obstetricians & Gynecologists' (ACOG) Committee on Clinical Practice Guidelines-Obstetrics. ACOG medical librarians completed a comprehensive literature search for primary literature within Cochrane Library, Cochrane Collaboration Registry of Controlled Trials, EMBASE, PubMed, and MEDLINE. Studies that moved forward to the full-text screening stage were assessed by the writing team based on standardized inclusion and exclusion criteria. Included studies underwent quality assessment, and a modified GRADE (Grading of Recommendations Assessment, Development and Evaluation) evidence-to-decision framework was applied to interpret and translate the evidence into recommendation statements. Recommendations This Clinical Practice Guideline includes an overview of intrapartum FHR monitoring nomenclature and classification systems and provides recommendations for evaluation and management of intrapartum FHR tracings. Recommendations are classified by strength and evidence quality.\n\n[VI] ACOG Clinical Practice Guideline số 10 năm 2025 về diễn giải và xử trí nhịp tim thai trong chuyển dạ, cơn co quá dày tachysystole là hơn 5 cơn co trong 10 phút tính trung bình trong 30 phút, phải ghi kèm có hay không có giảm tốc nhịp tim thai, giảm hoặc ngừng oxytocin và hồi sức trong tử cung khi kèm giảm tốc.",
+      "topics": [
+        "fetal heart rate",
+        "tachysystole",
+        "decelerations",
+        "oxytocin",
+        "nhịp tim thai",
+        "cơn co quá dày",
+        "tachysystole",
+        "giảm tốc",
+        "oxytocin",
+        "hồi sức trong tử cung"
+      ],
+      "journal": "Obstetrics and gynecology",
+      "year": 2025,
+      "publication_types": [
+        "Practice Guideline",
+        "Journal Article"
+      ],
+      "integrity": {
+        "status": "ok",
+        "checked_at": "2026-12-30T15:17:55.520983+00:00",
+        "corrections": [],
+        "provider": "official_source"
+      },
+      "providers": [
+        "europe_pmc_metadata",
+        "manual-vi-summary"
+      ],
+      "metadata_checked_at": "2026-12-30T15:17:55.520983+00:00",
+      "raw_sha256": [
+        "2b3b903bf3f37d4cec54ed64ad7cab57f5d91ad620b4bd2f1064614e1b81df2a"
+      ],
+      "official_source": {
+        "authority_verified": true,
+        "document_type": "Practice Guideline",
+        "current_version": true
+      }
+    }
+  },
+  "raw_objects": [
+    {
+      "provider": "europe_pmc_metadata",
+      "retrieved_at": "2026-12-30T15:17:55.520983+00:00",
+      "sha256": "f20a1bd46315be88a2c476bf79b0bd45819a96513ddba87f34b45f9eddc2b7c3",
+      "path": "raw/europepmc_38096556.json",
+      "media_type": "application/json",
+      "license": "public-domain"
+    },
+    {
+      "provider": "europe_pmc_metadata",
+      "retrieved_at": "2026-12-30T15:17:55.520983+00:00",
+      "sha256": "93e549e46f9035d105fb10161a7058b8caae867dd95ca12ab61fb6dccdf49753",
+      "path": "raw/europepmc_21099592.json",
+      "media_type": "application/json",
+      "license": "public-domain"
+    },
+    {
+      "provider": "europe_pmc_metadata",
+      "retrieved_at": "2026-12-30T15:17:55.520983+00:00",
+      "sha256": "b52758cc60dba27be97d5614296945fa795fc24d811d504d45383b80a1fab7b7",
+      "path": "raw/europepmc_30070803.json",
+      "media_type": "application/json",
+      "license": "public-domain"
+    },
+    {
+      "provider": "europe_pmc_metadata",
+      "retrieved_at": "2026-12-30T15:17:55.520983+00:00",
+      "sha256": "493f5b3d93391aaf429bb7230f97af63b5d5adbc969c1beeff361dccc5868dd7",
+      "path": "raw/europepmc_33686760.json",
+      "media_type": "application/json",
+      "license": "public-domain"
+    },
+    {
+      "provider": "europe_pmc_metadata",
+      "retrieved_at": "2026-12-30T15:17:55.520983+00:00",
+      "sha256": "142d2ed9c48f06b2bc7eb47bf1e932b0def3b229137fe5ac9a94d4d22cc3bd45",
+      "path": "raw/europepmc_14199536.json",
+      "media_type": "application/json",
+      "license": "public-domain"
+    },
+    {
+      "provider": "europe_pmc_metadata",
+      "retrieved_at": "2026-12-30T15:17:55.520983+00:00",
+      "sha256": "c32147dfdd0ac892d4e4838f682ba3ef80f5753fc44f07b00eba00ea92440e9f",
+      "path": "raw/europepmc_24565430.json",
+      "media_type": "application/json",
+      "license": "public-domain"
+    },
+    {
+      "provider": "europe_pmc_metadata",
+      "retrieved_at": "2026-12-30T15:17:55.520983+00:00",
+      "sha256": "a9c399fe547e86447b6c5bbb9929e4880a282923d25b0fbb6da37734c19870bc",
+      "path": "raw/europepmc_40924411.json",
+      "media_type": "application/json",
+      "license": "public-domain"
+    },
+    {
+      "provider": "europe_pmc_metadata",
+      "retrieved_at": "2026-12-30T15:17:55.520983+00:00",
+      "sha256": "2b3b903bf3f37d4cec54ed64ad7cab57f5d91ad620b4bd2f1064614e1b81df2a",
+      "path": "raw/europepmc_40966736.json",
+      "media_type": "application/json",
+      "license": "public-domain"
+    }
+  ],
+  "providers": [
+    "europe_pmc_metadata",
+    "manual-vi-summary",
+    "official_source"
+  ],
+  "content_hash": "c68e5195083c1b060b769c9eb4a4310dae51114c1dabb14e4f24b3c56fac6624"
+}

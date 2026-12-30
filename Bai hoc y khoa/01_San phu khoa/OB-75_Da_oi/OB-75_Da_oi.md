@@ -25,6 +25,24 @@
 - Quyết định giám sát, chọc giảm ối, thời điểm và nơi sinh.
 - Chuẩn bị sa dây rốn, nhau bong và băng huyết sau sinh trong chuyển dạ.
 
+### BOX ĐỎ — DẤU HIỆU KHÔNG CHỜ LỊCH KHÁM THƯỜNG
+
+- Khó thở nặng, đau bụng dữ hoặc bụng căng tăng nhanh.
+- Vỡ ối, rỉ ối, ra huyết hoặc cơn co đều.
+- Giảm cử động thai hoặc tim thai bất thường.
+- Phù thai, tràn dịch thai hoặc MCA-PSV vượt 1,5 MoM.
+- Song thai 1 bánh nhau có 1 túi đa ối và 1 túi thiểu ối.
+- Ngôi ngang, ngôi mông hoặc đầu chưa lọt kèm vỡ ối.
+- Sờ thấy hoặc nhìn thấy dây rốn trong âm đạo.
+
+&emsp;Gặp 1 dấu hiệu trong BOX ĐỎ thì gọi hỗ trợ sản khoa ngay, đồng thời đánh giá mẹ, tim thai, ngôi thai và dây rốn.
+
+&emsp;Không trì hoãn cấp cứu để hoàn thành xét nghiệm nguyên nhân.
+
+&emsp;Câu nói: “Chị đang có dấu hiệu cần xử trí ngay. Tôi gọi ê kíp hỗ trợ và theo dõi tim thai trong lúc chuẩn bị bước tiếp theo.”
+
+&emsp;Bẫy hay nhầm là chỉ nhìn con số nước ối mà bỏ qua triệu chứng của mẹ và tình trạng thai.
+
 ### 0.1. Nền tảng tối thiểu cần dùng ngay
 
 &emsp;Thai nuốt nước ối và hấp thu qua ruột, thận thai tiểu nước tiểu vào khoang ối.
@@ -72,6 +90,25 @@
 
 &emsp;Đa ối sớm trước giữa thai kỳ đáng lo dị tật và di truyền hơn đa ối nhẹ cuối thai kỳ.
 
+### 1.4. Ranh giới phân độ và ví dụ đọc số
+
+&emsp;SMFM ghi DVP nhẹ 8 đến 11 cm, vừa 12 đến 15 cm và nặng từ 16 cm; khi máy báo 1 chữ số thập phân, DVP 11,9 cm vẫn nhẹ vì chưa tới 12,0 cm và DVP 15,9 cm vẫn vừa vì chưa tới 16,0 cm.
+
+&emsp;AFI nhẹ 24,0 đến 29,9 cm, vừa 30,0 đến 34,9 cm và nặng từ 35,0 cm.
+
+- Ví dụ giả định 1: DVP 11,9 cm và AFI 28,0 cm là đa ối nhẹ.
+- Ví dụ giả định 2: DVP 12,0 cm và AFI 28,0 cm đi đường đa ối vừa vì 1 chỉ số đã chạm mức vừa.
+- Ví dụ giả định 3: DVP 10,0 cm và AFI 35,0 cm đi đường đa ối nặng vì 1 chỉ số đã chạm mức nặng.
+- Ví dụ giả định 4: DVP 7,9 cm và AFI 23,9 cm chưa đạt định nghĩa đa ối theo 2 ngưỡng của bài.
+
+&emsp;Khi DVP và AFI không cùng mức, ghi cả 2 số và đi theo mức cao hơn để không bỏ sót giám sát, đồng thời đo lại khoang sạch nếu nghi sai kỹ thuật.
+
+&emsp;Bẫy là lấy trung bình DVP với AFI, vì 2 chỉ số đo theo cách khác nhau và không cộng trung bình với nhau.
+
+&emsp;Bẫy khác là làm tròn DVP 11,9 cm thành 12 cm rồi đổi mức, vì quyết định phải dựa trên số đo thật đã ghi.
+
+&emsp;Câu ghi hồ sơ mẫu: “DVP 11,9 cm, AFI 28,0 cm, đa ối nhẹ, ngôi đầu, mẹ không khó thở.”
+
 ### 🛑 DỪNG 1 PHÚT — TỰ KIỂM TRA
 
 &emsp;DVP 9 cm, đường huyết bình thường, giải phẫu bình thường, thai tăng trưởng bình thường. Có cần chọc giảm ối không?
@@ -90,6 +127,26 @@
 
 &emsp;Đa ối kèm dạ dày không thấy hoặc bóng đôi là chỉ định siêu âm chi tiết và kế hoạch sinh nơi có phẫu thuật nhi.
 
+- Tầng 1: Dị tật hoặc rối loạn thần kinh cơ làm thai nuốt kém hay dịch bị tắc.
+- Tầng 2: Dịch không qua dạ dày và ruột để hấp thu như bình thường.
+- Tầng 3: Nước tiểu thai vẫn vào khoang ối trong lúc đường ra giảm.
+- Tầng 4: Khoang ối giãn, tử cung căng và nguy cơ sinh non, vỡ ối tăng.
+- Tầng 5: Siêu âm chi tiết, hội chẩn sơ sinh và phẫu thuật nhi, sinh nơi chuyên khoa.
+
+```text
+Nuốt kém hoặc tắc tiêu hóa → hấp thu dịch giảm → ối tích tụ → tử cung căng → sinh nơi có phẫu thuật nhi
+```
+
+```text
+Thấy dạ dày nhỏ hoặc bóng đôi → siêu âm chi tiết
+        |
+Siêu âm chi tiết + tư vấn di truyền
+        |
+Hội chẩn sơ sinh và phẫu thuật nhi
+        |
+Sinh trung tâm chuyên khoa
+```
+
 ### 2.2. Chuỗi cơ chế 2: đái tháo đường và thai tiểu nhiều
 
 &emsp;Đường huyết mẹ cao qua bánh nhau làm thai tăng insulin, tăng tăng trưởng và tăng nước tiểu.
@@ -97,6 +154,26 @@
 &emsp;Đa ối kèm thai to, chu vi bụng lớn là gợi ý mạnh kiểm soát đường huyết kém.
 
 &emsp;Điều trị đường huyết là điều trị nguyên nhân, không phải chọc bớt ối lặp lại.
+
+- Tầng 1: Đường huyết mẹ cao làm thai tăng đường huyết.
+- Tầng 2: Thai tăng insulin và tăng trưởng, thận thai tăng bài xuất nước tiểu.
+- Tầng 3: Dịch vào khoang ối nhiều hơn lượng thai nuốt và hấp thu.
+- Tầng 4: Đa ối đi kèm thai to, chuyển dạ khó và băng huyết sau sinh.
+- Tầng 5: Kiểm soát đường huyết, giám sát thai và lập mốc sinh theo đái tháo đường.
+
+```text
+Đường huyết mẹ cao → thai tăng insulin → thai tiểu nhiều → đa ối và thai to → kiểm soát đường huyết
+```
+
+```text
+Đa ối kèm thai to → kiểm tra đường huyết
+        |
+Kiểm tra và kiểm soát đường huyết
+        |
+Giám sát thai + siêu âm tăng trưởng
+        |
+Mốc sinh theo đái tháo đường
+```
 
 ### 2.3. Chuỗi cơ chế 3: thiếu máu, nhiễm trùng và phù thai
 
@@ -106,15 +183,55 @@
 
 &emsp;Doppler động mạch não giữa với vận tốc đỉnh tâm thu tăng gợi ý thiếu máu thai và cần trung tâm có truyền máu trong tử cung.
 
-&emsp;MCA-PSV từ 1,5 MoM trở lên là ngưỡng nguy cơ thiếu máu thai vừa đến nặng: chuyển ngay trung tâm y học bào thai có khả năng lấy máu thai và truyền máu trong tử cung, không chờ lịch khám thường và không tự lặp lại nhiều lần ở cơ sở không can thiệp được.
+&emsp;MCA-PSV vượt 1,5 MoM là ngưỡng nguy cơ thiếu máu thai vừa đến nặng theo SMFM: chuyển ngay trung tâm y học bào thai có khả năng lấy máu thai và truyền máu trong tử cung, không chờ lịch khám thường và không tự lặp lại nhiều lần ở cơ sở không can thiệp được.
 
 &emsp;Phù thai là cấp cứu y học bào thai, không chờ lịch khám thường.
+
+- Tầng 1: Thiếu máu, nhiễm trùng, loạn nhịp hoặc dị tật tim làm thai suy tuần hoàn.
+- Tầng 2: Tim thai tăng cung lượng để bù, rồi ứ dịch ở da và các khoang cơ thể.
+- Tầng 3: Phù thai và bánh nhau dày làm trao đổi dịch bất thường, ối tăng.
+- Tầng 4: MCA-PSV vượt 1,5 MoM gợi ý thiếu máu vừa đến nặng cần can thiệp chuyên khoa.
+- Tầng 5: Chuyển ngay trung tâm lấy máu thai và truyền máu trong tử cung.
+
+```text
+Thiếu máu hoặc suy tim thai → tăng cung lượng bù → phù thai → đa ối → trung tâm truyền máu trong tử cung
+```
+
+```text
+Phù thai hoặc MCA-PSV vượt 1,5 MoM → chuyển cấp cứu
+        |
+Chuyển cấp cứu y học bào thai
+        |
+Lấy máu thai + chuẩn bị truyền máu
+        |
+Quyết định truyền máu hay sinh tại trung tâm
+```
 
 ### 2.4. Chuỗi cơ chế 4: truyền máu song thai
 
 &emsp;Trong thai một bánh nhau, máu truyền không cân bằng làm thai nhận quá tải tuần hoàn, tiểu nhiều và đa ối, thai cho thiếu máu, thiểu ối và bị ép sát thành tử cung.
 
 &emsp;Cặp đa ối và thiểu ối trong song thai một bánh nhau cần đánh giá TTTS ngay theo OB-54.
+
+- Tầng 1: Mạch nối bánh nhau truyền máu không cân bằng giữa 2 thai.
+- Tầng 2: Thai nhận quá tải tuần hoàn và tiểu nhiều, thai cho giảm thể tích và tiểu ít.
+- Tầng 3: Túi thai nhận đa ối, túi thai cho thiểu ối và bị ép sát thành tử cung.
+- Tầng 4: Cả 2 thai đều có nguy cơ suy tim, sinh non và tử vong nếu chậm đánh giá.
+- Tầng 5: Đánh giá TTTS ngay tại trung tâm can thiệp bào thai theo OB-54.
+
+```text
+Truyền máu không cân bằng → thai nhận tiểu nhiều → đa ối một túi → thiểu ối túi kia → đánh giá TTTS ngay
+```
+
+```text
+Song thai 1 bánh nhau chênh ối → đo DVP từng túi
+        |
+Đo DVP riêng từng túi
+        |
+Đánh giá TTTS ngay
+        |
+Trung tâm can thiệp bào thai
+```
 
 ### 2.5. Chuỗi cơ chế 5: tử cung căng quá mức
 
@@ -125,6 +242,26 @@
 &emsp;Vỡ ối đột ngột làm tử cung xẹp nhanh, nhau có thể bong và dây rốn sa theo dòng dịch.
 
 &emsp;Đó là lý do kế hoạch sinh phải chuẩn bị ngôi thai, dây rốn, thuốc co tử cung và máu.
+
+- Tầng 1: Khoang ối lớn làm tử cung giãn căng kéo dài.
+- Tầng 2: Thai di động nhiều nên ngôi thai dễ thay đổi và đầu khó lọt cố định.
+- Tầng 3: Vỡ ối làm dịch thoát nhanh, dây rốn có thể sa và nhau có thể bong.
+- Tầng 4: Cơ tử cung co hồi kém sau sinh nên đờ tử cung và băng huyết tăng.
+- Tầng 5: Khẳng định ngôi trước sinh, chuẩn bị mổ cấp cứu, thuốc co tử cung và máu.
+
+```text
+Tử cung căng → ngôi thai không ổn định → vỡ ối và sa dây → đờ tử cung → chuẩn bị sinh và băng huyết
+```
+
+```text
+Trước sinh: khẳng định ngôi thai → chuẩn bị vỡ ối
+        |
+Vỡ ối: kiểm tra dây rốn + CTG liên tục
+        |
+Sa dây hoặc CTG xấu: sinh cấp cứu
+        |
+Sau sinh: dự phòng đờ tử cung và băng huyết
+```
 
 ### 🛑 DỪNG 1 PHÚT — TỰ KIỂM TRA
 
@@ -142,19 +279,33 @@
 
 &emsp;Bước 3: quét toàn bộ tử cung, tìm khoang ối đen sâu nhất không có dây rốn và chi thai.
 
-&emsp;Bước 4: giữ đầu dò dọc, vuông góc mặt da, không nghiêng để kéo dài khoang.
+&emsp;Bước 4: giữ đầu dò trong mặt phẳng dọc, song song trục dọc cơ thể mẹ và vuông góc với sàn, không nghiêng theo độ cong bụng để kéo dài khoang.
 
 &emsp;Bước 5: đặt thước bờ trong tới bờ trong theo chiều dọc, kiểm tra bề ngang ít nhất 1 cm.
 
 &emsp;Bước 6: bật Doppler màu khi nghi dây rốn trong khoang; có dòng mạch rốn thì bỏ khoang.
 
-&emsp;Bước 7: đo AFI bằng 4 góc chia bởi đường giữa bụng và đường ngang qua rốn, cộng khoang sâu nhất mỗi góc.
+&emsp;Bước 7: đo AFI bằng 4 góc chia bởi đường giữa bụng và đường ngang qua rốn, mỗi góc lấy khoang sâu nhất sạch dây rốn và chi thai rồi cộng lại.
 
 &emsp;Bước 8: ghi DVP, AFI từng góc, phân độ, ngôi thai, tăng trưởng và triệu chứng mẹ.
 
 &emsp;Câu nói: “Tôi đo khoang nước ối sâu nhất không có dây rốn và tay chân em bé. Chị khó thở thì báo ngay, tôi nâng đầu giường.”
 
 &emsp;Điểm dừng kỹ thuật: không đo xuyên chi thai, không lấy khoang chứa dây rốn và không kết luận phân độ từ một hình chụp không ghi số đo.
+
+&emsp;Ví dụ đọc ảnh dưới đây: cộng 4 góc 5,56 cm, 8,49 cm, 6,86 cm và 8,17 cm được AFI 29,08 cm, thuộc mức nhẹ theo AFI.
+
+&emsp;Ví dụ này cho thấy 1 góc sâu không tự nó quyết định AFI, vì AFI là tổng của cả 4 góc.
+
+&emsp;Bẫy đo là đặt thước xiên theo khoang dài nhất nhìn thấy, vì thước phải theo chiều dọc và đầu dò vuông góc với sàn.
+
+&emsp;Bẫy khác là ấn đầu dò mạnh làm khoang bị ép, hoặc đo lúc cơn co làm hình dạng khoang thay đổi.
+
+&emsp;Khi số đo sát ranh giới, quét lại toàn bộ tử cung, bật Doppler màu kiểm tra dây rốn và ghi số đo lặp lại thay vì làm tròn.
+
+&emsp;Điểm dừng là không kết luận đa ối nặng từ khoang chứa dây rốn, chi thai hoặc khoang hẹp dưới 1 cm.
+
+
 
 ![Bốn ô siêu âm đo AFI, số in trên ảnh Q1 5,56 cm, Q2 8,49 cm, Q3 6,86 cm, Q4 8,17 cm, AFI tổng 29,08 cm — điểm dạy: AFI là tổng 4 góc, mức này là đa ối nhẹ theo AFI và phải ghi từng góc; nguồn giáo dục y tế Medbullets](images/01_medbullets_afi_bon_goc.jpg)
 
@@ -168,6 +319,20 @@
 
 &emsp;Khó thở nặng, đau bụng dữ, ra huyết, vỡ ối hoặc giảm cử động là đường cấp cứu, không chờ xét nghiệm nguyên nhân.
 
+&emsp;Hỏi theo thứ tự cầm tay: triệu chứng cấp cứu trước, cử động thai, vỡ ối và ra huyết, rồi mới tới đường huyết, nhiễm trùng và sàng lọc trước đó.
+
+- Câu hỏi 1: “Chị có khó thở khi nằm, đau bụng, cơn co, rỉ nước hoặc ra huyết không?”
+- Câu hỏi 2: “Em bé cử động có ít hơn thường ngày không?”
+- Câu hỏi 3: “Chị đã xét nghiệm đái tháo đường thai kỳ chưa và kết quả thế nào?”
+- Câu hỏi 4: “Chị có sốt, phát ban hoặc tiếp xúc gần trẻ phát ban không?”
+- Câu hỏi 5: “Siêu âm trước có nói dạ dày, tim, não hoặc tăng trưởng bất thường không?”
+
+&emsp;Khám mẹ trước khi kết luận chỉ là vấn đề nước ối, vì khó thở và đau bụng có thể là dấu hiệu cần nhập viện.
+
+&emsp;Ví dụ giả định: đa ối nhẹ nhưng mẹ khó thở khi nằm phẳng thì không đi đường theo dõi thường chỉ vì mức nhẹ.
+
+&emsp;Bẫy là hỏi đường huyết rất kỹ nhưng quên hỏi vỡ ối, ra huyết và cử động thai.
+
 ### 3.3. Siêu âm giải phẫu và tăng trưởng
 
 &emsp;Siêu âm chi tiết soi não, mặt, cổ, ngực, tim, dạ dày, ruột, thận, bàng quang, cột sống và chi.
@@ -177,6 +342,21 @@
 &emsp;Đo tăng trưởng và đặt bách phân vị; thai to gợi ý đái tháo đường, thai nhỏ kèm đa ối gợi ý dị tật hoặc di truyền.
 
 &emsp;Đánh giá cổ tử cung khi cơn co, đau bụng hoặc đa ối nặng vì nguy cơ sinh non.
+
+&emsp;Đọc siêu âm giải phẫu theo vòng cố định để không bỏ sót: não và mặt, cổ và ngực, tim, dạ dày và ruột, thận và bàng quang, cột sống và chi, bánh nhau và dây rốn.
+
+- Thấy dạ dày nhỏ hoặc không thấy: quan sát lặp lại, tìm teo thực quản và rò khí thực quản.
+- Thấy bóng đôi: nghĩ tắc tá tràng và gọi phẫu thuật nhi trong kế hoạch sinh.
+- Thấy ruột giãn: tìm tắc ruột và các dấu hiệu đi kèm.
+- Thấy tràn dịch, cổ trướng hoặc phù da: đi đường phù thai và thiếu máu thai.
+- Thấy thai nhỏ kèm đa ối: tăng nghi ngờ dị tật hoặc nguyên nhân di truyền.
+- Thấy thai to kèm đa ối: kiểm tra lại đường huyết và kiểm soát đái tháo đường.
+
+&emsp;Ví dụ giả định: dạ dày không thấy trong 1 mặt cắt ngắn chưa đủ kết luận teo thực quản, cần quan sát lặp lại và siêu âm chi tiết.
+
+&emsp;Bẫy là gọi dạ dày bình thường khi chỉ thấy 1 bóng dịch nhỏ thoáng qua mà không ghi kích thước và diễn tiến quan sát.
+
+
 
 ![Siêu âm bụng thai mặt cắt ngang có nhãn Stomach là dạ dày và Duodenum là tá tràng, hai cấu trúc giãn cạnh nhau tạo bóng đôi — điểm dạy: bóng đôi gợi ý tắc tá tràng, thai nuốt dịch không qua được nên đa ối và cần sinh nơi có phẫu thuật nhi; nguồn bệnh viện nhi Children’s Minnesota](images/02_childrensmn_double_bubble.jpg)
 
@@ -194,6 +374,16 @@
 
 &emsp;Không xét nghiệm tràn lan ở đa ối nhẹ vô căn cuối thai kỳ khi giải phẫu và đường huyết đã bình thường.
 
+&emsp;Chọn xét nghiệm theo câu hỏi quyết định: đường huyết đổi điều trị mẹ, kháng thể và nhiễm trùng đổi đường thiếu máu thai, di truyền đổi tư vấn và nơi sinh.
+
+&emsp;SMFM ghi chưa có dữ liệu ủng hộ chọc ối chẩn đoán chỉ vì đa ối có vẻ đơn độc, nhưng chọc ối kèm xét nghiệm vi mảng nhiễm sắc thể cần được sẵn có để tư vấn cho người mang thai.
+
+&emsp;Đa ối nặng, xuất hiện sớm, giảm cử động thai, dị tật hoặc thai nhỏ làm tư vấn di truyền quan trọng hơn đa ối nhẹ đơn độc cuối thai kỳ.
+
+&emsp;Ví dụ giả định: đa ối nhẹ, giải phẫu bình thường và đường huyết bình thường thì không tự chỉ định một loạt xét nghiệm nhiễm trùng chỉ vì lo lắng.
+
+&emsp;Bẫy là ghi “vô căn” trước khi có kết quả đường huyết và siêu âm giải phẫu, vì vô căn là chẩn đoán loại trừ.
+
 ### 3.5. Doppler động mạch não giữa và phù thai
 
 &emsp;Đo vận tốc đỉnh tâm thu động mạch não giữa khi nghi thiếu máu thai, phù thai, parvovirus, bất đồng nhóm máu hoặc TTTS.
@@ -202,13 +392,21 @@
 
 &emsp;Kỹ thuật: mặt cắt ngang đầu thai, thấy vòng Willis, đặt cổng Doppler gần gốc động mạch não giữa, góc càng gần 0 độ càng tốt, thai yên, không ấn đầu thai.
 
-&emsp;MCA-PSV từ 1,5 MoM trở lên, hoặc phù thai dù MCA-PSV chưa tới ngưỡng, là điểm dừng chuyển ngay trung tâm truyền máu trong tử cung.
+&emsp;MCA-PSV vượt 1,5 MoM, hoặc phù thai dù MCA-PSV chưa vượt ngưỡng, là điểm dừng chuyển ngay trung tâm truyền máu trong tử cung.
 
-&emsp;Tại trung tâm, quyết định lấy máu thai kèm chuẩn bị truyền máu trong tử cung hay sinh được cân theo tuổi thai và nguy cơ thủ thuật; ngưỡng 1,5 MoM là ngưỡng chuyển và đánh giá can thiệp, không tự nó là lệnh truyền máu khi chưa xác nhận thiếu máu.
+&emsp;Tại trung tâm, quyết định lấy máu thai kèm chuẩn bị truyền máu trong tử cung hay sinh được cân theo tuổi thai và nguy cơ thủ thuật; mốc vượt 1,5 MoM là ngưỡng chuyển và đánh giá can thiệp, không tự nó là lệnh truyền máu khi chưa xác nhận thiếu máu.
 
 &emsp;Sau 35 tuần, MCA-PSV dễ dương tính giả hơn, nên kết quả sát ngưỡng ở tuổi thai muộn càng cần trung tâm chuyên khoa đọc lại kỹ thuật và bối cảnh trước khi can thiệp.
 
-![Doppler động mạch não giữa thai, phổ sóng đều và số in trên ảnh Rt MCA-PS 42,22 cm/s, nhịp 152 lần mỗi phút — điểm dạy: phải ghi vận tốc đỉnh tâm thu kèm tuổi thai và bội số trung vị mới kết luận thiếu máu thai, ảnh không in tuổi thai nên không tự phân loại và không đối chiếu được ngưỡng 1,5 MoM; nguồn giáo dục y tế Đại học Chiang Mai](images/04_cmu_mca_doppler.jpg)
+&emsp;Ranh giới cần nhớ: MCA-PSV đúng 1,5 MoM chưa phải “vượt 1,5 MoM”, nên đo lại đúng kỹ thuật và hỏi trung tâm y học bào thai thay vì tự kết luận truyền máu hay tự trấn an.
+
+&emsp;Ví dụ giả định: MCA-PSV vượt 1,5 MoM kèm phù thai là chuyển cấp cứu, còn MCA-PSV đúng 1,5 MoM không phù thai vẫn cần chuyên khoa đọc lại ngay trong ngày theo bối cảnh nguy cơ.
+
+&emsp;Bẫy Doppler là đặt cổng ở đoạn xa động mạch não giữa, góc đo lớn, thai cử động hoặc ấn đầu thai, vì các lỗi này làm vận tốc sai lệch.
+
+&emsp;Câu bàn giao mẫu: “Thai có đa ối và phù thai, MCA-PSV vượt 1,5 MoM, cần trung tâm lấy máu thai và chuẩn bị truyền máu trong tử cung.”
+
+![Doppler động mạch não giữa thai, phổ sóng đều và số in trên ảnh Rt MCA-PS 42,22 cm/s, nhịp 152 lần mỗi phút — điểm dạy: phải ghi vận tốc đỉnh tâm thu kèm tuổi thai và bội số trung vị mới kết luận thiếu máu thai, ảnh không in tuổi thai nên không tự phân loại và không đối chiếu được mốc 1,5 MoM; nguồn giáo dục y tế Đại học Chiang Mai](images/04_cmu_mca_doppler.jpg)
 
 ### 3.6. Phân luồng nguy cơ
 
@@ -228,6 +426,36 @@
 &emsp;Kiểm soát đường huyết và giám sát thai; chọc giảm ối chỉ khi khó thở hoặc khó chịu nặng.
 
 
+### 🛑 DỪNG 1 PHÚT — TỰ KIỂM TRA
+
+&emsp;Song thai 1 bánh nhau có 1 túi DVP 13 cm và túi kia thiểu ối. Bước đầu tiên là gì?
+
+&emsp;Đánh giá truyền máu song thai ngay tại trung tâm can thiệp bào thai, không theo dõi như đa ối đơn thai thông thường.
+
+
+
+### 3.7. OSCE đo nước ối cầm tay
+
+- Chào hỏi, khẳng định danh tính và giải thích mục đích đo nước ối.
+- Hỏi khó thở, đau bụng, cơn co, rỉ ối, ra huyết và cử động thai trước khi đo.
+- Đặt người bệnh nằm thoải mái, nâng đầu giường hoặc nghiêng trái khi khó thở.
+- Khẳng định số thai, bánh nhau, ngôi thai và vị trí nhau.
+- Quét toàn bộ tử cung để tìm khoang ối sâu nhất.
+- Giữ đầu dò mặt phẳng dọc, song song trục dọc mẹ và vuông góc với sàn.
+- Chọn khoang rộng ít nhất 1 cm, không chứa dây rốn và chi thai.
+- Bật Doppler màu khi nghi dây rốn trong khoang.
+- Đặt thước theo chiều dọc từ bờ trong tới bờ trong của khoang.
+- Đo AFI 4 góc khi cần và ghi từng góc, không chỉ ghi tổng.
+- Phân độ theo DVP và AFI, đi theo mức cao hơn sau khi kiểm tra kỹ thuật.
+- Ghi ngôi thai, tăng trưởng, giải phẫu nổi bật và triệu chứng mẹ.
+- Nói kết quả bằng câu dễ hiểu và nêu bước tiếp theo.
+- Dặn dấu hiệu quay lại: khó thở, đau bụng, cơn co, rỉ ối, ra huyết và giảm cử động.
+- Điểm dừng OSCE: không kết luận từ khoang bẩn, không làm tròn qua ranh giới và không gọi vô căn khi chưa đủ đánh giá.
+
+&emsp;Câu nói kết thúc trạm: “Nước ối của chị ở mức này, bước tiếp theo là kiểm tra nguyên nhân và theo dõi theo mức độ. Chị khó thở, rỉ nước, ra huyết hoặc em bé cử động ít thì tới ngay.”
+
+
+
 ## 4. BẰNG CHỨNG & GUIDELINES — CHỈ GIỮ ĐIỂM ĐỔI QUYẾT ĐỊNH [CỐT LÕI]
 
 ### 4.1. SMFM Consult Series về đa ối
@@ -242,6 +470,10 @@
 
 &emsp;Đa ối nặng nên sinh ở trung tâm chuyên khoa vì khả năng dị tật thai đi kèm đáng kể.
 
+&emsp;Dạy thế nào: dùng ngưỡng và 6 khuyến cáo trong abstract SMFM làm xương sống, còn bảng phân độ chi tiết nằm ngoài abstract và được đối chiếu trong toàn văn SMFM [NGOÀI ABSTRACT].
+
+&emsp;Dạy thế nào: chọc giảm ối là điều trị triệu chứng mẹ trong đa ối nặng, không phải điều trị nguyên nhân và không dùng để làm đẹp con số.
+
 ### 4.2. Giám sát thai và thời điểm sinh
 
 &emsp;ACOG Committee Opinion 828 gợi ý giám sát thai trước sinh cho đa ối vừa đến nặng, tức DVP từ 12,0 cm hoặc AFI từ 30,0 cm, bắt đầu ở 32 tuần 0 ngày đến 34 tuần 0 ngày với tần suất 1 đến 2 lần mỗi tuần.
@@ -255,6 +487,22 @@
 &emsp;Đa ối nhẹ vô căn không sinh sớm chỉ vì nước ối nhiều.
 
 &emsp;Đa ối nặng, triệu chứng mẹ nặng hoặc thai bất thường cần cá thể hóa tại trung tâm chuyên khoa, cân bằng sinh non và nguy cơ vỡ ối, sa dây, nhau bong.
+
+&emsp;Dạy thế nào: lịch giám sát đa ối vừa đến nặng nằm trong bảng của ACOG Committee Opinion 828 và không ghi trong abstract, nên khi dạy số cụ thể phải gắn nhãn [NGOÀI ABSTRACT] và cá thể hóa.
+
+&emsp;Dạy thế nào: đa ối nhẹ vô căn không sinh sớm chỉ vì nước ối nhiều, nhưng nguyên nhân đi kèm có thể đổi hoàn toàn mốc sinh.
+
+### 4.3. Điểm chưa chắc chắn cần nói thẳng
+
+&emsp;Vai trò và tần suất siêu âm nối tiếp tối ưu chưa rõ hoàn toàn, nên lịch theo dõi phải dựa trên mức độ, tốc độ tăng, nguyên nhân và triệu chứng.
+
+&emsp;Bấm ối kiểm soát trong đa ối vừa nặng chưa chứng minh lợi thế rõ, nên không dạy như kỹ thuật bắt buộc.
+
+&emsp;Thể tích và tốc độ rút dịch khi chọc giảm ối không có 1 công thức duy nhất trong bài này, nên thuộc quyết định chuyên khoa và phác đồ cơ sở.
+
+&emsp;Dạy thế nào: điểm chưa chắc chắn phải nói là chưa chắc chắn, không biến thói quen cơ sở thành khuyến cáo guideline.
+
+
 
 ## 5. ĐIỀU TRỊ, QUẢN LÝ VÀ THEO DÕI [CỐT LÕI]
 
@@ -302,6 +550,16 @@
 
 &emsp;Không chọc giảm ối lặp lại theo lịch cố định chỉ để giữ con số đẹp.
 
+&emsp;Cầm tay trước thủ thuật: khẳng định chỉ định, tuổi thai, ngôi thai, vị trí nhau, đường vào tránh nhau và dây rốn, tình trạng tim thai và kế hoạch sinh non hoặc vỡ ối nếu tai biến xảy ra.
+
+&emsp;Cầm tay trong thủ thuật: giữ vô trùng, siêu âm dẫn đường liên tục, theo dõi triệu chứng mẹ và tim thai, dừng khi đau tăng, cơn co, ra huyết, rỉ ối hoặc CTG bất thường.
+
+&emsp;Cầm tay sau thủ thuật: ghi triệu chứng mẹ trước và sau, tình trạng tim thai, cơn co, rỉ ối, ra huyết và dấu hiệu quay lại đã dặn.
+
+&emsp;Câu nói trước thủ thuật: “Chọc giảm ối giúp chị dễ thở hơn trong thời gian ngắn, nhưng nước ối có thể tích tụ lại và thủ thuật có nguy cơ vỡ ối, sinh non, nhau bong và nhiễm trùng.”
+
+&emsp;Bẫy là hứa chọc giảm ối sẽ chữa nguyên nhân, vì dị tật, đái tháo đường, thiếu máu thai và TTTS vẫn cần điều trị riêng.
+
 ### 5.5. Kế hoạch sinh
 
 &emsp;Đa ối nhẹ vô căn: chờ chuyển dạ tự nhiên đủ tháng, khởi phát không trước 39 tuần nếu không chỉ định khác, phương thức sinh theo chỉ định sản khoa thường quy.
@@ -315,21 +573,42 @@
 **Sa dây rốn: nâng phần trình diện, giảm chèn ép và mổ khẩn, làm song song không chờ nhau:**
 
 - Gọi cấp cứu sản khoa ngay, ghi thời điểm phát hiện, dừng oxytocin, chuẩn bị phòng mổ, gây mê và hồi sức sơ sinh.
-- Đưa tay đeo găng vào âm đạo nâng phần trình diện lên khỏi dây rốn và giữ nguyên tay nâng trong lúc di chuyển tới phòng mổ; không rút tay ra để khám lại nhiều lần.
-- Không đẩy dây rốn trở vào tử cung và hạn chế sờ nắn dây rốn để tránh co thắt mạch rốn; dây rốn thò ra ngoài thì phủ gạc ấm ẩm.
+- Đưa 2 ngón tay đeo găng vào âm đạo nâng phần trình diện lên khỏi dây rốn và giữ nguyên tay nâng trong lúc di chuyển tới phòng mổ; không rút tay ra để khám lại nhiều lần và không đẩy quá mức làm thêm dây rốn sa xuống.
+- Không đẩy dây rốn trở vào tử cung và hạn chế sờ nắn dây rốn để tránh co thắt mạch rốn; gạc ấm ẩm phủ dây rốn thò ra ngoài chưa được chứng minh lợi ích nên chỉ làm khi không làm chậm nâng phần trình diện và sinh.
 - Đặt người bệnh tư thế gối ngực, hoặc nghiêng trái đầu thấp kiểu Trendelenburg với gối kê hông, để trọng lực kéo phần trình diện ra khỏi dây rốn; chọn tư thế giữ được an toàn trong lúc vận chuyển.
-- Khi sinh còn phải chờ hoặc phải chuyển viện, làm đầy bàng quang qua ống thông Foley bằng 500 đến 750 mL nước muối sinh lý ấm rồi kẹp ống để nâng phần trình diện; tháo hết dịch bàng quang ngay trước khi sinh, dù sinh đường âm đạo hay mổ lấy thai.
+- Khi sinh dự kiến kéo dài hoặc phải chuyển viện, làm đầy bàng quang qua ống thông Foley bằng 500 đến 750 mL nước muối sinh lý rồi kẹp ống là cách thay thế để nâng phần trình diện.
+- Tháo hết dịch bàng quang ngay trước khi sinh, dù sinh đường âm đạo hay mổ lấy thai.
+- Không cộng thêm đầy bàng quang chỉ để đẩy cao hơn khi tay đã nâng hiệu quả vì không cải thiện thêm kết cục sơ sinh.
 - Cân nhắc giảm co khi CTG còn bất thường sau các biện pháp cơ học và sinh còn bị chậm: RCOG gợi ý terbutaline 0,25 mg tiêm dưới da trong lúc chuẩn bị mổ, theo phác đồ cơ sở và chống chỉ định của thuốc; giảm co là cầu nối, không thay sinh và không được làm chậm vận chuyển.
-- Sinh theo đường nhanh nhất an toàn: thường là mổ lấy thai cấp cứu loại 1, mục tiêu sinh trong 30 phút khi tim thai bất thường; chỉ sinh đường âm đạo hỗ trợ khi cổ tử cung mở hết, phần trình diện thấp và người thực hiện chắc chắn sinh nhanh hơn mổ an toàn.
+- Sinh theo đường nhanh nhất an toàn: thường là mổ lấy thai cấp cứu loại 1, mục tiêu sinh trong 30 phút khi tim thai nghi ngờ hoặc bệnh lý mà không làm tổn hại an toàn của mẹ.
+- CTG bình thường có thể cân nhắc loại 2 với theo dõi liên tục và đổi loại ngay khi CTG xấu.
+- Sinh đường âm đạo hỗ trợ chỉ khi cổ tử cung mở hết, phần trình diện thấp và người thực hiện chắc chắn sinh nhanh hơn mổ an toàn.
 - Tay nâng phần trình diện chỉ rút khi đã sẵn sàng sinh và ê kíp mổ hoặc đỡ sinh đã tiếp nhận được phần trình diện.
 
-&emsp;Bấm ối chủ động trong đa ối vừa nặng phải cân nhắc tại nơi mổ được ngay, đầu thai áp sát cổ tử cung và người thực hiện có kinh nghiệm; không bấm ối khi ngôi chưa ổn định chỉ để “xả bớt”.
+&emsp;Bấm ối chủ động trong đa ối vừa nặng phải cân nhắc tại nơi mổ được ngay, đầu thai áp sát cổ tử cung và người thực hiện có kinh nghiệm; bấm ối kiểm soát trong phòng mổ từng được đề xuất nhưng lợi thế rõ chưa được chứng minh, và không bấm ối khi ngôi chưa ổn định chỉ để “xả bớt”.
 
 &emsp;Sau sinh dự phòng đờ tử cung: oxytocin theo phác đồ, xoa đáy tử cung, kiểm tra nhau và đường sinh dục, sẵn sàng thuốc co tử cung bậc hai và truyền máu khi băng huyết.
 
 &emsp;Trẻ sơ sinh cần đánh giá đường thở, dạ dày, hậu môn, đường huyết khi mẹ đái tháo đường và dị tật đã biết.
 
-### 5.6. Phác đồ mẫu: đa ối nhẹ vô căn 36 tuần
+### 5.6. Diễn tập OSCE vỡ ối và sa dây rốn
+
+- Nhận diện: gọi cấp cứu, ghi thời điểm, dừng oxytocin và chuẩn bị phòng mổ.
+- Tay nâng: 2 ngón tay đeo găng nâng phần trình diện, giữ nguyên trong vận chuyển.
+- Tư thế: gối ngực hoặc nghiêng trái đầu thấp nếu giữ được an toàn.
+- Dây rốn: không đẩy vào trong, hạn chế sờ nắn, không làm chậm sinh vì phủ gạc.
+- Bàng quang: chỉ làm đầy 500 đến 750 mL khi sinh dự kiến kéo dài hoặc chuyển viện, rồi tháo hết ngay trước sinh.
+- Giảm co: cân nhắc terbutaline 0,25 mg tiêm dưới da theo RCOG và phác đồ cơ sở khi CTG còn bất thường và sinh bị chậm.
+- Sinh: đường nhanh nhất an toàn, thường mổ lấy thai cấp cứu, không rút tay nâng trước khi ê kíp sinh tiếp nhận.
+- Bàn giao: thời điểm phát hiện, CTG, tư thế, tay nâng, thể tích bàng quang nếu có, thuốc giảm co nếu đã dùng và kế hoạch sinh.
+
+&emsp;Lỗi không đạt OSCE là rút tay nâng để khám lại, đẩy dây rốn vào tử cung, chờ xét nghiệm hoặc làm đầy bàng quang cộng dồn chỉ để đẩy phần trình diện cao hơn.
+
+&emsp;Ví dụ giả định: CTG bình thường sau nâng phần trình diện vẫn là cấp cứu sản khoa, chỉ khác ở phân loại mổ và mức theo dõi liên tục.
+
+
+
+### 5.7. Phác đồ mẫu: đa ối nhẹ vô căn 36 tuần
 
 &emsp;DVP 9,5 cm, đường huyết bình thường, giải phẫu và tăng trưởng bình thường, NST yên tâm, mẹ không khó thở.
 
@@ -338,6 +617,27 @@
 &emsp;Không chọc giảm ối, không indomethacin, không khởi phát sinh sớm chỉ vì đa ối.
 
 &emsp;Kế hoạch sinh đủ tháng, khẳng định ngôi khi chuyển dạ và dự phòng băng huyết sau sinh.
+
+### 5.8. Ca trọn cầm tay từ tiếp nhận tới bàn giao
+
+- Tiếp nhận: hỏi dấu hiệu BOX ĐỎ, khám mẹ, nghe tim thai và khẳng định ngôi thai.
+- Đo đúng: DVP, AFI từng góc, khoang sạch, phân độ và ghi số thật không làm tròn.
+- Tìm nguyên nhân: đường huyết, giải phẫu, tăng trưởng, phù thai, MCA khi nghi thiếu máu và bối cảnh song thai.
+- Phân luồng: nhẹ vô căn theo dõi, vừa đến nặng giám sát và y học bào thai, phù thai hoặc TTTS chuyển cấp cứu.
+- Giải thích: nói mức độ, nguyên nhân đang tìm, điều chưa chắc chắn và dấu hiệu quay lại.
+- Điều trị gốc: kiểm soát đường huyết, hội chẩn dị tật, truyền máu thai hoặc can thiệp TTTS theo nguyên nhân.
+- Không làm: không indomethacin chỉ để giảm ối, không chọc giảm ối cho mức nhẹ không triệu chứng và không sinh sớm cho nhẹ vô căn.
+- Kế hoạch sinh: nơi sinh, ngôi thai, hỗ trợ sơ sinh, phẫu thuật nhi khi cần, thuốc co tử cung và máu.
+- Khi vỡ ối: kiểm tra dây rốn và ngôi, CTG liên tục, chuẩn bị sinh cấp cứu khi sa dây hoặc CTG xấu.
+- Sau sinh: dự phòng đờ tử cung, kiểm tra nhau và đường sinh dục, đánh giá trẻ và đường huyết trẻ khi mẹ đái tháo đường.
+- Đánh giá lại: triệu chứng mẹ, cơn co, rỉ ối, ra huyết, cử động thai và kết quả giám sát quyết định đổi nhánh.
+- Bàn giao: tuổi thai, phân độ, nguyên nhân, giải phẫu, tăng trưởng, MCA, ngôi thai, kế hoạch sinh và lý do chuyển.
+
+&emsp;Ví dụ giả định: ca nhẹ vô căn đổi nhánh ngay khi mẹ khó thở nặng, vỡ ối hoặc giảm cử động, dù con số nước ối chưa đổi mức.
+
+&emsp;Bẫy bàn giao là chỉ nói “đa ối” mà không nói phân độ, nguyên nhân, ngôi thai và việc cần làm tiếp theo.
+
+
 
 ## 6. LƯU ĐỒ QUYẾT ĐỊNH LÂM SÀNG [CỐT LÕI]
 
@@ -372,6 +672,15 @@ Vỡ ối / sa dây / ra huyết / CTG xấu --> cấp cứu sản khoa
 - Không chuyển trung tâm khi phù thai, MCA gợi ý thiếu máu hoặc TTTS.
 - Không dặn dấu hiệu vỡ ối, sinh non, giảm cử động và khó thở.
 
+- Bẫy ranh giới: làm tròn DVP 11,9 cm thành mức vừa hoặc MCA-PSV đúng 1,5 MoM thành đã vượt ngưỡng.
+- Bẫy kỹ thuật: đầu dò nghiêng theo bụng, thước xiên và khoang chứa dây rốn làm số đo cao giả.
+- Bẫy nguyên nhân: gọi vô căn khi chưa kiểm tra đường huyết, giải phẫu, tăng trưởng và bối cảnh song thai.
+- Bẫy điều trị: dùng indomethacin hoặc chọc giảm ối để điều trị con số thay vì triệu chứng và nguyên nhân.
+- Bẫy sinh: bấm ối khi ngôi chưa ổn định, quên khẳng định ngôi và quên chuẩn bị băng huyết sau sinh.
+- Bẫy sa dây: đẩy dây rốn vào trong, rút tay nâng sớm hoặc cộng dồn đầy bàng quang khi tay đã nâng hiệu quả.
+- Lỗi thường gặp là ghi “đa ối” mà không ghi DVP, AFI từng góc, phân độ, ngôi thai và triệu chứng mẹ.
+- Sai lầm nguy hiểm là trấn an phù thai hoặc cặp đa ối và thiểu ối ở song thai 1 bánh nhau như đa ối nhẹ thông thường.
+
 ## 8. BẢNG THUỐC, LIỀU, MỐC VÀ ĐIỂM DỪNG
 
 | Việc | Mốc | Điểm dừng |
@@ -381,7 +690,7 @@ Vỡ ối / sa dây / ra huyết / CTG xấu --> cấp cứu sản khoa
 | Vừa | DVP 12,0 đến 15,9 cm, AFI 30 đến 34,9 cm | Giám sát và y học bào thai |
 | Nặng | DVP từ 16,0 cm, AFI từ 35 cm | Sinh trung tâm chuyên khoa |
 | Giám sát vừa đến nặng | NST hoặc BPP 1 đến 2 lần mỗi tuần từ 32 tuần 0 ngày đến 34 tuần 0 ngày | Cá thể hóa theo nguyên nhân; nặng hoặc tăng nhanh thì sớm và dày hơn |
-| MCA-PSV | Từ 1,5 MoM trở lên là ngưỡng nguy cơ thiếu máu vừa đến nặng | Chuyển ngay trung tâm lấy máu thai và truyền máu trong tử cung |
+| MCA-PSV | Vượt 1,5 MoM là ngưỡng nguy cơ thiếu máu vừa đến nặng | Chuyển ngay trung tâm lấy máu thai và truyền máu trong tử cung |
 | Indomethacin | Không dùng chỉ để giảm ối | Chỉ định giảm co là đường khác |
 | Chọc giảm ối | Nặng kèm khó thở hoặc khó chịu nặng | Dừng khi cơn co, đau, ra huyết, CTG xấu |
 | Sinh nhẹ vô căn | Không khởi phát trước 39 tuần nếu không chỉ định khác | Nguyên nhân đi kèm đổi mốc |
@@ -405,7 +714,7 @@ Vỡ ối / sa dây / ra huyết / CTG xấu --> cấp cứu sản khoa
 
 &emsp;Câu nói chuyển tuyến: “Nước ối nhiều ở mức cần kiểm tra nguyên nhân chuyên sâu và sinh nơi có hồi sức sơ sinh. Chị đi ngay hôm nay, mang theo siêu âm và xét nghiệm đường huyết.”
 
-&emsp;Khi vỡ ối đa ối ở tuyến dưới, kiểm tra sa dây rốn ngay; nếu sa dây, nâng phần trình diện bằng tay và giữ nguyên, đặt tư thế gối ngực hoặc nghiêng trái đầu thấp kiểu Trendelenburg, không đẩy dây rốn vào trong, làm đầy bàng quang 500 đến 750 mL khi phải chờ hoặc chuyển viện, cân nhắc giảm co theo phác đồ khi CTG còn bất thường, đồng thời mổ cấp cứu tại chỗ nếu làm được nhanh và an toàn hơn chuyển, hoặc chuyển khẩn với tay vẫn nâng phần trình diện.
+&emsp;Khi vỡ ối đa ối ở tuyến dưới, kiểm tra sa dây rốn ngay; nếu sa dây, nâng phần trình diện bằng tay và giữ nguyên, đặt tư thế gối ngực hoặc nghiêng trái đầu thấp kiểu Trendelenburg, không đẩy dây rốn vào trong, làm đầy bàng quang 500 đến 750 mL như cách thay thế khi phải chờ kéo dài hoặc chuyển viện chứ không cộng dồn để đẩy cao hơn khi tay đã nâng hiệu quả, cân nhắc giảm co theo phác đồ khi CTG còn bất thường, đồng thời mổ cấp cứu tại chỗ nếu làm được nhanh và an toàn hơn chuyển, hoặc chuyển khẩn với tay vẫn nâng phần trình diện.
 
 ### 9.1. Checklist chuyển tuyến và bàn giao
 
@@ -413,6 +722,21 @@ Vỡ ối / sa dây / ra huyết / CTG xấu --> cấp cứu sản khoa
 - Đường huyết, giải phẫu, tăng trưởng, MCA và phù thai.
 - Nhóm máu, kháng thể, nhiễm trùng và sàng lọc di truyền.
 - Lý do chuyển, thời gian cần tới nơi, người nhận bàn giao.
+
+### 9.2. Câu nói chuyển tuyến theo tình huống
+
+- Đa ối vừa đến nặng: “Nước ối nhiều ở mức cần siêu âm chi tiết, kiểm tra đường huyết và giám sát thai tại trung tâm chuyên khoa.”
+- Dị tật tiêu hóa: “Em bé có dấu hiệu tắc đường tiêu hóa, cần sinh nơi có hồi sức sơ sinh và phẫu thuật nhi.”
+- Phù thai: “Em bé có dấu hiệu thiếu máu và phù thai, cần chuyển ngay tới trung tâm có thể lấy máu thai và truyền máu trong tử cung.”
+- Song thai chênh ối: “Hai túi ối chênh nhau trong song thai 1 bánh nhau, cần đánh giá truyền máu song thai ngay.”
+- Khó thở nặng: “Chị khó thở do bụng căng, cần nhập viện theo dõi và cân nhắc chọc giảm ối tại trung tâm chuyên khoa.”
+- Vỡ ối sa dây: “Dây rốn đang bị chèn ép, ê kíp đang nâng phần trình diện và chuẩn bị sinh cấp cứu ngay.”
+
+&emsp;Mỗi câu nói chuyển tuyến phải kèm thời gian cần đi, hồ sơ mang theo và dấu hiệu báo ngay trên đường chuyển.
+
+&emsp;Không hứa kết quả điều trị khi nguyên nhân chưa rõ, chỉ nói rõ bước đánh giá tiếp theo và nơi có khả năng xử trí.
+
+
 
 ## 10. CASE LÂM SÀNG — CA DIỄN TIẾN [NÂNG CAO]
 
@@ -434,6 +758,12 @@ Vỡ ối / sa dây / ra huyết / CTG xấu --> cấp cứu sản khoa
 
 &emsp;Sau sinh kiểm tra đường huyết trẻ và băng huyết mẹ.
 
+&emsp;Lời giải Case 1: hỏi triệu chứng và cử động thai, khám ngôi và cơn co, đo lại khoang sạch, siêu âm giải phẫu và tăng trưởng, kiểm tra đường huyết, rồi giám sát thai và kiểm soát đái tháo đường.
+
+&emsp;Đánh giá lại Case 1: khó thở tăng, cơn co, vỡ ối, ra huyết hoặc CTG bất thường thì nhập viện và đổi kế hoạch sinh ngay.
+
+&emsp;Lỗi hay mắc Case 1 là chọc giảm ối hoặc dùng indomethacin thay vì điều trị đường huyết.
+
 ### Case 2: Đa ối nặng, dạ dày không thấy
 
 &emsp;Thai 28 tuần, DVP 17 cm, dạ dày nhỏ không thấy rõ qua quan sát lặp lại, tăng trưởng bình thường, đường huyết bình thường.
@@ -445,6 +775,42 @@ Vỡ ối / sa dây / ra huyết / CTG xấu --> cấp cứu sản khoa
 &emsp;Chọc giảm ối được cân nhắc tại trung tâm chuyên khoa để giảm triệu chứng mẹ, đồng thời theo dõi sinh non và vỡ ối.
 
 &emsp;Không sinh sớm chỉ vì đa ối nếu thai ổn và triệu chứng mẹ kiểm soát được.
+
+&emsp;Lời giải Case 2: siêu âm chi tiết lặp lại dạ dày, tư vấn di truyền, hội chẩn sơ sinh và phẫu thuật nhi, sinh trung tâm chuyên khoa và chỉ cân nhắc chọc giảm ối khi triệu chứng mẹ nặng.
+
+&emsp;Đánh giá lại Case 2: khó thở tăng, cơn co, vỡ ối hoặc thai bất thường thì nhập viện, theo dõi sinh non và bàn lại thời điểm sinh.
+
+&emsp;Lỗi hay mắc Case 2 là kết luận teo thực quản từ 1 lần không thấy dạ dày hoặc sinh ở nơi không có phẫu thuật nhi.
+
+### Case 3: Phù thai và MCA-PSV vượt ngưỡng
+
+&emsp;Thai có đa ối, phù da, cổ trướng và MCA-PSV vượt 1,5 MoM sau khi đo đúng kỹ thuật.
+
+&emsp;Mẹ có tiền sử tiếp xúc trẻ phát ban và chưa rõ kháng thể bất thường.
+
+&emsp;Lời giải Case 3: gọi trung tâm y học bào thai ngay, chuyển cấp cứu tới nơi lấy máu thai và chuẩn bị truyền máu trong tử cung, đồng thời gửi nhóm máu, kháng thể và xét nghiệm nhiễm trùng theo chỉ định chuyên khoa.
+
+&emsp;Không chờ lịch khám thường, không chọc giảm ối đơn thuần và không tự lặp lại Doppler nhiều lần ở cơ sở không can thiệp được.
+
+&emsp;Đánh giá lại Case 3: tại trung tâm, quyết định lấy máu thai kèm chuẩn bị truyền máu hay sinh phụ thuộc tuổi thai, mức thiếu máu xác nhận và nguy cơ thủ thuật.
+
+&emsp;Lỗi hay mắc Case 3 là điều trị đa ối như vấn đề nước ối đơn thuần mà bỏ qua thiếu máu thai.
+
+### Case 4: Vỡ ối, ngôi ngang và sa dây rốn
+
+&emsp;Thai đa ối vừa, ngôi ngang, vừa vỡ ối và sờ thấy dây rốn trong âm đạo, CTG bất thường.
+
+&emsp;Lời giải Case 4: gọi cấp cứu, dừng oxytocin, 2 ngón tay đeo găng nâng phần trình diện và giữ nguyên, đặt tư thế gối ngực hoặc nghiêng trái đầu thấp, không đẩy dây rốn vào trong và chuẩn bị mổ lấy thai cấp cứu loại 1.
+
+&emsp;Nếu sinh dự kiến kéo dài hoặc phải chuyển viện, đầy bàng quang 500 đến 750 mL là cách thay thế nâng phần trình diện và phải tháo hết ngay trước sinh.
+
+&emsp;Cân nhắc terbutaline 0,25 mg tiêm dưới da theo RCOG và phác đồ cơ sở khi CTG còn bất thường và sinh bị chậm, nhưng không để giảm co làm chậm vận chuyển.
+
+&emsp;Đánh giá lại Case 4: CTG hồi phục không hủy cấp cứu, vẫn theo dõi liên tục và sinh theo đường nhanh nhất an toàn.
+
+&emsp;Lỗi hay mắc Case 4 là rút tay nâng để khám lại, đẩy dây rốn vào tử cung hoặc chờ đầy bàng quang khi phòng mổ đã sẵn sàng.
+
+
 
 ### Tự chọn bước kế tiếp
 
@@ -459,6 +825,45 @@ Vỡ ối / sa dây / ra huyết / CTG xấu --> cấp cứu sản khoa
 
 &emsp;Lỗi hay mắc: điều trị con số thay vì nguyên nhân và triệu chứng, quên nguy cơ thủ thuật và thuốc.
 
+### Tự chọn bước kế tiếp 2
+
+&emsp;Thai có đa ối, phù thai và MCA-PSV vượt 1,5 MoM. Bước đúng nhất là gì?
+
+- A. Chuyển cấp cứu trung tâm lấy máu thai và chuẩn bị truyền máu trong tử cung.
+- B. Chọc giảm ối tại cơ sở không có can thiệp bào thai rồi hẹn khám thường.
+- C. Dùng indomethacin để giảm nước ối.
+- D. Trấn an và siêu âm lại theo lịch khám thai thường.
+
+&emsp;Lời giải: A. Phù thai kèm MCA-PSV vượt 1,5 MoM là đường thiếu máu thai cấp cứu.
+
+&emsp;Lỗi hay mắc: điều trị khoang ối mà quên nguyên nhân thiếu máu thai.
+
+### Tự chọn bước kế tiếp 3
+
+&emsp;Đa ối vừa, vỡ ối, ngôi ngang, sờ thấy dây rốn và CTG bất thường. Bước đúng nhất là gì?
+
+- A. Đẩy dây rốn trở vào tử cung rồi theo dõi chuyển dạ.
+- B. Bấm ối thêm để xả bớt dịch.
+- C. Chờ xét nghiệm nguyên nhân trước khi gọi phòng mổ.
+- D. Nâng phần trình diện bằng 2 ngón tay đeo găng, giữ nguyên, gọi cấp cứu và mổ lấy thai cấp cứu.
+
+&emsp;Lời giải: D. Sa dây rốn cần giảm chèn ép ngay và sinh theo đường nhanh nhất an toàn.
+
+&emsp;Lỗi hay mắc: rút tay nâng sớm, đẩy dây rốn vào trong hoặc làm chậm sinh vì thủ thuật phụ.
+
+### Tự chọn bước kế tiếp 4
+
+&emsp;DVP 11,9 cm, AFI 28,0 cm, đường huyết và giải phẫu bình thường, mẹ không khó thở. Nhận định đúng nhất là gì?
+
+- A. Đa ối vừa vì làm tròn DVP thành 12 cm.
+- B. Đa ối nhẹ và theo dõi, không sinh sớm chỉ vì đa ối.
+- C. Đa ối nặng vì AFI gần 30 cm.
+- D. Chưa phải đa ối vì DVP dưới 12 cm.
+
+&emsp;Lời giải: B. DVP 11,9 cm và AFI 28,0 cm đều thuộc mức nhẹ.
+
+&emsp;Lỗi hay mắc: làm tròn số đo qua ranh giới rồi đổi quyết định.
+
 ## 11. TIPS THỰC HÀNH (CLINICAL PEARLS) [THAM KHẢO]
 
 - Đa ối nhẹ vô căn thường theo dõi, đa ối nặng là tìm dị tật.
@@ -468,6 +873,15 @@ Vỡ ối / sa dây / ra huyết / CTG xấu --> cấp cứu sản khoa
 - Song thai một bánh nhau chênh ối là TTTS cho tới khi chứng minh ngược lại.
 - Indomethacin không phải thuốc giảm ối thường quy.
 - Vỡ ối đa ối phải nghĩ sa dây rốn, nhau bong và đờ tử cung.
+
+- Ghi DVP, AFI từng góc, phân độ, ngôi thai và triệu chứng mẹ trong mọi lần khám.
+- Đo lại khoang sạch khi số đo sát ranh giới, không làm tròn để đổi mức.
+- DVP và AFI khác mức thì đi theo mức cao hơn sau khi kiểm tra kỹ thuật.
+- Dạ dày nhỏ, bóng đôi, phù thai và thai nhỏ là 4 dấu hiệu đổi đường đi ngay.
+- MCA-PSV phải kèm tuổi thai và MoM, vận tốc đơn độc không đủ kết luận.
+- Đúng 1,5 MoM là ranh giới cần đo lại và hỏi chuyên khoa, không tự trấn an.
+- Chọc giảm ối chỉ giảm triệu chứng mẹ, dịch có thể tích tụ lại.
+- Trước sinh luôn khẳng định ngôi thai và chuẩn bị thuốc co tử cung, máu và hỗ trợ sơ sinh.
 
 ### 11c. BẢNG TRA NHANH — 1 PHÚT TẠI PHÒNG KHÁM
 
@@ -487,7 +901,7 @@ Vỡ ối / sa dây / ra huyết / CTG xấu --> cấp cứu sản khoa
 2. Nhẹ DVP 8,0 đến 11,9 cm, vừa 12,0 đến 15,9 cm, nặng từ 16,0 cm.
 3. Chỉ đo khoang sạch dây rốn và chi thai, rộng ít nhất 1 cm.
 4. Nguyên nhân chính là đái tháo đường, dị tật nuốt và tiêu hóa, thần kinh trung ương, lệch bội, nhiễm trùng, phù thai và TTTS.
-5. Đánh giá đường huyết, giải phẫu, tăng trưởng và MCA khi nghi thiếu máu; MCA-PSV từ 1,5 MoM trở lên chuyển ngay trung tâm truyền máu trong tử cung.
+5. Đánh giá đường huyết, giải phẫu, tăng trưởng và MCA khi nghi thiếu máu; MCA-PSV vượt 1,5 MoM chuyển ngay trung tâm truyền máu trong tử cung.
 6. Đa ối nhẹ vô căn không giám sát chỉ vì đa ối và không sinh sớm; đa ối vừa đến nặng giám sát NST hoặc BPP 1 đến 2 lần mỗi tuần từ 32 tuần 0 ngày đến 34 tuần 0 ngày.
 7. Không dùng indomethacin chỉ để giảm ối.
 8. Chọc giảm ối chỉ khi nặng kèm khó thở hoặc khó chịu nặng.
@@ -500,12 +914,25 @@ Vỡ ối / sa dây / ra huyết / CTG xấu --> cấp cứu sản khoa
 
 &emsp;Chuyển trung tâm chuyên khoa, đánh giá nguyên nhân và cân nhắc chọc giảm ối giảm triệu chứng, đồng thời theo dõi sinh non và vỡ ối.
 
+### 🛑 DỪNG 1 PHÚT — TỰ KIỂM TRA
+
+&emsp;Đa ối nặng, mẹ khó thở nặng, thai ổn. Chọc giảm ối nhằm mục đích gì và không nhằm mục đích gì?
+
+&emsp;Chọc giảm ối nhằm giảm triệu chứng mẹ trong đa ối nặng, không nhằm chữa nguyên nhân và không thay đánh giá dị tật, đường huyết, thiếu máu thai hay TTTS.
+
+
+
 ## 13. GIỚI HẠN BẰNG CHỨNG
 
 - Ngưỡng, phân độ và khuyến cáo đối chiếu SMFM và nguồn ghi ở mục tài liệu; tóm tắt tài liệu viết định tính, không ghi số lâm sàng.
 - Mốc sinh đa ối vừa nặng phụ thuộc nguyên nhân, bài không thay quyết định y học bào thai.
 - Ảnh đã soi mắt từng ảnh, caption mô tả nội dung trong khung và điểm dạy; URL trang gốc và file gốc ghi trong images/SOURCES.md.
 - Liều thuốc và thể tích chọc giảm ối thuộc phác đồ cơ sở, bài không thay phác đồ hiện hành.
+
+- Phân độ DVP và AFI chi tiết cùng lịch giám sát đa ối vừa đến nặng nằm trong bảng toàn văn guideline và không ghi trong abstract, nên các chỗ dạy số này gắn nhãn [NGOÀI ABSTRACT] ở mục bằng chứng.
+- Số liệu sa dây rốn đối chiếu toàn văn RCOG Green-top Guideline No. 50, gồm đầy bàng quang, terbutaline và mục tiêu thời gian sinh khi tim thai nghi ngờ hoặc bệnh lý.
+- MCA-PSV đúng 1,5 MoM là ranh giới chưa vượt ngưỡng trong abstract SMFM, nên bài dạy đo lại đúng kỹ thuật và hỏi trung tâm chuyên khoa thay vì tự kết luận.
+- Citation audit với evidence_bundle.json cạnh bài: 9 lượt trích PMID, 9 đạt, 0 WARN và 0 BLOCK; 2 tạp chí Q3 tạm thời chỉ dùng định hướng, không làm nguồn duy nhất cho số quyết định.
 
 ## 14. TÀI LIỆU THAM KHẢO
 

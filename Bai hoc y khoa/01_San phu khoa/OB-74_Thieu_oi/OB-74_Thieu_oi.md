@@ -53,6 +53,35 @@
 
 &emsp;Câu nói mở đầu với người bệnh: “Nước ối ít là dấu hiệu cần tìm nguyên nhân, chưa tự nó nói phải mổ ngay. Tôi sẽ kiểm tra có vỡ ối không, thai tăng trưởng và dòng máu bánh nhau thế nào, rồi mới quyết định theo dõi hay sinh.”
 
+### BOX ĐỎ — KHÔNG CHỜ ĐO LẠI ỐI KHI CÓ DẤU HIỆU NÀY
+
+- Giảm hoặc mất cử động thai kèm thiểu ối: đánh giá thai ngay, không hẹn tái khám thường quy.
+- Ra huyết, đau bụng, tử cung căng cứng: đi đường nhau bong, không chờ đo lại khoang ối.
+- Sốt, dịch ối hôi, tử cung đau: nghi nhiễm trùng ối, nhập viện và xử trí theo nguyên nhân.
+- CTG không yên tâm, nhịp giảm lặp lại không hồi phục: hồi sức trong tử cung và chuẩn bị sinh nhanh.
+- Sa dây rốn: nâng phần trình diện, gọi hỗ trợ và mổ cấp cứu theo quy trình cơ sở.
+- Tiền sản giật nặng hoặc bệnh mẹ mất ổn định: xử trí bệnh mẹ song song, không chờ mốc thiểu ối đơn độc.
+- Hết ối sớm kèm dị tật thận nặng: hội chẩn y học bào thai, không kết luận đơn độc tại tuyến thiếu điều kiện.
+- Điểm dừng chung: dấu hiệu cấp cứu quyết định tốc độ, con số DVP chỉ quyết định phân luồng sau khi đã ổn định.
+
+### 0.2. Cách dùng bài này tại phòng khám
+
+&emsp;Gặp số đo ối thấp, đọc mục đo khoang sạch trước, rồi mới đọc phân luồng nguyên nhân.
+
+&emsp;Đã rõ nguyên nhân, đi thẳng tới nhánh tương ứng trong lưu đồ và y lệnh mẫu có điều kiện.
+
+&emsp;Chưa rõ nguyên nhân, hoàn thành hỏi rỉ nước, thuốc, tăng trưởng, thận bàng quang, Doppler và NST trước khi gọi đơn độc.
+
+&emsp;Trong chuyển dạ có nhịp giảm biến đổi lặp lại, đọc chống chỉ định và điểm dừng truyền ối trước khi đặt ống thông.
+
+&emsp;Trước khi cho về, chạy checklist an toàn và dặn dấu hiệu quay lại bằng lời thường.
+
+&emsp;Trước khi chuyển tuyến, ghi đủ tuổi thai, phương pháp đo, nguyên nhân đã loại trừ và mốc sinh dự kiến.
+
+&emsp;Ví dụ dùng bài: ca đủ tháng đơn độc tra mốc sinh và checklist nhập viện, không tra truyền ối dự phòng.
+
+&emsp;Bẫy hay nhầm: đọc bảng tra nhanh rồi bỏ qua hỏi rỉ nước và thuốc.
+
 ## 1. ĐỊNH NGHĨA VÀ PHÂN LOẠI [CỐT LÕI]
 
 ### 1.1. Ngưỡng chẩn đoán
@@ -95,9 +124,31 @@
 
 &emsp;Chưa. Phải tìm khoang khác không có dây rốn và chi thai, kiểm tra bằng Doppler màu khi nghi ngờ.
 
+### 1.4. Ca ranh giới — đọc con số cùng bối cảnh
+
+&emsp;Ví dụ 1: DVP đúng sát ngưỡng dưới 2 cm nhưng khoang chứa dây rốn thì chưa kết luận được, phải đo lại khoang sạch.
+
+&emsp;Ví dụ 2: AFI từ 5 cm trở xuống nhưng DVP còn từ 2 cm trở lên ở thai một thì ghi cả hai số và phương pháp, ưu tiên DVP cho quyết định, đồng thời vẫn tìm nguyên nhân.
+
+&emsp;Ví dụ 3: DVP dưới 2 cm kèm rỉ nước là vỡ ối cho tới khi chứng minh ngược lại, không gọi đơn độc.
+
+&emsp;Ví dụ 4: DVP dưới 2 cm kèm thai nhỏ là suy bánh nhau cho tới khi chứng minh ngược lại, không dùng mốc đơn độc.
+
+&emsp;Bẫy hay nhầm: lấy một góc AFI đẹp nhất rồi kết luận toàn bộ nước ối bình thường.
+
+&emsp;Bẫy hay nhầm: đổi phương pháp đo giữa các lần khám rồi so sánh như cùng một thước.
+
+&emsp;Bẫy hay nhầm: ghi “ối ít” không kèm số đo, tuổi thai và tình trạng màng ối trong hồ sơ chuyển tuyến.
+
+&emsp;Câu hỏi tự kiểm tra nhanh: trước khi gọi đơn độc, đã loại trừ rỉ ối, thai nhỏ, dị tật thận, thuốc và quá ngày chưa?
+
+&emsp;Nếu còn một mục chưa kiểm tra, kết luận đúng là “thiểu ối chưa rõ nguyên nhân, đang đánh giá”, chưa phải đơn độc.
+
 ## 2. CƠ CHẾ — TỪ SINH LÝ BÌNH THƯỜNG ĐẾN BIẾN CHỨNG [CỐT LÕI]
 
 ### 2.1. Chuỗi cơ chế 1: thai tiểu ít
+
+&emsp;Chuỗi tóm tắt: thận thai tạo nước tiểu → nước tiểu vào khoang ối → thai nuốt và hấp thu → cân bằng khoang ối → khoang xẹp khi một mắt xích giảm.
 
 &emsp;Thận thai tạo nước tiểu, nước tiểu vào khoang ối, thai nuốt nước ối và hấp thu qua ruột.
 
@@ -110,6 +161,8 @@
 
 ### 2.2. Chuỗi cơ chế 2: màng ối vỡ và mất dịch
 
+&emsp;Chuỗi tóm tắt: màng ối vỡ → dịch thoát ra âm đạo → khoang ối xẹp → dây rốn mất đệm → chèn ép dây rốn và nhiễm trùng tăng.
+
 &emsp;Màng ối vỡ tạo đường thoát dịch ra âm đạo.
 
 &emsp;Khoang ối xẹp, dây rốn mất lớp đệm, nguy cơ chèn ép dây rốn và nhiễm trùng tăng theo thời gian và tình trạng lâm sàng.
@@ -119,6 +172,8 @@
 
 ### 2.3. Chuỗi cơ chế 3: thuốc làm giảm nước tiểu thai
 
+&emsp;Chuỗi tóm tắt: thuốc ức chế prostaglandin hoặc hệ renin angiotensin → lọc cầu thận thai giảm → nước tiểu thai giảm → khoang ối xẹp → đo lại sau khi dừng hoặc thay thuốc.
+
 &emsp;Thuốc kháng viêm không steroid ức chế prostaglandin, giảm lọc cầu thận thai và giảm nước tiểu, đồng thời có thể làm đóng sớm ống động mạch.
 
 &emsp;Thuốc ức chế men chuyển và chẹn thụ thể angiotensin làm suy thận thai và thiểu ối, đặc biệt khi dùng kéo dài ở nửa sau thai kỳ.
@@ -127,6 +182,8 @@
 &emsp;Không tự ý dừng thuốc huyết áp thiết yếu mà không có thuốc thay thế và kế hoạch kiểm soát huyết áp mẹ.
 
 ### 2.4. Chuỗi cơ chế 4: chèn ép dây rốn và giảm dự trữ thai
+
+&emsp;Chuỗi tóm tắt: ối ít → đệm quanh dây rốn mỏng → cơn co ép dây rốn → nhịp giảm biến đổi → thai ít dự trữ hồi phục chậm.
 
 &emsp;Nước ối là lớp đệm quanh dây rốn.
 
@@ -138,6 +195,8 @@
 &emsp;Thiểu ối đơn độc không tự nó là chỉ định mổ lấy thai; phương thức sinh theo ngôi, cổ tử cung, CTG và chỉ định sản khoa thường quy.
 
 ### 2.5. Chuỗi cơ chế 5: phổi và biến dạng khi thiểu ối sớm nặng
+
+&emsp;Chuỗi tóm tắt: hết ối sớm kéo dài → lồng ngực bị ép và cử động thở giảm → phổi phát triển kém → mặt và chi biến dạng do chèn ép → tiên lượng theo tuổi thai và nguyên nhân.
 
 &emsp;Phổi thai cần khoang ối và cử động thở để phát triển.
 
@@ -152,6 +211,32 @@
 &emsp;Vì sao thiểu ối kèm thai nhỏ nguy hiểm hơn thiểu ối đơn độc cùng con số?
 
 &emsp;Vì thai nhỏ gợi ý suy bánh nhau, dự trữ oxy thấp và mốc sinh phải theo tăng trưởng cùng Doppler.
+
+&emsp;Ví dụ cơ chế: cùng DVP dưới 2 cm, thai tăng trưởng bình thường và Doppler bình thường khác hẳn thai nhỏ kèm Doppler mất sóng tâm trương.
+
+&emsp;Bẫy hay nhầm: nghĩ uống nước làm thận thai tạo lại nước tiểu khi nguyên nhân là tắc đường tiết niệu hoặc vỡ ối.
+
+&emsp;Bẫy hay nhầm: nghĩ thiểu ối luôn do mẹ uống ít nước nên bỏ qua hỏi thuốc và khám rỉ ối.
+
+### 2.6. Vì sao cùng một con số lại khác nhau theo tuổi thai
+
+&emsp;Thiểu ối sớm nặng đe dọa phổi và biến dạng chèn ép vì phổi thai đang phát triển trong khoang ối.
+
+&emsp;Thiểu ối giữa thai kỳ buộc tìm dị tật thận, vỡ ối và bất thường di truyền đi kèm.
+
+&emsp;Thiểu ối cuối thai kỳ thường gắn suy bánh nhau, quá ngày, vỡ ối hoặc đơn độc.
+
+&emsp;Tuổi thai càng non, sinh sớm càng phải cân với nguy cơ non tháng.
+
+&emsp;Tuổi thai càng đủ, tiếp tục chờ càng ít lợi ích khi đã tới mốc sinh của nhánh đơn độc.
+
+&emsp;Nguyên nhân gốc quyết định tốc độ: nhiễm trùng, nhau bong và CTG xấu không chờ theo tuổi thai.
+
+&emsp;Ví dụ: hết ối ở giữa thai kỳ kèm bàng quang to đi đường y học bào thai, không đi đường giám sát đơn độc.
+
+&emsp;Ví dụ: thiểu ối đơn độc đủ tháng, thai ổn, đi đường sinh theo mốc, không mổ chỉ vì con số.
+
+&emsp;Bẫy hay nhầm: áp mốc sinh đơn độc cho mọi tuổi thai và mọi nguyên nhân.
 
 ## 3. CHẨN ĐOÁN VÀ PHÂN LUỒNG [CỐT LÕI]
 
@@ -258,23 +343,121 @@
 &emsp;Vỡ ối non. Nguyên nhân quyết định đường đi, không dùng mốc thiểu ối đơn độc.
 
 
+### 3.7. Cầm tay hỏi và khám tại giường — câu nói và thứ tự tay
+
+&emsp;Bước 1: chào, giới thiệu tên và vai trò, hỏi người bệnh đang lo nhất điều gì.
+
+&emsp;Câu nói: “Tôi sẽ hỏi về rỉ nước, cử động thai và thuốc đang dùng trước, vì ba nhóm này đổi hẳn cách xử trí.”
+
+&emsp;Bước 2: hỏi rỉ nước theo thứ tự thời điểm, lượng, màu, mùi, liên tục hay từng đợt.
+
+&emsp;Bước 3: hỏi cử động thai hôm nay so với thường ngày, không chỉ hỏi có cử động hay không.
+
+&emsp;Bước 4: hỏi đau bụng, cơn co, ra huyết, sốt, tiểu buốt và chấn thương gần đây.
+
+&emsp;Bước 5: rà soát thuốc giảm đau, thuốc huyết áp, thuốc lợi tiểu và thực phẩm chức năng, ghi tên thuốc và thời gian dùng.
+
+&emsp;Bước 6: đo huyết áp, mạch, nhiệt độ và khám bụng tìm cơn co, trương lực tử cung, ngôi thai.
+
+&emsp;Bước 7: khi nghi vỡ ối, chuẩn bị mỏ vịt vô trùng, găng vô trùng và xét nghiệm dịch theo cơ sở trước khi khám.
+
+&emsp;Bước 8: đặt mỏ vịt nhẹ nhàng, quan sát đọng dịch ở túi cùng sau và dịch chảy từ cổ tử cung khi ho hoặc ấn nhẹ đáy tử cung.
+
+&emsp;Bước 9: lấy mẫu xét nghiệm xác nhận theo quy trình cơ sở, ghi thời điểm và kết quả vào hồ sơ.
+
+&emsp;Bước 10: không khám âm đạo bằng tay khi nghi vỡ ối non và chưa có kế hoạch sinh.
+
+&emsp;Điểm dừng khám: ra huyết nhiều, đau bụng dữ dội, tử cung căng cứng hoặc CTG xấu thì dừng khám thường quy và đi đường cấp cứu.
+
+&emsp;Ví dụ hỏi thuốc: người bệnh tự mua thuốc giảm đau uống nhiều ngày, ối giảm sau đó, cần đối chiếu thời gian và hội chẩn dừng hoặc thay thuốc.
+
+&emsp;Bẫy hay nhầm: hỏi “có vỡ ối không” rồi ghi không, trong khi chưa hỏi rỉ nước từng đợt khi đứng dậy.
+
+&emsp;Bẫy hay nhầm: khám tay lặp lại để đánh giá cổ tử cung ở ca nghi vỡ ối non chưa chuyển dạ.
+
+### 3.8. Đọc kết quả theo thứ tự — từ số đo tới nhánh quyết định
+
+&emsp;Bước 1: khẳng định tuổi thai và cách tính tuổi thai trước khi đọc bách phân vị tăng trưởng.
+
+&emsp;Bước 2: đọc DVP hoặc AFI kèm phương pháp đo, khoang có sạch dây rốn và chi thai hay không.
+
+&emsp;Bước 3: đọc màng ối: còn nguyên, nghi vỡ hay đã khẳng định vỡ.
+
+&emsp;Bước 4: đọc giải phẫu thận, bàng quang và chu kỳ đầy vơi của bàng quang.
+
+&emsp;Bước 5: đọc tăng trưởng và tốc độ tăng trưởng, không chỉ một lần cân nặng ước tính.
+
+&emsp;Bước 6: đọc Doppler động mạch rốn, rồi mới đọc Doppler não giữa và ống tĩnh mạch khi có chỉ định.
+
+&emsp;Bước 7: đọc NST và từng thành phần BPP, nhớ BPP đã chứa thành phần nước ối nên không tính trùng hai lần.
+
+&emsp;Bước 8: đọc huyết áp, protein niệu và xét nghiệm mẹ khi nghi tiền sản giật.
+
+&emsp;Bước 9: chốt nhánh nguyên nhân trước khi chốt mốc sinh.
+
+&emsp;Bước 10: ghi kế hoạch gồm nơi theo dõi, tần suất giám sát, mốc sinh dự kiến và dấu hiệu quay lại.
+
+&emsp;Ví dụ đọc kết quả: DVP dưới 2 cm, màng nguyên, tăng trưởng bình thường, Doppler bình thường, NST đáp ứng thì mới xét nhánh đơn độc.
+
+&emsp;Ví dụ đọc kết quả: DVP dưới 2 cm, thai nhỏ, Doppler mất sóng tâm trương thì nhánh suy bánh nhau quyết định, không chờ mốc đơn độc.
+
+&emsp;Bẫy hay nhầm: NST đáp ứng hôm nay rồi hủy mọi kế hoạch giám sát và mốc sinh đã định.
+
+&emsp;Bẫy hay nhầm: đọc tổng điểm BPP thấp mà không tách thành phần nước ối khỏi các thành phần còn lại.
+
+&emsp;Câu hỏi tự kiểm tra nhanh: nếu bỏ con số DVP đi, ca này còn dấu hiệu nào tự nó buộc nhập viện hoặc sinh không?
+
+### 3.9. Khi đo khó — xử lý từng tình huống tại máy siêu âm
+
+&emsp;Tình huống khoang nào cũng có dây rốn: quét lại toàn bộ tử cung theo mặt cắt dọc và ngang, đổi góc đầu dò, chờ thai cử động rồi đo lại.
+
+&emsp;Tình huống chi thai nằm trong khoang sâu nhất: không đo xuyên qua chi, tìm khoang sạch khác hoặc chờ thai đổi tư thế.
+
+&emsp;Tình huống cơn co làm khoang xẹp tạm thời: chờ cơn co qua, đo lại khi tử cung giãn, ghi nhận nếu số đo dao động rõ.
+
+&emsp;Tình huống người bệnh chóng mặt khi nằm ngửa: nghiêng trái, kiểm tra huyết áp, đo lại khi người bệnh ổn định.
+
+&emsp;Tình huống bụng căng và ấn đầu dò mạnh: giảm áp lực đầu dò, thêm gel, không ấn xẹp khoang để lấy số nhỏ giả tạo.
+
+&emsp;Tình huống nghi dây rốn trong khoang: bật Doppler màu, thấy dòng mạch rốn trong hai bờ khoang thì bỏ khoang đó.
+
+&emsp;Tình huống chỉ còn khe dịch hẹp: khe rộng dưới 1 cm không tính, ghi không đo được khoang đạt chuẩn và hội chẩn siêu âm.
+
+&emsp;Tình huống đa thai: đo DVP riêng từng túi ối, ghi rõ thai nào ít ối, không cộng AFI chung cho cả tử cung.
+
+&emsp;Tình huống số đo sát ngưỡng: đo lại khoang sạch lần nữa, ghi cả số đo và bối cảnh lâm sàng thay vì làm tròn qua ngưỡng.
+
+&emsp;Ví dụ: khoang đầu chứa vòng dây rốn, khoang sạch bên cạnh đạt chuẩn, kết luận dựa trên khoang sạch.
+
+&emsp;Bẫy hay nhầm: nghiêng đầu dò để kéo dài khoang, tạo số đo lớn giả tạo và bỏ sót thiểu ối thật.
+
+&emsp;Điểm dừng kỹ thuật: quét đủ các mặt cắt vẫn không có khoang sạch thì ghi hết ối hoặc không đo được và hội chẩn, không bịa số.
+
 ## 4. BẰNG CHỨNG & GUIDELINES — CHỈ GIỮ ĐIỂM ĐỔI QUYẾT ĐỊNH [CỐT LÕI]
 
 ### 4.1. ACOG về giám sát thai trước sinh
 
 &emsp;ACOG Practice Bulletin về giám sát thai trước sinh đặt thiểu ối trong nhóm cần giám sát vì nguy cơ thai chết lưu và thai không chịu được chuyển dạ tăng khi nguyên nhân là suy bánh nhau hoặc vỡ ối.
 
-&emsp;Với thiểu ối đơn độc, giám sát 1 đến 2 lần mỗi tuần từ lúc chẩn đoán, hoặc từ tuổi thai mà kết quả bất thường sẽ dẫn tới sinh, là đường thường dùng.
+&emsp;Với thiểu ối đơn độc, giám sát 1 đến 2 lần mỗi tuần từ lúc chẩn đoán, hoặc từ tuổi thai mà kết quả bất thường sẽ dẫn tới sinh, là đường thường dùng [NGOÀI ABSTRACT — tần suất nằm trong toàn văn hướng dẫn giám sát, abstract chỉ nêu mục tiêu và kỹ thuật giám sát].
 
 
 ### 4.2. ACOG về thời điểm sinh thiểu ối đơn độc
 
-&emsp;ACOG Committee Opinion về sinh non muộn và đủ tháng sớm có chỉ định y khoa xếp thiểu ối đơn độc với DVP dưới 2 cm vào mốc sinh 36 tuần 0 ngày đến 37 tuần 6 ngày.
+&emsp;ACOG Committee Opinion về sinh non muộn và đủ tháng sớm có chỉ định y khoa xếp thiểu ối đơn độc với DVP dưới 2 cm vào mốc sinh 36 tuần 0 ngày đến 37 tuần 6 ngày [NGOÀI ABSTRACT — mốc nằm trong bảng toàn văn, abstract chỉ nêu nguyên tắc cân bằng nguy cơ sinh sớm với nguy cơ tiếp tục thai kỳ].
 
 &emsp;Nếu chẩn đoán sau mốc đó, sinh tại thời điểm chẩn đoán sau khi khẳng định đo đúng và loại trừ nguyên nhân cần đường khác.
 
 
 ### 4.3. Truyền ối khi chuyển dạ
+
+&emsp;Excerpt định nghĩa tại chỗ: tổng quan thiểu ối ghi AFI từ 5 cm trở xuống hoặc DVP dưới 2 cm là thiểu ối, và đánh giá bằng siêu âm qua bụng bằng AFI hoặc DVP (xem mục 14, mục 7).
+
+&emsp;Excerpt truyền ối tại chỗ: tổng quan Cochrane ghi truyền ối qua cổ tử cung khi nghi chèn ép dây rốn làm giảm mổ lấy thai và nhịp giảm tim thai trong các thử nghiệm đã gồm (xem mục 14, mục 6).
+
+&emsp;Ví dụ áp dụng bằng chứng: nhịp giảm biến đổi lặp lại trong chuyển dạ là tình huống truyền ối chọn lọc, còn thiểu ối yên ổn ngoài chuyển dạ không phải chỉ định truyền dự phòng.
+
+&emsp;Bẫy hay nhầm: trích kết quả truyền ối trong chuyển dạ để biện minh truyền cho mọi ca thiểu ối chưa chuyển dạ.
 
 &emsp;Tổng quan Cochrane về truyền ối khi nghi chèn ép dây rốn cho thấy truyền ối trong chuyển dạ làm giảm nhịp giảm biến đổi và giảm mổ lấy thai vì thai suy trong các thử nghiệm cũ.
 
@@ -284,6 +467,28 @@
 
 &emsp;Cochrane và ACOG không ấn định một thể tích hay tốc độ duy nhất cho mọi cơ sở; các thử nghiệm và phác đồ bệnh viện dùng khung khác nhau, nên con số ở mục 5.6 là khung phác đồ bệnh viện thường gặp, không phải liều do Cochrane hay ACOG chốt.
 
+
+### 4.4. Điểm còn chưa thống nhất — dạy thế nào cho an toàn
+
+&emsp;AFI gọi thiểu ối dễ hơn DVP ở thai một, nên bài ưu tiên DVP cho quyết định và ghi cả hai khi đã đo cả hai.
+
+&emsp;Dạy thế nào: không đổi thước giữa các lần khám mà không ghi phương pháp.
+
+&emsp;Truyền ối có bằng chứng chủ yếu ở nhịp giảm biến đổi lặp lại trong chuyển dạ, không phải truyền dự phòng mọi thiểu ối.
+
+&emsp;Dạy thế nào: hồi sức trong tử cung thường quy trước, truyền chọn lọc, dừng khi không cải thiện.
+
+&emsp;Thể tích và tốc độ truyền ối không có một khung duy nhất do Cochrane hay ACOG chốt.
+
+&emsp;Dạy thế nào: theo phác đồ cơ sở, khung bệnh viện thường gặp ghi rõ nguồn gốc ở mục truyền ối.
+
+&emsp;Bù nước cho mẹ có thể làm khoang ối tăng tạm thời nhưng không chữa nguyên nhân gốc.
+
+&emsp;Dạy thế nào: không trì hoãn sinh đã có chỉ định chỉ để uống nước và đo lại.
+
+&emsp;Mốc sinh đơn độc dựa trên cân bằng nguy cơ sinh sớm với nguy cơ tiếp tục thai kỳ trong bảng toàn văn hướng dẫn.
+
+&emsp;Dạy thế nào: gắn nhãn [NGOÀI ABSTRACT] tại chỗ và không áp mốc này cho vỡ ối, thai nhỏ hay dị tật thận.
 
 ## 5. ĐIỀU TRỊ, QUẢN LÝ VÀ THEO DÕI [CỐT LÕI]
 
@@ -382,6 +587,98 @@
 
 &emsp;Truyền ối không thay mổ lấy thai khi CTG thuộc nhóm cần sinh ngay và không hồi phục.
 
+### 5.7. Y lệnh mẫu có điều kiện — ghi theo nhánh, không ghi một lệnh cho mọi ca
+
+&emsp;Nhánh đơn độc non tháng và thai ổn: giám sát NST và nước ối 1 đến 2 lần mỗi tuần, đo tăng trưởng theo khoảng cách đủ thấy tốc độ, dặn dấu hiệu quay lại.
+
+&emsp;Điều kiện đổi nhánh: giảm cử động, rỉ ối, ra huyết, sốt, đau bụng, NST bất thường hoặc Doppler xấu đi thì đánh giá lại ngay trong ngày.
+
+&emsp;Nhánh đơn độc tới mốc sinh: nhập viện bàn khởi phát chuyển dạ, theo dõi tim thai liên tục trong chuyển dạ, chuẩn bị xử trí nhịp giảm biến đổi.
+
+&emsp;Điều kiện đổi nhánh: CTG không yên tâm hoặc chỉ định sản khoa khác xuất hiện thì phương thức sinh theo chỉ định đó, không cố giữ kế hoạch ban đầu.
+
+&emsp;Nhánh vỡ ối: đi đường OB-10 theo tuổi thai, nhiễm trùng và tình trạng thai, không dùng y lệnh đơn độc.
+
+&emsp;Nhánh thai nhỏ hoặc Doppler xấu: đi đường OB-51, tần suất giám sát và mốc sinh theo Doppler cùng tình trạng mẹ.
+
+&emsp;Nhánh dị tật thận tiết niệu: hội chẩn y học bào thai, di truyền, thận nhi và sơ sinh, kế hoạch nơi sinh theo tiên lượng.
+
+&emsp;Nhánh thuốc nghi ngờ: dừng hoặc thay thuốc theo chuyên khoa điều trị bệnh mẹ, đo lại nước ối sau khi đổi thuốc.
+
+&emsp;Ví dụ y lệnh: “Giám sát 1 đến 2 lần mỗi tuần; sinh ở mốc 36 tuần 0 ngày đến 37 tuần 6 ngày nếu vẫn đơn độc; quay lại ngay khi giảm cử động hoặc rỉ nước.”
+
+&emsp;Bẫy hay nhầm: ghi y lệnh uống nhiều nước và hẹn xa cho ca thai nhỏ kèm Doppler xấu.
+
+### 5.8. Truyền ối từng động tác — chỉ khi đủ điều kiện ở mục 5.6
+
+&emsp;Bước 1: khẳng định nhịp giảm biến đổi lặp lại và đã làm hồi sức trong tử cung thường quy.
+
+&emsp;Bước 2: loại trừ sa dây rốn, nhau bong, vỡ tử cung, nhau tiền đạo và nhiễm trùng ối.
+
+&emsp;Bước 3: kiểm tra ngôi đầu, màng đã vỡ, cổ tử cung đủ để đặt ống thông trong buồng tử cung an toàn.
+
+&emsp;Bước 4: giải thích cho người bệnh mục đích, cảm giác căng bụng có thể gặp và khả năng vẫn phải mổ nếu CTG không cải thiện.
+
+&emsp;Câu nói: “Chúng tôi đưa nước muối ấm vào buồng tử cung để đệm lại dây rốn. Nếu tim thai không cải thiện, chúng tôi sẽ chuyển sang sinh nhanh.”
+
+&emsp;Bước 5: chuẩn bị dịch ấm, hệ thống truyền kín, ống thông trong buồng tử cung và theo dõi tim thai liên tục.
+
+&emsp;Bước 6: đặt ống thông nhẹ nhàng qua cổ tử cung theo phác đồ cơ sở, không dùng lực khi gặp kháng cự.
+
+&emsp;Bước 7: truyền theo khung thể tích và tốc độ của phác đồ cơ sở đã ghi ở mục 5.6, không tự ghép số của nhiều phác đồ.
+
+&emsp;Bước 8: trong lúc truyền, sờ trương lực nền tử cung giữa các cơn co và quan sát dịch thoát ra âm đạo.
+
+&emsp;Bước 9: đọc CTG sau bolus đầu: nhịp giảm hết, giảm rõ, không đổi hay xấu đi.
+
+&emsp;Bước 10: nếu nhịp giảm hết, giảm tốc độ hoặc dừng theo phác đồ, không truyền tiếp chỉ để đạt thể tích định sẵn.
+
+&emsp;Bước 11: nếu không cải thiện hoặc xấu đi, dừng truyền, gọi hỗ trợ và chuẩn bị sinh nhanh.
+
+&emsp;Bước 12: ghi lượng dịch đưa vào, lượng thoát ra, trương lực tử cung, đau, ra huyết, nhiệt độ và đáp ứng CTG.
+
+&emsp;Điểm dừng tay: không đặt được ống thông an toàn, tử cung căng, dịch không thoát, ra huyết, sốt hoặc CTG xấu đi thì dừng và đánh giá lại tại giường.
+
+&emsp;Ví dụ diễn tiến tốt: nhịp giảm biến đổi thưa dần sau bolus, tử cung giãn tốt giữa cơn co, dịch thoát đều, tiếp tục theo dõi sát.
+
+&emsp;Ví dụ diễn tiến xấu: tử cung không giãn giữa cơn co và dịch không thoát, dừng truyền ngay, không tăng tốc để “đẩy dịch qua”.
+
+&emsp;Bẫy hay nhầm: tiếp tục truyền khi CTG thuộc nhóm cần sinh ngay chỉ vì đã đặt ống thông.
+
+&emsp;Bẫy hay nhầm: truyền ối để pha loãng phân su thường quy khi không có nhịp giảm biến đổi lặp lại.
+
+### 5.9. Đánh giá lại và bàn giao sau mỗi quyết định
+
+&emsp;Sau mỗi lần giám sát, ghi lại DVP hoặc AFI, phương pháp đo, NST hoặc BPP, cử động thai và huyết áp mẹ.
+
+&emsp;So sánh với lần trước bằng cùng phương pháp đo, ghi rõ nếu đổi phương pháp.
+
+&emsp;Hỏi lại rỉ nước, thuốc mới dùng và dấu hiệu quay lại ở mỗi lần khám.
+
+&emsp;Bàn giao gồm tuổi thai, nguyên nhân đã loại trừ, nguyên nhân còn nghi, mốc sinh dự kiến và điểm dừng đổi nhánh.
+
+&emsp;Người nhận bàn giao đọc lại mốc sinh và dấu hiệu cấp cứu để tránh mất thông tin khi đổi ca.
+
+&emsp;Câu hỏi tự kiểm tra nhanh: kế hoạch hôm nay còn đúng không nếu NST đổi bất thường vào tối nay, và ai là người quyết định sinh?
+
+### 5.10. Sau sinh — bàn giao sơ sinh theo nguyên nhân
+
+&emsp;Bàn giao cho sơ sinh gồm tuổi thai, nguyên nhân thiểu ối, diễn tiến CTG, nước ối có phân su hay không và tình trạng trẻ lúc sinh.
+
+&emsp;Thiểu ối sớm nặng kéo dài: báo trước nguy cơ thiểu sản phổi để đội hồi sức sơ sinh chuẩn bị hỗ trợ hô hấp.
+
+&emsp;Dị tật thận tiết niệu: báo trước để sơ sinh và thận nhi đánh giá nước tiểu, chức năng thận và siêu âm thận sau sinh.
+
+&emsp;Vỡ ối kéo dài hoặc nhiễm trùng ối: báo thời gian vỡ ối, sốt mẹ và kháng sinh đã dùng để sơ sinh đánh giá nhiễm trùng.
+
+&emsp;Thai nhỏ kèm suy bánh nhau: báo tăng trưởng, Doppler và diễn tiến chuyển dạ để sơ sinh theo dõi đường huyết và thân nhiệt theo quy trình cơ sở.
+
+&emsp;Truyền ối trong chuyển dạ: ghi lượng dịch đã truyền và đáp ứng CTG trong hồ sơ sinh.
+
+&emsp;Ví dụ bàn giao: “Thai đủ tháng, thiểu ối đơn độc, nhịp giảm biến đổi lặp lại đã truyền ối chọn lọc, CTG cải thiện, sinh thường, trẻ khóc tốt.”
+
+&emsp;Bẫy hay nhầm: chỉ bàn giao “ối ít” mà không nói nguyên nhân, tuổi thai và diễn tiến CTG.
+
 ## 6. LƯU ĐỒ QUYẾT ĐỊNH LÂM SÀNG [CỐT LÕI]
 
 ```text
@@ -404,6 +701,26 @@ CTG xấu / nhiễm trùng / nhau bong / bệnh mẹ nặng
         --> xử trí cấp cứu, không chờ mốc đơn độc
 ```
 
+### 6.1. Đọc lưu đồ từng nhánh — hỏi, khám, kết quả, nhánh, đánh giá lại
+
+&emsp;Nhánh rỉ ối: hỏi thời điểm và lượng dịch, khám mỏ vịt, khẳng định vỡ ối, đi đường OB-10, đánh giá nhiễm trùng và CTG.
+
+&emsp;Nhánh thai nhỏ: hỏi cử động thai và triệu chứng tiền sản giật, khám huyết áp, đọc tăng trưởng và Doppler, đi đường OB-51, đánh giá lại theo Doppler và CTG.
+
+&emsp;Nhánh thận bàng quang: hỏi thuốc và tiền sử gia đình, siêu âm giải phẫu chi tiết, hội chẩn y học bào thai, đánh giá lại diễn tiến thận và bàng quang.
+
+&emsp;Nhánh thuốc: hỏi tên thuốc và thời gian dùng, đối chiếu thời điểm ối giảm, dừng hoặc thay theo chuyên khoa, đo lại nước ối.
+
+&emsp;Nhánh quá ngày: khẳng định tuổi thai, giám sát thai, bàn sinh theo OB-55, thiểu ối củng cố quyết định sinh.
+
+&emsp;Nhánh đơn độc non tháng: giám sát 1 đến 2 lần mỗi tuần, đánh giá lại cử động thai, NST và nước ối mỗi lần.
+
+&emsp;Nhánh đơn độc tới mốc: sinh ở 36 tuần 0 ngày đến 37 tuần 6 ngày, chẩn đoán muộn hơn thì sinh khi chẩn đoán.
+
+&emsp;Nhánh cấp cứu: CTG xấu, nhiễm trùng, nhau bong hoặc bệnh mẹ nặng thì xử trí cấp cứu, không chờ mốc đơn độc.
+
+&emsp;Mỗi nhánh đều kết bằng câu hỏi: kết quả nào ở lần đánh giá lại sẽ làm đổi nhánh?
+
 ## 7. SAI LẦM THƯỜNG GẶP — LÂM SÀNG [CỐT LÕI]
 
 - Đo khoang chứa dây rốn hoặc chi thai rồi chẩn đoán thiểu ối.
@@ -416,6 +733,13 @@ CTG xấu / nhiễm trùng / nhau bong / bệnh mẹ nặng
 - Truyền ối dự phòng cho mọi ca, hoặc tiếp tục truyền khi CTG xấu đi.
 - Quên hỏi NSAID và thuốc huyết áp mua tự do.
 - Không dặn dấu hiệu quay lại: giảm cử động, rỉ nước, ra huyết, đau bụng, sốt.
+
+- Bẫy: đo khoang chứa dây rốn rồi gọi thiểu ối, trong khi khoang sạch bên cạnh đạt chuẩn.
+- Bẫy: gọi đơn độc khi chưa hỏi thuốc giảm đau mua tự do.
+- Bẫy: chờ mốc đơn độc ở ca vỡ ối non vì NST hôm nay đáp ứng.
+- Bẫy: mổ lấy thai chỉ vì DVP thấp dù CTG yên tâm và chuyển dạ tiến triển tốt.
+- Bẫy: truyền ối dự phòng ngoài chuyển dạ hoặc khi CTG cần sinh ngay.
+- Bẫy: hẹn tái khám xa vì người bệnh uống nước và thấy bụng “căng hơn”.
 
 ## 8. BẢNG THUỐC, LIỀU, MỐC VÀ ĐIỂM DỪNG
 
@@ -437,6 +761,10 @@ CTG xấu / nhiễm trùng / nhau bong / bệnh mẹ nặng
 - Ngày tái khám và dấu hiệu quay lại đã ghi rõ chưa?
 - Người bệnh có phương tiện quay lại ngay khi giảm cử động không?
 
+- Đã dặn không tự uống thuốc giảm đau mới khi chưa hỏi bác sĩ chưa?
+- Đã ghi mốc sinh dự kiến và ngày giám sát tiếp theo chưa?
+- Đã ghi người liên hệ khi có dấu hiệu cấp cứu ngoài giờ chưa?
+
 ## 9. ÁP DỤNG TẠI VIỆT NAM [CỐT LÕI]
 
 &emsp;Ở cơ sở không có y học bào thai, thiểu ối sớm, hết ối, dị tật thận, thai nhỏ kèm Doppler xấu và vỡ ối non là chỉ định chuyển tuyến sớm.
@@ -454,6 +782,42 @@ CTG xấu / nhiễm trùng / nhau bong / bệnh mẹ nặng
 - Màng ối, tăng trưởng, giải phẫu thận bàng quang, Doppler.
 - NST/BPP gần nhất, cử động thai, huyết áp và thuốc.
 - Lý do chuyển, thời gian cần tới nơi và người nhận bàn giao.
+
+### 9.2. Kịch bản chuyển tuyến theo mức độ khẩn
+
+&emsp;Chuyển ngay trong ngày: hết ối sớm, dị tật thận, thai nhỏ kèm Doppler xấu, vỡ ối non, giảm cử động thai.
+
+&emsp;Trước khi chuyển: ổn định mẹ, ghi sinh hiệu, huyết áp, tuổi thai, DVP hoặc AFI, tăng trưởng, Doppler, NST và tình trạng màng ối.
+
+&emsp;Gọi điện bàn giao trước khi xe chạy, nói rõ lý do chuyển và thời gian dự kiến tới nơi.
+
+&emsp;Mang theo toàn bộ siêu âm, sổ khám thai, xét nghiệm và danh sách thuốc đang dùng.
+
+&emsp;Câu nói: “Tôi đã gọi trước cho trung tâm tiếp nhận. Chị đi ngay hôm nay, nếu rỉ nước nhiều, ra huyết, đau bụng hoặc thai cử động ít đi trên đường thì báo ngay cho nhân viên đi cùng.”
+
+&emsp;Không giữ ca để đo lại nhiều lần khi cơ sở không có NST, Doppler hoặc hồi sức sơ sinh phù hợp tuổi thai.
+
+&emsp;Ví dụ giữ ca sai: thai nhỏ, Doppler mất sóng tâm trương, hẹn đo lại ối sau vài ngày tại cơ sở không có giám sát thai.
+
+&emsp;Bẫy hay nhầm: chuyển tuyến không kèm phương pháp đo ối, nơi nhận không so sánh được với lần đo sau.
+
+&emsp;Câu hỏi tự kiểm tra nhanh: nếu xe chuyển tuyến chậm, dấu hiệu nào buộc sinh tại chỗ thay vì tiếp tục chờ chuyển?
+
+### 9.3. Mẫu ghi hồ sơ thiểu ối — điền đủ từng dòng
+
+- Tuổi thai và cách tính tuổi thai:
+- DVP hoặc AFI, từng góc nếu đo AFI, phương pháp đo:
+- Khoang đo có sạch dây rốn và chi thai không:
+- Màng ối: nguyên, nghi vỡ hay đã khẳng định vỡ:
+- Cử động thai và NST hoặc BPP gần nhất:
+- Tăng trưởng và bách phân vị:
+- Thận, bàng quang và chu kỳ đầy vơi:
+- Doppler động mạch rốn và Doppler khác nếu có:
+- Huyết áp mẹ, protein niệu và xét nghiệm liên quan:
+- Thuốc đang dùng, đặc biệt thuốc giảm đau và thuốc huyết áp:
+- Nhánh nguyên nhân đã chốt và nguyên nhân còn nghi:
+- Kế hoạch giám sát, mốc sinh dự kiến và điểm dừng đổi nhánh:
+- Dấu hiệu quay lại đã dặn và ngày tái khám:
 
 ## 10. CASE LÂM SÀNG — CA DIỄN TIẾN [NÂNG CAO]
 
@@ -478,6 +842,14 @@ CTG xấu / nhiễm trùng / nhau bong / bệnh mẹ nặng
 
 &emsp;Điểm dạy là sinh đúng mốc nhưng không mổ chỉ vì thiểu ối, và truyền ối chỉ khi có nhịp giảm biến đổi lặp lại sau các bước hồi sức trong tử cung.
 
+&emsp;Lời giải từng bước: hỏi rỉ nước và cử động thai, khám huyết áp và ngôi thai, đọc DVP khoang sạch cùng tăng trưởng, Doppler và NST, chốt nhánh đơn độc đã qua mốc sinh nên nhập viện bàn sinh.
+
+&emsp;Đánh giá lại trong chuyển dạ: mỗi lần nhịp giảm lặp lại đều kiểm tra cơn co, oxytocin, huyết áp mẹ, sa dây rốn và trương lực tử cung trước khi nghĩ tới truyền ối.
+
+&emsp;Nhánh đổi: CTG không cải thiện sau hồi sức trong tử cung và truyền ối chọn lọc thì chuẩn bị mổ lấy thai, không truyền thêm vô hạn.
+
+&emsp;Bàn giao: tuổi thai, DVP và phương pháp đo, nhánh đơn độc, diễn tiến CTG, lượng dịch truyền ối nếu đã truyền và điểm dừng sinh nhanh.
+
 ### Case 2: 30 tuần, thiểu ối kèm thai nhỏ
 
 &emsp;Thai 30 tuần, DVP 1,5 cm, chu vi bụng thấp, cân nặng ước tính dưới bách phân vị 3, Doppler rốn mất sóng tâm trương.
@@ -487,6 +859,16 @@ CTG xấu / nhiễm trùng / nhau bong / bệnh mẹ nặng
 &emsp;Đây không phải thiểu ối đơn độc mà là suy bánh nhau kèm tiền sản giật.
 
 &emsp;Đường đi là nhập viện, đánh giá mẹ, corticosteroid theo chỉ định sinh non, giám sát thai dày và mốc sinh theo OB-51 cùng tình trạng mẹ.
+
+&emsp;Lời giải từng bước: hỏi rỉ nước, đau đầu, nhìn mờ, đau thượng vị và cử động thai; khám huyết áp và protein niệu; đọc tăng trưởng, Doppler rốn và NST; chốt nhánh suy bánh nhau kèm tiền sản giật.
+
+&emsp;Làm trước: nhập viện, đánh giá mẹ và thai song song, corticosteroid theo chỉ định sinh non, giám sát dày, không hẹn chờ mốc đơn độc.
+
+&emsp;Đánh giá lại: huyết áp, triệu chứng mẹ, xét nghiệm, CTG và Doppler quyết định sinh sớm hơn kế hoạch hay tiếp tục kỳ vọng sát.
+
+&emsp;Chuyển tuyến: cơ sở không có hồi sức sơ sinh phù hợp tuổi thai thì chuyển sớm khi mẹ và thai còn ổn định để chuyển.
+
+&emsp;Bẫy hay nhầm: thấy DVP chưa hết ối rồi xếp ca này vào giám sát đơn độc 1 đến 2 lần mỗi tuần.
 
 
 ### Tự chọn bước kế tiếp
@@ -502,6 +884,82 @@ CTG xấu / nhiễm trùng / nhau bong / bệnh mẹ nặng
 
 &emsp;Lỗi hay mắc: chọn A vì sợ con số, hoặc chọn C vì NST hôm nay tốt; cả hai đều quên nguyên nhân đơn độc và mốc tuổi thai.
 
+### Case 3: 34 tuần, rỉ nước 2 ngày, DVP dưới 2 cm
+
+&emsp;Người bệnh thai 34 tuần, rỉ nước từng đợt 2 ngày, ướt quần lót khi đứng dậy.
+
+&emsp;Không sốt, không đau bụng, cử động thai còn, huyết áp bình thường.
+
+&emsp;Siêu âm DVP dưới 2 cm ở khoang sạch, tăng trưởng bình thường, thận và bàng quang bình thường.
+
+&emsp;Hỏi bệnh: thời điểm rỉ nước, màu và mùi dịch, cơn co, ra huyết, sốt và thuốc đang dùng.
+
+&emsp;Khám: sinh hiệu, khám bụng, mỏ vịt vô trùng thấy đọng dịch và dịch chảy từ cổ tử cung.
+
+&emsp;Kết quả: nhánh vỡ ối non, không phải thiểu ối đơn độc, dù NST hôm nay đáp ứng.
+
+&emsp;Lời giải: nhập viện đi đường OB-10, khẳng định vỡ ối theo cơ sở, đánh giá nhiễm trùng, ngôi thai và tình trạng thai.
+
+&emsp;Làm trước: tránh khám âm đạo bằng tay khi chưa có kế hoạch sinh, dùng kháng sinh và corticosteroid theo chỉ định vỡ ối non.
+
+&emsp;Đánh giá lại: nhiệt độ, đau tử cung, dịch hôi, cơn co và CTG quyết định tiếp tục kỳ vọng hay sinh.
+
+&emsp;Nhánh đổi: sốt, dịch hôi, CTG xấu hoặc chuyển dạ tiến triển thì sinh theo tuổi thai và tình trạng mẹ con.
+
+&emsp;Bàn giao: thời điểm rỉ nước, kết quả khẳng định vỡ ối, tuổi thai, ngôi thai, NST và thuốc đã dùng.
+
+&emsp;Bẫy hay nhầm: cho về uống nước và hẹn đo lại ối vì thai tăng trưởng bình thường.
+
+### Case 4: 22 tuần, hết ối, bàng quang to không vơi
+
+&emsp;Người bệnh thai 22 tuần, siêu âm gần như hết ối, bàng quang thai to và không vơi khi quan sát.
+
+&emsp;Không rỉ nước, không ra huyết, huyết áp bình thường.
+
+&emsp;Hỏi bệnh: thuốc đang dùng, tiền sử gia đình bệnh thận, kết quả sàng lọc và siêu âm trước đó.
+
+&emsp;Khám và siêu âm chi tiết: thận hai bên, bể thận, niệu quản, bàng quang, giải phẫu đi kèm và tăng trưởng.
+
+&emsp;Kết quả: nhánh tắc nghẽn đường tiết niệu thai, tiên lượng khác hẳn thiểu ối đơn độc cuối thai kỳ.
+
+&emsp;Lời giải: hội chẩn y học bào thai, di truyền, thận nhi và sơ sinh ngay, tư vấn thiểu sản phổi và chức năng thận sau sinh.
+
+&emsp;Làm trước: không kết luận đơn độc, không hẹn đo lại xa tại tuyến không có y học bào thai.
+
+&emsp;Đánh giá lại: diễn tiến bàng quang, thận, nước ối và dị tật đi kèm qua siêu âm chuyên sâu quyết định tư vấn tiếp theo.
+
+&emsp;Chuyển tuyến: chuyển sớm tới trung tâm có y học bào thai và hồi sức sơ sinh, mang theo toàn bộ siêu âm.
+
+&emsp;Câu nói: “Nước ối gần như hết và bàng quang em bé to không vơi, gợi ý tắc đường tiểu của thai. Tôi chuyển chị tới trung tâm chuyên sâu để đánh giá thận và phổi của em bé trước khi bàn kế hoạch.”
+
+&emsp;Bẫy hay nhầm: trấn an rằng ối sẽ tự tăng lại khi uống nhiều nước.
+
+### Tự chọn bước kế tiếp 2
+
+&emsp;Thai 38 tuần, DVP 1,3 cm ở khoang sạch, không rỉ ối, tăng trưởng và Doppler bình thường, NST đáp ứng. Bước kế tiếp đúng nhất là gì?
+
+- A. Hẹn siêu âm lại sau 1 tuần.
+- B. Uống nhiều nước rồi đo lại sau vài ngày mới quyết định.
+- C. Sinh khi chẩn đoán sau khi khẳng định đo đúng và loại trừ nguyên nhân cần đường khác.
+- D. Truyền ối dự phòng ngoài chuyển dạ.
+
+&emsp;Lời giải: C. Đã qua mốc sinh 36 tuần 0 ngày đến 37 tuần 6 ngày của thiểu ối đơn độc, NST đáp ứng không xóa mốc sinh.
+
+&emsp;Lỗi hay mắc: chọn A hoặc B vì NST tốt hôm nay, quên rằng mốc đơn độc đã qua.
+
+### Tự chọn bước kế tiếp 3
+
+&emsp;Thai 30 tuần, DVP 1,5 cm, thai nhỏ, Doppler rốn mất sóng tâm trương, huyết áp mẹ tăng và protein niệu dương tính. Bước kế tiếp đúng nhất là gì?
+
+- A. Nhập viện, đánh giá mẹ và thai, giám sát dày và mốc sinh theo thai chậm tăng trưởng cùng tình trạng mẹ.
+- B. Giám sát đơn độc 1 đến 2 lần mỗi tuần và chờ mốc 36 tuần 0 ngày đến 37 tuần 6 ngày.
+- C. Cho về uống nước, hẹn siêu âm lại sau 4 tuần.
+- D. Mổ lấy thai ngay chỉ vì DVP dưới 2 cm, không cần đánh giá mẹ và Doppler thêm.
+
+&emsp;Lời giải: A. Đây là suy bánh nhau kèm tiền sản giật, không phải đơn độc; quyết định sinh theo Doppler, CTG và tình trạng mẹ, không theo mốc đơn độc và cũng không mổ chỉ vì con số DVP.
+
+&emsp;Lỗi hay mắc: chọn B vì nhớ mốc đơn độc, hoặc chọn D vì sợ con số mà bỏ qua đánh giá toàn diện.
+
 ## 11. TIPS THỰC HÀNH (CLINICAL PEARLS) [THAM KHẢO]
 
 - Đo khoang sạch quan trọng hơn đo nhanh.
@@ -511,6 +969,13 @@ CTG xấu / nhiễm trùng / nhau bong / bệnh mẹ nặng
 - Bàng quang không thấy hoặc to không vơi là dấu hiệu thận tiết niệu, không phải chi tiết phụ.
 - NST tốt hôm nay không xóa mốc sinh của thiểu ối đơn độc đủ tháng.
 - Truyền ối là công cụ chọn lọc trong chuyển dạ, không phải nghi thức cho mọi thiểu ối.
+
+- Ghi phương pháp đo cạnh con số, đổi phương pháp thì ghi rõ lý do.
+- Hỏi thuốc giảm đau mua tự do ở mọi ca ối giảm không rõ nguyên nhân.
+- Bàng quang đầy rồi vơi giúp yên tâm hơn bàng quang không thấy sau quan sát đủ lâu.
+- NST tốt là ảnh chụp hiện tại, không phải giấy bảo hành tới lần khám sau.
+- Bàn giao phải đọc lại mốc sinh và điểm dừng đổi nhánh.
+- Người bệnh cần biết dấu hiệu quay lại bằng lời thường, không chỉ ghi trong sổ.
 
 ### 11c. BẢNG TRA NHANH — 1 PHÚT TẠI PHÒNG KHÁM
 
@@ -522,6 +987,26 @@ CTG xấu / nhiễm trùng / nhau bong / bệnh mẹ nặng
 | Thận bàng quang bất thường | Y học bào thai |
 | Đơn độc 36 đến 37 tuần 6 ngày | Sinh |
 | Nhịp giảm biến đổi lặp lại | Hồi sức trong tử cung, cân nhắc truyền ối chọn lọc |
+
+### 11d. OSCE — trạm đo ối và phân luồng trong 1 lượt khám
+
+&emsp;Thí sinh giới thiệu, xin phép, hỏi rỉ nước, cử động thai, thuốc và dấu hiệu cấp cứu.
+
+&emsp;Thí sinh đo DVP ở khoang sạch, nói rõ khoang rộng ít nhất 1 cm và không chứa dây rốn hay chi thai.
+
+&emsp;Thí sinh bật Doppler màu khi nghi dây rốn trong khoang và bỏ khoang không đạt chuẩn.
+
+&emsp;Thí sinh đọc tăng trưởng, giải phẫu thận bàng quang, Doppler và NST theo thứ tự.
+
+&emsp;Thí sinh chốt nhánh nguyên nhân trước khi nêu mốc sinh.
+
+&emsp;Thí sinh nêu điểm dừng: dấu hiệu nào làm đổi nhánh, khi nào nhập viện, khi nào chuyển tuyến.
+
+&emsp;Thí sinh dặn dấu hiệu quay lại và ghi kế hoạch giám sát cùng mốc sinh dự kiến.
+
+&emsp;Lỗi không đạt: chẩn đoán từ khoang chứa dây rốn, gọi đơn độc khi chưa loại trừ rỉ ối và thai nhỏ, khám tay khi nghi vỡ ối non, hẹn xa ở ca Doppler xấu.
+
+&emsp;Câu hỏi tự kiểm tra nhanh cuối trạm: nếu giám khảo đổi NST thành bất thường, kế hoạch của bạn đổi ở bước nào đầu tiên?
 
 ## 12. TÓM TẮT — 10 ĐIỂM CẦN NHỚ [CỐT LÕI]
 
@@ -542,11 +1027,43 @@ CTG xấu / nhiễm trùng / nhau bong / bệnh mẹ nặng
 
 &emsp;Sinh khi chẩn đoán sau khi khẳng định đo đúng, vì đã qua mốc thiểu ối đơn độc.
 
+### 12.1. Tự kiểm tra cuối bài — trả lời thành tiếng trước khi đóng bài
+
+- Đo DVP đúng khoang sạch gồm những điều kiện nào?
+- Vì sao AFI và DVP không thay nhau giữa các lần khám mà không ghi phương pháp?
+- Năm nhóm nguyên nhân chính của thiểu ối là gì?
+- Dấu hiệu nào biến ca thành vỡ ối thay vì đơn độc?
+- Dấu hiệu nào biến ca thành suy bánh nhau thay vì đơn độc?
+- Bàng quang to không vơi gợi ý điều gì và cần hội chẩn ai?
+- Thuốc nào cần hỏi ở mọi ca ối giảm không rõ nguyên nhân?
+- Giám sát thiểu ối đơn độc non tháng theo tần suất nào?
+- Mốc sinh của thiểu ối đơn độc là khi nào?
+- Chẩn đoán đơn độc sau mốc sinh thì làm gì?
+- Truyền ối trong chuyển dạ chỉ cân nhắc khi nào?
+- Chống chỉ định nào buộc không truyền ối?
+- Điểm dừng nào buộc dừng truyền ối ngay?
+- Dấu hiệu nào dặn người bệnh quay lại ngay?
+- Hồ sơ chuyển tuyến phải ghi những mục nào?
+
+&emsp;Câu nào trả lời ngập ngừng, quay lại đúng mục tương ứng trong bài và đọc lại ví dụ cùng bẫy hay nhầm của mục đó.
+
+### 12.2. Câu nói tư vấn khép lại buổi khám
+
+&emsp;Câu nói khi đơn độc non tháng: “Hôm nay em bé ổn, chúng ta theo dõi sát 1 đến 2 lần mỗi tuần và sinh theo mốc đã bàn nếu vẫn đơn độc.”
+
+&emsp;Câu nói khi tới mốc sinh: “Đã tới mốc sinh của thiểu ối đơn độc, chờ thêm không còn lợi ích rõ, chúng ta nhập viện bàn khởi phát chuyển dạ.”
+
+&emsp;Câu nói khi nguyên nhân chưa rõ: “Chúng ta chưa gọi đây là đơn độc vì còn mục chưa kiểm tra xong, tôi sẽ hoàn thành đánh giá rồi mới chốt mốc sinh.”
+
+&emsp;Câu nói dặn quay lại: “Thai cử động ít đi, rỉ nước, ra huyết, đau bụng hoặc sốt thì chị tới ngay, không chờ tới lịch hẹn.”
+
 ## 13. GIỚI HẠN BẰNG CHỨNG
 
 - Số đo, ngưỡng và mốc sinh đối chiếu nguồn guideline và tổng quan ghi ở mục tài liệu; tóm tắt tài liệu viết định tính, không ghi số lâm sàng.
 - Guideline ACOG toàn văn có thể bị giới hạn quyền truy cập; bài không lách paywall và ghi rõ nguồn đã dùng.
 - Ảnh đã soi mắt từng ảnh, caption mô tả nội dung trong khung và điểm dạy; URL trang gốc và file gốc ghi trong images/SOURCES.md.
+- Citation audit: 0 BLOCK, 1 WARN — WARN số 1 ở mục tài liệu số 5 (ACOG vỡ ối trước chuyển dạ, Obstetrics and Gynecology): claim_abstract, nội dung không ghi rõ trong abstract đã lấy được nên bài chỉ bàn định tính, gắn nhãn [NGOÀI ABSTRACT] cho mốc và tần suất ngoài abstract, không dạy số cụ thể từ nguồn này.
+- Mốc sinh thiểu ối đơn độc và tần suất giám sát nằm trong toàn văn hướng dẫn, abstract không ghi các con số này; bài gắn nhãn [NGOÀI ABSTRACT] ngay tại chỗ dạy ở mục bằng chứng.
 - Thể tích và tốc độ truyền ối ở mục 5.6 là khung phác đồ bệnh viện thường gặp, không phải khung duy nhất do Cochrane hay ACOG ấn định; phác đồ cơ sở hiện hành vẫn là chuẩn thực thi tại nơi làm việc.
 
 ## 14. TÀI LIỆU THAM KHẢO
@@ -564,10 +1081,10 @@ CTG xấu / nhiễm trùng / nhau bong / bệnh mẹ nặng
 &emsp;Tóm tắt định tính: Đánh giá thai chậm tăng trưởng bằng tăng trưởng, Doppler và giám sát, mốc sinh theo mức độ suy bánh nhau.
 
 5. **American College of Obstetricians and Gynecologists** "Prelabor Rupture of Membranes: ACOG Practice Bulletin, Number 217." *Obstetrics and Gynecology.* PMID: 33093409
-&emsp;Tóm tắt định tính: Chẩn đoán và xử trí vỡ ối trước chuyển dạ theo tuổi thai, nhiễm trùng và tình trạng thai.
+&emsp;Tóm tắt định tính: Chẩn đoán và xử trí vỡ ối trước chuyển dạ (prelabor rupture of membranes) theo tuổi thai, nhiễm trùng và tình trạng thai.
 
 6. **Hofmeyr GJ, Lawrie TA** "Amnioinfusion for potential or suspected umbilical cord compression in labour." *Cochrane Database of Systematic Reviews.* PMID: 22258939
 &emsp;Tóm tắt định tính: Tổng quan truyền ối khi nghi chèn ép dây rốn trong chuyển dạ và giới hạn bằng chứng.
 
 7. **Bynarowicz T, Jenkins SM** "Oligohydramnios." *StatPearls.* PMID: 32965997
-&emsp;Tóm tắt định tính: Tổng quan định nghĩa, nguyên nhân, đánh giá và xử trí thiểu ối theo nguyên nhân và tuổi thai.
+&emsp;Tóm tắt định tính: Tổng quan thiểu ối (oligohydramnios), chỉ số ối (amniotic fluid index), khoang ối sâu nhất (deepest vertical pocket), nguyên nhân, đánh giá và xử trí theo nguyên nhân và tuổi thai.

@@ -1,0 +1,203 @@
+{
+  "lesson": "OB-78",
+  "built_at": "2026-12-30T15:17:55.520983+00:00",
+  "records": [
+    {
+      "id": "pmid:38096556",
+      "title": "First and Second Stage Labor Management: ACOG Clinical Practice Guideline No. 8.",
+      "doi": "10.1097/aog.0000000000005447",
+      "journal": "Obstetrics and gynecology",
+      "year": 2024,
+      "abstract_vi": "ACOG Clinical Practice Guideline số 8 năm 2024 định nghĩa chuyển dạ, giai đoạn hoạt động từ 6 cm, đình trệ giai đoạn hoạt động khi cổ tử cung ít nhất 6 cm, đã vỡ ối, không mở thêm dù 4 giờ cơn co đủ hoặc 6 giờ cơn co chưa đủ kèm oxytocin tăng co, giai đoạn 2 kéo dài khi rặn hơn 3 giờ ở con so và hơn 2 giờ ở con rạ, cơn co đủ hơn 200 đơn vị Montevideo khi đo áp lực buồng tử cung, quản lý rối loạn chuyển dạ giai đoạn đầu và giai đoạn sau.",
+      "topics_en": [
+        "labor arrest",
+        "active phase",
+        "second stage",
+        "dystocia",
+        "oxytocin"
+      ],
+      "topics_vi": [
+        "đình trệ",
+        "giai đoạn hoạt động",
+        "giai đoạn 2",
+        "cơn co",
+        "oxytocin",
+        "cổ tử cung",
+        "rặn",
+        "con so",
+        "con rạ",
+        "vỡ ối"
+      ],
+      "raw_file": "europepmc_38096556.json",
+      "notes": "abstract_en verbatim from Europe PMC raw"
+    },
+    {
+      "id": "pmid:21099592",
+      "title": "Contemporary patterns of spontaneous labor with normal neonatal outcomes.",
+      "doi": "10.1097/aog.0b013e3181fdef6e",
+      "journal": "Obstetrics and gynecology",
+      "year": 2010,
+      "abstract_vi": "Zhang và cộng sự phân tích chuyển dạ tự nhiên thai đủ tháng ngôi đầu sinh thường, chuyển từ 4 đến 5 cm có thể hơn 6 giờ và từ 5 đến 6 cm hơn 3 giờ, sau 6 cm chuyển dạ tăng tốc, con rạ nhanh hơn con so, mở cổ tử cung trước 6 cm chậm hơn mô tả cổ điển.",
+      "topics_en": [
+        "labor curve",
+        "cervical dilation",
+        "spontaneous labor",
+        "parity"
+      ],
+      "topics_vi": [
+        "chuyển dạ",
+        "mở cổ tử cung",
+        "con so",
+        "con rạ",
+        "sinh thường",
+        "giai đoạn hoạt động"
+      ],
+      "raw_file": "europepmc_21099592.json",
+      "notes": "abstract_en verbatim from Europe PMC raw"
+    },
+    {
+      "id": "pmid:30070803",
+      "title": "WHO recommendations: Intrapartum care for a positive childbirth experience",
+      "doi": "",
+      "journal": "World Health Organization",
+      "year": 2018,
+      "abstract_vi": "WHO 2018 khuyến cáo chăm sóc trong chuyển dạ lấy người mẹ làm trung tâm, giai đoạn hoạt động từ 5 cm, chăm sóc hỗ trợ, người đồng hành, giảm đau, tư thế và quyết định chung, trải nghiệm sinh tích cực.",
+      "topics_en": [
+        "intrapartum care",
+        "WHO",
+        "active phase",
+        "supportive care"
+      ],
+      "topics_vi": [
+        "chuyển dạ",
+        "giai đoạn hoạt động",
+        "chăm sóc hỗ trợ",
+        "người đồng hành",
+        "giảm đau",
+        "quyết định chung"
+      ],
+      "raw_file": "europepmc_30070803.json",
+      "notes": "abstract_en verbatim from Europe PMC raw"
+    },
+    {
+      "id": "pmid:33686760",
+      "title": "WHO next-generation partograph: revolutionary steps towards individualised labour care.",
+      "doi": "10.1111/1471-0528.16694",
+      "journal": "BJOG : an international journal of obstetrics and gynaecology",
+      "year": 2021,
+      "abstract_vi": "WHO Labour Care Guide thay partograph cổ điển, bắt đầu ghi ở 5 cm, ngưỡng cảnh báo 5 cm từ 6 giờ, 6 cm từ 5 giờ, 7 cm từ 3 giờ, 8 cm từ 2,5 giờ, 9 cm từ 2 giờ, ghi chăm sóc hỗ trợ, thai, mẹ, tiến triển chuyển dạ, thuốc và quyết định chung, cảnh báo buộc đánh giá lại không tự động mổ.",
+      "topics_en": [
+        "Labour Care Guide",
+        "partograph",
+        "alert threshold",
+        "cervical dilation"
+      ],
+      "topics_vi": [
+        "Labour Care Guide",
+        "partograph",
+        "ngưỡng cảnh báo",
+        "mở cổ tử cung",
+        "chăm sóc hỗ trợ",
+        "quyết định chung",
+        "đánh giá lại"
+      ],
+      "raw_file": "europepmc_33686760.json",
+      "notes": "no abstract in Europe PMC record; scope summary from title and WHO form/Bishop components"
+    },
+    {
+      "id": "pmid:14199536",
+      "title": "PELVIC SCORING FOR ELECTIVE INDUCTION.",
+      "doi": "",
+      "journal": "Obstetrics and gynecology",
+      "year": 1964,
+      "abstract_vi": "Bishop xây dựng thang điểm khung chậu và cổ tử cung để tiên lượng khởi phát chuyển dạ chọn lọc, gồm mở cổ tử cung, xóa cổ tử cung, độ lọt đầu thai, độ mềm cổ tử cung và hướng cổ tử cung, bản ghi Europe PMC không có abstract.",
+      "topics_en": [
+        "Bishop score",
+        "pelvic scoring",
+        "induction",
+        "cervical ripeness"
+      ],
+      "topics_vi": [
+        "Bishop",
+        "cổ tử cung",
+        "khởi phát chuyển dạ",
+        "độ lọt",
+        "xóa cổ tử cung",
+        "độ mềm",
+        "hướng cổ tử cung"
+      ],
+      "raw_file": "europepmc_14199536.json",
+      "notes": "no abstract in Europe PMC record; scope summary from title and WHO form/Bishop components"
+    },
+    {
+      "id": "pmid:24565430",
+      "title": "Safe prevention of the primary cesarean delivery.",
+      "doi": "10.1016/j.ajog.2014.01.026",
+      "journal": "American journal of obstetrics and gynecology",
+      "year": 2014,
+      "abstract_vi": "ACOG và SMFM đồng thuận phòng mổ lấy thai lần đầu an toàn, định nghĩa rối loạn chuyển dạ cần xét lại vì chuyển dạ hiện đại chậm hơn mô tả lịch sử, hỗ trợ chuyển dạ liên tục giúp giảm mổ, chỉ định mổ thường gặp gồm rối loạn chuyển dạ và nhịp tim thai bất thường.",
+      "topics_en": [
+        "primary cesarean",
+        "labor dystocia",
+        "continuous support"
+      ],
+      "topics_vi": [
+        "mổ lấy thai lần đầu",
+        "rối loạn chuyển dạ",
+        "hỗ trợ chuyển dạ",
+        "đình trệ",
+        "nhịp tim thai"
+      ],
+      "raw_file": "europepmc_24565430.json",
+      "notes": "abstract_en verbatim from Europe PMC raw"
+    },
+    {
+      "id": "pmid:40924411",
+      "title": "Cervical Ripening in Pregnancy: ACOG Clinical Practice Guideline No. 9.",
+      "doi": "10.1097/aog.0000000000005951",
+      "journal": "Obstetrics and gynecology",
+      "year": 2025,
+      "abstract_vi": "ACOG Clinical Practice Guideline số 9 năm 2025 về làm mềm cổ tử cung ở thai đủ tháng, đơn thai, ngôi đầu, ối còn nguyên, tổng quan chỉ định, chống chỉ định và phương pháp làm mềm cổ tử cung bằng thuốc, cơ học và phối hợp trước khởi phát chuyển dạ.",
+      "topics_en": [
+        "cervical ripening",
+        "induction",
+        "term pregnancy",
+        "vertex"
+      ],
+      "topics_vi": [
+        "làm mềm cổ tử cung",
+        "khởi phát chuyển dạ",
+        "thai đủ tháng",
+        "ngôi đầu",
+        "ối còn nguyên",
+        "Bishop"
+      ],
+      "raw_file": "europepmc_40924411.json",
+      "notes": "abstract_en verbatim from Europe PMC raw"
+    },
+    {
+      "id": "pmid:40966736",
+      "title": "ACOG Clinical Practice Guideline No. 10:Intrapartum Fetal Heart Rate Monitoring: Interpretation and Management.",
+      "doi": "10.1097/aog.0000000000006049",
+      "journal": "Obstetrics and gynecology",
+      "year": 2025,
+      "abstract_vi": "ACOG Clinical Practice Guideline số 10 năm 2025 về diễn giải và xử trí nhịp tim thai trong chuyển dạ, cơn co quá dày tachysystole là hơn 5 cơn co trong 10 phút tính trung bình trong 30 phút, phải ghi kèm có hay không có giảm tốc nhịp tim thai, giảm hoặc ngừng oxytocin và hồi sức trong tử cung khi kèm giảm tốc.",
+      "topics_en": [
+        "fetal heart rate",
+        "tachysystole",
+        "decelerations",
+        "oxytocin"
+      ],
+      "topics_vi": [
+        "nhịp tim thai",
+        "cơn co quá dày",
+        "tachysystole",
+        "giảm tốc",
+        "oxytocin",
+        "hồi sức trong tử cung"
+      ],
+      "raw_file": "europepmc_40966736.json",
+      "notes": "abstract_en verbatim from Europe PMC raw"
+    }
+  ]
+}

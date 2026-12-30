@@ -1,0 +1,396 @@
+{
+  "schema_version": "1.0",
+  "created_at": "2026-12-30T15:16:17.380659+00:00",
+  "records": {
+    "pmid:38687503": {
+      "id": "pmid:38687503",
+      "exists": true,
+      "conflicts": [],
+      "identifiers": {
+        "doi": "10.1001/jama.2024.5534"
+      },
+      "title": "Screening for Breast Cancer: US Preventive Services Task Force Recommendation Statement.",
+      "abstract": "IMPORTANCE: Among all US women, breast cancer is the second most common cancer and the second most common cause of cancer death. In 2023, an estimated 43 170 women died of breast cancer. Non-Hispanic White women have the highest incidence of breast cancer and non-Hispanic Black women have the highest mortality rate. OBJECTIVE: The USPSTF commissioned a systematic review to evaluate the comparative effectiveness of different mammography-based breast cancer screening strategies by age to start and stop screening, screening interval, modality, use of supplemental imaging, or personalization of screening for breast cancer on the incidence of and progression to advanced breast cancer, breast cancer morbidity, and breast cancer-specific or all-cause mortality, and collaborative modeling studies to complement the evidence from the review. POPULATION: Cisgender women and all other persons assigned female at birth aged 40 years or older at average risk of breast cancer. EVIDENCE ASSESSMENT: The USPSTF concludes with moderate certainty that biennial screening mammography in women aged 40 to 74 years has a moderate net benefit. The USPSTF concludes that the evidence is insufficient to determine the balance of benefits and harms of screening mammography in women 75 years or older and the balance of benefits and harms of supplemental screening for breast cancer with breast ultrasound or magnetic resonance imaging (MRI), regardless of breast density. RECOMMENDATION: The USPSTF recommends biennial screening mammography for women aged 40 to 74 years. (B recommendation) The USPSTF concludes that the current evidence is insufficient to assess the balance of benefits and harms of screening mammography in women 75 years or older. (I statement) The USPSTF concludes that the current evidence is insufficient to assess the balance of benefits and harms of supplemental screening for breast cancer using breast ultrasonography or MRI in women identified to have dense breasts on an otherwise negative screening mammogram. (I statement).\n\n[VI] USPSTF 2024 khuyến cáo nhũ ảnh tầm soát mỗi 2 năm cho phụ nữ 40 đến 74 tuổi nguy cơ trung bình, mức khuyến cáo B; bằng chứng chưa đủ cho tầm soát từ 75 tuổi và siêu âm hoặc MRI bổ sung chỉ vì vú đặc; lợi ích giảm tử vong ung thư vú, hại dương tính giả sinh thiết lành lo âu chẩn đoán quá mức.",
+      "topics": [
+        "breast cancer",
+        "screening",
+        "mammography",
+        "breast mass",
+        "nipple discharge",
+        "inflammatory breast cancer",
+        "guideline",
+        "tầm soát",
+        "nhũ ảnh",
+        "ung thư vú",
+        "nguy cơ trung bình",
+        "mỗi 2 năm",
+        "40 đến 74 tuổi",
+        "75 tuổi",
+        "vú đặc",
+        "siêu âm",
+        "MRI",
+        "khuyến cáo",
+        "lợi ích",
+        "hại"
+      ],
+      "journal": "JAMA",
+      "year": 2024,
+      "publication_types": [
+        "Journal Article",
+        "Practice Guideline",
+        "Systematic Review",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "integrity": {
+        "status": "ok",
+        "checked_at": "2026-12-30T15:16:17.380659+00:00",
+        "corrections": [],
+        "provider": "official_source"
+      },
+      "providers": [
+        "pubmed",
+        "manual-vi-summary"
+      ],
+      "metadata_checked_at": "2026-12-30T15:16:17.380659+00:00",
+      "raw_sha256": [
+        "7a449800bba8481c96baeef8dce8a0627e19c55aefbd5d40a84540bb45b0c498"
+      ],
+      "official_source": {
+        "authority_verified": true,
+        "document_type": "Practice Guideline",
+        "current_version": true
+      }
+    },
+    "pmid:28644328": {
+      "id": "pmid:28644328",
+      "exists": true,
+      "conflicts": [],
+      "identifiers": {
+        "doi": "10.1097/AOG.0000000000002151"
+      },
+      "title": "Practice Bulletin No. 179 Summary: Breast Cancer Risk Assessment and Screening in Average-Risk Women.",
+      "abstract": "Breast cancer is the most commonly diagnosed cancer in women in the United States and the second leading cause of cancer death in American women (1). Regular screening mammography starting at age 40 years reduces breast cancer mortality in average-risk women (2). Screening, however, also exposes women to harm through false-positive test results and overdiagnosis of biologically indolent lesions. Differences in balancing benefits and harms have led to differences among major guidelines about what age to start, what age to stop, and how frequently to recommend mammography screening in average-risk women (2-4).Breast cancer risk assessment is very important for identifying women who may benefit from more intensive breast cancer surveillance; however, there is no standardized approach to office-based breast cancer risk assessment in the United States. This can lead to missed opportunities to identify women at high risk of breast cancer and may result in applying average-risk screening recommendations to high-risk women. Risk assessment and identification of women at high risk allow for referral to health care providers with expertise in cancer genetics counseling and testing for breast cancer-related germline mutations (eg, BRCA), patient counseling about risk-reduction options, and cascade testing to identify family members who also may be at increased risk.The purpose of this Practice Bulletin is to discuss breast cancer risk assessment, review breast cancer screening guidelines in average-risk women, and outline some of the controversies surrounding breast cancer screening. It will present recommendations for using a framework of shared decision making to assist women in balancing their personal values regarding benefits and harms of screening at various ages and intervals to make personal screening choices from within a range of reasonable options. Recommendations for women at elevated risk and discussion of new technologies, such as tomosynthesis, are beyond the scope of this document and are addressed in other publications of the American College of Obstetricians and Gynecologists (ACOG) (5-7).\n\n[VI] ACOG Practice Bulletin 179 đánh giá nguy cơ và tầm soát ung thư vú ở người nguy cơ trung bình, nhũ ảnh tầm soát, cân lợi ích giảm tử vong với hại dương tính giả và chẩn đoán quá mức, quyết định chung, nhận diện nguy cơ cao để chuyển chuyên khoa di truyền.",
+      "topics": [
+        "breast cancer",
+        "screening",
+        "mammography",
+        "breast mass",
+        "nipple discharge",
+        "inflammatory breast cancer",
+        "guideline",
+        "ACOG",
+        "đánh giá nguy cơ",
+        "tầm soát",
+        "ung thư vú",
+        "nguy cơ trung bình",
+        "nhũ ảnh",
+        "quyết định chung",
+        "lợi ích",
+        "hại",
+        "dương tính giả"
+      ],
+      "journal": "Obstetrics and gynecology",
+      "year": 2017,
+      "publication_types": [
+        "Journal Article",
+        "Practice Guideline"
+      ],
+      "integrity": {
+        "status": "ok",
+        "checked_at": "2026-12-30T15:16:17.380659+00:00",
+        "corrections": [],
+        "provider": "official_source"
+      },
+      "providers": [
+        "pubmed",
+        "manual-vi-summary"
+      ],
+      "metadata_checked_at": "2026-12-30T15:16:17.380659+00:00",
+      "raw_sha256": [
+        "5f7d7f1de823d86fac141123b7c432837e3e539f1349fdef132f68dcd42b5a4a"
+      ],
+      "official_source": {
+        "authority_verified": true,
+        "document_type": "Practice Guideline",
+        "current_version": true
+      }
+    },
+    "pmid:39388713": {
+      "id": "pmid:39388713",
+      "exists": true,
+      "conflicts": [],
+      "identifiers": {
+        "doi": "10.1016/j.jacr.2021.04.021"
+      },
+      "title": "Age to Initiate Routine Breast Cancer Screening: ACOG Clinical Practice Update.",
+      "abstract": "This Clinical Practice Update provides revised guidance on the age to start routine breast cancer screening with mammography. This document is a focused update of related content in Practice Bulletin No. 179 , Breast Cancer Risk Assessment and Screening in Average-Risk Women (Obstet Gynecol 2017;130:e1-16).\n\n[VI] ACOG Clinical Practice Update 2025 cập nhật tập trung Practice Bulletin 179 về tuổi bắt đầu tầm soát ung thư vú thường quy bằng nhũ ảnh ở người nguy cơ trung bình; chi tiết bắt đầu ở tuổi 40 và chụp mỗi 1 đến 2 năm theo quyết định chung, tiếp tục ít nhất đến 75 tuổi, là nội dung ngoài abstract đã đối chiếu.",
+      "topics": [
+        "breast cancer",
+        "screening",
+        "mammography",
+        "breast mass",
+        "nipple discharge",
+        "inflammatory breast cancer",
+        "guideline",
+        "ACOG",
+        "tuổi bắt đầu",
+        "tầm soát",
+        "nhũ ảnh",
+        "nguy cơ trung bình",
+        "40 tuổi",
+        "mỗi 1 đến 2 năm",
+        "quyết định chung",
+        "75 tuổi",
+        "cập nhật"
+      ],
+      "journal": "Obstetrics and gynecology",
+      "year": 2025,
+      "publication_types": [
+        "Journal Article",
+        "Practice Guideline"
+      ],
+      "integrity": {
+        "status": "ok",
+        "checked_at": "2026-12-30T15:16:17.380659+00:00",
+        "corrections": [],
+        "provider": "official_source"
+      },
+      "providers": [
+        "pubmed",
+        "manual-vi-summary"
+      ],
+      "metadata_checked_at": "2026-12-30T15:16:17.380659+00:00",
+      "raw_sha256": [
+        "ecf3b62331a71a889fdacdd4d9ee783d87fa8f5568bf74fa631e4d380015322b"
+      ],
+      "official_source": {
+        "authority_verified": true,
+        "document_type": "Practice Guideline",
+        "current_version": true
+      }
+    },
+    "pmid:37236740": {
+      "id": "pmid:37236740",
+      "exists": true,
+      "conflicts": [],
+      "identifiers": {
+        "doi": "10.1016/j.jacr.2023.02.013"
+      },
+      "title": "ACR Appropriateness Criteria® Palpable Breast Masses: 2022 Update.",
+      "abstract": "Palpable masses in women are the most common symptom associated with breast cancer. This document reviews and evaluates the current evidence for imaging recommendations of palpable masses in women less than 30 to over 40 years of age. There is also a review of several different scenarios and recommendations after initial imaging. Ultrasound is usually the appropriate initial imaging for women under 30 years of age. If ultrasound findings are suspicious or highly suggestive of malignancy (BIRADS 4 or 5), it is usually appropriate to continue with diagnostic tomosynthesis or mammography with image-guided biopsy. No further imaging is recommended if the ultrasound is benign or negative. The patient under 30 years of age with a probably benign ultrasound may undergo further imaging; however, the clinical scenario plays a role in the decision to biopsy. For women between 30 to 39 years of age, ultrasound, diagnostic mammography, tomosynthesis, and ultrasound are usually appropriate. Diagnostic mammography and tomosynthesis are the appropriate initial imaging for women 40 years of age or older, as ultrasound may be appropriate if the patient had a negative mammogram within 6 months of presentation or immediately after mammography findings are suspicious or highly suggestive of malignancy. If the diagnostic mammogram, tomosynthesis, and ultrasound findings are probably benign, no further imaging is necessary unless the clinical scenario indicates a biopsy. The American College of Radiology Appropriateness Criteria are evidence-based guidelines for specific clinical conditions that are reviewed annually by a multidisciplinary expert panel. The guideline development and revision process support the systematic analysis of the medical literature from peer reviewed journals. Established methodology principles such as Grading of Recommendations Assessment, Development, and Evaluation or GRADE are adapted to evaluate the evidence. The RAND/UCLA Appropriateness Method User Manual provides the methodology to determine the appropriateness of imaging and treatment procedures for specific clinical scenarios. In those instances where peer reviewed literature is lacking or equivocal, experts may be the primary evidentiary source available to formulate a recommendation.\n\n[VI] ACR Appropriateness Criteria khối vú sờ thấy cập nhật 2022: dưới 30 tuổi siêu âm đầu tiên, BI-RADS 4 hoặc 5 thêm nhũ ảnh chẩn đoán hoặc chụp cắt lớp tuyến vú và sinh thiết hướng dẫn hình ảnh; 30 đến 39 tuổi siêu âm nhũ ảnh chẩn đoán hoặc chụp cắt lớp tuyến vú; từ 40 tuổi nhũ ảnh chẩn đoán hoặc chụp cắt lớp tuyến vú đầu tiên và thường thêm siêu âm đích.",
+      "topics": [
+        "breast cancer",
+        "screening",
+        "mammography",
+        "breast mass",
+        "nipple discharge",
+        "inflammatory breast cancer",
+        "guideline",
+        "ACR",
+        "khối vú sờ thấy",
+        "siêu âm",
+        "nhũ ảnh chẩn đoán",
+        "dưới 30 tuổi",
+        "30 đến 39 tuổi",
+        "từ 40 tuổi",
+        "BI-RADS",
+        "sinh thiết",
+        "hình ảnh đầu tiên"
+      ],
+      "journal": "Journal of the American College of Radiology : JACR",
+      "year": 2023,
+      "publication_types": [
+        "Review",
+        "Practice Guideline",
+        "Journal Article"
+      ],
+      "integrity": {
+        "status": "ok",
+        "checked_at": "2026-12-30T15:16:17.380659+00:00",
+        "corrections": [],
+        "provider": "official_source"
+      },
+      "providers": [
+        "pubmed",
+        "manual-vi-summary"
+      ],
+      "metadata_checked_at": "2026-12-30T15:16:17.380659+00:00",
+      "raw_sha256": [
+        "0aef6da0af5aaecf9a8dfc269603800afd1c0175e33501f7a904b2da9eb15bcf"
+      ],
+      "official_source": {
+        "authority_verified": true,
+        "document_type": "Practice Guideline",
+        "current_version": true
+      }
+    },
+    "pmid:36436958": {
+      "id": "pmid:36436958",
+      "exists": true,
+      "conflicts": [],
+      "identifiers": {
+        "doi": "10.1016/j.jacr.2022.09.020"
+      },
+      "title": "ACR Appropriateness Criteria® Evaluation of Nipple Discharge: 2022 Update.",
+      "abstract": "The type of nipple discharge dictates the appropriate imaging study. Physiologic nipple discharge is common and does not require diagnostic imaging. Pathologic nipple discharge in women, men, and transgender patients necessitates breast imaging. Evidence-based guidelines were used to evaluate breast imaging modalities for appropriateness based on patient age and gender. For an adult female or male 40 years of age or greater, mammography or digital breast tomosynthesis (DBT) is performed initially. Breast ultrasound is usually performed at the same time with rare exception. For males or females 30 to 39 years of age, mammography/DBT or breast ultrasound is performed based on institutional preference and individual patient considerations. For young women less than 30 years of age, ultrasound is performed first with mammography/DBT added if there are suspicious findings or if the patient is at elevated lifetime risk for developing breast cancer. There is a high incidence of breast cancer in males with pathologic discharge. Men 25 years and older should be evaluated using mammography/DBT and ultrasound added when indicted. In transfeminine (male-to-female) patients, mammography/DBT and ultrasound are useful due to the increased incidence of breast cancer. The ACR Appropriateness Criteria are evidence-based guidelines for specific clinical conditions that are reviewed annually by a multidisciplinary expert panel. The guideline development and revision process support the systematic analysis of the medical literature from peer-reviewed journals. Established methodology principles such as Grading of Recommendations Assessment, Development, and Evaluation or GRADE are adapted to evaluate the evidence. The RAND/UCLA Appropriateness Method User Manual provides the methodology to determine the appropriateness of imaging and treatment procedures for specific clinical scenarios. In those instances in which peer-reviewed literature is lacking or equivocal, experts may be the primary evidentiary source available to formulate a recommendation.\n\n[VI] ACR Appropriateness Criteria đánh giá tiết dịch núm cập nhật 2022: tính chất dịch quyết định hình ảnh, tiết dịch sinh lý thường không cần hình ảnh chẩn đoán, tiết dịch bệnh lý cần hình ảnh vú theo tuổi và nguy cơ, nhũ ảnh hoặc chụp cắt lớp tuyến vú kèm siêu âm ở người lớn tuổi hơn, siêu âm trước ở người trẻ.",
+      "topics": [
+        "breast cancer",
+        "screening",
+        "mammography",
+        "breast mass",
+        "nipple discharge",
+        "inflammatory breast cancer",
+        "guideline",
+        "ACR",
+        "tiết dịch núm",
+        "hình ảnh",
+        "sinh lý",
+        "bệnh lý",
+        "nhũ ảnh",
+        "siêu âm",
+        "tuổi",
+        "nguy cơ",
+        "đánh giá"
+      ],
+      "journal": "Journal of the American College of Radiology : JACR",
+      "year": 2022,
+      "publication_types": [
+        "Practice Guideline",
+        "Journal Article"
+      ],
+      "integrity": {
+        "status": "ok",
+        "checked_at": "2026-12-30T15:16:17.380659+00:00",
+        "corrections": [],
+        "provider": "official_source"
+      },
+      "providers": [
+        "pubmed",
+        "manual-vi-summary"
+      ],
+      "metadata_checked_at": "2026-12-30T15:16:17.380659+00:00",
+      "raw_sha256": [
+        "5cc9d3cc86085f35e91f190624ab2d964c43bc68bb8d3ea654a6699b571d7c1d"
+      ],
+      "official_source": {
+        "authority_verified": true,
+        "document_type": "Practice Guideline",
+        "current_version": true
+      }
+    },
+    "pmid:20603440": {
+      "id": "pmid:20603440",
+      "exists": true,
+      "conflicts": [],
+      "identifiers": {
+        "doi": "10.1093/annonc/mdq345"
+      },
+      "title": "International expert panel on inflammatory breast cancer: consensus statement for standardized diagnosis and treatment.",
+      "abstract": "BACKGROUND: Inflammatory breast cancer (IBC) represents the most aggressive presentation of breast cancer. Women diagnosed with IBC typically have a poorer prognosis compared with those diagnosed with non-IBC tumors. Recommendations and guidelines published to date on the diagnosis, management, and follow-up of women with breast cancer have focused primarily on non-IBC tumors. Establishing a minimum standard for clinical diagnosis and treatment of IBC is needed. METHODS: Recognizing IBC to be a distinct entity, a group of international experts met in December 2008 at the First International Conference on Inflammatory Breast Cancer to develop guidelines for the management of IBC. RESULTS: The panel of leading IBC experts formed a consensus on the minimum requirements to accurately diagnose IBC, supported by pathological confirmation. In addition, the panel emphasized a multimodality approach of systemic chemotherapy, surgery, and radiation therapy. CONCLUSIONS: The goal of these guidelines, based on an expert consensus after careful review of published data, is to help the clinical diagnosis of this rare disease and to standardize management of IBC among treating physicians in both the academic and community settings.\n\n[VI] Đồng thuận chuyên gia quốc tế ung thư viêm vú: tiêu chí lâm sàng tối thiểu chẩn đoán, khẳng định bằng mô bệnh học gồm sinh thiết lõi mô vú và punch da, điều trị đa mô thức chuyên khoa; chi tiết đỏ ít nhất 1/3 vú, khởi phát trong 6 tháng và không đáp ứng ít nhất 1 tuần kháng sinh là nội dung ngoài abstract đã đối chiếu.",
+      "topics": [
+        "breast cancer",
+        "screening",
+        "mammography",
+        "breast mass",
+        "nipple discharge",
+        "inflammatory breast cancer",
+        "guideline",
+        "ung thư viêm",
+        "đồng thuận",
+        "chẩn đoán",
+        "mô bệnh học",
+        "sinh thiết lõi",
+        "punch da",
+        "da cam",
+        "kháng sinh",
+        "1 tuần",
+        "1/3 vú",
+        "6 tháng"
+      ],
+      "journal": "Annals of oncology : official journal of the European Society for Medical Oncology",
+      "year": 2011,
+      "publication_types": [
+        "Consensus Statement",
+        "Journal Article",
+        "Practice Guideline",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "integrity": {
+        "status": "ok",
+        "checked_at": "2026-12-30T15:16:17.380659+00:00",
+        "corrections": [],
+        "provider": "official_source"
+      },
+      "providers": [
+        "pubmed",
+        "manual-vi-summary"
+      ],
+      "metadata_checked_at": "2026-12-30T15:16:17.380659+00:00",
+      "raw_sha256": [
+        "1f15d7df7ee1cc46fa7a5cd0d0daedff65aaf4f28a778c1a46dfd3f40cdd3766"
+      ],
+      "official_source": {
+        "authority_verified": true,
+        "document_type": "Practice Guideline",
+        "current_version": true
+      }
+    }
+  },
+  "raw_objects": [
+    {
+      "provider": "pubmed",
+      "retrieved_at": "2026-12-30T15:16:17.380659+00:00",
+      "sha256": "7a449800bba8481c96baeef8dce8a0627e19c55aefbd5d40a84540bb45b0c498",
+      "path": "raw/pubmed_38687503.xml",
+      "media_type": "application/json",
+      "license": "public-domain"
+    },
+    {
+      "provider": "pubmed",
+      "retrieved_at": "2026-12-30T15:16:17.380659+00:00",
+      "sha256": "5f7d7f1de823d86fac141123b7c432837e3e539f1349fdef132f68dcd42b5a4a",
+      "path": "raw/pubmed_28644328.xml",
+      "media_type": "application/json",
+      "license": "public-domain"
+    },
+    {
+      "provider": "pubmed",
+      "retrieved_at": "2026-12-30T15:16:17.380659+00:00",
+      "sha256": "ecf3b62331a71a889fdacdd4d9ee783d87fa8f5568bf74fa631e4d380015322b",
+      "path": "raw/pubmed_39388713.xml",
+      "media_type": "application/json",
+      "license": "public-domain"
+    },
+    {
+      "provider": "pubmed",
+      "retrieved_at": "2026-12-30T15:16:17.380659+00:00",
+      "sha256": "0aef6da0af5aaecf9a8dfc269603800afd1c0175e33501f7a904b2da9eb15bcf",
+      "path": "raw/pubmed_37236740.xml",
+      "media_type": "application/json",
+      "license": "public-domain"
+    },
+    {
+      "provider": "pubmed",
+      "retrieved_at": "2026-12-30T15:16:17.380659+00:00",
+      "sha256": "5cc9d3cc86085f35e91f190624ab2d964c43bc68bb8d3ea654a6699b571d7c1d",
+      "path": "raw/pubmed_36436958.xml",
+      "media_type": "application/json",
+      "license": "public-domain"
+    },
+    {
+      "provider": "pubmed",
+      "retrieved_at": "2026-12-30T15:16:17.380659+00:00",
+      "sha256": "1f15d7df7ee1cc46fa7a5cd0d0daedff65aaf4f28a778c1a46dfd3f40cdd3766",
+      "path": "raw/pubmed_20603440.xml",
+      "media_type": "application/json",
+      "license": "public-domain"
+    }
+  ],
+  "providers": [
+    "pubmed",
+    "manual-vi-summary"
+  ],
+  "content_hash": "bf5930c586da4c4d6c166af73b481daabc8e924fb89b5da8cb9a0d6ecd390cac"
+}

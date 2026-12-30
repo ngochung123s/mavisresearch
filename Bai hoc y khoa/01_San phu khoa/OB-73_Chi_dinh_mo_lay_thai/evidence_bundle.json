@@ -1,0 +1,369 @@
+{
+  "schema_version": "1.0",
+  "created_at": "2026-12-30T15:16:21.968199Z",
+  "cache_root": "/home/hatch/workspace/hungmed-vm/mavisresearch/Bai hoc y khoa/01_San phu khoa/OB-73_Chi_dinh_mo_lay_thai",
+  "providers": [
+    "crossref_retraction_watch",
+    "europe_pmc_metadata",
+    "openalex"
+  ],
+  "raw_objects": [
+    {
+      "provider": "europe_pmc_metadata",
+      "retrieved_at": "2026-12-30T15:16:21.968199Z",
+      "sha256": "e65f089f74fc8bae2faa1e8b4dd0b25962784048ed84cd3d864a763d734f2253",
+      "path": "raw/europe_pmc_metadata/e65f089f74fc8bae2faa1e8b4dd0b25962784048ed84cd3d864a763d734f2253.json",
+      "media_type": "application/json",
+      "license": "metadata-only"
+    },
+    {
+      "provider": "openalex",
+      "retrieved_at": "2026-12-30T15:16:21.968199Z",
+      "sha256": "530bdd1a04632d336995e44fbfa6175dbd3eb3668617d063d1439b143b43820b",
+      "path": "raw/openalex/530bdd1a04632d336995e44fbfa6175dbd3eb3668617d063d1439b143b43820b.json",
+      "media_type": "application/json",
+      "license": "metadata-only"
+    },
+    {
+      "provider": "crossref_retraction_watch",
+      "retrieved_at": "2026-12-30T15:16:21.968199Z",
+      "sha256": "af5ec974b08d4f29d120757ab952de75b405e7a99f34a72fb7a3a5358f55d34a",
+      "path": "raw/crossref_retraction_watch/af5ec974b08d4f29d120757ab952de75b405e7a99f34a72fb7a3a5358f55d34a.json",
+      "media_type": "application/json",
+      "license": "metadata-only"
+    },
+    {
+      "provider": "europe_pmc_metadata",
+      "retrieved_at": "2026-12-30T15:16:21.968199Z",
+      "sha256": "8113cf6a86402baedc26a91b1372674668aa2d6e178625b31d8dbd1357429be4",
+      "path": "raw/europe_pmc_metadata/8113cf6a86402baedc26a91b1372674668aa2d6e178625b31d8dbd1357429be4.json",
+      "media_type": "application/json",
+      "license": "metadata-only"
+    },
+    {
+      "provider": "openalex",
+      "retrieved_at": "2026-12-30T15:16:21.968199Z",
+      "sha256": "765a7be32aa32ef67e9085b433c885334226b42d242e15f0d42397ac5e09b454",
+      "path": "raw/openalex/765a7be32aa32ef67e9085b433c885334226b42d242e15f0d42397ac5e09b454.json",
+      "media_type": "application/json",
+      "license": "metadata-only"
+    },
+    {
+      "provider": "crossref_retraction_watch",
+      "retrieved_at": "2026-12-30T15:16:21.968199Z",
+      "sha256": "f2a8dfd5007275d1cca0bc878a7b02a5c1fb17055b1dbc953e3db162ea141de0",
+      "path": "raw/crossref_retraction_watch/f2a8dfd5007275d1cca0bc878a7b02a5c1fb17055b1dbc953e3db162ea141de0.json",
+      "media_type": "application/json",
+      "license": "metadata-only"
+    },
+    {
+      "provider": "europe_pmc_metadata",
+      "retrieved_at": "2026-12-30T15:16:21.968199Z",
+      "sha256": "f19f6b0301315c16b61bd5cbd54417efdfe497aa4731acfabe923f2a8397bf48",
+      "path": "raw/europe_pmc_metadata/f19f6b0301315c16b61bd5cbd54417efdfe497aa4731acfabe923f2a8397bf48.json",
+      "media_type": "application/json",
+      "license": "metadata-only"
+    },
+    {
+      "provider": "openalex",
+      "retrieved_at": "2026-12-30T15:16:21.968199Z",
+      "sha256": "88d001321d813adb465808e7286e7de52738284a6913a26359b5507e14444c30",
+      "path": "raw/openalex/88d001321d813adb465808e7286e7de52738284a6913a26359b5507e14444c30.json",
+      "media_type": "application/json",
+      "license": "metadata-only"
+    },
+    {
+      "provider": "crossref_retraction_watch",
+      "retrieved_at": "2026-12-30T15:16:21.968199Z",
+      "sha256": "131a5df060783feb03d638298b3d99b0035cc64d03aed715f6725f32ea6c4fe4",
+      "path": "raw/crossref_retraction_watch/131a5df060783feb03d638298b3d99b0035cc64d03aed715f6725f32ea6c4fe4.json",
+      "media_type": "application/json",
+      "license": "metadata-only"
+    },
+    {
+      "provider": "europe_pmc_metadata",
+      "retrieved_at": "2026-12-30T15:16:21.968199Z",
+      "sha256": "947af42edf0de501406a339d276e6b08149ea505615075b2d08420bace5f7ff0",
+      "path": "raw/europe_pmc_metadata/947af42edf0de501406a339d276e6b08149ea505615075b2d08420bace5f7ff0.json",
+      "media_type": "application/json",
+      "license": "metadata-only"
+    },
+    {
+      "provider": "openalex",
+      "retrieved_at": "2026-12-30T15:16:21.968199Z",
+      "sha256": "e5115ee79219a2d3d3c2d91b0148f794bf8f713feaa86b72e498f936a74659e9",
+      "path": "raw/openalex/e5115ee79219a2d3d3c2d91b0148f794bf8f713feaa86b72e498f936a74659e9.json",
+      "media_type": "application/json",
+      "license": "metadata-only"
+    },
+    {
+      "provider": "crossref_retraction_watch",
+      "retrieved_at": "2026-12-30T15:16:21.968199Z",
+      "sha256": "0d134952cb64c35f43dcd21693e26807cc0fbaf9cc02070aa89a6250c005d8aa",
+      "path": "raw/crossref_retraction_watch/0d134952cb64c35f43dcd21693e26807cc0fbaf9cc02070aa89a6250c005d8aa.json",
+      "media_type": "application/json",
+      "license": "metadata-only"
+    }
+  ],
+  "records": {
+    "official:NICE-NG192": {
+      "exists": true,
+      "identifiers": {
+        "official_id": "NICE-NG192",
+        "pmid": null,
+        "doi": null
+      },
+      "title": "Caesarean birth. NICE guideline NG192",
+      "abstract": "NICE guideline on caesarean birth: planning mode of birth, planned caesarean, urgency classification 1 to 4, timing of caesarean, maternal request, external cephalic version offer for breech, and care after caesarean birth.",
+      "journal": "Official Publication",
+      "year": "2021",
+      "publication_types": [
+        "guideline"
+      ],
+      "topics": [
+        "guideline"
+      ],
+      "providers": [
+        "official_source"
+      ],
+      "metadata_checked_at": "2026-12-30T15:16:21.968199Z",
+      "full_text": {
+        "available": false,
+        "license": null,
+        "reuse_suitable": false
+      },
+      "integrity": {
+        "status": "clean",
+        "checked_at": "2026-12-30T15:16:21.968199Z",
+        "corrections": [],
+        "provider": "official_source"
+      },
+      "official_source": {
+        "authority_verified": true,
+        "document_type": "guideline",
+        "current_version": true,
+        "translation_of": null,
+        "endorsement_status": null,
+        "superseded_by": null
+      },
+      "conflicts": [],
+      "raw_sha256": []
+    },
+    "official:WHO-ROBSON-2017": {
+      "exists": true,
+      "identifiers": {
+        "official_id": "WHO-ROBSON-2017",
+        "pmid": null,
+        "doi": null
+      },
+      "title": "Robson Classification: Implementation Manual. World Health Organization 2017, ISBN 978-92-4-151319-7",
+      "abstract": "WHO implementation manual for the Robson ten-group classification to assess, monitor and compare caesarean section rates within and between healthcare facilities.",
+      "journal": "Official Publication",
+      "year": "2017",
+      "publication_types": [
+        "guideline"
+      ],
+      "topics": [
+        "guideline"
+      ],
+      "providers": [
+        "official_source"
+      ],
+      "metadata_checked_at": "2026-12-30T15:16:21.968199Z",
+      "full_text": {
+        "available": false,
+        "license": null,
+        "reuse_suitable": false
+      },
+      "integrity": {
+        "status": "clean",
+        "checked_at": "2026-12-30T15:16:21.968199Z",
+        "corrections": [],
+        "provider": "official_source"
+      },
+      "official_source": {
+        "authority_verified": true,
+        "document_type": "guideline",
+        "current_version": true,
+        "translation_of": null,
+        "endorsement_status": null,
+        "superseded_by": null
+      },
+      "conflicts": [],
+      "raw_sha256": []
+    },
+    "pmid:35172391": {
+      "exists": true,
+      "identifiers": {
+        "pmid": "35172391",
+        "official_id": "RCOG-GTG74",
+        "doi": "10.1111/1471-0528.17027"
+      },
+      "title": "Antenatal corticosteroids to reduce neonatal morbidity and mortality: Green-top Guideline No. 74",
+      "abstract": "RCOG Green-top Guideline No. 74 on antenatal corticosteroids to reduce neonatal morbidity and mortality, including uncertainty of evidence before planned caesarean birth at term.",
+      "journal": "BJOG : an international journal of obstetrics and gynaecology",
+      "year": "2022",
+      "publication_types": [
+        "Practice Guideline",
+        "Journal Article"
+      ],
+      "topics": [
+        "guideline"
+      ],
+      "providers": [
+        "official_source",
+        "europe_pmc_metadata",
+        "openalex",
+        "crossref_retraction_watch"
+      ],
+      "metadata_checked_at": "2026-12-30T15:16:21.968199Z",
+      "full_text": {
+        "available": false,
+        "license": null,
+        "reuse_suitable": false
+      },
+      "integrity": {
+        "status": "clean",
+        "checked_at": "2026-12-30T15:16:21.968199Z",
+        "corrections": [],
+        "provider": "official_source"
+      },
+      "official_source": {
+        "authority_verified": true,
+        "document_type": "guideline",
+        "current_version": true,
+        "translation_of": null,
+        "endorsement_status": null,
+        "superseded_by": null
+      },
+      "conflicts": [],
+      "raw_sha256": [
+        "e65f089f74fc8bae2faa1e8b4dd0b25962784048ed84cd3d864a763d734f2253",
+        "530bdd1a04632d336995e44fbfa6175dbd3eb3668617d063d1439b143b43820b",
+        "af5ec974b08d4f29d120757ab952de75b405e7a99f34a72fb7a3a5358f55d34a"
+      ]
+    },
+    "pmid:24565430": {
+      "exists": true,
+      "identifiers": {
+        "pmid": "24565430",
+        "doi": "10.1016/j.ajog.2014.01.026"
+      },
+      "title": "Safe prevention of the primary cesarean delivery",
+      "abstract": "In 2011, 1 in 3 women who gave birth in the United States did so by cesarean delivery. Cesarean birth can be lifesaving for the fetus, the mother, or both in certain cases. However, the rapid increase in cesarean birth rates from 1996 through 2011 without clear evidence of concomitant decreases in maternal or neonatal morbidity or mortality raises significant concern that cesarean delivery is overused. Variation in the rates of nulliparous, term, singleton, vertex cesarean births also indicates that clinical practice patterns affect the number of cesarean births performed. The most common indications for primary cesarean delivery include, in order of frequency, labor dystocia, abnormal or indeterminate (formerly, nonreassuring) fetal heart rate tracing, fetal malpresentation, multiple gestation, and suspected fetal macrosomia. Safe reduction of the rate of primary cesarean deliveries will require different approaches for each of these, as well as other, indications. For example, it may be necessary to revisit the definition of labor dystocia because recent data show that contemporary labor progresses at a rate substantially slower than what was historically taught. Additionally, improved and standardized fetal heart rate interpretation and management may have an effect. Increasing women's access to nonmedical interventions during labor, such as continuous labor and delivery support, also has been shown to reduce cesarean birth rates. External cephalic version for breech presentation and a trial of labor for women with twin gestations when the first twin is in cephalic presentation are other of several examples of interventions that can contribute to the safe lowering of the primary cesarean delivery rate.",
+      "journal": "American journal of obstetrics and gynecology",
+      "year": "2014",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "pediatrics"
+      ],
+      "providers": [
+        "europe_pmc_metadata",
+        "openalex",
+        "crossref_retraction_watch"
+      ],
+      "metadata_checked_at": "2026-12-30T15:16:21.968199Z",
+      "full_text": {
+        "available": false,
+        "license": null,
+        "reuse_suitable": false
+      },
+      "integrity": {
+        "status": "clean",
+        "checked_at": "2026-12-30T15:16:21.968199Z",
+        "corrections": [],
+        "provider": "crossref_retraction_watch"
+      },
+      "conflicts": [],
+      "raw_sha256": [
+        "8113cf6a86402baedc26a91b1372674668aa2d6e178625b31d8dbd1357429be4",
+        "765a7be32aa32ef67e9085b433c885334226b42d242e15f0d42397ac5e09b454",
+        "f2a8dfd5007275d1cca0bc878a7b02a5c1fb17055b1dbc953e3db162ea141de0"
+      ]
+    },
+    "pmid:38096556": {
+      "exists": true,
+      "identifiers": {
+        "pmid": "38096556",
+        "doi": "10.1097/aog.0000000000005447"
+      },
+      "title": "First and Second Stage Labor Management: ACOG Clinical Practice Guideline No. 8",
+      "abstract": "<h4>Purpose</h4>The purpose of this document is to define labor and labor arrest and provide recommendations for the management of dystocia in the first and second stage of labor and labor arrest.<h4>Target population</h4>Pregnant individuals in the first or second stage of labor.<h4>Methods</h4>This guideline was developed using an a priori protocol in conjunction with a writing team consisting of one maternal-fetal medicine subspecialist appointed by the ACOG Committee on Clinical Practice Guidelines-Obstetrics and two external subject matter experts. ACOG medical librarians completed a comprehensive literature search for primary literature within Cochrane Library, Cochrane Collaboration Registry of Controlled Trials, EMBASE, PubMed, and MEDLINE. Studies that moved forward to the full-text screening stage were assessed by the writing team based on standardized inclusion and exclusion criteria. Included studies underwent quality assessment, and a modified GRADE (Grading of Recommendations Assessment, Development, and Evaluation) evidence-to-decision framework was applied to interpret and translate the evidence into recommendation statements.<h4>Recommendations</h4>This Clinical Practice Guideline includes definitions of labor and labor arrest, along with recommendations for the management of dystocia in the first and second stages of labor and labor arrest. Recommendations are classified by strength and evidence quality. Ungraded Good Practice Points are included to provide guidance when a formal recommendation could not be made because of inadequate or nonexistent evidence.",
+      "journal": "Obstetrics and gynecology",
+      "year": "2024",
+      "publication_types": [
+        "Practice Guideline",
+        "Journal Article"
+      ],
+      "topics": [
+        "pediatrics"
+      ],
+      "providers": [
+        "europe_pmc_metadata",
+        "openalex",
+        "crossref_retraction_watch"
+      ],
+      "metadata_checked_at": "2026-12-30T15:16:21.968199Z",
+      "full_text": {
+        "available": false,
+        "license": null,
+        "reuse_suitable": false
+      },
+      "integrity": {
+        "status": "clean",
+        "checked_at": "2026-12-30T15:16:21.968199Z",
+        "corrections": [],
+        "provider": "crossref_retraction_watch"
+      },
+      "conflicts": [],
+      "raw_sha256": [
+        "f19f6b0301315c16b61bd5cbd54417efdfe497aa4731acfabe923f2a8397bf48",
+        "88d001321d813adb465808e7286e7de52738284a6913a26359b5507e14444c30",
+        "131a5df060783feb03d638298b3d99b0035cc64d03aed715f6725f32ea6c4fe4"
+      ]
+    },
+    "pmid:28299867": {
+      "exists": true,
+      "identifiers": {
+        "pmid": "28299867",
+        "doi": "10.1111/1471-0528.14466"
+      },
+      "title": "External Cephalic Version and Reducing the Incidence of Term Breech Presentation: Green-top Guideline No. 20a",
+      "abstract": "How can an ECV service be developed and audited? There is no evidence to support any particular service model although larger institutions may consider a dedicated ECV clinic.[New 2017] What is the role of non-ECV methods? Women may wish to consider the use of moxibustion for breech presentation at 33-35 weeks of gestation, under the guidance of a trained practitioner.[New 2017] CWomen should be advised that there is no evidence that postural management alone promotes spontaneous version to cephalic presentation. B1. Purpose and scopeExternal cephalic version (ECV) is the manipulation of the fetus, through the maternal abdomen, to a cephalic presentation. The purpose of this guideline is to describe and summarise the best evidence concerning methods to prevent noncephalic presentation at delivery and therefore, caesarean section and its sequelae. The evidence concerning mode and technique of the delivery of breech presentation is summarised in the Royal College of Obstetricians and Gynaecologists (RCOG) Green-top Guideline No. 20b Management of Breech Presentation. 1 Introduction and background epidemiologyBreech presentation complicates 3-4% of term deliveries and is more common in nulliparous women and in preterm deliveries. Following the publication of the Term Breech Trial, 2 there was a significant decrease in the number of women undergoing vaginal breech birth.3 In many countries, including the UK, planned vaginal breech birth remains rare and attempts to prevent breech presentation at delivery remain important. Identification and assessment of evidenceThis guideline was developed using standard methodology for developing RCOG Green-top Guidelines. The Cochrane Library (including the Cochrane Database of Systematic Reviews, the Database of Abstracts of Reviews of Effects [DARE] and the Cochrane Central Register of Controlled Trials [CENTRAL]), EMBASE, MEDLINE and Trip were searched for relevant papers. The search was inclusive of all relevant articles published between August 2005 and April 2016. The databases were searched using the relevant Medical Subject Headings (MeSH) terms, including all subheadings and synonyms, and this was combined with a keyword search. Search terms included 'breech', 'breech near presentation', 'breech presentation', 'breech near delivery', 'breech delivery', 'breech presentation and delivery', 'breech near extraction', 'breech extraction', 'Mauriceau-Smellie-Veit', 'Burns-Marshall', 'after-coming head' and 'external cephalic version'.The search was limited to studies on humans and papers in the English language. Relevant guidelines were also searched for using the same criteria in the National Guideline Clearinghouse and the National Institute for Health and Care Excellence (NICE) Evidence Search. Where possible, recommendations are based on available evidence. Areas lacking evidence are highlighted and annotated as 'good practice points'.Further information about the assessment of evidence and the grading of recommendations may be found in Appendix I. No. 20a e181 of e192 RCOG Guideline",
+      "journal": "BJOG : an international journal of obstetrics and gynaecology",
+      "year": "2017",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "pediatrics"
+      ],
+      "providers": [
+        "europe_pmc_metadata",
+        "openalex",
+        "crossref_retraction_watch"
+      ],
+      "metadata_checked_at": "2026-12-30T15:16:21.968199Z",
+      "full_text": {
+        "available": false,
+        "license": null,
+        "reuse_suitable": false
+      },
+      "integrity": {
+        "status": "clean",
+        "checked_at": "2026-12-30T15:16:21.968199Z",
+        "corrections": [],
+        "provider": "crossref_retraction_watch"
+      },
+      "conflicts": [],
+      "raw_sha256": [
+        "947af42edf0de501406a339d276e6b08149ea505615075b2d08420bace5f7ff0",
+        "e5115ee79219a2d3d3c2d91b0148f794bf8f713feaa86b72e498f936a74659e9",
+        "0d134952cb64c35f43dcd21693e26807cc0fbaf9cc02070aa89a6250c005d8aa"
+      ]
+    }
+  },
+  "content_hash": "a820b45cfceecdfa18c0ac2718999b042b4f576352d0a8dd27a9d9b96c3fcef8"
+}

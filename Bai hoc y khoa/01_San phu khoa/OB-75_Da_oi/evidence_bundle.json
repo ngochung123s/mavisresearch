@@ -1,0 +1,495 @@
+{
+  "schema_version": "1.0",
+  "created_at": "2026-12-30T15:17:34.322794+00:00",
+  "records": {
+    "pmid:30048635": {
+      "id": "pmid:30048635",
+      "exists": true,
+      "conflicts": [],
+      "identifiers": {
+        "doi": "10.1016/j.ajog.2018.07.016"
+      },
+      "title": "SMFM Consult Series #46: Evaluation and management of polyhydramnios.",
+      "abstract": "Polyhydramnios, or hydramnios, is an abnormal increase in the volume of amniotic fluid. Identification of polyhydramnios should prompt a search for an underlying etiology. Although most cases of mild polyhydramnios are idiopathic, the 2 most common pathologic causes are maternal diabetes mellitus and fetal anomalies, some of which are associated with genetic syndromes. Other causes of polyhydramnios include congenital infection and alloimmunization. The purpose of this document is to provide guidance on the evaluation and management of polyhydramnios. The following are Society for Maternal-Fetal Medicine recommendations: (1) we suggest that polyhydramnios in singleton pregnancies be defined as either a deepest vertical pocket of ≥8 cm or an amniotic fluid index of ≥24 cm (GRADE 2C); (2) we recommend that amnioreduction be considered only for the indication of severe maternal discomfort, dyspnea, or both in the setting of severe polyhydramnios (GRADE 1C); (3) we recommend that indomethacin should not be used for the sole purpose of decreasing amniotic fluid in the setting of polyhydramnios (GRADE 1B); (4) we suggest that antenatal fetal surveillance is not required for the sole indication of mild idiopathic polyhydramnios (GRADE 2C); (5) we recommend that labor should be allowed to occur spontaneously at term for women with mild idiopathic polyhydramnios; that induction, if planned, should not occur at <39 weeks of gestation in the absence of other indications; and that mode of delivery should be determined based on usual obstetric indications (GRADE 1C); and (6) we recommend that women with severe polyhydramnios deliver at a tertiary center due to the significant possibility that fetal anomalies may be present (GRADE 1C).\n\n[VI] Đa ối là nước ối tăng bất thường; cần tìm nguyên nhân, thường gặp nhất là đái tháo đường mẹ và dị tật thai, ngoài ra nhiễm trùng bẩm sinh và bất đồng miễn dịch. Định nghĩa đa ối thai một, đánh giá nguyên nhân, chọc giảm ối khi nặng kèm khó thở hoặc khó chịu nặng, không dùng indomethacin chỉ để giảm nước ối, giám sát và nơi sinh được khuyến cáo trong tài liệu SMFM.",
+      "topics": [
+        "polyhydramnios",
+        "amnioreduction",
+        "indomethacin",
+        "antenatal surveillance",
+        "diabetes",
+        "fetal anomalies",
+        "đa ối",
+        "nước ối",
+        "chọc giảm ối",
+        "indomethacin",
+        "giám sát thai",
+        "đái tháo đường",
+        "dị tật thai",
+        "nơi sinh",
+        "nguyên nhân"
+      ],
+      "journal": "American Journal of Obstetrics and Gynecology",
+      "year": 2018,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "integrity": {
+        "status": "ok",
+        "checked_at": "2026-12-30T15:17:34.322794+00:00",
+        "corrections": [],
+        "provider": "official_source"
+      },
+      "providers": [
+        "europe_pmc",
+        "manual-vi-summary"
+      ],
+      "metadata_checked_at": "2026-12-30T15:17:34.322794+00:00",
+      "raw_sha256": [
+        "77dd25c21ebb30ae04025507d1be4eba1dc49fe5b0ad0b55db3265f87393bc0e"
+      ]
+    },
+    "pmid:34011889": {
+      "id": "pmid:34011889",
+      "exists": true,
+      "conflicts": [],
+      "identifiers": {
+        "doi": "10.1097/aog.0000000000004410"
+      },
+      "title": "Antepartum Fetal Surveillance: ACOG Practice Bulletin, Number 229.",
+      "abstract": "The goal of antepartum fetal surveillance is to reduce the risk of stillbirth. Antepartum fetal surveillance techniques based on assessment of fetal heart rate (FHR) patterns have been in clinical use for almost four decades and are used along with real-time ultrasonography and umbilical artery Doppler velocimetry to evaluate fetal well-being. Antepartum fetal surveillance techniques are routinely used to assess the risk of fetal death in pregnancies complicated by preexisting maternal conditions (eg, diabetes mellitus) as well as those in which complications have developed (eg, fetal growth restriction). The purpose of this document is to provide a review of the current indications for and techniques of antepartum fetal surveillance and outline management guidelines for antepartum fetal surveillance that are consistent with the best scientific evidence.\n\n[VI] Giám sát thai trước sinh nhằm giảm nguy cơ thai chết lưu, dùng nhịp tim thai, siêu âm thời gian thực và Doppler động mạch rốn để đánh giá sức khỏe thai. Tài liệu ACOG trình bày chỉ định và kỹ thuật giám sát thai trước sinh, gồm NST, BPP, Doppler và nước ối.",
+      "topics": [
+        "antepartum fetal surveillance",
+        "stillbirth",
+        "fetal heart rate",
+        "ultrasonography",
+        "umbilical artery Doppler",
+        "giám sát thai trước sinh",
+        "NST",
+        "BPP",
+        "Doppler",
+        "nước ối",
+        "tim thai",
+        "siêu âm",
+        "thai chết lưu"
+      ],
+      "journal": "Obstetrics and Gynecology",
+      "year": 2021,
+      "publication_types": [
+        "Practice Guideline",
+        "Journal Article"
+      ],
+      "integrity": {
+        "status": "ok",
+        "checked_at": "2026-12-30T15:17:34.322794+00:00",
+        "corrections": [],
+        "provider": "official_source"
+      },
+      "providers": [
+        "europe_pmc",
+        "manual-vi-summary"
+      ],
+      "metadata_checked_at": "2026-12-30T15:17:34.322794+00:00",
+      "raw_sha256": [
+        "ea57a9398e18e27b97c68a39dc3f8ee7ddd63c9870af00ce871babe9b7b22856"
+      ],
+      "official_source": {
+        "authority_verified": true,
+        "document_type": "Practice Guideline",
+        "current_version": true
+      }
+    },
+    "pmid:27875472": {
+      "id": "pmid:27875472",
+      "exists": true,
+      "conflicts": [],
+      "identifiers": {
+        "doi": "10.1097/aog.0000000000001815"
+      },
+      "title": "Practice Bulletin No. 175: Ultrasound in Pregnancy.",
+      "abstract": "Practice Bulletin No. 175: Ultrasound in Pregnancy. is published in Obstetrics and Gynecology; the fetched Europe PMC record contains no abstract text, so this scope summary is grounded only in the fetched title, journal and publication type.\n\n[VI] Bản ghi Europe PMC không có abstract. Phạm vi theo tiêu đề và loại tài liệu: hướng dẫn thực hành ACOG về siêu âm trong thai kỳ, liên quan siêu âm thai, đo nước ối, giải phẫu và tăng trưởng; chi tiết khuyến cáo nằm trong toàn văn chưa đọc từ bản ghi này.",
+      "topics": [
+        "ultrasound in pregnancy",
+        "practice bulletin",
+        "ACOG",
+        "siêu âm thai",
+        "siêu âm trong thai kỳ",
+        "đo nước ối",
+        "giải phẫu",
+        "tăng trưởng",
+        "hướng dẫn thực hành"
+      ],
+      "journal": "Obstetrics and Gynecology",
+      "year": 2016,
+      "publication_types": [
+        "Practice Guideline",
+        "Journal Article"
+      ],
+      "integrity": {
+        "status": "ok",
+        "checked_at": "2026-12-30T15:17:34.322794+00:00",
+        "corrections": [],
+        "provider": "official_source"
+      },
+      "providers": [
+        "europe_pmc",
+        "manual-vi-summary"
+      ],
+      "metadata_checked_at": "2026-12-30T15:17:34.322794+00:00",
+      "raw_sha256": [
+        "5c9bebe83693ff40f0c97a27aa776eb0bd628dae0acf2e6a7f85b04565d7fb7e"
+      ],
+      "official_source": {
+        "authority_verified": true,
+        "document_type": "Practice Bulletin",
+        "current_version": true
+      }
+    },
+    "pmid:34259491": {
+      "id": "pmid:34259491",
+      "exists": true,
+      "conflicts": [],
+      "identifiers": {
+        "doi": "10.1097/aog.0000000000004447"
+      },
+      "title": "Medically Indicated Late-Preterm and Early-Term Deliveries: ACOG Committee Opinion, Number 831.",
+      "abstract": "<h4>Abstract</h4>The neonatal risks of late-preterm and early-term births are well established, and the potential neonatal complications associated with elective delivery at less than 39 0/7 weeks of gestation are well described. However, there are a number of maternal, fetal, and placental complications in which either a late-preterm or early-term delivery is warranted. The timing of delivery in such cases must balance the maternal and newborn risks of late-preterm and early-term delivery with the risks associated with further continuation of pregnancy. Deferring delivery to the 39th week is not recommended if there is a medical or obstetric indication for earlier delivery. If there is a clear indication for a late-preterm or early-term delivery for either maternal or newborn benefit, then delivery should occur regardless of the results of lung maturity testing. Conversely, if delivery could be delayed safely in the context of an immature lung profile result, then no clear indication for a late-preterm or early-term delivery exists. Also, there remain several conditions for which data to guide delivery timing are not available. Some examples of these conditions include uterine dehiscence or chronic placental abruption. Delivery timing in these circumstances should be individualized and based on the current clinical situation.\n\n[VI] Sinh muộn non tháng và sớm đủ tháng có nguy cơ sơ sinh, nhưng một số biến chứng mẹ, thai và bánh nhau cần sinh sớm hơn. Thời điểm sinh có chỉ định y khoa phải cân bằng nguy cơ sinh sớm với nguy cơ tiếp tục thai kỳ, theo bệnh mẹ và thai đi kèm.",
+      "topics": [
+        "late preterm delivery",
+        "early term delivery",
+        "medically indicated delivery",
+        "neonatal risks",
+        "thời điểm sinh",
+        "chỉ định y khoa",
+        "sinh sớm",
+        "bệnh mẹ",
+        "thai đi kèm",
+        "nguy cơ sơ sinh"
+      ],
+      "journal": "Obstetrics and Gynecology",
+      "year": 2021,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "integrity": {
+        "status": "ok",
+        "checked_at": "2026-12-30T15:17:34.322794+00:00",
+        "corrections": [],
+        "provider": "official_source"
+      },
+      "providers": [
+        "europe_pmc",
+        "manual-vi-summary"
+      ],
+      "metadata_checked_at": "2026-12-30T15:17:34.322794+00:00",
+      "raw_sha256": [
+        "f97d43044e61a28cc17cbbbb1451f694d5e971339ced3308d019c98286926831"
+      ]
+    },
+    "pmid:33093409": {
+      "id": "pmid:33093409",
+      "exists": true,
+      "conflicts": [],
+      "identifiers": {
+        "doi": "10.1097/aog.0000000000004142"
+      },
+      "title": "ACOG Practice Bulletin No. 217: Prelabor Rupture of Membranes.",
+      "abstract": "ACOG Practice Bulletin No. 217: Prelabor Rupture of Membranes. is published in Obstetrics and Gynecology; the fetched Europe PMC record contains no abstract text, so this scope summary is grounded only in the fetched title, journal and publication type.\n\n[VI] Bản ghi Europe PMC không có abstract. Phạm vi theo tiêu đề: hướng dẫn thực hành ACOG về vỡ ối trước chuyển dạ, liên quan nhiễm trùng, sinh non và kế hoạch sinh; chi tiết khuyến cáo nằm trong toàn văn chưa đọc từ bản ghi này.",
+      "topics": [
+        "prelabor rupture of membranes",
+        "practice bulletin",
+        "ACOG",
+        "vỡ ối trước chuyển dạ",
+        "vỡ ối",
+        "nhiễm trùng",
+        "sinh non",
+        "kế hoạch sinh"
+      ],
+      "journal": "Obstetrics and Gynecology",
+      "year": 2020,
+      "publication_types": [
+        "Comment",
+        "Journal Article"
+      ],
+      "integrity": {
+        "status": "ok",
+        "checked_at": "2026-12-30T15:17:34.322794+00:00",
+        "corrections": [],
+        "provider": "official_source"
+      },
+      "providers": [
+        "europe_pmc",
+        "manual-vi-summary"
+      ],
+      "metadata_checked_at": "2026-12-30T15:17:34.322794+00:00",
+      "raw_sha256": [
+        "845e7f226480de29749cae940df02c9b396098befcd32355306e27f2df07e7c9"
+      ]
+    },
+    "pmid:21786219": {
+      "id": "pmid:21786219",
+      "exists": true,
+      "conflicts": [],
+      "identifiers": {
+        "doi": "10.1055/s-0031-1284227"
+      },
+      "title": "Indomethacin in pregnancy: applications and safety.",
+      "abstract": "Preterm labor (PTL) is a major cause of neonatal morbidity and mortality worldwide. Among the available tocolytics, indomethacin, a prostaglandin synthetase inhibitor, has been in use since the 1970s. Recent studies have suggested that prostaglandin synthetase inhibitors are superior to other tocolytics in delaying delivery for 48 hours and 7 days. However, increased neonatal complications including oligohydramnios, renal failure, necrotizing enterocolitis, intraventricular hemorrhage, and closure of the patent ductus arteriosus have been reported with the use of indomethacin. Indomethacin has been also used in women with short cervices as well as in those with idiopathic polyhydramnios. This article describes the mechanism of action of indomethacin and its clinical applications as a tocolytic agent in women with PTL and cerclage and its use in the context of polyhydramnios. The fetal and neonatal side effects of this drug are also summarized and guidelines for its use are proposed.\n\n[VI] Indomethacin là thuốc ức chế tổng hợp prostaglandin dùng giảm co trong sinh non và từng dùng trong đa ối vô căn. Tác dụng và nguy cơ gồm thiểu ối, suy thận, viêm ruột hoại tử, xuất huyết não thất và đóng ống động mạch thai, nên cần cân nhắc an toàn thai và sơ sinh.",
+      "topics": [
+        "indomethacin pregnancy",
+        "tocolytic",
+        "polyhydramnios",
+        "oligohydramnios",
+        "ductus arteriosus",
+        "neonatal complications",
+        "indomethacin trong thai kỳ",
+        "tác dụng",
+        "nguy cơ",
+        "nước ối",
+        "ống động mạch thai",
+        "giảm co",
+        "sinh non",
+        "sơ sinh"
+      ],
+      "journal": "American Journal of Perinatology",
+      "year": 2012,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "integrity": {
+        "status": "ok",
+        "checked_at": "2026-12-30T15:17:34.322794+00:00",
+        "corrections": [],
+        "provider": "official_source"
+      },
+      "providers": [
+        "europe_pmc",
+        "manual-vi-summary"
+      ],
+      "metadata_checked_at": "2026-12-30T15:17:34.322794+00:00",
+      "raw_sha256": [
+        "e21fd97cbd812aa6017f9021027a009118b1a43ba06336e25e90df092aaac1e5"
+      ]
+    },
+    "pmid:38764205": {
+      "id": "pmid:38764205",
+      "exists": true,
+      "conflicts": [],
+      "identifiers": {
+        "doi": "10.1097/ogx.0000000000001263"
+      },
+      "title": "Parvovirus B19 in Pregnancy.",
+      "abstract": "<h4>Importance</h4>Although the risk of parvovirus B19 infection during pregnancy and subsequent risk of adverse fetal outcome are low, understanding management practices is essential for proper treatment of fetuses with nonimmune hydrops fetalis. In addition, continued investigation into delivery management, breastfeeding recommendations, and congenital abnormalities associated with pregnancies complicated by parvovirus B19 infection is needed.<h4>Objective</h4>This review describes the risks associated with parvovirus B19 infection during pregnancy and the management strategies for fetuses with vertically transmitted infections.<h4>Evidence acquisition</h4>Original articles were obtained from literature search in PubMed, Medline, and OVID; pertinent articles were reviewed.<h4>Results</h4>Parvovirus B19 is a viral infection associated with negative pregnancy outcomes. Up to 50% of people of reproductive age are susceptible to the virus. The incidence of B19 in pregnancy is between 0.61% and 1.24%, and, overall, there is 30% risk of vertical transmission when infection is acquired during pregnancy. Although most pregnancies progress without negative outcomes, viral infection of the fetus may result in severe anemia, congestive heart failure, and hydrops fetalis. In addition, vertical transmission carries a 5% to 10% chance of fetal loss. In pregnancies affected by fetal B19 infection, Doppler examination of the middle cerebral artery peak systolic velocity should be initiated to surveil for fetal anemia. In the case of severe fetal anemia, standard fetal therapy involves an intrauterine transfusion of red blood cells with the goal of raising hematocrit levels to approximately 40% to 50% of total blood volume. One transfusion is usually sufficient, although continued surveillance may indicate the need for subsequent transfusions. There are fewer epidemiologic data concerning neonatal risks of congenital parvovirus, although case reports have shown that fetuses with severe anemia in utero may have persistent anemia, thrombocytopenia, and edema in the neonatal period.<h4>Conclusions and relevance</h4>Parvovirus B19 is a common virus; seropositivity in the geriatric population reportedly reaches 85%. Within the pregnant population, up to 50% of patients have not previously been exposed to the virus and consequently lack protective immunity. Concern for parvovirus B19 infection in pregnancy largely surrounds the consequences of vertical transmission of the virus to the fetus. Should vertical transmission occur, the overall risk of fetal loss is between 5% and 10%. Thus, understanding the incidence, risks, and management strategies of pregnancies complicated by parvovirus B19 is essential to optimizing care and outcomes. Further, there is currently a gap in evidence regarding delivery management, breastfeeding recommendations, and the risks of congenital abnormalities in pregnancies complicated by parvovirus B19. Additional investigations into optimal delivery management, feeding plans, and recommended neonatal surveillance are needed in this cohort of patients.\n\n[VI] Nhiễm parvovirus B19 trong thai kỳ có thể truyền dọc, gây thiếu máu thai nặng, suy tim và phù thai. Doppler vận tốc đỉnh tâm thu động mạch não giữa dùng theo dõi thiếu máu thai, truyền máu trong tử cung là điều trị thai chuẩn khi thiếu máu nặng.",
+      "topics": [
+        "parvovirus B19 pregnancy",
+        "fetal anemia",
+        "hydrops fetalis",
+        "middle cerebral artery Doppler",
+        "intrauterine transfusion",
+        "parvovirus thai kỳ",
+        "thiếu máu thai",
+        "phù thai",
+        "Doppler não giữa",
+        "truyền máu trong tử cung",
+        "nhiễm trùng"
+      ],
+      "journal": "Obstetrical & Gynecological Survey",
+      "year": 2024,
+      "publication_types": [
+        "Review",
+        "Journal Article"
+      ],
+      "integrity": {
+        "status": "ok",
+        "checked_at": "2026-12-30T15:17:34.322794+00:00",
+        "corrections": [],
+        "provider": "official_source"
+      },
+      "providers": [
+        "europe_pmc",
+        "manual-vi-summary"
+      ],
+      "metadata_checked_at": "2026-12-30T15:17:34.322794+00:00",
+      "raw_sha256": [
+        "0449ab049a881c290443512755894f25ef9f4fdc21961f1b2c806f090cc5438a"
+      ]
+    },
+    "pmid:34011892": {
+      "id": "pmid:34011892",
+      "exists": true,
+      "conflicts": [],
+      "identifiers": {
+        "doi": "10.1097/aog.0000000000004407"
+      },
+      "title": "Indications for Outpatient Antenatal Fetal Surveillance: ACOG Committee Opinion, Number 828.",
+      "abstract": "<h4>Abstract</h4>The purpose of this Committee Opinion is to offer guidance about indications for and timing and frequency of antenatal fetal surveillance in the outpatient setting. Antenatal fetal surveillance is performed to reduce the risk of stillbirth. However, because the pathway that results in increased risk of stillbirth for a given condition may not be known and antenatal fetal surveillance has not been shown to improve perinatal outcomes for all conditions associated with stillbirth, it is challenging to create a prescriptive list of all indications for which antenatal fetal surveillance should be considered. This Committee Opinion provides guidance on and suggests surveillance for conditions for which stillbirth is reported to occur more frequently than 0.8 per 1,000 (the false-negative rate of a biophysical profile) and which are associated with a relative risk or odds ratio for stillbirth of more than 2.0 compared with pregnancies without the condition. Table 1 presents suggestions for the timing and frequency of testing for specific conditions. As with all testing and interventions, shared decision making between the pregnant individual and the clinician is critically important when considering or offering antenatal fetal surveillance for individuals with pregnancies at high risk for stillbirth or with multiple comorbidities that increase the risk of stillbirth. It is important to emphasize that the guidance offered in this Committee Opinion should be construed only as suggestions; this guidance should not be construed as mandates or as all encompassing. Ultimately, individualization about if and when to offer antenatal fetal surveillance is advised.\n\n[VI] Ý kiến ủy ban ACOG hướng dẫn chỉ định, thời điểm bắt đầu và tần suất giám sát thai trước sinh ngoại trú theo từng tình trạng. Khuyến cáo chỉ là gợi ý, cần quyết định chung và cá thể hóa, gồm đa ối vừa đến nặng trong bảng giám sát.",
+      "topics": [
+        "outpatient antenatal fetal surveillance",
+        "indications",
+        "timing",
+        "frequency",
+        "stillbirth",
+        "shared decision making",
+        "giám sát thai trước sinh",
+        "ngoại trú",
+        "thời điểm bắt đầu",
+        "tần suất giám sát",
+        "đa ối vừa đến nặng",
+        "cá thể hóa"
+      ],
+      "journal": "Obstetrics and Gynecology",
+      "year": 2021,
+      "publication_types": [
+        "Practice Guideline",
+        "Journal Article"
+      ],
+      "integrity": {
+        "status": "ok",
+        "checked_at": "2026-12-30T15:17:34.322794+00:00",
+        "corrections": [],
+        "provider": "official_source"
+      },
+      "providers": [
+        "europe_pmc",
+        "manual-vi-summary"
+      ],
+      "metadata_checked_at": "2026-12-30T15:17:34.322794+00:00",
+      "raw_sha256": [
+        "43f07dc71eeb1246aab482a17eeabca732b6cf21420213cfcb0b88d9bc5d6c7d"
+      ],
+      "official_source": {
+        "authority_verified": true,
+        "document_type": "Practice Guideline",
+        "current_version": true
+      }
+    },
+    "pmid:25824811": {
+      "id": "pmid:25824811",
+      "exists": true,
+      "conflicts": [],
+      "identifiers": {
+        "doi": "10.1016/j.ajog.2015.01.059"
+      },
+      "title": "Society for Maternal-Fetal Medicine (SMFM) Clinical Guideline #8: the fetus at risk for anemia--diagnosis and management.",
+      "abstract": "<h4>Objective</h4>We sought to provide evidence-based guidelines for the diagnosis and management of fetal anemia.<h4>Methods</h4>A systematic literature review was performed using MEDLINE, PubMed, EMBASE, and the Cochrane Library. The search was restricted to English-language articles published from 1966 through May 2014. Priority was given to articles reporting original research, in particular randomized controlled trials, although review articles and commentaries were consulted. Abstracts of research presented at symposia and scientific conferences were not considered adequate for inclusion. Evidence reports and published guidelines were also reviewed, and additional studies were located by reviewing bibliographies of identified articles. GRADE (Grading of Recommendations Assessment, Development, and Evaluation) methodology was used for defining the strength of recommendations and rating the quality of evidence. Consistent with US Preventive Task Force guidelines, references were evaluated for quality based on the highest level of evidence.<h4>Results and recommendations</h4>We recommend the following: (1) middle cerebral artery peak systolic velocity (MCA-PSV) measured by ultrasound Doppler interrogation be used as the primary technique to detect fetal anemia; (2) amniotic fluid delta OD450 not be used to diagnosis fetal anemia; (3) MCA-PSV assessment be reserved for those patients who are at risk of having an anemic fetus (proper technique for MCA-PSV evaluation includes assessment of the middle cerebral artery close to its origin, ideally at a zero degree angle without angle correction); (4) if a fetus is deemed at significant risk for severe fetal anemia (MCA greater than 1.5 multiples of the median or hydropic), fetal blood sampling be performed with preparation for an intrauterine transfusion, unless the pregnancy is at a gestational age when the risks associated with delivery are considered to be less than those associated with the procedure; (5) if a fetus is deemed at significant risk for severe fetal anemia, the patient be referred to a center with expertise in invasive fetal therapy; (6) MCA-PSV be considered to determine the timing of a second transfusion in fetuses with anemia, and, alternatively, a predicted decline in fetal hemoglobin may be used for timing the second procedure; and (7) pregnancies with a fetus at significant risk for fetal anemia be delivered at 37-38 weeks of gestation unless indications develop prior to this time.\n\n[VI] Hướng dẫn SMFM về thai nguy cơ thiếu máu: MCA-PSV Doppler là kỹ thuật chính phát hiện thiếu máu thai, đo gần gốc động mạch não giữa với góc gần không độ. Thai nguy cơ cao thiếu máu nặng hoặc phù thai cần lấy máu thai kèm chuẩn bị truyền máu trong tử cung và chuyển trung tâm có kinh nghiệm can thiệp bào thai.",
+      "topics": [
+        "fetal anemia",
+        "middle cerebral artery peak systolic velocity",
+        "MCA-PSV",
+        "hydrops",
+        "intrauterine transfusion",
+        "fetal blood sampling",
+        "thiếu máu thai",
+        "MCA-PSV",
+        "Doppler động mạch não giữa",
+        "phù thai",
+        "truyền máu trong tử cung",
+        "lấy máu thai",
+        "trung tâm chuyên khoa"
+      ],
+      "journal": "American Journal of Obstetrics and Gynecology",
+      "year": 2015,
+      "publication_types": [
+        "Practice Guideline",
+        "Journal Article"
+      ],
+      "integrity": {
+        "status": "ok",
+        "checked_at": "2026-12-30T15:17:34.322794+00:00",
+        "corrections": [],
+        "provider": "official_source"
+      },
+      "providers": [
+        "europe_pmc",
+        "manual-vi-summary"
+      ],
+      "metadata_checked_at": "2026-12-30T15:17:34.322794+00:00",
+      "raw_sha256": [
+        "6b2e2fc8796e74b0067ac96f4e3736c113a3d2ce8ff10b6434aa036ff5bc3ef1"
+      ],
+      "official_source": {
+        "authority_verified": true,
+        "document_type": "Practice Guideline",
+        "current_version": true
+      }
+    }
+  },
+  "raw_objects": [
+    {
+      "provider": "europe_pmc",
+      "retrieved_at": "2026-12-30T15:17:34.322794+00:00",
+      "sha256": "77dd25c21ebb30ae04025507d1be4eba1dc49fe5b0ad0b55db3265f87393bc0e",
+      "path": "raw/europepmc_30048635.json",
+      "media_type": "application/json",
+      "license": "public-domain"
+    },
+    {
+      "provider": "europe_pmc",
+      "retrieved_at": "2026-12-30T15:17:34.322794+00:00",
+      "sha256": "ea57a9398e18e27b97c68a39dc3f8ee7ddd63c9870af00ce871babe9b7b22856",
+      "path": "raw/europepmc_34011889.json",
+      "media_type": "application/json",
+      "license": "public-domain"
+    },
+    {
+      "provider": "europe_pmc",
+      "retrieved_at": "2026-12-30T15:17:34.322794+00:00",
+      "sha256": "5c9bebe83693ff40f0c97a27aa776eb0bd628dae0acf2e6a7f85b04565d7fb7e",
+      "path": "raw/europepmc_27875472.json",
+      "media_type": "application/json",
+      "license": "public-domain"
+    },
+    {
+      "provider": "europe_pmc",
+      "retrieved_at": "2026-12-30T15:17:34.322794+00:00",
+      "sha256": "f97d43044e61a28cc17cbbbb1451f694d5e971339ced3308d019c98286926831",
+      "path": "raw/europepmc_34259491.json",
+      "media_type": "application/json",
+      "license": "public-domain"
+    },
+    {
+      "provider": "europe_pmc",
+      "retrieved_at": "2026-12-30T15:17:34.322794+00:00",
+      "sha256": "845e7f226480de29749cae940df02c9b396098befcd32355306e27f2df07e7c9",
+      "path": "raw/europepmc_33093409.json",
+      "media_type": "application/json",
+      "license": "public-domain"
+    },
+    {
+      "provider": "europe_pmc",
+      "retrieved_at": "2026-12-30T15:17:34.322794+00:00",
+      "sha256": "e21fd97cbd812aa6017f9021027a009118b1a43ba06336e25e90df092aaac1e5",
+      "path": "raw/europepmc_21786219.json",
+      "media_type": "application/json",
+      "license": "public-domain"
+    },
+    {
+      "provider": "europe_pmc",
+      "retrieved_at": "2026-12-30T15:17:34.322794+00:00",
+      "sha256": "0449ab049a881c290443512755894f25ef9f4fdc21961f1b2c806f090cc5438a",
+      "path": "raw/europepmc_38764205.json",
+      "media_type": "application/json",
+      "license": "public-domain"
+    },
+    {
+      "provider": "europe_pmc",
+      "retrieved_at": "2026-12-30T15:17:34.322794+00:00",
+      "sha256": "43f07dc71eeb1246aab482a17eeabca732b6cf21420213cfcb0b88d9bc5d6c7d",
+      "path": "raw/europepmc_34011892.json",
+      "media_type": "application/json",
+      "license": "public-domain"
+    },
+    {
+      "provider": "europe_pmc",
+      "retrieved_at": "2026-12-30T15:17:34.322794+00:00",
+      "sha256": "6b2e2fc8796e74b0067ac96f4e3736c113a3d2ce8ff10b6434aa036ff5bc3ef1",
+      "path": "raw/europepmc_25824811.json",
+      "media_type": "application/json",
+      "license": "public-domain"
+    }
+  ],
+  "providers": [
+    "europe_pmc",
+    "manual-vi-summary"
+  ],
+  "content_hash": "a18a90f5cca925a62524e5cbb4709eaba7584975ec958c19850756229979db8e"
+}

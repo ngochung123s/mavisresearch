@@ -1,0 +1,544 @@
+{
+  "schema_version": "1.0",
+  "created_at": "2026-12-30T15:16:01.987408Z",
+  "providers": [
+    "crossref_retraction_watch",
+    "europe_pmc_metadata",
+    "openalex"
+  ],
+  "raw_objects": [
+    {
+      "provider": "europe_pmc_metadata",
+      "retrieved_at": "2026-12-30T15:16:01.987408Z",
+      "sha256": "cb6e8cf61e11afb5e90cf6f81f2638a958161ffa745d6e150b7e8e903f3f22d0",
+      "path": "raw/europe_pmc_metadata/cb6e8cf61e11afb5e90cf6f81f2638a958161ffa745d6e150b7e8e903f3f22d0.json",
+      "media_type": "application/json",
+      "license": "metadata-only"
+    },
+    {
+      "provider": "openalex",
+      "retrieved_at": "2026-12-30T15:16:01.987408Z",
+      "sha256": "e8ca924baa6b4e68a0a97ee3d508d9fb546438eab2816e55574f4fc981c398b4",
+      "path": "raw/openalex/e8ca924baa6b4e68a0a97ee3d508d9fb546438eab2816e55574f4fc981c398b4.json",
+      "media_type": "application/json",
+      "license": "metadata-only"
+    },
+    {
+      "provider": "crossref_retraction_watch",
+      "retrieved_at": "2026-12-30T15:16:01.987408Z",
+      "sha256": "da3443b9472611f431098c0b8621122bb0441a5057102cfb9612bb2ad75beeac",
+      "path": "raw/crossref_retraction_watch/da3443b9472611f431098c0b8621122bb0441a5057102cfb9612bb2ad75beeac.json",
+      "media_type": "application/json",
+      "license": "metadata-only"
+    },
+    {
+      "provider": "europe_pmc_metadata",
+      "retrieved_at": "2026-12-30T15:16:01.987408Z",
+      "sha256": "0fba7e661430c2a3764946cd67eea2053dc26dc9094d5847f05fb491d1879ad0",
+      "path": "raw/europe_pmc_metadata/0fba7e661430c2a3764946cd67eea2053dc26dc9094d5847f05fb491d1879ad0.json",
+      "media_type": "application/json",
+      "license": "metadata-only"
+    },
+    {
+      "provider": "openalex",
+      "retrieved_at": "2026-12-30T15:16:01.987408Z",
+      "sha256": "f5b8a450c32d91f7ce0b0ac9e5c31c1e0e333215b630e0755cfbfeb52e080c70",
+      "path": "raw/openalex/f5b8a450c32d91f7ce0b0ac9e5c31c1e0e333215b630e0755cfbfeb52e080c70.json",
+      "media_type": "application/json",
+      "license": "metadata-only"
+    },
+    {
+      "provider": "crossref_retraction_watch",
+      "retrieved_at": "2026-12-30T15:16:01.987408Z",
+      "sha256": "e4a0fa8ec5f40eadc271259f6b45155ce8efc2715862b2765912499c6ba6f6ac",
+      "path": "raw/crossref_retraction_watch/e4a0fa8ec5f40eadc271259f6b45155ce8efc2715862b2765912499c6ba6f6ac.json",
+      "media_type": "application/json",
+      "license": "metadata-only"
+    },
+    {
+      "provider": "europe_pmc_metadata",
+      "retrieved_at": "2026-12-30T15:16:01.987408Z",
+      "sha256": "8c7fde694cf2e683c3280e5d1e7c28bc5b37e1326e96c84f782f1cafee6b2213",
+      "path": "raw/europe_pmc_metadata/8c7fde694cf2e683c3280e5d1e7c28bc5b37e1326e96c84f782f1cafee6b2213.json",
+      "media_type": "application/json",
+      "license": "metadata-only"
+    },
+    {
+      "provider": "openalex",
+      "retrieved_at": "2026-12-30T15:16:01.987408Z",
+      "sha256": "d4aef4496a896ae7d20e5c783f20b1ce48e542283f8f07d52a6936135208f7ab",
+      "path": "raw/openalex/d4aef4496a896ae7d20e5c783f20b1ce48e542283f8f07d52a6936135208f7ab.json",
+      "media_type": "application/json",
+      "license": "metadata-only"
+    },
+    {
+      "provider": "crossref_retraction_watch",
+      "retrieved_at": "2026-12-30T15:16:01.987408Z",
+      "sha256": "87debc939b2b4dedaa73889884b3cad5842a7822fc6a0b16b7bee731fee5495a",
+      "path": "raw/crossref_retraction_watch/87debc939b2b4dedaa73889884b3cad5842a7822fc6a0b16b7bee731fee5495a.json",
+      "media_type": "application/json",
+      "license": "metadata-only"
+    },
+    {
+      "provider": "europe_pmc_metadata",
+      "retrieved_at": "2026-12-30T15:16:01.987408Z",
+      "sha256": "6940da7ee197f491446530870a2c0c6d54dc38e2ccd737139f8aead2f5e378ea",
+      "path": "raw/europe_pmc_metadata/6940da7ee197f491446530870a2c0c6d54dc38e2ccd737139f8aead2f5e378ea.json",
+      "media_type": "application/json",
+      "license": "metadata-only"
+    },
+    {
+      "provider": "openalex",
+      "retrieved_at": "2026-12-30T15:16:01.987408Z",
+      "sha256": "61dadb2f56d3dfa6bd11eb315c373fcb812eba45415042fc646d2fa62ab9ae9c",
+      "path": "raw/openalex/61dadb2f56d3dfa6bd11eb315c373fcb812eba45415042fc646d2fa62ab9ae9c.json",
+      "media_type": "application/json",
+      "license": "metadata-only"
+    },
+    {
+      "provider": "crossref_retraction_watch",
+      "retrieved_at": "2026-12-30T15:16:01.987408Z",
+      "sha256": "76a3555a618c1a9a88ece65297ef78f0cb83d7442be8938ff0081efc9fe6353c",
+      "path": "raw/crossref_retraction_watch/76a3555a618c1a9a88ece65297ef78f0cb83d7442be8938ff0081efc9fe6353c.json",
+      "media_type": "application/json",
+      "license": "metadata-only"
+    },
+    {
+      "provider": "europe_pmc_metadata",
+      "retrieved_at": "2026-12-30T15:16:01.987408Z",
+      "sha256": "ba452f3f7179bc707de409a40cdc048740151d5e4047ea0fbfbfee14191db1f1",
+      "path": "raw/europe_pmc_metadata/ba452f3f7179bc707de409a40cdc048740151d5e4047ea0fbfbfee14191db1f1.json",
+      "media_type": "application/json",
+      "license": "metadata-only"
+    },
+    {
+      "provider": "openalex",
+      "retrieved_at": "2026-12-30T15:16:01.987408Z",
+      "sha256": "89089452b5a245fd8a26edeff7870fa9272b034bd7baeea04065b41857c7d74a",
+      "path": "raw/openalex/89089452b5a245fd8a26edeff7870fa9272b034bd7baeea04065b41857c7d74a.json",
+      "media_type": "application/json",
+      "license": "metadata-only"
+    },
+    {
+      "provider": "crossref_retraction_watch",
+      "retrieved_at": "2026-12-30T15:16:01.987408Z",
+      "sha256": "2f30fe85c340f00fff0045b26f367af4ed16ba193193154eed06b89b6e5c424b",
+      "path": "raw/crossref_retraction_watch/2f30fe85c340f00fff0045b26f367af4ed16ba193193154eed06b89b6e5c424b.json",
+      "media_type": "application/json",
+      "license": "metadata-only"
+    },
+    {
+      "provider": "europe_pmc_metadata",
+      "retrieved_at": "2026-12-30T15:16:01.987408Z",
+      "sha256": "46895fd2fa7a06156eae958ee445916fab2edadf13085c8100aac24451189e67",
+      "path": "raw/europe_pmc_metadata/46895fd2fa7a06156eae958ee445916fab2edadf13085c8100aac24451189e67.json",
+      "media_type": "application/json",
+      "license": "metadata-only"
+    },
+    {
+      "provider": "openalex",
+      "retrieved_at": "2026-12-30T15:16:01.987408Z",
+      "sha256": "e2219e7ec993eff9bc5f295756a40dc680ddd4a2ca9f624f30e254a0201a4ad9",
+      "path": "raw/openalex/e2219e7ec993eff9bc5f295756a40dc680ddd4a2ca9f624f30e254a0201a4ad9.json",
+      "media_type": "application/json",
+      "license": "metadata-only"
+    },
+    {
+      "provider": "crossref_retraction_watch",
+      "retrieved_at": "2026-12-30T15:16:01.987408Z",
+      "sha256": "fac1673bd3014a48c1976b767cd3c93c711a0606b8711f73b1cc4030721b6109",
+      "path": "raw/crossref_retraction_watch/fac1673bd3014a48c1976b767cd3c93c711a0606b8711f73b1cc4030721b6109.json",
+      "media_type": "application/json",
+      "license": "metadata-only"
+    },
+    {
+      "provider": "europe_pmc_metadata",
+      "retrieved_at": "2026-12-30T15:16:01.987408Z",
+      "sha256": "d3d7df7f19c437ef580a5a743bbf2399b621fe848955c3cc9806caf90b796e76",
+      "path": "raw/europe_pmc_metadata/d3d7df7f19c437ef580a5a743bbf2399b621fe848955c3cc9806caf90b796e76.json",
+      "media_type": "application/json",
+      "license": "metadata-only"
+    },
+    {
+      "provider": "openalex",
+      "retrieved_at": "2026-12-30T15:16:01.987408Z",
+      "sha256": "e42acabd768e3f75f411fccaa9183657d26a6a776cab0168b59b62d8cc8ef533",
+      "path": "raw/openalex/e42acabd768e3f75f411fccaa9183657d26a6a776cab0168b59b62d8cc8ef533.json",
+      "media_type": "application/json",
+      "license": "metadata-only"
+    }
+  ],
+  "records": {
+    "pmid:34011889": {
+      "exists": true,
+      "identifiers": {
+        "pmid": "34011889",
+        "doi": "10.1097/aog.0000000000004410"
+      },
+      "title": "Antepartum Fetal Surveillance: ACOG Practice Bulletin, Number 229",
+      "abstract": "The goal of antepartum fetal surveillance is to reduce the risk of stillbirth. Antepartum fetal surveillance techniques based on assessment of fetal heart rate (FHR) patterns have been in clinical use for almost four decades and are used along with real-time ultrasonography and umbilical artery Doppler velocimetry to evaluate fetal well-being. Antepartum fetal surveillance techniques are routinely used to assess the risk of fetal death in pregnancies complicated by preexisting maternal conditions (eg, diabetes mellitus) as well as those in which complications have developed (eg, fetal growth restriction). The purpose of this document is to provide a review of the current indications for and techniques of antepartum fetal surveillance and outline management guidelines for antepartum fetal surveillance that are consistent with the best scientific evidence.",
+      "journal": "Obstetrics and gynecology",
+      "year": "2021",
+      "publication_types": [
+        "Practice Guideline",
+        "Journal Article"
+      ],
+      "topics": [
+        "thiểu ối",
+        "oligohydramnios",
+        "nước ối",
+        "amniotic fluid",
+        "DVP",
+        "AFI"
+      ],
+      "providers": [
+        "europe_pmc_metadata",
+        "openalex",
+        "crossref_retraction_watch"
+      ],
+      "metadata_checked_at": "2026-12-30T15:16:01.987408Z",
+      "full_text": {
+        "available": false,
+        "license": null,
+        "reuse_suitable": false
+      },
+      "integrity": {
+        "status": "clean",
+        "checked_at": "2026-12-30T15:16:01.987408Z",
+        "corrections": [],
+        "provider": "crossref_retraction_watch"
+      },
+      "conflicts": [],
+      "raw_sha256": [
+        "cb6e8cf61e11afb5e90cf6f81f2638a958161ffa745d6e150b7e8e903f3f22d0",
+        "e8ca924baa6b4e68a0a97ee3d508d9fb546438eab2816e55574f4fc981c398b4",
+        "da3443b9472611f431098c0b8621122bb0441a5057102cfb9612bb2ad75beeac"
+      ],
+      "official_source": {
+        "authority_verified": true,
+        "document_type": "Practice Guideline",
+        "current_version": true
+      },
+      "verification_label": "ABSTRACT VERIFIED — abstract Europe PMC, chưa đọc toàn văn guideline",
+      "verification_scope": "ngưỡng DVP/AFI đối chiếu abstract tổng quan thiểu ối; mốc sinh và tần suất giám sát ngoài abstract gắn [NGOÀI ABSTRACT] tại chỗ; thể tích truyền ối là khung phác đồ bệnh viện, không phải khung Cochrane/ACOG"
+    },
+    "pmid:34259491": {
+      "exists": true,
+      "identifiers": {
+        "pmid": "34259491",
+        "doi": "10.1097/aog.0000000000004447"
+      },
+      "title": "Medically Indicated Late-Preterm and Early-Term Deliveries: ACOG Committee Opinion, Number 831",
+      "abstract": "<h4>Abstract</h4>The neonatal risks of late-preterm and early-term births are well established, and the potential neonatal complications associated with elective delivery at less than 39 0/7 weeks of gestation are well described. However, there are a number of maternal, fetal, and placental complications in which either a late-preterm or early-term delivery is warranted. The timing of delivery in such cases must balance the maternal and newborn risks of late-preterm and early-term delivery with the risks associated with further continuation of pregnancy. Deferring delivery to the 39th week is not recommended if there is a medical or obstetric indication for earlier delivery. If there is a clear indication for a late-preterm or early-term delivery for either maternal or newborn benefit, then delivery should occur regardless of the results of lung maturity testing. Conversely, if delivery could be delayed safely in the context of an immature lung profile result, then no clear indication for a late-preterm or early-term delivery exists. Also, there remain several conditions for which data to guide delivery timing are not available. Some examples of these conditions include uterine dehiscence or chronic placental abruption. Delivery timing in these circumstances should be individualized and based on the current clinical situation.",
+      "journal": "Obstetrics and gynecology",
+      "year": "2021",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "thiểu ối",
+        "oligohydramnios",
+        "nước ối",
+        "amniotic fluid",
+        "DVP",
+        "AFI"
+      ],
+      "providers": [
+        "europe_pmc_metadata",
+        "openalex",
+        "crossref_retraction_watch"
+      ],
+      "metadata_checked_at": "2026-12-30T15:16:01.987408Z",
+      "full_text": {
+        "available": false,
+        "license": null,
+        "reuse_suitable": false
+      },
+      "integrity": {
+        "status": "clean",
+        "checked_at": "2026-12-30T15:16:01.987408Z",
+        "corrections": [],
+        "provider": "crossref_retraction_watch"
+      },
+      "conflicts": [],
+      "raw_sha256": [
+        "0fba7e661430c2a3764946cd67eea2053dc26dc9094d5847f05fb491d1879ad0",
+        "f5b8a450c32d91f7ce0b0ac9e5c31c1e0e333215b630e0755cfbfeb52e080c70",
+        "e4a0fa8ec5f40eadc271259f6b45155ce8efc2715862b2765912499c6ba6f6ac"
+      ],
+      "official_source": {
+        "authority_verified": true,
+        "document_type": "Practice Guideline",
+        "current_version": true
+      },
+      "verification_label": "ABSTRACT VERIFIED — abstract Europe PMC, chưa đọc toàn văn guideline",
+      "verification_scope": "ngưỡng DVP/AFI đối chiếu abstract tổng quan thiểu ối; mốc sinh và tần suất giám sát ngoài abstract gắn [NGOÀI ABSTRACT] tại chỗ; thể tích truyền ối là khung phác đồ bệnh viện, không phải khung Cochrane/ACOG"
+    },
+    "pmid:27875472": {
+      "exists": true,
+      "identifiers": {
+        "pmid": "27875472",
+        "doi": "10.1097/aog.0000000000001815"
+      },
+      "title": "Practice Bulletin No. 175: Ultrasound in Pregnancy",
+      "abstract": "Obstetric ultrasonography is an important and common part of obstetric care in the United States. The purpose of this document is to present information and evidence regarding the methodology of, indications for, benefits of, and risks associated with obstetric ultrasonography in specific clinical situations. Portions of this Practice Bulletin were developed from collaborative documents with the American College of Radiology and the American Institute of Ultrasound in Medicine (1, 2).",
+      "journal": "Obstetrics and gynecology",
+      "year": "2016",
+      "publication_types": [
+        "Practice Guideline",
+        "Journal Article"
+      ],
+      "topics": [
+        "thiểu ối",
+        "oligohydramnios",
+        "nước ối",
+        "amniotic fluid",
+        "DVP",
+        "AFI"
+      ],
+      "providers": [
+        "europe_pmc_metadata",
+        "openalex",
+        "crossref_retraction_watch"
+      ],
+      "metadata_checked_at": "2026-12-30T15:16:01.987408Z",
+      "full_text": {
+        "available": false,
+        "license": null,
+        "reuse_suitable": false
+      },
+      "integrity": {
+        "status": "clean",
+        "checked_at": "2026-12-30T15:16:01.987408Z",
+        "corrections": [],
+        "provider": "crossref_retraction_watch"
+      },
+      "conflicts": [],
+      "raw_sha256": [
+        "8c7fde694cf2e683c3280e5d1e7c28bc5b37e1326e96c84f782f1cafee6b2213",
+        "d4aef4496a896ae7d20e5c783f20b1ce48e542283f8f07d52a6936135208f7ab",
+        "87debc939b2b4dedaa73889884b3cad5842a7822fc6a0b16b7bee731fee5495a"
+      ],
+      "official_source": {
+        "authority_verified": true,
+        "document_type": "Practice Guideline",
+        "current_version": true
+      },
+      "verification_label": "ABSTRACT VERIFIED — abstract Europe PMC, chưa đọc toàn văn guideline",
+      "verification_scope": "ngưỡng DVP/AFI đối chiếu abstract tổng quan thiểu ối; mốc sinh và tần suất giám sát ngoài abstract gắn [NGOÀI ABSTRACT] tại chỗ; thể tích truyền ối là khung phác đồ bệnh viện, không phải khung Cochrane/ACOG"
+    },
+    "pmid:33481528": {
+      "exists": true,
+      "identifiers": {
+        "pmid": "33481528",
+        "doi": "10.1097/aog.0000000000004251"
+      },
+      "title": "Fetal Growth Restriction: ACOG Practice Bulletin, Number 227",
+      "abstract": "Fetal growth restriction, also known as intrauterine growth restriction, is a common complication of pregnancy that has been associated with a variety of adverse perinatal outcomes. There is a lack of consensus regarding terminology, etiology, and diagnostic criteria for fetal growth restriction, with uncertainty surrounding the optimal management and timing of delivery for the growth-restricted fetus. An additional challenge is the difficulty in differentiating between the fetus that is constitutionally small and fulfilling its growth potential and the small fetus that is not fulfilling its growth potential because of an underlying pathologic condition. The purpose of this document is to review the topic of fetal growth restriction with a focus on terminology, etiology, diagnostic and surveillance tools, and guidance for management and timing of delivery.",
+      "journal": "Obstetrics and gynecology",
+      "year": "2021",
+      "publication_types": [
+        "Practice Guideline",
+        "Journal Article"
+      ],
+      "topics": [
+        "thiểu ối",
+        "oligohydramnios",
+        "nước ối",
+        "amniotic fluid",
+        "DVP",
+        "AFI"
+      ],
+      "providers": [
+        "europe_pmc_metadata",
+        "openalex",
+        "crossref_retraction_watch"
+      ],
+      "metadata_checked_at": "2026-12-30T15:16:01.987408Z",
+      "full_text": {
+        "available": false,
+        "license": null,
+        "reuse_suitable": false
+      },
+      "integrity": {
+        "status": "clean",
+        "checked_at": "2026-12-30T15:16:01.987408Z",
+        "corrections": [],
+        "provider": "crossref_retraction_watch"
+      },
+      "conflicts": [],
+      "raw_sha256": [
+        "6940da7ee197f491446530870a2c0c6d54dc38e2ccd737139f8aead2f5e378ea",
+        "61dadb2f56d3dfa6bd11eb315c373fcb812eba45415042fc646d2fa62ab9ae9c",
+        "76a3555a618c1a9a88ece65297ef78f0cb83d7442be8938ff0081efc9fe6353c"
+      ],
+      "official_source": {
+        "authority_verified": true,
+        "document_type": "Practice Guideline",
+        "current_version": true
+      },
+      "verification_label": "ABSTRACT VERIFIED — abstract Europe PMC, chưa đọc toàn văn guideline",
+      "verification_scope": "ngưỡng DVP/AFI đối chiếu abstract tổng quan thiểu ối; mốc sinh và tần suất giám sát ngoài abstract gắn [NGOÀI ABSTRACT] tại chỗ; thể tích truyền ối là khung phác đồ bệnh viện, không phải khung Cochrane/ACOG"
+    },
+    "pmid:33093409": {
+      "exists": true,
+      "identifiers": {
+        "pmid": "33093409",
+        "doi": "10.1097/aog.0000000000004142"
+      },
+      "title": "ACOG Practice Bulletin No. 217: Prelabor Rupture of Membranes",
+      "abstract": "Department of Obstetrics and Gynecology, Rambam Health Care Campus, Haifa, Israel Department of Obstetrics and Gynecology, Rambam Health Care Campus, and Bruce Rappaport Faculty of Medicine, Technion-Israel Institute of Technology, Haifa, Israel Department of Obstetrics and Gynecology, Rambam Health Care Campus, Haifa, Israel Guidelines for Letters. Letters posing a question or challenge to an article appearing in Obstetrics & Gynecology should be submitted within 8 weeks of the article's publication online. Letters received after 8 weeks will rarely be considered. Letters should not exceed 350 words, including signatures and 5 references. Letters will be published at the discretion of the Editor. The Editor may send the letter to the authors of the original paper so their comments may be published simultaneously. The Editor reserves the right to edit and shorten letters. Letters should be submitted using the Obstetrics & Gynecology online submission and review system, Editorial Manager (http://ong.edmgr.com). Financial Disclosure The authors did not report any potential conflicts of interest.",
+      "journal": "Obstetrics and gynecology",
+      "year": "2020",
+      "publication_types": [
+        "Comment",
+        "Journal Article"
+      ],
+      "topics": [
+        "thiểu ối",
+        "oligohydramnios",
+        "nước ối",
+        "amniotic fluid",
+        "DVP",
+        "AFI"
+      ],
+      "providers": [
+        "europe_pmc_metadata",
+        "openalex",
+        "crossref_retraction_watch"
+      ],
+      "metadata_checked_at": "2026-12-30T15:16:01.987408Z",
+      "full_text": {
+        "available": false,
+        "license": null,
+        "reuse_suitable": false
+      },
+      "integrity": {
+        "status": "clean",
+        "checked_at": "2026-12-30T15:16:01.987408Z",
+        "corrections": [],
+        "provider": "crossref_retraction_watch"
+      },
+      "conflicts": [],
+      "raw_sha256": [
+        "ba452f3f7179bc707de409a40cdc048740151d5e4047ea0fbfbfee14191db1f1",
+        "89089452b5a245fd8a26edeff7870fa9272b034bd7baeea04065b41857c7d74a",
+        "2f30fe85c340f00fff0045b26f367af4ed16ba193193154eed06b89b6e5c424b"
+      ],
+      "official_source": {
+        "authority_verified": true,
+        "document_type": "Practice Guideline",
+        "current_version": true
+      },
+      "verification_label": "ABSTRACT VERIFIED — abstract Europe PMC, chưa đọc toàn văn guideline",
+      "verification_scope": "ngưỡng DVP/AFI đối chiếu abstract tổng quan thiểu ối; mốc sinh và tần suất giám sát ngoài abstract gắn [NGOÀI ABSTRACT] tại chỗ; thể tích truyền ối là khung phác đồ bệnh viện, không phải khung Cochrane/ACOG"
+    },
+    "pmid:22258939": {
+      "exists": true,
+      "identifiers": {
+        "pmid": "22258939",
+        "doi": "10.1002/14651858.cd000013.pub2"
+      },
+      "title": "Amnioinfusion for potential or suspected umbilical cord compression in labour",
+      "abstract": "<h4>Background</h4>Amnioinfusion aims to prevent or relieve umbilical cord compression during labour by infusing a solution into the uterine cavity.<h4>Objectives</h4>To assess the effects of amnioinfusion for potential or suspected umbilical cord compression on maternal and perinatal outcome .<h4>Search methods</h4>We searched the Cochrane Pregnancy and Childbirth Group's Trials Register (31 October 2011).<h4>Selection criteria</h4>Randomised trials of amnioinfusion compared with no amnioinfusion in women with babies at risk of umbilical cord compression in labour.<h4>Data collection and analysis</h4>The original review had one author only (Justus Hofmeyr (GJH)). For this update, two authors (GJH and T Lawrie) assessed 13 additional trial reports for eligibility and quality. We extracted data and checked for accuracy.<h4>Main results</h4>We have included 19 studies, with all but two studies having fewer than 200 participants. Transcervical amnioinfusion for potential or suspected umbilical cord compression was associated with the following reductions: caesarean section overall (13 trials, 1493 participants; average risk ratio (RR) 0.62, 95% confidence interval (CI) 0.46 to 0.83); fetal heart rate (FHR) decelerations (seven trials, 1006 participants; average RR 0.53, 95% CI 0.38 to 0.74); Apgar score less than seven at five minutes (12 trials, 1804 participants; average RR 0.47, 95% CI 0.30 to 0.72); meconium below the vocal cords (three trials, 674 participants, RR 0.53, 95% CI 0.31 to 0.92); postpartum endometritis (six trials, 767 participants; RR 0.45, 95% CI 0.25 to 0.81) and maternal hospital stay greater than three days (four trials, 1051 participants; average RR 0.45, 95% CI 0.25 to 0.78). Transabdominal amnioinfusion showed similar trends, though numbers studied were small.Mean cord umbilical artery pH was higher in the amnioinfusion group (seven trials, 855 participants; average mean difference 0.03, 95% CI 0.00 to 0.06) and there was a trend toward fewer neonates with a low cord arterial pH (less than 7.2 or as defined by trial authors) in the amnioinfusion group (eight trials, 972 participants, average RR 0.58, 95% CI 0.29 to 1.14).<h4>Authors' conclusions</h4>The use of amnioinfusion for potential or suspected umbilical cord compression may be of considerable benefit to mother and baby by reducing the occurrence of variable FHR decelerations, improving short-term measures of neonatal outcome, reducing maternal postpartum endometritis and lowering the use of caesarean section, although there were methodological limitations to the trials reviewed here. In addition, the trials are too small to address the possibility of rare but serious maternal adverse effects of amnioinfusion. More research is needed to confirm the findings, assess longer-term measures of fetal outcome, and to assess the impact on caesarean section rates when the diagnosis of fetal distress is more stringent. Trials should assess amnioinfusion in specific clinical situations, such as FHR decelerations, oligohydramnios or prelabour rupture of membranes.",
+      "journal": "The Cochrane database of systematic reviews",
+      "year": "2012",
+      "publication_types": [
+        "Meta-Analysis",
+        "Research Support, Non-U.S. Gov't",
+        "Systematic Review",
+        "systematic-review",
+        "Journal Article"
+      ],
+      "topics": [
+        "thiểu ối",
+        "oligohydramnios",
+        "nước ối",
+        "amniotic fluid",
+        "DVP",
+        "AFI"
+      ],
+      "providers": [
+        "europe_pmc_metadata",
+        "openalex",
+        "crossref_retraction_watch"
+      ],
+      "metadata_checked_at": "2026-12-30T15:16:01.987408Z",
+      "full_text": {
+        "available": false,
+        "license": null,
+        "reuse_suitable": false
+      },
+      "integrity": {
+        "status": "clean",
+        "checked_at": "2026-12-30T15:16:01.987408Z",
+        "corrections": [],
+        "provider": "crossref_retraction_watch"
+      },
+      "conflicts": [],
+      "raw_sha256": [
+        "46895fd2fa7a06156eae958ee445916fab2edadf13085c8100aac24451189e67",
+        "e2219e7ec993eff9bc5f295756a40dc680ddd4a2ca9f624f30e254a0201a4ad9",
+        "fac1673bd3014a48c1976b767cd3c93c711a0606b8711f73b1cc4030721b6109"
+      ],
+      "official_source": {
+        "authority_verified": false,
+        "document_type": "Journal Article",
+        "current_version": true
+      },
+      "verification_label": "ABSTRACT VERIFIED — abstract Europe PMC, chưa đọc toàn văn guideline",
+      "verification_scope": "ngưỡng DVP/AFI đối chiếu abstract tổng quan thiểu ối; mốc sinh và tần suất giám sát ngoài abstract gắn [NGOÀI ABSTRACT] tại chỗ; thể tích truyền ối là khung phác đồ bệnh viện, không phải khung Cochrane/ACOG"
+    },
+    "pmid:32965997": {
+      "exists": true,
+      "identifiers": {
+        "pmid": "32965997",
+        "doi": null
+      },
+      "title": "Oligohydramnios",
+      "abstract": "Oligohydramnios is defined as decreased amniotic fluid volume (AFV) for gestational age and is associated with increased rates of neonatal morbidity. AFV is typically assessed via transabdominal ultrasound using either the amniotic fluid index (AFI) or the single deepest vertical pocket (DVP) techniques. Oligohydramnios is defined as an AFI ≤5 cm or DVP, also referred to as the maximum vertical pocket (MVP) or single deepest pocket (SDP), <2 cm. Oligohydramnios develops when the mechanisms that regulate AFV are disrupted. Most often, this is due to reduced fetal urination, uteroplacental insufficiency, or loss of amniotic fluid with membrane rupture. However, in many cases, an etiology is never identified. As oligohydramnios is a symptomatic reflection of an underlying etiology, patients should be evaluated to identify the abnormal condition resulting in low AFV. Oligohydramnios assessment comprises a targeted history and physical examination, detailed ultrasound imaging, and amniocentesis for genetic testing if fetal anomalies or history-based risk factors are identified. The management and prognosis of oligohydramnios primarily depend on the underlying pathophysiology and the gestational age at diagnosis. Increased antepartum surveillance and early delivery are typically indicated in patients with idiopathic disease.",
+      "journal": "StatPearls",
+      "year": "2025",
+      "publication_types": [
+        "Study Guide"
+      ],
+      "topics": [
+        "thiểu ối",
+        "oligohydramnios",
+        "nước ối",
+        "amniotic fluid",
+        "DVP",
+        "AFI"
+      ],
+      "providers": [
+        "europe_pmc_metadata",
+        "openalex"
+      ],
+      "metadata_checked_at": "2026-12-30T15:16:01.987408Z",
+      "full_text": {
+        "available": false,
+        "license": null,
+        "reuse_suitable": false
+      },
+      "integrity": {
+        "status": "clean",
+        "checked_at": "2026-12-30T15:16:01.987408Z",
+        "corrections": [],
+        "provider": "crossref_retraction_watch"
+      },
+      "conflicts": [],
+      "raw_sha256": [
+        "d3d7df7f19c437ef580a5a743bbf2399b621fe848955c3cc9806caf90b796e76",
+        "e42acabd768e3f75f411fccaa9183657d26a6a776cab0168b59b62d8cc8ef533"
+      ],
+      "official_source": {
+        "authority_verified": false,
+        "document_type": "Journal Article",
+        "current_version": true
+      },
+      "verification_label": "ABSTRACT VERIFIED — abstract Europe PMC, chưa đọc toàn văn guideline",
+      "verification_scope": "ngưỡng DVP/AFI đối chiếu abstract tổng quan thiểu ối; mốc sinh và tần suất giám sát ngoài abstract gắn [NGOÀI ABSTRACT] tại chỗ; thể tích truyền ối là khung phác đồ bệnh viện, không phải khung Cochrane/ACOG"
+    }
+  },
+  "content_hash": "a4de0bd8ccf941ff531c5ac4ab33d0d94c65d6805147cd34dee4df7c59635573"
+}

@@ -1,0 +1,275 @@
+{
+  "schema_version": "1.0",
+  "created_at": "2026-12-30T15:16:06.402475+00:00",
+  "records": {
+    "pmid:30247365": {
+      "id": "pmid:30247365",
+      "exists": true,
+      "conflicts": [],
+      "identifiers": {
+        "doi": "10.1097/aog.0000000000002890"
+      },
+      "title": "ACOG Committee Opinion No. 756: Optimizing Support for Breastfeeding as Part of Obstetric Practice.",
+      "abstract": "As reproductive health experts and advocates for women's health who work in conjunction with other obstetric and pediatric health care providers, obstetrician-gynecologists are uniquely positioned to enable women to achieve their infant feeding goals. Maternity care policies and practices that support breastfeeding are improving nationally; however, more work is needed to ensure all women receive optimal breastfeeding support during prenatal care, during their maternity stay, and after the birth occurs. Enabling women to breastfeed is a public health priority because, on a population level, interruption of lactation is associated with adverse health outcomes for the woman and her child, including higher maternal risks of breast cancer, ovarian cancer, diabetes, hypertension, and heart disease, and greater infant risks of infectious disease, sudden infant death syndrome, and metabolic disease. Contraindications to breastfeeding are few. Most medications and vaccinations are safe for use during breastfeeding, with few exceptions. Breastfeeding confers medical, economic, societal, and environmental advantages; however, each woman is uniquely qualified to make an informed decision surrounding infant feeding. Obstetrician-gynecologists and other obstetric care providers should discuss the medical and nonmedical benefits of breastfeeding with women and families. Because lactation is an integral part of reproductive physiology, all obstetrician-gynecologists and other obstetric care providers should develop and maintain skills in anticipatory guidance, support for normal breastfeeding physiology, and management of common complications of lactation. Obstetrician-gynecologists and other obstetric care providers should support women and encourage policies that enable women to integrate breastfeeding into their daily lives and in the workplace. This Committee Opinion has been revised to include additional guidance for obstetrician-gynecologists and other obstetric care providers to better enable women in unique circumstances to achieve their breastfeeding goals.\n\n[VI] ACOG 2018 nhấn mạnh hỗ trợ bú mẹ là một phần chăm sóc sản khoa, không chỉ việc của khoa nhi, cần tư vấn và theo dõi sau sinh, hỗ trợ nuôi con bằng sữa mẹ trong thai kỳ, khi nằm viện và sau sinh để mẹ đạt mục tiêu cho con bú.",
+      "topics": [
+        "breastfeeding support",
+        "obstetric practice",
+        "postpartum",
+        "hỗ trợ bú mẹ",
+        "chăm sóc sản khoa",
+        "tư vấn",
+        "theo dõi sau sinh",
+        "nuôi con bằng sữa mẹ",
+        "cho con bú"
+      ],
+      "journal": "Obstetrics and gynecology",
+      "year": 2018,
+      "publication_types": [
+        "Practice Guideline",
+        "Journal Article"
+      ],
+      "integrity": {
+        "status": "ok",
+        "checked_at": "2026-12-30T15:16:06.402475+00:00",
+        "corrections": [],
+        "provider": "official_source"
+      },
+      "providers": [
+        "europepmc",
+        "manual-vi-summary"
+      ],
+      "metadata_checked_at": "2026-12-30T15:16:06.402475+00:00",
+      "raw_sha256": [
+        "3c2df56e12932e67b4efc4c75c8fa0f4b2e3b8f79eb8a0860730676d4ca5c44f"
+      ]
+    },
+    "pmid:33481531": {
+      "id": "pmid:33481531",
+      "exists": true,
+      "conflicts": [],
+      "identifiers": {
+        "doi": "10.1097/aog.0000000000004253"
+      },
+      "title": "Breastfeeding Challenges: ACOG Committee Opinion, Number 820.",
+      "abstract": "<h4>Abstract</h4>Breastfeeding is associated with a decrease in a woman's risk of breast cancer, ovarian cancer, diabetes mellitus, and hypertensive heart disease. Breastfeeding initiation rates in the United States are increasing, and many women are aware of the maternal and infant health benefits of breastfeeding. However, problems may arise that can keep women from achieving their breastfeeding goals, and only 25% of women in the United States are breastfeeding exclusively at 6 months. Many women experience early and undesired weaning because of persistent pain or nipple injury. A focused history and physical examination are essential to help obstetrician-gynecologists and other obstetric care professionals distinguish the specific cause of their patients' pain and determine appropriate treatment. Studies have shown that pain with breastfeeding may be associated with postpartum depression; therefore, postpartum depression screening is an important part of the medical history when caring for these patients. Some women choose not to initiate breastfeeding, stop breastfeeding sooner than intended, or are unable to complete treatment with prescribed medications because they may have concerns regarding medication use during lactation. Health care professionals prescribing medications during lactation should base their counseling on accurate, current information from resources such as the National Center for Biotechnology Information's Drugs and Lactation database (known as LactMed). Causes of early weaning also may be attributed to societal factors, such as limited access to paid maternity leave and barriers to breastfeeding in the workplace. Obstetrician-gynecologists and other obstetric care professionals are uniquely positioned to support women in these situations.\n\n[VI] ACOG 2021 về thách thức khi cho bú yêu cầu đánh giá đau, cương sữa, viêm vú, tổn thương đầu vú và nguồn sữa thay vì khuyên ngừng bú mặc định, vì đau kéo dài và tổn thương đầu vú làm cai sữa sớm không mong muốn.",
+      "topics": [
+        "breastfeeding challenges",
+        "pain",
+        "mastitis",
+        "nipple injury",
+        "thách thức khi cho bú",
+        "đánh giá đau",
+        "cương sữa",
+        "viêm vú",
+        "tổn thương đầu vú",
+        "nguồn sữa",
+        "ngừng bú",
+        "cai sữa sớm"
+      ],
+      "journal": "Obstetrics and gynecology",
+      "year": 2021,
+      "publication_types": [
+        "Practice Guideline",
+        "Journal Article",
+        "Case Reports"
+      ],
+      "integrity": {
+        "status": "ok",
+        "checked_at": "2026-12-30T15:16:06.402475+00:00",
+        "corrections": [],
+        "provider": "official_source"
+      },
+      "providers": [
+        "europepmc",
+        "manual-vi-summary"
+      ],
+      "metadata_checked_at": "2026-12-30T15:16:06.402475+00:00",
+      "raw_sha256": [
+        "fb84251abe28b6064fea34428ce22813be78c0c8acea3ab7d8c98bcabce8df27"
+      ]
+    },
+    "pmid:35576513": {
+      "id": "pmid:35576513",
+      "exists": true,
+      "conflicts": [],
+      "identifiers": {
+        "doi": "10.1089/bfm.2022.29207.kbm"
+      },
+      "title": "Academy of Breastfeeding Medicine Clinical Protocol #36: The Mastitis Spectrum, Revised 2022.",
+      "abstract": "A central goal of the Academy of Breastfeeding Medicine is the development of clinical protocols for managing common medical problems that may impact breastfeeding success. These protocols serve only as guidelines for the care of breastfeeding mothers and infants and do not delineate an exclusive course of treatment or serve as standards of medical care. Variations in treatment may be appropriate according to the needs of an individual patient. The Academy of Breastfeeding Medicine recognizes that not all lactating individuals identify as women. Using gender-inclusive language, however, is not possible in all languages and all countries and for all readers. The position of the Academy of Breastfeeding Medicine (https://doi.org/10.1089/bfm.2021.29188.abm) is to interpret clinical protocols within the framework of inclusivity of all breastfeeding, chestfeeding, and human milk-feeding individuals.\n\n[VI] ABM 2022 đổi cách xử trí phổ viêm vú: viêm vú là một phổ viêm và phù gồm cương sữa, hẹp ống dẫn, viêm thể viêm, viêm nhiễm khuẩn, ổ viêm phlegmon và áp xe; ưu tiên bú sinh lý, giảm viêm, tránh xoa bóp sâu, hút kiệt và dùng kháng sinh đúng nấc nhiễm khuẩn. Abstract Europe PMC chỉ nêu phạm vi giao thức lâm sàng, chi tiết liều nằm trong toàn văn giao thức.",
+      "topics": [
+        "mastitis spectrum",
+        "engorgement",
+        "ductal narrowing",
+        "inflammatory mastitis",
+        "bacterial mastitis",
+        "phlegmon",
+        "abscess",
+        "phổ viêm vú",
+        "cương sữa",
+        "hẹp ống dẫn",
+        "viêm thể viêm",
+        "viêm nhiễm khuẩn",
+        "ổ viêm phlegmon",
+        "áp xe",
+        "bú sinh lý",
+        "giảm viêm",
+        "xoa bóp sâu",
+        "hút kiệt",
+        "kháng sinh"
+      ],
+      "journal": "Breastfeeding medicine : the official journal of the Academy of Breastfeeding Medicine",
+      "year": 2022,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "integrity": {
+        "status": "ok",
+        "checked_at": "2026-12-30T15:16:06.402475+00:00",
+        "corrections": [],
+        "provider": "official_source"
+      },
+      "providers": [
+        "europepmc",
+        "manual-vi-summary"
+      ],
+      "metadata_checked_at": "2026-12-30T15:16:06.402475+00:00",
+      "raw_sha256": [
+        "b6b56674409cf2ce009c432ab1d8a72ec5d59402c2ab5a378dd3aa80ba2ce732"
+      ]
+    },
+    "pmid:35921640": {
+      "id": "pmid:35921640",
+      "exists": true,
+      "conflicts": [],
+      "identifiers": {
+        "doi": "10.1542/peds.2022-057988"
+      },
+      "title": "Policy Statement: Breastfeeding and the Use of Human Milk.",
+      "abstract": "Breastfeeding and human milk are the normative standards for infant feeding and nutrition. The short- and long-term medical and neurodevelopmental advantages of breastfeeding make breastfeeding, or the provision of human milk, a public health imperative. The American Academy of Pediatrics (AAP) recommends exclusive breastfeeding for approximately 6 months after birth. Furthermore, the AAP supports continued breastfeeding, along with appropriate complementary foods introduced at about 6 months, as long as mutually desired by mother and child for 2 years or beyond. These recommendations are consistent with those of the World Health Organization (WHO). Medical contraindications to breastfeeding are rare. The AAP recommends that birth hospitals or centers implement maternity care practices shown to improve breastfeeding initiation, duration, and exclusivity. The Centers for Disease Control and Prevention (CDC) and The Joint Commission monitor breastfeeding practices in US hospitals. Pediatricians play a critical role in hospitals, their practices, and communities as advocates of breastfeeding and, thus, need to be trained about the benefits of breastfeeding for mothers and children and in managing breastfeeding.\n\n[VI] Hiệp hội Nhi khoa Hoa Kỳ ủng hộ bú mẹ hoàn toàn khoảng 6 tháng và tiếp tục 2 năm hoặc hơn cùng ăn bổ sung, ăn bổ sung bắt đầu khoảng 6 tháng, bú mẹ và sữa mẹ là chuẩn nuôi dưỡng trẻ.",
+      "topics": [
+        "breastfeeding",
+        "human milk",
+        "exclusive breastfeeding",
+        "complementary foods",
+        "bú mẹ hoàn toàn",
+        "6 tháng",
+        "tiếp tục",
+        "2 năm",
+        "ăn bổ sung",
+        "sữa mẹ",
+        "nuôi dưỡng trẻ"
+      ],
+      "journal": "Pediatrics",
+      "year": 2022,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "integrity": {
+        "status": "ok",
+        "checked_at": "2026-12-30T15:16:06.402475+00:00",
+        "corrections": [],
+        "provider": "official_source"
+      },
+      "providers": [
+        "europepmc",
+        "manual-vi-summary"
+      ],
+      "metadata_checked_at": "2026-12-30T15:16:06.402475+00:00",
+      "raw_sha256": [
+        "df9702baebf643d2d93322dc25154b002444aa6b2683924574f9b547fae7fab1"
+      ]
+    },
+    "pmid:35927462": {
+      "id": "pmid:35927462",
+      "exists": true,
+      "conflicts": [],
+      "identifiers": {
+        "doi": "10.1542/peds.2022-058859"
+      },
+      "title": "Clinical Practice Guideline Revision: Management of Hyperbilirubinemia in the Newborn Infant 35 or More Weeks of Gestation.",
+      "abstract": "Scope summary grounded only in fetched title, journal and publication type; no abstract in fetched record. Clinical Practice Guideline Revision: Management of Hyperbilirubinemia in the Newborn Infant 35 or More Weeks of Gestation, Pediatrics, practice guideline.\n\n[VI] Vàng da sơ sinh phải đánh giá theo tuổi giờ, tuổi thai, yếu tố nguy cơ và bilirubin, không chỉ nhìn màu da, để quyết định điều trị tăng bilirubin máu ở trẻ sơ sinh. Bản ghi Europe PMC không có abstract, tóm tắt này chỉ dựa trên tiêu đề, tạp chí và loại tài liệu hướng dẫn thực hành lâm sàng.",
+      "topics": [
+        "hyperbilirubinemia",
+        "newborn",
+        "bilirubin",
+        "jaundice",
+        "vàng da sơ sinh",
+        "tuổi giờ",
+        "tuổi thai",
+        "yếu tố nguy cơ",
+        "bilirubin",
+        "màu da",
+        "điều trị",
+        "tăng bilirubin"
+      ],
+      "journal": "Pediatrics",
+      "year": 2022,
+      "publication_types": [
+        "Practice Guideline",
+        "Journal Article"
+      ],
+      "integrity": {
+        "status": "ok",
+        "checked_at": "2026-12-30T15:16:06.402475+00:00",
+        "corrections": [],
+        "provider": "official_source"
+      },
+      "providers": [
+        "europepmc",
+        "manual-vi-summary"
+      ],
+      "metadata_checked_at": "2026-12-30T15:16:06.402475+00:00",
+      "raw_sha256": [
+        "b5cb03aadb21c43f74a4d2a20eaba9f688ca59cfc5c53aba5e35d8881f2f82ee"
+      ]
+    }
+  },
+  "raw_objects": [
+    {
+      "provider": "europepmc",
+      "retrieved_at": "2026-12-30T15:16:06.402475+00:00",
+      "sha256": "3c2df56e12932e67b4efc4c75c8fa0f4b2e3b8f79eb8a0860730676d4ca5c44f",
+      "path": "raw/europepmc_30247365.json",
+      "media_type": "application/json",
+      "license": "public-domain"
+    },
+    {
+      "provider": "europepmc",
+      "retrieved_at": "2026-12-30T15:16:06.402475+00:00",
+      "sha256": "fb84251abe28b6064fea34428ce22813be78c0c8acea3ab7d8c98bcabce8df27",
+      "path": "raw/europepmc_33481531.json",
+      "media_type": "application/json",
+      "license": "public-domain"
+    },
+    {
+      "provider": "europepmc",
+      "retrieved_at": "2026-12-30T15:16:06.402475+00:00",
+      "sha256": "b6b56674409cf2ce009c432ab1d8a72ec5d59402c2ab5a378dd3aa80ba2ce732",
+      "path": "raw/europepmc_35576513.json",
+      "media_type": "application/json",
+      "license": "public-domain"
+    },
+    {
+      "provider": "europepmc",
+      "retrieved_at": "2026-12-30T15:16:06.402475+00:00",
+      "sha256": "df9702baebf643d2d93322dc25154b002444aa6b2683924574f9b547fae7fab1",
+      "path": "raw/europepmc_35921640.json",
+      "media_type": "application/json",
+      "license": "public-domain"
+    },
+    {
+      "provider": "europepmc",
+      "retrieved_at": "2026-12-30T15:16:06.402475+00:00",
+      "sha256": "b5cb03aadb21c43f74a4d2a20eaba9f688ca59cfc5c53aba5e35d8881f2f82ee",
+      "path": "raw/europepmc_35927462.json",
+      "media_type": "application/json",
+      "license": "public-domain"
+    }
+  ],
+  "providers": [
+    "europepmc",
+    "manual-vi-summary"
+  ],
+  "content_hash": "5c23c5f004b496ae4f6d030209030f2bdbac6f3fdb529af916392334c607ce3f"
+}
