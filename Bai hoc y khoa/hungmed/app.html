@@ -834,6 +834,7 @@
 
 <!-- NẠP DỮ LIỆU ĐÃ ĐÓNG GÓI SẴN -->
 <script src="data.js?v=20261230_021754"></script>
+<script src="hungmed-library.js?v=20261230_ui_next1"></script>
 
 <!-- APPLICATION SCRIPT LOGIC -->
 <script>
@@ -1071,6 +1072,7 @@
       else if (kParam === 'sinhly' || kParam === 'sl' || kParam === 'physio') currentSpecialty = 'sinhly';
       else if (kParam === 'giaiphau' || kParam === 'gp' || kParam === 'anatomy') currentSpecialty = 'giaiphau';
     else if (kParam === 'san' || kParam === 'ob') currentSpecialty = 'san';
+    else if (kParam === 'ogs') currentSpecialty = 'ogs';
     else if (kParam === 'art' || kParam === 'ivf') currentSpecialty = 'art';
     else if (kParam === 'fus' || kParam === 'sieuam' || kParam === 'sieu_am_thai') currentSpecialty = 'fus';
     else if (kParam === 'obgyn' || kParam === 'ytb') currentSpecialty = 'obgyn';
@@ -1084,6 +1086,8 @@
 
     if (baiParam) {
       updateSpecialtyView(baiParam);
+    } else if (window.HM_UI_NEXT && (currentSpecialty==='san'||currentSpecialty==='ogs') && kParam) {
+      hmShowCatalog(currentSpecialty);
     } else {
       updateSpecialtyView(null);
       showHomeView();
@@ -1112,6 +1116,20 @@
     obgyn: { icon: '📖', name: 'Giáo trình Sản khoa', desc: 'Giáo trình ĐHYD Thái Bình 2021 (Sách trường)', unit: 'bài' }
   };
 
+  function hmCtx(){return {getData:getUnifiedData,count:getSubjectCount,meta:SPECIALTY_META};}
+  function hmShowCatalog(spec){
+    currentSpecialty=spec;isHomeView=true;currentLesson=null;
+    try{localStorage.setItem('hungmed_specialty',spec);}catch(e){}
+    ensureSubjectLoaded(spec).then(function(){
+      updateSpecialtyView(null);
+      document.getElementById('homeViewWrap').classList.remove('hidden');
+      document.getElementById('readingWorkspaceWrap').classList.add('hidden');
+      document.getElementById('breadcrumbText').textContent=SPECIALTY_META[spec].name;
+      window.HM_rerenderHome=function(){hmShowCatalog(spec);};
+      HM_renderCatalog(document.getElementById('homeViewContent'),hmCtx(),spec,location.hash.slice(1));
+      history.replaceState(null,'','?k='+spec+'&ui=next'+location.hash);
+    });
+  }
   function renderSpecialtyMenu() {
     const menu = document.getElementById('specialtyMenu');
     if (!menu) return;
@@ -1167,6 +1185,7 @@
   });
 
   function switchSpecialty(spec) {
+    if (window.HM_UI_NEXT && (spec==='san'||spec==='ogs')) { hmShowCatalog(spec); return; }
     if (currentSpecialty === spec && !isHomeView) return;
     currentSpecialty = spec;
     try { localStorage.setItem('hungmed_specialty', spec); } catch(e) {}
@@ -1271,10 +1290,11 @@
     if (typeof bmHidePill === 'function') bmHidePill();
 
     const kVal = currentSpecialty === 'ped' ? 'nhi' : currentSpecialty;
-    history.replaceState(null, '', `?k=${kVal}`);
+    history.replaceState(null, '', `?k=${kVal}`+(window.HM_UI_NEXT?'&ui=next':''));
   }
 
   function openSpecialtyFromHome(spec) {
+    if (window.HM_UI_NEXT && (spec==='san'||spec==='ogs')) { hmShowCatalog(spec); return; }
     currentSpecialty = spec;
     try { localStorage.setItem('hungmed_specialty', spec); } catch(e) {}
     ensureSubjectLoaded(spec).then(() => {
@@ -1305,6 +1325,7 @@
   function renderHomeView() {
     const container = document.getElementById('homeViewContent');
     if (!container) return;
+    if (window.HM_UI_NEXT) { window.HM_rerenderHome=renderHomeView; HM_renderHome(container,hmCtx()); return; }
     const data = getUnifiedData();
     const specialties = ['faq', 'ngoai', 'chanthuong', 'ped', 'hoasinh', 'sinhly', 'giaiphau', 'san', 'ogs', 'art', 'fus', 'obgyn'];
 
@@ -1581,6 +1602,7 @@
   // môn chưa tải thì kích hoạt tải nền rồi lọc lại khi xong.
   const SPECS_ORDER = ['faq', 'ngoai', 'chanthuong', 'ped', 'hoasinh', 'sinhly', 'giaiphau', 'san', 'ogs', 'art', 'fus', 'obgyn'];
   function lessonMatchesQuery(l, q) {
+    if (window.HM_UI_NEXT) return !q || HM_rank(l,q)>0;
     return !q ||
       l.id.toLowerCase().includes(q) ||
       l.title.toLowerCase().includes(q) ||
@@ -1732,6 +1754,7 @@
 
     // Render Article Content
     renderArticleContent(lesson);
+    if (window.HM_UI_NEXT && lesson.id==='OGS-00') HM_injectOgs00(hmCtx());
     updateUrlState(true);
 
     // Close mobile drawer on selection
@@ -1846,7 +1869,7 @@
   function updateUrlState(isNewHistoryItem = false) {
     if (isHomeView || !currentLesson) {
       const kVal = currentSpecialty === 'ped' ? 'nhi' : currentSpecialty;
-      const newUrl = `?k=${kVal}`;
+      const newUrl = `?k=${kVal}`+(window.HM_UI_NEXT?'&ui=next':'');
       if (isNewHistoryItem) history.pushState(null, '', newUrl);
       else history.replaceState(null, '', newUrl);
       return;
@@ -1857,7 +1880,7 @@
     const xemVal = currentViewMode === 'split' ? 'song-song' : currentViewMode;
     const xemPart = currentSpecialty === 'ped' ? `&xem=${xemVal}` : '';
     const hashVal = window.location.hash || '';
-    const newUrl = `?k=${kVal}&bai=${currentLesson.id}${xemPart}${hashVal}`;
+    const newUrl = `?k=${kVal}&bai=${currentLesson.id}${xemPart}`+(window.HM_UI_NEXT?'&ui=next':'')+hashVal;
     if (isNewHistoryItem) {
       history.pushState(null, '', newUrl);
     } else {
