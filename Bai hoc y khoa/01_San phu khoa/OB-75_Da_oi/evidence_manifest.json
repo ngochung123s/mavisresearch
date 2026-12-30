@@ -332,5 +332,15 @@
       "notes": "Metadata/abstract fetched from Europe PMC core record; raw saved byte-for-byte. Full-text-only numbers in lesson are labelled NGOAI ABSTRACT in section 4/13 where applicable.",
       "document_type": "Practice Guideline"
     }
+  ],
+  "supplementary_sources": [
+    {
+      "id": "smfm-consult-46-ajog-fulltext",
+      "title": "SMFM Consult Series #46: Evaluation and management of polyhydramnios",
+      "url": "https://www.ajog.org/article/S0002-9378%2818%2930589-1/fulltext",
+      "pmid": "30048635",
+      "access_scope": "ABSTRACT_ONLY in this run (AJOG page shows abstract + references, full text behind login); reviewer round-2 verified full text at this link",
+      "added": "2026-12-30 hau kiem vong 2"
+    }
   ]
 }

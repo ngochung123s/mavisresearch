@@ -392,5 +392,14 @@
     "pubmed",
     "manual-vi-summary"
   ],
-  "content_hash": "bf5930c586da4c4d6c166af73b481daabc8e924fb89b5da8cb9a0d6ecd390cac"
+  "content_hash": "c9ae9e33e9df1c593591964599c7bd549a21e99291d71f328c4f4cc8aab3578d",
+  "supplementary_sources": [
+    {
+      "id": "acr-lactation-topic363",
+      "title": "ACR Appropriateness Criteria: Breast Imaging During Lactation (narrative PDF, topicId=363)",
+      "url": "https://gravitas.acr.org/ACPortal/TopicNarrativePdf?topicId=363",
+      "access_scope": "FULLTEXT_VERIFIED variant 5 discussion 2026-12-30: imaging approach mirrors nonlactating, beginning with mammography; DBT/mammography diagnostic first-line; US for further characterization/in conjunction",
+      "added": "2026-12-30 hau kiem vong 2"
+    }
+  ]
 }

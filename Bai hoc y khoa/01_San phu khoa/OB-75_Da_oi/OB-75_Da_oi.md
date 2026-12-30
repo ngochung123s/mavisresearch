@@ -947,7 +947,7 @@ Vỡ ối / sa dây / ra huyết / CTG xấu --> cấp cứu sản khoa
 
 ## 14. TÀI LIỆU THAM KHẢO
 
-1. **Society for Maternal-Fetal Medicine, Dashe JS, Pressman EK, Hibbard JU** "SMFM Consult Series #46: Evaluation and management of polyhydramnios." *American Journal of Obstetrics and Gynecology.* PMID: 30048635
+1. **Society for Maternal-Fetal Medicine, Dashe JS, Pressman EK, Hibbard JU** "SMFM Consult Series #46: Evaluation and management of polyhydramnios." *American Journal of Obstetrics and Gynecology.* PMID: 30048635 — Toàn văn: https://www.ajog.org/article/S0002-9378(18)30589-1/fulltext
 &emsp;Tóm tắt định tính: Định nghĩa, phân độ, đánh giá nguyên nhân, chọc giảm ối, indomethacin, giám sát và nơi sinh trong đa ối.
 
 2. **American College of Obstetricians and Gynecologists** "Antepartum Fetal Surveillance: ACOG Practice Bulletin, Number 229." *Obstetrics and Gynecology.* PMID: 34011889

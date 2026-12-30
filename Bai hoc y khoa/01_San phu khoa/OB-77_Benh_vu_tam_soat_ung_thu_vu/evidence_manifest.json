@@ -269,5 +269,14 @@
       "integrity_provider": "official_source",
       "notes": "abstract PubMed đối chiếu 2026-12-30; chi tiết ngoài abstract gắn nhãn [NGOÀI ABSTRACT] trong bài và WARN mục 13"
     }
+  ],
+  "supplementary_sources": [
+    {
+      "id": "acr-lactation-topic363",
+      "title": "ACR Appropriateness Criteria: Breast Imaging During Lactation (narrative PDF, topicId=363)",
+      "url": "https://gravitas.acr.org/ACPortal/TopicNarrativePdf?topicId=363",
+      "access_scope": "FULLTEXT_VERIFIED variant 5 discussion 2026-12-30: imaging approach mirrors nonlactating, beginning with mammography; DBT/mammography diagnostic first-line; US for further characterization/in conjunction",
+      "added": "2026-12-30 hau kiem vong 2"
+    }
   ]
 }

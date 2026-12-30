@@ -271,5 +271,22 @@
     "europepmc",
     "manual-vi-summary"
   ],
-  "content_hash": "5c23c5f004b496ae4f6d030209030f2bdbac6f3fdb529af916392334c607ce3f"
+  "content_hash": "977d40d6c7215d9570ff03e056f7c7d456d67848b090ef6503ab18ba43232cd9",
+  "supplementary_sources": [
+    {
+      "id": "abm-protocol-36-fulltext",
+      "title": "Academy of Breastfeeding Medicine Clinical Protocol #36: The Mastitis Spectrum, Revised 2022",
+      "url": "https://journals.sagepub.com/doi/full/10.1089/bfm.2022.29207.kbm",
+      "pmid": "35576513",
+      "access_scope": "CITATION_ONLY in this run; dose/threshold excerpts already in lesson 5.4 from full text in earlier round",
+      "added": "2026-12-30 hau kiem vong 2"
+    },
+    {
+      "id": "lactmed-nbk501289",
+      "title": "Drugs and Lactation Database (LactMed): Trimethoprim-Sulfamethoxazole",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK501289/",
+      "access_scope": "ACCESS_BLOCKED in this run (NCBI reCAPTCHA on fetch 2026-12-30); reviewer round-2 verified content at this URL",
+      "added": "2026-12-30 hau kiem vong 2"
+    }
+  ]
 }

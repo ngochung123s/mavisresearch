@@ -991,9 +991,7 @@ Mẹ hoặc trẻ có vấn đề khi bú
 4. Sửa tư thế bằng tay đỡ vai lưng, không ấn gáy trẻ.
 5. Cương sữa và hẹp ống dẫn cần giảm phù viêm, không xoa bóp mạnh hay hút kiệt.
 6. Viêm vú không cải thiện hoặc có triệu chứng toàn thân cần kháng sinh và hẹn gần.
-7.
-
-Áp xe cần siêu âm và dẫn lưu, kháng sinh không thay dẫn lưu.
+7. Áp xe cần siêu âm và dẫn lưu, kháng sinh không thay dẫn lưu.
 
 8. Sụt cân nhiều, ít tã, li bì và vàng da dấu báo cần đánh giá nhi và bilirubin.
 9. Chống chỉ định thật ít, thuốc phải tra từng loại trước khi ngừng bú; herpes simplex trên vú thì không bú trực tiếp và không dùng sữa vắt bên tổn thương, bỏ sữa bên đó đến khi lành, bên lành bú hoặc vắt khi che kín tổn thương và vệ sinh tay, dụng cụ.
@@ -1060,10 +1058,10 @@ Mẹ hoặc trẻ có vấn đề khi bú
 
 1. American College of Obstetricians and Gynecologists. Optimizing Support for Breastfeeding as Part of Obstetric Practice. Obstetrics and Gynecology, 2018. PMID: 30247365 — Tóm tắt: hỗ trợ nuôi con bằng sữa mẹ là một phần chăm sóc sản khoa và cần tư vấn, theo dõi sau sinh.
 2. American College of Obstetricians and Gynecologists. Breastfeeding Challenges. Obstetrics and Gynecology, 2021. PMID: 33481531 — Tóm tắt: đánh giá và xử trí đau, cương sữa, viêm vú và các thách thức khi cho bú.
-3. Mitchell KB và cộng sự, Academy of Breastfeeding Medicine. Academy of Breastfeeding Medicine Clinical Protocol #36: The Mastitis Spectrum, Revised 2022. Breastfeeding Medicine, 2022. PMID: 35576513 — Tóm tắt: viêm vú là một phổ viêm và phù gồm cương sữa, hẹp ống dẫn, viêm thể viêm, viêm nhiễm khuẩn, ổ viêm phlegmon và áp xe; ưu tiên bú sinh lý, giảm viêm, tránh xoa bóp sâu, hút kiệt và dùng kháng sinh đúng nấc nhiễm khuẩn.
+3. Mitchell KB và cộng sự, Academy of Breastfeeding Medicine. Academy of Breastfeeding Medicine Clinical Protocol #36: The Mastitis Spectrum, Revised 2022. Breastfeeding Medicine, 2022. PMID: 35576513 — Toàn văn: https://journals.sagepub.com/doi/full/10.1089/bfm.2022.29207.kbm — Tóm tắt: viêm vú là một phổ viêm và phù gồm cương sữa, hẹp ống dẫn, viêm thể viêm, viêm nhiễm khuẩn, ổ viêm phlegmon và áp xe; ưu tiên bú sinh lý, giảm viêm, tránh xoa bóp sâu, hút kiệt và dùng kháng sinh đúng nấc nhiễm khuẩn.
 4. Meek JY, Noble L, American Academy of Pediatrics. Breastfeeding and the Use of Human Milk. Pediatrics, 2022. PMID: 35921640 — Tóm tắt: ủng hộ bú mẹ hoàn toàn giai đoạn đầu và tiếp tục cùng ăn bổ sung.
 5. Kemper AR và cộng sự, American Academy of Pediatrics. Management of Hyperbilirubinemia in the Newborn Infant. Pediatrics, 2022. PMID: 35927462 — Tóm tắt: đánh giá vàng da sơ sinh theo tuổi, nguy cơ và bilirubin để quyết định điều trị.
 6. World Health Organization và UNICEF. Infant and young child feeding. Tài liệu hướng dẫn hiện hành — Tóm tắt: bú sớm, bú hoàn toàn giai đoạn đầu và tiếp tục cùng ăn bổ sung.
 7. Centers for Disease Control and Prevention. Herpes Simplex Virus and Breastfeeding. Hướng dẫn hiện hành — Tóm tắt: tổn thương herpes trên vú thì tạm ngừng bú bên tổn thương, không cho uống và bỏ sữa vắt từ bên đó đến khi lành, bên lành có thể bú hoặc dùng sữa vắt khi che kín tổn thương và vệ sinh tay, dụng cụ.
-8. Drugs and Lactation Database (LactMed). Trimethoprim-Sulfamethoxazole. Tài liệu tra cứu hiện hành — Tóm tắt: cân nhắc thuốc thay thế khi trẻ sinh non, vàng da hoặc đang bệnh và tránh khi trẻ thiếu men G6PD.
+8. Drugs and Lactation Database (LactMed). Trimethoprim-Sulfamethoxazole. https://www.ncbi.nlm.nih.gov/books/NBK501289/ — Tài liệu tra cứu hiện hành — Tóm tắt: cân nhắc thuốc thay thế khi trẻ sinh non, vàng da hoặc đang bệnh và tránh khi trẻ thiếu men G6PD.
 9. Centers for Disease Control and Prevention. Breast Milk Storage and Preparation; Contraindications to Breastfeeding. Tài liệu hiện hành — Tóm tắt: thời gian trữ sữa, chống chỉ định và tình huống tạm ngừng bú.
