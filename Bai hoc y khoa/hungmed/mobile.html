@@ -767,7 +767,7 @@
 
   <!-- NẠP DỮ LIỆU ĐÃ ĐÓNG GÓI SẴN -->
   <script src="data.js?v=20261230_021754"></script>
-  <script src="hungmed-library.js?v=20261230_ui_next1"></script>
+  <script src="hungmed-library.js?v=20261230_ui_next2"></script>
 
   <!-- APPLICATION SCRIPT LOGIC -->
   <script>
@@ -948,6 +948,12 @@
         updateMobileSpecialtyView(null);
         document.getElementById('mobileHomeViewWrap').classList.remove('hidden');
         document.getElementById('mobileScrollViewport').classList.add('hidden');
+        document.getElementById('headerLessonInfo')?.classList.add('hidden');
+        document.getElementById('headerHomeInfo')?.classList.remove('hidden');
+        document.getElementById('pedSubModesBar')?.classList.add('hidden');
+        document.getElementById('floatingTocBtn')?.classList.add('hidden');
+        var hl=document.getElementById('headerLessonID'); if(hl)hl.textContent='';
+        var ht=document.getElementById('headerLessonTitle'); if(ht)ht.textContent='';
         window.HM_rerenderHome=function(){hmShowCatalog(spec);};
         HM_renderCatalog(document.getElementById('mobileHomeViewContent'),hmCtx(),spec,location.hash.slice(1));
         history.replaceState(null,'','?k='+spec+'&ui=next'+location.hash);
