@@ -149,17 +149,17 @@
       "notes": "Metadata/abstract fetched from Europe PMC core record; raw saved byte-for-byte. Full-text-only numbers in lesson are labelled NGOAI ABSTRACT in section 4/13 where applicable."
     },
     {
-      "id": "pmid:33093409",
-      "title": "ACOG Practice Bulletin No. 217: Prelabor Rupture of Membranes.",
-      "doi": "10.1097/aog.0000000000004142",
+      "id": "pmid:32080050",
+      "title": "Prelabor Rupture of Membranes: ACOG Practice Bulletin, Number 217.",
+      "doi": "10.1097/aog.0000000000003700",
       "journal": "Obstetrics and Gynecology",
       "year": 2020,
       "publication_types": [
-        "Comment",
+        "Practice Guideline",
         "Journal Article"
       ],
-      "abstract_en": "ACOG Practice Bulletin No. 217: Prelabor Rupture of Membranes. is published in Obstetrics and Gynecology; the fetched Europe PMC record contains no abstract text, so this scope summary is grounded only in the fetched title, journal and publication type.",
-      "abstract_vi": "Bản ghi Europe PMC không có abstract. Phạm vi theo tiêu đề: hướng dẫn thực hành ACOG về vỡ ối trước chuyển dạ, liên quan nhiễm trùng, sinh non và kế hoạch sinh; chi tiết khuyến cáo nằm trong toàn văn chưa đọc từ bản ghi này.",
+      "abstract_en": "Preterm birth occurs in approximately 10% of all births in the United States and is a major contributor to perinatal morbidity and mortality (). Prelabor rupture of membranes (PROM) that occurs preterm complicates approximately 2-3% of all pregnancies in the United States, representing a significant proportion of preterm births, whereas term PROM occurs in approximately 8% of pregnancies (). The optimal approach to assessment and treatment of women with term and preterm PROM remains challenging. Management decisions depend on gestational age and evaluation of the relative risks of delivery versus the risks (eg, infection, abruptio placentae, and umbilical cord accident) of expectant management when pregnancy is allowed to progress to a later gestational age. The purpose of this document is to review the current understanding of this condition and to provide management guidelines that have been validated by appropriately conducted outcome-based research when available. Additional guidelines on the basis of consensus and expert opinion also are presented. This Practice Bulletin is updated to include information about diagnosis of PROM, expectant management of PROM at term, and timing of delivery for patients with preterm PROM between 34 0/7 weeks of gestation and 36 6/7 weeks of gestation.",
+      "abstract_vi": "Hướng dẫn thực hành ACOG về vỡ ối trước chuyển dạ: chẩn đoán, xử trí theo tuổi thai, nhiễm trùng, sinh non và kế hoạch sinh, cân bằng nguy cơ sinh sớm với nguy cơ chờ đợi.",
       "topics_en": [
         "prelabor rupture of membranes",
         "practice bulletin",
@@ -172,14 +172,20 @@
         "sinh non",
         "kế hoạch sinh"
       ],
-      "raw_file": "europepmc_33093409.json",
+      "raw_file": "europepmc_32080050.json",
       "raw_provider": "europe_pmc",
       "providers": [
         "europe_pmc",
         "manual-vi-summary"
       ],
       "integrity_provider": "official_source",
-      "notes": "Metadata/abstract fetched from Europe PMC core record; raw saved byte-for-byte. Full-text-only numbers in lesson are labelled NGOAI ABSTRACT in section 4/13 where applicable."
+      "notes": "Định danh sửa 30/12/2026: mã cũ là thư bình luận về Practice Bulletin; record này là đúng guideline, abstract_en nguyên văn Europe PMC, raw lưu nguyên byte. Số chỉ có trong toàn văn gắn [NGOÀI ABSTRACT] tại chỗ trong bài.",
+      "document_type": "Practice Guideline",
+      "volume": "135",
+      "issue": "3",
+      "pages": "e80-e97",
+      "citation": "Obstet Gynecol. 2020 Mar;135(3):e80-e97",
+      "url": "https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2020/03/prelabor-rupture-of-membranes"
     },
     {
       "id": "pmid:21786219",

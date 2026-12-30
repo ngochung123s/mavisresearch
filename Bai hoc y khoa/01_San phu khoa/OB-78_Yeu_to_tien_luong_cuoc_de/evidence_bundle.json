@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "created_at": "2026-12-30T15:17:55.520983+00:00",
+  "created_at": "2026-12-30T16:08:19.077249Z",
   "records": {
     "pmid:38096556": {
       "id": "pmid:38096556",
@@ -36,7 +36,7 @@
       ],
       "integrity": {
         "status": "ok",
-        "checked_at": "2026-12-30T15:17:55.520983+00:00",
+        "checked_at": "2026-12-30T16:08:19.077249Z",
         "corrections": [],
         "provider": "official_source"
       },
@@ -44,7 +44,7 @@
         "europe_pmc_metadata",
         "manual-vi-summary"
       ],
-      "metadata_checked_at": "2026-12-30T15:17:55.520983+00:00",
+      "metadata_checked_at": "2026-12-30T16:08:19.077249Z",
       "raw_sha256": [
         "f20a1bd46315be88a2c476bf79b0bd45819a96513ddba87f34b45f9eddc2b7c3"
       ],
@@ -52,7 +52,16 @@
         "authority_verified": true,
         "document_type": "Practice Guideline",
         "current_version": true
-      }
+      },
+      "claim_quote": "cervical dilation of 6 cm be considered the start of the active phase of labor; at least 6-cm dilated with rupture of membranes despite 4 hours of adequate uterine activity or 6 hours of inadequate uterine activity with oxytocin augmentation; more than 3 hours of pushing in nulliparous individuals and 2 hours of pushing in multiparous individuals; adequate uterine activity more than 200 Montevideo units (MVU).",
+      "notes": "Bốn excerpt đối chiếu toàn văn LWW của guideline ngày 30/12/2026; abstract không ghi các số này nên bài gắn [FULL TEXT VERIFIED] kèm URL ACOG tại chỗ mục 4.2, không dựa vào abstract. Ngưỡng cơn co đủ hơn 200 đơn vị Montevideo đọc cùng lâm sàng.",
+      "full_text": {
+        "available": true,
+        "reuse_suitable": true,
+        "scope": "toàn văn LWW ACOG Clinical Practice Guideline No. 8 đối chiếu 2026-12-30, trang guideline https://www.acog.org/clinical/guidance/clinical-practice-guideline/2024/01/first-and-second-stage-labor-management; chứa mốc 6 cm bắt đầu giai đoạn hoạt động, đình trệ ít nhất 6 cm vỡ ối 4 giờ cơn co đủ hoặc 6 giờ cơn co chưa đủ kèm oxytocin, giai đoạn 2 kéo dài hơn 3 giờ con so và hơn 2 giờ con rạ, cơn co đủ hơn 200 MVU; abstract không ghi các số này"
+      },
+      "verification_label": "FULL TEXT VERIFIED — toàn văn LWW đã đối chiếu, excerpt lưu tại mục 4.2 của bài",
+      "verification_scope": "toàn văn LWW ACOG Clinical Practice Guideline No. 8 đối chiếu 2026-12-30, trang guideline https://www.acog.org/clinical/guidance/clinical-practice-guideline/2024/01/first-and-second-stage-labor-management; chứa mốc 6 cm bắt đầu giai đoạn hoạt động, đình trệ ít nhất 6 cm vỡ ối 4 giờ cơn co đủ hoặc 6 giờ cơn co chưa đủ kèm oxytocin, giai đoạn 2 kéo dài hơn 3 giờ con so và hơn 2 giờ con rạ, cơn co đủ hơn 200 MVU; abstract không ghi các số này"
     },
     "pmid:21099592": {
       "id": "pmid:21099592",
@@ -86,7 +95,7 @@
       ],
       "integrity": {
         "status": "ok",
-        "checked_at": "2026-12-30T15:17:55.520983+00:00",
+        "checked_at": "2026-12-30T16:08:19.077249Z",
         "corrections": [],
         "provider": "official_source"
       },
@@ -94,10 +103,12 @@
         "europe_pmc_metadata",
         "manual-vi-summary"
       ],
-      "metadata_checked_at": "2026-12-30T15:17:55.520983+00:00",
+      "metadata_checked_at": "2026-12-30T16:08:19.077249Z",
       "raw_sha256": [
         "93e549e46f9035d105fb10161a7058b8caae867dd95ca12ab61fb6dccdf49753"
-      ]
+      ],
+      "claim_quote": "Labor may take more than 6 hours to progress from 4 to 5 cm and more than 3 hours to progress from 5 to 6 cm of dilation.",
+      "notes": "Excerpt đối chiếu abstract gốc Europe PMC và toàn văn PMC3660040 ngày 30/12/2026; số là ngưỡng chậm vẫn sinh thường, không phải lệnh chờ."
     },
     "pmid:30070803": {
       "id": "pmid:30070803",
@@ -126,7 +137,7 @@
       ],
       "integrity": {
         "status": "ok",
-        "checked_at": "2026-12-30T15:17:55.520983+00:00",
+        "checked_at": "2026-12-30T16:08:19.077249Z",
         "corrections": [],
         "provider": "official_source"
       },
@@ -134,7 +145,7 @@
         "europe_pmc_metadata",
         "manual-vi-summary"
       ],
-      "metadata_checked_at": "2026-12-30T15:17:55.520983+00:00",
+      "metadata_checked_at": "2026-12-30T16:08:19.077249Z",
       "raw_sha256": [
         "b52758cc60dba27be97d5614296945fa795fc24d811d504d45383b80a1fab7b7"
       ],
@@ -142,7 +153,9 @@
         "authority_verified": true,
         "document_type": "Practice Guideline",
         "current_version": true
-      }
+      },
+      "claim_quote": "The active first stage is a period of time characterized by regular painful uterine contractions, a substantial degree of cervical effacement and more rapid cervical dilatation from 5 cm until full dilatation for first and subsequent labours. The use of medical interventions to accelerate labour and birth before this threshold is not recommended, provided fetal and maternal conditions are reassuring.",
+      "notes": "Excerpt đối chiếu toàn văn WHO 2018 (IRIS 10665/260178, ISBN 9789241550215) ngày 30/12/2026; abstract không ghi mốc 5 cm nên bài gắn [NGOÀI ABSTRACT] tại chỗ."
     },
     "pmid:33686760": {
       "id": "pmid:33686760",
@@ -152,7 +165,7 @@
         "doi": "10.1111/1471-0528.16694"
       },
       "title": "WHO next-generation partograph: revolutionary steps towards individualised labour care.",
-      "abstract": "No abstract in the Europe PMC record. The article presents the WHO next-generation partograph, the Labour Care Guide, for individualised labour care, with alert thresholds by cervical dilation and supportive care sections as printed on the WHO Labour Care Guide form.\n\n[VI] WHO Labour Care Guide thay partograph cổ điển, bắt đầu ghi ở 5 cm, ngưỡng cảnh báo 5 cm từ 6 giờ, 6 cm từ 5 giờ, 7 cm từ 3 giờ, 8 cm từ 2,5 giờ, 9 cm từ 2 giờ, ghi chăm sóc hỗ trợ, thai, mẹ, tiến triển chuyển dạ, thuốc và quyết định chung, cảnh báo buộc đánh giá lại không tự động mổ.",
+      "abstract": "No abstract in the Europe PMC record. The article introduces the WHO next-generation partograph, the Labour Care Guide, for individualised labour care.\n\n[VI] Hofmeyr và cộng sự giới thiệu WHO Labour Care Guide thay partograph cổ điển, ghi chăm sóc hỗ trợ, thai, mẹ, tiến triển chuyển dạ, thuốc và quyết định chung; số ngưỡng in trên biểu mẫu không lấy từ bài này mà từ manual WHO năm 2020.",
       "topics": [
         "Labour Care Guide",
         "partograph",
@@ -174,7 +187,7 @@
       ],
       "integrity": {
         "status": "ok",
-        "checked_at": "2026-12-30T15:17:55.520983+00:00",
+        "checked_at": "2026-12-30T16:08:19.077249Z",
         "corrections": [],
         "provider": "official_source"
       },
@@ -182,10 +195,17 @@
         "europe_pmc_metadata",
         "manual-vi-summary"
       ],
-      "metadata_checked_at": "2026-12-30T15:17:55.520983+00:00",
+      "metadata_checked_at": "2026-12-30T16:08:19.077249Z",
       "raw_sha256": [
         "493f5b3d93391aaf429bb7230f97af63b5d5adbc969c1beeff361dccc5868dd7"
-      ]
+      ],
+      "notes": "Bài báo không có abstract trong Europe PMC; chỉ dùng làm nguồn giới thiệu Labour Care Guide. Số ngưỡng in trên biểu mẫu không gán cho bài này, đối chiếu manual WHO Labour Care Guide năm 2020 dạng PDF, excerpt tại mục 4.3 của bài.",
+      "full_text": {
+        "available": false,
+        "reuse_suitable": false,
+        "scope": "chỉ dùng làm nguồn giới thiệu Labour Care Guide; không gán số in trên biểu mẫu cho bài này, số biểu mẫu đối chiếu manual WHO Labour Care Guide năm 2020"
+      },
+      "verification_scope": "chỉ dùng làm nguồn giới thiệu Labour Care Guide; không gán số in trên biểu mẫu cho bài này, số biểu mẫu đối chiếu manual WHO Labour Care Guide năm 2020"
     },
     "pmid:14199536": {
       "id": "pmid:14199536",
@@ -359,6 +379,56 @@
         "document_type": "Practice Guideline",
         "current_version": true
       }
+    },
+    "official:who-labour-care-guide-manual-2020": {
+      "id": "official:who-labour-care-guide-manual-2020",
+      "exists": true,
+      "conflicts": [],
+      "identifiers": {
+        "official_id": "who-labour-care-guide-manual-2020",
+        "url": "https://iris.who.int/server/api/core/bitstreams/94326918-1f91-49a2-a857-12831cd51b91/content"
+      },
+      "title": "WHO Labour Care Guide: user's manual",
+      "abstract": "The WHO Labour Care Guide is initiated in the active phase of labour at cervical dilation of 5 cm or more. Alert thresholds printed on the form: 5 cm at 6 hours or more, 6 cm at 5 hours or more, 7 cm at 3 hours or more, 8 cm at 2.5 hours or more, 9 cm at 2 hours or more.\n\n[VI] Manual WHO Labour Care Guide năm 2020: biểu mẫu bắt đầu ở giai đoạn hoạt động khi cổ tử cung mở 5 cm trở lên, ngưỡng cảnh báo 5 cm từ 6 giờ, 6 cm từ 5 giờ, 7 cm từ 3 giờ, 8 cm từ 2,5 giờ, 9 cm từ 2 giờ, cảnh báo buộc đánh giá lại không tự động mổ.",
+      "topics": [
+        "Labour Care Guide",
+        "WHO",
+        "alert threshold",
+        "cervical dilation",
+        "ngưỡng cảnh báo",
+        "mở cổ tử cung",
+        "giai đoạn hoạt động",
+        "đánh giá lại"
+      ],
+      "journal": "World Health Organization",
+      "year": 2020,
+      "publication_types": [
+        "Practice Guideline"
+      ],
+      "integrity": {
+        "status": "ok",
+        "checked_at": "2026-12-30T16:08:44.031571+00:00",
+        "corrections": [],
+        "provider": "official_source"
+      },
+      "providers": [
+        "official_source"
+      ],
+      "metadata_checked_at": "2026-12-30T16:08:44.031571+00:00",
+      "raw_sha256": [],
+      "official_source": {
+        "authority_verified": true,
+        "document_type": "Practice Guideline",
+        "current_version": true
+      },
+      "verification_label": "FULL TEXT VERIFIED — manual WHO dạng PDF đã đối chiếu, excerpt lưu tại mục 4.3 của bài",
+      "verification_scope": "manual WHO Labour Care Guide năm 2020 dạng PDF tại https://iris.who.int/server/api/core/bitstreams/94326918-1f91-49a2-a857-12831cd51b91/content; chứa mốc bắt đầu giai đoạn hoạt động 5 cm trở lên và ngưỡng cảnh báo in trên biểu mẫu 5 cm từ 6 giờ, 6 cm từ 5 giờ, 7 cm từ 3 giờ, 8 cm từ 2,5 giờ, 9 cm từ 2 giờ",
+      "claim_quote": "Labour Care Guide initiated in active phase at cervical dilation 5 cm or more; alert thresholds 5 cm 6 hours, 6 cm 5 hours, 7 cm 3 hours, 8 cm 2.5 hours, 9 cm 2 hours.",
+      "full_text": {
+        "available": true,
+        "reuse_suitable": true,
+        "scope": "manual WHO Labour Care Guide năm 2020 dạng PDF tại https://iris.who.int/server/api/core/bitstreams/94326918-1f91-49a2-a857-12831cd51b91/content; chứa mốc bắt đầu 5 cm trở lên và ngưỡng cảnh báo từng cm in trên biểu mẫu"
+      }
     }
   },
   "raw_objects": [
@@ -432,5 +502,5 @@
     "manual-vi-summary",
     "official_source"
   ],
-  "content_hash": "c68e5195083c1b060b769c9eb4a4310dae51114c1dabb14e4f24b3c56fac6624"
+  "content_hash": "2b96f52a66a11e7aa899a897cd0fb785f7a8ea790fb98eb189fd64469aa03ad3"
 }

@@ -57,6 +57,30 @@
 
 &emsp;Đa ối vô căn là chẩn đoán loại trừ sau khi đã kiểm tra đường huyết, giải phẫu và các nguyên nhân cần thiết theo mức độ.
 
+&emsp;Teo thực quản làm thai nuốt kém và dạ dày nhỏ hoặc không thấy, còn tắc tá tràng tạo bóng đôi, nên 2 dấu hiệu này buộc siêu âm chi tiết và kế hoạch sinh nơi có phẫu thuật nhi.
+
+
+&emsp;Đa ối nhẹ và không triệu chứng khác hẳn đa ối nặng kèm khó thở, đau bụng hoặc cơn co; triệu chứng của mẹ đổi tốc độ xử trí.
+
+
+&emsp;Đường huyết mẹ cao làm thai tăng insulin, tăng trưởng và tiểu nhiều, nên đa ối kèm thai to phải kiểm tra và kiểm soát đường huyết trước khi nghĩ tới chọc giảm ối.
+
+
+&emsp;Khó thở, đau bụng, cơn co, ra huyết, rỉ ối hoặc giảm cử động thai là điểm dừng để đánh giá ngay, không chờ lịch khám thường.
+
+
+&emsp;Chọc giảm ối chỉ cân nhắc tại trung tâm chuyên khoa khi đa ối nặng gây khó thở hoặc khó chịu nặng, không làm chỉ vì con số đo.
+
+
+&emsp;Thuốc làm giảm nước ối có nguy cơ cho thai nên không dùng chỉ để đưa con số về bình thường; quyết định thuộc chuyên khoa khi lợi ích thật sự rõ.
+
+
+&emsp;Kế hoạch sinh phải dự phòng ngôi bất thường, sa dây rốn khi vỡ ối và đờ tử cung gây băng huyết sau sinh.
+
+
+&emsp;Song thai 1 bánh nhau có 1 túi đa ối và 1 túi thiểu ối là truyền máu song thai cho tới khi chứng minh ngược lại, không gọi đa ối vô căn.
+
+
 &emsp;Câu nói mở đầu: “Nước ối nhiều cần tìm nguyên nhân, nhất là đường huyết và dị tật em bé. Mức nhẹ thường theo dõi được, mức nặng hoặc chị khó thở thì phải tới trung tâm chuyên khoa.”
 
 ## 1. ĐỊNH NGHĨA VÀ PHÂN LOẠI [CỐT LÕI]
@@ -943,7 +967,7 @@ Vỡ ối / sa dây / ra huyết / CTG xấu --> cấp cứu sản khoa
 - Số liệu sa dây rốn đối chiếu toàn văn RCOG Green-top Guideline No. 50, gồm tránh bấm ối khi phần trình diện di động và/hoặc cao, sẵn sàng mổ ngay nếu buộc bấm khi phần trình diện cao, đầy bàng quang, terbutaline và mục tiêu thời gian sinh khi tim thai nghi ngờ hoặc bệnh lý.
 - Phân biệt oxytocin dự phòng, sờ trương lực và xoa tử cung theo WHO, FIGO và ICM năm 2025, xem mục tài liệu tham khảo cuối bài; liều oxytocin cụ thể vẫn theo phác đồ cơ sở.
 - MCA-PSV đúng 1,5 MoM là ranh giới chưa vượt ngưỡng trong abstract SMFM, nên bài dạy đo lại đúng kỹ thuật và hỏi trung tâm chuyên khoa thay vì tự kết luận.
-- Citation audit với evidence_bundle.json cạnh bài: 9 lượt trích PMID, 9 đạt, 0 WARN và 0 BLOCK; 2 tạp chí Q3 tạm thời chỉ dùng định hướng, không làm nguồn duy nhất cho số quyết định.
+- Citation audit vòng hậu kiểm này với evidence_bundle.json cạnh bài: 9 lượt trích PMID, 8 đạt, 1 WARN, 0 BLOCK — WARN lượt 1 là SMFM Consult Series về đa ối, American Journal of Obstetrics and Gynecology, xem mục 14 số 1, verdict WARN Q1 kèm nhận định cụ thể cần đối chiếu toàn văn; mục 14 số 5 đã sửa đúng định danh Practice Bulletin vỡ ối trước chuyển dạ.
 
 ## 14. TÀI LIỆU THAM KHẢO
 
@@ -959,7 +983,7 @@ Vỡ ối / sa dây / ra huyết / CTG xấu --> cấp cứu sản khoa
 4. **American College of Obstetricians and Gynecologists** "Medically Indicated Late-Preterm and Early-Term Deliveries: ACOG Committee Opinion, Number 831." *Obstetrics and Gynecology.* PMID: 34259491
 &emsp;Tóm tắt định tính: Thời điểm sinh có chỉ định y khoa theo bệnh mẹ và thai đi kèm.
 
-5. **American College of Obstetricians and Gynecologists** "Prelabor Rupture of Membranes: ACOG Practice Bulletin, Number 217." *Obstetrics and Gynecology.* PMID: 33093409
+5. **American College of Obstetricians and Gynecologists** "Prelabor Rupture of Membranes: ACOG Practice Bulletin, Number 217." *Obstetrics and Gynecology.* PMID: 32080050 — ACOG: https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2020/03/prelabor-rupture-of-membranes
 &emsp;Tóm tắt định tính: Vỡ ối trước chuyển dạ, nhiễm trùng, sinh non và kế hoạch sinh.
 
 6. **Abou-Ghannam G, Usta IM, Nassar AH** "Indomethacin in pregnancy: applications and safety." *American Journal of Perinatology.* PMID: 21786219

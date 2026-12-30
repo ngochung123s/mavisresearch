@@ -357,7 +357,7 @@
 | 8 cm | Từ 2,5 giờ không tiến triển | Quyết định hỗ trợ, tăng co, thủ thuật hay mổ theo nhánh |
 | 9 cm | Từ 2 giờ không tiến triển | Đánh giá giai đoạn sắp mở hết và độ xuống thật |
 
-&emsp;Ngưỡng trên chép từ cột cảnh báo in trên biểu mẫu WHO Labour Care Guide trong ảnh mục này [NGOÀI ABSTRACT].
+&emsp;Ngưỡng trên chép từ cột cảnh báo in trên biểu mẫu WHO Labour Care Guide trong ảnh mục này và đối chiếu manual WHO năm 2020 [FULL TEXT VERIFIED] (https://iris.who.int/server/api/core/bitstreams/94326918-1f91-49a2-a857-12831cd51b91/content), xem mục 14 số 11.
 
 &emsp;Cầm tay vẽ partograph cổ điển bước 1: ghi giờ bắt đầu vẽ khi cổ tử cung 4 cm, chấm độ mở và độ xuống đúng cột giờ.
 
@@ -473,13 +473,15 @@
 
 &emsp;Giai đoạn 2 kéo dài: rặn hơn 3 giờ con so, hơn 2 giờ con rạ; mốc này không mặc định là đình trệ, phải đọc cùng xoay, xuống, cơn co, nỗ lực rặn và tình trạng mẹ thai.
 
-&emsp;Excerpt nguồn tại chỗ, ACOG Clinical Practice Guideline số 8 năm 2024 [NGOÀI ABSTRACT]: "cervical dilation of 6 cm be considered the start of the active phase of labor" (PMID: 38096556).
+&emsp;Excerpt nguồn tại chỗ, ACOG Clinical Practice Guideline số 8 năm 2024 [FULL TEXT VERIFIED]: "cervical dilation of 6 cm be considered the start of the active phase of labor" (PMID: 38096556), https://www.acog.org/clinical/guidance/clinical-practice-guideline/2024/01/first-and-second-stage-labor-management.
 
-&emsp;Excerpt đình trệ cùng guideline [NGOÀI ABSTRACT]: "at least 6-cm dilated with rupture of membranes despite 4 hours of adequate uterine activity or 6 hours of inadequate uterine activity with oxytocin augmentation" (PMID: 38096556).
+&emsp;Excerpt đình trệ cùng guideline [FULL TEXT VERIFIED]: "at least 6-cm dilated with rupture of membranes despite 4 hours of adequate uterine activity or 6 hours of inadequate uterine activity with oxytocin augmentation" (PMID: 38096556), https://www.acog.org/clinical/guidance/clinical-practice-guideline/2024/01/first-and-second-stage-labor-management.
 
-&emsp;Excerpt giai đoạn 2 cùng guideline [NGOÀI ABSTRACT]: "more than 3 hours of pushing in nulliparous individuals and 2 hours of pushing in multiparous individuals" (PMID: 38096556).
+&emsp;Excerpt giai đoạn 2 cùng guideline [FULL TEXT VERIFIED]: "more than 3 hours of pushing in nulliparous individuals and 2 hours of pushing in multiparous individuals" (PMID: 38096556), https://www.acog.org/clinical/guidance/clinical-practice-guideline/2024/01/first-and-second-stage-labor-management.
 
-&emsp;Ba excerpt trên là nguồn của 3 mốc quyết định trong bài, abstract của guideline không ghi các số này nên gắn nhãn ngoài abstract tại chỗ; riêng excerpt giai đoạn 2 chỉ định nghĩa mốc kéo dài, không nói chờ đủ 3 giờ hoặc 2 giờ mới được nhận diện đình trệ, đầu không xoay hoặc không xuống dù cơn co và rặn đủ, hoặc mẹ thai nguy, phải gọi cấp cao và đổi kế hoạch sớm hơn mốc.
+&emsp;Excerpt cơn co đủ cùng guideline [FULL TEXT VERIFIED]: cơn co đủ khi đo áp lực buồng tử cung hơn 200 đơn vị Montevideo (Montevideo units, MVU) (PMID: 38096556), https://www.acog.org/clinical/guidance/clinical-practice-guideline/2024/01/first-and-second-stage-labor-management.
+
+&emsp;Bốn excerpt trên là nguồn của các mốc quyết định trong bài và đã đối chiếu toàn văn LWW của guideline, abstract của guideline không ghi các số này nên bài không dựa vào abstract cho các mốc này mà gắn nhãn [FULL TEXT VERIFIED] kèm URL ACOG tại chỗ; riêng excerpt giai đoạn 2 chỉ định nghĩa mốc kéo dài, không nói chờ đủ 3 giờ hoặc 2 giờ mới được nhận diện đình trệ, đầu không xoay hoặc không xuống dù cơn co và rặn đủ, hoặc mẹ thai nguy, phải gọi cấp cao và đổi kế hoạch sớm hơn mốc.
 
 
 ### 4.3. WHO 2018 và Labour Care Guide 2020
@@ -488,11 +490,13 @@
 
 &emsp;Labour Care Guide thay partograph cổ điển bằng ngưỡng cảnh báo từng cm, chăm sóc hỗ trợ và quyết định chung.
 
-&emsp;Excerpt số in trên biểu mẫu WHO Labour Care Guide ở ảnh mục 3.4: 5 cm từ 6 giờ, 6 cm từ 5 giờ, 7 cm từ 3 giờ, 8 cm từ 2,5 giờ, 9 cm từ 2 giờ [NGOÀI ABSTRACT] (PMID: 33686760).
+&emsp;Excerpt WHO Labour Care Guide manual năm 2020 [FULL TEXT VERIFIED]: biểu mẫu được bắt đầu ở giai đoạn hoạt động khi cổ tử cung mở 5 cm trở lên, ngưỡng cảnh báo in trên biểu mẫu ở ảnh mục 3.4 là 5 cm từ 6 giờ, 6 cm từ 5 giờ, 7 cm từ 3 giờ, 8 cm từ 2,5 giờ, 9 cm từ 2 giờ (https://iris.who.int/server/api/core/bitstreams/94326918-1f91-49a2-a857-12831cd51b91/content), xem mục 14 số 11.
+
+&emsp;Hofmeyr và cộng sự năm 2021 giới thiệu Labour Care Guide, bài này không gán số in trên biểu mẫu cho bài đó, số biểu mẫu lấy từ manual WHO ở mục 14 số 11, xem thêm mục 14 số 4.
 
 &emsp;Ngưỡng cảnh báo buộc đánh giá lại, không phải ngưỡng mổ tự động.
 
-&emsp;WHO 2018 đặt giai đoạn hoạt động từ 5 cm và nhấn chăm sóc lấy người mẹ làm trung tâm [NGOÀI ABSTRACT] (PMID: 30070803).
+&emsp;Excerpt toàn văn WHO 2018 [NGOÀI ABSTRACT]: "more rapid cervical dilatation from 5 cm until full dilatation" và can thiệp tăng tốc trước ngưỡng này không được khuyến cáo khi mẹ và thai ổn (PMID: 30070803).
 
 
 ### 4.4. Bishop 1964
@@ -1035,25 +1039,25 @@
 - Thuốc tăng co, làm mềm cổ tử cung, giảm đau không ghi liều trong bài, theo phác đồ cơ sở và theo dõi kèm theo.
 - Liều giảm, ngừng, truyền lại oxytocin và thuốc giảm co cấp không chép trong bài vì chưa đối chiếu liều mẫu toàn văn tại chỗ.
 - Ảnh đã soi mắt từng ảnh, caption ghi điểm dạy và nguồn, URL trang gốc và file gốc ghi trong images/SOURCES.md.
-- Ngưỡng Labour Care Guide chép từ số in trên biểu mẫu WHO trong ảnh mục 3.4, đã soi mắt đối chiếu từng ngưỡng.
+- Ngưỡng Labour Care Guide chép từ số in trên biểu mẫu WHO trong ảnh mục 3.4 và đối chiếu manual WHO năm 2020 dạng PDF [FULL TEXT VERIFIED], URL ghi tại mục 3.4, mục 4.3 và mục 14 số 11; số in trên biểu mẫu không gán cho Hofmeyr và cộng sự ở mục 14 số 4.
 - Evidence bundle evidence_bundle.json nằm cạnh bài, raw Europe PMC nằm trong thư mục raw cạnh bài, manifest.json ghi nguồn từng bản ghi.
 - Ngưỡng vận hành oxytocin trong bài tách khỏi định nghĩa ACOG và nêu ví dụ SOP theo NICE NG235 mục 1.8.55 đến 1.8.57 đã đối chiếu trên trang NICE trong lượt sửa hậu kiểm này; SOP thật của từng cơ sở chưa được nêu tên trong bài nên khi áp dụng phải ghi tên SOP và dùng ngưỡng của SOP đó, không mặc định mọi cơ sở theo NICE.
 - Checklist bấm ối trong bài gồm ngôi, đầu không cao và không di động, chống chỉ định và sẵn sàng xử trí sa dây; kỹ thuật bấm ối chi tiết và tình huống buộc phải bấm khi phần trình diện cao thuộc OB-44 và quyết định cấp cao tại giường, bài này không dạy bấm ối thường quy khi đầu cao hoặc di động.
-- Citation audit chạy ngày 2026-12-30 trước lượt sửa hậu kiểm này với bundle cạnh bài cho 0 BLOCK và 8 WARN trên 16 lượt trích dẫn, liệt kê đủ dưới đây; audit phải chạy lại sau khi thêm NICE NG235 và RCOG GTG 50 ở mục 14 trước khi giao hoặc push.
-- WARN audit số 1: Zhang và cộng sự, Obstetrics and Gynecology 2010, xem mục 14 số 2, verdict WARN evidence gates numeric_full_text, số trong excerpt đối chiếu abstract gốc tại mục 4.1.
-- WARN audit số 2: ACOG Clinical Practice Guideline số 8, Obstetrics and Gynecology 2024, xem mục 14 số 1, verdict WARN evidence gates numeric_full_text, excerpt mốc giai đoạn hoạt động gắn nhãn ngoài abstract tại mục 4.2.
-- WARN audit số 3: ACOG Clinical Practice Guideline số 8, Obstetrics and Gynecology 2024, xem mục 14 số 1, verdict WARN evidence gates numeric_full_text, excerpt định nghĩa đình trệ gắn nhãn ngoài abstract tại mục 4.2.
-- WARN audit số 4: ACOG Clinical Practice Guideline số 8, Obstetrics and Gynecology 2024, xem mục 14 số 1, verdict WARN evidence gates numeric_full_text, excerpt giai đoạn 2 kéo dài gắn nhãn ngoài abstract tại mục 4.2.
-- WARN audit số 5: Hofmeyr và cộng sự, BJOG 2021, xem mục 14 số 4, verdict WARN evidence gates numeric_full_text, ngưỡng Labour Care Guide đối chiếu số in trên biểu mẫu WHO và gắn nhãn ngoài abstract tại mục 4.3.
-- WARN audit số 6: World Health Organization 2018, xem mục 14 số 3, verdict WARN evidence gates numeric_full_text, mốc giai đoạn hoạt động gắn nhãn ngoài abstract tại mục 4.3.
-- WARN audit số 7: ACOG Clinical Practice Guideline số 9, Obstetrics and Gynecology 2025, xem mục 14 số 7, verdict WARN Q1 kèm nhận định cụ thể cần đối chiếu toàn văn, ngưỡng Bishop trong bài là quy ước thực hành gắn nhãn ngoài abstract tại mục 4.4.
+- Citation audit chạy lại ngày 2026-12-30 sau lượt sửa này với bundle cạnh bài cho 0 BLOCK, 6 WARN và 10 PASS trên 16 lượt trích dẫn có số định danh PMID, liệt kê đủ WARN dưới đây; không có BLOCK nào để xử lý, và bài không nới gate, không sửa hay xóa số để lách parser.
+- Giải thích WARN numeric_full_text còn lại: parser lấy cửa sổ 300 ký tự hai phía quanh mỗi số định danh PMID làm cửa sổ claim, gom mọi số trong cửa sổ rồi đòi tất cả nằm trong abstract hoặc excerpt lưu ở bundle; cửa sổ đó chứa cả số định danh PMID, năm xuất bản, số thứ tự guideline, các số trong URL và số của excerpt kề bên, những số này không phải số lâm sàng nên WARN ở các excerpt đã đối chiếu là dương tính giả của parser, không có nghĩa số lâm sàng chưa được kiểm chứng.
+- Cách kiểm để phân biệt dương tính giả với số chưa đối chiếu: tách riêng số lâm sàng trong từng excerpt rồi đối chiếu tại chỗ, Zhang ở mục 4.1 với abstract gốc, ACOG ở mục 4.2 với toàn văn LWW và URL guideline ghi tại chỗ, ngưỡng Labour Care Guide ở mục 3.4 và mục 4.3 với manual WHO dạng PDF và URL ghi tại chỗ cùng mục 14 số 11; các số còn lại trong cửa sổ claim chỉ là định danh, năm, số guideline hoặc số trong URL.
+- WARN audit số 1: Zhang và cộng sự, Obstetrics and Gynecology 2010, xem mục 14 số 2, verdict WARN evidence gates numeric_full_text, excerpt giữ nguyên từ abstract gốc tại mục 4.1, WARN do số định danh và năm trong cửa sổ claim không nằm trong abstract.
+- WARN audit số 2: ACOG Clinical Practice Guideline số 8, Obstetrics and Gynecology 2024, xem mục 14 số 1, verdict WARN evidence gates numeric_full_text, excerpt mốc giai đoạn hoạt động đã đối chiếu toàn văn LWW và gắn nhãn [FULL TEXT VERIFIED] kèm URL tại mục 4.2, WARN do số định danh, năm, số guideline và số trong URL nằm trong cửa sổ claim.
+- WARN audit số 3: ACOG Clinical Practice Guideline số 8, Obstetrics and Gynecology 2024, xem mục 14 số 1, verdict WARN evidence gates numeric_full_text, excerpt định nghĩa đình trệ đã đối chiếu toàn văn LWW và gắn nhãn [FULL TEXT VERIFIED] kèm URL tại mục 4.2, WARN cùng cơ chế dương tính giả như số 2.
+- WARN audit số 6: World Health Organization 2018, xem mục 14 số 3, verdict WARN evidence gates numeric_full_text, excerpt mốc giai đoạn hoạt động tại mục 4.3 giữ nhãn [NGOÀI ABSTRACT] vì abstract không ghi mốc này, WARN do số định danh và năm trong cửa sổ claim.
+- WARN audit số 7: ACOG Clinical Practice Guideline số 9, Obstetrics and Gynecology 2025, xem mục 14 số 7, verdict WARN Q1 kèm nhận định cụ thể cần đối chiếu toàn văn, ngưỡng Bishop trong bài là quy ước thực hành gắn nhãn [NGOÀI ABSTRACT] tại mục 4.4, WARN này không phải dương tính giả của cửa sổ claim.
 - WARN audit số 11: World Health Organization 2018, xem mục 14 số 3, verdict WARN unknown journal cần kiểm chứng liên quan, đây là guideline của tổ chức quốc tế chứ không phải tạp chí trong bảng quartile.
-- Các lượt trích dẫn còn lại trong audit đạt PASS, không có BLOCK.
+- Các lượt trích dẫn còn lại trong audit đạt PASS, gồm excerpt giai đoạn 2 kéo dài và excerpt cơn co đủ ở mục 4.2 cùng lượt Hofmeyr và cộng sự ở mục 14 số 4, không có BLOCK.
 - Depth check profile disease và citation audit là gate cấu trúc và trích dẫn, không tự chứng minh mọi quyết định lâm sàng đúng cho từng ca cụ thể.
 
 ## 14. TÀI LIỆU THAM KHẢO
 
-1. **American College of Obstetricians and Gynecologists (2024)** "First and Second Stage Labor Management: ACOG Clinical Practice Guideline No. 8." *Obstetrics and Gynecology.* PMID: 38096556. [FETCHED — metadata và abstract]
+1. **American College of Obstetricians and Gynecologists (2024)** "First and Second Stage Labor Management: ACOG Clinical Practice Guideline No. 8." *Obstetrics and Gynecology.* PMID: 38096556. [FULL TEXT VERIFIED — toàn văn LWW] https://www.acog.org/clinical/guidance/clinical-practice-guideline/2024/01/first-and-second-stage-labor-management
 &emsp;Tóm tắt định tính: Hướng dẫn định nghĩa giai đoạn hoạt động, đình trệ, giai đoạn sau kéo dài và quản lý rối loạn chuyển dạ.
 
 2. **Zhang J, Landy HJ, Ware Branch D, Burkman R, Haberman S, Gregory KD (2010)** "Contemporary patterns of spontaneous labor with normal neonatal outcomes." *Obstetrics and Gynecology.* PMID: 21099592. [ABSTRACT ĐÃ ĐỌC]
@@ -1063,7 +1067,7 @@
 &emsp;Tóm tắt định tính: Khuyến cáo chăm sóc trong chuyển dạ lấy người mẹ làm trung tâm, định nghĩa giai đoạn hoạt động và chăm sóc hỗ trợ.
 
 4. **Hofmeyr GJ, Bernitz S, Bonet M, Bucagu M, Dao B, Downe S (2021)** "WHO next-generation partograph: revolutionary steps towards individualised labour care." *BJOG.* PMID: 33686760. [FETCHED — metadata và abstract]
-&emsp;Tóm tắt định tính: Giới thiệu Labour Care Guide thay partograph cổ điển bằng ngưỡng cảnh báo từng mức mở và chăm sóc hỗ trợ.
+&emsp;Tóm tắt định tính: Giới thiệu Labour Care Guide thay partograph cổ điển và chăm sóc hỗ trợ; ngưỡng in trên biểu mẫu lấy từ manual WHO ở cuối mục này, không gán cho bài này.
 
 5. **Bishop EH (1964)** "Pelvic scoring for elective induction." *Obstetrics and Gynecology.* PMID: 14199536. [FETCHED — metadata]
 &emsp;Tóm tắt định tính: Thang điểm cổ tử cung gốc để tiên lượng khởi phát chuyển dạ theo độ chín cổ tử cung và độ lọt đầu thai.
@@ -1082,6 +1086,9 @@
 
 10. **Royal College of Obstetricians and Gynaecologists** "Umbilical Cord Prolapse: Green-top Guideline No. 50." https://www.rcog.org.uk/media/3wykswng/gtg-50-umbilicalcordprolapse-2014.pdf
 &emsp;Tóm tắt định tính: Nguy cơ và xử trí sa dây rốn, nền cho checklist không bấm ối thường quy khi phần trình diện cao hoặc di động.
+
+11. **World Health Organization (2020)** "WHO Labour Care Guide: user's manual." WHO. https://iris.who.int/server/api/core/bitstreams/94326918-1f91-49a2-a857-12831cd51b91/content [FULL TEXT VERIFIED — manual dạng PDF]
+&emsp;Tóm tắt định tính: Hướng dẫn bắt đầu biểu mẫu ở giai đoạn hoạt động, ngưỡng cảnh báo theo từng mức mở cổ tử cung, chăm sóc hỗ trợ, theo dõi mẹ và thai, thuốc và quyết định chung.
 
 
 **Bài liên quan:** OB-05 chuyển dạ, OB-44 khởi phát chuyển dạ, OB-73 chỉ định mổ lấy thai, OB-49 VBAC hay mổ lại, OB-48 ngôi bất thường và xoay thai ngoài, KN-SK-17 đỡ đẻ thường, KN-SK-09 kỹ thuật mổ lấy thai, OGS-03 đầu thai kẹt trong mổ.

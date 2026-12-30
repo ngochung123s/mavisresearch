@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "created_at": "2026-12-30T15:16:01.987408Z",
+  "created_at": "2026-12-30T16:08:19.077249Z",
   "providers": [
     "crossref_retraction_watch",
     "europe_pmc_metadata",
@@ -106,30 +106,6 @@
     {
       "provider": "europe_pmc_metadata",
       "retrieved_at": "2026-12-30T15:16:01.987408Z",
-      "sha256": "ba452f3f7179bc707de409a40cdc048740151d5e4047ea0fbfbfee14191db1f1",
-      "path": "raw/europe_pmc_metadata/ba452f3f7179bc707de409a40cdc048740151d5e4047ea0fbfbfee14191db1f1.json",
-      "media_type": "application/json",
-      "license": "metadata-only"
-    },
-    {
-      "provider": "openalex",
-      "retrieved_at": "2026-12-30T15:16:01.987408Z",
-      "sha256": "89089452b5a245fd8a26edeff7870fa9272b034bd7baeea04065b41857c7d74a",
-      "path": "raw/openalex/89089452b5a245fd8a26edeff7870fa9272b034bd7baeea04065b41857c7d74a.json",
-      "media_type": "application/json",
-      "license": "metadata-only"
-    },
-    {
-      "provider": "crossref_retraction_watch",
-      "retrieved_at": "2026-12-30T15:16:01.987408Z",
-      "sha256": "2f30fe85c340f00fff0045b26f367af4ed16ba193193154eed06b89b6e5c424b",
-      "path": "raw/crossref_retraction_watch/2f30fe85c340f00fff0045b26f367af4ed16ba193193154eed06b89b6e5c424b.json",
-      "media_type": "application/json",
-      "license": "metadata-only"
-    },
-    {
-      "provider": "europe_pmc_metadata",
-      "retrieved_at": "2026-12-30T15:16:01.987408Z",
       "sha256": "46895fd2fa7a06156eae958ee445916fab2edadf13085c8100aac24451189e67",
       "path": "raw/europe_pmc_metadata/46895fd2fa7a06156eae958ee445916fab2edadf13085c8100aac24451189e67.json",
       "media_type": "application/json",
@@ -164,6 +140,30 @@
       "retrieved_at": "2026-12-30T15:16:01.987408Z",
       "sha256": "e42acabd768e3f75f411fccaa9183657d26a6a776cab0168b59b62d8cc8ef533",
       "path": "raw/openalex/e42acabd768e3f75f411fccaa9183657d26a6a776cab0168b59b62d8cc8ef533.json",
+      "media_type": "application/json",
+      "license": "metadata-only"
+    },
+    {
+      "provider": "europe_pmc_metadata",
+      "retrieved_at": "2026-12-30T16:08:19.077249Z",
+      "sha256": "1dc88b943287a49e58070bc8ee073419ae392732202696f49965dce7078e248d",
+      "path": "raw/europe_pmc_metadata/1dc88b943287a49e58070bc8ee073419ae392732202696f49965dce7078e248d.json",
+      "media_type": "application/json",
+      "license": "metadata-only"
+    },
+    {
+      "provider": "openalex",
+      "retrieved_at": "2026-12-30T16:08:19.077249Z",
+      "sha256": "76c10abc239307098ac27e40e5dcea394b41909079badfe07fea0edf3e935ed6",
+      "path": "raw/openalex/76c10abc239307098ac27e40e5dcea394b41909079badfe07fea0edf3e935ed6.json",
+      "media_type": "application/json",
+      "license": "metadata-only"
+    },
+    {
+      "provider": "crossref_retraction_watch",
+      "retrieved_at": "2026-12-30T16:08:19.077249Z",
+      "sha256": "58c4669984bec6c5e45eb8511bb5b2d803b95d1ad0e05a8525817722f9b987d8",
+      "path": "raw/crossref_retraction_watch/58c4669984bec6c5e45eb8511bb5b2d803b95d1ad0e05a8525817722f9b987d8.json",
       "media_type": "application/json",
       "license": "metadata-only"
     }
@@ -380,59 +380,6 @@
       "verification_label": "ABSTRACT VERIFIED — abstract Europe PMC, chưa đọc toàn văn guideline",
       "verification_scope": "ngưỡng DVP/AFI đối chiếu abstract tổng quan thiểu ối; mốc sinh và tần suất giám sát ngoài abstract gắn [NGOÀI ABSTRACT] tại chỗ; thể tích truyền ối là khung phác đồ bệnh viện, không phải khung Cochrane/ACOG"
     },
-    "pmid:33093409": {
-      "exists": true,
-      "identifiers": {
-        "pmid": "33093409",
-        "doi": "10.1097/aog.0000000000004142"
-      },
-      "title": "ACOG Practice Bulletin No. 217: Prelabor Rupture of Membranes",
-      "abstract": "Department of Obstetrics and Gynecology, Rambam Health Care Campus, Haifa, Israel Department of Obstetrics and Gynecology, Rambam Health Care Campus, and Bruce Rappaport Faculty of Medicine, Technion-Israel Institute of Technology, Haifa, Israel Department of Obstetrics and Gynecology, Rambam Health Care Campus, Haifa, Israel Guidelines for Letters. Letters posing a question or challenge to an article appearing in Obstetrics & Gynecology should be submitted within 8 weeks of the article's publication online. Letters received after 8 weeks will rarely be considered. Letters should not exceed 350 words, including signatures and 5 references. Letters will be published at the discretion of the Editor. The Editor may send the letter to the authors of the original paper so their comments may be published simultaneously. The Editor reserves the right to edit and shorten letters. Letters should be submitted using the Obstetrics & Gynecology online submission and review system, Editorial Manager (http://ong.edmgr.com). Financial Disclosure The authors did not report any potential conflicts of interest.",
-      "journal": "Obstetrics and gynecology",
-      "year": "2020",
-      "publication_types": [
-        "Comment",
-        "Journal Article"
-      ],
-      "topics": [
-        "thiểu ối",
-        "oligohydramnios",
-        "nước ối",
-        "amniotic fluid",
-        "DVP",
-        "AFI"
-      ],
-      "providers": [
-        "europe_pmc_metadata",
-        "openalex",
-        "crossref_retraction_watch"
-      ],
-      "metadata_checked_at": "2026-12-30T15:16:01.987408Z",
-      "full_text": {
-        "available": false,
-        "license": null,
-        "reuse_suitable": false
-      },
-      "integrity": {
-        "status": "clean",
-        "checked_at": "2026-12-30T15:16:01.987408Z",
-        "corrections": [],
-        "provider": "crossref_retraction_watch"
-      },
-      "conflicts": [],
-      "raw_sha256": [
-        "ba452f3f7179bc707de409a40cdc048740151d5e4047ea0fbfbfee14191db1f1",
-        "89089452b5a245fd8a26edeff7870fa9272b034bd7baeea04065b41857c7d74a",
-        "2f30fe85c340f00fff0045b26f367af4ed16ba193193154eed06b89b6e5c424b"
-      ],
-      "official_source": {
-        "authority_verified": true,
-        "document_type": "Practice Guideline",
-        "current_version": true
-      },
-      "verification_label": "ABSTRACT VERIFIED — abstract Europe PMC, chưa đọc toàn văn guideline",
-      "verification_scope": "ngưỡng DVP/AFI đối chiếu abstract tổng quan thiểu ối; mốc sinh và tần suất giám sát ngoài abstract gắn [NGOÀI ABSTRACT] tại chỗ; thể tích truyền ối là khung phác đồ bệnh viện, không phải khung Cochrane/ACOG"
-    },
     "pmid:22258939": {
       "exists": true,
       "identifiers": {
@@ -538,7 +485,67 @@
       },
       "verification_label": "ABSTRACT VERIFIED — abstract Europe PMC, chưa đọc toàn văn guideline",
       "verification_scope": "ngưỡng DVP/AFI đối chiếu abstract tổng quan thiểu ối; mốc sinh và tần suất giám sát ngoài abstract gắn [NGOÀI ABSTRACT] tại chỗ; thể tích truyền ối là khung phác đồ bệnh viện, không phải khung Cochrane/ACOG"
+    },
+    "pmid:32080050": {
+      "exists": true,
+      "identifiers": {
+        "pmid": "32080050",
+        "doi": "10.1097/aog.0000000000003700"
+      },
+      "title": "Prelabor Rupture of Membranes: ACOG Practice Bulletin, Number 217",
+      "journal": "Obstetrics and gynecology",
+      "year": "2020",
+      "publication_types": [
+        "Practice Guideline",
+        "Journal Article"
+      ],
+      "abstract": "Preterm birth occurs in approximately 10% of all births in the United States and is a major contributor to perinatal morbidity and mortality (). Prelabor rupture of membranes (PROM) that occurs preterm complicates approximately 2-3% of all pregnancies in the United States, representing a significant proportion of preterm births, whereas term PROM occurs in approximately 8% of pregnancies (). The optimal approach to assessment and treatment of women with term and preterm PROM remains challenging. Management decisions depend on gestational age and evaluation of the relative risks of delivery versus the risks (eg, infection, abruptio placentae, and umbilical cord accident) of expectant management when pregnancy is allowed to progress to a later gestational age. The purpose of this document is to review the current understanding of this condition and to provide management guidelines that have been validated by appropriately conducted outcome-based research when available. Additional guidelines on the basis of consensus and expert opinion also are presented. This Practice Bulletin is updated to include information about diagnosis of PROM, expectant management of PROM at term, and timing of delivery for patients with preterm PROM between 34 0/7 weeks of gestation and 36 6/7 weeks of gestation.\n\n[VI] Hướng dẫn thực hành ACOG về vỡ ối trước chuyển dạ: chẩn đoán vỡ ối trước chuyển dạ, xử trí theo tuổi thai, cân bằng nguy cơ sinh sớm với nguy cơ chờ đợi gồm nhiễm trùng, nhau bong và tai biến dây rốn, thời điểm sinh khi vỡ ối non muộn.",
+      "topics": [
+        "prelabor rupture of membranes",
+        "PROM",
+        "vỡ ối trước chuyển dạ",
+        "vỡ ối",
+        "nhiễm trùng",
+        "sinh non",
+        "kế hoạch sinh"
+      ],
+      "providers": [
+        "europe_pmc_metadata",
+        "openalex",
+        "crossref_retraction_watch"
+      ],
+      "metadata_checked_at": "2026-12-30T16:08:19.077249Z",
+      "full_text": {
+        "available": false,
+        "license": null,
+        "reuse_suitable": false
+      },
+      "integrity": {
+        "status": "clean",
+        "checked_at": "2026-12-30T16:08:19.077249Z",
+        "corrections": [],
+        "provider": "crossref_retraction_watch"
+      },
+      "conflicts": [],
+      "raw_sha256": [
+        "1dc88b943287a49e58070bc8ee073419ae392732202696f49965dce7078e248d",
+        "76c10abc239307098ac27e40e5dcea394b41909079badfe07fea0edf3e935ed6",
+        "58c4669984bec6c5e45eb8511bb5b2d803b95d1ad0e05a8525817722f9b987d8"
+      ],
+      "official_source": {
+        "authority_verified": true,
+        "document_type": "Practice Guideline",
+        "current_version": true,
+        "url": "https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2020/03/prelabor-rupture-of-membranes"
+      },
+      "verification_label": "ABSTRACT VERIFIED — abstract Europe PMC của đúng Practice Bulletin, chưa đọc toàn văn guideline",
+      "verification_scope": "Định danh sửa 30/12/2026: mã cũ trỏ tới thư bình luận về Practice Bulletin, không phải guideline; abstract gốc chỉ hỗ trợ phạm vi chẩn đoán và xử trí vỡ ối theo tuổi thai, mốc và tần suất cụ thể trong bài gắn [NGOÀI ABSTRACT] tại chỗ.",
+      "notes": "fulltext_tried: europepmc_metadata (abstract có), publisher DOI (toàn văn sau quyền truy cập); result: abstract only cho record này.",
+      "volume": "135",
+      "issue": "3",
+      "pages": "e80-e97",
+      "citation": "Obstet Gynecol. 2020 Mar;135(3):e80-e97"
     }
   },
-  "content_hash": "a4de0bd8ccf941ff531c5ac4ab33d0d94c65d6805147cd34dee4df7c59635573"
+  "content_hash": "27c31a6e59c7096d8fb9039c4f828bca7bdcf1f420c604bd98ece93ca710f9b1"
 }

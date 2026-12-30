@@ -50,6 +50,39 @@
 &emsp;Chọc hút tế bào bằng kim nhỏ cho tế bào, sinh thiết lõi cho cấu trúc mô và xét nghiệm thụ thể.
 
 &emsp;Kết quả lành tính chỉ yên tâm khi khớp khám và hình ảnh.
+&emsp;Khám lâm sàng, hình ảnh và mô bệnh học là ba chân phải khớp nhau; một chân không khớp thì chưa được kết luận yên tâm.
+
+
+&emsp;Khối cứng, bờ không đều, cố định, da cam, núm tụt mới hoặc hạch nách cứng thuộc đường chẩn đoán khẩn, không hẹn theo dõi thường.
+
+
+&emsp;Tiết dịch một bên, tự chảy, từ một ống hoặc lẫn máu cần đánh giá chẩn đoán; không bóp núm lặp lại để tự kiểm tra.
+
+
+&emsp;Phân loại hình ảnh luôn đi kèm bước tiếp theo cụ thể; kết quả chưa hoàn chỉnh nghĩa là cần chụp thêm hoặc so phim cũ trước khi kết luận.
+
+
+&emsp;Đỏ vú ở người đang cho bú không cải thiện như kỳ vọng phải nghĩ tới viêm không đáp ứng, áp xe hoặc ung thư viêm, không chỉ đổi kháng sinh rồi chờ.
+
+
+&emsp;Hồ sơ cần ghi vị trí khối theo bên và góc phần tư, tính chất khối, da và núm vú, hạch, hình ảnh đã làm và hẹn bước tiếp theo.
+
+
+&emsp;Tầm soát tìm bệnh trước triệu chứng ở người nguy cơ trung bình, còn đường chẩn đoán giải thích một dấu hiệu khu trú đã có, nên hai đường khác nhau ở câu hỏi lâm sàng chứ không chỉ ở máy chụp.
+
+&emsp;BI-RADS là phân loại hình ảnh kèm bước tiếp theo, trong đó BI-RADS 0 nghĩa là đánh giá chưa hoàn chỉnh và cần chụp thêm, siêu âm hoặc so phim cũ trước khi kết luận.
+
+&emsp;BI-RADS 3 nghĩa là nhiều khả năng lành và cần theo dõi hình ảnh ngắn hạn có hẹn cụ thể, không phải kết luận lành tuyệt đối để bỏ hẹn.
+
+&emsp;BI-RADS 4 và 5 đều cần sinh thiết, riêng BI-RADS 5 còn cần chuyển chuyên khoa sớm vì hình ảnh rất gợi ý ác tính.
+
+&emsp;Ba chân gồm khám lâm sàng cho vị trí và tính chất khối, hình ảnh cho kích thước, bờ, vôi hóa và vị trí lấy mẫu, còn mô bệnh học cho bản chất tế bào, độ mô học và thụ thể.
+
+&emsp;Ba chân chỉ khớp khi cả ba cùng giải thích một tổn thương ở cùng vị trí, nên mô học lành ở tổn thương bên cạnh không xóa được khối khám rõ hoặc hình ảnh nghi ngờ.
+
+&emsp;Bẫy trấn an sai là đọc BI-RADS 1 hoặc 2 thành yên tâm tuyệt đối trong khi khối cứng vẫn sờ thấy rõ mà chưa được giải thích.
+
+&emsp;Câu nói mẫu: “Mình chỉ kết luận chắc khi khám, hình ảnh và mô học khớp nhau.”
 
 ### 0.2. BOX ĐỎ — không trấn an, vào đường chẩn đoán khẩn
 
@@ -1087,17 +1120,17 @@ Người bệnh đến vì vú
 
 &emsp;Bài không dạy liều kháng sinh, giảm đau hay nội tiết cụ thể vì lựa chọn thuốc phụ thuộc chẩn đoán, dị ứng, thai kỳ, cho bú và phác đồ cơ sở.
 
-&emsp;Kết quả citation_audit ngày 2026-12-30 trước lượt sửa hậu kiểm này: 10 lượt trích dẫn, 5 đạt, 5 WARN, 0 BLOCK; toàn bộ WARN của lượt đó liệt kê ngay dưới đây, và audit phải chạy lại sau khi thêm tài liệu ACR Lactation, ACR Pregnancy và RCR 2025 ở mục 14 trước khi giao hoặc push.
+&emsp;Kết quả citation_audit vòng hậu kiểm này: 10 lượt trích dẫn, 5 đạt, 5 WARN, 0 BLOCK; toàn bộ WARN liệt kê ngay dưới đây theo lượt trích dẫn trong bài.
 
-&emsp;WARN audit 1 — USPSTF, JAMA 2024, xem §14 mục 1: Q1 kèm nhận định cụ thể theo năm, cần đối chiếu toàn văn khi dùng số chi tiết ngoài abstract.
+&emsp;WARN lượt 1 — USPSTF, JAMA 2024, xem §14 mục 1: Q1 kèm nhận định cụ thể theo năm, cần đối chiếu toàn văn khi dùng số chi tiết ngoài abstract.
 
-&emsp;WARN audit 2 — ACOG Clinical Practice Update, Obstetrics and Gynecology 2025, xem §14 mục 3: Q1 kèm nhận định cụ thể theo năm, chi tiết tuổi bắt đầu ngoài abstract đã gắn nhãn tại chỗ dạy.
+&emsp;WARN lượt 2 — ACOG Clinical Practice Update, Obstetrics and Gynecology 2025, xem §14 mục 3: Q1 kèm nhận định cụ thể theo năm, chi tiết tuổi bắt đầu ngoài abstract đã gắn nhãn tại chỗ dạy.
 
-&emsp;WARN audit 3 — ACR khối vú sờ thấy, Journal of the American College of Radiology 2023, xem §14 mục 4: Q2 kèm nhận định cụ thể theo năm, ngưỡng tuổi đối chiếu abstract và cần bảng biến thể đầy đủ cho tình huống sau hình ảnh đầu tiên.
+&emsp;WARN lượt 4 — ACR khối vú sờ thấy, Journal of the American College of Radiology 2023, xem §14 mục 4: Q2 kèm nhận định cụ thể theo năm, ngưỡng tuổi đối chiếu abstract và cần bảng biến thể đầy đủ cho tình huống sau hình ảnh đầu tiên.
 
-&emsp;WARN audit 4 — ACOG Clinical Practice Update, Obstetrics and Gynecology 2025, xem §14 mục 3, lượt trích dẫn thứ hai trong §14: cùng giới hạn ngoài abstract như WARN audit 2.
+&emsp;WARN lượt 7 — ACOG Clinical Practice Update, Obstetrics and Gynecology 2025, xem §14 mục 3, lượt trích dẫn thứ hai trong §14: cùng giới hạn ngoài abstract như WARN lượt 2.
 
-&emsp;WARN audit 5 — ACR khối vú sờ thấy, Journal of the American College of Radiology 2023, xem §14 mục 4, lượt trích dẫn thứ hai trong §14: cùng giới hạn bảng biến thể như WARN audit 3.
+&emsp;WARN lượt 8 — ACR khối vú sờ thấy, Journal of the American College of Radiology 2023, xem §14 mục 4, lượt trích dẫn thứ hai trong §14: cùng giới hạn bảng biến thể như WARN lượt 4.
 
 ## 14. TÀI LIỆU THAM KHẢO
 

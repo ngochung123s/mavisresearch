@@ -55,6 +55,39 @@
 
 
 &emsp;Mục tiêu là trẻ lấy đủ sữa, mẹ giảm đau và vú mềm dần sau cữ.
+&emsp;Ngậm sâu nghĩa là miệng trẻ ngậm mô vú và một phần quầng vú, cằm chạm hoặc rất gần vú, không chỉ ngậm đầu vú.
+
+
+&emsp;Đau đầu ti kéo dài, đầu ti bị ép bẹp hoặc trẻ mút nhanh mà không nuốt là dấu hiệu cần xem lại tư thế và ngậm bắt trực tiếp.
+
+
+&emsp;Trẻ đủ sữa được đánh giá bằng nhịp mút và nuốt, vú mềm hơn sau cữ, mức tỉnh táo, xu hướng cân nặng, tã và vàng da, không chỉ bằng lượng sữa vắt ra một lần.
+
+
+&emsp;Cương sữa, tắc tia, viêm vú và áp xe là một phổ liên tục; đỏ lan, sốt hoặc khối dao động đổi đường xử trí.
+
+
+&emsp;Tiếp tục cho bú theo nhu cầu khi phù hợp và tránh hút kiệt quá mức, vì hút quá mức có thể làm phù và tăng sản xuất sữa thêm.
+
+
+&emsp;Trước khi dạy tư thế phải kiểm tra an toàn của trẻ và mẹ; dấu hiệu báo động ở trẻ hoặc mẹ đi trước tư vấn thường quy.
+
+
+&emsp;Sau sinh, nhau bong làm progesterone giảm và prolactin kích thích tế bào nang tuyến tạo sữa, nên sữa về là chuyển đổi nội tiết chứ không phải chờ vú căng mới bắt đầu cho bú.
+
+&emsp;Khi trẻ mút hiệu quả, oxytocin làm tế bào cơ biểu mô quanh nang tuyến co lại và đẩy sữa vào ống dẫn, đó là phản xạ xuống sữa.
+
+&emsp;Đau, lo âu và mệt mỏi có thể làm xuống sữa chậm, nên một cữ chảy chậm không tự chứng minh mẹ hết sữa.
+
+&emsp;Cung và cầu nghĩa là sữa được lấy ra đều và hiệu quả thì sản xuất được duy trì, còn sữa ứ lâu trong nang tuyến sẽ ức chế tạo sữa thêm.
+
+&emsp;Ngậm sâu là miệng trẻ ngậm một phần lớn quầng vú, nhất là phía dưới, với cằm chạm hoặc rất gần vú và môi dưới lật ra.
+
+&emsp;Ngậm nông đặt đầu vú gần lợi nên gây đau, bẹp đầu vú và lấy sữa kém, vì vậy sửa ngậm bắt là điều trị nguyên nhân chứ không chỉ bôi thuốc lên đầu vú nứt.
+
+&emsp;Trẻ đủ sữa được đánh giá bằng tổ hợp nhịp mút chậm sâu có tiếng nuốt, vú mềm hơn sau cữ, trẻ tỉnh táo và xu hướng cân, tã ướt, phân cùng vàng da, không bằng riêng lượng sữa vắt ra trong một lần.
+
+&emsp;Câu nói mẫu: “Mình xem bé ngậm và cân bé trước, rồi hẹn kiểm tra lại gần thay vì kết luận thiếu sữa ngay.”
 
 ### BOX ĐỎ — DỪNG TƯ VẤN THƯỜNG QUY, ĐÁNH GIÁ KHẨN
 

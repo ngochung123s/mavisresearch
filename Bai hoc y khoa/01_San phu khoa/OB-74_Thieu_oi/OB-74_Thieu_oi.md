@@ -49,6 +49,18 @@
 
 &emsp;Chỉ khi đã loại trừ các nguyên nhân đi kèm mới dùng mốc sinh của thiểu ối đơn độc.
 
+&emsp;Ối ít làm dây rốn mất lớp đệm, nên cơn co dễ ép dây rốn, gây nhịp giảm biến đổi và làm thai ít dự trữ hồi phục chậm hơn.
+
+
+&emsp;Thiểu ối không tự nó chỉ định mổ lấy thai; quyết định sinh theo nguyên nhân, tuổi thai, tăng trưởng, Doppler, tình trạng thai và bệnh của mẹ.
+
+
+&emsp;Đo lại chỉ có ích khi lần đo đầu chưa chắc kỹ thuật hoặc kết quả đo lại sẽ đổi quyết định; dấu hiệu cấp cứu không chờ đo lại.
+
+
+&emsp;Bẫy hay nhầm là gọi thiểu ối đơn độc khi chưa hỏi rỉ nước, chưa rà thuốc gây giảm nước tiểu thai và chưa xem tăng trưởng cùng bàng quang thai.
+
+
 
 
 &emsp;Câu nói mở đầu với người bệnh: “Nước ối ít là dấu hiệu cần tìm nguyên nhân, chưa tự nó nói phải mổ ngay. Tôi sẽ kiểm tra có vỡ ối không, thai tăng trưởng và dòng máu bánh nhau thế nào, rồi mới quyết định theo dõi hay sinh.”
@@ -1064,7 +1076,7 @@ CTG xấu / nhiễm trùng / nhau bong / bệnh mẹ nặng
 - Số đo, ngưỡng và mốc sinh đối chiếu nguồn guideline và tổng quan ghi ở mục tài liệu; tóm tắt tài liệu viết định tính, không ghi số lâm sàng.
 - Guideline ACOG toàn văn có thể bị giới hạn quyền truy cập; bài không lách paywall và ghi rõ nguồn đã dùng.
 - Ảnh đã soi mắt từng ảnh, caption mô tả nội dung trong khung và điểm dạy; URL trang gốc và file gốc ghi trong images/SOURCES.md.
-- Citation audit: 0 BLOCK, 1 WARN — WARN số 1 ở mục tài liệu số 5 (ACOG vỡ ối trước chuyển dạ, Obstetrics and Gynecology): claim_abstract, nội dung không ghi rõ trong abstract đã lấy được nên bài chỉ bàn định tính, gắn nhãn [NGOÀI ABSTRACT] cho mốc và tần suất ngoài abstract, không dạy số cụ thể từ nguồn này.
+- Citation audit vòng hậu kiểm này: 0 BLOCK, 1 WARN — WARN số 1 là ACOG giám sát thai trước sinh, Obstetrics and Gynecology, xem mục 14 số 1, verdict WARN Q1 kèm nhận định cụ thể cần đối chiếu toàn văn; mục 14 số 5 đã sửa đúng định danh Practice Bulletin vỡ ối trước chuyển dạ và abstract gốc, không còn WARN claim_abstract.
 - Mốc sinh thiểu ối đơn độc và tần suất giám sát nằm trong toàn văn hướng dẫn, abstract không ghi các con số này; bài gắn nhãn [NGOÀI ABSTRACT] ngay tại chỗ dạy ở mục bằng chứng.
 - Bài không ghi số bolus, tốc độ duy trì hay giới hạn tổng lượng truyền ối vì chưa gắn được một SOP cụ thể truy được cho toàn bộ khung; chỉ thực thi theo SOP truyền ối hiện hành của cơ sở và ghi tên hoặc mã SOP.
 - ACOG Clinical Practice Guideline No. 10 và NICE NG229 khác nhau về truyền ối cho hồi sức trong tử cung như đã tách ở mục 4.3 và 5.6; hai nguồn này bổ sung ở lượt hậu kiểm 2026-12-30, chưa vào evidence bundle và chưa chạy lại citation gate trong lượt sửa Markdown này.
@@ -1083,7 +1095,7 @@ CTG xấu / nhiễm trùng / nhau bong / bệnh mẹ nặng
 4. **American College of Obstetricians and Gynecologists** "Fetal Growth Restriction: ACOG Practice Bulletin, Number 227." *Obstetrics and Gynecology.* PMID: 33481528
 &emsp;Tóm tắt định tính: Đánh giá thai chậm tăng trưởng bằng tăng trưởng, Doppler và giám sát, mốc sinh theo mức độ suy bánh nhau.
 
-5. **American College of Obstetricians and Gynecologists** "Prelabor Rupture of Membranes: ACOG Practice Bulletin, Number 217." *Obstetrics and Gynecology.* PMID: 33093409
+5. **American College of Obstetricians and Gynecologists** "Prelabor Rupture of Membranes: ACOG Practice Bulletin, Number 217." *Obstetrics and Gynecology.* PMID: 32080050 — ACOG: https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2020/03/prelabor-rupture-of-membranes
 &emsp;Tóm tắt định tính: Chẩn đoán và xử trí vỡ ối trước chuyển dạ (prelabor rupture of membranes) theo tuổi thai, nhiễm trùng và tình trạng thai.
 
 6. **Hofmeyr GJ, Lawrie TA** "Amnioinfusion for potential or suspected umbilical cord compression in labour." *Cochrane Database of Systematic Reviews.* PMID: 22258939

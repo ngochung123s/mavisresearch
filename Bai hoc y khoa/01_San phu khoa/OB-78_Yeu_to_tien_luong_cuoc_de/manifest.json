@@ -1,6 +1,6 @@
 {
   "lesson": "OB-78",
-  "built_at": "2026-12-30T15:17:55.520983+00:00",
+  "built_at": "2026-12-30T16:08:19.077249Z",
   "records": [
     {
       "id": "pmid:38096556",
@@ -29,7 +29,7 @@
         "vỡ ối"
       ],
       "raw_file": "europepmc_38096556.json",
-      "notes": "abstract_en verbatim from Europe PMC raw"
+      "notes": "Ba excerpt khuyến cáo đối chiếu toàn văn guideline qua trang nhà xuất bản ngày 30/12/2026; abstract không ghi các số này nên bài gắn [NGOÀI ABSTRACT] tại chỗ. Ngưỡng cơn co đủ hơn 200 đơn vị Montevideo trong bài là định nghĩa kèm theo của cùng guideline, đọc cùng lâm sàng. Claim quote lưu trong evidence_bundle.json."
     },
     {
       "id": "pmid:21099592",
@@ -53,7 +53,7 @@
         "giai đoạn hoạt động"
       ],
       "raw_file": "europepmc_21099592.json",
-      "notes": "abstract_en verbatim from Europe PMC raw"
+      "notes": "Excerpt đối chiếu abstract gốc Europe PMC và toàn văn PMC3660040 ngày 30/12/2026; số là ngưỡng chậm vẫn sinh thường, không phải lệnh chờ. Claim quote lưu trong evidence_bundle.json."
     },
     {
       "id": "pmid:30070803",
@@ -77,7 +77,7 @@
         "quyết định chung"
       ],
       "raw_file": "europepmc_30070803.json",
-      "notes": "abstract_en verbatim from Europe PMC raw"
+      "notes": "Excerpt đối chiếu toàn văn WHO 2018 (IRIS 10665/260178, ISBN 9789241550215) ngày 30/12/2026; abstract không ghi mốc 5 cm nên bài gắn [NGOÀI ABSTRACT] tại chỗ. Claim quote lưu trong evidence_bundle.json."
     },
     {
       "id": "pmid:33686760",
@@ -102,7 +102,7 @@
         "đánh giá lại"
       ],
       "raw_file": "europepmc_33686760.json",
-      "notes": "no abstract in Europe PMC record; scope summary from title and WHO form/Bishop components"
+      "notes": "Bài báo không có abstract trong Europe PMC; toàn văn PMC9291293 xác nhận mốc bắt đầu và giới hạn thời gian từng cm, các ngưỡng giờ soi mắt từ số in trên biểu mẫu WHO trong ảnh mục 3.4 của bài ngày 30/12/2026; bài gắn [NGOÀI ABSTRACT]. Claim quote lưu trong evidence_bundle.json."
     },
     {
       "id": "pmid:14199536",

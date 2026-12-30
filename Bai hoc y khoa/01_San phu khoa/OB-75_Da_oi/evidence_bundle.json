@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "created_at": "2026-12-30T15:17:34.322794+00:00",
+  "created_at": "2026-12-30T16:08:19.077249Z",
   "records": {
     "pmid:30048635": {
       "id": "pmid:30048635",
@@ -183,46 +183,6 @@
       "metadata_checked_at": "2026-12-30T15:17:34.322794+00:00",
       "raw_sha256": [
         "f97d43044e61a28cc17cbbbb1451f694d5e971339ced3308d019c98286926831"
-      ]
-    },
-    "pmid:33093409": {
-      "id": "pmid:33093409",
-      "exists": true,
-      "conflicts": [],
-      "identifiers": {
-        "doi": "10.1097/aog.0000000000004142"
-      },
-      "title": "ACOG Practice Bulletin No. 217: Prelabor Rupture of Membranes.",
-      "abstract": "ACOG Practice Bulletin No. 217: Prelabor Rupture of Membranes. is published in Obstetrics and Gynecology; the fetched Europe PMC record contains no abstract text, so this scope summary is grounded only in the fetched title, journal and publication type.\n\n[VI] Bản ghi Europe PMC không có abstract. Phạm vi theo tiêu đề: hướng dẫn thực hành ACOG về vỡ ối trước chuyển dạ, liên quan nhiễm trùng, sinh non và kế hoạch sinh; chi tiết khuyến cáo nằm trong toàn văn chưa đọc từ bản ghi này.",
-      "topics": [
-        "prelabor rupture of membranes",
-        "practice bulletin",
-        "ACOG",
-        "vỡ ối trước chuyển dạ",
-        "vỡ ối",
-        "nhiễm trùng",
-        "sinh non",
-        "kế hoạch sinh"
-      ],
-      "journal": "Obstetrics and Gynecology",
-      "year": 2020,
-      "publication_types": [
-        "Comment",
-        "Journal Article"
-      ],
-      "integrity": {
-        "status": "ok",
-        "checked_at": "2026-12-30T15:17:34.322794+00:00",
-        "corrections": [],
-        "provider": "official_source"
-      },
-      "providers": [
-        "europe_pmc",
-        "manual-vi-summary"
-      ],
-      "metadata_checked_at": "2026-12-30T15:17:34.322794+00:00",
-      "raw_sha256": [
-        "845e7f226480de29749cae940df02c9b396098befcd32355306e27f2df07e7c9"
       ]
     },
     "pmid:21786219": {
@@ -411,6 +371,57 @@
         "document_type": "Practice Guideline",
         "current_version": true
       }
+    },
+    "pmid:32080050": {
+      "id": "pmid:32080050",
+      "exists": true,
+      "conflicts": [],
+      "identifiers": {
+        "doi": "10.1097/aog.0000000000003700"
+      },
+      "title": "Prelabor Rupture of Membranes: ACOG Practice Bulletin, Number 217.",
+      "abstract": "Preterm birth occurs in approximately 10% of all births in the United States and is a major contributor to perinatal morbidity and mortality (). Prelabor rupture of membranes (PROM) that occurs preterm complicates approximately 2-3% of all pregnancies in the United States, representing a significant proportion of preterm births, whereas term PROM occurs in approximately 8% of pregnancies (). The optimal approach to assessment and treatment of women with term and preterm PROM remains challenging. Management decisions depend on gestational age and evaluation of the relative risks of delivery versus the risks (eg, infection, abruptio placentae, and umbilical cord accident) of expectant management when pregnancy is allowed to progress to a later gestational age. The purpose of this document is to review the current understanding of this condition and to provide management guidelines that have been validated by appropriately conducted outcome-based research when available. Additional guidelines on the basis of consensus and expert opinion also are presented. This Practice Bulletin is updated to include information about diagnosis of PROM, expectant management of PROM at term, and timing of delivery for patients with preterm PROM between 34 0/7 weeks of gestation and 36 6/7 weeks of gestation.\n\n[VI] Hướng dẫn thực hành ACOG về vỡ ối trước chuyển dạ: chẩn đoán, xử trí theo tuổi thai, nhiễm trùng, sinh non và kế hoạch sinh, cân bằng nguy cơ sinh sớm với nguy cơ chờ đợi.",
+      "topics": [
+        "prelabor rupture of membranes",
+        "practice bulletin",
+        "ACOG",
+        "vỡ ối trước chuyển dạ",
+        "vỡ ối",
+        "nhiễm trùng",
+        "sinh non",
+        "kế hoạch sinh"
+      ],
+      "journal": "Obstetrics and Gynecology",
+      "year": 2020,
+      "publication_types": [
+        "Practice Guideline",
+        "Journal Article"
+      ],
+      "integrity": {
+        "status": "ok",
+        "checked_at": "2026-12-30T16:08:19.077249Z",
+        "corrections": [],
+        "provider": "official_source"
+      },
+      "providers": [
+        "europe_pmc",
+        "manual-vi-summary"
+      ],
+      "metadata_checked_at": "2026-12-30T16:08:19.077249Z",
+      "raw_sha256": [
+        "1dc88b943287a49e58070bc8ee073419ae392732202696f49965dce7078e248d"
+      ],
+      "official_source": {
+        "authority_verified": true,
+        "document_type": "Practice Guideline",
+        "current_version": true,
+        "url": "https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2020/03/prelabor-rupture-of-membranes"
+      },
+      "notes": "Định danh sửa 30/12/2026: mã cũ là thư bình luận; abstract gốc của đúng Practice Bulletin.",
+      "volume": "135",
+      "issue": "3",
+      "pages": "e80-e97",
+      "citation": "Obstet Gynecol. 2020 Mar;135(3):e80-e97"
     }
   },
   "raw_objects": [
@@ -449,14 +460,6 @@
     {
       "provider": "europe_pmc",
       "retrieved_at": "2026-12-30T15:17:34.322794+00:00",
-      "sha256": "845e7f226480de29749cae940df02c9b396098befcd32355306e27f2df07e7c9",
-      "path": "raw/europepmc_33093409.json",
-      "media_type": "application/json",
-      "license": "public-domain"
-    },
-    {
-      "provider": "europe_pmc",
-      "retrieved_at": "2026-12-30T15:17:34.322794+00:00",
       "sha256": "e21fd97cbd812aa6017f9021027a009118b1a43ba06336e25e90df092aaac1e5",
       "path": "raw/europepmc_21786219.json",
       "media_type": "application/json",
@@ -485,13 +488,21 @@
       "path": "raw/europepmc_25824811.json",
       "media_type": "application/json",
       "license": "public-domain"
+    },
+    {
+      "provider": "europe_pmc",
+      "retrieved_at": "2026-12-30T16:08:19.077249Z",
+      "sha256": "1dc88b943287a49e58070bc8ee073419ae392732202696f49965dce7078e248d",
+      "path": "raw/europepmc_32080050.json",
+      "media_type": "application/json",
+      "license": "metadata-only"
     }
   ],
   "providers": [
     "europe_pmc",
     "manual-vi-summary"
   ],
-  "content_hash": "b153d99fb916bf5aea30351b95fc730a669f8475e290a37898d08323548cf099",
+  "content_hash": "649ac918c6721ecf38f4de6046b5f22aae4041dbfb2b55bdedbd62bcaa5bbd37",
   "supplementary_sources": [
     {
       "id": "smfm-consult-46-ajog-fulltext",
