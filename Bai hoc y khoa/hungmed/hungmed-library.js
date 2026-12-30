@@ -17,20 +17,41 @@ function hmRestorePos(){var raw;try{raw=sessionStorage.getItem('hm_ui_pos');}cat
  var pos;try{pos=JSON.parse(raw);}catch(e){return;}
  var p=new URLSearchParams(location.search);
  if(pos.k!==p.get('k')||pos.bai!==p.get('bai')||Date.now()-pos.ts>120000)return;
- var tries=0;
- var apply=function(){tries++;var vp=hmScrollEl();if(!vp)return;
-  var done=false;
+ /* Single-shot restore: apply once after the right article renders, then
+    clean up every timer/listener. Any reader interaction cancels, so the
+    page never pulls the reader back after they scroll on. */
+ var done=false,timer=null,deadline=Date.now()+4000;
+ function cleanup(){if(timer)clearTimeout(timer);timer=null;
+  window.removeEventListener('wheel',cancel,true);window.removeEventListener('touchmove',cancel,true);
+  window.removeEventListener('keydown',onKey,true);
+  try{sessionStorage.removeItem('hm_ui_pos');}catch(e){}}
+ function cancel(){if(done)return;done=true;cleanup();}
+ function onKey(e){if(['ArrowDown','ArrowUp','PageDown','PageUp','Home','End',' '].indexOf(e.key)>=0)cancel();}
+ window.addEventListener('wheel',cancel,{passive:true,capture:true});
+ window.addEventListener('touchmove',cancel,{passive:true,capture:true});
+ window.addEventListener('keydown',onKey,true);
+ function rendered(){var b=document.getElementById('singleArticleBody')||document.getElementById('mobileArticleBody');
+  return !!(b&&b.textContent.trim().length>200);}
+ function imagesPending(){var b=document.getElementById('singleArticleBody')||document.getElementById('mobileArticleBody');
+  if(!b)return false;var imgs=b.querySelectorAll('img');
+  for(var i=0;i<imgs.length;i++)if(!imgs[i].complete)return true;return false;}
+ function apply(){if(done)return;
+  var q=new URLSearchParams(location.search);
+  if(pos.k!==q.get('k')||pos.bai!==q.get('bai')){cancel();return;}
+  if(!rendered()){if(Date.now()>deadline){cancel();return;}timer=setTimeout(apply,120);return;}
+  /* Let in-article images settle briefly so layout shift does not move the
+     target after the single apply; interaction cancels during the wait. */
+  if(imagesPending()&&Date.now()<deadline-2500){timer=setTimeout(apply,150);return;}
+  var vp=hmScrollEl();if(!vp){cancel();return;}
+  var placed=false;
   if(pos.heading){var hs=document.querySelectorAll('#singleArticleBody h1,#singleArticleBody h2,#singleArticleBody h3,#mobileArticleBody h1,#mobileArticleBody h2,#mobileArticleBody h3');
    for(var i=0;i<hs.length;i++){if(hs[i].textContent.trim().slice(0,120)===pos.heading){
     var vtop=vp===document.scrollingElement?0:vp.getBoundingClientRect().top;
     var delta=hs[i].getBoundingClientRect().top-vtop-(pos.offset||0);
-    if(vp===document.scrollingElement)window.scrollBy(0,delta);else vp.scrollTop+=delta;done=true;break;}}}
-  if(!done&&(vp.scrollHeight>vp.clientHeight||vp===document.scrollingElement)){
-   if(vp===document.scrollingElement)window.scrollTo(0,pos.scroll);else vp.scrollTop=pos.scroll;done=true;}
-  if(tries>=14){try{sessionStorage.removeItem('hm_ui_pos');}catch(e){}return;}
-  setTimeout(apply,tries<4?120:350);};
- setTimeout(apply,60);
- document.addEventListener('load',function(e){if(e.target&&e.target.tagName==='IMG')setTimeout(apply,30);},true);}
+    if(vp===document.scrollingElement)window.scrollBy(0,delta);else vp.scrollTop+=delta;placed=true;break;}}}
+  if(!placed){if(vp===document.scrollingElement)window.scrollTo(0,pos.scroll);else vp.scrollTop=pos.scroll;}
+  done=true;cleanup();}
+ timer=setTimeout(apply,60);}
 function addToggle(){
  var a=document.createElement('a');a.id='hmUiToggle';
  a.href=window.HM_UI_NEXT?window.HM_UI.classicUrl():window.HM_UI.nextUrl();
@@ -40,6 +61,12 @@ function addToggle(){
   try{sessionStorage.setItem('hm_ui_pos',JSON.stringify(hmCapturePos()));}catch(err){}
   location.href=window.HM_UI_NEXT?window.HM_UI.classicUrl():window.HM_UI.nextUrl();});
  document.body.appendChild(a);hmRestorePos();
+ var syncHref=function(){var want=window.HM_UI_NEXT?window.HM_UI.classicUrl():window.HM_UI.nextUrl();
+  if(a.getAttribute('href')!==want)a.setAttribute('href',want);};
+ window.addEventListener('popstate',syncHref);window.addEventListener('hashchange',syncHref);
+ document.addEventListener('click',function(){setTimeout(syncHref,0);setTimeout(syncHref,350);},true);
+ a.addEventListener('focus',syncHref);a.addEventListener('contextmenu',syncHref);
+ setInterval(syncHref,800);
 }
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',addToggle);else addToggle();
 if(!window.HM_UI_NEXT)return;
@@ -100,18 +127,20 @@ var css=document.createElement('style');css.textContent=
 document.head.appendChild(css);
 
 function pins(){try{var p=JSON.parse(localStorage.getItem('hungmed_ui_next_pins')||'[]');return Array.isArray(p)?p.filter(function(x){return SPECS.indexOf(x)>=0;}):[];}catch(e){return[];}}
-window.HM_togglePin=function(spec){var p=pins(),i=p.indexOf(spec);if(i>=0)p.splice(i,1);else p.push(spec);
+window.HM_togglePin=function(spec){
+ var p=pins(),i=p.indexOf(spec),nowPinned;
+ if(i>=0){p.splice(i,1);nowPinned=false;}else{p.push(spec);nowPinned=true;}
  try{localStorage.setItem('hungmed_ui_next_pins',JSON.stringify(p));}catch(e){}
- var inp=document.getElementById('hmSearch'),q=inp?inp.value:'';
- var panel=document.getElementById('hmResults'),panelHtml=panel?panel.innerHTML:'',panelHidden=panel?panel.hidden:true;
- var open=[];document.querySelectorAll('details.hm-group[open]').forEach(function(d){open.push(d.id);});
- var focusId=document.activeElement&&document.activeElement.id;
- if(window.HM_rerenderHome)window.HM_rerenderHome();
- var inp2=document.getElementById('hmSearch');if(inp2&&q){inp2.value=q;}
- var panel2=document.getElementById('hmResults');if(panel2&&panelHtml){panel2.innerHTML=panelHtml;panel2.hidden=panelHidden;}
- open.forEach(function(id){var d=document.getElementById(id);if(d)d.open=true;});
- var btn=document.querySelector('[data-pin="'+spec+'"]');
- if(focusId==='hmSearch'&&inp2)inp2.focus();else if(btn)btn.focus();};
+ /* Update in place only: search query/results, open groups and focus stay. */
+ document.querySelectorAll('[data-pin="'+spec+'"]').forEach(function(btn){
+  btn.setAttribute('aria-pressed',String(nowPinned));
+  if(btn.classList.contains('hm-chip'))btn.textContent=nowPinned?'Bỏ ghim bộ học':'Ghim bộ học';
+  else btn.setAttribute('aria-label',(nowPinned?'Bỏ ghim ':'Ghim ')+spec);});
+ var box=document.getElementById('hmPinnedList');
+ if(box){var ctx=window.HM_ctx;
+  box.innerHTML=p.length?p.map(function(sp){
+   return '<div class="hm-pinrow"><a href="?k='+sp+'&ui=next">'+esc(ctx&&ctx.meta[sp]?ctx.meta[sp].name:sp)+'</a><button class="hm-pin" aria-pressed="true" aria-label="Bỏ ghim '+esc(ctx&&ctx.meta[sp]?ctx.meta[sp].name:sp)+'" data-pin="'+sp+'" onclick="HM_togglePin(\''+sp+'\')">\u{1F4CC}</button></div>';}).join('')
+   :'<p style="padding:14px" class="hm-sub">Chưa ghim bộ nào. Mở một bộ và bấm ghim.</p>';}};
 function lessonHref(spec,id){return '?k='+encodeURIComponent(spec)+'&bai='+encodeURIComponent(id)+'&ui=next';}
 function searchHtml(){return '<section class="hm-search" aria-label="Tra cứu"><input id="hmSearch" type="search" placeholder="Tìm bài, mã bài hoặc từ khóa…" aria-label="Tìm bài, mã bài hoặc từ khóa" autocomplete="off"><div id="hmResults" class="hm-results" hidden></div></section>';}
 function bindSearch(ctx){
@@ -138,7 +167,7 @@ function bindSearch(ctx){
  var panelEl=document.getElementById('hmResults');
  if(panelEl)panelEl.addEventListener('keydown',function(e){if(e.key==='Escape'){panelEl.hidden=true;input.focus();}});
 }
-window.HM_renderHome=function(container,ctx){
+window.HM_renderHome=function(container,ctx){window.HM_ctx=ctx;
  var data=ctx.getData(),total=(data.metadata&&data.metadata.total_all)||SPECS.reduce(function(a,s){return a+ctx.count(s);},0);
  var bm=(typeof bmLoad==='function')?bmLoad():[];
  var resume=bm.length?'<section><h2>Tiếp tục học</h2><a class="hm-resume" href="'+lessonHref(bm[0].spec,bm[0].id)+'"><span class="hm-code">'+esc(bm[0].id)+'</span><strong style="display:block;margin:4px 0">'+esc(bm[0].title)+'</strong><span class="hm-sub">Đọc tiếp từ '+esc(bm[0].pct)+'% · '+esc(bm[0].specName||bm[0].spec)+'</span></a></section>':'';
@@ -155,7 +184,7 @@ window.HM_renderHome=function(container,ctx){
   +'<section style="margin-top:29px;border-top:1px solid var(--border);padding-top:20px"><h2>Thư viện</h2><div class="hm-libcols">'+cols+'</div></section></div>';
  bindSearch(ctx);
 };
-window.HM_renderCatalog=function(container,ctx,spec,openGroup){
+window.HM_renderCatalog=function(container,ctx,spec,openGroup){window.HM_ctx=ctx;
  var pool=ctx.getData()[spec]||[],groups=spec==='ogs'?OGS_GROUPS:SAN_GROUPS,meta=ctx.meta[spec],p=pins();
  var by={};pool.forEach(function(l){var g=window.HM_groupOf(spec,l);(by[g]=by[g]||[]).push(l);});
  var assigned=Object.keys(by).reduce(function(a,k){return a+by[k].length;},0);
@@ -177,7 +206,8 @@ window.HM_renderCatalog=function(container,ctx,spec,openGroup){
 function hmOpenGroup(g){var el=document.getElementById('group-'+g);if(!el)return false;el.open=true;el.scrollIntoView({block:'nearest'});return true;}
 document.addEventListener('click',function(e){var a=e.target.closest?e.target.closest('a[data-group]'):null;if(!a)return;
  var g=a.getAttribute('data-group');
- if(hmOpenGroup(g)){e.preventDefault();try{history.pushState(null,'',location.pathname+location.search+'#'+g);}catch(err){}}});
+ if(document.getElementById('group-'+g)){e.preventDefault();hmOpenGroup(g);
+  if(location.hash!=='#'+g){try{history.pushState(null,'',location.pathname+location.search+'#'+g);}catch(err){}}}});
 window.addEventListener('hashchange',function(){hmOpenGroup(location.hash.slice(1));});
 window.addEventListener('popstate',function(){hmOpenGroup(location.hash.slice(1));});
 /* OGS-00 generated index from real data, 19 links, no self-link. */
