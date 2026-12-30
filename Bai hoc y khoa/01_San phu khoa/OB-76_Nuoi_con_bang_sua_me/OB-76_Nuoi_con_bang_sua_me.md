@@ -510,11 +510,11 @@
 
 &emsp;Cephalexin phủ rộng hơn gồm cả trực khuẩn Gram âm và không cần uống tách bữa ăn; nơi không có dicloxacillin, cloxacillin là lựa chọn thay thế nhưng sinh khả dụng đường uống biến thiên hơn.
 
-&emsp;Hàng hai theo ABM là clindamycin 300 mg uống 4 lần mỗi ngày trong 10 đến 14 ngày, hoặc trimethoprim-sulfamethoxazole dạng DS 160/800 mg uống 2 lần mỗi ngày trong 10 đến 14 ngày.
+&emsp;Hàng hai theo ABM là clindamycin 300 mg uống 4 lần mỗi ngày trong 10 đến 14 ngày, hoặc trimethoprim-sulfamethoxazole dạng DS 160/800 mg uống 2 lần mỗi ngày trong 10 đến 14 ngày, với điều kiện chọn thuốc theo tình trạng trẻ ở cảnh báo ngay dưới đây.
 
 &emsp;Dị ứng penicillin phải hỏi rõ kiểu phản ứng: dị ứng nặng hoặc phản vệ với penicillin thì không tự thay bằng cephalexin, mà chọn hàng hai và hỏi chuyên khoa, dược lâm sàng theo phác đồ cơ sở.
 
-&emsp;Trimethoprim-sulfamethoxazole không dùng cho mẹ của trẻ thiếu men G6PD, và thận trọng khi trẻ sinh non, trẻ vàng da, nhất là trẻ dưới 30 ngày tuổi.
+&emsp;Trimethoprim-sulfamethoxazole tránh dùng cho mẹ của trẻ thiếu men G6PD; khi trẻ sinh non, trẻ vàng da hoặc trẻ đang bệnh, đang stress, nhất là trẻ dưới 30 ngày tuổi, ưu tiên thuốc thay thế theo LactMed chứ không chỉ ghi “thận trọng” rồi vẫn kê như thường, và chỉ cân nhắc dùng khi không có lựa chọn phù hợp sau hội chẩn nhi và dược lâm sàng.
 
 &emsp;Nghi MRSA khi không cải thiện sau 48 giờ kháng sinh hàng đầu, viêm tái phát, mẹ là nhân viên y tế ở nơi MRSA lưu hành cao hoặc trẻ suy giảm miễn dịch đang nằm hồi sức sơ sinh.
 
@@ -609,7 +609,7 @@ Bước đúng là gì?
 | Trẻ galactosemia cổ điển | Không bú sữa mẹ, chuyển chuyên khoa chuyển hóa và dinh dưỡng |
 | Mẹ nhiễm HTLV-1 hoặc HTLV-2 | Không cho bú theo khuyến cáo CDC, tư vấn chuyên khoa |
 | Brucellosis chưa điều trị | Tạm ngừng bú và sữa vắt cho đến khi điều trị đủ theo chuyên khoa |
-| Herpes simplex có tổn thương trên vú | Không bú bên có tổn thương, che phủ, có thể bú bên lành nếu không chạm tổn thương |
+| Herpes simplex có tổn thương trên vú | Không cho bú trực tiếp bên tổn thương và không cho uống sữa vắt từ bên tổn thương; có thể vắt bên tổn thương để duy trì nguồn sữa nhưng bỏ sữa đó đến khi tổn thương lành; bên lành có thể bú hoặc vắt cho uống khi che kín tổn thương bên bệnh và vệ sinh tay, dụng cụ theo CDC |
 | Lao hoạt động chưa điều trị | Tạm cách ly bú trực tiếp theo chuyên khoa, sữa vắt có thể dùng khi được hướng dẫn |
 | Mẹ sốt, cảm, tiêu chảy thông thường | Thường tiếp tục bú, rửa tay, đeo khẩu trang khi bệnh hô hấp |
 | Viêm vú, áp xe đã dẫn lưu | Thường tiếp tục bú, không tự ngừng |
@@ -619,6 +619,7 @@ Bước đúng là gì?
 | Mẹ ăn uống chưa hoàn hảo | Sữa vẫn có giá trị, tư vấn dinh dưỡng thay vì cấm bú |
 
 
+&emsp;Cầm tay HSV trên vú theo CDC: che kín hoàn toàn tổn thương bên bệnh trước khi bế trẻ hoặc cho bú bên lành, rửa tay trước khi chạm trẻ và trước khi vắt sữa, vệ sinh kỹ dụng cụ vắt và trữ sữa, ghi nhãn riêng sữa bên lành; sữa vắt từ bên tổn thương phải bỏ, không trữ để dùng sau, và chỉ cho bú hoặc dùng sữa vắt bên đó trở lại khi tổn thương đã lành, hỏi nhân viên y tế xác nhận nếu chưa chắc đã lành.
 
 ### 5.9. Thuốc khi cho bú
 
@@ -696,7 +697,7 @@ Bước đúng là gì?
 ### 5.13. Cầm tay tra thuốc khi cho bú — không cấm bú mặc định
 
 &emsp;Bước một: ghi đúng tên thuốc, liều mẹ đang dùng, thời điểm uống và tuổi, cân nặng, tình trạng sinh non hay bệnh của trẻ.
-&emsp;Bước hai: tra nguồn chuyên dụng như LactMed cho từng thuốc, không suy từ nhóm thuốc chung chung.
+&emsp;Bước hai: tra nguồn chuyên dụng như LactMed cho từng thuốc, không suy từ nhóm thuốc chung chung; tình trạng trẻ như sinh non, vàng da, đang bệnh hoặc thiếu men G6PD có thể đổi lựa chọn thuốc, như với trimethoprim-sulfamethoxazole.
 &emsp;Bước ba: cân nhắc thuốc thay thế an toàn hơn, thời điểm uống so với cữ bú và dấu hiệu cần theo dõi ở trẻ.
 &emsp;Bước bốn: chỉ tạm ngừng bú khi nguồn tra cứu hoặc chuyên khoa nói rõ, đồng thời lập kế hoạch vắt sữa duy trì nguồn sữa trong thời gian ngừng.
 
@@ -834,7 +835,7 @@ Mẹ hoặc trẻ có vấn đề khi bú
 | Viêm nhiễm khuẩn | Dicloxacillin 500 mg 4 lần/ngày hoặc cephalexin 500 mg 4 lần/ngày, 10 đến 14 ngày, tiếp tục bú | Không cải thiện sau 48 giờ: nuôi cấy sữa, nghĩ MRSA, siêu âm phlegmon, áp xe |
 | Sữa phòng 4 giờ, lạnh 4 ngày, đông 6 đến 12 tháng | Ghi nhãn, để trong tủ, không rã đông vi sóng | Quá hạn, mùi chua bất thường, trẻ sinh non bệnh nặng |
 
-&emsp;Liều kháng sinh trên là liều ABM cho viêm vú nhiễm khuẩn ở người cho bú; vẫn phải cá thể hóa theo dị ứng, bệnh kèm, kháng sinh đồ địa phương và phác đồ cơ sở, nhất là khi đổi sang hàng hai clindamycin hoặc trimethoprim-sulfamethoxazole.
+&emsp;Liều kháng sinh trên là liều ABM cho viêm vú nhiễm khuẩn ở người cho bú; vẫn phải cá thể hóa theo dị ứng, bệnh kèm, kháng sinh đồ địa phương và phác đồ cơ sở, nhất là khi đổi sang hàng hai clindamycin hoặc trimethoprim-sulfamethoxazole; tránh trimethoprim-sulfamethoxazole khi trẻ thiếu men G6PD và ưu tiên thuốc thay thế khi trẻ sinh non, vàng da hoặc đang bệnh theo LactMed.
 
 &emsp;Không chép liều từ bài học thành đơn thuốc khi chưa khám.
 
@@ -995,7 +996,7 @@ Mẹ hoặc trẻ có vấn đề khi bú
 Áp xe cần siêu âm và dẫn lưu, kháng sinh không thay dẫn lưu.
 
 8. Sụt cân nhiều, ít tã, li bì và vàng da dấu báo cần đánh giá nhi và bilirubin.
-9. Chống chỉ định thật ít, thuốc phải tra từng loại trước khi ngừng bú.
+9. Chống chỉ định thật ít, thuốc phải tra từng loại trước khi ngừng bú; herpes simplex trên vú thì không bú trực tiếp và không dùng sữa vắt bên tổn thương, bỏ sữa bên đó đến khi lành, bên lành bú hoặc vắt khi che kín tổn thương và vệ sinh tay, dụng cụ.
 10. Trữ sữa đúng thời gian, ghi nhãn và HIV cần hội chẩn cá thể, bảo mật.
 
 ### 12.1. Checklist trước khi mẹ rời phòng khám
@@ -1039,7 +1040,9 @@ Mẹ hoặc trẻ có vấn đề khi bú
 
 &emsp;Abstract của ABM trong evidence bundle chỉ nêu phạm vi giao thức, chi tiết liều nằm ngoài abstract và đã ghi rõ tại chỗ dạy ở mục 5.4 và bảng mục 8.
 
-&emsp;Giới hạn trữ sữa và chống chỉ định: thời gian trữ sữa và chống chỉ định theo CDC cho trẻ đủ tháng khỏe mạnh tại Hoa Kỳ.
+&emsp;Giới hạn trữ sữa và chống chỉ định: thời gian trữ sữa và chống chỉ định theo CDC cho trẻ đủ tháng khỏe mạnh tại Hoa Kỳ; riêng herpes simplex trên vú theo hướng dẫn CDC về HSV và cho bú, quyết định bú lại bên tổn thương dựa trên tổn thương đã lành hay chưa.
+
+&emsp;Giới hạn thuốc: cảnh báo trimethoprim-sulfamethoxazole theo LactMed cho tình trạng trẻ sinh non, vàng da, đang bệnh hoặc thiếu men G6PD; lựa chọn cuối vẫn cần đối chiếu kháng sinh đồ, dị ứng và hội chẩn nhi, dược lâm sàng khi trẻ thuộc nhóm nguy cơ.
 
 &emsp;Trẻ sinh non, bệnh nặng hoặc suy giảm miễn dịch có thể cần quy tắc chặt hơn của khoa nhi.
 
@@ -1061,4 +1064,6 @@ Mẹ hoặc trẻ có vấn đề khi bú
 4. Meek JY, Noble L, American Academy of Pediatrics. Breastfeeding and the Use of Human Milk. Pediatrics, 2022. PMID: 35921640 — Tóm tắt: ủng hộ bú mẹ hoàn toàn giai đoạn đầu và tiếp tục cùng ăn bổ sung.
 5. Kemper AR và cộng sự, American Academy of Pediatrics. Management of Hyperbilirubinemia in the Newborn Infant. Pediatrics, 2022. PMID: 35927462 — Tóm tắt: đánh giá vàng da sơ sinh theo tuổi, nguy cơ và bilirubin để quyết định điều trị.
 6. World Health Organization và UNICEF. Infant and young child feeding. Tài liệu hướng dẫn hiện hành — Tóm tắt: bú sớm, bú hoàn toàn giai đoạn đầu và tiếp tục cùng ăn bổ sung.
-7. Centers for Disease Control and Prevention. Breast Milk Storage and Preparation; Contraindications to Breastfeeding. Tài liệu hiện hành — Tóm tắt: thời gian trữ sữa, chống chỉ định và tình huống tạm ngừng bú.
+7. Centers for Disease Control and Prevention. Herpes Simplex Virus and Breastfeeding. Hướng dẫn hiện hành — Tóm tắt: tổn thương herpes trên vú thì tạm ngừng bú bên tổn thương, không cho uống và bỏ sữa vắt từ bên đó đến khi lành, bên lành có thể bú hoặc dùng sữa vắt khi che kín tổn thương và vệ sinh tay, dụng cụ.
+8. Drugs and Lactation Database (LactMed). Trimethoprim-Sulfamethoxazole. Tài liệu tra cứu hiện hành — Tóm tắt: cân nhắc thuốc thay thế khi trẻ sinh non, vàng da hoặc đang bệnh và tránh khi trẻ thiếu men G6PD.
+9. Centers for Disease Control and Prevention. Breast Milk Storage and Preparation; Contraindications to Breastfeeding. Tài liệu hiện hành — Tóm tắt: thời gian trữ sữa, chống chỉ định và tình huống tạm ngừng bú.

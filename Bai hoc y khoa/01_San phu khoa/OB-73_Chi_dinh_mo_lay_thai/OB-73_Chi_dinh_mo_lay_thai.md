@@ -82,7 +82,7 @@
 
 &emsp;Đe dọa trực tiếp tính mạng mẹ hoặc thai là phân loại 1 theo NICE NG192.
 
-&emsp;Ví dụ trong box đỏ này gồm vỡ tử cung, nhau bong non nặng, sa dây rốn và nhịp tim thai chậm kéo dài không hồi phục.
+&emsp;Ví dụ trong box đỏ này gồm vỡ tử cung, nhau bong non nặng, sa dây rốn kèm CTG nghi ngờ hoặc bệnh lý, và nhịp tim thai chậm kéo dài không hồi phục; sa dây rốn mà CTG còn bình thường không tự động là phân loại 1, xem cách gán độ ở mục 1.2.
 
 &emsp;Hành động trong box đỏ chạy song song: gọi bác sĩ cấp cao, gây mê, phòng mổ và sơ sinh.
 
@@ -98,13 +98,13 @@
 
 ### 1.1. Phân loại theo chỉ định
 
-&emsp;Nhóm 1, đường sinh bị chặn hoặc không an toàn về cơ học: nhau tiền đạo che lỗ trong, nhau cài răng lược nghi ngờ kèm nhau tiền đạo, ngôi ngang hoặc ngôi chếch khi chuyển dạ, sa dây rốn không đẩy lên được, khối u tiền đạo chặn đường sinh, khung chậu biến dạng nặng.
+&emsp;Nhóm 1, đường sinh bị chặn hoặc không an toàn về cơ học: nhau tiền đạo che lỗ trong, nghi nhau cài răng lược (không cần có đủ nhau tiền đạo mới được nghi), ngôi ngang hoặc ngôi chếch khi chuyển dạ, sa dây rốn (không thử đẩy dây rốn trở lại; nâng phần trình diện để giảm chèn ép, gọi cấp cứu và sinh theo đường nhanh an toàn), khối u tiền đạo chặn đường sinh, khung chậu biến dạng nặng.
 
 &emsp;Nhóm 2, thai không chịu được chuyển dạ hoặc đang nguy: suy thai cấp, nhịp tim thai bất thường không hồi phục, nhau bong non nặng, vỡ tử cung, thai chậm tăng trưởng nặng kèm Doppler bất thường khi khởi phát chuyển dạ không an toàn.
 
-&emsp;Nhóm 3, chuyển dạ không tiến triển đủ tiêu chuẩn hoặc khởi phát thất bại: đình trệ giai đoạn hoạt động, giai đoạn 2 kéo dài theo định nghĩa OB-78, khởi phát thất bại sau làm mềm cổ tử cung và tăng co đủ theo OB-44.
+&emsp;Nhóm 3, chuyển dạ không tiến triển đủ tiêu chuẩn hoặc khởi phát thất bại: đình trệ giai đoạn hoạt động hoặc đình trệ giai đoạn 2 đã xác lập theo OB-78, khởi phát thất bại sau làm mềm cổ tử cung và tăng co đủ theo OB-44. Riêng giai đoạn 2 kéo dài chỉ là mốc buộc đánh giá lại, chưa tự nó là đình trệ đã xác lập và chưa tự nó là chỉ định mổ vì đình trệ.
 
-&emsp;Xếp rõ: đình trệ thuộc nhóm 3, không xếp vào nhóm 5 tương đối chung chung, và chưa đủ tiêu chuẩn đình trệ ở OB-78 thì chưa có chỉ định mổ vì đình trệ.
+&emsp;Xếp rõ: đình trệ đã xác lập thuộc nhóm 3, không xếp vào nhóm 5 tương đối chung chung; giai đoạn 2 kéo dài thì đánh giá lại mẹ, thai, cơn co, độ lọt và xoay, nỗ lực rặn và khả năng sinh hỗ trợ theo OB-78, chưa đủ tiêu chuẩn đình trệ đã xác lập thì chưa có chỉ định mổ vì đình trệ.
 
 &emsp;Mức khẩn của nhóm 3 gán riêng theo tình trạng mẹ và thai: thường phân loại 2 khi mẹ hoặc thai đã bị ảnh hưởng, phân loại 3 khi chưa bị ảnh hưởng nhưng cần sinh sớm, nâng phân loại 1 nếu xuất hiện đe dọa trực tiếp tính mạng.
 
@@ -155,11 +155,11 @@
 
 ### 1.2. Phân loại khẩn 1 đến 4 theo NICE NG192
 
-&emsp;Phân loại 1: đe dọa trực tiếp tính mạng mẹ hoặc thai, ví dụ vỡ tử cung, nhau bong non nặng, sa dây rốn, nhịp chậm kéo dài không hồi phục.
+&emsp;Phân loại 1: đe dọa trực tiếp tính mạng mẹ hoặc thai, ví dụ vỡ tử cung, nhau bong non nặng, sa dây rốn kèm CTG nghi ngờ hoặc bệnh lý, nhịp chậm kéo dài không hồi phục.
 
 &emsp;NICE NG192 yêu cầu mổ càng sớm càng tốt, trong đa số tình huống sinh trong 30 phút từ lúc quyết định.
 
-&emsp;Phân loại 2: mẹ hoặc thai bị ảnh hưởng nhưng chưa đe dọa trực tiếp tính mạng, ví dụ suy thai chưa hồi phục hoàn toàn sau hồi sức trong tử cung, chuyển dạ đình trệ kèm dấu hiệu thai kém dung nạp.
+&emsp;Phân loại 2: mẹ hoặc thai bị ảnh hưởng nhưng chưa đe dọa trực tiếp tính mạng, ví dụ suy thai chưa hồi phục hoàn toàn sau hồi sức trong tử cung nhưng dao động nội tại còn và chưa có dấu đe dọa tức thì, chuyển dạ đình trệ kèm dấu hiệu thai kém dung nạp, hoặc sa dây rốn mà CTG còn bình thường theo RCOG Green-top Guideline No. 50 và OB-75 với theo dõi tim thai liên tục. Không dạy giảm muộn lặp lại mặc định là phân loại 2: mất dao động, nhịp chậm kéo dài không hồi phục hoặc dấu nghi vỡ tử cung thì nâng phân loại 1 ngay; sa dây rốn CTG bình thường cũng đổi phân loại 1 ngay khi CTG xấu đi.
 
 &emsp;NICE NG192 yêu cầu mổ càng sớm càng tốt, trong đa số tình huống sinh trong 75 phút từ lúc quyết định.
 
@@ -282,7 +282,7 @@
 &emsp;Điểm dừng cầm tay: thấy ra máu và chưa rõ vị trí nhau thì dừng khám trong, gọi cấp cao và siêu âm.
 
 
-&emsp;Phân biệt nghi nhau cài răng lược: chỉ nghi khi nhau tiền đạo hoặc nhau bám thấp kèm sẹo mổ cũ và có dấu hiệu siêu âm chuyên sâu như mất vùng sáng sau nhau, hốc mạch trong nhau, gián đoạn thành bàng quang, tăng mạch tử cung và bàng quang, khi đó chuyển siêu âm chuyên sâu và trung tâm có máu, hồi sức, phẫu thuật viên, không kết luận từ tăng mạch đơn thuần như ô d.
+&emsp;Đánh giá nhau cài răng lược (placenta accreta spectrum, PAS) bắt đầu từ nguy cơ lâm sàng, không đòi có đủ bộ nhau tiền đạo hoặc bám thấp, sẹo tử cung và dấu siêu âm mới được nghi: sẹo mổ lấy thai hoặc phẫu thuật tử cung cũ, nhau tiền đạo hoặc bám thấp và các yếu tố nguy cơ lâm sàng khác đều phải cân nhắc cùng nhau theo ACOG/SMFM Obstetric Care Consensus No. 7 (xem §14, mục 7). Nguy cơ cao thì chỉ định siêu âm chuyên sâu và chuyển hoặc hội chẩn trung tâm có máu, hồi sức và phẫu thuật viên phù hợp, kể cả khi chưa thấy đủ dấu siêu âm. Dấu siêu âm như mất vùng sáng sau nhau, hốc mạch trong nhau, gián đoạn thành bàng quang, tăng mạch tử cung và bàng quang hỗ trợ nghi ngờ, nhưng siêu âm âm tính hoặc không thấy dấu không loại được PAS và không xóa kế hoạch theo nguy cơ lâm sàng. Ngược lại, không kết luận PAS từ tăng mạch đơn thuần như ô d.
 
 ### 2.2. Chuỗi cơ chế 2: thai hết dự trữ oxy và đình trệ
 
@@ -372,11 +372,11 @@
 
 &emsp;Nếu nghi nhau tiền đạo, tay dừng trước khi khám âm đạo và chuyển sang siêu âm vị trí nhau.
 
-&emsp;Nếu sa dây rốn, một tay nâng phần thai trình diện để giảm chèn ép dây rốn trong lúc gọi ê kíp, theo phác đồ cấp cứu của cơ sở.
+&emsp;Nếu sa dây rốn, không thử đẩy dây rốn trở lại vào tử cung và hạn chế sờ nắn dây; một tay nâng phần thai trình diện để giảm chèn ép dây rốn, đồng thời gọi cấp cứu sản khoa và chọn đường sinh nhanh an toàn theo RCOG Green-top Guideline No. 50 và OB-75, thường là mổ lấy thai, sinh âm đạo hỗ trợ chỉ khi cổ tử cung mở hết, phần trình diện thấp và chắc chắn sinh nhanh hơn mổ an toàn.
 
 &emsp;Tay nâng không rút ra cho tới khi ê kíp mổ sẵn sàng tiếp nhận, trừ khi có chỉ đạo khác của bác sĩ cấp cao.
 
-&emsp;Câu nói với mẹ lúc đó: "Dây rốn đang bị chèn ép, em giữ tay nâng để con đỡ bị ép, ê kíp đang chuẩn bị mổ ngay cho chị."
+&emsp;Câu nói với mẹ lúc đó: "Dây rốn đang bị chèn ép, em giữ tay nâng phần trình diện để con đỡ bị ép, em không đẩy dây rốn vào lại, ê kíp đang chuẩn bị sinh theo đường nhanh và an toàn nhất cho chị."
 
 &emsp;Điểm dừng gọi hỗ trợ: phân loại 1, chảy máu nhiều, nghi vỡ tử cung, nghi nhau cài răng lược, hoặc mẹ có bệnh nặng kèm theo.
 
@@ -410,13 +410,13 @@
 
 ![Ba hình thai ngôi mông với tư thế chân khác nhau, mông trình diện trước đầu — điểm dạy: loại ngôi mông và tư thế chân ảnh hưởng nguy cơ sa dây rốn và kẹt đầu sau, cần tư vấn xoay thai ngoài và cách sinh theo OB-48; nguồn ảnh tạp chí Cureus](images/04_breech_types.jpg)
 
-&emsp;Ngôi mông mời xoay thai ngoài từ 36+0 tuần ở con so và từ 37+0 tuần ở con rạ theo NICE NG192 và RCOG Green-top Guideline No. 20a (xem §14, mục 6) nếu không chống chỉ định, vẫn mông thì tư vấn mổ chủ động so với sinh mông tại đơn vị có kinh nghiệm, đa thai quyết định theo ngôi thai thứ nhất và bệnh kèm, không mổ chỉ vì song thai.
+&emsp;Ngôi mông: NICE NG192 §1.2.2 mời xoay thai ngoài cho thai đơn ngôi mông không biến chứng từ sau 36+0 tuần, không tách con so và con rạ; RCOG Green-top Guideline No. 20a thường mời từ 37+0 tuần, riêng con so có thể từ 36+0 tuần (xem §14, mục 6) — hai nguồn khác mốc, phải ghi rõ đang theo nguồn nào và phác đồ cơ sở, không gán chung hai nguồn cho một mốc; nếu không chống chỉ định thì mời xoay thai ngoài theo mốc của nguồn cơ sở đang theo, vẫn mông thì tư vấn mổ chủ động so với sinh mông tại đơn vị có kinh nghiệm, đa thai quyết định theo ngôi thai thứ nhất và bệnh kèm, không mổ chỉ vì song thai.
 
 &emsp;Trình tự cầm tay với ngôi mông đủ tháng như sau.
 
 &emsp;Bước một: xác nhận ngôi bằng khám và siêu âm, đồng thời xem vị trí nhau và nước ối.
 
-&emsp;Bước hai: kiểm tra mốc tuổi thai theo con so hay con rạ để mời xoay thai ngoài đúng lúc.
+&emsp;Bước hai: kiểm tra tuổi thai và nguồn mốc đang theo để mời xoay thai ngoài đúng lúc — NICE NG192 §1.2.2 từ sau 36+0 tuần cho thai đơn ngôi mông không biến chứng, không tách con so và con rạ; RCOG Green-top Guideline No. 20a thường từ 37+0 tuần, con so có thể từ 36+0 tuần.
 
 &emsp;Bước ba: sàng lọc chống chỉ định xoay thai ngoài theo OB-48.
 
@@ -428,7 +428,7 @@
 
 &emsp;Bẫy: hẹn mổ ngôi mông ngay khi phát hiện mà chưa mời xoay thai ngoài.
 
-&emsp;Bẫy khác: hẹn xoay thai ngoài chung một mốc tuổi thai cho cả con so và con rạ.
+&emsp;Bẫy khác: gán chung NICE NG192 và RCOG Green-top Guideline No. 20a cho mốc con so 36+0 và con rạ 37+0 tuần, trong khi mốc tách con so và con rạ là của RCOG, còn NICE NG192 §1.2.2 không tách như vậy.
 
 &emsp;Với đa thai, câu hỏi đầu tiên là ngôi của thai thứ nhất.
 
@@ -474,7 +474,7 @@
 
 &emsp;Không mổ chủ động thường quy trước 39 tuần vì tăng bệnh hô hấp sơ sinh.
 
-&emsp;Mời xoay thai ngoài cho ngôi mông đơn thai không biến chứng từ 36+0 tuần ở con so và từ 37+0 tuần ở con rạ, theo NICE NG192 và RCOG Green-top Guideline No. 20a (xem §14, mục 6).
+&emsp;NICE NG192 §1.2.2 mời xoay thai ngoài cho thai đơn ngôi mông không biến chứng từ sau 36+0 tuần, không tách con so và con rạ; RCOG Green-top Guideline No. 20a thường mời từ 37+0 tuần, riêng con so có thể từ 36+0 tuần (xem §14, mục 6) — hai nguồn khác mốc, phải ghi rõ đang theo nguồn nào và phác đồ cơ sở, không gán chung hai nguồn cho một mốc.
 
 &emsp;Yêu cầu của mẹ: tìm hiểu lý do, tư vấn lợi ích nguy cơ so với sinh âm đạo, mời gặp hộ sinh trưởng hoặc bác sĩ sản cấp cao, mời hỗ trợ sức khỏe tâm thần chu sinh khi sợ sinh nặng, sau tư vấn đầy đủ mà mẹ vẫn yêu cầu thì ủng hộ lựa chọn và mổ trong đơn vị sản khoa của mẹ.
 
@@ -486,7 +486,7 @@
 
 &emsp;Mổ chủ động ghi kèm mốc thường từ 39 tuần.
 
-&emsp;Ngôi mông ghi kèm mốc xoay thai ngoài theo con so và con rạ.
+&emsp;Ngôi mông ghi kèm nguồn mốc xoay thai ngoài đang theo, tách rõ NICE NG192 §1.2.2 với RCOG Green-top Guideline No. 20a.
 
 &emsp;Yêu cầu của mẹ ghi kèm quy trình tư vấn, không ghi tắt thành "mẹ xin mổ".
 
@@ -539,7 +539,7 @@
 
 ### 5.1. Quyết định và gọi ê kíp, cầm tay từng phút
 
-&emsp;Nói quyết định thành tiếng rõ ràng: "Mổ phân loại 1 vì sa dây rốn, giờ quyết định là bây giờ, gọi gây mê, phòng mổ, sơ sinh, người phụ mổ."
+&emsp;Nói quyết định thành tiếng rõ ràng, ví dụ: "Mổ phân loại 1 vì sa dây rốn kèm CTG bệnh lý, tay đang nâng phần trình diện, không đẩy dây rốn vào lại, giờ quyết định là bây giờ, gọi gây mê, phòng mổ, sơ sinh, người phụ mổ."
 
 &emsp;Câu nói với sản phụ ở phân loại 1: "Tim thai đang chậm và không hồi phục, cách an toàn nhất là mổ ngay, em sẽ giải thích tiếp trong lúc ê kíp chuẩn bị, chị đồng ý mổ chứ ạ."
 
@@ -733,7 +733,7 @@
 **Nhánh dừng của lưu đồ:**
 
 - Phân loại 1 không chờ đủ xét nghiệm, không chờ người nhà đến mới chuẩn bị.
-- Nghi nhau cài răng lược dừng ở tuyến không đủ máu, hồi sức, phẫu thuật viên, chuyển tuyến có kế hoạch khi chưa cấp cứu.
+- Nghi nhau cài răng lược hoặc nguy cơ lâm sàng cao dù siêu âm chưa thấy dấu dừng ở tuyến không đủ máu, hồi sức, phẫu thuật viên, chuyển tuyến có kế hoạch khi chưa cấp cứu; siêu âm âm tính không loại được PAS.
 - Yêu cầu của mẹ chưa tư vấn đủ thì chưa hẹn mổ, đi nhánh tư vấn ở mục 5.4.
 
 ### 6.1. Đi thử lưu đồ bằng ba tình huống miệng
@@ -742,11 +742,11 @@
 
 &emsp;Câu hỏi đầu lưu đồ trả lời có đe dọa trực tiếp tính mạng thai.
 
-&emsp;Kết luận là phân loại 1, gọi ê kíp, hồi sức song song, sinh đa số trong 30 phút theo NICE NG192.
+&emsp;Kết luận là phân loại 1, không đẩy dây rốn vào lại, tay nâng phần trình diện, gọi ê kíp, hồi sức song song, sinh theo đường nhanh an toàn, đa số trong 30 phút theo NICE NG192.
 
-&emsp;Tình huống thứ hai: đình trệ đủ tiêu chuẩn OB-78, tim thai giảm muộn lặp lại, hồi sức cải thiện một phần.
+&emsp;Tình huống thứ hai: đình trệ đã xác lập đủ tiêu chuẩn OB-78, tim thai giảm muộn lặp lại nhưng dao động nội tại còn, không nhịp chậm kéo dài, mẹ huyết động ổn và không dấu nghi vỡ tử cung, hồi sức cải thiện một phần.
 
-&emsp;Câu hỏi đầu trả lời chưa đe dọa trực tiếp, câu hỏi thứ hai trả lời thai đã bị ảnh hưởng.
+&emsp;Câu hỏi đầu trả lời chưa đe dọa trực tiếp vì dao động nội tại còn và chưa có dấu đe dọa tức thì, câu hỏi thứ hai trả lời thai đã bị ảnh hưởng; nếu dao động mất, nhịp chậm kéo dài không hồi phục hoặc nghi vỡ tử cung thì nhánh đổi thành phân loại 1 ngay.
 
 &emsp;Kết luận là phân loại 2, chuẩn bị mổ, sinh đa số trong 75 phút theo NICE NG192.
 
@@ -764,7 +764,7 @@
 
 &emsp;Khi kết luận xong, nói đủ chỉ định, phân loại và giờ quyết định trong một câu.
 
-&emsp;Câu mẫu tình huống một: "Mổ phân loại 1 vì sa dây rốn, giờ quyết định là bây giờ."
+&emsp;Câu mẫu tình huống một: "Mổ phân loại 1 vì sa dây rốn kèm nhịp thai chậm không hồi phục, tay nâng phần trình diện, không đẩy dây rốn vào lại, giờ quyết định là bây giờ."
 
 &emsp;Câu mẫu tình huống hai: "Mổ phân loại 2 vì đình trệ đủ tiêu chuẩn kèm thai bị ảnh hưởng, giờ quyết định là bây giờ."
 
@@ -798,7 +798,7 @@
   - *Điểm dừng:* ghi giờ đánh giá lại, chuyển dạ hoặc chảy máu thì phân loại lại.
 - **Phân loại 4:** mổ theo kế hoạch, nguồn NICE NG192.
   - *Điểm dừng:* thường từ 39 tuần, sớm hơn phải ghi chỉ định sinh sớm.
-- **Ngôi mông:** mời xoay thai ngoài từ 36+0 tuần ở con so và từ 37+0 tuần ở con rạ nếu không chống chỉ định, nguồn NICE NG192 và RCOG Green-top Guideline No. 20a (xem §14, mục 6), chi tiết OB-48.
+- **Ngôi mông:** NICE NG192 §1.2.2 mời xoay thai ngoài cho thai đơn ngôi mông không biến chứng từ sau 36+0 tuần, không tách con so và con rạ; RCOG Green-top Guideline No. 20a thường mời từ 37+0 tuần, riêng con so có thể từ 36+0 tuần (xem §14, mục 6) — hai nguồn khác mốc, phải ghi rõ đang theo nguồn nào và phác đồ cơ sở, không gán chung hai nguồn cho một mốc, chi tiết OB-48.
   - *Điểm dừng:* vỡ ối, chảy máu, suy thai thì không xoay, phân loại lại.
 
 ### 8.1. Checklist an toàn trước khi quyết định mổ
@@ -894,9 +894,9 @@
 
 - A. Hẹn mổ ngay ở 37 tuần theo ngày gia đình chọn.
 - B. Chờ chuyển dạ tự nhiên rồi mới quyết, không tư vấn trước.
-- C. Mời xoay thai ngoài ngay vì con so đã qua mốc 36+0 tuần theo NICE NG192 và RCOG Green-top Guideline No. 20a nếu không chống chỉ định, tư vấn cách sinh, nếu mổ chủ động thì hẹn từ 39 tuần.
+- C. Mời xoay thai ngoài ngay nếu không chống chỉ định — thai đơn ngôi mông 37 tuần đã qua mốc sau 36+0 tuần của NICE NG192 §1.2.2 và mốc thường từ 37+0 tuần, con so có thể từ 36+0 tuần của RCOG Green-top Guideline No. 20a — tư vấn cách sinh, nếu mổ chủ động thì hẹn từ 39 tuần.
 
-&emsp;**Lời giải ca 1:** C đúng, vì xoay thai ngoài còn cơ hội đổi ngôi và mổ chủ động phải chờ mốc 39 tuần khi không chỉ định sinh sớm.
+&emsp;**Lời giải ca 1:** C đúng, vì ở 37 tuần ca này đã tới mốc mời xoay thai ngoài của cả hai nguồn khi tách đúng nguồn như trên, xoay thai ngoài còn cơ hội đổi ngôi và mổ chủ động phải chờ mốc 39 tuần khi không chỉ định sinh sớm.
 
 &emsp;Phương án A sai vì mổ ở 37 tuần chỉ để chọn ngày làm tăng nguy cơ hô hấp sơ sinh.
 
@@ -914,7 +914,7 @@
 
 &emsp;Báo gây mê và sơ sinh theo phân loại 3, chuẩn bị phòng mổ theo ưu tiên.
 
-&emsp;Nếu tim thai xấu đi hoặc vỡ ối kèm sa dây rốn, gán lại phân loại cao hơn ngay.
+&emsp;Nếu vỡ ối kèm sa dây rốn, không đẩy dây rốn vào lại, nâng phần trình diện, gọi cấp cứu và gán lại phân loại theo CTG: CTG nghi ngờ hoặc bệnh lý thì phân loại 1, CTG còn bình thường có thể phân loại 2 với theo dõi liên tục theo RCOG Green-top Guideline No. 50 và OB-75, đổi phân loại 1 ngay khi CTG xấu đi.
 
 &emsp;Câu nói với mẹ: "Bé vẫn ngôi mông và chị đã chuyển dạ, mình mổ sớm hơn lịch hẹn để an toàn cho cả hai mẹ con."
 
@@ -923,23 +923,25 @@
 
 &emsp;Sản phụ con rạ, mổ cũ 1 lần, thai đủ tháng ngôi đầu, đang thử sinh ngả âm đạo sau mổ cũ theo OB-49.
 
-&emsp;Chuyển dạ đình trệ đủ tiêu chuẩn OB-78, tim thai có nhịp giảm muộn lặp lại, hồi sức trong tử cung cải thiện một phần nhưng không hết.
+&emsp;Chuyển dạ đình trệ đã xác lập đủ tiêu chuẩn OB-78, tim thai có nhịp giảm muộn lặp lại nhưng dao động nội tại còn ở mức vừa, nhịp nền không chậm kéo dài, hồi sức trong tử cung cải thiện một phần nhưng không hết. Mẹ huyết động ổn, không đau sẹo dữ dội, không ra huyết âm đạo, phần trình diện không mất lọt và chưa có dấu nghi vỡ tử cung hay đe dọa tức thì khác.
 
 **Bước 1, đánh giá lại:** Sinh hiệu mẹ, cơn co, đau sẹo mổ, chảy máu âm đạo, độ mở và độ lọt, biểu đồ tim thai.
 
 **Bước 2, tự chọn bước kế tiếp trong ca sẹo cũ:** Chọn 1 phương án.
 
-- A. Mổ phân loại 2 vì thai bị ảnh hưởng chưa đe dọa trực tiếp, gọi bác sĩ cấp cao, gây mê, sơ sinh, chuẩn bị máu.
+- A. Mổ phân loại 2 vì thai bị ảnh hưởng nhưng dao động nội tại còn và chưa có dấu đe dọa trực tiếp tính mạng, gọi bác sĩ cấp cao, gây mê, sơ sinh, chuẩn bị máu, theo dõi liên tục trong lúc chuẩn bị.
 - B. Tăng thuốc tăng co mạnh hơn để sinh nhanh qua đường âm đạo.
 - C. Chờ thêm nhiều giờ vì đã mổ cũ 1 lần vẫn sinh thường được.
 
-&emsp;**Lời giải ca 2:** A đúng, vì đình trệ đã đủ tiêu chuẩn và thai đã bị ảnh hưởng, mốc sinh đa số trong 75 phút từ quyết định theo NICE NG192.
+&emsp;**Lời giải ca 2:** A đúng trong đúng bộ dữ kiện này, vì đình trệ đã xác lập, thai đã bị ảnh hưởng nhưng dao động nội tại còn, không nhịp chậm kéo dài và chưa có dấu nghi vỡ tử cung hay đe dọa tức thì, mốc sinh đa số trong 75 phút từ quyết định theo NICE NG192. Giảm muộn lặp lại không mặc định là phân loại 2.
 
 &emsp;Phương án B sai vì tăng co mạnh hơn trên sẹo cũ và thai đang mệt làm tăng nguy cơ vỡ sẹo và suy thai.
 
 &emsp;Phương án C sai vì bỏ qua dấu hiệu thai hết dự trữ và đình trệ đã đủ tiêu chuẩn.
 
-&emsp;Lỗi hay mắc ở ca này: cố sinh thường bằng mọi giá vì đã theo dõi VBAC từ đầu.
+&emsp;Nhánh đổi độ 1: nếu dao động nội tại mất hoặc giảm rõ, xuất hiện nhịp chậm kéo dài không hồi phục, giảm muộn sâu và kéo dài không hồi phục sau hồi sức, hoặc nghi vỡ tử cung như đau sẹo dữ dội, ra huyết, mất lọt, huyết động mẹ xấu đi, thì nâng ngay phân loại 1, gọi cấp cứu và sinh càng sớm càng tốt, không giữ mốc phân loại 2.
+
+&emsp;Lỗi hay mắc ở ca này: cố sinh thường bằng mọi giá vì đã theo dõi VBAC từ đầu, hoặc ngược lại gán mọi giảm muộn lặp lại một độ cố định mà không đọc dao động nội tại và dấu loại trừ đe dọa tức thì.
 
 **Bước 3, chuyển và đánh giá lại:** Bàn giao chỉ định, phân loại, giờ quyết định, tim thai, nhóm máu, câu nói: "Chuyển dạ không tiến triển và tim thai cho thấy con đang mệt, mổ bây giờ an toàn hơn chờ tiếp."
 
@@ -991,10 +993,10 @@
 
 - Nói đủ 3 dữ kiện trong 1 câu khi gọi ê kíp: chỉ định cụ thể, phân loại khẩn 1 đến 4, giờ quyết định.
 - Đình trệ xếp nhóm 3 ở mục 1.1, chưa đủ tiêu chuẩn OB-78 thì chưa mổ vì đình trệ, đủ tiêu chuẩn rồi mới gán mức khẩn theo mẹ và thai.
-- Ngôi mông kiểm tra mốc xoay thai ngoài theo con so hay con rạ: con so từ 36+0 tuần, con rạ từ 37+0 tuần, đừng hẹn chung 1 mốc cho mọi người.
+- Ngôi mông tách nguồn mốc xoay thai ngoài: NICE NG192 §1.2.2 từ sau 36+0 tuần cho thai đơn ngôi mông không biến chứng, không tách con so và con rạ; RCOG Green-top Guideline No. 20a thường từ 37+0 tuần, con so có thể từ 36+0 tuần.
 - Mổ chủ động chọn ngày trong khoảng từ 39 tuần, gia đình xin sớm hơn thì giải thích bệnh hô hấp sơ sinh thay vì tranh luận ngày đẹp.
 - Ra máu nhau tiền đạo kèm mạch nhanh là phân loại 1, hồi sức, truyền máu và chuẩn bị mổ chạy song song, không nối tiếp.
-- Tăng mạch trên siêu âm không tự nó là nhau cài răng lược, nghi ngờ cần nhau tiền đạo kèm sẹo mổ cũ và dấu hiệu chuyên sâu, rồi chuyển trung tâm đủ máu và phẫu thuật viên.
+- Tăng mạch trên siêu âm không tự nó là nhau cài răng lược, nhưng cũng không cần đủ bộ nhau tiền đạo, sẹo và dấu siêu âm mới được nghi PAS: đánh giá nguy cơ lâm sàng, nguy cơ cao thì siêu âm chuyên sâu và chuyển trung tâm đủ máu và phẫu thuật viên, siêu âm âm tính không loại được PAS.
 - Yêu cầu của mẹ ghi đúng là yêu cầu của mẹ sau tư vấn, không bịa chỉ định y khoa để hồ sơ đẹp.
 - Chưa mổ thì ghi mốc đánh giá lại và dấu hiệu đổi quyết định, đã mổ thì ghi đường rạch tử cung cho thai sau.
 
@@ -1003,7 +1005,7 @@
 - Xoay thai ngoài là lựa chọn thay thế phải mời trước khi chốt mổ ngôi mông.
 - Tư vấn yêu cầu của mẹ nghe lý do trước, đưa thông tin cân bằng sau.
 - Bàn giao đọc đủ chỉ định, phân loại, giờ quyết định, tim thai, nhóm máu.
-- Chuyển tuyến ca nghi cài răng lược khi còn ổn định, đừng chờ chảy máu.
+- Chuyển tuyến ca nghi cài răng lược hoặc nguy cơ lâm sàng cao khi còn ổn định, đừng chờ chảy máu và đừng chờ đủ mọi dấu siêu âm.
 
 
 ### 11b. MÂU THUẪN VÀ GIỚI HẠN THỰC HÀNH [NÂNG CAO]
@@ -1035,11 +1037,11 @@
 - Bị ảnh hưởng chưa đe dọa trực tiếp: phân loại 2, đa số sinh trong 75 phút, NICE NG192.
 - Cần sinh sớm chưa bị ảnh hưởng: phân loại 3.
 - Mổ kế hoạch: phân loại 4, thường từ 39 tuần, NICE NG192.
-- Ngôi mông: mời xoay thai ngoài từ 36+0 tuần ở con so, từ 37+0 tuần ở con rạ, NICE NG192 và RCOG Green-top Guideline No. 20a, OB-48.
+- Ngôi mông: NICE NG192 §1.2.2 mời xoay thai ngoài từ sau 36+0 tuần, không tách con so và con rạ; RCOG Green-top Guideline No. 20a thường từ 37+0 tuần, con so có thể từ 36+0 tuần, OB-48.
 - Sẹo cũ: VBAC hay mổ lại theo OB-49, điểm dừng rõ ràng.
 
 - Nhau tiền đạo chảy máu: không khám âm đạo bằng tay trước siêu âm vị trí nhau.
-- Nghi cài răng lược: chuyển trung tâm đủ máu, hồi sức và phẫu thuật viên khi còn ổn định.
+- Nghi cài răng lược hoặc nguy cơ lâm sàng cao: siêu âm chuyên sâu, chuyển trung tâm đủ máu, hồi sức và phẫu thuật viên khi còn ổn định; siêu âm âm tính không loại được PAS.
 - Đình trệ: đủ tiêu chuẩn OB-78 mới xếp nhóm chỉ định 3.
 - Thai to, dây rốn quấn cổ, ối ít đơn thuần: chưa tự động là chỉ định mổ.
 - Mẹ từ chối mổ: mời cấp cao tư vấn lại, ghi hồ sơ, tiếp tục chăm sóc.
@@ -1054,7 +1056,7 @@
 3. Mổ chủ động thường từ 39 tuần để giảm bệnh hô hấp sơ sinh.
 4. Chỉ định tuyệt đối là đường sinh bị chặn hoặc đe dọa không đảo ngược được.
 5. Thai to, dây rốn quấn cổ, ối ít đơn thuần không tự động chỉ định mổ.
-6. Ngôi mông mời xoay thai ngoài từ 36+0 tuần ở con so, từ 37+0 tuần ở con rạ, sẹo cũ cân nhắc VBAC, đình trệ theo OB-78.
+6. Ngôi mông tách nguồn xoay thai ngoài: NICE NG192 §1.2.2 từ sau 36+0 tuần không tách con so và con rạ, RCOG Green-top Guideline No. 20a thường từ 37+0 tuần và con so có thể từ 36+0 tuần; sẹo cũ cân nhắc VBAC, đình trệ đã xác lập theo OB-78, giai đoạn 2 kéo dài chỉ là mốc đánh giá lại.
 7. Yêu cầu của mẹ: tìm lý do, tư vấn cân bằng, mời hỗ trợ, rồi ủng hộ lựa chọn.
 8. Không bịa chỉ định y khoa cho mổ theo yêu cầu.
 9. Robson kiểm tra chất lượng đơn vị, không quyết định từng ca.
@@ -1078,7 +1080,7 @@
 - Citation thứ hai, RCOG Green-top Guideline No. 74 ở mục 14.4: verdict OK, tier 1.
 - Citation thứ ba, ACOG Clinical Practice Guideline No. 8 ở mục 14.5: verdict OK, tier 1.
 - Citation thứ tư, RCOG Green-top Guideline No. 20a ở mục 14.6: verdict OK, tier 1.
-- Evidence bundle gồm 6 bản ghi cho toàn bộ tài liệu mục 14.
+- Evidence bundle hiện có gồm 6 bản ghi cho 6 tài liệu đầu ở mục 14; 2 nguồn bổ sung hậu kiểm ở mục 14.7 và 14.8 chưa vào bundle.
 - Hai bản ghi official source là NICE NG192 và sổ tay Robson của WHO.
 - Bốn bản ghi còn lại có metadata Europe PMC, OpenAlex và Crossref Retraction Watch.
 - Bundle lưu cạnh bài kèm thư mục raw chứa bản ghi gốc của nhà cung cấp.
@@ -1087,7 +1089,8 @@
 - Bài không kê liều thuốc, mọi mốc số đều ghi nguồn guideline tại chỗ.
 - Mốc 30 phút và 75 phút là mốc đa số tình huống của NICE NG192, không phải cam kết mọi ca.
 - Mốc 39 tuần là mốc mặc định mổ chủ động không chỉ định sinh sớm theo NICE NG192.
-- Mốc xoay thai ngoài theo con so và con rạ ghi nguồn NICE NG192 và RCOG Green-top Guideline No. 20a tại chỗ.
+- Mốc xoay thai ngoài tách nguồn tại chỗ: NICE NG192 §1.2.2 từ sau 36+0 tuần cho thai đơn ngôi mông không biến chứng, không tách con so và con rạ; RCOG Green-top Guideline No. 20a thường từ 37+0 tuần, con so có thể từ 36+0 tuần.
+- Nguồn ACOG/SMFM Obstetric Care Consensus No. 7 về PAS và RCOG Green-top Guideline No. 50 về sa dây rốn được bổ sung ở lượt hậu kiểm 2026-12-30, chưa vào evidence bundle và chưa chạy lại citation gate cho hai nguồn này trong lượt sửa Markdown này.
 - Ca cụ thể vẫn phải đối chiếu bệnh mẹ, tình trạng thai và năng lực cơ sở trước quyết định cuối.
 
 ## 14. TÀI LIỆU THAM KHẢO
@@ -1108,6 +1111,12 @@
 &emsp;Tóm tắt định tính: Hướng dẫn quản lý giai đoạn đầu và giai đoạn sau của chuyển dạ, nền cho quyết định mổ vì đình trệ ở bài liên quan.
 
 6. **Royal College of Obstetricians and Gynaecologists (2017)** "External cephalic version and reducing the incidence of term breech presentation." RCOG Green-top Guideline No. 20a, *BJOG.* PMID: 28299867. [TOÀN VĂN ĐÃ ĐỌC Ở OB-48]
-&emsp;Tóm tắt định tính: Hướng dẫn xoay thai ngoài cho ngôi mông đủ tháng, gồm thời điểm mời xoay theo con so và con rạ, chống chỉ định và chuẩn bị xử trí biến chứng.
+&emsp;Tóm tắt định tính: Hướng dẫn xoay thai ngoài cho ngôi mông đủ tháng, gồm thời điểm mời xoay thường muộn hơn mốc của NICE NG192 và khả năng mời sớm hơn ở con so, chống chỉ định và chuẩn bị xử trí biến chứng.
+
+7. **American College of Obstetricians and Gynecologists, Society for Maternal-Fetal Medicine** "Placenta Accreta Spectrum." Obstetric Care Consensus No. 7. [NGUỒN BỔ SUNG HẬU KIỂM — chưa vào evidence bundle]
+&emsp;Tóm tắt định tính: Đánh giá nguy cơ lâm sàng, siêu âm chuyên sâu, chuyển trung tâm và lập kế hoạch sinh cho nhau cài răng lược.
+
+8. **Royal College of Obstetricians and Gynaecologists** "Umbilical Cord Prolapse." Green-top Guideline No. 50. [NGUỒN BỔ SUNG HẬU KIỂM — chưa vào evidence bundle]
+&emsp;Tóm tắt định tính: Không đẩy dây rốn trở lại, nâng phần trình diện, gọi cấp cứu, chọn đường sinh nhanh an toàn và gán độ khẩn theo tình trạng tim thai.
 
 **Bài liên quan:** OB-49 VBAC hay mổ lại, OB-48 ngôi bất thường và xoay thai ngoài, OB-44 khởi phát chuyển dạ, OB-05 chuyển dạ, OB-78 yếu tố tiên lượng cuộc đẻ, KN-SK-09 kỹ thuật mổ lấy thai, KN-SK-17 đỡ đẻ thường, OGS-03 đầu thai kẹt trong mổ.

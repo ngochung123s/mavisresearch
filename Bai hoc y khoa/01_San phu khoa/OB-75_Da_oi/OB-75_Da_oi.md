@@ -370,7 +370,7 @@ Sau sinh: dự phòng đờ tử cung và băng huyết
 
 &emsp;Xét nghiệm giang mai và sàng lọc nhiễm trùng theo hồ sơ thai kỳ; parvovirus B19, cytomegalovirus và toxoplasma khi phù thai, thiếu máu, dị tật hoặc tiếp xúc gợi ý.
 
-&emsp;Tư vấn xét nghiệm di truyền khi đa ối nặng, sớm, kèm dị tật, thai nhỏ hoặc sàng lọc nguy cơ cao; chọc ối lấy dịch đồng thời giảm ối chỉ khi chuyên khoa chỉ định.
+&emsp;Tư vấn xét nghiệm di truyền khi đa ối nặng, sớm, kèm dị tật, thai nhỏ hoặc sàng lọc nguy cơ cao; chọc ối lấy dịch xét nghiệm di truyền là quyết định chẩn đoán riêng, tách khỏi chọc tháo ối điều trị giảm triệu chứng mẹ, và không tự nó thành chỉ định rút dịch thể tích lớn.
 
 &emsp;Không xét nghiệm tràn lan ở đa ối nhẹ vô căn cuối thai kỳ khi giải phẫu và đường huyết đã bình thường.
 
@@ -496,7 +496,7 @@ Sau sinh: dự phòng đờ tử cung và băng huyết
 
 &emsp;Vai trò và tần suất siêu âm nối tiếp tối ưu chưa rõ hoàn toàn, nên lịch theo dõi phải dựa trên mức độ, tốc độ tăng, nguyên nhân và triệu chứng.
 
-&emsp;Bấm ối kiểm soát trong đa ối vừa nặng chưa chứng minh lợi thế rõ, nên không dạy như kỹ thuật bắt buộc.
+&emsp;Bấm ối kiểm soát trong đa ối vừa nặng chưa chứng minh lợi thế rõ, nên không dạy như kỹ thuật bắt buộc; tránh bấm ối thường quy khi phần trình diện còn cao hoặc di động theo RCOG Green-top Guideline No. 50, chi tiết ở mục 5.5.
 
 &emsp;Thể tích và tốc độ rút dịch khi chọc giảm ối không có 1 công thức duy nhất trong bài này, nên thuộc quyết định chuyên khoa và phác đồ cơ sở.
 
@@ -538,7 +538,9 @@ Sau sinh: dự phòng đờ tử cung và băng huyết
 
 ### 5.4. Chọc giảm ối
 
-&emsp;Chỉ định chính là đa ối nặng kèm khó thở hoặc khó chịu nặng của mẹ, hoặc cần lấy dịch xét nghiệm di truyền đồng thời theo chuyên khoa.
+&emsp;Chỉ định chọc tháo ối điều trị là đa ối nặng kèm khó thở hoặc khó chịu nặng của mẹ theo SMFM Consult Series số 46.
+
+&emsp;Tách rõ hai việc: lấy dịch xét nghiệm di truyền là chọc ối chẩn đoán theo tư vấn di truyền, còn chọc tháo là điều trị triệu chứng mẹ; nhu cầu xét nghiệm di truyền không tự nó là chỉ định chọc tháo thể tích lớn, và nếu chuyên khoa quyết định làm cùng một thủ thuật thì phải ghi rõ hai mục đích riêng cùng thể tích dự kiến rút.
 
 &emsp;Thủ thuật do người có kinh nghiệm, siêu âm dẫn đường, vô trùng, tránh bánh nhau và dây rốn, theo dõi tim thai trước, trong và sau thủ thuật.
 
@@ -585,9 +587,15 @@ Sau sinh: dự phòng đờ tử cung và băng huyết
 - Sinh đường âm đạo hỗ trợ chỉ khi cổ tử cung mở hết, phần trình diện thấp và người thực hiện chắc chắn sinh nhanh hơn mổ an toàn.
 - Tay nâng phần trình diện chỉ rút khi đã sẵn sàng sinh và ê kíp mổ hoặc đỡ sinh đã tiếp nhận được phần trình diện.
 
-&emsp;Bấm ối chủ động trong đa ối vừa nặng phải cân nhắc tại nơi mổ được ngay, đầu thai áp sát cổ tử cung và người thực hiện có kinh nghiệm; bấm ối kiểm soát trong phòng mổ từng được đề xuất nhưng lợi thế rõ chưa được chứng minh, và không bấm ối khi ngôi chưa ổn định chỉ để “xả bớt”.
+&emsp;**Bấm ối: tránh thường quy khi phần trình diện còn cao hoặc còn di động.** Theo RCOG Green-top Guideline No. 50, tránh bấm ối bất cứ khi nào có thể nếu phần trình diện di động và/hoặc còn cao; không dùng riêng chữ “áp sát cổ tử cung” để kết luận an toàn, vì phần trình diện áp sát lúc khám vẫn có thể cao hoặc di động và dây rốn vẫn sa được khi ối vỡ.
 
-&emsp;Sau sinh dự phòng đờ tử cung: oxytocin theo phác đồ, xoa đáy tử cung, kiểm tra nhau và đường sinh dục, sẵn sàng thuốc co tử cung bậc hai và truyền máu khi băng huyết.
+&emsp;Chỉ cân nhắc bấm ối chủ động trong đa ối vừa nặng khi ngôi ổn định, phần trình diện thấp và cố định, tại nơi mổ được ngay và người thực hiện có kinh nghiệm; bấm ối kiểm soát trong phòng mổ từng được đề xuất nhưng lợi thế rõ chưa được chứng minh, và không bấm ối khi ngôi chưa ổn định chỉ để “xả bớt”.
+
+&emsp;Nếu thật sự buộc phải bấm ối trong bối cảnh phần trình diện còn cao thì theo Green-top Guideline No. 50 phải sắp xếp sẵn cho mổ lấy thai ngay: phòng mổ, ê kíp mổ và gây mê sẵn sàng tiếp nhận ngay trước khi bấm, không bấm rồi mới gọi chuẩn bị.
+
+&emsp;Sau sinh dự phòng đờ tử cung bằng oxytocin dự phòng theo phác đồ, kèm sờ bụng kiểm tra trương lực tử cung định kỳ để phát hiện sớm đờ tử cung theo khuyến cáo 23 của WHO, FIGO và ICM năm 2025; đồng thời kiểm tra nhau và đường sinh dục, sẵn sàng thuốc co tử cung bậc hai và truyền máu khi băng huyết.
+
+&emsp;Phân biệt sờ trương lực với xoa tử cung: không xoa đáy tử cung kéo dài thường quy để dự phòng băng huyết ở người đã nhận oxytocin dự phòng theo khuyến cáo 20 của WHO, FIGO và ICM năm 2025; xoa tử cung là biện pháp điều trị khi đã đờ tử cung hoặc băng huyết, đi cùng thuốc co tử cung và xử trí băng huyết theo khuyến cáo 26, không thay oxytocin dự phòng.
 
 &emsp;Trẻ sơ sinh cần đánh giá đường thở, dạ dày, hậu môn, đường huyết khi mẹ đái tháo đường và dị tật đã biết.
 
@@ -667,7 +675,7 @@ Vỡ ối / sa dây / ra huyết / CTG xấu --> cấp cứu sản khoa
 - Dùng indomethacin chỉ để giảm ối.
 - Chọc giảm ối cho đa ối nhẹ không triệu chứng.
 - Khởi phát sinh sớm cho đa ối nhẹ vô căn.
-- Bấm ối khi ngôi ngang hoặc đầu chưa lọt mà không chuẩn bị sa dây rốn.
+- Bấm ối thường quy khi phần trình diện còn cao hoặc di động, kể cả khi ghi “áp sát”, hoặc buộc bấm khi phần trình diện cao mà chưa sẵn sàng mổ ngay.
 - Quên dự phòng đờ tử cung và băng huyết sau sinh.
 - Không chuyển trung tâm khi phù thai, MCA gợi ý thiếu máu hoặc TTTS.
 - Không dặn dấu hiệu vỡ ối, sinh non, giảm cử động và khó thở.
@@ -676,7 +684,7 @@ Vỡ ối / sa dây / ra huyết / CTG xấu --> cấp cứu sản khoa
 - Bẫy kỹ thuật: đầu dò nghiêng theo bụng, thước xiên và khoang chứa dây rốn làm số đo cao giả.
 - Bẫy nguyên nhân: gọi vô căn khi chưa kiểm tra đường huyết, giải phẫu, tăng trưởng và bối cảnh song thai.
 - Bẫy điều trị: dùng indomethacin hoặc chọc giảm ối để điều trị con số thay vì triệu chứng và nguyên nhân.
-- Bẫy sinh: bấm ối khi ngôi chưa ổn định, quên khẳng định ngôi và quên chuẩn bị băng huyết sau sinh.
+- Bẫy sinh: bấm ối khi ngôi chưa ổn định hoặc phần trình diện cao, di động, quên khẳng định ngôi và quên chuẩn bị băng huyết sau sinh; bẫy sau sinh là xoa đáy tử cung kéo dài thường quy thay cho oxytocin dự phòng và sờ trương lực.
 - Bẫy sa dây: đẩy dây rốn vào trong, rút tay nâng sớm hoặc cộng dồn đầy bàng quang khi tay đã nâng hiệu quả.
 - Lỗi thường gặp là ghi “đa ối” mà không ghi DVP, AFI từng góc, phân độ, ngôi thai và triệu chứng mẹ.
 - Sai lầm nguy hiểm là trấn an phù thai hoặc cặp đa ối và thiểu ối ở song thai 1 bánh nhau như đa ối nhẹ thông thường.
@@ -692,7 +700,9 @@ Vỡ ối / sa dây / ra huyết / CTG xấu --> cấp cứu sản khoa
 | Giám sát vừa đến nặng | NST hoặc BPP 1 đến 2 lần mỗi tuần từ 32 tuần 0 ngày đến 34 tuần 0 ngày | Cá thể hóa theo nguyên nhân; nặng hoặc tăng nhanh thì sớm và dày hơn |
 | MCA-PSV | Vượt 1,5 MoM là ngưỡng nguy cơ thiếu máu vừa đến nặng | Chuyển ngay trung tâm lấy máu thai và truyền máu trong tử cung |
 | Indomethacin | Không dùng chỉ để giảm ối | Chỉ định giảm co là đường khác |
-| Chọc giảm ối | Nặng kèm khó thở hoặc khó chịu nặng | Dừng khi cơn co, đau, ra huyết, CTG xấu |
+| Chọc tháo ối điều trị | Nặng kèm khó thở hoặc khó chịu nặng; tách khỏi lấy dịch xét nghiệm di truyền | Dừng khi cơn co, đau, ra huyết, CTG xấu |
+| Bấm ối | Tránh thường quy khi phần trình diện cao hoặc di động, không chỉ dựa vào “áp sát” | Buộc bấm khi phần trình diện cao: sẵn sàng mổ lấy thai ngay theo GTG 50 |
+| Dự phòng đờ tử cung | Oxytocin dự phòng + sờ trương lực định kỳ | Không xoa kéo dài thường quy sau oxytocin dự phòng; xoa khi đờ hoặc băng huyết |
 | Sinh nhẹ vô căn | Không khởi phát trước 39 tuần nếu không chỉ định khác | Nguyên nhân đi kèm đổi mốc |
 
 &emsp;Bài này không đưa liều indomethacin, oxytocin hay thể tích chọc giảm ối vì quyết định thuộc phác đồ cơ sở và chuyên khoa; không tự kê theo bài học.
@@ -904,9 +914,9 @@ Vỡ ối / sa dây / ra huyết / CTG xấu --> cấp cứu sản khoa
 5. Đánh giá đường huyết, giải phẫu, tăng trưởng và MCA khi nghi thiếu máu; MCA-PSV vượt 1,5 MoM chuyển ngay trung tâm truyền máu trong tử cung.
 6. Đa ối nhẹ vô căn không giám sát chỉ vì đa ối và không sinh sớm; đa ối vừa đến nặng giám sát NST hoặc BPP 1 đến 2 lần mỗi tuần từ 32 tuần 0 ngày đến 34 tuần 0 ngày.
 7. Không dùng indomethacin chỉ để giảm ối.
-8. Chọc giảm ối chỉ khi nặng kèm khó thở hoặc khó chịu nặng.
+8. Chọc tháo ối điều trị chỉ khi nặng kèm khó thở hoặc khó chịu nặng; lấy dịch xét nghiệm di truyền là quyết định chẩn đoán riêng, không tự nó là chỉ định chọc tháo.
 9. Đa ối nặng sinh trung tâm chuyên khoa.
-10. Chuẩn bị sa dây rốn, nhau bong và băng huyết sau sinh; sa dây thì nâng phần trình diện, gối ngực hoặc Trendelenburg, đầy bàng quang khi phải chờ, giảm co khi CTG còn xấu và mổ khẩn.
+10. Chuẩn bị sa dây rốn, nhau bong và băng huyết sau sinh; tránh bấm ối thường quy khi phần trình diện cao hoặc di động, buộc bấm khi cao thì sẵn sàng mổ ngay; sau sinh oxytocin dự phòng và sờ trương lực, không xoa kéo dài thường quy, xoa khi đờ hoặc băng huyết; sa dây thì nâng phần trình diện, gối ngực hoặc Trendelenburg, đầy bàng quang khi phải chờ, giảm co khi CTG còn xấu và mổ khẩn.
 
 ### 🛑 DỪNG 1 PHÚT — TỰ KIỂM TRA
 
@@ -930,7 +940,8 @@ Vỡ ối / sa dây / ra huyết / CTG xấu --> cấp cứu sản khoa
 - Liều thuốc và thể tích chọc giảm ối thuộc phác đồ cơ sở, bài không thay phác đồ hiện hành.
 
 - Phân độ DVP và AFI chi tiết cùng lịch giám sát đa ối vừa đến nặng nằm trong bảng toàn văn guideline và không ghi trong abstract, nên các chỗ dạy số này gắn nhãn [NGOÀI ABSTRACT] ở mục bằng chứng.
-- Số liệu sa dây rốn đối chiếu toàn văn RCOG Green-top Guideline No. 50, gồm đầy bàng quang, terbutaline và mục tiêu thời gian sinh khi tim thai nghi ngờ hoặc bệnh lý.
+- Số liệu sa dây rốn đối chiếu toàn văn RCOG Green-top Guideline No. 50, gồm tránh bấm ối khi phần trình diện di động và/hoặc cao, sẵn sàng mổ ngay nếu buộc bấm khi phần trình diện cao, đầy bàng quang, terbutaline và mục tiêu thời gian sinh khi tim thai nghi ngờ hoặc bệnh lý.
+- Phân biệt oxytocin dự phòng, sờ trương lực và xoa tử cung theo WHO, FIGO và ICM năm 2025, xem mục tài liệu tham khảo cuối bài; liều oxytocin cụ thể vẫn theo phác đồ cơ sở.
 - MCA-PSV đúng 1,5 MoM là ranh giới chưa vượt ngưỡng trong abstract SMFM, nên bài dạy đo lại đúng kỹ thuật và hỏi trung tâm chuyên khoa thay vì tự kết luận.
 - Citation audit với evidence_bundle.json cạnh bài: 9 lượt trích PMID, 9 đạt, 0 WARN và 0 BLOCK; 2 tạp chí Q3 tạm thời chỉ dùng định hướng, không làm nguồn duy nhất cho số quyết định.
 
@@ -964,4 +975,7 @@ Vỡ ối / sa dây / ra huyết / CTG xấu --> cấp cứu sản khoa
 &emsp;Tóm tắt định tính: MCA-PSV là kỹ thuật chính phát hiện thiếu máu thai, ngưỡng nguy cơ cao và chuyển trung tâm có kinh nghiệm can thiệp bào thai.
 
 10. **Royal College of Obstetricians and Gynaecologists** "Umbilical Cord Prolapse: Green-top Guideline No. 50." *RCOG.*
-&emsp;Tóm tắt định tính: Nâng phần trình diện bằng tay hoặc làm đầy bàng quang, tư thế gối ngực hoặc nghiêng trái đầu thấp, giảm co khi còn bất thường tim thai và sinh cấp cứu.
+&emsp;Tóm tắt định tính: Tránh bấm ối khi phần trình diện di động hoặc cao, sẵn sàng mổ ngay nếu buộc bấm khi phần trình diện cao, nâng phần trình diện bằng tay hoặc làm đầy bàng quang, tư thế gối ngực hoặc nghiêng trái đầu thấp, giảm co khi còn bất thường tim thai và sinh cấp cứu.
+
+11. **World Health Organization, International Federation of Gynecology and Obstetrics, International Confederation of Midwives** "Consolidated guidelines for the prevention, diagnosis and treatment of postpartum haemorrhage." *WHO.*
+&emsp;Tóm tắt định tính: Dự phòng băng huyết bằng thuốc co tử cung, sờ đánh giá trương lực tử cung, không xoa kéo dài thường quy để dự phòng sau oxytocin và xoa tử cung trong điều trị băng huyết.

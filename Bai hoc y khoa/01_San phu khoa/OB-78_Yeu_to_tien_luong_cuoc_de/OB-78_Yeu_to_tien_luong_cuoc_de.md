@@ -20,7 +20,7 @@
 - Chấm Bishop đúng 5 thành phần và dùng để chọn làm mềm cổ tử cung hay khởi phát.
 - Dùng partograph cổ điển và WHO Labour Care Guide, phân biệt mốc 4 cm, 5 cm, 6 cm.
 - Áp dụng đường cong Zhang để không kết luận đình trệ quá sớm trước 6 cm.
-- Định nghĩa đình trệ giai đoạn hoạt động và giai đoạn 2 kéo dài theo ACOG 2024.
+- Định nghĩa đình trệ giai đoạn hoạt động và giai đoạn 2 kéo dài theo ACOG 2024, phân biệt mốc kéo dài với đình trệ và ngưỡng định nghĩa tachysystole với ngưỡng vận hành của SOP.
 - Ra quyết định tăng co, chờ, sinh thủ thuật hay mổ kèm điểm dừng gọi hỗ trợ.
 
 ### 0.1. Nền tảng tối thiểu cần dùng ngay
@@ -55,7 +55,7 @@
 
 &emsp;**Đình trệ (arrest)** là không tiến triển thêm dù đã đủ điều kiện thời gian và cơn co theo định nghĩa của hiệp hội đang dùng.
 
-&emsp;**Cơn co quá dày (tachysystole)** là cơn co quá thường xuyên, thai thiếu khoảng nghỉ để hồi phục oxy giữa các cơn co.
+&emsp;**Cơn co quá dày (tachysystole)** theo định nghĩa ACOG là hơn 5 cơn co trong 10 phút tính trung bình trong 30 phút, thai thiếu khoảng nghỉ để hồi phục oxy giữa các cơn co; ngưỡng giảm, ngừng và truyền lại oxytocin là ngưỡng vận hành của SOP cơ sở, tách khỏi định nghĩa này, chi tiết ở mục 5.2.
 
 &emsp;Ví dụ nền: cổ tử cung mở chậm nhưng đầu xuống thêm và xoay tốt thì cuộc đẻ vẫn đang tiến triển, không chỉ nhìn số cm mở.
 
@@ -131,9 +131,9 @@
 
 &emsp;Đình trệ giai đoạn hoạt động theo ACOG 2024: cổ tử cung ít nhất 6 cm, đã vỡ ối, không mở thêm dù 4 giờ cơn co đủ hoặc 6 giờ cơn co chưa đủ kèm tăng co oxytocin.
 
-&emsp;Giai đoạn 2 kéo dài theo ACOG 2024: rặn hơn 3 giờ ở con so, hơn 2 giờ ở con rạ.
+&emsp;Giai đoạn 2 kéo dài theo ACOG 2024: rặn hơn 3 giờ ở con so, hơn 2 giờ ở con rạ; đây là mốc kéo dài buộc đánh giá lại và gọi cấp cao, không mặc định đồng nghĩa đình trệ hay tự động mổ, và đình trệ hoặc chậm giai đoạn 2 có thể nhận diện sớm hơn mốc khi đầu không xoay, không xuống dù cơn co và nỗ lực rặn đủ, mẹ hoặc thai nguy thì không chờ mốc.
 
-&emsp;Cơn co quá dày (tachysystole) theo ACOG là hơn 5 cơn co trong 10 phút, tính trung bình trong 30 phút, và phải ghi kèm có hay không có giảm tốc nhịp tim thai, vì 2 tình huống này khác hẳn mức khẩn.
+&emsp;Cơn co quá dày (tachysystole) theo định nghĩa ACOG là hơn 5 cơn co trong 10 phút, tính trung bình trong 30 phút, và phải ghi kèm có hay không có giảm tốc nhịp tim thai, vì 2 tình huống này khác hẳn mức khẩn; định nghĩa này không tự cho ngưỡng truyền lại oxytocin, ngưỡng vận hành theo SOP cơ sở, nếu SOP theo NICE NG235 thì hơn 4 cơn trong 10 phút đã giảm hoặc ngừng oxytocin đến khi còn 4 cơn trở xuống và CTG bệnh lý thì ngừng ngay, chi tiết ở mục 5.2.
 
 ### 🛑 DỪNG 1 PHÚT — TỰ KIỂM TRA
 
@@ -386,7 +386,7 @@
 
 &emsp;Hỏi theo thứ tự: thai có ổn không, mẹ có ổn không, cơn co đủ không, cổ tử cung và độ xuống đổi ra sao, thế thai và dấu hiệu cơ học thế nào, bàng quang và giảm đau đã xử trí chưa.
 
-&emsp;Cơn co chưa đủ, không dấu cơ học xấu: hỗ trợ, đi lại, giảm đau, làm rỗng bàng quang, cân nhắc tăng co theo OB-44 và phác đồ cơ sở, chỉ cân nhắc bấm ối khi đầu đã áp sát cổ tử cung và không có dây rốn tiền đạo hay sa dây rốn.
+&emsp;Cơn co chưa đủ, không dấu cơ học xấu: hỗ trợ, đi lại, giảm đau, làm rỗng bàng quang, cân nhắc tăng co theo OB-44 và phác đồ cơ sở, chỉ cân nhắc bấm ối khi qua đủ checklist bấm ối ở mục 5.2 gồm ngôi đầu rõ, đầu không cao và không di động, không chống chỉ định, không chỉ dựa vào chữ áp sát.
 
 &emsp;Cơn co đủ, đầu không xuống, dấu cơ học xấu: gọi cấp cao, cân nhắc mổ OB-73, không tăng co thêm.
 
@@ -398,7 +398,7 @@
 >
 > Không dùng mốc 5 cm, 6 cm, ngưỡng Labour Care Guide hay giờ đình trệ để trì hoãn xử trí các dấu hiệu trên.
 >
-> Cơn co quá dày kèm giảm tốc: ngừng oxytocin ngay, hồi sức trong tử cung và gọi hỗ trợ trước khi bàn bước tiếp theo.
+> Cơn co quá dày kèm giảm tốc hoặc CTG bệnh lý: ngừng oxytocin ngay, hồi sức trong tử cung và gọi hỗ trợ trước khi bàn bước tiếp theo; nếu SOP theo NICE NG235, hơn 4 cơn trong 10 phút đã là ngưỡng giảm hoặc ngừng oxytocin dù chưa đủ định nghĩa tachysystole của ACOG.
 
 
 &emsp;Thứ tự hỏi cầm tay khi chậm tiến triển: thai ổn không, mẹ ổn không, cơn co đủ không, cổ tử cung đổi không, đầu xuống và xoay không.
@@ -471,7 +471,7 @@
 
 &emsp;Cơn co đủ khi đo áp lực buồng tử cung hơn 200 đơn vị Montevideo, nhưng ngưỡng này từ nghiên cứu nhỏ, phải đọc cùng lâm sàng.
 
-&emsp;Giai đoạn 2 kéo dài: rặn hơn 3 giờ con so, hơn 2 giờ con rạ.
+&emsp;Giai đoạn 2 kéo dài: rặn hơn 3 giờ con so, hơn 2 giờ con rạ; mốc này không mặc định là đình trệ, phải đọc cùng xoay, xuống, cơn co, nỗ lực rặn và tình trạng mẹ thai.
 
 &emsp;Excerpt nguồn tại chỗ, ACOG Clinical Practice Guideline số 8 năm 2024 [NGOÀI ABSTRACT]: "cervical dilation of 6 cm be considered the start of the active phase of labor" (PMID: 38096556).
 
@@ -479,7 +479,7 @@
 
 &emsp;Excerpt giai đoạn 2 cùng guideline [NGOÀI ABSTRACT]: "more than 3 hours of pushing in nulliparous individuals and 2 hours of pushing in multiparous individuals" (PMID: 38096556).
 
-&emsp;Ba excerpt trên là nguồn của 3 mốc quyết định trong bài, abstract của guideline không ghi các số này nên gắn nhãn ngoài abstract tại chỗ.
+&emsp;Ba excerpt trên là nguồn của 3 mốc quyết định trong bài, abstract của guideline không ghi các số này nên gắn nhãn ngoài abstract tại chỗ; riêng excerpt giai đoạn 2 chỉ định nghĩa mốc kéo dài, không nói chờ đủ 3 giờ hoặc 2 giờ mới được nhận diện đình trệ, đầu không xoay hoặc không xuống dù cơn co và rặn đủ, hoặc mẹ thai nguy, phải gọi cấp cao và đổi kế hoạch sớm hơn mốc.
 
 
 ### 4.3. WHO 2018 và Labour Care Guide 2020
@@ -507,7 +507,7 @@
 
 &emsp;Vì vậy Bishop 7 điểm không tự quyết định, phải đọc cùng con so con rạ, chỉ định và tình trạng thai.
 
-&emsp;Cơn co quá dày được ACOG định nghĩa hơn 5 cơn co trong 10 phút tính trung bình trong 30 phút và phải ghi kèm giảm tốc hay không [NGOÀI ABSTRACT] (PMID: 40966736).
+&emsp;Cơn co quá dày được ACOG định nghĩa hơn 5 cơn co trong 10 phút tính trung bình trong 30 phút và phải ghi kèm giảm tốc hay không [NGOÀI ABSTRACT] (PMID: 40966736); đây là ngưỡng định nghĩa, còn ngưỡng vận hành giảm, ngừng và truyền lại oxytocin theo SOP cơ sở, ví dụ SOP theo NICE NG235 dùng hơn 4 cơn trong 10 phút và CTG bệnh lý, xem mục 5.2 và mục 14 số 9.
 
 
 ## 5. ĐIỀU TRỊ, QUẢN LÝ VÀ THEO DÕI [CỐT LÕI]
@@ -545,32 +545,49 @@
 
 &emsp;Điểm dừng giảm hoặc ngừng tăng co: cơn co quá dày, trương lực tăng, tim thai bất thường, đau sẹo mổ, chảy máu, nghi vỡ tử cung.
 
-&emsp;Cơn co quá dày (tachysystole) là hơn 5 cơn co trong 10 phút tính trung bình trong 30 phút theo ACOG, xử trí theo trình tự sau và ghi giờ bắt đầu mỗi bước.
+&emsp;Ngưỡng định nghĩa: cơn co quá dày (tachysystole) là hơn 5 cơn co trong 10 phút tính trung bình trong 30 phút theo ACOG, luôn ghi kèm có hay không có giảm tốc nhịp tim thai.
 
-&emsp;Bước 1, nhận diện và gọi hỗ trợ: đếm cơn co trong 10 phút và nhìn lại trung bình 30 phút, ghi có hay không có giảm tốc nhịp tim thai, không tăng liều oxytocin nữa, gọi bác sĩ cấp cao và hộ sinh trưởng.
+&emsp;Ngưỡng vận hành tách riêng: giảm, ngừng và truyền lại oxytocin theo SOP của cơ sở và phải ghi tên SOP trong hồ sơ, không suy ngưỡng vận hành từ định nghĩa ACOG.
 
-&emsp;Bước 2, tim thai còn bình thường và không giảm tốc: giảm liều oxytocin theo phác đồ cơ sở, theo dõi liên tục cơn co và tim thai, cơn co vẫn hơn 5 trong 10 phút hoặc tim thai xấu đi thì ngừng oxytocin hẳn.
+&emsp;Nếu SOP cơ sở theo NICE NG235 mục 1.8.55: hơn 4 cơn co trong 10 phút thì giảm hoặc ngừng oxytocin cho đến khi còn 4 cơn trở xuống trong 10 phút; mục 1.8.56: CTG bệnh lý thì ngừng oxytocin ngay và gọi bác sĩ sản khoa hoặc hộ sinh trưởng đánh giá khẩn.
 
-&emsp;Bước 3, tachysystole kèm giảm tốc hoặc tim thai bất thường: ngừng oxytocin ngay chứ không chỉ giảm, tháo dụng cụ làm mềm cổ tử cung nếu tháo được, đổi tư thế mẹ nghiêng trái hoặc phải tránh nằm ngửa, sửa tụt huyết áp, truyền dịch tĩnh mạch khi có chỉ định và không quá tải dịch, oxy chỉ khi mẹ thiếu oxy, khám âm đạo khi chỉ định để loại trừ sa dây rốn hoặc tiến triển nhanh, cân nhắc giảm co cấp theo phác đồ cơ sở.
+&emsp;Nếu SOP cơ sở không theo NICE, dùng đúng ngưỡng giảm, ngừng và truyền lại của SOP đó; không dạy “về 5 cơn trở xuống là đủ truyền lại” như quy tắc chung, vì mốc 5 chỉ là biên của định nghĩa ACOG và không đủ nếu SOP đang dùng ngưỡng NICE 4 cơn.
+
+&emsp;Xử trí theo trình tự sau và ghi giờ bắt đầu mỗi bước.
+
+&emsp;Bước 1, nhận diện và gọi hỗ trợ: đếm cơn co trong 10 phút và nhìn lại trung bình 30 phút để kết luận có tachysystole theo ACOG hay không, đồng thời đối chiếu ngưỡng vận hành của SOP, ghi có hay không có giảm tốc và CTG có bệnh lý hay không, không tăng liều oxytocin nữa, gọi bác sĩ cấp cao và hộ sinh trưởng; nếu SOP theo NICE, hơn 4 cơn trong 10 phút đã kích hoạt giảm hoặc ngừng dù chưa hơn 5 cơn trung bình 30 phút.
+
+&emsp;Bước 2, CTG chưa bệnh lý và không giảm tốc bất thường: giảm hoặc ngừng oxytocin theo ngưỡng vận hành của SOP, nếu SOP theo NICE là khi hơn 4 cơn trong 10 phút và duy trì giảm hoặc ngừng đến khi còn 4 cơn trở xuống, theo dõi liên tục cơn co và tim thai; cơn co vẫn vượt ngưỡng SOP hoặc tim thai xấu đi thì ngừng oxytocin hẳn và gọi cấp cao.
+
+&emsp;Bước 3, tachysystole kèm giảm tốc, tim thai bất thường hoặc CTG bệnh lý: ngừng oxytocin ngay chứ không chỉ giảm, tháo dụng cụ làm mềm cổ tử cung nếu tháo được, đổi tư thế mẹ nghiêng trái hoặc phải tránh nằm ngửa, sửa tụt huyết áp, truyền dịch tĩnh mạch khi có chỉ định và không quá tải dịch, oxy chỉ khi mẹ thiếu oxy, khám âm đạo khi chỉ định để loại trừ sa dây rốn hoặc tiến triển nhanh, cân nhắc giảm co cấp theo phác đồ cơ sở.
 
 &emsp;Bài này không chép liều mẫu giảm, ngừng hay truyền lại oxytocin và không chép liều thuốc giảm co cấp, vì liều chưa đối chiếu toàn văn ACOG trong lượt viết này, mọi liều theo phác đồ cơ sở và y lệnh bác sĩ cấp cao tại giường.
 
-&emsp;Bước 4, đánh giá lại: chỉ truyền lại oxytocin khi cơn co đã về từ 5 cơn trong 10 phút trở xuống, tim thai ổn định, bác sĩ cấp cao đồng ý và liều truyền lại thấp hơn liều gây tachysystole theo phác đồ cơ sở, tim thai không hồi phục thì rời nhánh chờ và sang phân loại khẩn OB-73.
+&emsp;Bước 4, đánh giá lại và truyền lại: chỉ truyền lại oxytocin khi đã qua điều kiện của SOP cơ sở, bác sĩ cấp cao đã đánh giá và liều truyền lại dựa trên đánh giá toàn diện cùng liều trước đó; nếu SOP theo NICE NG235 mục 1.8.57, chỉ cân nhắc truyền lại khi đã có đánh giá sản khoa, CTG không còn bệnh lý và người mẹ đồng ý, đồng thời cơn co phải về 4 cơn trở xuống trong 10 phút theo mục 1.8.55, không dùng mốc 5 cơn trở xuống thay cho ngưỡng NICE; tim thai không hồi phục thì rời nhánh chờ và sang phân loại khẩn OB-73.
 
-&emsp;Bấm ối khi đầu áp sát cổ tử cung, không sa dây rốn, và kế hoạch tăng co hoặc đánh giá nước ối rõ ràng, chi tiết ở OB-44.
+&emsp;Bấm ối phải qua checklist, thiếu một ý thì dừng và gọi cấp cao, chữ “áp sát” một mình chưa đủ.
+
+&emsp;Checklist bấm ối ý 1: ngôi đầu rõ, thế và độ lọt rõ, không ngôi bất thường.
+
+&emsp;Checklist bấm ối ý 2: đầu không cao, không di động khi khám và áp sát cổ tử cung; đầu còn cao hoặc còn di động thì không bấm ối thường quy vì nguy cơ sa dây rốn.
+
+&emsp;Checklist bấm ối ý 3: không dây rốn tiền đạo, không sa dây rốn, không khối tiền đạo hoặc nhau tiền đạo đã biết và không chống chỉ định sinh ngả âm đạo khác đã biết.
+
+&emsp;Checklist bấm ối ý 4: mẹ và thai đang ổn để làm thủ thuật, chỉ định và kế hoạch theo dõi, tăng co hoặc đánh giá nước ối rõ ràng, sẵn sàng xử trí sa dây rốn và mổ cấp nếu diễn tiến xấu, chi tiết kỹ thuật ở OB-44.
 
 | Tình huống cơn co quá dày | Bước đầu tiên | Điểm dừng |
 |---|---|---|
-| Hơn 5 cơn co trong 10 phút, tim thai bình thường, không giảm tốc | Không tăng liều nữa, giảm oxytocin theo phác đồ, theo dõi liên tục | Vẫn quá dày hoặc tim thai xấu thì ngừng oxytocin |
-| Hơn 5 cơn co trong 10 phút kèm giảm tốc hoặc tim thai bất thường | Ngừng oxytocin ngay, gọi cấp cao, hồi sức trong tử cung | Tim thai không hồi phục thì phân loại khẩn OB-73 |
+| Hơn 4 cơn co trong 10 phút khi SOP theo NICE, CTG chưa bệnh lý | Không tăng liều nữa, giảm hoặc ngừng oxytocin đến khi còn 4 cơn trở xuống, theo dõi liên tục | Vẫn hơn 4 cơn hoặc CTG xấu đi thì ngừng oxytocin và gọi cấp cao |
+| Hơn 5 cơn co trong 10 phút tính trung bình 30 phút, tức tachysystole theo ACOG, không giảm tốc | Không tăng liều nữa, giảm hoặc ngừng oxytocin theo ngưỡng vận hành của SOP, theo dõi liên tục | Vẫn vượt ngưỡng SOP hoặc tim thai xấu thì ngừng oxytocin |
+| Tachysystole kèm giảm tốc, tim thai bất thường hoặc CTG bệnh lý | Ngừng oxytocin ngay, gọi cấp cao, hồi sức trong tử cung | Tim thai không hồi phục thì phân loại khẩn OB-73; truyền lại chỉ theo điều kiện SOP, với NICE là CTG không còn bệnh lý, đã đánh giá sản khoa và mẹ đồng ý |
 
-&emsp;Ví dụ đếm cơn co: 3 cửa sổ 10 phút liên tiếp có 6 cơn, 6 cơn và 5 cơn, trung bình hơn 5 cơn trong 10 phút trong 30 phút là cơn co quá dày.
+&emsp;Ví dụ đếm cơn co: 3 cửa sổ 10 phút liên tiếp có 6 cơn, 6 cơn và 5 cơn, trung bình hơn 5 cơn trong 10 phút trong 30 phút là tachysystole theo ACOG; nếu SOP theo NICE, ngưỡng vận hành hơn 4 cơn đã bị vượt từ cửa sổ đầu tiên nên phải giảm hoặc ngừng oxytocin sớm hơn lúc đủ định nghĩa ACOG.
 
-&emsp;Ví dụ ranh giới: đúng 5 cơn co trong 10 phút tính trung bình trong 30 phút chưa phải hơn 5 cơn, chưa gọi cơn co quá dày theo định nghĩa ACOG.
+&emsp;Ví dụ ranh giới: đúng 5 cơn co trong 10 phút tính trung bình trong 30 phút chưa phải hơn 5 cơn nên chưa gọi tachysystole theo định nghĩa ACOG, nhưng vẫn hơn 4 cơn nên nếu SOP theo NICE thì vẫn phải giảm hoặc ngừng oxytocin đến khi còn 4 cơn trở xuống; đúng 4 cơn mới không vượt ngưỡng vận hành NICE.
 
-&emsp;Bẫy hay nhầm cơn co quá dày là chỉ đếm 1 cửa sổ 10 phút rồi kết luận, quên tính trung bình trong 30 phút.
+&emsp;Bẫy hay nhầm cơn co quá dày là chỉ đếm 1 cửa sổ 10 phút rồi kết luận tachysystole, quên tính trung bình trong 30 phút; bẫy ngược lại là chờ đủ định nghĩa ACOG mới hành động dù SOP vận hành, ví dụ NICE hơn 4 cơn, đã bị vượt.
 
-&emsp;Bẫy hay nhầm thứ hai là ghi cơn co quá dày mà không ghi có hay không có giảm tốc nhịp tim thai.
+&emsp;Bẫy hay nhầm thứ hai là ghi cơn co quá dày mà không ghi có hay không có giảm tốc, CTG có bệnh lý hay không và đang dùng ngưỡng vận hành của SOP nào.
 
 
 ### 5.3. Đánh giá lại theo mốc, cầm tay từng lần khám
@@ -594,7 +611,11 @@
 
 ### 5.4. Giai đoạn 2, rặn, sinh thủ thuật hay mổ
 
-&emsp;Rặn hơn 3 giờ con so hoặc hơn 2 giờ con rạ là giai đoạn 2 kéo dài theo ACOG 2024, gọi bác sĩ cấp cao đánh giá sinh thủ thuật hay mổ.
+&emsp;Rặn hơn 3 giờ con so hoặc hơn 2 giờ con rạ là mốc giai đoạn 2 kéo dài theo ACOG 2024, gọi bác sĩ cấp cao đánh giá sinh thủ thuật hay mổ; mốc kéo dài này không mặc định là đình trệ và không tự động quyết định mổ.
+
+&emsp;Nhận diện đình trệ hoặc chậm giai đoạn 2 có thể sớm hơn mốc 3 giờ hoặc 2 giờ khi đầu không xoay, không xuống dù cơn co đủ và nỗ lực rặn đủ hiệu quả, hoặc thế, độ lọt và dấu cơ học cho thấy không tiến triển thật; khi đó gọi cấp cao ngay, không chờ đủ giờ để mới đổi kế hoạch.
+
+&emsp;Mẹ hoặc thai nguy, tim thai bất thường không hồi phục, mẹ kiệt sức hoặc chảy máu thì rời nhánh chờ ngay, không dùng mốc kéo dài để trì hoãn xử trí.
 
 &emsp;Sinh thủ thuật chỉ khi đủ điều kiện ngôi thế độ lọt, người làm có kỹ năng, có kế hoạch mổ dự phòng, kỹ thuật thuộc bài kỹ năng riêng.
 
@@ -612,9 +633,9 @@
 
 &emsp;Thiếu 1 điều kiện trên thì gọi cấp cao, không cố thủ thuật để tránh mổ.
 
-&emsp;Ví dụ ranh giới giai đoạn 2: con so rặn đúng 3 giờ chưa phải hơn 3 giờ, nhưng đầu không xuống và tim thai xấu vẫn phải đổi kế hoạch ngay.
+&emsp;Ví dụ ranh giới giai đoạn 2: con so rặn đúng 3 giờ chưa phải hơn 3 giờ nên chưa chạm mốc kéo dài ACOG, nhưng đầu không xoay, không xuống dù cơn co và rặn đủ, hoặc tim thai xấu, vẫn phải gọi cấp cao và đổi kế hoạch ngay; ngược lại vừa qua mốc kéo dài cũng không tự kết luận đình trệ nếu còn xoay, xuống thật và mẹ thai ổn, mà phải đánh giá toàn diện tại giường.
 
-&emsp;Bẫy hay nhầm giai đoạn 2 là chờ đủ giờ kéo dài mới gọi cấp cao, trong khi đầu cao và thế không rõ đã là dấu gọi sớm.
+&emsp;Bẫy hay nhầm giai đoạn 2 là chờ đủ giờ kéo dài mới gọi cấp cao, trong khi đầu cao, thế không rõ, không xoay hoặc không xuống dù cơn co và rặn đủ, và mẹ thai nguy đã là dấu gọi sớm; bẫy ngược lại là coi mốc kéo dài như lệnh mổ tự động.
 
 
 ### 5.5. Bàn giao tiên lượng
@@ -636,7 +657,7 @@
 
 > Rặn 3 giờ rưỡi ở con so, đầu vẫn cao, thế không rõ, bước đúng là gì?
 >
-> *(Đáp án: Gọi cấp cao, giai đoạn 2 kéo dài theo ACOG 2024, cân nhắc mổ, không cố sinh thủ thuật khi thế không rõ đầu cao.)*
+> *(Đáp án: Gọi cấp cao ngay; ca này đã qua mốc giai đoạn 2 kéo dài ACOG 2024 và đầu cao, thế không rõ nên cân nhắc mổ, không cố sinh thủ thuật; mốc kéo dài không tự đồng nghĩa đình trệ, quyết định dựa trên không xuống, thế và tình trạng mẹ thai.)*
 
 ### 5.6. Trạm thực hành OSCE tiên lượng cuộc đẻ
 
@@ -653,7 +674,7 @@
 - Tiêu chí đạt 9: giải thích cho mẹ bằng câu ngắn và kiểm tra mẹ hiểu kế hoạch.
 - Tiêu chí đạt 10: bàn giao đủ dữ kiện và điều kiện đổi kế hoạch.
 
-&emsp;Lỗi không đạt trạm: tăng co khi đầu cao chồng xương tăng, bấm ối khi đầu chưa áp sát, gọi đình trệ trước 6 cm chỉ vì chậm mở.
+&emsp;Lỗi không đạt trạm: tăng co khi đầu cao chồng xương tăng, bấm ối khi chưa qua checklist ngôi, đầu cao hoặc di động và chống chỉ định, gọi đình trệ trước 6 cm chỉ vì chậm mở, hoặc chờ đủ mốc giai đoạn 2 kéo dài mới gọi cấp cao dù đầu không xoay, không xuống hay mẹ thai nguy.
 
 &emsp;Lỗi không đạt khác: ghi độ lọt không nêu thang, nhầm bướu là đầu xuống, bỏ qua tim thai xấu để chờ đủ mốc.
 
@@ -671,7 +692,7 @@
 
 &emsp;Checklist chọn tăng co, đủ các ý sau mới cân nhắc tăng co.
 
-- Ngôi, thế và độ lọt đã rõ, đầu đã áp sát cổ tử cung nếu định bấm ối.
+- Ngôi, thế và độ lọt đã rõ; nếu định bấm ối phải qua checklist mục 5.2 gồm ngôi đầu rõ, đầu không cao và không di động, áp sát cổ tử cung, không chống chỉ định.
 - Cơn co chưa đủ là yếu tố giới hạn chính.
 - Không dấu kẹt cơ học, không khối tiền đạo, không sa dây rốn.
 - Sẹo cũ và nguy cơ vỡ tử cung đã đánh giá, có khả năng mổ cấp cứu.
@@ -680,7 +701,7 @@
 &emsp;Checklist chọn mổ hoặc chuyển tuyến, có 1 ý nặng là gọi cấp cao ngay.
 
 - Đủ đình trệ giai đoạn hoạt động kèm không tiến triển.
-- Giai đoạn 2 kéo dài kèm đầu không xuống hoặc thế không rõ.
+- Qua mốc giai đoạn 2 kéo dài kèm đầu không xuống hoặc thế không rõ, hoặc chưa qua mốc nhưng đầu không xoay, không xuống dù cơn co và rặn đủ, hoặc mẹ thai nguy.
 - Tim thai bất thường không hồi phục sau hồi sức trong tử cung.
 - Nghi vỡ tử cung, sa dây rốn, chảy máu nhiều hoặc mẹ nguy.
 - Cơ sở không đủ khả năng theo dõi, thủ thuật hoặc mổ an toàn cho ca này.
@@ -696,10 +717,10 @@
 → Ổn: khám 3P cộng tâm lý, Bishop hoặc mở cổ tử cung, thế độ lọt, cơn co
 → Trước 5 cm theo WHO hoặc trước 6 cm theo ACOG: pha tiềm tàng, hỗ trợ, không gọi đình trệ
 → Từ 5 cm: ghi Labour Care Guide, cảnh báo từng cm buộc đánh giá lại
-→ Chậm tiến triển: cơn co chưa đủ và không dấu cơ học thì hỗ trợ, tăng co theo phác đồ, bấm ối chỉ khi đầu áp sát cổ tử cung
+→ Chậm tiến triển: cơn co chưa đủ và không dấu cơ học thì hỗ trợ, tăng co theo phác đồ, bấm ối chỉ khi qua đủ checklist ngôi đầu rõ, đầu không cao và không di động, không chống chỉ định ở mục 5.2
 → Cơn co đủ, đầu không xuống, dấu cơ học: gọi cấp cao, cân nhắc mổ
 → Ít nhất 6 cm, vỡ ối, không mở thêm 4 giờ co đủ hoặc 6 giờ co chưa đủ kèm oxytocin: đình trệ ACOG 2024, cân nhắc mổ OB-73
-→ Giai đoạn 2 rặn hơn 3 giờ con so, hơn 2 giờ con rạ: gọi cấp cao, thủ thuật đủ điều kiện hoặc mổ
+→ Giai đoạn 2: rặn hơn 3 giờ con so hoặc hơn 2 giờ con rạ là mốc kéo dài, gọi cấp cao đánh giá, không mặc định đình trệ hay mổ tự động; không xoay, không xuống dù cơn co và rặn đủ, hoặc mẹ thai nguy thì nhận diện và đổi kế hoạch sớm hơn mốc, thủ thuật chỉ khi đủ điều kiện, còn lại mổ
 → Mọi nhánh: ghi mốc khám lại và dấu hiệu đổi kế hoạch
 ```
 
@@ -709,7 +730,7 @@
 - Dấu bất tương xứng cơ học: dừng tăng co, gọi cấp cao.
 - Bishop thấp cần khởi phát: sang OB-44 làm mềm cổ tử cung, không tăng co thẳng.
 
-- Cơn co quá dày kèm giảm tốc: ngừng oxytocin, hồi sức trong tử cung, gọi cấp cao, không chờ mốc mở.
+- Hơn 4 cơn trong 10 phút khi SOP theo NICE: giảm hoặc ngừng oxytocin đến khi còn 4 cơn trở xuống; tachysystole kèm giảm tốc hoặc CTG bệnh lý: ngừng oxytocin ngay, hồi sức trong tử cung, gọi cấp cao, không chờ mốc mở và không truyền lại chỉ vì về 5 cơn trở xuống.
 - Mẹ kiệt sức, sốt hoặc bàng quang đầy chưa xử trí: sửa yếu tố hỗ trợ trước khi kết luận đình trệ.
 - Đầu xuống thêm và xoay tốt dù mở chậm: còn tiến triển thật, cân nhắc chờ có theo dõi khi mẹ thai ổn.
 - Cổ tử cung phù, bướu lớn, chồng xương tăng: dấu cơ học, dừng tăng co và đánh giá mổ.
@@ -728,6 +749,9 @@
 | Bỏ qua tâm lý, đau, bàng quang đầy | Mẹ kiệt sức, cơn co kém | Đồng hành, giảm đau, làm rỗng bàng quang |
 | Chờ đủ mốc đình trệ dù thai nguy | Toan hóa thai | Phân loại khẩn OB-73 ngay |
 | Tiếp tục oxytocin khi hơn 5 cơn trong 10 phút kèm giảm tốc | Thai mất khoảng nghỉ tưới máu nhau, toan hóa | Ngừng oxytocin ngay, hồi sức trong tử cung, gọi cấp cao |
+| Trộn định nghĩa ACOG hơn 5 cơn với ngưỡng vận hành, truyền lại khi còn 5 cơn dù SOP theo NICE | Bỏ qua ngưỡng giảm hoặc ngừng hơn 4 cơn và điều kiện CTG không còn bệnh lý | Ghi tên SOP; với NICE giảm hoặc ngừng khi hơn 4 cơn đến khi còn 4 cơn trở xuống, CTG bệnh lý ngừng ngay |
+| Chờ đủ 3 giờ hoặc 2 giờ rặn mới gọi cấp cao, hoặc coi mốc kéo dài là lệnh mổ tự động | Chậm xử trí khi đầu không xoay, không xuống hay mẹ thai nguy; hoặc mổ không dựa trên tiến triển thật | Mốc kéo dài buộc đánh giá lại, nhận diện đình trệ sớm hơn khi không xoay, không xuống dù co và rặn đủ, không chờ khi mẹ thai nguy |
+| Bấm ối chỉ vì đầu “áp sát” | Sa dây rốn khi đầu còn cao hoặc di động, ngôi và chống chỉ định chưa rõ | Qua đủ checklist bấm ối mục 5.2, thiếu một ý thì dừng |
 
 &emsp;Bẫy hay nhầm 1: thấy cổ tử cung mở thêm là yên tâm, quên đầu vẫn cao và chồng xương tăng.
 
@@ -754,10 +778,12 @@
   - *Điểm dừng:* cảnh báo buộc đánh giá lại 3P, không tự động mổ.
 - **Đình trệ ACOG 2024:** ít nhất 6 cm, vỡ ối, không mở thêm 4 giờ cơn co đủ hoặc 6 giờ cơn co chưa đủ kèm oxytocin.
   - *Điểm dừng:* đủ tiêu chuẩn thì cân nhắc mổ OB-73, thai nguy thì mổ khẩn không chờ mốc.
-- **Giai đoạn 2 kéo dài ACOG 2024:** rặn hơn 3 giờ con so, hơn 2 giờ con rạ.
-  - *Điểm dừng:* gọi cấp cao, sinh thủ thuật chỉ khi đủ điều kiện, còn lại mổ.
-- **Cơn co quá dày (tachysystole) theo ACOG:** hơn 5 cơn co trong 10 phút tính trung bình trong 30 phút, ghi kèm có hay không có giảm tốc nhịp tim thai.
-  - *Điểm dừng:* kèm giảm tốc thì ngừng oxytocin ngay và hồi sức trong tử cung, liều giảm, ngừng, truyền lại và thuốc giảm co cấp theo phác đồ cơ sở.
+- **Giai đoạn 2 kéo dài ACOG 2024:** rặn hơn 3 giờ con so, hơn 2 giờ con rạ; đây là mốc kéo dài, không mặc định đình trệ.
+  - *Điểm dừng:* gọi cấp cao đánh giá xoay, xuống, cơn co, rặn và mẹ thai; nhận diện đình trệ sớm hơn mốc khi không xoay, không xuống dù co và rặn đủ, không chờ mốc khi mẹ thai nguy; sinh thủ thuật chỉ khi đủ điều kiện, còn lại mổ.
+- **Cơn co quá dày (tachysystole) theo định nghĩa ACOG:** hơn 5 cơn co trong 10 phút tính trung bình trong 30 phút, ghi kèm có hay không có giảm tốc nhịp tim thai.
+  - *Điểm dừng:* đây là ngưỡng định nghĩa, không phải ngưỡng truyền lại; kèm giảm tốc hoặc CTG bệnh lý thì ngừng oxytocin ngay và hồi sức trong tử cung.
+- **Ngưỡng vận hành oxytocin theo SOP, ví dụ NICE NG235:** hơn 4 cơn trong 10 phút giảm hoặc ngừng đến khi còn 4 cơn trở xuống, CTG bệnh lý ngừng ngay; truyền lại khi đã đánh giá sản khoa, CTG không còn bệnh lý và mẹ đồng ý.
+  - *Điểm dừng:* ghi tên SOP đang dùng; nếu SOP không theo NICE thì dùng ngưỡng của SOP đó, không dạy 5 cơn trở xuống là đủ cho mọi SOP; liều giảm, ngừng, truyền lại và thuốc giảm co cấp theo phác đồ cơ sở.
 - **Zhang 2010:** 4 đến 5 cm có thể hơn 6 giờ, 5 đến 6 cm hơn 3 giờ vẫn sinh thường.
   - *Điểm dừng:* mẹ thai ổn mới được chờ, bất ổn thì đổi kế hoạch.
 
@@ -784,9 +810,9 @@
 
 &emsp;Ranh giới Bishop 8 điểm: thuộc nhóm thuận lợi theo quy ước từ 8 điểm, vẫn phải kiểm tra ngôi thế và tim thai.
 
-&emsp;Ranh giới cơn co đúng 5 cơn trong 10 phút: chưa phải hơn 5 cơn, chưa gọi cơn co quá dày, vẫn theo dõi tim thai và trương lực.
+&emsp;Ranh giới cơn co đúng 5 cơn trong 10 phút tính trung bình 30 phút: chưa phải hơn 5 cơn nên chưa gọi tachysystole theo ACOG, nhưng nếu SOP theo NICE thì vẫn hơn 4 cơn và phải giảm hoặc ngừng oxytocin đến khi còn 4 cơn trở xuống, đồng thời theo dõi tim thai và trương lực.
 
-&emsp;Ranh giới rặn đúng 3 giờ ở con so: chưa phải hơn 3 giờ, nhưng không xuống hoặc tim thai xấu vẫn gọi cấp cao ngay.
+&emsp;Ranh giới rặn đúng 3 giờ ở con so: chưa phải hơn 3 giờ nên chưa chạm mốc kéo dài, nhưng đầu không xoay, không xuống dù cơn co và rặn đủ, hoặc mẹ thai nguy, vẫn gọi cấp cao ngay; qua mốc kéo dài cũng không tự kết luận đình trệ.
 
 &emsp;Ví dụ áp ranh giới: cổ tử cung 6 cm, ối còn nguyên, không mở thêm, chưa đủ đình trệ vì thiếu điều kiện vỡ ối trong định nghĩa ACOG 2024.
 
@@ -853,7 +879,7 @@
 **Bước 4, tự chọn bước kế tiếp cho ca chậm trước 6 cm:** Chọn 1 phương án.
 
 - A. Mổ ngay vì 4 cm nhiều giờ chưa mở thêm nhanh.
-- B. Hỗ trợ chuyển dạ, giảm đau, đi lại, làm rỗng bàng quang, theo dõi tim thai cơn co, đánh giá lại, chưa bấm ối khi đầu còn -2 chưa áp sát cổ tử cung, cân nhắc tăng co theo phác đồ khi phù hợp.
+- B. Hỗ trợ chuyển dạ, giảm đau, đi lại, làm rỗng bàng quang, theo dõi tim thai cơn co, đánh giá lại, chưa bấm ối khi đầu còn -2 và chưa qua checklist bấm ối, cân nhắc tăng co theo phác đồ khi phù hợp.
 - C. Tăng co liều cao ngay không cần theo dõi cơn co.
 
 &emsp;**Lời giải ca 1:** Phương án B đúng vì sửa đúng yếu tố giới hạn và giữ điểm dừng an toàn.
@@ -862,9 +888,9 @@
 
 &emsp;Lỗi hay mắc ca 1: chọn A theo đường thẳng partograph cổ điển, chọn C gây cơn co quá dày và suy thai.
 
-&emsp;Cảnh báo đầu -2: đầu còn trên gai ngồi và chưa áp sát cổ tử cung thì chưa bấm ối, vì bấm ối lúc đầu còn cao tăng nguy cơ sa dây rốn, mất đệm nước ối và nhiễm trùng mà không làm đầu xuống thay cơn co.
+&emsp;Cảnh báo đầu -2: đầu còn trên gai ngồi, còn cao và chưa qua checklist bấm ối thì chưa bấm ối, vì bấm ối lúc đầu còn cao hoặc di động tăng nguy cơ sa dây rốn, mất đệm nước ối và nhiễm trùng mà không làm đầu xuống thay cơn co.
 
-&emsp;Chỉ cân nhắc bấm ối khi đầu đã áp sát cổ tử cung, ngôi thế rõ, không dây rốn tiền đạo hay sa dây rốn và có kế hoạch theo dõi, tăng co rõ ràng theo mục 5.2.
+&emsp;Chỉ cân nhắc bấm ối khi qua đủ checklist mục 5.2: ngôi đầu, thế và độ lọt rõ; đầu không cao, không di động và áp sát cổ tử cung; không dây rốn tiền đạo, sa dây, khối hoặc nhau tiền đạo hay chống chỉ định khác; kế hoạch theo dõi, tăng co và sẵn sàng xử trí sa dây rõ ràng.
 
 **Bước 5, kết quả và đánh giá lại:** Sau hỗ trợ, cổ tử cung 6 cm, vỡ ối trong, đầu -1, tim thai ổn, mở tiếp 8 cm rồi sinh thường theo KN-SK-17.
 
@@ -932,7 +958,7 @@
 
 &emsp;**Giải thích ca 3:** Phương án A đúng vì cổ tử cung chưa chín cần làm mềm trước tăng co.
 
-&emsp;Lỗi hay mắc ca 3: chọn B gây đau, cơn co quá dày và mổ sớm vì gọi thất bại quá sớm, chọn C nguy cơ sa dây rốn khi đầu còn cao.
+&emsp;Lỗi hay mắc ca 3: chọn B gây đau, cơn co quá dày và mổ sớm vì gọi thất bại quá sớm, chọn C nguy cơ sa dây rốn khi đầu còn cao, chưa qua checklist bấm ối.
 
 &emsp;Câu nói: "Cổ tử cung hiện chưa chín nên mình làm mềm trước, giai đoạn đầu có thể dài, em sẽ chấm lại và đổi bước khi cổ tử cung sẵn sàng."
 
@@ -949,16 +975,16 @@
 - Mỗi lần khám gọi tên yếu tố đang giới hạn trong 3P cộng tâm lý, không chỉ ghi cổ tử cung mở mấy cm.
 - Ghi độ lọt kèm tên thang: cm theo gai ngồi, thang Bishop rút gọn hay phần năm khám bụng, 3 thang không đổi chéo cho nhau.
 - Sờ xương sọ để định độ lọt, ghi riêng bướu huyết thanh và chồng xương, bướu lớn mà xương còn cao là đầu chưa xuống thật.
-- Đầu còn cao, chưa áp sát cổ tử cung thì chưa bấm ối, bấm ối không thay cơn co và tăng nguy cơ sa dây rốn.
-- Đếm cơn co trong 10 phút và nhìn trung bình 30 phút, hơn 5 cơn là tachysystole theo ACOG, luôn ghi kèm có hay không có giảm tốc.
-- Tachysystole kèm giảm tốc thì ngừng oxytocin ngay trước khi bàn mổ, hồi sức trong tử cung song song và gọi cấp cao.
+- Bấm ối phải qua checklist ngôi đầu rõ, đầu không cao và không di động, không chống chỉ định; chỉ “áp sát” chưa đủ, bấm ối không thay cơn co và đầu cao hoặc di động làm tăng nguy cơ sa dây rốn.
+- Đếm cơn co trong 10 phút và nhìn trung bình 30 phút, hơn 5 cơn là tachysystole theo định nghĩa ACOG, luôn ghi kèm giảm tốc và CTG; ngưỡng vận hành theo SOP, nếu theo NICE thì hơn 4 cơn đã giảm hoặc ngừng oxytocin.
+- Tachysystole kèm giảm tốc hoặc CTG bệnh lý thì ngừng oxytocin ngay trước khi bàn mổ, hồi sức trong tử cung song song và gọi cấp cao; truyền lại theo điều kiện SOP, không chỉ vì cơn co về 5 trở xuống.
 - Trước 6 cm chậm mở chưa phải đình trệ ACOG 2024 khi mẹ và thai ổn, sau 6 cm phải tính đủ giờ cơn co và tình trạng vỡ ối.
 - Bàng quang đầy, đau và sợ hãi là yếu tố giới hạn sửa được, làm rỗng bàng quang, giảm đau và đồng hành là điều trị thật.
 
 - Ghi giờ bắt đầu ở mỗi mức mở để tính ngưỡng Labour Care Guide, không tính từ giờ nhập viện.
 - Chạm ngưỡng cảnh báo là viết đánh giá và kế hoạch, không chỉ khoanh đỏ trên biểu đồ.
 - Bishop 7 điểm là vùng giữa, quyết định theo người bệnh cụ thể chứ không theo 1 con số.
-- Đầu chưa áp sát cổ tử cung thì chưa bấm ối, dù gia đình xin làm nhanh.
+- Chưa qua checklist bấm ối, nhất là đầu còn cao hoặc di động, ngôi chưa rõ hay còn chống chỉ định, thì chưa bấm ối dù gia đình xin làm nhanh.
 - Bàn giao nêu yếu tố giới hạn trước, rồi mới nêu thuốc và giờ khám lại.
 
 
@@ -968,7 +994,7 @@
 
 &emsp;Ba thang độ lọt đo 3 việc khác nhau nên cùng 1 đầu thai có thể ghi số khác nhau ở khám bụng, chấm Bishop và khám âm đạo, mâu thuẫn thường do trộn thang chứ không phải đầu thai di chuyển, ghi rõ thang và mốc khám để so sánh được theo thời gian.
 
-&emsp;Tachysystole không kèm giảm tốc và tachysystole kèm giảm tốc dùng cùng 1 định nghĩa cơn co nhưng khác mức khẩn và khác bước xử trí đầu tiên, giảm liều khi tim thai bình thường và ngừng ngay khi kèm giảm tốc, liều cụ thể theo phác đồ cơ sở vì bài chưa đối chiếu liều mẫu toàn văn ACOG.
+&emsp;Định nghĩa tachysystole của ACOG và ngưỡng vận hành của SOP là hai việc khác nhau: hơn 5 cơn trung bình 30 phút để gọi tên, còn giảm, ngừng và truyền lại theo SOP cơ sở; nếu SOP theo NICE, hơn 4 cơn đã giảm hoặc ngừng đến khi còn 4 cơn trở xuống, CTG bệnh lý ngừng ngay và truyền lại cần đánh giá sản khoa, CTG không còn bệnh lý và mẹ đồng ý, liều cụ thể theo phác đồ cơ sở vì bài chưa đối chiếu liều mẫu toàn văn ACOG.
 
 ### 11c. BẢNG TRA NHANH — 1 PHÚT TẠI PHÒNG SINH
 
@@ -976,9 +1002,9 @@
 - Bishop từ 8 thuận lợi, từ 6 trở xuống chưa thuận lợi.
 - WHO Labour Care Guide bắt đầu 5 cm.
 - Đình trệ ACOG 2024: 6 cm, vỡ ối, 4 giờ co đủ hoặc 6 giờ co chưa đủ kèm oxytocin.
-- Giai đoạn 2 kéo dài: rặn hơn 3 giờ con so, hơn 2 giờ con rạ.
+- Giai đoạn 2 kéo dài: rặn hơn 3 giờ con so, hơn 2 giờ con rạ; mốc kéo dài không mặc định đình trệ, nhận diện sớm hơn khi không xoay, không xuống dù co và rặn đủ, không chờ khi mẹ thai nguy.
 - Dấu cơ học xấu: đầu cao, bướu chồng xương tăng, cổ tử cung phù.
-- Tachysystole ACOG: hơn 5 cơn trong 10 phút, trung bình 30 phút, kèm giảm tốc thì ngừng oxytocin ngay.
+- Tachysystole ACOG: hơn 5 cơn trong 10 phút, trung bình 30 phút; ngưỡng vận hành theo SOP, NICE hơn 4 cơn giảm hoặc ngừng đến 4 cơn trở xuống, CTG bệnh lý ngừng ngay.
 - Độ lọt ghi rõ thang: cm theo gai ngồi, Bishop -3 đến +2, hay phần năm khám bụng.
 
 ## 12. TÓM TẮT — 10 ĐIỂM CẦN NHỚ [CỐT LÕI]
@@ -989,8 +1015,8 @@
 4. ACOG 2024 coi 6 cm là bắt đầu giai đoạn hoạt động cho đình trệ.
 5. Zhang cho thấy trước 6 cm mở chậm vẫn có thể sinh thường.
 6. Đình trệ: 6 cm, vỡ ối, 4 giờ co đủ hoặc 6 giờ co chưa đủ kèm oxytocin.
-7. Giai đoạn 2 kéo dài: rặn hơn 3 giờ con so, hơn 2 giờ con rạ.
-8. Dấu cơ học xấu hoặc tachysystole kèm giảm tốc thì dừng tăng co và gọi cấp cao.
+7. Giai đoạn 2 kéo dài: rặn hơn 3 giờ con so, hơn 2 giờ con rạ là mốc đánh giá lại, không mặc định đình trệ; không xoay, không xuống dù co và rặn đủ thì nhận diện sớm hơn, mẹ thai nguy không chờ mốc.
+8. Dấu cơ học xấu, tachysystole kèm giảm tốc hoặc CTG bệnh lý thì ngừng tăng co và gọi cấp cao; ngưỡng vận hành theo SOP, với NICE là hơn 4 cơn giảm hoặc ngừng đến 4 cơn trở xuống.
 9. Đồng hành, giảm đau, đi lại, bàng quang rỗng là điều trị thật.
 10. Thai hoặc mẹ nguy thì bỏ mốc chờ, sang phân loại khẩn OB-73.
 
@@ -1011,7 +1037,9 @@
 - Ảnh đã soi mắt từng ảnh, caption ghi điểm dạy và nguồn, URL trang gốc và file gốc ghi trong images/SOURCES.md.
 - Ngưỡng Labour Care Guide chép từ số in trên biểu mẫu WHO trong ảnh mục 3.4, đã soi mắt đối chiếu từng ngưỡng.
 - Evidence bundle evidence_bundle.json nằm cạnh bài, raw Europe PMC nằm trong thư mục raw cạnh bài, manifest.json ghi nguồn từng bản ghi.
-- Citation audit chạy ngày 2026-12-30 với bundle cạnh bài cho 0 BLOCK và 8 WARN trên 16 lượt trích dẫn, liệt kê đủ dưới đây.
+- Ngưỡng vận hành oxytocin trong bài tách khỏi định nghĩa ACOG và nêu ví dụ SOP theo NICE NG235 mục 1.8.55 đến 1.8.57 đã đối chiếu trên trang NICE trong lượt sửa hậu kiểm này; SOP thật của từng cơ sở chưa được nêu tên trong bài nên khi áp dụng phải ghi tên SOP và dùng ngưỡng của SOP đó, không mặc định mọi cơ sở theo NICE.
+- Checklist bấm ối trong bài gồm ngôi, đầu không cao và không di động, chống chỉ định và sẵn sàng xử trí sa dây; kỹ thuật bấm ối chi tiết và tình huống buộc phải bấm khi phần trình diện cao thuộc OB-44 và quyết định cấp cao tại giường, bài này không dạy bấm ối thường quy khi đầu cao hoặc di động.
+- Citation audit chạy ngày 2026-12-30 trước lượt sửa hậu kiểm này với bundle cạnh bài cho 0 BLOCK và 8 WARN trên 16 lượt trích dẫn, liệt kê đủ dưới đây; audit phải chạy lại sau khi thêm NICE NG235 và RCOG GTG 50 ở mục 14 trước khi giao hoặc push.
 - WARN audit số 1: Zhang và cộng sự, Obstetrics and Gynecology 2010, xem mục 14 số 2, verdict WARN evidence gates numeric_full_text, số trong excerpt đối chiếu abstract gốc tại mục 4.1.
 - WARN audit số 2: ACOG Clinical Practice Guideline số 8, Obstetrics and Gynecology 2024, xem mục 14 số 1, verdict WARN evidence gates numeric_full_text, excerpt mốc giai đoạn hoạt động gắn nhãn ngoài abstract tại mục 4.2.
 - WARN audit số 3: ACOG Clinical Practice Guideline số 8, Obstetrics and Gynecology 2024, xem mục 14 số 1, verdict WARN evidence gates numeric_full_text, excerpt định nghĩa đình trệ gắn nhãn ngoài abstract tại mục 4.2.
@@ -1048,6 +1076,12 @@
 
 8. **American College of Obstetricians and Gynecologists (2025)** "Intrapartum Fetal Heart Rate Monitoring: Interpretation and Management: ACOG Clinical Practice Guideline No. 10." *Obstetrics and Gynecology.* PMID: 40966736. [FETCHED — metadata và abstract]
 &emsp;Tóm tắt định tính: Khung diễn giải và xử trí nhịp tim thai trong chuyển dạ, gồm cơn co quá dày kèm thay đổi nhịp tim thai.
+
+9. **National Institute for Health and Care Excellence** "Intrapartum care: NICE guideline NG235", recommendations 1.8.55 đến 1.8.57. https://www.nice.org.uk/guidance/NG235/chapter/recommendations
+&emsp;Tóm tắt định tính: Ngưỡng vận hành oxytocin khi cơn co quá thường xuyên, ngừng ngay khi CTG bệnh lý và điều kiện cân nhắc truyền lại.
+
+10. **Royal College of Obstetricians and Gynaecologists** "Umbilical Cord Prolapse: Green-top Guideline No. 50." https://www.rcog.org.uk/media/3wykswng/gtg-50-umbilicalcordprolapse-2014.pdf
+&emsp;Tóm tắt định tính: Nguy cơ và xử trí sa dây rốn, nền cho checklist không bấm ối thường quy khi phần trình diện cao hoặc di động.
 
 
 **Bài liên quan:** OB-05 chuyển dạ, OB-44 khởi phát chuyển dạ, OB-73 chỉ định mổ lấy thai, OB-49 VBAC hay mổ lại, OB-48 ngôi bất thường và xoay thai ngoài, KN-SK-17 đỡ đẻ thường, KN-SK-09 kỹ thuật mổ lấy thai, OGS-03 đầu thai kẹt trong mổ.

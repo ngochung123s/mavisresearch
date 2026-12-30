@@ -41,7 +41,7 @@
 
 &emsp;Nhũ ảnh chẩn đoán tập trung vùng nghi ngờ, có thể ép khu trú, phóng đại và kết hợp siêu âm.
 
-&emsp;Siêu âm tốt cho khối sờ thấy, nang, áp xe, phụ nữ trẻ, thai kỳ và hướng dẫn thủ thuật.
+&emsp;Siêu âm tốt cho khối sờ thấy, nang, áp xe, phụ nữ trẻ và hướng dẫn thủ thuật; thai kỳ và cho bú chọn hình ảnh theo tuổi ở mục 3.5 và 3.9, không mặc định chỉ siêu âm.
 
 &emsp;MRI vú dùng cho nguy cơ cao hoặc tình huống chuyên khoa, không phải xét nghiệm đầu cho mọi khối.
 
@@ -118,7 +118,7 @@
 | Tổn thương | Gợi ý lâm sàng | Hình ảnh và mô học quyết định gì |
 |---|---|---|
 | U xơ tuyến | Người trẻ, khối tròn, bờ rõ, di động, không đau | Siêu âm khối đặc bờ rõ; lớn nhanh hoặc bờ không rõ thì sinh thiết lõi |
-| Nang đơn thuần | Khối căng, đau thay đổi theo chu kỳ | Siêu âm dịch trống âm, thành mỏng; không cần chọc nếu không đau |
+| Nang đơn thuần | Khối căng, đau thay đổi theo chu kỳ | Siêu âm dịch trống âm, thành mỏng; nang đơn thuần điển hình không triệu chứng không chọc thường quy, chỉ chọc khi đau, căng hoặc có chỉ định khác |
 | Nang phức tạp | Khối còn lại sau chọc hoặc dịch lẫn máu | Cần đánh giá thêm và mô học, không trấn an bằng siêu âm đơn thuần |
 | Thay đổi sợi bọc | Đau, lợn cợn hai bên, thay đổi theo chu kỳ | Hình ảnh loại trừ khối khu trú; đau khu trú kéo dài vẫn đánh giá đích |
 | Viêm, áp xe | Đỏ, nóng, đau, sốt, hay gặp khi cho bú | Siêu âm tìm ổ dịch; dẫn lưu khi có mủ, đánh giá lại sau điều trị |
@@ -341,7 +341,21 @@
 
 &emsp;Từ 40 tuổi trở lên: nhũ ảnh chẩn đoán hoặc chụp cắt lớp tuyến vú là hình ảnh đầu tiên thường phù hợp, và thường cần thêm siêu âm đích vùng khối, trừ khi nhũ ảnh đã thấy rõ tổn thương lành tính dứt khoát giải thích được khối sờ thấy.
 
-&emsp;Thai kỳ và cho bú ưu tiên siêu âm trước; cờ đỏ ở bất kỳ tuổi nào cũng vào đường chẩn đoán ngay, không trì hoãn vì chờ đủ tuổi tầm soát và không hạ ngưỡng sinh thiết chỉ vì trẻ tuổi.
+&emsp;Thai kỳ và cho bú không gộp thành một câu “ưu tiên siêu âm trước”, vì ACR tách hai chủ đề và tách ngưỡng 30 tuổi cho đau khu trú hoặc khối sờ thấy.
+
+&emsp;Đang cho bú, dưới 30 tuổi, theo ACR Breast Imaging During Lactation variant 4: siêu âm vú là hình ảnh đầu tiên thường phù hợp; nhũ ảnh chẩn đoán và chụp cắt lớp tuyến vú (DBT) chẩn đoán thường không phù hợp làm hình ảnh đầu tiên.
+
+&emsp;Đang cho bú, từ 30 tuổi trở lên, theo ACR Lactation variant 5: siêu âm, nhũ ảnh chẩn đoán và DBT chẩn đoán đều thường phù hợp ngay từ đầu; chọn hoặc phối hợp theo bối cảnh khám và tổn thương, không trì hoãn nhũ ảnh hoặc DBT chỉ vì đang cho bú và không bắt buộc chờ siêu âm thất bại mới chụp.
+
+&emsp;Đang mang thai, dưới 30 tuổi, theo ACR Breast Imaging During Pregnancy variant 4: siêu âm vú là hình ảnh đầu tiên thường phù hợp; nhũ ảnh chẩn đoán và DBT chẩn đoán thường không phù hợp làm hình ảnh đầu tiên.
+
+&emsp;Đang mang thai, từ 30 tuổi trở lên, theo ACR Pregnancy variant 5: siêu âm, nhũ ảnh chẩn đoán và DBT chẩn đoán đều thường phù hợp ngay từ đầu theo bối cảnh; không biến thai kỳ thành lý do chỉ được siêu âm.
+
+&emsp;Che chắn bụng, nếu cơ sở dùng, là biện pháp kỹ thuật theo quy trình hình ảnh, không phải điều kiện tiên quyết để được chỉ định nhũ ảnh hoặc DBT khi đã có chỉ định chẩn đoán; không dùng việc chưa có che chắn để trì hoãn đánh giá cờ đỏ, và ACR ghi tán xạ tới thai khi chụp nhũ ảnh là không đáng kể.
+
+&emsp;Nếu cơ sở chọn lộ trình Anh theo RCR 2025 thì phải dán nhãn RCR: siêu âm là lựa chọn đầu tay trong thai kỳ và cho bú, thêm nhũ ảnh khi khám nghi ngờ, siêu âm nghi ngờ hoặc ung thư đã xác nhận; đây không phải lộ trình ACR, hồ sơ cần ghi rõ đang theo ACR hay RCR.
+
+&emsp;Cờ đỏ ở bất kỳ tuổi nào cũng vào đường chẩn đoán ngay, không trì hoãn vì chờ đủ tuổi tầm soát và không hạ ngưỡng sinh thiết chỉ vì trẻ tuổi.
 
 &emsp;Siêu âm phân biệt nang dịch với khối đặc, thấy áp xe và hướng dẫn kim.
 
@@ -391,13 +405,13 @@
 
 &emsp;Khối lớn nhanh, kích thước lớn, bờ không rõ hoàn toàn như ảnh siêu âm trên, hoặc tuổi lớn hơn cần sinh thiết, loại trừ u diệp thể và ung thư; không dùng một hình ảnh gợi u xơ tuyến để trấn an khi bờ không sắc nét.
 
-&emsp;Nang đơn thuần trên siêu âm thường lành, không cần chọc nếu không đau và không nghi ngờ.
+&emsp;Nang đơn thuần điển hình trên siêu âm, không triệu chứng và không nghi ngờ, thường lành và không chọc thường quy.
 
-&emsp;Chọc hút nang khi căng đau, chẩn đoán chưa chắc hoặc cần xác nhận dịch.
+&emsp;Chọc hút nang khi đau, căng, có triệu chứng, chẩn đoán chưa chắc hoặc có chỉ định khác cần xác nhận dịch.
 
 &emsp;Dịch máu, khối còn lại sau chọc hoặc nang tái phát nhanh cần đánh giá thêm và mô học.
 
-&emsp;Viêm áp xe cần siêu âm tìm ổ dịch, kháng sinh và dẫn lưu khi có mủ.
+&emsp;Viêm và áp xe khác nang đơn thuần: siêu âm tìm ổ dịch, dùng kháng sinh khi viêm nhiễm khuẩn, và chọc hút hoặc dẫn lưu ổ áp xe khi có mủ kèm đánh giá lại; không áp dụng nhánh “không chọc thường quy” của nang đơn thuần cho áp xe.
 
 &emsp;Viêm không cho bú, tái phát quanh núm, rò hoặc khối tồn tại sau điều trị cần chuyên khoa.
 
@@ -413,7 +427,7 @@
 
 &emsp;Khám tìm khối, đánh giá dịch và hình ảnh chẩn đoán.
 
-&emsp;Siêu âm sau quầng và nhũ ảnh tùy tuổi, nguy cơ.
+&emsp;Siêu âm sau quầng và nhũ ảnh chọn theo tuổi và nguy cơ; riêng thai kỳ hoặc cho bú có tiết dịch núm nghi ngờ, ACR variant 6 và 7 của từng chủ đề cũng tách dưới 30 tuổi siêu âm trước, từ 30 tuổi siêu âm và nhũ ảnh hoặc DBT chẩn đoán đều thường phù hợp theo bối cảnh.
 
 &emsp;Xét nghiệm tế bào dịch núm âm tính không loại trừ ung thư.
 
@@ -425,9 +439,13 @@
 
 &emsp;Vú thai kỳ lớn và đặc, khối dễ bị bỏ qua vì nghĩ thay đổi sinh lý.
 
-&emsp;Siêu âm là hình ảnh đầu thường dùng cho khối thai kỳ.
+&emsp;Khối hoặc đau khu trú trong thai kỳ, dưới 30 tuổi: siêu âm trước theo ACR Pregnancy variant 4; từ 30 tuổi trở lên: siêu âm và nhũ ảnh hoặc DBT chẩn đoán đều thường phù hợp ngay theo ACR Pregnancy variant 5 và bối cảnh.
 
-&emsp;Nhũ ảnh chẩn đoán có che chắn bụng vẫn có thể làm khi nghi ngờ ung thư, theo chuyên khoa hình ảnh.
+&emsp;Che chắn bụng không phải điều kiện được chụp: nếu cơ sở dùng che chắn thì đó là kỹ thuật kèm theo, còn chỉ định nhũ ảnh hoặc DBT chẩn đoán dựa trên tuổi, khám và mức nghi ngờ, không chờ có che chắn mới đánh giá cờ đỏ.
+
+&emsp;Khối hoặc đau khu trú khi đang cho bú, dưới 30 tuổi: siêu âm trước theo ACR Lactation variant 4; từ 30 tuổi trở lên: siêu âm và nhũ ảnh hoặc DBT chẩn đoán đều thường phù hợp ngay theo ACR Lactation variant 5, không chờ cai sữa và không bắt buộc siêu âm trước mới được chụp nhũ ảnh hoặc DBT.
+
+&emsp;Chỉ khi cơ sở chủ động chọn lộ trình RCR 2025 mới dạy siêu âm đầu tay cho cả thai kỳ và cho bú rồi thêm nhũ ảnh khi khám hoặc siêu âm nghi ngờ hay ung thư đã xác nhận, và phải ghi nhãn RCR chứ không gọi là ACR.
 
 &emsp;Sinh thiết lõi dưới siêu âm có thể thực hiện khi chỉ định, không trì hoãn đến sau sinh chỉ vì đang mang thai.
 
@@ -437,7 +455,7 @@
 
 &emsp;Cho bú không bảo vệ tuyệt đối khỏi ung thư vú.
 
-&emsp;Câu nói mẫu: “Đang cho bú vẫn khám và siêu âm được, mình không chờ cai sữa mới đánh giá khối.”
+&emsp;Câu nói mẫu: “Đang cho bú vẫn đánh giá khối ngay; tùy tuổi, mình siêu âm và có thể chụp nhũ ảnh chẩn đoán ngay, không chờ cai sữa.”
 
 
 ### 3.10. Đọc kết quả hình ảnh theo trình tự cầm tay
@@ -503,6 +521,10 @@
 &emsp;Đáp án checkpoint 5: USPSTF chốt nhũ ảnh mỗi 2 năm ở 40 đến 74 tuổi, ACOG bắt đầu ở 40 tuổi và để khoảng mỗi 1 đến 2 năm qua quyết định chung [NGOÀI ABSTRACT].
 
 &emsp;ACR Appropriateness Criteria về khối vú sờ thấy, cập nhật 2022, đặt ngưỡng hình ảnh chẩn đoán đầu tiên: dưới 30 tuổi siêu âm, 30 đến 39 tuổi siêu âm hoặc nhũ ảnh chẩn đoán, từ 40 tuổi nhũ ảnh chẩn đoán và thường thêm siêu âm đích. PMID: 37236740
+
+&emsp;Riêng đau khu trú hoặc khối sờ thấy trong thai kỳ và khi cho bú, ACR có hai chủ đề riêng, mỗi chủ đề variant 4 cho dưới 30 tuổi và variant 5 cho từ 30 tuổi trở lên: dưới 30 tuổi siêu âm trước, từ 30 tuổi siêu âm và nhũ ảnh hoặc DBT chẩn đoán đều thường phù hợp ngay theo bối cảnh, xem mục 14 số 8 và 9.
+
+&emsp;RCR 2025 của Anh chọn siêu âm đầu tay trong thai kỳ và cho bú rồi thêm nhũ ảnh khi nghi ngờ, khác cách phân tầng tuổi của ACR, xem mục 14 số 10; bài này không trộn hai lộ trình thành một khuyến cáo chung.
 
 ### 4.1. Nhận diện nguy cơ cao, không áp lịch trung bình
 
@@ -602,9 +624,9 @@
 
 &emsp;Vôi hóa nghi ngờ không thấy trên siêu âm cần sinh thiết định vị nhũ ảnh.
 
-&emsp;Nang căng đau chọc hút dịch, ghi màu dịch và khám khối còn lại.
+&emsp;Nang đơn thuần điển hình không triệu chứng không chọc thường quy; nang đau, căng hoặc có chỉ định khác mới chọc hút dịch, ghi màu dịch và khám khối còn lại.
 
-&emsp;Áp xe chọc hút mủ gửi nuôi cấy, kết hợp kháng sinh và theo dõi ổ còn lại.
+&emsp;Áp xe có ổ mủ thì chọc hút hoặc dẫn lưu mủ gửi nuôi cấy, kết hợp kháng sinh và theo dõi ổ còn lại; nhánh này khác nang đơn thuần không triệu chứng.
 
 &emsp;Trước thủ thuật hỏi chống đông, dị ứng thuốc tê, thai kỳ và khả năng nằm yên.
 
@@ -716,7 +738,9 @@
 Người bệnh đến vì vú
 → Có triệu chứng hoặc cờ đỏ không?
   → Có: khám hệ thống, hình ảnh chẩn đoán đích
-    → Nang đơn thuần hoặc viêm áp xe rõ: chọc hút, dẫn lưu, hẹn đánh giá lại
+    → Nang đơn thuần điển hình, không triệu chứng: không chọc thường quy, dặn dấu quay lại; đau, căng hoặc chỉ định khác mới chọc hút, ghi màu dịch, khám khối còn lại
+    → Viêm có ổ áp xe hoặc mủ rõ: kháng sinh, chọc hút hoặc dẫn lưu ổ mủ, nuôi cấy, hẹn đánh giá lại gần
+    → Đỏ vú không ổ áp xe rõ nhưng không cải thiện: đánh giá lại khẩn, sinh thiết loại trừ ung thư viêm theo mục 5.5
     → BI-RADS 3 và khớp khám: theo dõi hình ảnh ngắn hạn, dặn dấu quay lại
     → BI-RADS 4 hoặc 5, khối cố định, tiết dịch máu, Paget: sinh thiết lõi hoặc da, chuyển chuyên khoa
     → Khám, hình ảnh, mô học không khớp: hội chẩn, lấy mẫu lại, không trấn an
@@ -759,6 +783,7 @@ Người bệnh đến vì vú
 | BI-RADS 4 hoặc 5 | Sinh thiết | Không theo dõi thường |
 | Tiết dịch một bên, tự chảy, máu | Hình ảnh chẩn đoán, chuyên khoa | Tế bào dịch âm tính không loại trừ |
 | Khối sờ thấy dưới 30 tuổi / 30 đến 39 tuổi / từ 40 tuổi | Siêu âm / siêu âm hoặc nhũ ảnh chẩn đoán / nhũ ảnh chẩn đoán và thường thêm siêu âm đích, theo ACR | Cờ đỏ ở mọi tuổi: chẩn đoán và sinh thiết, không chờ tầm soát |
+| Đau khu trú hoặc khối sờ thấy khi mang thai hoặc cho bú, dưới 30 tuổi / từ 30 tuổi | ACR variant 4: siêu âm trước / ACR variant 5: siêu âm và nhũ ảnh hoặc DBT chẩn đoán đều thường phù hợp ngay theo bối cảnh | Không gộp thai kỳ và cho bú; che bụng không phải điều kiện chụp; lộ trình siêu âm trước kiểu Anh ghi nhãn RCR 2025 |
 | Viêm không đáp ứng ít nhất 1 tuần kháng sinh, hoặc đỏ ít nhất 1/3 vú, da cam | Chuyển chuyên khoa vú khẩn, sinh thiết lõi mô vú và punch da loại trừ ung thư viêm | Không lặp kháng sinh nhiều đợt; punch da âm tính không loại trừ |
 
 &emsp;Thuốc giảm đau, kháng sinh viêm vú và thuốc nội tiết phải theo chẩn đoán, dị ứng, thai kỳ, cho bú và phác đồ cơ sở.
@@ -1012,10 +1037,10 @@ Người bệnh đến vì vú
 
 1. Đánh giá vú bằng ba chân khám, hình ảnh và mô bệnh học.
 2. Khối cứng cố định, da cam, núm tụt mới, tiết dịch máu và hạch cứng là cờ đỏ.
-3. U xơ tuyến và nang thường lành nhưng phải khớp hình ảnh, theo dõi hoặc mô học.
-4. Viêm áp xe cần siêu âm, dẫn lưu và đánh giá lại, không cải thiện phải loại trừ ung thư.
+3. Nang đơn thuần điển hình không triệu chứng không chọc thường quy; u xơ tuyến và nang vẫn phải khớp khám với hình ảnh, theo dõi hoặc mô học khi không điển hình.
+4. Áp xe có mủ cần siêu âm, chọc hút hoặc dẫn lưu và đánh giá lại, khác nang đơn thuần; viêm không cải thiện phải loại trừ ung thư.
 5. Tiết dịch một bên, một ống, tự chảy hoặc máu là bệnh lý.
-6. Thai kỳ và cho bú không trì hoãn đánh giá khối nghi ngờ.
+6. Thai kỳ và cho bú tách theo ACR variant 4 và 5: dưới 30 tuổi siêu âm trước, từ 30 tuổi siêu âm và nhũ ảnh hoặc DBT chẩn đoán thường phù hợp ngay; che bụng không phải điều kiện chụp, lộ trình siêu âm trước kiểu Anh là RCR.
 7. BI-RADS 4 và 5 cần sinh thiết, BI-RADS 3 cần theo dõi có hẹn.
 8. USPSTF 2024: nhũ ảnh mỗi 2 năm ở 40 đến 74 tuổi nguy cơ trung bình.
 9. ACOG 2025: bắt đầu tầm soát ở 40 tuổi, chụp mỗi 1 đến 2 năm theo quyết định chung lợi ích, hại.
@@ -1045,7 +1070,7 @@ Người bệnh đến vì vú
 
 &emsp;WARN 1 — Tuổi bắt đầu và khoảng chụp lấy từ USPSTF 2024 và ACOG Clinical Practice Update 2025 của Hoa Kỳ cho người nguy cơ trung bình; bài chưa trích chương trình tầm soát tại Việt Nam, nên tuổi, khoảng chụp và khả năng tiếp cận tại cơ sở có thể khác và phải đối chiếu quy định địa phương.
 
-&emsp;WARN 2 — Ngưỡng tuổi hình ảnh khối sờ thấy lấy từ tóm tắt ACR Appropriateness Criteria cập nhật 2022; các tình huống sau hình ảnh đầu tiên, thai kỳ, cho bú và nguy cơ cao cần bảng biến thể đầy đủ của ACR và quyết định của chuyên khoa hình ảnh, không suy từ ngưỡng tuổi đơn thuần.
+&emsp;WARN 2 — Ngưỡng tuổi hình ảnh khối sờ thấy lấy từ ACR Appropriateness Criteria cập nhật 2022; đau khu trú hoặc khối sờ thấy trong thai kỳ và cho bú đã đối chiếu bảng variant 4 và 5 trên cổng ACR và khuyến cáo siêu âm đầu tay của RCR 2025 trong lượt sửa hậu kiểm này, nhưng narrative đầy đủ, tình huống sau hình ảnh đầu tiên, nguy cơ cao và quy trình kỹ thuật tại cơ sở, gồm che chắn bụng nếu cơ sở dùng, vẫn cần chuyên khoa hình ảnh quyết định, không suy từ ngưỡng tuổi đơn thuần.
 
 &emsp;WARN 3 — Mốc sinh thiết ung thư viêm dựa trên đồng thuận chuyên gia quốc tế, trong đó không đáp ứng ít nhất 1 tuần kháng sinh là một dấu hiệu trong bộ tiêu chí lâm sàng, không phải xét nghiệm loại trừ độc lập; sinh thiết punch da âm tính không loại trừ ung thư viêm.
 
@@ -1061,7 +1086,7 @@ Người bệnh đến vì vú
 
 &emsp;Bài không dạy liều kháng sinh, giảm đau hay nội tiết cụ thể vì lựa chọn thuốc phụ thuộc chẩn đoán, dị ứng, thai kỳ, cho bú và phác đồ cơ sở.
 
-&emsp;Kết quả citation_audit ngày 2026-12-30: 10 lượt trích dẫn, 5 đạt, 5 WARN, 0 BLOCK; toàn bộ WARN liệt kê ngay dưới đây.
+&emsp;Kết quả citation_audit ngày 2026-12-30 trước lượt sửa hậu kiểm này: 10 lượt trích dẫn, 5 đạt, 5 WARN, 0 BLOCK; toàn bộ WARN của lượt đó liệt kê ngay dưới đây, và audit phải chạy lại sau khi thêm tài liệu ACR Lactation, ACR Pregnancy và RCR 2025 ở mục 14 trước khi giao hoặc push.
 
 &emsp;WARN audit 1 — USPSTF, JAMA 2024, xem §14 mục 1: Q1 kèm nhận định cụ thể theo năm, cần đối chiếu toàn văn khi dùng số chi tiết ngoài abstract.
 
@@ -1082,3 +1107,6 @@ Người bệnh đến vì vú
 5. American College of Radiology. ACR Appropriateness Criteria: Evaluation of Nipple Discharge. Journal of the American College of Radiology, 2022. PMID: 36436958 — Tóm tắt: chọn hình ảnh đánh giá tiết dịch núm theo tính chất dịch và nguy cơ.
 6. Dawood S và cộng sự. International expert panel on inflammatory breast cancer: consensus statement for standardized diagnosis and treatment. Annals of Oncology, 2011. PMID: 20603440 — Tóm tắt: tiêu chí lâm sàng tối thiểu của ung thư viêm và khẳng định bằng mô bệnh học, gồm sinh thiết lõi và punch da.
 7. American College of Radiology. BI-RADS Atlas. Tài liệu hệ thống phân loại hình ảnh vú — Tóm tắt: chuẩn hóa mô tả, phân loại nguy cơ và khuyến cáo bước tiếp theo.
+8. American College of Radiology. ACR Appropriateness Criteria: Breast Imaging During Lactation. https://gravitas.acr.org/ACPortal/TopicNarrativePdf?topicId=363 — Tóm tắt: variant 4 dưới 30 tuổi và variant 5 từ 30 tuổi cho đau khu trú hoặc khối sờ thấy khi đang cho bú, cùng variant tiết dịch núm nghi ngờ.
+9. American College of Radiology. ACR Appropriateness Criteria: Breast Imaging During Pregnancy. https://gravitas.acr.org/ACPortal/TopicNarrativePdf?topicId=396 — Tóm tắt: variant 4 dưới 30 tuổi và variant 5 từ 30 tuổi cho đau khu trú hoặc khối sờ thấy trong thai kỳ, cùng variant tiết dịch núm nghi ngờ.
+10. The Royal College of Radiologists. Guidance on screening and symptomatic breast imaging, fifth edition, 2025. https://www.rcr.ac.uk/media/043jyjqj/guidance-on-screening-and-symptomatic-breast-imaging-2025.pdf — Tóm tắt: lộ trình Anh dùng siêu âm đầu tay trong thai kỳ và cho bú, thêm nhũ ảnh khi khám hoặc siêu âm nghi ngờ hay ung thư đã xác nhận.

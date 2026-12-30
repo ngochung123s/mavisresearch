@@ -22,7 +22,7 @@
 - Đo đúng khoang ối sâu nhất (DVP) và chỉ số ối (AFI), tránh túi chứa dây rốn hoặc chi thai.
 - Phân biệt vỡ ối, suy bánh nhau, dị tật thận tiết niệu, quá ngày và thuốc gây thiểu ối.
 - Đánh giá giải phẫu, tăng trưởng, Doppler, NST và BPP để phân tầng nguy cơ.
-- Quyết định kỳ vọng khi non tháng, thời điểm sinh khi đủ tháng và điểm dừng chuyển tuyến.
+- Quyết định kỳ vọng khi thiểu ối đơn độc còn dưới 36+0 tuần, sinh trong mốc 36+0 đến 37+6 tuần và điểm dừng chuyển tuyến.
 - Nhận diện khi truyền ối trong chuyển dạ có thể giúp và khi phải dừng để xử trí khác.
 
 ### 0.1. Nền tảng tối thiểu cần dùng ngay
@@ -78,7 +78,7 @@
 
 &emsp;Trước khi chuyển tuyến, ghi đủ tuổi thai, phương pháp đo, nguyên nhân đã loại trừ và mốc sinh dự kiến.
 
-&emsp;Ví dụ dùng bài: ca đủ tháng đơn độc tra mốc sinh và checklist nhập viện, không tra truyền ối dự phòng.
+&emsp;Ví dụ dùng bài: ca đơn độc đã tới mốc 36+0 đến 37+6 tuần tra mốc sinh và checklist nhập viện, không tra truyền ối dự phòng.
 
 &emsp;Bẫy hay nhầm: đọc bảng tra nhanh rồi bỏ qua hỏi rỉ nước và thuốc.
 
@@ -234,7 +234,7 @@
 
 &emsp;Ví dụ: hết ối ở giữa thai kỳ kèm bàng quang to đi đường y học bào thai, không đi đường giám sát đơn độc.
 
-&emsp;Ví dụ: thiểu ối đơn độc đủ tháng, thai ổn, đi đường sinh theo mốc, không mổ chỉ vì con số.
+&emsp;Ví dụ: thiểu ối đơn độc đã tới mốc 36+0 đến 37+6 tuần, thai ổn, đi đường sinh theo mốc, không mổ chỉ vì con số.
 
 &emsp;Bẫy hay nhầm: áp mốc sinh đơn độc cho mọi tuổi thai và mọi nguyên nhân.
 
@@ -332,8 +332,8 @@
 | Hết ối sớm, dị tật thận nặng | Rất cao | Hội chẩn y học bào thai, tư vấn tiên lượng, kế hoạch nơi sinh |
 | Vỡ ối non, sốt hoặc CTG xấu | Cấp cứu | Nhập viện, đường OB-10, kháng sinh và sinh theo chỉ định |
 | Thai nhỏ, Doppler mất hoặc đảo ngược tâm trương | Cao | Nhập viện hoặc giám sát dày, mốc sinh OB-51 |
-| Thiểu ối đơn độc non tháng, thai ổn | Trung bình | Giám sát 1 đến 2 lần mỗi tuần, đo lại ối và tăng trưởng |
-| Thiểu ối đơn độc từ 36 tuần | Cần sinh theo mốc | Lên kế hoạch sinh, không chờ quá ngày |
+| Thiểu ối đơn độc dưới 36+0 tuần, thai ổn | Trung bình | Giám sát 1 đến 2 lần mỗi tuần, đo lại ối và tăng trưởng |
+| Thiểu ối đơn độc 36+0 đến 37+6 tuần | Cần sinh theo mốc | Lên kế hoạch sinh trong mốc này, không chờ quá 37+6 tuần |
 | Sát ngưỡng, đo chưa sạch | Chưa kết luận | Đo lại đúng kỹ thuật, kiểm tra dây rốn bằng Doppler màu |
 
 ### 🛑 DỪNG 1 PHÚT — TỰ KIỂM TRA
@@ -463,9 +463,9 @@
 
 &emsp;Bằng chứng chủ yếu ở thai đủ tháng có nhịp giảm biến đổi lặp lại, không phải truyền dự phòng cho mọi thiểu ối yên ổn.
 
-&emsp;ACOG coi truyền ối là biện pháp hồi sức trong tử cung hợp lý cho nhịp giảm biến đổi lặp lại, nhưng không khuyến cáo truyền thường quy chỉ để pha loãng phân su.
+&emsp;ACOG Clinical Practice Guideline No. 10 cho phép cân nhắc truyền ối chọn lọc cho nhịp giảm biến đổi lặp lại, trong khi NICE NG229 không khuyến cáo truyền ối cho hồi sức trong tử cung; đây là khác biệt giữa hai guideline, phải theo phác đồ cơ sở và ghi rõ nguồn đang theo, không dạy như thể hai nguồn đồng thuận (xem §14, mục 8 và 9). ACOG cũng không khuyến cáo truyền thường quy chỉ để pha loãng phân su.
 
-&emsp;Cochrane và ACOG không ấn định một thể tích hay tốc độ duy nhất cho mọi cơ sở; các thử nghiệm và phác đồ bệnh viện dùng khung khác nhau, nên con số ở mục 5.6 là khung phác đồ bệnh viện thường gặp, không phải liều do Cochrane hay ACOG chốt.
+&emsp;Bài này không ấn định thể tích, tốc độ hay giới hạn tổng lượng truyền ối: các số đó chỉ lấy từ SOP truyền ối hiện hành của cơ sở, ghi tên hoặc mã SOP vào y lệnh và hồ sơ; không có SOP truy được thì không bắt đầu truyền ối theo trí nhớ.
 
 
 ### 4.4. Điểm còn chưa thống nhất — dạy thế nào cho an toàn
@@ -474,13 +474,13 @@
 
 &emsp;Dạy thế nào: không đổi thước giữa các lần khám mà không ghi phương pháp.
 
-&emsp;Truyền ối có bằng chứng chủ yếu ở nhịp giảm biến đổi lặp lại trong chuyển dạ, không phải truyền dự phòng mọi thiểu ối.
+&emsp;Truyền ối có bằng chứng chủ yếu ở nhịp giảm biến đổi lặp lại trong chuyển dạ, không phải truyền dự phòng mọi thiểu ối, và hai guideline lớn không thống nhất: ACOG Clinical Practice Guideline No. 10 cho phép cân nhắc truyền ối chọn lọc cho nhịp giảm biến đổi lặp lại, trong khi NICE NG229 không khuyến cáo truyền ối cho hồi sức trong tử cung; đây là khác biệt giữa hai guideline, phải theo phác đồ cơ sở và ghi rõ nguồn đang theo, không dạy như thể hai nguồn đồng thuận.
 
-&emsp;Dạy thế nào: hồi sức trong tử cung thường quy trước, truyền chọn lọc, dừng khi không cải thiện.
+&emsp;Dạy thế nào: dừng và đánh giá lại nguyên nhân giảm tốc trước, đặc biệt dừng oxytocin khi tăng co quá mức kèm CTG bất thường, rồi mới cân nhắc truyền chọn lọc nếu phác đồ cơ sở theo hướng ACOG, dừng khi không cải thiện.
 
-&emsp;Thể tích và tốc độ truyền ối không có một khung duy nhất do Cochrane hay ACOG chốt.
+&emsp;Thể tích, tốc độ và giới hạn tổng lượng truyền ối không ghi số trong bài này.
 
-&emsp;Dạy thế nào: theo phác đồ cơ sở, khung bệnh viện thường gặp ghi rõ nguồn gốc ở mục truyền ối.
+&emsp;Dạy thế nào: chỉ theo SOP truyền ối hiện hành của cơ sở và ghi tên hoặc mã SOP, không ghép số từ nhiều phác đồ và không dùng khung số không truy được nguồn.
 
 &emsp;Bù nước cho mẹ có thể làm khoang ối tăng tạm thời nhưng không chữa nguyên nhân gốc.
 
@@ -503,9 +503,9 @@
 
 &emsp;Câu nói: “Uống đủ nước tốt cho chị, nhưng không phải cách chữa thiểu ối. Điều quyết định là nguyên nhân và tình trạng em bé qua các lần kiểm tra.”
 
-### 5.2. Kỳ vọng khi non tháng
+### 5.2. Kỳ vọng khi còn dưới mốc sinh 36+0 tuần
 
-&emsp;Thiểu ối đơn độc non tháng, màng nguyên, tăng trưởng bình thường và giám sát yên ổn thì kỳ vọng, không sinh chỉ vì một lần DVP thấp.
+&emsp;Thiểu ối đơn độc dưới 36+0 tuần, màng nguyên, tăng trưởng bình thường và giám sát yên ổn thì kỳ vọng, không sinh chỉ vì một lần DVP thấp. Không gọi chung nhánh này là non tháng, vì khoảng 36+0 đến 37+6 tuần vẫn gồm non muộn và đủ tháng sớm nhưng đã là mốc sinh của thiểu ối đơn độc.
 
 &emsp;Giám sát NST và nước ối 1 đến 2 lần mỗi tuần, tăng trưởng theo khoảng cách đủ để thấy tốc độ, thường không đo tăng trưởng quá dày làm nhiễu quyết định.
 
@@ -544,9 +544,9 @@
 
 &emsp;Theo dõi tim thai liên tục khi thiểu ối kèm khởi phát chuyển dạ, thai nhỏ, phân su hoặc nhịp giảm biến đổi.
 
-&emsp;Truyền ối trong chuyển dạ cân nhắc khi nhịp giảm biến đổi lặp lại nghi chèn ép dây rốn, màng đã vỡ, cổ tử cung đủ để đặt ống thông trong buồng tử cung và không có chống chỉ định.
+&emsp;Truyền ối trong chuyển dạ chỉ cân nhắc chọn lọc khi nhịp giảm biến đổi lặp lại nghi chèn ép dây rốn, màng đã vỡ, cổ tử cung đủ để đặt ống thông trong buồng tử cung và không có chống chỉ định, với điều kiện phác đồ cơ sở theo hướng cho phép của ACOG; ACOG Clinical Practice Guideline No. 10 cho phép cân nhắc truyền ối chọn lọc cho nhịp giảm biến đổi lặp lại, trong khi NICE NG229 không khuyến cáo truyền ối cho hồi sức trong tử cung; đây là khác biệt giữa hai guideline, phải theo phác đồ cơ sở và ghi rõ nguồn đang theo, không dạy như thể hai nguồn đồng thuận.
 
-&emsp;Trước khi truyền phải làm hồi sức trong tử cung thường quy trước: đổi tư thế, giảm hoặc dừng oxytocin nếu cơn co quá dày, kiểm tra huyết áp mẹ và loại trừ sa dây rốn, nhau bong và vỡ tử cung.
+&emsp;Trước khi cân nhắc truyền ối phải dừng và đánh giá lại nguyên nhân giảm tốc trước: đếm cơn co và đọc CTG, đổi tư thế, kiểm tra huyết áp mẹ, loại trừ sa dây rốn, nhau bong và vỡ tử cung. Tăng co quá mức là hơn 5 cơn co trong 10 phút tính trung bình trong 30 phút theo định nghĩa ACOG ở OB-78; khi tăng co quá mức kèm CTG bất thường hoặc giảm tốc lặp lại thì dừng oxytocin ngay, không chỉ giảm liều, gọi hỗ trợ và hồi sức trong tử cung, rồi đánh giá lại cơn co, trương lực nền và CTG. Chỉ khi cơn co và trương lực đã giãn, nguyên nhân nguy hiểm đã loại trừ mà nhịp giảm biến đổi vẫn lặp lại nghi chèn ép dây rốn mới cân nhắc truyền ối chọn lọc; CTG không hồi phục thì sinh nhanh, không chờ truyền ối.
 
 **Chống chỉ định và tình huống không truyền, đi đường khác ngay:**
 
@@ -559,19 +559,19 @@
 
 **Điều kiện cơ sở tối thiểu:**
 
-- Có phác đồ truyền ối của cơ sở, người thực hiện được đào tạo đặt ống thông trong buồng tử cung và nhận diện biến chứng.
+- Có SOP truyền ối hiện hành của cơ sở truy được tên hoặc mã SOP, người thực hiện được đào tạo đặt ống thông trong buồng tử cung và nhận diện biến chứng.
 - Theo dõi tim thai liên tục và theo dõi cơn co, trương lực nền tử cung trong suốt quá trình truyền.
 - Có khả năng mổ lấy thai cấp cứu ngay, gây mê, hồi sức sơ sinh và truyền máu khi CTG xấu đi hoặc có biến chứng.
 - Ghi được lượng dịch đưa vào, lượng dịch thoát ra âm đạo, trương lực tử cung, đau, ra huyết, nhiệt độ và đáp ứng CTG.
 - Không có các điều kiện trên thì không bắt đầu truyền ối; hồi sức trong tử cung và chuẩn bị sinh hoặc chuyển khẩn theo tình trạng thai.
 
-**Thể tích và tốc độ, ghi rõ nguồn gốc con số:**
+**Thể tích và tốc độ, chỉ theo SOP của cơ sở:**
 
-&emsp;Cochrane và ACOG không chốt một khung thể tích và tốc độ duy nhất.
+&emsp;Bài này cố ý không ghi số bolus, tốc độ duy trì hay giới hạn tổng lượng, vì chưa gắn được một SOP cụ thể truy được cho toàn bộ khung đó.
 
-&emsp;Khung thường gặp trong phác đồ bệnh viện đã đối chiếu là bolus 250 đến 500 mL nước muối sinh lý hoặc Ringer lactate ấm trong 20 đến 30 phút, sau đó duy trì khoảng 60 đến 180 mL mỗi giờ nếu còn chỉ định, và tổng lượng thường không quá 1.000 mL nếu không có siêu âm để chỉnh theo khoang ối.
+&emsp;Thể tích đợt đầu, tốc độ duy trì, giới hạn tổng lượng, loại dịch và nhiệt độ dịch đều lấy nguyên văn từ SOP truyền ối hiện hành của cơ sở; ghi tên hoặc mã SOP vào y lệnh và hồ sơ trước khi bắt đầu.
 
-&emsp;Khung này chỉ dùng khi khớp phác đồ cơ sở; phác đồ cơ sở khác thì theo phác đồ cơ sở, không tự ghép số của nhiều phác đồ.
+&emsp;Không có SOP, không truy được SOP hoặc SOP không khớp điều kiện ca bệnh thì không bắt đầu truyền ối; hồi sức trong tử cung, chuẩn bị sinh hoặc chuyển khẩn theo tình trạng thai.
 
 &emsp;Truyền chậm lại hoặc dừng khi nhịp giảm đã hết, không truyền tiếp chỉ để đạt đủ một thể tích định sẵn.
 
@@ -580,8 +580,8 @@
 - Trương lực nền tử cung tăng rõ so với trước truyền, tử cung không giãn giữa các cơn co, đau bụng tăng hoặc đau liên tục.
 - Dịch không thoát ra âm đạo, dịch thoát ít hơn rõ rệt so với lượng đưa vào, hoặc bụng căng tăng nhanh.
 - Ra huyết, sốt, dịch hôi, nghi nhau bong, vỡ tử cung hoặc sa dây rốn.
-- CTG xấu đi, nhịp giảm sâu hơn, kéo dài hơn hoặc không cải thiện sau bolus đầu.
-- Đã tới giới hạn tổng thể tích của phác đồ cơ sở mà nhịp giảm vẫn lặp lại: coi là truyền ối thất bại, chuẩn bị sinh nhanh thay vì truyền thêm vô hạn.
+- CTG xấu đi, nhịp giảm sâu hơn, kéo dài hơn hoặc không cải thiện sau đợt truyền đầu theo SOP.
+- Đã tới giới hạn tổng thể tích của SOP cơ sở mà nhịp giảm vẫn lặp lại: coi là truyền ối thất bại, chuẩn bị sinh nhanh thay vì truyền thêm vô hạn.
 
 &emsp;Khi dừng vì tử cung căng hoặc dịch không thoát, không khởi động lại cho tới khi trương lực nền trở về mức trước truyền, dịch thoát lại được và bác sĩ phụ trách đánh giá lại nguyên nhân.
 
@@ -589,7 +589,7 @@
 
 ### 5.7. Y lệnh mẫu có điều kiện — ghi theo nhánh, không ghi một lệnh cho mọi ca
 
-&emsp;Nhánh đơn độc non tháng và thai ổn: giám sát NST và nước ối 1 đến 2 lần mỗi tuần, đo tăng trưởng theo khoảng cách đủ thấy tốc độ, dặn dấu hiệu quay lại.
+&emsp;Nhánh đơn độc dưới 36+0 tuần và thai ổn: giám sát NST và nước ối 1 đến 2 lần mỗi tuần, đo tăng trưởng theo khoảng cách đủ thấy tốc độ, dặn dấu hiệu quay lại.
 
 &emsp;Điều kiện đổi nhánh: giảm cử động, rỉ ối, ra huyết, sốt, đau bụng, NST bất thường hoặc Doppler xấu đi thì đánh giá lại ngay trong ngày.
 
@@ -611,7 +611,7 @@
 
 ### 5.8. Truyền ối từng động tác — chỉ khi đủ điều kiện ở mục 5.6
 
-&emsp;Bước 1: khẳng định nhịp giảm biến đổi lặp lại và đã làm hồi sức trong tử cung thường quy.
+&emsp;Bước 1: khẳng định nhịp giảm biến đổi lặp lại, đếm cơn co và đọc CTG; nếu tăng co quá mức kèm CTG bất thường hoặc giảm tốc lặp lại thì đã dừng oxytocin ngay, gọi hỗ trợ, hồi sức trong tử cung và đánh giá lại cơn co, trương lực nền và CTG trước khi nghĩ tới truyền ối.
 
 &emsp;Bước 2: loại trừ sa dây rốn, nhau bong, vỡ tử cung, nhau tiền đạo và nhiễm trùng ối.
 
@@ -625,11 +625,11 @@
 
 &emsp;Bước 6: đặt ống thông nhẹ nhàng qua cổ tử cung theo phác đồ cơ sở, không dùng lực khi gặp kháng cự.
 
-&emsp;Bước 7: truyền theo khung thể tích và tốc độ của phác đồ cơ sở đã ghi ở mục 5.6, không tự ghép số của nhiều phác đồ.
+&emsp;Bước 7: truyền đúng thể tích, tốc độ và giới hạn tổng lượng trong SOP truyền ối hiện hành của cơ sở đã ghi tên hoặc mã ở mục 5.6, không dùng số thuộc lòng và không tự ghép số của nhiều phác đồ.
 
 &emsp;Bước 8: trong lúc truyền, sờ trương lực nền tử cung giữa các cơn co và quan sát dịch thoát ra âm đạo.
 
-&emsp;Bước 9: đọc CTG sau bolus đầu: nhịp giảm hết, giảm rõ, không đổi hay xấu đi.
+&emsp;Bước 9: đọc CTG sau đợt truyền đầu theo SOP: nhịp giảm hết, giảm rõ, không đổi hay xấu đi.
 
 &emsp;Bước 10: nếu nhịp giảm hết, giảm tốc độ hoặc dừng theo phác đồ, không truyền tiếp chỉ để đạt thể tích định sẵn.
 
@@ -639,7 +639,7 @@
 
 &emsp;Điểm dừng tay: không đặt được ống thông an toàn, tử cung căng, dịch không thoát, ra huyết, sốt hoặc CTG xấu đi thì dừng và đánh giá lại tại giường.
 
-&emsp;Ví dụ diễn tiến tốt: nhịp giảm biến đổi thưa dần sau bolus, tử cung giãn tốt giữa cơn co, dịch thoát đều, tiếp tục theo dõi sát.
+&emsp;Ví dụ diễn tiến tốt: nhịp giảm biến đổi thưa dần sau đợt truyền đầu theo SOP, tử cung giãn tốt giữa cơn co, dịch thoát đều, tiếp tục theo dõi sát.
 
 &emsp;Ví dụ diễn tiến xấu: tử cung không giãn giữa cơn co và dịch không thoát, dừng truyền ngay, không tăng tốc để “đẩy dịch qua”.
 
@@ -675,7 +675,7 @@
 
 &emsp;Truyền ối trong chuyển dạ: ghi lượng dịch đã truyền và đáp ứng CTG trong hồ sơ sinh.
 
-&emsp;Ví dụ bàn giao: “Thai đủ tháng, thiểu ối đơn độc, nhịp giảm biến đổi lặp lại đã truyền ối chọn lọc, CTG cải thiện, sinh thường, trẻ khóc tốt.”
+&emsp;Ví dụ bàn giao: “Thai 37 tuần, thiểu ối đơn độc đã tới mốc sinh, nhịp giảm biến đổi lặp lại đã truyền ối chọn lọc theo SOP của cơ sở, CTG cải thiện, sinh thường, trẻ khóc tốt.”
 
 &emsp;Bẫy hay nhầm: chỉ bàn giao “ối ít” mà không nói nguyên nhân, tuổi thai và diễn tiến CTG.
 
@@ -693,9 +693,9 @@ DVP < 2 cm hoặc AFI ≤ 5 cm
         +-- Quá ngày --> đường OB-55, bàn sinh
         +-- Đơn độc
               |
-              +-- Non tháng, thai ổn --> giám sát 1-2 lần/tuần
-              +-- 36 tuần 0 ngày đến 37 tuần 6 ngày --> sinh
-              +-- Chẩn đoán muộn hơn --> sinh khi chẩn đoán
+              +-- Dưới 36+0 tuần, thai ổn --> giám sát 1-2 lần/tuần
+              +-- 36+0 đến 37+6 tuần --> sinh trong mốc này
+              +-- Chẩn đoán sau 37+6 tuần --> sinh khi chẩn đoán
         |
 CTG xấu / nhiễm trùng / nhau bong / bệnh mẹ nặng
         --> xử trí cấp cứu, không chờ mốc đơn độc
@@ -713,9 +713,9 @@ CTG xấu / nhiễm trùng / nhau bong / bệnh mẹ nặng
 
 &emsp;Nhánh quá ngày: khẳng định tuổi thai, giám sát thai, bàn sinh theo OB-55, thiểu ối củng cố quyết định sinh.
 
-&emsp;Nhánh đơn độc non tháng: giám sát 1 đến 2 lần mỗi tuần, đánh giá lại cử động thai, NST và nước ối mỗi lần.
+&emsp;Nhánh đơn độc dưới 36+0 tuần: giám sát 1 đến 2 lần mỗi tuần, đánh giá lại cử động thai, NST và nước ối mỗi lần; không gọi nhánh này chung là non tháng vì 36+0 đến 37+6 tuần đã là mốc sinh.
 
-&emsp;Nhánh đơn độc tới mốc: sinh ở 36 tuần 0 ngày đến 37 tuần 6 ngày, chẩn đoán muộn hơn thì sinh khi chẩn đoán.
+&emsp;Nhánh đơn độc tới mốc: sinh trong 36+0 đến 37+6 tuần, chẩn đoán sau 37+6 tuần thì sinh khi chẩn đoán.
 
 &emsp;Nhánh cấp cứu: CTG xấu, nhiễm trùng, nhau bong hoặc bệnh mẹ nặng thì xử trí cấp cứu, không chờ mốc đơn độc.
 
@@ -750,7 +750,7 @@ CTG xấu / nhiễm trùng / nhau bong / bệnh mẹ nặng
 | Bề ngang khoang | Ít nhất 1 cm mới đo | Khe hẹp không tính |
 | Giám sát đơn độc | 1 đến 2 lần mỗi tuần | NST hoặc BPP bất thường thì đánh giá ngay |
 | Sinh đơn độc | 36 tuần 0 ngày đến 37 tuần 6 ngày | Chẩn đoán muộn hơn thì sinh khi chẩn đoán |
-| Truyền ối chuyển dạ | Nhịp giảm biến đổi lặp lại chọn lọc; khung bệnh viện thường gặp bolus 250 đến 500 mL trong 20 đến 30 phút, duy trì 60 đến 180 mL mỗi giờ, tổng thường không quá 1.000 mL nếu không siêu âm chỉnh | Không truyền khi sa dây, nhau tiền đạo hoặc bong nhau, nhiễm trùng ối, ngôi không phải ngôi đầu, tử cung tăng trương lực nền hoặc CTG cần sinh ngay; dừng khi tử cung căng, dịch không thoát, sốt, ra huyết, CTG xấu hoặc không cải thiện |
+| Truyền ối chuyển dạ | Nhịp giảm biến đổi lặp lại chọn lọc theo phác đồ cơ sở; ACOG Clinical Practice Guideline No. 10 cho phép chọn lọc, NICE NG229 không khuyến cáo cho hồi sức trong tử cung; thể tích, tốc độ và giới hạn tổng lượng chỉ theo SOP hiện hành của cơ sở, bài không ghi số | Tăng co quá mức kèm CTG bất thường thì dừng oxytocin và đánh giá lại trước khi cân nhắc truyền; không truyền khi sa dây, nhau tiền đạo hoặc bong nhau, nhiễm trùng ối, ngôi không phải ngôi đầu, tử cung tăng trương lực nền hoặc CTG cần sinh ngay; dừng khi tử cung căng, dịch không thoát, sốt, ra huyết, CTG xấu hoặc không cải thiện |
 
 
 ### 8.1. Checklist an toàn trước khi cho về
@@ -831,20 +831,20 @@ CTG xấu / nhiễm trùng / nhau bong / bệnh mẹ nặng
 
 &emsp;Kế hoạch là nhập viện bàn khởi phát chuyển dạ, theo dõi tim thai liên tục, chuẩn bị xử trí nhịp giảm biến đổi.
 
-&emsp;Trong chuyển dạ xuất hiện nhịp giảm biến đổi lặp lại khi cơn co dày, oxytocin đang truyền.
+&emsp;Trong chuyển dạ, oxytocin đang truyền thì xuất hiện 6 cơn co trong 10 phút, trung bình 30 phút vẫn hơn 5 cơn trong 10 phút, kèm nhịp giảm biến đổi lặp lại trên CTG bất thường.
 
-&emsp;Bước đầu giảm oxytocin, đổi tư thế, kiểm tra huyết áp và đánh giá lại CTG.
+&emsp;Bước đầu là dừng oxytocin ngay, không chỉ giảm liều, gọi hỗ trợ, đổi tư thế, kiểm tra huyết áp, loại trừ sa dây rốn, nhau bong và vỡ tử cung, rồi đánh giá lại cơn co, trương lực nền và CTG.
 
-&emsp;Nhịp giảm vẫn lặp lại, màng đã vỡ, cổ tử cung mở đủ, không sốt, không ra huyết.
+&emsp;Sau khi dừng oxytocin, cơn co thưa ra và tử cung giãn giữa các cơn co, nhưng nhịp giảm biến đổi vẫn lặp lại nghi chèn ép dây rốn; màng đã vỡ, cổ tử cung mở đủ, không sốt, không ra huyết và không chống chỉ định khác.
 
-&emsp;Truyền ối chọn lọc được cân nhắc bởi bác sĩ có kinh nghiệm, đồng thời chuẩn bị mổ lấy thai nếu CTG không cải thiện.
+&emsp;Lúc này truyền ối chọn lọc mới được cân nhắc bởi bác sĩ có kinh nghiệm nếu phác đồ cơ sở theo hướng cho phép của ACOG Clinical Practice Guideline No. 10, đồng thời chuẩn bị mổ lấy thai nếu CTG không cải thiện; nếu cơ sở theo NICE NG229 thì không dùng truyền ối cho hồi sức trong tử cung. Thể tích và tốc độ lấy từ SOP hiện hành của cơ sở, bài không ấn định số.
 
 
-&emsp;Điểm dạy là sinh đúng mốc nhưng không mổ chỉ vì thiểu ối, và truyền ối chỉ khi có nhịp giảm biến đổi lặp lại sau các bước hồi sức trong tử cung.
+&emsp;Điểm dạy là sinh đúng mốc nhưng không mổ chỉ vì thiểu ối; tăng co quá mức kèm CTG bất thường thì dừng oxytocin và đánh giá lại trước, truyền ối chỉ cân nhắc sau đó khi nhịp giảm biến đổi còn lặp lại, không chống chỉ định và phác đồ cơ sở cho phép.
 
 &emsp;Lời giải từng bước: hỏi rỉ nước và cử động thai, khám huyết áp và ngôi thai, đọc DVP khoang sạch cùng tăng trưởng, Doppler và NST, chốt nhánh đơn độc đã qua mốc sinh nên nhập viện bàn sinh.
 
-&emsp;Đánh giá lại trong chuyển dạ: mỗi lần nhịp giảm lặp lại đều kiểm tra cơn co, oxytocin, huyết áp mẹ, sa dây rốn và trương lực tử cung trước khi nghĩ tới truyền ối.
+&emsp;Đánh giá lại trong chuyển dạ: mỗi lần nhịp giảm lặp lại đều đếm cơn co, kiểm tra oxytocin, huyết áp mẹ, sa dây rốn và trương lực tử cung trước khi nghĩ tới truyền ối; tăng co quá mức kèm CTG bất thường thì dừng oxytocin ngay, không chỉ giảm liều.
 
 &emsp;Nhánh đổi: CTG không cải thiện sau hồi sức trong tử cung và truyền ối chọn lọc thì chuẩn bị mổ lấy thai, không truyền thêm vô hạn.
 
@@ -967,8 +967,9 @@ CTG xấu / nhiễm trùng / nhau bong / bệnh mẹ nặng
 - Thiểu ối cộng thai nhỏ bằng suy bánh nhau cho tới khi chứng minh ngược lại.
 - Rỉ ối đổi toàn bộ đường đi sang vỡ ối.
 - Bàng quang không thấy hoặc to không vơi là dấu hiệu thận tiết niệu, không phải chi tiết phụ.
-- NST tốt hôm nay không xóa mốc sinh của thiểu ối đơn độc đủ tháng.
-- Truyền ối là công cụ chọn lọc trong chuyển dạ, không phải nghi thức cho mọi thiểu ối.
+- NST tốt hôm nay không xóa mốc sinh 36+0 đến 37+6 tuần của thiểu ối đơn độc.
+- Truyền ối là công cụ chọn lọc trong chuyển dạ theo phác đồ cơ sở, không phải nghi thức cho mọi thiểu ối: ACOG Clinical Practice Guideline No. 10 cho phép chọn lọc, NICE NG229 không khuyến cáo cho hồi sức trong tử cung.
+- Tăng co quá mức kèm CTG bất thường thì dừng oxytocin và đánh giá lại trước khi cân nhắc truyền ối, không chỉ giảm liều rồi truyền ngay.
 
 - Ghi phương pháp đo cạnh con số, đổi phương pháp thì ghi rõ lý do.
 - Hỏi thuốc giảm đau mua tự do ở mọi ca ối giảm không rõ nguyên nhân.
@@ -985,8 +986,9 @@ CTG xấu / nhiễm trùng / nhau bong / bệnh mẹ nặng
 | Rỉ nước | Mỏ vịt, đường vỡ ối |
 | Thai nhỏ | Doppler, NST/BPP, OB-51 |
 | Thận bàng quang bất thường | Y học bào thai |
-| Đơn độc 36 đến 37 tuần 6 ngày | Sinh |
-| Nhịp giảm biến đổi lặp lại | Hồi sức trong tử cung, cân nhắc truyền ối chọn lọc |
+| Đơn độc dưới 36+0 tuần, thai ổn | Giám sát 1 đến 2 lần mỗi tuần |
+| Đơn độc 36+0 đến 37+6 tuần | Sinh trong mốc này |
+| Nhịp giảm biến đổi lặp lại | Đếm cơn co, hồi sức trong tử cung; tăng co quá mức kèm CTG bất thường thì dừng oxytocin và đánh giá lại trước, rồi mới cân nhắc truyền ối chọn lọc theo phác đồ cơ sở |
 
 ### 11d. OSCE — trạm đo ối và phân luồng trong 1 lượt khám
 
@@ -1016,9 +1018,9 @@ CTG xấu / nhiễm trùng / nhau bong / bệnh mẹ nặng
 4. Nguyên nhân chính là vỡ ối, suy bánh nhau, thận tiết niệu, quá ngày và thuốc.
 5. Đánh giá giải phẫu, tăng trưởng, Doppler, NST và BPP.
 6. Thiểu ối đơn độc chỉ kết luận sau khi loại trừ nguyên nhân đi kèm.
-7. Non tháng và thai ổn thì giám sát 1 đến 2 lần mỗi tuần.
+7. Đơn độc dưới 36+0 tuần và thai ổn thì giám sát 1 đến 2 lần mỗi tuần.
 8. Thiểu ối đơn độc sinh ở 36 tuần 0 ngày đến 37 tuần 6 ngày, hoặc khi chẩn đoán nếu muộn hơn.
-9. Truyền ối trong chuyển dạ chỉ chọn lọc khi nhịp giảm biến đổi lặp lại.
+9. Truyền ối trong chuyển dạ chỉ chọn lọc khi nhịp giảm biến đổi lặp lại và phác đồ cơ sở cho phép; tăng co quá mức kèm CTG bất thường thì dừng oxytocin, đánh giá lại trước khi cân nhắc truyền.
 10. Giảm cử động, rỉ ối, ra huyết, sốt, đau bụng hoặc CTG xấu là điểm dừng chuyển cấp cứu.
 
 ### 🛑 DỪNG 1 PHÚT — TỰ KIỂM TRA
@@ -1036,7 +1038,7 @@ CTG xấu / nhiễm trùng / nhau bong / bệnh mẹ nặng
 - Dấu hiệu nào biến ca thành suy bánh nhau thay vì đơn độc?
 - Bàng quang to không vơi gợi ý điều gì và cần hội chẩn ai?
 - Thuốc nào cần hỏi ở mọi ca ối giảm không rõ nguyên nhân?
-- Giám sát thiểu ối đơn độc non tháng theo tần suất nào?
+- Giám sát thiểu ối đơn độc dưới 36+0 tuần theo tần suất nào?
 - Mốc sinh của thiểu ối đơn độc là khi nào?
 - Chẩn đoán đơn độc sau mốc sinh thì làm gì?
 - Truyền ối trong chuyển dạ chỉ cân nhắc khi nào?
@@ -1049,7 +1051,7 @@ CTG xấu / nhiễm trùng / nhau bong / bệnh mẹ nặng
 
 ### 12.2. Câu nói tư vấn khép lại buổi khám
 
-&emsp;Câu nói khi đơn độc non tháng: “Hôm nay em bé ổn, chúng ta theo dõi sát 1 đến 2 lần mỗi tuần và sinh theo mốc đã bàn nếu vẫn đơn độc.”
+&emsp;Câu nói khi đơn độc còn dưới 36+0 tuần: “Hôm nay em bé ổn, chúng ta theo dõi sát 1 đến 2 lần mỗi tuần và sinh trong mốc 36+0 đến 37+6 tuần nếu vẫn đơn độc.”
 
 &emsp;Câu nói khi tới mốc sinh: “Đã tới mốc sinh của thiểu ối đơn độc, chờ thêm không còn lợi ích rõ, chúng ta nhập viện bàn khởi phát chuyển dạ.”
 
@@ -1064,7 +1066,8 @@ CTG xấu / nhiễm trùng / nhau bong / bệnh mẹ nặng
 - Ảnh đã soi mắt từng ảnh, caption mô tả nội dung trong khung và điểm dạy; URL trang gốc và file gốc ghi trong images/SOURCES.md.
 - Citation audit: 0 BLOCK, 1 WARN — WARN số 1 ở mục tài liệu số 5 (ACOG vỡ ối trước chuyển dạ, Obstetrics and Gynecology): claim_abstract, nội dung không ghi rõ trong abstract đã lấy được nên bài chỉ bàn định tính, gắn nhãn [NGOÀI ABSTRACT] cho mốc và tần suất ngoài abstract, không dạy số cụ thể từ nguồn này.
 - Mốc sinh thiểu ối đơn độc và tần suất giám sát nằm trong toàn văn hướng dẫn, abstract không ghi các con số này; bài gắn nhãn [NGOÀI ABSTRACT] ngay tại chỗ dạy ở mục bằng chứng.
-- Thể tích và tốc độ truyền ối ở mục 5.6 là khung phác đồ bệnh viện thường gặp, không phải khung duy nhất do Cochrane hay ACOG ấn định; phác đồ cơ sở hiện hành vẫn là chuẩn thực thi tại nơi làm việc.
+- Bài không ghi số bolus, tốc độ duy trì hay giới hạn tổng lượng truyền ối vì chưa gắn được một SOP cụ thể truy được cho toàn bộ khung; chỉ thực thi theo SOP truyền ối hiện hành của cơ sở và ghi tên hoặc mã SOP.
+- ACOG Clinical Practice Guideline No. 10 và NICE NG229 khác nhau về truyền ối cho hồi sức trong tử cung như đã tách ở mục 4.3 và 5.6; hai nguồn này bổ sung ở lượt hậu kiểm 2026-12-30, chưa vào evidence bundle và chưa chạy lại citation gate trong lượt sửa Markdown này.
 
 ## 14. TÀI LIỆU THAM KHẢO
 
@@ -1088,3 +1091,9 @@ CTG xấu / nhiễm trùng / nhau bong / bệnh mẹ nặng
 
 7. **Bynarowicz T, Jenkins SM** "Oligohydramnios." *StatPearls.* PMID: 32965997
 &emsp;Tóm tắt định tính: Tổng quan thiểu ối (oligohydramnios), chỉ số ối (amniotic fluid index), khoang ối sâu nhất (deepest vertical pocket), nguyên nhân, đánh giá và xử trí theo nguyên nhân và tuổi thai.
+
+8. **American College of Obstetricians and Gynecologists** "Intrapartum Fetal Heart Rate Monitoring: Interpretation and Management." ACOG Clinical Practice Guideline No. 10. [NGUỒN BỔ SUNG HẬU KIỂM — chưa vào evidence bundle]
+&emsp;Tóm tắt định tính: Diễn giải và xử trí tim thai trong chuyển dạ, gồm lựa chọn truyền ối chọn lọc cho nhịp giảm biến đổi lặp lại.
+
+9. **National Institute for Health and Care Excellence** "Fetal monitoring in labour." NICE guideline NG229. [NGUỒN BỔ SUNG HẬU KIỂM — chưa vào evidence bundle]
+&emsp;Tóm tắt định tính: Theo dõi thai trong chuyển dạ, trong đó truyền ối không được khuyến cáo cho hồi sức trong tử cung.
