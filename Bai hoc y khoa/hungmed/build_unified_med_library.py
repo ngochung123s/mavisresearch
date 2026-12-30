@@ -69,6 +69,7 @@ SUBJECT_FILES = [
     ("faq", "data-faq.js"),
     ("ngoai", "data-ngoai.js"),
     ("chanthuong", "data-chanthuong.js"),
+    ("ogs", "data-ogs.js"),
 ]
 SUBJECT_KEYS = [k for k, _ in SUBJECT_FILES]
 CF_PAGES_MAX_FILE_BYTES = 25 * 1024 * 1024  # Cloudflare Pages: 1 file tối đa 25 MiB
@@ -990,6 +991,32 @@ def scan_faq_files(faq_dir: Path) -> list[dict]:
         })
     return lessons
 
+def scan_ogs_files(ogs_dir: Path) -> list[dict]:
+    """OGS: Bai hoc y khoa/ogs/OGS-XX.md -> data-ogs.js (manifest.ogs)."""
+    if not ogs_dir.exists():
+        return []
+    lessons = []
+    for f in sorted(ogs_dir.glob("OGS-*.md")):
+        m = re.match(r"^(OGS-\d+)$", f.stem)
+        if not m:
+            continue
+        lid = m.group(1)
+        content = f.read_text(encoding="utf-8", errors="ignore")
+        if not content.strip():
+            continue
+        content = content.replace("](images/", f"](ogs_media/{lid}/images/")
+        title = extract_clinical_title(content, lid)
+        lessons.append({
+            "id": lid, "specialty": "ogs",
+            "specialty_name": "Kỹ thuật & Phẫu thuật Sản Phụ khoa",
+            "chapter": "Kỹ thuật & Phẫu thuật Sản Phụ khoa",
+            "folder": "ogs", "title": title, "author": "Đỗ Văn Ngọc Hưng",
+            "word_count": len(content.split()), "cards_count": 0, "has_cards": False,
+            "content": content, "folder_rel": "",
+        })
+    return lessons
+
+
 def scan_clinical_ngoai(ngoai_dir: Path) -> list[dict]:
     if not ngoai_dir.exists():
         return []
@@ -1281,9 +1308,11 @@ def build_payload(san_dir: Path, hoasinh_dir: Path, clin_san_dir: Path, clin_art
     ngoai_lessons = scan_clinical_ngoai(ngoai_dir)
     ngoai_chapters = list(dict.fromkeys(lesson["chapter"] for lesson in ngoai_lessons))
     chanthuong_lessons = scan_clinical_chanthuong(chanthuong_dir)
+    ogs_lessons = scan_ogs_files(REPO_ROOT / "ogs")
+    ogs_chapters = list(dict.fromkeys(lesson["chapter"] for lesson in ogs_lessons))
     chanthuong_chapters = list(dict.fromkeys(lesson["chapter"] for lesson in chanthuong_lessons))
     
-    total_all = len(ped_lessons) + len(obgyn_lessons) + len(hoasinh_lessons) + len(san_clinical_lessons) + len(art_lessons) + len(fus_lessons) + len(faq_lessons) + len(ngoai_lessons) + len(sinhly_lessons) + len(giaiphau_lessons) + len(chanthuong_lessons)
+    total_all = len(ped_lessons) + len(obgyn_lessons) + len(hoasinh_lessons) + len(san_clinical_lessons) + len(art_lessons) + len(fus_lessons) + len(faq_lessons) + len(ngoai_lessons) + len(sinhly_lessons) + len(giaiphau_lessons) + len(chanthuong_lessons) + len(ogs_lessons)
     
     return {
         "metadata": {
@@ -1306,6 +1335,7 @@ def build_payload(san_dir: Path, hoasinh_dir: Path, clin_san_dir: Path, clin_art
             "total_faq": len(faq_lessons),
             "total_ngoai": len(ngoai_lessons),
             "total_chanthuong": len(chanthuong_lessons),
+            "total_ogs": len(ogs_lessons),
             "total_all": total_all,
             "blocks": PED_BLOCKS,
             "ped_blocks": PED_BLOCKS,
@@ -1319,6 +1349,7 @@ def build_payload(san_dir: Path, hoasinh_dir: Path, clin_san_dir: Path, clin_art
             "faq_chapters": faq_chapters,
             "ngoai_chapters": ngoai_chapters,
             "chanthuong_chapters": chanthuong_chapters,
+            "ogs_chapters": ogs_chapters,
         },
         "curriculum": curriculum_summary,
         "ped": ped_lessons,
@@ -1332,6 +1363,7 @@ def build_payload(san_dir: Path, hoasinh_dir: Path, clin_san_dir: Path, clin_art
         "faq": faq_lessons,
         "ngoai": ngoai_lessons,
         "chanthuong": chanthuong_lessons,
+        "ogs": ogs_lessons,
     }
 def write_outputs(payload: dict) -> dict[str, int]:
     """Ghi data.js (index nhỏ) + data-<môn>.js (tải lazy) + CATALOG (ngoài cây deploy).
