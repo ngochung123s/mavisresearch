@@ -1,6 +1,6 @@
 # ART Trigger Mechanism Protocol Lecture — Bài 18
 
-> **⚠️ HỘP CẢNH BÁO ART — rà soát 27/12/2026 (đọc trước thân bài):** Dual trigger bằng triptorelin cộng hCG liều đầy đủ 5.000–10.000 IU ở người đáp ứng cao làm mất lợi ích giảm quá kích; nếu cần hCG kèm trigger đồng vận thường là liều giảm chọn lọc và vẫn còn nguy cơ quá kích. GnRH đồng vận 0,1 mg mỗi 8 giờ hỗ trợ hoàng thể không phải phác đồ chuẩn phổ biến. hCG hỗ trợ hoàng thể thường quy sau trigger hCG không mặc định và tăng nguy cơ quá kích. Beta-hCG dưới 40 IU/L sau trigger không phải cutoff duy nhất chẩn đoán hội chứng nang trống; cần kiểm tra thuốc, thời điểm tiêm, LH và hCG sau trigger theo phác đồ trung tâm. Kisspeptin vẫn là nghiên cứu.
+> **⚠️ HỘP CẢNH BÁO ART — rà soát 27/12/2026 (đọc trước thân bài):** Dual trigger không dùng thường quy ở người đáp ứng cao, bình thường dự kiến hay đáp ứng thấp theo ESHRE 2025; ngoại lệ phải có lý do riêng và tư vấn nguy cơ quá kích còn tồn tại. Ở nguy cơ quá kích, GnRH agonist trigger + trữ phôi toàn bộ là chiến lược mạnh, không cộng hCG 1.500 IU nếu đã trữ toàn bộ. Seyhan 2013 ghi 6/23 người (26%) quá kích nặng khi GnRH agonist trigger + hCG 1.500 IU cứu hoàng thể ở nhóm nguy cơ cao. Progesterone là nền hỗ trợ hoàng thể; không thêm estradiol thường quy, không hCG 1.500 IU chuẩn sau hCG trigger. GnRH agonist 0,1 mg mỗi 8 giờ chưa kiểm chứng đủ, không dạy như chuẩn. Hội chứng nang trống thật là hCG đã đủ mà không có noãn; giả là hCG thấp/lỗi thuốc-thời điểm; 40 IU/L không phải cutoff thống nhất. Kisspeptin vẫn là nghiên cứu.
 
 > **Ngày tạo:** 2026-06-27 · **Chuyên đề:** Hỗ trợ sinh sản (ART) — Kích thích buồng trứng & Trigger
 > **Phạm vi:** Cơ chế LH/hCG signaling trên nang noãn, các phác đồ trigger (hCG đơn thuần, GnRHa đơn thuần, dual trigger, double trigger, kisspeptin), hỗ trợ hoàng thể (LPS) sau GnRHa trigger, OHSS prevention, hướng dẫn ESHRE 2025.
@@ -51,7 +51,7 @@
 &emsp;Hai phác đồ nền tảng trong COH hiện đại:
 
 - **Long GnRH agonist protocol** — suppress sớm, dùng hCG trigger gần như bắt buộc (vì pituitary đã bị down-regulation, GnRHa không còn tác dụng).
-- **GnRH antagonist protocol** — suppress muộn, **cho phép chọn trigger linh hoạt**: hCG, GnRHa, dual, double, kisspeptin.
+- **GnRH antagonist protocol** — suppress muộn, **cho phép chọn trigger linh hoạt**: hCG, GnRHa; dual/double không thường quy theo ESHRE 2025, kisspeptin còn nghiên cứu.
 
 &emsp;ESHRE 2025 guideline (PMID 41732035, Hum Reprod 2026) khuyến cáo **GnRH antagonist > GnRH agonist long** cho general IVF population (Strong recommendation), mở đường cho các trigger linh hoạt hơn.
 
@@ -107,7 +107,7 @@ Meiotic resumption + luteinization
 
 &emsp;Trong protocol antagonist, pituitary vẫn còn nhạy cảm với GnRH.
 
-&emsp;GnRH agonist liều cao (leuprolide/triptorelin 0.2-0.5 mg) gây **"flare effect"** — tăng LH & FSH nội sinh trong 24-36 giờ.
+&emsp;GnRH agonist trigger (liều cụ thể ở mục 3.2, không gộp khoảng liều hai thuốc) gây **"flare effect"** — tăng LH & FSH nội sinh trong 24-36 giờ.
 
 &emsp;Đỉnh LH này:
 
@@ -122,283 +122,158 @@ Meiotic resumption + luteinization
 
 ### 3.1 hCG trigger đơn thuần (Standard hCG trigger)
 
-- **Liều:** 5,000-10,000 IU u-hCG (urinary) hoặc 250 mcg r-hCG (recombinant), tiêm SC 36 giờ trước pick-up.
+- **Liều:** urinary hCG theo phác đồ; riêng GnRH agonist protocol, ESHRE ưu tiên có điều kiện 5.000 IU hơn 10.000 IU. Recombinant hCG nhãn Ovidrel 250 mcg tiêm dưới da một lần, tương đương khoảng 6.500 IU. Thời điểm chọc hút theo phác đồ trung tâm.
 - **Chỉ định:** Normal responders, GnRH antagonist hoặc long agonist protocol.
-- **Ưu điểm:** Đơn giản, kinh tế, hiệu quả cao, LPS chuẩn (chỉ progesterone + estradiol).
-- **Nhược điểm:** Nguy cơ OHSS ở high responders (PCOS, >18-20 nang, E2 > 4000 pg/mL).
-- **PMID 21450755 (Humaidan 2011, Hum Reprod Update):** Trong fresh IVF cycles với GnRHa trigger không có OHSS (0% vs ~5% với hCG). Trong oocyte donation cycles: 0% OHSS với GnRHa.
+- **Ưu điểm:** Đơn giản, kinh tế, hiệu quả cao; hỗ trợ hoàng thể nền bằng progesterone, không thêm estradiol thường quy.
+- **Nhược điểm:** Nguy cơ OHSS ở high responders/PCOS; không dùng một ngưỡng số nang hay estradiol đơn độc để tự động ra y lệnh.
+- **PMID 21450755 (Humaidan 2011):** các nghiên cứu được tổng quan không ghi nhận quá kích ở một số nhóm GnRH agonist trigger so với khoảng 5% hCG; đây không phải nguy cơ thật bằng 0, đặc biệt nếu cộng hCG.
 
 ### 3.2 GnRH agonist trigger (GnRHa trigger)
 
-- **Liều:** Leuprolide acetate 0.5-1 mg SC hoặc Triptorelin 0.2 mg SC, 35-36 giờ trước pick-up.
-- **Yêu cầu:** Phải dùng trong **GnRH antagonist protocol** (pituitary chưa down-regulation).
+- **Liều:** Triptorelin 0,1–0,4 mg theo ESHRE 2025 (GPP), 0,2 mg thường dùng trong nghiên cứu. Leuprolide trigger là ngoài nhãn, liều nghiên cứu gồm 0,5 mg, 1 mg và 4 mg, chưa có liều tối ưu thống nhất; không dạy 0,5–1 mg như khoảng guideline đã chốt.
+- **Yêu cầu:** Tuyến yên chưa desensitize (antagonist hoặc progestin-primed theo phác đồ); không dùng được trong long agonist đã down-regulation.
 - **Chỉ định chính:** High responders / PCOS / nguy cơ OHSS cao, fertility preservation, oocyte donation.
 - **Ưu điểm:**
-  - **Loại bỏ OHSS gần như tuyệt đối** (0% trong hầu hết series lớn).
-  - Cho phép **freeze-all** an toàn 100%.
+  - Giảm mạnh nguy cơ quá kích khi không cộng hCG và kết hợp trữ phôi toàn bộ; không loại bỏ tuyệt đối.
 - **Nhược điểm:**
-  - **Luteal phase deficiency** nặng — nếu fresh ET, tỷ lệ thai cực thấp (~5-6%) trừ khi LPS tích cực.
-  - **Cần freeze-all** trong hầu hết trường hợp fresh transfer, hoặc dùng **dual trigger + aggressive LPS**.
-- **PMID 41732035 (ESHRE 2025):** GnRHa trigger GPP cho high responders có nguy cơ OHSS.
+  - **Luteal phase deficiency** nặng — nếu fresh ET, kết quả chuyển tươi kém nếu hỗ trợ hoàng thể không đủ; ESHRE không khuyến cáo đường này cho dân số chung.
+  - ESHRE 2025 không khuyến cáo GnRH agonist trigger cho dân số IVF/ICSI chung có chuyển tươi, bất kể hỗ trợ hoàng thể; trữ phôi toàn bộ là đường an toàn khi nguy cơ quá kích.
+- **PMID 41732035 (ESHRE 2025):** GnRH agonist trigger + trữ phôi toàn bộ ở người nguy cơ quá kích là khuyến cáo Strong để giảm thiểu quá kích nặng.
 
 ### 3.3 Dual trigger (GnRHa + hCG đồng thời)
 
-- **Định nghĩa:** Tiêm GnRHa + standard/reduced dose hCG cùng lúc, 35-36 giờ trước pick-up.
-- **Công thức thường gặp:**
-  - Triptorelin 0.2 mg + u-hCG 5,000-10,000 IU.
-  - Triptorelin 0.2 mg + r-hCG 250 mcg.
-- **Cơ chế:** Tận dụng "best of both worlds" — GnRHa cho surge LH nội sinh (cải thiện chất lượng noãn qua EGF-like factors); hCG đảm bảo LPS (kéo dài hoàng thể).
-- **Chỉ định (theo Sloth 2022 meta-analysis, PMID 34779694, Gynecol Endocrinol, 7 studies n=2474 POR):**
-  - **Poor responders** (POR / POSEIDON 3-4) — tăng LBR OR 2.65 (95% CI 1.66-4.24, p<0.0001), tăng CPR OR 1.62 (95% CI 1.00-2.62, p=0.05).
-  - **Normal responders** với tỷ lệ noãn non (immature oocyte) cao — Lin 2013 (PMID 23993928, Fertil Steril) cải thiện LBR.
-- **Lưu ý:** Keskin 2023 (PMID 37487959, J Gynecol Obstet Hum Reprod, RCT n=225) cho thấy ở POSEIDON 3-4 và normal responders, **LBR per ET ở dual trigger KHÔNG cao hơn hCG alone** (thậm chí thấp hơn ở PG3/4: 19.2% vs 39.2%, p=0.026).
-  - Số MII noãn tương đương. **Cần thận trọng khi áp dụng đại trà.**
+- **Định nghĩa:** GnRH agonist và hCG cùng thời điểm trigger. Tên gọi không tự quyết định liều hCG; liều phải gắn với mục tiêu và nguy cơ quá kích.
+- **Khuyến cáo hiện hành:** ESHRE 2025 ghi dual trigger “probably not recommended” ở người đáp ứng bình thường dự kiến và đáp ứng thấp (Conditional), và thêm hCG vào GnRH agonist ở người đáp ứng cao cũng “probably not recommended” (Conditional). Vì vậy dual trigger không phải chỉ định chuẩn cho POSEIDON 3–4, người đáp ứng bình thường hay người đáp ứng cao muốn chuyển tươi.
+- **Bằng chứng trái chiều:** Sloth 2022 (PMID 34779694, 7 nghiên cứu, n=2.474) báo cáo LBR OR 2,65 ở đáp ứng thấp, nhưng Keskin 2023 (PMID 37487959, RCT n=225) không thấy lợi ích và LBR ở POSEIDON 3–4 thấp hơn hCG đơn thuần (19,2% so với 39,2%). Lin 2013 (PMID 23993928) là hồi cứu ở người đáp ứng bình thường. Các số này chỉ được dạy kèm thiết kế nghiên cứu, không nâng thành y lệnh.
+- **Ngoại lệ:** nếu trung tâm chọn dual trigger vì tiền sử ít noãn trưởng thành hoặc lý do riêng, hồ sơ phải ghi lý do, liều hCG, kế hoạch trữ/chuyển tươi và tư vấn quá kích còn tồn tại. Không dùng hCG 5.000–10.000 IU mặc định ở người đáp ứng cao.
 
-### 3.4 Double trigger (GnRHa + hCG cách nhau ~40h)
+### 3.4 Double trigger (GnRHa + hCG cách nhau)
 
-- **Định nghĩa:** Tiêm GnRHa trigger ở thời điểm trigger bình thường, sau đó tiêm hCG 1500 IU **khoảng 40 giờ sau GnRHa** (tức ~4 giờ trước pick-up hoặc tại pick-up).
-- **Cơ chế:** GnRHa cho surge LH nội sinh sớm, hCG "rescue" hoàng thể tại thời điểm phóng noãn — đảm bảo vừa meiosis vừa luteinization đầy đủ.
-- **Chỉ định (Orvieto 2025 review, PMID 39844247, Reprod Biol Endocrinol):**
-  - **Noãn trưởng thành thấp** (low MII rate) — Haas 2014 (PMID 25296696) đề xuất đầu tiên.
-  - **Tỷ lệ noãn thu được thấp so với nang** (low oocyte yield) — Zilberberg 2015 (PMID 25385007).
-- **Bằng chứng:** Tulek 2022 (PMID 35856433, Gynecol Endocrinol, retrospective n=2999, POSEIDON 3-4) — dual trigger (cùng lúc, không phải double) **cải thiện LBR** (p<0.001), tăng MII rate, fertilization rate.
+- Thuật ngữ này mô tả hCG cho sau GnRH agonist trigger, thường quanh thời điểm chọc hút trong một số phác đồ nghiên cứu. Bằng chứng và thời điểm chưa thống nhất; bài này không đóng thành phác đồ chuẩn.
+- Tulek 2022 (PMID 35856433) nghiên cứu dual trigger cùng lúc, không phải double trigger, và là hồi cứu; không dùng để chứng minh double trigger.
 
-> ⚠️ **Phân biệt "Dual" vs "Double":**
-> - **Dual trigger** = cùng lúc.
-> - **Double trigger** = cách nhau ~40h.
-> Hai thuật ngữ hay bị dùng lẫn lộn trong y văn — cần đọc kỹ protocol.
+> ⚠️ **Phân biệt:** dual trigger là cùng lúc; double trigger là hai thời điểm. Đọc protocol gốc trước khi áp dụng.
 
-### 3.5 Kisspeptin trigger (Experimental)
+### 3.5 Kisspeptin trigger (nghiên cứu)
 
-- **Cơ chế:** Kisspeptin (KISS1) kích thích GnRH neuron nội sinh → LH/FSH pulse tự nhiên. T1/2 kisspeptin ngắn (~28 phút) → surge LH thoáng qua → **giảm OHSS**.
-- **PMID 26192876 (Abbara 2015, JCEM, phase II RCT n=60, high-risk OHSS):**
-  - **Oocyte maturation: 95%** thành công.
-  - Highest oocyte yield **121%** ở dose 12.8 nmol/kg.
-  - **0% moderate/severe OHSS** (so với ~5% với hCG ở nhóm nguy cơ tương đương).
-  - LBR per transfer: 45% (tất cả doses), cao nhất 62% ở dose 9.6 nmol/kg.
-- **Hạn chế:** Cần tiêm IV, chỉ có tác dụng trong ~24-48 giờ (noãn có thể "reset" nếu pick-up muộn), chưa phổ biến trên lâm sàng.
-- **ESHRE 2025:** GPP only — vẫn là experimental.
+- Abbara 2015 (PMID 26192876, phase II, n=60, nguy cơ quá kích cao): trưởng thành noãn 95%; không ghi nhận quá kích trung bình/nặng/nguy kịch trong mẫu này. Không suy ra nguy cơ thật bằng 0.
+- Kisspeptin vẫn là nghiên cứu, chưa phải lựa chọn thường quy.
 
-### 3.6 hCG liều thấp (Reduced-dose hCG trigger)
+### 3.6 hCG cứu hoàng thể liều thấp và Seyhan 2013
 
-- **Liều:** 3,000-5,000 IU u-hCG hoặc 130 mcg r-hCG (kết hợp GnRHa trigger).
-- **Chỉ định:** High responders, kết hợp GnRHa + small bolus hCG ở pick-up hoặc 35h sau GnRHa (Humaidan 2013 protocol, PMID 23753114).
-- **Lưu ý:** Vẫn có nguy cơ OHSS nhẹ; Seyhan 2013 (PMID 23633553) báo cáo 3 case severe OHSS dù GnRHa + 1500 IU hCG.
+- GnRH agonist trigger cộng hCG 1.500 IU cứu hoàng thể không loại bỏ quá kích nặng. Seyhan 2013 (PMID 23633553): **6/23 người (26%)** bị quá kích nặng; 5 ca sớm cần dẫn lưu cổ trướng và nhập viện. Khi có từ 18 nang 10–14 mm, tác giả khuyên tránh hCG cứu hoàng thể và trữ phôi toàn bộ.
+- Đây là đoàn hệ hồi cứu nhỏ ở người nguy cơ cao; không suy ra mọi bệnh nhân đều có nguy cơ 26%, nhưng bắt buộc dùng làm phản ví dụ trước mọi câu “an toàn tuyệt đối”.
+- hCG 3.000 IU và recombinant hCG 130 mcg: **CHƯA VIẾT** liều khuyến cáo vì chưa kiểm chứng đủ trong đợt sửa này.
 
----
+## 4. Hỗ trợ hoàng thể (LPS) sau trigger
 
-## 4. Hỗ trợ hoàng thể (Luteal Phase Support — LPS) sau trigger
+### 4.1 Nguyên tắc
 
-### 4.1 Tại sao GnRHa trigger cần LPS tích cực?
+- Progesterone là nền hỗ trợ hoàng thể sau IVF/ICSI (ESHRE 2025, Strong). Không thêm estradiol vào progesterone thường quy (Conditional, probably not recommended).
+- Sau hCG trigger, không dùng hCG 1.500 IU làm hỗ trợ hoàng thể chuẩn (ESHRE 2025, Strong, not recommended). Bỏ phác đồ hCG 1.500 IU × 2 khỏi y lệnh thường quy.
+- GnRH agonist trigger làm hoàng thể thiếu LH kéo dài. ESHRE 2025 không khuyến cáo GnRH agonist trigger cho dân số IVF/ICSI chung có chuyển tươi bất kể hỗ trợ hoàng thể (Strong). Nếu vẫn chuyển tươi theo phác đồ trung tâm, phải có hỗ trợ hoàng thể đầy đủ và tư vấn bằng chứng; estradiol hoặc hCG liều thấp trong nghiên cứu là chọn lọc, không phải chuẩn.
 
-&emsp;Sau GnRHa trigger:
+### 4.2 Theo đường đi
 
-- LH nội sinh tăng rồi **giảm nhanh trong 24 giờ** (vì GnRH receptor bị desensitize).
-- Hoàng thể không nhận được tín hiệu LH kéo dài → **không sản xuất đủ progesterone/estradiol** → nội mạc tử cung không chuẩn bị → thai không làm tổ.
-- Humaidan 2011 (PMID 21450755): delivery rate chênh lệch ~18% với hCG nếu chỉ dùng conventional LPS (progesterone + estradiol), được cải thiện xuống ~6% với modified LPS (thêm small bolus hCG).
-
-### 4.2 Các phác đồ LPS cho GnRHa trigger
-
-&emsp;**Phác đồ A — Freeze-all (Humaidan / Copenhagen):**
-
-- Trigger: GnRHa + 1,500 IU hCG (tại pick-up hoặc ~35h sau GnRHa).
-- Toàn bộ phôi **đông lạnh** → chuyển phôi trong chu kỳ sau với LPS chuẩn.
-- ESHRE 2025: GPP cho high responders.
-
-&emsp;**Phác đồ B — Fresh ET với aggressive LPS:**
-
-- Trigger: Dual trigger (GnRHa + 5,000-10,000 IU hCG cùng lúc).
-- LPS: Progesterone 50 mg IM/ngày + estradiol 4-6 mg/ngày + có thể GnRH agonist 0.1 mg q8h (Engmann protocol).
-- LBR cải thiện đáng kể (Lin 2013, PMID 23993928) nhưng vẫn chưa bằng freeze-all.
-
-&emsp;**Phác đồ C — "European" intensive LPS (Engmann 2019):**
-
-- Trigger: GnRHa + 1,000 IU hCG tại thời điểm trigger.
-- Sau 35 giờ: thêm 1,500 IU hCG.
-- LPS: progesterone + estradiol liều cao.
-- PMID 30684970: LBR tương đương hCG trigger.
-
-### 4.3 LPS cho hCG trigger (chuẩn)
-
-- **Micronized progesterone** 200-400 mg/ngày đặt âm đạo (Crinone 8% gel hoặc Endometrin 100 mg × 3 lần/ngày) — gold standard.
-- **Estradiol** 4-6 mg/ngày uống (tùy protocol).
-- **hCG thêm** 1,500 IU SC × 2 lần (ngày chuyển phôi + 4 ngày sau) — chỉ định cho fresh ET khi nguy cơ thai thấp.
-- Bắt đầu từ **ngày pick-up** và tiếp tục đến 8-10 tuần thai.
-
----
+- **Nguy cơ quá kích, antagonist/progestin:** GnRH agonist trigger + trữ phôi toàn bộ; không cộng hCG 1.500 IU nếu đã trữ toàn bộ.
+- **hCG trigger + chuyển tươi:** progesterone theo đường dùng và phác đồ trung tâm; không estradiol thường quy, không hCG cứu hoàng thể chuẩn.
+- **GnRH agonist trigger + chuyển tươi ngoại lệ:** chỉ theo protocol trung tâm đã kiểm chứng; ghi rõ thuốc, liều, điều kiện dừng và nguy cơ quá kích. GnRH agonist 0,1 mg mỗi 8 giờ: **CHƯA VIẾT** như phác đồ vì chưa mở đủ nguồn gốc.
+- Thời điểm bắt đầu progesterone và thời gian duy trì theo guideline/phác đồ trung tâm; không tự suy một mốc 8–10 tuần cho mọi chu kỳ.
 
 ## 5. Hội chứng quá kích buồng trứng (OHSS)
 
-### 5.1 Sinh bệnh học OHSS
+### 5.1 Nhận diện và phòng ngừa
 
-&emsp;OHSS là hội chứng do **VEGF (vascular endothelial growth factor)** tăng cao, gây:
+&emsp;Quá kích buồng trứng do tăng tính thấm mao mạch liên quan VEGF, gây thoát dịch, cô đặc máu, giảm thể tích tuần hoàn, suy thận, huyết khối và biến chứng hô hấp. Phân loại Golan chỉ hỗ trợ mô tả; quyết định nhập viện dựa trên triệu chứng, khả năng uống/theo dõi, đau, nôn, khó thở, tiểu ít và diễn tiến, không dựa một mình kích thước buồng trứng hay hematocrit.
 
-- Tăng tính thấm mao mạch toàn thân → thoát dịch vào khoang thứ ba (ascites, pleural effusion, pericardial effusion).
-- Hậu quả: hemoconcentration, giảm thể tích tuần hoàn, suy thận cấp, huyết khối, ARDS, tử vong (~1/50,000-100,000 cycles).
+- Phân tầng trước kích thích và ngày trigger: tuổi, PCOS, AMH/AFC, số nang theo kích thước, estradiol, tiền sử quá kích và phác đồ ức chế tuyến yên. Không dùng một ngưỡng estradiol/số nang để tự động ra y lệnh.
+- Antagonist + GnRH agonist trigger + trữ phôi toàn bộ khi nguy cơ quá kích (ESHRE Strong; ASRM 2024 evidence A, strong).
+- Trong long agonist cycle, GnRH agonist trigger không dùng được vì tuyến yên đã desensitize. ESHRE: từ 19 nang ≥11 mm trong agonist cycle, biện pháp phòng ngừa được khuyến cáo chủ yếu là hủy trigger (Strong); nếu vẫn hCG trigger ở người đáp ứng cao thì trữ phôi toàn bộ (GPP). Urinary hCG 5.000 IU có thể ưu tiên hơn 10.000 IU riêng trong GnRH agonist protocol (Conditional, bằng chứng rất thấp); ASRM không coi giảm liều hCG đơn thuần là biện pháp phòng quá kích đáng tin.
+- Dopamine agonist như cabergoline giảm quá kích sớm, đặc biệt khi hCG trigger (ESHRE Strong; ASRM evidence A, strong). Liều/thời gian cụ thể theo phác đồ trung tâm và nhãn thuốc hiện hành; bài này không đóng một liều cabergoline chuẩn. Nhãn Việt Nam: **CHƯA KIỂM**.
+- Coasting không thay thế GnRH agonist trigger + trữ toàn bộ khi đã có đường an toàn hơn.
 
-&emsp;**Phân loại (Golan 2009):**
+### 5.2 Quá kích đang nặng: nhập viện và xử trí
 
-- **Mild**: bụng căng, buồng trứng < 8 cm.
-- **Moderate**: buồng trứng 8-12 cm + ascites nhẹ.
-- **Severe**: buồng trứng > 12 cm + ascites nặng, Hct > 45%, WBC > 15,000, có thể có suy thận/huyết khối.
-- **Critical**: Hct > 55%, ARDS, thuyên tắc phổi, suy đa cơ quan.
-
-### 5.2 Chiến lược phòng ngừa OHSS
-
-| Mức | Chiến lược | Bằng chứng |
-|----|-----|------|
-| **Bước 1** | Identify risk: AFC > 18, AMH > 36 pmol/L, PCOS, tuổi trẻ, E2 > 4000 pg/mL | Tiêu chuẩn HERA 2024 (PMID 39603489) |
-| **Bước 2** | Antagonist protocol + GnRHa trigger (thay vì hCG) | PMID 21450755: 0% OHSS vs 5% hCG |
-| **Bước 3** | Coasting (dừng gonadotropin 1-2 ngày trước trigger) nếu E2 > 4000-5000 pg/mL | Cochrane review |
-| **Bước 4** | Freeze-all + deferred ET | Humaidan 2011 |
-| **Bước 5** | Cabergoline 0.5 mg/ngày × 8 ngày từ ngày trigger (giảm VEGF) | Cochrane review |
-| **Bước 6** | hCG liều thấp (3,000-5,000 IU) thay vì 10,000 IU nếu high responder | Humaidan 2013 (PMID 23753114) |
-
----
+- Quá kích nhẹ/trung bình và một số ca nặng chọn lọc có thể theo dõi ngoại trú nếu uống được, đau kiểm soát và tái khám sát. Cân nhắc nhập viện khi không theo dõi ngoại trú đều, đau không kiểm soát, nôn không uống đủ dịch, khó thở, tiểu ít, cô đặc máu/suy thận hoặc nặng lên dù đã can thiệp (RCOG Green-top Guideline No. 5, bản 2026).
+- Đánh giá huyết động, lượng nước tiểu, hematocrit, điện giải, chức năng thận, siêu âm cổ trướng/buồng trứng và dấu hiệu huyết khối/hô hấp; phối hợp đa chuyên khoa khi nguy kịch.
+- Giảm đau/chống nôn, tránh NSAID khi nguy cơ thận. Uống theo khát là đường bù dịch sinh lý nhất; dịch tinh thể tĩnh mạch khi mất nước/không uống được, tránh truyền mạnh tay làm nặng cổ trướng. Albumin khi cô đặc máu dai dẳng dù đã bù dịch. LMWH cho quá kích nặng/nguy kịch trừ chống chỉ định. Liều albumin và thời gian LMWH chi tiết: **CHƯA VIẾT** vì chưa đối chiếu hai nguồn độc lập.
+- Chọc hút cổ trướng dưới siêu âm khi căng đau nặng, khó thở/suy hô hấp hoặc thiểu niệu dù đã bù thể tích. Có thai có thể làm quá kích muộn nặng và kéo dài hơn; dấu hiệu quay lại cấp cứu phải ghi trong kế hoạch xuất viện.
 
 ## 6. Hướng dẫn ESHRE 2025 (PMID 41732035)
 
-&emsp;ESHRE 2025 guideline cập nhật trên **Human Reproduction 2026; 41(4):498-514** (PMID 41732035, PMCID PMC13061131) — chính thức cho **Ovarian Stimulation for IVF/ICSI**.
+| Tình huống | Khuyến cáo | Mức |
+|---|---|---|
+| Nguy cơ quá kích | GnRH agonist trigger + trữ phôi toàn bộ | Strong |
+| Đáp ứng cao | Thêm hCG vào GnRH agonist: probably not recommended | Conditional |
+| Đáp ứng bình thường dự kiến | Dual trigger: probably not recommended | Conditional |
+| Đáp ứng thấp | Dual trigger: probably not recommended | Conditional |
+| Dân số IVF/ICSI chung, chuyển tươi | GnRH agonist trigger not recommended bất kể LPS | Strong |
+| Hỗ trợ hoàng thể | Progesterone nền; không thêm estradiol thường quy; không hCG 1.500 IU chuẩn sau hCG trigger | Strong/Conditional/Strong |
+| Người hiến noãn antagonist/progestin | GnRH agonist trigger thường quy; không hCG thường quy | Strong |
+| Triptorelin trigger | 0,1–0,4 mg có thể chọn | GPP |
 
-### 6.1 Trigger khuyến cáo theo nhóm đáp ứng
+- DuoStim và mild stimulation không phải trọng tâm trigger của bài này; không gán Strong/GPP nếu không trích đúng câu khuyến cáo và điều kiện tích lũy noãn/phôi. **CHƯA VIẾT** chi tiết DuoStim/mild trong đợt sửa này.
+- Recombinant hCG và urinary hCG được khuyến cáo ngang nhau. Nhãn Ovidrel: 250 mcg tiêm dưới da một lần, tương đương khoảng 6.500 IU; không đổi đơn giản thành 5.000 hay 10.000 IU urinary hCG. Nhãn Việt Nam: **CHƯA KIỂM**.
 
-| Nhóm đáp ứng | Trigger khuyến cáo | Mức chứng cứ |
-|-----|------|---|
-| **High responders** (AMH > 36 pmol/L, AFC > 18) | **GnRHa trigger + freeze-all** | GPP / Strong |
-| **Normal responders** | **hCG 5,000-10,000 IU** hoặc dual trigger nếu cần | Strong |
-| **Low responders** (POSEIDON 3-4) | **Dual trigger** (GnRHa + hCG) hoặc hCG 10,000 IU + LPS aggressive | Conditional |
-| **Fertility preservation / cancer** | Random start + GnRHa trigger | Strong |
-| **Oocyte donation** | GnRHa trigger + recipient synchronization | Strong |
+## 7. Bằng chứng cần đọc đúng mức
 
-### 6.2 Lưu ý quan trọng ESHRE 2025
+- Sloth 2022 và Tulek 2022 gợi ý lợi ích dual trigger ở đáp ứng thấp nhưng thiết kế/giới hạn không vượt khuyến cáo ESHRE 2025; Keskin 2023 RCT không thấy lợi ích.
+- Humaidan 2011 và Abbara 2015: “không ghi nhận ca” trong mẫu nghiên cứu không bằng nguy cơ 0.
+- Seyhan 2013: 6/23 (26%) quá kích nặng với GnRH agonist trigger + hCG 1.500 IU cứu hoàng thể ở nhóm nguy cơ cao; 5 ca sớm cần dẫn lưu và nhập viện.
+- Mọi tỉ lệ phải ghi mẫu số, quần thể và thiết kế; abstract-only không đỡ liều chi tiết ngoài số abstract ghi.
 
-- **"Mild stimulation"** bị **loại bỏ khỏi khuyến cáo** (Discussion section) vì định nghĩa ICMART "intention to limit oocyte" → studies "mild" quá heterogeneous, tổng gonadotropin dose thực tế = conventional. **Modified natural cycle (MNC) vẫn GPP cho very low reserve**, nhưng không phải "mild với FSH liều thấp + clomiphene/letrozole".
-- **Liều FSH > 300 IU cho low responder = Strong NOT recommended** (⊕◯◯◯).
-- **DuoStim** được nâng từ GPP lên **Strong (⊕⊕◯◯)** cho oocyte accumulation ở poor responders.
-- **Trigger cho fresh transfer high responder:** KHÔNG khuyến cáo GnRHa trigger đơn thuần (vì LBR thấp) — phải dual trigger + aggressive LPS hoặc freeze-all.
-- **Thuật ngữ "POOR" → "LOW" response** được cập nhật, không đổi classification.
+## 8. Điều trị — thuật toán lâm sàng
 
----
-
-## 7. Bằng chứng lâm sàng quan trọng (đã verify)
-
-### 7.1 Meta-analysis & Systematic Reviews
-
-| PMID | First author | Year | Journal | Design | Population | Key finding |
-|------|---|----|-----|------|---|----|
-| 34779694 | Sloth A | 2022 | Gynecol Endocrinol (Q2) | Meta-analysis (7 studies, n=2474) | POR | Dual trigger vs hCG: **LBR OR 2.65** (95% CI 1.66-4.24, p<0.0001), CPR OR 1.62 (95% CI 1.00-2.62, p=0.05) [FULL VERIFIED] |
-| 21450755 | Humaidan P | 2011 | Hum Reprod Update (Q1) | Workshop consensus review | Mixed | GnRHa trigger: **0% OHSS** in fresh ET, modified LPS LBR difference vs hCG **6%** (NS) [FULL VERIFIED] |
-| 34085322 | Zhang Y | 2021 | FASEB J (Q1) | Systematic review + meta-analysis | Mixed | So sánh tất cả trigger methods; kisspeptin an toàn nhất |
-| 28638367 | Haahr T | 2017 | Front Endocrinol (Q2) | PRISMA review | Mixed | GnRHa trigger + LH-activity LPS comparable hCG trigger |
-
-### 7.2 RCT & Comparative studies
-
-| PMID (bảng 2) | First author | Year | Journal | Design | Population | Key finding |
-|---|----|-----|------|---|----|-----|
-| 26192876 | Abbara A | 2015 | JCEM (Q1) | Phase II RCT (n=60) | High-risk OHSS | Kisspeptin-54: **95% maturation**, **0% OHSS**, LBR 45% (62% at 9.6 nmol/kg) [FULL VERIFIED] |
-| 35856433 | Tulek F | 2022 | Gynecol Endocrinol (Q2) | Retrospective (n=2999) | POSEIDON 3-4 | Dual trigger: **higher MII, fertilization, implantation, LBR** (p<0.001) [FULL VERIFIED] |
-| 37487959 | Keskin M | 2023 | J Gynecol Obstet Hum Reprod (Q3) | RCT (n=225) | POSEIDON 3-4 + NR | **Dual trigger NOT better LBR** in PG3/4 (19.2% vs 39.2% hCG, p=0.026) and NR (comparable) [FULL VERIFIED] |
-| 33247970 | Martazanova B | 2021 | Am J Reprod Immunol (Q2) | Cohort | High responders | Angiogenic cytokines/IL-8 thấp hơn sau GnRHa trigger |
-| 29435182 | Li S | 2018 | Oncotarget (Q1) | RCT (n=?) | High responders (GnRH antagonist) | Dual trigger (triptorelin + hCG) optimize outcome |
-| 26536862 | Orvieto R | 2015 | J Ovarian Res (Q2) | Protocol paper | Mixed | Ultrashort flare GnRH-a / GnRH-ant protocol |
-| 39844247 | Orvieto R | 2025 | Reprod Biol Endocrinol (Q1) | Narrative review | Mixed | Tổng hợp cơ chế + chỉ định cho từng nhóm bệnh nhân [ABSTRACT VERIFIED] |
-| 41465388 | Baldini GM | 2025 | Int J Mol Sci (Q1) | Molecular review | Molecular | Molecular pathways LH/hCG/GnRHa trigger [ABSTRACT VERIFIED] |
-
-### 7.3 Meta-analysis insights
-
-- **Sloth 2022 (POR):** Lợi ích dual trigger rõ ràng nhất ở POR — OR 2.65 cho LBR, OR 1.62 cho CPR.
-- **Heterogeneity cao** giữa các nghiên cứu (I² thường > 50%) → cần cá nhân hóa.
-- **Normal responders:** data còn tranh cãi (Keskin 2023 phủ nhận lợi ích, Lin 2013 ủng hộ).
-
----
-
-## 8. Thuật toán lâm sàng (Clinical algorithm)
-
-### 8.1 Quyết định trigger dựa trên nhóm đáp ứng
-
-```
-┌────────────────────────────────────────────────────────────┐
-│  COH đã xong → đánh giá đáp ứng ở ngày trigger            │
-└─────────────────────┬──────────────────────────────────────┘
-                      │
-        ┌─────────────┼─────────────┐
-        │             │             │
-        ▼             ▼             ▼
-  HIGH RESPONDER  NORMAL RESP.  LOW RESPONDER
-  (>18-20 nang,   (8-15 nang,   (≤6 nang,
-  E2>3000)        E2 1500-3000) E2<1500)
-        │             │             │──
-        ▼             ▼             ▼──
-  GnRHa trigger   hCG 5000-    Dual trigger
-  + freeze-all    10000 IU      (GnRHa+hCG)
-  OR              (chuyển phôi  + LPS tích cực
-  Dual trigger    tươi)         + chuyển phôi tươi
-  + LPS                             HOẶC freeze-all
-  + chuyển phôi
-    tươi cẩn thận
+```text
+1. Phác đồ ức chế tuyến yên?
+   - Long agonist: không GnRH agonist trigger.
+       ≥19 nang ≥11 mm: cân nhắc hủy trigger.
+       Nếu hCG trigger và đáp ứng cao: trữ phôi toàn bộ.
+   - Antagonist/progestin: tuyến yên còn đáp ứng.
+2. Nguy cơ quá kích?
+   - Cao: GnRH agonist trigger + trữ phôi toàn bộ; không cộng hCG cứu hoàng thể.
+   - Không cao: hCG trigger hoặc lựa chọn theo phác đồ; dual trigger không thường quy ở mọi nhóm đáp ứng.
+3. Mục tiêu chuyển tươi hay trữ toàn bộ? Ghi trước trigger.
+4. Hỗ trợ hoàng thể: progesterone nền; không estradiol thường quy; không hCG 1.500 IU chuẩn sau hCG trigger.
+5. Sau trigger: dặn dấu hiệu quá kích nặng và đường quay lại cấp cứu.
 ```
 
-### 8.2 Chi tiết từng trigger
+| Tình huống | Đường đi |
+|---|---|
+| Đáp ứng cao, antagonist | GnRH agonist trigger + trữ toàn bộ |
+| Đáp ứng bình thường/thấp | Không dual trigger thường quy; ngoại lệ ghi lý do và tư vấn |
+| Long agonist, đáp ứng cao | Cân nhắc hủy trigger; nếu hCG thì trữ toàn bộ |
+| Người hiến noãn antagonist/progestin | GnRH agonist trigger thường quy |
+| Bảo tồn sinh sản | Cá thể hóa; GnRH agonist trigger khi tuyến yên đáp ứng, trữ noãn/phôi |
 
-| Tình huống | Trigger | Liều | LPS |
-|----|-----|------|---|
-| **High responder + fresh ET được chấp nhận** | Dual trigger | Triptorelin 0.2 mg + u-hCG 5,000-10,000 IU | Progesterone 400 mg/ngày + Estradiol 6 mg/ngày + có thể GnRHa 0.1 mg q8h |
-| **High responder + freeze-all** | GnRHa trigger alone | Triptorelin 0.2 mg SC | Không cần LPS (đã đông phôi) |
-| **High responder + oocyte donation** | GnRHa trigger | Triptorelin 0.2 mg | Không cần LPS |
-| **Normal responder** | hCG trigger | u-hCG 5,000-10,000 IU hoặc r-hCG 250 mcg | Progesterone 200-400 mg/ngày + Estradiol 4 mg/ngày |
-| **Low responder / POSEIDON 3-4** | Dual trigger | Triptorelin 0.2 mg + u-hCG 10,000 IU | Progesterone 400 mg + Estradiol 6 mg + GnRHa 0.1 mg q8h (aggressive) |
-| **Empty follicle syndrome nghi ngờ** | Double trigger | Triptorelin 0.2 mg tại trigger + u-hCG 1,500-5,000 IU ở pick-up hoặc ~40h sau | Theo nhóm đáp ứng |
-| **Fertility preservation (cancer)** | GnRHa trigger (random start) | Triptorelin 0.2 mg | Không cần (chỉ lấy noãn) |
+## 9. Tình huống đặc biệt
 
----
+### 9.1 Hội chứng nang trống (empty follicle syndrome)
 
-## 9. Các tình huống đặc biệt
+- **Thật (genuine):** không thu được noãn dù hCG lưu hành đã đủ/tối ưu.
+- **Giả (false/pseudo):** hCG thấp hoặc lỗi thuốc, liều, thời điểm, kỹ thuật tiêm.
+- Không có ngưỡng β-hCG thống nhất; 40 IU/L không phải cutoff duy nhất. Kiểm tra thuốc, thời điểm, β-hCG/LH sau trigger và kỹ thuật chọc hút trước khi kết luận.
+- Tiêm lại hCG và chọc hút lại chủ yếu có bằng chứng ở thể giả; liều/thời điểm rescue cụ thể **CHƯA VIẾT** như quy trình chuẩn vì chưa đủ hai nguồn độc lập. Không đóng công thức GnRH agonist + hCG 5.000 IU cho mọi ca.
+- Luo 2024 (PMID 39055059): 54/14.066 chu kỳ (0,38%); PCOS aOR 2,67 trong abstract.
 
-### 9.1 Empty Follicle Syndrome (EFS)
+### 9.2 Ung thư/bảo tồn sinh sản và hiến noãn
 
-- **Định nghĩa:** Không thu được noãn dù đã chọc hút đầy đủ các nang đạt kích thước, **KHÔNG liên quan đến sai sót kỹ thuật**.
-- **Tần suất:** ~0.5-2% cycles (PMID 39055059 — Luo 2024, Front Endocrinol, n=14,066 cycles, **EFS rate 0.38%**).
-- **Phân loại:**
-  - **"Genuine" EFS** — β-hCG ngày sau trigger thấp (< 40 IU/L) → noãn chưa trưởng thành.
-  - **"Pseudo" EFS** — β-hCG bình thường nhưng vẫn không thấy noãn → có thể do sai sót kỹ thuật hoặc bất thường nang.
-- **Yếu tố nguy cơ:** PCOS (aOR 2.67), tuổi cao, AMH cao bất thường (PMID 39055059).
-- **Xử trí:**
-  - Đợi 3-6 giờ rồi **re-aspiration** (một số trường hợp sẽ có noãn).
-  - **Rescue dual trigger**: nếu β-hCG thấp → tiêm GnRHa + 5,000 IU hCG, pick-up lại 36h sau.
-  - PMID 14507824 (Lok 2003, Hum Reprod) — case report đầu tiên.
+- Bảo tồn sinh sản: random start và GnRH agonist trigger khi tuyến yên đáp ứng; letrozole theo bệnh cảnh ung thư nhạy hormone và phác đồ trung tâm.
+- Hiến noãn antagonist/progestin: GnRH agonist trigger thường quy, không hCG thường quy (ESHRE Strong).
 
-### 9.2 Trigger cho bệnh nhân ung thư (Fertility preservation)
+### 9.3 GnRH agonist trigger đáp ứng kém
 
-- **Random start protocol** — bắt đầu kích thích bất kỳ ngày nào của chu kỳ.
-- **GnRHa trigger** (không dùng hCG vì nguy cơ OHSS + an toàn nội tiết tố).
-- **Letrozole** kết hợp để giảm E2 (đặc biệt ER+ breast cancer).
-- Trữ noãn / trữ phôi / trữ mô buồng trứng.
+- LH nền thấp có thể liên quan thu noãn dưới tối ưu, nhưng cutoff LH và tỉ lệ thất bại 1–2% trong bản cũ chưa kiểm chứng đủ từ abstract; không dạy như ngưỡng hành động. Kiểm tra thuốc/thời điểm và LH/hCG sau trigger, hội chẩn trung tâm trước rescue.
 
-### 9.3 Trigger cho oocyte donation
+## 10. Tóm tắt
 
-- **GnRHa trigger** cho donor (giảm OHSS cho người trẻ khỏe mạnh).
-- Recipient synchronization: progesterone bắt đầu 1 ngày trước pick-up của donor.
-- ESHRE 2025: Strong recommendation.
-
-### 9.4 GnRHa trigger failure
-
-- Tỷ lệ thấp (~1-2%) khi LH baseline thấp hoặc pituitary kém đáp ứng.
-- Popovic-Todorovic 2019 (PMID 31560740): LH < 2 IU/L tại start of stimulation → nguy cơ suboptimal oocyte yield tăng.
-- Xử trí: **rescue** bằng tiêm hCG 5,000 IU ngay + pick-up 36h sau.
-
----
-
-## 10. Tóm tắt & Take-home messages
-
-1. **Trigger** là bước then chốt quyết định chất lượng noãn, OHSS risk, và LPS strategy.
-2. **hCG** vẫn là standard cho normal responders; **GnRHa** cho high responders + freeze-all.
-3. **Dual trigger** (GnRHa + hCG đồng thời) có bằng chứng mạnh nhất ở **POR/POSEIDON 3-4** (LBR OR 2.65 — Sloth 2022), nhưng **không lợi ích** ở normal responders (Keskin 2023).
-4. **LPS** sau GnRHa trigger phải aggressive (progesterone + estradiol + GnRHa pulses) hoặc **freeze-all**.
-5. **OHSS prevention**: identify risk → GnRH antagonist + GnRHa trigger + freeze-all là chuẩn vàng.
-6. **ESHRE 2025** (PMID 41732035) khuyến cáo: GnRH antagonist + individualized trigger choice theo nhóm đáp ứng. "Mild stimulation" bị loại khỏi guideline.
-7. **Kisspeptin trigger** (PMID 26192876) cho thấy 0% OHSS và 95% maturation ở high-risk, nhưng vẫn experimental.
-
----
+1. Hỏi phác đồ ức chế tuyến yên trước khi chọn trigger.
+2. Nguy cơ quá kích: GnRH agonist trigger + trữ toàn bộ, không cộng hCG cứu hoàng thể.
+3. Dual trigger không thường quy ở đáp ứng cao, bình thường hay thấp.
+4. Seyhan 2013: 6/23 quá kích nặng, không phải 3 ca.
+5. Progesterone là nền LPS; không estradiol thường quy, không hCG 1.500 IU chuẩn sau hCG trigger.
+6. Không ghi nhận ca trong một nghiên cứu không bằng nguy cơ 0.
+7. Nang trống thật là hCG đủ mà không noãn; giả là hCG thấp/lỗi thuốc-thời điểm.
 
 ## 11. Tài liệu tham khảo
 
@@ -408,15 +283,15 @@ Meiotic resumption + luteinization
 
 3. **Baldini GM, et al.** The Trigger in IVF Cycles: Molecular Pathways and Clinical Implications. *Int J Mol Sci* 2025;26(24):11962. **PMID 41465388**. [ABSTRACT VERIFIED — Tier 1, Q1, molecular pathways]
 
-4. **Abbara A, et al.** Efficacy of Kisspeptin-54 to Trigger Oocyte Maturation in Women at High Risk of Ovarian Hyperstimulation Syndrome (OHSS) During In Vitro Fertilization (IVF) Therapy. *J Clin Endocrinol Metab* 2015;100(9):3322-3331. **PMID 26192876**. [FULL VERIFIED — Tier 1, Q1, Kisspeptin trigger RCT]
+4. **Abbara A, et al.** Efficacy of Kisspeptin-54 to Trigger Oocyte Maturation in Women at High Risk of Ovarian Hyperstimulation Syndrome (OHSS) During In Vitro Fertilization (IVF) Therapy. *J Clin Endocrinol Metab* 2015;100(9):3322-3331. **PMID 26192876**. [ABSTRACT VERIFIED — Tier 1, Q1, Kisspeptin trigger RCT]
 
-5. **Humaidan P, Kol S, Papanikolaou EG; Copenhagen GnRH Agonist Triggering Workshop Group.** GnRH agonist for triggering of final oocyte maturation: time for a change of practice? *Hum Reprod Update* 2011;17(4):510-524. **PMID 21450755**. [FULL VERIFIED — Tier 1, Q1, GnRHa trigger review]
+5. **Humaidan P, Kol S, Papanikolaou EG; Copenhagen GnRH Agonist Triggering Workshop Group.** GnRH agonist for triggering of final oocyte maturation: time for a change of practice? *Hum Reprod Update* 2011;17(4):510-524. **PMID 21450755**. [ABSTRACT VERIFIED — Tier 1, Q1, GnRHa trigger review]
 
-6. **Tulek F, Kahraman A, Demirel LC.** Dual trigger with gonadotropin releasing hormone agonist and human chorionic gonadotropin improves live birth rates in POSEIDON group 3 and 4 expected poor responders. *Gynecol Endocrinol* 2022;38(9):731-735. **PMID 35856433**. [FULL VERIFIED — Tier 2, Q2, dual trigger POSEIDON 3-4]
+6. **Tulek F, Kahraman A, Demirel LC.** Dual trigger with gonadotropin releasing hormone agonist and human chorionic gonadotropin improves live birth rates in POSEIDON group 3 and 4 expected poor responders. *Gynecol Endocrinol* 2022;38(9):731-735. **PMID 35856433**. [ABSTRACT VERIFIED — Tier 2, Q2, dual trigger POSEIDON 3-4]
 
-7. **Sloth A, Kjølhede M, Sarmon KG, Knudsen UB.** Effect of dual trigger on reproductive outcome in low responders: a systematic PRISMA review and meta-analysis. *Gynecol Endocrinol* 2022;38(3):213-221. **PMID 34779694**. [FULL VERIFIED — Tier 2, Q2, SR/MA dual trigger low responder]
+7. **Sloth A, Kjølhede M, Sarmon KG, Knudsen UB.** Effect of dual trigger on reproductive outcome in low responders: a systematic PRISMA review and meta-analysis. *Gynecol Endocrinol* 2022;38(3):213-221. **PMID 34779694**. [ABSTRACT VERIFIED — Tier 2, Q2, SR/MA dual trigger low responder]
 
-8. **Keskin M, Ecemiş T, Atik A, Yeğen P, Kalkan E, Yücel GS.** Cycle outcomes of dual trigger (GnRH agonist+hCG) versus human chorionic gonadotropin trigger alone in POSEDION group 3-4 poor-responders and normo-responders: A prospective randomized study. *J Gynecol Obstet Hum Reprod* 2023;52(8):102633. **PMID 37487959**. [FULL VERIFIED — Tier 3, Q3, RCT dual trigger]
+8. **Keskin M, Ecemiş T, Atik A, Yeğen P, Kalkan E, Yücel GS.** Cycle outcomes of dual trigger (GnRH agonist+hCG) versus human chorionic gonadotropin trigger alone in POSEDION group 3-4 poor-responders and normo-responders: A prospective randomized study. *J Gynecol Obstet Hum Reprod* 2023;52(8):102633. **PMID 37487959**. [ABSTRACT VERIFIED — Tier 3, Q3, RCT dual trigger]
 
 9. **Zhang Y, et al.** Outcomes comparison of IVF/ICSI among different trigger methods for final oocyte maturation: A systematic review and meta-analysis. *FASEB J* 2021;35(7):e21619. **PMID 34085322**. [ABSTRACT VERIFIED — Tier 1, Q1, SR/MA trigger methods]
 
@@ -438,6 +313,44 @@ Meiotic resumption + luteinization
 > - Bài viết theo guideline: ESHRE 2025 (Tier 0), ACOG/ASRM/RCOG hiện không có trigger-specific guideline riêng.
 > - Bài học số 18 trong chuỗi ART daily lessons (2026-06-27).
 > - Tất cả số liệu cụ thể (RR, OR, %, n) đều đã verify từ abstract qua E-utilities webfetch.
+
+16. **Seyhan A, et al.** Severe early ovarian hyperstimulation syndrome following GnRH agonist trigger with the addition of 1500 IU hCG. *Hum Reprod* 2013;28:2522-2528. **PMID 23633553**.
+17. **ASRM.** Prevention of moderate and severe ovarian hyperstimulation syndrome. *Fertil Steril* 2024;121:230-245.
+18. **RCOG.** Green-top Guideline No. 5: Ovarian Hyperstimulation Syndrome. *BJOG* 2026;133:e50-e69. DOI 10.1111/1471-0528.70195.
+19. **Revelli A, et al.** Empty follicle syndrome revisited. **PMID 28596003**.
+
+## 11.1 Danh sách ý bắt buộc và đối chiếu bản cũ
+
+| Nhóm | Ý bắt buộc | Xử lý |
+|---|---|---|
+| Cấp cứu/việc đầu | Hỏi phác đồ ức chế; nguy cơ quá kích; trữ toàn bộ; dấu hiệu nhập viện | SỬA |
+| Chống chỉ định/tương tác | Dual không thường quy 3 nhóm; long agonist không GnRH agonist trigger; cabergoline ngoài nhãn/chống chỉ định | SỬA |
+| Liều/ngưỡng | Triptorelin 0,1–0,4 mg; hCG 5.000 so với 10.000 IU trong agonist protocol; Seyhan 6/23 | SỬA |
+| Ngoại lệ | Donor, bảo tồn sinh sản, chuyển tươi ngoại lệ, EFS thật/giả | SỬA |
+| Nhóm đặc biệt | Thai/cho bú không áp dụng trigger; vị thành niên/bảo tồn riêng; sau mãn kinh không trigger tự thân; suy thận/gan CHƯA CÓ KHUYẾN CÁO liều riêng | GHI RÕ |
+| Ý bỏ | Dual liều đầy đủ high responder, LPS estradiol/hCG mặc định, 0%/100%, DuoStim/mild chi tiết | BỎ/CHƯA VIẾT có lý do |
+
+### Claims khóa sửa đổi
+
+- ESHRE 2025: dual trigger “probably not recommended” ở đáp ứng bình thường/thấp và thêm hCG ở đáp ứng cao; GnRH agonist trigger + freeze-all “to minimize the risk of severe OHSS” (Strong).
+- Seyhan 2013: “6 of the 23 (26%) women developed severe OHSS”; tránh hCG cứu hoàng thể và trữ toàn bộ khi ≥18 nang 10–14 mm.
+- ESHRE 2025: progesterone nền; thêm estradiol probably not recommended; hCG 1.500 IU sau hCG trigger not recommended.
+- RCOG 2026: tiêu chí nhập viện và xử trí quá kích nặng như mục 5.2; liều albumin/LMWH chi tiết CHƯA VIẾT.
+- Revelli 2017: genuine khi hCG đủ, false khi hCG thấp; không ngưỡng thống nhất.
+
+### Ca tự chọn bước kế tiếp
+
+### Ca lâm sàng 1
+ Nữ 28 tuổi PCOS, antagonist, 24 nang ≥11 mm, muốn chuyển tươi. Chọn: A dual triptorelin + hCG 10.000 IU; B GnRH agonist trigger + trữ toàn bộ; C GnRH agonist + hCG 1.500 IU rồi chuyển tươi; D hCG 10.000 IU + estradiol. **Đáp án B.** A/C/D giữ phơi nhiễm hCG và trái đường giảm quá kích; Seyhan cho thấy 1.500 IU vẫn có thể gây quá kích nặng ở nhóm nguy cơ cao.
+
+### Ca lâm sàng 2
+ Nữ 39 tuổi POSEIDON 4, antagonist, 4 nang. Chọn: A dual trigger mặc định; B không dual thường quy, chọn trigger theo phác đồ và tư vấn bằng chứng trái chiều; C thêm estradiol + hCG LPS; D GnRH agonist q8h. **Đáp án B.** ESHRE probably not recommended dual ở đáp ứng thấp; C/D không phải LPS chuẩn.
+
+### Ca lâm sàng 3
+ Long agonist, 20 nang ≥11 mm. Chọn: A GnRH agonist trigger; B dual trigger; C cân nhắc hủy trigger, nếu hCG thì trữ toàn bộ; D chuyển tươi sau hCG 10.000 IU. **Đáp án C.** Tuyến yên đã desensitize nên A/B không đáng tin.
+
+### Ca lâm sàng 4
+ Ngày 3 sau trigger bụng căng nhanh, khó thở, tiểu ít. Chọn: A chờ tái khám tuần sau; B đánh giá cấp cứu/nhập viện, huyết động-thận-hô hấp, cân nhắc chọc cổ trướng; C NSAID và uống thật nhiều nước; D thêm hCG LPS. **Đáp án B.**
 
 ## 12. TỔNG QUAN BỔ SUNG — ĐỊNH NGHĨA VÀ CƠ CHẾ CỐT LÕI: TRIGGER TRƯỞNG THÀNH NOÃN
 
@@ -793,6 +706,6 @@ Bối cảnh bệnh nhân → kiểm tra điều kiện đo → đọc kết qu�
 
 &emsp;Phần bổ sung cấu trúc này không thêm nguồn mới; mọi khuyến cáo, liều và ngưỡng vẫn theo nguồn đã trích ở thân bài ART-18, gồm các tổ chức ESHRE, ASRM, ACOG, RCOG.
 
-&emsp;Các mã PMID đã xuất hiện trong thân bài gồm 14507824, 21450755, 23071612, 23633553, 23753114, 23993928, 25296696, 25385007, 26192876, 28638367, 30684970, 31560740, 34085322, 34779694, 35856433, 37487959, 39055059, 39603489, 39844247, 41465388; vị trí trích dẫn và tóm tắt từng nguồn giữ nguyên ở các mục tương ứng của thân bài.
+&emsp;Các mã PMID đã xuất hiện trong thân bài gồm 21450755, 23071612, 23633553, 23753114, 23993928, 26192876, 28596003, 28638367, 31560740, 34085322, 34779694, 35856433, 37487959, 39055059, 39844247, 41465388, 41732035; vị trí trích dẫn và tóm tắt từng nguồn giữ nguyên ở các mục tương ứng của thân bài.
 
 &emsp;Người học cần tra cứu khuyến cáo gốc thì theo đúng tên guideline và PMID đã ghi trong bài ART-18, không suy ra khuyến cáo mới từ phần bổ sung này.
