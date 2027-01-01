@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "created_at": "2026-12-30T15:16:21.968199Z",
+  "created_at": "2027-01-01T06:40:48.117503Z",
   "cache_root": "/home/hatch/workspace/hungmed-vm/mavisresearch/Bai hoc y khoa/01_San phu khoa/OB-73_Chi_dinh_mo_lay_thai",
   "providers": [
     "crossref_retraction_watch",
@@ -10,55 +10,7 @@
   "raw_objects": [
     {
       "provider": "europe_pmc_metadata",
-      "retrieved_at": "2026-12-30T15:16:21.968199Z",
-      "sha256": "e65f089f74fc8bae2faa1e8b4dd0b25962784048ed84cd3d864a763d734f2253",
-      "path": "raw/europe_pmc_metadata/e65f089f74fc8bae2faa1e8b4dd0b25962784048ed84cd3d864a763d734f2253.json",
-      "media_type": "application/json",
-      "license": "metadata-only"
-    },
-    {
-      "provider": "openalex",
-      "retrieved_at": "2026-12-30T15:16:21.968199Z",
-      "sha256": "530bdd1a04632d336995e44fbfa6175dbd3eb3668617d063d1439b143b43820b",
-      "path": "raw/openalex/530bdd1a04632d336995e44fbfa6175dbd3eb3668617d063d1439b143b43820b.json",
-      "media_type": "application/json",
-      "license": "metadata-only"
-    },
-    {
-      "provider": "crossref_retraction_watch",
-      "retrieved_at": "2026-12-30T15:16:21.968199Z",
-      "sha256": "af5ec974b08d4f29d120757ab952de75b405e7a99f34a72fb7a3a5358f55d34a",
-      "path": "raw/crossref_retraction_watch/af5ec974b08d4f29d120757ab952de75b405e7a99f34a72fb7a3a5358f55d34a.json",
-      "media_type": "application/json",
-      "license": "metadata-only"
-    },
-    {
-      "provider": "europe_pmc_metadata",
-      "retrieved_at": "2026-12-30T15:16:21.968199Z",
-      "sha256": "8113cf6a86402baedc26a91b1372674668aa2d6e178625b31d8dbd1357429be4",
-      "path": "raw/europe_pmc_metadata/8113cf6a86402baedc26a91b1372674668aa2d6e178625b31d8dbd1357429be4.json",
-      "media_type": "application/json",
-      "license": "metadata-only"
-    },
-    {
-      "provider": "openalex",
-      "retrieved_at": "2026-12-30T15:16:21.968199Z",
-      "sha256": "765a7be32aa32ef67e9085b433c885334226b42d242e15f0d42397ac5e09b454",
-      "path": "raw/openalex/765a7be32aa32ef67e9085b433c885334226b42d242e15f0d42397ac5e09b454.json",
-      "media_type": "application/json",
-      "license": "metadata-only"
-    },
-    {
-      "provider": "crossref_retraction_watch",
-      "retrieved_at": "2026-12-30T15:16:21.968199Z",
-      "sha256": "f2a8dfd5007275d1cca0bc878a7b02a5c1fb17055b1dbc953e3db162ea141de0",
-      "path": "raw/crossref_retraction_watch/f2a8dfd5007275d1cca0bc878a7b02a5c1fb17055b1dbc953e3db162ea141de0.json",
-      "media_type": "application/json",
-      "license": "metadata-only"
-    },
-    {
-      "provider": "europe_pmc_metadata",
-      "retrieved_at": "2026-12-30T15:16:21.968199Z",
+      "retrieved_at": "2027-01-01T06:40:48.117503Z",
       "sha256": "f19f6b0301315c16b61bd5cbd54417efdfe497aa4731acfabe923f2a8397bf48",
       "path": "raw/europe_pmc_metadata/f19f6b0301315c16b61bd5cbd54417efdfe497aa4731acfabe923f2a8397bf48.json",
       "media_type": "application/json",
@@ -66,23 +18,47 @@
     },
     {
       "provider": "openalex",
-      "retrieved_at": "2026-12-30T15:16:21.968199Z",
-      "sha256": "88d001321d813adb465808e7286e7de52738284a6913a26359b5507e14444c30",
-      "path": "raw/openalex/88d001321d813adb465808e7286e7de52738284a6913a26359b5507e14444c30.json",
+      "retrieved_at": "2027-01-01T06:40:48.117503Z",
+      "sha256": "0a76a3c9280c1fb12a66a52be576cba7278409fd329e030a077111d2489c6807",
+      "path": "raw/openalex/0a76a3c9280c1fb12a66a52be576cba7278409fd329e030a077111d2489c6807.json",
       "media_type": "application/json",
       "license": "metadata-only"
     },
     {
       "provider": "crossref_retraction_watch",
-      "retrieved_at": "2026-12-30T15:16:21.968199Z",
-      "sha256": "131a5df060783feb03d638298b3d99b0035cc64d03aed715f6725f32ea6c4fe4",
-      "path": "raw/crossref_retraction_watch/131a5df060783feb03d638298b3d99b0035cc64d03aed715f6725f32ea6c4fe4.json",
+      "retrieved_at": "2027-01-01T06:40:48.117503Z",
+      "sha256": "9a4573741a2e49e1831904745d3ce27465bb861ce6afbb2eccfaee0c62f69a90",
+      "path": "raw/crossref_retraction_watch/9a4573741a2e49e1831904745d3ce27465bb861ce6afbb2eccfaee0c62f69a90.json",
       "media_type": "application/json",
       "license": "metadata-only"
     },
     {
       "provider": "europe_pmc_metadata",
-      "retrieved_at": "2026-12-30T15:16:21.968199Z",
+      "retrieved_at": "2027-01-01T06:40:48.117503Z",
+      "sha256": "e65f089f74fc8bae2faa1e8b4dd0b25962784048ed84cd3d864a763d734f2253",
+      "path": "raw/europe_pmc_metadata/e65f089f74fc8bae2faa1e8b4dd0b25962784048ed84cd3d864a763d734f2253.json",
+      "media_type": "application/json",
+      "license": "metadata-only"
+    },
+    {
+      "provider": "openalex",
+      "retrieved_at": "2027-01-01T06:40:48.117503Z",
+      "sha256": "e7e6228e6c344e653d3003338ae23e04a73fa7b5d652757c1045a768fba57b68",
+      "path": "raw/openalex/e7e6228e6c344e653d3003338ae23e04a73fa7b5d652757c1045a768fba57b68.json",
+      "media_type": "application/json",
+      "license": "metadata-only"
+    },
+    {
+      "provider": "crossref_retraction_watch",
+      "retrieved_at": "2027-01-01T06:40:48.117503Z",
+      "sha256": "b86dece2d749eba4f03e0b2c83467aa784d1e4118da9767e957c8629fc685c20",
+      "path": "raw/crossref_retraction_watch/b86dece2d749eba4f03e0b2c83467aa784d1e4118da9767e957c8629fc685c20.json",
+      "media_type": "application/json",
+      "license": "metadata-only"
+    },
+    {
+      "provider": "europe_pmc_metadata",
+      "retrieved_at": "2027-01-01T06:40:48.117503Z",
       "sha256": "947af42edf0de501406a339d276e6b08149ea505615075b2d08420bace5f7ff0",
       "path": "raw/europe_pmc_metadata/947af42edf0de501406a339d276e6b08149ea505615075b2d08420bace5f7ff0.json",
       "media_type": "application/json",
@@ -90,199 +66,190 @@
     },
     {
       "provider": "openalex",
-      "retrieved_at": "2026-12-30T15:16:21.968199Z",
-      "sha256": "e5115ee79219a2d3d3c2d91b0148f794bf8f713feaa86b72e498f936a74659e9",
-      "path": "raw/openalex/e5115ee79219a2d3d3c2d91b0148f794bf8f713feaa86b72e498f936a74659e9.json",
+      "retrieved_at": "2027-01-01T06:40:48.117503Z",
+      "sha256": "0550a79022ff3988c4c7a3c11ac4569f6b2b692e62dc3e005530441276c17f80",
+      "path": "raw/openalex/0550a79022ff3988c4c7a3c11ac4569f6b2b692e62dc3e005530441276c17f80.json",
       "media_type": "application/json",
       "license": "metadata-only"
     },
     {
       "provider": "crossref_retraction_watch",
-      "retrieved_at": "2026-12-30T15:16:21.968199Z",
+      "retrieved_at": "2027-01-01T06:40:48.117503Z",
       "sha256": "0d134952cb64c35f43dcd21693e26807cc0fbaf9cc02070aa89a6250c005d8aa",
       "path": "raw/crossref_retraction_watch/0d134952cb64c35f43dcd21693e26807cc0fbaf9cc02070aa89a6250c005d8aa.json",
+      "media_type": "application/json",
+      "license": "metadata-only"
+    },
+    {
+      "provider": "europe_pmc_metadata",
+      "retrieved_at": "2027-01-01T06:40:48.117503Z",
+      "sha256": "0fba7e661430c2a3764946cd67eea2053dc26dc9094d5847f05fb491d1879ad0",
+      "path": "raw/europe_pmc_metadata/0fba7e661430c2a3764946cd67eea2053dc26dc9094d5847f05fb491d1879ad0.json",
+      "media_type": "application/json",
+      "license": "metadata-only"
+    },
+    {
+      "provider": "openalex",
+      "retrieved_at": "2027-01-01T06:40:48.117503Z",
+      "sha256": "53f0aae7ffa9e5e5b7a2a1880097b38a915cc9d1bba51d3d24f6a32541bb6178",
+      "path": "raw/openalex/53f0aae7ffa9e5e5b7a2a1880097b38a915cc9d1bba51d3d24f6a32541bb6178.json",
+      "media_type": "application/json",
+      "license": "metadata-only"
+    },
+    {
+      "provider": "crossref_retraction_watch",
+      "retrieved_at": "2027-01-01T06:40:48.117503Z",
+      "sha256": "e4a0fa8ec5f40eadc271259f6b45155ce8efc2715862b2765912499c6ba6f6ac",
+      "path": "raw/crossref_retraction_watch/e4a0fa8ec5f40eadc271259f6b45155ce8efc2715862b2765912499c6ba6f6ac.json",
+      "media_type": "application/json",
+      "license": "metadata-only"
+    },
+    {
+      "provider": "europe_pmc_metadata",
+      "retrieved_at": "2027-01-01T06:40:48.117503Z",
+      "sha256": "2359c36d6eb9d60f8ad7658170ee41978cf11ba2beb3aa5298add93aae4d2753",
+      "path": "raw/europe_pmc_metadata/2359c36d6eb9d60f8ad7658170ee41978cf11ba2beb3aa5298add93aae4d2753.json",
+      "media_type": "application/json",
+      "license": "metadata-only"
+    },
+    {
+      "provider": "openalex",
+      "retrieved_at": "2027-01-01T06:40:48.117503Z",
+      "sha256": "06614ca448ea92df790a11eeda42396f83ab2105309efd4ab0c457c7faae07f6",
+      "path": "raw/openalex/06614ca448ea92df790a11eeda42396f83ab2105309efd4ab0c457c7faae07f6.json",
+      "media_type": "application/json",
+      "license": "metadata-only"
+    },
+    {
+      "provider": "crossref_retraction_watch",
+      "retrieved_at": "2027-01-01T06:40:48.117503Z",
+      "sha256": "5bd8d964cac545bee943294592ab95115c5156323bcbb7812588f82537baa108",
+      "path": "raw/crossref_retraction_watch/5bd8d964cac545bee943294592ab95115c5156323bcbb7812588f82537baa108.json",
+      "media_type": "application/json",
+      "license": "metadata-only"
+    },
+    {
+      "provider": "europe_pmc_metadata",
+      "retrieved_at": "2027-01-01T06:40:48.117503Z",
+      "sha256": "8c0a1f666e3db6a4963c59bf2eb05e796e9763b3c7335f3da13f50792a0e1973",
+      "path": "raw/europe_pmc_metadata/8c0a1f666e3db6a4963c59bf2eb05e796e9763b3c7335f3da13f50792a0e1973.json",
+      "media_type": "application/json",
+      "license": "metadata-only"
+    },
+    {
+      "provider": "openalex",
+      "retrieved_at": "2027-01-01T06:40:48.117503Z",
+      "sha256": "df802bf3aaf6337b128aa5e0183b37c4610a6cd8a882d3998644cc91f1f05611",
+      "path": "raw/openalex/df802bf3aaf6337b128aa5e0183b37c4610a6cd8a882d3998644cc91f1f05611.json",
+      "media_type": "application/json",
+      "license": "metadata-only"
+    },
+    {
+      "provider": "crossref_retraction_watch",
+      "retrieved_at": "2027-01-01T06:40:48.117503Z",
+      "sha256": "1d208a134392f9b41d1665115e484fa711d59f0a2743e2b492a675aa6995d50a",
+      "path": "raw/crossref_retraction_watch/1d208a134392f9b41d1665115e484fa711d59f0a2743e2b492a675aa6995d50a.json",
+      "media_type": "application/json",
+      "license": "metadata-only"
+    },
+    {
+      "provider": "europe_pmc_metadata",
+      "retrieved_at": "2027-01-01T06:40:48.117503Z",
+      "sha256": "8ef21140fb0b69649e5842c9eaad32064c453075e4c1a2c11c46903deb4ac106",
+      "path": "raw/europe_pmc_metadata/8ef21140fb0b69649e5842c9eaad32064c453075e4c1a2c11c46903deb4ac106.json",
+      "media_type": "application/json",
+      "license": "metadata-only"
+    },
+    {
+      "provider": "openalex",
+      "retrieved_at": "2027-01-01T06:40:48.117503Z",
+      "sha256": "0f85fd70e20ca8f03ab87bd2f148510be1bd1b1213c48a8fe925b7f604ef0e5a",
+      "path": "raw/openalex/0f85fd70e20ca8f03ab87bd2f148510be1bd1b1213c48a8fe925b7f604ef0e5a.json",
+      "media_type": "application/json",
+      "license": "metadata-only"
+    },
+    {
+      "provider": "crossref_retraction_watch",
+      "retrieved_at": "2027-01-01T06:40:48.117503Z",
+      "sha256": "caf2b90b3ec2efa81a072dbdf714954dc38eb9d06ecb1708d3f6ba4d4cb43c28",
+      "path": "raw/crossref_retraction_watch/caf2b90b3ec2efa81a072dbdf714954dc38eb9d06ecb1708d3f6ba4d4cb43c28.json",
+      "media_type": "application/json",
+      "license": "metadata-only"
+    },
+    {
+      "provider": "europe_pmc_metadata",
+      "retrieved_at": "2027-01-01T06:40:48.117503Z",
+      "sha256": "3523b2d2a0414cec6a85faf4b1d132e6ed8b84ae07fc17c2ffd39d372924fd70",
+      "path": "raw/europe_pmc_metadata/3523b2d2a0414cec6a85faf4b1d132e6ed8b84ae07fc17c2ffd39d372924fd70.json",
+      "media_type": "application/json",
+      "license": "metadata-only"
+    },
+    {
+      "provider": "openalex",
+      "retrieved_at": "2027-01-01T06:40:48.117503Z",
+      "sha256": "89583f0cb36a5a5caeb081bcc33c31346019887f1838dff67a12251e41126dbc",
+      "path": "raw/openalex/89583f0cb36a5a5caeb081bcc33c31346019887f1838dff67a12251e41126dbc.json",
+      "media_type": "application/json",
+      "license": "metadata-only"
+    },
+    {
+      "provider": "crossref_retraction_watch",
+      "retrieved_at": "2027-01-01T06:40:48.117503Z",
+      "sha256": "67ac7334947255ffc4ae369ac2e6d53e720a9d2e3f5159fe0ed055de86b5c59d",
+      "path": "raw/crossref_retraction_watch/67ac7334947255ffc4ae369ac2e6d53e720a9d2e3f5159fe0ed055de86b5c59d.json",
+      "media_type": "application/json",
+      "license": "metadata-only"
+    },
+    {
+      "provider": "europe_pmc_metadata",
+      "retrieved_at": "2027-01-01T06:40:48.117503Z",
+      "sha256": "75fae82e6a98f48a387a72cd9249c43a9544f00376ea92a0bc693c48644b6d6e",
+      "path": "raw/europe_pmc_metadata/75fae82e6a98f48a387a72cd9249c43a9544f00376ea92a0bc693c48644b6d6e.json",
+      "media_type": "application/json",
+      "license": "metadata-only"
+    },
+    {
+      "provider": "openalex",
+      "retrieved_at": "2027-01-01T06:40:48.117503Z",
+      "sha256": "394e28a19424d3575b2b62bc747532acb06b69c70e880e0c5ecc18c612faac1b",
+      "path": "raw/openalex/394e28a19424d3575b2b62bc747532acb06b69c70e880e0c5ecc18c612faac1b.json",
+      "media_type": "application/json",
+      "license": "metadata-only"
+    },
+    {
+      "provider": "crossref_retraction_watch",
+      "retrieved_at": "2027-01-01T06:40:48.117503Z",
+      "sha256": "8f95ae6be1384bd26d532d096f79b2bffde7c8e0f3f1927c533b14112fc0a8ad",
+      "path": "raw/crossref_retraction_watch/8f95ae6be1384bd26d532d096f79b2bffde7c8e0f3f1927c533b14112fc0a8ad.json",
+      "media_type": "application/json",
+      "license": "metadata-only"
+    },
+    {
+      "provider": "europe_pmc_metadata",
+      "retrieved_at": "2027-01-01T06:40:48.117503Z",
+      "sha256": "0fd26a0f7b9657d5147d6653158ca6b983b6f5b3dd8b166bbd4c7791c227c35f",
+      "path": "raw/europe_pmc_metadata/0fd26a0f7b9657d5147d6653158ca6b983b6f5b3dd8b166bbd4c7791c227c35f.json",
+      "media_type": "application/json",
+      "license": "metadata-only"
+    },
+    {
+      "provider": "openalex",
+      "retrieved_at": "2027-01-01T06:40:48.117503Z",
+      "sha256": "3daaf818707631e502b33ed9b2c96d3fe22aaf2e5a0e2678e4ac6ac3908b8c6e",
+      "path": "raw/openalex/3daaf818707631e502b33ed9b2c96d3fe22aaf2e5a0e2678e4ac6ac3908b8c6e.json",
+      "media_type": "application/json",
+      "license": "metadata-only"
+    },
+    {
+      "provider": "crossref_retraction_watch",
+      "retrieved_at": "2027-01-01T06:40:48.117503Z",
+      "sha256": "fb260f4ec3c95a78b82ccd9cec391da1662f6c2bf24128cc044b65c09bcda0ca",
+      "path": "raw/crossref_retraction_watch/fb260f4ec3c95a78b82ccd9cec391da1662f6c2bf24128cc044b65c09bcda0ca.json",
       "media_type": "application/json",
       "license": "metadata-only"
     }
   ],
   "records": {
-    "official:NICE-NG192": {
-      "exists": true,
-      "identifiers": {
-        "official_id": "NICE-NG192",
-        "pmid": null,
-        "doi": null
-      },
-      "title": "Caesarean birth. NICE guideline NG192",
-      "abstract": "NICE guideline on caesarean birth: planning mode of birth, planned caesarean, urgency classification 1 to 4, timing of caesarean, maternal request, external cephalic version offer for breech, and care after caesarean birth.",
-      "journal": "Official Publication",
-      "year": "2021",
-      "publication_types": [
-        "guideline"
-      ],
-      "topics": [
-        "guideline"
-      ],
-      "providers": [
-        "official_source"
-      ],
-      "metadata_checked_at": "2026-12-30T15:16:21.968199Z",
-      "full_text": {
-        "available": false,
-        "license": null,
-        "reuse_suitable": false
-      },
-      "integrity": {
-        "status": "clean",
-        "checked_at": "2026-12-30T15:16:21.968199Z",
-        "corrections": [],
-        "provider": "official_source"
-      },
-      "official_source": {
-        "authority_verified": true,
-        "document_type": "guideline",
-        "current_version": true,
-        "translation_of": null,
-        "endorsement_status": null,
-        "superseded_by": null
-      },
-      "conflicts": [],
-      "raw_sha256": []
-    },
-    "official:WHO-ROBSON-2017": {
-      "exists": true,
-      "identifiers": {
-        "official_id": "WHO-ROBSON-2017",
-        "pmid": null,
-        "doi": null
-      },
-      "title": "Robson Classification: Implementation Manual. World Health Organization 2017, ISBN 978-92-4-151319-7",
-      "abstract": "WHO implementation manual for the Robson ten-group classification to assess, monitor and compare caesarean section rates within and between healthcare facilities.",
-      "journal": "Official Publication",
-      "year": "2017",
-      "publication_types": [
-        "guideline"
-      ],
-      "topics": [
-        "guideline"
-      ],
-      "providers": [
-        "official_source"
-      ],
-      "metadata_checked_at": "2026-12-30T15:16:21.968199Z",
-      "full_text": {
-        "available": false,
-        "license": null,
-        "reuse_suitable": false
-      },
-      "integrity": {
-        "status": "clean",
-        "checked_at": "2026-12-30T15:16:21.968199Z",
-        "corrections": [],
-        "provider": "official_source"
-      },
-      "official_source": {
-        "authority_verified": true,
-        "document_type": "guideline",
-        "current_version": true,
-        "translation_of": null,
-        "endorsement_status": null,
-        "superseded_by": null
-      },
-      "conflicts": [],
-      "raw_sha256": []
-    },
-    "pmid:35172391": {
-      "exists": true,
-      "identifiers": {
-        "pmid": "35172391",
-        "official_id": "RCOG-GTG74",
-        "doi": "10.1111/1471-0528.17027"
-      },
-      "title": "Antenatal corticosteroids to reduce neonatal morbidity and mortality: Green-top Guideline No. 74",
-      "abstract": "RCOG Green-top Guideline No. 74 on antenatal corticosteroids to reduce neonatal morbidity and mortality, including uncertainty of evidence before planned caesarean birth at term.",
-      "journal": "BJOG : an international journal of obstetrics and gynaecology",
-      "year": "2022",
-      "publication_types": [
-        "Practice Guideline",
-        "Journal Article"
-      ],
-      "topics": [
-        "guideline"
-      ],
-      "providers": [
-        "official_source",
-        "europe_pmc_metadata",
-        "openalex",
-        "crossref_retraction_watch"
-      ],
-      "metadata_checked_at": "2026-12-30T15:16:21.968199Z",
-      "full_text": {
-        "available": false,
-        "license": null,
-        "reuse_suitable": false
-      },
-      "integrity": {
-        "status": "clean",
-        "checked_at": "2026-12-30T15:16:21.968199Z",
-        "corrections": [],
-        "provider": "official_source"
-      },
-      "official_source": {
-        "authority_verified": true,
-        "document_type": "guideline",
-        "current_version": true,
-        "translation_of": null,
-        "endorsement_status": null,
-        "superseded_by": null
-      },
-      "conflicts": [],
-      "raw_sha256": [
-        "e65f089f74fc8bae2faa1e8b4dd0b25962784048ed84cd3d864a763d734f2253",
-        "530bdd1a04632d336995e44fbfa6175dbd3eb3668617d063d1439b143b43820b",
-        "af5ec974b08d4f29d120757ab952de75b405e7a99f34a72fb7a3a5358f55d34a"
-      ]
-    },
-    "pmid:24565430": {
-      "exists": true,
-      "identifiers": {
-        "pmid": "24565430",
-        "doi": "10.1016/j.ajog.2014.01.026"
-      },
-      "title": "Safe prevention of the primary cesarean delivery",
-      "abstract": "In 2011, 1 in 3 women who gave birth in the United States did so by cesarean delivery. Cesarean birth can be lifesaving for the fetus, the mother, or both in certain cases. However, the rapid increase in cesarean birth rates from 1996 through 2011 without clear evidence of concomitant decreases in maternal or neonatal morbidity or mortality raises significant concern that cesarean delivery is overused. Variation in the rates of nulliparous, term, singleton, vertex cesarean births also indicates that clinical practice patterns affect the number of cesarean births performed. The most common indications for primary cesarean delivery include, in order of frequency, labor dystocia, abnormal or indeterminate (formerly, nonreassuring) fetal heart rate tracing, fetal malpresentation, multiple gestation, and suspected fetal macrosomia. Safe reduction of the rate of primary cesarean deliveries will require different approaches for each of these, as well as other, indications. For example, it may be necessary to revisit the definition of labor dystocia because recent data show that contemporary labor progresses at a rate substantially slower than what was historically taught. Additionally, improved and standardized fetal heart rate interpretation and management may have an effect. Increasing women's access to nonmedical interventions during labor, such as continuous labor and delivery support, also has been shown to reduce cesarean birth rates. External cephalic version for breech presentation and a trial of labor for women with twin gestations when the first twin is in cephalic presentation are other of several examples of interventions that can contribute to the safe lowering of the primary cesarean delivery rate.",
-      "journal": "American journal of obstetrics and gynecology",
-      "year": "2014",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "topics": [
-        "pediatrics"
-      ],
-      "providers": [
-        "europe_pmc_metadata",
-        "openalex",
-        "crossref_retraction_watch"
-      ],
-      "metadata_checked_at": "2026-12-30T15:16:21.968199Z",
-      "full_text": {
-        "available": false,
-        "license": null,
-        "reuse_suitable": false
-      },
-      "integrity": {
-        "status": "clean",
-        "checked_at": "2026-12-30T15:16:21.968199Z",
-        "corrections": [],
-        "provider": "crossref_retraction_watch"
-      },
-      "conflicts": [],
-      "raw_sha256": [
-        "8113cf6a86402baedc26a91b1372674668aa2d6e178625b31d8dbd1357429be4",
-        "765a7be32aa32ef67e9085b433c885334226b42d242e15f0d42397ac5e09b454",
-        "f2a8dfd5007275d1cca0bc878a7b02a5c1fb17055b1dbc953e3db162ea141de0"
-      ]
-    },
     "pmid:38096556": {
       "exists": true,
       "identifiers": {
@@ -305,7 +272,7 @@
         "openalex",
         "crossref_retraction_watch"
       ],
-      "metadata_checked_at": "2026-12-30T15:16:21.968199Z",
+      "metadata_checked_at": "2027-01-01T06:40:48.117503Z",
       "full_text": {
         "available": false,
         "license": null,
@@ -313,15 +280,56 @@
       },
       "integrity": {
         "status": "clean",
-        "checked_at": "2026-12-30T15:16:21.968199Z",
+        "checked_at": "2027-01-01T06:40:48.117503Z",
         "corrections": [],
         "provider": "crossref_retraction_watch"
       },
       "conflicts": [],
       "raw_sha256": [
         "f19f6b0301315c16b61bd5cbd54417efdfe497aa4731acfabe923f2a8397bf48",
-        "88d001321d813adb465808e7286e7de52738284a6913a26359b5507e14444c30",
-        "131a5df060783feb03d638298b3d99b0035cc64d03aed715f6725f32ea6c4fe4"
+        "0a76a3c9280c1fb12a66a52be576cba7278409fd329e030a077111d2489c6807",
+        "9a4573741a2e49e1831904745d3ce27465bb861ce6afbb2eccfaee0c62f69a90"
+      ]
+    },
+    "pmid:35172391": {
+      "exists": true,
+      "identifiers": {
+        "pmid": "35172391",
+        "doi": "10.1111/1471-0528.17027"
+      },
+      "title": "Antenatal corticosteroids to reduce neonatal morbidity and mortality: Green-top Guideline No. 74",
+      "abstract": "This guideline will supplement NICE guideline [NG25] Preterm labour and birth (November 2015, updated 2019) and the archived RCOG Green-top Guideline No. 7 Antenatal corticosteroids to reduce neonatal morbidity and mortality (October 2010). Key recommendationsA course of antenatal corticosteroids given within the seven days prior to preterm birth reduces perinatal and neonatal death and respiratory distress syndrome.[Grade A]For women undergoing planned caesarean birth between 37 +0 and 38 +6 weeks an informed discussion should take place with the woman about the potential risks and benefits of a course of antenatal corticosteroids. Although antenatal corticosteroids may reduce admission to the neonatal unit for respiratory morbidity, it is uncertain if there is any reduction in respiratory distress syndrome, transient tachypnoea of the newborn or neonatal unit admission overall, and antenatal corticosteroids may result in harm to the neonate which includes hypoglycaemia and potential developmental delay.[Grade B] Corticosteroids should be offered to women between 24 +0 and 34 +6 weeks' gestation in whom imminent preterm birth is anticipated (either due to established preterm labour, preterm prelabour rupture of membranes [PPROM] or planned preterm birth).[Grade A] Women with twins and triplets should be offered targeted antenatal corticosteroids for early birth in line with recommendations for singletons.[Grade D] Birth should not be delayed for antenatal corticosteroids if the indication for birth is impacting the health of the woman or her baby.[Grade GPP] Antenatal corticosteroids should be offered to women with PPROM, who are at increased risk of preterm birth.[Grade A] Antenatal corticosteroid use reduces neonatal death when the first dose is given within the 48 hours prior to birth.[Grade D] Benefits are also seen when the first dose is given within 24 hours of birth and antenatal corticosteroids should still be given if birth is expected within this time.[Grade D] RCOG Green-top Guideline No. 129 e36 of e60",
+      "journal": "BJOG : an international journal of obstetrics and gynaecology",
+      "year": "2022",
+      "publication_types": [
+        "Practice Guideline",
+        "Journal Article"
+      ],
+      "topics": [
+        "pediatrics"
+      ],
+      "providers": [
+        "europe_pmc_metadata",
+        "openalex",
+        "crossref_retraction_watch"
+      ],
+      "metadata_checked_at": "2027-01-01T06:40:48.117503Z",
+      "full_text": {
+        "available": false,
+        "license": null,
+        "reuse_suitable": false
+      },
+      "integrity": {
+        "status": "clean",
+        "checked_at": "2027-01-01T06:40:48.117503Z",
+        "corrections": [],
+        "provider": "crossref_retraction_watch"
+      },
+      "conflicts": [],
+      "raw_sha256": [
+        "e65f089f74fc8bae2faa1e8b4dd0b25962784048ed84cd3d864a763d734f2253",
+        "e7e6228e6c344e653d3003338ae23e04a73fa7b5d652757c1045a768fba57b68",
+        "b86dece2d749eba4f03e0b2c83467aa784d1e4118da9767e957c8629fc685c20"
       ]
     },
     "pmid:28299867": {
@@ -345,7 +353,7 @@
         "openalex",
         "crossref_retraction_watch"
       ],
-      "metadata_checked_at": "2026-12-30T15:16:21.968199Z",
+      "metadata_checked_at": "2027-01-01T06:40:48.117503Z",
       "full_text": {
         "available": false,
         "license": null,
@@ -353,17 +361,305 @@
       },
       "integrity": {
         "status": "clean",
-        "checked_at": "2026-12-30T15:16:21.968199Z",
+        "checked_at": "2027-01-01T06:40:48.117503Z",
         "corrections": [],
         "provider": "crossref_retraction_watch"
       },
       "conflicts": [],
       "raw_sha256": [
         "947af42edf0de501406a339d276e6b08149ea505615075b2d08420bace5f7ff0",
-        "e5115ee79219a2d3d3c2d91b0148f794bf8f713feaa86b72e498f936a74659e9",
+        "0550a79022ff3988c4c7a3c11ac4569f6b2b692e62dc3e005530441276c17f80",
         "0d134952cb64c35f43dcd21693e26807cc0fbaf9cc02070aa89a6250c005d8aa"
+      ]
+    },
+    "pmid:34259491": {
+      "exists": true,
+      "identifiers": {
+        "pmid": "34259491",
+        "doi": "10.1097/aog.0000000000004447"
+      },
+      "title": "Medically Indicated Late-Preterm and Early-Term Deliveries: ACOG Committee Opinion, Number 831",
+      "abstract": "<h4>Abstract</h4>The neonatal risks of late-preterm and early-term births are well established, and the potential neonatal complications associated with elective delivery at less than 39 0/7 weeks of gestation are well described. However, there are a number of maternal, fetal, and placental complications in which either a late-preterm or early-term delivery is warranted. The timing of delivery in such cases must balance the maternal and newborn risks of late-preterm and early-term delivery with the risks associated with further continuation of pregnancy. Deferring delivery to the 39th week is not recommended if there is a medical or obstetric indication for earlier delivery. If there is a clear indication for a late-preterm or early-term delivery for either maternal or newborn benefit, then delivery should occur regardless of the results of lung maturity testing. Conversely, if delivery could be delayed safely in the context of an immature lung profile result, then no clear indication for a late-preterm or early-term delivery exists. Also, there remain several conditions for which data to guide delivery timing are not available. Some examples of these conditions include uterine dehiscence or chronic placental abruption. Delivery timing in these circumstances should be individualized and based on the current clinical situation.",
+      "journal": "Obstetrics and gynecology",
+      "year": "2021",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topics": [
+        "pediatrics"
+      ],
+      "providers": [
+        "europe_pmc_metadata",
+        "openalex",
+        "crossref_retraction_watch"
+      ],
+      "metadata_checked_at": "2027-01-01T06:40:48.117503Z",
+      "full_text": {
+        "available": false,
+        "license": null,
+        "reuse_suitable": false
+      },
+      "integrity": {
+        "status": "clean",
+        "checked_at": "2027-01-01T06:40:48.117503Z",
+        "corrections": [],
+        "provider": "crossref_retraction_watch"
+      },
+      "conflicts": [],
+      "raw_sha256": [
+        "0fba7e661430c2a3764946cd67eea2053dc26dc9094d5847f05fb491d1879ad0",
+        "53f0aae7ffa9e5e5b7a2a1880097b38a915cc9d1bba51d3d24f6a32541bb6178",
+        "e4a0fa8ec5f40eadc271259f6b45155ce8efc2715862b2765912499c6ba6f6ac"
+      ]
+    },
+    "pmid:26443610": {
+      "exists": true,
+      "identifiers": {
+        "pmid": "26443610",
+        "doi": "10.1161/cir.0000000000000300"
+      },
+      "title": "Cardiac Arrest in Pregnancy: A Scientific Statement From the American Heart Association",
+      "abstract": "This is the first scientific statement from the American Heart Association on maternal resuscitation. This document will provide readers with up-to-date and comprehensive information, guidelines, and recommendations for all aspects of maternal resuscitation. Maternal resuscitation is an acute event that involves many subspecialties and allied health providers; this document will be relevant to all healthcare providers who are involved in resuscitation and specifically maternal resuscitation.",
+      "journal": "Circulation",
+      "year": "2015",
+      "publication_types": [
+        "Practice Guideline",
+        "Review",
+        "Journal Article"
+      ],
+      "topics": [
+        "pediatrics"
+      ],
+      "providers": [
+        "europe_pmc_metadata",
+        "openalex",
+        "crossref_retraction_watch"
+      ],
+      "metadata_checked_at": "2027-01-01T06:40:48.117503Z",
+      "full_text": {
+        "available": false,
+        "license": null,
+        "reuse_suitable": false
+      },
+      "integrity": {
+        "status": "clean",
+        "checked_at": "2027-01-01T06:40:48.117503Z",
+        "corrections": [],
+        "provider": "crossref_retraction_watch"
+      },
+      "conflicts": [],
+      "raw_sha256": [
+        "2359c36d6eb9d60f8ad7658170ee41978cf11ba2beb3aa5298add93aae4d2753",
+        "06614ca448ea92df790a11eeda42396f83ab2105309efd4ab0c457c7faae07f6",
+        "5bd8d964cac545bee943294592ab95115c5156323bcbb7812588f82537baa108"
+      ]
+    },
+    "pmid:32332414": {
+      "exists": true,
+      "identifiers": {
+        "pmid": "32332414",
+        "doi": "10.1097/aog.0000000000003840"
+      },
+      "title": "Management of Genital Herpes in Pregnancy: ACOG Practice Bulletinacog Practice Bulletin, Number 220",
+      "abstract": "Genital herpes simplex virus (HSV) infection during pregnancy poses a risk to the developing fetus and newborn. Genital herpes is common in the United States. Among 14- to 49-year-old females, the prevalence of HSV-2 infection is 15.9%. However, the prevalence of genital herpes infection is higher than that because genital herpes is also caused by HSV-1 (). Because many women of childbearing age are infected or will be infected with HSV, the risk of maternal transmission of this virus to the fetus or newborn is a major health concern. This document has been revised to include that for women with a primary or nonprimary first-episode genital HSV infection during the third trimester of pregnancy, cesarean delivery may be offered due to the possibility of prolonged viral shedding.",
+      "journal": "Obstetrics and gynecology",
+      "year": "2020",
+      "publication_types": [
+        "Practice Guideline",
+        "Journal Article"
+      ],
+      "topics": [
+        "pediatrics"
+      ],
+      "providers": [
+        "europe_pmc_metadata",
+        "openalex",
+        "crossref_retraction_watch"
+      ],
+      "metadata_checked_at": "2027-01-01T06:40:48.117503Z",
+      "full_text": {
+        "available": false,
+        "license": null,
+        "reuse_suitable": false
+      },
+      "integrity": {
+        "status": "clean",
+        "checked_at": "2027-01-01T06:40:48.117503Z",
+        "corrections": [],
+        "provider": "crossref_retraction_watch"
+      },
+      "conflicts": [],
+      "raw_sha256": [
+        "8c0a1f666e3db6a4963c59bf2eb05e796e9763b3c7335f3da13f50792a0e1973",
+        "df802bf3aaf6337b128aa5e0183b37c4610a6cd8a882d3998644cc91f1f05611",
+        "1d208a134392f9b41d1665115e484fa711d59f0a2743e2b492a675aa6995d50a"
+      ]
+    },
+    "pmid:30134420": {
+      "exists": true,
+      "identifiers": {
+        "pmid": "30134420",
+        "doi": "10.1097/aog.0000000000002821"
+      },
+      "title": "ACOG Committee Opinion No. 751 Summary: Labor and Delivery Management ofWomenWith Human Immunodeficiency Virus Infection",
+      "abstract": "This Committee Opinion is being revised to provide updated guidance on the management of pregnant women during pregnancy and delivery to prevent mother-to-child transmission of the human immunodeficiency virus (HIV). Prevention of transmission of HIV from the woman to her fetus or newborn is a major goal in the care of pregnant women infected with HIV. Continuing research into mother-to-child transmission of HIV has suggested that a substantial number of cases of perinatal HIV transmission occur as the result of fetal exposure to the virus during labor and delivery. The precise mechanisms are not known. Established and ongoing research has shown that treatment of HIV-infected pregnant women with combined antiretroviral therapy can achieve a 1-2% or lower risk of mother-to-child transmission if maternal viral loads of 1,000 copies/mL or less can be sustained, independent of the route of delivery or duration of ruptured membranes before delivery. Vaginal delivery is appropriate for HIV-infected pregnant women who have been maintained on combined antiretroviral therapy and who have viral loads of 1,000 copies/mL or less at or near delivery. The risk of mother-to-child transmission in HIV-infected women with high viral loads can be reduced by performing cesarean deliveries before the onset of labor and before rupture of membranes (termed scheduled cesarean delivery in this document), in conjunction with the use of peripartum maternal antiretroviral therapy. Discussion of the option of scheduled cesarean delivery and its advantages in the situation of suboptimal viral suppression should begin as early as possible in pregnancy with every pregnant woman with HIV infection to give her an adequate opportunity to ask questions and consider her decision-making concerning the delivery plan. The patient's decision regarding her route of delivery should be respected after maternal and neonatal risks have been discussed.",
+      "journal": "Obstetrics and gynecology",
+      "year": "2018",
+      "publication_types": [
+        "Practice Guideline",
+        "Journal Article"
+      ],
+      "topics": [
+        "pediatrics"
+      ],
+      "providers": [
+        "europe_pmc_metadata",
+        "openalex",
+        "crossref_retraction_watch"
+      ],
+      "metadata_checked_at": "2027-01-01T06:40:48.117503Z",
+      "full_text": {
+        "available": false,
+        "license": null,
+        "reuse_suitable": false
+      },
+      "integrity": {
+        "status": "clean",
+        "checked_at": "2027-01-01T06:40:48.117503Z",
+        "corrections": [],
+        "provider": "crossref_retraction_watch"
+      },
+      "conflicts": [],
+      "raw_sha256": [
+        "8ef21140fb0b69649e5842c9eaad32064c453075e4c1a2c11c46903deb4ac106",
+        "0f85fd70e20ca8f03ab87bd2f148510be1bd1b1213c48a8fe925b7f604ef0e5a",
+        "caf2b90b3ec2efa81a072dbdf714954dc38eb9d06ecb1708d3f6ba4d4cb43c28"
+      ]
+    },
+    "pmid:34011891": {
+      "exists": true,
+      "identifiers": {
+        "pmid": "34011891",
+        "doi": "10.1097/aog.0000000000004397"
+      },
+      "title": "Multifetal Gestations: Twin, Triplet, and Higher-Order Multifetal Pregnancies: ACOG Practice Bulletin, Number 231",
+      "abstract": "The incidence of multifetal gestations in the United States has increased dramatically over the past several decades. For example, the rate of twin births increased 76% between 1980 and 2009, from 18.9 to 33.3 per 1,000 births (1). However, after more than three decades of increases, the twin birth rate declined 4% during 2014-2018 to 32.6 twins per 1,000 total births in 2018 (2). The rate of triplet and higher-order multifetal gestations increased more than 400% during the 1980s and 1990s, peaking at 193.5 per 100,000 births in 1998, followed by a modest decrease to 153.4 per 100,000 births by 2009 (3). The triplet and higher-order multiple birth rate was 93.0 per 100,000 births for 2018, an 8% decline from 2017 (101.6) and a 52% decline from the 1998 peak (193.5) (4). The long-term changes in the incidence of multifetal gestations has been attributed to two main factors: 1) a shift toward an older maternal age at conception, when multifetal gestations are more likely to occur naturally, and 2) an increased use of assisted reproductive technology (ART), which is more likely to result in a multifetal gestation (5). A number of perinatal complications are increased with multiple gestations, including fetal anomalies, preeclampsia, and gestational diabetes. One of the most consequential complications encountered with multifetal gestations is preterm birth and the resultant infant morbidity and mortality. Although multiple interventions have been evaluated in the hope of prolonging these gestations and improving outcomes, none has had a substantial effect. The purpose of this document is to review the issues and complications associated with twin, triplet, and higher-order multifetal gestations and present an evidence-based approach to management.",
+      "journal": "Obstetrics and gynecology",
+      "year": "2021",
+      "publication_types": [
+        "Practice Guideline",
+        "Journal Article"
+      ],
+      "topics": [
+        "pediatrics"
+      ],
+      "providers": [
+        "europe_pmc_metadata",
+        "openalex",
+        "crossref_retraction_watch"
+      ],
+      "metadata_checked_at": "2027-01-01T06:40:48.117503Z",
+      "full_text": {
+        "available": false,
+        "license": null,
+        "reuse_suitable": false
+      },
+      "integrity": {
+        "status": "clean",
+        "checked_at": "2027-01-01T06:40:48.117503Z",
+        "corrections": [],
+        "provider": "crossref_retraction_watch"
+      },
+      "conflicts": [],
+      "raw_sha256": [
+        "3523b2d2a0414cec6a85faf4b1d132e6ed8b84ae07fc17c2ffd39d372924fd70",
+        "89583f0cb36a5a5caeb081bcc33c31346019887f1838dff67a12251e41126dbc",
+        "67ac7334947255ffc4ae369ac2e6d53e720a9d2e3f5159fe0ed055de86b5c59d"
+      ]
+    },
+    "pmid:30681543": {
+      "exists": true,
+      "identifiers": {
+        "pmid": "30681543",
+        "doi": "10.1097/aog.0000000000003078"
+      },
+      "title": "ACOG Practice Bulletin No. 205: Vaginal Birth After Cesarean Delivery",
+      "abstract": "Trial of labor after cesarean delivery (TOLAC) refers to a planned attempt to deliver vaginally by a woman who has had a previous cesarean delivery, regardless of the outcome. This method provides women who desire a vaginal delivery the possibility of achieving that goal-a vaginal birth after cesarean delivery (VBAC). In addition to fulfilling a patient's preference for vaginal delivery, at an individual level, VBAC is associated with decreased maternal morbidity and a decreased risk of complications in future pregnancies as well as a decrease in the overall cesarean delivery rate at the population level (). However, although TOLAC is appropriate for many women, several factors increase the likelihood of a failed trial of labor, which in turn is associated with increased maternal and perinatal morbidity when compared with a successful trial of labor (ie, VBAC) and elective repeat cesarean delivery (). Therefore, assessing the likelihood of VBAC as well as the individual risks is important when determining who is an appropriate candidate for TOLAC. Thus, the purpose of this document is to review the risks and benefits of TOLAC in various clinical situations and to provide practical guidelines for counseling and management of patients who will attempt to give birth vaginally after a previous cesarean delivery.",
+      "journal": "Obstetrics and gynecology",
+      "year": "2019",
+      "publication_types": [
+        "Practice Guideline",
+        "Review",
+        "Journal Article"
+      ],
+      "topics": [
+        "pediatrics"
+      ],
+      "providers": [
+        "europe_pmc_metadata",
+        "openalex",
+        "crossref_retraction_watch"
+      ],
+      "metadata_checked_at": "2027-01-01T06:40:48.117503Z",
+      "full_text": {
+        "available": false,
+        "license": null,
+        "reuse_suitable": false
+      },
+      "integrity": {
+        "status": "clean",
+        "checked_at": "2027-01-01T06:40:48.117503Z",
+        "corrections": [],
+        "provider": "crossref_retraction_watch"
+      },
+      "conflicts": [],
+      "raw_sha256": [
+        "75fae82e6a98f48a387a72cd9249c43a9544f00376ea92a0bc693c48644b6d6e",
+        "394e28a19424d3575b2b62bc747532acb06b69c70e880e0c5ecc18c612faac1b",
+        "8f95ae6be1384bd26d532d096f79b2bffde7c8e0f3f1927c533b14112fc0a8ad"
+      ]
+    },
+    "pmid:40966736": {
+      "exists": true,
+      "identifiers": {
+        "pmid": "40966736",
+        "doi": "10.1097/aog.0000000000006049"
+      },
+      "title": "ACOG Clinical Practice Guideline No. 10:Intrapartum Fetal Heart Rate Monitoring: Interpretation and Management",
+      "abstract": "<h4>Purpose</h4>The purpose of this document is to provide an evidence-based framework for the evaluation and management of intrapartum fetal heart rate (FHR) patterns.<h4>Target population</h4>Pregnant individuals in the first or second stage of labor.<h4>Methods</h4>This guideline was developed using an a priori protocol in conjunction with a writing team consisting of three maternal-fetal medicine subspecialists and one specialist in obstetrics and gynecology appointed by the American College of Obstetricians & Gynecologists' (ACOG) Committee on Clinical Practice Guidelines-Obstetrics. ACOG medical librarians completed a comprehensive literature search for primary literature within Cochrane Library, Cochrane Collaboration Registry of Controlled Trials, EMBASE, PubMed, and MEDLINE. Studies that moved forward to the full-text screening stage were assessed by the writing team based on standardized inclusion and exclusion criteria. Included studies underwent quality assessment, and a modified GRADE (Grading of Recommendations Assessment, Development and Evaluation) evidence-to-decision framework was applied to interpret and translate the evidence into recommendation statements.<h4>Recommendations</h4>This Clinical Practice Guideline includes an overview of intrapartum FHR monitoring nomenclature and classification systems and provides recommendations for evaluation and management of intrapartum FHR tracings. Recommendations are classified by strength and evidence quality.",
+      "journal": "Obstetrics and gynecology",
+      "year": "2025",
+      "publication_types": [
+        "Practice Guideline",
+        "Journal Article"
+      ],
+      "topics": [
+        "pediatrics"
+      ],
+      "providers": [
+        "europe_pmc_metadata",
+        "openalex",
+        "crossref_retraction_watch"
+      ],
+      "metadata_checked_at": "2027-01-01T06:40:48.117503Z",
+      "full_text": {
+        "available": false,
+        "license": null,
+        "reuse_suitable": false
+      },
+      "integrity": {
+        "status": "clean",
+        "checked_at": "2027-01-01T06:40:48.117503Z",
+        "corrections": [],
+        "provider": "crossref_retraction_watch"
+      },
+      "conflicts": [],
+      "raw_sha256": [
+        "0fd26a0f7b9657d5147d6653158ca6b983b6f5b3dd8b166bbd4c7791c227c35f",
+        "3daaf818707631e502b33ed9b2c96d3fe22aaf2e5a0e2678e4ac6ac3908b8c6e",
+        "fb260f4ec3c95a78b82ccd9cec391da1662f6c2bf24128cc044b65c09bcda0ca"
       ]
     }
   },
-  "content_hash": "a820b45cfceecdfa18c0ac2718999b042b4f576352d0a8dd27a9d9b96c3fcef8"
+  "content_hash": "c41fe36ea9b9ebc25cff80cb187d8cdc9a1e4647090cb4d7c32365ce9e1c898a"
 }
