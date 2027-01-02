@@ -2,6 +2,18 @@
 
 **Ngày:** 2026-12-29 | **Chuyên khoa:** Sản phụ khoa | **Đối tượng:** Bác sĩ, học viên sau đại học và người học mất gốc cần học từ nền tảng
 
+> 🚨 **BOX ĐỎ — VIỆC PHÚT ĐẦU KHI GẶP NHIỄM TRÙNG CHU SINH**
+> 1. Sốt, phát ban, khó thở, đau đầu, dấu nhiễm trùng huyết hoặc thai giảm cử động, phù thai: đánh giá mẹ và thai ngay, hội chẩn sản khoa, nhiễm trùng, y học thai nhi và sơ sinh.
+> 2. Chuyển dạ hoặc vỡ ối mà chưa rõ liên cầu nhóm B, HIV, viêm gan B, viêm gan C, giang mai hoặc herpes: rà hồ sơ ngay; chưa rõ HIV lúc chuyển dạ thì xét nghiệm kháng nguyên/kháng thể nhanh và zidovudine tĩnh mạch chờ xét nghiệm phân biệt nếu dương tính, báo sơ sinh trước sinh.
+> 3. Dự phòng liên cầu nhóm B khi cấy dương tính, liên cầu nhóm B trong nước tiểu thai này, con trước bệnh xâm lấn, hoặc chưa rõ cấy kèm nguy cơ sinh non đáng kể hay vỡ ối non, vỡ ối từ 18 giờ ở thai đủ tháng, sốt từ 38°C; cân nhắc khi thai trước dương tính mà lần này chưa rõ; mổ trước chuyển dạ màng nguyên không dự phòng liên cầu nhóm B: penicillin G 5 triệu đơn vị tĩnh mạch rồi 2,5 đến 3 triệu đơn vị mỗi 4 giờ tới sinh, mục tiêu ít nhất 4 giờ trước sinh khi có thể, không trì hoãn sinh cần thiết.
+> 4. Dị ứng penicillin nguy cơ thấp hoặc chưa chắc mức độ dùng cefazolin; nguy cơ cao gồm phản ứng gợi ý IgE, phản ứng tái diễn hoặc với nhiều beta-lactam, xét nghiệm dị ứng dương tính, phản ứng da hay toàn thân nặng muộn như hội chứng Stevens-Johnson hoặc DRESS sau penicillin hay cephalosporin thì không cefazolin: clindamycin 900 mg tĩnh mạch mỗi 8 giờ chỉ khi chủng nhạy clindamycin và nhạy erythromycin, hoặc nhạy clindamycin, kháng erythromycin và D-test âm tính; kháng clindamycin, D-test dương tính hoặc chưa biết độ nhạy cần thiết thì vancomycin 20 mg/kg tĩnh mạch mỗi 8 giờ chỉnh theo thận, tối đa 2 g mỗi liều, truyền tối thiểu 1 giờ và liều trên 1 g truyền 500 mg trong 30 phút.
+> 5. Giang mai trong thai kỳ: benzathine penicillin G 2,4 triệu đơn vị tiêm bắp theo giai đoạn; dị ứng penicillin phải giải mẫn cảm rồi dùng penicillin, không thay doxycycline, tetracycline, erythromycin hay azithromycin để phòng giang mai bẩm sinh.
+> 6. HIV tải lượng virus trên 1.000 bản sao/mL, chưa biết trong 4 tuần trước sinh, không tuân thủ đã biết hoặc nghi ngờ từ kết quả tải lượng cuối, hoặc xét nghiệm kháng nguyên/kháng thể nhanh dương tính lúc chuyển dạ: tiếp tục kháng virus, zidovudine tĩnh mạch 2 mg/kg trong 1 giờ rồi 1 mg/kg/giờ tới sinh. Riêng đường sinh: mổ chương trình 38 tuần chỉ khi tải lượng trên 1.000 bản sao/mL hoặc chưa biết gần sinh và chưa chuyển dạ, chưa vỡ ối, trừ ngoại lệ cân nhắc kế hoạch cá nhân hóa kéo dài quá 38 tuần để tránh mổ khi tải lượng đang giảm nhanh nhờ kháng virus hiện nay, với hội chẩn chuyên khoa và quyết định chung; tải lượng từ 1.000 bản sao/mL trở xuống không mổ chỉ để phòng lây HIV, đường sinh theo chỉ định sản khoa; đã chuyển dạ hoặc vỡ ối thì cá nhân hóa.
+> 7. HBsAg dương tính hoặc chưa rõ: trẻ nhận vắc xin viêm gan B và globulin miễn dịch viêm gan B trong 12 giờ đầu sau sinh, kể cả khi mẹ đã dùng tenofovir.
+> 8. Tổn thương herpes sinh dục hoặc tiền triệu lúc chuyển dạ: bàn mổ lấy thai và báo sơ sinh; herpes nguyên phát quý ba, nhất là trong 6 tuần trước sinh, nguy cơ lây cao hơn tái phát; quá mẫn aciclovir không tự thay valaciclovir, hội chẩn nhiễm trùng, sản khoa và sơ sinh ngay.
+> 9. IgM cytomegalovirus dương tính đơn độc: không kết luận nhiễm bẩm sinh, xét nghiệm khẳng định, siêu âm chuyên sâu và hội chẩn y học thai nhi.
+> 10. Sàng lọc dương tính chưa có thuốc, ngày bắt đầu liệu trình, bạn tình và dự phòng trẻ ghi hồ sơ sinh là chưa xong.
+
 ---
 
 ## 0. TỔNG QUAN — VÌ SAO BÀI NÀY QUAN TRỌNG?
@@ -39,7 +51,7 @@
 &emsp;Và một xét nghiệm kháng thể đơn độc không tự kết luận nhiễm bẩm sinh.
 
 **Mục tiêu của bài:**
-- Rà soát sàng lọc HIV, giang mai, viêm gan B, liên cầu nhóm B và tiêm chủng.
+- Rà soát sàng lọc HIV, giang mai, viêm gan B, viêm gan C, liên cầu nhóm B và tiêm chủng.
 - Đánh giá phơi nhiễm, sốt phát ban, siêu âm bất thường gợi nhiễm trùng bẩm sinh.
 - Lập kế hoạch điều trị mẹ, sinh, dự phòng và theo dõi sơ sinh theo tác nhân.
 - Tư vấn bạn tình, xét nghiệm lại khi nguy cơ mới, bàn giao kế hoạch dự phòng.
@@ -70,7 +82,7 @@
 
 &emsp;Trẻ sinh từ mẹ dương tính cần vắc xin và globulin miễn dịch trong 12 giờ đầu sau sinh
 
-&emsp;Mẹ tải lượng virus cao cân nhắc kháng virus thai kỳ theo chuyên khoa.
+&emsp;Mẹ tải lượng virus viêm gan B trên 200.000 IU/mL dùng tenofovir bắt đầu 28 đến 32 tuần theo câu chuẩn §5.6, đúng 200.000 IU/mL không tự vượt ngưỡng.
 
 &emsp;Liên cầu khuẩn nhóm B cư trú âm đạo trực tràng
 
@@ -144,15 +156,15 @@
 
 ### 1.1. Sàng lọc hệ thống đầu thai kỳ và gần sinh [CỐT LÕI]
 
-&emsp;HIV, giang mai
+&emsp;HIV, giang mai, viêm gan C sàng lọc mỗi thai kỳ
 
-&emsp;Viêm gan B sàng lọc lần khám đầu
+&emsp;Viêm gan B: HBsAg mỗi thai kỳ, ưu tiên quý đầu; bộ ba HBsAg, anti-HBs, anti-HBc toàn phần nếu chưa từng làm đúng thời điểm hoặc có phơi nhiễm mới; đã làm bộ ba đúng thời điểm và không phơi nhiễm mới thì chỉ HBsAg
 
 &emsp;Liên cầu nhóm B cấy cuối thai kỳ
 
 &emsp;Mỗi kết quả dương tính có điều trị mẹ
 
-&emsp;Kế hoạch sinh và dự phòng trẻ viết rõ (PMID: 14551005). [FETCHED — chỉ abstract/metadata PubMed, chưa đọc toàn văn]
+&emsp;Kế hoạch sinh và dự phòng trẻ viết rõ (PMID: 14551005).
 
 ### 1.2. Thời điểm nhiễm quyết định tổn thương và phòng ngừa
 
@@ -199,7 +211,7 @@
 
 > 1. Mốc sàng lọc đầu thai gồm tác nhân nào phải có kế hoạch?
 >
-> *(Đáp án: HIV, giang mai và viêm gan B, kết quả dương tính phải có điều trị, bạn tình và kế hoạch sơ sinh.)*
+> *(Đáp án: HIV, giang mai, viêm gan B với HBsAg mỗi thai kỳ, ưu tiên quý đầu; bộ ba HBsAg, anti-HBs, anti-HBc toàn phần nếu chưa từng làm đúng thời điểm hoặc có phơi nhiễm mới; đã làm bộ ba đúng thời điểm và không phơi nhiễm mới thì chỉ HBsAg, viêm gan C mỗi thai kỳ, kết quả dương tính phải có điều trị, bạn tình và kế hoạch sơ sinh.)*
 
 ## 2. CƠ CHẾ — TỪ SINH LÝ BÌNH THƯỜNG ĐẾN BIẾN CHỨNG [CỐT LÕI]
 
@@ -280,7 +292,7 @@ Tác nhân lây lúc sinh, mẹ chưa có kế hoạch
 
 ### 2.4. Chuỗi cơ chế 4: miễn dịch, tiêm chủng và phơi nhiễm
 
-![Bác sĩ cầm bơm tiêm chuẩn bị tiêm cho trẻ nhỏ trong vòng tay mẹ, chữ trên poster phía sau bị ngược do ảnh đã lật ngang, ảnh cho thấy tiêm cho trẻ chứ không phải tiêm cho thai phụ — điểm dạy: tiêm chủng mẹ trong thai kỳ và lịch tiêm của trẻ là hai mốc liên tiếp của cùng kế hoạch phòng nhiễm trùng chu sinh, vắc xin sống tránh trong thai; nguồn ảnh giáo dục y tế Wikimedia Commons](images/03_immunization.jpg)
+![Bác sĩ cầm bơm tiêm chuẩn bị tiêm cho trẻ nhỏ trong vòng tay mẹ, chữ trên poster phía sau bị ngược do ảnh đã lật ngang, ảnh cho thấy tiêm cho trẻ chứ không phải tiêm cho thai phụ — giới hạn ảnh: chỉ minh họa tiêm chủng trẻ sau sinh, không minh họa tiêm cho thai phụ; điểm dạy kèm theo là rà miễn dịch mẹ trước thai và sau sinh, vắc xin sống tránh trong thai; nguồn ảnh giáo dục y tế Wikimedia Commons](images/03_immunization.jpg)
 
 ```text
 Chưa miễn dịch rubella, varicella, viêm gan B
@@ -343,7 +355,8 @@ Mẹ nguy cơ cao sắp sinh, hồ sơ chưa ghi dự phòng trẻ
 
 - **Đầu thai kỳ:** HIV,
   - Giang mai
-  - Viêm gan B
+  - Viêm gan B: HBsAg mỗi thai kỳ, ưu tiên quý đầu; bộ ba HBsAg, anti-HBs, anti-HBc toàn phần nếu chưa từng làm đúng thời điểm hoặc có phơi nhiễm mới; đã làm bộ ba đúng thời điểm và không phơi nhiễm mới thì chỉ HBsAg
+  - Viêm gan C: sàng lọc mỗi thai kỳ, kháng thể dương tính thì xét nghiệm RNA khẳng định
   - Nhóm máu
   - Rubella miễn dịch
   - Tiêm chủng
@@ -386,7 +399,7 @@ Mẹ nguy cơ cao sắp sinh, hồ sơ chưa ghi dự phòng trẻ
 
 &emsp;Chuyển dạ mà chưa có kế hoạch dự phòng là cấp cứu tổ chức.
 
-> 🚨 **BOX ĐỎ — CẤP CỨU NGAY:** sốt kèm phát ban, đau đầu, khó thở, dấu nhiễm trùng huyết → đánh giá nhiễm trùng cấp mẹ thai ngay. Thai phù, thai nhỏ nặng, giãn não thất, giảm cử động → hội chẩn y học bào thai khẩn. Chuyển dạ mà chưa có kế hoạch dự phòng liên cầu, HIV, viêm gan B cho trẻ → kích hoạt kế hoạch dự phòng và báo sơ sinh ngay. Giang mai hoặc HIV mới phát hiện gần sinh chưa điều trị → điều trị và dự phòng trẻ khẩn theo phác đồ quốc gia.
+&emsp;Việc phút đầu theo BOX ĐỎ đầu bài; chi tiết liều và chống chỉ định ở §8, không rút gọn tại đây.
 
 ### 3.4. Chẩn đoán phân biệt siêu âm bất thường gợi nhiễm trùng
 
@@ -402,10 +415,13 @@ Mẹ nguy cơ cao sắp sinh, hồ sơ chưa ghi dự phòng trẻ
 
 | Tình huống | Ngưỡng hoặc xu hướng quyết định | Hành động | Điểm dừng |
 |---|---|---|---|
-| Liên cầu nhóm B dương tính | Cấy sàng lọc 36 tuần 0 ngày đến 37 tuần 6 ngày | Dự phòng kháng sinh trong chuyển dạ, mục tiêu ít nhất 4 giờ trước sinh khi có thể | Dị ứng penicillin làm rõ trước chuyển dạ |
+| Liên cầu nhóm B có chỉ định dự phòng | Cấy dương tính ở 36 tuần 0 ngày đến 37 tuần 6 ngày; liên cầu nhóm B trong nước tiểu thai này; con trước bệnh xâm lấn; chưa rõ cấy kèm nguy cơ sinh non đáng kể hoặc vỡ ối non, vỡ ối từ 18 giờ ở thai đủ tháng, sốt từ 38°C; cân nhắc khi thai trước dương tính mà lần này chưa rõ | Dự phòng kháng sinh trong chuyển dạ, mục tiêu ít nhất 4 giờ trước sinh khi có thể; mổ trước chuyển dạ màng nguyên không dự phòng liên cầu nhóm B | Dị ứng penicillin phân tầng trước chuyển dạ, phiếu cấy ghi yêu cầu kháng sinh đồ clindamycin và erythromycin, D-test khi kháng erythromycin khi nguy cơ cao |
 | Giang mai mới phát hiện | Giai đoạn bệnh và ngày bắt đầu liệu trình so ngày sinh | Benzathine penicillin theo giai đoạn, điều trị bạn tình, theo dõi hiệu giá | Bắt đầu liệu trình dưới 30 ngày trước sinh, liệu trình không thích hợp theo giai đoạn, hoặc nghi tái nhiễm thì trẻ đánh giá nguy cơ cao theo thuật toán CDC |
-| HBsAg dương tính | Tải lượng virus mẹ và kế hoạch trẻ | Vắc xin và globulin viêm gan B cho trẻ trong 12 giờ đầu | Mẹ tải lượng cao cân nhắc kháng virus cuối thai |
-| HIV chưa kiểm soát cuối thai | Tải lượng virus trên 1.000 bản sao/mL hoặc chưa biết gần sinh | Hội chẩn nhiễm trùng, kế hoạch sinh và dự phòng trẻ theo tải lượng | Không chờ chuyển dạ mới rà tải lượng |
+| HBsAg dương tính | Sàng lọc: HBsAg mỗi thai kỳ, ưu tiên quý đầu; bộ ba HBsAg, anti-HBs, anti-HBc toàn phần nếu chưa từng làm đúng thời điểm hoặc có phơi nhiễm mới; đã làm bộ ba đúng thời điểm và không phơi nhiễm mới thì chỉ HBsAg; tải lượng virus mẹ và kế hoạch trẻ | Vắc xin và globulin viêm gan B cho trẻ trong 12 giờ đầu | Tải lượng trên 200.000 IU/mL dùng tenofovir 28 đến 32 tuần theo §5.6 |
+| HIV chưa kiểm soát cuối thai | Tải lượng virus trên 1.000 bản sao/mL hoặc chưa biết trong 4 tuần trước sinh, không tuân thủ đã biết hoặc nghi ngờ từ kết quả tải lượng cuối, hoặc xét nghiệm kháng nguyên/kháng thể nhanh dương tính lúc chuyển dạ; đúng 1.000 bản sao/mL thuộc nhóm từ 1.000 trở xuống | Tiếp tục kháng virus, zidovudine tĩnh mạch theo 4 nhánh trên. Riêng đường sinh: mổ chương trình 38 tuần chỉ khi tải lượng trên 1.000 bản sao/mL hoặc chưa biết gần sinh và chưa chuyển dạ, chưa vỡ ối, trừ ngoại lệ cân nhắc kế hoạch cá nhân hóa kéo dài quá 38 tuần để tránh mổ khi tải lượng đang giảm nhanh nhờ kháng virus hiện nay, với hội chẩn chuyên khoa và quyết định chung; tải lượng từ 1.000 bản sao/mL trở xuống không mổ chỉ để phòng lây HIV, đường sinh theo chỉ định sản khoa; đã chuyển dạ hoặc vỡ ối thì cá nhân hóa, theo câu chuẩn §5.6 | Chưa rõ HIV lúc chuyển dạ: xét nghiệm nhanh ngay, dương tính thì zidovudine tĩnh mạch chờ xét nghiệm phân biệt |
+| Viêm gan B tải lượng virus trên 200.000 IU/mL | Trên 200.000 IU/mL, tức trên 5,3 log10 IU/mL; đúng 200.000 IU/mL không tự vượt ngưỡng | Tenofovir alafenamide 25 mg uống mỗi ngày hoặc tenofovir disoproxil fumarate 300 mg uống mỗi ngày, bắt đầu 28 đến 32 tuần, trẻ vẫn vắc xin và globulin trong 12 giờ đầu | Kiểm tra thận, HIV đồng nhiễm và thuốc độc thận trước kê, xem §8 |
+| Herpes sinh dục lúc chuyển dạ | Tổn thương hoặc tiền triệu; nguyên phát trong 6 tuần trước sinh nguy cơ cao | Bàn mổ lấy thai, báo sơ sinh, aciclovir theo §8 | Không khám tay hay gắn điện cực da đầu thai khi tránh được |
+| Viêm gan C | Sàng lọc mỗi thai kỳ; kháng thể dương tính | Xét nghiệm RNA khẳng định, hội chẩn gan và nhiễm trùng, liên kết điều trị mẹ sau sinh, trẻ phơi nhiễm xét nghiệm RNA lúc 2 đến 6 tháng; không mổ lấy thai chỉ vì viêm gan C, tránh điện cực da đầu và vỡ ối nhân tạo sớm khi tránh được, cho bú trừ nứt, tổn thương hoặc chảy máu núm vú, đồng nhiễm HIV theo tư vấn HIV | Theo SMFM 2021, kháng virus tác dụng trực tiếp chỉ khởi trị trong thử nghiệm lâm sàng trong thai kỳ; đang dùng thuốc này mà có thai thì quyết định chung tiếp tục hay ngừng. Theo AASLD và IDSA, có thể cân nhắc từng ca sau bàn luận nguy cơ và lợi ích, nhưng không khuyến cáo dùng để giảm lây truyền mẹ con; bài này chốt theo SMFM cho khởi trị mới. Ribavirin chống chỉ định trong thai kỳ và nguy cơ quái thai còn tới 6 tháng sau ngừng thuốc. Cho bú không chống chỉ định, trừ nứt, tổn thương hoặc chảy máu núm vú; đồng nhiễm HIV thì nuôi con theo tư vấn HIV. |
 | IgM CMV dương tính đơn độc | Siêu âm thai và xét nghiệm khẳng định | Hội chẩn y học thai nhi, chọc ối chỉ khi đủ mốc tuổi thai và sau nhiễm | Không kết luận nhiễm bẩm sinh bằng IgM đơn độc |
 
 ### 🛑 DỪNG 1 PHÚT — TỰ KIỂM TRA
@@ -417,17 +433,21 @@ Mẹ nguy cơ cao sắp sinh, hồ sơ chưa ghi dự phòng trẻ
 
 ### 4.1. Prevention of perinatal group B streptococcal disease--revised guidelines from CDC, 2010.
 
-&emsp;CDC hướng dẫn phòng bệnh liên cầu nhóm B chu sinh dạy cấy sàng lọc và kháng sinh dự phòng lúc sinh. (PMID: 21088663). [FETCHED — chỉ abstract/metadata PubMed, chưa đọc toàn văn]
+&emsp;CDC hướng dẫn phòng bệnh liên cầu nhóm B chu sinh dạy cấy sàng lọc và kháng sinh dự phòng lúc sinh. (PMID: 21088663).
 
 &emsp;Kết quả cấy và dị ứng penicillin ghi kế hoạch sinh
 
 &emsp;Báo sơ sinh trước chuyển dạ.
 
+&emsp;Dạy thế nào: chỉ định dự phòng và phân tầng dị ứng theo câu chuẩn §5.6, liều ở §8.
+
 ### 4.2. Considerations and Recommendations for Pregnancy and Postpartum Care for People Living With Human Immunodeficiency Virus.
 
-&emsp;ACOG chăm sóc thai kỳ và sau sinh cho người sống với HIV nhấn mạnh kháng virus và dự phòng trẻ. (PMID: 34259475). [FETCHED — chỉ abstract/metadata PubMed, chưa đọc toàn văn]
+&emsp;ACOG chăm sóc thai kỳ và sau sinh cho người sống với HIV nhấn mạnh kháng virus và dự phòng trẻ. (PMID: 34259475).
 
 &emsp;Điều trị mẹ tuân thủ là dự phòng lây truyền hiệu quả nhất.
+
+&emsp;Dạy thế nào: nhánh zidovudine tĩnh mạch và đường sinh theo câu chuẩn §5.6.
 
 ### 4.3. Viral Hepatitis in Pregnancy: ACOG Clinical Practice Guideline No. 6.
 
@@ -435,21 +455,25 @@ Mẹ nguy cơ cao sắp sinh, hồ sơ chưa ghi dự phòng trẻ
 
 &emsp;Kháng virus khi tải lượng cao
 
-&emsp;Vắc xin globulin cho trẻ. (PMID: 37590986). [FETCHED — chỉ abstract/metadata PubMed, chưa đọc toàn văn]
+&emsp;Vắc xin globulin cho trẻ. (PMID: 37590986).
 
 &emsp;12 giờ đầu sau sinh là cửa sổ dự phòng viêm gan B cho trẻ.
 
+&emsp;Dạy thế nào: viêm gan B sàng lọc HBsAg mỗi thai kỳ, ưu tiên quý đầu; bộ ba HBsAg, anti-HBs, anti-HBc toàn phần nếu chưa từng làm đúng thời điểm hoặc có phơi nhiễm mới; đã làm bộ ba đúng thời điểm và không phơi nhiễm mới thì chỉ HBsAg; viêm gan C mỗi thai kỳ và dự phòng trẻ theo §5.6.
+
 ### 4.4. Diagnosis and antenatal management of congenital cytomegalovirus infection.
 
-&emsp;Tổng quan chẩn đoán quản lý cytomegalovirus bẩm sinh dạy xét nghiệm khẳng định và siêu âm chuyên sâu. (PMID: 26902990). [FETCHED — chỉ abstract/metadata PubMed, chưa đọc toàn văn]
+&emsp;Tổng quan chẩn đoán quản lý cytomegalovirus bẩm sinh dạy xét nghiệm khẳng định và siêu âm chuyên sâu. (PMID: 26902990).
 
 &emsp;IgM đơn độc không kết luận
 
 &emsp;Hội chẩn y học bào thai trước quyết định.
 
+&emsp;Dạy thế nào: IgM đơn độc không kết luận, mốc chọc ối ở §5.6.
+
 ### 4.5. Prenatal screening for infectious diseases and opportunities for prevention.
 
-&emsp;Sàng lọc nhiễm trùng tiền sản và cơ hội phòng ngừa nhấn mạnh hệ thống sàng lọc đầu thai kỳ. (PMID: 14551005). [FETCHED — chỉ abstract/metadata PubMed, chưa đọc toàn văn]
+&emsp;Sàng lọc nhiễm trùng tiền sản và cơ hội phòng ngừa nhấn mạnh hệ thống sàng lọc đầu thai kỳ. (PMID: 14551005).
 
 &emsp;Mỗi kết quả dương tính có điều trị
 
@@ -457,15 +481,47 @@ Mẹ nguy cơ cao sắp sinh, hồ sơ chưa ghi dự phòng trẻ
 
 &emsp;Dự phòng trẻ.
 
+&emsp;Dạy thế nào: mỗi kết quả dương tính phải có thuốc, bạn tình và kế hoạch sơ sinh.
+
 ### 4.6. WHO recommendations on antenatal care for a positive pregnancy experience-going beyond survival.
 
 &emsp;WHO khám thai nhấn mạnh sàng lọc
 
-&emsp;Dự phòng và tiếp xúc chất lượng. (PMID: 28190290). [FETCHED — chỉ abstract/metadata PubMed, chưa đọc toàn văn]
+&emsp;Dự phòng và tiếp xúc chất lượng. (PMID: 28190290).
 
 &emsp;Rà soát sàng lọc mỗi giai đoạn
 
 &emsp;Xét nghiệm lại khi nguy cơ mới.
+
+&emsp;Dạy thế nào: rà sàng lọc mỗi giai đoạn, không để kết quả âm tính đầu thai bảo vệ cả thai kỳ.
+
+### 4.7. SMFM Consult Series 69, SMFM viêm gan C 2021 và ACOG viêm gan virus 2023
+
+&emsp;SMFM 2024, được ACOG tán thành, chốt ngưỡng tenofovir trên 200.000 IU/mL, bắt đầu 28 đến 32 tuần, và vắc xin cùng globulin cho trẻ trong 12 giờ đầu kể cả khi mẹ đã điều trị. (PMID: 38141870).
+
+&emsp;ACOG Clinical Practice Guideline số 6 năm 2023 bao quát sàng lọc viêm gan B và C, quản lý trước, trong và sau sinh. (PMID: 37590986).
+
+&emsp;SMFM Consult Series 56 năm 2021 về viêm gan C khuyến cáo kháng virus tác dụng trực tiếp chỉ khởi trị trong thử nghiệm lâm sàng trong thai kỳ, đang dùng mà có thai thì quyết định chung tiếp tục hay ngừng; AASLD và IDSA cân nhắc từng ca sau bàn luận nhưng không khuyến cáo dùng để giảm lây truyền mẹ con, bài chốt theo SMFM cho khởi trị mới.
+
+&emsp;Dạy thế nào: ngưỡng tenofovir, dự phòng trẻ và viêm gan C theo câu chuẩn §5.6.
+
+### 4.8. ACOG herpes sinh dục 2020 và CDC bệnh lây truyền qua đường tình dục 2021
+
+&emsp;ACOG Practice Bulletin 220 nêu herpes nguyên phát hoặc đợt đầu không nguyên phát quý ba có thể được đề nghị mổ lấy thai vì thải virus kéo dài. (PMID: 32332414).
+
+&emsp;CDC 2021 là nguồn liều giang mai, herpes và thuật toán giang mai bẩm sinh; penicillin tiêm là điều trị duy nhất có hiệu quả đã chứng minh cho giang mai thai kỳ. (PMID: 34292926).
+
+&emsp;Dạy thế nào: trễ liều, bạn tình, hiệu giá và ức chế herpes theo §5.6 và §8.
+
+### 4.9. Panel kháng virus chu sinh Hoa Kỳ và ACOG HIV 2021
+
+&emsp;Panel hướng dẫn kháng virus trong thai kỳ hiện hành chốt zidovudine tĩnh mạch khi tải lượng virus trên 1.000 bản sao/mL, chưa biết trong 4 tuần trước sinh, không tuân thủ đã biết hoặc nghi ngờ từ kết quả tải lượng cuối, hoặc xét nghiệm kháng nguyên/kháng thể nhanh dương tính lúc chuyển dạ.
+
+&emsp;Riêng đường sinh, mổ chương trình 38 tuần chỉ khi tải lượng trên 1.000 bản sao/mL hoặc chưa biết gần sinh và chưa chuyển dạ, chưa vỡ ối, trừ ngoại lệ cân nhắc kế hoạch cá nhân hóa kéo dài quá 38 tuần để tránh mổ khi tải lượng đang giảm nhanh nhờ kháng virus hiện nay, với hội chẩn chuyên khoa và quyết định chung; tải lượng từ 1.000 bản sao/mL trở xuống không mổ chỉ để phòng lây HIV, đường sinh theo chỉ định sản khoa; đã chuyển dạ hoặc vỡ ối thì cá nhân hóa.
+
+&emsp;ACOG 2021 nhấn mạnh tuân thủ kháng virus và tư vấn nuôi con cá nhân hóa. (PMID: 34259475).
+
+&emsp;Dạy thế nào: câu chuẩn HIV ở §5.6, không rút gọn mất nhánh không tuân thủ và xét nghiệm nhanh.
 
 ## 5. ĐIỀU TRỊ, QUẢN LÝ VÀ THEO DÕI [CỐT LÕI]
 
@@ -497,7 +553,17 @@ Mẹ nguy cơ cao sắp sinh, hồ sơ chưa ghi dự phòng trẻ
 
 - **Viêm gan B:** tải lượng virus, kháng virus khi chỉ định, trẻ vắc xin và globulin trong 12 giờ đầu, hoàn thành lịch vắc xin và xét nghiệm sau.
 
-- **Liên cầu nhóm B:** cấy cuối thai kỳ, kháng sinh dự phòng lúc chuyển dạ hoặc vỡ ối, dị ứng penicillin chọn thuốc theo kháng sinh đồ.
+- **Chống chỉ định và tương tác phải rà trước mọi liều:**
+  - Penicillin, ampicillin, cefazolin: dị ứng nguy cơ thấp hoặc chưa chắc mức độ, gồm triệu chứng không đặc hiệu, ban dát sẩn không mề đay không triệu chứng toàn thân, ngứa không ban, tiền sử gia đình, hoặc không nhớ triệu chứng và điều trị, thì cefazolin; nguy cơ cao gồm phản ứng gợi ý IgE như ban ngứa, mề đay, đỏ bừng ngay, tụt huyết áp, phù mạch, khó thở, phản vệ, phản ứng tái diễn hoặc với nhiều beta-lactam, xét nghiệm dị ứng dương tính, phản ứng da hay toàn thân nặng muộn như hội chứng Stevens-Johnson hoặc DRESS sau penicillin hay cephalosporin thì không cefazolin; benzathine penicillin chỉ tiêm bắp, không tiêm tĩnh mạch.
+  - Clindamycin: chỉ khi chủng liên cầu nhóm B nhạy clindamycin và nhạy erythromycin, hoặc nhạy clindamycin, kháng erythromycin và D-test âm tính, tức không kháng cảm ứng; kháng clindamycin, D-test dương tính hoặc chưa biết độ nhạy cần thiết thì vancomycin; phiếu cấy ghi yêu cầu kháng sinh đồ clindamycin và erythromycin, D-test khi kháng erythromycin khi dị ứng nguy cơ cao; hỏi dị ứng clindamycin và tiền sử viêm đại tràng do Clostridioides difficile. Vancomycin: dị ứng thật, suy thận, thuốc độc thận kèm aminoglycoside, thuốc chống viêm không steroid hoặc lợi tiểu quai; truyền tối thiểu 1 giờ, liều trên 1 g truyền 500 mg trong 30 phút, truyền nhanh gây đỏ bừng và tụt huyết áp.
+  - Tenofovir disoproxil: nhãn không ghi chống chỉ định tuyệt đối nhưng suy thận, Fanconi, thuốc độc thận và thuốc chống viêm không steroid liều cao hoặc nhiều thuốc là cổng an toàn; không dùng trùng sản phẩm chứa tenofovir, không ngừng đột ngột mà không theo dõi bùng phát viêm gan.
+  - Aciclovir: quá mẫn aciclovir không tự thay valaciclovir vì nhãn valaciclovir chống chỉ định quá mẫn với valaciclovir hoặc aciclovir; hội chẩn nhiễm trùng, sản khoa và sơ sinh ngay để quyết định thuốc thay thế chuyên khoa và đường sinh. Suy thận và mất nước cần chỉnh liều, truyền tĩnh mạch cần bù dịch và theo dõi creatinin, tránh thuốc độc thận kèm theo khi tránh được.
+  - Zidovudine: quá mẫn đã ghi nhận là lý do không dùng; thiếu máu, giảm bạch cầu hạt và bệnh gan cần hội chẩn, kháng thuốc đơn thuần không bỏ liều tĩnh mạch khi tải lượng virus trên 1.000 bản sao/mL.
+  - Dolutegravir trong phác đồ HIV: uống dolutegravir 2 giờ trước hoặc 6 giờ sau kháng acid chứa magie hay nhôm, thuốc nhuận tràng chứa cation, sucralfate và thuốc đệm, kể cả khi có thức ăn. Chỉ sắt hoặc canxi, gồm multivitamin chứa sắt hay canxi, mới được uống cùng dolutegravir khi có thức ăn; lúc đói uống dolutegravir 2 giờ trước hoặc 6 giờ sau sắt hoặc canxi; rifampin và thuốc cảm ứng chuyển hóa cần chuyên khoa chỉnh phác đồ, không tự ngừng kháng virus.
+  - Thuốc ức chế protease HIV hoặc cobicistat ức chế CYP3A4 tương tác ergometrine và methylergonovine gây co mạch nặng: ưu tiên oxytocin, misoprostol hoặc prostaglandin F2-alpha, tức carboprost, tránh prostaglandin F2-alpha khi hen, cùng cầm máu cơ học hoặc phẫu thuật sớm; chỉ dùng ergometrine khi không còn lựa chọn cầm máu khác và lợi ích cầm máu vượt nguy cơ, liều thấp nhất trong thời gian ngắn nhất, hội chẩn sản khoa và nhiễm trùng.
+  - Vắc xin sống tránh trong thai kỳ: sau MMR tránh có thai 28 ngày, sau varicella tránh có thai 1 tháng; tiêm nhầm trong thai hoặc có thai trong khoảng tránh này không tự chấm dứt thai, tư vấn nguy cơ lý thuyết và hội chẩn y học thai nhi; vắc xin bất hoạt cúm, uốn ván bạch hầu ho gà và viêm gan B theo lịch chương trình.
+- **Liên cầu nhóm B:** cấy cuối thai kỳ, kháng sinh dự phòng lúc chuyển dạ hoặc vỡ ối khi có chỉ định §5.6, dị ứng penicillin chọn thuốc theo phân tầng, phiếu cấy ghi yêu cầu kháng sinh đồ clindamycin và erythromycin, D-test khi kháng erythromycin khi nguy cơ cao.
+- **Viêm gan C:** sàng lọc mỗi thai kỳ, RNA khẳng định, liên kết điều trị mẹ sau sinh, trẻ phơi nhiễm RNA lúc 2 đến 6 tháng, tránh điện cực da đầu và vỡ ối nhân tạo sớm khi tránh được. Theo SMFM 2021, kháng virus tác dụng trực tiếp chỉ khởi trị trong thử nghiệm lâm sàng trong thai kỳ; đang dùng thuốc này mà có thai thì quyết định chung tiếp tục hay ngừng. Theo AASLD và IDSA, có thể cân nhắc từng ca sau bàn luận nguy cơ và lợi ích, nhưng không khuyến cáo dùng để giảm lây truyền mẹ con; bài này chốt theo SMFM cho khởi trị mới. Ribavirin chống chỉ định trong thai kỳ và nguy cơ quái thai còn tới 6 tháng sau ngừng thuốc. Cho bú không chống chỉ định, trừ nứt, tổn thương hoặc chảy máu núm vú; đồng nhiễm HIV thì nuôi con theo tư vấn HIV.
 
 - **Nghi nhiễm bẩm sinh khác:** siêu âm chuyên sâu, xét nghiệm khẳng định, hội chẩn y học bào thai, kế hoạch theo dõi trẻ sau sinh.
 
@@ -582,27 +648,34 @@ Mẹ nguy cơ cao sắp sinh, hồ sơ chưa ghi dự phòng trẻ
 
 &emsp;Mỗi tác nhân vì vậy có mốc sàng lọc, thuốc cho mẹ và kế hoạch sơ sinh riêng, ghi thành một kế hoạch sinh duy nhất.
 
-- **Sàng lọc đầu thai:** HIV, giang mai và viêm gan B ở lần khám đầu, xét nghiệm lại khi nguy cơ mới mắc hoặc tỷ lệ lưu hành cao;
-  - Kết quả dương tính phải có điều trị, bạn tình và kế hoạch sơ sinh, không chỉ ghi vào hồ sơ.
-- **Liên cầu nhóm B:** cấy sàng lọc 36 tuần 0 ngày đến 37 tuần 6 ngày, dự phòng trong chuyển dạ bằng penicillin G 5 triệu đơn vị tĩnh mạch rồi 2,5 đến 3 triệu đơn vị mỗi 4 giờ tới sinh, mục tiêu ít nhất 4 giờ trước sinh khi có thể.
-- **Dị ứng penicillin:** cefazolin khi dị ứng nguy cơ thấp; mề đay, phát ban ngứa, phù mạch, khó thở, tụt huyết áp hoặc phản vệ sau penicillin là nguy cơ cao theo ACOG Committee Opinion 797, không dùng cefazolin, clindamycin chỉ khi chủng phân lập nhạy cảm, vancomycin theo cân nặng khi dị ứng nguy cơ cao và chủng không nhạy hoặc chưa biết nhạy clindamycin;
-  - Làm rõ đúng thuốc và phản ứng trước chuyển dạ, ghi yêu cầu kháng sinh đồ clindamycin lên phiếu cấy khi nguy cơ cao.
+- **Sàng lọc đầu thai:** HIV, giang mai, viêm gan B với HBsAg mỗi thai kỳ, ưu tiên quý đầu; bộ ba HBsAg, anti-HBs, anti-HBc toàn phần nếu chưa từng làm đúng thời điểm hoặc có phơi nhiễm mới; đã làm bộ ba đúng thời điểm và không phơi nhiễm mới thì chỉ HBsAg, và viêm gan C mỗi thai kỳ, xét nghiệm lại khi nguy cơ mới mắc hoặc tỷ lệ lưu hành cao;
+  - Kết quả dương tính phải có điều trị, bạn tình và kế hoạch sơ sinh, không chỉ ghi vào hồ sơ. Viêm gan B bài theo CDC, rộng hơn SMFM: CDC chỉ cần HBsAg khi đã làm bộ ba đúng thời điểm và không phơi nhiễm mới, còn SMFM chỉ nêu HBsAg đơn độc khi bộ ba trước đó âm tính.
+- **Liên cầu nhóm B:** cấy sàng lọc 36 tuần 0 ngày đến 37 tuần 6 ngày; dự phòng trong chuyển dạ khi cấy dương tính, liên cầu nhóm B trong nước tiểu thai này, con trước bệnh xâm lấn, hoặc chưa rõ cấy kèm nguy cơ sinh non đáng kể hay vỡ ối non, vỡ ối từ 18 giờ ở thai đủ tháng, sốt từ 38°C; cân nhắc khi thai trước dương tính mà lần này chưa rõ; mổ trước chuyển dạ màng nguyên không dự phòng liên cầu nhóm B. Penicillin G 5 triệu đơn vị tĩnh mạch rồi 2,5 đến 3 triệu đơn vị mỗi 4 giờ tới sinh, mục tiêu ít nhất 4 giờ trước sinh khi có thể.
+- **Dị ứng penicillin:** nguy cơ thấp hoặc chưa chắc mức độ, gồm triệu chứng không đặc hiệu, ban dát sẩn không mề đay không triệu chứng toàn thân, ngứa không ban, tiền sử gia đình, hoặc không nhớ triệu chứng và điều trị, dùng cefazolin 2 g tĩnh mạch liều đầu rồi 1 g tĩnh mạch mỗi 8 giờ tới sinh; nguy cơ cao gồm phản ứng gợi ý IgE như ban ngứa, mề đay, đỏ bừng ngay, tụt huyết áp, phù mạch, khó thở, phản vệ, phản ứng tái diễn hoặc với nhiều beta-lactam, xét nghiệm dị ứng dương tính, phản ứng da hay toàn thân nặng muộn như hội chứng Stevens-Johnson hoặc DRESS sau penicillin hay cephalosporin thì không cefazolin. Clindamycin 900 mg tĩnh mạch mỗi 8 giờ chỉ khi chủng nhạy clindamycin và nhạy erythromycin, hoặc nhạy clindamycin, kháng erythromycin và D-test âm tính; kháng clindamycin, D-test dương tính hoặc chưa biết độ nhạy cần thiết thì vancomycin 20 mg/kg tĩnh mạch mỗi 8 giờ chỉnh theo thận, tối đa 2 g mỗi liều, truyền tối thiểu 1 giờ và liều trên 1 g truyền 500 mg trong 30 phút;
+  - Làm rõ đúng thuốc và phản ứng trước chuyển dạ, phiếu cấy ghi yêu cầu kháng sinh đồ clindamycin và erythromycin, D-test khi kháng erythromycin khi nguy cơ cao.
 - **Giang mai:** benzathine penicillin G 2,4 triệu đơn vị tiêm bắp theo giai đoạn, giang mai sớm thường 1 liều, muộn hoặc không rõ thời gian thường 3 liều cách nhau 1 tuần, điều trị bạn tình và theo dõi hiệu giá;
   - Penicillin là điều trị duy nhất được chấp nhận phòng giang mai bẩm sinh, dị ứng phải giải mẫn cảm.
-- Một số chuyên gia khuyến cáo thêm liều benzathine penicillin thứ hai cách liều đầu 1 tuần ở giang mai sớm trong thai kỳ, quyết định theo CDC và chuyên khoa; theo CDC, điều trị mẹ được coi là thích hợp cho phân tầng trẻ khi liệu trình penicillin đúng giai đoạn được **bắt đầu** ít nhất 30 ngày trước sinh và không có bằng chứng tái nhiễm hay tái phát, không phải hoàn thành ít nhất 30 ngày trước sinh; bắt đầu dưới 30 ngày trước sinh, liệu trình không đúng giai đoạn, không phải penicillin, không có hồ sơ, hoặc nghi tái nhiễm vẫn điều trị mẹ nhưng trẻ đi đường đánh giá và điều trị nguy cơ cao theo thuật toán giang mai bẩm sinh của CDC, kèm hiệu giá định lượng của mẹ lúc sinh và trẻ bằng cùng xét nghiệm.
-- **HIV:** điều trị kháng virus cho mẹ, tải lượng virus quyết định kế hoạch sinh và dự phòng cho trẻ, tư vấn nuôi con theo chương trình quốc gia và chuyên khoa nhiễm trùng; tải lượng virus trên 1.000 bản sao/mL hoặc chưa biết gần sinh là ngưỡng bàn mổ lấy thai chương trình và zidovudine tĩnh mạch trong chuyển dạ theo chuyên khoa.
-- **Viêm gan B:** HBsAg dương tính thì trẻ nhận vắc xin và globulin miễn dịch viêm gan B trong 12 giờ đầu sau sinh theo chương trình, mẹ tải lượng virus cao cân nhắc kháng virus cuối thai theo chuyên khoa.
-- **Herpes, CMV, toxoplasma:** tổn thương herpes sinh dục lúc chuyển dạ đổi đường sinh, dự phòng aciclovir 400 mg uống 3 lần mỗi ngày từ 36 tuần ở herpes sinh dục tái phát theo chuyên khoa; IgM đơn độc không kết luận nhiễm bẩm sinh, chọc ối tìm CMV chỉ có giá trị khi sau 21 tuần và hơn 6 tuần sau nhiễm mẹ theo SMFM, quyết định cùng y học thai nhi; chưa đủ một trong hai mốc thì âm tính không loại trừ nhiễm thai.
+- Một số chuyên gia khuyến cáo thêm liều benzathine penicillin thứ hai cách liều đầu 1 tuần ở giang mai sớm trong thai kỳ, quyết định theo CDC và chuyên khoa.
+- **Giang mai, các nhánh không được mất:** liều benzathine penicillin trễ trên 9 ngày giữa các liều ở giang mai tiềm ẩn muộn hoặc không rõ thời gian trong thai kỳ thì lặp toàn bộ liệu trình, khoảng tối ưu 7 ngày và liên hệ ngay trong 2 ngày khi trễ hẹn ngày 7; giang mai thần kinh, mắt hoặc tai dùng penicillin G nước tinh thể 18 đến 24 triệu đơn vị/ngày, chia 3 đến 4 triệu đơn vị tĩnh mạch mỗi 4 giờ hoặc truyền liên tục, trong 10 đến 14 ngày, hội chẩn nhiễm trùng cùng chuyên khoa thần kinh, mắt hoặc tai tùy tổn thương; benzathine penicillin không thay thế; bạn tình tiếp xúc dưới 90 ngày trước chẩn đoán giang mai nguyên phát, thứ phát hoặc tiềm ẩn sớm được điều trị dự phòng dù huyết thanh âm tính, kiêng quan hệ ít nhất 7 ngày sau điều trị và tới khi tổn thương lành; hiệu giá khi điều trị lúc thai từ 24 tuần trở xuống không lặp trước 8 tuần sau điều trị, lặp lại lúc sinh, điều trị sau 24 tuần thì lặp lúc sinh, trừ nghi tái nhiễm hoặc thất bại.
+  - Theo CDC, điều trị mẹ được coi là thích hợp cho phân tầng trẻ khi liệu trình penicillin đúng giai đoạn được **bắt đầu** ít nhất 30 ngày trước sinh và không có bằng chứng tái nhiễm hay tái phát, không phải hoàn thành ít nhất 30 ngày trước sinh; bắt đầu dưới 30 ngày trước sinh, liệu trình không đúng giai đoạn, không phải penicillin, không có hồ sơ, hoặc nghi tái nhiễm vẫn điều trị mẹ nhưng trẻ đi đường đánh giá và điều trị nguy cơ cao theo thuật toán giang mai bẩm sinh của CDC, kèm hiệu giá định lượng của mẹ lúc sinh và trẻ bằng cùng xét nghiệm.
+- **HIV:** tiếp tục hoặc bắt đầu kháng virus phối hợp ngay, không ngừng trong chuyển dạ; zidovudine tĩnh mạch 2 mg/kg trong 1 giờ rồi 1 mg/kg/giờ tới sinh khi tải lượng virus trên 1.000 bản sao/mL, chưa biết trong 4 tuần trước sinh, không tuân thủ đã biết hoặc nghi ngờ từ kết quả tải lượng cuối, hoặc xét nghiệm kháng nguyên/kháng thể nhanh dương tính lúc chuyển dạ, bắt đầu khi vào chuyển dạ hoặc ít nhất 3 giờ trước mổ chương trình. Chưa rõ HIV lúc chuyển dạ: xét nghiệm kháng nguyên/kháng thể nhanh ngay, dương tính thì zidovudine tĩnh mạch chờ xét nghiệm phân biệt và RNA. Riêng đường sinh, mổ chương trình 38 tuần chỉ khi tải lượng trên 1.000 bản sao/mL hoặc chưa biết gần sinh và chưa chuyển dạ, chưa vỡ ối, trừ ngoại lệ cân nhắc kế hoạch cá nhân hóa kéo dài quá 38 tuần để tránh mổ khi tải lượng đang giảm nhanh nhờ kháng virus hiện nay, với hội chẩn chuyên khoa và quyết định chung; tải lượng từ 1.000 bản sao/mL trở xuống không mổ chỉ để phòng lây HIV, đường sinh theo chỉ định sản khoa; đã chuyển dạ hoặc vỡ ối thì cá nhân hóa, quyết định cùng chuyên khoa. Không có zidovudine tĩnh mạch thì không thay bằng zidovudine uống đơn độc, bắt đầu kháng virus phối hợp ngay, hội chẩn nhiễm trùng và sơ sinh, trẻ đi đường dự phòng hoặc điều trị nguy cơ cao.
+  - Đúng 1.000 bản sao/mL thuộc nhóm từ 1.000 trở xuống, sinh theo chỉ định sản khoa và zidovudine tĩnh mạch không bắt buộc nhưng có thể cân nhắc khi 50 đến 1.000 bản sao/mL; tư vấn nuôi con cá nhân hóa theo tải lượng virus, tuân thủ và chương trình quốc gia. Tải lượng từ 50 bản sao/mL trở lên thì không dùng điện cực da đầu thai. Vỡ ối nhân tạo và thủ thuật sinh đường âm đạo bằng kẹp hay giác hút theo chỉ định sản khoa chuẩn, tránh nếu tránh được khi tải lượng từ 50 bản sao/mL trở lên. Đã ức chế virus vẫn tránh điện cực da đầu thai.
+- **Viêm gan B:** HBsAg dương tính hoặc chưa rõ thì trẻ nhận vắc xin và globulin miễn dịch viêm gan B trong 12 giờ đầu sau sinh.
+  - Mẹ tải lượng virus trên 200.000 IU/mL thì tenofovir alafenamide 25 mg uống mỗi ngày hoặc tenofovir disoproxil fumarate 300 mg uống mỗi ngày bắt đầu 28 đến 32 tuần, đúng 200.000 IU/mL không tự vượt ngưỡng và quyết định cùng chuyên khoa gan; không mổ lấy thai chỉ để phòng viêm gan B, cho bú được sau khi trẻ đã dự phòng.
+- **Viêm gan C:** sàng lọc mỗi thai kỳ, kháng thể dương tính thì RNA khẳng định; liên kết điều trị mẹ sau sinh, trẻ phơi nhiễm xét nghiệm RNA lúc 2 đến 6 tháng; không mổ chỉ vì viêm gan C, tránh điện cực da đầu và vỡ ối nhân tạo sớm khi tránh được. Theo SMFM 2021, kháng virus tác dụng trực tiếp chỉ khởi trị trong thử nghiệm lâm sàng trong thai kỳ; đang dùng thuốc này mà có thai thì quyết định chung tiếp tục hay ngừng. Theo AASLD và IDSA, có thể cân nhắc từng ca sau bàn luận nguy cơ và lợi ích, nhưng không khuyến cáo dùng để giảm lây truyền mẹ con; bài này chốt theo SMFM cho khởi trị mới. Ribavirin chống chỉ định trong thai kỳ và nguy cơ quái thai còn tới 6 tháng sau ngừng thuốc. Cho bú không chống chỉ định, trừ nứt, tổn thương hoặc chảy máu núm vú; đồng nhiễm HIV thì nuôi con theo tư vấn HIV.
+- **Herpes:** đợt đầu aciclovir 400 mg uống 3 lần mỗi ngày trong 7 đến 10 ngày, tái phát có triệu chứng 400 mg uống 3 lần mỗi ngày trong 5 ngày, ức chế từ 36 tuần cho người có tiền sử herpes sinh dục hoặc đợt đầu trong thai kỳ bằng aciclovir 400 mg uống 3 lần mỗi ngày tới sinh, hoặc valaciclovir 500 mg uống 2 lần mỗi ngày từ 36 tuần tới sinh nếu không quá mẫn valaciclovir hay aciclovir; quá mẫn aciclovir không tự thay valaciclovir, hội chẩn nhiễm trùng, sản khoa và sơ sinh ngay quyết định thuốc thay thế chuyên khoa và đường sinh.
+  - Tổn thương hoặc tiền triệu lúc chuyển dạ thì bàn mổ lấy thai, nguyên phát quý ba nhất là trong 6 tuần trước sinh nguy cơ cao và mổ có thể được đề nghị dù chưa thấy tổn thương lúc chuyển dạ, quyết định cùng sản khoa và sơ sinh.
+- **CMV, toxoplasma:** IgM đơn độc không kết luận nhiễm bẩm sinh, chọc ối tìm CMV chỉ có giá trị khi sau 21 tuần và hơn 6 tuần sau nhiễm mẹ theo SMFM, quyết định cùng y học thai nhi; chưa đủ một trong hai mốc thì âm tính không loại trừ nhiễm thai; không dùng ganciclovir, valaciclovir hay globulin CMV thường quy ngoài nghiên cứu hoặc chỉ định chuyên khoa đặc biệt.
 
-**Điểm dừng R1:** sàng lọc dương tính mà chưa có thuốc, mốc điều trị trước sinh, bạn tình hoặc kế hoạch sơ sinh là chưa xong, phải chốt trước chuyển dạ.
+**Điểm dừng:** sàng lọc dương tính mà chưa có thuốc, mốc điều trị trước sinh, bạn tình hoặc kế hoạch sơ sinh là chưa xong, phải chốt trước chuyển dạ.
 
-**Điểm dừng R0:** mẹ chưa điều trị đủ, thai có tổn thương gợi nhiễm bẩm sinh, hoặc trẻ sinh ra từ mẹ nguy cơ cao chưa có dự phòng là hội chẩn nhiễm trùng, sản khoa và sơ sinh ngay.
+**Điểm dừng leo thang:** mẹ chưa điều trị đủ, thai có tổn thương gợi nhiễm bẩm sinh, hoặc trẻ sinh ra từ mẹ nguy cơ cao chưa có dự phòng là hội chẩn nhiễm trùng, sản khoa và sơ sinh ngay.
 
 
 **Ví dụ quyết định tại giường bệnh:**
 
 - Ví dụ quyết định 1: Thai 36 tuần cấy liên cầu nhóm B dương tính, tiền sử phát ban dát sẩn không mề đay, không triệu chứng toàn thân sau penicillin.
-  - Quyết định: Xếp nguy cơ thấp theo ACOG 797, kế hoạch cefazolin trong chuyển dạ; nếu phản ứng là mề đay thì xếp nguy cơ cao, không cefazolin, đi nhánh kháng sinh đồ clindamycin hoặc vancomycin.
+  - Quyết định: Xếp nguy cơ thấp, kế hoạch cefazolin tĩnh mạch trong chuyển dạ; nếu phản ứng là mề đay thì xếp nguy cơ cao, không cefazolin, phiếu cấy ghi yêu cầu kháng sinh đồ clindamycin và erythromycin, D-test khi kháng erythromycin khi nguy cơ cao; clindamycin tĩnh mạch chỉ khi chủng nhạy clindamycin và nhạy erythromycin, hoặc nhạy clindamycin, kháng erythromycin và D-test âm tính; kháng clindamycin, D-test dương tính hoặc chưa biết độ nhạy cần thiết thì vancomycin tĩnh mạch theo §8.
 - Ví dụ quyết định 2: Giang mai mới phát hiện thai 28 tuần.
   - Quyết định: Benzathine penicillin theo giai đoạn, điều trị bạn tình, theo dõi hiệu giá và thai.
 - Ví dụ quyết định 3: HBsAg dương tính lần khám đầu.
@@ -616,25 +689,47 @@ Mẹ nguy cơ cao sắp sinh, hồ sơ chưa ghi dự phòng trẻ
 
 ### 5.7. Leo thang, hạ bậc và điểm dừng theo mốc sinh
 
-- **Sàng lọc đầu thai:** HIV, giang mai, viêm gan B ở lần khám đầu, kết quả dương tính phải có điều trị, bạn tình, ngày bắt đầu liệu trình và kế hoạch sơ sinh ghi cùng một hồ sơ.
+- **Sàng lọc đầu thai:** HIV, giang mai, viêm gan B với HBsAg mỗi thai kỳ, ưu tiên quý đầu; bộ ba HBsAg, anti-HBs, anti-HBc toàn phần nếu chưa từng làm đúng thời điểm hoặc có phơi nhiễm mới; đã làm bộ ba đúng thời điểm và không phơi nhiễm mới thì chỉ HBsAg, viêm gan C mỗi thai kỳ ở lần khám đầu, kết quả dương tính phải có điều trị, bạn tình, ngày bắt đầu liệu trình và kế hoạch sơ sinh ghi cùng một hồ sơ.
 - **Xét nghiệm lại:** nguy cơ mới mắc, bạn tình mới, triệu chứng mới hoặc tỷ lệ lưu hành cao là xét nghiệm lại cuối thai, sàng lọc đầu thai âm tính không bảo vệ cả thai kỳ.
-- **Liên cầu nhóm B:** dự phòng trong chuyển dạ bằng penicillin G 5 triệu đơn vị tĩnh mạch rồi 2,5 đến 3 triệu đơn vị mỗi 4 giờ tới sinh khi chỉ định.
+- **Liên cầu nhóm B:** dự phòng trong chuyển dạ bằng penicillin G 5 triệu đơn vị tĩnh mạch rồi 2,5 đến 3 triệu đơn vị mỗi 4 giờ tới sinh khi chỉ định. Sốt trong chuyển dạ nghi nhiễm trùng ối thì không chỉ dự phòng liên cầu nhóm B: kháng sinh phổ rộng tĩnh mạch ngay, phủ liên cầu nhóm B, theo phác đồ nhiễm trùng ối của cơ sở, hạ sốt, đánh giá thai và tiến tới sinh, báo sơ sinh.
 - **Giang mai:** benzathine penicillin G 2,4 triệu đơn vị tiêm bắp theo giai đoạn, dị ứng penicillin phải giải mẫn cảm vì penicillin là điều trị duy nhất được chấp nhận phòng giang mai bẩm sinh.
-- **Viêm gan B:** trẻ nhận vắc xin và globulin miễn dịch trong 12 giờ đầu sau sinh, mẹ tải lượng virus cao cân nhắc kháng virus cuối thai theo chuyên khoa.
-- **Herpes tái phát:** aciclovir 400 mg uống 3 lần mỗi ngày từ 36 tuần theo chuyên khoa, tổn thương sinh dục lúc chuyển dạ đổi đường sinh.
+- **Viêm gan B:** trẻ nhận vắc xin và globulin miễn dịch trong 12 giờ đầu sau sinh, mẹ tải lượng trên 200.000 IU/mL dùng tenofovir 28 đến 32 tuần theo câu chuẩn §5.6.
+- **Viêm gan C:** RNA khẳng định, liên kết điều trị mẹ sau sinh, trẻ RNA lúc 2 đến 6 tháng, tránh điện cực da đầu và vỡ ối nhân tạo sớm khi tránh được. Theo SMFM 2021, kháng virus tác dụng trực tiếp chỉ khởi trị trong thử nghiệm lâm sàng trong thai kỳ; đang dùng thuốc này mà có thai thì quyết định chung tiếp tục hay ngừng. Theo AASLD và IDSA, có thể cân nhắc từng ca sau bàn luận nguy cơ và lợi ích, nhưng không khuyến cáo dùng để giảm lây truyền mẹ con; bài này chốt theo SMFM cho khởi trị mới. Ribavirin chống chỉ định trong thai kỳ và nguy cơ quái thai còn tới 6 tháng sau ngừng thuốc. Cho bú không chống chỉ định, trừ nứt, tổn thương hoặc chảy máu núm vú; đồng nhiễm HIV thì nuôi con theo tư vấn HIV.
+- **Herpes:** tiền sử herpes sinh dục hoặc đợt đầu trong thai kỳ ức chế aciclovir 400 mg uống 3 lần mỗi ngày từ 36 tuần tới sinh, hoặc valaciclovir 500 mg uống 2 lần mỗi ngày từ 36 tuần tới sinh nếu không quá mẫn valaciclovir hay aciclovir, tổn thương sinh dục lúc chuyển dạ đổi đường sinh; quá mẫn aciclovir không tự thay valaciclovir, hội chẩn ngay.
 - **Điểm dừng leo thang:** mẹ chưa điều trị đủ, thai có tổn thương gợi nhiễm bẩm sinh hoặc trẻ chưa có dự phòng là hội chẩn nhiễm trùng, sản khoa và sơ sinh ngay.
+
+### 5.8. Ca biên, cấm hai đường và tự chọn bước kế tiếp
+
+- **Đúng mốc:** cấy liên cầu nhóm B ở 36 tuần 0 ngày và 37 tuần 6 ngày đều trong cửa sổ sàng lọc; kháng sinh đúng 4 giờ trước sinh đạt mục tiêu thời gian, dưới 4 giờ vẫn cho ngay và không trì hoãn sinh cần thiết.
+- **Đúng ngưỡng:** HIV đúng 1.000 bản sao/mL thuộc nhóm từ 1.000 trở xuống; viêm gan B đúng 200.000 IU/mL không tự vượt ngưỡng trên 200.000 IU/mL; giang mai bắt đầu liệu trình đúng 30 ngày trước sinh mới xét điều trị mẹ thích hợp nếu đúng giai đoạn và không tái nhiễm; chọc ối CMV đúng 21 tuần hoặc đúng 6 tuần sau nhiễm chưa đủ điều kiện sau 21 tuần và hơn 6 tuần.
+- **Cấm hai đường liên cầu nhóm B:** dị ứng penicillin nguy cơ cao, chủng kháng clindamycin, D-test dương tính hoặc chưa biết độ nhạy clindamycin và erythromycin cần thiết, đồng thời dị ứng vancomycin thật hoặc suy thận nặng: không tự thay erythromycin hay thuốc chưa có khuyến cáo, hội chẩn nhiễm trùng, dị ứng, dược lâm sàng và sơ sinh ngay, ghi trẻ cần theo dõi nhiễm trùng sớm; nếu vancomycin dùng được thì chỉnh theo thận và nồng độ theo dược lâm sàng.
+- **Cấm hai đường giang mai:** dị ứng penicillin và thai kỳ cấm thay thế doxycycline, tetracycline, erythromycin hay azithromycin để phòng bẩm sinh: lối ra duy nhất là đánh giá dị ứng, giải mẫn cảm tại nơi có hồi sức rồi benzathine penicillin G theo giai đoạn; không trì hoãn vì chờ siêu âm.
+- **Cấm hai đường HIV:** tải lượng virus trên 1.000 bản sao/mL và quá mẫn zidovudine đã ghi nhận, hoặc không có zidovudine tĩnh mạch: không dùng zidovudine và không thay bằng zidovudine uống đơn độc, bắt đầu hoặc tiếp tục kháng virus phối hợp ngay, mổ chương trình 38 tuần chỉ khi tải lượng trên 1.000 bản sao/mL hoặc chưa biết gần sinh và chưa chuyển dạ, chưa vỡ ối, trừ ngoại lệ cân nhắc kế hoạch cá nhân hóa kéo dài quá 38 tuần để tránh mổ khi tải lượng đang giảm nhanh nhờ kháng virus hiện nay, với hội chẩn chuyên khoa và quyết định chung; tải lượng từ 1.000 bản sao/mL trở xuống không mổ chỉ để phòng lây HIV, đường sinh theo chỉ định sản khoa; đã chuyển dạ hoặc vỡ ối thì cá nhân hóa, hội chẩn nhiễm trùng và sơ sinh cho trẻ dự phòng hoặc điều trị presumptive, tức điều trị dự đoán nguy cơ cao trước khi có kết quả khẳng định; kháng zidovudine đơn thuần không phải lý do bỏ zidovudine tĩnh mạch.
+- **Cấm hai đường herpes:** tổn thương nguyên phát và vỡ ối non tháng, hoặc quá mẫn aciclovir: không áp máy móc một đường và không tự thay valaciclovir, hội chẩn sản khoa, sơ sinh và nhiễm trùng cân bằng nguy cơ sinh non, nhiễm trùng ối và lây herpes, quyết định thuốc thay thế chuyên khoa và đường sinh; tránh thủ thuật xâm lấn thai khi tránh được, kế hoạch thuốc và xét nghiệm trẻ chốt trước sinh.
+
+&emsp;**Tự chọn bước kế tiếp:** Thai 30 tuần, HBsAg dương tính, HBV DNA đúng 200.000 IU/mL, creatinin tăng và đang dùng thuốc chống viêm không steroid liều cao.
+
+&emsp;A. Bắt đầu tenofovir disoproxil fumarate 300 mg mỗi ngày ngay vì đã chạm ngưỡng, không cần kiểm tra thận.
+
+&emsp;B. Không tự coi đúng 200.000 IU/mL là trên ngưỡng; hội chẩn gan, thận và sản khoa, rà thuốc độc thận, cân nhắc tenofovir alafenamide hoặc theo dõi tải lượng và men gan, đồng thời chốt vắc xin và globulin cho trẻ trong 12 giờ đầu.
+
+&emsp;C. Mổ lấy thai chương trình để phòng viêm gan B và bỏ globulin nếu mẹ dùng tenofovir.
+
+&emsp;**Lời giải: B.** Ngưỡng SMFM là trên 200.000 IU/mL, tenofovir disoproxil cần thận trọng thận và thuốc độc thận, mổ lấy thai không chỉ định chỉ vì viêm gan B và dự phòng trẻ vẫn bắt buộc.
+
+&emsp;Lỗi hay mắc là đọc đúng ngưỡng thành vượt ngưỡng, quên tương tác thận và tưởng điều trị mẹ thay được dự phòng trẻ.
 
 ### 🛑 DỪNG 1 PHÚT — TỰ KIỂM TRA
 
 > 1. Dị ứng penicillin ở người cần dự phòng liên cầu nhóm B phải làm rõ khi nào?
 >
-> *(Đáp án: Trước chuyển dạ, để chọn cefazolin, clindamycin theo nhạy cảm hoặc vancomycin đúng nguy cơ.)*
+> *(Đáp án: Trước chuyển dạ, để chọn cefazolin khi nguy cơ thấp hoặc chưa chắc mức độ, clindamycin tĩnh mạch chỉ khi chủng nhạy clindamycin và nhạy erythromycin, hoặc nhạy clindamycin, kháng erythromycin và D-test âm tính; kháng clindamycin, D-test dương tính hoặc chưa biết độ nhạy cần thiết thì vancomycin tĩnh mạch.)*
 
 ## 6. LƯU ĐỒ QUYẾT ĐỊNH LÂM SÀNG [CỐT LÕI]
 
 ```text
 **Thai phụ lần khám đầu hoặc phơi nhiễm nhiễm trùng**
-→ Rà soát HIV, giang mai, viêm gan B, miễn dịch, tiêm chủng, nguy cơ mới
+→ Rà soát HIV, giang mai, viêm gan B với HBsAg mỗi thai kỳ, ưu tiên quý đầu; bộ ba HBsAg, anti-HBs, anti-HBc toàn phần nếu chưa từng làm đúng thời điểm hoặc có phơi nhiễm mới; đã làm bộ ba đúng thời điểm và không phơi nhiễm mới thì chỉ HBsAg, viêm gan C mỗi thai kỳ, miễn dịch, tiêm chủng, nguy cơ mới
 → Cờ đỏ sốt phát ban, thai bất thường, chuyển dạ chưa kế hoạch dự phòng?
 → Có: đánh giá khẩn, hội chẩn nhiễm trùng y học bào thai sơ sinh
 → Không: sàng lọc, xét nghiệm khẳng định khi dương tính, siêu âm thai
@@ -653,7 +748,7 @@ Mẹ nguy cơ cao sắp sinh, hồ sơ chưa ghi dự phòng trẻ
 
 - Nhánh sàng lọc dương tính chỉ kết thúc khi có thuốc, ngày bắt đầu liệu trình, bạn tình và dự phòng trẻ, ghi kết quả đơn độc chưa phải xử trí.
 - Nhánh siêu âm gợi nhiễm bẩm sinh đi hội chẩn y học thai nhi, không kết luận bằng một kháng thể đơn độc.
-- Nhánh chuyển dạ rà lại liên cầu nhóm B, herpes, HIV và viêm gan B trước khi quyết định kháng sinh, đường sinh và dự phòng trẻ.
+- Nhánh chuyển dạ rà lại chỉ định dự phòng liên cầu nhóm B và phân tầng dị ứng kèm kháng sinh đồ clindamycin và erythromycin, D-test khi kháng erythromycin, herpes, HIV gồm xét nghiệm nhanh khi chưa rõ, viêm gan B và viêm gan C trước khi quyết định kháng sinh, đường sinh và dự phòng trẻ; mổ trước chuyển dạ màng nguyên không dự phòng liên cầu nhóm B.
 
 ## 7. SAI LẦM THƯỜNG GẶP — LÂM SÀNG [CỐT LÕI]
 
@@ -675,36 +770,48 @@ Mẹ nguy cơ cao sắp sinh, hồ sơ chưa ghi dự phòng trẻ
 | Bẫy: IgM đơn độc kết luận nhiễm bẩm sinh | Tư vấn sai, quyết định thai kỳ sai | Xét nghiệm khẳng định, siêu âm, hội chẩn y học thai nhi |
 | Bẫy: sàng lọc đầu thai âm tính là yên tâm cả thai kỳ | Bỏ sót nhiễm mới mắc cuối thai | Xét nghiệm lại khi nguy cơ mới, ví dụ bạn tình mới hoặc triệu chứng mới |
 | Bẫy: ghi kết quả dương tính là đã xử trí | Trẻ sinh ra không có dự phòng đúng mốc | Chốt thuốc, bạn tình, ngày bắt đầu liệu trình, dự phòng trẻ trước chuyển dạ |
-| Bẫy: dị ứng penicillin để tới chuyển dạ mới rõ | Dự phòng liên cầu nhóm B sai thuốc | Làm rõ dị ứng và kháng sinh đồ trước chuyển dạ |
+| Bẫy: dị ứng penicillin để tới chuyển dạ mới rõ | Dự phòng liên cầu nhóm B sai thuốc | Làm rõ dị ứng, kháng sinh đồ clindamycin và erythromycin, D-test khi kháng erythromycin, trước chuyển dạ |
 
 ## 8. BẢNG THUỐC, LIỀU, MỐC VÀ ĐIỂM DỪNG
 
-&emsp;Quy ước nguồn: liều, ngưỡng và mốc số trong bảng này đối chiếu toàn văn hoặc abstract chứa đúng số ghi ở §14 và ledger; số không có nguồn chứa đúng số đã hạ định tính đồng bộ mọi chỗ lặp, đối chiếu hướng dẫn hiện hành cùng phác đồ cơ sở trước khi kê.
+&emsp;Chống chỉ định và tương tác đứng trước liều. Đối chiếu chức năng thận, gan, dị ứng thật và phác đồ cơ sở trước khi kê; liều trẻ sơ sinh do sơ sinh và nhiễm trùng chốt theo cân nặng, tuổi thai và nguy cơ.
 
 - **Liên cầu nhóm B:**
   - *Mốc:* sàng lọc 36 tuần 0 ngày đến 37 tuần 6 ngày;
-    - Dự phòng trong chuyển dạ khi dương tính hoặc nguy cơ theo hướng dẫn.
+    - Dự phòng khi cấy dương tính, liên cầu nhóm B trong nước tiểu thai này, con trước bệnh xâm lấn, hoặc chưa rõ cấy kèm nguy cơ sinh non đáng kể hay vỡ ối non, vỡ ối từ 18 giờ ở thai đủ tháng, sốt từ 38°C; cân nhắc khi thai trước dương tính mà lần này chưa rõ; mổ trước chuyển dạ màng nguyên không dự phòng liên cầu nhóm B.
   - *Liều:* penicillin G 5 triệu đơn vị tĩnh mạch liều đầu, rồi 2,5 đến 3 triệu đơn vị mỗi 4 giờ tới sinh;
-    - Ampicillin 2 g tĩnh mạch liều đầu, rồi 1 g mỗi 4 giờ.
-  - *Liều dị ứng:* cefazolin 2 g liều đầu rồi 1 g mỗi 8 giờ khi dị ứng nguy cơ thấp;
-    - Mề đay, phát ban ngứa, phù mạch, khó thở, tụt huyết áp hoặc phản vệ sau penicillin là nguy cơ cao, không dùng cefazolin; clindamycin 900 mg mỗi 8 giờ chỉ khi chủng phân lập nhạy cảm
-    - Vancomycin 20 mg/kg mỗi 8 giờ, tối đa 2 g mỗi liều, truyền ít nhất 1 giờ khi dị ứng nguy cơ cao và chủng kháng hoặc chưa biết nhạy clindamycin.
+    - Ampicillin 2 g tĩnh mạch liều đầu, rồi 1 g tĩnh mạch mỗi 4 giờ tới sinh.
+  - *Liều dị ứng:* cefazolin 2 g tĩnh mạch liều đầu rồi 1 g tĩnh mạch mỗi 8 giờ tới sinh khi dị ứng nguy cơ thấp hoặc chưa chắc mức độ;
+    - Nguy cơ cao gồm phản ứng gợi ý IgE, phản ứng tái diễn hoặc với nhiều beta-lactam, xét nghiệm dị ứng dương tính, phản ứng da hay toàn thân nặng muộn như hội chứng Stevens-Johnson hoặc DRESS sau penicillin hay cephalosporin: không cefazolin; clindamycin 900 mg tĩnh mạch mỗi 8 giờ chỉ khi chủng nhạy clindamycin và nhạy erythromycin, hoặc nhạy clindamycin, kháng erythromycin và D-test âm tính; kháng clindamycin, D-test dương tính hoặc chưa biết độ nhạy cần thiết thì vancomycin theo liều dưới đây; phiếu cấy ghi yêu cầu kháng sinh đồ clindamycin và erythromycin, D-test khi kháng erythromycin
+    - Vancomycin 20 mg/kg tĩnh mạch mỗi 8 giờ chỉnh theo thận, tối đa 2 g mỗi liều, truyền tối thiểu 1 giờ và liều trên 1 g truyền 500 mg trong 30 phút, khi dị ứng nguy cơ cao và chủng kháng clindamycin, D-test dương tính hoặc chưa biết độ nhạy cần thiết.
   - *Mốc:* mục tiêu kháng sinh ít nhất 4 giờ trước sinh khi có thể, không trì hoãn sinh cần thiết.
 - **Giang mai thai kỳ:**
   - *Liều và mốc:* benzathine penicillin G 2,4 triệu đơn vị tiêm bắp theo giai đoạn;
     - Giang mai sớm thường 1 liều, muộn hoặc không rõ thời gian thường 3 liều cách nhau 1 tuần theo CDC và chuyên khoa.
   - *Mốc phân tầng trẻ:* liệu trình thích hợp theo giai đoạn bắt đầu ít nhất 30 ngày trước sinh và không nghi tái nhiễm mới là điều trị mẹ thích hợp theo CDC; bắt đầu dưới 30 ngày, sai giai đoạn, không phải penicillin, thiếu hồ sơ hoặc nghi tái nhiễm thì trẻ đánh giá nguy cơ cao.
   - *Điểm dừng:* penicillin là điều trị duy nhất được chấp nhận phòng giang mai bẩm sinh;
-    - Dị ứng phải giải mẫn cảm và hội chẩn.
-- **HIV, viêm gan B, herpes, CMV:**
-  - *Quyết định:* điều trị kháng virus HIV, dự phòng viêm gan B cho sơ sinh trong 12 giờ đầu, aciclovir dự phòng herpes tái phát 400 mg uống 3 lần mỗi ngày từ 36 tuần và đánh giá CMV theo tải lượng virus, tuổi thai, tổn thương thai và chuyên khoa nhiễm trùng.
-  - *Điểm dừng:* sàng lọc dương tính mà chưa có kế hoạch mẹ, bạn tình và sơ sinh là chưa xong.
+    - Dị ứng phải giải mẫn cảm và hội chẩn, không thay doxycycline, tetracycline, erythromycin hay azithromycin.
+  - *Theo dõi:* phản ứng Jarisch-Herxheimer sốt, đau đầu, đau cơ trong 24 giờ đầu không phải dị ứng penicillin nhưng thai kỳ có thể co tử cung hoặc thay đổi tim thai, dặn quay lại ngay khi đau bụng, ra máu, giảm cử động; trễ liều trên 9 ngày ở tiềm ẩn muộn hoặc không rõ thời gian thì lặp toàn bộ liệu trình; giang mai thần kinh, mắt hoặc tai dùng penicillin G nước tinh thể 18 đến 24 triệu đơn vị/ngày, chia 3 đến 4 triệu đơn vị tĩnh mạch mỗi 4 giờ hoặc truyền liên tục, trong 10 đến 14 ngày, hội chẩn nhiễm trùng cùng chuyên khoa thần kinh, mắt hoặc tai tùy tổn thương; benzathine penicillin không thay thế; bạn tình tiếp xúc dưới 90 ngày điều trị dự phòng dù huyết thanh âm tính, kiêng quan hệ ít nhất 7 ngày sau điều trị và tới khi tổn thương lành; hiệu giá điều trị lúc thai từ 24 tuần trở xuống không lặp trước 8 tuần, lặp lúc sinh, điều trị sau 24 tuần lặp lúc sinh.
+- **HIV:**
+  - *Liều và mốc:* kháng virus phối hợp tiếp tục hoặc bắt đầu ngay trong chuyển dạ; zidovudine tĩnh mạch 2 mg/kg trong 1 giờ rồi 1 mg/kg/giờ tới sinh khi tải lượng trên 1.000 bản sao/mL, chưa biết trong 4 tuần trước sinh, không tuân thủ đã biết hoặc nghi ngờ từ kết quả tải lượng cuối, hoặc xét nghiệm kháng nguyên/kháng thể nhanh dương tính lúc chuyển dạ; chưa rõ HIV lúc chuyển dạ làm xét nghiệm nhanh và zidovudine tĩnh mạch chờ phân biệt nếu dương tính; Riêng đường sinh, mổ chương trình 38 tuần chỉ khi tải lượng trên 1.000 bản sao/mL hoặc chưa biết gần sinh và chưa chuyển dạ, chưa vỡ ối, trừ ngoại lệ cân nhắc kế hoạch cá nhân hóa kéo dài quá 38 tuần để tránh mổ khi tải lượng đang giảm nhanh nhờ kháng virus hiện nay, với hội chẩn chuyên khoa và quyết định chung; tải lượng từ 1.000 bản sao/mL trở xuống không mổ chỉ để phòng lây HIV, đường sinh theo chỉ định sản khoa; đã chuyển dạ hoặc vỡ ối thì cá nhân hóa; đúng 1.000 bản sao/mL thuộc nhóm từ 1.000 trở xuống.
+  - *Điểm dừng:* quá mẫn zidovudine hoặc không có zidovudine tĩnh mạch thì không thay zidovudine uống đơn độc, kháng virus phối hợp ngay và hội chẩn theo §5.8; trẻ dự phòng hoặc điều trị presumptive, tức điều trị dự đoán nguy cơ cao trước kết quả khẳng định, do sơ sinh và nhiễm trùng chốt; tải lượng từ 50 bản sao/mL trở lên không dùng điện cực da đầu thai; vỡ ối nhân tạo và thủ thuật sinh đường âm đạo bằng kẹp hay giác hút theo chỉ định sản khoa chuẩn, tránh nếu tránh được khi tải lượng từ 50 bản sao/mL trở lên; đã ức chế virus vẫn tránh điện cực da đầu thai.
+- **Viêm gan B:**
+  - *Liều và mốc:* tải lượng virus trên 200.000 IU/mL thì tenofovir alafenamide 25 mg uống mỗi ngày hoặc tenofovir disoproxil fumarate 300 mg uống mỗi ngày bắt đầu 28 đến 32 tuần; trẻ vắc xin và globulin trong 12 giờ đầu kể cả khi mẹ đã điều trị hoặc HBsAg chưa rõ.
+  - *Điểm dừng:* đúng 200.000 IU/mL không tự vượt ngưỡng; suy thận hoặc thuốc độc thận là hội chẩn trước tenofovir disoproxil, không mổ lấy thai chỉ vì viêm gan B.
+- **Viêm gan C:**
+  - *Mốc:* sàng lọc mỗi thai kỳ, RNA khẳng định khi kháng thể dương tính, liên kết điều trị mẹ sau sinh, trẻ phơi nhiễm RNA lúc 2 đến 6 tháng.
+  - *Điểm dừng:* Theo SMFM 2021, kháng virus tác dụng trực tiếp chỉ khởi trị trong thử nghiệm lâm sàng trong thai kỳ; đang dùng thuốc này mà có thai thì quyết định chung tiếp tục hay ngừng. Theo AASLD và IDSA, có thể cân nhắc từng ca sau bàn luận nguy cơ và lợi ích, nhưng không khuyến cáo dùng để giảm lây truyền mẹ con; bài này chốt theo SMFM cho khởi trị mới. Ribavirin chống chỉ định trong thai kỳ và nguy cơ quái thai còn tới 6 tháng sau ngừng thuốc. Cho bú không chống chỉ định, trừ nứt, tổn thương hoặc chảy máu núm vú; đồng nhiễm HIV thì nuôi con theo tư vấn HIV. Tránh điện cực da đầu và vỡ ối nhân tạo sớm khi tránh được, không mổ chỉ vì viêm gan C.
+- **Herpes và CMV:**
+  - *Liều và mốc:* herpes đợt đầu aciclovir 400 mg uống 3 lần mỗi ngày trong 7 đến 10 ngày, tái phát 400 mg uống 3 lần mỗi ngày trong 5 ngày, ức chế từ 36 tuần cho tiền sử herpes sinh dục hoặc đợt đầu trong thai kỳ bằng aciclovir 400 mg uống 3 lần mỗi ngày tới sinh, hoặc valaciclovir 500 mg uống 2 lần mỗi ngày từ 36 tuần tới sinh nếu không quá mẫn valaciclovir hay aciclovir; bệnh nặng hoặc lan tỏa aciclovir tĩnh mạch theo cân nặng và thận do chuyên khoa chốt.
+  - *Điểm dừng:* tổn thương hoặc tiền triệu lúc chuyển dạ bàn mổ lấy thai; quá mẫn aciclovir không tự thay valaciclovir, hội chẩn nhiễm trùng, sản khoa, sơ sinh ngay; CMV không điều trị kháng virus thường quy ngoài nghiên cứu hoặc chỉ định chuyên khoa đặc biệt.
 
+- **Cầm máu sau sinh khi đang dùng thuốc ức chế protease HIV hoặc cobicistat:**
+  - *Điểm dừng:* ergometrine và methylergonovine tương tác qua CYP3A4 gây co mạch nặng, ưu tiên oxytocin, misoprostol hoặc prostaglandin F2-alpha, tránh prostaglandin F2-alpha khi hen, cùng cầm máu cơ học hoặc phẫu thuật sớm; chỉ dùng ergometrine khi không còn lựa chọn cầm máu khác và lợi ích vượt nguy cơ, liều thấp nhất trong thời gian ngắn nhất, hội chẩn sản khoa và nhiễm trùng.
 - **Tiêm chủng trong và sau thai:**
-  - *Quyết định:* vắc xin bất hoạt theo lịch thai kỳ của chương trình quốc gia, vắc xin sống tránh trong thai và tiêm sau sinh khi chưa miễn dịch theo chuyên khoa.
+  - *Quyết định:* vắc xin bất hoạt theo lịch thai kỳ của chương trình quốc gia; vắc xin sống tránh trong thai, sau MMR tránh có thai 28 ngày, sau varicella tránh có thai 1 tháng, tiêm nhầm không tự chấm dứt thai mà tư vấn và hội chẩn, tiêm sau sinh khi chưa miễn dịch.
   - *Điểm dừng:* phơi nhiễm trong thai không xử trí bằng vắc xin sống, phải xét nghiệm khẳng định và hội chẩn.
 - **Theo dõi hiệu giá giang mai:**
-  - *Mốc:* hiệu giá định lượng theo dõi đáp ứng điều trị và tái nhiễm, bạn tình điều trị và kiêng quan hệ theo hướng dẫn chuyên khoa.
+  - *Mốc:* hiệu giá điều trị lúc thai từ 24 tuần trở xuống không lặp trước 8 tuần và lặp lúc sinh, điều trị sau 24 tuần lặp lúc sinh; bạn tình tiếp xúc dưới 90 ngày điều trị dự phòng dù huyết thanh âm tính, kiêng ít nhất 7 ngày và tới khi tổn thương lành.
   - *Điểm dừng:* hiệu giá không giảm như kỳ vọng hoặc tăng lại là đánh giá tái nhiễm, điều trị thất bại và nguy cơ cho trẻ.
 - **Dự phòng sơ sinh ghi hồ sơ sinh:**
   - *Mốc:* vắc xin và globulin viêm gan B trong 12 giờ đầu, dự phòng HIV và đánh giá giang mai bẩm sinh theo chương trình và chuyên khoa sơ sinh.
@@ -721,13 +828,17 @@ Mẹ nguy cơ cao sắp sinh, hồ sơ chưa ghi dự phòng trẻ
 - [ ] Lịch vắc xin và xét nghiệm sau sinh của trẻ đã dặn chưa?
 - [ ] Bảo mật thông tin và tư vấn không kỳ thị đã thực hiện chưa?
 
-### 8.2. Bảng quyết định R1 và R0
+### 8.2. Bảng quyết định nhanh
 
 | Tầng | Quyết định, liều, mốc và ngưỡng | Điểm dừng hoặc leo thang |
 |---|---|---|
-| R1 liên cầu B | Penicillin G 5 triệu đơn vị rồi 2,5 đến 3 triệu đơn vị mỗi 4 giờ | Mề đay sau penicillin là nguy cơ cao: không cefazolin, clindamycin chỉ khi chủng nhạy cảm, kháng hoặc chưa biết nhạy thì vancomycin theo cân nặng |
-| R1 giang mai | Benzathine penicillin G 2,4 triệu đơn vị tiêm bắp theo giai đoạn | Dị ứng penicillin phải giải mẫn cảm |
-| R0 sơ sinh | Mẹ chưa điều trị đủ hoặc thai có tổn thương | Hội chẩn nhiễm trùng, sản khoa và sơ sinh |
+| Liên cầu B | Penicillin G 5 triệu đơn vị tĩnh mạch rồi 2,5 đến 3 triệu đơn vị mỗi 4 giờ; cefazolin tĩnh mạch khi nguy cơ thấp hoặc chưa chắc mức độ | Nguy cơ cao: không cefazolin, clindamycin tĩnh mạch chỉ khi chủng nhạy clindamycin và nhạy erythromycin, hoặc nhạy clindamycin, kháng erythromycin và D-test âm tính; kháng clindamycin, D-test dương tính hoặc chưa biết độ nhạy cần thiết thì vancomycin 20 mg/kg tĩnh mạch mỗi 8 giờ chỉnh thận, trần 2 g, truyền tối thiểu 1 giờ, trên 1 g truyền 500 mg/30 phút |
+| Giang mai | Benzathine penicillin G 2,4 triệu đơn vị tiêm bắp theo giai đoạn, sớm thường 1 liều, muộn hoặc không rõ thời gian thường 3 liều cách nhau 1 tuần; trễ trên 9 ngày ở tiềm ẩn muộn hoặc không rõ thời gian lặp toàn bộ liệu trình; bạn tình tiếp xúc dưới 90 ngày điều trị dự phòng dù huyết thanh âm tính, kiêng quan hệ ít nhất 7 ngày sau điều trị và tới khi tổn thương lành; hiệu giá điều trị lúc thai từ 24 tuần trở xuống không lặp trước 8 tuần, lặp lúc sinh, điều trị sau 24 tuần lặp lúc sinh | Dị ứng penicillin phải giải mẫn cảm; thần kinh, mắt, tai: penicillin G nước tinh thể 18 đến 24 triệu đơn vị/ngày, chia 3 đến 4 triệu đơn vị tĩnh mạch mỗi 4 giờ hoặc truyền liên tục, trong 10 đến 14 ngày, hội chẩn nhiễm trùng cùng chuyên khoa thần kinh, mắt hoặc tai tùy tổn thương; benzathine penicillin không thay thế, xem §8 |
+| HIV | Zidovudine tĩnh mạch khi trên 1.000, chưa biết, không tuân thủ, hoặc xét nghiệm nhanh dương tính lúc chuyển dạ. Riêng đường sinh: mổ chương trình 38 tuần chỉ khi tải lượng trên 1.000 bản sao/mL hoặc chưa biết gần sinh và chưa chuyển dạ, chưa vỡ ối, trừ ngoại lệ cân nhắc kế hoạch cá nhân hóa kéo dài quá 38 tuần để tránh mổ khi tải lượng đang giảm nhanh nhờ kháng virus hiện nay, với hội chẩn chuyên khoa và quyết định chung; tải lượng từ 1.000 bản sao/mL trở xuống không mổ chỉ để phòng lây HIV, đường sinh theo chỉ định sản khoa; đã chuyển dạ hoặc vỡ ối thì cá nhân hóa | Không có zidovudine tĩnh mạch không thay uống đơn độc, kháng virus phối hợp ngay và hội chẩn |
+| Viêm gan B và C | B: HBsAg mỗi thai kỳ, ưu tiên quý đầu; bộ ba HBsAg, anti-HBs, anti-HBc toàn phần nếu chưa từng làm đúng thời điểm hoặc có phơi nhiễm mới; đã làm bộ ba đúng thời điểm và không phơi nhiễm mới thì chỉ HBsAg; tenofovir trên 200.000 IU/mL 28 đến 32 tuần, trẻ dự phòng 12 giờ đầu. C sàng lọc mỗi thai kỳ, RNA khẳng định, trẻ RNA 2 đến 6 tháng | C: kháng virus tác dụng trực tiếp khởi trị mới chỉ trong thử nghiệm theo SMFM 2021, ribavirin chống chỉ định thai kỳ và nguy cơ tới 6 tháng sau ngừng, tránh điện cực da đầu và vỡ ối nhân tạo sớm khi tránh được, cho bú trừ nứt, tổn thương hoặc chảy máu núm, đồng nhiễm HIV theo tư vấn HIV |
+| Herpes | Ức chế từ 36 tuần khi tiền sử herpes sinh dục hoặc đợt đầu trong thai kỳ bằng aciclovir 400 mg uống 3 lần mỗi ngày, hoặc valaciclovir 500 mg uống 2 lần mỗi ngày từ 36 tuần tới sinh nếu không quá mẫn valaciclovir hay aciclovir | Quá mẫn aciclovir không tự thay valaciclovir, hội chẩn ngay |
+| Cầm máu sau sinh, HIV dùng thuốc ức chế protease hoặc cobicistat | Ưu tiên oxytocin, misoprostol hoặc prostaglandin F2-alpha, tránh prostaglandin F2-alpha khi hen | Ergometrine chỉ khi không còn lựa chọn khác, liều thấp nhất, thời gian ngắn nhất, hội chẩn |
+| Sơ sinh | Mẹ chưa điều trị đủ hoặc thai có tổn thương | Hội chẩn nhiễm trùng, sản khoa và sơ sinh |
 ## 9. ÁP DỤNG TẠI VIỆT NAM [CỐT LÕI]
 
 &emsp;Tại Việt Nam
@@ -760,7 +871,7 @@ Mẹ nguy cơ cao sắp sinh, hồ sơ chưa ghi dự phòng trẻ
 
 ### 9.1. Checklist chuyển tuyến và bàn giao
 
-- [ ] Sàng lọc HIV, giang mai, viêm gan B và ngày xét nghiệm đã ghi rõ chưa?
+- [ ] Sàng lọc HIV, giang mai, viêm gan B với HBsAg mỗi thai kỳ, ưu tiên quý đầu; bộ ba HBsAg, anti-HBs, anti-HBc toàn phần nếu chưa từng làm đúng thời điểm hoặc có phơi nhiễm mới; đã làm bộ ba đúng thời điểm và không phơi nhiễm mới thì chỉ HBsAg, viêm gan C mỗi thai kỳ và ngày xét nghiệm đã ghi rõ chưa?
 - [ ] Liên cầu nhóm B và dị ứng penicillin đã ghi rõ chưa?
 - [ ] Thuốc đã điều trị cho mẹ và ngày bắt đầu liệu trình đã ghi rõ chưa?
 - [ ] Điều trị và xét nghiệm bạn tình đã ghi rõ chưa?
@@ -789,17 +900,17 @@ Mẹ nguy cơ cao sắp sinh, hồ sơ chưa ghi dự phòng trẻ
 
 &emsp;Hỏi kỹ thuốc, phản ứng, thời gian, điều trị, ghi dị ứng mức độ.
 
-&emsp;**Tự chọn bước kế tiếp:** Hỏi lại được rõ mề đay xuất hiện sau penicillin, không nhớ có khó thở hay không, cấy liên cầu nhóm B chưa có kháng sinh đồ clindamycin.
+&emsp;**Tự chọn bước kế tiếp:** Hỏi lại được rõ mề đay xuất hiện sau penicillin, không nhớ có khó thở hay không, cấy liên cầu nhóm B chưa có kháng sinh đồ clindamycin và erythromycin.
 
-&emsp;A. Xếp nguy cơ thấp, kế hoạch cefazolin trong chuyển dạ.
+&emsp;A. Xếp nguy cơ thấp, kế hoạch cefazolin tĩnh mạch trong chuyển dạ.
 
-&emsp;B. Xếp nguy cơ cao vì mề đay sau penicillin theo ACOG 797, không dùng penicillin hay cefazolin, yêu cầu phòng xét nghiệm làm nhạy cảm clindamycin trên chủng phân lập ngay; trong chuyển dạ dùng clindamycin chỉ khi chủng nhạy cảm, chưa biết nhạy hoặc kháng thì vancomycin theo cân nặng và chức năng thận theo phác đồ.
+&emsp;B. Xếp nguy cơ cao vì mề đay sau penicillin là phản ứng gợi ý IgE, không dùng penicillin hay cefazolin, yêu cầu phòng xét nghiệm làm kháng sinh đồ clindamycin và erythromycin trên chủng phân lập ngay, D-test khi kháng erythromycin; trong chuyển dạ clindamycin 900 mg tĩnh mạch mỗi 8 giờ chỉ khi chủng nhạy clindamycin và nhạy erythromycin, hoặc nhạy clindamycin, kháng erythromycin và D-test âm tính; kháng clindamycin, D-test dương tính hoặc chưa biết độ nhạy cần thiết thì vancomycin 20 mg/kg tĩnh mạch mỗi 8 giờ chỉnh theo thận, tối đa 2 g mỗi liều, truyền tối thiểu 1 giờ và liều trên 1 g truyền 500 mg trong 30 phút.
 
 &emsp;C. Không dự phòng kháng sinh vì chưa rõ dị ứng.
 
 &emsp;**Lời giải: B.** Mề đay sau penicillin là dấu hiệu gợi ý qua trung gian IgE, thuộc nhóm nguy cơ cao, không hạ xuống nguy cơ thấp chỉ vì không nhớ khó thở.
 
-&emsp;Lỗi hay mắc là coi mề đay là dị ứng nhẹ, hoặc chờ tới chuyển dạ mới phát hiện chưa có kháng sinh đồ clindamycin nên mất lựa chọn clindamycin.
+&emsp;Lỗi hay mắc là coi mề đay là dị ứng nhẹ, quên kháng sinh đồ clindamycin và erythromycin cùng D-test khi kháng erythromycin, hoặc chờ tới chuyển dạ mới phát hiện chưa biết độ nhạy cần thiết nên phải dùng vancomycin.
 
 &emsp;Nếu hỏi lại cho thấy kháng sinh gây mề đay không phải penicillin hay cephalosporin, hoặc phản ứng không phải mề đay, phải phân tầng lại theo đúng thuốc và phản ứng đó trước khi chốt thuốc dự phòng.
 
@@ -839,7 +950,7 @@ Mẹ nguy cơ cao sắp sinh, hồ sơ chưa ghi dự phòng trẻ
 
 &emsp;Xử trí nhiễm trùng ối
 
-&emsp;Kháng sinh phổ rộng theo phác đồ
+&emsp;Kháng sinh phổ rộng tĩnh mạch ngay, phủ liên cầu nhóm B, theo phác đồ nhiễm trùng ối của cơ sở, không dừng ở dự phòng liên cầu nhóm B đơn thuần
 
 &emsp;Gọi hỗ trợ sản khoa sơ sinh.
 
@@ -926,7 +1037,7 @@ Mẹ nguy cơ cao sắp sinh, hồ sơ chưa ghi dự phòng trẻ
 
 ## 11. TIPS THỰC HÀNH (CLINICAL PEARLS) [THAM KHẢO]
 
-1. **Sàng lọc đầu thai kỳ Liên cầu nhóm B cuối thai kỳ Xét nghiệm lại khi nguy cơ mới.**
+1. **Sàng lọc đầu thai kỳ gồm HIV, giang mai, viêm gan B với HBsAg mỗi thai kỳ, ưu tiên quý đầu; bộ ba HBsAg, anti-HBs, anti-HBc toàn phần nếu chưa từng làm đúng thời điểm hoặc có phơi nhiễm mới; đã làm bộ ba đúng thời điểm và không phơi nhiễm mới thì chỉ HBsAg, viêm gan C mỗi thai kỳ; liên cầu nhóm B cuối thai kỳ; xét nghiệm lại khi nguy cơ mới.**
 2. **Điều trị mẹ là dự phòng cho con hiệu quả nhất.**
 3. **IgM đơn độc không kết luận nhiễm bẩm sinh.**
 4. **Kế hoạch dự phòng sơ sinh viết trong hồ sơ sinh Báo trước chuyển dạ.**
@@ -950,9 +1061,12 @@ Mẹ nguy cơ cao sắp sinh, hồ sơ chưa ghi dự phòng trẻ
 
 | Câu hỏi lâm sàng | Trả lời nhanh |
 |---|---|
-| **Sàng lọc đầu thai kỳ gồm gì?** | HIV, giang mai, viêm gan B, miễn dịch, tiêm chủng |
-| **Liên cầu nhóm B làm gì?** | Cấy cuối thai kỳ, kháng sinh dự phòng lúc chuyển dạ |
-| **Giang mai điều trị quyết định?** | Penicillin mẹ và bạn tình, theo dõi hiệu giá, đánh giá trẻ |
+| **Sàng lọc đầu thai kỳ gồm gì?** | HIV, giang mai, viêm gan B với HBsAg mỗi thai kỳ, ưu tiên quý đầu; bộ ba HBsAg, anti-HBs, anti-HBc toàn phần nếu chưa từng làm đúng thời điểm hoặc có phơi nhiễm mới; đã làm bộ ba đúng thời điểm và không phơi nhiễm mới thì chỉ HBsAg, viêm gan C mỗi thai kỳ, miễn dịch, tiêm chủng |
+| **HIV lúc chuyển dạ chưa rõ hoặc tải lượng cao?** | Xét nghiệm nhanh ngay; zidovudine tĩnh mạch khi trên 1.000, chưa biết, không tuân thủ, hoặc xét nghiệm nhanh dương tính, theo §5.6 |
+| **Viêm gan B và C chốt gì?** | B: HBsAg mỗi thai kỳ, ưu tiên quý đầu; bộ ba HBsAg, anti-HBs, anti-HBc toàn phần nếu chưa từng làm đúng thời điểm hoặc có phơi nhiễm mới; đã làm bộ ba đúng thời điểm và không phơi nhiễm mới thì chỉ HBsAg; tenofovir trên 200.000 IU/mL và trẻ dự phòng 12 giờ đầu. C RNA khẳng định, trẻ RNA 2 đến 6 tháng, liên kết điều trị mẹ sau sinh; kháng virus tác dụng trực tiếp khởi trị mới chỉ trong thử nghiệm theo SMFM 2021, đang dùng mà có thai quyết định chung, ribavirin chống chỉ định và nguy cơ tới 6 tháng sau ngừng, cho bú trừ nứt, tổn thương hoặc chảy máu núm, đồng nhiễm HIV theo tư vấn HIV |
+| **Herpes ức chế và quá mẫn aciclovir?** | Ức chế từ 36 tuần khi tiền sử herpes sinh dục hoặc đợt đầu trong thai kỳ bằng aciclovir 400 mg uống 3 lần mỗi ngày, hoặc valaciclovir 500 mg uống 2 lần mỗi ngày từ 36 tuần tới sinh nếu không quá mẫn valaciclovir hay aciclovir; quá mẫn aciclovir không tự thay valaciclovir, hội chẩn ngay |
+| **Liên cầu nhóm B làm gì?** | Cấy 36 tuần 0 ngày đến 37 tuần 6 ngày, kháng sinh dự phòng lúc chuyển dạ khi chỉ định; dị ứng nguy cơ cao: clindamycin tĩnh mạch chỉ khi chủng nhạy clindamycin và nhạy erythromycin, hoặc nhạy clindamycin, kháng erythromycin và D-test âm tính; kháng clindamycin, D-test dương tính hoặc chưa biết độ nhạy cần thiết thì vancomycin tĩnh mạch; phiếu cấy ghi yêu cầu kháng sinh đồ clindamycin và erythromycin, D-test khi kháng erythromycin |
+| **Giang mai điều trị quyết định?** | Benzathine penicillin G 2,4 triệu đơn vị tiêm bắp theo giai đoạn, không rõ thời gian thường 3 liều cách nhau 1 tuần; bạn tình tiếp xúc dưới 90 ngày điều trị dự phòng dù huyết thanh âm tính, kiêng ít nhất 7 ngày và tới khi tổn thương lành; hiệu giá điều trị lúc thai từ 24 tuần trở xuống không lặp trước 8 tuần, lặp lúc sinh, sau 24 tuần lặp lúc sinh; đánh giá trẻ |
 | **Viêm gan B trẻ cần gì?** | Vắc xin và globulin trong 12 giờ đầu, hoàn thành lịch, xét nghiệm sau |
 | **IgM dương tính kết luận gì?** | Chưa kết luận, xét nghiệm khẳng định, siêu âm, hội chẩn |
 
@@ -992,7 +1106,7 @@ Mẹ nguy cơ cao sắp sinh, hồ sơ chưa ghi dự phòng trẻ
 
 1. Thời điểm nhiễm quyết định tổn thương thai và phòng ngừa.
 2. Sàng lọc HIV, giang mai
-  - Viêm gan B đầu thai kỳ
+  - Viêm gan B với HBsAg mỗi thai kỳ, ưu tiên quý đầu; bộ ba HBsAg, anti-HBs, anti-HBc toàn phần nếu chưa từng làm đúng thời điểm hoặc có phơi nhiễm mới; đã làm bộ ba đúng thời điểm và không phơi nhiễm mới thì chỉ HBsAg, viêm gan C mỗi thai kỳ đầu thai kỳ
   - Liên cầu cuối thai kỳ.
 3. Điều trị mẹ giảm lây truyền con hiệu quả nhất.
 4. Kháng thể đơn độc không kết luận nhiễm bẩm sinh.
@@ -1015,41 +1129,67 @@ Mẹ nguy cơ cao sắp sinh, hồ sơ chưa ghi dự phòng trẻ
 
 ## 13. GIỚI HẠN BẰNG CHỨNG
 
-- Citation audit WARN: 0 WARN. Không có BLOCK.
-- Liều, ngưỡng và mốc số trong bài đối chiếu toàn văn hoặc abstract chứa đúng số ghi ở §14, evidence bundle và ledger mục dose_claims kèm locator; số không có nguồn chứa đúng số đã hạ định tính đồng bộ mọi chỗ lặp thay vì gắn nhãn tại chỗ.
-- Guideline ACOG toàn văn là quyền lợi thành viên và không lách paywall; khi ACOG chỉ có abstract, bài dùng nguồn toàn văn chính thức khác chứa đúng số hoặc hạ định tính, ghi rõ ở §14 từng mục.
+- Các nguồn trong danh sách tham khảo còn giới hạn khi đối chiếu số cụ thể và phải đọc kèm điều kiện trong thân bài: khuyến cáo khám thai của WHO trên BJOG năm 2017, xem §14 mục 6; hướng dẫn viêm gan B thai kỳ của SMFM trên American Journal of Obstetrics and Gynecology năm 2024, xem §14 mục 11; hướng dẫn viêm gan virus thai kỳ của ACOG trên Obstetrics and Gynecology năm 2023, xem §14 mục 3; hướng dẫn viêm gan C thai kỳ của SMFM trên American Journal of Obstetrics and Gynecology năm 2021, xem §14 mục 18; hướng dẫn herpes sinh dục thai kỳ của ACOG trên Obstetrics and Gynecology năm 2020, xem §14 mục 12. Các số quyết định trong bài đã đối chiếu thêm hướng dẫn CDC, Panel kháng virus chu sinh, hướng dẫn viêm gan của AASLD và IDSA, cùng nhãn thuốc chính thức ở §14.
+- Đính chính của hướng dẫn SMFM viêm gan B công bố năm 2026 chưa mở được nội dung, nên chưa biết đính chính có đổi khuyến cáo nào trong bài hay không; khi áp dụng cần kiểm tra bản đính chính và phác đồ cơ sở hiện hành.
+- Toàn văn ACOG liên cầu nhóm B, ACOG herpes, ACOG viêm gan virus và SMFM viêm gan B chưa mở; số liều và ngưỡng đối chiếu tóm tắt chứa đúng số, hướng dẫn CDC, Panel kháng virus chu sinh và nhãn thuốc chính thức, ghi rõ ở §14 từng mục.
+- RCOG không có hướng dẫn hiện hành riêng bao quát toàn bộ nhiễm trùng chu sinh được dùng làm chuẩn liều trong bài; herpes và liên cầu nhóm B theo ACOG và CDC, giang mai theo CDC, viêm gan B theo SMFM và ACOG, viêm gan C theo SMFM 2021, CDC cùng AASLD và IDSA.
+- Liều kháng virus HIV phác đồ đầy đủ, dự phòng trẻ HIV, aciclovir tĩnh mạch bệnh nặng và điều trị giang mai bẩm sinh phụ thuộc cân nặng, thận, kháng thuốc và tuổi thai nên bài chốt cổng hội chẩn thay vì ghi một liều cố định cho mọi người.
 - Kháng sinh, thuốc và ngưỡng còn phụ thuộc kháng thuốc địa phương, chức năng cơ quan, chống chỉ định từng người và phác đồ cơ sở hiện hành trước khi áp dụng.
-- Ảnh đã soi mắt từng ảnh, caption chỉ mô tả nội dung trong khung và ghi điểm dạy riêng; 1 ảnh hiệp hội/tổ chức và 2 ảnh fallback khoa học/giáo dục trên tổng 3 ảnh, URL trang gốc và file gốc từng ảnh ghi trong images/SOURCES.md; ảnh generic lặp giữa bài đã gỡ hoặc thay bằng ảnh đúng điểm dạy.
+- Ảnh trong bài chỉ minh họa điểm dạy ghi trong chú thích ảnh; ảnh tiêm chủng cho thấy tiêm cho trẻ sau sinh, không phải tiêm cho thai phụ, và không thay được lịch tiêm chủng của chương trình.
 
 ## 14. TÀI LIỆU THAM KHẢO
 
-1. **Verani JR, McGee L, Schrag SJ,  (2010)** "Prevention of perinatal group B streptococcal disease--revised guidelines from CDC, 2010." *MMWR. Recommendations and reports : Morbidity and mortality weekly report. Recommendations and reports.* PMID: 21088663. [FETCHED — chỉ abstract/metadata PubMed, chưa đọc toàn văn guideline]
+1. **Verani JR, McGee L, Schrag SJ,  (2010)** "Prevention of perinatal group B streptococcal disease--revised guidelines from CDC, 2010." *MMWR. Recommendations and reports : Morbidity and mortality weekly report. Recommendations and reports.* PMID: 21088663.
 &emsp;Tóm tắt định tính: Hướng dẫn CDC phòng bệnh liên cầu nhóm B chu sinh bằng sàng lọc và kháng sinh dự phòng trong chuyển dạ.
 
-2. **Givens M, Levison J, Rahangdale L (2021)** "Considerations and Recommendations for Pregnancy and Postpartum Care for People Living With Human Immunodeficiency Virus." *Obstetrics and gynecology.* PMID: 34259475. [FETCHED — chỉ abstract/metadata PubMed, chưa đọc toàn văn]
+2. **Givens M, Levison J, Rahangdale L (2021)** "Considerations and Recommendations for Pregnancy and Postpartum Care for People Living With Human Immunodeficiency Virus." *Obstetrics and gynecology.* PMID: 34259475.
 &emsp;Tóm tắt định tính: Khuyến cáo chăm sóc thai kỳ và sau sinh cho người sống với HIV, kháng virus, tải lượng và kế hoạch sinh.
 
-3. **American College of Obstetricians and Gynecologists (2023)** "Viral Hepatitis in Pregnancy: ACOG Clinical Practice Guideline No. 6." *Obstetrics and gynecology.* PMID: 37590986. [FETCHED — chỉ abstract/metadata PubMed, chưa đọc toàn văn]
+3. **American College of Obstetricians and Gynecologists (2023)** "Viral Hepatitis in Pregnancy: ACOG Clinical Practice Guideline No. 6." *Obstetrics and gynecology.* PMID: 37590986.
 &emsp;Tóm tắt định tính: Hướng dẫn ACOG viêm gan virus trong thai kỳ, sàng lọc, điều trị và dự phòng lây truyền cho trẻ.
 
 
-4. **Society for Maternal-Fetal Medicine, Hughes BL, Gyamfi-Bannerman C (2016)** "Diagnosis and antenatal management of congenital cytomegalovirus infection." *American journal of obstetrics and gynecology.* PMID: 26902990. [ABSTRACT VERIFIED — abstract PubMed chứa số dạy]
+4. **Society for Maternal-Fetal Medicine, Hughes BL, Gyamfi-Bannerman C (2016)** "Diagnosis and antenatal management of congenital cytomegalovirus infection." *American journal of obstetrics and gynecology.* PMID: 26902990.
 &emsp;Tóm tắt định tính: Hướng dẫn SMFM chẩn đoán và quản lý trước sinh nhiễm cytomegalovirus bẩm sinh, huyết thanh, chọc ối và siêu âm.
 
-5. **Schrag SJ, Arnold KE, Mohle-Boetani JC, Lynfield R, Zell ER, Stefonek K (2003)** "Prenatal screening for infectious diseases and opportunities for prevention." *Obstetrics and gynecology.* PMID: 14551005. [FETCHED — chỉ abstract/metadata PubMed, chưa đọc toàn văn]
+5. **Schrag SJ, Arnold KE, Mohle-Boetani JC, Lynfield R, Zell ER, Stefonek K (2003)** "Prenatal screening for infectious diseases and opportunities for prevention." *Obstetrics and gynecology.* PMID: 14551005.
 &emsp;Tóm tắt định tính: Nghiên cứu sàng lọc trước sinh bệnh nhiễm trùng và cơ hội phòng ngừa lây truyền mẹ con.
 
-6. **Tunçalp Ӧ, Pena-Rosas JP, Lawrie T, Bucagu M, Oladapo OT, Portela A (2017)** "WHO recommendations on antenatal care for a positive pregnancy experience-going beyond survival." *BJOG : an international journal of obstetrics and gynaecology.* PMID: 28190290. [FETCHED — chỉ abstract/metadata PubMed, chưa đọc toàn văn]
+6. **Tunçalp Ӧ, Pena-Rosas JP, Lawrie T, Bucagu M, Oladapo OT, Portela A (2017)** "WHO recommendations on antenatal care for a positive pregnancy experience-going beyond survival." *BJOG : an international journal of obstetrics and gynaecology.* PMID: 28190290.
 &emsp;Tóm tắt định tính: Khuyến cáo WHO chăm sóc trước sinh hướng tới trải nghiệm thai kỳ tích cực, bao quát dinh dưỡng, sàng lọc và siêu âm.
 
-7. **Workowski KA, Bachmann LH, Chan PA (2021)** "Sexually Transmitted Infections Treatment Guidelines, 2021." *MMWR. Recommendations and reports : Morbidity and mortality weekly report. Recommendations and reports.* PMID: 34292926. [TOÀN VĂN ĐÃ ĐỌC — PMC8344968]
+7. **Workowski KA, Bachmann LH, Chan PA (2021)** "Sexually Transmitted Infections Treatment Guidelines, 2021." *MMWR. Recommendations and reports : Morbidity and mortality weekly report. Recommendations and reports.* PMID: 34292926.
 &emsp;Tóm tắt định tính: Hướng dẫn CDC điều trị nhiễm trùng lây truyền qua đường tình dục, gồm giang mai và herpes sinh dục trong thai kỳ, và thuật toán giang mai bẩm sinh phân tầng trẻ theo ngày bắt đầu liệu trình thích hợp của mẹ và nguy cơ tái nhiễm.
 
-8. **Obstetrics and gynecology (2020)** "Prevention of Group B Streptococcal Early-Onset Disease in Newborns: ACOG Committee Opinion, Number 797." *Obstetrics and gynecology.* PMID: 31977795. [ABSTRACT VERIFIED — abstract PubMed chứa mốc sàng lọc và thời gian dự phòng]
+8. **American College of Obstetricians and Gynecologists (2020)** "Prevention of Group B Streptococcal Early-Onset Disease in Newborns: ACOG Committee Opinion, Number 797." *Obstetrics and gynecology.* PMID: 31977795.
 &emsp;Tóm tắt định tính: Ý kiến ủy ban ACOG về phòng bệnh liên cầu nhóm B khởi phát sớm ở trẻ sơ sinh, gồm sàng lọc cuối thai và kháng sinh dự phòng trong chuyển dạ.
 
-9. **Schillie S, Vellozzi C, Reingold A (2018)** "Prevention of Hepatitis B Virus Infection in the United States: Recommendations of the Advisory Committee on Immunization Practices." *MMWR. Recommendations and reports : Morbidity and mortality weekly report. Recommendations and reports.* PMID: 29939980. [TOÀN VĂN ĐÃ ĐỌC — PMC5837403]
+9. **Schillie S, Vellozzi C, Reingold A (2018)** "Prevention of Hepatitis B Virus Infection in the United States: Recommendations of the Advisory Committee on Immunization Practices." *MMWR. Recommendations and reports : Morbidity and mortality weekly report. Recommendations and reports.* PMID: 29939980.
 &emsp;Tóm tắt định tính: Khuyến cáo ACIP phòng viêm gan B, gồm dự phòng cho trẻ sinh từ mẹ dương tính và hoàn thành lịch tiêm.
 
-10. **Centers for Disease Control and Prevention (2024)** "Group B Streptococcus: antibiotic prophylaxis in labor (clinical tool based on CDC guideline)." CDC GBS clinical tool. [TOÀN VĂN CHÍNH THỨC ĐÃ ĐỌC — CDC GBS clinical tool]
+10. **Centers for Disease Control and Prevention (2010)** "Group B Streptococcus: antibiotic prophylaxis in labor (clinical tool based on CDC guideline)." Công cụ lâm sàng CDC dựa trên hướng dẫn CDC năm 2010, truy cập bản hiện hành tại https://www2.cdc.gov/vaccines/m/gbs3/Antibiotics.html.
 &emsp;Tóm tắt định tính: Công cụ lâm sàng CDC về kháng sinh dự phòng liên cầu nhóm B trong chuyển dạ theo dị ứng penicillin và độ nhạy cảm.
+
+11. **Society for Maternal-Fetal Medicine (SMFM); Badell ML, Prabhu M, Dionne J, Tita ATN, Silverman NS; SMFM Publications Committee (2024)** "Society for Maternal-Fetal Medicine Consult Series #69: Hepatitis B in pregnancy: updated guidelines." *American journal of obstetrics and gynecology.* PMID: 38141870.
+&emsp;Tóm tắt định tính: Hướng dẫn SMFM viêm gan B thai kỳ, sàng lọc, tenofovir khi tải lượng virus cao và dự phòng trẻ.
+
+12. **American College of Obstetricians and Gynecologists (2020)** "Management of Genital Herpes in Pregnancy: ACOG Practice Bulletin, Number 220." *Obstetrics and gynecology.* PMID: 32332414.
+&emsp;Tóm tắt định tính: Hướng dẫn ACOG herpes sinh dục thai kỳ, nguy cơ lây truyền và đường sinh.
+
+13. **Panel on Treatment of HIV During Pregnancy and Prevention of Perinatal Transmission (cập nhật 12 tháng 6 năm 2025)** "Intrapartum Care." Hướng dẫn kháng virus chu sinh Hoa Kỳ, https://clinicalinfo.hiv.gov/en/guidelines/perinatal/intrapartum-care.
+&emsp;Tóm tắt định tính: Zidovudine tĩnh mạch theo tải lượng, tuân thủ và xét nghiệm nhanh lúc chuyển dạ, đường sinh và lối ra khi không có zidovudine tĩnh mạch.
+
+14. **Nhãn thuốc Tivicay, dolutegravir (sửa tháng 8 năm 2026)** DailyMed, https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=63df5af3-b8ac-4e76-9830-2dbb340af922.
+&emsp;Tóm tắt định tính: Tách dolutegravir khỏi kháng acid, sucralfate, thuốc đệm và bổ sung sắt hay canxi theo điều kiện thức ăn.
+
+15. **Nhãn thuốc tenofovir disoproxil fumarate (sửa tháng 8 năm 2025)** DailyMed, https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bcd3120b-60f6-41d8-a512-ed4a62c836b4.
+&emsp;Tóm tắt định tính: Thận, hội chứng Fanconi và thuốc độc thận khi dùng tenofovir.
+
+16. **Nhãn thuốc Valtrex, valaciclovir (sửa tháng 11 năm 2025)** DailyMed, https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f8e0d8f8-cb73-4206-a484-88f5c4fbd719.
+&emsp;Tóm tắt định tính: Chống chỉ định quá mẫn với valaciclovir hoặc aciclovir.
+
+17. **CDC viêm gan B, viêm gan C và tiêm chủng thai kỳ; AASLD và IDSA viêm gan C thai kỳ (bản hiện hành)** https://www.cdc.gov/hepatitis-b/hcp/diagnosis-testing/index.html; https://www.cdc.gov/hepatitis-c/hcp/diagnosis-testing/index.html; https://www.hcvguidelines.org/unique-populations/pregnancy; https://www.cdc.gov/vaccines-pregnancy/hcp/vaccination-guidelines/index.html.
+&emsp;Tóm tắt định tính: HBsAg mỗi thai kỳ và bộ ba viêm gan B theo điều kiện, sàng lọc và xét nghiệm trẻ viêm gan C, điều trị sau sinh, cho bú và vắc xin sống quanh thai kỳ. Kiêng quan hệ ít nhất 7 ngày sau điều trị giang mai và tới khi tổn thương lành theo hướng dẫn chăm sóc sau điều trị của Kaiser Permanente, bản hiện hành tháng 5 năm 2026, https://healthy.kaiserpermanente.org/health-wellness/health-encyclopedia/he.Syphilis-Care-Instructions.uh3138, và Alberta Health Services, bản tháng 5 năm 2025, https://myhealth.alberta.ca/Health/aftercareinformation/pages/conditions.aspx?hwid=uh3138.
+
+18. **Society for Maternal-Fetal Medicine (SMFM); Dotters-Katz SK, Kuller JA, Hughes BL (2021)** "Society for Maternal-Fetal Medicine Consult Series #56: Hepatitis C in pregnancy-updated guidelines: Replaces Consult Number 43, November 2017." *American journal of obstetrics and gynecology.* PMID: 34116035.
+&emsp;Tóm tắt định tính: Hướng dẫn SMFM viêm gan C thai kỳ, sàng lọc mỗi thai kỳ, kháng virus tác dụng trực tiếp chỉ khởi trị trong thử nghiệm và quyết định chung khi đang dùng mà có thai, đường sinh và cho bú.
