@@ -1,6 +1,6 @@
 # OB-73 — CHỈ ĐỊNH MỔ LẤY THAI — KHI NÀO MỔ, MỔ GẤP MỨC NÀO, TƯ VẤN RA SAO
 
-**Ngày:** 2026-12-30 | **Chuyên khoa:** Sản phụ khoa | **Đối tượng:** Bác sĩ điều trị chính sắp đi làm, học viên sau đại học
+**Ngày:** 2027-01-02 | **Chuyên khoa:** Sản phụ khoa | **Đối tượng:** Bác sĩ điều trị chính sắp đi làm, học viên sau đại học
 
 ---
 
@@ -26,6 +26,7 @@
 - Tư vấn mổ theo yêu cầu của mẹ đúng quy trình, không ép, không từ chối thẳng.
 - Dùng phân loại Robson để kiểm tra chất lượng quyết định mổ của đơn vị.
 - Chuẩn bị trước mổ, bàn giao và điểm dừng gọi hỗ trợ.
+- Cho đúng kháng sinh dự phòng, oxytocin, ergometrine và acid tranexamic theo câu chuẩn ở mục 8, kèm chống chỉ định và lối ra khi bị cấm hai đường thuốc.
 
 - Nhận diện cờ nguy cơ nhau cài răng lược (PAS), mạch máu tiền đạo, herpes/HIV có điều kiện và mổ lấy thai hồi sức khi mẹ ngừng tuần hoàn.
 
@@ -94,7 +95,7 @@
 
 &emsp;Không chờ đủ xét nghiệm, không chờ người nhà đến mới chuẩn bị.
 
-&emsp;Nói chỉ định, phân loại 1 và giờ quyết định thành tiếng cho cả ê kíp nghe.
+&emsp;Nói chỉ định, phân loại 1 và giờ quyết định thành tiếng cho cả ê kíp nghe; kháng sinh và oxytocin theo câu chuẩn ở mục 8 chạy song song, không trì hoãn rạch da.
 
 &emsp;Ngoại lệ phải hỏi ngay trong phân loại 1: cổ tử cung đã mở hết và sinh âm đạo hỗ trợ có nhanh, an toàn hơn mổ không, nhất là sa dây rốn (RCOG Green-top Guideline No. 50).
 
@@ -209,6 +210,16 @@
 &emsp;Đình trệ kèm thai bị ảnh hưởng thì phân loại 2.
 
 &emsp;Chỉ khi có đe dọa trực tiếp tính mạng mới là phân loại 1.
+
+&emsp;Ca biên phải chạy đúng từng chữ như sau, thân bài, lưu đồ, ca và đáp án dùng cùng một cách gán.
+
+- Sa dây rốn kèm CTG nghi ngờ hoặc bệnh lý, hoặc nhịp chậm kéo dài không hồi phục: phân loại 1.
+- Sa dây rốn mà CTG còn bình thường: phân loại 2 theo RCOG Green-top Guideline No. 50 với theo dõi tim thai liên tục, công bố nguồn đang theo vì NICE NG192 liệt kê sa dây rốn là ví dụ phân loại 1, CTG xấu đi thì nâng phân loại 1 ngay.
+- Giảm muộn lặp lại nhưng dao động nội tại còn, không nhịp chậm kéo dài, không dấu nghi vỡ tử cung: thai đã bị ảnh hưởng, phân loại 2; dao động mất, nhịp chậm kéo dài không hồi phục hoặc nghi vỡ tử cung: phân loại 1.
+- Nhau tiền đạo ổn định hẹn kế hoạch: phân loại 4; chảy máu nhiều kèm mạch nhanh: phân loại 1; máu đã dừng và huyết động, tim thai ổn định thật sự thì bác sĩ cấp cao mới hạ xuống phân loại 2 hoặc 3.
+- Đình trệ đã xác lập mà mẹ và thai chưa bị ảnh hưởng: cân nhắc phân loại 3; thai đã bị ảnh hưởng: phân loại 2; đe dọa trực tiếp tính mạng: phân loại 1.
+- Hẹn mổ phân loại 4 mà vào chuyển dạ, mẹ và thai chưa bị ảnh hưởng: phân loại 3; kèm chảy máu hoặc tim thai bất thường thì gán lại cao hơn theo tình trạng thật.
+- Cổ tử cung mở hết, phần trình diện thấp và sinh âm đạo hỗ trợ chắc chắn nhanh, an toàn hơn mổ: sinh hỗ trợ ngay tại chỗ thay vì mổ, nhất là sa dây rốn theo RCOG Green-top Guideline No. 50.
 
 &emsp;Mỗi lần diễn tiến đổi, gán lại phân loại và ghi giờ gán lại.
 
@@ -563,6 +574,16 @@
 
 &emsp;Bằng chứng corticoid trước mổ chủ động sau 37 tuần còn bất định theo RCOG, không dùng corticoid làm lý do mổ sớm không chỉ định.
 
+### 4.5. Kháng sinh dự phòng và thuốc co hồi quanh mổ
+
+&emsp;NICE NG192 chốt thời điểm kháng sinh trước rạch da và cấm co-amoxiclav trước rạch, ACOG Practice Bulletin 199 chốt thuốc và liều cefazolin theo cân nặng, azithromycin cộng thêm ở mổ không chương trình, hai nguồn bổ nhau (xem §14, mục 1 và mục 16).
+
+&emsp;Thuốc co hồi bài này theo trục WHO năm 2025, oxytocin 10 IU cho mọi ca sinh; RCOG Green-top Guideline 52 dùng oxytocin 5 IU tĩnh mạch chậm khi mổ lấy thai và NICE hiện hành ưu tiên carbetocin sau mổ lấy thai, hai hệ đó ghi ở mục 13 để nhận diện, không cộng dồn hai hệ trong một ca.
+
+&emsp;Acid tranexamic chỉ điều trị băng huyết đã chẩn đoán trong 3 giờ sau sinh, không dự phòng thường quy khi mổ lấy thai theo WHO năm 2025, dù RCOG Green-top Guideline 52 từng cân nhắc dự phòng ở người nguy cơ cao.
+
+&emsp;Dạy thế nào: kháng sinh và oxytocin theo đúng câu chuẩn ở mục 8, chống chỉ định đọc trước liều, bị cấm thuốc đầu tay thì đi lối ra ở mục 8, không tự ghép liều hai hệ.
+
 ## 5. ĐIỀU TRỊ, QUẢN LÝ VÀ THEO DÕI [CỐT LÕI]
 
 ### 5.1. Quyết định và gọi ê kíp, cầm tay từng phút
@@ -687,7 +708,13 @@
 
 ### 5.5. Chuẩn bị trước mổ và bàn giao
 
-&emsp;Kiểm tra danh tính, đồng thuận, dị ứng, nhịn ăn, nhóm máu, đường truyền, kháng sinh và dự phòng huyết khối theo phác đồ cơ sở, bàn giao chỉ định, phân loại, giờ quyết định, tim thai, máu dự trù, kế hoạch sơ sinh, sau mổ ghi đường rạch tử cung cho OB-49.
+&emsp;Kiểm tra danh tính, đồng thuận, dị ứng, nhịn ăn, nhóm máu, đường truyền, dự phòng huyết khối theo nguy cơ, bàn giao chỉ định, phân loại, giờ quyết định, tim thai, máu dự trù, kế hoạch sơ sinh, sau mổ ghi đường rạch tử cung cho OB-49.
+
+&emsp;**Câu chuẩn kháng sinh:** Kháng sinh dự phòng mổ lấy thai: cefazolin 2 g tĩnh mạch trong 60 phút trước rạch da, từ 120 kg trở lên 3 g theo phác đồ cơ sở; mổ không chương trình cân nhắc thêm azithromycin 500 mg tĩnh mạch truyền trong 1 giờ, bắt đầu trước rạch khi khả thi, không trì hoãn mổ phân loại 1 để truyền đủ; không dùng co-amoxiclav trước rạch; dị ứng beta-lactam nặng thì clindamycin 900 mg tĩnh mạch truyền ít nhất 30 phút cộng gentamicin 5 mg/kg tĩnh mạch 1 liều theo cân nặng hiệu chỉnh khi béo phì, bắt đầu trong 60 phút trước rạch khi khả thi; nhắc cefazolin cùng liều theo cân khi đủ 4 giờ từ lúc bắt đầu liều đầu hoặc mất máu trên 1.500 mL (xem §14, mục 1 và mục 16).
+
+&emsp;**Câu chuẩn oxytocin dự phòng:** Oxytocin dự phòng băng huyết sau lấy thai: 10 IU pha loãng tiêm tĩnh mạch chậm trong 1 đến 2 phút ngay sau lấy thai khi đã có đường truyền, hoặc 10 IU tiêm bắp khi chưa có đường truyền, không tiêm tĩnh mạch nhanh; quá mẫn oxytocin thật thì không cho oxytocin và tránh cả carbetocin (xem §14, mục 18).
+
+&emsp;Đã dùng kháng sinh phổ rộng điều trị viêm màng ối thì không thêm liều dự phòng trùng, tiếp tục phác đồ điều trị đang dùng.
 
 &emsp;Bàn giao cầm tay đọc theo đúng thứ tự sau để không sót.
 
@@ -770,6 +797,8 @@
 → Có: phân loại 3, mổ sớm theo ưu tiên lâm sàng
 → Không: mổ chủ động phân loại 4, thường từ 39 tuần nếu không chỉ định sinh sớm; nhau tiền đạo quanh 36+0–37+6 tuần (ACOG 831, SMFM 44); nghi PAS ổn định 34+0–35+6 tuần
 → Mọi nhánh: ghi chỉ định, phân loại, giờ quyết định, tư vấn, đồng thuận
+→ Trước rạch: kháng sinh dự phòng theo câu chuẩn ở mục 8, không trì hoãn mổ phân loại 1
+→ Sau lấy thai: oxytocin dự phòng theo câu chuẩn ở mục 8; băng huyết thì acid tranexamic điều trị theo câu chuẩn ở mục 8, không dự phòng
 → Chưa mổ: ghi mốc đánh giá lại và dấu hiệu đổi quyết định
 ```
 
@@ -829,9 +858,9 @@
 
 ## 8. BẢNG THUỐC, LIỀU, MỐC VÀ ĐIỂM DỪNG
 
-&emsp;Bài quyết định mổ không kê liều thuốc, thuốc và liều theo phác đồ cơ sở, gây mê và bệnh kèm.
+&emsp;Mốc phân loại giữ ở đầu mục này, thuốc quanh mổ theo câu chuẩn ngay dưới, chống chỉ định đọc trước liều.
 
-&emsp;Bảng dưới chỉ giữ mốc số đã đối chiếu guideline, ghi nguồn tại chỗ.
+&emsp;Một thuốc một câu chuẩn: thân bài, bảng, lưu đồ, ca, đáp án chép đúng câu đó hoặc ghi xem mục 8, không viết lại bản rút gọn lệch điều kiện.
 
 - **Phân loại 1:** đe dọa trực tiếp tính mạng mẹ hoặc thai, sinh càng sớm càng tốt, đa số trong 30 phút từ quyết định, nguồn NICE NG192.
   - *Điểm dừng:* không chờ xét nghiệm, gọi bác sĩ cấp cao, gây mê, sơ sinh ngay.
@@ -844,7 +873,31 @@
 - **Ngôi mông:** NICE NG192 §1.2.2 mời xoay thai ngoài cho thai đơn ngôi mông không biến chứng từ sau 36+0 tuần, không tách con so và con rạ; RCOG Green-top Guideline No. 20a thường mời từ 37+0 tuần, riêng con so có thể từ 36+0 tuần (xem §14, mục 6) — hai nguồn khác mốc, phải ghi rõ đang theo nguồn nào và phác đồ cơ sở, không gán chung hai nguồn cho một mốc, chi tiết OB-48.
   - *Điểm dừng:* vỡ ối, chảy máu, suy thai thì không xoay, phân loại lại.
 
-### 8.1. Checklist an toàn trước khi quyết định mổ
+### 8.1. Thuốc quanh mổ — chống chỉ định trước, liều sau
+
+&emsp;Chống chỉ định kháng sinh: cefazolin cấm khi tiền sử quá mẫn tức thì như phản vệ hoặc phản ứng da nặng với cefazolin, cephalosporin, penicillin hoặc beta-lactam khác, độ thanh thải creatinin dưới 55 mL/phút phải hội chẩn dược chốt liều và nhắc liều, probenecid không phối hợp; azithromycin cấm khi quá mẫn macrolide hoặc tiền sử vàng da ứ mật, suy gan sau azithromycin, thận trọng kéo dài QT, xoắn đỉnh và warfarin; clindamycin cấm khi quá mẫn clindamycin hoặc lincomycin, cảnh báo tiêu chảy do Clostridioides difficile và tăng tác dụng thuốc giãn cơ; gentamicin cấm khi quá mẫn gentamicin hoặc phản ứng độc nặng với aminoglycoside khác, tránh vancomycin ngoài chỉ định mang MRSA, cisplatin, polymyxin và furosemide vì độc thận và độc tai, thận trọng nhược cơ và thuốc giãn cơ, suy thận hoặc thiểu niệu thì hội chẩn dược và gây mê, không tự giữ nguyên liều.
+
+&emsp;Kháng sinh dự phòng mổ lấy thai: cefazolin 2 g tĩnh mạch trong 60 phút trước rạch da, từ 120 kg trở lên 3 g theo phác đồ cơ sở; mổ không chương trình cân nhắc thêm azithromycin 500 mg tĩnh mạch truyền trong 1 giờ, bắt đầu trước rạch khi khả thi, không trì hoãn mổ phân loại 1 để truyền đủ; không dùng co-amoxiclav trước rạch; dị ứng beta-lactam nặng thì clindamycin 900 mg tĩnh mạch truyền ít nhất 30 phút cộng gentamicin 5 mg/kg tĩnh mạch 1 liều theo cân nặng hiệu chỉnh khi béo phì, bắt đầu trong 60 phút trước rạch khi khả thi; nhắc cefazolin cùng liều theo cân khi đủ 4 giờ từ lúc bắt đầu liều đầu hoặc mất máu trên 1.500 mL (xem §14, mục 1 và mục 16).
+
+&emsp;Cấm cả beta-lactam và clindamycin, hoặc cấm thêm gentamicin, thì hội chẩn nhiễm trùng và dược chọn lối khác, không tự ghép vancomycin thường quy khi không biết mang MRSA; đã biết mang MRSA thì cân nhắc thêm vancomycin vào phác đồ chuẩn đang dùng theo phác đồ cơ sở, không thay phác đồ chuẩn.
+
+&emsp;Oxytocin dự phòng băng huyết sau lấy thai: 10 IU pha loãng tiêm tĩnh mạch chậm trong 1 đến 2 phút ngay sau lấy thai khi đã có đường truyền, hoặc 10 IU tiêm bắp khi chưa có đường truyền, không tiêm tĩnh mạch nhanh; quá mẫn oxytocin thật thì không cho oxytocin và tránh cả carbetocin (xem §14, mục 18).
+
+&emsp;Đờ tử cung còn chảy sau sổ rau: oxytocin khởi đầu 10 IU pha loãng tiêm tĩnh mạch chậm trong 1 đến 2 phút, hoặc pha trong thể tích dịch nhỏ truyền trong 5 đến 10 phút, rồi truyền duy trì 10 đến 20 IU trong 4 giờ, trần tổng 60 IU trong 24 giờ và không quá 3 L dịch chứa oxytocin, kèm xoa tử cung, đo máu mất khách quan và cầm máu song song.
+
+&emsp;Ergometrine chỉ sau khi rau đã sổ và không nghi sót rau, cấm khi tăng huyết áp ở bất kỳ mức nào hoặc chưa loại trừ được tăng huyết áp, tiền sản giật hoặc sản giật, bệnh tim nặng hoặc bệnh mạch vành, bệnh mạch tắc nghẽn, suy gan hoặc suy thận nặng, nhiễm trùng huyết, quá mẫn ergot, thai còn trong tử cung, rau chưa sổ hoặc nghi sót rau, và không dùng cùng thuốc ức chế CYP3A4 mạnh hoặc vừa, thuốc co mạch hoặc triptan; khi không bị cấm, ergometrine 200 microgram tiêm bắp, lặp 200 microgram tiêm bắp sau 15 phút nếu còn đờ hoặc còn chảy, sau đó mỗi 4 giờ tính từ liều gần nhất khi còn chỉ định, tối đa 5 liều, tổng ergot 1 mg trong 24 giờ, không tiêm tĩnh mạch thường quy (xem §14, mục 17 và mục 18).
+
+&emsp;Carboprost tránh khi hen, bệnh tim, phổi, thận hoặc gan đang hoạt động, viêm tiểu khung cấp hoặc quá mẫn prostaglandin; cấm cả ergometrine và carboprost, ví dụ tăng huyết áp kèm hen, thì lối ra là oxytocin theo câu chuẩn ở mục 8 cộng misoprostol 800 microgram ngậm dưới lưỡi 1 liều sau sổ rau khi không quá mẫn prostaglandin, cộng acid tranexamic đủ điều kiện, bóng chèn, truyền máu và cầm máu phẫu thuật sớm, không chờ thuốc đủ vòng.
+
+&emsp;Quá mẫn oxytocin thật kèm tăng huyết áp thì ergometrine cũng bị cấm, lối ra là misoprostol 800 microgram ngậm dưới lưỡi sau sổ rau khi không quá mẫn prostaglandin, carboprost chỉ sau sổ rau và khi không hen, acid tranexamic đủ điều kiện và cầm máu phẫu thuật sớm.
+
+&emsp;Acid tranexamic chỉ điều trị băng huyết đã chẩn đoán, không dự phòng thường quy khi mổ lấy thai, không khởi đầu liều một sau 3 giờ kể từ lúc sinh.
+
+- **Câu chuẩn acid tranexamic (mục 8):** Acid tranexamic 1 g tĩnh mạch truyền trong 10 phút, trong 3 giờ sau sinh, chỉ khi creatinin dưới 120 µmol/L và không có đông máu nội mạch lan tỏa (DIC), liều hai 1 g chỉ tự động khi creatinin dưới 120 µmol/L và không DIC nếu chảy tiếp sau 30 phút hoặc tái phát trong 24 giờ sau liều đầu; DIC giữ cả liều đầu, chỉ cho khi tiêu sợi huyết chiếm ưu thế kèm chảy máu nặng cấp và có xét nghiệm cùng chuyên môn huyết học, hội chẩn huyết học và gây mê song song, liều đơn; creatinin 120–249 µmol/L cho 10 mg/kg tĩnh mạch truyền trong 10 phút, trần 1 g, hội chẩn song song không chờ mới cho liều, không liều hai tự động; creatinin từ 250 µmol/L trở lên, đang lọc máu, thiểu niệu hoặc vô niệu kéo dài, hoặc creatinin tăng nhanh thì không tự cho, hội chẩn ngay, nếu cho thì liều đơn 10 mg/kg, trần 1 g khi creatinin 250–500 µmol/L hoặc 5 mg/kg, trần 1 g khi creatinin trên 500 µmol/L, không liều hai tự động; cấm khi đã biết biến cố thuyên tắc trong thai kỳ, tiền sử co giật, chảy máu dưới nhện, đông máu nội mạch đang hoạt động không có tiêu sợi huyết chiếm ưu thế, hoặc quá mẫn với acid tranexamic; tránh dùng đồng thời yếu tố IX hoặc phức hợp prothrombin; tuyệt đối không tiêm khoang dưới nhện hoặc ngoài màng cứng (xem §14, mục 18 và mục 20).
+
+&emsp;Ca biên creatinin: đúng 120 µmol/L thì không cho 1 g cố định, cho 10 mg/kg trần 1 g và không liều hai tự động; đúng 250 µmol/L thì không tự cho, hội chẩn ngay; đúng 3 giờ sau sinh là mốc cuối cửa sổ, quá 3 giờ không khởi đầu liều một.
+
+### 8.2. Checklist an toàn trước khi quyết định mổ
 
 - [ ] Chỉ định ghi cụ thể, không ghi chung chung.
 - [ ] Phân loại khẩn 1 đến 4 và giờ quyết định đã ghi.
@@ -1036,6 +1089,31 @@
 &emsp;Điều phải thuộc là câu hỏi phân biệt của từng ca, không phải chữ cái đáp án.
 
 
+### Case 4: Cấm hai đường thuốc co hồi, creatinin ở tầng giữa
+
+&emsp;Sản phụ mổ phân loại 2 vì đình trệ đã xác lập kèm thai bị ảnh hưởng, huyết áp 165/110 mmHg, hen phế quản, sau sổ rau tử cung đờ còn chảy máu, creatinin 180 µmol/L, không đông máu nội mạch lan tỏa, sinh trong vòng 1 giờ qua.
+
+**Bước 1, hỏi và khám:** Đo máu mất khách quan, xoa tử cung, kiểm tra sót rau và rách, gọi hỗ trợ và máu, rà chống chỉ định từng thuốc trước liều.
+
+**Bước 2, tự chọn bước kế tiếp trong ca cấm hai đường:** Chọn 1 phương án.
+
+- A. Ergometrine 200 microgram tiêm bắp vì đờ tử cung còn chảy.
+- B. Carboprost bắp vì ergometrine bị cấm.
+- C. Oxytocin theo câu chuẩn ở mục 8 cộng misoprostol 800 microgram ngậm dưới lưỡi, acid tranexamic 10 mg/kg tĩnh mạch truyền trong 10 phút trần 1 g, bóng chèn, truyền máu và cầm máu phẫu thuật sớm song song.
+- D. Acid tranexamic 1 g cố định tĩnh mạch vì đang trong 3 giờ sau sinh.
+
+&emsp;**Lời giải ca 4:** C đúng, vì tăng huyết áp ở bất kỳ mức nào cấm ergometrine, hen tránh carboprost, creatinin 180 µmol/L thuộc tầng 120–249 µmol/L nên acid tranexamic là 10 mg/kg trần 1 g, hội chẩn song song, không liều hai tự động, không phải 1 g cố định.
+
+&emsp;**Câu chuẩn ergometrine:** Ergometrine chỉ sau khi rau đã sổ và không nghi sót rau, cấm khi tăng huyết áp ở bất kỳ mức nào hoặc chưa loại trừ được tăng huyết áp, tiền sản giật hoặc sản giật, bệnh tim nặng hoặc bệnh mạch vành, bệnh mạch tắc nghẽn, suy gan hoặc suy thận nặng, nhiễm trùng huyết, quá mẫn ergot, thai còn trong tử cung, rau chưa sổ hoặc nghi sót rau, và không dùng cùng thuốc ức chế CYP3A4 mạnh hoặc vừa, thuốc co mạch hoặc triptan; khi không bị cấm, ergometrine 200 microgram tiêm bắp, lặp 200 microgram tiêm bắp sau 15 phút nếu còn đờ hoặc còn chảy, sau đó mỗi 4 giờ tính từ liều gần nhất khi còn chỉ định, tối đa 5 liều, tổng ergot 1 mg trong 24 giờ, không tiêm tĩnh mạch thường quy (xem §14, mục 17 và mục 18).
+
+&emsp;**Câu chuẩn lối ra cấm hai đường:** Carboprost tránh khi hen, bệnh tim, phổi, thận hoặc gan đang hoạt động, viêm tiểu khung cấp hoặc quá mẫn prostaglandin; cấm cả ergometrine và carboprost, ví dụ tăng huyết áp kèm hen, thì lối ra là oxytocin theo câu chuẩn ở mục 8 cộng misoprostol 800 microgram ngậm dưới lưỡi 1 liều sau sổ rau khi không quá mẫn prostaglandin, cộng acid tranexamic đủ điều kiện, bóng chèn, truyền máu và cầm máu phẫu thuật sớm, không chờ thuốc đủ vòng.
+
+- **Câu chuẩn acid tranexamic (ca 4):** Acid tranexamic 1 g tĩnh mạch truyền trong 10 phút, trong 3 giờ sau sinh, chỉ khi creatinin dưới 120 µmol/L và không có đông máu nội mạch lan tỏa (DIC), liều hai 1 g chỉ tự động khi creatinin dưới 120 µmol/L và không DIC nếu chảy tiếp sau 30 phút hoặc tái phát trong 24 giờ sau liều đầu; DIC giữ cả liều đầu, chỉ cho khi tiêu sợi huyết chiếm ưu thế kèm chảy máu nặng cấp và có xét nghiệm cùng chuyên môn huyết học, hội chẩn huyết học và gây mê song song, liều đơn; creatinin 120–249 µmol/L cho 10 mg/kg tĩnh mạch truyền trong 10 phút, trần 1 g, hội chẩn song song không chờ mới cho liều, không liều hai tự động; creatinin từ 250 µmol/L trở lên, đang lọc máu, thiểu niệu hoặc vô niệu kéo dài, hoặc creatinin tăng nhanh thì không tự cho, hội chẩn ngay, nếu cho thì liều đơn 10 mg/kg, trần 1 g khi creatinin 250–500 µmol/L hoặc 5 mg/kg, trần 1 g khi creatinin trên 500 µmol/L, không liều hai tự động; cấm khi đã biết biến cố thuyên tắc trong thai kỳ, tiền sử co giật, chảy máu dưới nhện, đông máu nội mạch đang hoạt động không có tiêu sợi huyết chiếm ưu thế, hoặc quá mẫn với acid tranexamic; tránh dùng đồng thời yếu tố IX hoặc phức hợp prothrombin; tuyệt đối không tiêm khoang dưới nhện hoặc ngoài màng cứng (xem §14, mục 18 và mục 20).
+
+&emsp;Lỗi hay mắc ở ca này: chọn thuốc co hồi theo thói quen mà không rà chống chỉ định, hoặc cho acid tranexamic 1 g cố định chỉ vì còn trong cửa 3 giờ mà không đọc creatinin và DIC.
+
+&emsp;Đánh giá lại liên tục máu mất, trương lực tử cung, huyết áp và nhịp thở, thuốc không kiểm soát thì cầm máu phẫu thuật sớm, không chờ thuốc đủ vòng.
+
 ## 11. TIPS THỰC HÀNH (CLINICAL PEARLS) [THAM KHẢO]
 
 - Nói đủ 3 dữ kiện trong 1 câu khi gọi ê kíp: chỉ định cụ thể, phân loại khẩn 1 đến 4, giờ quyết định.
@@ -1046,6 +1124,8 @@
 - Tăng mạch trên siêu âm không tự nó là nhau cài răng lược, nhưng cũng không cần đủ bộ nhau tiền đạo, sẹo và dấu siêu âm mới được nghi PAS: đánh giá nguy cơ lâm sàng, nguy cơ cao thì siêu âm chuyên sâu và chuyển trung tâm đủ máu và phẫu thuật viên, siêu âm âm tính không loại được PAS.
 - Yêu cầu của mẹ ghi đúng là yêu cầu của mẹ sau tư vấn, không bịa chỉ định y khoa để hồ sơ đẹp.
 - Chưa mổ thì ghi mốc đánh giá lại và dấu hiệu đổi quyết định, đã mổ thì ghi đường rạch tử cung cho thai sau.
+- Kháng sinh trước rạch, oxytocin sau lấy thai, ergometrine cấm tăng huyết áp mọi mức, acid tranexamic chỉ điều trị theo creatinin và DIC: chép đúng câu chuẩn ở mục 8, không rút gọn lệch điều kiện.
+- Cấm cả ergometrine và carboprost thì đi lối ra ở mục 8 ngay, không chờ thuốc cấm.
 
 - Đọc phân loại khẩn từ phân loại 1 xuống, dừng ở dòng đầu tiên trả lời có.
 - Ca hẹn mổ kế hoạch mà diễn tiến đổi thì gán lại phân loại, đừng neo vào lịch cũ.
@@ -1094,6 +1174,7 @@
 - Mẹ từ chối mổ: mời cấp cao tư vấn lại, ghi hồ sơ, tiếp tục chăm sóc.
 - Mẹ yêu cầu mổ: tư vấn cân bằng, mời hỗ trợ, ủng hộ sau tư vấn đủ, hẹn từ 39 tuần.
 - Sau mổ: ghi đường rạch tử cung cho quyết định VBAC lần thai sau.
+- Thuốc quanh mổ: kháng sinh, oxytocin, ergometrine, acid tranexamic theo câu chuẩn ở mục 8.
 
 
 ## 12. TÓM TẮT — 10 ĐIỂM CẦN NHỚ [CỐT LÕI]
@@ -1107,7 +1188,7 @@
 7. Yêu cầu của mẹ: tìm lý do, tư vấn cân bằng, mời hỗ trợ, rồi ủng hộ lựa chọn.
 8. Không bịa chỉ định y khoa cho mổ theo yêu cầu.
 9. Robson kiểm tra chất lượng đơn vị, không quyết định từng ca.
-10. Chưa mổ phải có mốc đánh giá lại, sau mổ phải ghi đường rạch tử cung.
+10. Chưa mổ phải có mốc đánh giá lại, sau mổ phải ghi đường rạch tử cung; thuốc quanh mổ theo câu chuẩn ở mục 8, ergometrine cấm tăng huyết áp mọi mức, acid tranexamic chỉ điều trị theo creatinin và DIC.
 
 ### 🛑 DỪNG 1 PHÚT — TỰ KIỂM TRA
 
@@ -1117,38 +1198,30 @@
 
 ## 13. GIỚI HẠN BẰNG CHỨNG
 
-- Bài dùng NICE NG192 làm trục phân loại khẩn, thời điểm mổ chủ động và yêu cầu của mẹ, đối chiếu bản khuyến cáo chính thức khi viết.
-- ACOG và SMFM dùng ở mức nguyên tắc giảm mổ lần đầu và tư vấn yêu cầu của mẹ, không chép liều thuốc, thuốc theo phác đồ cơ sở.
+- Bài dùng NICE NG192 làm trục phân loại khẩn, thời điểm mổ chủ động, yêu cầu của mẹ và thời điểm kháng sinh trước rạch da; thuốc và liều kháng sinh theo ACOG Practice Bulletin 199, hai nguồn bổ nhau.
+- Thuốc co hồi theo trục WHO năm 2025, oxytocin 10 IU; RCOG Green-top Guideline 52 dùng oxytocin 5 IU tĩnh mạch chậm khi mổ lấy thai và NICE hiện hành ưu tiên carbetocin sau mổ lấy thai, bài ghi hai hệ này để nhận diện, không cộng dồn hai hệ trong một ca.
+- Ergometrine bài chốt 200 microgram tiêm bắp và cấm tăng huyết áp ở bất kỳ mức nào hoặc chưa loại trừ được, chặt hơn nhãn chỉ ghi tăng huyết áp nặng; ergometrine 500 microgram của hệ RCOG và methylergonovine 0,2 mg mỗi 2 đến 4 giờ của ACOG là liều, hoạt chất khác, không tự quy đổi và không cộng dồn lịch lặp.
+- Acid tranexamic chỉ điều trị băng huyết trong 3 giờ sau sinh theo WHO năm 2025, không dự phòng thường quy khi mổ lấy thai dù RCOG Green-top Guideline 52 từng cân nhắc dự phòng ở người nguy cơ cao; tầng liều theo creatinin là chốt vận hành của bài bắc cầu từ nhãn thuốc, không phải nguyên văn WHO.
+- Cefazolin 3 g từ 120 kg trở lên theo phác đồ cơ sở, lợi ích chưa xác lập chắc theo ACOG Practice Bulletin 199; nhắc liều 4 giờ hoặc mất máu trên 1.500 mL theo nguyên tắc phẫu thuật chung, không phải nguyên văn ACOG.
+- Mốc 30 phút và 75 phút là mốc đa số tình huống của NICE NG192, không phải cam kết mọi ca; mốc 39 tuần là mặc định mổ chủ động không chỉ định sinh sớm.
+- Mốc xoay thai ngoài tách nguồn tại chỗ: NICE NG192 từ sau 36+0 tuần cho thai đơn ngôi mông không biến chứng, không tách con so và con rạ; RCOG Green-top Guideline No. 20a thường từ 37+0 tuần, con so có thể từ 36+0 tuần.
 - Robson là công cụ kiểm tra chất lượng của WHO, không phải ngưỡng quyết định mổ cho từng người.
-- Ngưỡng tuổi thai và thời gian trong bài ghi nguồn tại chỗ, ca cụ thể còn phụ thuộc bệnh mẹ, thai và điều kiện cơ sở.
-- Ảnh đã soi mắt từng ảnh, caption ghi điểm dạy và nguồn, URL trang gốc và file gốc ghi trong images/SOURCES.md.
-- Citation audit chạy lại 01/01/2027 với evidence bundle cập nhật: 10 lượt, 0 WARN, 0 BLOCK.
-- Nguồn 2014 đã bị thay thế bởi ACOG Clinical Practice Guideline No. 8 năm 2024, bài không trích bản 2014 như hiện hành.
-- Citation thứ hai, RCOG Green-top Guideline No. 74 ở mục 14.4: verdict OK, tier 1.
-- Citation thứ ba, ACOG Clinical Practice Guideline No. 8 ở mục 14.5: verdict OK, tier 1.
-- Citation thứ tư, RCOG Green-top Guideline No. 20a ở mục 14.6: verdict OK, tier 1.
-- Bundle lưu cạnh bài kèm thư mục raw chứa bản ghi gốc của nhà cung cấp.
-- Metadata và trạng thái rút bài, sửa bài phải làm tươi lại khi quá hạn theo quy tắc bundle.
-- depth_check profile disease chạy 2026-12-30: PASS, chi tiết số dòng và số từ ở báo cáo bàn giao.
-- Bài không kê liều thuốc, mọi mốc số đều ghi nguồn guideline tại chỗ.
-- Mốc 30 phút và 75 phút là mốc đa số tình huống của NICE NG192, không phải cam kết mọi ca.
-- Mốc 39 tuần là mốc mặc định mổ chủ động không chỉ định sinh sớm theo NICE NG192.
-- Mốc xoay thai ngoài tách nguồn tại chỗ: NICE NG192 §1.2.2 từ sau 36+0 tuần cho thai đơn ngôi mông không biến chứng, không tách con so và con rạ; RCOG Green-top Guideline No. 20a thường từ 37+0 tuần, con so có thể từ 36+0 tuần.
-- Nguồn PAS và sa dây rốn ghi định danh tại §14; SMFM Consult No. 37 và No. 44 chưa có PMID trong bundle nên chỉ dùng làm nguồn guideline tại chỗ.
-- Ca cụ thể vẫn phải đối chiếu bệnh mẹ, tình trạng thai và năng lực cơ sở trước quyết định cuối.
+- Ảnh giữ nguyên 4 ảnh cũ, chú thích ghi nội dung, điểm dạy và nguồn; ảnh nhau ở mục 2.1 không minh họa nhau tiền đạo điển hình và đã cảnh báo ngay trước ảnh.
+- Một cảnh báo đối chiếu còn lại: nguồn RCOG Green-top Guideline No. 52 ở mục 17 không có tóm tắt để đối chiếu tự động, số liều của hệ đó đã đối chiếu toàn văn guideline và chỉ ghi để nhận diện lệch hệ, trục dạy là WHO năm 2025 ở mục 18.
+- Ca cụ thể vẫn phải đối chiếu bệnh mẹ, tình trạng thai, chức năng thận, dị ứng, tương tác thuốc và năng lực cơ sở trước quyết định cuối.
 
 ## 14. TÀI LIỆU THAM KHẢO
 
-1. **National Institute for Health and Care Excellence** "Caesarean birth." NICE guideline NG192. [TOÀN VĂN KHUYẾN CÁO CHÍNH THỨC ĐÃ ĐỌC]
+1. **National Institute for Health and Care Excellence** "Caesarean birth." NICE guideline NG192.
 &emsp;Tóm tắt định tính: Hướng dẫn về lập kế hoạch cách sinh, mổ chủ động, phân loại mức khẩn, thời điểm mổ, yêu cầu của mẹ và chăm sóc sau mổ.
 
-2. **American College of Obstetricians and Gynecologists (2024)** "First and Second Stage Labor Management: ACOG Clinical Practice Guideline No. 8." *Obstetrics and Gynecology.* PMID: 38096556. [FETCHED — metadata và abstract]
+2. **American College of Obstetricians and Gynecologists (2024)** "First and Second Stage Labor Management: ACOG Clinical Practice Guideline No. 8." *Obstetrics and Gynecology.* PMID: 38096556.
 &emsp;Tóm tắt định tính: Guideline thay thế đồng thuận phòng tránh mổ lần đầu năm 2014, định nghĩa đình trệ chuyển dạ chặt chẽ.
 
-3. **World Health Organization (2017)** "Robson Classification: Implementation Manual." WHO. [TÀI LIỆU CHÍNH THỨC WHO]
+3. **World Health Organization (2017)** "Robson Classification: Implementation Manual." WHO.
 &emsp;Tóm tắt định tính: Sổ tay triển khai phân loại Robson để đánh giá, theo dõi và so sánh tỉ lệ mổ giữa các cơ sở.
 
-4. **Stock SJ, Thomson AJ, Papworth S, Royal College of Obstetricians and Gynaecologists (2022)** "Antenatal corticosteroids to reduce neonatal morbidity and mortality." RCOG Green-top Guideline No. 74, *BJOG.* PMID: 35172391. [INFOGRAPHIC RCOG ĐÃ ĐỌC]
+4. **Stock SJ, Thomson AJ, Papworth S, Royal College of Obstetricians and Gynaecologists (2022)** "Antenatal corticosteroids to reduce neonatal morbidity and mortality." RCOG Green-top Guideline No. 74, *BJOG.* PMID: 35172391.
 &emsp;Tóm tắt định tính: Hướng dẫn corticoid trước sinh, gồm bất định bằng chứng trước mổ chủ động đủ tháng và nguy cơ hô hấp sơ sinh.
 
 5. **Society for Maternal-Fetal Medicine (2018)** "Consult Series No. 44: Placenta previa." *American Journal of Obstetrics and Gynecology.*
@@ -1157,7 +1230,7 @@
 5b. **Society for Maternal-Fetal Medicine (2015)** "Consult Series No. 37: Diagnosis and management of vasa previa." *American Journal of Obstetrics and Gynecology.*
 &emsp;Tóm tắt định tính: Mổ chủ động trước vỡ ối cho mạch máu tiền đạo.
 
-6. **Royal College of Obstetricians and Gynaecologists (2017)** "External cephalic version and reducing the incidence of term breech presentation." RCOG Green-top Guideline No. 20a, *BJOG.* PMID: 28299867. [TOÀN VĂN ĐÃ ĐỌC Ở OB-48]
+6. **Royal College of Obstetricians and Gynaecologists (2017)** "External cephalic version and reducing the incidence of term breech presentation." RCOG Green-top Guideline No. 20a, *BJOG.* PMID: 28299867.
 &emsp;Tóm tắt định tính: Hướng dẫn xoay thai ngoài cho ngôi mông đủ tháng, gồm thời điểm mời xoay thường muộn hơn mốc của NICE NG192 và khả năng mời sớm hơn ở con so, chống chỉ định và chuẩn bị xử trí biến chứng.
 
 7. **American College of Obstetricians and Gynecologists, Society for Maternal-Fetal Medicine** "Placenta Accreta Spectrum." Obstetric Care Consensus No. 7 (2018, tái khẳng định sau đó).
@@ -1186,5 +1259,20 @@
 
 15. **American College of Obstetricians and Gynecologists (2025)** "Intrapartum Fetal Heart Rate Monitoring: Clinical Practice Guideline No. 10." PMID: 40966736.
 &emsp;Tóm tắt định tính: Hồi sức trong tử cung gồm giảm hoặc ngừng thuốc tăng co trước quyết định mổ ở tim thai nhóm trung gian.
+
+16. **American College of Obstetricians and Gynecologists (2018)** "Use of Prophylactic Antibiotics in Labor and Delivery: Practice Bulletin No. 199." *Obstetrics and Gynecology.* PMID: 30134425.
+&emsp;Tóm tắt định tính: Kháng sinh dự phòng mổ lấy thai theo cân nặng, thời điểm trước rạch, azithromycin cộng thêm ở mổ không chương trình và lối dị ứng beta-lactam nặng.
+
+17. **Royal College of Obstetricians and Gynaecologists (2017)** "Prevention and Management of Postpartum Haemorrhage: Green-top Guideline No. 52." *BJOG.* PMID: 27981719.
+&emsp;Tóm tắt định tính: Oxytocin khi mổ lấy thai theo hệ RCOG, ergometrine cấm khi tăng huyết áp, carboprost tránh khi hen và cân nhắc acid tranexamic dự phòng ở người nguy cơ cao theo hệ cũ.
+
+18. **World Health Organization, FIGO, ICM (2025)** "Consolidated guidelines for the prevention, diagnosis and treatment of postpartum haemorrhage." WHO.
+&emsp;Tóm tắt định tính: Oxytocin là thuốc co hồi dự phòng được chọn cho mọi ca sinh, acid tranexamic chỉ điều trị băng huyết trong cửa sổ sớm sau sinh, không dự phòng khi mổ lấy thai.
+
+19. **American College of Obstetricians and Gynecologists (2017)** "Postpartum Hemorrhage: Practice Bulletin No. 183." *Obstetrics and Gynecology.* PMID: 28937571.
+&emsp;Tóm tắt định tính: Bảng thuốc điều trị băng huyết, chống chỉ định tăng huyết áp của methylergonovine và hen của carboprost, cảnh báo tụt huyết áp khi tiêm oxytocin tĩnh mạch nhanh.
+
+20. **WOMAN Trial Collaborators (2017)** "Effect of early tranexamic acid administration on mortality, hysterectomy, and other morbidities in women with post-partum haemorrhage." *The Lancet.* PMID: 28456509.
+&emsp;Tóm tắt định tính: Acid tranexamic điều trị sớm sau sinh giảm tử vong do chảy máu, là nền cho cửa sổ điều trị và liều cố định khi thận và đông máu cho phép.
 
 **Bài liên quan:** OB-49 VBAC hay mổ lại, OB-48 ngôi bất thường và xoay thai ngoài, OB-44 khởi phát chuyển dạ, OB-05 chuyển dạ, OB-78 yếu tố tiên lượng cuộc đẻ, KN-SK-09 kỹ thuật mổ lấy thai, KN-SK-17 đỡ đẻ thường, OGS-03 đầu thai kẹt trong mổ.
