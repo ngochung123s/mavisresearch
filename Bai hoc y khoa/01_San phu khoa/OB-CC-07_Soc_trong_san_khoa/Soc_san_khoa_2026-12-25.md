@@ -431,7 +431,7 @@ Tầng 1 Nguyên nhân gốc: mất máu / sepsis / phản vệ / thuốc tê / 
 
 &emsp;Semler và cộng sự năm 2018 trong SMART ghi biến cố thận nặng 30 ngày là 14,3% với dịch cân bằng so với 15,4% với saline ở người lớn nguy kịch [ABSTRACT VERIFIED].
 
-&emsp;Dạy thế nào: chọn tinh thể cân bằng khi cần dịch hồi sức, thể tích và tốc độ bolus ở sản phụ gắn nhãn [NGOÀI ABSTRACT] và đánh giá quá tải liên tục.
+&emsp;Dạy thế nào: chọn tinh thể cân bằng khi cần dịch hồi sức, thể tích dịch đầu trong nhiễm khuẩn huyết theo SMFM Consult #67 ở §5.2 và đánh giá quá tải liên tục.
 
 ### 4.8 Máu cân bằng giảm tử vong do mất máu ở chấn thương
 
@@ -463,13 +463,13 @@ Tầng 1 Nguyên nhân gốc: mất máu / sepsis / phản vệ / thuốc tê / 
 
 &emsp;De Backer và cộng sự năm 2010 trong SOAP II ghi rối loạn nhịp 24,1% với dopamine so với 12,4% với noradrenaline, và phân nhóm sốc tim dopamine gắn tử vong cao hơn [ABSTRACT VERIFIED].
 
-&emsp;Dạy thế nào: noradrenaline là vận mạch tuyến đầu cho sốc phân bố, liều truyền sản khoa gắn nhãn [NGOÀI ABSTRACT].
+&emsp;Dạy thế nào: noradrenaline là vận mạch tuyến đầu cho sốc phân bố; liều, đường truyền và mục tiêu huyết áp đầy đủ ở §5.4.
 
 ### 4.13 Vasopressin phối hợp không giảm tử vong chung
 
 &emsp;Russell và cộng sự năm 2008 trong VASST ghi vasopressin liều thấp không giảm tử vong so với noradrenaline ở sốc nhiễm trùng người lớn [ABSTRACT VERIFIED].
 
-&emsp;Dạy thế nào: vasopressin là thuốc phối hợp tuyến sau theo hồi sức, không thay noradrenaline tuyến đầu và liều thử nghiệm người lớn không suy rộng thành phác đồ sản khoa.
+&emsp;Dạy thế nào: vasopressin là thuốc phối hợp tuyến sau, không thay noradrenaline tuyến đầu; ngưỡng thêm và liều đầy đủ ở §5.4.
 
 ### 4.14 Phenylephrine ít toan thai hơn ephedrine sau tê tủy sống
 
@@ -534,7 +534,7 @@ Tầng 1 Nguyên nhân gốc: mất máu / sepsis / phản vệ / thuốc tê / 
 - **Gọi tên nhóm sốc:** mất máu, sepsis, phản vệ, gây tê, oxytocin, thuốc tê, bơm tim hỏng, thuyên tắc phổi và chèn ép tĩnh mạch chủ được rà soát trong phút đầu [NGOÀI ABSTRACT].
 - **Dịch và máu theo nguyên nhân:** tinh thể cân bằng khi giảm thể tích hoặc phân bố, máu cân bằng sớm khi băng huyết nặng, tránh dịch ồ ạt khi sốc tim hoặc tắc nghẽn [ABSTRACT VERIFIED].
 - **Thuốc gốc theo nguyên nhân:** tranexamic acid khi băng huyết sau sinh, adrenaline khi phản vệ, lipid khi ngộ độc thuốc tê, kháng sinh và kiểm soát nguồn khi sepsis thuộc OB-CC-06 [ABSTRACT VERIFIED].
-- **Vận mạch đúng cơ chế:** noradrenaline cho phân bố, phenylephrine cho tụt huyết áp tê tủy sống, ephedrine cân nhắc khi chậm nhịp mẹ, liều cụ thể gắn nhãn [NGOÀI ABSTRACT].
+- **Vận mạch đúng cơ chế:** noradrenaline cho phân bố, phenylephrine cho tụt huyết áp tê tủy sống, ephedrine cân nhắc khi chậm nhịp mẹ; liều noradrenaline và vasopressin ở §5.4.
 - **Đánh giá lại liên tục:** ý thức, nhịp thở, oxy máu, mạch, huyết áp, chỉ số sốc, đổ đầy mao mạch, nước tiểu, lactate và nguồn nguyên nhân sau mỗi can thiệp [NGOÀI ABSTRACT].
 - **Ngừng tim thai kỳ:** ép tim chất lượng cao, đẩy tử cung trái liên tục, tháo monitor thai khi cản trở hồi sức và chuẩn bị mổ lấy thai quanh ngừng tim sớm, chi tiết gắn nhãn [NGOÀI ABSTRACT].
 
@@ -544,7 +544,13 @@ Tầng 1 Nguyên nhân gốc: mất máu / sepsis / phản vệ / thuốc tê / 
 
 &emsp;Semler và cộng sự năm 2018 ghi dịch tinh thể cân bằng giảm biến cố thận nặng so với saline ở người lớn nguy kịch, nên tinh thể cân bằng là lựa chọn ưu tiên khi cần dịch hồi sức [ABSTRACT VERIFIED].
 
-&emsp;Thể tích bolus, tốc độ truyền và điểm dừng dịch ở sản phụ sốc gắn nhãn [NGOÀI ABSTRACT], và mỗi bolus phải kèm nghe phổi, oxy máu, nhịp thở, huyết áp, nước tiểu và ý thức để phát hiện quá tải [NGOÀI ABSTRACT].
+&emsp;Mỗi bolus phải kèm nghe phổi, oxy máu, nhịp thở, huyết áp, nước tiểu và ý thức để phát hiện quá tải [NGOÀI ABSTRACT].
+
+&emsp;Ở thai phụ hoặc sản phụ sau sinh có nhiễm khuẩn huyết kèm tụt huyết áp hoặc nghi giảm tưới máu cơ quan, truyền tĩnh mạch sớm 1–2 lít dung dịch tinh thể cân bằng trong 3 giờ đầu, đánh giá lại liên tục bằng chỉ số động và dấu quá tải dịch (SMFM Consult #67, 2023).
+
+&emsp;Người bệnh sốc nhiễm khuẩn có thể cần tổng cộng tới 30 mL/kg trong 3 giờ đầu nhưng phải cá thể hóa, vì khuyến cáo người lớn ít nhất 30 mL/kg trong 3 giờ (Surviving Sepsis Campaign 2026) có thể quá mạnh trong thai kỳ do áp lực keo thấp hơn và nguy cơ phù phổi cao hơn.
+
+&emsp;Không dùng tinh bột hoặc gelatin, và không tiếp tục truyền dịch mạnh ở người không đáp ứng dịch.
 
 &emsp;Dịch không thay máu trong sốc mất máu, vì dịch tinh thể không mang oxy, không chứa yếu tố đông máu và truyền quá nhiều làm pha loãng đông máu, hạ thân nhiệt và phù mô [NGOÀI ABSTRACT].
 
@@ -581,7 +587,21 @@ Tầng 1 Nguyên nhân gốc: mất máu / sepsis / phản vệ / thuốc tê / 
 
 &emsp;Noradrenaline co mạch và khôi phục áp lực tưới máu khi giãn mạch là cơ chế chính, và De Backer và cộng sự năm 2010 ghi noradrenaline ít rối loạn nhịp hơn dopamine trong sốc nói chung [ABSTRACT VERIFIED].
 
-&emsp;Liều noradrenaline truyền, nồng độ pha, đường truyền ngoại vi hay trung tâm và mục tiêu huyết áp động mạch trung bình sản khoa gắn nhãn [NGOÀI ABSTRACT].
+&emsp;Noradrenaline là thuốc vận mạch đầu tay trong sốc nhiễm khuẩn ở thai kỳ và hậu sản.
+
+&emsp;Bắt đầu truyền tĩnh mạch qua đường ngoại vi để khôi phục huyết áp động mạch trung bình ban đầu khoảng 65 mmHg, không trì hoãn chờ đường trung tâm, đồng thời cá thể hóa mục tiêu theo tưới máu cơ quan và tình trạng thai (Surviving Sepsis Campaign 2026; SMFM Consult #67, 2023).
+
+&emsp;Hai guideline này không ấn định liều khởi đầu noradrenaline; theo nhãn thuốc, liều truyền tĩnh mạch khởi đầu là 8–12 microgam/phút, chỉnh liều theo đáp ứng huyết áp và tưới máu, liều duy trì điển hình 2–4 microgam/phút, giảm liều dần khi ngừng thuốc để tránh tụt huyết áp đột ngột.
+
+&emsp;Lưu ý đơn vị: liều nhãn noradrenaline ghi microgam/phút, còn ngưỡng thực hành vasopressin và tiêu chí hydrocortisone ghi microgam/kg/phút; không so thẳng hai con số khi chưa nhân hoặc chia theo cân nặng.
+
+&emsp;Vasopressin là thuốc vận mạch thứ hai, thêm khi:
+
+- Liều noradrenaline phải tăng dần mà huyết áp động mạch trung bình vẫn chưa đạt mục tiêu.
+- Ngưỡng: Surviving Sepsis Campaign 2026 không đặt ngưỡng liều noradrenaline số cứng; trong thực hành của hội đồng, vasopressin thường bắt đầu khi liều noradrenaline trung vị khoảng 0,3 microgam/kg/phút, khoảng tứ phân vị 0,2–0,5. Ngưỡng 0,25 microgam/kg/phút kéo dài từ 4 giờ trở lên trong SMFM Consult #67 là tiêu chí hydrocortisone, không phải ngưỡng vasopressin.
+- Liều nhãn sốc nhiễm khuẩn: bắt đầu 0,01 đơn vị/phút truyền tĩnh mạch, tăng 0,005 đơn vị/phút mỗi 10–15 phút tới huyết áp mục tiêu; dữ liệu hạn chế trên 0,07 đơn vị/phút.
+- Leo thang tiếp: huyết áp vẫn không đủ dù noradrenaline phối hợp vasopressin thì thêm adrenaline.
+- Thai phụ: theo dõi thai sau ngưỡng sống được vì vasopressin có thể tương tác thụ thể oxytocin.
 
 &emsp;Russell và cộng sự năm 2008 ghi vasopressin liều thấp không giảm tử vong chung so với noradrenaline ở sốc nhiễm trùng, nên vasopressin là phối hợp tuyến sau theo hồi sức chứ không phải thuốc đầu tay [ABSTRACT VERIFIED].
 
@@ -631,15 +651,74 @@ Tầng 1 Nguyên nhân gốc: mất máu / sepsis / phản vệ / thuốc tê / 
 
 &emsp;Bệnh cơ tim chu sinh là suy tim tâm thu cuối thai kỳ hoặc tháng sau sinh, triệu chứng nhầm sinh lý thai kỳ và siêu âm tim giảm chức năng cơ tim là thiết yếu để chẩn đoán theo Davis và cộng sự năm 2020 [ABSTRACT VERIFIED].
 
-&emsp;Ngưỡng phân suất tống máu, bromocriptine, chống đông, thuốc suy tim, tránh thai và thai kỳ sau bệnh cơ tim chu sinh gắn nhãn [NGOÀI ABSTRACT].
+&emsp;Trong sốc tim ở thai kỳ hoặc hậu sản, gồm bệnh cơ tim chu sinh, thuốc tăng co bóp được khuyến cáo gồm levosimendan, dobutamine và milrinone (ESC 2025, mục 12.6.2).
+
+&emsp;Levosimendan truyền tĩnh mạch liên tục và không bolus nạp ban đầu.
+
+&emsp;Dobutamine là một lựa chọn; tránh adrenaline.
+
+&emsp;Milrinone chỉ là lựa chọn thay thế khi lợi ích vượt nguy cơ vì thuốc qua nhau thai.
+
+&emsp;Nếu sốc tim kéo dài hoặc kháng trị nặng dù điều trị nội khoa, cân nhắc hỗ trợ tuần hoàn cơ học, ưu tiên oxy hóa màng ngoài cơ thể tĩnh mạch–động mạch (VA-ECMO).
+
+&emsp;Khi sốc tim xảy ra lúc còn thai, khuyến cáo mổ lấy thai khẩn ngay khi thai đã có khả năng sống, có tính đến tuổi thai, bệnh kèm và khả năng của cơ sở; đội tim mạch, sản khoa, gây mê và hồi sức cùng quyết định.
+
+| Hạng mục | Nội dung |
+|---|---|
+| Dấu mức nặng cân nhắc tăng co bóp | Huyết áp tâm thu dưới 90 mmHg; nhịp tim trên 130 hoặc dưới 45 lần/phút; nhịp thở trên 25 lần/phút; độ bão hòa oxy dưới 90%; lactate trên 2,0 mmol/L; độ bão hòa oxy tĩnh mạch trung tâm dưới 60% nếu đo được; thay đổi ý thức; da lạnh ẩm nổi vân; nước tiểu dưới 0,5 mL/kg/giờ — sau khi đã đánh giá thể tích, huyết áp và chức năng tim bằng siêu âm tim (ESC 2025, chú thích Hình 22) |
+| Liều dobutamine | ESC 2025 không ấn định liều trong thân bài; theo nhãn thuốc truyền tĩnh mạch bắt đầu 0,5–1 microgam/kg/phút, chỉnh mỗi vài phút theo huyết áp, nhịp tim, nước tiểu và tưới máu; khoảng thường dùng 2–20, hiếm khi tới 40 microgam/kg/phút |
+| Theo dõi, khi nào giảm/dừng dobutamine | Nhịp nhanh, rối loạn nhịp, tụt huyết áp do giãn mạch; giảm liều khi tưới máu hồi phục, dừng khi rối loạn nhịp hoặc tụt huyết áp do thuốc |
+
+| Bromocriptine trong bệnh cơ tim chu sinh | Nội dung |
+|---|---|
+| Chỉ định | Có thể cân nhắc (mức IIb) ở bệnh cơ tim chu sinh sau khi đã sinh, nhất là suy tim mức trung bình và nặng, thêm vào điều trị suy tim chuẩn, do tim mạch quyết định |
+| Liều nghiên cứu ngẫu nhiên bệnh cơ tim chu sinh nặng | Uống 2,5 mg/ngày trong 1 tuần, hoặc 5 mg/ngày trong 2 tuần rồi 2,5 mg/ngày trong 6 tuần; không khác biệt đáng kể giữa 1 tuần và 8 tuần (ESC 2025, mục 7) |
+| Liều chú thích Hình 22 ESC 2025 | Khởi đầu 2,5 mg × 2 lần/ngày, tăng liều nếu cần — trình bày theo đúng bối cảnh, không gộp hai phác đồ thành một |
+| Chống chỉ định | Dị ứng bromocriptine, tá dược hoặc alkaloid nấm cựa gà khác; tăng huyết áp không kiểm soát; tiền sử bệnh van tim hoặc xơ hóa màng tim; tiền sử xơ hóa màng phổi, phổi hoặc sau phúc mạc |
+| Thai kỳ và sau sinh theo nhãn | Trong thai kỳ, ngừng bromocriptine khi có rối loạn tăng huyết áp thai kỳ, gồm tiền sản giật, sản giật và tăng huyết áp do thai kỳ, trừ khi ngừng thuốc bị coi là chống chỉ định y khoa. Sau sinh, không dùng ở người có tiền sử bệnh mạch vành hoặc bệnh tim mạch nặng khác trừ khi ngừng thuốc bị coi là chống chỉ định y khoa; nếu vẫn dùng thì theo dõi thận trọng. Nhãn thuốc và ESC 2025 lệch nhau ở điểm này: nhãn khuyên tránh ở người có bệnh tim mạch nặng, còn ESC cho phép cân nhắc riêng trong bệnh cơ tim chu sinh. Bài theo ESC, chỉ khi bác sĩ tim mạch quyết định, huyết áp đã kiểm soát và không có tiền sử bệnh mạch vành. |
+| Cảnh báo sau sinh | Đã báo cáo tăng huyết áp, co giật, đột quỵ và nhồi máu cơ tim ở phụ nữ sau sinh dùng bromocriptine; bệnh cơ tim chu sinh hay đi cùng tiền sản giật nên phải kiểm soát huyết áp và theo dõi sát, dừng thuốc và đánh giá ngay khi tăng huyết áp nặng, đau ngực, đau đầu dữ dội hoặc dấu thần kinh |
+| Hệ quả | Ức chế prolactin, ngừng tiết sữa; bàn với người mẹ về hệ quả tâm lý và nguồn dinh dưỡng của trẻ |
+| Kèm theo | Cân nhắc heparin trọng lượng phân tử thấp ít nhất liều dự phòng để giảm nguy cơ thuyên tắc huyết khối |
+
+&emsp;Ngưỡng phân suất tống máu chẩn đoán, thuốc suy tim khác, tránh thai và thai kỳ sau bệnh cơ tim chu sinh gắn nhãn [NGOÀI ABSTRACT].
 
 &emsp;James và cộng sự năm 2006 ghi nhồi máu cơ tim thai kỳ hiếm nhưng tử vong ca đáng kể, nên đau ngực, khó thở, thay đổi điện tâm đồ hoặc troponin tăng phải hội chẩn tim mạch khẩn [ABSTRACT VERIFIED].
 
 &emsp;Tái tưới máu, chống kết tập tiểu cầu, chống đông và can thiệp mạch vành trong thai kỳ gắn nhãn [NGOÀI ABSTRACT] và quyết định theo tim mạch, sản khoa, gây mê hồi sức.
 
-&emsp;Thuyên tắc phổi thuộc guideline ESC năm 2019 của Konstantinides và cộng sự, bản ghi không có abstract nên chẩn đoán, chống đông, tiêu sợi huyết và lấy huyết khối trong thai kỳ gắn nhãn [NGOÀI ABSTRACT].
+&emsp;Ở thai phụ nghi thuyên tắc phổi trên lâm sàng, bắt đầu chống đông ngay trong lúc chờ xét nghiệm khách quan loại trừ, trừ khi có chống chỉ định mạnh (AHA/ACC/multisociety Acute PE Guideline 2026; RCOG Green-top 37b, 2015).
 
-&emsp;Sốc tắc nghẽn do thuyên tắc phổi cần oxy, hỗ trợ huyết động thận trọng, chống đông và cân nhắc tái tưới máu cứu mạng theo chuyên khoa, đồng thời tránh truyền dịch ồ ạt làm thất phải giãn thêm [NGOÀI ABSTRACT].
+&emsp;Heparin trọng lượng phân tử thấp (LMWH) tiêm dưới da là lựa chọn cho đa số người bệnh huyết động ổn định.
+
+&emsp;Heparin không phân đoạn (UFH) truyền tĩnh mạch được ưu tiên khi thuyên tắc phổi lớn đe dọa tính mạng kèm tổn thương huyết động hoặc sốc, khi sắp tiêu sợi huyết hoặc can thiệp, hoặc khi cần tác dụng nhanh và dễ điều chỉnh/dừng thuốc.
+
+&emsp;Thuốc chống đông đường uống trực tiếp (DOAC) và warfarin không dùng trong thai kỳ vì có thể gây hại cho thai.
+
+&emsp;Sốc tắc nghẽn do thuyên tắc phổi cần cho oxy, hỗ trợ huyết động thận trọng và tránh truyền dịch ồ ạt làm thất phải giãn thêm, đồng thời chống đông ngay và cân nhắc tái tưới máu cứu mạng theo chuyên khoa.
+
+&emsp;Liều LMWH điều trị thuyên tắc phổi trong thai kỳ tính theo cân nặng lúc đăng ký khám thai hoặc đầu thai kỳ, không theo cân nặng hiện tại; giảm liều khi độ thanh thải creatinin dưới 30 mL/phút với enoxaparin/dalteparin, dưới 20 mL/phút với tinzaparin (RCOG Green-top 37b, 2015).
+
+Enoxaparin tiêm dưới da theo cân đầu thai kỳ: dưới 50 kg: 40 mg × 2 lần/ngày hoặc 60 mg × 1 lần/ngày; 50–69 kg: 60 mg × 2 lần/ngày hoặc 90 mg × 1 lần/ngày; 70–89 kg: 80 mg × 2 lần/ngày hoặc 120 mg × 1 lần/ngày; 90–109 kg: 100 mg × 2 lần/ngày hoặc 150 mg × 1 lần/ngày; 110–125 kg: 120 mg × 2 lần/ngày hoặc 180 mg × 1 lần/ngày; trên 125 kg thảo luận với bác sĩ huyết học.
+
+Dalteparin tiêm dưới da theo cân đầu thai kỳ: dưới 50 kg: 5.000 IU × 2 lần/ngày hoặc 10.000 IU × 1 lần/ngày; 50–69 kg: 6.000 IU × 2 lần/ngày hoặc 12.000 IU × 1 lần/ngày; 70–89 kg: 8.000 IU × 2 lần/ngày hoặc 16.000 IU × 1 lần/ngày; 90–109 kg: 10.000 IU × 2 lần/ngày hoặc 20.000 IU × 1 lần/ngày; 110–125 kg: 12.000 IU × 2 lần/ngày hoặc 24.000 IU × 1 lần/ngày; trên 125 kg thảo luận với bác sĩ huyết học. Tinzaparin 175 đơn vị/kg tiêm dưới da 1 lần/ngày.
+
+&emsp;Khi thuyên tắc phổi lớn đe dọa tính mạng kèm tổn thương huyết động hoặc sốc, cho heparin không phân đoạn bolus tĩnh mạch 80 đơn vị/kg, sau đó truyền tĩnh mạch liên tục 18 đơn vị/kg/giờ (RCOG Green-top 37b, 2015).
+
+&emsp;Nếu đã tiêu sợi huyết bằng alteplase thì bỏ liều bolus; bắt đầu chống đông đường tiêm gần cuối truyền alteplase hoặc ngay sau khi truyền xong, khi thời gian thromboplastin từng phần (PTT) hoặc thời gian thrombin (thrombin time) đã về còn không quá 2 lần giá trị bình thường, rồi truyền 18 đơn vị/kg/giờ.
+
+&emsp;Đo APTT 4–6 giờ sau bolus, 6 giờ sau mỗi lần đổi liều, rồi ít nhất hằng ngày khi đã đạt khoảng điều trị, mục tiêu tỉ lệ APTT thường 1,5–2,5 lần giá trị chứng trung bình của phòng xét nghiệm.
+
+&emsp;Đồng thời siêu âm tim tại giường hoặc chụp cắt lớp vi tính động mạch phổi khẩn trong 1 giờ và hội chẩn tái tưới máu ngay.
+
+| Tiêu sợi huyết thuyên tắc phổi | Nội dung |
+|---|---|
+| Khi nào cân nhắc | Thuyên tắc phổi gây suy tim phổi, tụt huyết áp kéo dài kèm sốc tim hoặc ngừng tim (AHA/ACC Categories E1–E2) và nguy cơ chảy máu chấp nhận được |
+| Khi nào không | Nhóm nguy cơ thấp đến trung bình thấp (Categories A1–C2): không tiêu sợi huyết vì tăng chảy máu nặng và chảy máu nội sọ |
+| Thuốc, liều | Alteplase truyền tĩnh mạch 100 mg trong 2 giờ; liều thấp 25–50 mg có thể cân nhắc nhưng bằng chứng chất lượng cao còn thiếu; tenecteplase chưa được FDA phê duyệt cho thuyên tắc phổi |
+| Thai kỳ/hậu sản | Không phải chống chỉ định tuyệt đối khi thuyên tắc phổi lớn đe dọa tính mạng kèm tổn thương huyết động; nguy cơ chính là chảy máu mẹ và thai, đặc biệt quanh vị trí chọc và sau sinh/mổ lấy thai gần đây; đội đa chuyên khoa quyết định, không trì hoãn tái tưới máu khi sốc tiến triển |
+| Chống chỉ định | Đang chảy máu trong hoạt động; phẫu thuật nội sọ/trong ống sống hoặc chấn thương đầu nặng trong vòng 3 tháng; bệnh nội sọ tăng nguy cơ chảy máu; rối loạn đông máu chảy máu; tăng huyết áp nặng không kiểm soát; tiền sử đột quỵ gần đây |
+
+&emsp;Co giật sản giật và leo thang levetiracetam thuộc OB-CC-02. Thiết bị hút chân không cầm máu tử cung thuộc OB-CC-01.
 
 
 ### 5.8 Ngừng tim thai kỳ và mổ lấy thai quanh ngừng tim [CỐT LÕI]
@@ -716,8 +795,8 @@ Sản phụ suy giảm tưới máu hoặc tụt huyết áp
    ├─ Phản vệ: dừng tác nhân, adrenaline tiêm bắp ngay, dịch, leo thang truyền adrenaline khi kháng trị
    ├─ Tê tủy sống/oxytocin: đẩy tử cung trái, phenylephrine, truyền oxytocin chậm
    ├─ Ngộ độc thuốc tê: dừng thuốc tê, đường thở, chống co giật, nhũ tương lipid ASRA
-   ├─ Tim: siêu âm tim sớm, hạn chế dịch mù quáng, tim mạch và hồi sức, thuốc theo nguyên nhân
-   └─ Tắc nghẽn: giải phóng chèn ép tĩnh mạch chủ, thuyên tắc phổi hội chẩn tái tưới máu cứu mạng
+   ├─ Tim: siêu âm tim sớm, hạn chế dịch mù quáng, levosimendan/dobutamine/milrinone theo tim mạch, tránh adrenaline
+   └─ Tắc nghẽn: giải phóng chèn ép tĩnh mạch chủ, thuyên tắc phổi chống đông ngay và hội chẩn tái tưới máu cứu mạng
 → Đánh giá lại chỉ số sốc, lactate, đổ đầy mao mạch, ý thức, nước tiểu, oxy máu
    ├─ Đáp ứng: theo dõi sát, tìm nguyên nhân còn sót, thu hẹp điều trị theo xét nghiệm
    └─ Không đáp ứng: leo thang hồi sức, siêu âm RUSH, phẫu thuật/can thiệp kiểm soát nguồn
@@ -773,7 +852,7 @@ Plan B: phẫu thuật, can thiệp mạch, tái tưới máu hoặc hồi sức
 | Thuốc hoặc dịch | Vai trò trong bài | Nhãn nguồn của liều |
 |---|---|---|
 | Tranexamic acid 1 g tĩnh mạch | Băng huyết sau sinh, sớm trong 3 giờ đầu [ABSTRACT VERIFIED] | Liều nguyên văn abstract [ABSTRACT VERIFIED] |
-| Tinh thể cân bằng | Dịch hồi sức ưu tiên hơn saline [ABSTRACT VERIFIED] | Thể tích bolus ngoài abstract [NGOÀI ABSTRACT] |
+| Tinh thể cân bằng | Dịch hồi sức ưu tiên hơn saline [ABSTRACT VERIFIED] | Thể tích dịch đầu nhiễm khuẩn huyết theo SMFM Consult #67, §5.2 |
 | Máu cân bằng 1:1:1 | Chấn thương nặng, suy rộng sang băng huyết [ABSTRACT VERIFIED] | Gói sản khoa ngoài abstract [NGOÀI ABSTRACT] |
 | Noradrenaline | Vận mạch tuyến đầu sốc phân bố [ABSTRACT VERIFIED] | Liều truyền ngoài abstract [NGOÀI ABSTRACT] |
 | Phenylephrine | Tụt huyết áp tê tủy sống, ít toan thai [ABSTRACT VERIFIED] | Liều ngoài abstract [NGOÀI ABSTRACT] |
@@ -922,7 +1001,7 @@ Plan B: phẫu thuật, can thiệp mạch, tái tưới máu hoặc hồi sức
 | Tụt huyết áp tê tủy sống | Đẩy tử cung trái, phenylephrine | Ít toan thai hơn ephedrine [ABSTRACT VERIFIED] |
 | Mề đay, khò khè, tụt huyết áp sau thuốc | Adrenaline 500 microgam tiêm bắp ngay | Phản vệ [FULL TEXT VERIFIED] |
 | Co giật sau thuốc tê | Dừng thuốc tê, đường thở, lipid ASRA | LAST, liều in trên ảnh tầng R0 [NGOÀI ABSTRACT] |
-| Khó thở, thất phải giãn | Oxy, hội chẩn thuyên tắc phổi, hạn chế dịch | Sốc tắc nghẽn [NGOÀI ABSTRACT] |
+| Khó thở, thất phải giãn | Oxy, chống đông ngay, hội chẩn thuyên tắc phổi, hạn chế dịch | Sốc tắc nghẽn |
 | Ngừng tim thai kỳ | Ép tim, đẩy tử cung trái, chuẩn bị dao ngay | Đáy tử cung ngang/trên rốn + chưa tuần hoàn tự nhiên: rạch không muộn phút 4, lấy thai mục tiêu 5 phút [NGOÀI ABSTRACT] |
 
 ---
@@ -956,13 +1035,13 @@ Plan B: phẫu thuật, can thiệp mạch, tái tưới máu hoặc hồi sức
 
 &emsp;Giới hạn thứ nhất là không có guideline ACOG hoặc RCOG riêng về sốc sản khoa tổng quát trong bộ bằng chứng, xương sống là phân loại sốc, chỉ số sốc, AHA ngừng tim thai kỳ, ESC thuyên tắc phổi và ASRA ngộ độc thuốc tê [ABSTRACT VERIFIED].
 
-&emsp;Giới hạn thứ hai là guideline ESC thuyên tắc phổi của Konstantinides và cộng sự không có abstract trong bộ bằng chứng, nên mọi chi tiết chẩn đoán, chống đông và tiêu sợi huyết dạy kèm nhãn [NGOÀI ABSTRACT] tại chỗ dạy.
+&emsp;Giới hạn thứ hai là liều chống đông và tiêu sợi huyết thuyên tắc phổi trong thai kỳ dựa trên RCOG Green-top 37b, AHA/ACC 2026 và nhãn alteplase; mốc giờ/ngày sau sinh hoặc mổ lấy thai làm đổi quyết định tiêu sợi huyết chưa có ngưỡng thống nhất trong các nguồn đã mở nên quyết định thuộc đội đa chuyên khoa.
 
 &emsp;Giới hạn thứ ba là abstract AHA ngừng tim thai kỳ của Jeejeebhoy và cộng sự chỉ giới thiệu tuyên bố, nên đẩy tử cung trái, ép tim, sốc điện, thuốc và mổ quanh ngừng tim chi tiết dạy kèm nhãn [NGOÀI ABSTRACT].
 
 &emsp;Giới hạn thứ tư là số sinh lý thai kỳ về thể tích máu, cung lượng tim và huyết áp không nằm trong abstract Soma-Pillay và cộng sự, nên bài dạy định tính kèm nhãn [NGOÀI ABSTRACT].
 
-&emsp;Giới hạn thứ năm là liều noradrenaline, phenylephrine, truyền adrenaline tĩnh mạch kháng trị, lipid LAST, calci và thể tích dịch bolus sản khoa không nằm trong abstract nên dạy kèm nhãn [NGOÀI ABSTRACT]; ngoại lệ duy nhất là adrenaline tiêm bắp phản vệ 500 microgam đã đối chiếu toàn văn Resuscitation Council UK 2021 [FULL TEXT VERIFIED], và mọi số in sẵn trên ảnh lưu đồ vẫn là tầng R0 [NGOÀI ABSTRACT].
+&emsp;Giới hạn thứ năm là liều noradrenaline và vasopressin lấy từ nhãn thuốc vì SMFM Consult #67 và Surviving Sepsis Campaign 2026 không ấn định liều khởi đầu; thể tích dịch đầu trong nhiễm khuẩn huyết lấy từ SMFM Consult #67; phenylephrine, truyền adrenaline tĩnh mạch kháng trị, lipid LAST và calci vẫn dạy kèm nhãn [NGOÀI ABSTRACT]; adrenaline tiêm bắp phản vệ 500 microgam đã đối chiếu toàn văn Resuscitation Council UK 2021, và mọi số in sẵn trên ảnh lưu đồ vẫn là tầng R0.
 
 &emsp;Giới hạn thứ sáu là bằng chứng hồi sức chủ yếu suy rộng từ người lớn không mang thai, chấn thương và sepsis, gồm SMART, PROPPR, SOAP II, VASST, ANDROMEDA-SHOCK và base deficit chấn thương [ABSTRACT VERIFIED].
 
@@ -978,14 +1057,14 @@ Plan B: phẫu thuật, can thiệp mạch, tái tưới máu hoặc hồi sức
 
 | Tầng rà | Nội dung rà soát | Trạng thái nguồn |
 |---|---|---|
-| R0 thuốc | Liều noradrenaline, phenylephrine, ephedrine, truyền adrenaline tĩnh mạch, lipid, calci [NGOÀI ABSTRACT] (adrenaline tiêm bắp 500 microgam đã verify toàn văn) | Đối chiếu phác đồ địa phương trước dùng |
-| R0 ngưỡng | Thể tích dịch bolus, mục tiêu huyết áp sản khoa, ngưỡng thay fibrinogen [NGOÀI ABSTRACT] | Không trình bày như số abstract |
-| R0 chống chỉ định | Tranexamic acid chi tiết, chống đông thuyên tắc phổi, thuốc LAST cần tránh [NGOÀI ABSTRACT] | Hội chẩn chuyên khoa |
+| R0 thuốc | Phenylephrine, ephedrine, truyền adrenaline tĩnh mạch, lipid, calci [NGOÀI ABSTRACT]; liều noradrenaline và vasopressin từ nhãn thuốc, §5.4 (adrenaline tiêm bắp 500 microgam đã verify toàn văn) | Đối chiếu phác đồ địa phương trước dùng |
+| R0 ngưỡng | Mục tiêu huyết áp sản khoa, ngưỡng thay fibrinogen [NGOÀI ABSTRACT]; thể tích dịch đầu nhiễm khuẩn huyết từ SMFM Consult #67 | Không trình bày như số abstract |
+| R0 chống chỉ định | Tranexamic acid chi tiết, thuốc LAST cần tránh [NGOÀI ABSTRACT]; chống đông và tiêu sợi huyết thuyên tắc phổi theo RCOG 37b, AHA/ACC 2026 và nhãn alteplase, §5.7 | Hội chẩn chuyên khoa |
 | R0 điểm dừng | Dừng dịch khi quá tải, leo thang phẫu thuật, chuyển tuyến, mổ quanh ngừng tim [NGOÀI ABSTRACT] | Dựa xu hướng tưới máu |
 | R1 chỉ số sốc | Ngưỡng 0,9, 1,4, 1,7 và khoảng bình thường sau sinh [ABSTRACT VERIFIED] | Phân biệt vai trò từng mốc |
 | R1 tưới máu | Lactate thanh thải, đổ đầy mao mạch, thiếu hụt kiềm [ABSTRACT VERIFIED] | Quần thể người lớn, chấn thương |
 | R1 máu và cầm máu | Tranexamic acid, fibrinogen dự báo, calci ion hóa [ABSTRACT VERIFIED] | Mốc dự báo khác ngưỡng điều trị |
-| R1 vận mạch | Noradrenaline, vasopressin, phenylephrine so ephedrine [ABSTRACT VERIFIED] | Liều thực hành ngoài abstract |
+| R1 vận mạch | Noradrenaline, vasopressin, phenylephrine so ephedrine [ABSTRACT VERIFIED] | Liều noradrenaline và vasopressin từ nhãn thuốc, §5.4 |
 
 &emsp;Tầng R0 gồm thuốc, ngưỡng, chống chỉ định và điểm dừng chưa có số nguyên văn abstract, trừ tranexamic acid WOMAN và adrenaline tiêm bắp phản vệ đã đối chiếu toàn văn, nên toàn bộ tầng R0 còn lại — kể cả số in trên ảnh — phải đối chiếu phác đồ địa phương và chuyên khoa trước khi dùng tại giường bệnh [NGOÀI ABSTRACT].
 
