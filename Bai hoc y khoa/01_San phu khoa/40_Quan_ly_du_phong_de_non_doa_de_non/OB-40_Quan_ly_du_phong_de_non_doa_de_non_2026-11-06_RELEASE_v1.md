@@ -5,11 +5,21 @@
 
 **Ngày giao bài:** 06/11/2026
 
-**Khung guideline chính:** NICE NG25 (Preterm labour and birth) — toàn văn phần recommendations; WHO 2022 Antenatal corticosteroids — toàn văn; WHO 2022 Tocolytic therapy — toàn văn; WHO 2015 Interventions to improve preterm birth outcomes — toàn văn (đối chiếu lịch sử).
+**Khung guideline:** NICE NG25 (2015, cập nhật tới 2022); WHO 2022 corticosteroid trước sinh và WHO 2022 thuốc giảm co; ACOG Practice Bulletin 171, Committee Opinion 713 và 455; SMFM Consult 58 (2021); RCOG Green-top Guideline 74 (2022). Mỗi khuyến cáo ghi rõ hệ của nó; cơ sở chọn 1 hệ cho từng quyết định và ghi trong hồ sơ, không trộn liều của hệ này với trần liều của hệ kia.
 
-**Khung bổ sung (chỉ đọc abstract, dạy prose-only):** ACOG Practice Bulletin 171 (Management of
-Preterm Labor, 2016); ACOG Practice Bulletin 217 (Prelabor Rupture of Membranes, 2020); SMFM
-Consult Series 58 (Antenatal corticosteroids for late preterm delivery, 2021).
+**Ranh giới bài:** bài này dạy quản lý khi đã nghi ngờ hoặc đã chẩn đoán chuyển dạ non và vỡ ối sớm non tháng. Dự phòng ở người chưa chuyển dạ bằng progesterone, khâu vòng cổ tử cung (cerclage) hay vòng nâng (pessary) thuộc bài OB-40B; ngưỡng chiều dài cổ tử cung dự phòng ≤25 mm ở 16+0–24+0 tuần khác ngưỡng chẩn đoán ≤15 mm từ 30+0 tuần ở §3.
+
+> **BOX CẤP CỨU — 10 dòng đầu tiên**
+> 1. Hỏi cơn co, ra máu, ra nước ối, sốt; đo mạch, huyết áp, nhiệt độ, tim thai; soi mỏ vịt trước khám tay, lấy mẫu fetal fibronectin trước khám tay nếu định làm test.
+> 2. Viêm màng ối, nhau bong non, ra máu nặng, thai suy cần sinh, tiền sản giật nặng hoặc sản giật cần sinh, mẹ không ổn định, sinh sắp xảy ra: không giảm co, không corticosteroid nếu viêm màng ối, chấm dứt thai kỳ và hồi sức.
+> 3. Viêm màng ối: ampicillin 2 g tĩnh mạch mỗi 6 giờ + gentamicin 5 mg/kg tĩnh mạch mỗi 24 giờ; mổ lấy thai thêm 1 liều của phác đồ đã chọn + clindamycin 900 mg tĩnh mạch hoặc metronidazole 500 mg tĩnh mạch ít nhất 1 liều sau kẹp dây rốn, dị ứng nặng đã có clindamycin trong phác đồ thì không cộng trùng (§8.10).
+> 4. Không có chống chỉ định, đúng cửa sổ tuổi thai ở §6 và khả năng cao sinh trong 7 ngày: corticosteroid liều đầu ngay, không chờ đủ liệu trình mới bắt đầu.
+> 5. Magnesium sulfate bảo vệ thần kinh chỉ khi chuyển dạ đã xác lập hoặc sinh kế hoạch trong 24 giờ, trong cửa sổ tuổi thai ở §7; kiểm chống chỉ định và nước tiểu trước truyền, calcium gluconate sẵn tại giường.
+> 6. Giảm co chỉ khi đủ điều kiện ở §4.2 và không có chống chỉ định chung ở §4.4; mục tiêu là hoàn thành corticosteroid và/hoặc chuyển viện, không phải ngăn đẻ non.
+> 7. Huyết áp tâm thu <90 mmHg hoặc bệnh tim nặng: không nifedipine; chuyển lối ra atosiban hoặc indomethacin theo hệ và chống chỉ định từng thuốc ở §5.
+> 8. Vỡ ối sớm không nhiễm trùng: kháng sinh theo 1 hệ ở §8, corticosteroid nếu đủ điều kiện, theo dõi nhiễm trùng bằng kết hợp lâm sàng, CRP, bạch cầu và CTG.
+> 9. Liên hệ chuyển viện trong tử cung sớm nếu nơi hiện tại thiếu hồi sức sơ sinh phù hợp; không chuyển khi sinh sắp xảy ra hoặc mẹ/thai cần sinh ngay.
+> 10. Đánh giá lại cơn co, cổ tử cung, nhiễm trùng, huyết áp, tim thai, nước tiểu và phản xạ nếu truyền magnesium; ghi hệ guideline, liều, giờ thuốc và mốc ngừng dự kiến.
 
 **Quy ước đọc bài:**
 
@@ -19,7 +29,7 @@ Consult Series 58 (Antenatal corticosteroids for late preterm delivery, 2021).
 
 **Quy ước về số liệu trong bài:** mọi con số (năm, tỉ lệ %, số lượng bệnh nhân, kích thước, liều) đều ghi bằng chữ số. Các từ chỉ lượng mơ hồ kiểu "một số", "một vài" giữ nguyên.
 
-**Quy ước về nguồn:** mọi số liệu, ngưỡng, liều và khuyến cáo trong thân bài đều đã được kiểm chứng từ abstract hoặc toàn văn đã đọc trong đợt nghiên cứu 06/11/2026. Những gì chưa kiểm chứng được đều ghi rõ **[CHƯA KIỂM CHỨNG — không dạy số]**. Không có liều, ngưỡng hay PMID nào được bịa ra trong bài này.
+**Quy ước về nguồn:** liều, ngưỡng và chống chỉ định ghi kèm hệ guideline hoặc nhãn thuốc ngay tại chỗ dạy. Chỗ nào chưa có số đủ tin cậy thì ghi **CHƯA VIẾT** và không suy ra liều thay thế.
 
 ---
 
@@ -80,15 +90,15 @@ Phân nhóm tuổi thai: cực non dưới 28 tuần; rất non 28–31 tuần; 
 
 Doạ đẻ non là tình trạng có cơn co tử cung kèm thay đổi cổ tử cung trước 37 tuần, đe doạ sẽ sinh non.
 
-Chẩn đoán doạ đẻ non theo NICE NG25 (từ 30+0 tuần): chiều dài cổ tử cung trên 15 mm thì khó là đẻ non; từ 15 mm trở xuống thì coi là đẻ non đã chẩn đoán.
+Chẩn đoán theo NICE NG25: nghi ngờ chuyển dạ non ở ≤29+6 tuần thì điều trị như chuyển dạ non, không dùng test để loại trừ. Từ 30+0 tuần, chiều dài cổ tử cung >15 mm thì khó là chuyển dạ non; ≤15 mm thì coi là đã chẩn đoán chuyển dạ non. Chuyển dạ đã xác lập là cơn co đều kèm cổ tử cung xoá mở tiến triển rõ; khi đó test không còn đổi quyết định điều trị.
 
 Fetal fibronectin theo NICE NG25 (**chỉ từ 30+0 tuần**): nồng độ từ 50 ng/ml trở xuống là âm tính, khó là đẻ non; trên 50 ng/ml là dương tính, coi là đẻ non đã chẩn đoán. Dưới 30+0 tuần không dùng ngưỡng CL 15 mm/fFN 50 ng/ml này để loại trừ đẻ non hay cho xuất viện.
 
 Không bao giờ kết hợp cả 2 test để chẩn đoán — NICE cấm.
 
-Thuốc giảm co đầu tay là nifedipine (nguồn: NICE NG25; phác đồ liều WHO 2022 ở §5.14), cho phụ nữ 26+0–33+6 tuần.
+Thuốc giảm co đầu tay là nifedipine (nguồn: NICE NG25; phác đồ liều WHO 2022 ở §5.14): đề nghị cho phụ nữ 26+0–33+6 tuần, cân nhắc ở 24+0–25+6 tuần khi màng ối còn nguyên (§5.13, §5.14).
 
-Betamimetics bị NICE cấm dùng để giảm co vì tác dụng phụ ở mẹ quá nặng.
+Betamimetics: hệ NICE/WHO không dùng để giảm co vì tác dụng phụ ở mẹ nặng; hệ ACOG chỉ giữ terbutaline tiêm dưới da cứu ngắn hạn trong viện với trần ở §5.5, tuyệt đối không uống và không duy trì.
 
 Corticosteroid trước sinh (nguồn liều: WHO 2022 ACS và NICE NG25): betamethasone 12 mg tiêm bắp mỗi 24 giờ, 2 liều; hoặc dexamethasone 6 mg tiêm bắp mỗi 12 giờ, 4 liều.
 
@@ -96,11 +106,11 @@ Cho corticosteroid ngay cả khi dự kiến không hoàn thành đủ liệu tr
 
 Không cho corticosteroid khi có viêm màng ối.
 
-Tối đa 2 liệu trình corticosteroid cho đẻ non.
+Lặp corticosteroid phải theo đúng 1 hệ: WHO 1 liệu trình lặp duy nhất (tổng 24 mg chia liều như liệu trình đầu) trong cửa sổ 24–34 tuần, cho trong 7–14 ngày sau liều đầu của liệu trình trước và khả năng cao sinh trong 7 ngày tới; quá 14 ngày thì không còn là nhánh WHO; NICE cân nhắc 1 liệu trình lặp ở dưới 34+0 tuần nếu liệu trình trước cách hơn 7 ngày và nguy cơ rất cao sinh trong 48 giờ, tối đa 2 liệu trình, dưới 30+0 tuần hoặc thai chậm phát triển thì cân nhắc ảnh hưởng lên phát triển thai; ACOG 1 liệu trình lặp dưới 34 0/7 tuần khi còn nguy cơ sinh trong 7 ngày và liệu trình trước cách hơn 14 ngày, rescue sớm nhất 7 ngày; RCOG tối đa 3 liệu trình. Chi tiết ở §6.11, không trộn các trần này.
 
-Magnesium sulfate bảo vệ thần kinh (nguồn liều: NICE NG25): bolus 4 g truyền tĩnh mạch trong 15 phút, sau đó 1 g/giờ cho tới khi sinh hoặc 24 giờ.
+Magnesium sulfate bảo vệ thần kinh (NICE NG25): chỉ khi chuyển dạ đã xác lập hoặc sinh kế hoạch trong 24 giờ; bolus 4 g truyền tĩnh mạch trong 15 phút, sau đó 1 g/giờ tới khi sinh hoặc 24 giờ, tùy cái nào đến trước.
 
-Cửa sổ MgSO4: đề nghị dùng ở 24+0–29+6 tuần, cân nhắc ở 30+0–33+6 tuần.
+Cửa sổ MgSO4 theo NICE: thảo luận 23+0–23+6 tuần, đề nghị 24+0–29+6 tuần, cân nhắc 30+0–33+6 tuần. Hệ ACOG/WHO: trước 32 tuần khi sinh dự kiến trong 24 giờ. Mới nghi ngờ chuyển dạ hoặc vỡ ối chưa chuyển dạ, chưa sinh kế hoạch trong 24 giờ thì chưa cho chỉ vì tuổi thai nằm trong cửa sổ.
 
 Theo dõi độc tính magnesium ít nhất mỗi 4 giờ: mạch, huyết áp, nhịp thở, phản xạ gân xương sâu.
 
@@ -108,7 +118,7 @@ Kháng sinh (nguồn liều: NICE NG25): erythromycin 250 mg uống 4 lần/ngà
 
 Tuyệt đối không dùng co-amoxiclav trong vỡ ối sớm non tháng — liên quan viêm ruột hoại tử ở trẻ.
 
-Vỡ ối ở 34–36+6 tuần, không nhiễm trùng, thai không suy: chờ đợi có giám sát tốt hơn sinh ngay.
+Vỡ ối ở 34–36+6 tuần, không nhiễm trùng, thai không suy: không sinh ngay thường quy chỉ vì vỡ ối — hệ PPROMT/NICE chờ đợi có giám sát là mặc định, hệ ACOG chờ đợi hoặc sinh đều hợp lý theo quyết định chung và không quá 37 0/7 tuần; cơ sở chọn 1 hệ và ghi rõ (§8.9, §9.4).
 
 Chuyển viện trong tử cung trước khi sinh — sinh đúng nơi quan trọng hơn chuyển trẻ sau sinh.
 
@@ -126,8 +136,7 @@ Doạ đẻ non — threatened preterm labour — là tình trạng phụ nữ c
 
 Phân biệt doạ đẻ non với cơn co Braxton Hicks: cơn co Braxton Hicks là cơn co không đều, không đau hoặc đau nhẹ, không gây thay đổi cổ tử cung, không tiến triển thành chuyển dạ.
 
-Phân biệt này dạy ở mức định tính theo sinh lý chuyển dạ — không có PMID nào đã kiểm chứng về
-Braxton Hicks trong đợt nghiên cứu này, nên không dạy số cho phân biệt này.
+Phân biệt này dạy ở mức định tính theo sinh lý chuyển dạ, không gắn ngưỡng số cho Braxton Hicks.
 
 ### §1.2. Phân nhóm tuổi thai
 
@@ -197,7 +206,7 @@ Chênh lệch này phản ánh thời điểm và nguồn dữ liệu khác nhau
 
 ### §1.6. Dịch tễ Việt Nam — số duy nhất đã kiểm chứng
 
-Số liệu Việt Nam duy nhất đã kiểm chứng trong đợt nghiên cứu này là một cohort tiến cứu tại
+Số liệu Việt Nam duy nhất đã kiểm chứng là một cohort tiến cứu tại
 Bệnh viện Phụ sản Hà Nội, tháng 6–10/2002, trên 1.709 phụ nữ sinh con sống đơn thai.
 
 Tỉ lệ đẻ non trong cohort này là 11,8%.
@@ -206,7 +215,7 @@ Các yếu tố nguy cơ có ý nghĩa trong cohort này, với tỉ số odds h
 
 Cờ quan trọng: số liệu này từ năm 2002, một bệnh viện duy nhất, không phải tỉ lệ quốc gia.
 
-Tỉ lệ đẻ non quốc gia của Việt Nam hiện tại **CHƯA KIỂM CHỨNG** — bài này không dạy bất kỳ con số quốc gia nào cho Việt Nam.
+Tỉ lệ đẻ non quốc gia của Việt Nam hiện tại: **CHƯA VIẾT** số quốc gia trong bài này.
 
 Đừng lấy 11,8% của Bệnh viện Phụ sản Hà Nội năm 2002 ra dạy làm tỉ lệ đẻ non của cả nước.
 
@@ -320,9 +329,15 @@ Cổ tử cung không thay đổi thì cơn co có thể chỉ là Braxton Hicks
 
 Ngược lại, cổ tử cung ngắn lại hoặc mở ra mà không có cơn co rõ rệt cũng phải cảnh giác — đó có thể là hở eo tử cung, không phải doạ đẻ non điển hình, và hướng xử trí khác hẳn.
 
-Khám lâm sàng gồm: hỏi về tính chất cơn co (đều hay không, đau hay không, tần suất), khám cổ tử cung bằng tay hoặc bằng mỏ vịt, đánh giá màng ối còn nguyên hay đã vỡ.
+Đánh giá lâm sàng theo NICE NG25 gồm hỏi bệnh, dấu hiệu sinh tồn và soi mỏ vịt để nhìn cổ tử cung, dịch ối và lấy mẫu cần thiết.
 
-Nếu nghi ngờ vỡ ối, soi mỏ vịt tìm ối đọng trong cùng đồ sau — xem §3.4.
+Chỉ khám tay khi soi mỏ vịt không đánh giá được độ mở cổ tử cung.
+
+Nếu dự định làm fetal fibronectin, lấy mẫu swab trước khám tay; khám tay trước có thể làm sai lệch mẫu và làm mất cơ hội test.
+
+Ba mức phải gọi đúng tên vì hành động khác nhau: **nghi ngờ chuyển dạ non** là có triệu chứng và đánh giá lâm sàng cho thấy khả năng chuyển dạ non nhưng chưa xác lập; **đã chẩn đoán chuyển dạ non** là nghi ngờ kèm test dương tính theo ngưỡng ở §3.3–§3.4; **chuyển dạ đã xác lập** là cơn co đều kèm cổ tử cung xoá mở tiến triển rõ, khi đó không chờ test mới điều trị.
+
+Nếu nghi ngờ vỡ ối, soi mỏ vịt tìm ối đọng trong cùng đồ sau — xem §3.7.
 
 ### §3.2. Chuỗi cơ chế 1 — từ cơn co tới quyết định điều trị
 
@@ -330,7 +345,7 @@ Nếu nghi ngờ vỡ ối, soi mỏ vịt tìm ối đọng trong cùng đồ s
 Cơn co đều → cổ tử cung xoá/mở + collagen bị phá vỡ → cổ tử cung ngắn lại, fetal fibronectin rò vào dịch âm đạo → đo chiều dài cổ tử cung/test fibronectin
 ```
 ```text
-Từ 30+0 tuần: test dương tính/ngưỡng cao → điều trị như đẻ non (corticosteroid, MgSO4, giảm co, chuyển viện); test âm tính → theo dõi, tránh điều trị thừa. Dưới 30+0 tuần không dùng ngưỡng test này để loại trừ/xuất viện
+≤29+6 tuần nghi ngờ → điều trị như chuyển dạ non, không test để loại trừ. Từ 30+0 tuần: test dương → điều trị; test âm → nghĩ chẩn đoán khác, bàn theo dõi hay về nhà. Chuyển dạ đã xác lập → điều trị ngay, test không đổi quyết định
 ```
 
 **Tầng 1 — Cơn co:** tử cung co đều, canxi nội bào tăng, prostaglandin và oxytocin tăng, cơ tử cung co bóp có tổ chức thay vì co rời rạc.
@@ -339,9 +354,9 @@ Từ 30+0 tuần: test dương tính/ngưỡng cao → điều trị như đẻ 
 
 **Tầng 3 — Dấu ấn sinh học:** khi cổ tử cung thay đổi, fetal fibronectin — một glycoprotein gắn màng rụng với màng ối — rò rỉ vào dịch âm đạo; siêu âm đo chiều dài cổ tử cung thấy cổ tử cung ngắn lại.
 
-**Tầng 4 — Ngưỡng quyết định (chỉ từ 30+0 tuần theo NICE NG25):** chiều dài cổ tử cung từ 15 mm trở xuống, hoặc fetal fibronectin trên 50 ng/ml, nghĩa là màng rụng đã tách khỏi màng ối ở mức đáng kể — khả năng sinh non trong thời gian tới cao, phải điều trị như đẻ non đã chẩn đoán.
+**Tầng 4 — Ngưỡng quyết định:** ở ≤29+6 tuần, nghi ngờ chuyển dạ non đã đủ để điều trị như chuyển dạ non theo NICE NG25 1.7.3, không dùng chiều dài cổ tử cung hay fetal fibronectin để loại trừ. Từ 30+0 tuần, chiều dài cổ tử cung ≤15 mm hoặc fetal fibronectin >50 ng/ml là đã chẩn đoán chuyển dạ non; >15 mm hoặc ≤50 ng/ml là khó phải chuyển dạ non.
 
-**Tầng 5 — Quyết định điều trị:** cho corticosteroid, magnesium sulfate, thuốc giảm co và chuyển viện — hoặc, khi tuổi thai từ 30+0 tuần và test âm tính, giải thích là khó phải đẻ non và theo dõi; dưới 30+0 tuần quyết định theo lâm sàng/tuổi thai, không dựa ngưỡng test ở tầng 4.
+**Tầng 5 — Quyết định điều trị:** corticosteroid liều đầu nếu đủ điều kiện, giảm co nếu không chống chỉ định, chuyển viện trong tử cung và dự phòng GBS khi vào chuyển dạ. Magnesium sulfate bảo vệ thần kinh chỉ thêm khi chuyển dạ đã xác lập hoặc sinh kế hoạch trong 24 giờ và đúng cửa sổ tuổi thai, không tự động đi kèm mọi ca nghi ngờ.
 
 ### §3.3. Chẩn đoán bằng chiều dài cổ tử cung — ngưỡng NICE NG25
 
@@ -353,11 +368,15 @@ Từ 30+0 tuần: test dương tính/ngưỡng cao → điều trị như đẻ 
 
 
 
-Ngưỡng chẩn đoán bằng chiều dài cổ tử cung chỉ áp dụng cho phụ nữ nghi ngờ doạ đẻ non từ 30+0 tuần trở lên, có siêu âm đo chiều dài cổ tử cung qua đường âm đạo.
+Nghi ngờ chuyển dạ non ở ≤29+6 tuần: điều trị như chuyển dạ non theo NICE NG25 1.7.3, không đo chiều dài cổ tử cung để loại trừ rồi cho về.
 
-Chiều dài cổ tử cung trên 15 mm: giải thích là khó phải đẻ non, không điều trị như đẻ non đã chẩn đoán.
+Từ 30+0 tuần, cân nhắc siêu âm đầu dò âm đạo đo chiều dài cổ tử cung để ước lượng khả năng sinh trong 48 giờ.
 
-Chiều dài cổ tử cung từ 15 mm trở xuống: coi là đẻ non đã chẩn đoán, điều trị theo phác đồ đẻ non đã chẩn đoán.
+Chiều dài cổ tử cung >15 mm: khó phải chuyển dạ non, nghĩ chẩn đoán khác và bàn theo dõi tại viện hay về nhà kèm dấu hiệu quay lại.
+
+Chiều dài cổ tử cung ≤15 mm: coi là đã chẩn đoán chuyển dạ non và điều trị.
+
+Từ 30+0 tuần mà không làm được test chẩn đoán nào: điều trị như đã chẩn đoán chuyển dạ non.
 
 Kỹ thuật đo chiều dài cổ tử cung thuộc bài siêu âm FUS-09A — bài này chỉ dạy ngưỡng quyết định và gắn chéo kỹ thuật đo, không viết lại cách đo.
 
@@ -367,13 +386,13 @@ Ngưỡng cerclage dự phòng thuộc chuyên đề OB-40B, bài này chỉ nh�
 
 ### §3.4. Chẩn đoán bằng fetal fibronectin — ngưỡng NICE NG25
 
-Test fetal fibronectin được dùng khi siêu âm đo chiều dài cổ tử cung được chỉ định nhưng không có sẵn hoặc không chấp nhận được.
+Test fetal fibronectin chỉ dùng từ 30+0 tuần khi đo chiều dài cổ tử cung được chỉ định nhưng không có sẵn hoặc người bệnh không chấp nhận, và mẫu phải lấy trước khám tay.
 
-Fetal fibronectin âm tính — nồng độ từ 50 ng/ml trở xuống: giải thích là khó phải đẻ non.
+Fetal fibronectin ≤50 ng/ml: âm tính, khó phải chuyển dạ non, nghĩ chẩn đoán khác và bàn theo dõi hay về nhà.
 
-Fetal fibronectin dương tính — nồng độ trên 50 ng/ml: coi là đẻ non đã chẩn đoán, điều trị theo phác đồ đẻ non đã chẩn đoán.
+Fetal fibronectin >50 ng/ml: dương tính, coi là đã chẩn đoán chuyển dạ non và điều trị.
 
-Ngưỡng 50 ng/ml chỉ áp dụng từ 30+0 tuần trở lên, giống như ngưỡng chiều dài cổ tử cung.
+Ở ≤29+6 tuần không dùng fetal fibronectin để loại trừ chuyển dạ non.
 
 ### §3.5. Không bao giờ kết hợp 2 test
 
@@ -401,7 +420,7 @@ Phân biệt rõ 2 khái niệm: "test dự báo tốt" khác với "test làm t
 
 Fetal fibronectin là test dự báo tốt, nhưng quản lý dựa trên nó không làm trẻ khoẻ hơn — vì quyết định điều trị cuối cùng vẫn dựa trên lâm sàng và ngưỡng, không phải chỉ dựa trên một con số test.
 
-Ví dụ: một phụ nữ 31 tuần, cơn co không đều, chiều dài cổ tử cung 22 mm, fetal fibronectin âm tính — test âm giúp tự tin cho về theo dõi ngoại trú, tránh nhập viện và tránh cho thuốc không cần thiết. Nhưng nếu cùng bệnh nhân đó có cổ tử cung 12 mm, thì dù fetal fibronectin âm hay dương, vẫn phải điều trị như đẻ non đã chẩn đoán — test không thay đổi quyết định.
+Ví dụ bằng 1 test duy nhất: một phụ nữ 31 tuần, cơn co không đều, chiều dài cổ tử cung 22 mm (trên ngưỡng 15 mm) — khó là chuyển dạ non, giúp tự tin bàn cho về theo dõi ngoại trú, tránh nhập viện và tránh cho thuốc không cần thiết. Nếu thay vào đó chiều dài cổ tử cung là 12 mm (từ 15 mm trở xuống) thì coi là đã chẩn đoán chuyển dạ non và điều trị. Fetal fibronectin chỉ thay thế khi không đo được hoặc không chấp nhận đo chiều dài cổ tử cung, không làm thêm trên cùng bệnh nhân để quyết định lần hai.
 
 ### §3.7. Chẩn đoán vỡ ối sớm
 
@@ -416,10 +435,11 @@ Không dùng nitrazine để chẩn đoán vỡ ối sớm non tháng theo NICE 
 
 ### Checkpoint 1: Chẩn đoán doạ đẻ non
 
-Một phụ nữ 31 tuần, cơn co đều mỗi 10 phút, cổ tử cung mở 2 cm — chẩn đoán là gì, và test nào giúp quyết định có điều trị hay không?
+Ca A: 28+3 tuần, cơn co đều, cổ tử cung chưa mở rõ, màng nguyên, không nhiễm trùng. Ca B: 31 tuần, cơn co đều mỗi 10 phút, cổ tử cung mở 2 cm và xoá rõ, khám lại tiến triển. Tự chọn bước kế tiếp cho từng ca trước khi đọc lời giải.
 
-Trả lời: doạ đẻ non đã có thay đổi cổ tử cung — đo chiều dài cổ tử cung qua siêu âm âm đạo hoặc test fetal fibronectin; nếu chiều dài cổ tử cung từ 15 mm trở xuống hoặc fetal fibronectin trên
-50 ng/ml thì điều trị như đẻ non đã chẩn đoán; không kết hợp cả 2 test.
+Lời giải: ca A là nghi ngờ chuyển dạ non ở ≤29+6 tuần, điều trị như chuyển dạ non, không chờ chiều dài cổ tử cung hay fetal fibronectin để loại trừ. Ca B đã tiến tới chuyển dạ xác lập, test không còn đổi quyết định; điều trị ngay và xét magnesium sulfate vì chuyển dạ đã xác lập, đồng thời kiểm chống chỉ định giảm co và chuyển viện.
+
+Lỗi hay mắc: lấy ngưỡng 15 mm/50 ng/ml áp cho ca A để cho về, hoặc chờ test ở ca B trong khi cổ tử cung đang tiến triển.
 
 ---
 
@@ -448,7 +468,7 @@ WHO 2022 khuyến cáo nifedipine cho điều trị giảm co cấp và duy trì
 
 - Nghi ngờ hoặc đã chẩn đoán chuyển dạ non tự phát.
 - Tuổi thai được đánh giá chính xác là 24 tuần 0 ngày đến 33 tuần 6 ngày.
-- Không có bằng chứng chống chỉ định giảm co: ra máu âm đạo, nhau bong non, nhiễm trùng trong tử cung.
+- Không có chống chỉ định giảm co; danh sách đầy đủ ở §4.4, không chỉ ra máu, nhau bong non và nhiễm trùng trong tử cung.
 - Việc giảm co cho phép hoàn thành 1 liệu trình corticosteroid trước sinh và/hoặc chuyển mẹ tới cơ sở có khả năng chăm sóc trẻ non tháng đầy đủ — hồi sức, kangaroo, giữ ấm, hỗ trợ bú, điều trị nhiễm trùng, hỗ trợ hô hấp bao gồm CPAP.
 - Có chăm sóc chuyển dạ đầy đủ.
 - Phụ nữ và gia đình được thông tin đầy đủ về lợi ích và nguy cơ, bao gồm việc thiếu thông tin về kết cục dài hạn.
@@ -460,48 +480,42 @@ Nếu không có corticosteroid để hoàn thành và không có nơi nào đ�
 ### §4.3. Lưu đồ 1 — xử trí doạ đẻ non từ lúc nghi ngờ
 
 ```text
-NGHI NGỜ DOẠ ĐẺ NON (< 37 tuần, cơn co + thay đổi cổ tử cung)
-    |
-    +-- Đánh giá: màng ối còn nguyên hay đã vỡ? Có nhiễm trùng không?
-    |   Có ra máu âm đạo, nhau bong non không? Tuổi thai bao nhiêu?
-    |
-    +-- NHÁNH CẤP CỨU: nhiễm trùng trong tử cung (sốt, dịch ối hôi,
-    |   bạch cầu tăng) HOẶC nhau bong non HOẶC ra máu nặng
-    |   -> KHÔNG dùng thuốc giảm co, KHÔNG dùng corticosteroid
-    |   -> Chấm dứt thai kỳ + kháng sinh (xem §9, §10)
-    |
-    +-- Màng ối đã vỡ, không nhiễm trùng -> xem §8 (kháng sinh PPROM)
-    |   + corticosteroid + MgSO4 + chuyển viện (xem §9, §10)
-    |
-    +-- Màng ối còn nguyên, không nhiễm trùng
-        |
-        +-- TUỔI THAI < 30+0 tuần:
-        |   KHÔNG dùng ngưỡng CL 15 mm / fFN 50 ng/ml của NICE NG25
-        |   để loại trừ đẻ non hoặc cho xuất viện (ngưỡng chỉ áp dụng
-        |   từ 30+0 tuần, xem §3.3-§3.4)
-        |   -> Đánh giá lâm sàng + cổ tử cung, theo dõi, hội chẩn/
-        |      chuyển tuyến theo tuổi thai và diễn tiến; quyết định
-        |      corticosteroid/MgSO4/giảm co theo §4.2, §9, §10
-        |
-        +-- TUỔI THAI >= 30+0 tuần:
-        |   Chẩn đoán: chiều dài cổ tử cung HOẶC fetal fibronectin
-        |   (chỉ 1 test, không kết hợp)
-        |   CL > 15 mm hoặc fFN âm tính -> khó là đẻ non
-        |   -> Giải thích, theo dõi, xuất viện nếu ổn định
-        |   CL <= 15 mm hoặc fFN dương tính -> đẻ non đã chẩn đoán
-        |
-        +-- PLAN A (đủ điều kiện WHO 2022):
-        |   Corticosteroid ngay + MgSO4 (nếu < 34 tuần)
-        |   + nifedipine mua 48 giờ + chuyển viện trong tử cung
-        |   + theo dõi nhiễm trùng
-        |
-        +-- PLAN B (nifedipine chống chỉ định):
-            Đối kháng thụ thể oxytocin thay nifedipine
-            + corticosteroid + MgSO4 + chuyển viện
-            KHÔNG dùng betamimetics trong mọi trường hợp
+NGHI NGỜ CHUYỂN DẠ NON (<37 tuần)
+  |
+  +-- CẤP CỨU: viêm màng ối / nhau bong non / ra máu nặng / thai suy cần sinh
+  |   / tiền sản giật nặng-sản giật cần sinh / mẹ không ổn định / sinh sắp xảy ra
+  |   -> không giảm co; viêm màng ối: ampicillin 2 g IV q6h + gentamicin
+  |      5 mg/kg IV q24h, chấm dứt thai kỳ, không corticosteroid
+  |
+  +-- ≤29+6 tuần nghi ngờ -> điều trị như chuyển dạ non, không test loại trừ
+  +-- ≥30+0 tuần: CL hoặc fFN (1 test): CL ≤15 mm hoặc fFN >50 ng/ml
+  |   -> đã chẩn đoán; CL >15 mm hoặc fFN ≤50 ng/ml -> khó là chuyển dạ non
+  +-- Chuyển dạ đã xác lập -> điều trị ngay, không chờ test
+  |
+  +-- Đủ điều kiện: corticosteroid liều đầu + giảm co mua thời gian
+  |   + chuyển viện trong tử cung + GBS khi chuyển dạ
+  +-- MgSO4 bảo vệ thần kinh CHỈ khi xác lập hoặc sinh kế hoạch <24 giờ
+  +-- Nifedipine chống chỉ định -> atosiban (NICE) hoặc indomethacin <32 tuần
+      (ACOG) sau kiểm chống chỉ định; cấm cả hai -> không giảm co, vẫn
+      corticosteroid/MgSO4 nếu đủ điều kiện, chuyển viện, hội chẩn
 ```
 
-### §4.4. BOX ĐỎ — thuốc giảm co không ngăn được đẻ non
+### §4.4. Chống chỉ định giảm co chung — kiểm trước mọi liều
+
+Không dùng thuốc giảm co để trì hoãn sinh khi có bất kỳ tình trạng nào sau đây:
+
+- Thai chết hoặc bất thường thai gây tử vong mà trì hoãn không còn mục tiêu.
+- Thai suy cần sinh, hoặc sinh sắp xảy ra/chuyển dạ đã tiến triển xa.
+- Viêm màng ối hoặc nhiễm trùng trong tử cung.
+- Ra máu nặng, nhau bong non, hoặc nhau tiền đạo đang ra máu.
+- Tiền sản giật nặng hoặc sản giật cần sinh; mẹ không ổn định.
+- Chống chỉ định của chính thuốc định dùng ở §5.
+
+Vỡ ối sớm không nhiễm trùng không phải chống chỉ định tuyệt đối của mọi giảm co, nhưng không giảm co thường quy: chỉ cân nhắc khi cần hoàn thành corticosteroid hoặc chuyển viện và không có nhiễm trùng; atosiban có chống chỉ định nhãn riêng khi vỡ ối trên 30 tuần ở §5.4.
+
+Đa thai không tự nó cấm giảm co; vẫn phải kiểm chống chỉ định chung và từng thuốc, đồng thời cảnh giác phù phổi nếu có betamimetic, corticosteroid và dịch truyền.
+
+### §4.5. BOX ĐỎ — thuốc giảm co không ngăn được đẻ non
 
 **BOX ĐỎ:** thuốc giảm co chỉ mua khoảng 48 giờ để hoàn thành corticosteroid và/hoặc chuyển viện.
 
@@ -574,7 +588,7 @@ So với betamimetics, chẹn kênh canxi ít tác dụng phụ hơn với RR 0,
 
 Lợi ích sơ sinh trong phân tích pairwise 2014: hội chứng suy hô hấp RR 0,64; xuất huyết não thất RR 0,53; viêm ruột hoại tử RR 0,21.
 
-Ví dụ: một phụ nữ 29 tuần, doạ đẻ non, màng ối còn nguyên, không chống chỉ định — nifedipine là lựa chọn đầu tay theo cả WHO 2022 và NICE NG25, vì vừa trì hoãn được sinh, vừa ít tác dụng phụ, vừa rẻ và sẵn có.
+Ví dụ: một phụ nữ 29 tuần, doạ đẻ non, màng ối còn nguyên, không chống chỉ định — nifedipine là lựa chọn đầu tay theo cả WHO 2022 và NICE NG25, vì vừa trì hoãn được sinh, vừa ít tác dụng phụ, và được WHO/NICE chọn đầu tay vì chi phí/khả thi chung (sẵn có tại từng cơ sở Việt Nam: CHƯA VIẾT, kiểm dược tại chỗ).
 
 ### §5.4. Đối kháng thụ thể oxytocin — hiệu quả 7 ngày mạnh nhất
 
@@ -594,9 +608,13 @@ Tín hiệu đáng lo từ MỘT nghiên cứu trong phân tích pairwise 2014: 
 
 Tín hiệu này có thể do nhiễu, cần dạy kèm cờ — xem §12.
 
-Liều atosiban **CHƯA KIỂM CHỨNG** từ abstract — thử nghiệm APOSTEL III chỉ nói "atosiban truyền tĩnh mạch trong 48 giờ", không nêu liều trong abstract.
+**Liều và chống chỉ định atosiban — kiểm trước khi dùng.** Chỉ định nhãn: trì hoãn sinh non sắp xảy ra ở thai 24–33 tuần hoàn chỉnh, cơn co đều ≥30 giây và ≥4 cơn trong 30 phút, cổ tử cung mở 1–3 cm (0–3 cm ở con so) và xoá ≥50%, người bệnh ≥18 tuổi, tim thai bình thường. Dưới 18 tuổi: hội chẩn chuyên khoa, không tự suy liều.
 
-Bài này không dạy liều atosiban.
+Liều 3 bước tĩnh mạch theo SmPC/BNF: bolus 6,75 mg trong 1 phút, rồi truyền 18 mg/giờ (300 mcg/phút) trong 3 giờ, rồi 6 mg/giờ (100 mcg/phút) tới 45 giờ. Tổng thời gian ≤48 giờ và tổng liều ≤330,75 mg cho 1 liệu trình.
+
+Chống chỉ định nhãn: tuổi thai <24 hoặc >33 tuần hoàn chỉnh; vỡ ối sớm trên 30 tuần; thai chậm phát triển kèm tim thai bất thường; ra máu tử cung trước sinh cần sinh ngay; sản giật hoặc tiền sản giật nặng cần sinh; thai chết trong tử cung; nghi nhiễm trùng trong tử cung; nhau tiền đạo; nhau bong non; mọi tình trạng mà tiếp tục thai kỳ nguy hiểm cho mẹ hoặc thai; quá mẫn atosiban.
+
+Thận trọng: vỡ ối chưa loại trừ được thì cân nguy cơ viêm màng ối; suy gan hoặc suy thận; đa thai; thai chậm phát triển; tuổi thai 24–27 tuần kinh nghiệm còn hạn chế. Tái phát sau liệu trình đầu có thể cân nhắc liệu trình nữa theo nhãn, vẫn trần 48 giờ mỗi liệu trình. Không phối hợp thêm thuốc giảm co khác.
 
 ### §5.5. Betamimetics — hiệu quả có nhưng tác dụng phụ nặng nhất
 
@@ -609,7 +627,7 @@ RR 7,39; nôn RR 1,91; đau đầu RR 1,91; nhịp tim nhanh RR 3,01.
 
 Ngừng điều trị do tác dụng phụ: RR 14,4 (độ chắc chắn trung bình) — cao nhất trong tất cả các nhóm.
 
-Phân tích pairwise Cochrane 2014 về betamimetics — 20 thử nghiệm có dữ liệu, trong đó 12 thử nghiệm so với giả dược gồm 1.367 phụ nữ: sinh trong 48 giờ RR 0,68; sinh trong 7 ngày RR 0,80; đẻ non dưới 37 tuần RR 0,95, không có ý nghĩa thống kê.
+Phân tích pairwise Cochrane 2014 về betamimetics — 20 thử nghiệm có dữ liệu, trong đó 12 thử nghiệm so với giả dược gồm 1.367 phụ nữ: sinh trong 48 giờ RR 0,68 từ 10 thử nghiệm, 1.209 phụ nữ; sinh trong 7 ngày RR 0,80 từ 5 thử nghiệm, 911 phụ nữ; đẻ non dưới 37 tuần RR 0,95 từ 10 thử nghiệm, 1.212 phụ nữ, không có ý nghĩa thống kê.
 
 Không có lợi ích chứng minh được về: tử vong chu sinh RR 0,84 (không có ý nghĩa thống kê); tử vong sơ sinh RR 0,90 (không có ý nghĩa thống kê); hội chứng suy hô hấp RR 0,87 (không có ý nghĩa thống kê); bại não, tử vong trẻ, viêm ruột hoại tử — không khác biệt có ý nghĩa.
 
@@ -617,22 +635,25 @@ Tác dụng phụ trong phân tích pairwise: ngừng điều trị do tác dụ
 
 Kết luận của Cochrane 2014 nói rõ: betamimetics giúp trì hoãn sinh, tạo thời gian để chuyển viện hoặc hoàn thành liệu trình corticosteroid — nhưng phải cân nhắc nhiều tác dụng phụ.
 
-NICE NG25 nói thẳng: "Do not offer betamimetics for tocolysis" — không đề nghị betamimetics để giảm co.
+NICE NG25 nói thẳng: "Do not offer betamimetics for tocolysis" — hệ NICE/WHO không dùng betamimetics để giảm co.
 
-Liều terbutaline và các betamimetics khác **CHƯA KIỂM CHỨNG** — Cochrane betamimetics 2014 bao gồm nhiều thuốc và liều khác nhau, không cho 1 liều chuẩn.
+**Lối ra hệ ACOG, chỉ cứu ngắn hạn trong viện:** terbutaline 0,25 mg tiêm dưới da mỗi 20–30 phút, tối đa 4 liều hoặc tới khi hết cơn co. Cảnh báo đóng khung của FDA: terbutaline tiêm không dùng để phòng ngừa hoặc điều trị kéo dài quá 48–72 giờ; terbutaline uống không dùng để phòng ngừa hay bất kỳ điều trị chuyển dạ non nào.
 
-Bài này không dạy liều betamimetics.
+Chống chỉ định/thận trọng: bệnh tim hoặc loạn nhịp nhanh, cường giáp không kiểm soát, đái tháo đường không kiểm soát, tiền sản giật hoặc phù phổi, nhiễm trùng; đa thai kèm corticosteroid và dịch truyền làm tăng nguy cơ phù phổi. Nếu cơ sở theo hệ ACOG dùng cứu ngắn hạn, theo dõi mạch, huyết áp, phổi, điện giải và đường huyết; đau ngực, khó thở hoặc phù phổi thì ngừng và hồi sức. Cơ sở theo NICE/WHO không dùng nhánh này.
 
 ### §5.6. Chất ức chế COX và indomethacin
 
 Chất ức chế COX trong phân tích gộp mạng lưới 2022: trì hoãn sinh 48 giờ với RR 1,11 (độ chắc chắn thấp); gây nôn với RR 2,54 (độ chắc chắn thấp).
 
-Không có Cochrane review riêng về chất ức chế COX làm thuốc giảm co — tìm theo tiêu đề trả 0 kết quả, và DOI đoán từ trí nhớ là sai.
+Cochrane 2015 về chất ức chế COX làm thuốc giảm co (Reinebrant và cộng sự, CD001992.pub3, PMID: 26042617): 20 nghiên cứu, 1.509 phụ nữ chuyển dạ non 20–36 tuần hoàn chỉnh, indomethacin dùng trong 15 nghiên cứu, chất lượng nghiên cứu trung bình tới thấp.
 
-Số liệu về chất ức chế COX chỉ có từ phân tích gộp mạng lưới 2022 và một tổng quan năm 2003.
+So với giả dược, indomethacin giảm đẻ non trước 37 tuần trong 1 nghiên cứu nhỏ 36 phụ nữ với RR 0,21, khoảng tin cậy 95% từ 0,07 tới 0,62, và không khác biệt bệnh tật hay tử vong sơ sinh.
 
-Tổng quan 2003 cho biết: indomethacin là thuốc giảm co DUY NHẤT đã chứng minh trì hoãn sinh qua
-37 tuần và giảm tỉ lệ trẻ nhẹ cân dưới 2.500 g.
+So với betamimetics, chất ức chế COX giảm sinh trong 48 giờ với RR 0,27, khoảng tin cậy 95% từ 0,08 tới 0,96, và giảm đẻ non trước 37 tuần với RR 0,53, khoảng tin cậy 95% từ 0,28 tới 0,99, nhưng không lợi kết cục bệnh tật hay tử vong sơ sinh.
+
+Kết luận nguyên văn Cochrane 2015: "there is insufficient evidence on which to base decisions about the role of COX inhibition for women in preterm labour" (2015, https://doi.org/10.1002/14651858.CD001992.pub3).
+
+Câu cũ từ tổng quan năm 2003 rằng indomethacin là thuốc giảm co duy nhất đã chứng minh trì hoãn sinh qua 37 tuần phải đọc kèm cờ trên: đó là tổng quan cũ và tín hiệu qua 37 tuần trong Cochrane 2015 chỉ dựa trên 1 nghiên cứu nhỏ 36 phụ nữ, không dạy thành bằng chứng chắc chắn.
 
 Tác dụng phụ thai nhi của indomethacin: co thắt ống động mạch, suy giảm chức năng thận thai nhi.
 
@@ -640,9 +661,11 @@ Thuốc ức chế COX-2 chọn lọc — sulindac, nimesulide — cũng liên q
 
 WHO 2022 nhận xét: chất ức chế COX có tác dụng giảm co, có thể cân nhắc trước 28 tuần; chống chỉ định trong 3 tháng cuối vì nguy cơ đóng sớm ống động mạch và suy thận thai nhi gây thiểu ối.
 
-Liều indomethacin **CHƯA KIỂM CHỨNG** từ abstract — tổng quan 2003 không nêu liều.
+**Liều và chống chỉ định indomethacin — kiểm trước khi dùng.** Hệ ACOG: nạp 50–100 mg uống hoặc đặt trực tràng, rồi 25–50 mg uống mỗi 4–6 giờ; nhiều phác đồ dùng 25 mg mỗi 6 giờ. Chỉ dùng dưới 32 tuần và không quá 48 giờ. WHO thận trọng hơn, chỉ nhận xét cân nhắc trước 28 tuần và chống chỉ định 3 tháng cuối; ghi cả hai ngưỡng, cơ sở chọn hệ: nếu chọn indomethacin theo ACOG thì trần là <32 tuần và ≤48 giờ, nếu theo NICE/WHO thì indomethacin không phải đầu tay.
 
-Bài này không dạy liều indomethacin.
+Chống chỉ định mẹ: suy thận hoặc suy gan đáng kể, loét dạ dày tá tràng hoặc xuất huyết tiêu hoá, rối loạn tiểu cầu/chảy máu/giảm tiểu cầu, hen nhạy aspirin hoặc NSAID, quá mẫn NSAID. Thai: thiểu ối hoặc bất thường ống động mạch; thai chậm phát triển kèm Doppler bất thường phải thận trọng và hội chẩn. Dùng lặp hoặc kéo dài phải theo dõi nước ối và ống động mạch, nhưng bài này không dạy kéo dài quá 48 giờ.
+
+Tương tác đích danh: thuốc chống đông, chống kết tập tiểu cầu và SSRI tăng chảy máu; ACE inhibitor, lợi tiểu và magnesium sulfate làm tăng nguy cơ thận; lithium và methotrexate tăng độc tính khi dùng cùng indomethacin.
 
 ### §5.7. Magnesium sulfate làm thuốc giảm co — không phải vai trò chính
 
@@ -652,9 +675,9 @@ WHO 2022 nhận xét: magnesium sulfate có tác dụng giảm co, nhưng các t
 
 Vai trò chính của magnesium sulfate là bảo vệ thần kinh, không phải giảm co — xem §7.
 
-Liều magnesium sulfate làm thuốc giảm co **CHƯA KIỂM CHỨNG** và không được dạy trong bài này.
+Bài này không dạy liều magnesium sulfate giảm co riêng, vì vai trò được chọn là bảo vệ thần kinh ở §7 và các thuốc giảm co khác lợi hơn, ít tác dụng phụ hơn.
 
-Đừng nhầm liều bảo vệ thần kinh (§7) với liều giảm co — 2 vai trò khác nhau, chỉ có liều bảo vệ thần kinh là đã kiểm chứng.
+Đừng lấy liều bảo vệ thần kinh để giảm co, và đừng truyền magnesium sulfate kéo dài với mục đích giảm co.
 
 ### §5.8. Nitric oxide donors — xếp hạng cao nhất nhưng ít dùng
 
@@ -709,7 +732,7 @@ Tác dụng phụ ở mẹ: không khác biệt giữa 2 nhóm.
 
 Kết luận của APOSTEL III: 48 giờ giảm co bằng nifedipine hoặc atosiban cho kết cục chu sinh tương đương nhau.
 
-Điều này củng cố việc chọn nifedipine đầu tay — không phải vì nifedipine tốt hơn atosiban, mà vì nifedipine rẻ hơn, uống được, sẵn có hơn, mà kết cục thì tương đương.
+Điều này củng cố việc chọn nifedipine đầu tay — không phải vì nifedipine tốt hơn atosiban, mà vì nifedipine rẻ hơn, uống được, khả thi hơn theo lý do chung của WHO, mà kết cục thì tương đương (sẵn có tại từng cơ sở Việt Nam: CHƯA VIẾT, §11.2).
 
 ### §5.12. WHO 2022 đảo ngược WHO 2015 — cú đảo ngược phải nhớ
 
@@ -742,10 +765,13 @@ NICE khớp với hồ sơ tác dụng phụ của betamimetics trong phân tíc
 
 **Phác đồ mẫu 1 — Nifedipine (thuốc giảm co đầu tay).**
 
-Chỉ định: phụ nữ nghi ngờ hoặc đã chẩn đoán chuyển dạ non tự phát, tuổi thai 24 tuần 0 ngày đến
-33 tuần 6 ngày, màng ối còn nguyên, không có chống chỉ định giảm co (ra máu âm đạo, nhau bong non, nhiễm trùng trong tử cung).
+Chỉ định: nghi ngờ hoặc đã chẩn đoán chuyển dạ non tự phát, tuổi thai 24+0–33+6 tuần, đủ điều kiện §4.2 và không có chống chỉ định chung §4.4. Theo NICE, cân nhắc ở 24+0–25+6 tuần và đề nghị ở 26+0–33+6 tuần khi màng nguyên.
 
-Liều theo hệ WHO 2022: nifedipine tác dụng nhanh, uống — liều đầu 20 mg, sau đó 10 mg mỗi 6 giờ. Khoảng 3–7 ngày trong phác đồ WHO được bài này vận hành như **cửa sổ tối đa của đợt cấp** (cách cơ sở giới hạn thời gian dùng, không phải mặc định duy trì), không phải thời gian mặc định phải dùng đủ: ngừng sớm hơn ngay khi đã hoàn thành corticosteroid và/hoặc chuyển viện xong, và không kéo dài chỉ vì chưa hết 7 ngày.
+**Chống chỉ định/thận trọng nifedipine, kiểm trước liều:** không dùng khi huyết áp tâm thu <90 mmHg; bệnh tim nặng gồm nhồi máu cơ tim gần đây, đau thắt ngực không ổn định, hẹp van động mạch chủ đáng kể, sốc tim, suy tim mất bù; quá mẫn dihydropyridine; suy gan nặng, thận trọng khi suy gan. Đau ngực thiếu máu xuất hiện thì ngừng và đánh giá tim mạch. **Không ngậm dưới lưỡi** vì tụt huyết áp nhanh gây giảm tưới máu nhau thai.
+
+**Tương tác đích danh:** erythromycin, clarithromycin, itraconazole và bưởi chùm ức chế CYP3A4 làm tăng nifedipine; rifampicin, phenytoin, carbamazepine làm giảm hiệu quả, rifampin là chống chỉ định theo nhãn FDA; thuốc chẹn beta làm tăng tụt huyết áp/suy tim; không phối hợp salbutamol tĩnh mạch. Magnesium sulfate bảo vệ thần kinh dùng cùng nifedipine giảm co không phải phối hợp 2 thuốc giảm co, nhưng phải theo dõi chặt huyết áp, phản xạ và hô hấp, hội chẩn và ghi rõ hệ; nhãn thuốc cảnh báo tụt huyết áp quá mức khi phối hợp. Không phối hợp nifedipine với atosiban, indomethacin hay terbutaline để giảm co.
+
+Liều theo hệ WHO 2022: nifedipine tác dụng nhanh, uống nguyên viên — liều đầu 20 mg, sau đó 10 mg mỗi 6 giờ. Lịch này tối đa khoảng 60 mg/ngày; không trộn trần 180 mg/ngày của phác đồ ACOG (nạp 30 mg rồi 10–20 mg mỗi 4–6 giờ) vào phác đồ WHO. Liều giảm co này khác liều nifedipine 10 mg uống hạ áp nặng: không lấy liều giảm co để hạ áp và không lấy liều hạ áp để giảm co. Khoảng 3–7 ngày trong phác đồ WHO được bài này vận hành như **cửa sổ tối đa của đợt cấp** (cách cơ sở giới hạn thời gian dùng, không phải mặc định duy trì), không phải thời gian mặc định phải dùng đủ: ngừng sớm hơn ngay khi đã hoàn thành corticosteroid và/hoặc chuyển viện xong, và không kéo dài chỉ vì chưa hết 7 ngày.
 
 Mục tiêu: trì hoãn sinh đủ lâu để hoàn thành 1 liệu trình corticosteroid trước sinh và/hoặc chuyển mẹ tới cơ sở có khả năng chăm sóc trẻ non tháng đầy đủ.
 
@@ -763,15 +789,13 @@ Không duy trì nifedipine sau khi đợt cấp đã qua nếu không còn mục
 
 **Tách hai hệ, không trộn thành một y lệnh:** hệ WHO 2022 ở trên được bài/cơ sở vận hành với cửa sổ đợt cấp tối đa 3–7 ngày và điều kiện ngừng khi mục tiêu đã xong; hộp FIGO ở hình dưới giới hạn giảm co **48 giờ**. Cơ sở chọn một hệ và ghi rõ trong hồ sơ. Dù theo hệ nào cũng phải **đánh giá lại tại mốc 48 giờ** (cơn co, cổ tử cung, nhiễm trùng, huyết áp mẹ, tình trạng thai, corticosteroid đã đủ chưa, chuyển viện đã xong chưa): mục tiêu đã đạt thì ngừng; còn tiếp tục quá 48 giờ theo hệ WHO thì phải ghi rõ mục tiêu còn lại và mốc ngừng dự kiến, không tự động chạy hết 7 ngày; xuất hiện chống chỉ định hoặc chuyển dạ tiến triển không kiểm soát được thì ngừng ngay. Tiếp tục thuốc sau khi đợt cấp đã qua mà không còn mục tiêu corticosteroid/chuyển viện là **duy trì kéo dài** — bị cấm ở §5.15, khác hẳn cửa sổ đợt cấp của WHO.
 
-![Hộp khuyến cáo giảm co trong chuyển dạ non đã xác định hoặc PPROM của FIGO: giảm co dưới 34 tuần kèm corticosteroid và chuyển tuyến khi màng ối còn nguyên, không giảm co khi PPROM có nguy cơ viêm màng ối cao, chỉ dùng 48 giờ, một thuốc duy nhất, nifedipine đầu tay và atosiban khi nifedipine chống chỉ định, không dùng betamimetics. Điểm dạy là liều nifedipine và mốc 48 giờ trong hộp FIGO khác phác đồ WHO 2022 ở mục 5.14, cơ sở chọn một hệ thống và ghi rõ, không trộn hai hệ. Nguồn: FIGO, Prep-for-Labor triage, Int J Gynecol Obstet 2023;163(Suppl. 2):40–50, Box 5.](images/ob40_figo_box5_giam_co.jpg)
+![Hộp khuyến cáo giảm co trong chuyển dạ non đã xác định hoặc PPROM của FIGO: số in trên ảnh gồm giảm co dưới 34 tuần kèm corticosteroid và chuyển tuyến khi màng ối còn nguyên, không giảm co khi PPROM có nguy cơ viêm màng ối cao, chỉ dùng 48 giờ, một thuốc duy nhất, nifedipine 10–30 mg ngay rồi 10–20 mg mỗi 4–8 giờ tới 48 giờ, atosiban khi nifedipine chống chỉ định, không dùng betamimetics, và mục 9 ghi giảm co thất bại thì dùng thuốc giảm co khác nhóm. Cảnh báo lệch hệ: liều nifedipine và mốc 48 giờ trong hộp FIGO khác phác đồ WHO 2022 ở mục 5.14; mục 9 của ảnh là đổi thuốc khi thất bại, không phải phối hợp đồng thời hai thuốc giảm co — bài này cấm phối hợp đồng thời, đổi thuốc chỉ sau khi ngừng thuốc đầu, kiểm lại chống chỉ định và hội chẩn. Cơ sở chọn một hệ và ghi rõ, không trộn hai hệ. Nguồn: FIGO, Prep-for-Labor triage, Int J Gynecol Obstet 2023;163(Suppl. 2):40–50, Box 5.](images/ob40_figo_box5_giam_co.jpg)
 
 ### §5.15. BOX ĐỎ — 3 điều cấm trong thuốc giảm co
 
-**BOX ĐỎ — KHÔNG dùng betamimetics để giảm co.**
+**BOX ĐỎ — Betamimetics theo hệ, không duy trì và không uống.**
 
-Betamimetics có tác dụng phụ ở mẹ nặng nhất: khó thở RR 12,09, ngừng điều trị RR 14,4.
-
-NICE cấm dùng. Đừng dùng vì "quen tay".
+Hệ NICE/WHO: không dùng betamimetics để giảm co. Hệ ACOG: chỉ terbutaline 0,25 mg tiêm dưới da mỗi 20–30 phút tối đa 4 liều cứu ngắn hạn trong viện; không uống, không kéo dài quá 48–72 giờ. Betamimetics có tác dụng phụ ở mẹ nặng nhất: khó thở RR 12,09, ngừng điều trị RR 14,4.
 
 **BOX ĐỎ — KHÔNG duy trì thuốc giảm co sau đợt cấp.**
 
@@ -788,9 +812,9 @@ WHO 2022 khuyến cáo chỉ dùng đơn trị liệu.
 
 ### Checkpoint 2: Thuốc giảm co
 
-Một phụ nữ 28 tuần, doạ đẻ non, màng ối còn nguyên, huyết áp thấp — chọn thuốc giảm co nào, và vì sao không chọn betamimetics?
+Một phụ nữ 28 tuần, chuyển dạ non đã chẩn đoán, màng nguyên, huyết áp tâm thu 86 mmHg, không nhiễm trùng, chưa đủ corticosteroid. Tự chọn bước kế tiếp: nifedipine, atosiban, indomethacin hay terbutaline uống?
 
-Trả lời: nifedipine là đầu tay, nhưng phải theo dõi huyết áp vì nifedipine hạ huyết áp; nếu nifedipine chống chỉ định thì dùng đối kháng thụ thể oxytocin. Không dùng betamimetics vì tác dụng phụ ở mẹ nặng nhất, NICE cấm, và không cải thiện kết cục sơ sinh.
+Lời giải: không nifedipine vì huyết áp tâm thu <90 mmHg và không terbutaline uống. Lối ra là atosiban theo NICE nếu đúng chỉ định nhãn và không chống chỉ định, hoặc indomethacin theo ACOG vì dưới 32 tuần nếu không chống chỉ định mẹ/thai; vẫn cho corticosteroid liều đầu, xét magnesium sulfate chỉ khi chuyển dạ xác lập hoặc sinh kế hoạch trong 24 giờ, và chuyển viện. Cấm cả atosiban lẫn indomethacin thì không giảm co, hội chẩn, không tự phối hợp thuốc.
 
 ---
 
@@ -888,8 +912,7 @@ Tác dụng phụ đáng chú ý: hạ đường huyết sơ sinh 24,0% so với
 
 Lợi ích hô hấp đi kèm tăng hạ đường huyết sơ sinh — dạy cả 2 phía.
 
-SMFM Consult 58 khuyến cáo GRADE 1A cho một liệu trình corticosteroid duy nhất đúng tiêu chí
-ALPS, nhưng chống chỉ định tương đối ở đái tháo đường tiền thai vì làm nặng hạ đường huyết sơ sinh — xem §6.10 và §12.
+SMFM Consult 58 khuyến cáo GRADE 1A betamethasone 12 mg tiêm bắp 2 liều cách 24 giờ cho đơn thai 34 0/7–36 6/7 tuần đúng tiêu chí ALPS và chưa từng dùng corticosteroid; chống dùng ở đái tháo đường tiền thai trong cửa sổ late-preterm 34 0/7–36 6/7 tuần này, GRADE 1C, vì làm nặng hạ đường huyết sơ sinh; chống chỉ định đó không tự áp cho cửa sổ dưới 34 tuần ở §6.10. NICE chỉ cân nhắc tới 34+0–35+6 tuần, trong khi ACOG/SMFM tới 36 6/7 tuần; ghi hệ đã chọn, không áp late-preterm cho đa thai theo SMFM và không cho khi mổ chủ động 34+0–36+6 tuần theo WHO.
 
 Lưu ý: liều betamethasone trong ALPS là liều chuẩn 12 mg tiêm bắp, 2 liều — trùng với liều chuẩn WHO 2015.
 
@@ -924,13 +947,13 @@ WHO 2022 khuyến cáo 1.7: khuyến cáo dùng corticosteroid cho phụ nữ c�
 
 WHO 2022 khuyến cáo 1.8: khuyến cáo dùng corticosteroid cho phụ nữ đái tháo đường tiền thai và đái tháo đường thai kỳ có khả năng cao đẻ non, kèm biện pháp tối ưu kiểm soát đường huyết mẹ.
 
-Mâu thuẫn nhẹ: khuyến cáo 1.8 mâu thuẫn với SMFM Consult 58, trong đó chống dùng corticosteroid ở đái tháo đường tiền thai với GRADE 1C, vì làm nặng hạ đường huyết sơ sinh.
+Điểm cần phân biệt cửa sổ: SMFM Consult 58 chống dùng corticosteroid late-preterm 34 0/7–36 6/7 tuần ở đái tháo đường tiền thai với GRADE 1C, vì làm nặng hạ đường huyết sơ sinh; đó không phải chống dùng ở mọi tuổi thai.
 
-Dạy cả 2 phía, xem §12: WHO cho dùng kèm tối ưu đường huyết; SMFM chống dùng ở đái tháo đường tiền thai.
+Dạy cả 2 phía, xem §12: dưới 34 tuần WHO cho dùng kèm tối ưu đường huyết; ở late-preterm 34 0/7–36 6/7 tuần SMFM chống dùng ở đái tháo đường tiền thai.
 
-Thực hành: nếu dùng corticosteroid cho phụ nữ đái tháo đường, phải theo dõi đường huyết mẹ chặt chẽ và theo dõi hạ đường huyết sơ sinh sau sinh.
+Thực hành đái tháo đường: phân biệt cửa sổ dưới 34 tuần, nơi WHO cho corticosteroid kèm tối ưu đường huyết, với late-preterm 34 0/7–36 6/7 tuần, nơi SMFM chống dùng ở đái tháo đường tiền thai. Khi vẫn cho ở dưới 34 tuần hoặc đái tháo đường thai kỳ theo hệ đã chọn: theo dõi glucose mẹ chặt sau steroid, tăng insulin theo hội chẩn sản–nội tiết thay vì giữ nguyên liều cũ, kiểm ketone khi tăng đường huyết hoặc có bệnh kèm, đặc biệt đái tháo đường type 1, và bàn giao nguy cơ hạ đường huyết sơ sinh cho đội sơ sinh. Terbutaline làm tăng đường huyết và hạ kali nên tránh ở đái tháo đường không kiểm soát.
 
-### §6.11. Liều lặp lại — 1 liều duy nhất, tối đa 2 liệu trình
+### §6.11. Liều lặp lại — bốn hệ, chọn một hệ
 
 Tổng quan hệ thống Cochrane 2022 về liều lặp lại: 11 thử nghiệm, 4.895 phụ nữ có nguy cơ đẻ non, đã nhận 1 liệu trình corticosteroid, so sánh liều lặp lại với không lặp lại hoặc giả dược.
 
@@ -938,15 +961,17 @@ Kết quả: hội chứng suy hô hấp với RR 0,82, với số cần điều
 
 Lợi ích có, nhưng phải cân với nguy cơ giảm phát triển thai nếu dùng nhiều đợt.
 
-WHO 2022 khuyến cáo 1.10: khuyến cáo MỘT liều lặp lại duy nhất cho phụ nữ đã nhận 1 liệu trình corticosteroid ít nhất 7 ngày trước, và qua đánh giá lâm sàng có khả năng cao đẻ non trong 7 ngày tới.
+Bốn hệ lặp lại lệch nhau; chọn 1 hệ và ghi rõ, không cộng dồn các quyền lặp của từng hệ:
 
-Nguy cơ đẻ non trong 7 ngày bao gồm: vỡ ối sớm non tháng không chuyển dạ, chuyển dạ non tự phát màng ối còn nguyên, hoặc đẻ non có kế hoạch (khởi phát chuyển dạ hoặc mổ lấy thai).
+- **WHO 2022:** 1 liệu trình lặp duy nhất, tổng 24 mg chia liều như liệu trình đầu (betamethasone 12 mg tiêm bắp mỗi 24 giờ, 2 liều, hoặc dexamethasone 6 mg tiêm bắp mỗi 12 giờ, 4 liều), cho trong 7–14 ngày sau liều đầu của liệu trình trước (remarks WHO; cả khi liệu trình đầu chưa hoàn thành) khi khả năng cao sinh trong 7 ngày tới, gồm vỡ ối sớm, chuyển dạ non màng nguyên hoặc sinh non có kế hoạch.
 
-NICE NG25: cân nhắc MỘT liều lặp lại duy nhất cho phụ nữ dưới 34+0 tuần, đã nhận 1 liệu trình cách đây hơn 7 ngày, và có nguy cơ rất cao sinh trong 48 giờ tới.
+Liệu trình lặp WHO vẫn nằm trong điều kiện tiên quyết ở §6.3: tuổi thai 24–34 tuần, tuổi thai chính xác, không nhiễm trùng mẹ lâm sàng, chăm sóc chuyển dạ và sơ sinh đầy đủ; không lặp theo hệ WHO ở trên 34 tuần và không cho khi viêm màng ối. Quá 14 ngày sau liều đầu của liệu trình trước thì không còn là nhánh lặp WHO: xét theo hệ NICE/ACOG ở dưới và ghi rõ hệ đã chọn, không gọi là lặp WHO.
 
-Nếu dưới 30+0 tuần hoặc nghi ngờ thai chậm phát triển, cân nhắc ảnh hưởng có thể có của liều lặp lại lên phát triển thai.
+- **NICE NG25:** cân nhắc 1 liệu trình lặp ở dưới 34+0 tuần nếu liệu trình trước cách hơn 7 ngày và nguy cơ rất cao sinh trong 48 giờ; tối đa 2 liệu trình. Dưới 30+0 tuần hoặc thai chậm phát triển, cân nhắc ảnh hưởng lên phát triển thai.
+- **ACOG:** cân nhắc 1 liệu trình lặp ở dưới 34 0/7 tuần khi còn nguy cơ sinh non trong 7 ngày và liệu trình trước cách hơn 14 ngày; rescue có thể sớm nhất 7 ngày sau liều trước nếu bệnh cảnh lâm sàng chỉ định. Thiếu điều kiện nguy cơ sinh trong 7 ngày thì không lặp chỉ vì đã qua mốc ngày.
+- **RCOG GTG74:** không lặp thường quy, tối đa 3 liệu trình trong thai kỳ.
 
-NICE quy định rõ: KHÔNG cho quá 2 liệu trình corticosteroid cho đẻ non.
+Ví dụ ranh giới: liệu trình trước cách 8 ngày, thai 32 tuần, nguy cơ sinh trong 48 giờ rất cao thì NICE cho cân nhắc liệu trình lặp và WHO cho 1 liệu trình lặp duy nhất tổng 24 mg (8 ngày nằm trong cửa sổ 7–14 ngày của remarks WHO), còn ACOG chỉ xét rescue từ 7 ngày khi còn nguy cơ sinh trong 7 ngày và bệnh cảnh chỉ định, chưa tới mốc lặp thường hơn 14 ngày; hồ sơ phải ghi hệ nào đang dùng để người sau không lặp thêm theo hệ khác.
 
 ### §6.12. Dexamethasone hay betamethasone — chọn thuốc nào cũng được
 
@@ -995,10 +1020,7 @@ WHO 2022 dùng cửa sổ 24–34 tuần kèm 5 điều kiện (§6.3).
 
 Điều kiện "khả năng cao đẻ non trong vòng 7 ngày" đã được kiểm chứng từ WHO 2022.
 
-Mốc dưới "24 giờ" của cửa sổ tối ưu 24 giờ–7 ngày — thường dạy trong sách vở — **CHƯA KIỂM
-CHỨNG** từ abstract trong đợt nghiên cứu này.
-
-Bài này không dạy số 24 giờ cho cửa sổ tối ưu, chỉ dạy mốc 7 ngày đã kiểm chứng.
+Lợi ích tối ưu thường ở 24 giờ tới 7 ngày sau liệu trình theo RCOG GTG74, nhưng không trì hoãn liều đầu và không trì hoãn sinh cần thiết để chờ đủ 24 giờ; cho ngay cả khi dự kiến sinh trước 24 giờ nếu đủ điều kiện.
 
 ### §6.14. Phác đồ mẫu 2 — Corticosteroid trước sinh
 
@@ -1011,25 +1033,22 @@ Liều chuẩn — chọn một trong hai:
 - Betamethasone 12 mg tiêm bắp, mỗi 24 giờ, 2 liều.
 - Dexamethasone 6 mg tiêm bắp, mỗi 12 giờ, 4 liều.
 
-Phác đồ dexamethasone thay thế đã kiểm chứng (ASTEROID): dexamethasone 12 mg tiêm bắp, 2 liều, cách nhau 24 giờ.
+Liều dexamethasone của thử nghiệm ASTEROID, không phải liều guideline WHO/NICE ở trên: dexamethasone 12 mg tiêm bắp, 2 liều, cách nhau 24 giờ, tổng 24 mg; cơ sở chọn liều thử nghiệm này phải ghi rõ hệ đã chọn để không trộn khi đếm liệu trình lặp ở §6.11.
 
 WHO 2022 khuyến cáo 1.9: dexamethasone hoặc betamethasone tiêm bắp, tổng 24 mg chia liều, đều được.
 
 Cho ngay cả khi dự kiến không hoàn thành đủ liệu trình — một phần vẫn hơn không có gì.
 
-Liều lặp lại: MỘT liều lặp lại duy nhất nếu đã nhận 1 liệu trình cách đây ít nhất 7 ngày và có khả năng cao sinh trong 7 ngày tới.
-
-Tối đa 2 liệu trình corticosteroid cho đẻ non — không cho liệu trình thứ 3.
+Lặp lại theo đúng 1 hệ ở §6.11: WHO 1 liệu trình lặp duy nhất tổng 24 mg trong cửa sổ 24–34 tuần, cho trong 7–14 ngày sau liều đầu của liệu trình trước và khả năng cao sinh trong 7 ngày tới, quá 14 ngày không còn là nhánh WHO; NICE cân nhắc 1 liệu trình lặp ở dưới 34+0 tuần nếu liệu trình trước cách hơn 7 ngày và nguy cơ rất cao sinh trong 48 giờ, tối đa 2 liệu trình, dưới 30+0 tuần hoặc thai chậm phát triển thì cân nhắc ảnh hưởng lên phát triển thai; ACOG 1 liệu trình lặp dưới 34 0/7 tuần khi còn nguy cơ sinh trong 7 ngày và liệu trình trước hơn 14 ngày, rescue sớm nhất 7 ngày; RCOG tối đa 3 liệu trình, không lặp thường quy.
 
 Chống chỉ định: viêm màng ối (không cho corticosteroid); mổ lấy thai chủ động 34+0–36+6 tuần
 (không cho corticosteroid).
 
 Theo dõi: đường huyết mẹ (đặc biệt nếu đái tháo đường), hạ đường huyết sơ sinh sau sinh (đặc biệt nếu cho ở đẻ non muộn), dấu hiệu nhiễm trùng.
 
-Lưu ý riêng của phác đồ này: dexamethasone có 2 phác đồ đã kiểm chứng — 6 mg mỗi 12 giờ, 4 liều theo WHO 2015; và 12 mg, 2 liều theo ASTEROID — dạy cả 2, ghi rõ nguồn từng phác đồ, đừng nhầm
-2 phác đồ với nhau.
+Lưu ý riêng của phác đồ này: dexamethasone 6 mg mỗi 12 giờ, 4 liều là phác đồ guideline tổng 24 mg; dexamethasone 12 mg, 2 liều là liều thử nghiệm ASTEROID tổng 24 mg, không ngang hàng guideline — ghi rõ nguồn và hệ đã chọn, đừng nhầm 2 phác đồ với nhau khi đếm liệu trình lặp.
 
-![Tóm tắt corticosteroid trước sinh của RCOG: một đợt trong 7 ngày trước sinh non giảm tử vong và suy hô hấp; đề nghị 24+0 đến 34+6 tuần gồm cả PPROM; không trì hoãn sinh vì corticosteroid; lợi ích vẫn có khi liều đầu trong 48 giờ, cả 24 giờ. Điểm dạy là cửa sổ RCOG rộng hơn NICE ở mục 6.13, chọn một hệ. Nguồn: RCOG, Green-top Guideline No. 74, 2022, hình tóm tắt.](images/ob40_rcog_gtg74_corticosteroid.jpg)
+![Tóm tắt corticosteroid trước sinh của RCOG: số in trên ảnh gồm một đợt trong 7 ngày trước sinh non giảm tử vong và suy hô hấp; đề nghị 24+0 đến 34+6 tuần gồm cả PPROM; không trì hoãn sinh vì corticosteroid khi chỉ định sinh đang ảnh hưởng sức khỏe của phụ nữ hoặc trẻ; song thai và tam thai được đề nghị corticosteroid đích cho sinh sớm như đơn thai; lợi ích vẫn có khi liều đầu trong 48 giờ, cả 24 giờ; và một nhánh mổ chủ động 37+0–38+6 tuần thảo luận lợi hại corticosteroid, trong đó ảnh ghi hại có thể gồm hạ đường huyết và chậm phát triển tiềm ẩn ở trẻ sơ sinh. Cảnh báo: nhánh mổ chủ động 37+0–38+6 tuần trên ảnh nằm ngoài phạm vi đẻ non của bài này và không được suy ra cho mổ chủ động 34+0–36+6 tuần, nơi WHO 2022 khuyến cáo 1.5 không cho corticosteroid ở §6.9; quyết định ở 37+0–38+6 tuần phải hội chẩn theo hệ riêng. Điểm dạy còn lại là cửa sổ RCOG rộng hơn NICE ở mục 6.13, chọn một hệ. Nguồn: RCOG, Green-top Guideline No. 74, 2022, hình tóm tắt.](images/ob40_rcog_gtg74_corticosteroid.jpg)
 
 ### §6.15. BOX ĐỎ — 2 điều cấm trong corticosteroid
 
@@ -1039,17 +1058,15 @@ Corticosteroid ức chế miễn dịch. Cho khi đang nhiễm trùng ối là s
 
 Trước khi cho corticosteroid, luôn loại trừ viêm màng ối.
 
-**BOX ĐỎ — Tối đa 2 liệu trình corticosteroid.**
+**BOX ĐỎ — Lặp corticosteroid theo 1 hệ, không cộng dồn.**
 
-NICE quy định không cho quá 2 liệu trình; WHO chỉ cho 1 liều lặp lại duy nhất.
-
-Cho nhiều đợt làm giảm phát triển thai mà không thêm lợi ích.
+WHO 1 liệu trình lặp duy nhất tổng 24 mg trong cửa sổ 24–34 tuần, cho trong 7–14 ngày sau liều đầu của liệu trình trước (quá 14 ngày không còn là nhánh WHO); NICE cân nhắc 1 liệu trình lặp ở dưới 34+0 tuần nếu liệu trình trước cách hơn 7 ngày và nguy cơ rất cao sinh trong 48 giờ, tối đa 2 liệu trình, dưới 30+0 tuần hoặc thai chậm phát triển thì cân nhắc ảnh hưởng lên phát triển thai; ACOG 1 liệu trình lặp khi còn nguy cơ sinh trong 7 ngày và liệu trình trước hơn 14 ngày, rescue sớm nhất 7 ngày; RCOG tối đa 3 liệu trình. Đổi hệ giữa chừng để lặp thêm là sai.
 
 ### Checkpoint 3: Corticosteroid trước sinh
 
 Một phụ nữ 30 tuần, vỡ ối sớm, sốt 38,5°C, dịch ối hôi — có cho corticosteroid không, và vì sao?
 
-Trả lời: không cho corticosteroid — đây là viêm màng ối, WHO 2022 khuyến cáo 1.4 chống chỉ định. Hướng xử trí là chấm dứt thai kỳ và kháng sinh, xem §9 và §10.
+Trả lời: không cho corticosteroid — đây là viêm màng ối, WHO 2022 khuyến cáo 1.4 chống chỉ định. Hướng xử trí là chấm dứt thai kỳ và kháng sinh theo liều ở §8.10.
 
 ---
 
@@ -1104,18 +1121,23 @@ Kết luận "vai trò bảo vệ thần kinh đã được xác lập" có từ
 
 ### §7.3. Liều và cửa sổ — NICE NG25
 
-Liều NICE NG25: bolus 4 g truyền tĩnh mạch trong 15 phút, sau đó truyền 1 g/giờ cho tới khi sinh hoặc 24 giờ, tùy cái nào đến trước.
+**Điều kiện trước liều:** chỉ cho bảo vệ thần kinh khi chuyển dạ đã xác lập hoặc sinh kế hoạch trong 24 giờ. Mới nghi ngờ chuyển dạ, vỡ ối chưa chuyển dạ và chưa sinh kế hoạch trong 24 giờ thì chưa cho, dù tuổi thai nằm trong cửa sổ.
 
-Cửa sổ NICE NG25:
+Cửa sổ NICE NG25: thảo luận 23+0–23+6 tuần; đề nghị 24+0–29+6 tuần; cân nhắc 30+0–33+6 tuần. Hệ ACOG/WHO: trước 32 tuần khi sinh dự kiến trong 24 giờ. Vùng 30+0–33+6 tuần vì vậy khác nhau theo hệ; ghi hệ đã chọn.
 
-- 23+0–23+6 tuần: thảo luận với phụ nữ (và gia đình) trong bối cảnh cá nhân.
-- 24+0–29+6 tuần: đề nghị dùng.
-- 30+0–33+6 tuần: cân nhắc dùng.
+**Chống chỉ định nhãn:** block tim hoặc tổn thương cơ tim, hôn mê đái tháo đường, nhược cơ. Ngoài nhãn, bài tiền sản giật OB-CC-02 theo ACOG Practice Bulletin 222 còn liệt kê hạ calci máu, thiếu máu cơ tim, viêm cơ tim và suy thận trung bình–nặng là chống chỉ định magnesium sulfate, và tránh khi phù phổi; gặp các tình trạng này thì mặc định không khởi đầu và hội chẩn sản–hồi sức, dù chỉ định ở đây là bảo vệ thần kinh chứ không phải chống co giật. Nhược cơ không có thuốc bảo vệ thần kinh thay thế tương đương trong bài này: hội chẩn sản–sơ sinh–hồi sức, tập trung corticosteroid, chuyển viện và sinh đúng nơi, không thay bằng thuốc giảm co.
 
-Theo dõi độc tính magnesium ít nhất mỗi 4 giờ: mạch, huyết áp, nhịp thở, phản xạ gân xương sâu
-(ví dụ phản xạ bánh chè).
+Liều NICE NG25: bolus 4 g truyền tĩnh mạch trong 15 phút, sau đó 1 g/giờ tới khi sinh hoặc 24 giờ, tùy cái nào đến trước. Không truyền quá 24 giờ cho bảo vệ thần kinh và không tự lặp liệu trình khi nguy cơ tái phát; hội chẩn trước khi lặp.
 
-Không khuyến cáo dùng magnesium sulfate quá 24 giờ.
+Theo dõi độc tính ít nhất mỗi 4 giờ: mạch, huyết áp, nhịp thở, phản xạ gân sâu; đồng thời theo dõi nước tiểu mỗi giờ và kiểm creatinin trước truyền.
+
+**Ngưỡng thận dùng chung với OB-CC-02, áp cho mọi chỉ định magnesium sulfate — tầng nặng thắng khi chồng lấn:** nước tiểu dưới 100 mL mỗi 4 giờ thì thuộc tầng trung bình–nặng và mặc định không khởi đầu bất kể creatinin, kể cả creatinin 1,0–1,5 mg/dL hay nước tiểu 20 mL mỗi giờ trong 5 giờ. Tầng nhẹ chỉ áp khi không có tiêu chí tầng nặng: creatinin 1,0–1,5 mg/dL, hoặc nước tiểu dưới 30 mL mỗi giờ kéo dài trên 4 giờ nhưng vẫn từ 100 mL mỗi 4 giờ trở lên; khi đó vẫn nạp 4 g rồi duy trì chỉ 1 g/giờ như liều bảo vệ thần kinh ở trên, không tăng liều duy trì, đo magnesium huyết thanh mỗi 4 giờ, dừng truyền khi magnesium trên 9,6 mg/dL và chỉ chạy lại liều thấp hơn khi dưới 8,4 mg/dL theo hội chẩn.
+
+Tầng trung bình–nặng gồm creatinin trên 1,5 mg/dL, nước tiểu dưới 100 mL mỗi 4 giờ, creatinin tăng nhanh hoặc không đo được magnesium thì mặc định không khởi đầu magnesium sulfate, hội chẩn sản–hồi sức–thận và tập trung corticosteroid, chuyển viện, sinh đúng nơi; trần nhãn 20 g trong 48 giờ ở suy thận nặng chỉ là giới hạn an toàn tối đa cho quyết định hội chẩn chuyên khoa, không phải chỉ định dùng.
+
+Đang truyền mà nước tiểu rơi xuống dưới 100 mL mỗi 4 giờ, mất phản xạ hoặc nhịp thở chậm thì ngừng truyền, đo magnesium và hội chẩn ngay, không chờ đủ 24 giờ.
+
+Calcium gluconate phải sẵn tại giường trước khi truyền. Tương tác: nifedipine/chẹn kênh canxi gây tụt huyết áp, thuốc giãn cơ/chẹn thần kinh cơ và aminoglycoside tăng block thần kinh cơ, digoxin cần thận trọng khi cho calcium.
 
 Đối chiếu FIGO 2021: cùng liều bolus 4 g rồi duy trì 1 g/giờ tới khi sinh, dừng sau 24 giờ nếu chưa sinh, nhưng bolus truyền trong 20–30 phút thay vì 15 phút của NICE; FIGO khuyến cáo từ ngưỡng sống tới 30 tuần và cân nhắc dưới 32–34 tuần.
 
@@ -1135,13 +1157,13 @@ Các phác đồ đã dùng trong thử nghiệm: 4 g truyền tĩnh mạch tron
 
 Liều dạy trong bài là liều NICE (§7.3: 4 g trong 15 phút, sau đó 1 g/giờ) — các liều thử nghiệm chỉ để đối chiếu, không phải để thay thế liều NICE.
 
-Ví dụ: một phụ nữ 27 tuần, chuyển dạ non đã xác định, dự kiến sinh trong 24 giờ — cho magnesium sulfate bolus 4 g trong 15 phút, sau đó 1 g/giờ, theo dõi mạch, huyết áp, nhịp thở và phản xạ bánh chè mỗi 4 giờ, ngừng truyền khi sinh xong hoặc đủ 24 giờ.
+Ví dụ: một phụ nữ 27 tuần, chuyển dạ non đã xác lập, dự kiến sinh trong 24 giờ, không nhược cơ/block tim, nước tiểu tốt — cho magnesium sulfate bolus 4 g trong 15 phút, sau đó 1 g/giờ, theo dõi mạch, huyết áp, nhịp thở, phản xạ bánh chè ít nhất mỗi 4 giờ và nước tiểu mỗi giờ, ngừng khi sinh xong hoặc đủ 24 giờ.
 
 ### §7.5. Cửa sổ rộng hơn trong thực hành triển khai — cờ
 
 Chương trình triển khai guideline quốc gia Canada (MAG-CP) ủng hộ magnesium sulfate cho phụ nữ có nguy cơ sinh non dưới 32–34 tuần để giảm khả năng bại não ở trẻ.
 
-Cửa sổ dưới 32–34 tuần trong chương trình này RỘNG HƠN cửa sổ NICE (24+0–33+6 tuần).
+Cửa sổ dưới 32–34 tuần trong chương trình này khác cửa sổ NICE (thảo luận 23+0–23+6, đề nghị 24+0–29+6, cân nhắc 30+0–33+6 tuần) ở cách phân tầng: MAG-CP ủng hộ cho nhóm nguy cơ sinh non dưới mốc 32–34 tuần mà không chia đề nghị/cân nhắc như NICE, còn trần trên của hai hệ tương đương nhau; không đọc thành MAG-CP cho phép truyền ở tuổi thai cao hơn hẳn NICE.
 
 Bài này dạy theo NICE và WHO, nhắc MAG-CP chỉ để thấy thực hành triển khai có thể rộng hơn guideline.
 
@@ -1149,20 +1171,21 @@ Bài này dạy theo NICE và WHO, nhắc MAG-CP chỉ để thấy thực hành
 
 **Phác đồ mẫu 3 — Magnesium sulfate bảo vệ thần kinh (cột trụ 2).**
 
-Chỉ định: phụ nữ chuyển dạ non đã xác định hoặc đẻ non có kế hoạch trong 24 giờ, tuổi thai
-24+0–29+6 tuần (đề nghị), cân nhắc ở 30+0–33+6 tuần, thảo luận ở 23+0–23+6 tuần.
+Chỉ định: chuyển dạ đã xác lập hoặc sinh kế hoạch trong 24 giờ; NICE thảo luận 23+0–23+6 tuần, đề nghị 24+0–29+6 tuần, cân nhắc 30+0–33+6 tuần; ACOG/WHO trước 32 tuần khi sinh dự kiến trong 24 giờ.
 
-Liều: bolus 4 g truyền tĩnh mạch trong 15 phút, sau đó truyền 1 g/giờ cho tới khi sinh hoặc 24 giờ, tùy cái nào đến trước.
+Chống chỉ định trước liều: block tim/tổn thương cơ tim, hôn mê đái tháo đường, nhược cơ; hạ calci máu, thiếu máu cơ tim, viêm cơ tim, phù phổi hoặc suy thận trung bình–nặng thì mặc định không khởi đầu và hội chẩn (§7.3). Thận — tầng nặng thắng khi chồng lấn: nước tiểu dưới 100 mL mỗi 4 giờ hoặc creatinin trên 1,5 mg/dL thì mặc định không khởi đầu bất kể creatinin còn lại, hội chẩn, trần nhãn 20 g trong 48 giờ chỉ là giới hạn an toàn cho hội chẩn; tầng nhẹ (creatinin 1,0–1,5 mg/dL, hoặc nước tiểu dưới 30 mL mỗi giờ trên 4 giờ nhưng vẫn từ 100 mL mỗi 4 giờ trở lên, và không có tiêu chí tầng nặng) mới nạp 4 g, duy trì chỉ 1 g/giờ, đo magnesium mỗi 4 giờ (§7.3).
 
-Theo dõi độc tính ít nhất mỗi 4 giờ: mạch, huyết áp, nhịp thở, phản xạ gân xương sâu.
+Liều: bolus 4 g truyền tĩnh mạch trong 15 phút, sau đó 1 g/giờ tới khi sinh hoặc 24 giờ, tùy cái nào đến trước.
 
-Dấu hiệu ngộ độc magnesium: mất phản xạ gân xương, nhịp thở chậm, huyết áp tụt, sau đó ngừng thở và ngừng tim.
+Theo dõi ít nhất mỗi 4 giờ mạch, huyết áp, nhịp thở, phản xạ gân sâu và nước tiểu mỗi giờ; calcium gluconate sẵn tại giường.
 
-Ngừng truyền khi: sinh xong, đủ 24 giờ, hoặc xuất hiện dấu hiệu ngộ độc.
+Độc tính theo thứ tự cảnh báo: mất phản xạ bánh chè sớm nhất, rồi yếu cơ, buồn ngủ, nhịp thở chậm/suy hô hấp, rối loạn dẫn truyền hoặc ngừng tim. Ngừng truyền ngay, hỗ trợ hô hấp/oxy, đo magnesium huyết thanh, hội chẩn hồi sức; độc tính nặng kèm suy hô hấp cho calcium gluconate 1 g (10 mL dung dịch 10%) pha 100 mL NaCl truyền tĩnh mạch trong 10 phút.
 
-Lưu ý riêng của phác đồ này: đây là liều BẢO VỆ THẦN KINH, không phải liều giảm co — đừng dùng phác đồ này để giảm co, và đừng lấy liều giảm co (chưa kiểm chứng) để thay thế phác đồ này.
+Ngừng truyền khi sinh xong, đủ 24 giờ, nước tiểu dưới 100 mL mỗi 4 giờ, magnesium trên 9,6 mg/dL, hoặc dấu hiệu độc tính; đo magnesium và hội chẩn trước khi nghĩ tới chạy lại liều thấp hơn khi magnesium dưới 8,4 mg/dL. Nếu đồng thời tiền sản giật nặng cần magnesium chống co giật, chỉ dùng 1 đường truyền phục vụ cả hai chỉ định theo hội chẩn, không truyền 2 đường; liều chống co giật và mốc dừng sau sinh thuộc bài tiền sản giật, khác mốc dừng bảo vệ thần kinh khi sinh/24 giờ.
 
-![Hộp magnesium sulfate bảo vệ thần kinh của FIGO: nguy cơ sinh trong 24 giờ thì truyền tĩnh mạch 4 g trong 20–30 phút rồi 1 g/giờ tối đa 24 giờ, không lặp lại, theo dõi độc tính mỗi 4 giờ, sẵn calcium gluconate. Điểm dạy là tiêm bắp trong hộp là phương án nguồn lực thấp, liều chính của bài là tĩnh mạch NICE mục 7.3. Nguồn: FIGO, Prep-for-Labor triage, Int J Gynecol Obstet 2023;163(Suppl. 2):40–50, Box 6.](images/ob40_figo_box6_mgso4.jpg)
+Lưu ý riêng của phác đồ này: đây là liều BẢO VỆ THẦN KINH, không phải liều giảm co — đừng dùng phác đồ này để giảm co, và đừng lấy liều giảm co để thay thế phác đồ này.
+
+![Hộp magnesium sulfate FIGO, 2 phác đồ riêng in trên ảnh: trên 23 tuần cho tất cả khi nguy cơ sinh trong 24 giờ; nguồn lực thấp nối tiếp tĩnh mạch 4 g trong 20–30 phút, tiêm bắp 5 g mỗi mông, rồi 5 g tiêm bắp luân phiên mỗi 4 giờ trong 24 giờ; nguồn lực cao là nạp tĩnh mạch 4 g trong 20–30 phút rồi truyền 1 g/giờ tới sinh hoặc tối đa 24 giờ; không lặp lại; ngừng khi mất phản xạ bánh chè, nhịp thở dưới 12 lần/phút, huyết áp tâm trương giảm trên 15 mmHg so với nền hoặc nước tiểu dưới 100 mL mỗi 4 giờ; theo dõi mỗi 4 giờ, sẵn calcium gluconate. Cảnh báo: không cộng 2 phác đồ, không bỏ liều nạp tĩnh mạch; trên 23 tuần cho tất cả rộng hơn NICE §7.3, không thay điều kiện xác lập/sinh kế hoạch 24 giờ; liều chính là NICE 4 g trong 15 phút rồi 1 g/giờ (§7.3); lặp phải hội chẩn. Nguồn: FIGO, Prep-for-Labor triage, Int J Gynecol Obstet 2023;163(Suppl. 2):40–50, Box 6.](images/ob40_figo_box6_mgso4.jpg)
 
 ### §7.7. BOX ĐỎ — theo dõi độc tính magnesium mỗi 4 giờ
 
@@ -1171,9 +1194,9 @@ Lưu ý riêng của phác đồ này: đây là liều BẢO VỆ THẦN KINH, 
 
 Theo dõi độc tính magnesium ít nhất mỗi 4 giờ, gồm mạch, huyết áp, nhịp thở và phản xạ gân xương sâu.
 
-Mất phản xạ bánh chè là dấu hiệu cảnh báo sớm nhất của ngộ độc magnesium — mất phản xạ thì ngừng truyền ngay, đừng chờ nhịp thở chậm.
+Mất phản xạ bánh chè là dấu hiệu cảnh báo sớm nhất của ngộ độc magnesium — mất phản xạ thì ngừng truyền ngay, đừng chờ nhịp thở chậm. Nước tiểu dưới 100 mL mỗi 4 giờ hoặc creatinin trên 1,5 mg/dL cũng là lệnh ngừng/không khởi đầu và đo nồng độ theo §7.3, không chờ mất phản xạ.
 
-Đừng cho magnesium sulfate rồi bỏ mặc không theo dõi.
+Độc tính nặng kèm suy hô hấp: ngừng truyền, hỗ trợ hô hấp/oxy và calcium gluconate 1 g (10 mL 10%) pha 100 mL NaCl truyền tĩnh mạch trong 10 phút, hội chẩn hồi sức.
 
 ---
 
@@ -1255,39 +1278,43 @@ Kết quả: viêm màng ối với RR 0,66; sinh trong 48 giờ với RR 0,71; 
 
 Co-amoxiclav: viêm ruột hoại tử với RR 4,72 — tăng mạnh.
 
-### §8.6. Cochrane 2000 — kháng sinh trong doạ đẻ non màng ối còn nguyên
+### §8.6. Cochrane 2013 — kháng sinh dự phòng trong doạ đẻ non màng ối còn nguyên
 
-Tổng quan hệ thống Cochrane 2000 về kháng sinh trong doạ đẻ non màng ối còn nguyên: 10 thử nghiệm, phụ nữ doạ đẻ non 20–36 tuần, màng ối còn nguyên.
+Tổng quan hệ thống Cochrane 2013 (Flenady và cộng sự, CD000246.pub2, PMID: 24307518) là bản cập nhật của review năm 2000 về kháng sinh dự phòng cho phụ nữ chuyển dạ non 20–36 tuần, màng ối còn nguyên: 14 nghiên cứu, 7.837 phụ nữ, thử nghiệm ORACLE II năm 2001 vẫn chi phối kết quả.
 
-Kết quả: kéo dài thai kỳ thêm 5,4 ngày, khoảng tin cậy 95% từ 0,9 tới 9,8 ngày; giảm nhiễm trùng mẹ với OR 0,59; giảm viêm ruột hoại tử sơ sinh với OR 0,33.
+Số của bản năm 2000 đã bị bản cập nhật 2013 thay thế, không dạy số cũ như số hiện hành.
 
-NHƯNG: tăng tử vong chu sinh với OR 3,36, khoảng tin cậy 95% từ 1,21 tới 9,32.
+Kết quả bản 2013: không khác biệt có ý nghĩa về tử vong chu sinh hay tử vong trẻ nhỏ khi so mọi kháng sinh dự phòng với không kháng sinh; không giảm đẻ non hay kết cục ngắn hạn quan trọng khác ở trẻ.
 
-Không có hiệu quả có ý nghĩa trên hội chứng suy hô hấp và nhiễm trùng huyết sơ sinh — chỉ có xu hướng giảm nhiễm trùng huyết với OR 0,67, không có ý nghĩa thống kê.
+Nhưng tử vong sơ sinh tăng khi so mọi kháng sinh dự phòng với giả dược, RR 1,57, khoảng tin cậy 95% từ 1,03 tới 2,40, số cần hại 149.
 
-Kết luận của review: không chứng minh được lợi ích tổng thể rõ ràng, lại lo ngại tăng tử vong chu sinh — không thể khuyến cáo dùng thường quy.
+Theo dõi trẻ tới 7 tuổi trong ORACLE II tại Anh: bại não tăng có ý nghĩa trong phân nhóm phối hợp macrolide và beta-lactam so với giả dược, RR 2,83, khoảng tin cậy 95% từ 1,02 tới 7,88, số cần hại 35 — đây là nguồn của RR 2,83, không phải phân tích gộp riêng của WHO 2015.
 
-Cờ: đã kiểm tra Europe PMC ngày 06/11/2026 — KHÔNG có bản cập nhật mới hơn của review này.
+Nhiễm trùng mẹ giảm với mọi kháng sinh dự phòng so với giả dược, RR 0,74, khoảng tin cậy 95% từ 0,63 tới 0,86, nhưng review cảnh báo phải thận trọng vì khả năng sai lệch gợi ý bởi biểu đồ phễu không đối xứng.
 
-ORACLE II (§8.3) và ORACLE Children II (§8.4) là bằng chứng quyết định sau đó, cùng hướng: không dùng thường quy.
+Kết luận nguyên văn Cochrane 2013: "The evidence supports not giving antibiotics routinely to women in preterm labour with intact membranes in the absence of overt signs of infection" (2013, https://doi.org/10.1002/14651858.CD000246.pub2).
+
+ORACLE II (§8.3) và ORACLE Children II (§8.4) cùng hướng: không dùng kháng sinh thường quy khi màng ối còn nguyên và không có dấu hiệu nhiễm trùng rõ.
 
 ### §8.7. WHO 2015 và NICE NG25 — kháng sinh trong vỡ ối sớm
 
 WHO 2015 khuyến cáo erythromycin cho vỡ ối sớm non tháng; KHÔNG khuyến cáo co-amoxiclav.
 
-WHO 2015 trích dữ liệu ORACLE Children: phối hợp erythromycin và co-amoxiclav liên quan bại não với RR 2,83, khoảng tin cậy 95% từ 1,02 tới 7,88, từ 1 nghiên cứu.
+RR 2,83 về bại não là phân nhóm của Cochrane 2013 ở §8.6: phối hợp macrolide và beta-lactam so với giả dược trong chuyển dạ non màng ối còn nguyên, theo dõi trẻ ORACLE II tới 7 tuổi, khoảng tin cậy 95% từ 1,02 tới 7,88.
 
-RR 2,83 là số từ phân tích gộp của WHO 2015 — kết hợp cả 2 kháng sinh — khác với số từng kháng sinh riêng trong ORACLE Children II (§8.4: erythromycin OR 1,93; co-amoxiclav OR 1,69).
-
-Dạy rõ đây là 2 phân tích khác nhau, không nhầm lẫn.
+Không gán RR 2,83 cho WHO 2015 và không áp số màng ối còn nguyên này sang erythromycin trong vỡ ối sớm non tháng; số từng kháng sinh riêng trong ORACLE Children II ở §8.4 là erythromycin OR 1,93 và co-amoxiclav OR 1,69.
 
 NICE NG25: để dự phòng nhiễm trùng trong tử cung, đề nghị erythromycin uống 250 mg, 4 lần mỗi ngày, tối đa 10 ngày hoặc tới khi chuyển dạ xác định, tùy cái nào đến trước.
 
-Nếu không dung nạp erythromycin hoặc chống chỉ định, cân nhắc penicillin uống tối đa 10 ngày hoặc tới khi chuyển dạ xác định.
+Nếu không dung nạp erythromycin hoặc chống chỉ định, cân nhắc phenoxymethylpenicillin 500 mg uống mỗi 6 giờ, tối đa 10 ngày hoặc tới khi chuyển dạ xác lập, tùy mốc nào sớm hơn; đây là liều dược thư BNF mượn ngoài chỉ định vỡ ối sớm vì NICE NG25 mục 1.4.2 không ghi liều penicillin uống cụ thể, không tự tăng lên 1 g mỗi 6 giờ, và thống nhất với bài OB-10.
 
-Ví dụ: một phụ nữ 32 tuần, vỡ ối sớm, không sốt, không có dấu hiệu nhiễm trùng — cho erythromycin 250 mg uống 4 lần mỗi ngày, tối đa 10 ngày, kèm corticosteroid và magnesium sulfate, theo dõi nhiễm trùng, chờ đợi có giám sát. Tuyệt đối không thay erythromycin bằng co-amoxiclav vì "phổ rộng hơn" — co-amoxiclav tăng viêm ruột hoại tử.
+Ví dụ: một phụ nữ 32 tuần, vỡ ối sớm, không sốt, không nhiễm trùng, chưa chuyển dạ — cho erythromycin 250 mg uống 4 lần mỗi ngày, tối đa 10 ngày hoặc tới chuyển dạ xác lập, kèm corticosteroid nếu đủ điều kiện và chờ đợi có giám sát; chưa cho magnesium sulfate bảo vệ thần kinh vì chưa chuyển dạ xác lập và chưa sinh kế hoạch trong 24 giờ. Tuyệt đối không thay erythromycin bằng co-amoxiclav vì "phổ rộng hơn" — co-amoxiclav tăng viêm ruột hoại tử.
 
-![Hộp khuyến cáo kháng sinh dự phòng chỉ cho PPROM đã xác định của FIGO: không kháng sinh khi chuyển dạ non tự phát màng ối còn nguyên không nhiễm trùng, PPROM xác định thì erythromycin 250 mg mỗi 6 giờ tối đa 10 ngày hoặc tới chuyển dạ xác lập, dị ứng erythromycin thì ampicillin tĩnh mạch rồi amoxicillin uống, tránh amoxicillin-clavulanate vì tăng viêm ruột hoại tử sơ sinh. Điểm dạy là kháng sinh đúng chỗ là PPROM đã xác định, sai chỗ là màng ối còn nguyên không nhiễm trùng. Nguồn: FIGO, Prep-for-Labor triage, Int J Gynecol Obstet 2023;163(Suppl. 2):40–50, Box 3.](images/ob40_figo_box3_khang_sinh_pprom.jpg)
+**Chống chỉ định/tương tác erythromycin, kiểm trước liều:** quá mẫn macrolide; tiền sử QT kéo dài, loạn nhịp thất hoặc xoắn đỉnh; hạ kali hoặc hạ magnesi chưa sửa; phối hợp simvastatin/lovastatin, domperidone, cisapride, pimozide, ergotamine/dihydroergotamine, lomitapide, tolterodine, mizolastine, amisulpride, astemizole hoặc terfenadine. Erythromycin ức chế CYP3A4 làm tăng nifedipine, midazolam, carbamazepine, digoxin và theophylline; suy gan phải thận trọng. Đây là tương tác hay gặp nhất trong bài: vỡ ối dùng erythromycin đồng thời giảm co bằng nifedipine thì theo dõi huyết áp chặt và hội chẩn, không kê hai thuốc như không liên quan. Không dung nạp hoặc chống chỉ định erythromycin theo NICE thì dùng phenoxymethylpenicillin 500 mg uống mỗi 6 giờ, tối đa 10 ngày hoặc tới chuyển dạ xác lập (liều BNF mượn ngoài chỉ định, NICE không ghi liều, không tự tăng 1 g mỗi 6 giờ; §8.7 trên).
+
+**Cấm cả erythromycin lẫn penicillin** — ví dụ QT kéo dài kèm phản vệ penicillin: không có phác đồ kháng sinh kéo dài thời gian chờ đợi thường quy nào trong bài này chạy được, và không tự thay bằng co-amoxiclav, azithromycin khi lý do cấm là QT/macrolide, hay clindamycin/vancomycin của bảng dự phòng GBS trong chuyển dạ ở §8.9. Việc phải làm ngay là hội chẩn sản–vi sinh–sơ sinh để chọn kháng sinh theo dị ứng, điện tâm đồ, cấy và kháng sinh đồ tại cơ sở; trong lúc chờ vẫn cho corticosteroid nếu đủ điều kiện, theo dõi nhiễm trùng bằng kết hợp lâm sàng, CRP, bạch cầu và CTG, chuyển viện trong tử cung nếu thiếu hồi sức sơ sinh, và chuyển sang phác đồ viêm màng ối ở §8.10 ngay khi đủ tiêu chí nhiễm trùng. Dự phòng GBS khi vào chuyển dạ vẫn theo bảng dị ứng ở §8.9, tách khỏi kháng sinh kéo dài thời gian chờ đợi.
+
+![Hộp kháng sinh dự phòng chỉ cho PPROM đã xác định của FIGO: không kháng sinh khi chuyển dạ non màng nguyên không nhiễm trùng; PPROM xác định thì erythromycin 250 mg mỗi 6 giờ tối đa 10 ngày hoặc tới chuyển dạ xác lập; tránh amoxicillin-clavulanate vì tăng viêm ruột hoại tử sơ sinh. Cảnh báo: mục 4 in ampicillin 2 g tĩnh mạch mỗi 6 giờ rồi amoxicillin 250 mg uống mỗi 8 giờ trong 5 ngày khi dị ứng/chống chỉ định erythromycin, không in thời gian truyền; không thay phác đồ hệ Mỹ 48 giờ ở §8.9 hay phenoxymethylpenicillin NICE ở §8.7. Mục 5 của ảnh ghi nhiễm trùng khi PPROM hoặc màng nguyên đã xác định thì có thể dùng ampicillin + erythromycin — mục này không thay phác đồ viêm màng ối ampicillin + gentamicin ở mục 8.10, không bỏ gentamicin theo ảnh. Mục 6 của ảnh ghi cấy dương tính thì chỉnh điều trị theo độ nhạy kháng sinh. Điểm dạy: kháng sinh đúng chỗ là PPROM đã xác định, sai chỗ là màng nguyên không nhiễm trùng. Nguồn: FIGO, Prep-for-Labor triage, Int J Gynecol Obstet 2023;163(Suppl. 2):40–50, Box 3.](images/ob40_figo_box3_khang_sinh_pprom.jpg)
 
 ### §8.8. BOX ĐỎ — 2 điều cấm trong kháng sinh
 
@@ -1307,30 +1334,46 @@ Co-amoxiclav liên quan viêm ruột hoại tử: Cochrane 2013 RR 4,72; ORACLE 
 
 Hệ NICE ở §8.7 dùng erythromycin uống 250 mg 4 lần/ngày tối đa 10 ngày cho P-PROM.
 
-Hệ ACOG [NGOÀI ABSTRACT] cho PPROM 24 0/7–33 6/7 tuần chờ đợi dùng ampicillin 2 g tĩnh mạch mỗi 6 giờ + erythromycin 250 mg tĩnh mạch mỗi 6 giờ trong 48 giờ, rồi amoxicillin 250 mg uống mỗi 8 giờ + erythromycin base 333 mg uống mỗi 8 giờ trong 5 ngày, tổng 7 ngày.
+Hệ ACOG chỉ dùng kháng sinh kéo dài thời gian chờ đợi khi PPROM dưới 34 0/7 tuần và chọn chờ đợi: ampicillin 2 g tĩnh mạch mỗi 6 giờ + erythromycin 250 mg tĩnh mạch mỗi 6 giờ trong 48 giờ, rồi amoxicillin 250 mg uống mỗi 8 giờ + erythromycin base 333 mg uống mỗi 8 giờ trong 5 ngày, tổng 7 ngày. Ở 34 0/7–36 6/7 tuần, chờ đợi hoặc sinh đều có thể hợp lý theo quyết định chung và không quá 37 0/7 tuần; kháng sinh kéo dài thời gian chờ đợi không phù hợp ở nhóm này theo ACOG, nên không áp máy móc erythromycin 10 ngày của NICE cho mọi PPROM 34–36+6 tuần nếu cơ sở theo ACOG.
 
-Azithromycin 1 g uống liều duy nhất thay erythromycin khi erythromycin không có hoặc không dung nạp, vẫn kèm trục ampicillin/amoxicillin.
+Azithromycin 1 g uống liều duy nhất thay erythromycin khi erythromycin không có hoặc không dung nạp, vẫn kèm trục ampicillin/amoxicillin; không dùng lối thay này khi erythromycin bị cấm vì QT kéo dài hoặc quá mẫn macrolide, khi đó theo nhánh cấm cả hai ở §8.7 và hội chẩn vi sinh.
 
 Cơ sở chọn một hệ thống và ghi rõ trong hồ sơ, không trộn NICE với ACOG; chi tiết thuật toán vỡ ối thuộc OB-10 mục 6.1.
 
-Nguồn liều: ACOG Practice Bulletin No. 217, *Prelabor Rupture of Membranes*, Obstet Gynecol 2020 [NGOÀI ABSTRACT — toàn văn chưa đọc trực tiếp trong bài này, đối chiếu tóm tắt công khai ACOG và thống nhất với OB-10 mục 6.1]; NICE NG25 mục 1.4.
+Nguồn liều: phác đồ kéo dài thời gian chờ đợi 7 ngày ở trên trích từ thử nghiệm gốc Mercer và cộng sự, NICHD Maternal-Fetal Medicine Units Network, JAMA 1997, không gán trích liều cho ACOG Practice Bulletin No. 217 vì tóm tắt công khai của PB217 không ghi liều (PB217 chỉ là khung quyết định chờ đợi/sinh ở trên; cơ sở áp dụng hệ Mỹ phải có văn bản phác đồ gốc trong quy trình của mình); azithromycin 1 g thay erythromycin là cách thay thế được báo cáo trong các đoàn hệ hồi cứu, không phải liều của thử nghiệm Mercer, cơ sở dùng phải ghi rõ trong phác đồ của mình, thống nhất với OB-10; NICE NG25 mục 1.4 cho hệ NICE.
 
-Dự phòng GBS trong chuyển dạ [NGOÀI ABSTRACT] là chỉ định riêng với kháng sinh kéo dài thời gian chờ đợi.
+Dự phòng GBS trong chuyển dạ là chỉ định riêng với kháng sinh kéo dài thời gian chờ đợi.
 
 | Tình huống | Liều tĩnh mạch tới khi sinh |
 |---|---|
 | Không dị ứng penicillin | Penicillin G 5 triệu đơn vị, rồi 2,5–3 triệu đơn vị mỗi 4 giờ; hoặc ampicillin 2 g, rồi 1 g mỗi 4 giờ |
-| Dị ứng penicillin nguy cơ phản vệ thấp | Cefazolin 2 g, rồi 1 g mỗi 8 giờ |
-| Dị ứng nguy cơ cao, chủng nhạy clindamycin | Clindamycin 900 mg mỗi 8 giờ |
-| Dị ứng nguy cơ cao, kháng hoặc chưa rõ nhạy clindamycin | Vancomycin 20 mg/kg mỗi 8 giờ, tối đa 2 g mỗi liều |
+| Dị ứng penicillin nguy cơ phản vệ thấp, hoặc không rõ mức độ mà không biểu hiện nguy cơ cao | Cefazolin 2 g, rồi 1 g mỗi 8 giờ; quá mẫn cefazolin/cephalosporin thì không dùng cefazolin, chuyển như nguy cơ cao ở 2 hàng dưới |
+| Dị ứng nguy cơ cao, chủng nhạy clindamycin và D-zone âm tính (không kháng cảm ứng) | Clindamycin 900 mg mỗi 8 giờ, chỉ khi kháng sinh đồ nhạy và D-zone âm tính |
+| Dị ứng nguy cơ cao, kháng hoặc chưa rõ nhạy clindamycin (gồm chủng nhạy clindamycin nhưng chưa rõ D-zone/kháng cảm ứng — coi như chưa rõ nhạy đầy đủ), hoặc quá mẫn clindamycin | Vancomycin 20 mg/kg mỗi 8 giờ, tối đa 2 g mỗi liều, truyền ít nhất 1 giờ, không truyền quá 500 mg trong 30 phút, liều trên 1 g cân nhắc kéo dài truyền tới 2 giờ, chỉnh theo cân nặng và chức năng thận, theo dõi thận |
+
+Báo phòng xét nghiệm về dị ứng penicillin để làm kháng sinh đồ clindamycin kèm D-zone: chủng nhạy nhưng chưa rõ D-zone thì dùng vancomycin như hàng trên, không cho clindamycin. Quá mẫn cả clindamycin và vancomycin, hoặc quá mẫn vancomycin khi chủng kháng/chưa rõ nhạy clindamycin, thì hội chẩn cấp cao/dược ngay để chọn phác đồ thay thế, không tự chế liều và không trì hoãn sinh chỉ định, thống nhất với OB-10 mục 6.5.
 
 Sàng lọc cấy âm đạo–trực tràng ở 36 0/7–37 6/7 tuần theo ACOG; chưa rõ GBS mà sinh non, vỡ ối từ 18 giờ hoặc sốt trong chuyển dạ thì dự phòng như dương tính.
 
 Penicillin, ampicillin hoặc cefazolin cho ít nhất 4 giờ trước sinh mới tính là dự phòng đủ; giờ cho thuốc bàn giao nguyên văn cho sơ sinh.
 
-Nguồn liều: ACOG Committee Opinion No. 797, *Prevention of Group B Streptococcal Early-Onset Disease in Newborns*, Obstet Gynecol 2020;135:e51–e72 [NGOÀI ABSTRACT — thống nhất với OB-10 mục 6.5].
+Nguồn liều: ACOG Committee Opinion No. 797, *Prevention of Group B Streptococcal Early-Onset Disease in Newborns*, Obstet Gynecol 2020;135:e51–e72 (ACOG Committee Opinion 797).
 
 ![Đĩa thạch máu nuôi cấy Streptococcus agalactiae (GBS): khuẩn lạc kèm vòng tan huyết beta hẹp. Điểm dạy là kết quả sàng lọc GBS và giờ kháng sinh dự phòng trong chuyển dạ quyết định đánh giá nhiễm trùng sơ sinh sớm. Nguồn: Wikimedia Commons, Streptococcus agalactiae on blood agar.](images/ob10_gbs_agar_wikimedia.jpg)
+
+### §8.10. Viêm màng ối — liều kháng sinh và chấm dứt thai kỳ
+
+Tiêu chí ACOG: sốt ≥39,0°C 1 lần, hoặc 38,0–38,9°C kèm ít nhất 1 dấu hiệu gồm tim thai trên 160 lần/phút từ 10 phút trở lên, bạch cầu mẹ trên 15.000 không do corticosteroid, hoặc dịch cổ tử cung mủ. Dịch hôi kèm sốt mà không có dịch cổ tử cung mủ và không có dấu hiệu trên thì đi nhánh nghi ngờ/hội chẩn, không tự đủ tiêu chí theo chữ này, thống nhất với OB-10. Đủ tiêu chí thì điều trị như nhiễm trùng trong tử cung: chấm dứt thai kỳ, không giảm co, không corticosteroid.
+
+Phác đồ chính: ampicillin 2 g tĩnh mạch mỗi 6 giờ + gentamicin 5 mg/kg tĩnh mạch mỗi 24 giờ; phác đồ thay thế gentamicin nạp 2 mg/kg rồi 1,5 mg/kg mỗi 8 giờ. Gentamicin chỉnh theo cân nặng và chức năng thận, theo dõi nồng độ và thận.
+
+Mổ lấy thai theo ACOG Committee Opinion 712: thêm 1 liều của chính phác đồ đã chọn, đồng thời thêm clindamycin 900 mg tĩnh mạch hoặc metronidazole 500 mg tĩnh mạch ít nhất 1 liều sau kẹp dây rốn. Sinh đường âm đạo: không thêm liều sau sinh thường quy.
+
+Dị ứng penicillin nhẹ/nguy cơ thấp hoặc không rõ mức độ mà không biểu hiện nguy cơ cao: cefazolin 2 g tĩnh mạch mỗi 8 giờ + gentamicin theo liều trên; quá mẫn cefazolin/cephalosporin thì không dùng cefazolin, đi đường dị ứng nặng dưới đây kèm gentamicin. Dị ứng nặng/nguy cơ cao không chọn tự do giữa clindamycin và vancomycin mà theo tình trạng GBS/kháng sinh đồ như OB-10 mục 6.1.1: clindamycin 900 mg tĩnh mạch mỗi 8 giờ là mặc định khi GBS âm tính, chưa rõ tình trạng GBS, hoặc chủng nhạy clindamycin và kháng cảm ứng âm tính; vancomycin 1 g tĩnh mạch mỗi 12 giờ khi GBS kháng clindamycin/erythromycin (trừ khi kháng cảm ứng âm tính), GBS dương tính chưa có kháng sinh đồ, hoặc chủng nhạy clindamycin nhưng chưa rõ kháng cảm ứng/D-zone; cả hai đường đều kèm gentamicin theo liều trên. Khác dự phòng GBS ở §8.9, nơi clindamycin chỉ khi đã chứng minh chủng nhạy và D-zone âm tính.
+
+Quá mẫn clindamycin thì vancomycin 1 g tĩnh mạch mỗi 12 giờ kèm gentamicin kể cả GBS âm tính/chưa rõ; quá mẫn cả clindamycin và vancomycin, hoặc quá mẫn vancomycin khi chủng kháng clindamycin, thì hội chẩn cấp cao/dược ngay để chọn phác đồ thay thế, không trì hoãn gentamicin và kế hoạch sinh; hội chẩn thêm khi suy thận.
+
+Ngoại lệ khi mổ ở người dị ứng nặng đang dùng clindamycin 900 mg mỗi 8 giờ: liều clindamycin trong phác đồ tính vào yêu cầu ít nhất 1 liều kỵ khí, không nhân đôi thành 2 liều clindamycin cùng lúc ngoài lịch mỗi 8 giờ; liều thêm sau mổ là 1 liều của phác đồ đã chọn theo lịch, và chỉ thêm metronidazole 500 mg khi hội chẩn quyết định cần phủ kỵ khí bổ sung. Người dị ứng nặng dùng vancomycin mà mổ thì vẫn thêm clindamycin 900 mg hoặc metronidazole 500 mg ít nhất 1 liều sau kẹp dây rốn như trên; quá mẫn clindamycin thì bảo đảm bằng metronidazole 500 mg thay clindamycin.
 
 ### Checkpoint 4: Kháng sinh
 
@@ -1405,9 +1448,9 @@ RR 1,4; thời gian nằm hồi sức sơ sinh dài hơn — trung vị 4,0 ngà
 
 Chờ đợi làm tăng: ra máu trước và sau sinh, sốt trong chuyển dạ, dùng kháng sinh sau sinh, nằm viện lâu hơn — nhưng giảm mổ lấy thai.
 
-Kết luận của PPROMT: khi không có dấu hiệu nhiễm trùng hoặc thai suy, nên chờ đợi có giám sát với theo dõi phù hợp về sức khoẻ mẹ và thai.
+Kết luận của PPROMT: khi không có dấu hiệu nhiễm trùng hoặc thai suy, chờ đợi có giám sát với theo dõi phù hợp về sức khoẻ mẹ và thai tốt hơn sinh ngay thường quy. Hành động thống nhất của bài ở 34–36+6 tuần: không sinh ngay thường quy chỉ vì vỡ ối; hệ PPROMT/NICE chờ đợi có giám sát là mặc định, hệ ACOG chờ đợi hoặc sinh đều hợp lý theo quyết định chung và không quá 37 0/7 tuần, cơ sở chọn 1 hệ và ghi rõ.
 
-Ví dụ: một phụ nữ 35 tuần, vỡ ối, không sốt, tim thai bình thường — đừng vội khởi phát chuyển dạ hoặc mổ lấy thai ngay. Chờ đợi có giám sát, theo dõi nhiễm trùng, cho corticosteroid nếu cân nhắc theo NICE (34+0–35+6 tuần), và chỉ sinh ngay khi có dấu hiệu nhiễm trùng hoặc thai suy.
+Ví dụ: một phụ nữ 35 tuần, vỡ ối, không sốt, tim thai bình thường — đừng vội khởi phát chuyển dạ hoặc mổ lấy thai ngay chỉ vì vỡ ối. Theo hệ PPROMT/NICE chờ đợi có giám sát là mặc định; theo hệ ACOG chờ đợi hoặc sinh theo quyết định chung tới không quá 37 0/7 tuần; ghi hệ đã chọn; corticosteroid late-preterm chỉ khi đúng hệ và điều kiện ở §6.7, không tự động cho mọi vỡ ối 35 tuần. Sinh ngay khi nhiễm trùng, nhau bong non, thai suy hoặc tiền sản giật nặng.
 
 ### §9.5. Khi nào chấm dứt thai kỳ — viêm màng ối và các chỉ định khác
 
@@ -1417,13 +1460,11 @@ Khi có viêm màng ối — sốt, dịch ối hôi, bạch cầu tăng, nhịp
 
 Không cho corticosteroid khi viêm màng ối — xem §6.8.
 
-Không dùng thuốc giảm co khi viêm màng ối — thuốc giảm co chống chỉ định khi có nhiễm trùng trong tử cung, xem §4.2.
+Không dùng thuốc giảm co khi viêm màng ối — thuốc giảm co chống chỉ định khi có nhiễm trùng trong tử cung, xem §4.4.
 
 Các chỉ định chấm dứt thai kỳ khác — dạy ở mức nguyên tắc lâm sàng theo ACOG: tiền sản giật nặng không kiểm soát được, nhau bong non, thai suy, ra máu nặng.
 
-Theo dõi nhiễm trùng trong vỡ ối sớm chờ đợi: sốt, bạch cầu, CRP, dịch ối hôi — dạy ở mức định tính theo NICE và ACOG.
-
-Không có số ngưỡng đã kiểm chứng cho các dấu hiệu theo dõi này trong đợt nghiên cứu này — ghi rõ là khoảng trống, không dạy ngưỡng.
+Theo dõi vỡ ối sớm chờ đợi theo NICE bằng kết hợp lâm sàng, CRP, bạch cầu và CTG; không dùng 1 test đơn độc để loại trừ nhiễm trùng. Kết quả không nhất quán với lâm sàng thì lặp lại đánh giá/test và hội chẩn, không trấn an chỉ bằng 1 CRP hay 1 bạch cầu bình thường. Ngưỡng sốt/bạch cầu để chẩn đoán viêm màng ối ở §8.10; ngoài ngưỡng đó bài không tự đặt ngưỡng CRP.
 
 ![CTG thiếu oxy tiến triển của FIGO — GLOWM: nhịp cơ bản cao khoảng 175 lần/phút, mất dao động và mất nhịp tăng, rồi các đợt giảm nhịp ngày càng sâu xuống dưới 60 lần/phút theo từng cơn co ở kênh dưới. Điểm dạy là thai đã mất bù như hình này là chỉ định chấm dứt thai kỳ khẩn, không tiếp tục chờ đợi hay chuyển viện trong tử cung khi sinh ngay an toàn hơn. Nguồn: FIGO — GLOWM (Global Library of Women's Medicine), chương Intrapartum Fetal Monitoring, Hình 14.](images/ob40_figo_glowm_ctg_thieu_oxy_tien_trien.jpg)
 
@@ -1433,7 +1474,8 @@ Không có số ngưỡng đã kiểm chứng cho các dấu hiệu theo dõi n�
 DOẠ ĐẺ NON ĐÃ CHẨN ĐOÁN HOẶC VỠ ỐI SỚM NON THÁNG
     |
     +-- Có nhiễm trùng trong tử cung? (sốt, dịch ối hôi, bạch cầu tăng)
-    |   CÓ -> NHÁNH CẤP CỨU: chấm dứt thai kỳ + kháng sinh
+    |   CÓ -> NHÁNH CẤP CỨU: chấm dứt thai kỳ + ampicillin 2 g IV q6h
+    |   + gentamicin 5 mg/kg IV q24h (dị ứng/mổ: §8.10)
     |   KHÔNG dùng thuốc giảm co, KHÔNG dùng corticosteroid
     |
     +-- Có nhau bong non / ra máu nặng / thai suy?
@@ -1441,8 +1483,8 @@ DOẠ ĐẺ NON ĐÃ CHẨN ĐOÁN HOẶC VỠ ỐI SỚM NON THÁNG
     |
     +-- KHÔNG có nhiễm trùng, KHÔNG có chỉ định cấp cứu
         |
-        +-- Đã cho corticosteroid + MgSO4 chưa?
-        |   CHƯA -> cho ngay (xem §6, §7)
+        +-- Corticosteroid đủ điều kiện chưa cho? -> cho liều đầu ngay (§6)
+        +-- MgSO4 chỉ khi chuyển dạ xác lập hoặc sinh kế hoạch <24 giờ (§7)
         |
         +-- Nơi hiện tại có hồi sức sơ sinh đầy đủ không?
         |   CÓ -> tiếp tục theo dõi và điều trị tại chỗ
@@ -1451,9 +1493,12 @@ DOẠ ĐẺ NON ĐÃ CHẨN ĐOÁN HOẶC VỠ ỐI SỚM NON THÁNG
         |   chuyển, không chuyển trong lúc chuyển dạ tích cực
         |
         +-- Vỡ ối ở 34–36+6 tuần, không nhiễm trùng, thai không suy?
-            CÓ -> PLAN B: chờ đợi có giám sát (PPROMT)
-            KHÔNG sinh ngay — sinh ngay tăng suy hô hấp và thở máy
-            Chỉ sinh ngay khi có nhiễm trùng hoặc thai suy
+            CÓ -> không sinh ngay thường quy chỉ vì vỡ ối:
+            PPROMT/NICE chờ đợi có giám sát là mặc định;
+            ACOG chờ đợi hoặc sinh theo quyết định chung,
+            không quá 37 0/7 tuần; ghi hệ đã chọn
+            Sinh ngay khi nhiễm trùng, thai suy, nhau bong non
+            hoặc tiền sản giật nặng
 ```
 
 ---
@@ -1474,7 +1519,13 @@ Dạy: đừng chỉ nhìn tuổi thai — corticosteroid, giới, đơn thai, c
 
 Ví dụ: một trẻ 24 tuần, nữ, đơn thai, mẹ đã dùng corticosteroid, cân nặng 750 g — tiên lượng tốt hơn một trẻ 25 tuần, nam, song thai, mẹ chưa dùng corticosteroid, cân nặng 600 g. Tuổi thai cao hơn 1 tuần không bù được 4 yếu tố bất lợi kia.
 
-![Lưu đồ xử trí quanh giới hạn sống theo FIGO — GLOWM: dưới 22 tuần không hồi sức, 22–23+6 tuần quyết định cá thể hóa cùng gia đình và sơ sinh, từ 24 tuần thường hồi sức và theo dõi; điểm dạy là ngưỡng hồi sức/mổ lấy thai phải thống nhất trước sinh, không quyết định trong lúc cấp cứu. Nguồn: FIGO — GLOWM, chương Diagnosis and Management of Preterm Labor, Hình 5.](images/ob40_gioi_han_song_figo_glowm.jpg)
+Cảnh báo lệch hệ trước ảnh giới hạn sống: ảnh dạy 22+0–22+6 tuần không hồi sức, không gộp thành quyết định cá thể hóa 22–23+6 tuần.
+
+Thảo luận corticosteroid ở 22+0–23+6 tuần theo NICE ở §6.13 là quyết định thuốc khác, không tự suy thành nhánh hồi sức hay mổ của ảnh này.
+
+Ngưỡng hồi sức và mổ của cơ sở phải thống nhất trước sinh cùng gia đình và sơ sinh, gồm ca đúng 25+0 tuần vì ảnh chỉ in cột trên 25+0 tuần.
+
+![Lưu đồ xử trí quanh giới hạn sống theo FIGO — GLOWM, chép đúng số và nhánh in trên ảnh: dưới 22+0 tuần không hồi sức; 22+0–22+6 tuần không hồi sức, có hoặc không có bác sĩ nhi lúc sinh để xác nhận trưởng thành; 23+0–23+6 tuần thử hồi sức trong 84% trường hợp in trên ảnh, không hồi sức là phù hợp nhất là khi cha mẹ mong muốn; 24+0–24+6 tuần thường hồi sức rồi đánh giá lại; trên 25+0 tuần hồi sức và đề nghị đơn vị hồi sức sơ sinh. Nhánh mổ lấy thai in trên ảnh: không mổ lấy thai và không theo dõi liên tục ở dưới 22+0, 22+0–22+6 và 23+0–23+6 tuần; 24+0–24+6 tuần hiếm khi có chỉ định mổ và theo dõi theo quyết định; trên 25+0 tuần mổ khi thai suy và có theo dõi. Nguồn: FIGO — GLOWM, chương Diagnosis and Management of Preterm Labor, Hình 5.](images/ob40_gioi_han_song_figo_glowm.jpg)
 
 ![Trẻ sinh non đang thở CPAP qua mũi kèm điện cực theo dõi trong đơn vị sơ sinh; điểm dạy là sinh tại nơi có hồi sức và hỗ trợ hô hấp sơ sinh phù hợp tuổi thai quan trọng hơn chuyển trẻ sau sinh. Nguồn: Wikimedia Commons, Premature birth, Alberta, Canada.](images/ob40_tre_non_thang_cpap_wikimedia.jpg)
 
@@ -1490,24 +1541,21 @@ Cải thiện sống sót ở trẻ cực non gắn với tăng dùng corticoste
 
 ### §10.3. Theo dõi trong vỡ ối sớm chờ đợi
 
-Theo dõi nhiễm trùng trong vỡ ối sớm chờ đợi gồm: sốt, bạch cầu, CRP, dịch ối hôi, nhịp tim thai.
+Theo dõi nhiễm trùng trong vỡ ối sớm chờ đợi bằng kết hợp lâm sàng, CRP, bạch cầu và CTG theo NICE; không dùng 1 test đơn độc để loại trừ nhiễm trùng và lặp lại khi kết quả không nhất quán với lâm sàng.
 
-Dạy ở mức định tính theo NICE và ACOG — không có số ngưỡng đã kiểm chứng cho các dấu hiệu theo dõi này trong đợt nghiên cứu này.
-
-Ghi rõ là khoảng trống: đừng bịa ngưỡng bạch cầu hay CRP để dạy.
+Ngưỡng chẩn đoán viêm màng ối ở §8.10; bài không tự đặt ngưỡng CRP riêng.
 
 Theo dõi cơn co, ra máu âm đạo, cử động thai, và đánh giá lại cổ tử cung khi cần.
 
 ### §10.4. Nghỉ ngơi tại giường — KHÔNG có bằng chứng cho đẻ non
 
-KHÔNG tìm thấy Cochrane review về nghỉ ngơi tại giường để dự phòng đẻ non.
+Cochrane 2015 về nghỉ ngơi tại giường ở thai kỳ đơn thai để dự phòng đẻ non (Sosa và cộng sự, CD003581.pub3, PMID: 25821121): 2 nghiên cứu đủ tiêu chí, chỉ 1 nghiên cứu 1.266 phụ nữ được đưa vào phân tích gộp.
 
-Hai bản ghi tìm được đều sai chủ đề và đã loại: một Cochrane về nghỉ ngơi tại giường dự phòng
-SẢY THAI (không phải đẻ non), và một nghiên cứu về marker chuyển hoá xương khi nghỉ ngơi tại giường.
+Đẻ non trước 37 tuần là 7,9% ở nhóm nghỉ ngơi tại giường tại nhà so với 8,5% ở nhóm chứng, RR 0,92, khoảng tin cậy 95% từ 0,62 tới 1,37.
 
-Kết luận: không dạy nghỉ ngơi tại giường như biện pháp dự phòng đẻ non.
+Kết luận nguyên văn Cochrane 2015: "There is no evidence, either supporting or refuting the use of bed rest at home or in hospital, to prevent preterm birth" (2015, https://doi.org/10.1002/14651858.CD003581.pub3).
 
-Nếu nhắc tới thì dạy là "không có bằng chứng", kèm tác hại tiềm ẩn — nghỉ ngơi tại giường làm tăng marker hủy xương, tăng nguy cơ huyết khối, teo cơ, trầm cảm.
+Review yêu cầu bàn lợi và hại vì tác dụng bất lợi tiềm ẩn lên phụ nữ và gia đình cùng chi phí hệ thống y tế; tác hại tiềm ẩn cần bàn gồm tăng marker hủy xương, tăng nguy cơ huyết khối, teo cơ và trầm cảm.
 
 Đừng kê nghỉ ngơi tại giường như một "điều trị" cho doạ đẻ non.
 
@@ -1532,13 +1580,11 @@ Danh sách yếu tố nguy cơ dạy ở mức định tính:
 
 Số liệu duy nhất đã kiểm chứng cho từng yếu tố là từ cohort Hà Nội 2002 (§1.6): tỉ số odds hiệu chỉnh từ 1,8 tới 2,6 cho 6 yếu tố.
 
-KHÔNG dạy số tỉ số odds cho từng yếu tố nguy cơ nói chung — chưa kiểm chứng trong đợt nghiên cứu này.
+KHÔNG dạy số tỉ số odds cho từng yếu tố nguy cơ nói chung — **CHƯA VIẾT** số đã kiểm chứng trong bài này.
 
-Điều trị viêm âm đạo do vi khuẩn và nhiễm trùng đường tiểu để dự phòng đẻ non: không có PMID đã kiểm chứng trong đợt này về hiệu quả dự phòng đẻ non của điều trị 2 nhiễm trùng này.
+Điều trị viêm âm đạo do vi khuẩn và nhiễm trùng đường tiểu theo chỉ định của chính nhiễm trùng đó; bài này **CHƯA VIẾT** số hiệu quả dự phòng đẻ non của điều trị 2 nhiễm trùng này.
 
-Chỉ nhắc 2 nhiễm trùng này trong danh sách yếu tố nguy cơ, không dạy số hiệu quả.
-
-Kiêng quan hệ tình dục và hạn chế hoạt động để dự phòng đẻ non: không tìm thấy bằng chứng đã kiểm chứng trong đợt này — không dạy.
+Kiêng quan hệ tình dục và hạn chế hoạt động để dự phòng đẻ non: **CHƯA VIẾT** khuyến cáo số liệu trong bài này, không kê như điều trị.
 
 ---
 
@@ -1550,22 +1596,20 @@ Thử nghiệm ACTION (§6.6) là bằng chứng trực tiếp nhất cho bối 
 
 Dexamethasone rẻ, ổn định nhiệt, không cần bảo quản lạnh — phù hợp với tuyến tỉnh và tuyến huyện ở Việt Nam.
 
-Betamethasone cũng rẻ và sẵn có, nhưng dexamethasone có lợi thế ổn định nhiệt hơn.
+Sẵn có và giá betamethasone tại từng cơ sở Việt Nam: **CHƯA VIẾT** trong bài này, kiểm dược tại chỗ trước khi chọn; dexamethasone có lợi thế ổn định nhiệt hơn.
 
 Bài này dạy: ở Việt Nam, chọn dexamethasone khi cần — hiệu quả đã chứng minh ở tuyến 2 và tuyến
 3, không chỉ ở tuyến trung ương.
 
-Ví dụ: một bệnh viện tuyến tỉnh ở Việt Nam có phụ nữ 30 tuần doạ đẻ non, màng ối còn nguyên — cho dexamethasone 6 mg tiêm bắp mỗi 12 giờ, 4 liều (hoặc 12 mg, 2 liều theo ASTEROID), kèm nifedipine mua thời gian, và chuyển mẹ lên tuyến trung ương trong lúc chờ corticosteroid phát huy tác dụng. Không cần chờ betamethasone.
+Ví dụ: một bệnh viện tuyến tỉnh ở Việt Nam có phụ nữ 30 tuần doạ đẻ non, màng ối còn nguyên — cho dexamethasone 6 mg tiêm bắp mỗi 12 giờ, 4 liều theo guideline (liều thử nghiệm ASTEROID 12 mg, 2 liều chỉ khi cơ sở ghi rõ chọn hệ đó), kèm nifedipine mua thời gian, và chuyển mẹ lên tuyến trung ương trong lúc chờ corticosteroid phát huy tác dụng. Không cần chờ betamethasone.
 
-### §11.2. Nifedipine và erythromycin — thuốc rẻ, sẵn có
+### §11.2. Nifedipine và erythromycin — lựa chọn đầu tay, kiểm sẵn có tại cơ sở
 
-Nifedipine tác dụng nhanh dạng uống rẻ và sẵn có ở Việt Nam — là thuốc giảm co đầu tay theo cả
-WHO 2022 và NICE NG25.
+Nifedipine tác dụng nhanh dạng uống là thuốc giảm co đầu tay theo cả WHO 2022 và NICE NG25; lý do chi phí/khả thi là lý do chung của WHO, không phải khẳng định sẵn có tại từng cơ sở Việt Nam.
 
-Erythromycin 250 mg rẻ và sẵn có — là kháng sinh cho vỡ ối sớm non tháng theo cả WHO 2015 và
-NICE NG25.
+Erythromycin 250 mg là kháng sinh cho vỡ ối sớm non tháng theo cả WHO 2015 và NICE NG25.
 
-Cả 2 thuốc này đều có trong danh mục thuốc thiết yếu và có sẵn ở tuyến tỉnh.
+Sẵn có và giá nifedipine, erythromycin tại từng cơ sở Việt Nam: **CHƯA VIẾT** trong bài này, kiểm dược tại chỗ trước khi kê và trước khi chọn lối ra thay thế.
 
 Atosiban đắt và không sẵn có ở nhiều nơi — WHO 2022 thừa nhận đối kháng thụ thể oxytocin hiệu quả nhưng đắt và không sẵn có ở nhiều nước.
 
@@ -1577,17 +1621,15 @@ Nguyên tắc chuyển viện trong tử cung (§9) áp dụng trực tiếp cho
 
 Sinh đúng nơi quan trọng hơn chuyển trẻ sau sinh — bằng chứng Lasswell (§9.2) cho thấy trẻ rất nhẹ cân sinh ngoài bệnh viện tuyến chuyên sâu có tỉ lệ tử vong cao hơn rõ rệt.
 
-Thực hành: khi một bệnh viện tuyến tỉnh tiếp nhận phụ nữ doạ đẻ non dưới 34 tuần, quy trình là cho corticosteroid ngay, cho nifedipine mua 48 giờ, cho magnesium sulfate nếu đủ điều kiện, và liên hệ chuyển viện trong lúc thuốc đang phát huy tác dụng — không chờ sinh xong mới chuyển trẻ.
+Thực hành: khi bệnh viện tuyến tỉnh tiếp nhận chuyển dạ non dưới 34 tuần, kiểm chống chỉ định cấp cứu trước, cho corticosteroid liều đầu nếu đủ điều kiện, giảm co chỉ khi không chống chỉ định và còn mục tiêu corticosteroid/chuyển viện, magnesium sulfate chỉ khi chuyển dạ xác lập hoặc sinh kế hoạch trong 24 giờ, đồng thời liên hệ chuyển viện trong tử cung; sinh sắp xảy ra hoặc mẹ/thai cần sinh ngay thì sinh tại chỗ, hồi sức sơ sinh và chuyển trẻ sau. Sẵn có và giá atosiban, betamethasone, nifedipine, erythromycin tại từng cơ sở Việt Nam: **CHƯA VIẾT** số liệu trong bài này, kiểm dược tại chỗ trước khi chọn lối ra.
 
-### §11.4. Cờ — những gì chưa kiểm chứng cho Việt Nam
+### §11.4. Giới hạn số liệu Việt Nam
 
-Tỉ lệ đẻ non quốc gia của Việt Nam hiện tại **CHƯA KIỂM CHỨNG** — chỉ có cohort Bệnh viện Phụ sản Hà Nội năm 2002, tỉ lệ 11,8%, một bệnh viện duy nhất.
+Tỉ lệ đẻ non quốc gia của Việt Nam hiện tại: **CHƯA VIẾT**; chỉ có cohort Bệnh viện Phụ sản Hà Nội năm 2002, tỉ lệ 11,8%, một bệnh viện duy nhất.
 
-Bài này không dạy bất kỳ con số quốc gia nào cho Việt Nam — đừng bịa số.
+Số liệu Việt Nam về chăm sóc trẻ non tháng và đơn vị hồi sức sơ sinh: **CHƯA VIẾT** trong bài này.
 
-Số liệu Việt Nam về chăm sóc trẻ non tháng và đơn vị hồi sức sơ sinh **CHƯA KIỂM CHỨNG** trong đợt nghiên cứu này.
-
-Phần Áp dụng tại Việt Nam này là suy luận thực hành từ bằng chứng quốc tế, không phải số liệu đã kiểm chứng cho Việt Nam — ghi rõ để học viên không nhầm suy luận thực hành với số liệu.
+Phần áp dụng tại Việt Nam là suy luận thực hành từ bằng chứng quốc tế và điều kiện thuốc/chuyển viện tại chỗ, không phải số liệu quốc gia.
 
 ---
 
@@ -1635,14 +1677,14 @@ Dạy phân biệt "nguy cơ đẻ non muộn" với "mổ chủ động không 
 
 **Mâu thuẫn 6 — Corticosteroid và đái tháo đường.**
 
-WHO 2022 khuyến cáo 1.8 khuyến cáo dùng corticosteroid ở đái tháo đường (kèm tối ưu đường huyết) so với SMFM Consult 58 chống dùng ở đái tháo đường tiền thai (GRADE 1C, vì làm nặng hạ đường huyết sơ sinh).
+WHO 2022 khuyến cáo 1.8 khuyến cáo dùng corticosteroid ở đái tháo đường khi khả năng cao đẻ non, kèm tối ưu đường huyết, so với SMFM Consult 58 chống dùng corticosteroid late-preterm 34 0/7–36 6/7 tuần ở đái tháo đường tiền thai (GRADE 1C, vì làm nặng hạ đường huyết sơ sinh).
 
-Dạy cả 2 phía.
+Dạy cả 2 phía kèm cửa sổ tuổi thai: dưới 34 tuần không giữ lại corticosteroid chỉ vì đái tháo đường tiền thai; late-preterm thì theo SMFM chống dùng.
 
-**Mâu thuẫn 7 — Kháng sinh màng ối còn nguyên: Cochrane 2000, ORACLE II và ORACLE Children
+**Mâu thuẫn 7 — Kháng sinh màng ối còn nguyên: Cochrane 2013, ORACLE II và ORACLE Children
 II.**
 
-Cochrane 2000 thấy kéo dài thai kỳ 5,4 ngày nhưng tăng tử vong chu sinh OR 3,36; ORACLE II không thấy lợi ích ngắn hạn; ORACLE Children II thấy hại dài hạn (bại não OR 1,93).
+Cochrane 2013, bản cập nhật thay thế bản năm 2000, không thấy khác biệt tử vong chu sinh hay tử vong trẻ nhỏ nói chung nhưng thấy tử vong sơ sinh tăng so với giả dược với RR 1,57 và bại não tăng trong phân nhóm macrolide phối hợp beta-lactam với RR 2,83, xem §8.6; ORACLE II không thấy lợi ích ngắn hạn; ORACLE Children II thấy hại dài hạn (bại não OR 1,93).
 
 Cả 3 cùng hướng — không dùng thường quy — nhưng lý do khác nhau theo thời điểm theo dõi.
 
@@ -1677,7 +1719,7 @@ Thuốc giảm co chỉ mua 48 giờ cho corticosteroid và chuyển viện. Ai 
 
 **Bẫy 2 — Betamimetics: ngừng thuốc RR 14,4, khó thở RR 12,09.**
 
-NICE cấm dùng betamimetics. Đừng kê chỉ vì đã quen tay.
+NICE/WHO không dùng; ACOG chỉ terbutaline tiêm dưới da cứu ngắn hạn tối đa 4 liều, không uống và không quá 48–72 giờ.
 
 **Bẫy 3 — Không duy trì thuốc giảm co sau đợt cấp.**
 
@@ -1691,9 +1733,9 @@ WHO 2022: phối hợp không hơn đơn trị liệu, tác dụng phụ nhiều
 
 Cho corticosteroid lúc đang nhiễm trùng ối là sai lầm nguy hiểm.
 
-**Bẫy 6 — Corticosteroid tối đa 2 liệu trình.**
+**Bẫy 6 — Lặp corticosteroid trộn hệ.**
 
-NICE quy định không quá 2 liệu trình; WHO chỉ cho 1 liều lặp lại duy nhất.
+WHO 1 liệu trình lặp duy nhất tổng 24 mg trong cửa sổ 24–34 tuần, cho trong 7–14 ngày sau liều đầu của liệu trình trước (quá 14 ngày không còn là nhánh WHO); NICE cân nhắc 1 liệu trình lặp ở dưới 34+0 tuần nếu liệu trình trước cách hơn 7 ngày và nguy cơ rất cao sinh trong 48 giờ, tối đa 2 liệu trình, dưới 30+0 tuần hoặc thai chậm phát triển thì cân nhắc ảnh hưởng lên phát triển thai; ACOG lặp khi còn nguy cơ sinh trong 7 ngày và liệu trình trước hơn 14 ngày, rescue sớm nhất 7 ngày; RCOG tối đa 3 liệu trình. Chọn 1 hệ.
 
 **Bẫy 7 — ALPS: hạ đường huyết sơ sinh 24,0% so với 15,0%.**
 
@@ -1715,14 +1757,13 @@ Mạch, huyết áp, nhịp thở, phản xạ gân xương; tác dụng phụ p
 
 Bại não tuổi đi học RR 0,99 — đừng dạy "magnesium sulfate ngừa bại não vĩnh viễn".
 
-**Bẫy 12 — Chẩn đoán: không kết hợp chiều dài cổ tử cung và fetal fibronectin.**
+**Bẫy 12 — Chẩn đoán: ≤29+6 tuần nghi ngờ là điều trị, không test loại trừ.**
 
-NICE cấm kết hợp; ngưỡng 15 mm và 50 ng/ml chỉ áp dụng từ 30+0 tuần trở lên.
+Từ 30+0 tuần mới dùng ngưỡng 15 mm/50 ng/ml và không kết hợp 2 test; chuyển dạ xác lập không chờ test.
 
 **Bẫy 13 — Vỡ ối 34–36+6 tuần: đừng vội mổ hoặc sinh ngay khi không nhiễm trùng.**
 
-Sinh ngay tăng hội chứng suy hô hấp (RR 1,6) và thở máy (RR 1,4); chờ đợi có giám sát tốt hơn
-(PPROMT).
+Sinh ngay tăng hội chứng suy hô hấp (RR 1,6) và thở máy (RR 1,4); không sinh ngay thường quy chỉ vì vỡ ối — PPROMT/NICE chờ đợi có giám sát là mặc định, ACOG chờ đợi hoặc sinh theo quyết định chung không quá 37 0/7 tuần, ghi hệ đã chọn.
 
 **Bẫy 14 — Tiên lượng: đừng chỉ nhìn tuổi thai.**
 
@@ -1733,9 +1774,9 @@ Corticosteroid, giới nữ, đơn thai, cân nặng — mỗi yếu tố tươn
 
 Đừng dạy làm tỉ lệ quốc gia; đừng bịa số đơn vị hồi sức sơ sinh Việt Nam.
 
-**Bẫy 16 — Liều: chỉ dạy liều trong §5, §6 và §7.**
+**Bẫy 16 — Nifedipine chống chỉ định mà không có lối ra.**
 
-Atosiban, indomethacin, terbutaline — không có liều đã kiểm chứng, cấm bịa.
+Huyết áp tâm thu <90 mmHg hoặc bệnh tim nặng: atosiban theo NICE hoặc indomethacin dưới 32 tuần theo ACOG sau kiểm chống chỉ định; cấm cả hai thì không giảm co và hội chẩn.
 
 **Bẫy 17 — WHO 2015 về thuốc giảm co đã lỗi thời.**
 
@@ -1755,35 +1796,33 @@ Ai trích WHO 2015 để nói "không dùng thuốc giảm co" là dùng guideli
 
 Phụ nữ 28 tuổi, mang thai lần 2, tuổi thai 30 tuần, vào viện vì cơn co đều mỗi 8 phút trong 2 giờ, không ra máu âm đạo, không ra nước ối.
 
-Khám: cổ tử cung mở 2 cm, xoá 50%, màng ối còn nguyên, không sốt, tim thai bình thường.
+Khám: cổ tử cung mở 2 cm, xoá 50%, màng ối còn nguyên, không sốt, tim thai bình thường. Khám lại sau 1 giờ: cổ tử cung mở 3 cm, xoá 70%, cơn co vẫn đều mỗi 8 phút, dự kiến sinh trong 24 giờ.
 
 **Bước 2, chẩn đoán và phân tầng nguy cơ:**
 
-Doạ đẻ non đã có thay đổi cổ tử cung — cần đo chiều dài cổ tử cung hoặc test fetal fibronectin để quyết định.
+Cơn co đều kèm cổ tử cung mở 2 cm, xoá 50% và khám lại tiến triển rõ thành mở 3 cm, xoá 70% ở 30 tuần là chuyển dạ đã xác lập, dự kiến sinh trong 24 giờ; test chiều dài cổ tử cung/fetal fibronectin không còn đổi quyết định điều trị. Không chờ test mới cho corticosteroid, giảm co, magnesium sulfate hay chuyển viện.
 
-Giả sử chiều dài cổ tử cung 12 mm — từ 15 mm trở xuống, coi là đẻ non đã chẩn đoán.
-
-Không có dấu hiệu nhiễm trùng, không có chống chỉ định giảm co.
+Không có dấu hiệu nhiễm trùng; vẫn phải kiểm đầy đủ chống chỉ định giảm co ở §4.4, huyết áp và bệnh tim trước nifedipine.
 
 **Bước 3, cơ chế:**
 
-Cơn co đều kéo cổ tử cung xoá mở; chiều dài cổ tử cung 12 mm nghĩa là màng rụng đã tách khỏi màng ối ở mức đáng kể; nếu không can thiệp, chuyển dạ sẽ tiến triển và sinh non trong thời gian tới.
+Cơn co đều kéo cổ tử cung xoá mở tiến triển từ 2 cm, xoá 50% thành 3 cm, xoá 70% sau 1 giờ; màng rụng tách khỏi màng ối và prostaglandin tại chỗ duy trì cơn co, nên nếu không can thiệp chuyển dạ sẽ tiếp tục tiến triển và sinh non dự kiến trong 24 giờ.
 
 **Bước 4, hướng xử trí cho ca này:**
 
 Cho corticosteroid ngay: betamethasone 12 mg tiêm bắp, 2 liều cách nhau 24 giờ (hoặc dexamethasone 6 mg mỗi 12 giờ, 4 liều) — cho ngay cả khi dự kiến không hoàn thành đủ liệu trình.
 
-Cho magnesium sulfate bảo vệ thần kinh: bolus 4 g truyền tĩnh mạch trong 15 phút, sau đó 1 g/giờ — tuổi thai 30 tuần nằm trong cửa sổ cân nhắc dùng của NICE (30+0–33+6 tuần).
+Cho magnesium sulfate bảo vệ thần kinh vì chuyển dạ đã xác lập và sinh dự kiến trong 24 giờ, tuổi thai 30 tuần thuộc vùng cân nhắc của NICE (30+0–33+6 tuần) nhưng vẫn trước 32 tuần theo ACOG/WHO: kiểm nhược cơ, block tim/tổn thương cơ tim, hôn mê đái tháo đường và nước tiểu trước; bolus 4 g truyền tĩnh mạch trong 15 phút, sau đó 1 g/giờ tới sinh hoặc 24 giờ, calcium gluconate sẵn tại giường.
 
-Cho nifedipine giảm co: liều đầu 20 mg uống, sau đó 10 mg mỗi 6 giờ — mua 48 giờ để hoàn thành corticosteroid và chuyển viện.
+Cho nifedipine giảm co nếu huyết áp tâm thu ≥90 mmHg và không bệnh tim nặng: 20 mg uống, sau đó 10 mg mỗi 6 giờ theo WHO. Dùng cùng magnesium sulfate bảo vệ thần kinh thì theo dõi chặt huyết áp, phản xạ và hô hấp vì tương tác tụt huyết áp; không thêm thuốc giảm co thứ hai.
 
 Chuyển viện trong tử cung lên bệnh viện tuyến chuyên sâu có hồi sức sơ sinh, sau khi đã ổn định mẹ.
 
 Không cho kháng sinh thường quy — màng ối còn nguyên, không có nhiễm trùng.
 
-Không dùng betamimetics.
+Không dùng betamimetics theo hệ NICE/WHO của ca này; không phối hợp thuốc giảm co thứ hai.
 
-Theo dõi độc tính magnesium mỗi 4 giờ: mạch, huyết áp, nhịp thở, phản xạ bánh chè.
+Theo dõi độc tính magnesium ít nhất mỗi 4 giờ: mạch, huyết áp, nhịp thở, phản xạ bánh chè; nước tiểu mỗi giờ và creatinin trước truyền. Nước tiểu dưới 100 mL mỗi 4 giờ, creatinin trên 1,5 mg/dL, mất phản xạ hoặc suy hô hấp thì ngừng truyền, đo magnesium, hội chẩn và hỗ trợ hô hấp; calcium gluconate 1 g (10 mL 10%) pha 100 mL NaCl truyền tĩnh mạch trong 10 phút khi độc tính nặng kèm suy hô hấp (§7.3).
 
 **Bước 5, lời giải và bài học rút ra:**
 
@@ -1805,27 +1844,27 @@ Khám: soi mỏ vịt thấy ối đọng trong cùng đồ sau, cổ tử cung 
 
 Vỡ ối sớm non tháng, không nhiễm trùng lâm sàng.
 
-Tuổi thai 32 tuần — nằm trong cửa sổ corticosteroid (24+0–33+6 tuần) và cửa sổ magnesium sulfate (cân nhắc 30+0–33+6 tuần).
+Tuổi thai 32 tuần nằm trong cửa sổ corticosteroid 24+0–33+6 tuần. Chưa chuyển dạ và chưa sinh kế hoạch trong 24 giờ nên chưa đủ điều kiện magnesium sulfate bảo vệ thần kinh, dù tuổi thai nằm trong vùng cân nhắc 30+0–33+6 tuần của NICE.
 
 **Bước 3, cơ chế:**
 
 Màng ối vỡ làm mất hàng rào bảo vệ thai khỏi nhiễm trùng ngược dòng; vi khuẩn âm đạo có thể đi lên gây viêm màng ối; đồng thời mất nước ối làm giảm đệm bảo vệ dây rốn và phổi thai.
 
-Kháng sinh làm giảm viêm màng ối và nhiễm trùng sơ sinh; corticosteroid trưởng thành phổi thai; magnesium sulfate bảo vệ thần kinh.
+Kháng sinh làm giảm viêm màng ối và nhiễm trùng sơ sinh; corticosteroid trưởng thành phổi thai. Magnesium sulfate chỉ bảo vệ thần kinh khi sinh sắp xảy ra trong cửa sổ điều kiện, không cho chỉ vì vỡ ối.
 
 **Bước 4, hướng xử trí vỡ ối sớm:**
 
-Cho erythromycin 250 mg uống 4 lần mỗi ngày, tối đa 10 ngày — kháng sinh cho vỡ ối sớm non tháng.
+Cho erythromycin 250 mg uống 4 lần mỗi ngày, tối đa 10 ngày hoặc tới chuyển dạ xác lập theo hệ NICE NG25 — kháng sinh cho vỡ ối sớm non tháng; cơ sở hệ ACOG dùng phác đồ kéo dài thời gian chờ đợi ở §8.9 thay vì áp máy móc phác đồ này.
 
 Tuyệt đối không dùng co-amoxiclav.
 
-Cho corticosteroid ngay: betamethasone 12 mg tiêm bắp, 2 liều (hoặc dexamethasone) — vỡ ối sớm không nhiễm trùng không phải chống chỉ định của corticosteroid.
+Cho corticosteroid ngay: betamethasone 12 mg tiêm bắp 2 liều cách 24 giờ hoặc dexamethasone 6 mg tiêm bắp mỗi 12 giờ 4 liều — vỡ ối sớm không nhiễm trùng không chống chỉ định corticosteroid.
 
-Cho magnesium sulfate bảo vệ thần kinh: bolus 4 g trong 15 phút, sau đó 1 g/giờ.
+Chưa cho magnesium sulfate bảo vệ thần kinh vì cổ tử cung đóng, chưa chuyển dạ xác lập và chưa sinh kế hoạch trong 24 giờ. Khi chuyển dạ xác lập hoặc quyết định sinh trong 24 giờ mới xét lại theo §7, kèm kiểm chống chỉ định và nước tiểu.
 
-Không cho thuốc giảm co thường quy trong vỡ ối sớm — bằng chứng về lợi ích và nguy cơ giảm co ở nhóm vỡ ối chưa đủ (chỉ 9% thử nghiệm trong phân tích gộp mạng lưới có vỡ ối); WHO 2022 cho rằng có thể cân nhắc nếu không có chống chỉ định như nhiễm trùng trong tử cung.
+Không giảm co thường quy trong vỡ ối sớm; chỉ cân nhắc khi cần hoàn thành corticosteroid hoặc chuyển viện, không nhiễm trùng và không chống chỉ định. Atosiban chống chỉ định nhãn khi vỡ ối trên 30 tuần nên ca 32 tuần này không dùng atosiban làm lối ra.
 
-Chờ đợi có giám sát: theo dõi sốt, bạch cầu, CRP, dịch ối hôi, nhịp tim thai; chuyển viện trong tử cung nếu nơi hiện tại không có hồi sức sơ sinh đầy đủ.
+Chờ đợi có giám sát bằng kết hợp lâm sàng, CRP, bạch cầu và CTG, không dùng 1 test đơn độc loại trừ nhiễm trùng; chuyển viện trong tử cung nếu nơi hiện tại thiếu hồi sức sơ sinh phù hợp. Erythromycin ức chế CYP3A4 nên nếu sau đó dùng nifedipine phải theo dõi huyết áp chặt.
 
 Chỉ chấm dứt thai kỳ khi có dấu hiệu nhiễm trùng hoặc thai suy.
 
@@ -1835,17 +1874,17 @@ Ca này dạy cặp ORACLE I và ORACLE Children I: erythromycin có lợi ngắ
 
 Sai lầm thường gặp: thay erythromycin bằng co-amoxiclav vì "phổ rộng hơn" — co-amoxiclav tăng viêm ruột hoại tử, WHO 2015 cấm.
 
-Sai lầm thứ hai: cho corticosteroid muộn vì sợ "không kịp đủ liều" — WHO 2022 nói cho ngay cả khi không hoàn thành đủ liệu trình.
+Sai lầm thứ hai: cho corticosteroid muộn vì sợ "không kịp đủ liều" — WHO 2022 nói cho ngay cả khi không hoàn thành đủ liệu trình. Sai lầm thứ ba: cho magnesium sulfate chỉ vì vỡ ối 32 tuần khi chưa chuyển dạ xác lập và chưa sinh kế hoạch trong 24 giờ.
 
 ### Case 3 — Vỡ ối 35 tuần kèm sốt, nghi viêm màng ối
 
 **Bước 1, tóm tắt ca:**
 
-Phụ nữ 30 tuổi, mang thai lần 3, tuổi thai 35 tuần, vỡ ối 12 giờ trước, sốt 38,6°C, dịch ối hôi, bạch cầu tăng, nhịp tim thai 175 lần/phút.
+Phụ nữ 30 tuổi, mang thai lần 3, tuổi thai 35 tuần, vỡ ối 12 giờ trước, sốt 38,6°C, dịch ối hôi, bạch cầu 17.000 không do corticosteroid, nhịp tim thai 175 lần/phút kéo dài từ 10 phút trở lên.
 
 **Bước 2, chẩn đoán viêm màng ối và phân tầng:**
 
-Viêm màng ối lâm sàng trên nền vỡ ối sớm non tháng.
+Viêm màng ối theo tiêu chí ACOG: sốt 38,0–38,9°C kèm tim thai trên 160 lần/phút từ 10 phút trở lên và bạch cầu trên 15.000, trên nền vỡ ối sớm non tháng; dịch hôi là dấu hiệu kèm, tiêu chí dịch là dịch cổ tử cung mủ ở §8.10.
 
 Tuổi thai 35 tuần — đẻ non muộn, nhưng có viêm màng ối thì ưu tiên chấm dứt thai kỳ, không phải giữ thai.
 
@@ -1861,7 +1900,7 @@ Thuốc giảm co giữ thai lại trong môi trường nhiễm trùng sẽ làm
 
 Chấm dứt thai kỳ — khởi phát chuyển dạ hoặc mổ lấy thai theo chỉ định sản khoa, không trì hoãn.
 
-Cho kháng sinh phổ rộng cho mẹ ngay, điều trị nhiễm trùng trong tử cung.
+Cho ngay ampicillin 2 g tĩnh mạch mỗi 6 giờ + gentamicin 5 mg/kg tĩnh mạch mỗi 24 giờ, chỉnh gentamicin theo cân nặng/thận. Nếu mổ lấy thai, thêm 1 liều của phác đồ đã chọn + clindamycin 900 mg tĩnh mạch hoặc metronidazole 500 mg tĩnh mạch ít nhất 1 liều sau kẹp dây rốn. Dị ứng penicillin: nhẹ/nguy cơ thấp dùng cefazolin 2 g tĩnh mạch mỗi 8 giờ + gentamicin, quá mẫn cefazolin thì đi đường dị ứng nặng; nặng chọn clindamycin 900 mg mỗi 8 giờ hay vancomycin 1 g mỗi 12 giờ theo tình trạng GBS/kháng sinh đồ/D-zone như §8.10, cả hai đều kèm gentamicin, quá mẫn clindamycin thì vancomycin, quá mẫn cả hai thì hội chẩn cấp cao/dược không trì hoãn gentamicin/sinh; nếu mổ khi phác đồ dị ứng nặng đã có clindamycin thì không nhân đôi clindamycin cùng lúc ngoài lịch mỗi 8 giờ (§8.10).
 
 KHÔNG cho corticosteroid — viêm màng ối là chống chỉ định (WHO 2022 khuyến cáo 1.4).
 
@@ -1889,41 +1928,41 @@ Dấu hiệu phân biệt là sốt, dịch ối hôi, bạch cầu tăng, nhị
 - Cho corticosteroid ngay khi quyết định, đừng chờ đủ điều kiện hoàn hảo — một phần liệu trình vẫn hơn không có gì.
 - Trước khi cho corticosteroid, luôn loại trừ viêm màng ối: sốt, dịch ối hôi, bạch cầu tăng, nhịp tim thai nhanh.
 - Dexamethasone và betamethasone tương đương nhau — chọn thuốc nào có sẵn, đừng chuyển viện chỉ để đổi thuốc.
-- Nifedipine hạ huyết áp — theo dõi huyết áp mẹ khi dùng, đặc biệt nếu mẹ đã tụt huyết áp.
+- Nifedipine: huyết áp tâm thu <90 mmHg hoặc bệnh tim nặng thì không dùng; không ngậm dưới lưỡi; erythromycin và magnesium sulfate làm tăng nguy cơ tụt huyết áp khi dùng cùng.
 - Mất phản xạ bánh chè là dấu hiệu cảnh báo sớm nhất của ngộ độc magnesium — mất phản xạ thì ngừng truyền ngay, đừng chờ nhịp thở chậm.
 - Đừng kết hợp chiều dài cổ tử cung và fetal fibronectin — chọn 1 test, NICE cấm kết hợp.
-- Ngưỡng 15 mm và 50 ng/ml chỉ áp dụng từ 30+0 tuần trở lên — đừng áp ngưỡng này cho thai nhỏ hơn.
-- Vỡ ối sớm không nhiễm trùng thì chờ đợi có giám sát — đừng vội sinh ngay, đặc biệt ở 34–36+6 tuần.
+- ≤29+6 tuần nghi ngờ chuyển dạ non thì điều trị, không test loại trừ; ngưỡng 15 mm và 50 ng/ml chỉ từ 30+0 tuần; chuyển dạ xác lập không chờ test.
+- Vỡ ối sớm không nhiễm trùng thì đừng vội sinh ngay chỉ vì vỡ ối; ở 34–36+6 tuần hệ PPROMT/NICE chờ đợi có giám sát là mặc định, hệ ACOG chờ đợi hoặc sinh theo quyết định chung không quá 37 0/7 tuần, ghi hệ đã chọn.
 - Đừng thay erythromycin bằng co-amoxiclav vì "phổ rộng hơn" — co-amoxiclav tăng viêm ruột hoại tử.
-- Đừng kê nghỉ ngơi tại giường như điều trị — không có bằng chứng cho đẻ non, chỉ còn tác hại.
+- Đừng kê nghỉ ngơi tại giường như điều trị dự phòng đẻ non — Cochrane 2015 kết luận không có bằng chứng ủng hộ hay phản đối, phải bàn lợi hại và chi phí, xem §10.4.
 - Tỉ lệ đẻ non khoảng 70% tự phát và 30% có chỉ định chỉ dạy kèm nguồn FIGO — GLOWM ở §1.3 (chuyển dạ tự phát 45% cộng PPROM 25%); đừng dạy tỉ lệ này như số của Việt Nam.
 - Đừng lấy số Hà Nội 2002 (11,8%) dạy làm tỉ lệ đẻ non cả nước — số này cũ, một bệnh viện duy nhất.
 - Khi trích guideline về thuốc giảm co, trích WHO 2022, đừng trích WHO 2015 — WHO 2015 đã lỗi thời về nội dung này.
 
 ### Checkpoint 5: Thuốc giảm co và corticosteroid
 
-Một phụ nữ 29 tuần, doạ đẻ non, màng ối còn nguyên, không nhiễm trùng — liệt kê 3 việc phải làm ngay theo thứ tự ưu tiên, và 1 việc tuyệt đối không làm.
+Tự chọn bước kế tiếp: phụ nữ 29 tuần, nghi ngờ chuyển dạ non, màng nguyên, không nhiễm trùng, cổ tử cung chưa tiến triển rõ và chưa sinh kế hoạch trong 24 giờ. Chọn: (A) chờ test rồi mới điều trị; (B) corticosteroid liều đầu, xét giảm co và chuyển viện, chưa magnesium sulfate; (C) magnesium sulfate ngay chỉ vì 29 tuần; (D) kháng sinh thường quy.
 
-Trả lời: cho corticosteroid ngay, cho magnesium sulfate (24+0–29+6 tuần, đề nghị dùng), cho nifedipine mua thời gian và chuyển viện. Tuyệt đối không cho kháng sinh thường quy khi màng ối còn nguyên và không có nhiễm trùng.
+Lời giải: B. Ở ≤29+6 tuần nghi ngờ là điều trị như chuyển dạ non, không test loại trừ. Magnesium sulfate chờ chuyển dạ xác lập hoặc sinh kế hoạch trong 24 giờ. Lỗi hay mắc là chọn C theo tuổi thai mà quên điều kiện thời điểm sinh, hoặc chọn D khi màng nguyên không nhiễm trùng.
 
 ### Checkpoint 6: Vỡ ối sớm
 
-Một phụ nữ 33 tuần, vỡ ối sớm, không sốt — kháng sinh nào, liều bao nhiêu, và thuốc nào tuyệt đối không dùng?
+Một phụ nữ 33 tuần, vỡ ối sớm, không sốt, cơ sở theo hệ NICE NG25 — kháng sinh nào, liều bao nhiêu, và thuốc nào tuyệt đối không dùng?
 
-Trả lời: erythromycin 250 mg uống 4 lần mỗi ngày, tối đa 10 ngày. Tuyệt đối không dùng co-amoxiclav vì tăng viêm ruột hoại tử.
+Trả lời: erythromycin 250 mg uống 4 lần mỗi ngày, tối đa 10 ngày hoặc tới chuyển dạ xác lập. Tuyệt đối không dùng co-amoxiclav vì tăng viêm ruột hoại tử. Không dung nạp/chống chỉ định erythromycin thì phenoxymethylpenicillin 500 mg uống mỗi 6 giờ theo §8.7; cấm cả hai thì hội chẩn vi sinh theo nhánh cấm cả hai ở §8.7.
 
 ### §14.2. Checklist 10 điểm — trước khi rời khỏi giường bệnh nhân doạ đẻ non
 
 - [ ] Tuổi thai đã đánh giá chính xác chưa?
 - [ ] Màng ối còn nguyên hay đã vỡ?
 - [ ] Có dấu hiệu viêm màng ối không (sốt, dịch ối hôi, bạch cầu, nhịp tim thai)?
-- [ ] Có chống chỉ định giảm co không (ra máu, nhau bong non, nhiễm trùng)?
+- [ ] Có chống chỉ định giảm co không: thai chết/bất thường gây tử vong, thai suy cần sinh, viêm màng ối, ra máu nặng/nhau bong non/nhau tiền đạo ra máu, tiền sản giật nặng/sản giật cần sinh, mẹ không ổn định, sinh sắp xảy ra, chống chỉ định thuốc cụ thể?
 - [ ] Corticosteroid đã cho chưa, đủ 5 điều kiện WHO 2022 chưa?
-- [ ] Magnesium sulfate đã cho chưa (nếu dưới 34 tuần và sắp sinh)?
+- [ ] Magnesium sulfate: chuyển dạ đã xác lập hoặc sinh kế hoạch trong 24 giờ chưa, đúng cửa sổ hệ đã chọn chưa, đã kiểm nhược cơ/block tim/hôn mê đái tháo đường và nước tiểu chưa, calcium gluconate sẵn chưa?
 - [ ] Thuốc giảm co đã cho chưa, và mục tiêu là gì (hoàn thành corticosteroid, chuyển viện)?
 - [ ] Kháng sinh có chỉ định không (chỉ vỡ ối sớm, không cho thường quy khi màng nguyên)?
 - [ ] Mẹ đã được chuyển tới nơi có hồi sức sơ sinh chưa?
-- [ ] Độc tính magnesium đã được theo dõi chưa (mạch, huyết áp, nhịp thở, phản xạ gân xương)?
+- [ ] Độc tính magnesium đã được theo dõi chưa: mạch, huyết áp, nhịp thở, phản xạ gân sâu ít nhất mỗi 4 giờ, nước tiểu mỗi giờ và creatinin trước truyền; tầng nặng đã thắng khi chồng lấn chưa — nước tiểu dưới 100 mL mỗi 4 giờ hoặc creatinin trên 1,5 mg/dL đã ngừng/không khởi đầu và hội chẩn bất kể creatinin 1,0–1,5 mg/dL chưa; chỉ khi không có tiêu chí tầng nặng, tầng nhẹ creatinin 1,0–1,5 mg/dL mới nạp/duy trì 1 g/giờ và đo magnesium mỗi 4 giờ (§7.3)?
 
 ---
 
@@ -1931,10 +1970,8 @@ Trả lời: erythromycin 250 mg uống 4 lần mỗi ngày, tối đa 10 ngày.
 
 ### §15.1. Tóm tắt 10 điểm
 
-1. Đẻ non là trẻ sinh trước 37 tuần thai hoàn chỉnh; năm 2020 toàn cầu có khoảng 13,4 triệu trẻ đẻ non, chiếm 9,9% tổng số sinh, và tỉ lệ này gần như không thay đổi trong 1 thập kỷ. 2. Thuốc giảm co không ngăn được đẻ non — chúng chỉ mua khoảng 48 giờ để hoàn thành liệu trình corticosteroid và/hoặc chuyển viện tới nơi có hồi sức sơ sinh đầy đủ. 3. Nifedipine là thuốc giảm co đầu tay (liều đầu 20 mg uống, sau đó 10 mg mỗi 6 giờ; 3–7 ngày là cửa sổ tối đa của đợt cấp theo cách bài/cơ sở vận hành giới hạn phác đồ WHO, ngừng khi xong corticosteroid/chuyển viện và đánh giá lại tại 48 giờ, xem §5.14); betamimetics bị
-NICE cấm dùng; không duy trì thuốc giảm co sau đợt cấp; không phối hợp nhiều thuốc giảm co. 4.
-Corticosteroid trước sinh giảm tử vong chu sinh (RR 0,85), tử vong sơ sinh (RR 0,78), hội chứng suy hô hấp (RR 0,71) và xuất huyết não thất (RR 0,58) — liều chuẩn là betamethasone 12 mg tiêm bắp mỗi 24 giờ, 2 liều, hoặc dexamethasone 6 mg tiêm bắp mỗi 12 giờ, 4 liều. 5. Không cho corticosteroid khi viêm màng ối; không cho khi mổ lấy thai chủ động 34+0–36+6 tuần; tối đa 2 liệu trình; 1 liều lặp lại duy nhất nếu đã nhận liệu trình trước ít nhất 7 ngày và có khả năng cao sinh trong 7 ngày tới. 6. Dexamethasone và betamethasone tương đương nhau — chọn thuốc nào cũng được, quan trọng là cho đúng lúc. 7. Magnesium sulfate bảo vệ thần kinh giảm bại não (RR
-0,71, số cần điều trị 60) — liều NICE là bolus 4 g trong 15 phút, sau đó 1 g/giờ; theo dõi độc tính mỗi 4 giờ; lợi ích tới tuổi đi học không chắc chắn. 8. Kháng sinh: erythromycin 250 mg, 4 lần mỗi ngày, tối đa 10 ngày — chỉ cho vỡ ối sớm non tháng; không cho thường quy khi màng ối còn nguyên (tăng bại não lúc 7 tuổi, OR 1,93); tuyệt đối không dùng co-amoxiclav (tăng viêm ruột hoại tử, RR 4,72). 9. Vỡ ối ở 34–36+6 tuần, không nhiễm trùng, thai không suy: chờ đợi có giám sát tốt hơn sinh ngay — sinh ngay tăng hội chứng suy hô hấp (RR 1,6) và thở máy (RR 1,4).
+1. Đẻ non là trẻ sinh trước 37 tuần thai hoàn chỉnh; năm 2020 toàn cầu có khoảng 13,4 triệu trẻ đẻ non, chiếm 9,9% tổng số sinh, và tỉ lệ này gần như không thay đổi trong 1 thập kỷ. 2. Thuốc giảm co không ngăn được đẻ non — chúng chỉ mua khoảng 48 giờ để hoàn thành liệu trình corticosteroid và/hoặc chuyển viện tới nơi có hồi sức sơ sinh đầy đủ. 3. Nifedipine là thuốc giảm co đầu tay (liều đầu 20 mg uống, sau đó 10 mg mỗi 6 giờ; 3–7 ngày là cửa sổ tối đa của đợt cấp theo cách bài/cơ sở vận hành giới hạn phác đồ WHO, ngừng khi xong corticosteroid/chuyển viện và đánh giá lại tại 48 giờ, xem §5.14); betamimetics hệ NICE/WHO không dùng, hệ ACOG chỉ terbutaline tiêm dưới da cứu ngắn hạn tối đa 4 liều, không uống; không duy trì thuốc giảm co sau đợt cấp; không phối hợp nhiều thuốc giảm co. 4.
+Corticosteroid trước sinh giảm tử vong chu sinh (RR 0,85), tử vong sơ sinh (RR 0,78), hội chứng suy hô hấp (RR 0,71) và xuất huyết não thất (RR 0,58) — liều chuẩn là betamethasone 12 mg tiêm bắp mỗi 24 giờ, 2 liều, hoặc dexamethasone 6 mg tiêm bắp mỗi 12 giờ, 4 liều. 5. Không cho corticosteroid khi viêm màng ối; không cho khi mổ lấy thai chủ động 34+0–36+6 tuần; lặp theo 1 hệ: WHO 1 liệu trình lặp duy nhất tổng 24 mg trong cửa sổ 24–34 tuần, cho trong 7–14 ngày sau liều đầu của liệu trình trước (quá 14 ngày không còn là nhánh WHO), NICE cân nhắc 1 liệu trình lặp ở dưới 34+0 tuần nếu liệu trình trước cách hơn 7 ngày và nguy cơ rất cao sinh trong 48 giờ, tối đa 2 liệu trình, dưới 30+0 tuần hoặc thai chậm phát triển thì cân nhắc ảnh hưởng lên phát triển thai, ACOG lặp khi còn nguy cơ sinh trong 7 ngày và liệu trình trước hơn 14 ngày/rescue sớm nhất 7 ngày, RCOG tối đa 3 liệu trình. 6. Dexamethasone và betamethasone tương đương nhau — chọn thuốc nào cũng được, quan trọng là cho đúng lúc. 7. Magnesium sulfate bảo vệ thần kinh giảm bại não (RR 0,71, số cần điều trị 60) — chỉ khi chuyển dạ xác lập hoặc sinh kế hoạch trong 24 giờ; liều NICE bolus 4 g trong 15 phút, sau đó 1 g/giờ tới sinh/24 giờ; kiểm chống chỉ định, nước tiểu mỗi giờ, độc tính ít nhất mỗi 4 giờ, calcium gluconate sẵn; lợi ích tới tuổi đi học không chắc chắn. 8. Kháng sinh: erythromycin 250 mg, 4 lần mỗi ngày, tối đa 10 ngày — chỉ cho vỡ ối sớm non tháng; không cho thường quy khi màng ối còn nguyên (tăng bại não lúc 7 tuổi, OR 1,93); tuyệt đối không dùng co-amoxiclav (tăng viêm ruột hoại tử, RR 4,72). 9. Vỡ ối ở 34–36+6 tuần, không nhiễm trùng, thai không suy: không sinh ngay thường quy chỉ vì vỡ ối — hệ PPROMT/NICE chờ đợi có giám sát là mặc định (sinh ngay tăng hội chứng suy hô hấp RR 1,6 và thở máy RR 1,4), hệ ACOG chờ đợi hoặc sinh đều hợp lý theo quyết định chung và không quá 37 0/7 tuần; ghi hệ đã chọn.
 10. Sinh tại bệnh viện tuyến chuyên sâu giảm tử vong so với sinh ngoài tuyến chuyên sâu — trẻ rất nhẹ cân tử vong 38% so với 23% (OR hiệu chỉnh 1,62); chuyển viện trong tử cung trước khi sinh.
 
 Các cột trụ của bài này là corticosteroid trước sinh, magnesium sulfate bảo vệ thần kinh và sinh tại trung tâm chuyên sâu. Thuốc giảm co chỉ là phương tiện mua thời gian cho các cột trụ kịp dựng lên. Kháng sinh đúng chỗ thì cứu, sai chỗ thì hại. Mọi quyết định đều bắt đầu từ chẩn đoán đúng, ngưỡng đúng và cửa sổ đúng. Học viên nắm được nguyên tắc này thì xử trí được phần lớn ca doạ đẻ non và vỡ ối sớm gặp trong thực hành.
@@ -1948,8 +1985,11 @@ Các cột trụ của bài này là corticosteroid trước sinh, magnesium sul
 - PMID: 35947046 — Phân tích gộp mạng lưới Cochrane so sánh các nhóm thuốc giảm co với giả dược hoặc không điều trị ở phụ nữ doạ đẻ non, với kết cục trì hoãn sinh, kéo dài thai kỳ và tác dụng phụ ở mẹ.
 - PMID: 24901312 — Tổng quan hệ thống Cochrane về chẹn kênh canxi so với giả dược hoặc betamimetics ở phụ nữ doạ đẻ non, với kết cục sinh trong thời gian ngắn, tác dụng phụ và lợi ích sơ sinh.
 - PMID: 24903678 — Tổng quan hệ thống Cochrane về đối kháng thụ thể oxytocin so với giả dược và betamimetics ở phụ nữ doạ đẻ non, với kết cục sinh trong thời gian ngắn và tác dụng phụ phải ngừng điều trị.
+- PMID: 26042617 — Tổng quan hệ thống Cochrane về chất ức chế cyclo-oxygenase so với giả dược, không điều trị và thuốc giảm co khác ở phụ nữ chuyển dạ non, với kết cục trì hoãn sinh, đẻ non và bệnh tật, tử vong sơ sinh.
+- PMID: 25821121 — Tổng quan hệ thống Cochrane về nghỉ ngơi tại giường tại nhà hoặc bệnh viện so với giả dược hoặc không can thiệp ở thai kỳ đơn thai nguy cơ đẻ non, với kết cục đẻ non và kết cục mẹ, chu sinh.
 - PMID: 24500892 — Tổng quan hệ thống Cochrane về betamimetics so với giả dược ở phụ nữ doạ đẻ non, với kết cục sinh trong thời gian ngắn, tử vong chu sinh, hội chứng suy hô hấp và tác dụng phụ ở mẹ.
 - PMID: 24173691 — Tổng quan hệ thống Cochrane về duy trì chẹn kênh canxi sau đợt doạ đẻ non đã điều trị, so với giả dược hoặc không điều trị, với kết cục đẻ non và lợi ích sơ sinh.
+- PMID: 24307518 — Tổng quan hệ thống Cochrane bản cập nhật về kháng sinh dự phòng so với giả dược hoặc không điều trị ở phụ nữ chuyển dạ non màng ối còn nguyên, với kết cục tử vong, đẻ non, nhiễm trùng mẹ và kết cục dài hạn ở trẻ.
 - PMID: 24297389 — Tổng quan hệ thống Cochrane về kháng sinh so với giả dược hoặc không điều trị trong vỡ ối sớm non tháng, với kết cục viêm màng ối, sinh trong thời gian ngắn và nhiễm trùng sơ sinh.
 - PMID: 37805217 — Nghiên cứu ước tính toàn cầu về tỉ lệ đẻ non theo quốc gia và khu vực, với phân nhóm tuổi thai và xu hướng theo thời gian.
 - PMID: 11293640 — Thử nghiệm ngẫu nhiên đa trung tâm so sánh erythromycin, co-amoxiclav, phối hợp kháng sinh và giả dược ở phụ nữ vỡ ối sớm non tháng không nhiễm trùng lâm sàng, với kết cục chính composite ở trẻ sơ sinh.
@@ -1965,17 +2005,12 @@ Các cột trụ của bài này là corticosteroid trước sinh, magnesium sul
 - PMID: 20810377 — Phân tích gộp về nơi sinh của trẻ rất nhẹ cân và rất non tháng, so sánh tử vong giữa trẻ sinh tại bệnh viện chuyên sâu và sinh ngoài bệnh viện chuyên sâu.
 - PMID: 31523039 — Thử nghiệm ngẫu nhiên đa trung tâm so sánh dexamethasone với betamethasone trước sinh ở phụ nữ có nguy cơ đẻ non, với kết cục tử vong hoặc khuyết tật thần kinh-cảm giác ở trẻ trong thời gian theo dõi dài hạn.
 
-### §15.3. Ghi chú về nguồn
+### §15.3. Ghi chú về nguồn và giới hạn
 
-Các PMID trong mục trên đều đã được kiểm chứng bằng dữ liệu tóm tắt và toàn văn từ cơ sở dữ liệu y sinh, với tạp chí thuộc nhóm chất lượng cao nhất trong bản đồ phân tầng tạp chí. Các nguồn prose-only — hướng dẫn thực hành của Hội Sản phụ khoa Hoa Kỳ, Hội Y học Mẹ và Thai nhi, cùng các tổng quan và nghiên cứu đoàn hệ không nằm trong gói bằng chứng — được trích dẫn định tính trong thân bài, không kèm PMID. Các phiên bản tổng quan đã bị thay thế được giữ trong thư mục dữ liệu thô làm vết kiểm chứng, không dùng để dạy số liệu. Mọi liều và ngưỡng trong bài đều lấy từ toàn văn hướng dẫn hoặc abstract đã đọc trong đợt nghiên cứu, không có liều hay ngưỡng nào được bịa ra.
+Khung quyết định của bài là NICE NG25, WHO 2022 corticosteroid, WHO 2022 thuốc giảm co, ACOG Practice Bulletin 171, ACOG Committee Opinion 713, ACOG Committee Opinion 455, SMFM Consult 58 và RCOG Green-top Guideline 74. Liều atosiban, nifedipine, magnesium sulfate và erythromycin đối chiếu thêm nhãn thuốc/dược thư ghi tại chỗ dạy.
 
-Khung guideline chính của bài — NICE NG25, WHO 2022 tocolytic, WHO 2022 ACS và WHO 2015 — đều đã đọc toàn văn phần recommendations trong đợt nghiên cứu. Các guideline chỉ đọc abstract —
-ACOG Practice Bulletin 171 và 217, SMFM Consult 58 — được dạy ở mức prose-only, không gán khuyến cáo chi tiết vượt quá nội dung abstract đã đọc. Các guideline không lấy được — RCOG
-Green-top về tocolysis, SMFM Consult về tocolytics và về magnesium sulfate — không được gán khuyến cáo nào trong bài này.
+Giới hạn cần nhớ khi áp dụng: các hệ guideline lệch nhau về lặp corticosteroid, trần late-preterm, cửa sổ magnesium sulfate 30+0–33+6 tuần và ngưỡng indomethacin 28 hay 32 tuần; bài ghi cả hai phía và yêu cầu cơ sở chọn 1 hệ. Sẵn có và giá atosiban, betamethasone, nifedipine, erythromycin tại từng cơ sở Việt Nam: **CHƯA VIẾT** trong bài này. Tỉ lệ đẻ non quốc gia của Việt Nam: **CHƯA VIẾT**.
 
-Ảnh trong bài gồm 13 ảnh, trong đó 9 ảnh hiệp hội: biểu đồ căn nguyên sinh non, nitrazine, lưu đồ giới hạn sống, CTG thiếu oxy tiến triển từ FIGO — GLOWM; hộp giảm co Box 5, hộp magnesium sulfate Box 6 và hộp kháng sinh PPROM Box 3 từ FIGO Prep-for-Labor 2023; sơ đồ đo cổ tử cung từ ISUOG 2022; tóm tắt corticosteroid Green-top Guideline No. 74 từ RCOG 2022. Phân bố mục 5 tới 9 mỗi mục có ít nhất 1 ảnh hiệp hội đúng nội dung mục; các ảnh còn lại gồm 2 siêu âm cổ tử cung từ tạp chí Journal of Pregnancy và 2 ảnh Wikimedia Commons; mọi ảnh đã soi mắt khớp caption.
+Ảnh trong bài gồm 13 ảnh có chú thích và nguồn dưới mỗi ảnh, gồm ảnh hiệp hội FIGO, ISUOG và RCOG cùng ảnh siêu âm và Wikimedia Commons. Số in trên ảnh FIGO về giảm co 48 giờ, magnesium sulfate và kháng sinh phải đọc cùng điều kiện hệ ở §5.14, §7.3 và §8.7, không tách số khỏi hệ của ảnh.
 
-Kết quả kiểm tra trích dẫn của bài này có đúng 1 cảnh báo (1 WARN, 0 BLOCK). Danh sách đầy đủ 1 cảnh báo: Crowther và cộng sự, thử nghiệm ASTEROID, The Lancet Child & Adolescent Health 2019 — WARN (Unknown journal - verify relevance), xem mục cuối ở §15.2. Bài này đã được xác minh đúng chủ đề và đúng số liệu qua abstract, chỉ là tên tạp chí chưa có trong bảng phân hạng nên hệ thống kiểm tra gắn cảnh báo. Liều hệ ACOG ở §8.9 gắn nhãn ngoài abstract vì toàn văn ACOG Practice Bulletin 217 và Committee Opinion 797 chưa đọc trực tiếp trong bài này.
-
-Chiều dài cổ tử cung, progesterone, cerclage và pessary chỉ được gắn chéo tới bài siêu âm
-FUS-09A và chuyên đề OB-40B, không viết lại trong bài này.
+Chiều dài cổ tử cung dự phòng, progesterone, cerclage và pessary thuộc OB-40B và bài siêu âm liên quan; bài này chỉ giữ ngưỡng chẩn đoán và quản lý khi đã nghi ngờ hoặc đã chẩn đoán chuyển dạ non.
