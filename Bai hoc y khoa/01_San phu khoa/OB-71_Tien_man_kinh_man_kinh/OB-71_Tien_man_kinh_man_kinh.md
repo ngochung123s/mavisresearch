@@ -1,8 +1,20 @@
 # OB-71 — TIỀN MÃN KINH VÀ MÃN KINH — TRIỆU CHỨNG VẬN MẠCH, HORMONE VÀ SÀNG LỌC TUỔI TRUNG NIÊN
 
-**Ngày:** 2026-12-29 | **Chuyên khoa:** Sản phụ khoa | **Đối tượng:** Bác sĩ, học viên sau đại học và người học mất gốc cần học từ nền tảng
+**Ngày:** 2027-01-02 | **Chuyên khoa:** Sản phụ khoa | **Đối tượng:** Bác sĩ, học viên sau đại học và người học mất gốc cần học từ nền tảng
 
 ---
+
+> 🚨 **BOX ĐỎ — ĐÁNH GIÁ NGAY, MỖI DÒNG MỘT VIỆC:**
+> 1. Yếu/tê một bên, nói khó, méo mặt, mờ/mất thị lực đột ngột, có hoặc không đau đầu: cấp cứu đột quỵ ngay, ghi giờ khởi phát/lần cuối còn bình thường.
+> 2. Đau ngực, khó thở, chân sưng đau một bên khi dùng hormone: cấp cứu huyết khối, ngừng estrogen chờ đánh giá.
+> 3. Ra huyết sau 12 tháng vô kinh: đường nghi ung thư OB-72 ngay, không tăng hormone để che.
+> 4. Ra huyết nhiều, chóng mặt, đau bụng dữ dội, khối vùng chậu: đánh giá cấp, thử thai khi còn khả năng.
+> 5. Khối vú, tiết dịch núm vú máu, loét âm hộ không lành: đánh giá ung thư vú/âm hộ ngay.
+> 6. Vàng da, nước tiểu sẫm, phân bạc màu, ngứa, đau bụng trên, mệt/chán ăn mới khi dùng fezolinetant hoặc elinzanetant: ngừng thuốc, xét nghiệm gan ngay.
+> 7. Ý nghĩ tự hại, kích động bất thường khi dùng thuốc chống trầm cảm trị bốc hỏa: đánh giá an toàn tâm thần ngay.
+> 8. Sốt, tiểu buốt, đau hông lưng, bí tiểu: điều trị nhiễm trùng tiểu/ bí tiểu cấp, không chỉ tăng estrogen tại chỗ.
+> 9. Đau đầu dữ dội mới kèm dấu thần kinh: cấp cứu, không hẹn rà liều hormone trước.
+> 10. Còn tử cung mà đơn estrogen toàn thân không có progestogen: dừng kê, bổ sung bảo vệ nội mạc hoặc hội chẩn trước khi dùng.
 
 ## 0. TỔNG QUAN — VÌ SAO BÀI NÀY QUAN TRỌNG?
 
@@ -188,7 +200,7 @@
 
 &emsp;Thuốc, bệnh khác là mãn kinh
 
-&emsp;Tiền mãn kinh là giai đoạn chu kỳ thất thường trước mốc đó (PMID: 41082911). [FETCHED — chỉ abstract/metadata PubMed, chưa đọc toàn văn]
+&emsp;Tiền mãn kinh (perimenopause) là giai đoạn chu kỳ thất thường trước mãn kinh (menopause) (PMID: 41082911).
 
 ### 1.2. Tiền mãn kinh vẫn rụng trứng và mang thai được
 
@@ -202,7 +214,7 @@
 
 &emsp;Bất kỳ ra huyết nào sau 12 tháng vô kinh cần đánh giá nội mạc và đường sinh dục theo OB-72
 
-&emsp;Không tăng hormone để che triệu chứng (PMID: 29683909). [FETCHED — chỉ abstract/metadata PubMed, chưa đọc toàn văn]
+&emsp;Không tăng hormone để che triệu chứng (PMID: 29683909).
 
 ### 1.4. Hormone toàn thân và estrogen tại chỗ hai mục tiêu khác nhau
 
@@ -210,7 +222,7 @@
 
 &emsp;Estrogen âm đạo trị khô rát tại chỗ
 
-&emsp;Còn tử cung hormone toàn thân phải bảo vệ nội mạc (PMID: 35797481). [FETCHED — chỉ abstract/metadata PubMed, chưa đọc toàn văn]
+&emsp;Còn tử cung hormone toàn thân phải bảo vệ nội mạc (PMID: 35797481).
 
 ### 1.5. Mãn kinh sớm là bệnh cần tìm nguyên nhân
 
@@ -223,6 +235,10 @@
 &emsp;Điều trị ung thư trước
 
 &emsp;Xương và tim mạch.
+
+&emsp;Suy buồng trứng sớm (premature ovarian insufficiency, POI) chẩn đoán khi dưới 40 tuổi, rối loạn chu kỳ tự phát (vô kinh hoặc chu kỳ không đều) kéo dài ít nhất 4 tháng, kèm FSH tăng trên 25 IU/L một lần theo ESHRE 2024; chẩn đoán chưa chắc thì lặp FSH sau 4 đến 6 tuần hoặc xét AMH, không chẩn đoán chỉ bằng AMH đơn độc. Lệch NICE NG23: NICE đòi FSH tăng ở 2 mẫu máu cách nhau 4 đến 6 tuần và không chẩn đoán bằng một xét nghiệm đơn độc; bài theo ESHRE 2024, nhưng khi chưa chắc vẫn lặp sau 4 đến 6 tuần như trên.
+
+&emsp;Xét nghiệm nguyên nhân theo điều kiện: karyotype (phân tích nhiễm sắc thể) và tiền đột biến FMR1 (fragile X) cho mọi POI không do điều trị gây ra; kháng thể 21-hydroxylase khi POI chưa rõ nguyên nhân; TSH lúc chẩn đoán rồi lặp mỗi 5 năm hoặc khi có triệu chứng; kèm tiền sử hóa trị/xạ trị/phẫu thuật buồng trứng và bệnh tự miễn. Hormone thay thế tới tuổi mãn kinh tự nhiên khi không chống chỉ định, kèm bảo vệ xương, tim mạch và hỗ trợ tâm lý, sinh sản.
 
 
 ### 🛑 DỪNG 1 PHÚT — TỰ KIỂM TRA
@@ -272,7 +288,7 @@ Estrogen thấp làm niêm mạc âm đạo niệu đạo mỏng, ít glycogen
 
 &emsp;Khô âm đạo không tự hết theo thời gian như bốc hỏa
 
-&emsp;Điều trị tại chỗ sớm phòng đau và nhiễm trùng tái phát (PMID: 32852449). [FETCHED — chỉ abstract/metadata PubMed, chưa đọc toàn văn]
+&emsp;Điều trị tại chỗ sớm phòng đau và nhiễm trùng tái phát (PMID: 32852449).
 
 &emsp;Estrogen thấp làm biểu mô âm đạo mỏng, khô, pH tăng, hệ vi khuẩn bảo vệ giảm, gây khô rát, đau quan hệ, tiểu gấp và nhiễm trùng tiểu tái phát.
 
@@ -297,7 +313,7 @@ Estrogen thấp tăng hủy xương, tạo xương không bù kịp
 
 &emsp;Gãy xương là biến chứng im lặng tới khi xảy ra
 
-&emsp;Sàng lọc nguy cơ và đo mật độ xương chọn lọc quyết định thuốc dự phòng (PMID: 34448749). [FETCHED — chỉ abstract/metadata PubMed, chưa đọc toàn văn]
+&emsp;Sàng lọc nguy cơ và đo mật độ xương chọn lọc quyết định thuốc dự phòng (PMID: 34448749).
 
 &emsp;Estrogen ức chế hủy xương, estrogen giảm làm hủy xương vượt tạo xương, mật độ xương giảm và gãy xương do chấn thương nhẹ, xẹp đốt sống là biến chứng im lặng.
 
@@ -410,7 +426,7 @@ Còn tử cung, dùng estrogen toàn thân
 
 &emsp;Khô âm đạo điều trị tại chỗ song song.
 
-> 🚨 **BOX ĐỎ — ĐÁNH GIÁ NGAY:** ra huyết sau 12 tháng vô kinh → đường nghi ung thư OB-72, không chờ theo dõi. Ra huyết nhiều, thiếu máu, đau bụng, khối vùng chậu → đánh giá cấp và hình ảnh. Đau ngực, khó thở, chân sưng khi dùng hormone → nghi huyết khối thuyên tắc, cấp cứu. Dấu thần kinh khu trú mới/đột ngột (yếu/tê một bên, nói khó, méo mặt, mờ/mất thị lực đột ngột), có hoặc không đau đầu → cấp cứu đột quỵ ngay, ghi giờ khởi phát/lần cuối còn bình thường, không hẹn rà liều hay chỉnh hormone trước. Khối vú, tiết dịch núm vú máu, loét âm hộ không lành → đánh giá ung thư vú, âm hộ ngay.
+> Cờ đỏ xem BOX ĐỎ đầu bài; chi tiết thuốc và điểm dừng ở mục 5 và mục 8.
 
 ### 3.4. Chẩn đoán phân biệt bốc hỏa và vô kinh
 
@@ -445,7 +461,7 @@ Còn tử cung, dùng estrogen toàn thân
 
 &emsp;NAMS 2022 hormone therapy position statement dạy lợi ích nguy cơ hormone theo tuổi
 
-&emsp;Thời gian từ mãn kinh và nguy cơ cá nhân. (PMID: 35797481). [FETCHED — chỉ abstract/metadata PubMed, chưa đọc toàn văn]
+&emsp;Thời gian từ mãn kinh và nguy cơ cá nhân. (PMID: 35797481).
 
 &emsp;Hormone cho triệu chứng đáng kể ở người chọn lọc
 
@@ -453,9 +469,11 @@ Còn tử cung, dùng estrogen toàn thân
 
 &emsp;Rà soát định kỳ.
 
+&emsp;Dạy thế nào: hormone là điều trị bốc hỏa hiệu quả nhất ở người đủ điều kiện, quyết định theo tuổi, thời gian từ mãn kinh và chống chỉ định, không kê tràn lan không rà soát.
+
 ### 4.2. The 2020 genitourinary syndrome of menopause position statement of The North American Menopause Society.
 
-&emsp;NAMS hội chứng tiết niệu sinh dục mãn kinh dạy estrogen tại chỗ và dưỡng ẩm. (PMID: 32852449). [FETCHED — chỉ abstract/metadata PubMed, chưa đọc toàn văn]
+&emsp;NAMS hội chứng tiết niệu sinh dục mãn kinh dạy estrogen tại chỗ và dưỡng ẩm. (PMID: 32852449).
 
 &emsp;Khô rát điều trị tại chỗ
 
@@ -463,37 +481,72 @@ Còn tử cung, dùng estrogen toàn thân
 
 &emsp;Ra huyết bất thường đánh giá riêng.
 
+&emsp;Dạy thế nào: khô rát, đau quan hệ và tiểu gấp do teo niêm mạc trị tại chỗ bằng dưỡng ẩm và estrogen âm đạo liều thấp, sau khi rà tiền sử ung thư vú/ức chế aromatase và ra huyết chưa chẩn đoán ở mục 5.4 và mục 8.
+
 ### 4.3. Management of osteoporosis in postmenopausal women: the 2021 position statement of The North American Menopause Society.
 
 &emsp;NAMS loãng xương sau mãn kinh dạy sàng lọc nguy cơ gãy
 
-&emsp;Mật độ xương và thuốc xương. (PMID: 34448749). [FETCHED — chỉ abstract/metadata PubMed, chưa đọc toàn văn]
+&emsp;Mật độ xương và thuốc xương. (PMID: 34448749).
 
 &emsp;Đo mật độ xương chọn lọc theo nguy cơ
 
 &emsp;Vận động và dinh dưỡng nền.
 
-### 4.4. ACOG Practice Bulletin No. 141: management of menopausal symptoms.
+&emsp;Dạy thế nào: sàng lọc nguy cơ gãy và đo mật độ xương chọn lọc song song điều trị triệu chứng; hormone không thay thuốc loãng xương khi đã có chỉ định riêng.
 
-&emsp;ACOG quản lý triệu chứng mãn kinh dạy hormone và không hormone cho bốc hỏa. (PMID: 24463691). [FETCHED — chỉ abstract/metadata PubMed, chưa đọc toàn văn]
+### 4.4. ACOG Clinical Practice Guideline No. 13: management of menopause-related vasomotor, sleep, and mood symptoms (2026, thay Practice Bulletin 141 năm 2014).
+
+&emsp;ACOG 2026 quản lý triệu chứng vận mạch, giấc ngủ và tâm trạng liên quan mãn kinh tự nhiên hoặc do can thiệp từ 40 tuổi; hormone toàn thân là lựa chọn hàng đầu khi không chống chỉ định, thuốc không hormone và liệu pháp nhận thức hành vi cho người cấm hoặc không muốn hormone [NGOÀI ABSTRACT — toàn văn ACOG 2026 chưa mở, câu này đối chiếu NAMS 2022/2023 và NICE NG23]. (PMID: 42878500).
 
 &emsp;Chống chỉ định hormone vẫn có lựa chọn không hormone hiệu quả.
 
+&emsp;Dạy thế nào: theo hướng hormone hàng đầu khi đủ điều kiện và không hormone khi cấm/không muốn, nhưng mọi khuyến cáo cụ thể gán cho ACOG 2026 trong bài đều mang nhãn [NGOÀI ABSTRACT] cho tới khi mở được toàn văn.
+
 ### 4.5. European society of endocrinology clinical practice guideline for evaluation and management of menopause and the perimenopause.
 
-&emsp;Hướng dẫn nội tiết châu Âu đánh giá quản lý mãn kinh và tiền mãn kinh cập nhật chẩn đoán điều trị. (PMID: 41082911). [FETCHED — chỉ abstract/metadata PubMed, chưa đọc toàn văn]
+&emsp;Hướng dẫn nội tiết châu Âu đánh giá quản lý mãn kinh và tiền mãn kinh cập nhật chẩn đoán điều trị. (PMID: 41082911).
 
 &emsp;Chẩn đoán lâm sàng tuổi điển hình
 
 &emsp;Xét nghiệm hormone chọn lọc.
 
+&emsp;Dạy thế nào: chẩn đoán lâm sàng ở tuổi điển hình, xét nghiệm chọn lọc khi mãn kinh sớm, không điển hình hoặc chẩn đoán chưa rõ.
+
 ### 4.6. ACOG Committee Opinion No. 734: The Role of Transvaginal Ultrasonography in Evaluating the Endometrium of Women With Postmenopausal Bleeding.
 
-&emsp;ACOG siêu âm đầu dò đánh giá nội mạc ra huyết sau mãn kinh dạy ngưỡng và lấy mẫu khi cần. (PMID: 29683909). [FETCHED — chỉ abstract/metadata PubMed, chưa đọc toàn văn]
+&emsp;ACOG siêu âm đầu dò đánh giá nội mạc ra huyết sau mãn kinh dạy ngưỡng và lấy mẫu khi cần. (PMID: 29683909).
 
 &emsp;Ra huyết sau mãn kinh đi OB-72
 
 &emsp;Không tăng hormone che triệu chứng.
+
+&emsp;Dạy thế nào: ra huyết sau mãn kinh rời đường hormone thường quy sang đánh giá nội mạc OB-72 ngay, lượng ít vẫn đi.
+
+### 4.7. The 2023 nonhormone therapy position statement of The North American Menopause Society.
+
+&emsp;Thuốc và biện pháp không hormone khuyến cáo gồm liệu pháp nhận thức hành vi, thôi miên lâm sàng, SSRI/SNRI, gabapentin và fezolinetant; oxybutynin lựa chọn chọn lọc; clonidine, pregabalin và thực phẩm bổ sung/thảo dược không khuyến cáo thường quy cho bốc hỏa (PMID: 37252752).
+
+&emsp;Liều, chống chỉ định và tương tác từng thuốc ở mục 8; người đang tamoxifen tránh paroxetine và fluoxetine vì ức chế CYP2D6.
+
+&emsp;Dạy thế nào: cấm hoặc không muốn hormone không có nghĩa chịu đựng bốc hỏa — chọn một thuốc theo bệnh kèm/tương tác, kèm liệu pháp nhận thức hành vi hoặc thôi miên lâm sàng nơi có dịch vụ, không dùng clonidine/pregabalin/thảo dược thường quy thay thế.
+
+### 4.8. Menopause and MHT in 2024: International Menopause Society White Paper.
+
+&emsp;Khung 5 câu hỏi của IMS gồm ai dùng, dùng loại và liều nào, khi nào bắt đầu và ngừng, vì sao dùng và dùng ở đâu; quyết định cá thể hóa theo tử cung, tuổi, thời gian từ mãn kinh và nguy cơ (PMID: 39268862).
+
+- Câu chuẩn cửa sổ: lợi ích/nguy cơ hormone thuận lợi nhất khi bắt đầu trước 60 tuổi hoặc trong 10 năm từ mãn kinh và không có chống chỉ định; bắt đầu sau 60 tuổi hoặc hơn 10 năm từ mãn kinh phải cá thể hóa và hội chẩn khi nguy cơ cao, không đặt mốc dừng cứng theo tuổi hay số năm.
+
+&emsp;Dạy thế nào: dùng khung ai dùng, dùng gì, khi nào, vì sao, ở đâu để cá thể hóa; cửa sổ tuổi/thời gian là yếu tố lợi ích nguy cơ, không phải mốc cấm hay mốc dừng cứng.
+
+### 4.9. NICE NG23 Menopause: identification and management (cập nhật 2024).
+
+&emsp;NICE khuyến cáo HRT cho bốc hỏa, cân nhắc liệu pháp nhận thức hành vi chuyên biệt mãn kinh kèm HRT hoặc khi HRT chống chỉ định/không muốn dùng, fezolinetant khi HRT không phù hợp, estrogen âm đạo cho triệu chứng tiết niệu sinh dục kể cả đang HRT toàn thân.
+
+&emsp;NICE không khuyến cáo HRT để phòng bệnh tim mạch hoặc sa sút trí tuệ; rà soát điều trị sau 3 tháng rồi hằng năm; SSRI/SNRI không phải hàng đầu thay HRT ở người dùng được HRT, nhưng là lựa chọn khi cấm hoặc không muốn hormone theo ACOG 2026 [NGOÀI ABSTRACT — toàn văn ACOG 2026 chưa mở] và NAMS 2023. NICE cũng nêu định tính, không ghi liều trong bài này: testosterone khi giảm ham muốn mà HRT đơn thuần chưa hiệu quả, prasterone (DHEA) âm đạo khi estrogen âm đạo/dưỡng ẩm không hiệu quả hoặc không dung nạp, ospemifene uống khi điều trị tại chỗ không thực tế.
+
+&emsp;Dạy thế nào: HRT cho bốc hỏa khi đủ điều kiện, fezolinetant khi HRT không phù hợp, estrogen âm đạo cho triệu chứng tiết niệu sinh dục kể cả đang HRT toàn thân sau khi rà ung thư vú/ức chế aromatase; không dùng HRT phòng tim mạch/sa sút trí tuệ.
+
 
 ## 5. ĐIỀU TRỊ, QUẢN LÝ VÀ THEO DÕI [CỐT LÕI]
 
@@ -559,10 +612,10 @@ Còn tử cung, dùng estrogen toàn thân
 1. Khám âm hộ âm đạo loại trừ loét
   - Tổn thương nghi ác
   - Xét nghiệm nước tiểu khi triệu chứng
-  - Rà soát thuốc và bệnh kèm.
+  - Rà soát thuốc và bệnh kèm, gồm tiền sử ung thư vú, đang ức chế aromatase hay tamoxifen, và ra huyết chưa chẩn đoán trước khi cân nhắc estrogen âm đạo.
 
-2. Dưỡng ẩm, bôi trơn
-  - Estrogen âm đạo liều thấp theo phác đồ
+2. Dưỡng ẩm, bôi trơn không hormone trước
+  - Estrogen âm đạo liều thấp theo phác đồ khi không có chống chỉ định nhãn chưa được hội chẩn; tiền sử ung thư vú còn triệu chứng sau dưỡng ẩm mới cân nhắc estrogen âm đạo, đang ức chế aromatase thì quyết định chung với chuyên gia ung thư vú (xem mục 8)
   - Điều trị nhiễm trùng tiểu theo cấy khi có.
 
 3. Đánh giá lại khô rát
@@ -572,7 +625,7 @@ Còn tử cung, dùng estrogen toàn thân
 
 **Giải thích:**
 
-- **Tại sao điều trị tại chỗ:** niêm mạc teo thiếu estrogen, estrogen âm đạo phục hồi niêm mạc với hấp thu toàn thân thấp.
+- **Tại sao điều trị tại chỗ:** niêm mạc teo thiếu estrogen, estrogen âm đạo phục hồi niêm mạc với hấp thu toàn thân tối thiểu theo NICE và tác dụng nghiêm trọng rất hiếm; nhưng nhãn FDA vẫn liệt kê chống chỉ định như estrogen toàn thân, nên tiền sử ung thư vú/ức chế aromatase không tự kê tại phòng khám thường quy — dưỡng ẩm trước, còn triệu chứng thì quyết định chung ung thư–phụ khoa.
 
 - **Dặn quay lại ngay:** ra huyết sau mãn kinh, loét không lành, sốt tiểu buốt, bí tiểu.
 
@@ -616,18 +669,32 @@ Còn tử cung, dùng estrogen toàn thân
 &emsp;Hormone toàn thân trị bốc hỏa, estrogen tại chỗ trị khô rát và tiểu gấp do teo, hai mục tiêu không thay nhau.
 
 - **Chẩn đoán:** mãn kinh là vô kinh 12 tháng, chẩn đoán hồi cứu lâm sàng ở tuổi điển hình; tiền mãn kinh vẫn rụng trứng và mang thai được nên tránh thai khi chưa muốn thai, thường tới 12 tháng vô kinh nếu từ 50 tuổi và 24 tháng vô kinh nếu dưới 50 tuổi.
-- **Estrogen toàn thân:** estradiol uống 0,5 đến 1 mg mỗi ngày hoặc miếng dán 0,025 đến 0,05 mg mỗi ngày, ưu tiên qua da khi nguy cơ VTE đơn thuần (ví dụ BMI cao) hoặc triglycerid cao và chưa từng VTE/đột quỵ; tiền sử VTE/đột quỵ không mặc định estrogen qua da, ưu tiên không hormone và hội chẩn, đánh giá lại sau khoảng 3 tháng.
+- **Chống chỉ định đọc trước liều:** Câu chuẩn cấm estrogen: tiền sử huyết khối tĩnh mạch, đột quỵ, nhồi máu cơ tim, ung thư vú hoặc u nhạy estrogen, ra huyết chưa chẩn đoán, bệnh gan đang hoạt động hoặc thrombophilia đã biết thì không tự kê estrogen toàn thân kể cả qua da; ưu tiên thuốc không hormone và hội chẩn chuyên khoa.
+  - Estrogen âm đạo cũng rà chống chỉ định nhãn và tiền sử ung thư vú/ức chế aromatase trước liều ở mục 8.
+- **Estrogen toàn thân:** estradiol uống 0,5 đến 1 mg mỗi ngày hoặc miếng dán 0,025 đến 0,05 mg mỗi ngày, ưu tiên qua da khi nguy cơ VTE tăng, gồm BMI trên 30 kg/m², hoặc triglycerid cao và chưa từng VTE/đột quỵ; BMI đúng 30 chưa tự động thuộc nhóm trên 30 này, quyết theo nguy cơ VTE tổng thể
+  - Tiền sử VTE/đột quỵ không mặc định estrogen qua da, ưu tiên không hormone và hội chẩn, đánh giá lại sau khoảng 3 tháng.
 - **Bảo vệ nội mạc:** còn tử cung phải kèm progestogen, micronized progesterone 100 mg buổi tối liên tục hoặc 200 mg mỗi ngày trong 12 đến 14 ngày mỗi tháng, hoặc vòng levonorgestrel theo chuyên khoa.
-- **Estrogen âm đạo liều thấp:** estradiol đặt 10 microgam mỗi ngày trong 2 tuần rồi 2 lần mỗi tuần, hoặc kem estradiol liều thấp 2 đến 4 g mỗi ngày trong 1 đến 2 tuần rồi 1 g 1 đến 3 lần mỗi tuần theo chế phẩm; thường không cần progestogen kèm cho liều thấp tại chỗ.
-- **Không hormone:** khi chống chỉ định hoặc không muốn hormone, thuốc không hormone và biện pháp giấc ngủ, cân nặng, vận động được bàn theo triệu chứng và bệnh kèm, không để người bệnh tự chịu bốc hỏa mất ngủ.
+- **Estrogen âm đạo liều thấp:** rà chống chỉ định nhãn trước liều ở mục 8; estradiol đặt 10 microgam mỗi ngày trong 2 tuần rồi 2 lần mỗi tuần, hoặc kem estradiol liều thấp 2 đến 4 g mỗi ngày trong 1 đến 2 tuần rồi 1 g 1 đến 3 lần mỗi tuần theo chế phẩm; thường không cần progestogen kèm cho liều thấp tại chỗ.
+  - Tiền sử ung thư vú: dưỡng ẩm không hormone trước, còn triệu chứng mới cân nhắc estrogen âm đạo; đang ức chế aromatase: quyết định chung với chuyên gia ung thư vú, không tự kê.
+- **Không hormone:** khi chống chỉ định hoặc không muốn hormone, chọn một thuốc theo bệnh kèm và tương tác ở mục 8: paroxetine 7,5 mg buổi tối, venlafaxine khởi 37,5 mg mỗi ngày (khoảng 37,5 đến 150 mg mỗi ngày) hoặc desvenlafaxine, escitalopram hoặc citalopram, gabapentin khởi thấp buổi tối trong trần liều theo thận ở mục 8, oxybutynin chọn lọc, fezolinetant 45 mg mỗi ngày hoặc elinzanetant 120 mg buổi tối nơi có thuốc và đủ điều kiện gan/thận/tương tác
+  - Escitalopram liều khuyến cáo 10 mg mỗi ngày ở hầu hết người cao tuổi và suy gan, không mặc định tăng 20 mg ở hai nhóm này (mục 8).
+  - Elinzanetant giảm còn 60 mg buổi tối khi dùng thuốc ức chế CYP3A4 vừa, không khuyến cáo suy gan vừa đến nặng và bệnh thận giai đoạn cuối; kèm liệu pháp nhận thức hành vi, thôi miên lâm sàng nơi có dịch vụ, giấc ngủ, cân nặng và vận động.
+- **Lựa chọn chuyên khoa nêu định tính, không ghi liều trong bài:** testosterone khi giảm ham muốn mà HRT đơn thuần chưa hiệu quả, prasterone (DHEA) âm đạo khi estrogen âm đạo/dưỡng ẩm không hiệu quả hoặc không dung nạp, ospemifene uống khi điều trị tại chỗ không thực tế, estrogen liên hợp kèm bazedoxifene cho người còn tử cung (chống chỉ định như estrogen toàn thân, không dùng thêm estrogen/progestogen), và tibolone là lựa chọn hormone chuyên khoa
+  - Tất cả chỉ quyết định chuyên khoa sau khi rà chống chỉ định, không tự kê từ bài này.
 - **Xương và tim mạch:** sàng lọc nguy cơ gãy, đo mật độ xương chọn lọc, canxi, vitamin D, vận động chịu lực, huyết áp, lipid, đường huyết và tầm soát ung thư song song điều trị triệu chứng.
-- **Mãn kinh sớm:** vô kinh trước 40 tuổi tìm nguyên nhân và bảo vệ xương, tim mạch bằng hormone tới tuổi mãn kinh tự nhiên khi không chống chỉ định.
+- **Mãn kinh sớm:** dưới 40 tuổi rối loạn chu kỳ tự phát ít nhất 4 tháng kèm FSH trên 25 IU/L, lặp sau 4 đến 6 tuần khi chưa chắc (mục 1.5); tìm nguyên nhân theo điều kiện và bảo vệ xương, tim mạch bằng hormone tới tuổi mãn kinh tự nhiên khi không chống chỉ định.
 
-**Điểm dừng R1:** bốc hỏa không giảm sau mốc đánh giá, ra huyết bất thường kéo dài, đau vú hoặc khối vú là rà soát liều, đường dùng và nguyên nhân khác. Dấu thần kinh khu trú mới/đột ngột, có hoặc không đau đầu, không thuộc R1 rà liều — xem R0 cấp cứu đột quỵ.
+&emsp;Câu chuẩn hormone: còn tử cung mà dùng estrogen toàn thân thì bắt buộc kèm progestogen bảo vệ nội mạc; estrogen đơn độc chỉ khi đã cắt tử cung toàn phần và không còn mô nội mạc lạc chỗ cần bảo vệ theo chuyên khoa.
+
+&emsp;Câu chuẩn cửa sổ: lợi ích/nguy cơ hormone thuận lợi nhất khi bắt đầu trước 60 tuổi hoặc trong 10 năm từ mãn kinh và không có chống chỉ định; bắt đầu sau 60 tuổi hoặc hơn 10 năm từ mãn kinh phải cá thể hóa và hội chẩn khi nguy cơ cao, không đặt mốc dừng cứng theo tuổi hay số năm.
+
+&emsp;Câu chuẩn ra huyết: ra huyết sau 12 tháng vô kinh, hoặc ra huyết không hẹn ngoài 6 tháng đầu dùng hormone toàn thân hay ngoài 3 tháng sau đổi liều/chế phẩm, đi đường đánh giá nội mạc OB-72 ngay, không tăng hormone để che.
+
+**Điểm dừng rà soát:** bốc hỏa không giảm sau mốc đánh giá, ra huyết bất thường kéo dài, đau vú hoặc khối vú là rà soát liều, đường dùng và nguyên nhân khác. Dấu thần kinh khu trú mới/đột ngột, có hoặc không đau đầu, không thuộc rà liều — xem cấp cứu đột quỵ.
 
 Nguồn dấu đột quỵ: CDC Stroke Signs and Symptoms https://www.cdc.gov/stroke/signs-symptoms/index.html .
 
-**Điểm dừng R0:** ra huyết sau 12 tháng vô kinh đi đường nghi ung thư OB-72; đau ngực, khó thở, chân sưng một bên nghi huyết khối là cấp cứu; dấu thần kinh khu trú mới/đột ngột (yếu/tê một bên, nói khó, méo mặt, mờ/mất thị lực đột ngột), có hoặc không đau đầu, là cấp cứu đột quỵ ngay — gọi cấp cứu, ghi giờ khởi phát/lần cuối còn bình thường, không chỉnh hormone hay hẹn rà liều trước, ngừng estrogen chờ đánh giá cấp cứu.
+**Điểm dừng cấp cứu:** ra huyết sau 12 tháng vô kinh đi đường nghi ung thư OB-72; đau ngực, khó thở, chân sưng một bên nghi huyết khối là cấp cứu; dấu thần kinh khu trú mới/đột ngột (yếu/tê một bên, nói khó, méo mặt, mờ/mất thị lực đột ngột), có hoặc không đau đầu, là cấp cứu đột quỵ ngay — gọi cấp cứu, ghi giờ khởi phát/lần cuối còn bình thường, không chỉnh hormone hay hẹn rà liều trước, ngừng estrogen chờ đánh giá cấp cứu.
 
 
 **Ví dụ quyết định tại giường bệnh:**
@@ -653,7 +720,32 @@ Nguồn dấu đột quỵ: CDC Stroke Signs and Symptoms https://www.cdc.gov/st
 - **Xương:** sàng lọc nguy cơ gãy, đo mật độ xương chọn lọc, canxi, vitamin D, vận động chịu lực và thuốc chống loãng xương khi chỉ định, hormone không thay điều trị loãng xương đã có gãy.
 - **Tiếp tục hay ngừng:** không đặt mốc dừng cứng theo tuổi hoặc số năm, quyết định theo triệu chứng, nguy cơ tim mạch, vú, huyết khối và nguyện vọng, rà soát định kỳ.
 - **Tránh thai tiền mãn kinh:** vẫn tránh thai khi chưa muốn thai, thường tới 12 tháng vô kinh nếu từ 50 tuổi và 24 tháng vô kinh nếu dưới 50 tuổi.
-- **Điểm dừng leo thang:** dấu thần kinh khu trú mới/đột ngột (yếu/tê một bên, nói khó, méo mặt, mất thị lực đột ngột), có hoặc không đau đầu, là cấp cứu đột quỵ ngay, ghi giờ khởi phát/lần cuối bình thường, không rà liều; đau ngực, khó thở, chân sưng một bên nghi huyết khối là cấp cứu và ngừng hormone chờ đánh giá; khối vú hoặc ra huyết sau mãn kinh là đánh giá ngay theo đường tương ứng.
+- **Điểm dừng leo thang:** dấu thần kinh khu trú mới/đột ngột (yếu/tê một bên, nói khó, méo mặt, mất thị lực đột ngột), có hoặc không đau đầu, là cấp cứu đột quỵ ngay, ghi giờ khởi phát/lần cuối bình thường, không rà liều; đau ngực, khó thở, chân sưng một bên nghi huyết khối là cấp cứu và ngừng hormone chờ đánh giá
+  - Khối vú hoặc ra huyết sau mãn kinh là đánh giá ngay theo đường tương ứng.
+
+
+### 5.8. Ca biên và cấm hai đường — chạy đúng từng chữ
+
+- **Đúng 60 tuổi hoặc đúng 10 năm từ mãn kinh:** không tự động cấm hay tự động kê; rà chống chỉ định, huyết áp, lipid, hút thuốc, vú, huyết khối và nguyện vọng, liều thấp nhất hiệu quả, rà soát sau 3 tháng.
+- **Đúng 12 tháng vô kinh rồi ra dây máu:** đã đủ mốc mãn kinh, ra huyết đi OB-72; 11 tháng vô kinh ra huyết bất thường vẫn đánh giá ra huyết tiền mãn kinh theo tuổi/nguy cơ, không chờ đủ 12 tháng.
+- **BMI đúng 30 kg/m², chưa từng huyết khối/đột quỵ:** NICE ghi BMI trên 30 kg/m² mới thuộc nhóm cân nhắc qua da vì nguy cơ VTE; đúng 30 chưa tự động thuộc nhóm này, quyết ưu tiên qua da hay uống theo nguy cơ VTE tổng thể, triglycerid và nguyện vọng khi dùng hormone; BMI cao không thay tiền sử huyết khối trong câu chuẩn cấm estrogen.
+- **FSH đúng 25 IU/L ở người 38 tuổi vô kinh:** chưa vượt ngưỡng trên 25 IU/L và phải đủ rối loạn chu kỳ tự phát ít nhất 4 tháng; lặp FSH sau 4 đến 6 tuần khi chưa chắc và tìm nguyên nhân khác, không khẳng định POI chỉ bằng một số đúng ngưỡng.
+- **Ra huyết đúng 6 tháng đầu HRT hoặc đúng 3 tháng sau đổi liều:** hỏi lượng máu, tuân thủ progestogen, thuốc tương tác và khám; ra huyết kéo dài, nhiều, sau quan hệ hoặc ngoài khung này đi đánh giá nội mạc ngay.
+- **Men gan fezolinetant/elinzanetant:** đúng 2 lần giới hạn trên khi sắp dùng thì không bắt đầu cả hai thuốc.
+  - Đang dùng: transaminase trên 5 lần, hoặc trên 3 lần kèm bilirubin trên 2 lần giới hạn trên, hoặc dấu tổn thương gan thì ngừng thuốc đang dùng (fezolinetant hay elinzanetant) và đánh giá gan, loại trừ nguyên nhân khác.
+  - Fezolinetant transaminase trên 3 lần nhưng chưa chạm ngưỡng ngừng: xét nghiệm gan dày hơn tới khi về bình thường.
+  - Đúng 3 lần chưa chạm ngưỡng trên 3 của nhãn: không tự ngừng chỉ vì số này nếu bilirubin không trên 2 lần và không dấu tổn thương gan, nhưng xét nghiệm lại sớm hơn lịch thường tới khi xu hướng rõ/về bình thường và loại trừ nguyên nhân khác.
+  - Đúng 5 lần chưa chạm ngưỡng trên 5: không tự ngừng chỉ vì đúng 5 nếu bilirubin không trên 2 lần và không dấu tổn thương gan, nhưng đã trên 3 nên xét nghiệm gan dày hơn ngay tới khi về bình thường, loại trừ nguyên nhân khác, và ngừng ngay khi vượt trên 5 hoặc bilirubin vượt trên 2 lần.
+- **Cấm hai đường 1 — tiền sử huyết khối/ung thư vú và đang tamoxifen:** không estrogen toàn thân, không paroxetine/fluoxetine; lối ra venlafaxine/desvenlafaxine, gabapentin, fezolinetant/elinzanetant đủ điều kiện gan thận, liệu pháp nhận thức hành vi; khô âm đạo dưỡng ẩm không hormone trước; estrogen âm đạo chỉ cân nhắc khi còn triệu chứng sau dưỡng ẩm và quyết định chung ung thư–phụ khoa, đang ức chế aromatase thì làm việc với chuyên gia ung thư vú, không tự kê.
+- **Cấm hai đường 2 — cấm estrogen và xơ gan hoặc thuốc ức chế CYP1A2:** không fezolinetant; elinzanetant không khuyến cáo khi suy gan vừa đến nặng, xơ gan mất bù thuộc nhóm này nên không dùng, không để cửa cân nhắc mở.
+  - Lối ra SSRI/SNRI phù hợp bệnh kèm và gan/thận; venlafaxine nếu chọn khi suy gan nặng/xơ gan giảm tổng liều từ 50% trở lên và cá thể hóa liều.
+  - Gabapentin trong trần liều theo CrCl ở mục 8: trên 15 đến 29 mL/phút tối đa 700 mg mỗi ngày; CrCl đúng 30 mL/phút lấy trần vận hành thận trọng tối đa 700 mg mỗi ngày theo khoảng thấp hơn vì nhãn để khe đúng 30 giữa hai khoảng — chốt vận hành của bài, không phải chữ nhãn; CrCl 15 mL/phút tối đa 300 mg mỗi ngày; thận trọng an thần/té ngã.
+  - Liệu pháp nhận thức hành vi/thôi miên lâm sàng, hội chẩn gan–phụ khoa cho lựa chọn còn lại.
+- **Cấm hai đường 3 — đau nửa đầu có aura và tăng huyết áp chưa kiểm soát:** không estrogen uống, kiểm soát huyết áp và đánh giá thần kinh/tim mạch trước; ưu tiên không hormone, estrogen qua da chỉ hội chẩn khi huyết áp đã kiểm soát và không tiền sử đột quỵ/huyết khối.
+
+**Tự chọn bước kế tiếp — ca cấm hai đường:** 58 tuổi bốc hỏa nặng, tiền sử thuyên tắc phổi, đang tamoxifen sau ung thư vú, gan thận bình thường. A. Estrogen dán vì qua da an toàn huyết khối. B. Paroxetine 7,5 mg buổi tối. C. Venlafaxine hoặc gabapentin/fezolinetant đủ điều kiện, kèm liệu pháp nhận thức hành vi và hội chẩn ung thư–phụ khoa.
+
+&emsp;Lời giải: C. Lỗi hay mắc: tưởng estrogen qua da xóa chống chỉ định tiền sử huyết khối/ung thư vú, và quên paroxetine ức chế CYP2D6 làm giảm hiệu quả tamoxifen.
 
 ### 🛑 DỪNG 1 PHÚT — TỰ KIỂM TRA
 
@@ -693,6 +785,8 @@ Nguồn dấu đột quỵ: CDC Stroke Signs and Symptoms https://www.cdc.gov/st
 - Nhánh ra huyết sau vô kinh đủ mốc rời khỏi nhánh hormone sang đường nghi ung thư OB-72 ngay.
 - Nhánh triệu chứng tại chỗ đi estrogen âm đạo liều thấp, nhánh bốc hỏa đi hormone toàn thân hoặc thuốc không hormone, hai nhánh không thay nhau.
 - Nhánh còn tử cung luôn qua kiểm tra bảo vệ nội mạc trước khi kê estrogen toàn thân.
+- Câu chuẩn cấm estrogen: tiền sử huyết khối tĩnh mạch, đột quỵ, nhồi máu cơ tim, ung thư vú hoặc u nhạy estrogen, ra huyết chưa chẩn đoán, bệnh gan đang hoạt động hoặc thrombophilia đã biết thì không tự kê estrogen toàn thân kể cả qua da; ưu tiên thuốc không hormone và hội chẩn chuyên khoa.
+- Câu chuẩn ra huyết: ra huyết sau 12 tháng vô kinh, hoặc ra huyết không hẹn ngoài 6 tháng đầu dùng hormone toàn thân hay ngoài 3 tháng sau đổi liều/chế phẩm, đi đường đánh giá nội mạc OB-72 ngay, không tăng hormone để che.
 - Nhánh dấu thần kinh khu trú mới/đột ngột, có hoặc không đau đầu, rời lưu đồ hormone sang cấp cứu đột quỵ ngay; tiền sử VTE/đột quỵ rời nhánh estrogen mặc định sang thuốc không hormone và hội chẩn, khác nguy cơ VTE đơn thuần chưa từng biến cố.
 
 ## 7. SAI LẦM THƯỜNG GẶP — LÂM SÀNG [CỐT LÕI]
@@ -721,30 +815,64 @@ Nguồn dấu đột quỵ: CDC Stroke Signs and Symptoms https://www.cdc.gov/st
 
 ## 8. BẢNG THUỐC, LIỀU, MỐC VÀ ĐIỂM DỪNG
 
-&emsp;Quy ước nguồn: liều, ngưỡng và mốc số trong bảng này đối chiếu toàn văn hoặc abstract chứa đúng số ghi ở §14 và ledger; số không có nguồn chứa đúng số đã hạ định tính đồng bộ mọi chỗ lặp, đối chiếu hướng dẫn hiện hành cùng phác đồ cơ sở trước khi kê.
+&emsp;Quy ước nguồn: liều, ngưỡng và mốc số trong bảng này đối chiếu toàn văn hoặc abstract chứa đúng số ghi ở §14; số không có nguồn chứa đúng số đã hạ định tính đồng bộ mọi chỗ lặp, đối chiếu hướng dẫn hiện hành cùng phác đồ cơ sở trước khi kê.
 
+- **Chống chỉ định estrogen toàn thân và progesterone vi hạt — đọc trước liều:** ra huyết sinh dục chưa chẩn đoán; ung thư vú đang có, nghi ngờ hoặc tiền sử; u nhạy estrogen; huyết khối tĩnh mạch sâu/thuyên tắc phổi đang có hoặc tiền sử; bệnh huyết khối động mạch đang có hoặc tiền sử như đột quỵ, nhồi máu cơ tim
+  - Bệnh/suy gan; thrombophilia đã biết gồm thiếu protein C, protein S, antithrombin với estrogen; quá mẫn thành phần, riêng viên progesterone vi hạt chứa dầu đậu phộng cấm dị ứng đậu phộng.
+  - Tăng huyết áp chưa kiểm soát, đau nửa đầu có aura, triglycerid rất cao, bệnh túi mật, u xơ/lạc nội mạc tử cung là thận trọng/hội chẩn, không tự kê.
+  - *Tương tác đích danh:* rifampin, carbamazepine, phenytoin, phenobarbital, St John's wort làm giảm estrogen/progestogen.
+    - Levothyroxine: estrogen có thể tăng nhu cầu levothyroxine, rà TSH khi đạt trạng thái ổn định, khoảng 6 tuần sau bắt đầu, ngừng hoặc đổi đường estrogen, rồi chỉnh levothyroxine theo TSH.
+    - Lamotrigine: estrogen trong thuốc tránh thai phối hợp tăng thanh thải lamotrigine và có thể giảm kiểm soát co giật, dữ liệu chủ yếu từ thuốc tránh thai phối hợp nên hội chẩn thần kinh trước khi bắt đầu/ngừng estrogen, theo dõi co giật và nồng độ lamotrigine khi chuyên khoa chỉ định, không tự chỉnh liều lamotrigine.
+    - Kháng đông: không tự ngừng kháng đông khi cân nhắc hormone và kháng đông không xóa chống chỉ định tiền sử huyết khối/đột quỵ; estrogen uống còn tăng nguy cơ huyết khối còn lại, hội chẩn huyết khối trước mọi estrogen toàn thân ở nhóm này.
+  - *Lối ra:* xem câu chuẩn cấm estrogen và ca cấm hai đường mục 5.8.
 - **Estrogen toàn thân:**
-  - *Liều:* estradiol uống 0,5 đến 1 mg mỗi ngày hoặc miếng dán estradiol 0,025 đến 0,05 mg mỗi ngày, thay 1 đến 2 lần mỗi tuần tùy chế phẩm; ưu tiên qua da khi nguy cơ VTE đơn thuần (ví dụ BMI cao) hoặc triglycerid cao và chưa từng VTE/đột quỵ; tiền sử VTE/đột quỵ không mặc định estrogen qua da, ưu tiên không hormone và hội chẩn.
+  - *Liều:* estradiol uống 0,5 đến 1 mg mỗi ngày hoặc miếng dán estradiol 0,025 đến 0,05 mg mỗi ngày, thay 1 đến 2 lần mỗi tuần tùy chế phẩm; ưu tiên qua da khi nguy cơ VTE tăng, gồm BMI trên 30 kg/m² (đúng 30 chưa tự động thuộc nhóm này), hoặc triglycerid cao và chưa từng VTE/đột quỵ; tiền sử VTE/đột quỵ không mặc định estrogen qua da, ưu tiên không hormone và hội chẩn.
   - *Mốc:* đánh giá lại sau khoảng 3 tháng tùy quyết định.
   - *Điểm dừng:* dấu thần kinh khu trú mới/đột ngột (yếu/tê một bên, nói khó, méo mặt, mất thị lực đột ngột), có hoặc không đau đầu, là cấp cứu đột quỵ ngay, ghi giờ khởi phát/lần cuối bình thường, không chỉnh hormone trước; đau ngực, khó thở, chân sưng một bên là cấp cứu huyết khối; khối vú hoặc ra huyết bất thường kéo dài phải đánh giá ngay.
 - **Bảo vệ nội mạc khi còn tử cung:**
   - *Liều:* micronized progesterone 100 mg uống buổi tối liên tục hoặc 200 mg mỗi ngày trong 12 đến 14 ngày mỗi tháng; hoặc progestogen khác và vòng levonorgestrel theo chuyên khoa.
   - *Điểm dừng:* còn tử cung mà dùng estrogen toàn thân không bảo vệ nội mạc là sai; ra huyết sau 12 tháng vô kinh đi đường nghi ung thư.
-- **Estrogen âm đạo liều thấp:**
- - *Liều và mốc:* estradiol đặt âm đạo liều thấp theo chế phẩm mỗi ngày trong 2 tuần, rồi 2 lần mỗi tuần; hoặc kem estradiol liều thấp 2 đến 4 g mỗi ngày trong 1 đến 2 tuần, rồi 1 g 1 đến 3 lần mỗi tuần theo chế phẩm.
-  - *Điểm dừng:* thường không cần progestogen kèm cho liều thấp tại chỗ; ra huyết, loét hoặc khối phải khám.
+- **Estrogen âm đạo liều thấp — chống chỉ định trước liều:**
+  - *Chống chỉ định nhãn và lối ra:* nhãn FDA Vagifem liệt kê chống chỉ định như estrogen toàn thân: ra huyết sinh dục chưa chẩn đoán, ung thư vú hoặc tiền sử ung thư vú, u nhạy estrogen, huyết khối tĩnh mạch/thuyên tắc phổi đang có hoặc tiền sử, bệnh huyết khối động mạch đang có hoặc tiền sử, bệnh/suy gan, thrombophilia đã biết, quá mẫn.
+    - NICE ghi hấp thu toàn thân tối thiểu và tác dụng nghiêm trọng rất hiếm; ghi cả hai: tiền sử ung thư vú dùng dưỡng ẩm/bôi trơn không hormone trước, còn triệu chứng sau không hormone mới cân nhắc estrogen âm đạo, đang ức chế aromatase thì làm việc với chuyên gia ung thư vú để quyết định chung, không tự kê tại phòng khám thường quy.
+  - *Liều và mốc:* estradiol đặt âm đạo 10 microgam mỗi ngày trong 2 tuần, rồi 2 lần mỗi tuần; hoặc kem estradiol liều thấp 2 đến 4 g mỗi ngày trong 1 đến 2 tuần, rồi 1 g 1 đến 3 lần mỗi tuần theo chế phẩm.
+  - *Điểm dừng:* thường không cần progestogen kèm cho liều thấp tại chỗ; ra huyết, loét hoặc khối phải khám ngay, không tăng liều tại chỗ để che.
 - **Tiếp tục hay ngừng:**
   - *Quyết định:* không đặt mốc dừng hormone cứng nhắc theo tuổi hoặc số năm; quyết định theo triệu chứng, nguy cơ tim mạch, vú, huyết khối và nguyện vọng.
   - *Điểm dừng:* ung thư vú, tiền sử huyết khối/đột quỵ hoặc bệnh gan nặng: không tự kê tiếp estrogen (kể cả qua da), ưu tiên không hormone và hội chẩn chuyên khoa.
 
-- **Thuốc không hormone trị bốc hỏa:**
-  - *Quyết định:* thuốc không hormone theo triệu chứng, bệnh kèm và tương tác thuốc do chuyên khoa chọn, tư vấn buồn ngủ, chóng mặt, huyết áp và ngừng thuốc theo chế phẩm.
-  - *Điểm dừng:* ý nghĩ tự hại, lú lẫn, té ngã hoặc triệu chứng gan bất thường là ngừng và đánh giá ngay theo thuốc đang dùng.
+- **Thuốc không hormone trị bốc hỏa — chống chỉ định trước liều:**
+  - *Paroxetine:* cấm dùng cùng hoặc trong 14 ngày với thuốc ức chế monoamine oxidase, cấm thioridazine và pimozide, quá mẫn và thai theo nhãn Brisdelle; tránh khi đang tamoxifen. Liều 7,5 mg uống buổi tối; liều 10 đến 25 mg mỗi ngày là ngoài nhãn cho bốc hỏa. Tương tác thuốc serotonergic gây hội chứng serotonin, NSAID/aspirin/kháng đông tăng chảy máu, hạ natri, té ngã, ý nghĩ tự hại cần đánh giá ngay.
+  - *Venlafaxine/desvenlafaxine:* cấm dùng cùng thuốc ức chế monoamine oxidase (MAOI, kể cả linezolid/methylene blue tĩnh mạch); không bắt đầu venlafaxine/desvenlafaxine trong 14 ngày sau ngừng MAOI, và chờ ít nhất 7 ngày sau ngừng venlafaxine/desvenlafaxine mới dùng MAOI.
+    - Thận trọng tăng huyết áp, bệnh tim, suy thận/gan, ý nghĩ tự hại.
+    - Liều venlafaxine khởi 37,5 mg mỗi ngày, tăng theo đáp ứng/huyết áp trong khoảng 37,5 đến 150 mg mỗi ngày; desvenlafaxine 100 đến 150 mg mỗi ngày khởi 25 đến 50 mg theo dung nạp.
+    - Trần gan/thận venlafaxine theo nhãn: giảm tổng liều 25% đến 50% khi suy thận nhẹ đến vừa, giảm từ 50% trở lên khi suy thận nặng/lọc máu, giảm 50% khi suy gan nhẹ đến vừa.
+    - Venlafaxine suy gan nặng/xơ gan giảm từ 50% trở lên (có thể cần giảm hơn 50%) và cá thể hóa liều vì thanh thải biến thiên lớn giữa người bệnh xơ gan.
+    - Trần desvenlafaxine: tối đa 50 mg mỗi ngày khi CrCl 30 đến 50 mL/phút, tối đa 25 mg mỗi ngày hoặc 50 mg cách ngày khi CrCl 15 đến 29 mL/phút/bệnh thận giai đoạn cuối, suy gan vừa đến nặng khuyến cáo 50 mg mỗi ngày và không tăng trên 100 mg mỗi ngày.
+    - Đo huyết áp, không ngừng đột ngột.
+  - *Escitalopram/citalopram:* cấm dùng cùng MAOI (kể cả linezolid/methylene blue tĩnh mạch); không bắt đầu trong 14 ngày sau ngừng MAOI và chờ ít nhất 14 ngày sau ngừng escitalopram/citalopram mới dùng MAOI; citalopram cấm pimozide.
+    - Thận trọng kéo dài QT, hạ natri, chảy máu với NSAID/kháng đông.
+    - Liều 10 đến 20 mg mỗi ngày; escitalopram liều khuyến cáo 10 mg mỗi ngày ở hầu hết người cao tuổi và người suy gan, không mặc định tăng 20 mg ở hai nhóm này.
+    - Citalopram tối đa 20 mg mỗi ngày khi trên 60 tuổi, suy gan, chuyển hóa kém CYP2C19 hoặc dùng thuốc ức chế CYP2C19, tránh khi QT dài bẩm sinh, nhịp chậm, hạ kali/magnesi, nhồi máu cơ tim gần đây, suy tim chưa bù hoặc đang dùng thuốc kéo dài QT khác.
+  - *Gabapentin:* thận trọng suy thận, người cao tuổi, opioid/thuốc an thần, tiền sử lạm dụng, trầm cảm.
+    - Khởi 100 đến 300 mg buổi tối khi thận cho phép, tăng dần chia liều; đích 900 đến 2.400 mg mỗi ngày chỉ khi CrCl từ 60 mL/phút trở lên và dung nạp.
+    - Trần tổng liều mỗi ngày theo CrCl: trên 30 đến 59 mL/phút 400 đến 1.400 mg chia 2 lần; trên 15 đến 29 mL/phút 200 đến 700 mg dùng 1 lần; CrCl 15 mL/phút 100 đến 300 mg dùng 1 lần; CrCl dưới 15 mL/phút giảm liều tỉ lệ theo CrCl và lọc máu cần liều bổ sung sau lọc theo nhãn/hội chẩn thận, không dùng đích 900 đến 2.400 mg ở suy thận.
+    - CrCl đúng 30 mL/phút rơi vào khe giữa hai khoảng nhãn (trên 30 đến 59 và trên 15 đến 29 mL/phút); bài chốt trần vận hành thận trọng tối đa 700 mg mỗi ngày theo khoảng thấp hơn, không tự lấy trần 1.400 mg — đây là chốt vận hành của bài, không phải chữ nhãn.
+    - Buồn ngủ, chóng mặt, té ngã, không ngừng đột ngột sau dùng kéo dài.
+  - *Oxybutynin:* cấm glaucoma góc đóng chưa điều trị, bí tiểu, liệt dạ dày/ruột và quá mẫn; thận trọng người cao tuổi, sa sút trí tuệ, táo bón, khô miệng. Liều 2,5 đến 5 mg uống 2 lần mỗi ngày hoặc dạng phóng thích kéo dài 15 mg mỗi ngày chọn lọc, rà soát nhận thức và bí tiểu.
+  - *Fezolinetant:* cấm xơ gan đã biết, suy thận nặng/bệnh thận giai đoạn cuối, dùng cùng thuốc ức chế CYP1A2 như fluvoxamine hoặc ciprofloxacin.
+    - Liều 45 mg uống 1 lần mỗi ngày; men gan nền, hằng tháng 3 tháng đầu, tháng 6 và 9; không bắt đầu khi transaminase hoặc bilirubin từ 2 lần giới hạn trên; ngừng khi transaminase trên 5 lần hoặc trên 3 lần kèm bilirubin trên 2 lần giới hạn trên, hoặc dấu tổn thương gan
+      - Transaminase trên 3 lần nhưng chưa chạm ngưỡng ngừng thì xét nghiệm gan dày hơn tới khi về bình thường và loại trừ nguyên nhân khác, biên đúng 3/đúng 5 lần chạy như mục 5.8.
+  - *Elinzanetant:* cấm thai, loại trừ thai khi còn khả năng và tránh thai trong khi dùng cùng 2 tuần sau ngừng; không khuyến cáo khi suy gan vừa đến nặng (xơ gan mất bù thuộc nhóm này, không dùng) và bệnh thận giai đoạn cuối có hoặc không lọc máu; tránh thuốc ức chế CYP3A4 mạnh và bưởi, tránh thuốc cảm ứng CYP3A4 mạnh/vừa như carbamazepine, rifampin
+    - Tiền sử co giật hoặc tình trạng hạ ngưỡng co giật phải báo bác sĩ và cân nhắc chuyên khoa trước khi dùng.
+    - Liều 120 mg uống buổi tối, giảm còn 60 mg buổi tối khi dùng thuốc ức chế CYP3A4 vừa, sau khi ngừng thuốc ức chế đủ 3 đến 5 nửa đời của thuốc ức chế thì về 120 mg buổi tối; men gan nền và sau 3 tháng, không bắt đầu khi transaminase hoặc bilirubin từ 2 lần giới hạn trên, ngừng khi transaminase trên 5 lần hoặc trên 3 lần kèm bilirubin trên 2 lần giới hạn trên, hoặc dấu tổn thương gan, và loại trừ nguyên nhân khác
+      - Buồn ngủ, chóng mặt, không lái xe khi còn suy giảm ban ngày.
+  - *Không khuyến cáo thường quy:* clonidine và pregabalin không phải lựa chọn thường quy cho bốc hỏa theo NAMS 2023; thực phẩm bổ sung, thảo dược và hormone không rõ nguồn không thay điều trị đã kiểm chứng.
 - **Estrogen qua da khi nguy cơ VTE đơn thuần (chưa từng VTE/đột quỵ):** tiền sử VTE hoặc đột quỵ không mặc định dùng qua da — ưu tiên thuốc không hormone, hội chẩn chuyên khoa về chống chỉ định estrogen toàn thân.
   - *Liều:* miếng dán estradiol 0,025 đến 0,05 mg mỗi ngày, thay 1 đến 2 lần mỗi tuần tùy chế phẩm.
   - *Điểm dừng:* còn tử cung vẫn bắt buộc progestogen bảo vệ nội mạc dù estrogen qua da.
 - **Mãn kinh sớm:**
-  - *Mốc:* vô kinh trước 40 tuổi tìm nguyên nhân và bảo vệ xương, tim mạch bằng hormone tới tuổi mãn kinh tự nhiên khi không chống chỉ định.
+  - *Mốc:* dưới 40 tuổi rối loạn chu kỳ tự phát ít nhất 4 tháng kèm FSH trên 25 IU/L, lặp sau 4 đến 6 tuần khi chưa chắc; tìm nguyên nhân theo điều kiện ở mục 1.5 và bảo vệ xương, tim mạch bằng hormone tới tuổi mãn kinh tự nhiên khi không chống chỉ định.
   - *Điểm dừng:* không để mãn kinh sớm không điều trị kéo dài vì nguy cơ xương và tim mạch tích lũy.
 
 ### 8.1. Checklist an toàn trước khi kê đơn
@@ -756,13 +884,15 @@ Nguồn dấu đột quỵ: CDC Stroke Signs and Symptoms https://www.cdc.gov/st
 - [ ] Mốc đánh giá lại triệu chứng và tác dụng phụ đã hẹn chưa?
 - [ ] Tránh thai khi tiền mãn kinh đã bàn chưa?
 
-### 8.2. Bảng quyết định R1 và R0
+### 8.2. Bảng quyết định rà soát và cấp cứu
 
 | Tầng | Quyết định, liều, mốc và ngưỡng | Điểm dừng hoặc leo thang |
 |---|---|---|
-| R1 bốc hỏa | Estradiol uống 0,5 đến 1 mg mỗi ngày hoặc dán 0,025 đến 0,05 mg mỗi ngày | Ra huyết bất thường, đau ngực, chân sưng thì đánh giá ngay |
-| R1 nội mạc | Progesterone 100 mg tối liên tục hoặc 200 mg trong 12 đến 14 ngày mỗi tháng | Còn tử cung không được bỏ bảo vệ nội mạc |
-| R0 ra huyết | Ra huyết sau 12 tháng vô kinh | Đường nghi ung thư OB-72 |
+| Rà soát bốc hỏa | Estradiol uống 0,5 đến 1 mg mỗi ngày hoặc dán 0,025 đến 0,05 mg mỗi ngày | Ra huyết bất thường, đau ngực, chân sưng thì đánh giá ngay |
+| Rà soát nội mạc | Progesterone 100 mg tối liên tục hoặc 200 mg trong 12 đến 14 ngày mỗi tháng | Còn tử cung không được bỏ bảo vệ nội mạc |
+| Cấp cứu ra huyết | Ra huyết sau 12 tháng vô kinh | Đường nghi ung thư OB-72 |
+| Không hormone khi cấm estrogen | Paroxetine 7,5 mg tối nếu không tamoxifen/MAOI; hoặc venlafaxine khởi 37,5 mg/ngày, gabapentin trong trần theo CrCl, fezolinetant 45 mg/ngày, elinzanetant 120 mg tối (60 mg tối với thuốc ức chế CYP3A4 vừa) đủ điều kiện gan/thận/tương tác | Gan, thận, tương tác, ý nghĩ tự hại, té ngã đánh giá ngay; men gan trên 3 lần xét nghiệm dày, trên 5 lần hoặc trên 3 lần kèm bilirubin trên 2 lần thì ngừng fezolinetant/elinzanetant |
+| Rà soát | Sau 3 tháng, rồi hằng năm | Ra huyết ngoài khung 6 tháng/3 tháng đi OB-72 |
 
 ## 9. ÁP DỤNG TẠI VIỆT NAM [CỐT LÕI]
 
@@ -848,6 +978,8 @@ Nguồn dấu đột quỵ: CDC Stroke Signs and Symptoms https://www.cdc.gov/st
 
 &emsp;HRT liều mãn kinh không phải biện pháp tránh thai: nếu chưa muốn thai vẫn dùng tránh thai riêng, thường tới khi đủ 12 tháng vô kinh ở tuổi từ 50, và nói rõ câu này khi kê đơn để người bệnh không bỏ tránh thai vì tưởng hormone đã ngừa thai.
 
+- Câu chuẩn hormone: còn tử cung mà dùng estrogen toàn thân thì bắt buộc kèm progestogen bảo vệ nội mạc; estrogen đơn độc chỉ khi đã cắt tử cung toàn phần và không còn mô nội mạc lạc chỗ cần bảo vệ theo chuyên khoa.
+
 &emsp;Tư vấn estrogen toàn thân kèm progestogen
 
 &emsp;Đường dùng theo nguy cơ
@@ -908,15 +1040,15 @@ Nguồn dấu đột quỵ: CDC Stroke Signs and Symptoms https://www.cdc.gov/st
 
 &emsp;Xét nghiệm nước tiểu cấy khi triệu chứng
 
-&emsp;Tồn dư khi bí tiểu.
+&emsp;Tồn dư khi bí tiểu
+
+&emsp;Rà tiền sử ung thư vú, đang ức chế aromatase hay tamoxifen, và ra huyết chưa chẩn đoán trước khi cân nhắc estrogen âm đạo; ca này không ghi các yếu tố đó nên vẫn hỏi và ghi hồ sơ, không mặc định vắng mặt.
 
 **Bước 2: Điều trị tại chỗ — Lời giải, phân tích và xử trí:**
 
-&emsp;Dưỡng ẩm
+&emsp;Dưỡng ẩm, bôi trơn không hormone trước
 
-&emsp;Bôi trơn
-
-&emsp;Estrogen âm đạo liều thấp
+&emsp;Estrogen âm đạo liều thấp estradiol đặt 10 microgam mỗi ngày trong 2 tuần rồi 2 lần mỗi tuần khi không chống chỉ định nhãn chưa hội chẩn; nếu đổi một dữ kiện thành tiền sử ung thư vú còn triệu chứng sau dưỡng ẩm thì cân nhắc estrogen âm đạo theo quyết định chung ung thư–phụ khoa, đang ức chế aromatase thì làm việc với chuyên gia ung thư vú, không tự kê
 
 &emsp;Điều trị nhiễm trùng theo cấy
 
@@ -960,7 +1092,7 @@ Nguồn dấu đột quỵ: CDC Stroke Signs and Symptoms https://www.cdc.gov/st
 
 &emsp;Hậu quả cần tránh là chậm chẩn đoán ung thư nội mạc
 
-&emsp;Hành động đúng là ra huyết sau mãn kinh đi ob-72 trước
+&emsp;Hành động đúng là ra huyết sau mãn kinh đi OB-72 trước
 
 
 ## 11. TIPS THỰC HÀNH (CLINICAL PEARLS) [THAM KHẢO]
@@ -977,6 +1109,8 @@ Nguồn dấu đột quỵ: CDC Stroke Signs and Symptoms https://www.cdc.gov/st
 10. **Mãn kinh sớm trước 40 tuổi tìm nguyên nhân và bảo vệ xương tim.**
 11. **Tiền mãn kinh chu kỳ thất thường Mãn kinh vô kinh 12 tháng.**
 12. **Mãn kinh sớm tìm nguyên nhân Bảo vệ xương tim mạch.**
+13. **Câu chuẩn cấm estrogen: tiền sử huyết khối tĩnh mạch, đột quỵ, nhồi máu cơ tim, ung thư vú hoặc u nhạy estrogen, ra huyết chưa chẩn đoán, bệnh gan đang hoạt động hoặc thrombophilia đã biết thì không tự kê estrogen toàn thân kể cả qua da; ưu tiên thuốc không hormone và hội chẩn chuyên khoa.**
+14. **Câu chuẩn ra huyết: ra huyết sau 12 tháng vô kinh, hoặc ra huyết không hẹn ngoài 6 tháng đầu dùng hormone toàn thân hay ngoài 3 tháng sau đổi liều/chế phẩm, đi đường đánh giá nội mạc OB-72 ngay, không tăng hormone để che.**
 
 ### 11b. MÂU THUẪN VÀ GIỚI HẠN THỰC HÀNH [NÂNG CAO]
 
@@ -991,7 +1125,7 @@ Nguồn dấu đột quỵ: CDC Stroke Signs and Symptoms https://www.cdc.gov/st
 |---|---|
 | **Mãn kinh định nghĩa?** | Vô kinh 12 tháng liên tiếp không nguyên nhân khác |
 | **Còn tử cung dùng estrogen cần gì?** | Kèm progestogen bảo vệ nội mạc |
-| **Khô âm đạo trị gì?** | Dưỡng ẩm, bôi trơn, estrogen âm đạo liều thấp |
+| **Khô âm đạo trị gì?** | Dưỡng ẩm, bôi trơn trước; estrogen âm đạo liều thấp sau khi rà ung thư vú/ức chế aromatase/ra huyết chưa chẩn đoán, nhóm ung thư vú quyết định chung chuyên khoa |
 | **Ra huyết sau mãn kinh làm gì?** | Đường nghi ung thư OB-72 ngay |
 | **Xét nghiệm hormone khi nào?** | Mãn kinh sớm, không điển hình, chẩn đoán không rõ |
 | **Yếu/tê một bên, nói khó, méo mặt, mất thị lực đột ngột khi dùng hormone, không đau đầu?** | Vẫn cấp cứu đột quỵ ngay, ghi giờ khởi phát/lần cuối bình thường, không rà liều/chỉnh hormone trước |
@@ -1059,40 +1193,56 @@ Nguồn dấu đột quỵ: CDC Stroke Signs and Symptoms https://www.cdc.gov/st
 
 ## 13. GIỚI HẠN BẰNG CHỨNG
 
-- Citation audit WARN: 0 WARN. Không có BLOCK.
-- Liều, ngưỡng và mốc số trong bài đối chiếu toàn văn hoặc abstract chứa đúng số ghi ở §14, evidence bundle và ledger mục dose_claims kèm locator; số không có nguồn chứa đúng số đã hạ định tính đồng bộ mọi chỗ lặp thay vì gắn nhãn tại chỗ.
-- Guideline ACOG toàn văn là quyền lợi thành viên và không lách paywall; khi ACOG chỉ có abstract, bài dùng nguồn toàn văn chính thức khác chứa đúng số hoặc hạ định tính, ghi rõ ở §14 từng mục.
-- Kháng sinh, thuốc và ngưỡng còn phụ thuộc kháng thuốc địa phương, chức năng cơ quan, chống chỉ định từng người và phác đồ cơ sở hiện hành trước khi áp dụng.
-- Ảnh đã soi mắt từng ảnh, caption chỉ mô tả nội dung trong khung và ghi điểm dạy riêng; 1 ảnh hiệp hội/tổ chức và 3 ảnh fallback khoa học/giáo dục trên tổng 4 ảnh, URL trang gốc và file gốc từng ảnh ghi trong images/SOURCES.md; ảnh generic lặp giữa bài đã gỡ hoặc thay bằng ảnh đúng điểm dạy.
+- Citation audit còn 3 WARN, 0 BLOCK: mục 5 tài liệu tham khảo claim chưa rõ trong abstract; mục 11 tạp chí chưa có trong bảng phân hạng ở hai chỗ trích.
+  - Các số liều/ngưỡng trong thân bài đối chiếu toàn văn khuyến cáo NICE NG23, nhãn FDA DailyMed và toàn văn ESHRE POI 2024 ghi ở mục 14, không chỉ dựa abstract các mục WARN; bảng liều thuốc không hormone của NAMS 2023 đối chiếu qua tóm tắt bảng và nhãn từng thuốc, chưa mở toàn văn bảng.
+- Toàn văn ACOG 2026, NAMS 2022/2023, IMS 2024 và ESE 2025 chưa mở; bài đối chiếu abstract các guideline này với toàn văn khuyến cáo NICE NG23, toàn văn ESHRE POI 2024 và nhãn FDA DailyMed cho liều, chống chỉ định, tương tác.
+- Lệch SSRI/SNRI giữa NICE và ACOG/NAMS, lệch FSH POI giữa ESHRE và NICE, lệch chống chỉ định nhãn estrogen âm đạo và hấp thu tối thiểu theo NICE đã ghi cả hai trong thân bài và chọn cách dạy rõ ràng.
+- Testosterone cho giảm ham muốn, tibolone, estrogen liên hợp kèm bazedoxifene, ospemifene và prasterone (DHEA) âm đạo đã nêu định tính kèm điều kiện ở mục 4.9 và mục 5.6, chỉ quyết định chuyên khoa và không ghi liều trong bài này.
+- Thuốc và ngưỡng còn phụ thuộc chức năng gan thận, tương tác, bệnh kèm, khả dụng thuốc và phác đồ cơ sở hiện hành trước khi áp dụng.
+- Ảnh giữ nguyên 4 ảnh cũ đã soi mắt, chú thích ghi nội dung, điểm dạy và nguồn; chưa bổ sung ảnh hiệp hội trực tiếp mới.
 
 ## 14. TÀI LIỆU THAM KHẢO
 
-1. **The North American Menopause Society (2022)** "The 2022 hormone therapy position statement of The North American Menopause Society." *Menopause (New York, N.Y.).* PMID: 35797481. [FETCHED — chỉ abstract/metadata PubMed, chưa đọc toàn văn]
+1. **The North American Menopause Society (2022)** "The 2022 hormone therapy position statement of The North American Menopause Society." *Menopause (New York, N.Y.).* PMID: 35797481.
 &emsp;Tóm tắt định tính: Tuyên bố NAMS về liệu pháp hormone mãn kinh, lợi ích nguy cơ theo tuổi, thời gian mãn kinh và đường dùng.
 
-2. **The North American Menopause Society (2020)** "The 2020 genitourinary syndrome of menopause position statement of The North American Menopause Society." *Menopause (New York, N.Y.).* PMID: 32852449. [FETCHED — chỉ abstract/metadata PubMed, chưa đọc toàn văn]
+2. **The North American Menopause Society (2020)** "The 2020 genitourinary syndrome of menopause position statement of The North American Menopause Society." *Menopause (New York, N.Y.).* PMID: 32852449.
 &emsp;Tóm tắt định tính: Tuyên bố NAMS về hội chứng sinh dục tiết niệu mãn kinh, estrogen tại chỗ và lựa chọn không hormone.
 
-3. **The North American Menopause Society (2021)** "Management of osteoporosis in postmenopausal women: the 2021 position statement of The North American Menopause Society." *Menopause (New York, N.Y.).* PMID: 34448749. [FETCHED — chỉ abstract/metadata PubMed, chưa đọc toàn văn]
+3. **The North American Menopause Society (2021)** "Management of osteoporosis in postmenopausal women: the 2021 position statement of The North American Menopause Society." *Menopause (New York, N.Y.).* PMID: 34448749.
 &emsp;Tóm tắt định tính: Tuyên bố NAMS quản lý loãng xương sau mãn kinh, sàng lọc mật độ xương và điều trị chống hủy xương.
 
-4. **American College of Obstetricians and Gynecologists (2014)** "ACOG Practice Bulletin No. 141: management of menopausal symptoms." *Obstetrics and gynecology.* PMID: 24463691. [FETCHED — chỉ abstract/metadata PubMed, chưa đọc toàn văn guideline]
-&emsp;Tóm tắt định tính: Hướng dẫn ACOG quản lý triệu chứng mãn kinh, hormone và lựa chọn không hormone cho bốc hỏa.
+4. **American College of Obstetricians and Gynecologists (2026)** "ACOG Clinical Practice Guideline: Management of Menopause-Related Vasomotor, Sleep, and Mood Symptoms." *Obstetrics and gynecology.* PMID: 42878500.
+&emsp;Tóm tắt định tính: Hướng dẫn ACOG hiện hành quản lý triệu chứng vận mạch, giấc ngủ và tâm trạng liên quan mãn kinh, thay hướng dẫn cũ về triệu chứng mãn kinh.
 
 
-5. **Lumsden MA, Dekkers OM, Faubion SS, Lindén Hirschberg A, Jayasena CN, Lambrinoudaki I (2025)** "European society of endocrinology clinical practice guideline for evaluation and management of menopause and the perimenopause." *European journal of endocrinology.* PMID: 41082911. [FETCHED — chỉ abstract/metadata PubMed, chưa đọc toàn văn guideline]
+5. **Lumsden MA, Dekkers OM, Faubion SS, Lindén Hirschberg A, Jayasena CN, Lambrinoudaki I (2025)** "European society of endocrinology clinical practice guideline for evaluation and management of menopause and the perimenopause." *European journal of endocrinology.* PMID: 41082911.
 &emsp;Tóm tắt định tính: Hướng dẫn Hội Nội tiết châu Âu đánh giá và quản lý mãn kinh, tiền mãn kinh và suy buồng trứng sớm.
 
-6. **American College of Obstetricians and Gynecologists (2018)** "ACOG Committee Opinion No. 734: The Role of Transvaginal Ultrasonography in Evaluating the Endometrium of Women With Postmenopausal Bleeding." *Obstetrics and gynecology.* PMID: 29683909. [ABSTRACT VERIFIED — abstract PubMed chứa số dạy]
+6. **American College of Obstetricians and Gynecologists (2018)** "ACOG Committee Opinion No. 734: The Role of Transvaginal Ultrasonography in Evaluating the Endometrium of Women With Postmenopausal Bleeding." *Obstetrics and gynecology.* PMID: 29683909.
 &emsp;Tóm tắt định tính: Ý kiến ủy ban ACOG vai trò siêu âm qua âm đạo đánh giá nội mạc khi ra huyết sau mãn kinh.
 
-&emsp;734: The Role of Transvaginal Ultrasonography in Evaluating the Endometrium of Women With Postmenopausal Bleeding.
 
-7. **Panay N, Anderson RA, Bennie A (2024)** "Evidence-based guideline: premature ovarian insufficiency." *Human reproduction open.* PMID: 39660328. [TOÀN VĂN ĐÃ ĐỌC — PMC11631070]
+7. **Panay N, Anderson RA, Bennie A (2024)** "Evidence-based guideline: premature ovarian insufficiency." *Human reproduction open.* PMID: 39660328.
 &emsp;Tóm tắt định tính: Hướng dẫn dựa trên bằng chứng về suy buồng trứng sớm, gồm định nghĩa, đánh giá và điều trị hormone thay thế.
 
-8. **British Menopause Society / Women's Health Concern (2022)** "HRT: types, doses and regimens (factsheet reviewed by BMS medical advisory council)." BMS HRT factsheet. [TOÀN VĂN CHÍNH THỨC ĐÃ ĐỌC — BMS HRT factsheet]
+8. **British Menopause Society / Women's Health Concern (2022)** "HRT: types, doses and regimens (factsheet reviewed by BMS medical advisory council)." https://thebms.org.uk/
 &emsp;Tóm tắt định tính: Tờ thông tin hiệp hội mãn kinh Anh về các dạng và liều estrogen, progesterone vi hạt trong liệu pháp hormone mãn kinh.
 
-9. **Faculty of Sexual and Reproductive Healthcare / Australasian Menopause Society (2023)** "Contraception after menopause (FSRH guidance summarised in AMS information sheet)." FSRH contraception over 40. [TOÀN VĂN CHÍNH THỨC ĐÃ ĐỌC — FSRH contraception over 40]
+9. **Faculty of Sexual and Reproductive Healthcare / Australasian Menopause Society (2023)** "Contraception after menopause (FSRH guidance summarised in AMS information sheet)." FSRH contraception over 40.
 &emsp;Tóm tắt định tính: Hướng dẫn tránh thai quanh mãn kinh theo tuổi và thời gian vô kinh sau kỳ kinh cuối.
+
+10. **The North American Menopause Society (2023)** "The 2023 nonhormone therapy position statement of The North American Menopause Society." *Menopause (New York, N.Y.).* PMID: 37252752.
+&emsp;Tóm tắt định tính: Tuyên bố thuốc không hormone cho triệu chứng vận mạch, gồm thuốc chống trầm cảm, gabapentin, fezolinetant và lựa chọn không khuyến cáo.
+
+11. **Panay N et al. (2024)** "Menopause and MHT in 2024: addressing the key controversies - an International Menopause Society White Paper." *Climacteric.* PMID: 39268862.
+&emsp;Tóm tắt định tính: Sách trắng IMS về mãn kinh và liệu pháp hormone, khung quyết định cá thể hóa theo người bệnh, loại thuốc, thời điểm, mục đích và nơi chăm sóc.
+
+12. **National Institute for Health and Care Excellence (2024)** "Menopause: identification and management." NICE Guideline NG23. https://www.nice.org.uk/guidance/ng23/chapter/recommendations
+&emsp;Tóm tắt định tính: Khuyến cáo chẩn đoán, hormone, liệu pháp nhận thức hành vi, fezolinetant, estrogen âm đạo, rà soát và ra huyết không hẹn trên hormone.
+
+13. **U.S. Food and Drug Administration DailyMed (nhãn hiện hành)** "Climara estradiol transdermal; Prometrium progesterone; Vagifem estradiol vaginal insert; Brisdelle paroxetine; Veozah fezolinetant; Lynkuet elinzanetant; gabapentin; venlafaxine; desvenlafaxine; escitalopram; citalopram; oxybutynin; Duavee conjugated estrogens/bazedoxifene; lamotrigine." https://dailymed.nlm.nih.gov/
+&emsp;Tóm tắt định tính: Nhãn thuốc cho liều, chống chỉ định, cảnh báo gan, tương tác và điểm ngừng của hormone và thuốc không hormone.
+
+14. **American Thyroid Association (2014)** "Guidelines for the treatment of hypothyroidism." https://pmc.ncbi.nlm.nih.gov/articles/PMC4267409/
+&emsp;Tóm tắt định tính: Hướng dẫn điều trị suy giáp, gồm rà lại TSH ở trạng thái ổn định sau bắt đầu hoặc ngừng estrogen vì nhu cầu levothyroxine có thể đổi.
