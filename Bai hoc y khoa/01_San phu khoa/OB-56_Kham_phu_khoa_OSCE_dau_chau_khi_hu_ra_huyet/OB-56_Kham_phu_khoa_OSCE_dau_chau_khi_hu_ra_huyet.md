@@ -1,6 +1,6 @@
 # OB-56. KHÁM PHỤ KHOA VÀ TIẾP CẬN ĐAU VÙNG CHẬU, KHÍ HƯ, RA HUYẾT — TRẠM OSCE PHÒNG KHÁM
 
-**Ngày:** 2026-12-29 | **Chuyên khoa:** Sản phụ khoa lâm sàng (SAN, Đợt 2 mục 9) | **Đối tượng:** Bác sĩ mới đi làm và học viên mất gốc cần học từ nền tảng
+**Ngày:** 2027-01-02 | **Chuyên khoa:** Sản phụ khoa | **Đối tượng:** Bác sĩ mới đi làm và học viên mất gốc cần học từ nền tảng
 
 &emsp;Bài này dạy **cách khám** và **cách ra quyết định từ triệu chứng**, không dạy lại bệnh học từng bệnh.
 
@@ -20,7 +20,7 @@
 
 &emsp;Khám thường quy ở người không triệu chứng khác hẳn khám có chỉ định ở người đau, ra huyết hoặc khí hư bất thường.
 
-&emsp;ACOG khẳng định quyết định khám chậu thường quy ở người không triệu chứng nên là quyết định chung sau tư vấn, vì bằng chứng lợi ích và hại còn hạn chế (pelvic examination indications, PMID: 30247363) [ABSTRACT VERIFIED].
+&emsp;ACOG khẳng định quyết định khám chậu thường quy ở người không triệu chứng nên là quyết định chung sau tư vấn, vì bằng chứng lợi ích và hại còn hạn chế (pelvic examination indications, PMID: 30247363).
 
 &emsp;Ngược lại, khi đã có triệu chứng, khám là công cụ chẩn đoán và bỏ qua khám có thể bỏ sót thai ngoài tử cung, viêm vùng chậu, tổn thương cổ tử cung hoặc khối phần phụ.
 
@@ -32,6 +32,15 @@
 - Đặt mỏ vịt, lấy mẫu và khám hai tay an toàn, ít đau, không làm sai lệch xét nghiệm.
 - Phân tầng đau cấp, đau mạn, khí hư và ra huyết thành cấp cứu, khám trong ngày hoặc hẹn có kế hoạch.
 - Trình bày kết quả, kế hoạch, dấu hiệu quay lại và bàn giao có cấu trúc.
+
+**BOX ĐỎ — DỪNG KHÁM THƯỜNG QUY, ĐI ĐƯỜNG CẤP CỨU KHI CÓ 1 TRONG CÁC DẤU HIỆU SAU:**
+- Đau chậu dữ dội, bụng cứng, ngất, mạch nhanh hoặc huyết áp thấp.
+- Test thai dương tính kèm đau chậu hoặc ra huyết.
+- Ra huyết nhiều kèm chóng mặt, mệt lả hoặc dấu hiệu thiếu máu cấp.
+- Sốt trên 38,5 độ C kèm đau chậu, khí hư hôi hoặc nôn không uống được thuốc.
+- Nghi xoắn phần phụ, vỡ nang chảy máu, thai ngoài tử cung vỡ hoặc áp xe phần phụ.
+- Việc đầu tiên: dấu hiệu sinh tồn, test thai, khám bụng, siêu âm và hội chẩn sản phụ khoa ngay.
+- Giảm đau theo mục 8 không trì hoãn vì sợ che dấu hiệu bụng, ghi khám trước và sau giảm đau.
 
 ### 0.1. Nền tảng tối thiểu cần dùng ngay
 
@@ -57,7 +66,13 @@
 
 &emsp;OSCE là trạm thi kỹ năng lâm sàng có cấu trúc, chấm cả thao tác, giao tiếp, an toàn và quyết định sau khám.
 
-![Sơ đồ giải phẫu sinh dục nữ nhìn từ trước: vòi trứng (fallopian tubes), buồng trứng (ovaries), tử cung (uterus), cổ tử cung (cervix), âm đạo (vagina) và âm hộ (vulva) — điểm dạy: mỏ vịt nhìn âm đạo và cổ tử cung, khám hai tay sờ tử cung và phần phụ qua thành âm đạo và thành bụng. Nguồn: Wikimedia Commons, sơ đồ giáo dục giải phẫu.](images/07_giai_phau_sinh_duc_nu.png) [NGOÀI ABSTRACT]
+&emsp;Mỏ vịt chỉ nhìn được bề mặt âm đạo và cổ tử cung, không sờ được tử cung và phần phụ.
+
+&emsp;Khám hai tay sờ được tử cung, phần phụ và túi cùng, nhưng không nhìn được tổn thương bề mặt cổ tử cung.
+
+&emsp;Siêu âm trả lời câu hỏi khối và dịch, nhưng không thay nhìn cổ tử cung và lấy mẫu khi khí hư hoặc ra huyết sau quan hệ.
+
+![Sơ đồ giải phẫu sinh dục nữ nhìn từ trước: vòi trứng (fallopian tubes), buồng trứng (ovaries), tử cung (uterus), cổ tử cung (cervix), âm đạo (vagina) và âm hộ (vulva) — điểm dạy: mỏ vịt nhìn âm đạo và cổ tử cung, khám hai tay sờ tử cung và phần phụ qua thành âm đạo và thành bụng. Nguồn: Wikimedia Commons, sơ đồ giáo dục giải phẫu.](images/07_giai_phau_sinh_duc_nu.png)
 
 ### 🛑 DỪNG 1 PHÚT — TỰ KIỂM TRA (checkpoint 1)
 
@@ -90,10 +105,10 @@
 
 | Phần khám | Nhìn hoặc sờ được gì | Không thay được điều gì |
 |---|---|---|
-| Khám bụng | Phúc mạc, khối, chướng | Tổn thương cổ tử cung [NGOÀI ABSTRACT] |
-| Nhìn ngoài | Âm hộ, tầng sinh môn, sa | Khối phần phụ sâu [NGOÀI ABSTRACT] |
-| Mỏ vịt | Âm đạo, cổ tử cung, dịch tiết | Kích thước tử cung và phần phụ [NGOÀI ABSTRACT] |
-| Hai tay | Tử cung, phần phụ, túi cùng | Tổn thương bề mặt cổ tử cung [NGOÀI ABSTRACT] |
+| Khám bụng | Phúc mạc, khối, chướng | Tổn thương cổ tử cung |
+| Nhìn ngoài | Âm hộ, tầng sinh môn, sa | Khối phần phụ sâu |
+| Mỏ vịt | Âm đạo, cổ tử cung, dịch tiết | Kích thước tử cung và phần phụ |
+| Hai tay | Tử cung, phần phụ, túi cùng | Tổn thương bề mặt cổ tử cung |
 
 ### 1.2. Phân tầng mức khẩn trước khi khám [CỐT LÕI]
 
@@ -111,7 +126,7 @@
 
 &emsp;Ví dụ khác, xoắn phần phụ có thể đau từng cơn rồi đỡ, nhưng đỡ đau không loại trừ xoắn.
 
-> 🚨 **BOX ĐỎ — DỪNG KHÁM THƯỜNG QUY KHI CÓ DẤU HIỆU NÀY:** Đau chậu dữ dội hoặc bụng cứng → nghi xoắn, vỡ nang, thai ngoài tử cung vỡ hoặc viêm phúc mạc → đánh giá cấp cứu, test thai, siêu âm và hội chẩn ngay. Ra huyết nhiều kèm chóng mặt hoặc mạch nhanh → nghi mất máu cấp → hồi sức, xét nghiệm máu và chuyển cấp cứu. Sốt kèm đau chậu và khí hư hôi → nghi viêm vùng chậu nặng hoặc áp xe phần phụ → khám và điều trị trong ngày, không hẹn tái khám xa. Test thai dương tính kèm đau hoặc ra huyết → nghi thai ngoài tử cung → siêu âm và hội chẩn sản phụ khoa ngay.
+&emsp;Bốn dấu hiệu ở BOX ĐỎ đầu bài luôn thắng lịch hẹn thường quy, kể cả khi người bệnh còn đi lại được và cơn đau đang đỡ.
 
 ### 1.3. Khai thác bệnh sử theo triệu chứng dẫn đường
 
@@ -231,17 +246,25 @@ Tổn thương cổ tử cung bề mặt
 → lấy mẫu, tầm soát và chuyển soi cổ tử cung khi cần
 ```
 
-&emsp;Phân loại PALM-COEIN chia nguyên nhân ra huyết thành cấu trúc và không cấu trúc (abnormal uterine bleeding PALM COEIN, PMID: 22914421) [NGOÀI ABSTRACT].
+&emsp;Phân loại PALM-COEIN chia nguyên nhân ra huyết thành cấu trúc và không cấu trúc (PMID: 30198563).
 
-&emsp;Ngưỡng mô tả kinh nguyệt FIGO ở người tuổi sinh sản là chu kỳ 24 đến 38 ngày, ra huyết tối đa 8 ngày và chênh lệch chu kỳ ngắn nhất với dài nhất trong khoảng 7 đến 9 ngày tùy tuổi; ngoài các mốc này hoặc ra huyết giữa kỳ, sau quan hệ, sau mãn kinh đều cần đánh giá theo mẫu ra huyết [NGOÀI ABSTRACT].
+&emsp;FIGO năm 2018 mô tả chu kỳ bình thường ở người tuổi sinh sản là tần suất 24 đến 38 ngày, thời gian ra huyết tối đa 8 ngày và biến thiên chu kỳ tối đa 9 ngày ở tuổi 18 đến 25 và 42 đến 45, tối đa 7 ngày ở tuổi 26 đến 41 (PMID: 30198563).
 
-&emsp;Ra huyết bất thường mạn tính là bất thường tần suất, đều đặn, thời gian hoặc lượng máu hiện diện trong phần lớn 6 tháng trước, còn ra huyết cấp là đợt ra huyết đủ nhiều để cần can thiệp ngay nhằm ngăn mất máu tiếp [NGOÀI ABSTRACT].
+&emsp;Ra huyết đúng 8 ngày vẫn trong giới hạn bình thường của FIGO, ra huyết từ ngày thứ 9 trở đi là kéo dài, và lượng máu do người bệnh tự nhận là nhiều vẫn cần đánh giá dù số ngày chưa qua 8.
 
-&emsp;Đau chậu mạn tính thường được định nghĩa là đau bụng dưới hoặc đau chậu kéo dài ít nhất 6 tháng, không chỉ xảy ra khi hành kinh hoặc quan hệ và không liên quan thai kỳ [NGOÀI ABSTRACT].
+&emsp;Ngoài các mốc này hoặc ra huyết giữa kỳ, sau quan hệ, sau mãn kinh đều cần đánh giá theo mẫu ra huyết.
 
-&emsp;PALM là nhóm cấu trúc gồm P polyp, A adenomyosis, L u xơ cơ tử cung và M ác tính hoặc tăng sản nội mạc [NGOÀI ABSTRACT].
+&emsp;Ra huyết bất thường mạn tính là bất thường tần suất, đều đặn, thời gian hoặc lượng máu hiện diện trong phần lớn 6 tháng trước, còn ra huyết cấp là đợt ra huyết đủ nhiều để cần can thiệp ngay nhằm ngăn mất máu tiếp.
 
-&emsp;COEIN là nhóm không cấu trúc gồm C rối loạn đông máu, O rối loạn phóng noãn, E rối loạn nội mạc, I nguyên nhân do thuốc hoặc can thiệp y tế và N chưa phân loại [NGOÀI ABSTRACT].
+&emsp;ACOG Practice Bulletin số 218 năm 2020 định nghĩa đau chậu mạn là đau cảm nhận từ cơ quan hoặc cấu trúc chậu thường kéo dài hơn 6 tháng, thường kèm hậu quả nhận thức, hành vi, tình dục hoặc cảm xúc và triệu chứng đường tiểu dưới, tình dục, ruột, sàn chậu, cân cơ hoặc phụ khoa (PMID: 32080051).
+
+&emsp;Đau đúng 6 tháng chưa qua ngưỡng hơn 6 tháng của ACOG, nhưng vẫn đánh giá đầy đủ theo mức đau và dấu hiệu đi kèm, không hẹn chờ chỉ vì chưa đủ mốc.
+
+&emsp;Đau theo chu kỳ vẫn là một dạng đau chậu mạn khi hậu quả nhận thức, hành vi, tình dục hoặc cảm xúc đáng kể, theo cùng định nghĩa ACOG năm 2020 (PMID: 32080051).
+
+&emsp;PALM là nhóm cấu trúc gồm P polyp, A adenomyosis, L u xơ cơ tử cung và M ác tính hoặc tăng sản nội mạc.
+
+&emsp;COEIN là nhóm không cấu trúc gồm C rối loạn đông máu, O rối loạn phóng noãn, E rối loạn nội mạc, I nguyên nhân do thuốc hoặc can thiệp y tế và N chưa phân loại.
 
 &emsp;Khám giúp định hướng nhóm cấu trúc, còn bệnh sử và xét nghiệm giúp định hướng nhóm không cấu trúc.
 
@@ -273,7 +296,7 @@ Giải thích, đồng thuận, quyền dừng
 → quyết định chính xác hơn
 ```
 
-&emsp;Nghiên cứu về lựa chọn người bệnh cho thấy kết quả ủng hộ khuyến cáo quốc tế về riêng tư và kín đáo khi khám phụ khoa (gynecological examination preferences chaperone, PMID: 37158417) [ABSTRACT VERIFIED].
+&emsp;Nghiên cứu về lựa chọn người bệnh cho thấy kết quả ủng hộ khuyến cáo quốc tế về riêng tư và kín đáo khi khám phụ khoa (gynecological examination preferences chaperone, PMID: 37158417).
 
 &emsp;Người chứng kiến không thay thế đồng thuận, và đồng thuận không thay thế riêng tư.
 
@@ -292,7 +315,11 @@ Giải thích, đồng thuận, quyền dừng
 
 &emsp;Giới thiệu tên, vai trò, mục đích khám, các phần khám dự kiến và thời gian ước tính.
 
-&emsp;Hỏi người bệnh có muốn người chứng kiến, người thân đi kèm hoặc dừng khám bất cứ lúc nào hay không.
+&emsp;ACOG Committee Opinion số 796 năm 2020 khuyến cáo có người chứng kiến trong mọi khám vú, sinh dục và trực tràng, bất kể giới tính người khám, kể cả siêu âm đầu dò âm đạo (PMID: 31856126).
+
+&emsp;Câu nói mẫu: "Em mời một nhân viên y tế ở cùng trong lúc khám để bảo vệ chị và bảo vệ em, chị có đồng ý không, và chị có muốn thêm người thân do chị chọn ở cùng không?"
+
+&emsp;Người bệnh từ chối người chứng kiến thì giải thích vai trò bảo vệ, ghi hồ sơ đã đề nghị và bị từ chối, và chỉ khám phần không khẩn khi quy định cơ sở cho phép, cấp cứu đe dọa tính mạng không trì hoãn để chờ người chứng kiến.
 
 &emsp;Bảo đảm cửa đóng, rèm che, chỉ lộ vùng cần khám và không có người không liên quan trong phòng.
 
@@ -306,7 +333,7 @@ Giải thích, đồng thuận, quyền dừng
 
 &emsp;NAAT là xét nghiệm khuếch đại acid nucleic, phát hiện vật liệu di truyền của tác nhân.
 
-![Phòng khám phụ khoa với ghế khám xanh có chỗ để chân ở tiền cảnh, máy siêu âm ở giữa và giường khám xanh ở hậu cảnh, không thấy đèn khám trong khung hình — điểm dạy: chuẩn bị tư thế, ánh sáng và riêng tư trước khi mời người bệnh lên ghế. Nguồn: Wikimedia Commons, ảnh giáo dục y tế.](images/05_ghe_kham.jpg) [NGOÀI ABSTRACT]
+![Phòng khám phụ khoa với ghế khám xanh có chỗ để chân ở tiền cảnh, máy siêu âm ở giữa và giường khám xanh ở hậu cảnh, không thấy đèn khám trong khung hình — điểm dạy: chuẩn bị tư thế, ánh sáng và riêng tư trước khi mời người bệnh lên ghế. Nguồn: Wikimedia Commons, ảnh giáo dục y tế.](images/05_ghe_kham.jpg)
 
 ### 3.2. Khám bụng và nhìn cơ quan sinh dục ngoài
 
@@ -322,7 +349,7 @@ Giải thích, đồng thuận, quyền dừng
 
 &emsp;Yêu cầu người bệnh ho hoặc rặn khi nghi sa tạng chậu, và ghi mức sa theo mốc giải phẫu.
 
-![Sơ đồ cắt dọc chậu nữ không nhãn chữ, quai ruột ở phía trên và cấu trúc vùng chậu sa xuống phía dưới, ảnh không ghi tên từng tạng hay mức độ sa — điểm dạy: sa tạng chậu là mất nâng đỡ làm thành âm đạo và tạng chậu sa xuống, khám khi ho hoặc rặn và ghi khoang trước, giữa, sau cùng mốc giải phẫu để quyết định điều trị. Nguồn: ACOG, hiệp hội sản phụ khoa Hoa Kỳ.](images/15_acog_sa_tang_chau.png) [NGOÀI ABSTRACT]
+![Sơ đồ cắt dọc chậu nữ không nhãn chữ, quai ruột ở phía trên và cấu trúc vùng chậu sa xuống phía dưới, ảnh không ghi tên từng tạng hay mức độ sa — điểm dạy: sa tạng chậu là mất nâng đỡ làm thành âm đạo và tạng chậu sa xuống, khám khi ho hoặc rặn và ghi khoang trước, giữa, sau cùng mốc giải phẫu để quyết định điều trị. Nguồn: ACOG, hiệp hội sản phụ khoa Hoa Kỳ.](images/15_acog_sa_tang_chau.png)
 
 &emsp;Bẫy là bỏ qua khám bụng khi triệu chứng là khí hư, vì đau bụng dưới kèm sốt đổi chẩn đoán sang viêm vùng chậu.
 
@@ -346,11 +373,34 @@ Giải thích, đồng thuận, quyền dừng
 
 &emsp;Dừng thao tác khi người bệnh yêu cầu dừng, đau dữ dội, ra huyết nhiều hoặc không đưa được mỏ vịt an toàn.
 
-![Mỏ vịt Cusco hai van tự giữ bằng kim loại đang mở, hai van tách nhau và vít khóa ở tay cầm — điểm dạy: chọn kích cỡ nhỏ nhất vẫn nhìn đủ cổ tử cung, mở chậm và đóng một phần trước khi rút để tránh kẹp thành âm đạo. Nguồn: Wikimedia Commons, ảnh dụng cụ y tế.](images/02_mo_vit_cusco.jpg) [NGOÀI ABSTRACT]
 
-![Mỏ vịt Sims nhựa trong có hai đầu, mỗi đầu một van cong — điểm dạy: mỏ vịt một van ở đầu đang dùng hữu ích khi cần nhìn thành âm đạo hoặc khi mỏ vịt hai van gây đau. Nguồn: Wikimedia Commons, ảnh dụng cụ y tế.](images/06_mo_vit_simms.jpg) [NGOÀI ABSTRACT]
+#### Cầm tay đặt mỏ vịt — từng tay, từng mốc, câu nói, điểm dừng
 
-![Đặt mỏ vịt nhựa trong khi khám phụ khoa, tay đeo găng giữ dụng cụ ở cửa âm đạo — điểm dạy: đưa dụng cụ chếch xuống dưới và ra sau theo trục âm đạo, tránh ép niệu đạo phía trước. Nguồn: Wikimedia Commons, ảnh giáo dục y tế.](images/03_tu_the_kham.jpg) [NGOÀI ABSTRACT]
+&emsp;Người khám đứng hoặc ngồi ở phía chân giường, ngang tầm cửa âm đạo, đèn chiếu chếch từ phía trên vai người khám để không bị tay che sáng.
+
+&emsp;Tay không thuận đeo găng, ngón cái và ngón trỏ tách nhẹ môi lớn lên trên và sang hai bên, không kéo mạnh xuống dưới.
+
+&emsp;Tay thuận cầm tay cầm mỏ vịt như cầm bút, hai van khép, đầu van hướng xuống dưới và ra sau theo trục âm đạo.
+
+&emsp;Câu nói trước khi chạm: "Em sắp đặt dụng cụ, chị sẽ thấy lạnh và căng nhẹ, chị giơ tay hoặc nói dừng là em dừng ngay."
+
+&emsp;Chạm đầu van vào thành sau cửa âm đạo trước, chờ người bệnh thở ra rồi đưa chậm xuống dưới và ra sau, tránh ép niệu đạo và âm vật ở phía trước.
+
+&emsp;Khi van vào khoảng hai phần ba chiều dài, xoay tay cầm xuống dưới nếu dùng mỏ vịt Cusco, mở van chậm từng nấc và nhìn tìm cổ tử cung ở đầu trong.
+
+&emsp;Không thấy cổ tử cung thì đóng van một phần, rút ra một đoạn ngắn, đổi góc chếch xuống sâu hơn hoặc sang bên theo vị trí cổ tử cung sờ được, không mở van rộng hơn để mò tìm.
+
+&emsp;Thấy cổ tử cung thì khóa van, bỏ tay khỏi tay cầm, quan sát theo thứ tự thành âm đạo, dịch tiết, cổ tử cung, lỗ ngoài và nguồn ra huyết.
+
+&emsp;Điểm dừng bắt buộc: người bệnh nói dừng, đau dữ dội, co thắt không đưa được, ra huyết nhiều hoặc nghi rách niêm mạc.
+
+&emsp;Lỗi không đạt OSCE: đưa mỏ vịt thẳng ra trước ép niệu đạo, mở van khi chưa vào đủ sâu, rút mỏ vịt còn mở kẹp thành âm đạo, khám tiếp sau khi người bệnh đã nói dừng.
+
+![Mỏ vịt Cusco hai van tự giữ bằng kim loại đang mở, hai van tách nhau và vít khóa ở tay cầm — điểm dạy: chọn kích cỡ nhỏ nhất vẫn nhìn đủ cổ tử cung, mở chậm và đóng một phần trước khi rút để tránh kẹp thành âm đạo. Nguồn: Wikimedia Commons, ảnh dụng cụ y tế.](images/02_mo_vit_cusco.jpg)
+
+![Mỏ vịt Sims nhựa trong có hai đầu, mỗi đầu một van cong — điểm dạy: mỏ vịt một van ở đầu đang dùng hữu ích khi cần nhìn thành âm đạo hoặc khi mỏ vịt hai van gây đau. Nguồn: Wikimedia Commons, ảnh dụng cụ y tế.](images/06_mo_vit_simms.jpg)
+
+![Đặt mỏ vịt nhựa trong khi khám phụ khoa, tay đeo găng giữ dụng cụ ở cửa âm đạo — điểm dạy: đưa dụng cụ chếch xuống dưới và ra sau theo trục âm đạo, tránh ép niệu đạo phía trước. Nguồn: Wikimedia Commons, ảnh giáo dục y tế.](images/03_tu_the_kham.jpg)
 
 ### 3.4. Nhìn cổ tử cung và nhận diện hình ảnh thường gặp
 
@@ -368,15 +418,15 @@ Giải thích, đồng thuận, quyền dừng
 
 &emsp;Ví dụ, ra huyết sau quan hệ kèm lộn tuyến vẫn cần loại trừ nhiễm trùng và tầm soát cổ tử cung theo tuổi.
 
-![Cổ tử cung nhìn qua mỏ vịt với vùng đỏ quanh lỗ ngoài gợi ý lộn tuyến, ảnh không cho biết tiền sử sinh — điểm dạy: lộn tuyến đỏ và dễ ra huyết khi chạm nhưng thường lành tính, vẫn cần loại trừ viêm và tổn thương khác. Nguồn: Wikimedia Commons, ảnh lâm sàng giáo dục.](images/04_co_tu_cung_ectropion.jpg) [NGOÀI ABSTRACT]
+![Cổ tử cung nhìn qua mỏ vịt với vùng đỏ quanh lỗ ngoài gợi ý lộn tuyến, ảnh không cho biết tiền sử sinh — điểm dạy: lộn tuyến đỏ và dễ ra huyết khi chạm nhưng thường lành tính, vẫn cần loại trừ viêm và tổn thương khác. Nguồn: Wikimedia Commons, ảnh lâm sàng giáo dục.](images/04_co_tu_cung_ectropion.jpg)
 
-![Cổ tử cung bình thường nhìn gần qua mỏ vịt, biểu mô vảy hồng nhẵn, lỗ ngoài dạng khe nằm lệch lên nửa trên của mặt cổ tử cung và không thấy dịch nhầy mủ hay khối sùi trong khung hình — điểm dạy: cổ tử cung bình thường không đỏ phù như viêm cổ tử cung ở ảnh kề, nhưng một ảnh tĩnh không loại trừ nhiễm trùng và vẫn cần NAAT khi có nguy cơ hoặc triệu chứng. Nguồn: CDC PHIL 18956, tổ chức y tế công cộng Hoa Kỳ.](images/09_cdc_co_tu_cung_binh_thuong.jpg) [NGOÀI ABSTRACT]
+![Cổ tử cung bình thường nhìn gần qua mỏ vịt, biểu mô vảy hồng nhẵn, lỗ ngoài dạng khe nằm lệch lên nửa trên của mặt cổ tử cung và không thấy dịch nhầy mủ hay khối sùi trong khung hình — điểm dạy: cổ tử cung bình thường không đỏ phù như viêm cổ tử cung ở ảnh kề, nhưng một ảnh tĩnh không loại trừ nhiễm trùng và vẫn cần NAAT khi có nguy cơ hoặc triệu chứng. Nguồn: CDC PHIL 18956, tổ chức y tế công cộng Hoa Kỳ.](images/09_cdc_co_tu_cung_binh_thuong.jpg)
 
-![Cổ tử cung với vùng đỏ dạng tuyến quanh lỗ ngoài và mũi tên hai đầu ghi Transformation zone nghĩa vùng chuyển tiếp, logo ASCCP ở phía trên ảnh — điểm dạy: vùng chuyển tiếp là nơi biểu mô trụ gặp biểu mô vảy và là vùng cần nhìn kỹ khi tầm soát, vùng đỏ ở đây không tự nó là ung thư. Nguồn: ASCCP, hiệp hội soi cổ tử cung và bệnh lý cổ tử cung Hoa Kỳ.](images/08_asccp_vung_chuyen_tiep.jpg) [NGOÀI ABSTRACT]
+![Cổ tử cung với vùng đỏ dạng tuyến quanh lỗ ngoài và mũi tên hai đầu ghi Transformation zone nghĩa vùng chuyển tiếp, logo ASCCP ở phía trên ảnh — điểm dạy: vùng chuyển tiếp là nơi biểu mô trụ gặp biểu mô vảy và là vùng cần nhìn kỹ khi tầm soát, vùng đỏ ở đây không tự nó là ung thư. Nguồn: ASCCP, hiệp hội soi cổ tử cung và bệnh lý cổ tử cung Hoa Kỳ.](images/08_asccp_vung_chuyen_tiep.jpg)
 
-![Cổ tử cung đỏ sẫm, bề mặt bóng và phù, dịch trắng vàng đọng ở góc dưới phải trong khung mỏ vịt, lỗ ngoài không phân định rõ — điểm dạy: viêm cổ tử cung cần lấy NAAT chlamydia và lậu, hỏi và điều trị bạn tình, tầm soát đồng nhiễm, không chẩn đoán tác nhân chỉ bằng màu cổ tử cung. Nguồn: CDC PHIL 6495, tổ chức y tế công cộng Hoa Kỳ.](images/12_viem_co_tu_cung_cdc.jpg) [NGOÀI ABSTRACT]
+![Cổ tử cung đỏ sẫm, bề mặt bóng và phù, dịch trắng vàng đọng ở góc dưới phải trong khung mỏ vịt, lỗ ngoài không phân định rõ — điểm dạy: viêm cổ tử cung cần lấy NAAT chlamydia và lậu, hỏi và điều trị bạn tình, tầm soát đồng nhiễm, không chẩn đoán tác nhân chỉ bằng màu cổ tử cung. Nguồn: CDC PHIL 6495, tổ chức y tế công cộng Hoa Kỳ.](images/12_viem_co_tu_cung_cdc.jpg)
 
-![Hai ảnh A và B nhìn qua mỏ vịt cho thấy khối mô đỏ sùi nhỏ nhô ra tại cổ tử cung ở ảnh trên và cổ tử cung sau can thiệp ở ảnh dưới, không ghi kích thước trên ảnh — điểm dạy: polyp cổ tử cung có thể gây ra huyết sau quan hệ, cần ghi vị trí, cuống, kích thước ước tính và gửi mô bệnh học khi cắt, đồng thời loại trừ viêm và tổn thương ác tính. Nguồn: PMC, ảnh lâm sàng trong báo cáo ca y khoa.](images/13_polyp_co_tu_cung.jpg) [NGOÀI ABSTRACT]
+![Hai ảnh A và B nhìn qua mỏ vịt cho thấy khối mô đỏ sùi nhỏ nhô ra tại cổ tử cung ở ảnh trên và cổ tử cung sau can thiệp ở ảnh dưới, không ghi kích thước trên ảnh — điểm dạy: polyp cổ tử cung có thể gây ra huyết sau quan hệ, cần ghi vị trí, cuống, kích thước ước tính và gửi mô bệnh học khi cắt, đồng thời loại trừ viêm và tổn thương ác tính. Nguồn: PMC, ảnh lâm sàng trong báo cáo ca y khoa.](images/13_polyp_co_tu_cung.jpg)
 
 ### 3.5. Khám hai tay từng bước [CỐT LÕI]
 
@@ -398,7 +448,28 @@ Giải thích, đồng thuận, quyền dừng
 
 &emsp;Siêu âm là bước tiếp theo khi sờ thấy khối, đau khu trú, test thai dương tính hoặc khám không đầy đủ.
 
-![Sơ đồ khám hai tay: tay trong âm đạo nâng cổ tử cung và tử cung, tay ngoài trên bụng sờ tử cung, vòi trứng và buồng trứng, nhãn tiếng Anh gồm fallopian tube là vòi trứng, ovary là buồng trứng, uterus là tử cung, bladder là bàng quang, vagina là âm đạo, rectum là trực tràng, cervix là cổ tử cung — điểm dạy: hai tay ép cơ quan chậu giữa chúng để cảm nhận kích thước, di động và đau. Nguồn: Viện Ung thư Quốc gia Hoa Kỳ qua Wikimedia Commons.](images/01_kham_chau_nci.jpg) [NGOÀI ABSTRACT]
+
+#### Cầm tay khám hai tay — từng tay, từng mốc, câu nói, điểm dừng
+
+&emsp;Tay trong là tay thuận hoặc tay người khám kiểm soát lực tốt hơn, dùng ngón trỏ và ngón giữa đã bôi trơn, các ngón còn lại gập vào lòng bàn tay, ngón cái dạng ra tránh đè âm vật.
+
+&emsp;Câu nói trước khi đưa ngón tay: "Em đưa hai ngón tay vào âm đạo và đặt tay còn lại trên bụng dưới để sờ tử cung, chị báo ngay khi đau."
+
+&emsp;Đưa ngón tay chậm dọc thành sau âm đạo, ấn nhẹ xuống dưới để tránh niệu đạo và bàng quang, tới túi cùng sau rồi mới nâng lên chạm cổ tử cung.
+
+&emsp;Lay cổ tử cung rất nhẹ sang hai bên một lần, hỏi "đau tăng rõ không" và ghi đau cử động cổ tử cung theo trả lời, không lay lặp lại để khẳng định.
+
+&emsp;Tay trong nâng cổ tử cung và thân tử cung lên trên, tay ngoài đặt trên bụng dưới ấn xuống và ra sau để ép tử cung giữa hai tay, cảm nhận kích thước, hình dạng, tư thế và di động.
+
+&emsp;Chuyển tay trong sang túi cùng phải, tay ngoài ấn vùng chậu phải tương ứng để sờ phần phụ phải, rồi đổi sang bên trái theo cùng trình tự và ghi riêng từng bên.
+
+&emsp;Không sờ thấy phần phụ là kết quả thường gặp và không ghi phần phụ bình thường, chỉ ghi không sờ thấy khối và mức đau từng bên.
+
+&emsp;Điểm dừng bắt buộc: người bệnh nói dừng, đau dữ dội, co thắt sàn chậu không thả lỏng được sau khi đã giải thích và chờ, hoặc ra huyết tăng trong lúc khám.
+
+&emsp;Lỗi không đạt OSCE: ấn tay ngoài quá mạnh khi tay trong chưa nâng tử cung, lay cổ tử cung nhiều lần, kết luận không có khối chỉ vì không sờ thấy, không ghi riêng hai bên.
+
+![Sơ đồ khám hai tay: tay trong âm đạo nâng cổ tử cung và tử cung, tay ngoài trên bụng sờ tử cung, vòi trứng và buồng trứng, nhãn tiếng Anh gồm fallopian tube là vòi trứng, ovary là buồng trứng, uterus là tử cung, bladder là bàng quang, vagina là âm đạo, rectum là trực tràng, cervix là cổ tử cung — điểm dạy: hai tay ép cơ quan chậu giữa chúng để cảm nhận kích thước, di động và đau. Nguồn: Viện Ung thư Quốc gia Hoa Kỳ qua Wikimedia Commons.](images/01_kham_chau_nci.jpg)
 
 ### 3.6. Lấy mẫu và xét nghiệm đổi quyết định
 
@@ -406,29 +477,33 @@ Giải thích, đồng thuận, quyền dừng
 
 &emsp;NAAT chlamydia và lậu lấy từ cổ tử cung, âm đạo tự lấy hoặc nước tiểu tùy quy trình và vị trí phơi nhiễm.
 
-![Bộ lấy mẫu cobas PCR Female Swab Sample Packet ghi IVD, nhiệt độ 15 đến 30 độ C, hình hướng dẫn 1 đến 6 và ống môi trường PCR có nắp vàng ở phía dưới — điểm dạy: NAAT chỉ đúng khi lấy đúng vị trí phơi nhiễm, đúng que và ống môi trường của bộ xét nghiệm, ghi nhãn và gửi đúng quy trình; số và chữ trên bao bì là thông tin bộ kit, không phải kết quả xét nghiệm. Nguồn: University Hospitals of North Midlands NHS Trust, bệnh viện công lập Anh.](images/14_naat_mau_am_dao.jpg) [NGOÀI ABSTRACT]
+![Bộ lấy mẫu cobas PCR Female Swab Sample Packet ghi IVD, nhiệt độ 15 đến 30 độ C, hình hướng dẫn 1 đến 6 và ống môi trường PCR có nắp vàng ở phía dưới — điểm dạy: NAAT chỉ đúng khi lấy đúng vị trí phơi nhiễm, đúng que và ống môi trường của bộ xét nghiệm, ghi nhãn và gửi đúng quy trình; số và chữ trên bao bì là thông tin bộ kit, không phải kết quả xét nghiệm. Nguồn: University Hospitals of North Midlands NHS Trust, bệnh viện công lập Anh.](images/14_naat_mau_am_dao.jpg)
 
-&emsp;Soi tươi, pH và test amin hỗ trợ chẩn đoán viêm âm đạo khi có kính hiển vi và người đọc được. pH trên 4,5 hỗ trợ viêm âm đạo do vi khuẩn hoặc trichomonas, pH từ 4,5 trở xuống không loại trừ các bệnh này và không tự chẩn đoán Candida [NGOÀI ABSTRACT].
+&emsp;CDC năm 2021 chẩn đoán viêm âm đạo do vi khuẩn bằng tiêu chuẩn Amsel khi có ít nhất 3 trong 4 dấu hiệu: khí hư đồng nhất mỏng như sữa phủ đều thành âm đạo, tế bào clue trên soi tươi nước muối, pH dịch âm đạo trên 4,5 và mùi tanh trước hoặc sau nhỏ KOH 10% (PMID: 34292926).
+
+&emsp;Ngưỡng Amsel thường dùng cho tế bào clue là trên 20% tế bào biểu mô âm đạo, đúng 20% chưa qua ngưỡng trên 20% cho riêng tiêu chuẩn này và vài tế bào clue lẻ không tự nó đạt tiêu chuẩn, vẫn phải đếm đủ ít nhất 3 trong 4 dấu hiệu.
+
+&emsp;pH đúng 4,5 không đạt tiêu chuẩn pH của Amsel vì ngưỡng là trên 4,5, và một mình pH không chẩn đoán viêm âm đạo do vi khuẩn, trichomonas hay Candida.
 
 &emsp;Xét nghiệm HIV, giang mai và viêm gan theo nguy cơ, triệu chứng và quy định tầm soát tại cơ sở.
 
 &emsp;Công thức máu và CRP hỗ trợ khi sốt, đau cấp, ra huyết nhiều hoặc nghi nhiễm trùng nặng, nhưng không thay khám và siêu âm.
 
-&emsp;Siêu âm qua âm đạo là lựa chọn đầu tay cho khối phần phụ và đau chậu khi người bệnh đồng thuận và không chống chỉ định [NGOÀI ABSTRACT].
+&emsp;Siêu âm qua âm đạo là lựa chọn đầu tay cho khối phần phụ và đau chậu khi người bệnh đồng thuận và không chống chỉ định.
 
 &emsp;Siêu âm qua bụng dùng khi không khám âm đạo được, khối lớn vượt tiểu khung hoặc người bệnh từ chối đầu dò âm đạo.
 
 &emsp;Tầm soát cổ tử cung theo tuổi và tiền sử, không làm thay chẩn đoán khi đã có tổn thương nhìn thấy.
 
-&emsp;ACOG dạy tầm soát cổ tử cung là dự phòng ở người không triệu chứng, còn tổn thương nhìn thấy cần đường chẩn đoán riêng (cervical cancer screening prevention, PMID: 27661651) [NGOÀI ABSTRACT].
+&emsp;ACOG dạy tầm soát cổ tử cung là dự phòng ở người không triệu chứng, còn tổn thương nhìn thấy cần đường chẩn đoán riêng (cervical cancer screening prevention, PMID: 27661651).
 
 | Tình huống | Xét nghiệm đầu tiên | Quyết định thay đổi |
 |---|---|---|
-| Đau chậu hoặc ra huyết | Test thai | Loại trừ thai ngoài tử cung [NGOÀI ABSTRACT] |
-| Khí hư kèm đau hoặc sốt | NAAT và khám mỏ vịt | Điều trị viêm cổ tử cung hoặc PID [NGOÀI ABSTRACT] |
-| Khối phần phụ sờ thấy | Siêu âm chậu | Phân tầng OB-57 [NGOÀI ABSTRACT] |
-| Ra huyết nhiều | Công thức máu và test thai | Nhập viện hoặc điều trị ngoại trú [NGOÀI ABSTRACT] |
-| Tổn thương cổ tử cung | Mẫu và chuyển soi cổ tử cung | Sinh thiết khi có chỉ định [NGOÀI ABSTRACT] |
+| Đau chậu hoặc ra huyết | Test thai | Loại trừ thai ngoài tử cung |
+| Khí hư kèm đau hoặc sốt | NAAT và khám mỏ vịt | Điều trị viêm cổ tử cung hoặc PID |
+| Khối phần phụ sờ thấy | Siêu âm chậu | Phân tầng OB-57 |
+| Ra huyết nhiều | Công thức máu và test thai | Nhập viện hoặc điều trị ngoại trú |
+| Tổn thương cổ tử cung | Mẫu và chuyển soi cổ tử cung | Sinh thiết khi có chỉ định |
 
 ### 3.7. Chẩn đoán phân biệt theo triệu chứng dẫn đường
 
@@ -440,7 +515,7 @@ Giải thích, đồng thuận, quyền dừng
 
 &emsp;Đau mạn không theo chu kỳ gồm dính, đau thần kinh, bàng quang đau, cơ xương và nguyên nhân tâm lý xã hội đi kèm.
 
-&emsp;ACOG dạy đau chậu mạn cần đánh giá đa hệ cơ quan và không chỉ tìm một tổn thương phụ khoa (chronic pelvic pain evaluation, PMID: 32080051) [ABSTRACT VERIFIED].
+&emsp;ACOG dạy đau chậu mạn cần đánh giá đa hệ cơ quan và không chỉ tìm một tổn thương phụ khoa (chronic pelvic pain evaluation, PMID: 32080051).
 
 &emsp;Khí hư ngứa rát gợi ý nấm, khí hư mùi tanh gợi ý viêm âm đạo do vi khuẩn, khí hư vàng xanh và đau gợi ý trichomonas hoặc viêm cổ tử cung.
 
@@ -456,7 +531,7 @@ Giải thích, đồng thuận, quyền dừng
 
 #### Vị thành niên
 
-&emsp;ACOG FAQ150 ghi lần khám phụ khoa đầu tiên thường ở tuổi 13 đến 15 và lần đầu có thể chỉ là trò chuyện, thường khám toàn thân và sinh dục ngoài, thường không cần khám chậu ở lần đầu trừ khi ra huyết bất thường, đau hoặc vấn đề khác cần khám trong [NGOÀI ABSTRACT].
+&emsp;ACOG FAQ150 ghi lần khám phụ khoa đầu tiên thường ở tuổi 13 đến 15 và lần đầu có thể chỉ là trò chuyện, thường khám toàn thân và sinh dục ngoài, thường không cần khám chậu ở lần đầu trừ khi ra huyết bất thường, đau hoặc vấn đề khác cần khám trong.
 
 &emsp;Hỏi bệnh sử nhạy cảm khi không có người đi kèm trong phòng, giải thích giới hạn bảo mật theo quy định cơ sở và pháp luật Việt Nam trước khi hỏi, không suy quy định đồng thuận của Hoa Kỳ thành quy định Việt Nam.
 
@@ -470,7 +545,7 @@ Giải thích, đồng thuận, quyền dừng
 
 &emsp;Nghi lạm dụng hoặc xâm hại thì không khám lặp lại nhiều lần để xác nhận, bảo vệ người bệnh, ghi nguyên văn lời kể và dấu hiệu khách quan, chuyển đường bảo vệ trẻ em và pháp y theo quy định cơ sở.
 
-![Hai sơ đồ ACOG Pelvic Exam (khám chậu) và Pap Test (xét nghiệm Pap): trái là khám hai tay trên mặt cắt chậu, phải là mỏ vịt (Speculum), chổi lấy tế bào cổ tử cung (Brush that collects cells from cervix), âm đạo (Vagina), cổ tử cung (Cervix), tử cung (Uterus) và trực tràng (Rectum) — điểm dạy: giải thích trước khám cho vị thành niên, lần đầu thường không cần khám chậu nếu không có vấn đề cần khám trong. Nguồn: ACOG FAQ150, hiệp hội sản phụ khoa Hoa Kỳ.](images/10_acog_kham_chau_vi_thanh_nien.png) [NGOÀI ABSTRACT]
+![Hai sơ đồ ACOG Pelvic Exam (khám chậu) và Pap Test (xét nghiệm Pap): trái là khám hai tay trên mặt cắt chậu, phải là mỏ vịt (Speculum), chổi lấy tế bào cổ tử cung (Brush that collects cells from cervix), âm đạo (Vagina), cổ tử cung (Cervix), tử cung (Uterus) và trực tràng (Rectum) — điểm dạy: giải thích trước khám cho vị thành niên, lần đầu thường không cần khám chậu nếu không có vấn đề cần khám trong. Nguồn: ACOG FAQ150, hiệp hội sản phụ khoa Hoa Kỳ.](images/10_acog_kham_chau_vi_thanh_nien.png)
 
 #### Mang thai
 
@@ -496,13 +571,13 @@ Giải thích, đồng thuận, quyền dừng
 
 &emsp;Bàn khám hạ thấp ngang xe lăn, tay vịn, boot đỡ chân có đệm và hỗ trợ chuyển tư thế giúp khám người khuyết tật vận động an toàn, tư thế thay thế gồm nằm nghiêng, gối ngực hoặc gót chạm gót khi co cứng gập nặng hoặc hạn chế dạng háng.
 
-&emsp;Tổn thương tủy trên T6 tăng nguy cơ rối loạn thần kinh thực vật trong khám chậu, cần làm rỗng bàng quang trước, tránh kéo chân nhanh làm tăng co cứng, theo dõi huyết áp và sẵn sàng dừng khám, xử trí tăng huyết áp theo quy trình cấp cứu cơ sở [NGOÀI ABSTRACT].
+&emsp;Tổn thương tủy trên T6 tăng nguy cơ rối loạn thần kinh thực vật trong khám chậu, cần làm rỗng bàng quang trước, tránh kéo chân nhanh làm tăng co cứng, theo dõi huyết áp và sẵn sàng dừng khám, xử trí tăng huyết áp theo quy trình cấp cứu cơ sở.
 
 &emsp;Ở người béo phì, bảo đảm áo choàng và bàn khám đủ kích cỡ cùng tải trọng, chỉ nhờ trợ giúp vén mô mềm khi người bệnh đồng thuận, cân nhắc mỏ vịt dài hoặc rộng hơn khi mỏ vịt thường không tới cổ tử cung và tư thế kê cao hoặc dạng chân có đỡ khi cần.
 
-&emsp;Khám chậu phát hiện khối phần phụ hạn chế hơn, đặc biệt khi BMI trên 30 kg/m² theo ACOG, nên ngưỡng siêu âm thấp hơn khi đau, khối nghi ngờ hoặc khám không đầy đủ và không quy mọi triệu chứng cho cân nặng [NGOÀI ABSTRACT].
+&emsp;Khám chậu phát hiện khối phần phụ hạn chế hơn, đặc biệt khi BMI trên 30 kg/m² theo ACOG, nên ngưỡng siêu âm thấp hơn khi đau, khối nghi ngờ hoặc khám không đầy đủ và không quy mọi triệu chứng cho cân nặng.
 
-![Ảnh đen trắng bàn khám phụ khoa điều chỉnh được ở bên trái có tay vịn và boot đỡ chân, xe lăn ở bên phải, không thấy người bệnh và không có chữ hay số trên ảnh — điểm dạy: bàn hạ thấp ngang xe lăn, tay vịn và boot đỡ chân giúp chuyển tư thế và khám người khuyết tật vận động an toàn. Nguồn: GLOWM, thư viện toàn cầu của FIGO, hiệp hội sản phụ khoa quốc tế.](images/11_figo_ban_kham_tiep_can.jpg) [NGOÀI ABSTRACT]
+![Ảnh đen trắng bàn khám phụ khoa điều chỉnh được ở bên trái có tay vịn và boot đỡ chân, xe lăn ở bên phải, không thấy người bệnh và không có chữ hay số trên ảnh — điểm dạy: bàn hạ thấp ngang xe lăn, tay vịn và boot đỡ chân giúp chuyển tư thế và khám người khuyết tật vận động an toàn. Nguồn: GLOWM, thư viện toàn cầu của FIGO, hiệp hội sản phụ khoa quốc tế.](images/11_figo_ban_kham_tiep_can.jpg)
 
 #### Tiền sử sang chấn
 
@@ -514,15 +589,15 @@ Giải thích, đồng thuận, quyền dừng
 
 | Nhóm | Điều chỉnh quyết định | Điểm dừng |
 |---|---|---|
-| Vị thành niên | Trò chuyện và khám ngoài trước, mẫu tự lấy, siêu âm bụng, mỏ vịt nhỏ nhất khi đổi xử trí [NGOÀI ABSTRACT] | Đau, rút đồng thuận, nghi xâm hại chuyển bảo vệ trẻ em |
-| Mang thai | Mỏ vịt vô khuẩn khi nghi vỡ ối, tránh ngón tay khi vỡ ối hoặc nhau tiền đạo chưa loại trừ, nghiêng trái khi tụt huyết áp [NGOÀI ABSTRACT] | Ra huyết nhiều, đau cấp, dấu hiệu thai suy |
-| Sau mãn kinh | Mỏ vịt nhỏ nhất, bôi trơn, mở chậm, siêu âm khi khám không đủ [NGOÀI ABSTRACT] | Đau, rách, ra huyết sau mãn kinh chưa đánh giá nội mạc |
-| Khuyết tật và béo phì | Bàn hạ thấp, boot đỡ chân, tư thế thay thế, mỏ vịt dài khi cần, ngưỡng siêu âm thấp [NGOÀI ABSTRACT] | Rối loạn thần kinh thực vật, chuyển tư thế không an toàn |
-| Tiền sử sang chấn | Xin phép từng bước, tín hiệu dừng, chọn chaperone và người hỗ trợ, tự lấy mẫu hoặc hoãn phần không khẩn [NGOÀI ABSTRACT] | Đông cứng, hoảng, rút đồng thuận |
-| Chưa quan hệ hoặc âm đạo hẹp | Khám ngoài, mẫu tự lấy, siêu âm bụng trước, mỏ vịt nhỏ nhất chỉ khi đổi xử trí [NGOÀI ABSTRACT] | Đau, chảy máu, rút đồng thuận |
-| Nam chuyển giới còn cổ tử cung | Tầm soát và khám theo cơ quan còn hiện diện, hỏi tên gọi và từ ngữ người bệnh muốn dùng [NGOÀI ABSTRACT] | Đau do teo niêm mạc, rút đồng thuận |
-| Đã cắt tử cung | Xác định còn cổ tử cung hay không và lý do mổ trước khi quyết định tầm soát mỏm cắt [NGOÀI ABSTRACT] | Tổn thương mỏm cắt, ra huyết chưa rõ nguồn |
-| Suy giảm miễn dịch | Ngưỡng nhìn kỹ tổn thương và lấy mẫu thấp hơn, không trì hoãn đánh giá loét hoặc khối [NGOÀI ABSTRACT] | Sốt, loét lan rộng, đau tăng |
+| Vị thành niên | Trò chuyện và khám ngoài trước, mẫu tự lấy, siêu âm bụng, mỏ vịt nhỏ nhất khi đổi xử trí | Đau, rút đồng thuận, nghi xâm hại chuyển bảo vệ trẻ em |
+| Mang thai | Mỏ vịt vô khuẩn khi nghi vỡ ối, tránh ngón tay khi vỡ ối hoặc nhau tiền đạo chưa loại trừ, nghiêng trái khi tụt huyết áp | Ra huyết nhiều, đau cấp, dấu hiệu thai suy |
+| Sau mãn kinh | Mỏ vịt nhỏ nhất, bôi trơn, mở chậm, siêu âm khi khám không đủ | Đau, rách, ra huyết sau mãn kinh chưa đánh giá nội mạc |
+| Khuyết tật và béo phì | Bàn hạ thấp, boot đỡ chân, tư thế thay thế, mỏ vịt dài khi cần, ngưỡng siêu âm thấp | Rối loạn thần kinh thực vật, chuyển tư thế không an toàn |
+| Tiền sử sang chấn | Xin phép từng bước, tín hiệu dừng, chọn chaperone và người hỗ trợ, tự lấy mẫu hoặc hoãn phần không khẩn | Đông cứng, hoảng, rút đồng thuận |
+| Chưa quan hệ hoặc âm đạo hẹp | Khám ngoài, mẫu tự lấy, siêu âm bụng trước, mỏ vịt nhỏ nhất chỉ khi đổi xử trí | Đau, chảy máu, rút đồng thuận |
+| Nam chuyển giới còn cổ tử cung | Tầm soát và khám theo cơ quan còn hiện diện, hỏi tên gọi và từ ngữ người bệnh muốn dùng | Đau do teo niêm mạc, rút đồng thuận |
+| Đã cắt tử cung | Xác định còn cổ tử cung hay không và lý do mổ trước khi quyết định tầm soát mỏm cắt | Tổn thương mỏm cắt, ra huyết chưa rõ nguồn |
+| Suy giảm miễn dịch | Ngưỡng nhìn kỹ tổn thương và lấy mẫu thấp hơn, không trì hoãn đánh giá loét hoặc khối | Sốt, loét lan rộng, đau tăng |
 
 #### Chưa quan hệ, chuyển giới, đã cắt tử cung và suy giảm miễn dịch
 
@@ -549,47 +624,47 @@ Giải thích, đồng thuận, quyền dừng
 
 ### 4.1. Khám chậu thường quy và khám có chỉ định
 
-&emsp;ACOG phân biệt khám chậu thường quy ở người không triệu chứng với khám khi có triệu chứng hoặc chỉ định (routine pelvic examination utility indications, PMID: 30247363) [ABSTRACT VERIFIED].
+&emsp;ACOG phân biệt khám chậu thường quy ở người không triệu chứng với khám khi có triệu chứng hoặc chỉ định (routine pelvic examination utility indications, PMID: 30247363).
 
 &emsp;Dạy thế nào: không khám máy móc mọi lần đến khám, nhưng không bỏ khám khi đau, ra huyết, khí hư hoặc khối là lý do đến khám.
 
-&emsp;Khám sức khỏe phụ nữ định kỳ tập trung vào tầm soát, tiêm chủng, tư vấn và nguy cơ theo tuổi (well woman visit screening counseling, PMID: 30247364) [NGOÀI ABSTRACT].
+&emsp;Khám sức khỏe phụ nữ định kỳ tập trung vào tầm soát, tiêm chủng, tư vấn và nguy cơ theo tuổi (well woman visit screening counseling, PMID: 30247364).
 
 &emsp;Dạy thế nào: lần khám định kỳ là cơ hội tầm soát, nhưng không biến mọi lần khám thành đặt mỏ vịt không chỉ định.
 
 ### 4.2. Đau chậu mạn và khối phần phụ
 
-&emsp;ACOG về đau chậu mạn nhấn mạnh đánh giá toàn diện và điều trị đa phương thức (chronic pelvic pain multidisciplinary, PMID: 32080051) [ABSTRACT VERIFIED].
+&emsp;ACOG về đau chậu mạn nhấn mạnh đánh giá toàn diện và điều trị đa phương thức (chronic pelvic pain multidisciplinary, PMID: 32080051).
 
 &emsp;Dạy thế nào: đau mạn không giải quyết bằng một lần siêu âm bình thường, cần kế hoạch theo cơ chế đau.
 
-&emsp;ACOG về khối phần phụ nhấn mạnh mục tiêu chính là loại trừ ác tính và chọn nơi điều trị phù hợp (adnexal masses evaluation malignancy referral, PMID: 27776072) [ABSTRACT VERIFIED].
+&emsp;ACOG về khối phần phụ nhấn mạnh mục tiêu chính là loại trừ ác tính và chọn nơi điều trị phù hợp (adnexal masses evaluation malignancy referral, PMID: 27776072).
 
 &emsp;Dạy thế nào: sờ thấy khối là điểm bắt đầu phân tầng OB-57, không phải chỉ định mổ ngay.
 
-&emsp;ACOG về xoắn ở thanh thiếu niên nhấn mạnh không tiêu chuẩn lâm sàng hoặc hình ảnh nào đủ chắc để xác nhận xoắn trước mổ và Doppler đơn độc không quyết định (adnexal torsion adolescents laparoscopy, PMID: 31348225) [ABSTRACT VERIFIED].
+&emsp;ACOG về xoắn ở thanh thiếu niên nhấn mạnh không tiêu chuẩn lâm sàng hoặc hình ảnh nào đủ chắc để xác nhận xoắn trước mổ và Doppler đơn độc không quyết định (adnexal torsion adolescents laparoscopy, PMID: 31348225).
 
 &emsp;Dạy thế nào: đau cấp nghi xoắn cần hội chẩn sớm, Doppler còn dòng chảy không loại trừ xoắn.
 
 ### 4.3. Khí hư, viêm âm đạo và bệnh lây truyền qua đường tình dục
 
-&emsp;ACOG về viêm âm đạo nhấn mạnh chẩn đoán dựa trên bệnh sử, khám, pH, soi tươi và xét nghiệm chọn lọc (vaginitis nonpregnant diagnosis, PMID: 31856123) [NGOÀI ABSTRACT].
+&emsp;ACOG về viêm âm đạo nhấn mạnh chẩn đoán dựa trên bệnh sử, khám, pH, soi tươi và xét nghiệm chọn lọc (vaginitis nonpregnant diagnosis, PMID: 31856123).
 
 &emsp;Dạy thế nào: không kê thuốc chỉ theo màu khí hư khi có thể khám và lấy mẫu.
 
-&emsp;CDC về bệnh lây truyền qua đường tình dục là chuẩn điều trị và điều trị bạn tình cho chlamydia, lậu và trichomonas (sexually transmitted infections treatment guidelines, PMID: 34292926) [NGOÀI ABSTRACT].
+&emsp;CDC về bệnh lây truyền qua đường tình dục là chuẩn điều trị và điều trị bạn tình cho chlamydia, lậu và trichomonas (sexually transmitted infections treatment guidelines, PMID: 34292926).
 
 &emsp;Dạy thế nào: chẩn đoán khí hư phải kèm hỏi bạn tình, tầm soát đồng nhiễm và hẹn xét nghiệm lại.
 
-&emsp;Chi tiết phác đồ nằm ở OB-58, bài này chỉ chốt đường lấy mẫu và chuyển tiếp.
+&emsp;Liều vận hành tại phòng khám nằm ở mục 5.5 của bài này, chi tiết bệnh viêm âm đạo, viêm cổ tử cung và bệnh lây truyền qua đường tình dục nằm ở OB-58.
 
 ### 4.4. Ra huyết và tầm soát cổ tử cung
 
-&emsp;ACOG về ra huyết dùng phân loại PALM-COEIN để không bỏ sót nguyên nhân cấu trúc và không cấu trúc (abnormal uterine bleeding diagnosis, PMID: 22914421) [NGOÀI ABSTRACT].
+&emsp;ACOG về ra huyết dùng phân loại PALM-COEIN để không bỏ sót nguyên nhân cấu trúc và không cấu trúc (abnormal uterine bleeding diagnosis, PMID: 22914421).
 
 &emsp;Dạy thế nào: ghi mẫu ra huyết và nhóm nguyên nhân nghi ngờ trong hồ sơ, không ghi chung chung rối loạn kinh.
 
-&emsp;ACOG về tầm soát cổ tử cung phân biệt tầm soát dự phòng với chẩn đoán tổn thương có triệu chứng (cervical cancer screening prevention, PMID: 27661651) [NGOÀI ABSTRACT].
+&emsp;ACOG về tầm soát cổ tử cung phân biệt tầm soát dự phòng với chẩn đoán tổn thương có triệu chứng (cervical cancer screening prevention, PMID: 27661651).
 
 &emsp;Dạy thế nào: tổn thương nhìn thấy hoặc ra huyết sau quan hệ không chờ kỳ tầm soát tiếp theo.
 
@@ -615,7 +690,7 @@ Giải thích, đồng thuận, quyền dừng
 
 &emsp;Đau cấp dữ dội đi đường cấp cứu: test thai, dấu hiệu sinh tồn, khám bụng, siêu âm, hội chẩn và giảm đau.
 
-&emsp;Đau kèm sốt và khí hư đi đường viêm vùng chậu: lấy mẫu, điều trị kháng sinh theo OB-46 và OB-58, đánh giá áp xe.
+&emsp;Đau kèm sốt và khí hư đi đường viêm vùng chậu: lấy mẫu, điều trị kháng sinh theo liều vận hành ở mục 5.5, đánh giá áp xe và nhập viện khi có tiêu chí, chi tiết bệnh và áp xe phần phụ ở OB-46.
 
 &emsp;Đau theo chu kỳ và đau khi quan hệ sâu đi đường lạc nội mạc và adenomyosis: siêu âm, điều trị nội tiết hoặc giảm đau, chuyển chuyên khoa khi cần.
 
@@ -627,9 +702,9 @@ Giải thích, đồng thuận, quyền dừng
 
 ### 5.3. Đường đi cho khí hư
 
-&emsp;Khí hư không đau, không sốt đi đường viêm âm đạo: khám mỏ vịt, pH, soi tươi hoặc xét nghiệm phân tử, điều trị theo OB-58.
+&emsp;Khí hư không đau, không sốt đi đường viêm âm đạo: khám mỏ vịt, pH, soi tươi hoặc xét nghiệm phân tử, điều trị theo liều vận hành ở mục 5.5 và chi tiết bệnh ở OB-58.
 
-&emsp;Khí hư kèm dịch nhầy mủ cổ tử cung đi đường viêm cổ tử cung: NAAT, điều trị bạn tình và tầm soát đồng nhiễm.
+&emsp;Khí hư kèm dịch nhầy mủ cổ tử cung hoặc cổ tử cung dễ chảy máu đi đường viêm cổ tử cung: lấy NAAT, chỉ điều trị kinh nghiệm khi có ít nhất 1 trong 3 điều kiện nguy cơ tăng, không bảo đảm theo dõi được hoặc không làm được NAAT như mục 5.5, kèm xử trí bạn tình theo tác nhân đã xác định hoặc đang nghi ngờ, kiêng quan hệ, xét nghiệm lại và tầm soát đồng nhiễm.
 
 &emsp;Khí hư kèm đau chậu và sốt đi đường viêm vùng chậu, không điều trị như viêm âm đạo đơn thuần.
 
@@ -645,7 +720,7 @@ Giải thích, đồng thuận, quyền dừng
 
 &emsp;Ra huyết sau quan hệ cần nhìn cổ tử cung, lấy mẫu nhiễm trùng và tầm soát, chuyển soi cổ tử cung khi tổn thương nghi ngờ.
 
-&emsp;Ra huyết theo kỳ nhiều cần siêu âm, xét nghiệm máu và phân loại PALM-COEIN trước chọn nội tiết, thuốc cầm máu hoặc thủ thuật [NGOÀI ABSTRACT].
+&emsp;Ra huyết theo kỳ nhiều cần siêu âm, xét nghiệm máu và phân loại PALM-COEIN trước chọn nội tiết, thuốc cầm máu hoặc thủ thuật.
 
 &emsp;Ra huyết sau mãn kinh luôn cần đánh giá nội mạc và cổ tử cung, không trấn an chỉ bằng khám hai tay bình thường.
 
@@ -655,37 +730,93 @@ Giải thích, đồng thuận, quyền dừng
 
 #### Phác đồ 1: Đau chậu cấp, test thai âm tính, nghi vỡ nang
 
-&emsp;Nguồn và nhãn của phác đồ này là nguyên tắc loại trừ ác tính và chọn nơi điều trị của ACOG khối phần phụ cùng nguyên tắc không tiêu chuẩn nào xác nhận chắc xoắn trước mổ của ACOG xoắn, cả hai ở mục tài liệu 8 và 9 với nhãn ABSTRACT VERIFIED, còn liều giảm đau không chốt trong bài khám và theo cơ sở.
+&emsp;Chống chỉ định giảm đau phải rà trước liều ở mục 8, gồm quá mẫn paracetamol hoặc suy gan nặng với paracetamol, và quá mẫn ibuprofen, hen hoặc mày đay sau aspirin hay thuốc kháng viêm không steroid, quanh phẫu thuật bắc cầu mạch vành với ibuprofen.
 
 **Kế hoạch:**
-1. Dấu hiệu sinh tồn, khám bụng và khám phụ khoa có đồng thuận.
-2. Test thai, công thức máu khi đau nhiều hoặc nghi mất máu.
-3. Siêu âm chậu đánh giá nang, dịch tự do và phần phụ.
-4. Giảm đau theo mức đau và chống chỉ định tại cơ sở.
-5. Hội chẩn sản phụ khoa khi đau dữ dội, bụng cứng, huyết động bất ổn hoặc nghi xoắn.
+1. Dấu hiệu sinh tồn, test thai, khám bụng và khám phụ khoa có đồng thuận và người chứng kiến.
+2. Công thức máu khi đau nhiều hoặc nghi mất máu, siêu âm chậu đánh giá nang, dịch tự do và phần phụ.
+3. Paracetamol 500 đến 1000 mg uống mỗi 6 giờ khi cần, tổng mọi nguồn tối đa 4000 mg trong 24 giờ ở người lớn không suy gan, hoặc ibuprofen 400 mg uống mỗi 6 đến 8 giờ khi cần nếu không chống chỉ định, tự dùng tối đa 1200 mg trong 24 giờ tức 3 liều 400 mg, hơn trần phải kê đơn và theo dõi tại cơ sở.
+4. Hội chẩn sản phụ khoa ngay khi đau dữ dội, bụng cứng, huyết động bất ổn, nghi xoắn hoặc siêu âm có dịch máu nhiều.
+5. Đánh giá lại trong ngày nếu đau chưa giảm rõ, sớm hơn khi kết quả siêu âm bất thường.
 
 **Giải thích kế hoạch:**
 - **Tại sao test thai trước:** Thai ngoài tử cung đổi nơi điều trị và tốc độ hội chẩn.
-- **Tại sao siêu âm:** Khám hai tay không phân biệt chắc vỡ nang, xoắn và khối phần phụ.
+- **Tại sao siêu âm:** Khám hai tay không phân biệt chắc vỡ nang, xoắn và khối phần phụ, Doppler còn dòng chảy không loại trừ xoắn.
 - **Dặn người bệnh:** Quay lại ngay khi đau tăng, ngất, sốt, nôn nhiều hoặc ra huyết nhiều.
-- **Mốc đánh giá lại:** Trong ngày nếu đau chưa giảm rõ, sớm hơn khi kết quả siêu âm bất thường.
+- **Lối ra khi cấm giảm đau:** Cấm ibuprofen thì dùng paracetamol nếu gan cho phép, cấm cả hai thì hội chẩn chuyên khoa chọn giảm đau tại cơ sở và xử trí nguyên nhân, không cho về chỉ vì đã hết thuốc giảm đau đường uống.
 
-#### Phác đồ 2: Khí hư kèm đau chậu nhẹ và sốt
+#### Phác đồ 2: Khí hư kèm đau chậu và sốt — viêm vùng chậu ngoại trú
 
-&emsp;Nguồn và nhãn của phác đồ này là CDC bệnh lây truyền qua đường tình dục ở mục tài liệu 6 với nhãn NGOÀI ABSTRACT cho chi tiết phác đồ, bài khám này không ghi liều kháng sinh và liều cụ thể nằm ở OB-46, OB-58 cùng phác đồ cơ sở.
+&emsp;CDC năm 2021 điều trị kinh nghiệm viêm vùng chậu khi người bệnh nguy cơ nhiễm trùng lây qua đường tình dục có đau chậu hoặc đau bụng dưới, không nguyên nhân khác rõ hơn, hoặc có ít nhất 1 trong 3 dấu hiệu đau cử động cổ tử cung, đau tử cung, đau phần phụ (PMID: 34292926).
 
-**Kế hoạch:**
-1. Khám mỏ vịt và hai tay, ghi đau cử động cổ tử cung và đau phần phụ.
-2. Test thai và NAAT chlamydia, lậu trước kháng sinh khi có thể.
-3. Xét nghiệm HIV và giang mai theo nguy cơ và quy định cơ sở.
-4. Điều trị viêm vùng chậu theo phác đồ OB-46 và CDC tại cơ sở [NGOÀI ABSTRACT].
-5. Tư vấn bạn tình, kiêng quan hệ đến khi điều trị đủ và hẹn đánh giá lại sớm.
+&emsp;Tiêu chuẩn bổ sung của CDC làm tăng độ đặc hiệu nhưng không bắt buộc để điều trị khi đã đủ tiêu chuẩn tối thiểu gồm sốt miệng trên 38,3 độ C, dịch cổ tử cung nhầy mủ bất thường hoặc cổ tử cung dễ chảy máu, nhiều bạch cầu trên soi tươi nước muối dịch âm đạo, tốc độ máu lắng hoặc CRP tăng, và xét nghiệm ghi nhận lậu hoặc chlamydia ở cổ tử cung.
+
+&emsp;Sốt đúng 38,3 độ C chưa qua ngưỡng trên 38,3 của tiêu chuẩn bổ sung, và sốt trên 38,3 nhưng chưa trên 38,5 vẫn là tiêu chuẩn bổ sung chứ chưa tự nó là ngưỡng nhập viện.
+
+&emsp;Nhập viện thay ngoại trú khi không loại trừ cấp cứu ngoại khoa, có áp xe phần phụ, đang mang thai, bệnh nặng, nôn, sốt trên 38,5 độ C, không uống hoặc không tuân thủ được thuốc uống, hoặc không đáp ứng thuốc uống.
+
+&emsp;Sốt đúng 38,5 độ C chưa qua ngưỡng trên 38,5 của CDC, nhưng quyết định nhập viện vẫn theo toàn cảnh bệnh nặng, nôn, áp xe và khả năng uống thuốc.
+
+&emsp;Chống chỉ định phải rà trước liều ở mục 8, gồm quá mẫn cephalosporin với ceftriaxone, quá mẫn tetracycline và thai kỳ với doxycycline, quá mẫn nitroimidazole, hội chứng Cockayne và disulfiram trong 2 tuần với metronidazole.
+
+**Kế hoạch theo khung CDC năm 2021:**
+1. Test thai, khám mỏ vịt và hai tay, NAAT chlamydia và lậu trước kháng sinh khi không làm chậm điều trị, xét nghiệm HIV và giang mai.
+2. Ceftriaxone 500 mg tiêm bắp 1 liều duy nhất, người nặng từ 150 kg trở lên dùng 1 g, đúng 150 kg thuộc nhánh 1 g.
+3. Doxycycline 100 mg uống 2 lần mỗi ngày trong 14 ngày.
+4. Metronidazole 500 mg uống 2 lần mỗi ngày trong 14 ngày, kiêng rượu và sản phẩm chứa propylene glycol trong lúc dùng và ít nhất 3 ngày sau liều cuối theo nhãn thuốc.
+
+**Theo dõi và bạn tình:**
+5. Bạn tình trong 60 ngày trước khởi phát được khám, xét nghiệm và điều trị dự phòng chlamydia và lậu, kiêng quan hệ tới khi đủ liệu trình, hết triệu chứng và bạn tình đã điều trị.
+6. Đánh giá lại trong vòng 72 giờ, không cải thiện rõ thì nhập viện, rà lại phác đồ và chẩn đoán, cân nhắc nội soi chẩn đoán khi cần.
+7. Chlamydia hoặc lậu dương tính thì xét nghiệm lại sau 3 tháng, vòng tránh thai trong tử cung để lại và rà sau 48 đến 72 giờ, không cải thiện rõ thì cân nhắc tháo sau khi bàn nguy cơ thai.
+
+**Nhánh nội trú theo CDC năm 2021 khi đã nhập viện:**
+
+&emsp;Sau khi rà chống chỉ định ở mục 8, ceftriaxone 1 g truyền tĩnh mạch mỗi 24 giờ, cộng doxycycline 100 mg mỗi 12 giờ ưu tiên uống khi uống được vì truyền tĩnh mạch gây đau, chỉ truyền tĩnh mạch khi không uống được, cộng metronidazole 500 mg uống hoặc truyền tĩnh mạch mỗi 12 giờ, trong đó metronidazole uống hấp thu tốt và có thể thay truyền tĩnh mạch ở người không bệnh nặng, không áp xe phần phụ khi uống được.
+
+&emsp;Khi cải thiện lâm sàng, thường bắt đầu chuyển sang thuốc uống trong vòng 24 đến 48 giờ kể từ khi cải thiện để đủ tổng 14 ngày bằng doxycycline 100 mg uống 2 lần mỗi ngày cộng metronidazole 500 mg uống 2 lần mỗi ngày, áp xe phần phụ cần quan sát nội trú trên 24 giờ, giữ phủ kỵ khí khi chuyển uống và hội chẩn dẫn lưu hoặc đổi phác đồ khi không đáp ứng.
+
+&emsp;Mang thai, cấm cephalosporin, cấm doxycycline hoặc cấm metronidazole ở nhánh nội trú đều hội chẩn chuyên khoa chọn phác đồ cá thể ngay, không tự bỏ một thành phần rồi giữ nguyên các thuốc còn lại.
+
+&emsp;BASHH bản cập nhật tạm thời năm 2019 dùng ceftriaxone 1 g tiêm bắp 1 liều, doxycycline 100 mg uống 2 lần mỗi ngày và metronidazole 400 mg uống 2 lần mỗi ngày trong 14 ngày.
+
+&emsp;Bài này chọn khung CDC làm khung vận hành và ghi khung BASHH bên cạnh, không trộn ceftriaxone của khung này với metronidazole của khung kia trong cùng một đơn.
 
 **Giải thích kế hoạch:**
-- **Tại sao lấy mẫu trước:** Mẫu giúp xác định tác nhân, điều trị bạn tình và xét nghiệm lại.
+- **Tại sao lấy mẫu trước:** Mẫu giúp xác định tác nhân, điều trị bạn tình và xét nghiệm lại, nhưng không chờ kết quả mới điều trị khi đã đủ tiêu chuẩn kinh nghiệm.
 - **Tại sao không chỉ thuốc đặt âm đạo:** Đau chậu và sốt gợi ý nhiễm trùng lan lên đường sinh dục trên.
-- **Dặn người bệnh:** Quay lại ngay khi sốt cao, đau tăng, nôn hoặc không uống được thuốc.
-- **Mốc đánh giá lại:** Sớm trong vài ngày đầu điều trị theo hướng dẫn cơ sở, không hẹn xa.
+- **Dặn người bệnh:** Quay lại ngay khi sốt cao, đau tăng, nôn hoặc không uống được thuốc, và đến hẹn đánh giá lại trong 72 giờ kể cả khi đã đỡ.
+- **Lối ra khi cấm thuốc:** Dị ứng cephalosporin nặng, cấm doxycycline vì thai kỳ hoặc cấm metronidazole thì nhập viện hoặc hội chẩn chuyên khoa ngay trong ngày, không tự thay bằng thuốc đặt hoặc kháng sinh uống đơn độc tại phòng khám.
+
+#### Phác đồ 3: Khí hư không đau chậu — viêm âm đạo do vi khuẩn và viêm cổ tử cung
+
+&emsp;Viêm âm đạo do vi khuẩn đủ ít nhất 3 trong 4 tiêu chuẩn Amsel ở mục 3.6 và không đau chậu, không sốt thì điều trị metronidazole 500 mg uống 2 lần mỗi ngày trong 7 ngày theo CDC năm 2021 (PMID: 34292926).
+
+&emsp;Tách lý do không dùng metronidazole uống trước khi chọn thuốc đặt, vì gel vẫn là metronidazole.
+
+&emsp;Chỉ không dung nạp đường uống, đồng thời không quá mẫn nitroimidazole, không hội chứng Cockayne và không dùng disulfiram trong 2 tuần, mới cân nhắc metronidazole gel 0,75%, 1 applicator đầy 5 g đặt âm đạo 1 lần mỗi ngày trong 5 ngày, hoặc clindamycin cream 2% 5 g đặt âm đạo lúc đi ngủ trong 7 ngày theo CDC, sau khi rà dị ứng và thai kỳ, và dùng gel vẫn phải kiêng rượu cùng sản phẩm chứa propylene glycol trong lúc đặt và ít nhất 3 ngày sau liều cuối theo nhãn gel 0,75%.
+
+&emsp;Không kiêng được rượu hoặc propylene glycol thì không chọn metronidazole gel làm lối ra, chọn clindamycin cream 2% 5 g đặt âm đạo lúc đi ngủ trong 7 ngày sau khi rà quá mẫn clindamycin và thai kỳ, hoặc hội chẩn khi clindamycin cũng bị cấm.
+
+&emsp;Quá mẫn metronidazole hoặc nitroimidazole khác, hội chứng Cockayne hoặc đã dùng disulfiram trong 2 tuần thì cấm mọi dạng metronidazole kể cả gel đặt âm đạo, chọn clindamycin cream 2% 5 g đặt âm đạo lúc đi ngủ trong 7 ngày sau khi rà quá mẫn clindamycin, hoặc hội chẩn khi cả clindamycin cũng bị cấm.
+
+&emsp;Clindamycin cream gốc dầu có thể làm yếu bao cao su latex và màng ngăn tránh thai trong 5 ngày sau khi dùng, nên dặn kiêng quan hệ trong lúc đặt thuốc và không dựa vào bao cao su latex hoặc màng ngăn trong 5 ngày sau liều cuối, chọn biện pháp tránh thai khác theo tư vấn tại cơ sở.
+
+&emsp;Viêm cổ tử cung có dịch nhầy mủ hoặc cổ tử cung dễ chảy máu, chưa đau chậu, thì lấy NAAT chlamydia và lậu trước kháng sinh khi không làm chậm điều trị, kèm đánh giá đồng nhiễm viêm âm đạo do vi khuẩn và trichomonas, tầm soát HIV và giang mai, và soi tươi âm tính ở người có triệu chứng vẫn cần xét nghiệm trichomonas thêm bằng NAAT, cấy hoặc xét nghiệm được phê duyệt vì độ nhạy soi tươi khoảng 50% theo CDC.
+
+&emsp;Điều trị kinh nghiệm chlamydia ngay bằng doxycycline 100 mg uống 2 lần mỗi ngày trong 7 ngày theo CDC khi có ít nhất 1 trong 3 điều kiện độc lập: nguy cơ tăng, tức dưới 25 tuổi, bạn tình mới, bạn tình không chung thủy một bạn tình hoặc bạn tình có bệnh lây truyền qua đường tình dục; hoặc không bảo đảm theo dõi được; hoặc không làm được NAAT.
+
+&emsp;Chỉ hoãn kháng sinh chờ kết quả NAAT khi cả 3 điều kiện trên đều không có, tức nguy cơ thấp, làm được NAAT và bảo đảm theo dõi được, hẹn rõ ngày trả kết quả, người chịu trách nhiệm gọi lại, dặn kiêng quan hệ và quay lại sớm khi đau chậu, sốt hoặc khí hư tăng, kết quả dương tính thì điều trị theo tác nhân và xử trí bạn tình như dưới đây.
+
+&emsp;Chỉ cân nhắc thêm ceftriaxone 500 mg tiêm bắp 1 liều, từ 150 kg trở lên 1 g, khi có nguy cơ lậu hoặc sống trong cộng đồng lưu hành lậu cao theo CDC, không thêm ceftriaxone cho mọi ca chỉ vì chưa có kết quả NAAT, và khi đã cho ceftriaxone mà chưa loại trừ chlamydia thì phủ chlamydia theo nhánh trên hoặc theo kết quả NAAT.
+
+&emsp;Bạn tình trong 60 ngày trước khởi phát triệu chứng hoặc chẩn đoán được giới thiệu khám và xét nghiệm, điều trị dự phòng theo tác nhân đã xác định, hoặc đang nghi ngờ/đã điều trị kinh nghiệm ở người bệnh: chlamydia, lậu hoặc trichomonas đã xác định thì dự phòng đúng tác nhân đó, không tự dự phòng cả chlamydia và lậu khi chưa xác định hoặc chưa nghi ngờ cả hai.
+
+&emsp;Kiêng quan hệ tới 7 ngày sau liều duy nhất hoặc tới khi đủ liệu trình 7 ngày, hết triệu chứng và bạn tình thuộc nhánh điều trị đã điều trị xong, chlamydia, lậu hoặc trichomonas dương tính thì xét nghiệm lại sau 3 tháng để tìm tái nhiễm.
+
+&emsp;Mang thai và chlamydia hoặc đủ điều kiện điều trị kinh nghiệm chlamydia thì không dùng doxycycline, dùng azithromycin 1 g uống 1 liều duy nhất theo CDC sau khi rà quá mẫn macrolide và bệnh gan, ceftriaxone chỉ thêm khi có nguy cơ lậu như trên, bạn tình và kiêng quan hệ như trên, chlamydia đã chẩn đoán xác định thì xét nghiệm kiểm chứng khỏi bệnh khoảng 4 tuần sau điều trị và xét nghiệm lại sau 3 tháng, điều trị kinh nghiệm rồi NAAT âm tính thì không cần kiểm chứng khỏi bệnh chỉ vì đã điều trị kinh nghiệm.
+
+&emsp;Khí hư kèm đau chậu hoặc sốt không ở phác đồ này mà chuyển sang phác đồ 2 viêm vùng chậu, kể cả khi pH trên 4,5 và đủ tiêu chuẩn Amsel.
 
 ### 5.6. Nhánh giao tiếp và năng lực quyết định [CỐT LÕI]
 
@@ -735,6 +866,7 @@ Kế hoạch A: ngoại trú có hẹn đánh giá lại và kết quả xét ng
 Kế hoạch B: nhập viện hoặc chuyển tuyến khi đau tăng, sốt, ra huyết nhiều hoặc kết quả bất thường
 Nhánh cấp cứu: bụng cứng, ngất, huyết động bất ổn hoặc test thai dương tính kèm đau
 → hồi sức, siêu âm, hội chẩn ngay
+Biên số: ra huyết đúng 8 ngày là trong giới hạn FIGO, đau đúng 6 tháng chưa qua ngưỡng đau mạn ACOG, pH đúng 4,5 không đạt tiêu chuẩn Amsel, sốt đúng 38,3 độ C chưa qua ngưỡng tiêu chuẩn bổ sung PID, sốt đúng 38,5 độ C đã qua tiêu chuẩn bổ sung nhưng chưa qua ngưỡng nhập viện CDC, nặng đúng 150 kg dùng ceftriaxone 1 g, tế bào clue đúng 20% chưa qua ngưỡng trên 20% của Amsel
 ```
 
 &emsp;Lưu đồ dừng ở quyết định, không dừng ở tên bệnh.
@@ -771,31 +903,81 @@ Nhánh cấp cứu: bụng cứng, ngất, huyết động bất ổn hoặc tes
 
 ---
 
-## 8. NHÓM THUỐC, ĐIỀU KIỆN DÙNG VÀ ĐIỂM DỪNG — KHÔNG CHỐT LIỀU
+## 8. THUỐC — CHỐNG CHỈ ĐỊNH TRƯỚC LIỀU, TƯƠNG TÁC VÀ LỐI RA
 
-&emsp;Bài này là bài khám và phân tầng, liều thuốc chi tiết nằm ở bài bệnh tương ứng để tránh kê đơn ngoài bối cảnh.
+&emsp;Thứ tự kê đơn trong bài này là chống chỉ định và tương tác trước, liều sau, và mọi liều dưới đây đã dạy kèm điều kiện ở mục 5.5.
 
-&emsp;Giảm đau, kháng sinh, nội tiết và thuốc cầm máu chỉ dùng khi đã chốt đường đi và chống chỉ định.
+### 8.1. Ceftriaxone
 
-&emsp;Không dùng thuốc đặt âm đạo thay điều trị viêm vùng chậu.
+&emsp;Chống chỉ định nhãn: quá mẫn với ceftriaxone, tá dược hoặc bất kỳ cephalosporin nào, sơ sinh non tới 41 tuần tuổi sau kinh, sơ sinh tăng bilirubin máu, và sơ sinh từ 28 ngày tuổi trở xuống cần dịch truyền chứa calci.
 
-&emsp;Không dùng nội tiết che ra huyết khi chưa loại trừ thai và tổn thương cổ tử cung.
+&emsp;Tiền sử phản ứng quá mẫn với penicillin hoặc beta-lactam khác làm tăng nguy cơ quá mẫn ceftriaxone, hỏi rõ phản ứng là nổi ban nhẹ hay sốc phản vệ, phù mạch, khó thở trước khi tiêm.
 
-&emsp;Không dùng kháng sinh dự phòng sau khám phụ khoa thường quy.
+&emsp;Tương tác cần nhớ tại phòng khám là dịch chứa calci truyền tĩnh mạch ở sơ sinh gây kết tủa, và thuốc chống đông làm tăng nguy cơ chảy máu cần theo dõi khi dùng kháng sinh phổ rộng.
+
+&emsp;Liều vận hành: viêm vùng chậu ngoại trú và lậu 500 mg tiêm bắp 1 liều, từ 150 kg trở lên 1 g, viêm vùng chậu nội trú 1 g truyền tĩnh mạch mỗi 24 giờ theo CDC năm 2021, khung BASHH năm 2019 là 1 g tiêm bắp cho mọi cân nặng ở viêm vùng chậu ngoại trú (PMID: 34292926).
+
+&emsp;Lối ra khi cấm ceftriaxone: hội chẩn chuyên khoa hoặc nhập viện ngay trong ngày, CDC chỉ cân nhắc quinolone khi dị ứng cephalosporin, nguy cơ lậu thấp, cộng đồng ít kháng quinolone và theo dõi được, kèm xét nghiệm lậu trước điều trị.
+
+### 8.2. Doxycycline
+
+&emsp;Chống chỉ định nhãn: quá mẫn với bất kỳ tetracycline nào.
+
+&emsp;Tránh dùng trong thai kỳ vì nguy cơ đổi màu răng thai nhi ở nửa sau thai kỳ, tránh ở trẻ dưới 8 tuổi trừ nhiễm trùng nặng đe dọa tính mạng theo chuyên khoa, và CDC ghi doxycycline tương thích với cho con bú (PMID: 34292926).
+
+&emsp;Tương tác đích danh: antacid chứa calci, magnesi hoặc nhôm, sắt, kẽm, bismuth subsalicylate làm giảm hấp thu, warfarin tăng tác dụng chống đông, isotretinoin tăng nguy cơ tăng áp lực nội sọ.
+
+&emsp;Dặn uống với nhiều nước, không nằm ngay sau uống để giảm viêm loét thực quản, tránh nắng gắt vì nhạy cảm ánh sáng.
+
+&emsp;Liều vận hành: viêm vùng chậu ngoại trú 100 mg uống 2 lần mỗi ngày trong 14 ngày, viêm vùng chậu nội trú 100 mg mỗi 12 giờ ưu tiên uống khi uống được vì truyền tĩnh mạch gây đau, chỉ truyền tĩnh mạch khi không uống được, chuyển uống trong vòng 24 đến 48 giờ kể từ khi cải thiện để đủ tổng 14 ngày, chlamydia và viêm cổ tử cung đủ điều kiện điều trị kinh nghiệm 100 mg uống 2 lần mỗi ngày trong 7 ngày theo CDC năm 2021.
+
+&emsp;Lối ra khi cấm doxycycline: mang thai và chlamydia dùng azithromycin 1 g uống 1 liều, viêm vùng chậu kèm thai kỳ hoặc dị ứng tetracycline thì nhập viện hội chẩn, không tự rút ngắn liệu trình 14 ngày thành 7 ngày.
+
+### 8.3. Metronidazole
+
+&emsp;Chống chỉ định nhãn: quá mẫn với metronidazole hoặc nitroimidazole khác, hội chứng Cockayne, đã dùng disulfiram trong 2 tuần, rượu và sản phẩm chứa propylene glycol trong lúc dùng cùng ít nhất 3 ngày sau liều cuối, và nhãn cấm dùng cho trichomonas trong 3 tháng đầu thai kỳ trong khi CDC vẫn điều trị trichomonas ở thai kỳ nên ca này hội chẩn, ghi lệch nhãn và hướng dẫn, không tự trì hoãn điều trị.
+
+&emsp;CDC năm 2021 ghi bằng chứng phản ứng giống disulfiram giữa rượu và metronidazole chưa thuyết phục, còn nhãn thuốc vẫn cấm rượu, bài này dạy kiêng rượu theo nhãn vì an toàn và tuân thủ (PMID: 34292926).
+
+&emsp;Tương tác đích danh: warfarin và chống đông coumarin tăng INR, disulfiram gây phản ứng tâm thần, rượu gây đau quặn bụng, buồn nôn, nôn, đau đầu và đỏ bừng mặt theo nhãn.
+
+&emsp;Suy gan nặng cần hội chẩn giảm liều hoặc đổi thuốc, bệnh thần kinh ngoại biên và co giật là dấu hiệu dừng thuốc và đánh giá ngay.
+
+&emsp;Liều vận hành: viêm vùng chậu ngoại trú 500 mg uống 2 lần mỗi ngày trong 14 ngày theo CDC, viêm vùng chậu nội trú 500 mg uống hoặc truyền tĩnh mạch mỗi 12 giờ, uống hấp thu tốt và có thể thay truyền tĩnh mạch ở người không bệnh nặng, không áp xe phần phụ khi uống được, chuyển uống trong vòng 24 đến 48 giờ kể từ khi cải thiện để đủ tổng 14 ngày, 400 mg uống 2 lần mỗi ngày trong 14 ngày theo BASHH ngoại trú, viêm âm đạo do vi khuẩn 500 mg uống 2 lần mỗi ngày trong 7 ngày theo CDC.
+
+&emsp;Lối ra khi cấm metronidazole: quá mẫn nitroimidazole, hội chứng Cockayne hoặc disulfiram trong 2 tuần thì cấm mọi dạng metronidazole kể cả gel, viêm âm đạo do vi khuẩn chọn clindamycin cream ở phác đồ 3 và dặn gốc dầu làm yếu bao cao su latex cùng màng ngăn trong 5 ngày sau dùng.
+
+&emsp;Chỉ không dung nạp uống mới cân nhắc gel và gel vẫn phải kiêng rượu cùng sản phẩm chứa propylene glycol trong lúc đặt và ít nhất 3 ngày sau liều cuối theo nhãn gel 0,75%, không kiêng được rượu hoặc propylene glycol thì chọn clindamycin cream chứ không chọn gel, viêm vùng chậu thì nhập viện hội chẩn vì cần phủ kỵ khí, không bỏ hẳn thành phần kỵ khí rồi cho về.
+
+### 8.4. Paracetamol và ibuprofen
+
+&emsp;Chống chỉ định paracetamol: quá mẫn paracetamol, suy gan nặng hoặc bệnh gan hoạt động nặng, và không dùng chồng nhiều sản phẩm cùng chứa paracetamol.
+
+&emsp;Tương tác đích danh paracetamol: rượu và bệnh gan tăng độc tính gan, warfarin dùng kéo dài liều cao có thể tăng INR.
+
+&emsp;Liều paracetamol người lớn: 500 đến 1000 mg uống mỗi 6 giờ khi cần, tổng mọi nguồn tối đa 4000 mg trong 24 giờ, người nhẹ cân, suy dinh dưỡng, bệnh gan hoặc uống rượu nhiều cần hội chẩn trần thấp hơn.
+
+&emsp;Chống chỉ định ibuprofen: quá mẫn ibuprofen, hen, mày đay hoặc phản ứng dị ứng sau aspirin hoặc thuốc kháng viêm không steroid khác, và quanh phẫu thuật bắc cầu mạch vành.
+
+&emsp;Nhãn ibuprofen: từ khoảng 20 tuần tới dưới 30 tuần thai, nếu buộc dùng thì liều thấp nhất trong thời gian ngắn nhất vì nguy cơ thiểu ối do rối loạn thận thai, cân nhắc siêu âm theo dõi nước ối nếu dùng trên 48 giờ và dừng thuốc nếu thiểu ối, tránh từ khoảng 30 tuần vì đóng sớm ống động mạch, thận trọng suy thận, suy gan, tăng huyết áp, suy tim, loét dạ dày và người cao tuổi.
+
+&emsp;Tương tác đích danh ibuprofen: aspirin liều thấp giảm tác dụng chống kết tập tiểu cầu và tăng chảy máu tiêu hóa, chống đông, thuốc kháng kết tập, corticosteroid và thuốc ức chế tái hấp thu serotonin chọn lọc tăng chảy máu, thuốc ức chế men chuyển, thuốc chẹn thụ thể angiotensin và lợi tiểu tăng nguy cơ suy thận và tăng huyết áp.
+
+&emsp;Liều ibuprofen người lớn: 400 mg uống mỗi 6 đến 8 giờ khi cần, tổng tự dùng tối đa 1200 mg trong 24 giờ tức tối đa 3 liều 400 mg, cần hơn trần tự dùng phải có chỉ định kê đơn và theo dõi tại cơ sở, liều thấp nhất trong thời gian ngắn nhất, uống sau ăn và dừng khi đau đã kiểm soát.
+
+&emsp;Lối ra khi cấm cả paracetamol và ibuprofen: hội chẩn chuyên khoa chọn giảm đau tại cơ sở, xử trí nguyên nhân đau và đánh giá lại trong ngày, không dùng kháng sinh hoặc nội tiết thay giảm đau.
+
+&emsp;Không dùng thuốc đặt âm đạo thay điều trị viêm vùng chậu, không dùng nội tiết che ra huyết khi chưa loại trừ thai và tổn thương cổ tử cung, không dùng kháng sinh dự phòng sau khám phụ khoa thường quy.
 
 &emsp;Chất bôi trơn gốc nước dùng lượng nhỏ để giảm đau, tránh làm sai lệch mẫu theo quy trình xét nghiệm cơ sở.
 
-&emsp;Bảng dưới đây không phải bảng liều, mỗi hàng chỉ chốt nhóm thuốc, điều kiện dùng và điểm dừng, liều cụ thể phải lấy từ bài bệnh tương ứng và phác đồ cơ sở.
-
-
-| Nhóm thuốc | Dùng khi nào | Điểm dừng |
+| Thuốc | Liều vận hành | Điểm dừng |
 |---|---|---|
-| Giảm đau | Đau chậu sau phân tầng | Đau tăng hoặc bụng cứng [NGOÀI ABSTRACT] |
-| Kháng sinh | Nghi viêm cổ tử cung hoặc PID | Sốt, đau tăng, nôn [NGOÀI ABSTRACT] |
-| Nội tiết | Ra huyết đã loại trừ thai | Ra huyết nhiều hoặc thiếu máu [NGOÀI ABSTRACT] |
-| Thuốc cầm máu | Ra huyết nhiều theo cơ sở | Huyết động bất ổn [NGOÀI ABSTRACT] |
-
----
+| Ceftriaxone | Ngoại trú và lậu 500 mg tiêm bắp 1 liều, từ 150 kg trở lên 1 g; PID nội trú 1 g truyền tĩnh mạch mỗi 24 giờ | Quá mẫn cephalosporin |
+| Doxycycline | 100 mg uống 2 lần mỗi ngày, 7 hoặc 14 ngày theo bệnh; PID nội trú 100 mg mỗi 12 giờ ưu tiên uống, chỉ truyền tĩnh mạch khi không uống được | Thai kỳ, quá mẫn tetracycline |
+| Metronidazole | 500 mg uống 2 lần mỗi ngày, 7 hoặc 14 ngày theo bệnh; PID nội trú 500 mg uống hoặc truyền tĩnh mạch mỗi 12 giờ, uống thay truyền khi không bệnh nặng, không áp xe và uống được | Quá mẫn nitroimidazole kể cả gel, Cockayne, disulfiram, rượu và propylene glycol |
+| Paracetamol | 500 đến 1000 mg mỗi 6 giờ, tối đa 4000 mg mỗi ngày | Suy gan nặng |
+| Ibuprofen | 400 mg mỗi 6 đến 8 giờ khi cần, tự dùng tối đa 1200 mg mỗi 24 giờ | Hen sau NSAID, thai 20 tới dưới 30 tuần giới hạn liều và thời gian, từ khoảng 30 tuần tránh |
 
 ## 9. ÁP DỤNG TẠI VIỆT NAM
 
@@ -843,7 +1025,7 @@ Nhánh cấp cứu: bụng cứng, ngất, huyết động bất ổn hoặc tes
 
 &emsp;Bước 2 là test thai, NAAT chlamydia và lậu, xét nghiệm HIV và giang mai theo nguy cơ.
 
-&emsp;Bước 3 là điều trị viêm vùng chậu theo OB-46, tư vấn bạn tình và hẹn đánh giá lại sớm.
+&emsp;Bước 3 là điều trị viêm vùng chậu theo liều vận hành mục 5.5, chi tiết bệnh ở OB-46, tư vấn bạn tình và hẹn đánh giá lại sớm.
 
 &emsp;Diễn tiến xấu là sốt cao hơn, đau tăng và nôn, khi đó nhập viện và siêu âm tìm áp xe phần phụ.
 
@@ -877,6 +1059,22 @@ Nhánh cấp cứu: bụng cứng, ngất, huyết động bất ổn hoặc tes
 
 &emsp;Lời giải: siêu âm bình thường không kết thúc đánh giá đau chậu mạn.
 
+
+### Tự chọn bước kế tiếp — Khí hư, đau chậu, sốt đúng 38,5 độ C
+
+&emsp;Người bệnh 26 tuổi khí hư hôi, đau bụng dưới hai bên, đau cử động cổ tử cung, test thai âm tính, sốt đúng 38,5 độ C, uống được thuốc, không nôn, siêu âm chưa thấy áp xe, nặng đúng 150 kg.
+
+&emsp;Bạn chọn bước kế tiếp nào?
+
+- A. Thuốc đặt âm đạo 7 ngày rồi hẹn tái khám sau 1 tháng.
+- B. Lấy NAAT, ceftriaxone 500 mg tiêm bắp, doxycycline và metronidazole 14 ngày, hẹn đánh giá lại trong 72 giờ.
+- C. Lấy NAAT, ceftriaxone 1 g tiêm bắp, doxycycline 100 mg 2 lần mỗi ngày và metronidazole 500 mg 2 lần mỗi ngày trong 14 ngày, điều trị bạn tình, hẹn đánh giá lại trong 72 giờ.
+- D. Chờ kết quả NAAT 3 ngày rồi mới quyết định kháng sinh.
+
+&emsp;Đáp án đúng là C, vì đau chậu kèm đau cử động cổ tử cung đủ tiêu chuẩn điều trị kinh nghiệm viêm vùng chậu, nặng đúng 150 kg thuộc nhánh ceftriaxone 1 g của CDC, sốt đúng 38,5 độ C đã qua ngưỡng tiêu chuẩn bổ sung trên 38,3 nhưng chưa qua ngưỡng nhập viện trên 38,5, vẫn phải hẹn đánh giá lại trong 72 giờ và nhập viện ngay nếu đau tăng, nôn hoặc sốt cao hơn.
+
+&emsp;Lỗi hay mắc là chọn B vì quên biên cân nặng, chọn A vì điều trị như viêm âm đạo đơn thuần, và chọn D vì chờ NAAT làm chậm điều trị viêm vùng chậu.
+
 ---
 
 ## 11. TIPS THỰC HÀNH (CLINICAL PEARLS)
@@ -907,7 +1105,7 @@ Nhánh cấp cứu: bụng cứng, ngất, huyết động bất ổn hoặc tes
 
 &emsp;Mâu thuẫn 3 là điều trị kinh nghiệm khí hư nhanh nhưng làm mất chẩn đoán và điều trị bạn tình.
 
-&emsp;Dạy thế nào: lấy mẫu trước khi có thể, điều trị kinh nghiệm khi nguy cơ cao hoặc theo dõi khó.
+&emsp;Dạy thế nào: lấy mẫu trước khi có thể, điều trị kinh nghiệm viêm cổ tử cung khi nguy cơ tăng, không bảo đảm theo dõi được hoặc không làm được NAAT.
 
 &emsp;Mâu thuẫn 4 là giảm đau sớm giúp người bệnh dễ chịu nhưng lo ngại che dấu hiệu bụng.
 
@@ -917,11 +1115,11 @@ Nhánh cấp cứu: bụng cứng, ngất, huyết động bất ổn hoặc tes
 
 | Triệu chứng | Làm ngay | Không bỏ sót |
 |---|---|---|
-| Đau cấp | Test thai, siêu âm, hội chẩn | Xoắn, thai ngoài tử cung [NGOÀI ABSTRACT] |
-| Khí hư và sốt | Mỏ vịt, NAAT, điều trị PID | Áp xe phần phụ [NGOÀI ABSTRACT] |
-| Ra huyết sau quan hệ | Nhìn cổ tử cung, lấy mẫu | Tổn thương cổ tử cung [NGOÀI ABSTRACT] |
-| Ra huyết nhiều | Huyết động, công thức máu | Thiếu máu cấp [NGOÀI ABSTRACT] |
-| Đau mạn | Đánh giá đa hệ | Ruột, bàng quang, sàn chậu [NGOÀI ABSTRACT] |
+| Đau cấp | Test thai, siêu âm, hội chẩn | Xoắn, thai ngoài tử cung |
+| Khí hư và sốt | Mỏ vịt, NAAT, điều trị PID | Áp xe phần phụ |
+| Ra huyết sau quan hệ | Nhìn cổ tử cung, lấy mẫu | Tổn thương cổ tử cung |
+| Ra huyết nhiều | Huyết động, công thức máu | Thiếu máu cấp |
+| Đau mạn | Đánh giá đa hệ | Ruột, bàng quang, sàn chậu |
 
 ### 11.3. Câu hỏi người bệnh thường hỏi
 
@@ -974,7 +1172,7 @@ Nhánh cấp cứu: bụng cứng, ngất, huyết động bất ổn hoặc tes
 - **Lý do khám không đầy đủ:** ghi nguyên nhân cụ thể như đau, co thắt, béo phì, khuyết tật vận động hay chưa có phiên dịch, và cách bù bằng xét nghiệm hay hẹn khám lại có hỗ trợ.
 
 - Câu mở đầu OSCE: em là bác sĩ phụ trách khám hôm nay; câu đồng thuận: em sẽ giải thích từng bước và chị có thể dừng bất cứ lúc nào.
-- Câu người chứng kiến: chị có muốn nhân viên y tế nữ ở cùng khi khám không; câu riêng tư: chỉ người liên quan mới ở trong phòng.
+- Câu người chứng kiến: chị có muốn nhân viên y tế ở cùng khi khám không; câu riêng tư: chỉ người liên quan mới ở trong phòng.
 - Câu trước mỏ vịt: dụng cụ mở thành âm đạo để nhìn cổ tử cung; câu trước hai tay: một tay trong âm đạo và một tay trên bụng dưới.
 - Câu khi đau: chị báo ngay khi đau để em dừng hoặc đổi cách khám; câu kết quả: em tóm tắt điều nhìn thấy, điều chưa chắc và bước tiếp theo.
 - Câu dặn dò: quay lại ngay khi đau tăng, sốt, ngất hoặc ra huyết nhiều; câu bàn giao: mức khẩn, test thai, dấu hiệu khám, mẫu đã lấy, kết quả chờ.
@@ -1005,7 +1203,7 @@ Nhánh cấp cứu: bụng cứng, ngất, huyết động bất ổn hoặc tes
 6. Khí hư kèm đau và sốt đi đường viêm vùng chậu, không chỉ thuốc đặt.
 7. Ra huyết sau quan hệ cần nhìn cổ tử cung.
 8. Không sờ thấy khối không loại trừ khối phần phụ.
-9. Lấy mẫu trước kháng sinh khi có thể và điều trị bạn tình khi có chỉ định [NGOÀI ABSTRACT].
+9. Lấy mẫu trước kháng sinh khi có thể và điều trị bạn tình khi có chỉ định.
 10. Mọi kế hoạch cần mốc đánh giá lại, dấu hiệu quay lại và người chịu trách nhiệm kết quả.
 
 ### 🛑 DỪNG 1 PHÚT — TỰ KIỂM TRA (checkpoint 4)
@@ -1026,62 +1224,45 @@ Nhánh cấp cứu: bụng cứng, ngất, huyết động bất ổn hoặc tes
 
 ## 13. GIỚI HẠN BẰNG CHỨNG
 
-&emsp;Bài này dạy kỹ thuật khám và phân tầng, không thay phác đồ điều trị chi tiết của OB-11, OB-46, OB-57 và OB-58.
+&emsp;Bài này chốt liều vận hành tại phòng khám ở mục 5.5 cho viêm vùng chậu ngoại trú và nội trú, viêm âm đạo do vi khuẩn, viêm cổ tử cung và giảm đau, chi tiết từng bệnh đau chậu cấp, viêm vùng chậu và áp xe, khối phần phụ và viêm âm đạo nằm ở các bài bệnh tương ứng.
 
-&emsp;Khuyến cáo khám chậu thường quy còn tranh luận và phụ thuộc bối cảnh, tuổi và lựa chọn người bệnh [NGOÀI ABSTRACT].
+&emsp;Khuyến cáo khám chậu thường quy còn tranh luận và phụ thuộc bối cảnh, tuổi và lựa chọn người bệnh.
 
-&emsp;Độ chính xác khám hai tay thay đổi theo người khám, thể trạng và mức đau.
+&emsp;Độ chính xác khám hai tay thay đổi theo người khám, thể trạng và mức đau, không sờ thấy khối không loại trừ khối phần phụ.
 
-&emsp;Một số ngưỡng chuyển tuyến và xét nghiệm tại Việt Nam cần đối chiếu quy trình cơ sở hiện hành.
+&emsp;Liều viêm vùng chậu lệch giữa CDC năm 2021 và BASHH năm 2019 ở ceftriaxone và metronidazole, bài chọn khung CDC và ghi khung BASHH, cơ sở có phác đồ riêng thì theo phác đồ cơ sở nhất quán một khung.
 
-&emsp;Ảnh gồm 15 ảnh: hiệp hội và tổ chức chuyên ngành 7 ảnh gồm ASCCP, CDC PHIL, ACOG, FIGO qua GLOWM và Viện Ung thư Quốc gia Hoa Kỳ; fallback Wikimedia Commons, PMC và bệnh viện NHS 8 ảnh, tất cả đã soi mắt, caption sửa khớp nội dung nhìn thấy, dịch nhãn tiếng Anh và ghi nguồn trong images/SOURCES.md.
+&emsp;Nhãn metronidazole cấm rượu và sản phẩm chứa propylene glycol trong và ít nhất 3 ngày sau điều trị, CDC ghi bằng chứng phản ứng giống disulfiram chưa thuyết phục, bài dạy kiêng theo nhãn, nhãn cũng cấm metronidazole cho trichomonas trong 3 tháng đầu thai kỳ trong khi CDC vẫn điều trị trichomonas ở thai kỳ nên ca này cần hội chẩn theo lệch nhãn và hướng dẫn đã ghi ở mục 8.3.
 
-&emsp;WARN citation audit của bài này là 0 WARN, không ghi số PMID trong mục này để tránh đếm trùng citation.
+&emsp;Ngưỡng chuyển tuyến, tầm soát cổ tử cung, đồng thuận vị thành niên và báo cáo xâm hại tại Việt Nam cần đối chiếu quy định hiện hành của cơ sở và pháp luật Việt Nam.
 
-&emsp;Nhãn gắn tại chỗ ở từng câu, bullet, hàng bảng, caption, tips, bảng tra, đáp án checkpoint và tóm tắt tài liệu chứa liều, ngưỡng, mốc số hoặc claim định tính nêu tên guideline hay mã bài báo, khớp abstract ghi abstract verified, chưa nằm trong abstract ghi ngoài abstract. Câu cơ chế giáo trình không nêu guideline, số liệu đề ca và tên gọi hoặc năm nguồn không gắn nhãn; nhãn caption nằm ngay sau link ảnh để không vỡ markdown, số in trên ảnh chép nguyên văn trong caption và điểm dạy của caption gắn nhãn tại chỗ đó.
+&emsp;Kiểm chứng trích dẫn còn 5 cảnh báo, không cảnh báo nào bị chặn: cảnh báo thứ 4 ở tài liệu 3 mục 14 là khuyến cáo ACOG về đau chậu mạn trên Obstetrics and Gynecology năm 2020 cần đối chiếu toàn văn cho nhận định cụ thể, cảnh báo thứ 7 ở tài liệu 12 mục 14 là ý kiến ACOG về hành vi tình dục sai trái trên cùng tạp chí năm 2020 cần đối chiếu toàn văn cho nhận định cụ thể.
 
-&emsp;Liều hoặc ngưỡng lặp lại độc lập ở tips, bảng tra nhanh, đáp án checkpoint hoặc caption ảnh vẫn gắn nhãn tại chỗ như thân bài, bảng rà R0 và R1 ở mục này cũng lặp nhãn tại chỗ ở từng hàng có liều, ngưỡng, mốc số hoặc quyết định nêu tên guideline, chỉ hàng R0 không chốt số và không dạy claim mới mới không gắn nhãn, hàng R0 nào dạy quyết định thì chuyển thành R1 và gắn nhãn, đoạn đã đối chiếu abstract ghi rõ ở cột nguồn.
+&emsp;Cảnh báo thứ 8, 21 và 22 ở tài liệu 6 mục 14 là hướng dẫn CDC trên MMWR năm 2021 có số liệu nằm ngoài tóm tắt nên chỉ dạy số đã đối chiếu toàn văn hướng dẫn.
 
-### Bảng rà R0 và R1 trước phát hành
-
-&emsp;Bảng dưới đây lặp nhãn tại chỗ ở từng hàng có claim, không dựa vào nhãn ở thân bài; hàng R0 không chốt số và không dạy claim mới không gắn nhãn.
-
-| Tầng | Ngưỡng và điều kiện áp dụng | Trạng thái nguồn |
-|---|---|---|
-| R1 chu kỳ kinh | 24 đến 38 ngày, ra huyết tối đa 8 ngày, chênh lệch chu kỳ 7 đến 9 ngày tùy tuổi [NGOÀI ABSTRACT] | FIGO |
-| R1 ra huyết mạn và cấp | Mạn khi bất thường trong phần lớn 6 tháng trước, cấp khi cần can thiệp ngay để ngăn mất máu [NGOÀI ABSTRACT] | FIGO |
-| R1 đau chậu mạn | Đau bụng dưới hoặc chậu ít nhất 6 tháng, không chỉ khi kinh hoặc quan hệ, không liên quan thai [NGOÀI ABSTRACT] | Định nghĩa RCOG |
-| R1 pH âm đạo | Trên 4,5 hỗ trợ viêm âm đạo do vi khuẩn hoặc trichomonas; từ 4,5 trở xuống không loại trừ các bệnh này và không tự chẩn đoán Candida, pH không chẩn đoán độc lập [NGOÀI ABSTRACT] | CDC, chi tiết OB-58 |
-| R1 tiền dậy thì | Chỉ khám ngoài tư thế chân ếch hoặc gối ngực, không mỏ vịt và không khám ngón tay thường quy, ra huyết hoặc nghi dị vật không thấy nguồn thì chuyển phụ khoa nhi soi âm đạo hoặc khám dưới gây mê [NGOÀI ABSTRACT] | Thực hành phụ khoa nhi, tại chỗ trong thân bài |
-| R1 vị thành niên | Lần khám phụ khoa đầu thường 13 đến 15 tuổi, thường không cần khám chậu lần đầu trừ ra huyết bất thường, đau hoặc vấn đề cần khám trong [NGOÀI ABSTRACT] | ACOG FAQ150 |
-| R1 khuyết tật vận động | Bàn hạ thấp ngang xe lăn, tay vịn, boot đỡ chân, tổn thương tủy trên T6 cảnh giác rối loạn thần kinh thực vật [NGOÀI ABSTRACT] | GLOWM của FIGO |
-| R1 béo phì | Khám chậu phát hiện khối phần phụ hạn chế hơn khi BMI trên 30 kg/m², ngưỡng siêu âm thấp hơn khi khám không đủ [NGOÀI ABSTRACT] | ACOG khối phần phụ |
-| R0 đồng thuận pháp lý | Tuổi đồng thuận, bảo mật vị thành niên, giám hộ và báo cáo xâm hại theo pháp luật Việt Nam và quy định cơ sở, không suy từ ACOG | Đối chiếu quy định hiện hành |
-| R0 liều thuốc | Bài khám không chốt liều giảm đau, kháng sinh, nội tiết hay cầm máu; liều theo bài bệnh và phác đồ cơ sở | Không dạy số liều trong bài này |
-| R1 cơ quan còn hiện diện | Nam chuyển giới còn cổ tử cung vẫn tầm soát, đã cắt tử cung phải xác định còn cổ tử cung và lý do mổ trước khi quyết định tầm soát mỏm cắt [NGOÀI ABSTRACT] | ACOG và ASCCP, khoảng tầm soát theo chương trình cơ sở |
-| R0 tầm soát cổ tử cung | Tuổi bắt đầu, khoảng cách và xét nghiệm theo chương trình Việt Nam và tiền sử, không suy từ abstract ACOG | Đối chiếu quy trình cơ sở |
-| R0 giao tiếp và năng lực | Phiên dịch ký hiệu độc lập, mô tả bằng lời, tín hiệu dừng, hoãn thao tác không khẩn khi năng lực không đủ [NGOÀI ABSTRACT] | Theo lựa chọn người bệnh và pháp luật Việt Nam |
+&emsp;Ảnh trong bài gồm sơ đồ giải phẫu, dụng cụ mỏ vịt, cổ tử cung bình thường, lộn tuyến, viêm cổ tử cung, polyp, bàn khám tiếp cận và bộ lấy mẫu, mỗi ảnh có chú thích điểm dạy và nguồn ngay dưới ảnh.
 
 ## 14. TÀI LIỆU THAM KHẢO
 
-1. American College of Obstetricians and Gynecologists. The Utility of and Indications for Routine Pelvic Examination, Committee Opinion No. 754, 2018. Obstetrics and Gynecology. PMID: 30247363 [ABSTRACT VERIFIED]. Tóm tắt định tính: khám chậu thường quy ở người không triệu chứng nên quyết định chung, khám có chỉ định khi có triệu chứng.
-2. American College of Obstetricians and Gynecologists. Well-Woman Visit, Committee Opinion No. 755, 2018. Obstetrics and Gynecology. PMID: 30247364 [NGOÀI ABSTRACT]. Tóm tắt định tính: khám định kỳ tập trung tầm soát, tiêm chủng và tư vấn theo tuổi.
-3. American College of Obstetricians and Gynecologists. Chronic Pelvic Pain, Practice Bulletin No. 218, 2020. Obstetrics and Gynecology. PMID: 32080051 [ABSTRACT VERIFIED]. Tóm tắt định tính: đau chậu mạn cần đánh giá đa hệ và điều trị đa phương thức.
-4. American College of Obstetricians and Gynecologists. Diagnosis of Abnormal Uterine Bleeding in Reproductive-Aged Women, Practice Bulletin No. 128, 2012. Obstetrics and Gynecology. PMID: 22914421 [NGOÀI ABSTRACT]. Tóm tắt định tính: phân loại nguyên nhân cấu trúc và không cấu trúc bằng PALM-COEIN.
-5. American College of Obstetricians and Gynecologists. Cervical Cancer Screening and Prevention, Practice Bulletin No. 168, 2016. Obstetrics and Gynecology. PMID: 27661651 [NGOÀI ABSTRACT]. Tóm tắt định tính: tầm soát dự phòng khác chẩn đoán tổn thương có triệu chứng.
-6. Workowski KA và cộng sự. Sexually Transmitted Infections Treatment Guidelines, 2021, Centers for Disease Control and Prevention. MMWR Recommendations and Reports. PMID: 34292926 [NGOÀI ABSTRACT]. Tóm tắt định tính: chuẩn chẩn đoán, điều trị và điều trị bạn tình cho bệnh lây truyền qua đường tình dục.
-7. American College of Obstetricians and Gynecologists. Vaginitis in Nonpregnant Patients, Practice Bulletin No. 215, 2020. Obstetrics and Gynecology. PMID: 31856123 [NGOÀI ABSTRACT]. Tóm tắt định tính: chẩn đoán viêm âm đạo dựa trên khám và xét nghiệm chọn lọc.
-8. American College of Obstetricians and Gynecologists. Evaluation and Management of Adnexal Masses, Practice Bulletin No. 174, 2016. Obstetrics and Gynecology. PMID: 27776072 [ABSTRACT VERIFIED]. Tóm tắt định tính: đánh giá khối phần phụ nhằm loại trừ ác tính và chọn nơi điều trị.
-9. American College of Obstetricians and Gynecologists. Adnexal Torsion in Adolescents, Committee Opinion No. 783, 2019. Obstetrics and Gynecology. PMID: 31348225 [ABSTRACT VERIFIED]. Tóm tắt định tính: không tiêu chuẩn nào đủ chắc xác nhận xoắn trước mổ.
-10. Laschke A và cộng sự. Danish Women's Preferences Regarding Gynecological Examination Support International Recommendations, 2023. International Journal of Gynaecology and Obstetrics. PMID: 37158417 [ABSTRACT VERIFIED]. Tóm tắt định tính: kết quả ủng hộ khuyến cáo về riêng tư và kín đáo khi khám.
-11. Munro MG và cộng sự, FIGO Menstrual Disorders Committee. The Two FIGO Systems for Normal and Abnormal Uterine Bleeding Symptoms and Classification of Causes of Abnormal Uterine Bleeding in the Reproductive Years: 2018 Revisions, FIGO AUB System 1 và System 2 PALM-COEIN, 2018. International Journal of Gynaecology and Obstetrics [NGOÀI ABSTRACT]. Tóm tắt định tính: hệ thống FIGO mô tả chu kỳ bình thường và phân loại nguyên nhân ra huyết.
-12. Royal College of Obstetricians and Gynaecologists. The Initial Management of Chronic Pelvic Pain, Green-top Guideline No. 41, 2012 [NGOÀI ABSTRACT]. Tóm tắt định tính: định nghĩa đau chậu mạn và đánh giá ban đầu đa hệ.
-13. American College of Obstetricians and Gynecologists. Your First Gynecologic Visit Especially for Teens, FAQ150, bản 2017 [NGOÀI ABSTRACT]. Tóm tắt định tính: lần khám đầu ở vị thành niên thường là trò chuyện và khám ngoài, khám chậu khi có vấn đề cần khám trong.
-14. American College of Obstetricians and Gynecologists. Caring for Patients Who Have Experienced Trauma, Committee Opinion No. 825, 2021 [NGOÀI ABSTRACT]. Tóm tắt định tính: tiếp cận nhạy cảm sang chấn, xin phép trước chạm và tránh tái sang chấn khi khám.
-15. Welner SL và Hammond C. Gynecologic and Obstetric Issues Confronting Women with Disabilities, GLOWM của FIGO, chương 102, 2009 [NGOÀI ABSTRACT]. Tóm tắt định tính: bàn khám tiếp cận, tư thế thay thế và rối loạn thần kinh thực vật ở tổn thương tủy cao.
+1. American College of Obstetricians and Gynecologists. The Utility of and Indications for Routine Pelvic Examination, Committee Opinion No. 754, 2018. Obstetrics and Gynecology. PMID: 30247363. Tóm tắt định tính: khám chậu thường quy ở người không triệu chứng nên quyết định chung, khám có chỉ định khi có triệu chứng.
+2. American College of Obstetricians and Gynecologists. Well-Woman Visit, Committee Opinion No. 755, 2018. Obstetrics and Gynecology. PMID: 30247364. Tóm tắt định tính: khám định kỳ tập trung tầm soát, tiêm chủng và tư vấn theo tuổi.
+3. American College of Obstetricians and Gynecologists. Chronic Pelvic Pain, Practice Bulletin No. 218, 2020. Obstetrics and Gynecology. PMID: 32080051. Tóm tắt định tính: đau chậu mạn cần đánh giá đa hệ và điều trị đa phương thức.
+4. American College of Obstetricians and Gynecologists. Diagnosis of Abnormal Uterine Bleeding in Reproductive-Aged Women, Practice Bulletin No. 128, 2012. Obstetrics and Gynecology. PMID: 22914421. Tóm tắt định tính: phân loại nguyên nhân cấu trúc và không cấu trúc bằng PALM-COEIN.
+5. American College of Obstetricians and Gynecologists. Cervical Cancer Screening and Prevention, Practice Bulletin No. 168, 2016. Obstetrics and Gynecology. PMID: 27661651. Tóm tắt định tính: tầm soát dự phòng khác chẩn đoán tổn thương có triệu chứng.
+6. Workowski KA và cộng sự. Sexually Transmitted Infections Treatment Guidelines, 2021, Centers for Disease Control and Prevention. MMWR Recommendations and Reports. PMID: 34292926. Tóm tắt định tính: chuẩn chẩn đoán, điều trị và điều trị bạn tình cho bệnh lây truyền qua đường tình dục.
+7. American College of Obstetricians and Gynecologists. Vaginitis in Nonpregnant Patients, Practice Bulletin No. 215, 2020. Obstetrics and Gynecology. PMID: 31856123. Tóm tắt định tính: chẩn đoán viêm âm đạo dựa trên khám và xét nghiệm chọn lọc.
+8. American College of Obstetricians and Gynecologists. Evaluation and Management of Adnexal Masses, Practice Bulletin No. 174, 2016. Obstetrics and Gynecology. PMID: 27776072. Tóm tắt định tính: đánh giá khối phần phụ nhằm loại trừ ác tính và chọn nơi điều trị.
+9. American College of Obstetricians and Gynecologists. Adnexal Torsion in Adolescents, Committee Opinion No. 783, 2019. Obstetrics and Gynecology. PMID: 31348225. Tóm tắt định tính: không tiêu chuẩn nào đủ chắc xác nhận xoắn trước mổ.
+10. Laschke A và cộng sự. Danish Women's Preferences Regarding Gynecological Examination Support International Recommendations, 2023. International Journal of Gynaecology and Obstetrics. PMID: 37158417. Tóm tắt định tính: kết quả ủng hộ khuyến cáo về riêng tư và kín đáo khi khám.
+11. Munro MG và cộng sự, FIGO Menstrual Disorders Committee. The Two FIGO Systems for Normal and Abnormal Uterine Bleeding Symptoms and Classification of Causes of Abnormal Uterine Bleeding in the Reproductive Years: 2018 Revisions, 2018. International Journal of Gynaecology and Obstetrics. PMID: 30198563. Tóm tắt định tính: hệ thống FIGO mô tả chu kỳ bình thường và phân loại nguyên nhân ra huyết.
+12. American College of Obstetricians and Gynecologists. Sexual Misconduct, Committee Opinion No. 796, 2020. Obstetrics and Gynecology. PMID: 31856126. Tóm tắt định tính: người chứng kiến trong mọi khám vú, sinh dục và trực tràng.
+13. Ross J và cộng sự. United Kingdom National Guideline for the Management of Pelvic Inflammatory Disease, BASHH, 2018 và bản cập nhật tạm thời 2019. Tóm tắt định tính: điều trị kinh nghiệm viêm vùng chậu, liều ceftriaxone và metronidazole khác khung CDC, rà lại sau điều trị và điều trị bạn tình.
+14. American College of Obstetricians and Gynecologists. Your First Gynecologic Visit Especially for Teens, FAQ150, bản 2017. Tóm tắt định tính: lần khám đầu ở vị thành niên thường là trò chuyện và khám ngoài, khám chậu khi có vấn đề cần khám trong.
+15. American College of Obstetricians and Gynecologists. Caring for Patients Who Have Experienced Trauma, Committee Opinion No. 825, 2021. Tóm tắt định tính: tiếp cận nhạy cảm sang chấn, xin phép trước chạm và tránh tái sang chấn khi khám.
+16. Welner SL và Hammond C. Gynecologic and Obstetric Issues Confronting Women with Disabilities, GLOWM của FIGO, chương 102, 2009. Tóm tắt định tính: bàn khám tiếp cận, tư thế thay thế và rối loạn thần kinh thực vật ở tổn thương tủy cao.
 
 ---
 
 &emsp;**Hết bài OB-56.**
 
-&emsp;**Bác sĩ:** Ngọc Hưng | **AI:** Bot F
+&emsp;**Bác sĩ:** Ngọc Hưng
