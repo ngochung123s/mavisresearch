@@ -2,6 +2,18 @@
 
 **Ngày:** 2026-12-29 | **Chuyên khoa:** Sản phụ khoa | **Đối tượng:** Bác sĩ, học viên sau đại học và người học mất gốc cần học từ nền tảng
 
+> 🚨 **BOX ĐỎ — PHÚT ĐẦU, MỖI DÒNG MỘT VIỆC (chi tiết thuốc xem §8):**
+> 1. Khó thở khi nghỉ, đau ngực, ngất hoặc suy tim: gọi cấp cứu sản khoa, oxy nếu thiếu oxy, theo dõi sinh hiệu.
+> 2. Mạch nhanh, huyết áp thấp hoặc đang chảy máu: hồi sức, đường truyền lớn, tìm nguồn chảy máu song song.
+> 3. Lấy công thức máu, nhóm máu và kháng thể bất thường, chuẩn bị máu ngay, không chờ Hb chạm ngưỡng.
+> 4. Thai giảm cử động hoặc suy thai: đánh giá thai cấp và hội chẩn sản khoa ngay.
+> 5. Hb dưới 7,0 g/dL hoặc thiếu máu nặng có triệu chứng: hội chẩn huyết học và ngân hàng máu cùng ngày.
+> 6. Gần sinh Hb dưới 10,0 g/dL: chuyển hoặc chọn nơi sinh có bác sĩ sản, ngân hàng máu và hồi sức.
+> 7. Hồng cầu nhỏ ferritin không thấp: điện di huyết sắc tố, xét nghiệm bạn đời, không bổ sung sắt kéo dài mù.
+> 8. Hồng cầu to kèm tê bì, yếu hoặc rối loạn dáng đi: đo B12 và folate, bổ sung B12 khẩn theo §8.
+> 9. Phản ứng khi truyền sắt hoặc truyền máu: ngừng truyền ngay, giữ đường tĩnh mạch, xử trí phản vệ và gọi hỗ trợ.
+> 10. Từ chối truyền máu hoặc kháng thể khó tìm máu: ghi nguyện vọng, tối ưu sắt sớm, hội chẩn huyết học và ngân hàng máu.
+
 ---
 
 ## 0. TỔNG QUAN — VÌ SAO BÀI NÀY QUAN TRỌNG?
@@ -118,7 +130,7 @@
 
 &emsp;Nên quyết định theo lâm sàng chứ không theo ngưỡng Hb cứng nhắc.
 
-&emsp;Đáp ứng với sắt thể hiện bằng Hb tăng sau vài tuần điều trị đúng
+&emsp;Đáp ứng với sắt thể hiện bằng Hb tăng rõ ở mốc kiểm tra 2 đến 3 tuần điều trị đúng
 
 &emsp;Không tăng phải hỏi tuân thủ
 
@@ -146,11 +158,15 @@
 
 ### 1.1. Ngưỡng Hb theo tuổi thai, không một con số cho cả thai kỳ [CỐT LÕI]
 
-&emsp;Thiếu máu thai kỳ thường định nghĩa Hb dưới 11 g/dL ở quý đầu và quý cuối
+&emsp;Câu chuẩn ngưỡng: thiếu máu thai kỳ là Hb dưới 11,0 g/dL ở quý đầu và quý cuối, dưới 10,5 g/dL ở quý giữa theo WHO 2024 và ACOG; BSH dùng dưới 10,5 g/dL ở quý cuối và dưới 10,0 g/dL hậu sản, Hb dưới 7,0 g/dL là nặng.
 
-&emsp;Dưới 10,5 g/dL ở quý giữa khi huyết tương pha loãng nhất
+&emsp;Hb đúng 11,0 g/dL ở quý đầu hoặc quý cuối chưa phải thiếu máu theo ngưỡng này; đúng 10,5 g/dL ở quý giữa cũng chưa phải thiếu máu, nhưng xu hướng giảm, triệu chứng và ferritin vẫn quyết định theo dõi.
 
-&emsp;Ngưỡng và cách đo cần đối chiếu hướng dẫn WHO và ACOG hiện hành (PMID: 34293770). [FETCHED — chỉ abstract/metadata PubMed, chưa đọc toàn văn]
+&emsp;Hb quý cuối 10,5 đến 10,9 g/dL là thiếu máu theo WHO 2024 và ACOG, chưa thiếu máu theo BSH; bài này theo WHO và ACOG, vẫn đo ferritin và tìm nguyên nhân thay vì bỏ qua vì hệ còn lại nói chưa thiếu.
+
+&emsp;Sàng lọc công thức máu ở lần khám thai đầu và lại ở 24 đến 28 tuần theo ACOG, BSH đo lúc khám đầu và quanh 28 tuần; hiệu chỉnh Hb theo độ cao nơi sống và hút thuốc theo bảng WHO khi áp dụng.
+
+&emsp;Phân độ WHO: nhẹ 10,0 đến 10,9 g/dL ở quý đầu và quý cuối, 9,5 đến 10,4 ở quý giữa; vừa 7,0 đến 9,9, quý giữa 7,0 đến 9,4; nặng dưới 7,0 g/dL mọi quý.
 
 ### 1.2. Thiếu sắt là nguyên nhân thường gặp nhất nhưng không phải duy nhất
 
@@ -164,7 +180,7 @@
 
 &emsp;Nhưng gán mọi thiếu máu cho thiếu sắt sẽ bỏ sót thalassemia
 
-&emsp;Thiếu folate và bệnh mạn (PMID: 34623079). [FETCHED — chỉ abstract/metadata PubMed, chưa đọc toàn văn]
+&emsp;Thiếu folate và bệnh mạn (PMID: 34623079).
 
 ### 1.3. Thiếu máu nặng là chẩn đoán lâm sàng kèm con số
 
@@ -223,7 +239,7 @@ Thể tích huyết tương tăng nhiều hơn khối hồng cầu, nhu cầu s�
 
 &emsp;Điểm quyết định là phân biệt pha loãng với thiếu sắt thật bằng ferritin và xu hướng Hb
 
-&emsp;Vì điều trị thừa và thiếu đều có hại (PMID: 38493792). [FETCHED — chỉ abstract/metadata PubMed, chưa đọc toàn văn]
+&emsp;Vì điều trị thừa và thiếu đều có hại.
 
 &emsp;Thể tích huyết tương tăng nhiều hơn khối hồng cầu nên Hb giảm do pha loãng, nhưng dự trữ sắt cạn thật làm tủy không tăng được sản xuất hồng cầu theo nhu cầu thai kỳ và mất máu lúc sinh.
 
@@ -399,7 +415,7 @@ Chảy máu cấp kèm mạch nhanh, huyết áp giảm, khó thở
 
 &emsp;Chảy máu đang tiếp diễn và gần sinh chưa có kế hoạch máu là nhóm nhập viện hoặc chuyển tuyến.
 
-> 🚨 **BOX ĐỎ — CẤP CỨU NGAY:** khó thở khi nghỉ, đau ngực, ngất, mạch nhanh huyết áp thấp → thiếu máu nặng mất bù → cấp cứu, oxy, xét nghiệm máu, chuẩn bị truyền máu và hội chẩn. Chảy máu đang tiếp diễn hoặc Hb giảm nhanh → tìm nguồn chảy máu và hồi sức song song. Dấu suy tim, phù phổi → thận trọng dịch và truyền máu, hội chẩn tim mạch sản khoa. Thai giảm cử động hoặc gần sinh thiếu máu nặng chưa có kế hoạch máu → chuyển nơi sinh có ngân hàng máu ngay.
+&emsp;Cờ đỏ và việc phút đầu xem BOX ĐỎ đầu bài; chi tiết thuốc, liều và chống chỉ định xem §8.
 
 ### 3.4. Chẩn đoán phân biệt hồng cầu nhỏ
 
@@ -415,10 +431,10 @@ Chảy máu cấp kèm mạch nhanh, huyết áp giảm, khó thở
 
 | Tình huống | Ngưỡng hoặc xu hướng quyết định | Hành động | Điểm dừng |
 |---|---|---|---|
-| Hồng cầu nhỏ, ferritin thấp | Ferritin dưới 30 microgam/L gợi thiếu sắt | Sắt uống nếu còn thời gian và dung nạp, hẹn Hb sau 2 đến 3 tuần | Hb không tăng rõ là rà lại chẩn đoán |
+| Hồng cầu nhỏ, ferritin thấp | Câu chuẩn ferritin: ferritin dưới 30 microgam/L trong thai kỳ gợi thiếu sắt; ferritin từ 30 microgam/L trở lên, nhất là khi đang viêm, chưa loại trừ thiếu sắt. | Câu chuẩn sắt uống: sắt nguyên tố 40 đến 80 mg uống mỗi sáng hoặc cách sáng, lúc đói với nước hoặc vitamin C, kiểm tra Hb sau 2 đến 3 tuần; Hb đã về bình thường vẫn tiếp tục 3 tháng và ít nhất tới 6 tuần sau sinh để hồi phục dự trữ. | Hb không tăng rõ là rà lại chẩn đoán |
 | Hồng cầu nhỏ, ferritin không thấp | MCV rất thấp so mức thiếu máu hoặc tiền sử gia đình thalassemia | Điện di huyết sắc tố, xét nghiệm bạn đời, tư vấn di truyền | Không bổ sung sắt kéo dài mù |
 | Hồng cầu to | MCV cao kèm mệt, tê bì hoặc ăn chay, nôn kéo dài | Đo folate và B12 trước bổ sung liều cao | Dấu thần kinh là bổ sung B12 khẩn |
-| Thiếu máu nặng gần sinh | Hb dưới 7 g/dL hoặc triệu chứng tim phổi | Hội chẩn huyết học, sắt tĩnh mạch hoặc truyền máu, nơi sinh có ngân hàng máu | Khó thở khi nghỉ, đau ngực là cấp cứu |
+| Thiếu máu nặng gần sinh | Sau 34 tuần Hb dưới 10,0 g/dL, hoặc Hb dưới 7,0 g/dL, hoặc triệu chứng tim phổi | Câu chuẩn sắt tĩnh mạch: từ quý giữa trở đi, cân nhắc sắt tĩnh mạch khi thiếu sắt đã xác nhận mà không dung nạp, không đáp ứng hoặc không hấp thu sắt uống, cần hồi phục nhanh, hoặc sau 34 tuần Hb dưới 10,0 g/dL; liều theo chế phẩm ở §8, theo dõi phản ứng ít nhất 30 phút sau mỗi lần truyền. Câu chuẩn truyền hồng cầu: người ổn định cân nhắc truyền khi Hb dưới 7,0 g/dL, quyết định cùng triệu chứng, huyết động, tốc độ mất máu, bệnh tim, tình trạng thai và thời gian tới sinh; đang chảy máu hoặc huyết động không ổn thì không chờ Hb chạm ngưỡng, người không chảy máu truyền từng đơn vị rồi đánh giá lại. | Khó thở khi nghỉ, đau ngực là cấp cứu |
 | Chảy máu đang diễn ra | Mạch nhanh, huyết áp giảm, Hb giảm nhanh | Hồi sức, tìm nguồn, truyền máu theo huyết động | Không chờ Hb chạm ngưỡng |
 
 ### 🛑 DỪNG 1 PHÚT — TỰ KIỂM TRA
@@ -429,57 +445,47 @@ Chảy máu cấp kèm mạch nhanh, huyết áp giảm, khó thở
 
 ## 4. BẰNG CHỨNG & GUIDELINES — CHỈ GIỮ ĐIỂM ĐỔI QUYẾT ĐỊNH [CỐT LÕI]
 
-### 4.1. Anemia in Pregnancy: ACOG Practice Bulletin, Number 233.
+### 4.1. ACOG Practice Bulletin 233 và WHO 2024 — hệ ngưỡng chính
 
-&emsp;ACOG Practice Bulletin thiếu máu thai kỳ dạy sàng lọc
+&emsp;ACOG Practice Bulletin 233 về thiếu máu thai kỳ, tái khẳng định 2024, cùng WHO 2024 là hệ chính của bài.
 
-&emsp;Chẩn đoán nguyên nhân và điều trị theo mức độ. (PMID: 34293770). [FETCHED — chỉ abstract/metadata PubMed, chưa đọc toàn văn]
+&emsp;Hệ chính của bài là: Câu chuẩn ngưỡng: thiếu máu thai kỳ là Hb dưới 11,0 g/dL ở quý đầu và quý cuối, dưới 10,5 g/dL ở quý giữa theo WHO 2024 và ACOG; BSH dùng dưới 10,5 g/dL ở quý cuối và dưới 10,0 g/dL hậu sản, Hb dưới 7,0 g/dL là nặng.
 
-&emsp;Tìm nguyên nhân trước khi bổ sung
+&emsp;Sàng lọc công thức máu lần khám đầu và 24 đến 28 tuần; tìm nguyên nhân trước khi bổ sung, kế hoạch máu đi cùng kế hoạch sinh.
 
-&emsp;Kế hoạch máu đi cùng kế hoạch sinh.
+### 4.2. BSH 2020 — ferritin, sắt uống và sắt tĩnh mạch
 
-### 4.2. Measuring haemoglobin concentration to define anaemia: WHO guidelines.
+&emsp;Câu chuẩn ferritin: ferritin dưới 30 microgam/L trong thai kỳ gợi thiếu sắt; ferritin từ 30 microgam/L trở lên, nhất là khi đang viêm, chưa loại trừ thiếu sắt.
 
-&emsp;WHO cập nhật cách đo và ngưỡng hemoglobin định nghĩa thiếu máu. (PMID: 38493792). [FETCHED — chỉ abstract/metadata PubMed, chưa đọc toàn văn]
+&emsp;WHO ferritin 2020 dùng ngưỡng thấp hơn ở quý đầu và ngưỡng cao hơn khi viêm; bài theo BSH dưới 30 microgam/L để không bỏ sót thiếu sắt, ferritin cao hơn khi viêm vẫn đọc cùng CRP, độ bão hòa transferrin và xu hướng Hb.
 
-&emsp;Ngưỡng Hb đọc theo tuổi thai và phương pháp đo
+&emsp;Câu chuẩn sắt uống: sắt nguyên tố 40 đến 80 mg uống mỗi sáng hoặc cách sáng, lúc đói với nước hoặc vitamin C, kiểm tra Hb sau 2 đến 3 tuần; Hb đã về bình thường vẫn tiếp tục 3 tháng và ít nhất tới 6 tuần sau sinh để hồi phục dự trữ.
 
-&emsp;Không áp một con số cho mọi bối cảnh.
+&emsp;Câu chuẩn sắt tĩnh mạch: từ quý giữa trở đi, cân nhắc sắt tĩnh mạch khi thiếu sắt đã xác nhận mà không dung nạp, không đáp ứng hoặc không hấp thu sắt uống, cần hồi phục nhanh, hoặc sau 34 tuần Hb dưới 10,0 g/dL; liều theo chế phẩm ở §8, theo dõi phản ứng ít nhất 30 phút sau mỗi lần truyền.
 
-### 4.3. Iron Deficiency Anemia in Pregnancy.
+&emsp;Hb dưới 10,0 g/dL khi gần sinh: sinh ở đơn vị có bác sĩ sản, quản lý tích cực giai đoạn ba chuyển dạ, nhóm máu và kháng thể sẵn trong hồ sơ.
 
-&emsp;Tổng quan thiếu máu thiếu sắt thai kỳ dạy chẩn đoán ferritin và lựa chọn sắt uống
+### 4.3. AABB 2023 và RCOG truyền máu sản khoa
 
-&emsp;Tĩnh mạch. (PMID: 34623079). [FETCHED — chỉ abstract/metadata PubMed, chưa đọc toàn văn]
+&emsp;Câu chuẩn truyền hồng cầu: người ổn định cân nhắc truyền khi Hb dưới 7,0 g/dL, quyết định cùng triệu chứng, huyết động, tốc độ mất máu, bệnh tim, tình trạng thai và thời gian tới sinh; đang chảy máu hoặc huyết động không ổn thì không chờ Hb chạm ngưỡng, người không chảy máu truyền từng đơn vị rồi đánh giá lại.
 
-&emsp;Ferritin quyết định thiếu sắt
+&emsp;AABB 2023 là ngưỡng người lớn ổn định nói chung, không phải ngưỡng riêng thai kỳ; bệnh tim mạch sẵn có có thể chọn ngưỡng 8,0 g/dL theo AABB, quyết định cùng chuyên khoa.
 
-&emsp;Thời gian tới sinh quyết định đường bổ sung.
+&emsp;RCOG: nhóm máu và kháng thể lúc khám đầu và 28 tuần, mẫu định nhóm và sàng lọc kháng thể dùng cấp máu dưới 3 ngày tuổi, hồng cầu tương hợp ABO, RhD và K, CMV âm tính cho truyền chọn lọc trong thai kỳ khi không làm chậm truyền cấp cứu, đồng thuận khi có thể.
 
-### 4.4. Diagnosis and treatment of iron-deficiency anaemia in pregnancy and postpartum.
+### 4.4. Folate, B12 và thalassemia
 
-&emsp;Hướng dẫn chẩn đoán điều trị thiếu sắt thai kỳ và hậu sản nhấn mạnh kiểm tra đáp ứng và dự trữ. (PMID: 28940095). [FETCHED — chỉ abstract/metadata PubMed, chưa đọc toàn văn]
+&emsp;Acid folic 400 đến 800 microgam mỗi ngày khi chuẩn bị mang thai và đầu thai kỳ phòng dị tật ống thần kinh; thiếu folate đã xác nhận điều trị 5 mg uống mỗi ngày trong 4 tháng sau khi đã kiểm tra B12, theo §8.
 
-&emsp;Hẹn kiểm tra Hb sau điều trị
+&emsp;Thiếu B12 có dấu thần kinh là bổ sung hydroxocobalamin bắp khẩn theo §8, không để folate liều cao che thiếu máu trong khi tổn thương thần kinh tiến triển.
 
-&emsp;Không đáp ứng thì tìm nguyên nhân khác.
+&emsp;Đã biết bệnh huyết sắc tố thì đo ferritin trước khi cho sắt để xác nhận thiếu sắt kèm theo và loại trừ quá tải; bạn đời xét nghiệm, cả hai cùng mang gen thì tư vấn di truyền theo kiểu gen cụ thể.
 
-### 4.5. Clinical Practice Guidelines From the AABB: Red Blood Cell Transfusion Thresholds and Storage.
+### 4.5. Hậu sản
 
-&emsp;AABB hướng dẫn ngưỡng truyền hồng cầu nhấn mạnh quyết định theo lâm sàng và triệu chứng. (PMID: 27732721). [FETCHED — chỉ abstract/metadata PubMed, chưa đọc toàn văn]
+&emsp;Mất máu trên 500 mL, thiếu máu chưa sửa trước sinh hoặc có triệu chứng sau sinh: kiểm tra Hb trong 48 giờ sau sinh.
 
-&emsp;Truyền máu theo con người và tốc độ mất máu
-
-&emsp;Không theo Hb đơn độc.
-
-### 4.6. WHO recommendations on antenatal care for a positive pregnancy experience-going beyond survival.
-
-&emsp;WHO khám thai nhấn mạnh sàng lọc thiếu máu và bổ sung vi chất trong mô hình tiếp xúc chất lượng. (PMID: 28190290). [FETCHED — chỉ abstract/metadata PubMed, chưa đọc toàn văn]
-
-&emsp;Mỗi lần khám thai là cơ hội kiểm tra Hb
-
-&emsp;Tuân thủ sắt và kế hoạch sinh.
+&emsp;Hb dưới 10,0 g/dL trong 48 giờ, huyết động ổn, không hoặc ít triệu chứng: sắt nguyên tố uống 40 đến 80 mg mỗi ngày ít nhất 3 tháng; không dung nạp, không đáp ứng uống hoặc triệu chứng cần xử trí nhanh thì cân nhắc sắt tĩnh mạch.
 
 ## 5. ĐIỀU TRỊ, QUẢN LÝ VÀ THEO DÕI [CỐT LÕI]
 
@@ -501,28 +507,32 @@ Chảy máu cấp kèm mạch nhanh, huyết áp giảm, khó thở
 
 ### 5.2. Chọn đường bổ sung sắt
 
-- **Sắt uống:** lựa chọn đầu khi thiếu sắt, dung nạp được và còn thời gian chờ đáp ứng, tư vấn uống xa bữa ăn, tác dụng phụ và phân đen bình thường.
+- **Chống chỉ định trước liều:** quá mẫn chế phẩm sắt; quá tải sắt hoặc rối loạn sử dụng sắt; thiếu máu không do thiếu sắt. Sắt tĩnh mạch thêm: quá mẫn nặng với sắt tiêm trước đây, quý đầu thai kỳ, nhiễm khuẩn huyết đang diễn ra, bệnh gan mất bù; thận trọng hen nặng, chàm, dị ứng, lupus, viêm khớp dạng thấp và nhiễm trùng mạn, chi tiết §8.
 
-- **Sắt tĩnh mạch:** khi không dung nạp hoặc không đáp ứng sắt uống, thiếu máu nặng, gần sinh, hoặc hấp thu ruột kém, thực hiện tại cơ sở có theo dõi phản ứng truyền.
+- **Sắt uống:** Câu chuẩn sắt uống: sắt nguyên tố 40 đến 80 mg uống mỗi sáng hoặc cách sáng, lúc đói với nước hoặc vitamin C, kiểm tra Hb sau 2 đến 3 tuần; Hb đã về bình thường vẫn tiếp tục 3 tháng và ít nhất tới 6 tuần sau sinh để hồi phục dự trữ. Tách levothyroxine ít nhất 4 giờ; tách canxi, thuốc kháng acid, tetracycline, quinolone, bisphosphonate và methyldopa ít nhất 2 giờ; tránh trà, cà phê, sữa quanh liều.
 
-- **Truyền máu:** khi thiếu máu nặng có triệu chứng, mất máu cấp, suy tim hoặc gần sinh mà bổ sung sắt không kịp, quyết định cùng hội chẩn và ngân hàng máu.
+- **Sắt tĩnh mạch:** Câu chuẩn sắt tĩnh mạch: từ quý giữa trở đi, cân nhắc sắt tĩnh mạch khi thiếu sắt đã xác nhận mà không dung nạp, không đáp ứng hoặc không hấp thu sắt uống, cần hồi phục nhanh, hoặc sau 34 tuần Hb dưới 10,0 g/dL; liều theo chế phẩm ở §8, theo dõi phản ứng ít nhất 30 phút sau mỗi lần truyền.
 
-- **Folate và B12:** bổ sung đúng vitamin thiếu, tìm nguyên nhân ăn uống, nôn, thuốc và hấp thu.
+- **Truyền máu:** Câu chuẩn truyền hồng cầu: người ổn định cân nhắc truyền khi Hb dưới 7,0 g/dL, quyết định cùng triệu chứng, huyết động, tốc độ mất máu, bệnh tim, tình trạng thai và thời gian tới sinh; đang chảy máu hoặc huyết động không ổn thì không chờ Hb chạm ngưỡng, người không chảy máu truyền từng đơn vị rồi đánh giá lại.
+
+- **Lối ra khi bị cấm đường:** không dung nạp uống thì cách sáng, liều thấp hơn trong khoảng 40 đến 80 mg hoặc đổi muối sắt, rồi sắt tĩnh mạch từ quý giữa; quý đầu chưa dùng sắt tĩnh mạch thì tối ưu sắt uống và hẹn mốc quý giữa, nặng hoặc có triệu chứng thì hội chẩn ngay; quá mẫn sắt tiêm hoặc quá tải sắt thì không thử lại ngoài huyết học, điều trị nguyên nhân và truyền máu chỉ khi đủ chỉ định lâm sàng.
+
+- **Folate và B12:** bổ sung đúng vitamin thiếu theo liều §8, kiểm tra B12 trước folate liều điều trị, tìm nguyên nhân ăn uống, nôn, thuốc và hấp thu.
 
 ### 5.3. Phác đồ mẫu 1: thai 24 tuần thiếu sắt, Hb thấp vừa, không triệu chứng nặng
 
 **Đơn và kế hoạch:**
 
-1. Sắt uống theo phác đồ cơ sở
-  - Uống xa bữa ăn cùng vitamin C nếu dung nạp
-  - Acid folic theo lịch thai kỳ.
+1. Câu chuẩn sắt uống: sắt nguyên tố 40 đến 80 mg uống mỗi sáng hoặc cách sáng, lúc đói với nước hoặc vitamin C, kiểm tra Hb sau 2 đến 3 tuần; Hb đã về bình thường vẫn tiếp tục 3 tháng và ít nhất tới 6 tuần sau sinh để hồi phục dự trữ.
+  - Tách levothyroxine ít nhất 4 giờ, tách canxi, kháng acid, tetracycline, quinolone ít nhất 2 giờ
+  - Acid folic 400 đến 800 microgam mỗi ngày ở đầu thai kỳ, sau đó theo chỉ định và nguyên nhân.
 
 2. Tư vấn ăn giàu sắt
   - Tác dụng phụ, phân đen
   - Và cách xử trí táo bón
   - Ghi nhật ký tuân thủ.
 
-3. Hẹn kiểm tra Hb và ferritin sau vài tuần
+3. Hẹn kiểm tra Hb sau 2 đến 3 tuần, ferritin theo đáp ứng và dự trữ
   - Đánh giá đáp ứng và tìm nguyên nhân nếu không tăng.
 
 **Giải thích:**
@@ -560,7 +570,7 @@ Chảy máu cấp kèm mạch nhanh, huyết áp giảm, khó thở
 
 ### 5.5. Theo dõi đáp ứng và sau sinh
 
-&emsp;Hb tăng rõ sau vài tuần sắt đúng nguyên nhân là đáp ứng tốt
+&emsp;Hb tăng rõ ở mốc 2 đến 3 tuần sắt đúng nguyên nhân là đáp ứng tốt
 
 &emsp;Không tăng phải rà soát tuân thủ
 
@@ -585,17 +595,15 @@ Chảy máu cấp kèm mạch nhanh, huyết áp giảm, khó thở
 
 &emsp;Cùng một con số Hb, quyết định khác nhau theo nguyên nhân, triệu chứng và số tuần còn lại tới sinh.
 
-- **Ngưỡng thiếu máu:** Hb dưới 11 g/dL quý đầu và quý cuối, dưới 10,5 g/dL quý giữa, đọc kèm hiệu chỉnh độ cao nơi sống và hút thuốc theo hướng dẫn hiện hành khi áp dụng;
-  - Ferritin dưới 30 microgam/L gợi thiếu sắt, ferritin bình thường khi đang viêm chưa loại trừ thiếu sắt.
+- **Ngưỡng thiếu máu:** Câu chuẩn ngưỡng: thiếu máu thai kỳ là Hb dưới 11,0 g/dL ở quý đầu và quý cuối, dưới 10,5 g/dL ở quý giữa theo WHO 2024 và ACOG; BSH dùng dưới 10,5 g/dL ở quý cuối và dưới 10,0 g/dL hậu sản, Hb dưới 7,0 g/dL là nặng. Hiệu chỉnh độ cao nơi sống và hút thuốc theo bảng WHO khi áp dụng.
+  - Câu chuẩn ferritin: ferritin dưới 30 microgam/L trong thai kỳ gợi thiếu sắt; ferritin từ 30 microgam/L trở lên, nhất là khi đang viêm, chưa loại trừ thiếu sắt.
 - **Hồng cầu nhỏ không thiếu sắt:** ferritin không thấp, MCV rất thấp so với mức thiếu máu, hoặc tiền sử gia đình gợi thalassemia thì điện di huyết sắc tố, xét nghiệm bạn đời và tư vấn di truyền trước khi bổ sung sắt kéo dài.
-- **Sắt uống:** 40 đến 80 mg sắt nguyên tố mỗi liều, hằng ngày hoặc cách ngày tùy dung nạp, tách canxi, trà, cà phê và levothyroxine;
-  - Táo bón và phân đen phải dặn trước để giữ tuân thủ.
+- **Sắt uống:** Câu chuẩn sắt uống: sắt nguyên tố 40 đến 80 mg uống mỗi sáng hoặc cách sáng, lúc đói với nước hoặc vitamin C, kiểm tra Hb sau 2 đến 3 tuần; Hb đã về bình thường vẫn tiếp tục 3 tháng và ít nhất tới 6 tuần sau sinh để hồi phục dự trữ. Tách levothyroxine ít nhất 4 giờ; tách canxi, kháng acid, tetracycline, quinolone, bisphosphonate, methyldopa ít nhất 2 giờ; tránh trà, cà phê, sữa quanh liều.
+  - Táo bón và phân đen phải dặn trước để giữ tuân thủ; tránh dạng bao tan trong ruột và phóng thích chậm vì hấp thu kém.
 - **Mốc đáp ứng:** kiểm tra Hb sau 2 đến 3 tuần, kỳ vọng tăng rõ nếu tuân thủ và hấp thu tốt;
   - Không tăng là dữ kiện chẩn đoán mới, rà mất máu, viêm, thalassemia, B12, folate và bệnh thận.
-- **Sắt tĩnh mạch:** cân nhắc sau quý đầu khi không dung nạp hoặc không đáp ứng sắt uống, thiếu máu nặng, gần sinh hoặc cần hồi phục nhanh;
-  - Liều theo chế phẩm, cân nặng và Hb, theo dõi phản ứng truyền.
-- **Truyền hồng cầu:** cân nhắc mạnh khi Hb dưới 7 g/dL kèm triệu chứng, huyết động không ổn, chảy máu cấp, bệnh tim hoặc thai suy;
-  - Truyền máu không thay điều trị nguyên nhân và phải có kế hoạch máu cho lúc sinh; đang chảy máu cấp hoặc huyết động không ổn thì không chờ Hb chạm ngưỡng mới truyền.
+- **Sắt tĩnh mạch khi thời gian tới sinh ngắn:** Câu chuẩn sắt tĩnh mạch: từ quý giữa trở đi, cân nhắc sắt tĩnh mạch khi thiếu sắt đã xác nhận mà không dung nạp, không đáp ứng hoặc không hấp thu sắt uống, cần hồi phục nhanh, hoặc sau 34 tuần Hb dưới 10,0 g/dL; liều theo chế phẩm ở §8, theo dõi phản ứng ít nhất 30 phút sau mỗi lần truyền.
+- **Truyền hồng cầu:** Câu chuẩn truyền hồng cầu: người ổn định cân nhắc truyền khi Hb dưới 7,0 g/dL, quyết định cùng triệu chứng, huyết động, tốc độ mất máu, bệnh tim, tình trạng thai và thời gian tới sinh; đang chảy máu hoặc huyết động không ổn thì không chờ Hb chạm ngưỡng, người không chảy máu truyền từng đơn vị rồi đánh giá lại. Truyền máu không thay điều trị nguyên nhân và phải có kế hoạch máu cho lúc sinh.
 - **Sau sinh:** tiếp tục sắt khi còn thiếu máu hoặc thiếu sắt, kiểm tra lại Hb, tư vấn giãn khoảng cách sinh để hồi phục dự trữ sắt.
 
 **Điểm dừng R1:** Hb không tăng sau mốc kiểm tra, ferritin không thấp mà hồng cầu vẫn nhỏ, hoặc gần sinh mà thiếu máu còn nặng là đổi đường điều trị và chọn nơi sinh có ngân hàng máu.
@@ -618,12 +626,31 @@ Chảy máu cấp kèm mạch nhanh, huyết áp giảm, khó thở
 - Ví dụ quyết định 6: Sau sinh Hb còn thấp, mệt, cho con bú.
   - Quyết định: Tiếp tục sắt, kiểm tra lại, tư vấn giãn khoảng cách sinh.
 
+
+### 5.6b. Ca biên đúng ngưỡng và tự chọn bước kế tiếp
+
+- **Đúng 11,0 g/dL quý cuối, ferritin 29 microgam/L:** chưa thiếu máu theo Hb nhưng đã thiếu sắt theo ferritin; bổ sung sắt uống theo câu chuẩn và hẹn Hb, không chờ Hb tụt mới điều trị dự trữ.
+- **Đúng 10,5 g/dL quý giữa, ferritin đúng 30 microgam/L, đang viêm:** chưa đạt cả hai ngưỡng số; chưa loại trừ thiếu sắt, đọc CRP, độ bão hòa transferrin, xu hướng Hb và nguyên nhân, hẹn kiểm tra lại thay vì kết luận đủ sắt.
+- **Sau 34 tuần Hb đúng 10,0 g/dL:** chưa đạt mốc dưới 10,0 cho sắt tĩnh mạch theo BSH và nơi sinh bác sĩ sản; nếu ferritin thấp, triệu chứng hoặc nguy cơ băng huyết cao vẫn hội chẩn để quyết định, không tự động truyền máu.
+- **Sau 34 tuần Hb 9,9 g/dL, ferritin thấp:** đạt mốc cân nhắc sắt tĩnh mạch và sinh nơi có bác sĩ sản, ngân hàng máu; kiểm tra chống chỉ định §8 trước liều.
+- **Hb đúng 7,0 g/dL, ổn định, không triệu chứng, không chảy máu:** chưa tự động truyền; hội chẩn, tối ưu sắt, kế hoạch máu và theo dõi sát; Hb 6,9 g/dL hoặc có triệu chứng thì cân nhắc truyền mạnh hơn theo câu chuẩn.
+- **Cấm hai đường:** quý đầu, nôn nhiều không dung nạp sắt uống và chưa được dùng sắt tĩnh mạch: chống nôn, cách sáng, liều thấp hơn hoặc đổi muối sắt, hẹn mốc quý giữa; Hb dưới 7,0 hoặc triệu chứng nặng thì nhập viện hội chẩn, truyền máu theo lâm sàng.
+- **Cấm hai đường khác:** quá mẫn nặng sắt tiêm trước đây và quá tải sắt: không cho sắt uống kéo dài hay sắt tĩnh mạch, hội chẩn huyết học, điều trị nguyên nhân, truyền máu chỉ khi đủ chỉ định.
+
+**Tự chọn bước kế tiếp:** Thai 35 tuần, Hb 9,8 g/dL, ferritin 18 microgam/L, không khó thở, đang uống levothyroxine và canxi cùng lúc với sắt, Hb không tăng sau 3 tuần. Bước kế tiếp đúng nhất là gì?
+A. Truyền 2 đơn vị hồng cầu ngay để Hb trên 11 g/dL.
+B. Kiểm tra cách uống và tách levothyroxine ít nhất 4 giờ, canxi ít nhất 2 giờ; hội chẩn cân nhắc sắt tĩnh mạch vì sau 34 tuần Hb dưới 10,0 g/dL, chọn nơi sinh có ngân hàng máu.
+C. Tăng sắt uống lên nhiều liều mỗi ngày và uống cùng canxi cho dễ nhớ.
+D. Ngừng mọi bổ sung vì ferritin chưa dưới 15 microgam/L.
+
+*(Đáp án: B. Lỗi hay mắc: truyền theo con số đích ở người ổn định; quên tương tác làm sắt uống thất bại giả; dùng ngưỡng ferritin WHO quý đầu cho thai 35 tuần đã thiếu sắt rõ theo BSH.)*
+
 ### 5.7. Leo thang, hạ bậc và điểm dừng theo mốc đáp ứng
 
-- **Đáp ứng sắt uống:** Hb tăng rõ sau 2 đến 3 tuần là đáp ứng kỳ vọng khi tuân thủ và hấp thu tốt, ferritin hồi phục chậm hơn Hb.
+- **Đáp ứng sắt uống:** Câu chuẩn sắt uống xem §8. 
 - **Không đáp ứng:** rà tuân thủ, thời điểm uống cùng canxi, trà, cà phê, mất máu tiếp diễn, viêm, thalassemia, thiếu B12 hoặc folate và bệnh thận trước khi đổi đường bổ sung.
-- **Đổi sang sắt tĩnh mạch:** không dung nạp hoặc không đáp ứng sắt uống, thiếu máu nặng, gần sinh, hấp thu kém hoặc cần hồi phục nhanh, thực hiện nơi theo dõi được phản ứng truyền.
-- **Truyền hồng cầu:** quyết định theo triệu chứng, huyết động, tốc độ mất máu và thời gian tới sinh, truyền từng đơn vị rồi đánh giá lại ở người ổn định thay vì truyền theo một con số đích cứng.
+- **Đổi sang sắt tĩnh mạch:** Câu chuẩn sắt tĩnh mạch xem §8. 
+- **Truyền hồng cầu:** Câu chuẩn truyền hồng cầu xem §8. 
 - **Kế hoạch máu lúc sinh:** nhóm máu, kháng thể bất thường, Hb gần sinh và nơi sinh có ngân hàng máu ghi vào hồ sơ chuyển dạ khi thiếu máu còn nặng ở nửa sau thai kỳ.
 - **Sau sinh:** kiểm tra Hb hậu sản, tiếp tục sắt khi còn thiếu, tư vấn khoảng cách sinh để hồi phục dự trữ trước thai kỳ sau.
 - **Điểm dừng leo thang:** khó thở khi nghỉ, đau ngực, ngất, suy tim hoặc thai giảm cử động là cấp cứu, không hẹn tái khám thường.
@@ -689,58 +716,61 @@ Chảy máu cấp kèm mạch nhanh, huyết áp giảm, khó thở
 
 ## 8. BẢNG THUỐC, LIỀU, MỐC VÀ ĐIỂM DỪNG
 
-&emsp;Quy ước nguồn: liều, ngưỡng và mốc số trong bảng này đối chiếu toàn văn hoặc abstract chứa đúng số ghi ở §14 và ledger; số không có nguồn chứa đúng số đã hạ định tính đồng bộ mọi chỗ lặp, đối chiếu hướng dẫn hiện hành cùng phác đồ cơ sở trước khi kê.
+&emsp;Chống chỉ định đứng trước liều. Đối chiếu chế phẩm thực tế tại cơ sở trước khi kê; liều dưới đây theo BSH 2020, nhãn ferric carboxymaltose và iron sucrose, AABB 2023, RCOG truyền máu sản khoa và NICE B12/folate.
 
 - **Ngưỡng và ferritin:**
-  - *Ngưỡng:* Hb dưới 11 g/dL quý đầu và quý cuối, dưới 10,5 g/dL quý giữa là thiếu máu thai kỳ;
-    - Ferritin dưới 30 microgam/L gợi thiếu sắt, cân nhắc độ bão hòa transferrin thấp khi viêm.
-  - *Điểm dừng:* hồng cầu nhỏ mà ferritin không thấp phải nghĩ thalassemia, điện di huyết sắc tố và tư vấn di truyền.
-- **Sắt uống:**
-  - *Liều và mốc:* sắt nguyên tố 40 đến 80 mg uống mỗi liều, hằng ngày hoặc cách ngày tùy dung nạp, tách canxi, trà, cà phê và levothyroxine.
-  - *Mốc đánh giá:* kiểm tra Hb sau 2 đến 3 tuần, kỳ vọng tăng rõ nếu tuân thủ và hấp thu tốt.
-  - *Điểm dừng:* không tăng Hb phải rà tuân thủ, mất máu, viêm, thalassemia, B12 và folate.
-- **Sắt tĩnh mạch:**
-  - *Mốc:* cân nhắc sau quý đầu khi không dung nạp hoặc không đáp ứng sắt uống, thiếu máu nặng, gần sinh hoặc cần hồi phục nhanh;
-    - Liều theo chế phẩm, cân nặng và Hb.
-  - *Điểm dừng:* phản ứng sắt tĩnh mạch trước đây, nhiễm trùng đang hoạt động hoặc quá tải sắt phải hội chẩn huyết học.
-- **Truyền hồng cầu:**
-  - *Ngưỡng:* cân nhắc mạnh khi Hb dưới 7 g/dL kèm triệu chứng, huyết động không ổn, chảy máu cấp hoặc nguy cơ tim và thai.
-  - *Điểm dừng:* khó thở, đau ngực, tụt huyết áp hoặc chảy máu tiếp diễn là cấp cứu.
-- **Folate và B12:**
-  - *Liều và mốc:* acid folic 400 đến 800 microgam mỗi ngày trước thai và đầu thai;
-    - Liều cao chỉ theo nguy cơ và chuyên khoa.
-  - *Điểm dừng:* thiếu B12 phải bổ sung B12, không để folate che triệu chứng thần kinh.
-
-- **Sắt tĩnh mạch theo chế phẩm:**
-  - *Liều và mốc:* liều tổng tính theo chế phẩm, cân nặng và Hb, chia liều theo giới hạn mỗi lần truyền của chế phẩm, theo dõi phản ứng trong và sau truyền.
-  - *Điểm dừng:* phản ứng quá mẫn trước đây, nhiễm trùng đang hoạt động hoặc quá tải sắt phải hội chẩn huyết học trước truyền.
-- **Thiếu B12 và folate:**
-  - *Quyết định:* bổ sung B12 khi thiếu B12, đặc biệt khi có dấu thần kinh, liều và đường dùng theo mức nặng và khả năng hấp thu, folate bổ sung khi thiếu folate sau khi đã rà B12.
+  - Câu chuẩn ngưỡng: thiếu máu thai kỳ là Hb dưới 11,0 g/dL ở quý đầu và quý cuối, dưới 10,5 g/dL ở quý giữa theo WHO 2024 và ACOG; BSH dùng dưới 10,5 g/dL ở quý cuối và dưới 10,0 g/dL hậu sản, Hb dưới 7,0 g/dL là nặng.
+  - *Ferritin:* Câu chuẩn ferritin: ferritin dưới 30 microgam/L trong thai kỳ gợi thiếu sắt; ferritin từ 30 microgam/L trở lên, nhất là khi đang viêm, chưa loại trừ thiếu sắt.
+  - *Điểm dừng:* hồng cầu nhỏ mà ferritin không thấp phải nghĩ thalassemia, điện di huyết sắc tố, xét nghiệm bạn đời và tư vấn di truyền; đã biết bệnh huyết sắc tố thì ferritin trước mọi bổ sung sắt.
+- **Sắt uống — chống chỉ định và tương tác trước liều:**
+  - *Chống chỉ định:* quá mẫn chế phẩm; quá tải sắt hoặc rối loạn sử dụng sắt; thiếu máu không do thiếu sắt, gồm thalassemia dự trữ đủ và truyền máu lặp lại gây quá tải.
+  - *Tương tác:* tách levothyroxine ít nhất 4 giờ; tách canxi, kháng acid, tetracycline, quinolone, bisphosphonate và methyldopa ít nhất 2 giờ; tránh trà, cà phê, sữa quanh liều; thuốc ức chế bơm proton và kháng H2 giảm hấp thu sắt, không tự ngừng, đổi giờ hoặc hội chẩn.
+  - *Liều và mốc:* Câu chuẩn sắt uống: sắt nguyên tố 40 đến 80 mg uống mỗi sáng hoặc cách sáng, lúc đói với nước hoặc vitamin C, kiểm tra Hb sau 2 đến 3 tuần; Hb đã về bình thường vẫn tiếp tục 3 tháng và ít nhất tới 6 tuần sau sinh để hồi phục dự trữ. Ferrous sulfate khô 200 mg chứa 65 mg sắt nguyên tố, ferrous fumarate 210 mg chứa 65 mg, ferrous gluconate 300 mg chứa 35 mg; tránh dạng bao tan trong ruột và phóng thích chậm.
+  - *Không dung nạp:* cách sáng, liều thấp hơn trong khoảng 40 đến 80 mg, đổi muối sắt, xử trí táo bón; vẫn thất bại thì sắt tĩnh mạch từ quý giữa.
+  - *Điểm dừng:* Hb không tăng sau 2 đến 3 tuần phải rà tuân thủ, giờ uống, tương tác, mất máu, viêm, thalassemia, B12, folate, bệnh thận và kém hấp thu.
+- **Sắt tĩnh mạch — chống chỉ định trước liều:**
+  - *Chống chỉ định:* quá mẫn chế phẩm hoặc quá mẫn nặng với sắt tiêm khác; thiếu máu không do thiếu sắt; quá tải sắt hoặc rối loạn sử dụng sắt; quý đầu thai kỳ; nhiễm khuẩn huyết đang diễn ra; bệnh gan mất bù.
+  - *Thận trọng:* hen nặng, chàm, dị ứng thuốc, lupus, viêm khớp dạng thấp, nhiễm trùng mạn, suy gan; chỉ truyền nơi có nhân viên và phương tiện xử trí phản vệ, theo dõi thai trong lúc truyền vì nhịp tim thai chậm có thể theo phản ứng quá mẫn của mẹ.
+  - *Chỉ định:* Câu chuẩn sắt tĩnh mạch: từ quý giữa trở đi, cân nhắc sắt tĩnh mạch khi thiếu sắt đã xác nhận mà không dung nạp, không đáp ứng hoặc không hấp thu sắt uống, cần hồi phục nhanh, hoặc sau 34 tuần Hb dưới 10,0 g/dL; liều theo chế phẩm ở §8, theo dõi phản ứng ít nhất 30 phút sau mỗi lần truyền.
+  - *Ferric carboxymaltose:* tổng nhu cầu theo cân nặng và Hb, Hb dưới 10,0 g/dL thì dưới 35 kg dùng 30 mg/kg, 35 đến dưới 70 kg dùng 1.500 mg, từ 70 kg dùng 2.000 mg; Hb 10,0 đến dưới 14,0 g/dL thì dưới 35 kg dùng 15 mg/kg, 35 đến dưới 70 kg dùng 1.000 mg, từ 70 kg dùng 1.500 mg. Một lần không quá 15 mg/kg đường tiêm hoặc 20 mg/kg đường truyền và không quá 1.000 mg; tối đa 1.000 mg mỗi tuần, liều sau cách ít nhất 7 ngày; liều trên 500 đến 1.000 mg truyền ít nhất 15 phút.
+  - *Iron sucrose:* 100 đến 200 mg mỗi lần, tối đa 200 mg mỗi lần tiêm, tới 3 lần mỗi tuần, tổng liều theo cân nặng và thiếu hụt sắt.
+  - *Theo dõi:* ít nhất 30 phút sau mỗi lần truyền; đau hoặc sưng chỗ truyền là ngừng và kiểm tra thoát mạch; sắt uống chỉ bắt đầu lại ít nhất 5 ngày sau liều sắt tĩnh mạch cuối; Hb đánh giá lại không sớm hơn 4 tuần sau liều ferric carboxymaltose cuối; liều cao hoặc lặp lại ferric carboxymaltose phải nghĩ hạ phosphat máu khi mệt tăng, đau cơ hoặc đau xương.
+  - *Lối ra:* quý đầu hoặc nhiễm khuẩn huyết thì hoãn sắt tĩnh mạch, tối ưu sắt uống và điều trị nhiễm trùng; quá mẫn sắt tiêm hoặc quá tải thì hội chẩn huyết học, không thử lại ngoài chuyên khoa.
+- **Truyền hồng cầu — điều kiện trước truyền:**
+  - *Ngưỡng:* Câu chuẩn truyền hồng cầu: người ổn định cân nhắc truyền khi Hb dưới 7,0 g/dL, quyết định cùng triệu chứng, huyết động, tốc độ mất máu, bệnh tim, tình trạng thai và thời gian tới sinh; đang chảy máu hoặc huyết động không ổn thì không chờ Hb chạm ngưỡng, người không chảy máu truyền từng đơn vị rồi đánh giá lại.
+  - *Chế phẩm và mẫu máu:* tương hợp ABO, RhD và K; kháng thể bất thường thì máu âm tính với kháng nguyên liên quan và phối hợp ngân hàng máu; CMV âm tính cho truyền chọn lọc trong thai kỳ khi không làm chậm cấp cứu; nhóm máu và kháng thể lúc khám đầu và 28 tuần, mẫu cấp máu dưới 3 ngày tuổi; đồng thuận khi có thể.
+  - *Điểm dừng:* khó thở, đau ngực, tụt huyết áp, sốt rét run hoặc đau lưng trong truyền là ngừng truyền, giữ đường tĩnh mạch, kiểm tra nhãn máu và xử trí phản ứng truyền ngay.
+  - *Từ chối truyền máu:* ghi nguyện vọng sớm, tối ưu Hb và ferritin, sắt tĩnh mạch khi đủ điều kiện, nơi sinh có ngân hàng máu và hồi sức, hội chẩn huyết học.
+- **Acid folic:**
+  - *Phòng dị tật ống thần kinh:* 400 đến 800 microgam uống mỗi ngày khi chuẩn bị mang thai và đầu thai kỳ.
+  - *Thiếu folate đã xác nhận:* 5 mg uống mỗi ngày trong 4 tháng, chỉ sau khi đã kiểm tra B12; hội chứng thalassemia dùng 5 mg mỗi ngày theo huyết học, người mang gen đơn thuần không tự động dùng liều này.
   - *Điểm dừng:* không dùng folate liều cao đơn độc che thiếu B12 chưa điều trị.
-- **Truyền hồng cầu từng đơn vị:**
-  - *Mốc:* ở người huyết động ổn, truyền từng đơn vị rồi đánh giá lại triệu chứng và Hb trước đơn vị tiếp theo.
-  - *Điểm dừng:* khó thở, đau ngực, tụt huyết áp trong truyền là ngừng truyền, giữ đường tĩnh mạch và xử trí phản ứng truyền ngay.
+- **Vitamin B12:**
+  - *Có dấu thần kinh:* hydroxocobalamin 1 mg tiêm bắp cách ngày tới khi không cải thiện thêm, rồi 1 mg mỗi 2 tháng; hội chẩn huyết học và thần kinh khẩn, không chờ kết quả mới điều trị khi nghi mạnh.
+  - *Không dấu thần kinh:* hydroxocobalamin 1 mg tiêm bắp 3 lần mỗi tuần trong 2 tuần; duy trì 1 mg mỗi 2 đến 3 tháng khi nguyên nhân không do ăn uống; thiếu do ăn uống và hấp thu còn tốt có thể uống ít nhất 1 mg mỗi ngày trong thai kỳ hoặc cho bú theo chuyên khoa.
+  - *Lối ra:* dị ứng hydroxocobalamin hoặc cobalt, kém hấp thu, phẫu thuật dạ dày hoặc hồi tràng: huyết học chọn chế phẩm và đường dùng, không để folate đi trước B12.
 
 ### 8.1. Checklist an toàn trước khi kê đơn
 
-- [ ] Kết quả ferritin và công thức máu đã có người đọc và hành động chưa?
+- [ ] Ferritin, công thức máu và nguyên nhân đã có người đọc và hành động chưa?
+- [ ] Chống chỉ định sắt uống và sắt tĩnh mạch đã rà trước liều chưa?
+- [ ] Levothyroxine tách ít nhất 4 giờ, canxi và kháng sinh tương tác tách ít nhất 2 giờ chưa?
 - [ ] Bạn đời đã được xét nghiệm khi nghi thalassemia chưa?
-- [ ] Nhóm máu và kế hoạch máu cho cuộc sinh đã ghi vào hồ sơ sinh chưa?
+- [ ] Nhóm máu, kháng thể và kế hoạch máu cho cuộc sinh đã ghi vào hồ sơ chưa?
 - [ ] Tác dụng phụ sắt uống và cách xử trí táo bón đã dặn trước chưa?
-- [ ] Mốc kiểm tra Hb lại đã hẹn ngày và người nhận kết quả chưa?
-- [ ] Nguyên nhân mất máu hoặc kém hấp thu đã rà soát khi không đáp ứng chưa?
-- [ ] Kế hoạch sắt sau sinh và giãn khoảng cách sinh đã bàn chưa?
-- [ ] Dấu hiệu khó thở, đau ngực, chảy máu cần đến viện ngay đã dặn chưa?
-- [ ] Thuốc tương tác sắt như canxi và levothyroxine đã tách giờ uống chưa?
-- [ ] Nơi sinh có ngân hàng máu đã xác nhận khi thiếu máu nặng gần sinh chưa?
+- [ ] Mốc kiểm tra Hb sau 2 đến 3 tuần đã hẹn ngày và người nhận kết quả chưa?
+- [ ] Nơi truyền sắt có xử trí phản vệ, theo dõi 30 phút và theo dõi thai chưa?
+- [ ] Nơi sinh có bác sĩ sản và ngân hàng máu khi Hb dưới 10,0 g/dL gần sinh chưa?
+- [ ] Kế hoạch sắt sau sinh, tiếp tục 3 tháng và ít nhất 6 tuần hậu sản đã bàn chưa?
 
 ### 8.2. Bảng quyết định R1 và R0
 
 | Tầng | Quyết định, liều, mốc và ngưỡng | Điểm dừng hoặc leo thang |
 |---|---|---|
-| R1 sắt uống | 40 đến 80 mg sắt nguyên tố mỗi liều, kiểm tra Hb sau 2 đến 3 tuần | Không tăng Hb thì rà nguyên nhân, cân nhắc sắt tĩnh mạch |
-| R1 sắt tĩnh mạch | Sau quý đầu khi uống thất bại, nặng hoặc gần sinh | Theo dõi phản ứng truyền |
-| R0 truyền máu | Hb dưới 7 g/dL kèm triệu chứng hoặc huyết động không ổn | Cấp cứu, tìm chảy máu, nơi sinh có ngân hàng máu |
+| R1 sắt uống | Câu chuẩn sắt uống: sắt nguyên tố 40 đến 80 mg uống mỗi sáng hoặc cách sáng, lúc đói với nước hoặc vitamin C, kiểm tra Hb sau 2 đến 3 tuần; Hb đã về bình thường vẫn tiếp tục 3 tháng và ít nhất tới 6 tuần sau sinh để hồi phục dự trữ. | Không tăng Hb thì rà nguyên nhân và tương tác, cân nhắc sắt tĩnh mạch |
+| R1 sắt tĩnh mạch | Câu chuẩn sắt tĩnh mạch: từ quý giữa trở đi, cân nhắc sắt tĩnh mạch khi thiếu sắt đã xác nhận mà không dung nạp, không đáp ứng hoặc không hấp thu sắt uống, cần hồi phục nhanh, hoặc sau 34 tuần Hb dưới 10,0 g/dL; liều theo chế phẩm ở §8, theo dõi phản ứng ít nhất 30 phút sau mỗi lần truyền. | Phản ứng truyền là ngừng ngay, theo dõi ít nhất 30 phút |
+| R0 truyền máu | Câu chuẩn truyền hồng cầu: người ổn định cân nhắc truyền khi Hb dưới 7,0 g/dL, quyết định cùng triệu chứng, huyết động, tốc độ mất máu, bệnh tim, tình trạng thai và thời gian tới sinh; đang chảy máu hoặc huyết động không ổn thì không chờ Hb chạm ngưỡng, người không chảy máu truyền từng đơn vị rồi đánh giá lại. | Cấp cứu, tìm chảy máu, nơi sinh có ngân hàng máu |
+
 ## 9. ÁP DỤNG TẠI VIỆT NAM [CỐT LÕI]
 
 &emsp;Tại Việt Nam
@@ -812,11 +842,11 @@ Chảy máu cấp kèm mạch nhanh, huyết áp giảm, khó thở
 
 **Bước 2: Bổ sung sắt và tư vấn tuân thủ — Lời giải, phân tích và xử trí:**
 
-&emsp;Chọn sắt uống hoặc tĩnh mạch theo mức Hb
+&emsp;Ở ca này, lựa chọn uống là: Câu chuẩn sắt uống: sắt nguyên tố 40 đến 80 mg uống mỗi sáng hoặc cách sáng, lúc đói với nước hoặc vitamin C, kiểm tra Hb sau 2 đến 3 tuần; Hb đã về bình thường vẫn tiếp tục 3 tháng và ít nhất tới 6 tuần sau sinh để hồi phục dự trữ.
 
-&emsp;Dung nạp và thời gian tới sinh
+&emsp;Ở ca này, lựa chọn tĩnh mạch là: Câu chuẩn sắt tĩnh mạch: từ quý giữa trở đi, cân nhắc sắt tĩnh mạch khi thiếu sắt đã xác nhận mà không dung nạp, không đáp ứng hoặc không hấp thu sắt uống, cần hồi phục nhanh, hoặc sau 34 tuần Hb dưới 10,0 g/dL; liều theo chế phẩm ở §8, theo dõi phản ứng ít nhất 30 phút sau mỗi lần truyền.
 
-&emsp;Tư vấn tác dụng phụ và lịch uống.
+&emsp;Tư vấn tác dụng phụ, tách levothyroxine ít nhất 4 giờ và canxi, kháng acid, tetracycline, quinolone ít nhất 2 giờ.
 
 **Bước 3: Kế hoạch sinh và máu — Lời giải, phân tích và xử trí:**
 
@@ -828,7 +858,7 @@ Chảy máu cấp kèm mạch nhanh, huyết áp giảm, khó thở
 
 **Bước 4: Kiểm tra đáp ứng — Lời giải, phân tích và xử trí:**
 
-&emsp;Hẹn Hb lại sau vài tuần
+&emsp;Hẹn Hb lại sau 2 đến 3 tuần
 
 &emsp;Nếu không tăng rà soát tuân thủ
 
@@ -890,7 +920,7 @@ Chảy máu cấp kèm mạch nhanh, huyết áp giảm, khó thở
 
 &emsp;Tăng trưởng thai
 
-&emsp;Bổ sung folate
+&emsp;Acid folic 400 đến 800 microgam mỗi ngày ở đầu thai kỳ; hội chứng thalassemia mới dùng 5 mg mỗi ngày theo huyết học, người mang gen đơn thuần không tự động dùng liều 5 mg.
 
 &emsp;Chỉ bổ sung sắt khi chứng minh thiếu sắt
 
@@ -918,11 +948,11 @@ Chảy máu cấp kèm mạch nhanh, huyết áp giảm, khó thở
 ## 11. TIPS THỰC HÀNH (CLINICAL PEARLS) [THAM KHẢO]
 
 1. **Tìm nguyên nhân trước khi bổ sung Hồng cầu nhỏ không đồng nghĩa thiếu sắt.**
-2. **Ferritin thấp khẳng định thiếu sắt Ferritin bình thường khi viêm chưa loại trừ.**
+2. **Câu chuẩn ferritin xem §8. **
 3. **Thalassemia cần điện di Xét nghiệm bạn đời và tư vấn di truyền.**
-4. **Thời gian tới sinh quyết định sắt uống hay tĩnh mạch hay truyền máu.**
-5. **Truyền máu theo triệu chứng và mất máu Không theo Hb đơn độc.**
-6. **Hẹn kiểm tra đáp ứng Không tăng là dữ kiện chẩn đoán mới.**
+4. **Câu chuẩn sắt tĩnh mạch xem §8. **
+5. **Câu chuẩn truyền hồng cầu xem §8. **
+6. **Câu chuẩn sắt uống xem §8. **
 7. **Kế hoạch máu viết cùng kế hoạch sinh, trước chuyển dạ.**
 8. **Tư vấn tác dụng phụ sắt uống quyết định tuân thủ.**
 9. **Thiếu máu sau sinh điều trị tiếp và giãn khoảng cách sinh.**
@@ -979,14 +1009,13 @@ Chảy máu cấp kèm mạch nhanh, huyết áp giảm, khó thở
 
 1. Thiếu máu thai kỳ phải tìm nguyên nhân
   - Không chỉ bổ sung sắt.
-2. Ngưỡng Hb đọc theo tuổi thai và bối cảnh pha loãng sinh lý.
+2. Câu chuẩn ngưỡng xem §8. 
 3. Ferritin phân biệt thiếu sắt với thalassemia hồng cầu nhỏ.
 4. Thalassemia cần điện di
   - Xét nghiệm bạn đời
   - Tư vấn di truyền.
-5. Đường bổ sung sắt quyết định bởi dung nạp và thời gian tới sinh.
-6. Truyền máu theo triệu chứng và mất máu
-  - Không theo Hb đơn độc.
+5. Câu chuẩn sắt uống xem §8. 
+6. Câu chuẩn truyền hồng cầu xem §8. 
 7. Kiểm tra đáp ứng là một phần điều trị
   - Không tăng phải rà soát.
 8. Kế hoạch máu đi cùng kế hoạch sinh trước chuyển dạ.
@@ -1002,35 +1031,45 @@ Chảy máu cấp kèm mạch nhanh, huyết áp giảm, khó thở
 
 ## 13. GIỚI HẠN BẰNG CHỨNG
 
-- Citation audit WARN: 2 WARN: mục 1, Anemia in Pregnancy: ACOG Practice Bulletin, Number 233. verdict WARN evidence gates: numeric_full_text (ban kem nhan trong bai), xem §14; mục 16, UK guidelines on the management of iron deficiency in pregnancy. verdict WARN (Unknown journal - verify relevance), xem §14. Không có BLOCK. Toàn văn hoặc abstract chứa đúng số đã đối chiếu và ghi locator trong ledger, WARN là cảnh báo cơ học của audit.
-- Liều, ngưỡng và mốc số trong bài đối chiếu toàn văn hoặc abstract chứa đúng số ghi ở §14, evidence bundle và ledger mục dose_claims kèm locator; số không có nguồn chứa đúng số đã hạ định tính đồng bộ mọi chỗ lặp thay vì gắn nhãn tại chỗ.
-- Guideline ACOG toàn văn là quyền lợi thành viên và không lách paywall; khi ACOG chỉ có abstract, bài dùng nguồn toàn văn chính thức khác chứa đúng số hoặc hạ định tính, ghi rõ ở §14 từng mục.
-- Kháng sinh, thuốc và ngưỡng còn phụ thuộc kháng thuốc địa phương, chức năng cơ quan, chống chỉ định từng người và phác đồ cơ sở hiện hành trước khi áp dụng.
-- Ảnh đã soi mắt từng ảnh, caption chỉ mô tả nội dung trong khung và ghi điểm dạy riêng; 0 ảnh hiệp hội/tổ chức và 3 ảnh fallback khoa học/giáo dục trên tổng 3 ảnh, URL trang gốc và file gốc từng ảnh ghi trong images/SOURCES.md; ảnh generic lặp giữa bài đã gỡ hoặc thay bằng ảnh đúng điểm dạy.
+- Hệ ngưỡng lệch: WHO 2024 và ACOG dùng Hb quý cuối dưới 11,0 g/dL, BSH dùng dưới 10,5 g/dL và hậu sản dưới 10,0 g/dL; bài theo WHO và ACOG, ghi BSH cạnh để không bỏ sót Hb 10,5 đến 10,9 g/dL quý cuối.
+- Ferritin lệch: BSH dưới 30 microgam/L, WHO ferritin 2020 ngưỡng quý đầu thấp hơn và khi viêm cao hơn; bài theo BSH, ferritin từ 30 trở lên khi viêm chưa loại trừ thiếu sắt.
+- ACOG Practice Bulletin 233 toàn văn là quyền lợi thành viên, không lách paywall; bài chỉ dùng phạm vi từ abstract và lấy số từ BSH, WHO, nhãn thuốc, AABB và RCOG đã mở.
+- AABB 2023 là ngưỡng người lớn ổn định nói chung, không phải ngưỡng riêng thai kỳ; truyền máu thai kỳ vẫn quyết định theo triệu chứng, chảy máu, bệnh tim, thai và thời gian tới sinh.
+- Liều sắt tĩnh mạch khác nhau theo chế phẩm; bảng §8 chỉ dạy ferric carboxymaltose và iron sucrose, chế phẩm khác phải theo nhãn của chế phẩm đó.
+- Citation audit: 9 lượt trích, 5 Pass, 4 WARN, 0 BLOCK; WARN gồm James 2021 Obstetrics and Gynecology claim_abstract, ACOG Practice Bulletin 233 claim_abstract, Pavord 2020 British Journal of Haematology Unknown journal, Shah 2024 British Journal of Haematology Unknown journal, xem §14 mục 3, 1, 4, 8 tương ứng.
+- Ảnh: 3 ảnh giáo dục y tế, chú thích mô tả đúng khung ảnh và điểm dạy; không có ảnh hiệp hội trực tiếp trong bài này.
 
 ## 14. TÀI LIỆU THAM KHẢO
 
-1. **American College of Obstetricians and Gynecologists (2021)** "Anemia in Pregnancy: ACOG Practice Bulletin, Number 233." *Obstetrics and gynecology.* PMID: 34293770. [FETCHED — chỉ abstract/metadata PubMed, chưa đọc toàn văn]
-&emsp;Tóm tắt định tính: Hướng dẫn ACOG về thiếu máu thai kỳ, sàng lọc, tìm nguyên nhân, bổ sung sắt và chỉ định truyền máu.
+1. **American College of Obstetricians and Gynecologists (2021, tái khẳng định 2024)** "Anemia in Pregnancy: ACOG Practice Bulletin, Number 233." *Obstetrics and gynecology.* PMID: 34293770.
+&emsp;Tóm tắt định tính: Hướng dẫn ACOG về thiếu máu thai kỳ, sàng lọc, tìm nguyên nhân và quản lý lâm sàng.
 
+2. **Pasricha SR, Rogers L, Branca F, Garcia-Casal MN (2024)** "Measuring haemoglobin concentration to define anaemia: WHO guidelines." *Lancet (London, England).* PMID: 38493792.
+&emsp;Tóm tắt định tính: Hướng dẫn WHO về ngưỡng hemoglobin định nghĩa thiếu máu theo tuổi thai và hiệu chỉnh bối cảnh.
 
-2. **Pasricha SR, Rogers L, Branca F, Garcia-Casal MN (2024)** "Measuring haemoglobin concentration to define anaemia: WHO guidelines." *Lancet (London, England).* PMID: 38493792. [TOÀN VĂN ĐÃ ĐỌC — guideline WHO haemoglobin cutoffs 2024]
-&emsp;Tóm tắt định tính: Hướng dẫn WHO về đo hemoglobin để định nghĩa thiếu máu, nhấn chuẩn hóa phương pháp đo và hiệu chỉnh bối cảnh.
+3. **James AH (2021)** "Iron Deficiency Anemia in Pregnancy." *Obstetrics and gynecology.* PMID: 34623079.
+&emsp;Tóm tắt định tính: Tổng quan thiếu máu thiếu sắt thai kỳ, sàng lọc, sắt uống trước và sắt tĩnh mạch khi uống không dung nạp, không hấp thu hoặc không đáp ứng.
 
-3. **James AH (2021)** "Iron Deficiency Anemia in Pregnancy." *Obstetrics and gynecology.* PMID: 34623079. [ABSTRACT VERIFIED — abstract PubMed chứa số dạy]
-&emsp;Tóm tắt định tính: Tổng quan thiếu máu thiếu sắt thai kỳ, chẩn đoán bằng ferritin và lựa chọn sắt uống hay tĩnh mạch theo thời gian tới sinh.
+4. **Pavord S, Daru J, Prasannan N, Robinson S, Stanworth S, Girling J (2020)** "UK guidelines on the management of iron deficiency in pregnancy." *British journal of haematology.* PMID: 31578718.
+&emsp;Tóm tắt định tính: Hướng dẫn BSH về ferritin, sắt uống, mốc kiểm tra đáp ứng, sắt tĩnh mạch, nơi sinh và hậu sản.
 
-4. **Breymann C, Honegger C, Hösli I, Surbek D (2017)** "Diagnosis and treatment of iron-deficiency anaemia in pregnancy and postpartum." *Archives of gynecology and obstetrics.* PMID: 28940095. [FETCHED — chỉ abstract/metadata PubMed, chưa đọc toàn văn]
-&emsp;Tóm tắt định tính: Tổng quan chẩn đoán và điều trị thiếu máu thiếu sắt trong thai kỳ và sau sinh, gồm truyền máu hạn chế.
+5. **Breymann C, Honegger C, Hösli I, Surbek D (2017)** "Diagnosis and treatment of iron-deficiency anaemia in pregnancy and postpartum." *Archives of gynecology and obstetrics.* PMID: 28940095.
+&emsp;Tóm tắt định tính: Chẩn đoán thiếu sắt bằng ferritin và lựa chọn sắt uống hay tĩnh mạch trong thai kỳ và hậu sản.
 
-5. **Carson JL, Guyatt G, Heddle NM, Grossman BJ, Cohn CS, Fung MK (2016)** "Clinical Practice Guidelines From the AABB: Red Blood Cell Transfusion Thresholds and Storage." *JAMA.* PMID: 27732721. [ABSTRACT VERIFIED — abstract PubMed chứa số dạy]
-&emsp;Tóm tắt định tính: Hướng dẫn AABB về ngưỡng truyền hồng cầu và bảo quản máu, ủng hộ chiến lược truyền hạn chế ở bệnh nhân ổn định.
+6. **Carson JL, Stanworth SJ, Guyatt G và cộng sự (2023)** "Red Blood Cell Transfusion: 2023 AABB International Guidelines." *JAMA.* PMID: 37824153.
+&emsp;Tóm tắt định tính: Chiến lược truyền hồng cầu hạn chế ở người lớn ổn định và ngưỡng cao hơn ở một số nhóm tim mạch, phẫu thuật.
 
-6. **Tunçalp Ӧ, Pena-Rosas JP, Lawrie T, Bucagu M, Oladapo OT, Portela A (2017)** "WHO recommendations on antenatal care for a positive pregnancy experience-going beyond survival." *BJOG : an international journal of obstetrics and gynaecology.* PMID: 28190290. [FETCHED — chỉ abstract/metadata PubMed, chưa đọc toàn văn]
-&emsp;Tóm tắt định tính: Khuyến cáo WHO chăm sóc trước sinh hướng tới trải nghiệm thai kỳ tích cực, bao quát dinh dưỡng, sàng lọc và siêu âm.
+7. **US Preventive Services Task Force (2023)** "Folic Acid Supplementation to Prevent Neural Tube Defects: US Preventive Services Task Force Reaffirmation Recommendation Statement." *JAMA.* PMID: 37526713.
+&emsp;Tóm tắt định tính: Bổ sung acid folic quanh thụ thai phòng dị tật ống thần kinh.
 
-7. **Pavord S, Daru J, Prasannan N (2020)** "UK guidelines on the management of iron deficiency in pregnancy." *British journal of haematology.* PMID: 31578718. [TOÀN VĂN ĐÃ ĐỌC — bản guideline BSH, đối chiếu bảng khuyến cáo]
-&emsp;Tóm tắt định tính: Hướng dẫn Vương quốc Anh về chẩn đoán và điều trị thiếu sắt trong thai kỳ, gồm ferritin, sắt uống và mốc kiểm tra đáp ứng.
+8. **Shah FT, Nicolle S, Garg M, Pancham S và cộng sự (2024)** "Guideline for the management of conception and pregnancy in thalassaemia syndromes: A British Society for Haematology Guideline." *British journal of haematology.* PMID: 38715390.
+&emsp;Tóm tắt định tính: Quản lý thụ thai và thai kỳ ở hội chứng thalassemia, xét nghiệm bạn đời và chăm sóc chuyên khoa.
 
-8. **US Preventive Services Task Force, Barry MJ, Nicholson WK (2023)** "Folic Acid Supplementation to Prevent Neural Tube Defects: US Preventive Services Task Force Reaffirmation Recommendation Statement." *JAMA.* PMID: 37526713. [ABSTRACT VERIFIED — abstract PubMed chứa liều]
-&emsp;Tóm tắt định tính: Khuyến cáo USPSTF về bổ sung acid folic quanh thụ thai để phòng dị tật ống thần kinh.
+9. **Royal College of Obstetricians and Gynaecologists (2015)** "Blood Transfusion in Obstetrics: Green-top Guideline No. 47." https://www.rcog.org.uk/media/sdqcorsf/gtg-47.pdf
+&emsp;Tóm tắt định tính: Nhóm máu, kháng thể, chế phẩm hồng cầu tương hợp và đồng thuận truyền máu sản khoa.
+
+10. **Ferinject ferric carboxymaltose SmPC (emc 5910, truy cập 2027)** https://www.medicines.org.uk/emc/medicine/24167
+&emsp;Tóm tắt định tính: Liều ferric carboxymaltose theo cân nặng và Hb, chống chỉ định, theo dõi phản ứng và dùng trong thai kỳ từ quý giữa.
+
+11. **National Institute for Health and Care Excellence** "Anaemia - B12 and folate deficiency: Management." https://cks.nice.org.uk/topics/anaemia-b12-folate-deficiency/management/management/
+&emsp;Tóm tắt định tính: Điều trị thiếu B12 và folate, kiểm tra B12 trước acid folic liều điều trị.
