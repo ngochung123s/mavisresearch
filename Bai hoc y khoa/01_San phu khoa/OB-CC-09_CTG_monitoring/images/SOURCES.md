@@ -113,7 +113,7 @@
 ### 21_bang_phan_loai_figo_2015.jpg — HIỆP HỘI (FIGO)
 - Nguồn: FIGO 2015 slide "Tracing classification".
 - Điểm dạy: lưới phân loại FIGO Normal/Suspicious/Pathological theo nhịp cơ bản, dao động, giảm tốc + diễn giải và xử trí.
-- Caption đề xuất: "Bảng phân loại tracing FIGO 2015: Normal (bình thường) — nhịp cơ bản 110–160, dao động 5–25, không giảm tốc tái diễn; Suspicious (nghi ngờ) — thiếu ít nhất một đặc điểm bình thường nhưng chưa có đặc điểm bệnh lý; Pathological (bệnh lý) — nhịp cơ bản dưới 100, dao động giảm/tăng, nhịp hình sin, giảm tốc muộn/kéo dài tái diễn trên 30 phút (trên 20 phút nếu dao động giảm) hoặc một giảm tốc trên 5 phút. Giảm tốc tái diễn là đi kèm trên 50% cơn co. Nguồn: FIGO 2015 consensus guidelines."
+- Caption đề xuất: "Bảng phân loại tracing FIGO 2015: Normal (bình thường) — nhịp cơ bản 110–160, dao động 5–25, không giảm tốc tái diễn; Suspicious (nghi ngờ) — thiếu ít nhất một đặc điểm bình thường nhưng chưa có đặc điểm bệnh lý; Pathological (bệnh lý) — nhịp cơ bản dưới 100, dao động giảm/tăng, nhịp hình sin, giảm tốc muộn/kéo dài tái diễn trên 30 phút (20 phút nếu dao động giảm; đúng 20 phút đã đủ — chữ in trên ảnh ghi "> 20 min" nhưng Bảng 1 FIGO 2015 trên tạp chí ghi "20 min") hoặc một giảm tốc trên 5 phút. Giảm tốc tái diễn là đi kèm trên 50% cơn co. Nguồn: FIGO 2015 consensus guidelines."
 
 ### 22_bang_category_nichd_aafp.jpg — HIỆP HỘI (AAFP, bảng NICHD)
 - Nguồn: AAFP, Am Fam Physician 2020, Table 3 "National Institute of Child Health and Human Development Categories for Continuous Electronic Fetal Monitoring".

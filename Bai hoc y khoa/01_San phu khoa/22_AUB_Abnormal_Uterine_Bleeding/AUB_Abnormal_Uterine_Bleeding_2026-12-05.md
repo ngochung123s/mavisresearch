@@ -571,7 +571,7 @@ Vết mổ lấy thai không liền sẹo hoàn toàn
 
 &emsp;ACOG có 3 văn bản nền cho bài này.
 
-&emsp;Ý kiến ủy ban ACOG số 557 về xử trí AUB cấp tính ở phụ nữ trong độ tuổi sinh sản chưa mang thai: đánh giá nhanh dấu hiệu giảm thể tích tuần hoàn và bất ổn huyết động trước tiên, phân loại nguyên nhân theo PALM-COEIN sau khi ổn định, điều trị nội khoa là lựa chọn đầu tiên cho đa số bệnh nhân khi phù hợp lâm sàng (estrogen liên hợp đường tĩnh mạch, viên tránh thai kết hợp nhiều liều, progestin uống, acid tranexamic), phẫu thuật khi bệnh nhân không ổn định, không phù hợp điều trị nội khoa hoặc không đáp ứng, và chuyển sang điều trị duy trì dài hạn sau khi đã cầm được máu cấp tính.
+&emsp;Ý kiến ủy ban ACOG số 557 về xử trí AUB cấp tính ở phụ nữ trong độ tuổi sinh sản chưa mang thai: đánh giá nhanh dấu hiệu giảm thể tích tuần hoàn và bất ổn huyết động trước tiên, phân loại nguyên nhân theo PALM-COEIN sau khi ổn định, điều trị nội khoa là lựa chọn đầu tiên cho đa số bệnh nhân khi phù hợp lâm sàng chọn một trong các đường sau theo chống chỉ định từng thuốc: estrogen liên hợp đường tĩnh mạch, viên tránh thai kết hợp nhiều liều, progestin uống, hoặc acid tranexamic đơn độc; không dùng đồng thời acid tranexamic với viên tránh thai kết hợp vì nhãn acid tranexamic uống chống chỉ định phối hợp này do nguy cơ huyết khối. Phẫu thuật khi bệnh nhân không ổn định, không phù hợp điều trị nội khoa hoặc không đáp ứng, và chuyển sang điều trị duy trì dài hạn sau khi đã cầm được máu cấp tính.
 
 &emsp;Ý kiến ủy ban ACOG số 734 về vai trò của siêu âm đầu dò trong đánh giá nội mạc ở phụ nữ có xuất huyết sau mãn kinh: ung thư nội mạc là ung thư phụ khoa phổ biến nhất ở Hoa Kỳ, chảy máu âm đạo là dấu hiệu đầu tiên ở hơn 90% phụ nữ mãn kinh bị ung thư nội mạc, ET từ 4 mm trở xuống có giá trị dự đoán âm tính trên 99% cho ung thư nội mạc, và siêu âm đầu dò là lựa chọn hợp lý thay cho sinh thiết trong lần chảy máu đầu tiên.
 
@@ -617,7 +617,7 @@ Vết mổ lấy thai không liền sẹo hoàn toàn
 | **Định nghĩa HMB** | Lượng máu ảnh hưởng chất lượng sống | Tương tự FIGO | HMB là lượng máu gây ảnh hưởng sinh hoạt |
 | **Đầu tay HMB mạn tính** | Điều trị theo nguyên nhân, không có một lựa chọn chung | Vòng nội tiết, viên tránh thai kết hợp, acid tranexamic, thuốc kháng viêm không steroid | Vòng nội tiết levonorgestrel là đầu tay |
 | **Sinh thiết nội mạc** | Theo nguy cơ ung thư | Từ 45 tuổi trở lên hoặc có yếu tố nguy cơ; PMB có ET trên 4 mm cần sinh thiết | PMB có ET trên 4 mm hoặc có yếu tố nguy cơ |
-| **AUB cấp tính** | Định nghĩa cấp tính và mạn tính, không có phác đồ thuốc chi tiết | PB 557: estrogen tĩnh mạch hoặc viên tránh thai kết hợp liều cao cộng acid tranexamic; phẫu thuật khi thất bại | Không có phác đồ cấp cứu riêng |
+| **AUB cấp tính** | Định nghĩa cấp tính và mạn tính, không có phác đồ thuốc chi tiết | Committee Opinion 557: chọn một đường — estrogen tĩnh mạch, viên tránh thai kết hợp đa liều, progestin uống, hoặc acid tranexamic đơn độc; không cộng acid tranexamic với viên tránh thai kết hợp; phẫu thuật khi thất bại | Không có phác đồ cấp cứu riêng |
 | **Hình ảnh đầu tay** | Siêu âm đầu dò | Siêu âm đầu dò | Siêu âm đầu dò |
 | **SIS hoặc soi buồng tử cung** | Nghi polyp hoặc u xơ dưới niêm mạc | Nghi polyp hoặc u xơ dưới niêm mạc | Nghi tổn thương cấu trúc |
 
@@ -676,7 +676,7 @@ Vết mổ lấy thai không liền sẹo hoàn toàn
 |---|---|---|---|---|
 | **Vòng nội tiết levonorgestrel** | Progestin tại chỗ làm mỏng nội mạc | Đặt 1 lần, tác dụng 5 năm | HMB mạn tính, AUB-O, adenomyosis, AUB-C | Viêm nhiễm cổ tử cung chưa điều trị, nghi ung thư, bệnh gan nặng |
 | **Viên tránh thai kết hợp** | Ức chế trục HPO, ổn định nội mạc | 1 viên mỗi ngày, 21 ngày uống và 7 ngày nghỉ hoặc 24 ngày uống và 4 ngày nghỉ | AUB-O, HMB, cần tránh thai | Hút thuốc từ 35 tuổi trở lên, migraine có aura, tiền sử huyết khối |
-| **Acid tranexamic** | Ức chế plasminogen, giảm tan fibrin | 1 đến 1,3 g uống 3 lần mỗi ngày trong 3 đến 5 ngày đầu kỳ kinh | HMB, AUB-E, AUB-C | Tiền sử huyết khối, tiểu máu do rối loạn tan fibrin |
+| **Acid tranexamic** | Ức chế plasminogen, giảm tan fibrin | 1 đến 1,3 g uống 3 lần mỗi ngày trong 3 đến 5 ngày đầu kỳ kinh | HMB, AUB-E, AUB-C | Đang dùng thuốc tránh thai nội tiết phối hợp, tiền sử hoặc nguy cơ huyết khối tắc mạch, tiểu máu do rối loạn tan fibrin |
 | **Thuốc kháng viêm không steroid** | Ức chế COX, giảm prostaglandin | Ibuprofen 400 đến 600 mg mỗi 6 đến 8 giờ trong kỳ kinh | HMB nhẹ đến vừa, kèm đau bụng kinh | Loét dạ dày, suy thận, rối loạn đông máu |
 | **Progestin** | Chuyển hóa nội mạc, ức chế rụng trứng | Tùy loại: progestin chu kỳ 10 đến 14 ngày mỗi tháng hoặc tiêm 3 tháng một lần | AUB-O, điều trị cấp tính khi chống chỉ định estrogen | Mang thai, ung thư nhạy cảm nội tiết |
 | **Thuốc đối kháng GnRH phối hợp** | Đối kháng thụ thể GnRH kèm add-back estrogen và progestin | Relugolix phối hợp 1 viên mỗi ngày | U xơ gây HMB, adenomyosis kèm u xơ | Giới hạn thời gian dùng 24 tháng |
@@ -733,7 +733,7 @@ Vết mổ lấy thai không liền sẹo hoàn toàn
 
 &emsp;Phác đồ progestin liều cao dùng khi bệnh nhân có chống chỉ định estrogen như tiền sử huyết khối tĩnh mạch: medroxyprogesterone acetate 20 mg uống 3 lần mỗi ngày trong 7 ngày, sau đó giảm xuống 10 mg mỗi ngày trong 2 tuần tiếp theo; hoặc norethisterone 5 mg uống 3 lần mỗi ngày.
 
-&emsp;Phối hợp acid tranexamic: tiêm tĩnh mạch 10 mg/kg chậm (tối đa 600 mg mỗi lần) mỗi 8 giờ, hoặc uống 1,3 g uống 3 lần mỗi ngày trong tối đa 5 ngày.
+&emsp;Phác đồ acid tranexamic đơn độc (một đường thay thế, không cộng với viên tránh thai kết hợp): tiêm tĩnh mạch 10 mg/kg chậm (tối đa 600 mg mỗi lần) mỗi 8 giờ, hoặc uống 1,3 g 3 lần mỗi ngày trong tối đa 5 ngày. Nhãn acid tranexamic uống chống chỉ định dùng đồng thời thuốc tránh thai nội tiết phối hợp vì đã có báo cáo sau lưu hành về biến cố huyết khối tĩnh mạch và động mạch khi dùng kèm; ACOG Committee Opinion 557 năm 2013 chỉ viết phối hợp viên tránh thai kết hợp cần cân nhắc cẩn thận, không khuyến cáo cộng thuốc. Bài này theo nhãn hiện hành: đã chọn viên tránh thai kết hợp thì không kê acid tranexamic chồng lấp, và ngược lại; chuyển sang duy trì bằng viên tránh thai kết hợp chỉ sau khi đã ngừng acid tranexamic.
 
 #### Bước 3: Thủ thuật cầm máu cơ học tại giường — chèn bóng Foley buồng tử cung
 
@@ -779,13 +779,12 @@ Vết mổ lấy thai không liền sẹo hoàn toàn
 
 **Đơn thuốc:**
 1. Viên tránh thai kết hợp chứa ethinyl estradiol 30 microgam và levonorgestrel 150 microgam — 1 viên uống mỗi 6 giờ cho đến khi dứt máu, sau đó giảm liều 1 viên 3 lần mỗi ngày trong 2 ngày, 1 viên 2 lần mỗi ngày trong 2 ngày, rồi 1 viên mỗi ngày cho đủ 21 ngày
-2. Acid tranexamic 1,3 g — uống 3 lần mỗi ngày trong 5 ngày đầu
-3. Metoclopramide 10 mg — uống 30 phút trước mỗi viên tránh thai kết hợp trong 2 ngày đầu
-4. Sắt sulfat (ferrous sulfate) 325 mg, tương đương 65 mg sắt nguyên tố — uống 1 lần mỗi ngày trong 3 tháng
+2. Metoclopramide 10 mg — uống 30 phút trước mỗi viên tránh thai kết hợp trong 2 ngày đầu
+3. Sắt sulfat (ferrous sulfate) 325 mg, tương đương 65 mg sắt nguyên tố — uống 1 lần mỗi ngày trong 3 tháng
 
 **Giải thích đơn:**
 - **Tại sao chọn viên tránh thai kết hợp liều cao:** estrogen liều cao làm tăng sinh cấp tốc nội mạc và ổn định diện bong tróc, progestin đối kháng bảo vệ nội mạc, và phác đồ giảm liều từ từ ngăn bong tróc do ngừng estrogen đột ngột.
-- **Tại sao kèm acid tranexamic:** acid tranexamic bảo vệ cục máu đông tại chỗ trong khi estrogen đang tái tạo nội mạc, hai cơ chế bổ sung nhau.
+- **Vì sao không kèm acid tranexamic:** dùng đồng thời acid tranexamic với viên tránh thai kết hợp là chống chỉ định theo nhãn acid tranexamic uống vì nguy cơ huyết khối tĩnh mạch và động mạch; hai thuốc là hai đường cầm máu thay thế nhau, không cộng thường quy. Nếu đổi sang đường acid tranexamic đơn độc thì phải ngừng viên tránh thai kết hợp, không dùng chồng lấp.
 - **Tại sao kèm metoclopramide:** estrogen liều cao gây nôn dữ dội, nôn ra thuốc làm mất tác dụng cầm máu, vì vậy chống nôn là một phần của phác đồ chứ không phải thuốc thêm cho có.
 - **Dặn bệnh nhân:** uống thuốc đúng giờ kể cả ban đêm trong 2 ngày đầu, báo ngay nếu nôn ra thuốc, chảy máu không giảm sau 24 giờ hoặc chóng mặt và tim đập nhanh.
 - **Mốc đánh giá đáp ứng:** máu giảm rõ trong 24 đến 48 giờ, dứt hẳn trong 3 đến 5 ngày; nếu sau 24 giờ máu không giảm thì chuyển sang estrogen tĩnh mạch hoặc can thiệp thủ thuật.
@@ -837,7 +836,7 @@ Vết mổ lấy thai không liền sẹo hoàn toàn
 
 &emsp;Phải loại trừ mang thai bằng β-hCG dù bệnh nhân và gia đình khẳng định chưa từng quan hệ tình dục.
 
-&emsp;Điều trị đầu tay là viên tránh thai kết hợp hoặc progestin chu kỳ, acid tranexamic có thể dùng kèm.
+&emsp;Điều trị đầu tay là viên tránh thai kết hợp hoặc progestin chu kỳ; acid tranexamic đơn độc là một lựa chọn thay thế khi không có chống chỉ định, không dùng kèm viên tránh thai kết hợp.
 
 &emsp;Vòng nội tiết levonorgestrel có thể dùng ở vị thành niên khi thuốc uống thất bại hoặc không tuân thủ, và cần tư vấn riêng tư, tôn trọng quyền bảo mật của bệnh nhân vị thành niên.
 
@@ -888,7 +887,7 @@ Vết mổ lấy thai không liền sẹo hoàn toàn
 > 1. Bệnh nhân HMB mạn tính, đã đủ con, muốn tránh thai dài hạn: thuốc đầu tay là gì và vì sao?
 > 2. Bệnh nhân AUB cấp tính có tiền sử huyết khối tĩnh mạch: chọn phác đồ cầm máu nào?
 >
-> *(Đáp án: 1. Vòng nội tiết levonorgestrel — giảm lượng máu kinh nhiều nhất trong các thuốc nội khoa (trung bình 105,71 mL mỗi chu kỳ) và đồng thời tránh thai 5 năm. 2. Progestin liều cao (medroxyprogesterone acetate 20 mg uống 3 lần mỗi ngày) vì estrogen chống chỉ định ở người có tiền sử huyết khối; có thể phối hợp acid tranexamic.)*
+> *(Đáp án: 1. Vòng nội tiết levonorgestrel — giảm lượng máu kinh nhiều nhất trong các thuốc nội khoa (trung bình 105,71 mL mỗi chu kỳ) và đồng thời tránh thai 5 năm. 2. Progestin liều cao (medroxyprogesterone acetate 20 mg uống 3 lần mỗi ngày) vì estrogen chống chỉ định ở người có tiền sử huyết khối; không phối hợp acid tranexamic, vì tiền sử huyết khối cũng là chống chỉ định của acid tranexamic.)*
 
 ---
 
@@ -969,7 +968,7 @@ Vết mổ lấy thai không liền sẹo hoàn toàn
 - **Acid tranexamic (TXA):**
   - *Liều và đường dùng:* 1 đến 1,3 g uống 3 lần mỗi ngày trong 3 đến 5 ngày đầu kỳ kinh; cấp cứu 10 mg/kg tiêm tĩnh mạch chậm, tối đa 600 mg mỗi lần, mỗi 8 giờ
   - *Chỉ định:* HMB, AUB-E, AUB-C, cấp cứu AUB cấp tính
-  - *Chống chỉ định:* Tiền sử huyết khối, tiểu máu do rối loạn tan fibrin
+  - *Chống chỉ định:* Đang dùng thuốc tránh thai nội tiết phối hợp (dùng đồng thời), bệnh huyết khối tắc mạch đang hoạt động, tiền sử hoặc nguy cơ nội tại huyết khối tắc mạch gồm tắc tĩnh mạch hoặc động mạch võng mạc, mẫn cảm với acid tranexamic, tiểu máu do rối loạn tan fibrin
   - *Ghi chú:* Chỉ 1 biến cố huyết khối được ghi nhận trong 2 nghiên cứu Cochrane báo cáo kết cục này
 - **Thuốc kháng viêm không steroid (NSAID):**
   - *Liều và đường dùng:* Ibuprofen 400 đến 600 mg uống mỗi 6 đến 8 giờ trong kỳ kinh; hoặc acid mefenamic 500 mg uống 3 lần mỗi ngày
@@ -1009,6 +1008,7 @@ Trước khi đặt vòng nội tiết levonorgestrel, xác nhận:
 - [ ] Bệnh nhân đã hiểu về ra máu thấm giọt trong 3 đến 6 tháng đầu chưa?
 
 Trước khi kê acid tranexamic, xác nhận:
+- [ ] Bệnh nhân có đang dùng thuốc tránh thai nội tiết phối hợp không? → Nếu có thì không dùng đồng thời acid tranexamic; chọn một đường cầm máu, hoặc ngừng hẳn một thuốc trước khi dùng thuốc còn lại
 - [ ] Tiền sử huyết khối tĩnh mạch hoặc thuyên tắc phổi? → Nếu có thì không dùng
 - [ ] Bệnh nhân có đang dùng thuốc chống đông máu không? → Cần hội chẩn trước khi phối hợp
 - [ ] Chức năng thận có bình thường không? → Suy thận nặng cần giảm liều
@@ -1056,7 +1056,7 @@ Trước khi kê acid tranexamic, xác nhận:
 
 **Bước 2, dữ kiện nào thay đổi xác suất hoặc lựa chọn:** HMB nặng ngay từ những kỳ kinh đầu tiên sau dậy thì cộng với tiền sử chảy máu kéo dài 2 ngày sau nhổ răng làm tăng mạnh xác suất rối loạn đông máu, đặc biệt bệnh von Willebrand; gần 4 trong 10 thiếu nữ HMB có rối loạn đông máu tiềm ẩn, vì vậy không được kết luận vội là trục HPO chưa trưởng thành.
 
-**Bước 3, hành động ngay:** Acid tranexamic 1 g uống 3 lần mỗi ngày cộng viên tránh thai kết hợp liều cao (1 viên 3 lần mỗi ngày) hoặc estrogen liên hợp đường tĩnh mạch nếu phải nhập viện; truyền máu nếu hemoglobin dưới 70 g/L hoặc có dấu hiệu sốc; làm công thức máu, ferritin, PT, aPTT và panel von Willebrand.
+**Bước 3, hành động ngay:** Chọn một đường cầm máu theo chống chỉ định từng thuốc, không cộng acid tranexamic với viên tránh thai kết hợp: acid tranexamic 1 g uống 3 lần mỗi ngày đơn độc, hoặc viên tránh thai kết hợp liều cao (1 viên 3 lần mỗi ngày), hoặc estrogen liên hợp đường tĩnh mạch nếu phải nhập viện; truyền máu nếu hemoglobin dưới 70 g/L hoặc có dấu hiệu sốc; làm công thức máu, ferritin, PT, aPTT và panel von Willebrand.
 
 **Bước 4, hướng xử trí:** Hội chẩn huyết học nếu panel von Willebrand dương tính; duy trì bằng viên tránh thai kết hợp hoặc vòng nội tiết sau khi đã cầm máu cấp tính; bổ sung sắt uống trong 3 tháng và tái khám sau 2 đến 4 tuần để đánh giá hemoglobin.
 
@@ -1283,7 +1283,7 @@ Trước khi kê acid tranexamic, xác nhận:
 2. Kinh nguyệt bình thường theo FIGO 2018: tần suất 24 đến 38 ngày, tính đều đặn chia theo tuổi (18 đến 25 tuổi chênh lệch từ 9 ngày trở xuống, 26 đến 41 tuổi từ 7 ngày trở xuống, 42 đến 45 tuổi từ 9 ngày trở xuống), thời gian hành kinh từ 8 ngày trở xuống, lượng máu dựa trên ảnh hưởng đến chất lượng sống.
 3. HMB là lượng kinh nhiều, IMB là chảy máu giữa chu kỳ, DUB là thuật ngữ cũ đã bị bỏ — thay bằng tên nhóm nguyên nhân cụ thể như AUB-O hoặc AUB-E.
 4. PMB bất kỳ đều phải đánh giá loại trừ ung thư nội mạc — ET trên 4 mm trên siêu âm đầu dò cần sinh thiết, và chảy máu tái phát cần sinh thiết dù ET vẫn mỏng.
-5. AUB cấp tính: ổn định huyết động đầu tiên, sau đó estrogen liên hợp đường tĩnh mạch hoặc viên tránh thai kết hợp liều cao cộng acid tranexamic, phẫu thuật khi thất bại.
+5. AUB cấp tính: ổn định huyết động đầu tiên, sau đó chọn một đường cầm máu theo chống chỉ định — estrogen liên hợp đường tĩnh mạch, viên tránh thai kết hợp đa liều, progestin uống, hoặc acid tranexamic đơn độc; không dùng đồng thời acid tranexamic với viên tránh thai kết hợp; phẫu thuật khi thất bại.
 6. Đầu tay cho HMB mạn tính: vòng nội tiết levonorgestrel hiệu quả nhất (giảm lượng máu kinh tới 90%), tiếp theo là acid tranexamic, progestin chu kỳ dài và thuốc kháng viêm không steroid.
 7. Vị thành niên HMB nặng: tầm soát rối loạn đông máu, đặc biệt bệnh von Willebrand — gần 4 trong 10 thiếu nữ HMB có rối loạn đông máu tiềm ẩn.
 8. Từ 45 tuổi trở lên hoặc có yếu tố nguy cơ ung thư cần sinh thiết nội mạc trước khi điều trị hormone dài hạn.

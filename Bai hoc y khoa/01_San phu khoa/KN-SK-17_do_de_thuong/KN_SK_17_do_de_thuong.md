@@ -267,7 +267,7 @@ Cắt đường giữa hoặc cắt sớm khi đầu cao → chảy máu, không
 - Không dấu hiệu vỡ tử cung, nhau bong non, sa dây rốn hoặc chảy máu bất thường.
 - Ê-kíp, thuốc co tử cung, dụng cụ hồi sức sơ sinh và đường chuyển mổ sẵn sàng.
 
-![Bảng phân loại tracing FIGO 2015 in sẵn: bình thường nhịp cơ bản 110–160 lần/phút và dao động 5–25 lần/phút, bệnh lý gồm nhịp cơ bản dưới 100 lần/phút, dao động giảm hoặc tăng, dạng hình sin, giảm tốc muộn lặp lại, giảm tốc kéo dài trên 30 phút, trên 20 phút khi dao động giảm, giảm tốc trên 5 phút và giảm tốc lặp lại trên 50% số cơn co. Điểm dạy: phân loại tim thai quyết định còn chờ đỡ thường hay phải lấy thai nhanh. Nguồn: FIGO 2015 Consensus Guidelines on Intrapartum Fetal Monitoring.](images/11_bang_figo_ctg.jpg)
+![Bảng phân loại tracing FIGO 2015 in sẵn: bình thường nhịp cơ bản 110–160 lần/phút và dao động 5–25 lần/phút, bệnh lý gồm nhịp cơ bản dưới 100 lần/phút, dao động giảm hoặc tăng, dạng hình sin, giảm tốc muộn hoặc kéo dài lặp lại trên 30 phút, 20 phút khi dao động giảm (đúng 20 phút đã đủ, không chờ quá 20 phút), một giảm tốc kéo dài trên 5 phút và giảm tốc lặp lại trên 50% số cơn co. Chữ in trên ảnh ghi "> 20 min if reduced variability", nhưng Bảng 1 FIGO 2015 trên tạp chí ghi "20 min if reduced variability" nên bài theo 20 phút. Điểm dạy: phân loại tim thai quyết định còn chờ đỡ thường hay phải lấy thai nhanh. Nguồn: FIGO 2015 Consensus Guidelines on Intrapartum Fetal Monitoring.](images/11_bang_figo_ctg.jpg)
 
 &emsp;Thiếu 1 điều kiện không có nghĩa mổ ngay.
 
