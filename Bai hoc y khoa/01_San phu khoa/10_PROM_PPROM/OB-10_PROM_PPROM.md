@@ -695,7 +695,7 @@ Ba tình huống hay bị trộn thành một, nhưng quyết định khác nhau
 | Tình huống | Bài sở hữu | Quyết định trung tâm | Điểm đổi kế hoạch |
 |---|---|---|---|
 | Cơn co đều + cổ tử cung thay đổi, màng ối nguyên | OB-40 | Mua 48 giờ cho corticosteroid/chuyển tuyến; thuốc giảm co chỉ mua thời gian | Viêm màng ối, suy thai, ra máu nhiều, chuyển dạ tiến triển: dừng giảm co, sinh |
-| Cổ tử cung ngắn/hở eo, chưa cơn co, màng ối nguyên | OB-40B | Dự phòng: progesterone/cerclage theo chỉ định, không pessary thường quy đơn thai | Cơn co thật: tháo cerclage; vỡ ối: sang thuật toán OB-10, giữ/tháo chỉ cá thể hóa |
+| Cổ tử cung ngắn/hở eo, chưa cơn co, màng ối nguyên | OB-40B | Dự phòng: progesterone/cerclage theo chỉ định, không pessary thường quy đơn thai | Chuyển dạ xác lập, nhiễm trùng, chảy máu cần sinh, thai suy hoặc có chỉ định sinh: tháo cerclage ngay; cơn co chưa thành chuyển dạ xác lập thì chưa tự tháo chỉ vì có cơn co, đánh giá lại và hội chẩn sản cấp cao; vỡ ối: sang thuật toán OB-10, giữ/tháo chỉ cá thể hóa |
 | Màng ối đã vỡ trước chuyển dạ | OB-10 (bài này) | Thuật toán tuổi thai, kháng sinh kéo dài thời gian chờ đợi khi PPROM sớm, phát hiện nhiễm trùng | Nhiễm trùng trong buồng ối, sa dây rốn, rau bong non, suy thai, chuyển dạ: dừng chờ, sinh |
 
 &emsp;Thuốc giảm co không dùng thường quy khi màng ối đã vỡ: RCOG không khuyến cáo trong PPROM, WHO chỉ ghi có thể cân nhắc khi không chống chỉ định với bằng chứng chưa đủ; chỉ bác sĩ phụ trách cân nhắc ngắn hạn chuyển tuyến/corticosteroid khi chắc chắn không nhiễm trùng, không rau bong non/chảy máu, không trì hoãn sinh chỉ định và không giảm co để chờ corticosteroid ở non tháng muộn. Liều nifedipine khi cân nhắc và chống chỉ định ở mục 6.4, 6.6; giảm co màng ối nguyên thuộc OB-40.
