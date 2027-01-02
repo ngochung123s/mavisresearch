@@ -1,11 +1,13 @@
 # POLYP BUỒNG TỬ CUNG (ENDOMETRIAL POLYP) — CHẨN ĐOÁN SIÊU ÂM, PHÂN BIỆT & QUẢN LÝ TOÀN DIỆN
 **Ngày:** 2026-12-05 | **Chuyên khoa:** Sản phụ khoa — Siêu âm phụ khoa | **Đối tượng:** Bác sĩ sản phụ khoa, bác sĩ siêu âm, học viên sau đại học
 
-> **Ghi chú về bản mở rộng này:** Bài này mở rộng từ bản 2026-07-11 (4.657 từ), giữ khung và toàn bộ nội dung đúng của bản cũ, đồng thời sửa các số liệu đã kiểm chứng là sai, bổ sung guideline chuyên biệt về polyp (SOGC 447 năm 2024, AAGL 2012), meta-analysis chẩn đoán và ác tính mới nhất, và phần tái phát sau cắt polyp.
+> 🚨 **BOX ĐỎ — VIỆC ĐẦU TIÊN:**
+> Ra huyết sau mãn kinh dù chỉ 1 lần → đánh giá buồng tử cung sớm bằng siêu âm rồi siêu âm bơm dịch hoặc soi kèm mô bệnh học, không cho thuốc cầm máu rồi hẹn tái khám muộn.
+> Ra huyết nhiều kèm mạch nhanh, huyết áp tụt hoặc chóng mặt → gọi hỗ trợ, đặt 2 đường truyền tĩnh mạch lớn, loại trừ thai, lấy máu xét nghiệm và chuẩn bị máu song song với hồi sức (bảng liều và lối ra ở §5.8.3).
+> Polyp thò qua cổ tử cung hoại tử, nhiễm khuẩn kèm sốt hoặc đau bụng → đánh giá nhiễm khuẩn huyết và chuyển cấp cứu ngay, không cắt tại phòng khám khi có dấu hiệu toàn thân.
+> Mô bệnh học tiền ác tính hoặc ác tính → chuyển chuyên khoa ung thư phụ khoa; cắt polyp đơn thuần không phải điều trị đủ.
 >
-> **Những số liệu bản cũ đã sửa trong bản này:** độ nhạy/đặc hiệu TVS, SIS và soi buồng tử cung (thay bằng 2 meta-analysis 2020); số feeding vessel (mạch nuôi đơn độc chỉ nhạy 40%); tỉ lệ bỏ sót của nạo mù; bỏ khuyến cáo siêu âm hằng năm cho người dùng tamoxifen; bỏ bảng ác tính phân tầng theo kích thước (không có nguồn).
->
-> **Nguồn chính của bản mở rộng:** SOGC Guideline No. 447 (2024); AAGL Practice Report (2012); ISUOG Consensus Statement về siêu âm nội mạc (2026); FIGO PALM-COEIN 2018; các phân tích gộp Sanin-Ramirez 2020, Al-Rayes 2025, Wang 2024; các nghiên cứu Dreisler 2009, Jang 2024, Perez-Medina 2005, Tuncer 2025.
+> **Nguồn chính:** SOGC Guideline No. 447 (2024); Vitale và cộng sự (2021); British Fertility Society (2026); RCOG Green-top Guideline No. 59, bản 2 (2024); ACOG Committee Opinion 800 (2020) và 601 (2014); ISUOG Consensus về siêu âm nội mạc (2026); FIGO PALM-COEIN 2018; nhãn thuốc acid tranexamic uống và dụng cụ tử cung chứa levonorgestrel 52 mg.
 
 ---
 
@@ -14,6 +16,8 @@
 
 
 ### 0.1. Thực trạng lâm sàng
+
+&emsp;Bài này đi theo trình tự gặp người bệnh: nhận diện cấp cứu trước, rồi cơ chế, chẩn đoán, phân tầng nguy cơ, chọn cắt hay theo dõi, và cuối cùng là ca bệnh để tự quyết định bước kế tiếp.
 
 &emsp;Polyp buồng tử cung là một trong những bệnh lý nội mạc tử cung phổ biến nhất ở phụ nữ trong độ tuổi sinh sản và mãn kinh.
 
@@ -41,7 +45,7 @@
 
 ### 0.2. Polyp trong bối cảnh PALM-COEIN
 
-&emsp;Theo FIGO, polyp nội mạc tử cung là **AUB-P** — nguyên nhân cấu trúc (structural) của xuất huyết tử cung bất thường (Munro và cộng sự 2018) [ABSTRACT VERIFIED].
+&emsp;Theo FIGO, polyp nội mạc tử cung là **AUB-P** — nguyên nhân cấu trúc (structural) của xuất huyết tử cung bất thường (Munro và cộng sự 2018).
 
 &emsp;Chữ P trong PALM-COEIN là Polyp.
 
@@ -49,21 +53,19 @@
 
 &emsp;Nhóm cấu trúc khác nhóm không cấu trúc (C-O-E-I-N: rối loạn đông máu, rối loạn rụng trứng, bệnh nội mạc, do thuốc, chưa phân loại) ở chỗ: nguyên nhân cấu trúc nhìn thấy được trên hình ảnh học, và thường cần can thiệp thủ thuật để giải quyết triệt để.
 
-> **TIÊU CHUẨN BẮT BUỘC — DẠY TỪ GỐC, KHÔNG GIỚI HẠN ĐỘ DÀI:** Viết để một người học mất gốc vẫn theo được. Trước khi dùng một thuật ngữ, chữ viết tắt, chỉ số, cơ quan, cơ chế, thủ thuật hoặc quyết định điều trị lần đầu, phải giải thích bằng tiếng Việt đơn giản: **nó là gì → bình thường hoạt động ra sao → vì sao bất thường này quan trọng → nhận ra bằng cách nào → làm gì tiếp theo**. Sau lần giải thích đầu tiên, mới dùng viết tắt/thuật ngữ ngắn. Không dùng "rõ ràng", "thường quy", "theo protocol" hoặc danh sách bước trần nếu chưa giải thích lý do và ý nghĩa của hành động. Độ dài không có giới hạn tối đa: tiếp tục viết khi còn một mắt xích cần thiết để người học hiểu hoặc ra quyết định an toàn; ưu tiên chia nhỏ bằng tiêu đề, ví dụ và checkpoint thay vì cắt bỏ nền tảng.
 
-> **CÁCH GIẢI THÍCH BẮT BUỘC CHO MỖI QUY TRÌNH:** Mỗi xét nghiệm, thang điểm, thuốc, thủ thuật hoặc algorithm phải ghi theo thứ tự: **mục tiêu → khi nào dùng/không dùng → cần chuẩn bị/đầu vào gì → làm hoặc đọc kết quả như thế nào → kết quả thay đổi quyết định ra sao → bẫy/an toàn → khi nào chuyển tuyến**. Chi tiết liều, đường dùng, trình tự và thời điểm phải có nguồn xác minh; không lấp chỗ trống bằng suy đoán.
 
 ### 📋 TRƯỚC KHI ĐỌC — NỀN TẢNG CẦN DÙNG
 
 > Để hiểu bài này, người học nên đã biết:
 >
-> - Nội mạc tử cung là gì và chu kỳ kinh nguyệt hoạt động ra sao (đã dạy đủ ở mục 0.1 dưới đây nếu chưa biết).
-> - Siêu âm ngã âm đạo (TVS) là gì và cách đọc một hình siêu âm cơ bản (đã dạy đủ ở mục 0.1 dưới đây nếu chưa biết).
-> - Phân loại FIGO PALM-COEIN là gì (đã dạy đủ ở mục 0.2 và §1.4 dưới đây).
+> - Nội mạc tử cung là gì và chu kỳ kinh nguyệt hoạt động ra sao (đã dạy đủ ở mục 0.3 dưới đây nếu chưa biết).
+> - Siêu âm ngã âm đạo (TVS) là gì và cách đọc một hình siêu âm cơ bản (đã dạy đủ ở mục 0.3 dưới đây nếu chưa biết).
+> - Phân loại FIGO PALM-COEIN là gì (đã dạy đủ ở mục 0.2 và §4.4 dưới đây).
 >
-> **Không được chặn việc học vì thiếu prerequisite.** Mục 0.1 dưới đây dạy đủ khái niệm nền để hiểu bài hiện tại; link bài tiên quyết chỉ là đường học sâu hơn.
+> Nền tảng tối thiểu ở mục 0.3 đủ để theo bài này; các bài tiên quyết chỉ là đường học sâu hơn.
 
-### 0.1. Nền tảng tối thiểu cần dùng ngay
+### 0.3. Nền tảng tối thiểu cần dùng ngay
 
 &emsp;**Nội mạc tử cung (endometrium)** là lớp lót mặt trong buồng tử cung.
 
@@ -71,7 +73,7 @@
 
 &emsp;Polyp mọc ra từ lớp nội mạc này — hiểu đúng là một vùng nội mạc tăng sinh khu trú, lồi vào trong lòng buồng tử cung.
 
-&emsp;**Chu kỳ kinh nguyệt bình thường theo FIGO 2018** có 4 thông số (Munro và cộng sự 2018) [FULL TEXT VERIFIED].
+&emsp;**Chu kỳ kinh nguyệt bình thường theo FIGO 2018** có 4 thông số (Munro và cộng sự 2018).
 
 &emsp;Tần suất (frequency): chu kỳ 24 đến 38 ngày.
 
@@ -158,9 +160,9 @@
 | **Thành trước/sau (anterior/posterior wall)** | Có thể 1 bên hoặc nhiều vị trí |
 | **Gần lỗ cổ tử cung (isthmic-cervical)** | Polyp có thể thò qua lỗ cổ tử cung → thấy trên lâm sàng |
 
-&emsp;Vị trí đáy tử cung quan trọng về sinh sản vì đó là nơi phôi thường làm tổ nhất.
+&emsp;Vị trí đáy tử cung thường được cho là quan trọng về sinh sản vì đó là vùng phôi thường làm tổ, nhưng đây là suy luận cơ chế, chưa có thử nghiệm chứng minh cắt polyp theo riêng vị trí đáy cải thiện kết quả sinh sản.
 
-&emsp;Một polyp ở đáy, dù nhỏ, cũng chiếm đúng vị trí làm tổ tối ưu — đây là cơ sở cho khuyến cáo cắt polyp ở đáy trước chuyển phôi sẽ dạy ở §5.3.
+&emsp;Một polyp ở đáy có thể nằm gần vị trí làm tổ, song quyết định cắt trước chuyển phôi ở §5.5 dựa trên kích thước, triệu chứng, yếu tố nguy cơ bệnh nội mạc và bối cảnh sinh sản, không chỉ dựa vào vị trí đáy.
 
 &emsp;Polyp ở gần lỗ cổ tử cung có thể thò qua lỗ cổ tử cung ngoài, nhìn thấy được khi đặt mỏ vịt, và đôi khi bệnh nhân tự sờ thấy hoặc thấy "có gì đó lòi ra".
 
@@ -170,27 +172,27 @@
 
 ### 1.4. Dịch tễ — polyp phổ biến tới mức nào [CỐT LÕI]
 
-&emsp;Tần suất polyp nội mạc tử cung trong dân số nữ chung dao động **7,8% đến 34,9%**, tùy quần thể nghiên cứu và phương pháp chẩn đoán (Goc và Birge 2026) [ABSTRACT VERIFIED].
+&emsp;Tần suất polyp nội mạc tử cung trong dân số nữ chung dao động **7,8% đến 34,9%**, tùy quần thể nghiên cứu và phương pháp chẩn đoán (Goc và Birge 2026).
 
 &emsp;Khoảng dao động rộng này không phải vì số liệu mâu thuẫn nhau, mà vì các nghiên cứu đo ở các quần thể khác nhau bằng các phương pháp khác nhau.
 
-&emsp;Mốc dưới 7,8% đến từ một nghiên cứu dân số Đan Mạch: 619 phụ nữ 20 đến 74 tuổi được siêu âm và sinh thiết, tỉ lệ polyp là 7,8% (Dreisler và cộng sự 2009) [DATA VERIFIED].
+&emsp;Mốc dưới 7,8% đến từ một nghiên cứu dân số Đan Mạch: 619 phụ nữ 20 đến 74 tuổi được siêu âm và sinh thiết, tỉ lệ polyp là 7,8% (Dreisler và cộng sự 2009).
 
 &emsp;Mốc trên 34,9% đến từ các loạt ca bệnh viện, nơi bệnh nhân đã được chọn lọc vì có triệu chứng.
 
 &emsp;**Tuổi:** Tần suất tăng theo tuổi, đỉnh ở 40 đến 49 tuổi.
 
-&emsp;Sau mãn kinh, khoảng **11,8%** phụ nữ có polyp (Dreisler và cộng sự 2009) [DATA VERIFIED].
+&emsp;Sau mãn kinh, khoảng **11,8%** phụ nữ có polyp (Dreisler và cộng sự 2009).
 
 &emsp;Con số 11,8% này quan trọng vì nó giải thích vì sao polyp là một trong những nguyên nhân đầu tiên phải nghĩ tới khi một phụ nữ mãn kinh ra huyết.
 
-&emsp;**Vô sinh:** Polyp gặp ở **15% đến 25%** phụ nữ vô sinh ở các nghiên cứu châu Âu, và **12% đến 20%** ở các nghiên cứu châu Á (Goc và Birge 2026) [ABSTRACT VERIFIED].
+&emsp;**Vô sinh:** Polyp gặp ở **15% đến 25%** phụ nữ vô sinh ở các nghiên cứu châu Âu, và **12% đến 20%** ở các nghiên cứu châu Á (Goc và Birge 2026).
 
 &emsp;Cần đọc đúng con số này: đây là tỉ lệ **có polyp trong nhóm phụ nữ vô sinh**, không phải tỉ lệ vô sinh trong nhóm phụ nữ có polyp.
 
-&emsp;Bản cũ đã ghi con số này trong bảng triệu chứng như thể là tỉ lệ vô sinh ở bệnh nhân polyp — đó là cách đọc ngược, bản này đã sửa.
+&emsp;Con số này là tỉ lệ có polyp trong nhóm phụ nữ vô sinh, không phải tỉ lệ vô sinh ở bệnh nhân polyp; đọc ngược hai chiều này là lỗi hay mắc.
 
-&emsp;**Dùng thuốc:** Polyp gặp ở **2%** phụ nữ dùng viên tránh thai phối hợp và **25%** phụ nữ dùng liệu pháp hormone mãn kinh (Dreisler và cộng sự 2009) [DATA VERIFIED].
+&emsp;**Dùng thuốc:** Polyp gặp ở **2%** phụ nữ dùng viên tránh thai phối hợp và **25%** phụ nữ dùng liệu pháp hormone mãn kinh (Dreisler và cộng sự 2009).
 
 &emsp;Sự chênh lệch 2% so với 25% này là một gợi ý về cơ chế: estrogen ngoại sinh không đối kháng làm tăng sinh nội mạc, và polyp là một dạng tăng sinh khu trú của quá trình đó.
 
@@ -212,7 +214,7 @@
 
 &emsp;Béo phì nghĩa là mô mỡ chuyển androgen thành estrogen bằng enzyme aromatase, tạo ra một nguồn estrogen ngoài buồng trứng, hoạt động liên tục ngay cả sau mãn kinh.
 
-&emsp;Tamoxifen là thuốc điều biến thụ thể estrogen chọn lọc (SERM): đối kháng estrogen ở vú, nhưng đồng vận estrogen ở nội mạc tử cung — sẽ dạy kỹ ở §2.2.
+&emsp;Tamoxifen là thuốc điều biến thụ thể estrogen chọn lọc (SERM): đối kháng estrogen ở vú, nhưng đồng vận estrogen ở nội mạc tử cung — sẽ dạy kỹ ở §2.3.
 
 &emsp;PCOS gây không phóng noãn mạn tính, nghĩa là không có hoàng thể, không có progesterone để đối kháng estrogen — nội mạc chỉ nhận estrogen đơn thuần, tháng này qua tháng khác.
 
@@ -220,15 +222,25 @@
 
 &emsp;Tamoxifen là SERM (selective estrogen receptor modulator — thuốc điều biến thụ thể estrogen chọn lọc): đối kháng estrogen ở vú, nhưng **đồng vận ở nội mạc tử cung**.
 
-&emsp;Polyp ở người dùng tamoxifen thường **to hơn**, **nhiều polyp hơn**, và được cho là có **nguy cơ ác tính cao hơn** — nhưng điểm cuối cùng này cần dạy cẩn thận, vì bằng chứng mới nhất không ủng hộ nó một cách đơn giản (xem §4.8 và §11b.1, mục 2).
+&emsp;Polyp ở người dùng tamoxifen thường **to hơn** và **nhiều polyp hơn**, nhưng không được dạy đơn giản rằng polyp ở nhóm này có tỉ lệ ác tính cao hơn, vì bằng chứng phân tầng ở §4.6 và §4.8 không ủng hộ câu đó một cách đơn giản.
 
-&emsp;Tỉ lệ polyp ở người dùng tamoxifen sau mãn kinh là **8% đến 36%** (Menopause Review 2025) [DATA VERIFIED].
+&emsp;Tỉ lệ polyp ở người dùng tamoxifen sau mãn kinh là **8% đến 36%** (Menopause Review 2025).
 
-&emsp;Mốc 36% đến từ một nghiên cứu kinh điển: Lahti và cộng sự 1993 so sánh 51 phụ nữ mãn kinh dùng tamoxifen với 52 phụ nữ không dùng hormone — polyp gặp ở 36% nhóm tamoxifen so với 10% nhóm chứng (P = 0,004).
+&emsp;Khoảng 8% đến 36% dao động theo quần thể và cách phát hiện; một nghiên cứu nhỏ từ thập niên 1990 nằm ở đầu cao của khoảng này, nên không dùng đầu cao đó làm tỉ lệ điển hình cho mọi người dùng tamoxifen hiện nay.
 
-&emsp;Ở phụ nữ tiền mãn kinh dùng tamoxifen, một cohort Hàn Quốc 78.320 người theo dõi 18 năm ghi nhận tỉ lệ polyp mới là 20,13 ca trên 1.000 người-năm, và nguy cơ ung thư nội mạc tử cung tăng với hazard ratio 3,77 (khoảng tin cậy 95%: 3,04–4,66) (JAMA Network Open 2022) [DATA VERIFIED].
+&emsp;Ở phụ nữ tiền mãn kinh dùng tamoxifen, một cohort Hàn Quốc 78.320 người theo dõi 18 năm ghi nhận tỉ lệ polyp mới là 20,13 ca trên 1.000 người-năm, và nguy cơ ung thư nội mạc tử cung tăng với hazard ratio 3,77 (khoảng tin cậy 95%: 3,04–4,66) (JAMA Network Open 2022).
 
 &emsp;Hai con số này dạy hai bài học khác nhau.
+
+&emsp;ACOG Committee Opinion 601 (2014) viết nguyên văn: "Premenopausal women treated with tamoxifen have no known increased risk of uterine cancer and require no additional monitoring beyond routine gynecologic care."
+
+&emsp;Nghiên cứu đoàn hệ Hàn Quốc mới hơn lại ghi nhận nguy cơ ung thư nội mạc tử cung tăng ở phụ nữ tiền mãn kinh dùng tamoxifen, với hazard ratio 3,77.
+
+&emsp;Hai nguồn lệch nhau vì khác thời điểm, quần thể và thiết kế nghiên cứu; hướng thận trọng là: không tầm soát siêu âm thường quy khi không triệu chứng, nhưng bất kỳ ra huyết bất thường nào cũng khảo sát ngay, và đã phát hiện polyp thì chuyển phụ khoa cân nhắc cắt.
+
+&emsp;Không tự ngừng tamoxifen chỉ vì phát hiện polyp; nếu mô bệnh học có tăng sản không điển hình (atypia), việc dùng tamoxifen phải được đánh giá lại cùng chuyên khoa ung thư vú.
+
+&emsp;Cảnh báo thuốc đi kèm: dụng cụ tử cung chứa levonorgestrel có chống chỉ định trên nhãn ở người nghi ngờ, đã biết hoặc có tiền sử ung thư vú, nên không đặt thường quy để phòng polyp ở người dùng tamoxifen (chi tiết ở §5.3).
 
 &emsp;Thứ nhất, tamoxifen làm tăng rõ rệt tỉ lệ có polyp.
 
@@ -241,14 +253,12 @@
 > 1. Polyp buồng tử cung khác tăng sinh nội mạc ở điểm quyết định nào?
 > 2. Vì sao polyp ở đáy tử cung lại quan trọng về sinh sản hơn polyp ở thành bên?
 >
-> *(Đáp án: 1. Polyp là tăng sinh khu trú, có ranh giới rõ và cuống mạch riêng; tăng sinh nội mạc là lan tỏa, dày đều khắp buồng tử cung, không có khối khu trú. 2. Vì đáy tử cung là nơi phôi thường làm tổ nhất, nên polyp ở đáy chiếm đúng vị trí làm tổ tối ưu.)*
+> *(Đáp án: 1. Polyp là tăng sinh khu trú, có ranh giới rõ và cuống mạch riêng; tăng sinh nội mạc là lan tỏa, dày đều khắp buồng tử cung, không có khối khu trú. 2. Vì đáy là vùng phôi thường làm tổ nên polyp ở đáy được cho là có thể cản trở làm tổ về mặt cơ chế; đây là suy luận cơ chế, chưa phải bằng chứng thử nghiệm theo vị trí.)*
 
 ---
 
 ## 2. SINH LÝ & CƠ CHẾ BỆNH SINH
 
-
-> **Nguồn kiến thức nền:** Sinh lý học và giải phẫu cơ bản là kiến thức consensus — trình bày tự do, không gán nhãn LLM hay tự chế PMID.
 
 ### 2.1. Bình thường: nội mạc tử cung hoạt động ra sao
 
@@ -286,7 +296,7 @@
 
 &emsp;**Tầng 4 — Biểu hiện lâm sàng:** Ra huyết giữa kỳ, rong kinh, hoặc ra huyết sau mãn kinh — tùy vị trí và kích thước polyp.
 
-&emsp;Polyp ở đáy tử cung cản trở phôi làm tổ; polyp to chiếm thể tích buồng tử cung, làm buồng tử cung biến dạng.
+&emsp;Polyp ở đáy tử cung được cho là có thể cản trở phôi làm tổ về mặt cơ chế; polyp to chiếm thể tích buồng tử cung, làm buồng tử cung biến dạng.
 
 &emsp;**Tầng 5 — Phản chứng và hậu quả nếu hiểu sai:** Nếu nghĩ polyp là "nội mạc dày" và cho progestin liều cao với hy vọng nó teo đi, sẽ thất bại — vì mô đệm polyp đã xơ hóa và ít đáp ứng hormone, đặc biệt polyp xơ ở phụ nữ mãn kinh.
 
@@ -300,7 +310,7 @@ Estrogen kéo dài (không phóng noãn / béo phì / MHT / tamoxifen)
   → Vùng này không bong khi hành kinh (mô đệm xơ, mạch thành dày)
   → Lồi dần vào lòng buồng tử cung = POLYP
   → Bề mặt trợt / loét → ra huyết bất thường
-  → Chiếm chỗ ở đáy → cản trở phôi làm tổ
+  → Chiếm chỗ trong buồng, ở đáy có thể gần vùng làm tổ (suy luận cơ chế) → có thể cản trở phôi làm tổ
 ```
 
 ```text
@@ -334,11 +344,11 @@ Polyp: mô đệm đã XƠ HÓA + mạch thành DÀY + ít thụ thể progester
 
 &emsp;**Tầng 4 — Biểu hiện lâm sàng:** Ra huyết bất thường là dấu hiệu cảnh báo phải khám ngay, không được chờ đợi.
 
-&emsp;Ngược lại, người dùng tamoxifen không có triệu chứng thì không cần tầm soát siêu âm thường quy — sẽ dạy kỹ ở §4.7, vì đây là điểm bản cũ dạy sai.
+&emsp;Ngược lại, người dùng tamoxifen không có triệu chứng thì không cần tầm soát siêu âm thường quy — sẽ dạy kỹ ở §4.15.
 
 &emsp;**Tầng 5 — Phản chứng:** Nếu hiểu sai cơ chế SERM và nghĩ tamoxifen "gây ung thư nội mạc tử cung" một cách trực tiếp, sẽ dẫn đến 2 sai lầm: hoặc ngừng tamoxifen sớm làm tăng nguy cơ tái phát ung thư vú, hoặc tầm soát siêu âm hằng năm vô ích cho người không triệu chứng.
 
-&emsp;Tamoxifen làm tăng nguy cơ ung thư nội mạc tử cung nói chung (hazard ratio 3,77 ở phụ nữ tiền mãn kinh theo JAMA Network Open 2022) [DATA VERIFIED], nhưng polyp ở người dùng tamoxifen không có odds ác tính cao hơn trong phân tích gộp mới nhất (xem §4.8).
+&emsp;Tamoxifen làm tăng nguy cơ ung thư nội mạc tử cung nói chung (hazard ratio 3,77 ở phụ nữ tiền mãn kinh theo JAMA Network Open 2022), nhưng polyp ở người dùng tamoxifen không có odds ác tính cao hơn trong phân tích gộp mới nhất (xem §4.8).
 
 ```text
 SƠ ĐỒ 3 — Tamoxifen: một thuốc, hai tác dụng ngược nhau
@@ -375,22 +385,22 @@ SƠ ĐỒ 4 — Tamoxifen và nguy cơ: phân biệt 3 con số khác nhau
 
 &emsp;Môi trường viêm này làm nội mạc kém tiếp nhận phôi, tương tự như viêm nội mạc mạn tính do nhiễm khuẩn — nhưng ở đây nguồn viêm là chính polyp.
 
-&emsp;**Tầng 3 — Cản trở cơ học:** Polyp chiếm thể tích buồng tử cung, đặc biệt polyp ở đáy tử cung chiếm đúng vị trí phôi thường làm tổ.
+&emsp;**Tầng 3 — Cản trở cơ học:** Polyp chiếm thể tích buồng tử cung, đặc biệt polyp ở đáy tử cung có thể nằm gần vùng phôi thường làm tổ về mặt cơ chế, nhưng đây là suy luận cơ chế, chưa có thử nghiệm theo riêng vị trí đáy.
 
 &emsp;Polyp lớn còn làm biến dạng buồng tử cung, thay đổi dòng chảy của dịch tử cung và hướng di chuyển của phôi.
 
 &emsp;**Tầng 4 — Biểu hiện lâm sàng:** Vô sinh không rõ nguyên nhân, thất bại làm tổ lặp lại (RIF — repeated implantation failure), sảy thai sớm.
 
-&emsp;Mức độ ảnh hưởng phụ thuộc vị trí và kích thước polyp — nhưng cần nói thẳng: **chưa có nghiên cứu nào định nghĩa được ngưỡng kích thước cụ thể** mà polyp bắt đầu gây hại cho sinh sản (Jee và Jeong 2021) [ABSTRACT VERIFIED].
+&emsp;Mức độ ảnh hưởng phụ thuộc vị trí và kích thước polyp — nhưng cần nói thẳng: **chưa có nghiên cứu nào định nghĩa được ngưỡng kích thước cụ thể** mà polyp bắt đầu gây hại cho sinh sản (Jee và Jeong 2021).
 
 &emsp;**Tầng 5 — Phản chứng:** Nếu nghĩ "cắt polyp là xong, chắc chắn có thai", sẽ tư vấn sai.
 
-&emsp;Bằng chứng cắt polyp cải thiện tỉ lệ có thai là mạnh nhất trước IUI (Perez-Medina 2005, RR 2,1), nhưng với IVF thì bằng chứng chưa đủ mạnh (Jee và Jeong 2021) [ABSTRACT VERIFIED] — sẽ dạy kỹ ở §5.3.
+&emsp;Bằng chứng cắt polyp cải thiện tỉ lệ có thai là mạnh nhất trước IUI (Perez-Medina 2005, RR 2,1), nhưng với IVF thì bằng chứng chưa đủ mạnh (Jee và Jeong 2021) — sẽ dạy kỹ ở §5.5.
 
 ```text
 SƠ ĐỒ 5 — Polyp cản trở làm tổ: 4 cơ chế
 POLYP trong buồng tử cung
-  ├── (1) CƠ HỌC: chiếm chỗ ở đáy (vị trí làm tổ tối ưu) + biến dạng buồng
+  ├── (1) CƠ HỌC: chiếm chỗ trong buồng, ở đáy có thể gần vùng làm tổ (suy luận cơ chế) + biến dạng buồng
   ├── (2) VIÊM MẠN: cytokine viêm (IL-6, TNF-α) → môi trường nội mạc xấu
   ├── (3) GEN LÀM TỔ: giảm HOXA10, HOXA11 → nội mạc "không sẵn sàng"
   └── (4) PROGESTERONE: giảm thụ thể progesterone quanh polyp
@@ -399,10 +409,11 @@ POLYP trong buồng tử cung
 ```
 
 ```text
-SƠ ĐỒ 6 — Vì sao vị trí quan trọng hơn kích thước
-Polyp 8 mm Ở ĐÁY tử cung: chiếm vị trí làm tổ → ảnh hưởng lớn
-Polyp 15 mm ở THÀNH BÊN, không ở đáy: ít cản trở làm tổ → ảnh hưởng nhỏ
-Polyp 20 mm nhưng KHÔNG triệu chứng, BN không muốn có thai: có thể theo dõi
+SƠ ĐỒ 6 — Vị trí là suy luận cơ chế, không phải ngưỡng thử nghiệm
+Polyp 8 mm ở đáy tử cung: về cơ chế có thể chiếm vị trí làm tổ
+Polyp 15 mm ở thành bên: về cơ chế ít cản trở vị trí làm tổ hơn
+Chưa có thử nghiệm chứng minh một ngưỡng vị trí hay kích thước riêng cho sinh sản
+Polyp 20 mm nhưng KHÔNG triệu chứng, BN không muốn có thai: quyết định theo nguy cơ và lựa chọn
 → Quyết định cắt hay không dựa trên VỊ TRÍ + TRIỆU CHỨNG + MỤC TIÊU SINH SẢN
   chứ không dựa trên một con số kích thước duy nhất
 → Chưa có nghiên cứu nào định nghĩa ngưỡng kích thước (Jee 2021)
@@ -420,7 +431,7 @@ Polyp 20 mm nhưng KHÔNG triệu chứng, BN không muốn có thai: có thể 
 
 &emsp;Mạch máu này nuôi polyp độc lập với chu trình nội mạc xung quanh, nên polyp lớn tồn tại qua nhiều chu kỳ mà không teo đi.
 
-&emsp;**Tầng 3 — Con số:** Tới **25%** polyp thoái triển tự nhiên, đặc biệt khi nhỏ hơn 10 mm (AAGL 2012) [ABSTRACT VERIFIED].
+&emsp;**Tầng 3 — Con số:** Tới **25%** polyp thoái triển tự nhiên, đặc biệt khi nhỏ hơn 10 mm (AAGL 2012).
 
 &emsp;Chú ý chữ "tới" (up to): 25% là mức tối đa quan sát được, không phải "khoảng 25%" hay "trung bình 25%".
 
@@ -443,24 +454,30 @@ Polyp <10 mm, cuống mạch còn mỏng, chưa xơ hóa
   → Tới 25% thoái triển tự nhiên (AAGL 2012)
 Polyp >15 mm, cuống mạch thành dày, xơ hóa
   → Mạch nuôi độc lập với chu trình nội mạc
-  → Không teo theo chu kỳ → tồn tại lâu dài → cần cắt nếu có chỉ định
+  → Ít khả năng thoái triển hơn polyp nhỏ, nhưng không có ngưỡng kích thước nào mà trên đó thoái triển bằng 0
+  → Thường tồn tại lâu dài hơn; cắt khi có chỉ định ở §5.2, không cắt chỉ vì trên 15 mm
 ```
 
 ```text
 SƠ ĐỒ 8 — Ai được theo dõi, ai phải cắt (nguyên tắc)
 Polyp <10 mm + KHÔNG triệu chứng + CHƯA mãn kinh + KHÔNG vô sinh
   → THEO DÕI: siêu âm lại sau 6–12 tháng
-Polyp có triệu chứng (AUB) / ĐÃ mãn kinh / VÔ SINH / nghi ác tính
+Mãn kinh KHÔNG triệu chứng + polyp <2 cm + KHÔNG yếu tố nguy cơ ung thư
+  → THEO DÕI sau thảo luận, kèm dấu hiệu quay lại ngay
+Ra huyết sau mãn kinh / AUB có triệu chứng / nghi ác tính
   → CẮT polyp qua soi buồng tử cung + làm mô bệnh học
-→ Ranh giới không phải là một con số kích thước duy nhất,
-  mà là TỔNG HỢP: triệu chứng + tuổi/mãn kinh + mục tiêu sinh sản
+Từ 60 tuổi / mãn kinh / ra huyết sau mãn kinh / tamoxifen
+  → CHUYỂN PHỤ KHOA cân nhắc cắt; mãn kinh đơn độc không tự thành lệnh cắt
+Vô sinh → đề nghị cắt bất kể kích thước theo SOGC, kèm tư vấn mức chắc chắn ở §5.5
+→ Ranh giới là TỔNG HỢP: triệu chứng + tuổi/mãn kinh + kích thước
+  + yếu tố nguy cơ + mục tiêu sinh sản + lựa chọn bệnh nhân
 ```
 
 ### 2.6. Chuỗi cơ chế 5 — Ác tính hóa trong polyp: từ tăng sinh đến ung thư
 
-> 🔄 **Chuỗi cơ chế:** Estrogen không đối kháng kéo dài → tăng sinh nội mạc → tăng sản không điển hình trong polyp → đột biến tích lũy (PTEN, KRAS, p53) → tăng sản điển hình (atypia) → ung thư nội mạc tử cung trong polyp.
+> 🔄 **Chuỗi cơ chế:** Estrogen không đối kháng kéo dài → tăng sinh nội mạc → tăng sản không điển hình trong polyp → đột biến tích lũy theo thời gian → tăng sản điển hình (atypia) → ung thư nội mạc tử cung trong polyp.
 
-&emsp;**Tầng 1 — Cơ chế phân tử:** Ung thư nội mạc tử cung type I (phụ thuộc estrogen) phát triển qua con đường tăng sinh → tăng sản → ung thư, với các đột biến tích lũy theo thời gian: mất PTEN sớm, rồi đột biến KRAS, rồi đột biến p53 ở giai đoạn muộn.
+&emsp;**Tầng 1 — Cơ chế phân tử:** Ung thư nội mạc tử cung type I (phụ thuộc estrogen) phát triển qua con đường tăng sinh → tăng sản → ung thư, với các đột biến tích lũy theo thời gian trong tế bào nội mạc.
 
 &emsp;Polyp là một môi trường thuận lợi cho quá trình này vì nó là vùng nội mạc tăng sinh khu trú, tồn tại lâu dài, và ít bong ra theo chu kỳ — tế bào trong polyp có nhiều thời gian tích lũy đột biến hơn tế bào nội mạc bình thường.
 
@@ -470,17 +487,19 @@ Polyp có triệu chứng (AUB) / ĐÃ mãn kinh / VÔ SINH / nghi ác tính
 
 &emsp;Béo phì thúc đẩy qua aromatase mô mỡ tạo estrogen ngoại sinh liên tục.
 
-&emsp;**Tầng 3 — Tần suất thật sự:** Trong phân tích gộp mới nhất (20 nghiên cứu, 11.204 bệnh nhân polyp, chủ yếu trên 45 tuổi), tỉ lệ ác tính trong polyp là **2,75%**, tăng sản có atypia là **1,8%**, tăng sản không atypia là **5,2%** (Al-Rayes và cộng sự 2025) [DATA VERIFIED].
+&emsp;**Tầng 3 — Tần suất thật sự, phải đọc theo phân tầng:** Phân tích gộp Uglietti và cộng sự (2019), gồm 51 nghiên cứu và 35.345 phụ nữ đã cắt polyp qua soi buồng tử cung, ghi nhận ác tính trong polyp là **2,73%** nói chung, nhưng chỉ **1,12%** ở phụ nữ tiền mãn kinh so với **4,93%** ở phụ nữ mãn kinh, và **5,14%** ở người có ra huyết so với **1,89%** ở người không triệu chứng; các nghiên cứu trong phân tích gộp này không đồng nhất với nhau nên các con số là ước tính gộp, không phải nguy cơ của từng cá nhân.
 
-&emsp;Phụ nữ mãn kinh có nguy cơ tiền ác tính/ác tính cao hơn phụ nữ chưa mãn kinh với odds ratio **5,63** (khoảng tin cậy 95%: 3,87–8,20) (Al-Rayes và cộng sự 2025) [DATA VERIFIED].
+&emsp;Phụ nữ mãn kinh có nguy cơ tiền ác tính/ác tính cao hơn phụ nữ chưa mãn kinh với odds ratio **5,63** (khoảng tin cậy 95%: 3,87–8,20) (Al-Rayes và cộng sự 2025).
+
+&emsp;Con số 2,75% ác tính, 1,8% tăng sản có atypia và 5,2% tăng sản không atypia của Al-Rayes và cộng sự (2025) chỉ thuộc quần thể phụ nữ quanh mãn kinh và sau mãn kinh trên 45 tuổi trong 20 nghiên cứu với 11.204 bệnh nhân, nên không áp con số đó cho phụ nữ trẻ không triệu chứng.
 
 &emsp;**Tầng 4 — Biểu hiện lâm sàng:** Polyp ác tính thường gặp ở phụ nữ mãn kinh có ra huyết sau mãn kinh, polyp to, bờ không đều, tăng sinh mạch hỗn loạn trên Doppler, và độ dày nội mạc tăng.
 
-&emsp;Trong phân tích gộp Al-Rayes 2025, độ dày nội mạc trên siêu âm ở các ca tiền ác tính/ác tính dày hơn polyp lành trung bình **4,2 mm** (khoảng tin cậy 95%: 0,8–7,6 mm) [DATA VERIFIED].
+&emsp;Trong phân tích gộp Al-Rayes 2025, độ dày nội mạc trên siêu âm ở các ca tiền ác tính/ác tính dày hơn polyp lành trung bình **4,2 mm** (khoảng tin cậy 95%: 0,8–7,6 mm).
 
 &emsp;**Tầng 5 — Phản chứng:** Nếu nghĩ "polyp nào cũng có thể ung thư nên cắt hết", sẽ cắt quá nhiều polyp lành tính không cần thiết.
 
-&emsp;Ngược lại, nếu nghĩ "polyp hầu như luôn lành nên không cần mô bệnh học", sẽ bỏ sót 2,75% ác tính — và 2,75% của một bệnh phổ biến như polyp là một số lượng bệnh nhân rất lớn.
+&emsp;Ngược lại, nếu nghĩ "polyp hầu như luôn lành nên không cần mô bệnh học", sẽ bỏ sót nhóm ác tính tập trung ở phụ nữ mãn kinh có ra huyết — chính nhóm mà phân tầng trên cho thấy nguy cơ cao nhất.
 
 &emsp;Cân bằng đúng: cắt polyp khi có chỉ định, và **100% polyp cắt ra phải gửi mô bệnh học**, không có ngoại lệ.
 
@@ -488,11 +507,11 @@ Polyp có triệu chứng (AUB) / ĐÃ mãn kinh / VÔ SINH / nghi ác tính
 SƠ ĐỒ 9 — Con đường ác tính hóa trong polyp
 Estrogen không đối kháng kéo dài (tuổi cao / mãn kinh / béo phì)
   → Tăng sinh nội mạc khu trú = polyp
-  → Tăng sản KHÔNG atypia trong polyp (5,2% — Al-Rayes 2025)
-  → Đột biến tích lũy (mất PTEN → KRAS → p53)
-  → Tăng sản CÓ atypia trong polyp (1,8%)
-  → Ung thư nội mạc tử cung trong polyp (2,75%)
-→ Yếu tố thúc đẩy mạnh nhất: mãn kinh (OR 5,63) + ra huyết bất thường
+  → Tăng sản KHÔNG atypia trong polyp (5,2% ở quần thể trên 45 tuổi quanh/sau mãn kinh — Al-Rayes 2025)
+  → Đột biến tích lũy theo thời gian
+  → Tăng sản CÓ atypia trong polyp (1,8% ở cùng quần thể trên 45 tuổi)
+  → Ung thư nội mạc tử cung trong polyp (2,73% nói chung; 4,93% mãn kinh, 1,12% tiền mãn kinh — Uglietti 2019)
+→ Yếu tố liên quan trong từng nghiên cứu riêng: mãn kinh OR 5,63 ở Al-Rayes 2025; ra huyết bất thường OR 7,42 ở Jang 2024 — không xếp hạng chéo 2 nghiên cứu
 ```
 
 ```text
@@ -511,10 +530,10 @@ Polyp mới hình thành
 **Yếu tố tiên lượng xấu (poor prognostic factors):**
 - Mãn kinh — thời gian tiếp xúc estrogen tích lũy dài nhất, không còn progesterone đối kháng.
 - Ra huyết bất thường, đặc biệt ra huyết sau mãn kinh — dấu hiệu cảnh báo ác tính mạnh nhất.
-- Polyp lớn hơn 1,5 cm — liên quan có ý nghĩa với biến đổi tiền ác tính/ác tính (Ben-Arie và cộng sự 2004) [DATA VERIFIED].
-- Nhiều polyp — odds ratio 2,86 cho tiền ác tính/ác tính (Jang và Hwang 2024) [DATA VERIFIED].
-- Béo phì (BMI từ 30 trở lên) — odds ratio 3,22 (Jang và Hwang 2024) [DATA VERIFIED].
-- Không con (nulliparity) — odds ratio 2,64 (Jang và Hwang 2024) [DATA VERIFIED].
+- Polyp lớn hơn 1,5 cm — liên quan có ý nghĩa với biến đổi tiền ác tính/ác tính trong nghiên cứu Ben-Arie và cộng sự (2004), nhưng kích thước đơn độc không nhất quán là yếu tố nguy cơ ác tính theo SOGC 447 (2024).
+- Nhiều polyp — odds ratio 2,86 cho tiền ác tính/ác tính (Jang và Hwang 2024).
+- Béo phì (BMI từ 30 trở lên) — odds ratio 3,22 (Jang và Hwang 2024).
+- Không con (nulliparity) — odds ratio 2,64 (Jang và Hwang 2024).
 
 ### 🛑 DỪNG 1 PHÚT — TỰ KIỂM TRA (Checkpoint 2)
 
@@ -534,9 +553,9 @@ Polyp mới hình thành
 
 &emsp;Nhưng cần dạy đúng con số này, vì nó thay đổi hoàn toàn tùy quần thể nghiên cứu.
 
-&emsp;Trong các **loạt ca lâm sàng** (bệnh nhân đã đến khám vì có triệu chứng), ra huyết bất thường gặp ở khoảng **68%** trường hợp có polyp (Best Pract Res Clin Obstet Gynaecol 2015).
+&emsp;Trong các **loạt ca lâm sàng** (bệnh nhân đã đến khám vì có triệu chứng), ra huyết bất thường là triệu chứng thường gặp nhất của polyp, nhưng tỉ lệ cụ thể dao động theo cách chọn bệnh nhân của từng loạt ca nên không áp một tỉ lệ duy nhất cho mọi phòng khám.
 
-&emsp;Trong **dân số chung** (quét siêu âm tất cả phụ nữ, không chọn lọc theo triệu chứng), tới **82%** phụ nữ có polyp **không có triệu chứng gì** (Dreisler và cộng sự 2009) [DATA VERIFIED].
+&emsp;Trong **dân số chung** (quét siêu âm tất cả phụ nữ, không chọn lọc theo triệu chứng), tới **82%** phụ nữ có polyp **không có triệu chứng gì** (Dreisler và cộng sự 2009).
 
 &emsp;Hai con số này không mâu thuẫn nhau — chúng đo ở hai quần thể khác nhau.
 
@@ -552,9 +571,8 @@ Polyp mới hình thành
 
 &emsp;Vô sinh: polyp được phát hiện trong quá trình khảo sát vô sinh, không có triệu chứng ra huyết.
 
-&emsp;**Lưu ý quan trọng:** Bản cũ dạy tỉ lệ từng kiểu ra huyết (rong kinh 30–40%, giữa kỳ 20–30%, sau mãn kinh 15–25%) — các tỉ lệ này **không tìm thấy nguồn kiểm chứng**, bản này đã bỏ.
 
-&emsp;Cũng cần bỏ cách dạy "không triệu chứng 10–30%" — con số này trái với Dreisler 2009 (82% không triệu chứng trong dân số).
+&emsp;Con số không triệu chứng 82% trong dân số chung của Dreisler 2009 không được thay bằng một khoảng tỉ lệ của loạt ca chọn lọc.
 
 &emsp;**Cách hỏi bệnh sử khi nghi ngờ polyp:**
 
@@ -576,7 +594,7 @@ Polyp mới hình thành
 
 &emsp;Khám thực thể bình thường không loại trừ polyp — chẩn đoán polyp dựa vào hình ảnh học, không dựa vào khám tay.
 
-> 🚨 **BOX ĐỎ — AN TOÀN TRƯỚC KHI CHẨN ĐOÁN THƯỜNG QUY:** Ra huyết sau mãn kinh (PMB) là dấu hiệu cảnh báo đỏ — **nguy cơ đang bỏ sót:** ung thư nội mạc tử cung trong polyp hoặc ung thư nội mạc tử cung nguyên phát. **Hành động ngay:** không được cho thuốc cầm máu rồi hẹn tái khám muộn; phải đánh giá buồng tử cung đầy đủ (TVS → SIS/soi buồng tử cung + sinh thiết/mô bệnh học) trong thời gian sớm nhất, và chuyển chuyên khoa ung thư phụ khoa nếu mô bệnh học ác tính. Polyp ở phụ nữ mãn kinh có ra huyết **luôn phải cắt và làm mô bệnh học** (AAGL 2012) [ABSTRACT VERIFIED].
+> 🚨 **BOX ĐỎ — AN TOÀN TRƯỚC KHI CHẨN ĐOÁN THƯỜNG QUY:** Ra huyết sau mãn kinh (PMB) là dấu hiệu cảnh báo đỏ — **nguy cơ đang bỏ sót:** ung thư nội mạc tử cung trong polyp hoặc ung thư nội mạc tử cung nguyên phát. **Hành động ngay:** không được cho thuốc cầm máu rồi hẹn tái khám muộn; phải đánh giá buồng tử cung đầy đủ (TVS → SIS/soi buồng tử cung + sinh thiết/mô bệnh học) trong thời gian sớm nhất, và chuyển chuyên khoa ung thư phụ khoa nếu mô bệnh học ác tính. Polyp ở phụ nữ mãn kinh có ra huyết **luôn phải cắt và làm mô bệnh học** (AAGL 2012).
 
 ### 3.2. Cận lâm sàng — siêu âm ngã âm đạo (TVS) [CỐT LÕI]
 
@@ -597,13 +615,13 @@ Polyp mới hình thành
 
 | Dấu hiệu | Mô tả | Giá trị |
 |---|---|---|
-| **"Feeding vessel" — mạch nuôi trung tâm** | 1 mạch máu đi từ đáy polyp dọc theo cuống lên đỉnh, thấy rõ trên Doppler màu | Dấu hiệu đặc hiệu nhất — nhưng độ nhạy của riêng nó chỉ 40% (xem §3.3) |
+| **"Feeding vessel" — mạch nuôi trung tâm** | 1 mạch máu đi từ đáy polyp dọc theo cuống lên đỉnh, thấy rõ trên Doppler màu | Dấu hiệu đặc hiệu nhất — nhưng độ nhạy riêng là 40% trong nghiên cứu quanh mãn kinh của Anioł (2017) và 94% trong nghiên cứu khác được British Fertility Society trích dẫn, lệch nhau theo quần thể và kỹ thuật (xem §3.3) |
 | **"Bright edge" — viền sáng** | Đường tăng âm mỏng, sắc nét bao quanh polyp, tạo bởi mặt phân cách giữa polyp và nội mạc kề bên | Dấu hiệu ISUOG 2026 công nhận |
 | **"Sliding sign" — dấu hiệu trượt** | Ấn nhẹ đầu dò vào tử cung hoặc nhu động tử cung tự nhiên làm polyp trượt/dài ra, lộ rõ tổn thương trong lòng buồng | Dấu hiệu ISUOG 2026 công nhận |
 | **Nội mạc dày không đối xứng** | 1 bên dày hơn hẳn bên kia | Gợi ý có polyp khu trú |
 | **Dịch lòng tử cung** | Dịch tự nhiên làm nổi bật polyp (như SIS tự nhiên) | Đặc biệt ở bệnh nhân mãn kinh |
 
-&emsp;**Ba dấu hiệu ISUOG 2026 cần nhớ** (ISUOG Consensus Statement 2026, toàn văn PMC12865526) [FULL TEXT VERIFIED].
+&emsp;**Ba dấu hiệu ISUOG 2026 cần nhớ** (ISUOG Consensus Statement 2026, toàn văn PMC12865526).
 
 &emsp;Bright edge: đường tăng âm sắc nét và nhẵn, tạo bởi mặt phân cách giữa polyp và nội mạc kề bên.
 
@@ -616,6 +634,9 @@ Polyp mới hình thành
 ![Hình 04: Doppler màu polyp nội mạc tử cung: 2 panel cho thấy mạch nuôi trung tâm đơn độc (feeding vessel / pedicle-artery sign) chạy vào polyp — panel A Doppler màu (mũi tên trắng chỉ mạch nuôi), panel B power Doppler (mạch nuôi hiện rõ màu cam/đỏ). Đây là dấu hiệu Doppler đặc trưng nhất của polyp. Nguồn: Berceanu và cộng sự, Romanian Journal of Morphology and Embryology 2022, Hình 4 (PMC9804076). Giấy phép: CC BY-NC-SA 4.0.](images/RJME-63-2-323-fig4.jpg)
 
 #### Quy trình siêu âm tìm polyp
+&emsp;Thời điểm siêu âm: ở phụ nữ tiền mãn kinh có chu kỳ tự nhiên, siêu âm đầu pha tăng sinh, ngay sau khi sạch kinh, là lúc nội mạc mỏng nhất và tổn thương khu trú dễ thấy nhất (ISUOG 2026; British Fertility Society 2026).
+
+&emsp;Siêu âm ở pha hoàng thể thấy nội mạc dày sinh lý thì không kết luận polyp chỉ bằng độ dày; hẹn siêu âm lại đầu chu kỳ kế tiếp hoặc làm siêu âm bơm dịch nếu lâm sàng vẫn nghi ngờ.
 
 ```text
 BƯỚC 1: TVS mặt cắt dọc (sagittal)
@@ -643,6 +664,9 @@ BƯỚC 7: Nếu vẫn không rõ → SIS (sonohysterography)
 ```
 
 #### Mẫu mô tả siêu âm polyp
+&emsp;Mẫu mô tả đầy đủ ghi: số lượng polyp; 3 đường kính; vị trí và thành bám; cuống hẹp hay đáy rộng; mạch nuôi trung tâm có hay không; bờ đều hay không đều; nội mạc nền dày bao nhiêu và có đồng nhất không; có dịch lòng tử cung không; hai phần phụ có bất thường kèm theo không.
+
+&emsp;Thiếu một trong các ý trên thì người đọc kết quả không phân tầng được nguy cơ và không chọn được dụng cụ cắt.
 
 ```text
 Trong lòng tử cung, vị trí [đáy/thành trước/thành sau], có cấu trúc khu trú
@@ -652,23 +676,24 @@ vessel). Nội mạc 2 lớp dày [x] mm, đồng nhất/không đồng nhất. 
 ảnh nghi polyp nội mạc tử cung.
 ```
 
-> ⚠️ HỌC VIÊN HAY NHẦM: TVS thấy "nội mạc dày" không đồng nghĩa với polyp, và TVS không thấy polyp cũng không loại trừ polyp. Độ nhạy của TVS chỉ 55% (xem §3.5) — nghĩa là gần một nửa số polyp bị TVS bỏ sót, đặc biệt polyp nhỏ hoặc polyp bị ép dẹp giữa hai mặt nội mạc. Vì vậy TVS âm tính không được dùng để kết luận "không có polyp" khi lâm sàng vẫn nghi ngờ — phải làm SIS hoặc soi buồng tử cung.
+> ⚠️ HỌC VIÊN HAY NHẦM: TVS thấy "nội mạc dày" không đồng nghĩa với polyp, và TVS không thấy polyp cũng không loại trừ polyp. Độ nhạy của TVS là 55% theo Sanin-Ramirez (2020) và 62% trong phân tích gộp khác (xem §3.5) — nghĩa là một tỉ lệ đáng kể polyp bị TVS bỏ sót, đặc biệt polyp nhỏ hoặc polyp bị ép dẹp giữa hai mặt nội mạc. Vì vậy TVS âm tính không được dùng để kết luận "không có polyp" khi lâm sàng vẫn nghi ngờ — phải làm SIS hoặc soi buồng tử cung.
 
 ### 3.3. Feeding vessel — dấu hiệu đặc hiệu nhất, và giới hạn của nó
 
 &emsp;Mạch nuôi trung tâm (feeding vessel / pedicle artery) là dấu hiệu Doppler đặc hiệu nhất của polyp.
 
-&emsp;Nhưng bản cũ dạy sai con số của nó, và sai lầm này quan trọng vì nó làm người học tin tưởng quá mức vào một dấu hiệu duy nhất.
 
-&emsp;Số đúng, từ một nghiên cứu 60 bệnh nhân quanh mãn kinh có ra huyết bất thường hoặc nghi bệnh lý nội mạc trên siêu âm (Ginekol Pol 2017) [DATA VERIFIED]:
+&emsp;Số đúng, từ một nghiên cứu 60 bệnh nhân quanh mãn kinh có ra huyết bất thường hoặc nghi bệnh lý nội mạc trên siêu âm (Ginekol Pol 2017):
 
-&emsp;Phát hiện polyp chỉ bằng mạch nuôi (feeding artery) trên TVS: độ nhạy chỉ **40%**.
+&emsp;Phát hiện polyp chỉ bằng mạch nuôi (feeding artery) trên TVS trong nghiên cứu quanh mãn kinh này: độ nhạy **40%**, đối chiếu 94% trong nghiên cứu khác được British Fertility Society trích dẫn ở đoạn dưới.
 
 &emsp;Phát hiện polyp bằng SIS đơn độc: độ nhạy **75%**, độ đặc hiệu **100%**.
 
 &emsp;**Kết hợp SIS + hình ảnh mạch nuôi trên TVS: độ nhạy 84%, độ đặc hiệu 95%**, giá trị dự báo dương tính 96%, giá trị dự báo âm tính 89%.
 
-&emsp;Bài học: mạch nuôi trung tâm đơn độc có độ nhạy thấp (40%) — nghĩa là **không thấy mạch nuôi không loại trừ polyp**.
+&emsp;Bài học: mạch nuôi trung tâm đơn độc có độ nhạy 40% trong nghiên cứu quanh mãn kinh này và 94% trong nghiên cứu khác được British Fertility Society trích dẫn — ở cả hai con số, **không thấy mạch nuôi không loại trừ polyp**.
+
+&emsp;Một nghiên cứu khác được British Fertility Society (2026) trích dẫn lại ghi nhận dấu hiệu động mạch cuống (pedicle-artery sign) có độ nhạy 94% và độ đặc hiệu 100%; hai con số 40% và 94% lệch nhau vì khác quần thể, kỹ thuật Doppler và tiêu chuẩn gọi dấu hiệu dương tính, nên bài này dạy cả hai và không dạy 40% như một hằng số của mọi máy siêu âm.
 
 &emsp;Nhiều polyp, đặc biệt polyp nhỏ, không hiện rõ mạch nuôi trên Doppler thường.
 
@@ -678,9 +703,16 @@ vessel). Nội mạc 2 lớp dày [x] mm, đồng nhất/không đồng nhất. 
 
 ### 3.4. SIS — khi nào cần, và đọc kết quả ra sao
 
-&emsp;SIS là bơm 5 đến 20 mL nước muối sinh lý vô trùng qua catheter nhỏ vào buồng tử cung → nội mạc được tách ra → **polyp hiện rõ như đảo nổi trong nước**.
+&emsp;SIS (sonohysterography — siêu âm bơm dịch buồng tử cung) là bơm nước muối sinh lý vô trùng qua catheter nhỏ vào buồng tử cung trong lúc siêu âm, dùng lượng dịch và áp lực thấp nhất đủ tách hai mặt nội mạc; không dùng một thể tích bơm cố định vì lượng cần thiết thay đổi theo buồng tử cung từng người.
 
 #### Chỉ định SIS
+&emsp;**Chống chỉ định SIS (ISUOG 2026):** chưa loại trừ được thai; nghi viêm cổ tử cung; nhiễm khuẩn vùng chậu đang hoạt động hoặc tiền sử nhiễm khuẩn vùng chậu; ứ dịch vòi trứng (hydrosalpinx); tiểu khung đông cứng (frozen pelvis).
+
+&emsp;Ở người nguy cơ ác tính cao mà vẫn cần SIS, dùng càng ít dịch và áp lực bơm càng thấp càng tốt.
+
+&emsp;Kháng sinh dự phòng khi làm SIS chỉ cân nhắc ở nhóm nguy cơ nhiễm khuẩn cao, không dùng thường quy cho mọi người.
+
+&emsp;Bị chống chỉ định SIS thì lối ra là soi buồng tử cung chẩn đoán kèm sinh thiết có hướng dẫn khi đã loại trừ thai và nhiễm khuẩn đang hoạt động, hoặc chuyển chuyên khoa nếu vẫn còn chống chỉ định soi.
 
 | Tình huống | Lý do |
 |---|---|
@@ -691,9 +723,9 @@ vessel). Nội mạc 2 lớp dày [x] mm, đồng nhất/không đồng nhất. 
 | **Trước IVF** | Đảm bảo buồng tử cung sạch trước chuyển phôi |
 | **Bệnh nhân tamoxifen có AUB** | Đánh giá kỹ buồng tử cung |
 
-&emsp;ISUOG 2026 khuyến cáo: nếu không xác định được toàn bộ nội mạc, hoặc nghi ngờ có tổn thương trong lòng buồng tử cung, nên cân nhắc sonohysterography bằng nước muối sinh lý vô trùng hoặc gel (ISUOG 2026) [FULL TEXT VERIFIED].
+&emsp;ISUOG 2026 khuyến cáo: nếu không xác định được toàn bộ nội mạc, hoặc nghi ngờ có tổn thương trong lòng buồng tử cung, nên cân nhắc sonohysterography bằng nước muối sinh lý vô trùng hoặc gel (ISUOG 2026).
 
-&emsp;Và nếu phát hiện tổn thương khu trú trên sonohysterography, soi buồng tử cung là phương pháp lấy mẫu được ưu tiên (ISUOG 2026) [FULL TEXT VERIFIED].
+&emsp;Và nếu phát hiện tổn thương khu trú trên sonohysterography, soi buồng tử cung là phương pháp lấy mẫu được ưu tiên (ISUOG 2026).
 
 #### Hình ảnh polyp trên SIS
 
@@ -707,11 +739,11 @@ vessel). Nội mạc 2 lớp dày [x] mm, đồng nhất/không đồng nhất. 
 
 ![Hình 05: Siêu âm bơm dịch buồng tử cung (SIS): buồng tử cung căng đầy dịch (vùng đen không âm), một polyp tăng âm lồi ra từ thành sau vào trong lòng buồng (đánh dấu caliper, kích thước 15×10 mm theo chú thích gốc). Ranh giới polyp–dịch rõ, thấy rõ polyp là tổn thương khu trú lồi vào lòng buồng chứ không phải dày nội mạc lan tỏa. Nguồn: Khan và cộng sự, Annals of Saudi Medicine 2011, Hình 1 (PMC3156516). Giấy phép: CC BY-NC-SA 3.0.](images/ASM-31-387-g001.jpg)
 
-&emsp;**SIS 3 chiều (3D SIS)** cho độ chính xác cao hơn nữa: trong một nghiên cứu 216 bệnh nhân, độ chính xác của 3D SIS trong phát hiện polyp nội mạc là **97,5%**, so với **97,6%** của soi buồng tử cung chẩn đoán (Sabry và cộng sự 2018) [FULL TEXT VERIFIED].
+&emsp;**SIS 3 chiều (3D SIS)** cho độ chính xác cao hơn nữa: trong một nghiên cứu 216 bệnh nhân, độ chính xác của 3D SIS trong phát hiện polyp nội mạc là **97,5%**, so với **97,6%** của soi buồng tử cung chẩn đoán (Sabry và cộng sự 2018).
 
-&emsp;3D SIS còn đạt độ chính xác **100%** trong phát hiện u xơ dưới niêm mạc (Sabry và cộng sự 2018) [FULL TEXT VERIFIED].
+&emsp;3D SIS còn đạt độ chính xác **100%** trong phát hiện u xơ dưới niêm mạc (Sabry và cộng sự 2018).
 
-&emsp;**So sánh TVS với SIS trong một nghiên cứu 144 bệnh nhân** (Fadl và cộng sự 2018) [DATA VERIFIED]:
+&emsp;**So sánh TVS với SIS trong một nghiên cứu 144 bệnh nhân** (Fadl và cộng sự 2018):
 
 &emsp;Ngay cả khi độ tin cậy chẩn đoán polyp trên TVS là cao, giá trị dự báo dương tính của TVS chỉ là **65,2%** (khoảng tin cậy 95%: 42,1–88,9%).
 
@@ -719,11 +751,9 @@ vessel). Nội mạc 2 lớp dày [x] mm, đồng nhất/không đồng nhất. 
 
 &emsp;Kết luận của tác giả: vẫn cần SIS để xác nhận chẩn đoán polyp trên TVS, nhằm giảm số lần soi buồng tử cung âm tính không cần thiết.
 
-### 3.5. Độ chính xác chẩn đoán — bảng số đã sửa [CỐT LÕI]
+### 3.5. Độ chính xác chẩn đoán [CỐT LÕI]
 
-&emsp;Bảng dưới đây **thay thế hoàn toàn** bảng §5.4 của bản cũ.
 
-&emsp;Bản cũ dạy TVS nhạy 64–68%, SIS nhạy 92–96%, soi buồng tử cung nhạy 98–100% — các số này **không khớp với bất kỳ meta-analysis nào** và đã được thay bằng 2 meta-analysis đã kiểm chứng dưới đây.
 
 | Phương pháp | Độ nhạy | Độ đặc hiệu | Nguồn |
 |---|---|---|---|
@@ -733,11 +763,11 @@ vessel). Nội mạc 2 lớp dày [x] mm, đồng nhất/không đồng nhất. 
 | **SIS** | 87% | 86% | Videosurgery MA 2020 (11 nghiên cứu) |
 | **Soi buồng tử cung** | 92% | 85% | Videosurgery MA 2020 (11 nghiên cứu) |
 
-&emsp;Nguồn chính: Sanin-Ramirez và cộng sự 2020, phân tích gộp 25 nghiên cứu với chuẩn vàng mô bệnh học (Ultrasound in Obstetrics and Gynecology) [DATA VERIFIED].
+&emsp;Nguồn chính: Sanin-Ramirez và cộng sự 2020, phân tích gộp 25 nghiên cứu với chuẩn vàng mô bệnh học (Ultrasound in Obstetrics and Gynecology).
 
-&emsp;Nguồn đối chiếu: phân tích gộp Videosurgery 2020, 11 nghiên cứu ở bệnh nhân ra huyết bất thường (Videosurgery and Other Miniinvasive Techniques) [DATA VERIFIED].
+&emsp;Nguồn đối chiếu: phân tích gộp Videosurgery 2020, 11 nghiên cứu ở bệnh nhân ra huyết bất thường (Videosurgery and Other Miniinvasive Techniques).
 
-&emsp;Trong phân tích gộp Videosurgery 2020, tỉ lệ polyp ở phụ nữ ra huyết bất thường là **38%**, và nguy cơ (tiền) ác tính khu trú trong polyp lên tới **6%** [DATA VERIFIED].
+&emsp;Trong phân tích gộp Videosurgery 2020, tỉ lệ polyp ở phụ nữ ra huyết bất thường là **38%**, và nguy cơ (tiền) ác tính khu trú trong polyp lên tới **6%**.
 
 &emsp;**Ba bài học từ bảng này:**
 
@@ -747,7 +777,7 @@ vessel). Nội mạc 2 lớp dày [x] mm, đồng nhất/không đồng nhất. 
 
 &emsp;Thứ ba, soi buồng tử cung có độ nhạy 92% nhưng độ đặc hiệu chỉ 85% trong phân tích gộp này — soi đơn thuần nhìn thấy polyp nhưng không phân biệt được polyp lành với polyp ác tính; **soi + sinh thiết có hướng dẫn mới là chuẩn vàng loại trừ ác tính**, không phải soi đơn thuần.
 
-&emsp;AAGL 2012 cũng ghi nhận khoảng dao động rộng của soi chẩn đoán đơn thuần: độ nhạy 58–99%, độ đặc hiệu 87–100% (so với soi + sinh thiết có hướng dẫn) — con số này lấy từ toàn văn AAGL 2012 theo dossier nghiên cứu, chưa đối chiếu độc lập, xem §13 [NGOÀI ABSTRACT].
+&emsp;Soi buồng tử cung chẩn đoán đơn thuần, không kèm sinh thiết, có độ chính xác dao động rộng giữa các nghiên cứu và không thay thế được mô bệnh học; vì vậy kết luận "polyp lành tính" chỉ được phép sau khi có kết quả mô bệnh học.
 
 ### 3.6. Chẩn đoán phân biệt — "polyp hay không phải polyp?"
 
@@ -782,9 +812,12 @@ vessel). Nội mạc 2 lớp dày [x] mm, đồng nhất/không đồng nhất. 
 
 > **Mẹo:** Tăng sinh nội mạc lan tỏa CÓ THỂ có ổ khu trú (focal hyperplasia) giống polyp trên SIS → sinh thiết mới phân biệt được.
 
-&emsp;Chi tiết về tăng sinh nội mạc xem bài OB-38B (Quá sản nội mạc tử cung) — bài này không lặp lại nội dung đó.
+&emsp;Chi tiết về tăng sinh nội mạc xem bài OB-38B (Quá sản nội mạc tử cung) — chi tiết tăng sinh nội mạc thuộc bài đó.
 
 #### Polyp với ung thư nội mạc tử cung (endometrial cancer)
+&emsp;Ung thư trong polyp được nghi ngờ trên siêu âm khi tổn thương bờ không đều, có nhiều mạch máu trong tổn thương với kiểu phân nhánh không đều, hoặc tổn thương lớn trên 18 mm (ISUOG 2026).
+
+&emsp;Nghi ngờ đó chỉ đổi mức khẩn và đường chuyển chuyên khoa, không thay thế mô bệnh học.
 
 | Đặc điểm | Polyp lành | Ung thư nội mạc |
 |---|---|---|
@@ -793,25 +826,23 @@ vessel). Nội mạc 2 lớp dày [x] mm, đồng nhất/không đồng nhất. 
 | **Ranh giới nội mạc–cơ** | **Rõ, liên tục** | **Mất, gián đoạn — dấu hiệu xâm lấn cơ** |
 | **Doppler** | 1 mạch trung tâm | **Tăng sinh mạch hỗn loạn, nhiều mạch không đều** |
 | **Dịch lòng tử cung** | Có thể có | Thường có, có thể có máu |
-| **Kích thước** | Thường dưới 2 cm | Có thể to, phát triển nhanh |
+| **Kích thước** | Kích thước đơn độc không phân biệt được polyp lành với ung thư trong polyp | Có thể to, phát triển nhanh |
 | **Đáp ứng progestin** | Ít thay đổi | Có thể không đáp ứng |
 
-&emsp;**Dấu hiệu nghi ngờ ung thư trong polyp trên siêu âm (ISUOG 2026)** (ISUOG Consensus Statement 2026, toàn văn PMC12865526) [FULL TEXT VERIFIED]:
+&emsp;**Dấu hiệu nghi ngờ ung thư trong polyp trên siêu âm (ISUOG 2026)** (ISUOG Consensus Statement 2026, toàn văn PMC12865526):
 
-&emsp;Tổn thương lớn (**trên 18 mm**), bờ không đều, nhiều mạch máu trong với kiểu phân nhánh không đều.
+&emsp;Bất kỳ dấu hiệu nào sau đây cũng đủ để nghi ngờ, không cần đủ cả ba: bờ không đều, hoặc nhiều mạch máu trong với kiểu phân nhánh không đều, hoặc tổn thương lớn (**trên 18 mm**).
 
 &emsp;Khi thấy các dấu hiệu này, không được kết luận "polyp lành" rồi hẹn tái khám muộn — phải soi buồng tử cung + sinh thiết sớm.
 
 > **Red flags — nghĩ đến ác tính khi:**
 > - Bờ không rõ, xâm lấn cơ tử cung
-> - Polyp lớn trên 18 mm với mạch máu hỗn loạn
+> - Bờ không đều, hoặc nhiều mạch máu phân nhánh không đều, hoặc polyp lớn trên 18 mm
 > - Ra huyết sau mãn kinh ở bệnh nhân trên 60 tuổi
 > - Bệnh nhân đang dùng tamoxifen + polyp trên 2 cm + ra huyết bất thường
 > - Polyp lớn nhanh bất thường giữa 2 lần siêu âm
 
-&emsp;**Lưu ý:** "Polyp lớn nhanh trong 3–6 tháng" mà bản cũ dạy là red flag — khung thời gian 3–6 tháng này **không có nguồn kiểm chứng**, bản này đã bỏ con số, chỉ dạy định tính "lớn nhanh bất thường".
 
-&emsp;Tương tự, "Doppler RI dưới 0,4 gợi ý ác tính" mà bản cũ dạy — **không kiểm chứng được trong dossier này**, bản này đã bỏ.
 
 ### 3.7. Soi buồng tử cung (hysteroscopy) — tiêu chuẩn vàng [CỐT LÕI]
 
@@ -828,27 +859,51 @@ vessel). Nội mạc 2 lớp dày [x] mm, đồng nhất/không đồng nhất. 
 
 &emsp;Điểm nhận dạng chính là khối lồi có cuống/bề mặt nhẵn trong buồng tử cung, không phải màu sắc tuyệt đối.
 
-![Hình 07: Nội soi buồng tử cung polyp nội mạc: 2 panel, hình tròn như nhìn qua ống soi. Panel A: polyp có cuống ở thành bên, khối hồng/đỏ lồi vào buồng, mũi tên trắng chỉ chân cuống. Panel B: polyp không cuống (sessile) ở đáy tử cung, bề mặt có vân, mũi tên trắng. Nguồn: Berceanu và cộng sự, Romanian Journal of Morphology and Embryology 2022, Hình 6 (PMC9804076). Giấy phép: CC BY-NC-SA 4.0.](images/RJME-63-2-323-fig6.jpg)
+![Hình 07: Nội soi buồng tử cung polyp nội mạc: 2 panel, hình tròn như nhìn qua ống soi. Panel A: polyp có cuống ở thành bên, khối hồng/đỏ lồi vào buồng, mũi tên trắng chỉ thân polyp. Panel B: polyp không cuống (sessile) ở đáy tử cung, bề mặt có vân, mũi tên trắng. Nguồn: Berceanu và cộng sự, Romanian Journal of Morphology and Embryology 2022, Hình 6 (PMC9804076). Giấy phép: CC BY-NC-SA 4.0.](images/RJME-63-2-323-fig6.jpg)
 
 #### Kỹ thuật cắt polyp
+&emsp;**Ưu tiên dụng cụ lệch nhau theo bối cảnh, ghi cả ba nguồn:** RCOG Green-top Guideline No. 59 (2024) ưu tiên hệ thống cắt-hút cơ học hơn điện cực lưỡng cực nhỏ để cắt polyp [Grade A]; British Fertility Society (2026) cũng ưu tiên hệ thống cơ học hơn điện cực lưỡng cực và khuyên cân nhắc kỹ thuật tránh tổn thương nhiệt nội mạc ở bệnh nhân hiếm muộn; SOGC 447 (2024) ưu tiên năng lượng lưỡng cực hơn đơn cực vì giảm bỏng điện và quá tải dịch, đồng thời ghi nhận hệ thống cắt-hút giảm quá tải dịch và tránh bỏng điện nhưng có giới hạn chức năng và chi phí.
 
-| Phương pháp | Mô tả | Ưu điểm | Nhược điểm |
-|---|---|---|---|
-| **Kẹp cắt bằng kéo (mechanical)** | Dùng kéo hoặc kìm cắt cuống polyp | Đơn giản, rẻ | Khó với polyp to, dễ sót cuống |
-| **Cắt bằng dao điện lưỡng cực (bipolar resectoscope)** | Cắt + đốt đồng thời | Hiệu quả, cầm máu tốt | Dùng dung dịch DẪN điện đẳng trương (nước muối sinh lý) — đính chính 27/12/2026: bản trước ghi ngược thành không dẫn điện; dung dịch không dẫn điện (glycine/sorbitol nhược trương) là của dao điện ĐƠN cực, nguy cơ quá tải dịch/hạ natri máu |
-| **Morsellation (tissue removal system)** | Máy nghiền và hút polyp | Nhanh, ít tổn thương nội mạc lành | Chi phí cao, không có mẫu mô bệnh học nguyên vẹn |
-| **Laser hoặc điện cực nhỏ** | Phá hủy polyp bằng năng lượng | Ít chảy máu | Không lấy được toàn bộ mô |
-| **Nạo buồng tử cung mù (blind D&C)** | KHÔNG KHUYẾN CÁO | — | Bỏ sót phần lớn polyp, tổn thương nội mạc lan tỏa |
+&emsp;AAGL (2012) ghi nhận không khác biệt kết quả giữa các phương thức cắt qua soi; vì vậy chọn dụng cụ theo kích thước, vị trí, mức đau, gây mê, hẹp cổ tử cung, bệnh kèm theo và điều kiện phòng khám hay phòng mổ, không chọn theo thói quen.
+
+&emsp;**Soi ngoại trú cầm tay chỉ việc (RCOG 2024; ACOG Committee Opinion 800, 2020):** loại trừ thai trước soi; kỹ thuật qua âm đạo không đặt mỏ vịt (vaginoscopy) là chuẩn trừ khi cần gây tê cổ tử cung hoặc nong cổ tử cung; dùng ống soi đường kính nhỏ nhất đủ làm việc; bơm nước muối sinh lý ở áp lực thấp nhất đủ nhìn rõ.
+
+&emsp;Thuốc kháng viêm không steroid (NSAID) liều chuẩn uống 1 giờ trước giờ hẹn soi ngoại trú; một lựa chọn cụ thể là ibuprofen 400 mg uống 1 liều duy nhất trước thủ thuật khi không có chống chỉ định ở §5.3 và §8, vì RCOG chỉ ghi liều chuẩn của thuốc được chọn chứ không nêu tên thuốc.
+
+&emsp;Không gây tê tại chỗ thường quy khi soi qua âm đạo không đặt mỏ vịt, và không an thần thường quy cho thủ thuật soi ngoại trú.
+
+&emsp;Điểm dừng bắt buộc: bệnh nhân đau quá mức hoặc quá căng thẳng thì báo ngay cho ê-kíp và thủ thuật dừng ngay lập tức, không cố làm tiếp cho xong.
+
+&emsp;**Chống chỉ định soi buồng tử cung:** nhiễm khuẩn vùng chậu đang hoạt động; herpes sinh dục giai đoạn tiền triệu hoặc đang hoạt động; chưa loại trừ được thai.
+
+&emsp;Kháng sinh dự phòng không dùng thường quy cho soi buồng tử cung.
+
+&emsp;Chuẩn bị cổ tử cung không thường quy; chỉ cân nhắc chọn lọc ở người nguy cơ hẹp cổ tử cung hoặc đau nhiều, ví dụ misoprostol 400 mcg đặt âm đạo ít nhất 4 giờ trước soi ngoại trú theo ACOG 800, và phải ghi rõ đây là dùng ngoài chỉ định nhãn, rà dị ứng prostaglandin và loại trừ thai trước khi dùng.
+
+&emsp;Ở bệnh nhân mãn kinh, một nghiên cứu được ACOG 800 trích dẫn dùng estrogen âm đạo 25 mcg trong 14 ngày kèm misoprostol 400–1.000 mcg đặt âm đạo 12 giờ trước thủ thuật; đây là phác đồ của nghiên cứu đó, không phải chuẩn bị thường quy cho mọi bệnh nhân mãn kinh. Trước khi cân nhắc phác đồ này phải rà chống chỉ định estrogen tại chỗ theo nhãn của chế phẩm cụ thể: ung thư vú hoặc u phụ thuộc estrogen hiện tại hoặc nghi ngờ, ra huyết chưa rõ nguyên nhân chưa được đánh giá, tiền sử huyết khối và quá mẫn thành phần; có các yếu tố này thì không tự áp dụng liều của nghiên cứu mà hội chẩn phụ khoa, và không để việc chuẩn bị cổ tử cung trì hoãn đánh giá ung thư nội mạc khi có ra huyết sau mãn kinh.
+
+&emsp;**Ngưỡng thâm hụt dịch căng buồng (BSGE/ESGE 2016):** ở phụ nữ khỏe tuổi sinh sản, thâm hụt trên 1.000 mL với dung dịch nhược trương và 2.500 mL với dung dịch đẳng trương là ngưỡng định nghĩa quá tải dịch; ở người cao tuổi hoặc có bệnh tim mạch, suy thận, giới hạn trên gợi ý hạ xuống 750 mL với dung dịch nhược trương và 1.500 mL với dung dịch đẳng trương.
+
+&emsp;Khi thâm hụt tiến gần ngưỡng của nhóm bệnh nhân, báo gây mê, theo dõi sát hô hấp, huyết động và điện giải; chạm ngưỡng, hoặc có triệu chứng quá tải dịch trước ngưỡng, là dừng thủ thuật và đánh giá ngay, không cố cắt cho xong.
+
+&emsp;Dao lưỡng cực và hệ thống cơ học dùng dung dịch điện giải đẳng trương; dao đơn cực bắt buộc dung dịch không điện giải nhược trương, và chính loại dịch này gây nguy cơ hạ natri máu khi hấp thu nhiều.
+
+| Phương pháp | Cách làm và ưu điểm | Giới hạn và điểm an toàn |
+|---|---|---|
+| **Kẹp cắt bằng kéo (mechanical)** | Dùng kéo hoặc kìm cắt cuống polyp; đơn giản, rẻ | Khó với polyp to, dễ sót cuống |
+| **Cắt bằng dao điện lưỡng cực (bipolar resectoscope)** | Cắt + đốt đồng thời, cầm máu tốt; dùng dung dịch dẫn điện đẳng trương là nước muối sinh lý | Dung dịch không dẫn điện nhược trương như glycine hoặc sorbitol là của dao điện đơn cực, kèm nguy cơ quá tải dịch và hạ natri máu |
+| **Hệ thống cắt-hút cơ học (tissue removal system / morcellation)** | Cắt và hút mô vào bình chứa; nhanh, ít tổn thương nội mạc lành, tránh bỏng điện, vẫn lấy được mô gửi mô bệnh học dù mẫu phân mảnh | Chi phí và giới hạn chức năng của thiết bị |
+| **Laser hoặc điện cực nhỏ** | Phá hủy hoặc cắt polyp bằng năng lượng, ít chảy máu | Mô lấy được có thể không toàn vẹn; phải bảo đảm vẫn có mẫu mô bệnh học đủ để kết luận |
+| **Nạo buồng tử cung mù (blind D&C)** | Không khuyến cáo | Bỏ sót phần lớn polyp, tổn thương nội mạc lan tỏa |
 
 > **Nguyên tắc:** Nạo mù (blind D&C) **không được chấp nhận** để điều trị polyp. Polyp phải được cắt dưới soi.
 
-> 🚨 **CẢNH BÁO ĐỎ:** Nhầm dung dịch căng buồng là lỗi an toàn: bipolar dùng nước muối sinh lý dẫn điện; monopolar bắt buộc dung dịch không dẫn điện nhược trương và phải theo dõi chênh lệch dịch vào–ra chặt vì nguy cơ quá tải dịch, hạ natri máu, phù phổi. Nguồn: hướng dẫn nội soi buồng tử cung của French College of Gynaecologists and Obstetricians, Eur J Obstet Gynecol Reprod Biol 2014. PMID: 24835861 [NGOÀI ABSTRACT].
+> 🚨 **CẢNH BÁO ĐỎ:** Nhầm dung dịch căng buồng là lỗi an toàn: bipolar dùng nước muối sinh lý dẫn điện; monopolar bắt buộc dung dịch không dẫn điện nhược trương và phải theo dõi chênh lệch dịch vào–ra chặt vì nguy cơ quá tải dịch, hạ natri máu, phù phổi. Nguồn: hướng dẫn nội soi buồng tử cung của French College of Gynaecologists and Obstetricians, Eur J Obstet Gynecol Reprod Biol 2014 (xem §14, mục 24).
 
-&emsp;AAGL 2012 khẳng định: "Blind removal is not indicated where instrumentation for guided removal is available" — nạo mù không được chỉ định khi đã có dụng cụ soi (AAGL 2012) [ABSTRACT VERIFIED].
+&emsp;AAGL 2012 khẳng định: "Blind removal is not indicated where instrumentation for guided removal is available" — nạo mù không được chỉ định khi đã có dụng cụ soi (AAGL 2012).
 
-&emsp;Bản cũ dạy nạo mù "bỏ sót 50–90% polyp" — mốc trên 90% **không có nguồn kiểm chứng**, bản này đã bỏ con số cụ thể và dạy định tính theo AAGL 2012: nạo mù bỏ sót phần lớn polyp và không lấy được mẫu mô bệnh học đáng tin cậy.
+&emsp;Nạo mù bỏ sót phần lớn polyp và không lấy được mẫu mô bệnh học đáng tin cậy; AAGL (2012) và SOGC 447 đều khuyên không lấy mẫu mù để chẩn đoán polyp khi có soi buồng tử cung.
 
-&emsp;Các số liệu chi tiết về độ nhạy của nạo mù trong toàn văn AAGL 2012 được dossier nghiên cứu báo cáo qua bản mirror, chưa đối chiếu độc lập, nên bài này không dạy chúng như số liệu đã kiểm chứng — xem §13.
 
 > ⚠️ HỌC VIÊN HAY NHẦM: Soi buồng tử cung thấy polyp không đồng nghĩa với đã loại trừ ung thư. Soi đơn thuần chỉ nhìn thấy hình dạng bên ngoài — ung thư trong polyp chỉ phát hiện được bằng mô bệnh học. Vì vậy mọi polyp cắt ra đều phải gửi mô bệnh học, và soi buồng tử cung âm tính không loại trừ tổn thương tiền ác tính nếu sinh thiết không được lấy đúng chỗ.
 
@@ -857,7 +912,7 @@ vessel). Nội mạc 2 lớp dày [x] mm, đồng nhất/không đồng nhất. 
 > 1. TVS không thấy polyp, bệnh nhân vẫn ra huyết bất thường — bước tiếp theo là gì, vì sao?
 > 2. Doppler không thấy mạch nuôi trung tâm — có kết luận "không phải polyp" được không?
 >
-> *(Đáp án: 1. Làm SIS hoặc soi buồng tử cung, vì độ nhạy TVS chỉ 55% nên TVS âm tính không loại trừ polyp. 2. Không — mạch nuôi đơn độc chỉ nhạy 40%, không thấy mạch nuôi không loại trừ polyp; cần kết hợp SIS + Doppler, độ nhạy kết hợp 84%.)*
+> *(Đáp án: 1. Làm SIS hoặc soi buồng tử cung, vì độ nhạy TVS là 55% theo Sanin-Ramirez (2020) và 62% trong phân tích gộp khác nên TVS âm tính không loại trừ polyp. 2. Không — mạch nuôi đơn độc nhạy 40% trong nghiên cứu quanh mãn kinh của Anioł (2017) và 94% trong nghiên cứu khác được British Fertility Society trích dẫn, nên không thấy mạch nuôi không loại trừ polyp; kết hợp SIS + hình ảnh mạch nuôi trong nghiên cứu Anioł cho độ nhạy 84%.)*
 
 ---
 
@@ -866,23 +921,41 @@ vessel). Nội mạc 2 lớp dày [x] mm, đồng nhất/không đồng nhất. 
 
 ### 4.1. SOGC Guideline No. 447 — Diagnosis and Management of Endometrial Polyps (2024) [CỐT LÕI]
 
-&emsp;**Nguồn:** SOGC (Society of Obstetricians and Gynaecologists of Canada), Guideline No. 447, 2024 (Bougie và cộng sự) [ABSTRACT VERIFIED].
+&emsp;**Nguồn:** SOGC (Society of Obstetricians and Gynaecologists of Canada), Guideline No. 447, J Obstet Gynaecol Can 2024;46(3):102402 (Bougie và cộng sự).
 
-&emsp;Đây là guideline chuyên biệt về polyp mới nhất, dùng phương pháp GRADE để xếp hạng chất lượng bằng chứng và mức độ khuyến cáo.
+&emsp;Khung quản lý trích nguyên văn: "Options for management of endometrial polyps include expectant, medical, and surgical management. These will depend on symptoms, risks for malignancy, and patient choice."
 
-&emsp;Khung quản lý của SOGC 447: điều trị gồm 3 lựa chọn — theo dõi (expectant), điều trị nội khoa (medical), và phẫu thuật (surgical) — lựa chọn tùy thuộc triệu chứng, nguy cơ ác tính, và lựa chọn của bệnh nhân.
+&emsp;Phân tầng nguy cơ trích nguyên văn: "Patients at highest risk for premalignant or malignant endometrial polyps are older (≥60y), postmenopausal, symptomatic with postmenopausal bleeding, and take tamoxifen (*high*)."
 
-&emsp;Nếu bệnh nhân không có triệu chứng, thường không cần điều trị.
+&emsp;Nhóm nguy cơ trung gian là phụ nữ mãn kinh không triệu chứng hoặc tiền mãn kinh có ra huyết tử cung bất thường.
 
-&emsp;Khuyến cáo then chốt (theo tóm tắt trong Goc và Birge 2026): cắt polyp cho phụ nữ vô sinh có polyp — khuyến cáo mạnh (strong recommendation).
+&emsp;Kích thước trích nguyên văn: "Polyp size alone has not consistently been associated with an increased risk of malignancy (*low*)."
 
-&emsp;**Giới hạn:** Toàn văn SOGC 447 là paywall (Elsevier) — đã thử fetch_oa, Unpaywall và Semantic Scholar, đều không lấy được bản mở hợp pháp; các khuyến cáo chi tiết chưa đọc được nguyên văn, chỉ dùng phạm vi và khuyến cáo then chốt đã tóm tắt trong tổng quan Medicina 2026.
+&emsp;Lấy mẫu mù trích nguyên văn: "Blind sampling to diagnose endometrial polyps via endometrial biopsy or dilation and curettage should not be performed (*strong, high*)."
 
-&emsp;Dạy thế nào: Dùng khung 3 lựa chọn của SOGC 447 (theo dõi / nội khoa / phẫu thuật) làm khung quyết định cho mọi bệnh nhân polyp, và cắt polyp là khuyến cáo mạnh cho phụ nữ vô sinh có polyp.
+&emsp;Mục tiêu cắt polyp trích nguyên văn: "Hysteroscopic polypectomy is the most effective option for both diagnosis and treatment. The goals of hysteroscopy are three-fold: 1) complete resection, 2) minimize recurrence, and 3) obtain a pathology specimen *(high).*"
+
+&emsp;Rủi ro thủ thuật trích nguyên văn: "Risks related to hysteroscopic polypectomy are estimated to occur in less than 3% of cases and should be discussed with the patient *(high).*"
+
+&emsp;Năng lượng trích nguyên văn: "Bipolar energy should be used preferentially over monopolar energy, as it reduces the risk of electrosurgical burns and fluid overload. Tissue removal systems also reduce the risk of fluid overload and avoid the risk of electrosurgical burns altogether but have functional and cost limitations (*strong, high).*"
+
+&emsp;Vô sinh trích nguyên văn: "Patients diagnosed with an endometrial polyp should be offered hysteroscopic resection to improve their fertility potential if they are experiencing infertility, regardless of polyp size (*strong, high*)."
+
+&emsp;Polyp phát hiện trong kích thích thụ tinh trong ống nghiệm (IVF) trích nguyên văn: "When a new endometrial polyp is diagnosed during in vitro fertilization stimulation, the following options should be discussed with the patient: 1) cycle cancellation, 2) freeze-all, and 3) transfer. There is no evidence to support need to cancel the cycle (*conditional, low*)."
+
+&emsp;Sảy thai lặp lại: SOGC ghi nhận có liên quan giữa polyp và sảy thai lặp lại, nhưng tới nay thiếu dữ liệu ủng hộ cắt polyp để giảm nguy cơ sảy thai lần sau.
+
+&emsp;Theo dõi trích nguyên văn: "Expectant management can be considered for asymptomatic patients and those with a low risk of malignancy (*conditional, moderate*)."
+
+&emsp;Chuyển tuyến trích nguyên văn: "Patients with endometrial polyps who are older (≥60 y), menopausal, have symptoms of postmenopausal bleeding, or are taking tamoxifen should be referred to a gynaecologist for further investigation and consideration of polyp resection (*strong, high*)."
+
+&emsp;Tổn thương tiền ác tính hoặc ác tính khu trú trong polyp, đặc biệt khi muốn bảo tồn tử cung, cần bác sĩ ung thư phụ khoa tham gia quản lý.
+
+&emsp;Dạy thế nào: Dùng phân tầng nguy cơ của SOGC làm trục quyết định, không dùng kích thước đơn độc; vô sinh thì đề nghị cắt bất kể kích thước, còn polyp phát hiện trong kích thích IVF thì bàn cả 3 lựa chọn hủy chu kỳ, trữ đông toàn bộ và chuyển phôi.
 
 ### 4.2. AAGL Practice Report — Practice guidelines for the diagnosis and management of endometrial polyps (2012)
 
-&emsp;**Nguồn:** AAGL (American Association of Gynecologic Laparoscopists), Practice Report, 2012 (Journal of Minimally Invasive Gynecology) [ABSTRACT VERIFIED].
+&emsp;**Nguồn:** AAGL (American Association of Gynecologic Laparoscopists), Practice Report, 2012 (Journal of Minimally Invasive Gynecology).
 
 &emsp;Đây là guideline chuyên biệt về polyp còn lại — cũ hơn SOGC 447 nhưng vẫn là nguồn cho các nguyên tắc nền tảng.
 
@@ -898,7 +971,7 @@ vessel). Nội mạc 2 lớp dày [x] mm, đồng nhất/không đồng nhất. 
 
 ### 4.3. ISUOG Consensus Statement về siêu âm nội mạc (2026)
 
-&emsp;**Nguồn:** ISUOG Consensus Statement on sonographic assessment of the endometrium, 2026 (Van den Bosch và cộng sự, Ultrasound in Obstetrics and Gynecology) [FULL TEXT VERIFIED].
+&emsp;**Nguồn:** ISUOG Consensus Statement on sonographic assessment of the endometrium, 2026 (Van den Bosch và cộng sự, Ultrasound in Obstetrics and Gynecology).
 
 &emsp;Đây là consensus về siêu âm nội mạc nói chung, không phải guideline chuyên về polyp — nhưng nó là nguồn cho các dấu hiệu siêu âm polyp chuẩn nhất hiện nay.
 
@@ -908,13 +981,13 @@ vessel). Nội mạc 2 lớp dày [x] mm, đồng nhất/không đồng nhất. 
 
 &emsp;Khuyến cáo 21: không tầm soát nội mạc thường quy bằng siêu âm ở phụ nữ không triệu chứng đang dùng tamoxifen.
 
-&emsp;Tổn thương lớn (trên 18 mm) với bờ không đều và nhiều mạch máu trong phân nhánh không đều → nghi ngờ ung thư trong polyp.
+&emsp;Nghi ngờ ung thư trong polyp khi có bất kỳ tiêu chí nào trong ba tiêu chí sau, không cần đủ cả ba: bờ không đều, hoặc nhiều mạch máu trong phân nhánh không đều, hoặc tổn thương trên 18 mm; đúng 18 mm đơn độc chưa phải tiêu chí nghi ung thư.
 
 &emsp;Dạy thế nào: Dùng 3 dấu hiệu ISUOG 2026 (bright edge, pedicle artery, sliding sign) làm chuẩn đọc TVS polyp, và dùng khuyến cáo 21 để bỏ tầm soát siêu âm thường quy ở người dùng tamoxifen không triệu chứng.
 
 ### 4.4. FIGO PALM-COEIN 2018 — phân loại AUB
 
-&emsp;**Nguồn:** FIGO, The two FIGO systems for normal and abnormal uterine bleeding symptoms and classification of causes of abnormal uterine bleeding in the reproductive years: 2018 revisions (Munro và cộng sự) [FULL TEXT VERIFIED].
+&emsp;**Nguồn:** FIGO, The two FIGO systems for normal and abnormal uterine bleeding symptoms and classification of causes of abnormal uterine bleeding in the reproductive years: 2018 revisions (Munro và cộng sự).
 
 &emsp;Polyp là AUB-P — nguyên nhân cấu trúc của ra huyết tử cung bất thường.
 
@@ -924,29 +997,29 @@ vessel). Nội mạc 2 lớp dày [x] mm, đồng nhất/không đồng nhất. 
 
 ### 4.5. Sanin-Ramirez 2020 — meta-analysis chẩn đoán tốt nhất
 
-&emsp;**Nguồn:** Sanin-Ramirez và cộng sự 2020, phân tích gộp 25 nghiên cứu, chuẩn vàng mô bệnh học (Ultrasound in Obstetrics and Gynecology) [DATA VERIFIED].
+&emsp;**Nguồn:** Sanin-Ramirez và cộng sự 2020, phân tích gộp 25 nghiên cứu, chuẩn vàng mô bệnh học (Ultrasound in Obstetrics and Gynecology).
 
 &emsp;TVS 2 chiều: độ nhạy 55% (46–64), độ đặc hiệu 91% (86–94).
 
 &emsp;Siêu âm bơm dịch (SCSH): độ nhạy 92% (87–95), độ đặc hiệu 93% (91–95).
 
-&emsp;Dạy thế nào: Dùng bảng số này thay bảng cũ — TVS nhạy thấp nên không loại trừ polyp, SIS là bước xác nhận.
+&emsp;Dạy thế nào: TVS nhạy thấp nên không loại trừ polyp, SIS là bước xác nhận khi TVS còn nghi ngờ.
 
-### 4.6. Al-Rayes 2025 — meta-analysis ác tính mới nhất
+### 4.6. Ác tính trong polyp theo phân tầng — Uglietti 2019 và Al-Rayes 2025
 
-&emsp;**Nguồn:** Al-Rayes và cộng sự 2025, phân tích gộp 20 nghiên cứu, 11.204 bệnh nhân polyp (Gynecology and Minimally Invasive Therapy) [DATA VERIFIED].
+&emsp;**Nguồn chính:** Uglietti và cộng sự, Eur J Obstet Gynecol Reprod Biol 2019;237:48–56, phân tích gộp 51 nghiên cứu với 35.345 phụ nữ đã cắt polyp qua soi buồng tử cung.
 
-&emsp;Ác tính 2,75%, tăng sản có atypia 1,8%, tăng sản không atypia 5,2%.
+&emsp;Ác tính trong polyp là 2,73% nói chung, 1,12% ở phụ nữ tiền mãn kinh, 4,93% ở phụ nữ mãn kinh, 5,14% ở người có ra huyết và 1,89% ở người không triệu chứng; các nghiên cứu gộp vào không đồng nhất nên đây là ước tính gộp của quần thể đã được chọn cắt polyp, không phải nguy cơ của mọi polyp phát hiện tình cờ.
 
-&emsp;Mãn kinh: odds ratio 5,63 (3,87–8,20) cho tiền ác tính/ác tính.
+&emsp;**Nguồn đối chiếu:** Al-Rayes và cộng sự (2025), phân tích gộp 20 nghiên cứu với 11.204 bệnh nhân, nhưng quần thể chỉ gồm phụ nữ quanh mãn kinh và sau mãn kinh trên 45 tuổi; trong quần thể đó ác tính là 2,75%, tăng sản có atypia 1,8%, tăng sản không atypia 5,2%, và mãn kinh có odds ratio 5,63 (3,87–8,20) cho tiền ác tính hoặc ác tính.
 
-&emsp;Tamoxifen: odds ratio 0,50 (0,26–0,94) — giảm odds, xem §11b.1, mục 2 để hiểu vì sao không dạy đây là "tamoxifen bảo vệ".
+&emsp;Tamoxifen trong cùng phân tích gộp Al-Rayes có odds ratio 0,50 (0,26–0,94) cho tiền ác tính hoặc ác tính trong polyp, ngược trực giác và được bàn ở §4.8.
 
-&emsp;Dạy thế nào: Dùng 2,75% ác tính + 1,8% atypia làm số dạy chính về nguy cơ ác tính, thay bảng phân tầng cũ không có nguồn.
+&emsp;Dạy thế nào: Dạy số phân tầng của Uglietti làm số chính theo mãn kinh và ra huyết; con số 2,75% chỉ được nói kèm quần thể trên 45 tuổi quanh mãn kinh và sau mãn kinh, không áp cho phụ nữ trẻ không triệu chứng.
 
 ### 4.7. Jang 2024 — yếu tố nguy cơ tiền ác tính/ác tính
 
-&emsp;**Nguồn:** Jang và Hwang 2024, 725 bệnh nhân Hàn Quốc, 52 ca (7,2%) tiền ác tính + ác tính (European Journal of Obstetrics and Gynecology and Reproductive Biology) [ABSTRACT VERIFIED].
+&emsp;**Nguồn:** Jang và Hwang 2024, 725 bệnh nhân Hàn Quốc, 52 ca (7,2%) tiền ác tính + ác tính (European Journal of Obstetrics and Gynecology and Reproductive Biology).
 
 &emsp;Mãn kinh OR 8,37 (3,33–21,04); ra huyết bất thường OR 7,42 (2,13–25,86); béo phì OR 3,22 (1,53–6,77); nhiều polyp OR 2,86 (1,39–5,88); không con OR 2,64 (1,13–6,19).
 
@@ -954,7 +1027,7 @@ vessel). Nội mạc 2 lớp dày [x] mm, đồng nhất/không đồng nhất. 
 
 ### 4.8. Tamoxifen và ác tính trong polyp — bằng chứng ngược trực giác
 
-&emsp;**Nguồn:** Al-Rayes và cộng sự 2025 (như §4.6) + JAMA Network Open 2022 + Menopause Review 2025 [DATA VERIFIED].
+&emsp;**Nguồn:** Al-Rayes và cộng sự 2025 (như §4.6) + JAMA Network Open 2022 + Menopause Review 2025.
 
 &emsp;Tamoxifen làm tăng tỉ lệ có polyp (8–36%) và tăng nguy cơ ung thư nội mạc tử cung nói chung (HR 3,77 ở phụ nữ tiền mãn kinh).
 
@@ -964,19 +1037,21 @@ vessel). Nội mạc 2 lớp dày [x] mm, đồng nhất/không đồng nhất. 
 
 &emsp;Dạy thế nào: Dạy cả 3 con số riêng biệt (tăng tỉ lệ polyp, tăng nguy cơ ung thư nội mạc chung, nhưng không tăng odds ác tính trong polyp), giải thích bằng surveillance bias, và tuyệt đối không dạy "tamoxifen bảo vệ khỏi ác tính".
 
+&emsp;Thêm lệch nguồn phải ghi: ACOG 601 (2014) nói phụ nữ tiền mãn kinh dùng tamoxifen không có nguy cơ ung thư tử cung tăng đã biết, trong khi đoàn hệ Hàn Quốc 78.320 người ghi nhận hazard ratio 3,77; dạy cả hai, giải thích khác quần thể và thiết kế, và không dạy một chiều.
+
 ### 4.9. Perez-Medina 2005 — RCT landmark: cắt polyp trước IUI
 
-&emsp;**Nguồn:** Perez-Medina và cộng sự 2005, thử nghiệm ngẫu nhiên, 215 phụ nữ vô sinh (Human Reproduction) [DATA VERIFIED].
+&emsp;**Nguồn:** Perez-Medina và cộng sự 2005, thử nghiệm ngẫu nhiên, 215 phụ nữ vô sinh (Human Reproduction).
 
 &emsp;Cắt polyp trước IUI làm tăng gấp đôi tỉ lệ có thai: relative risk 2,1 (khoảng tin cậy 95%: 1,5–2,9); 93 thai (64 nhóm cắt so với 29 nhóm chứng).
 
 &emsp;65% số thai ở nhóm cắt polyp đạt được trước lần IUI đầu tiên.
 
-&emsp;Dạy thế nào: Đây là bằng chứng mạnh nhất cho cắt polyp vì sinh sản — nhưng chỉ cho IUI, không được ngoại suy sang IVF (xem §4.10).
+&emsp;Dạy thế nào: Đây là bằng chứng trực tiếp nhất cho cắt polyp trước bơm tinh trùng vào buồng tử cung (IUI), nhưng tổng quan Cochrane được British Fertility Society (2026) trích dẫn ghi nhận odds ratio có thai lâm sàng 4,4 (2,5–8,0) kèm lo ngại về phương pháp và chất lượng dữ liệu, nên không gọi đây là bằng chứng chắc chắn tuyệt đối và không ngoại suy sang IVF.
 
 ### 4.10. Wang 2024 — soi buồng tử cung trước IVF/ICSI
 
-&emsp;**Nguồn:** Wang và cộng sự 2024, phân tích gộp 14 thử nghiệm ngẫu nhiên, 3.985 người tham gia (Frontiers in Endocrinology) [FULL TEXT VERIFIED].
+&emsp;**Nguồn:** Wang và cộng sự 2024, phân tích gộp 14 thử nghiệm ngẫu nhiên, 3.985 người tham gia (Frontiers in Endocrinology).
 
 &emsp;Soi buồng tử cung trước IVF/ICSI: tỉ lệ có thai lâm sàng RR 1,59 (1,34–1,89); tỉ lệ sinh sống RR 1,30 (1,04–1,64; n = 2.277); tỉ lệ sảy thai không khác biệt.
 
@@ -984,7 +1059,7 @@ vessel). Nội mạc 2 lớp dày [x] mm, đồng nhất/không đồng nhất. 
 
 ### 4.11. Jee 2021 — giới hạn bằng chứng IVF và cá thể hóa
 
-&emsp;**Nguồn:** Jee và Jeong 2021, mini-review (Clinical and Experimental Reproductive Medicine) [ABSTRACT VERIFIED].
+&emsp;**Nguồn:** Jee và Jeong 2021, mini-review (Clinical and Experimental Reproductive Medicine).
 
 &emsp;Polyp nhỏ dưới 10 mm đôi khi thoái triển tự nhiên.
 
@@ -998,19 +1073,19 @@ vessel). Nội mạc 2 lớp dày [x] mm, đồng nhất/không đồng nhất. 
 
 ### 4.12. Tuncer 2025 — tái phát sau cắt polyp
 
-&emsp;**Nguồn:** Tuncer và cộng sự 2025, 1.021 phụ nữ độ tuổi sinh sản cắt polyp qua soi (Medical Science Monitor) [DATA VERIFIED].
+&emsp;**Nguồn:** Tuncer và cộng sự 2025, 1.021 phụ nữ độ tuổi sinh sản cắt polyp qua soi (Medical Science Monitor).
 
 &emsp;Tái phát 8%, thời gian tái phát trung vị 42,5 tháng.
 
-&emsp;Dụng cụ tử cung chứa levonorgestrel (LNG-IUS) giảm tái phát mạnh: OR 0,043 (0,019–0,097).
+&emsp;Dụng cụ tử cung chứa levonorgestrel (LNG-IUS) liên quan giảm tái phát với OR 0,043 (0,019–0,097) trong nghiên cứu hồi cứu đơn trung tâm này; hiệu ứng cực mạnh như vậy dễ bị nhiễu theo chỉ định, vì người được đặt dụng cụ khác người không đặt ở nhiều yếu tố nền.
 
 &emsp;Yếu tố nguy cơ tái phát: adenomyosis OR 10,3; PCOS OR 9,0; BMI từ 30 trở lên OR 8,7; tamoxifen OR 6,1; u xơ tử cung OR 4,0.
 
-&emsp;Dạy thế nào: Dạy tỉ lệ tái phát 8% và dùng LNG-IUS để phòng tái phát ở bệnh nhân có yếu tố nguy cơ cao (adenomyosis, PCOS, béo phì).
+&emsp;Dạy thế nào: Dạy tỉ lệ tái phát 8% kèm thiết kế hồi cứu, và đối chiếu hiệu quả LNG-IUS với các nghiên cứu ở §4.21 trước khi tư vấn phòng tái phát.
 
 ### 4.13. Dreisler 2009 — đa số polyp không triệu chứng
 
-&emsp;**Nguồn:** Dreisler và cộng sự 2009, 619 phụ nữ Đan Mạch 20–74 tuổi (Ultrasound in Obstetrics and Gynecology) [DATA VERIFIED].
+&emsp;**Nguồn:** Dreisler và cộng sự 2009, 619 phụ nữ Đan Mạch 20–74 tuổi (Ultrasound in Obstetrics and Gynecology).
 
 &emsp;Tỉ lệ polyp 7,8%; sau mãn kinh 11,8%; 82% phụ nữ có polyp không triệu chứng; ra huyết bất thường gặp nhiều hơn ở nhóm không có polyp (38%).
 
@@ -1020,15 +1095,15 @@ vessel). Nội mạc 2 lớp dày [x] mm, đồng nhất/không đồng nhất. 
 
 ### 4.14. Lukes 2010 — acid tranexamic cho rong kinh
 
-&emsp;**Nguồn:** Lukes và cộng sự 2010, thử nghiệm ngẫu nhiên mù đôi có đối chứng giả dược (Obstetrics and Gynecology) [DATA VERIFIED].
+&emsp;**Nguồn:** Lukes và cộng sự 2010, thử nghiệm ngẫu nhiên mù đôi có đối chứng giả dược (Obstetrics and Gynecology).
 
 &emsp;Acid tranexamic 3,9 g/ngày (1,3 g × 3 lần/ngày), tối đa 5 ngày mỗi chu kỳ: giảm lượng máu kinh trung bình 69,6 mL (40,4%) so với 12,6 mL (8,2%) ở nhóm giả dược (P < 0,001); n = 115 so với 72.
 
-&emsp;Dạy thế nào: Dùng liều 1,3 g × 3 lần/ngày, tối đa 5 ngày/chu kỳ, làm phác đồ cầu nối cầm máu trong lúc chờ cắt polyp (xem §5.3, phác đồ 1).
+&emsp;Dạy thế nào: Dùng liều 1,3 g × 3 lần/ngày, tối đa 5 ngày/chu kỳ, làm phác đồ cầu nối cầm máu trong lúc chờ cắt polyp (xem phác đồ 1 ở §5.6).
 
 ### 4.15. ACOG Committee Opinion 601 — tamoxifen và ung thư tử cung
 
-&emsp;**Nguồn:** ACOG Committee Opinion No. 601: Tamoxifen and uterine cancer, 2014 (Obstetrics and Gynecology) [ABSTRACT VERIFIED].
+&emsp;**Nguồn:** ACOG Committee Opinion No. 601: Tamoxifen and uterine cancer, 2014 (Obstetrics and Gynecology).
 
 &emsp;Tầm soát nội mạc thường quy chưa chứng minh hiệu quả trong việc tăng phát hiện sớm ung thư nội mạc tử cung ở phụ nữ dùng tamoxifen và không được khuyến cáo.
 
@@ -1036,21 +1111,23 @@ vessel). Nội mạc 2 lớp dày [x] mm, đồng nhất/không đồng nhất. 
 
 &emsp;Bất kỳ ra huyết âm đạo bất thường, dịch âm đạo có máu, đốm máu nào cũng phải được khảo sát.
 
+&emsp;Nếu xuất hiện tăng sản nội mạc không điển hình, xử trí phụ khoa thích hợp phải được tiến hành và việc dùng tamoxifen phải được đánh giá lại; ngoại lệ của khuyến cáo không tầm soát là người đã được xác định nguy cơ cao ung thư nội mạc tử cung.
+
 &emsp;Dạy thế nào: Dùng ACOG 601 để bỏ tầm soát siêu âm thường quy ở người dùng tamoxifen không triệu chứng, và dạy "khám ngay khi có ra huyết" thay cho "siêu âm mỗi năm".
 
 ### 4.16. Ben-Arie 2004 — ngưỡng 1,5 cm
 
-&emsp;**Nguồn:** Ben-Arie và cộng sự 2004, 430 phụ nữ (European Journal of Obstetrics and Gynecology and Reproductive Biology) [DATA VERIFIED].
+&emsp;**Nguồn:** Ben-Arie và cộng sự 2004, 430 phụ nữ (European Journal of Obstetrics and Gynecology and Reproductive Biology).
 
 &emsp;Biến đổi tiền ác tính hoặc ác tính gặp ở 3,3% và 3,0% phụ nữ; tuổi cao, mãn kinh và polyp lớn hơn 1,5 cm liên quan có ý nghĩa với biến đổi tiền ác tính/ác tính; mọi polyp ác tính đều chỉ gặp ở phụ nữ mãn kinh.
 
-&emsp;Bệnh nhân tiền mãn kinh không triệu chứng với polyp nhỏ hơn 1,5 cm có thể theo dõi.
+&emsp;Trong nghiên cứu Ben-Arie, ra huyết sau mãn kinh và ra huyết không đều không phải yếu tố dự báo ác tính, ngược với Jang và Hwang (2024) ở §4.7; bài này ghi cả hai và vẫn giữ ra huyết sau mãn kinh là dấu hiệu bắt buộc đánh giá sớm vì đó là khuyến cáo của SOGC và Vitale.
 
-&emsp;Dạy thế nào: Dùng 1,5 cm làm mốc thực hành (không phải ngưỡng tuyệt đối) — polyp trên 1,5 cm ở phụ nữ mãn kinh nên cắt, polyp dưới 1,5 cm ở phụ nữ tiền mãn kinh không triệu chứng có thể theo dõi.
+&emsp;Dạy thế nào: 1,5 cm là mốc liên quan thống kê trong một nghiên cứu, không phải ranh giới sinh học và không phải ngưỡng IVF; đối chiếu với SOGC "kích thước đơn độc không nhất quán" và mốc trên 2 cm cho phụ nữ mãn kinh không triệu chứng của Vitale (2021) ở §4.18, và ghi nhận Ben-Arie ngược chiều ở điểm khuyên cắt mọi polyp mãn kinh dù có triệu chứng hay không.
 
 ### 4.17. Lieng 2010 — bằng chứng điều trị còn hạn chế
 
-&emsp;**Nguồn:** Lieng và cộng sự 2010, tổng quan hệ thống 46 nghiên cứu (Acta Obstetricia et Gynecologica Scandinavica) [ABSTRACT VERIFIED].
+&emsp;**Nguồn:** Lieng và cộng sự 2010, tổng quan hệ thống 46 nghiên cứu (Acta Obstetricia et Gynecologica Scandinavica).
 
 &emsp;Tỉ lệ biến đổi tiền ác tính trong polyp dao động 0,2–23,8% và ác tính 0–12,9% giữa các nghiên cứu; phụ nữ mãn kinh có triệu chứng có nguy cơ cao nhất.
 
@@ -1060,7 +1137,81 @@ vessel). Nội mạc 2 lớp dày [x] mm, đồng nhất/không đồng nhất. 
 
 &emsp;Dạy thế nào: Dùng Lieng 2010 để dạy sự khiêm tốn của bằng chứng — cắt polyp cải thiện triệu chứng ở đa số bệnh nhân, nhưng bằng chứng thử nghiệm ngẫu nhiên còn ít, nên cá thể hóa quyết định.
 
-> ⚠️ **NHỚ**: Mọi số liệu cụ thể (RR, CI, %, n=) trong bài này đã được đối chiếu với abstract hoặc toàn văn gốc và gắn nhãn verification. Số liệu nào chưa đối chiếu được thì bài này dạy định tính kèm nhãn [NGOÀI ABSTRACT], không dạy số cụ thể.
+### 4.18. Vitale và cộng sự 2021 — hướng dẫn chẩn đoán và quản lý dựa trên bằng chứng
+
+&emsp;**Nguồn:** Vitale và cộng sự, Eur J Obstet Gynecol Reprod Biol 2021;260:70–77.
+
+&emsp;Trích nguyên văn: "Asymptomatic endometrial polyps in postmenopausal women should be removed in case of large diameter (> 2 cm) or in patients with risk factors for endometrial carcinoma (level B)."
+
+&emsp;Trích nguyên văn: "Excision of polyps smaller than 2 cm in asymptomatic postmenopausal patients has no impact on cost-effectiveness or survival (level B)."
+
+&emsp;Trích nguyên văn: "Removal of asymptomatic polyps in premenopausal women should be considered in patients with risk factors for endometrial cancer (level B)."
+
+&emsp;Trích nguyên văn: "In case of atypical hyperplasia or carcinoma on a polyp, hysterectomy is recommended in all post-menopausal patients and in premenopausal patients without desire of future fertility (level B)."
+
+&emsp;Nạo buồng tử cung mù phải tránh vì không chính xác với bệnh lý nội mạc khu trú, và mô bệnh học của polyp là bắt buộc vì nguy cơ ác tính.
+
+&emsp;Dạy thế nào: Dùng mốc trên 2 cm và yếu tố nguy cơ ung thư cho nhánh mãn kinh không triệu chứng, và dùng khuyến cáo cắt tử cung khi tăng sản không điển hình hoặc ung thư trong polyp để không dạy cắt polyp đơn thuần là đủ.
+
+### 4.19. British Fertility Society 2026 — polyp trong hiếm muộn
+
+&emsp;**Nguồn:** British Fertility Society, Human Fertility 2026, hướng dẫn polyp nội mạc tử cung trong hiếm muộn.
+
+&emsp;Trích nguyên văn: "If a polyp of >20mm is identified during ovarian stimulation, elective cryopreservation of embryos and polypectomy should be considered followed by frozen embryo transfer. (Grade of recommendation C)"
+
+&emsp;Trích nguyên văn: "If a polyp measuring <20mm is identified during ovarian stimulation, there are two management options: 1. In the absence of risk factors for endometrial pathology, expectant management by proceeding with fresh embryo transfer is reasonable. (Grade of recommendation B) 2. Elective 'freeze all' of embryos and polypectomy can be considered if there are risk factors for endometrial pathology or associated with poor previous reproductive outcome. (Good practice point)"
+
+&emsp;Trước IVF, cắt polyp có thể được cân nhắc; quyết định dựa trên kích thước, vị trí, số phôi tốt, nguyên nhân vô sinh và tiền sử sinh sản, và chuyển phôi trữ được khuyến nghị trong 4 tháng sau cắt polyp.
+
+&emsp;Khi cắt polyp phải đánh giá cả buồng tử cung, ống cổ tử cung và cổ tử cung, và mọi polyp cắt ra đều làm mô bệnh học.
+
+&emsp;Dạy thế nào: Trong kích thích buồng trứng, theo mốc 20 mm kèm yếu tố nguy cơ bệnh nội mạc, không trữ đông toàn bộ bắt buộc cho mọi kích thước; trước IVF thì cân nhắc cắt và nói rõ mức chắc chắn còn hạn chế.
+
+### 4.20. RCOG 2024, ACOG 800 và ngưỡng dịch BSGE/ESGE 2016
+
+&emsp;**Nguồn:** RCOG Green-top Guideline No. 59, bản 2, BJOG 2024; ACOG Committee Opinion 800, Obstet Gynecol 2020; BSGE/ESGE, Gynecol Surg 2016;13:289–303.
+
+&emsp;RCOG trích nguyên văn: "Mechanical hysteroscopic tissue removal systems should be preferred over miniature bipolar electrodes to remove endometrial polyps. [Grade A]"
+
+&emsp;ACOG 800 trích nguyên văn: "Antibiotic prophylaxis is not recommended for routine hysteroscopic procedures." và "Hysteroscopy is contraindicated during an active pelvic infection and in women with prodromal or active herpes infection."
+
+&emsp;BSGE/ESGE trích nguyên văn: "A fluid deficit of more than 1000 ml should be used as threshold to define fluid overload when using hypotonic solutions in healthy women of reproductive age. [C]" và ngưỡng 2.500 mL cho dung dịch đẳng trương, hạ xuống 750 mL và 1.500 mL ở người cao tuổi hoặc có bệnh tim mạch, suy thận.
+
+&emsp;Dạy thế nào: Dùng ba nguồn này cho kỹ thuật soi ngoại trú, chống chỉ định soi, kháng sinh dự phòng và ngưỡng dừng thủ thuật vì quá tải dịch ở §3.7 và §5.8.2.
+
+### 4.21. Phòng tái phát và polyp do tamoxifen — mức chắc chắn của LNG-IUS
+
+&emsp;**Nguồn:** Wang và cộng sự (2020), đoàn hệ hồi cứu phụ nữ tiền mãn kinh; phân tích gộp trên J Minim Invasive Gynecol (tìm kiếm tới 2026); Cochrane 2020 về dụng cụ tử cung chứa levonorgestrel ở người dùng tamoxifen.
+
+&emsp;Wang ghi nhận tái phát 3,47% ở nhóm LNG-IUS so với 15,96% ở nhóm chứng tới 3 năm, RR 0,218 (0,089–0,535); phân tích gộp 2 đoàn hệ không ngẫu nhiên cho RR gộp 0,36 (0,23–0,57) với độ chắc chắn rất thấp.
+
+&emsp;Cochrane ở người dùng tamoxifen ghi nhận LNG-IUS giảm polyp ở 24–60 tháng với OR 0,22 (0,13–0,39), nhưng tăng ra huyết hoặc đốm bất thường ở 12 tháng với OR 7,26 (3,37–15,66), và chưa đủ bằng chứng về ung thư nội mạc, tái phát ung thư vú hay tử vong.
+
+&emsp;AAGL (2012) trích nguyên văn: "Medical management of polyps cannot be recommended at this time (Level B)."
+
+&emsp;Dạy thế nào: LNG-IUS liên quan giảm tái phát và giảm polyp do tamoxifen, nhưng bằng chứng chủ yếu hồi cứu, độ chắc chắn thấp, và nhãn thuốc chống chỉ định ở ung thư vú hiện tại hoặc tiền sử, nên không dạy thành lựa chọn thường quy cho mọi người.
+
+### 4.22. ACOG Committee Opinion 557 (2013) — ra huyết tử cung bất thường cấp tính
+
+&emsp;**Nguồn:** American College of Obstetricians and Gynecologists, Committee Opinion No. 557, Obstet Gynecol 2013;121(4):891–896, về quản lý ra huyết tử cung bất thường cấp tính ở phụ nữ tuổi sinh sản không mang thai; trang ACOG hiện ghi bản công bố 2013 và cập nhật trang 2026, số định danh PubMed ở §14, mục 29.
+
+&emsp;Tóm tắt ACOG 557 trích nguyên văn: "Medical management should be the initial treatment for most patients, if clinically appropriate. Options include intravenous conjugated equine estrogen, multi-dose regimens of combined oral contraceptives or oral progestins, and tranexamic acid."
+
+&emsp;Liều dưới đây nằm trong Bảng 2 toàn văn của ACOG 557, không nằm trong abstract [NGOÀI ABSTRACT]: estrogen liên hợp 25 mg tiêm tĩnh mạch mỗi 4–6 giờ trong 24 giờ; thuốc tránh thai phối hợp đơn pha chứa ethinyl estradiol 35 mcg, 1 viên uống 3 lần/ngày trong 7 ngày; medroxyprogesterone acetate 20 mg uống 3 lần/ngày trong 7 ngày; acid tranexamic 1,3 g uống 3 lần/ngày trong 5 ngày hoặc 10 mg/kg tiêm tĩnh mạch, tối đa 600 mg mỗi liều, mỗi 8 giờ.
+
+&emsp;Chống chỉ định trong Bảng 2 ACOG 557 được ghi là danh sách chưa đầy đủ theo nhãn FDA: estrogen tránh ung thư vú, huyết khối tĩnh mạch hoặc thuyên tắc động mạch đang hoạt động hoặc tiền sử, rối loạn chức năng hoặc bệnh gan, và phải dùng thận trọng khi có yếu tố nguy cơ tim mạch hoặc huyết khối như hút thuốc từ 35 tuổi trở lên, đau nửa đầu có aura và tăng huyết áp.
+
+&emsp;Thuốc tránh thai phối hợp tránh hút thuốc từ 35 tuổi trở lên, tăng huyết áp, huyết khối tĩnh mạch sâu hoặc thuyên tắc phổi đang hoạt động hoặc tiền sử, rối loạn huyết khối đã biết, bệnh mạch não, bệnh tim thiếu máu, đau nửa đầu có aura, ung thư vú hiện tại hoặc tiền sử, bệnh gan nặng, đái tháo đường có biến chứng mạch, bệnh van tim có biến chứng, mổ lớn bất động kéo dài và có thai hoặc nghi có thai.
+
+&emsp;Medroxyprogesterone tránh huyết khối tĩnh mạch sâu hoặc thuyên tắc phổi đang hoạt động hoặc tiền sử, thuyên tắc động mạch đang hoạt động hoặc gần đây, ung thư vú hiện tại hoặc tiền sử, suy giảm chức năng gan hoặc bệnh gan; acid tranexamic tránh rối loạn sắc giác mắc phải và bệnh huyết khối hoặc thuyên tắc hiện tại, thận trọng khi có tiền sử huyết khối và khi dùng đồng thời thuốc tránh thai phối hợp.
+
+&emsp;Sau estrogen tĩnh mạch, ACOG 557 chỉ ghi nguyên tắc thêm progestin hoặc chuyển sang thuốc tránh thai phối hợp và chuyển duy trì dài hạn, không ghi liều duy trì cụ thể. Liều uống 7 ngày ở §5.8.3 là liều cầm máu cấp của Bảng 2 được dùng làm cầu nối thực hành sau khi máu đã kiểm soát, không phải liều duy trì nguyên văn của ACOG; hết 7 ngày phải có sẵn kế hoạch duy trì dài hạn theo nguyên nhân, lịch cắt polyp kèm mô bệnh học khi có chỉ định và hẹn đánh giá lại, không dừng thuốc trống kế hoạch.
+
+&emsp;Norethisterone 5 mg uống 3 lần/ngày trong 10 ngày không nằm trong Bảng 2 ACOG 557; liều này lấy từ SmPC và BNF norethisterone cho ra huyết tử cung bất thường, nên ở §5.8.3 norethisterone được ghi nguồn riêng và chống chỉ định riêng, không gán cho ACOG 557.
+
+&emsp;Ra huyết sau mãn kinh cấp không đi vào bảng chọn thuốc cầm máu này; hồi sức, xác nhận nguồn chảy máu và đánh giá ung thư nội mạc mới là việc chính.
+
+&emsp;Dạy thế nào: Dùng bảng liều này cho nhánh ra huyết cấp ở §5.8.3, chọn một đường theo chống chỉ định, không cộng acid tranexamic với thuốc tránh thai phối hợp, và giữ nguyên tắc thuốc chỉ là cầu nối, không trì hoãn thủ thuật khi huyết động không ổn định hoặc thuốc thất bại.
 
 ---
 
@@ -1071,7 +1222,9 @@ vessel). Nội mạc 2 lớp dày [x] mm, đồng nhất/không đồng nhất. 
 
 &emsp;Quản lý polyp có 3 lựa chọn: theo dõi (expectant), điều trị nội khoa (medical), và phẫu thuật (surgical).
 
-&emsp;Khung này là của SOGC Guideline No. 447 (2024) [ABSTRACT VERIFIED].
+&emsp;Khung này là của SOGC Guideline No. 447 (2024).
+
+&emsp;Điều trị nội khoa không làm polyp thoái triển và không loại trừ được ác tính; thuốc chỉ cầm máu, giảm triệu chứng hoặc phòng tái phát trong điều kiện ghi rõ ở §5.3.
 
 &emsp;Lựa chọn tùy thuộc 3 yếu tố: triệu chứng, nguy cơ ác tính, và lựa chọn của bệnh nhân.
 
@@ -1087,84 +1240,134 @@ vessel). Nội mạc 2 lớp dày [x] mm, đồng nhất/không đồng nhất. 
 
 ### 5.2. Polyp nào cắt, polyp nào để yên [CỐT LÕI]
 
+&emsp;Quyết định cắt hay theo dõi dựa trên tổng hợp triệu chứng, tuổi và mãn kinh, ra huyết sau mãn kinh, tamoxifen, yếu tố nguy cơ ung thư nội mạc, mục tiêu sinh sản, kích thước và lựa chọn của bệnh nhân sau tư vấn.
+
+&emsp;Không một ngưỡng kích thước duy nhất nào tự quyết định được, vì SOGC 447 ghi nhận kích thước đơn độc không nhất quán liên quan tăng nguy cơ ác tính.
+
 #### Chỉ định cắt polyp (polypectomy)
 
 | Chỉ định | Lý do |
 |---|---|
-| **Có triệu chứng AUB (rong kinh, ra huyết giữa kỳ, ra huyết sau mãn kinh)** | Giải quyết triệu chứng, loại trừ ác tính |
-| **Ra huyết sau mãn kinh (PMB)** | **BẮT BUỘC** — polyp ở bệnh nhân PMB phải cắt và làm mô bệnh học |
-| **Polyp lớn hơn 1,5 cm** | Nguy cơ tiền ác tính/ác tính tăng theo kích thước (Ben-Arie và cộng sự 2004) [DATA VERIFIED] |
-| **Polyp ở bệnh nhân trên 50 tuổi hoặc đã mãn kinh** | Nguy cơ ác tính tăng theo tuổi |
-| **Polyp ở bệnh nhân dùng tamoxifen có triệu chứng** | Nguy cơ ác tính cao hơn, cần mô bệnh học |
-| **Vô sinh + polyp** (xem §5.3) | Cải thiện khả năng có thai |
-| **Polyp nghi ngờ ác tính trên siêu âm** | Sinh thiết xác định |
+| **Ra huyết sau mãn kinh (PMB), dù chỉ 1 lần** | Đánh giá buồng tử cung sớm và cắt kèm mô bệnh học; không cầm máu rồi hẹn muộn |
+| **Có triệu chứng ra huyết tử cung bất thường** | Giải quyết triệu chứng và loại trừ ác tính bằng mô bệnh học |
+| **Chuyển phụ khoa cân nhắc cắt: từ 60 tuổi, đã mãn kinh, có ra huyết sau mãn kinh, hoặc đang dùng tamoxifen** | Đây là tiêu chí chuyển tuyến của SOGC 447, không phải lệnh cắt cho mọi người mãn kinh; nhóm nguy cơ cao nhất của SOGC là người lớn tuổi từ 60, đã mãn kinh, có ra huyết sau mãn kinh và dùng tamoxifen, còn mãn kinh không triệu chứng là nguy cơ trung gian |
+| **Mãn kinh không triệu chứng, polyp trên 2 cm hoặc có yếu tố nguy cơ ung thư nội mạc** | Vitale (2021) khuyên cắt trong hai tình huống này; đúng 2 cm không thuộc nhánh dưới 2 cm, phải bàn cắt và theo dõi theo tuổi, yếu tố nguy cơ, hình ảnh nghi ngờ và lựa chọn bệnh nhân, nghiêng cắt khi có bất kỳ yếu tố nguy cơ nào |
+| **Tiền mãn kinh không triệu chứng nhưng có yếu tố nguy cơ ung thư nội mạc** | Vitale (2021) khuyên cân nhắc cắt dù polyp nhỏ |
+| **Vô sinh hoặc đang cố gắng có thai** | SOGC đề nghị cắt bất kể kích thước; mức chắc chắn và bối cảnh IUI, IVF dạy ở §5.5 |
+| **Nghi ngờ ác tính trên siêu âm** | Bờ không đều, nhiều mạch phân nhánh không đều, hoặc tổn thương trên 18 mm cần mô bệnh học và chuyển chuyên khoa phù hợp; đúng 18 mm đơn độc chưa phải tiêu chí nghi ung thư của ISUOG, phải xét kèm bờ và mạch máu |
+| **Polyp thò qua cổ tử cung gây ra huyết, dịch hôi hoặc nhiễm khuẩn** | Xử trí theo §5.8.3, gửi mô bệnh học |
+
+&emsp;Tuổi trên 50 hoặc đã mãn kinh, tự nó, không phải chỉ định cắt tuyệt đối không điều kiện; phải đặt cạnh triệu chứng, kích thước trên 2 cm, yếu tố nguy cơ và lựa chọn bệnh nhân.
+
+&emsp;Ben-Arie (2004) ngược chiều ở điểm khuyên cắt polyp mãn kinh dù có triệu chứng hay không, trong khi Vitale và AAGL cho phép theo dõi polyp mãn kinh không triệu chứng dưới 2 cm sau thảo luận; bài này theo phân tầng nguy cơ của SOGC và Vitale, đồng thời ghi rõ lệch nguồn này khi tư vấn.
 
 #### Có thể theo dõi (không cắt ngay)
 
-| Tình huống | Điều kiện |
+| Tình huống | Điều kiện và cách theo dõi |
 |---|---|
-| **Polyp nhỏ hơn 10 mm, không triệu chứng, dưới 40 tuổi** | Nguy cơ ác tính rất thấp, có thể thoái triển tự nhiên tới 25% |
-| **Polyp nhỏ, không ra huyết bất thường, không vô sinh** | Theo dõi TVS 6–12 tháng |
-| **Polyp nhỏ phát hiện tình cờ ở bệnh nhân trẻ** | Giải thích + theo dõi |
+| **Tiền mãn kinh, không triệu chứng, nguy cơ thấp, polyp dưới 10 mm** | Có thể thoái triển; siêu âm lại sau 6–12 tháng, quay lại ngay khi ra huyết bất thường |
+| **Tiền mãn kinh 40–50 tuổi, không triệu chứng, polyp 10–20 mm, không yếu tố nguy cơ ung thư, không vô sinh** | Vùng xám: bàn cắt và theo dõi như hai lựa chọn thật, ghi rõ lý do chọn, hẹn siêu âm lại 6–12 tháng và tiêu chí chuyển cắt |
+| **Mãn kinh không triệu chứng, polyp dưới 2 cm, không yếu tố nguy cơ ung thư** | Theo dõi sau thảo luận theo Vitale và AAGL; ra huyết bất kỳ lúc nào thì đánh giá ngay, không chờ lịch hẹn |
+| **Đang dùng tamoxifen, polyp phát hiện tình cờ, không triệu chứng** | Chuyển phụ khoa cân nhắc cắt theo tiêu chí chuyển tuyến của SOGC; nếu chọn theo dõi sau hội chẩn thì ghi rõ lịch siêu âm và dấu hiệu quay lại, không coi theo dõi là mặc định khi chưa hội chẩn |
 
-&emsp;Khoảng tái khám 6–12 tháng là thực hành hợp lý, không phải số liệu từ thử nghiệm — bài này ghi rõ như vậy, không gắn PMID cho khoảng thời gian này.
+&emsp;Khoảng tái khám 6–12 tháng là thực hành hợp lý, không phải ngưỡng từ thử nghiệm, và phải kèm tiêu chí chuyển sang cắt: xuất hiện ra huyết, polyp lớn lên rõ trên siêu âm, xuất hiện yếu tố nguy cơ mới, bệnh nhân muốn có thai, hoặc bệnh nhân đổi lựa chọn.
 
-&emsp;**Ngưỡng 1,5 cm là mốc thực hành, không phải ngưỡng tuyệt đối.**
+&emsp;Dừng theo dõi và chuyển cắt ngay khi có ra huyết sau mãn kinh, ra huyết bất thường kéo dài, hoặc hình ảnh nghi ngờ ác tính; không kéo dài theo dõi chỉ vì lịch hẹn chưa tới.
 
-&emsp;Ben-Arie 2004 cho thấy polyp lớn hơn 1,5 cm liên quan có ý nghĩa với biến đổi tiền ác tính/ác tính, và mọi polyp ác tính đều chỉ gặp ở phụ nữ mãn kinh (Ben-Arie và cộng sự 2004) [DATA VERIFIED].
+&emsp;Khi siêu âm ngã âm đạo không rõ polyp còn hay đã thoái triển, làm siêu âm bơm dịch hoặc soi buồng tử cung thay vì lặp lại siêu âm thường nhiều lần không kết luận.
 
-&emsp;Nhưng 1,5 cm không phải là ranh giới sinh học cứng — polyp 1,4 cm ở phụ nữ 65 tuổi có ra huyết vẫn phải cắt, và polyp 1,8 cm ở phụ nữ 30 tuổi không triệu chứng vẫn có thể theo dõi sau khi tư vấn kỹ.
+&emsp;Tự chọn bước kế tiếp: phụ nữ 30 tuổi, không triệu chứng, polyp 18 mm, không yếu tố nguy cơ ung thư và không vô sinh — đáp án đúng là bàn cả cắt và theo dõi có lịch hẹn, không bắt buộc cắt chỉ vì polyp trên 1,5 cm; lỗi hay mắc là dùng mốc 1,5 cm của Ben-Arie như lệnh cắt cho mọi tuổi.
+
+&emsp;Tự chọn bước kế tiếp: phụ nữ mãn kinh không triệu chứng, polyp 12 mm, không yếu tố nguy cơ ung thư — đáp án đúng là có thể theo dõi sau thảo luận theo mốc dưới 2 cm của Vitale; lỗi hay mắc là cắt chỉ vì đã mãn kinh.
 
 #### Tỉ lệ thoái triển tự nhiên (spontaneous regression)
 
-- Polyp **nhỏ hơn 10 mm**: có thể thoái triển tự nhiên trong **6–12 tháng** ở tới **25%** trường hợp (AAGL 2012) [ABSTRACT VERIFIED].
-- Polyp **lớn hơn 1,5 cm**: hiếm khi tự thoái triển → cắt khi có chỉ định.
+- Polyp **nhỏ hơn 10 mm**: AAGL ghi nhận tới **25%** polyp thoái triển, đặc biệt khi nhỏ hơn 10 mm.
+- British Fertility Society (2026) trích dẫn thoái triển hoàn toàn **6,3%** trong 28 tháng ở 112 phụ nữ và **27,0%** sau 12 tháng ở 31 phụ nữ 45–50 tuổi, hay gặp hơn khi polyp dưới 10 mm.
+&emsp;Ba con số lệch nhau vì khác quần thể và thời gian theo dõi; dạy cả ba và không hứa với bệnh nhân một tỉ lệ thoái triển cố định.
 
-&emsp;Chú ý: "tới 25%" là mức tối đa, không phải tỉ lệ trung bình.
-
-&emsp;Và "hiếm khi tự thoái triển" với polyp lớn hơn 1,5 cm là suy luận hợp lý từ dữ liệu AAGL (chỉ polyp nhỏ hơn 10 mm mới thoái triển), không phải số liệu trực tiếp từ một nghiên cứu riêng — bài này dạy định tính, không gắn số.
+&emsp;Polyp lớn hơn thì ít khả năng thoái triển hơn về mặt cơ chế cuống mạch xơ hóa, nhưng không có một ngưỡng kích thước mà trên đó thoái triển bằng 0.
 
 ### 5.3. Điều trị nội khoa — vai trò thật sự và giới hạn
 
-&emsp;Điều trị nội khoa **không loại bỏ được polyp**.
+&emsp;Điều trị nội khoa **không loại bỏ được polyp** và không loại trừ được ác tính.
 
-&emsp;Vai trò của thuốc trong quản lý polyp chỉ có 3: cầm máu tạm thời trong lúc chờ cắt polyp, phòng tái phát sau cắt polyp, và điều trị triệu chứng ở bệnh nhân không thể hoặc không muốn phẫu thuật.
+&emsp;Khung nội khoa ở §4.21 kết luận quản lý nội khoa polyp chưa được khuyến cáo như điều trị polyp tại thời điểm AAGL (2012) ban hành.
 
-&emsp;**Acid tranexamic (TXA) — cầm máu trong lúc chờ cắt polyp.**
+&emsp;Vai trò của thuốc chỉ có 3: cầm máu tạm thời trong lúc chờ cắt polyp, phòng tái phát sau cắt polyp ở người đủ điều kiện, và giảm triệu chứng ở người không thể hoặc không muốn phẫu thuật sau khi đã loại trừ ác tính theo nguy cơ.
+
+&emsp;Chống chỉ định đứng trước liều trong mọi bảng thuốc dưới đây; người bị cấm thuốc đầu tay phải có lối ra ghi ngay tại chỗ.
+
+#### Acid tranexamic (TXA) uống — cầm máu cầu nối
+
+&emsp;**Chống chỉ định trên nhãn TXA uống (Lysteda, sửa 12/2020), chép đủ:** dùng đồng thời thuốc tránh thai nội tiết phối hợp; bệnh huyết khối hoặc thuyên tắc đang hoạt động, tiền sử hoặc nguy cơ nội tại huyết khối và thuyên tắc, gồm tắc tĩnh mạch hoặc động mạch võng mạc; quá mẫn với acid tranexamic.
+
+&emsp;Nhãn trích nguyên văn mục chống chỉ định: "Concomitant use of combined hormonal contraceptives" và "Active thromboembolic disease or a history or intrinsic risk of thrombosis or thromboembolism, including retinal vein or artery occlusion".
+
+&emsp;Tương tác tăng nguy cơ huyết khối: thuốc tránh thai phối hợp, factor IX complex concentrates, anti-inhibitor coagulant concentrates và tretinoin uống (all-trans retinoic acid). Dùng đồng thời thuốc hoạt hóa plasminogen mô (tissue plasminogen activators, tPA) có thể làm giảm hiệu quả của cả acid tranexamic và tPA; cần dùng tPA thì ngừng acid tranexamic.
+
+&emsp;TXA uống không chỉ định cho phụ nữ sau mãn kinh, và trước khi kê phải loại trừ bệnh lý nội mạc có thể gây rong kinh.
+
+&emsp;Một số nhãn generic đưa thuốc tránh thai phối hợp vào cảnh báo tương tác thay vì chống chỉ định; bài này dạy theo nhãn chặt hơn và không dùng đồng thời TXA với thuốc tránh thai phối hợp ở bất kỳ phác đồ, ca bệnh hay đáp án nào.
 
 &emsp;Acid tranexamic ức chế tiêu sợi huyết (fibrinolysis): nó gắn plasminogen, ngăn plasminogen chuyển thành plasmin, làm cục máu đông bền hơn và giảm lượng máu kinh.
 
-&emsp;Liều đã kiểm chứng: **3,9 g/ngày (1,3 g × 3 lần/ngày), tối đa 5 ngày mỗi chu kỳ**, trong thử nghiệm ngẫu nhiên mù đôi có đối chứng giả dược (Lukes và cộng sự 2010) [DATA VERIFIED].
+&emsp;Liều khi không có chống chỉ định: **1.300 mg uống 3 lần/ngày, tối đa 5 ngày trong kỳ kinh**, chỉ dùng trong kỳ kinh và ưu tiên những ngày ra huyết nhiều; không dùng ngoài kỳ kinh như thuốc phòng ngừa thường quy.
 
-&emsp;Kết quả: giảm lượng máu kinh trung bình 69,6 mL (40,4%) so với 12,6 mL (8,2%) ở nhóm giả dược (P < 0,001).
+&emsp;Suy thận **không phải chống chỉ định** mà là giảm liều theo creatinin huyết thanh: creatinin đúng 1,4 mg/dL vẫn dùng liều thường vì nhãn chỉ giảm liều khi creatinin trên 1,4 mg/dL; trên 1,4 đến 2,8 mg/dL dùng 1.300 mg 2 lần/ngày; trên 2,8 đến 5,7 mg/dL dùng 1.300 mg 1 lần/ngày; trên 5,7 mg/dL dùng 650 mg 1 lần/ngày, đều tối đa 5 ngày.
 
-&emsp;TXA là thuốc cầu nối: dùng trong lúc chờ soi buồng tử cung, không phải điều trị thay thế cắt polyp.
+&emsp;Nhãn trích nguyên văn: "Cr above 5.7 mg/dL: 650 mg once a day (650 mg/day)" và "LYSTEDA is not indicated for use in postmenopausal women".
 
-&emsp;Chống chỉ định cần nhớ: tiền sử huyết khối tĩnh mạch hoặc thuyên tắc phổi, suy thận nặng, đang dùng thuốc tránh thai phối hợp có nguy cơ huyết khối cao (cần đánh giá cá thể).
+&emsp;Hiệu quả: giảm lượng máu kinh trung bình 69,6 mL (40,4%) so với 12,6 mL (8,2%) ở nhóm giả dược, P < 0,001 (Lukes và cộng sự 2010).
 
-&emsp;**Thuốc kháng viêm không steroid (NSAID) — giảm đau và giảm lượng kinh nhẹ.**
+&emsp;Lối ra khi bị cấm TXA: cắt polyp khi có chỉ định; dụng cụ tử cung chứa levonorgestrel nếu không chống chỉ định và không muốn có thai sớm; progestin theo bài ra huyết tử cung bất thường; đang dùng thuốc tránh thai phối hợp thì không thêm TXA, đổi biện pháp cầm máu hoặc tránh thai sau hội chẩn.
 
-&emsp;NSAID ức chế cyclooxygenase, giảm prostaglandin — vừa giảm đau bụng kinh vừa giảm lượng máu kinh ở mức vừa phải.
+#### Dụng cụ tử cung chứa levonorgestrel 52 mg (LNG-IUS) — phòng tái phát sau cắt
 
-&emsp;NSAID là thuốc hỗ trợ, không phải điều trị chính của polyp, và không được dạy liều cụ thể trong bài này vì không có thử nghiệm riêng trên bệnh nhân polyp để đối chiếu.
+&emsp;**Chống chỉ định trên nhãn Mirena 52 mg, chép đủ trước khi đặt:**
 
-&emsp;**Dụng cụ tử cung chứa levonorgestrel (LNG-IUS 52 mg) — phòng tái phát sau cắt polyp.**
+- Có thai hoặc nghi có thai.
+- Bất thường tử cung bẩm sinh hoặc mắc phải kể cả u xơ biến dạng buồng tử cung.
+- Viêm vùng chậu cấp hoặc tiền sử viêm vùng chậu trừ khi đã có thai trong tử cung sau đó.
+- Viêm nội mạc hậu sản hoặc phá thai nhiễm khuẩn trong 3 tháng.
+- Nghi ngờ hoặc đã biết ung thư tử cung hoặc cổ tử cung.
+- Nghi ngờ hoặc đã biết ung thư vú hoặc ung thư nhạy progestin khác, hiện tại hoặc tiền sử.
+- Ra huyết tử cung chưa rõ nguyên nhân.
+- Viêm cổ tử cung hoặc viêm âm đạo cấp chưa điều trị kể cả viêm âm đạo do vi khuẩn.
+- Bệnh gan cấp hoặc u gan.
+- Quá mẫn với thành phần của dụng cụ.
 
-&emsp;Levonorgestrel giải phóng tại chỗ làm teo nội mạc, giảm lượng kinh, và ức chế tăng sinh nội mạc mới — cơ chế này giải thích vì sao nó giảm tái phát polyp mạnh nhất trong các biện pháp đã nghiên cứu.
+&emsp;Nhãn còn yêu cầu loại trừ bệnh lý nội mạc, gồm polyp và ung thư, trước khi đặt ở người ra huyết kéo dài hoặc không điển hình; vì vậy đặt sau cắt polyp phải dựa trên kết quả mô bệnh học và buồng tử cung đã được đánh giá.
 
-&emsp;Trong nghiên cứu Tuncer 2025 (1.021 bệnh nhân), LNG-IUS giảm tái phát với odds ratio **0,043** (khoảng tin cậy 95%: 0,019–0,097) (Tuncer và cộng sự 2025) [DATA VERIFIED].
+&emsp;LNG-IUS 52 mg giải phóng khoảng 21 mcg/ngày sau 24 ngày, giảm dần còn khoảng 11 mcg/ngày sau 5 năm và 7 mcg/ngày sau 8 năm; chỉ định nhãn là tránh thai tới 8 năm và điều trị rong kinh tới 5 năm ở người chọn tránh thai trong tử cung, còn phòng tái phát polyp là dùng ngoài chỉ định nhãn và phải nói rõ khi tư vấn.
 
-&emsp;LNG-IUS 52 mg (Mirena) tránh thai tới 8 năm và điều trị rong kinh tới 5 năm — đã dạy ở bài OB-36, bài này không lặp lại chi tiết.
+&emsp;Hiệu quả phòng tái phát: OR 0,043 trong nghiên cứu hồi cứu Tuncer (2025), đối chiếu RR 0,218 của Wang (2020) và RR gộp 0,36 với độ chắc chắn rất thấp ở §4.21; không dạy một con số hồi cứu như hiệu quả chắc chắn.
 
-&emsp;**Progestin đường toàn thân và viên tránh thai phối hợp.**
+&emsp;Sau ung thư vú hoặc đang dùng tamoxifen: nhãn chống chỉ định, không đặt thường quy; Cochrane cho thấy giảm polyp nhưng chưa đủ bằng chứng về tái phát ung thư vú, nên quyết định chỉ sau hội chẩn ung thư vú và ghi rõ lệch giữa nhãn và bằng chứng.
 
-&emsp;Progestin có thể làm nội mạc xung quanh polyp teo lại và giảm ra huyết tạm thời, nhưng không loại bỏ được chân polyp đã xơ hóa (xem §2.2, Sơ đồ 2).
+&emsp;Muốn có thai sớm thì không đặt; bị cấm LNG-IUS thì lối ra là theo dõi có lịch hẹn, cắt lại khi có triệu chứng, progestin uống với bằng chứng yếu hơn, hoặc hội chẩn chuyên khoa.
 
-&emsp;Vì vậy progestin không phải điều trị triệt để polyp, và không được dạy như một lựa chọn thay thế cắt polyp khi đã có chỉ định cắt.
+#### NSAID, sắt, progestin và thuốc tránh thai phối hợp
+
+&emsp;Thuốc kháng viêm không steroid (NSAID) ức chế cyclooxygenase, giảm prostaglandin, giảm đau bụng kinh và giảm lượng máu kinh ở mức vừa phải; NSAID không điều trị polyp.
+
+&emsp;Một NSAID cụ thể dùng được là ibuprofen 400 mg uống 1 liều duy nhất 1 giờ trước soi ngoại trú, hoặc 200–400 mg uống mỗi 6–8 giờ, 1–3 lần/ngày khi dùng giảm đau bụng kinh và giảm lượng kinh, với tổng liều không kê đơn không quá 1.200 mg/ngày, dùng thời gian ngắn nhất cần thiết và tối đa 5 ngày; 400 mg uống 4 lần/ngày bằng 1.600 mg/ngày, vượt trần không kê đơn, nên không tự dạy liều đó, và liều cao hơn trần không kê đơn chỉ khi có kê đơn kèm theo dõi. Chống chỉ định và thận trọng gồm quá mẫn ibuprofen, aspirin hoặc NSAID khác, tiền sử hen, co thắt phế quản, viêm mũi, mày đay hoặc phù mạch do aspirin hay NSAID, loét hoặc xuất huyết tiêu hóa đang hoạt động hoặc tái phát, suy gan, suy thận hoặc suy tim nặng, mất nước đáng kể, rối loạn đông máu đã biết hoặc đang ra huyết nhiều cần hội chẩn huyết học trước khi dùng NSAID, 3 tháng cuối thai kỳ, và đang dùng NSAID khác.
+
+&emsp;Tương tác NSAID phải rà đích danh: thuốc chống đông và thuốc kháng kết tập tiểu cầu làm tăng nguy cơ xuất huyết, thuốc ức chế tái hấp thu serotonin chọn lọc (SSRI) và corticoid làm tăng nguy cơ xuất huyết tiêu hóa, thuốc ức chế men chuyển, thuốc chẹn thụ thể angiotensin và lợi tiểu làm tăng nguy cơ suy thận và tăng kali máu, lithium và methotrexate tăng độc tính khi dùng kèm NSAID.
+
+&emsp;Bị cấm NSAID thì lối ra là giảm đau bằng thuốc thay thế theo nhãn của thuốc đó và hội chẩn khi đau sau soi kèm sốt, ra huyết nhiều hoặc đau tăng dần, vì đó là dấu hiệu biến chứng chứ không chỉ là đau thông thường.
+
+&emsp;Sắt chỉ bù khi có thiếu máu thiếu sắt đã đánh giá bằng hemoglobin và ferritin; một phác đồ uống cụ thể ở người lớn là ferrous sulfate 200 mg uống 1 lần/ngày, tương đương 65 mg sắt nguyên tố, không dung nạp thì uống cách ngày, kiểm tra lại hemoglobin và ferritin để quyết định tiếp tục hay đổi đường bù sắt.
+
+&emsp;Chống chỉ định sắt uống gồm quá tải sắt như hemochromatosis, truyền máu lặp lại kèm quá tải sắt, đang dùng sắt tiêm đồng thời và quá mẫn thành phần; sắt làm giảm hấp thu levothyroxine, quinolone, tetracycline và doxycycline nên phải uống cách xa các thuốc này theo nhãn từng thuốc.
+
+&emsp;Cho con bú: ibuprofen và ferrous sulfate dùng được theo nhãn thuốc khi không có chống chỉ định khác; acid tranexamic và LNG-IUS phải rà nhãn hiện hành và tình trạng hậu sản trước khi kê, không tự suy liều cho con bú từ liều người không cho con bú.
+
+&emsp;Progestin toàn thân và thuốc tránh thai phối hợp có thể làm nội mạc xung quanh polyp teo lại và giảm ra huyết tạm thời, nhưng không loại bỏ chân polyp đã xơ hóa và không thay cắt polyp khi đã có chỉ định cắt; liều cấp tính và chống chỉ định đầy đủ của các thuốc này ở §5.8.3, không dùng chúng như phác đồ điều trị triệt để polyp.
 
 ### 5.4. Cắt polyp qua soi buồng tử cung — kỹ thuật và theo dõi sau mổ
 
-&emsp;Cắt polyp qua soi buồng tử cung (hysteroscopic polypectomy) là điều trị chính của polyp có triệu chứng (AAGL 2012) [ABSTRACT VERIFIED].
+&emsp;Cắt polyp qua soi buồng tử cung (hysteroscopic polypectomy) là điều trị chính của polyp có triệu chứng (AAGL 2012).
 
 &emsp;**Chuẩn bị trước mổ:**
 
@@ -1174,7 +1377,9 @@ vessel). Nội mạc 2 lớp dày [x] mm, đồng nhất/không đồng nhất. 
 
 &emsp;Thời điểm mổ: tốt nhất vào đầu pha tăng sinh (ngay sau khi sạch kinh), khi nội mạc mỏng nhất, nhìn rõ nhất.
 
-&emsp;Kháng sinh dự phòng: không cần thường quy cho soi buồng tử cung chẩn đoán và cắt polyp đơn giản ở bệnh nhân không có yếu tố nguy cơ nhiễm khuẩn.
+&emsp;Người đang dùng thuốc chống đông hoặc thuốc kháng kết tập tiểu cầu: không tự ngừng thuốc quanh thủ thuật; quyết định giữ hay tạm ngừng phải hội chẩn bác sĩ kê thuốc và ê-kíp thủ thuật theo nguy cơ huyết khối và nguy cơ chảy máu của từng người.
+
+&emsp;Kháng sinh dự phòng: không dùng thường quy cho soi buồng tử cung theo ACOG 800; suy giảm miễn dịch hoặc ghép tạng thì hội chẩn chuyên khoa liên quan, không tự thêm kháng sinh dự phòng trái khuyến cáo này.
 
 &emsp;**Trong mổ:**
 
@@ -1186,6 +1391,8 @@ vessel). Nội mạc 2 lớp dày [x] mm, đồng nhất/không đồng nhất. 
 
 &emsp;Kiểm tra toàn bộ buồng tử cung sau khi cắt: còn polyp thứ hai không, có tổn thương khác không, có dính buồng tử cung không.
 
+&emsp;Đánh giá nội mạc nền kèm theo khi nguy cơ cao, polyp lớn, phụ nữ mãn kinh hoặc mô bệnh học có tăng sản không điển hình, vì bệnh lý nội mạc nền có thể đi kèm polyp; đồng thời kiểm tra ống cổ tử cung và cổ tử cung khi cắt polyp vì mục tiêu sinh sản.
+
 &emsp;**Sau mổ:**
 
 &emsp;Ra huyết âm đạo nhẹ vài ngày là bình thường; ra huyết nhiều, đau bụng tăng dần, sốt, hoặc dịch âm đạo hôi là dấu hiệu cần khám lại ngay.
@@ -1196,11 +1403,13 @@ vessel). Nội mạc 2 lớp dày [x] mm, đồng nhất/không đồng nhất. 
 
 &emsp;**Theo dõi tái phát:**
 
-&emsp;Tỉ lệ tái phát sau cắt polyp là **8%**, thời gian tái phát trung vị **42,5 tháng** (Tuncer và cộng sự 2025) [DATA VERIFIED].
+&emsp;Tỉ lệ tái phát sau cắt polyp là **8%**, thời gian tái phát trung vị **42,5 tháng** (Tuncer và cộng sự 2025).
 
 &emsp;Yếu tố nguy cơ tái phát cao: adenomyosis, PCOS, BMI từ 30 trở lên, dùng tamoxifen, u xơ tử cung — đã liệt kê odds ratio ở §4.12.
 
-&emsp;Bệnh nhân có yếu tố nguy cơ tái phát cao nên được tư vấn đặt LNG-IUS sau cắt polyp để phòng tái phát (OR 0,043, xem §5.3).
+&emsp;Bệnh nhân có yếu tố nguy cơ tái phát cao nên được tư vấn đặt LNG-IUS sau cắt polyp để phòng tái phát, với OR 0,043 trong nghiên cứu hồi cứu Tuncer đối chiếu RR 0,218 của Wang và RR gộp 0,36 độ chắc chắn rất thấp ở §5.3.
+
+&emsp;Tư vấn đặt LNG-IUS chỉ sau khi rà đủ chống chỉ định nhãn ở §5.3, gồm ung thư vú hiện tại hoặc tiền sử, và chỉ khi bệnh nhân không muốn có thai sớm.
 
 &emsp;Siêu âm tái khám sau cắt polyp: nếu không có triệu chứng, siêu âm lại sau 6 đến 12 tháng; nếu có ra huyết trở lại, siêu âm ngay không chờ lịch hẹn.
 
@@ -1210,92 +1419,98 @@ vessel). Nội mạc 2 lớp dày [x] mm, đồng nhất/không đồng nhất. 
 
 #### Bằng chứng — polyp có ảnh hưởng đến khả năng có thai?
 
-&emsp;**CÓ, polyp gây giảm tỉ lệ có thai**, nhưng mức độ ảnh hưởng phụ thuộc vào vị trí và kích thước — và chưa có nghiên cứu nào định nghĩa được ngưỡng kích thước cụ thể (Jee và Jeong 2021) [ABSTRACT VERIFIED].
+&emsp;Polyp có thể làm giảm khả năng có thai, nhưng mức độ ảnh hưởng theo vị trí và kích thước chưa được định nghĩa bằng một ngưỡng thử nghiệm cụ thể (Jee và Jeong 2021).
 
 &emsp;Cơ chế đã dạy ở §2.4: cản trở cơ học + viêm mạn tính + giảm HOXA10/HOXA11 + giảm thụ thể progesterone.
 
-&emsp;Polyp ở đáy tử cung ảnh hưởng nhiều nhất, vì đáy là vị trí làm tổ tối ưu.
+&emsp;Polyp ở đáy tử cung được cho là ảnh hưởng vị trí làm tổ nhiều hơn về mặt cơ chế, nhưng đây là suy luận cơ chế và ý kiến thực hành, không phải khẳng định đã được thử nghiệm chứng minh theo từng vị trí.
 
 &emsp;Polyp lớn ảnh hưởng rõ rệt hơn polyp nhỏ, nhưng "lớn" là bao nhiêu thì chưa có định nghĩa dựa trên thử nghiệm.
 
 #### Bằng chứng — cắt polyp có cải thiện tỉ lệ có thai?
 
-&emsp;**Trước IUI: CÓ, bằng chứng mạnh.**
+&emsp;**Trước IUI: bằng chứng trực tiếp nhất, nhưng chất lượng còn lo ngại.**
 
-&emsp;Thử nghiệm ngẫu nhiên Perez-Medina 2005 (215 phụ nữ vô sinh): cắt polyp trước IUI làm tăng gấp đôi tỉ lệ có thai, RR 2,1 (1,5–2,9) (Perez-Medina và cộng sự 2005) [DATA VERIFIED].
+&emsp;Thử nghiệm ngẫu nhiên Perez-Medina 2005 (215 phụ nữ vô sinh): cắt polyp trước IUI làm tăng gấp đôi tỉ lệ có thai, RR 2,1 (1,5–2,9) (Perez-Medina và cộng sự 2005).
 
 &emsp;**Trước IVF: CHƯA ĐỦ bằng chứng mạnh.**
 
-&emsp;Jee và Jeong 2021 kết luận: chưa có bằng chứng mạnh ủng hộ cắt polyp để cải thiện tỉ lệ có thai ở phụ nữ vô sinh chuẩn bị IVF; cắt polyp hiện tại là chính đáng ở bệnh nhân thất bại IVF lặp lại; quản lý nên cá thể hóa (Jee và Jeong 2021) [ABSTRACT VERIFIED].
+&emsp;Jee và Jeong 2021 kết luận: chưa có bằng chứng mạnh ủng hộ cắt polyp để cải thiện tỉ lệ có thai ở phụ nữ vô sinh chuẩn bị IVF; cắt polyp hiện tại là chính đáng ở bệnh nhân thất bại IVF lặp lại; quản lý nên cá thể hóa (Jee và Jeong 2021).
 
-&emsp;Soi buồng tử cung nói chung trước IVF/ICSI (không phải chỉ cắt polyp) làm tăng tỉ lệ có thai lâm sàng (RR 1,59) và tỉ lệ sinh sống (RR 1,30) trong phân tích gộp Wang 2024 — nhưng con số này là của **soi buồng tử cung nói chung**, bao gồm cả việc phát hiện và xử trí các bệnh lý buồng tử cung khác, không phải hiệu quả riêng của cắt polyp (Wang và cộng sự 2024) [FULL TEXT VERIFIED].
+&emsp;Soi buồng tử cung nói chung trước IVF/ICSI (không phải chỉ cắt polyp) làm tăng tỉ lệ có thai lâm sàng (RR 1,59) và tỉ lệ sinh sống (RR 1,30) trong phân tích gộp Wang 2024 — nhưng con số này là của **soi buồng tử cung nói chung**, bao gồm cả việc phát hiện và xử trí các bệnh lý buồng tử cung khác, không phải hiệu quả riêng của cắt polyp (Wang và cộng sự 2024).
 
 &emsp;**Tuyệt đối không dạy** "cắt polyp tăng tỉ lệ sinh sống 30% trước IVF" — đó là cách đọc sai phân tích gộp Wang 2024.
 
-&emsp;Tỉ lệ có thai lâm sàng sau cắt polyp trong các nghiên cứu gộp dao động 53–72%, tỉ lệ sinh sống 43–66% (Goc và Birge 2026) [ABSTRACT VERIFIED] — đây là khoảng tỉ lệ tuyệt đối từ các nghiên cứu khác nhau, không phải hiệu quả tăng thêm do cắt polyp.
+&emsp;Tỉ lệ có thai lâm sàng sau cắt polyp trong các nghiên cứu gộp dao động 53–72%, tỉ lệ sinh sống 43–66% (Goc và Birge 2026) — đây là khoảng tỉ lệ tuyệt đối từ các nghiên cứu khác nhau, không phải hiệu quả tăng thêm do cắt polyp.
 
 #### Khuyến cáo thực hành — Polyp + IVF
 
 | Tình huống | Khuyến cáo |
 |---|---|
-| **Polyp từ 1,5 cm trở lên** | **CẮT trước chuyển phôi** (khuyến cáo mạnh) |
-| **Polyp 1–1,5 cm ở đáy tử cung** | **CẮT** — ảnh hưởng vị trí làm tổ |
-| **Polyp dưới 1 cm, không ở đáy tử cung** | **Cá thể hóa** — cân nhắc tuổi bệnh nhân, dự trữ buồng trứng, số phôi |
-| **Phát hiện polyp TRONG chu kỳ kích thích buồng trứng** | Không hủy chu kỳ → **trữ đông toàn bộ phôi (freeze-all)**, cắt polyp, chuyển phôi trữ sau |
-| **Thất bại làm tổ nhiều lần (RIF)** | **CẮT tất cả polyp, kể cả nhỏ** — loại bỏ mọi yếu tố buồng tử cung |
+| **Vô sinh, cố gắng có thai tự nhiên hoặc IUI** | Đề nghị cắt polyp bất kể kích thước theo SOGC; nói rõ bằng chứng trực tiếp nhất là trước IUI và chất lượng dữ liệu còn lo ngại |
+| **Trước IVF, chưa bắt đầu kích thích** | Cân nhắc cắt polyp theo British Fertility Society; quyết định theo kích thước, vị trí, số phôi tốt, nguyên nhân vô sinh, tiền sử sinh sản, tuổi và dự trữ buồng trứng |
+| **Phát hiện polyp trong kích thích, trên 20 mm** | Cân nhắc trữ đông toàn bộ phôi, cắt polyp, rồi chuyển phôi trữ |
+| **Phát hiện polyp trong kích thích, dưới 20 mm và không yếu tố nguy cơ bệnh nội mạc** | Chuyển phôi tươi là hợp lý; không bắt buộc trữ đông toàn bộ |
+| **Phát hiện polyp trong kích thích, dưới 20 mm nhưng có yếu tố nguy cơ bệnh nội mạc hoặc kết quả sinh sản trước kém** | Cân nhắc trữ đông toàn bộ và cắt polyp trước chuyển phôi trữ |
+| **Phát hiện polyp trong kích thích, đúng 20 mm** | British Fertility Society chỉ ghi trên 20 mm và dưới 20 mm; đúng 20 mm phải bàn như mốc đã chạm ngưỡng: có yếu tố nguy cơ bệnh nội mạc hoặc kết quả sinh sản trước kém thì nghiêng trữ đông toàn bộ và cắt, không có yếu tố nguy cơ thì vẫn bàn cả chuyển phôi tươi và trữ đông toàn bộ theo số phôi, tiên lượng và lựa chọn bệnh nhân, ghi rõ lý do chọn |
+| **Thất bại làm tổ lặp lại hoặc sảy thai lặp lại** | British Fertility Society ưu tiên cắt polyp; SOGC đồng thời ghi nhận thiếu dữ liệu cắt polyp làm giảm sảy thai lần sau, nên tư vấn cả hai mặt |
 
-&emsp;**Lưu ý về nhãn bằng chứng:** Các ngưỡng 1,5 cm, 1–1,5 cm ở đáy, freeze-all, và thời gian chờ sau cắt polyp trong bảng trên là **ý kiến chuyên gia / thực hành** [Ý KIẾN CHUYÊN GIA], không phải số từ thử nghiệm.
+&emsp;Bàn cả 3 lựa chọn khi polyp phát hiện trong kích thích IVF: hủy chu kỳ, trữ đông toàn bộ, hoặc chuyển phôi; không có bằng chứng bắt buộc hủy chu kỳ.
 
-&emsp;Jee 2021 nói rõ: chưa có nghiên cứu nào định nghĩa tiêu chí kích thước polyp cần cắt ở phụ nữ vô sinh.
+&emsp;Không dùng mốc 1,5 cm làm ngưỡng IVF, vì mốc đó thuộc nghiên cứu ác tính Ben-Arie, không thuộc thử nghiệm sinh sản.
 
-&emsp;SOGC 447 khuyến cáo mạnh cắt polyp cho phụ nữ vô sinh nhưng không đặt ngưỡng kích thước cụ thể trong phần đã đọc được.
+&emsp;Vitale (2021) thận trọng hơn: cắt polyp thường quy ở phụ nữ hiếm muộn chưa được bằng chứng hiện tại ủng hộ; Jee (2021) cũng khuyên cá thể hóa và chỉ coi cắt là chính đáng rõ ở thất bại IVF lặp lại.
 
-&emsp;Ngưỡng 1,5 cm có căn cứ gián tiếp từ Ben-Arie 2004 (polyp trên 1,5 cm liên quan tiền ác tính/ác tính), không phải từ thử nghiệm sinh sản.
-
-> **Quy tắc thực hành:** Nếu bệnh nhân có polyp từ 1 cm trở lên và chuẩn bị IVF → **cắt trước chuyển phôi**. Nếu bệnh nhân trên 38 tuổi + dự trữ buồng trứng giảm + chỉ có 1–2 phôi → cân nhắc chuyển phôi trước, cắt polyp sau nếu thất bại.
+&emsp;Bài này theo hướng: trước IUI và trước IVF nghiêng về cắt sau tư vấn mức chắc chắn, trong kích thích theo mốc 20 mm, đúng 20 mm bàn cả hai lựa chọn, và yếu tố nguy cơ của British Fertility Society, và không hứa tăng tỉ lệ sinh sống bằng con số của soi buồng tử cung nói chung.
 
 #### Thời điểm cắt polyp so với chuyển phôi
 
-&emsp;Sau cắt polyp, nội mạc cần thời gian để lành.
+&emsp;Chuyển phôi trữ được British Fertility Society khuyến nghị thực hiện trong 4 tháng sau cắt polyp qua soi.
 
-&emsp;Chuyển phôi có thể thực hiện từ chu kỳ kế tiếp sau cắt polyp, miễn là nội mạc không dính, không sẹo.
+&emsp;Khoảng chờ cụ thể sau cắt, theo mức độ cắt và tình trạng nội mạc, do ê-kíp hiếm muộn quyết định; không áp một khoảng chờ cố định theo chu kỳ cho mọi bệnh nhân.
 
-&emsp;Nếu cắt polyp rộng, đợi 2 đến 3 tháng.
+&emsp;Tự chọn bước kế tiếp: polyp 12 mm phát hiện trong kích thích IVF, không yếu tố nguy cơ bệnh nội mạc, kết quả sinh sản trước không kém — đáp án đúng là chuyển phôi tươi là hợp lý và bàn cả lựa chọn trữ đông toàn bộ; lỗi hay mắc là trữ đông toàn bộ bắt buộc cho mọi polyp trong kích thích.
 
-&emsp;**Lưu ý:** Khoảng thời gian 1–2 chu kỳ lành nội mạc là **ý kiến chuyên gia / thực hành** [Ý KIẾN CHUYÊN GIA].
-
-&emsp;Một nghiên cứu hồi cứu (Dunn 2018, theo bảng tóm tắt trong Goc và Birge 2026) gợi ý chuyển phôi muộn sau cắt polyp có tỉ lệ sinh sống cao hơn chuyển sớm — nhưng nghiên cứu này chưa được kiểm chứng độc lập trong dossier của bài này, nên bài này chỉ ghi nhận như một gợi ý, không dạy như kết luận chắc chắn.
+&emsp;Tự chọn bước kế tiếp: polyp đúng 20 mm phát hiện trong kích thích IVF, không yếu tố nguy cơ bệnh nội mạc — đáp án đúng là bàn cả chuyển phôi tươi và trữ đông toàn bộ kèm cắt polyp, vì mốc đúng 20 mm không nằm trong hai nhánh trên và dưới 20 mm của British Fertility Society; lỗi hay mắc là tự xếp đúng 20 mm vào nhánh dưới 20 mm rồi chuyển phôi tươi không bàn thêm.
 
 ### 5.6. Phác đồ mẫu [CỐT LÕI]
 
-> **Yêu cầu:** Mỗi bài có thuốc phải có ít nhất 2 phác đồ mẫu cho các tình huống lâm sàng điển hình khác nhau. Phác đồ mẫu là đơn thuốc hoàn chỉnh — liều lượng phải có PMID hoặc nguồn guideline xác minh.
-
 #### Phác đồ 1: Rong kinh do polyp — cầm máu cầu nối trong lúc chờ cắt polyp
 
-**Bệnh nhân:** Phụ nữ 42 tuổi, rong kinh 3 tháng, TVS nghi polyp 12 mm ở đáy tử cung, hemoglobin 105 g/L, đã đặt lịch soi buồng tử cung cắt polyp sau 2 tuần, không có tiền sử huyết khối, không suy thận.
+**Bệnh nhân:** Phụ nữ 42 tuổi, rong kinh 3 tháng, TVS nghi polyp 12 mm ở đáy tử cung, hemoglobin 105 g/L, đã đặt lịch soi buồng tử cung cắt polyp sau 2 tuần, không tiền sử huyết khối, không dùng thuốc tránh thai phối hợp, creatinin bình thường, chưa mãn kinh.
+
+**Rà chống chỉ định trước khi kê:** không dùng đồng thời thuốc tránh thai phối hợp; không bệnh huyết khối đang hoạt động, tiền sử hoặc nguy cơ nội tại huyết khối gồm tắc mạch võng mạc; không quá mẫn acid tranexamic; đã loại trừ bệnh lý nội mạc khác theo đánh giá ban đầu.
 
 **Đơn thuốc:**
-1. Acid tranexamic 1,3 g — uống — 3 lần/ngày — tối đa 5 ngày mỗi chu kỳ, chỉ dùng trong những ngày ra huyết nhiều
-2. Sắt (II) fumarate 200 mg (tương đương sắt nguyên tố 65 mg) — uống — 1 lần/ngày — cho tới khi hemoglobin trở lại bình thường và dự trữ sắt đầy đủ
+1. Acid tranexamic 1.300 mg — uống — 3 lần/ngày — tối đa 5 ngày trong kỳ kinh, chỉ dùng trong kỳ kinh và ưu tiên những ngày ra huyết nhiều
+2. Ferrous sulfate 200 mg — uống — 1 lần/ngày nếu ferritin xác nhận thiếu sắt, tương đương 65 mg sắt nguyên tố; không dung nạp thì uống cách ngày, kiểm tra lại hemoglobin và ferritin sau điều trị
 
 **Giải thích đơn:**
-- **Tại sao chọn acid tranexamic:** Ức chế tiêu sợi huyết, làm cục máu đông bền hơn, giảm lượng máu kinh 40,4% so với 8,2% ở nhóm giả dược (Lukes và cộng sự 2010) [DATA VERIFIED]. Liều 1,3 g × 3 lần/ngày (tổng 3,9 g/ngày), tối đa 5 ngày mỗi chu kỳ, là liều đã kiểm chứng trong thử nghiệm ngẫu nhiên.
-- **Tại sao kèm sắt:** Bệnh nhân đã thiếu máu (hemoglobin 105 g/L) do rong kinh kéo dài; cầm máu không chưa đủ, phải bù sắt để tái tạo hồng cầu trước mổ.
-- **Dặn bệnh nhân:** Uống acid tranexamic trong bữa ăn để giảm buồn nôn; chỉ uống trong những ngày ra huyết nhiều, không uống liên tục cả tháng; nếu đau ngực, khó thở, đau chân sưng chân thì ngưng thuốc và đi khám ngay (dấu hiệu huyết khối, rất hiếm nhưng phải biết).
-- **Mốc đánh giá đáp ứng:** Lượng máu kinh giảm sau 1–2 chu kỳ dùng thuốc; hemoglobin kiểm tra lại sau 4 tuần.
+- **Tại sao chọn acid tranexamic:** Ức chế tiêu sợi huyết, làm cục máu đông bền hơn, giảm lượng máu kinh 40,4% so với 8,2% ở nhóm giả dược (Lukes và cộng sự 2010).
+- **Khi creatinin tăng:** giảm liều theo bảng creatinin ở §5.3, kể cả creatinin trên 5,7 mg/dL vẫn dùng 650 mg 1 lần/ngày tối đa 5 ngày, không cấm hẳn chỉ vì suy thận.
+- **Dặn bệnh nhân:** Chỉ uống trong kỳ kinh, ưu tiên những ngày ra huyết nhiều, tối đa 5 ngày mỗi kỳ kinh; đau ngực, khó thở, đau hoặc sưng chân, thay đổi thị lực thì ngưng thuốc và đi khám ngay.
+- **Mốc đánh giá đáp ứng:** Lượng máu kinh giảm trong kỳ kinh dùng thuốc; hemoglobin kiểm tra lại sau điều trị theo đáp ứng, lượng máu mất và ferritin, không theo một mốc cố định; vẫn cắt polyp theo lịch vì thuốc không loại bỏ polyp.
+- **Lối ra nếu bị cấm TXA:** không thêm TXA vào thuốc tránh thai phối hợp; chuyển cắt polyp sớm hơn, hoặc LNG-IUS, progestin theo chống chỉ định từng thuốc và hội chẩn.
 
 #### Phác đồ 2: Phòng tái phát polyp sau cắt — LNG-IUS ở bệnh nhân có yếu tố nguy cơ cao
 
-**Bệnh nhân:** Phụ nữ 38 tuổi, vừa cắt polyp 18 mm qua soi buồng tử cung, mô bệnh học polyp lành tính, có adenomyosis kèm theo và BMI 32, mong con trong 1–2 năm tới nhưng chưa muốn có thai ngay.
+**Bệnh nhân:** Phụ nữ 38 tuổi, đã cắt polyp 18 mm qua soi buồng tử cung và đã có mô bệnh học polyp lành tính, nay quay lại đặt LNG-IUS sau khi buồng tử cung đã được đánh giá, có adenomyosis kèm theo và BMI 32, chưa muốn có thai ngay, không tiền sử ung thư vú, không bệnh gan, buồng tử cung không biến dạng, không nhiễm khuẩn vùng chậu, không ra huyết chưa rõ nguyên nhân.
+
+**Rà chống chỉ định trước khi đặt:** rà đủ danh sách nhãn ở §5.3, gồm thai, biến dạng buồng tử cung, viêm vùng chậu, ung thư tử cung hoặc cổ tử cung, ung thư vú hiện tại hoặc tiền sử, ra huyết chưa rõ nguyên nhân, viêm cổ tử cung hoặc âm đạo cấp, bệnh gan cấp hoặc u gan, quá mẫn thành phần.
 
 **Đơn thuốc:**
-1. Dụng cụ tử cung chứa levonorgestrel 52 mg (LNG-IUS, Mirena) — đặt trong buồng tử cung — 1 lần — hiệu quả tới 5 năm cho rong kinh, tới 8 năm tránh thai
+1. Dụng cụ tử cung chứa levonorgestrel 52 mg (LNG-IUS) — đặt trong buồng tử cung — 1 lần — tránh thai tới 8 năm, điều trị rong kinh tới 5 năm; phòng tái phát polyp là dùng ngoài chỉ định nhãn
 
 **Giải thích đơn:**
-- **Tại sao chọn LNG-IUS:** Levonorgestrel giải phóng tại chỗ làm teo nội mạc và ức chế tăng sinh nội mạc mới — cơ chế này giảm tái phát polyp mạnh nhất trong các biện pháp đã nghiên cứu, odds ratio 0,043 (Tuncer và cộng sự 2025) [DATA VERIFIED]. Bệnh nhân này có 2 yếu tố nguy cơ tái phát cao (adenomyosis OR 10,3; BMI từ 30 trở lên OR 8,7), nên phòng tái phát là ưu tiên.
-- **Tại sao không dùng progestin uống thay thế:** Progestin toàn thân không đạt nồng độ tại chỗ cao như LNG-IUS, và không có bằng chứng giảm tái phát polyp tương đương.
-- **Dặn bệnh nhân:** Ra huyết lấm tấm trong 3–6 tháng đầu sau đặt là bình thường; nếu ra huyết nhiều, đau bụng dữ dội, sốt, hoặc không sờ thấy dây dụng cụ thì tái khám ngay; tháo dụng cụ khi muốn có thai — khả năng sinh sản phục hồi nhanh sau tháo.
-- **Mốc đánh giá đáp ứng:** Siêu âm kiểm tra vị trí dụng cụ sau 4–6 tuần; siêu âm lại sau 6–12 tháng để kiểm tra tái phát polyp.
+- **Tại sao chọn LNG-IUS:** Levonorgestrel giải phóng tại chỗ làm teo nội mạc; OR tái phát 0,043 trong nghiên cứu hồi cứu Tuncer (2025), đối chiếu RR 0,218 và RR gộp 0,36 độ chắc chắn rất thấp ở §4.21, nên tư vấn là liên quan giảm tái phát chứ không bảo đảm không tái phát.
+
+- **Dặn bệnh nhân:** Ra huyết lấm tấm trong những tháng đầu có thể gặp; ra huyết nhiều, đau bụng dữ dội, sốt, dịch hôi hoặc không sờ thấy dây dụng cụ thì tái khám ngay; tháo dụng cụ khi muốn có thai.
+
+- **Thời điểm đặt:** Đặt sau khi đã có mô bệnh học lành tính và loại trừ nhiễm khuẩn, ra huyết chưa rõ nguyên nhân; không đặt trong lúc cắt polyp khi chưa biết mô bệnh học nếu mục đích là phòng tái phát, trừ khi ê-kíp đã hội chẩn và ghi rõ lý do cùng kế hoạch xử trí nếu mô bệnh học bất thường.
+
+- **Mốc đánh giá đáp ứng:** Kiểm tra dây và vị trí dụng cụ theo lịch của cơ sở sau đặt, siêu âm lại sau 6–12 tháng để kiểm tra tái phát, và ghi rõ thời điểm tháo hoặc thay dụng cụ theo mục tiêu tránh thai hay rong kinh.
+
+- **Lối ra nếu bị cấm LNG-IUS:** theo dõi siêu âm có lịch hẹn, cắt lại khi tái phát có triệu chứng, progestin uống bằng chứng yếu hơn, hoặc hội chẩn; sau ung thư vú không đặt thường quy.
 
 ### 5.7. Hướng dẫn theo dõi & tái khám
 
@@ -1319,10 +1534,10 @@ vessel). Nội mạc 2 lớp dày [x] mm, đồng nhất/không đồng nhất. 
   - *Mục tiêu đánh giá:* Kiểm tra tái phát polyp, đánh giá triệu chứng ra huyết.
   - *Xét nghiệm / Hình ảnh:* TVS kiểm tra buồng tử cung; SIS nếu TVS nghi ngờ tái phát.
   - *Điều chỉnh điều trị:* Nếu tái phát và có triệu chứng → cắt polyp lại; nếu tái phát không triệu chứng và nguy cơ thấp → tiếp tục theo dõi.
-- **Dài hạn (hằng năm nếu có yếu tố nguy cơ):**
+- **Dài hạn (theo nguy cơ tái phát và triệu chứng):**
   - *Mục tiêu đánh giá:* Phát hiện tái phát muộn (thời gian tái phát trung vị 42,5 tháng), phát hiện polyp mới.
-  - *Xét nghiệm / Hình ảnh:* TVS hằng năm ở bệnh nhân có adenomyosis, PCOS, béo phì, dùng tamoxifen, hoặc đã tái phát 1 lần.
-  - *Điều chỉnh điều trị:* Cân nhắc duy trì LNG-IUS để phòng tái phát lâu dài.
+  - *Xét nghiệm / Hình ảnh:* Không ấn định TVS hằng năm cho mọi người có adenomyosis, PCOS, béo phì hoặc đã tái phát; lịch siêu âm dài hạn cá thể hóa theo triệu chứng, nguy cơ tái phát và kết quả siêu âm 6–12 tháng. Người dùng tamoxifen không siêu âm định kỳ chỉ vì tamoxifen, vì theo dõi tái phát sau cắt khác tầm soát nội mạc thường quy; ra huyết bất thường thì đánh giá ngay.
+  - *Điều chỉnh điều trị:* Cân nhắc duy trì LNG-IUS để phòng tái phát lâu dài chỉ khi không chống chỉ định nhãn.
 
 **Dấu hiệu cần tái khám sớm (trước lịch hẹn):**
 - Ra huyết âm đạo nhiều trở lại sau khi đã hết → siêu âm ngay.
@@ -1353,41 +1568,92 @@ vessel). Nội mạc 2 lớp dày [x] mm, đồng nhất/không đồng nhất. 
 |---|---|---|
 | **Thiếu máu mạn tính** | Rong kinh kéo dài do polyp → mất máu mạn → thiếu máu thiếu sắt | Thường gặp, âm thầm |
 | **Vô sinh / thất bại làm tổ** | Polyp cản trở làm tổ cơ học + viêm mạn + giảm HOXA10/11 (xem §2.4) | Quan trọng ở phụ nữ mong con |
-| **Sảy thai lặp lại** | Polyp làm biến dạng buồng tử cung, cản trở làm tổ và phát triển thai sớm | Cần loại trừ polyp trong khảo sát sảy thai lặp lại |
-| **Ác tính hóa trong polyp** | Tăng sinh → tăng sản có atypia → ung thư nội mạc tử cung (xem §2.5) | Hiếm nhưng nặng nhất |
+| **Sảy thai lặp lại** | Liên quan giữa polyp và sảy thai lặp lại đã được ghi nhận, nhưng thiếu dữ liệu cắt polyp làm giảm sảy thai lần sau (SOGC 447) | Cân nhắc loại trừ polyp trong khảo sát sảy thai lặp lại, tư vấn cả giới hạn bằng chứng |
+| **Ác tính hóa trong polyp** | Tăng sinh → tăng sản có atypia → ung thư nội mạc tử cung (xem §2.6) | Hiếm nhưng nặng nhất |
 | **Polyp thò qua cổ tử cung** | Polyp cuống dài thò ra ngoài qua lỗ cổ tử cung ngoài → ra huyết, dịch âm đạo, nhiễm khuẩn | Hiếm, dễ chẩn đoán nhầm với polyp cổ tử cung |
 
 ### 5.8.2. Biến chứng của cắt polyp qua soi buồng tử cung
+&emsp;Tổng rủi ro liên quan cắt polyp qua soi được SOGC 447 ước tính dưới 3% và phải được thảo luận với bệnh nhân trước thủ thuật; không áp tỉ lệ riêng của từng biến chứng từ quần thể khác cho bệnh nhân cắt polyp.
 
 | Biến chứng | Tần suất / mức độ | Phòng tránh |
 |---|---|---|
-| **Thủng tử cung** | Hiếm (dưới 1% trong soi chẩn đoán đơn thuần) | Soi dưới hướng dẫn siêu âm khi khó, không dùng lực quá mức |
+| **Thủng tử cung** | Nằm trong tổng rủi ro thủ thuật dưới 3% theo SOGC 447 | Soi dưới hướng dẫn siêu âm khi khó, không dùng lực quá mức; nghi thủng thì dừng, đánh giá chảy máu và tổn thương ruột, bàng quang, mạch máu, nội trú và hội chẩn ngoại khoa khi cần |
 | **Chảy máu nhiều trong mổ** | Ít gặp, thường kiểm soát được bằng đốt điện | Cắt đúng mặt phẳng chân polyp, tránh cắt sâu vào cơ tử cung |
-| **Quá tải dịch** | Hấp thu dịch rửa buồng tử cung quá nhiều → hạ natri máu, phù phổi | Theo dõi lượng dịch vào–ra chặt chẽ trong mổ |
-| **Nhiễm khuẩn sau mổ** | Ít gặp | Vô khuẩn tốt, không cần kháng sinh dự phòng thường quy |
+| **Quá tải dịch** | Hấp thu dịch căng buồng quá nhiều gây rối loạn điện giải, phù phổi | Theo dõi thâm hụt dịch liên tục; tiến gần ngưỡng thì báo gây mê và theo dõi sát, chạm ngưỡng 1.000 mL nhược trương hoặc 2.500 mL đẳng trương ở người khỏe, và 750 mL hoặc 1.500 mL ở người cao tuổi, bệnh tim mạch hoặc suy thận, hoặc có triệu chứng trước ngưỡng, thì dừng thủ thuật và đánh giá hô hấp, huyết động, điện giải |
+| **Nhiễm khuẩn sau mổ** | Ít gặp; nhiễm khuẩn sau soi buồng tử cung được ACOG 800 ghi nhận trong khoảng rộng giữa các nghiên cứu | Vô khuẩn tốt, không kháng sinh dự phòng thường quy; sốt, đau tăng, dịch hôi sau mổ thì khám ngay |
 | **Dính buồng tử cung (hội chứng Asherman)** | Hiếm sau cắt polyp đơn thuần; tăng khi cắt rộng, cắt nhiều lần | Cắt đúng chân polyp, tránh tổn thương nội mạc lành xung quanh |
 | **Sót chân polyp → tái phát** | Nguyên nhân tái phát thường gặp nhất có thể phòng được | Cắt kèm chân polyp, kiểm tra toàn bộ buồng tử cung sau cắt |
 
-&emsp;**Lưu ý về tần suất biến chứng:** Bài này dạy tần suất biến chứng của soi buồng tử cung ở mức định tính ("hiếm", "ít gặp") vì không có số liệu tần suất riêng cho cắt polyp đã đối chiếu trong dossier của bài này.
 
-&emsp;Con số "dưới 1%" cho thủng tử cung trong soi chẩn đoán đơn thuần là ước tính thực hành chung, không phải số từ một nghiên cứu riêng về cắt polyp — bài này ghi rõ như vậy.
 
 ### 5.8.3. Cấp cứu liên quan polyp [CỐT LÕI]
 
-&emsp;Polyp nội mạc tử cung hiếm khi gây cấp cứu ngoại khoa, nhưng có 3 tình huống cần xử trí khẩn:
+&emsp;Polyp hiếm khi gây cấp cứu ngoại khoa, nhưng 3 tình huống sau phải xử trí khẩn và không được để ô liều hoặc ô việc trống.
 
-&emsp;**Ra huyết âm đạo nhiều cấp tính do polyp:** Bệnh nhân ra huyết nhiều, dấu hiệu sinh tồn không ổn định, hemoglobin giảm nhanh — xử trí như ra huyết tử cung bất thường cấp tính: hồi sức, cầm máu (acid tranexamic đường tĩnh mạch theo phác đồ cấp cứu của cơ sở), truyền máu nếu cần, soi buồng tử cung cấp cứu khi ổn định để cắt polyp và cầm máu tại chỗ.
+#### Ra huyết nhiều cấp tính, không mang thai, chưa mãn kinh
 
-&emsp;**Polyp thò qua cổ tử cung kèm nhiễm khuẩn:** Polyp cuống dài thò ra ngoài, hoại tử, nhiễm khuẩn — sốt, đau bụng, dịch âm đạo hôi, bạch cầu tăng — xử trí: kháng sinh, cắt polyp thò ra ngoài (có thể cắt tại phòng khám nếu cuống rõ), gửi mô bệnh học, theo dõi nhiễm khuẩn.
+&emsp;Việc đầu tiên song song nhau: đánh giá đường thở, hô hấp, tuần hoàn; gọi hỗ trợ; đặt 2 đường truyền tĩnh mạch kim lớn; theo dõi mạch, huyết áp và lượng máu mất; khám mỏ vịt và khám 2 tay khi an toàn để xác nhận máu từ buồng tử cung và loại trừ chấn thương, tổn thương cổ tử cung hoặc âm đạo.
 
-&emsp;**Nghi ngờ ác tính trong polyp ở bệnh nhân ra huyết sau mãn kinh:** Không phải cấp cứu trong giờ đầu, nhưng là ưu tiên cao — đánh giá buồng tử cung đầy đủ trong thời gian sớm nhất, không hẹn tái khám muộn (xem BOX ĐỎ ở §3.1).
+&emsp;Lấy β-hCG, công thức máu, nhóm máu và phản ứng chéo; bù dịch tinh thể và truyền máu theo huyết động, triệu chứng, tốc độ mất máu và quy trình truyền máu của cơ sở, phối hợp gây mê hồi sức và huyết học khi cần; không dùng một ngưỡng hemoglobin đơn độc thay cho đánh giá lâm sàng.
+
+&emsp;Trong lúc chờ thuốc hoặc phòng mổ: giữ đường truyền, theo dõi sát, chuẩn bị máu, không cho ăn uống nếu sắp thủ thuật, và gọi phẫu thuật phụ khoa hoặc chuyển tuyến sớm khi không ổn định.
+
+&emsp;Rà chống chỉ định rồi chọn đúng một đường cầm máu nội khoa theo ACOG Committee Opinion 557 (2013); không cộng acid tranexamic với thuốc tránh thai phối hợp, và không dùng hormone cầm máu thay đánh giá mô học khi nghi ung thư nội mạc hoặc cổ tử cung mà chưa hội chẩn phụ khoa.
+
+| Nhánh, chống chỉ định và tương tác phải rà trước | Thuốc, liều, đường, khoảng lặp | Trong lúc chờ và khi thất bại |
+|---|---|---|
+| **Estrogen liên hợp tĩnh mạch.** Chống chỉ định: ung thư vú hiện tại hoặc nghi ngờ, u phụ thuộc estrogen đã biết hoặc nghi ngờ, huyết khối tĩnh mạch hoặc thuyên tắc động mạch đang hoạt động hoặc tiền sử, rối loạn chức năng hoặc bệnh gan, có thai hoặc nghi có thai, quá mẫn thành phần. Thận trọng theo ACOG 557 khi có yếu tố nguy cơ tim mạch hoặc huyết khối như hút thuốc từ 35 tuổi trở lên, đau nửa đầu có aura và tăng huyết áp; người bị cấm thuốc tránh thai phối hợp vì các yếu tố này không tự động chuyển sang estrogen tĩnh mạch mà phải hội chẩn và cân nhắc đường khác. Tương tác: thuốc cảm ứng CYP3A4 như rifampin, carbamazepine, phenytoin và St. John's wort làm giảm nồng độ estrogen | Estrogen liên hợp 25 mg tiêm tĩnh mạch mỗi 4–6 giờ, tối đa trong 24 giờ | Khi máu đã kiểm soát, ACOG 557 chỉ ghi nguyên tắc thêm progestin hoặc chuyển sang thuốc tránh thai phối hợp rồi duy trì dài hạn, không ghi liều duy trì; cầu nối thực hành của bài này là dùng liều cầm máu cấp Bảng 2 ở hàng dưới trong 7 ngày nếu không chống chỉ định, medroxyprogesterone acetate 20 mg uống 3 lần/ngày hoặc thuốc tránh thai phối hợp ethinyl estradiol 35 mcg 1 viên uống 3 lần/ngày, rồi chuyển duy trì dài hạn theo nguyên nhân kèm lịch cắt polyp và mô bệnh học khi có chỉ định, không để estrogen đơn độc dài hạn và không dừng trống kế hoạch sau 7 ngày. Máu không giảm, không ổn định, hoặc cả 2 đường cầu nối đều bị cấm thì chèn bóng, thủ thuật hoặc phẫu thuật, không kéo dài estrogen quá 24 giờ |
+| **Thuốc tránh thai nội tiết phối hợp đa liều**, chỉ khi uống được và giữ được thuốc. Chống chỉ định theo Bảng 2 ACOG 557, danh sách chưa đầy đủ theo nhãn FDA nên vẫn phải rà nhãn chế phẩm cụ thể: hút thuốc từ 35 tuổi trở lên, tăng huyết áp, huyết khối tĩnh mạch sâu hoặc thuyên tắc phổi đang hoạt động hoặc tiền sử, rối loạn huyết khối đã biết, bệnh mạch não, bệnh tim thiếu máu, đau nửa đầu có aura, ung thư vú hiện tại hoặc tiền sử, bệnh gan nặng, đái tháo đường có biến chứng mạch, bệnh van tim có biến chứng, mổ lớn bất động kéo dài, có thai hoặc nghi có thai. Tương tác: rifampin, carbamazepine, phenytoin, St. John's wort làm giảm hiệu quả tránh thai; thuốc tránh thai phối hợp làm giảm nồng độ lamotrigine | Thuốc tránh thai phối hợp đơn pha chứa ethinyl estradiol 35 mcg, 1 viên uống 3 lần/ngày trong 7 ngày | Không thêm acid tranexamic; nôn ra thuốc, máu không giảm hoặc không ổn định thì đánh giá lại ngay và chuyển đường khác hoặc thủ thuật |
+| **Medroxyprogesterone acetate uống** theo Bảng 2 ACOG 557. Chống chỉ định: huyết khối tĩnh mạch sâu hoặc thuyên tắc phổi đang hoạt động hoặc tiền sử, thuyên tắc động mạch đang hoạt động hoặc gần đây, ung thư vú hiện tại hoặc tiền sử, suy giảm chức năng gan hoặc bệnh gan, có thai hoặc nghi có thai, quá mẫn thành phần. Tương tác: thuốc cảm ứng CYP3A4 như rifampin, carbamazepine, phenytoin làm giảm nồng độ thuốc | Medroxyprogesterone acetate 20 mg uống 3 lần/ngày trong 7 ngày | Thất bại, nôn ra thuốc hoặc không ổn định thì thủ thuật và hội chẩn; không tự cộng thêm estrogen hoặc thuốc tránh thai phối hợp khi chưa rà lại chống chỉ định |
+| **Norethisterone uống**, nguồn SmPC và BNF norethisterone, không phải Bảng 2 ACOG 557. Chống chỉ định: quá mẫn thành phần, có thai hoặc nghi có thai, huyết khối tĩnh mạch đang hoạt động hoặc tiền sử, thuyên tắc động mạch đang hoạt động hoặc gần đây, rối loạn chức năng gan hoặc bệnh gan nặng, ung thư vú hiện tại hoặc u nhạy hormone, porphyria cấp, tiền sử vàng da ứ mật, pemphigoid hoặc ngứa nặng trong thai kỳ, và ra huyết âm đạo chưa rõ nguyên nhân là chống chỉ định ghi trong SmPC; tiền sử ung thư vú là thận trọng phải xin ý kiến chuyên khoa theo BNF và NICE. Vì vậy chỉ cân nhắc norethisterone khi đã loại trừ thai, đã đánh giá nguyên nhân thực thể và có hội chẩn khi cần, không dùng thuốc để che chẩn đoán; chưa đánh giá được nguyên nhân thì không tự dùng mà chuyển đánh giá, thủ thuật hoặc hội chẩn. Tương tác: thuốc cảm ứng enzyme gan như rifampin, carbamazepine, phenytoin làm giảm nồng độ thuốc | Norethisterone 5 mg uống 3 lần/ngày trong 10 ngày; máu thường giảm trong 48 giờ theo SmPC, hết liệu trình có thể ra huyết rút thuốc | Máu không giảm sau 48 giờ, ra huyết nhiều trở lại, hoặc không ổn định thì đánh giá lại nguyên nhân thực thể và chuyển thủ thuật, không kéo dài lặp lại mù quáng |
+| **Acid tranexamic**, chỉ khi không dùng đồng thời thuốc tránh thai phối hợp. Chống chỉ định đường tiêm theo nhãn Cyklokapron sửa 08/2025: tiêm trục thần kinh gồm tiêm dưới nhện và ngoài màng cứng, xuất huyết dưới nhện, đông máu nội mạch đang hoạt động, quá mẫn với acid tranexamic hoặc bất kỳ thành phần nào của thuốc; chỉ định nhãn của chế phẩm tiêm là quanh nhổ răng ở người bệnh hemophilia trong 2–8 ngày, nên dùng cho ra huyết tử cung cấp là ngoài chỉ định nhãn và chỉ là cầu nối cấp tính kèm hội chẩn; ACOG 557 còn ghi rối loạn sắc giác mắc phải và bệnh huyết khối hoặc thuyên tắc hiện tại, thận trọng khi tiền sử huyết khối. Chống chỉ định đường uống ở §5.3 gồm dùng đồng thời thuốc tránh thai phối hợp, huyết khối đang hoạt động, tiền sử hoặc nguy cơ nội tại huyết khối gồm tắc mạch võng mạc, quá mẫn. Tương tác: factor IX complex, anti-inhibitor coagulant và thuốc tránh thai phối hợp làm tăng nguy cơ huyết khối, tretinoin uống tăng nguy cơ huyết khối với đường uống, thuốc hoạt hóa plasminogen mô làm giảm hiệu quả cả hai thuốc nên cần tiêu sợi huyết thì ngừng acid tranexamic | Tiêm tĩnh mạch: 10 mg/kg, tối đa 600 mg mỗi liều, mỗi 8 giờ khi creatinin dưới 1,36 mg/dL. Bảng thận nhãn tiêm ghi hai khoảng chồng điểm biên 1,36–2,83 và 2,83–5,66 mg/dL cùng chứa 2,83; cách phân định của bài này là creatinin từ 1,36 đến dưới 2,83 mg/dL dùng 10 mg/kg tiêm tĩnh mạch 2 lần/ngày, đúng 2,83 mg/dL cũng dùng 10 mg/kg tiêm tĩnh mạch 2 lần/ngày, trên 2,83 đến 5,66 mg/dL dùng 10 mg/kg tiêm tĩnh mạch 1 lần/ngày; trên 5,66 mg/dL dùng 10 mg/kg tiêm tĩnh mạch mỗi 48 giờ hoặc 5 mg/kg tiêm tĩnh mạch mỗi 24 giờ, mỗi liều vẫn không quá 600 mg. Truyền dung dịch không pha loãng 100 mg/mL không nhanh hơn 1 mL/phút, tốc độ thường dùng 0,5 mL/phút. Hoặc uống: 1.300 mg uống 3 lần/ngày, tối đa 5 ngày, giảm liều theo creatinin ở §5.3 | Đánh giá lại trước mỗi liều tiêm, chỉ dùng như cầu nối cấp tính; nhãn không cho thời gian tối đa cho chỉ định ngoài nhãn này nên không tự ấn định số ngày, mỗi liều tiếp theo phải có đánh giá lại và hội chẩn, máu đã kiểm soát thì ngừng đường tiêm và chuyển kế hoạch duy trì hoặc thủ thuật theo nguyên nhân, máu không giảm hoặc không ổn định thì thủ thuật và hội chẩn, không lặp liều mỗi 8 giờ kéo dài không đánh giá lại. Tuyệt đối không tiêm vào khoang dưới nhện hoặc ngoài màng cứng |
+
+&emsp;Lối ra khi cấm hai đường cùng lúc: cấm estrogen và thuốc tránh thai phối hợp thì dùng TXA đơn độc nếu không chống chỉ định TXA, hoặc progestin nếu không chống chỉ định progestin; cấm TXA thì dùng estrogen, thuốc tránh thai phối hợp hoặc progestin theo chống chỉ định từng thuốc; cấm cả estrogen, TXA và progestin, ví dụ tiền sử huyết khối, thì hồi sức, chèn bóng khi phù hợp, soi buồng tử cung kèm cắt polyp hoặc thủ thuật cầm máu, nút mạch hoặc phẫu thuật, và hội chẩn huyết học, gây mê hồi sức, phẫu thuật phụ khoa.
+
+&emsp;Soi buồng tử cung cấp cứu cắt polyp thực hiện khi huyết động đã được hồi sức và ê-kíp gây mê, phẫu thuật sẵn sàng; huyết động không ổn định hoặc thuốc thất bại thì không chờ thuốc thêm, mà chèn bóng trong lúc chuẩn bị thủ thuật, truyền máu theo lâm sàng và vào phòng mổ hoặc nút mạch tùy nguyên nhân và nguồn lực.
+
+#### Ra huyết sau mãn kinh cấp
+
+&emsp;Ra huyết sau mãn kinh cấp không dùng thuốc tránh thai phối hợp, TXA hay hormone cầm máu thay cho đánh giá ung thư nội mạc.
+
+&emsp;Việc làm là hồi sức, khám xác nhận nguồn chảy máu, lấy mẫu nội mạc hoặc soi buồng tử cung kèm lấy mẫu khi an toàn, và hội chẩn phẫu thuật phụ khoa, ung thư phụ khoa; không ổn định thì chèn bóng hoặc thủ thuật song song hồi sức.
+
+#### Polyp thò qua cổ tử cung hoại tử, nhiễm khuẩn
+
+&emsp;Dấu hiệu phải nhận diện ngay: polyp thò ra ngoài cổ tử cung kèm sốt, đau bụng, dịch âm đạo hôi, mạch nhanh, huyết áp tụt hoặc thay đổi ý thức là nhiễm khuẩn huyết cho đến khi chứng minh ngược lại.
+
+&emsp;Việc đầu tiên: gọi hỗ trợ và chuyển cấp cứu ngay; đánh giá đường thở, hô hấp, tuần hoàn; đặt 2 đường truyền tĩnh mạch; lấy lactate, cấy máu, cấy dịch và xét nghiệm thai nếu làm được mà không trì hoãn kháng sinh và chuyển tuyến; không cắt polyp thò tại phòng khám khi có dấu hiệu toàn thân, cuống không rõ, hoặc nghi viêm phúc mạc.
+
+&emsp;Tại cơ sở tiếp nhận, cho kháng sinh kinh nghiệm phổ rộng ngay, trong 1 giờ nếu sốc nhiễm khuẩn hoặc khả năng sốc và trong 3 giờ nếu nhiễm khuẩn huyết chưa sốc, đồng thời hồi sức và kiểm soát ổ nhiễm khuẩn; phác đồ dưới đây mượn khung viêm vùng chậu nặng của CDC Sexually Transmitted Infections Treatment Guidelines 2021 vì polyp thò hoại tử nhiễm khuẩn cần bao phủ vi khuẩn gram âm, vi khuẩn kỵ khí, liên cầu và tác nhân lây truyền qua đường tình dục, rồi điều chỉnh theo cấy, kháng sinh đồ và kháng thuốc tại cơ sở.
+
+&emsp;**Phác đồ tiêm ưu tiên khi không dị ứng beta-lactam nặng và không có thai:** ceftriaxone 1 g tiêm tĩnh mạch mỗi 24 giờ, cộng doxycycline 100 mg uống hoặc tiêm tĩnh mạch mỗi 12 giờ, cộng metronidazole 500 mg uống hoặc tiêm tĩnh mạch mỗi 12 giờ; lựa chọn CDC khác là cefotetan 2 g tiêm tĩnh mạch mỗi 12 giờ cộng doxycycline 100 mg uống hoặc tiêm tĩnh mạch mỗi 12 giờ, hoặc cefoxitin 2 g tiêm tĩnh mạch mỗi 6 giờ cộng doxycycline 100 mg uống hoặc tiêm tĩnh mạch mỗi 12 giờ.
+
+&emsp;**Lối ra dị ứng beta-lactam nặng hoặc có thai:** clindamycin 900 mg tiêm tĩnh mạch mỗi 8 giờ cộng gentamicin liều nạp 2 mg/kg tiêm tĩnh mạch hoặc tiêm bắp, rồi 1,5 mg/kg mỗi 8 giờ, hoặc gentamicin 3–5 mg/kg 1 lần/ngày theo chức năng thận và nồng độ thuốc; có thai thì không dùng doxycycline, hội chẩn sản khoa và nhiễm khuẩn ngay.
+
+&emsp;**Chống chỉ định và thận trọng phải rà trước liều đầu:** ceftriaxone, cefotetan và cefoxitin tránh khi quá mẫn nặng với cephalosporin hoặc phản vệ beta-lactam chưa hội chẩn dị ứng; doxycycline tránh khi có thai và quá mẫn tetracycline, uống cách xa sắt và thuốc kháng acid chứa calci, magnesi, nhôm; metronidazole thận trọng bệnh gan nặng, bệnh thần kinh ngoại vi, tương tác warfarin và rượu; clindamycin thận trọng tiền sử viêm đại tràng do Clostridioides difficile; gentamicin thận trọng suy thận, bệnh tiền đình và thính giác, dùng kèm thuốc độc thận hoặc độc tai, phải theo dõi creatinin và nồng độ thuốc.
+
+&emsp;**Thời gian và chuyển uống, tách theo phác đồ khởi đầu và thai kỳ:** khi đã kiểm soát ổ nhiễm khuẩn, huyết động ổn định và cải thiện lâm sàng trong 24–48 giờ mới chuyển uống. Nếu khởi đầu bằng phác đồ cephalosporin ở người không có thai, chuyển doxycycline 100 mg uống 2 lần/ngày cộng metronidazole 500 mg uống 2 lần/ngày để đủ tổng 14 ngày theo khung viêm vùng chậu.
+
+&emsp;Nếu khởi đầu bằng clindamycin cộng gentamicin vì dị ứng beta-lactam nặng ở người không có thai, chuyển clindamycin 450 mg uống 4 lần/ngày hoặc doxycycline 100 mg uống 2 lần/ngày theo CDC, kèm metronidazole 500 mg uống 2 lần/ngày khi cần phủ vi khuẩn kỵ khí, để đủ tổng 14 ngày theo khung viêm vùng chậu.
+
+&emsp;Nếu có thai thì không chuyển doxycycline trong bất kỳ bước nào; thuốc chuyển uống và tổng thời gian do hội chẩn sản khoa và nhiễm khuẩn quyết định theo cấy, mô bệnh học, tuổi thai và đáp ứng lâm sàng, ghi rõ trong hồ sơ trước khi xuất viện, không để trống bước chuyển uống. Rút ngắn hoặc đổi thuốc ở mọi nhánh chỉ sau hội chẩn nhiễm khuẩn khi cấy, mô bệnh học và khám lại cho thấy không có viêm vùng chậu và ổ nhiễm đã được lấy bỏ hoàn toàn.
+
+&emsp;**Hồi sức theo Surviving Sepsis Campaign 2021:** khi giảm tưới máu do nhiễm khuẩn huyết hoặc sốc nhiễm khuẩn, truyền ít nhất 30 mL/kg dịch tinh thể tĩnh mạch trong 3 giờ đầu là gợi ý yếu với bằng chứng chất lượng thấp của Surviving Sepsis Campaign, không phải lệnh truyền máy móc; phải chia bolus và đánh giá lại phổi, huyết áp, nước tiểu và lactate sau mỗi bolus, giảm tốc độ hoặc dừng bolus khi có dấu hiệu quá tải dịch. Huyết áp động mạch trung bình mục tiêu ban đầu 65 mmHg, norepinephrine là thuốc vận mạch hàng đầu và có thể bắt đầu qua đường truyền ngoại vi tốt, không chờ đặt đường truyền trung tâm, là khuyến cáo của Surviving Sepsis Campaign; liều khởi đầu 0,05 mcg/kg/phút là liều thực hành thường dùng rồi chỉnh theo huyết áp động mạch trung bình, không phải con số nguyên văn của Surviving Sepsis Campaign.
+
+&emsp;**Kiểm soát ổ nhiễm khuẩn:** sau liều kháng sinh đầu và hồi sức ban đầu, cắt polyp thò hoại tử kèm gửi mô bệnh học càng sớm càng an toàn khi cuống rõ và ê-kíp phụ khoa, gây mê sẵn sàng; cuống không rõ, viêm phúc mạc, sốc không đáp ứng, hoặc nghi tổn thương tử cung và phần phụ thì vào phòng mổ thăm dò và xử trí ổ nhiễm, không chờ siêu âm thường quy.
+
+&emsp;Polyp thò không nhiễm khuẩn, không dấu hiệu toàn thân, cuống rõ và cắt được an toàn bởi người được đào tạo thì cắt và gửi mô bệnh học, hẹn đánh giá lại buồng tử cung; sốt, đau tăng hoặc dịch hôi sau cắt thì quay lại cấp cứu ngay.
+
+#### Nghi ngờ ác tính trong polyp ở bệnh nhân ra huyết sau mãn kinh
+
+&emsp;Không phải cấp cứu trong giờ đầu, nhưng là ưu tiên cao: đánh giá buồng tử cung đầy đủ trong thời gian sớm nhất, cắt polyp kèm mô bệnh học, đánh giá nội mạc nền khi nguy cơ cao, và chuyển ung thư phụ khoa khi mô bệnh học tiền ác tính hoặc ác tính, đặc biệt khi muốn bảo tồn tử cung.
 
 ### 🛑 DỪNG 1 PHÚT — TỰ KIỂM TRA (Checkpoint 5)
 
 > 1. Bệnh nhân mãn kinh, polyp 18 mm, ra huyết sau mãn kinh — vì sao không được cho thuốc cầm máu rồi hẹn tái khám muộn?
 > 2. Bệnh nhân vô sinh, polyp 12 mm ở đáy tử cung, chuẩn bị IVF lần đầu — cắt trước chuyển phôi hay chuyển phôi trước?
 >
-> *(Đáp án: 1. Vì ra huyết sau mãn kinh là dấu hiệu cảnh báo đỏ — nguy cơ ung thư nội mạc trong polyp là 2,75% và tăng sản có atypia 1,8%; polyp ở bệnh nhân này phải cắt và làm mô bệnh học sớm. 2. Cắt trước chuyển phôi — polyp ở đáy tử cung ảnh hưởng vị trí làm tổ, SOGC 447 khuyến cáo mạnh cắt polyp cho phụ nữ vô sinh.)*
+&emsp;*(Đáp án: 1. Vì ra huyết sau mãn kinh thuộc nhóm nguy cơ cao nhất theo SOGC, ác tính trong polyp ở phụ nữ mãn kinh là 4,93% và ở người có ra huyết là 5,14% theo Uglietti (2019); polyp phải cắt và làm mô bệnh học sớm. 2. Cân nhắc cắt trước chuyển phôi theo British Fertility Society và đề nghị cắt cho vô sinh theo SOGC, sau tư vấn mức chắc chắn; nếu polyp mới phát hiện trong kích thích và dưới 20 mm không yếu tố nguy cơ thì chuyển phôi tươi vẫn hợp lý.)*
 
 ---
 
@@ -1400,7 +1666,7 @@ vessel). Nội mạc 2 lớp dày [x] mm, đồng nhất/không đồng nhất. 
 NGHI NGỜ POLYP NỘI MẠC TỬ CUNG
   (ra huyết tử cung bất thường / vô sinh / phát hiện tình cờ trên siêu âm)
         │
-        ▼
+        ▼ kiểm tra cấp cứu
 ┌─────────────────────────────────────────────────┐
 │ NHÁNH CẤP CỨU — kiểm tra ngay từ đầu            │
 │ Ra huyết sau mãn kinh? Ra huyết nhiều cấp tính? │
@@ -1423,9 +1689,16 @@ BƯỚC 2: SIÊU ÂM NGÃ ÂM ĐẠO (TVS) — xét nghiệm đầu tay
         ├─ Nghi ngờ nhưng không rõ ──────┤
         └─ Không thấy polyp ─────────────┤
                                           ▼
-                        BƯỚC 3: SIÊU ÂM BƠM DỊCH (SIS)
-                          Xác nhận polyp, đo chính xác
+                        BƯỚC 3: CHỌN SIS HOẶC SOI THẲNG
+                          Ra huyết sau mãn kinh hoặc nguy cơ cao
+                          và sẽ hưởng lợi từ cắt polyp:
+                          hướng thẳng soi kèm kế hoạch cắt
+                          Còn lại: SIS xác nhận polyp, đo
                           kích thước, vị trí, cuống
+                          Chống chỉ định SIS: thai chưa loại trừ,
+                          viêm cổ tử cung, nhiễm khuẩn vùng chậu
+                          đang hoạt động hoặc tiền sử, ứ dịch
+                          vòi trứng, tiểu khung đông cứng
                                           │
                           ┌───────────────┴───────────────┐
                           ▼                               ▼
@@ -1461,84 +1734,91 @@ BƯỚC 2: SIÊU ÂM NGÃ ÂM ĐẠO (TVS) — xét nghiệm đầu tay
 
 &emsp;Chọn Plan A (cắt polyp qua soi buồng tử cung) khi có **bất kỳ** điều sau:
 
-&emsp;Ra huyết sau mãn kinh — bắt buộc cắt và làm mô bệnh học, không có ngoại lệ theo dõi.
+&emsp;Ra huyết sau mãn kinh, dù chỉ 1 lần — cắt và làm mô bệnh học, không theo dõi.
 
-&emsp;Ra huyết tử cung bất thường có triệu chứng (rong kinh, ra huyết giữa kỳ) ảnh hưởng chất lượng sống.
+&emsp;Ra huyết tử cung bất thường có triệu chứng ảnh hưởng chất lượng sống.
 
-&emsp;Polyp từ 1,5 cm trở lên, đặc biệt ở phụ nữ mãn kinh.
+&emsp;Sau chuyển phụ khoa cân nhắc cắt theo tiêu chí SOGC, quyết định cắt được chốt khi có thêm ra huyết sau mãn kinh, triệu chứng, polyp trên 2 cm ở mãn kinh không triệu chứng, yếu tố nguy cơ ung thư, hình ảnh nghi ngờ, hoặc bệnh nhân chọn cắt sau tư vấn; mãn kinh đơn độc, không triệu chứng, polyp dưới 2 cm và không yếu tố nguy cơ thì thuộc Plan B.
 
-&emsp;Polyp ở bệnh nhân dùng tamoxifen có triệu chứng.
+&emsp;Mãn kinh không triệu chứng với polyp trên 2 cm hoặc yếu tố nguy cơ ung thư nội mạc; đúng 2 cm thì bàn cắt và theo dõi, nghiêng cắt khi có yếu tố nguy cơ; tiền mãn kinh không triệu chứng nhưng có yếu tố nguy cơ ung thư nội mạc.
 
-&emsp;Vô sinh + polyp, đặc biệt polyp ở đáy tử cung hoặc chuẩn bị IVF (xem §5.5).
+&emsp;Vô sinh hoặc đang cố gắng có thai, theo bối cảnh IUI và IVF ở §5.5.
 
-&emsp;Nghi ngờ ác tính trên siêu âm (bờ không đều, mạch máu hỗn loạn, tổn thương trên 18 mm).
+&emsp;Nghi ngờ ác tính trên siêu âm: bờ không đều, nhiều mạch phân nhánh không đều, hoặc tổn thương trên 18 mm.
+
+&emsp;Polyp thò gây ra huyết, dịch hôi hoặc nhiễm khuẩn, xử trí theo §5.8.3.
 
 ### 6.3. Plan B — theo dõi: khi nào chọn và theo dõi ra sao
 
-&emsp;Chọn Plan B (theo dõi, không cắt ngay) khi **đủ tất cả** các điều sau:
+&emsp;Chọn Plan B khi nguy cơ ác tính thấp, không triệu chứng hoặc triệu chứng nhẹ đã tư vấn, và bệnh nhân chọn theo dõi sau khi hiểu cả lựa chọn cắt.
 
-&emsp;Polyp nhỏ hơn 10 mm, không có triệu chứng ra huyết bất thường.
+&emsp;Các nhánh theo dõi gồm: tiền mãn kinh polyp dưới 10 mm không triệu chứng; tiền mãn kinh 40–50 tuổi polyp 10–20 mm không yếu tố nguy cơ ung thư và không vô sinh; mãn kinh không triệu chứng polyp dưới 2 cm không yếu tố nguy cơ ung thư; đúng 2 cm không tự vào Plan B mà phải bàn riêng như ở §5.2.
 
-&emsp;Bệnh nhân dưới 40 tuổi, chưa mãn kinh.
+&emsp;**Cách theo dõi:** Siêu âm ngã âm đạo lại sau 6–12 tháng; siêu âm bơm dịch hoặc soi khi siêu âm thường không rõ; quay lại ngay khi ra huyết bất thường, ra huyết sau mãn kinh hoặc đau bụng mới.
 
-&emsp;Không vô sinh, không đang chuẩn bị IVF.
+&emsp;Chuyển sang Plan A khi polyp lớn lên rõ, xuất hiện triệu chứng, xuất hiện yếu tố nguy cơ mới, bệnh nhân muốn có thai, hoặc bệnh nhân đổi lựa chọn.
 
-&emsp;Không dùng tamoxifen, không có yếu tố nguy cơ ác tính cao.
-
-&emsp;Siêu âm không có dấu hiệu nghi ngờ ác tính.
-
-&emsp;**Cách theo dõi:** Siêu âm ngã âm đạo lại sau 6–12 tháng; tư vấn bệnh nhân quay lại ngay khi có ra huyết bất thường, ra huyết sau mãn kinh, hoặc đau bụng mới; chuyển sang Plan A khi polyp lớn lên, xuất hiện triệu chứng, hoặc bệnh nhân đổi ý muốn có thai.
-
-&emsp;**Lưu ý:** Plan B không phải là "không làm gì" — đó là một quyết định chủ động có theo dõi, có mốc tái khám, và có tiêu chí chuyển sang Plan A rõ ràng.
+&emsp;Plan B không phải là "không làm gì" — đó là quyết định chủ động có lịch hẹn, tiêu chí chuyển cắt và dấu hiệu quay lại ghi rõ.
 
 ### 6.4. Lưu đồ phụ — bệnh nhân dùng tamoxifen
 
 ```text
 BỆNH NHÂN ĐANG DÙNG TAMOXIFEN
         │
-        ▼
+        ▼ có ra huyết không
 CÓ RA HUYẾT ÂM ĐẠO BẤT THƯỜNG?
         │
-   ┌────┴────┐
-   CÓ        KHÔNG
-   │         │
-   ▼         ▼
-KHÁM NGAY   KHÔNG tầm soát siêu âm
-Đánh giá    thường quy (ACOG 601,
-buồng tử    ISUOG 2026)
-cung đầy    Khám phụ khoa thường quy
-đủ: TVS    Dặn bệnh nhân quay lại
-→ SIS →    ngay khi có ra huyết
-soi + sinh
-thiết
+   ┌────┴──────────────────┐
+   CÓ                      KHÔNG
+   │ có                   │ không
+   ▼ khám ngay             ▼ hỏi polyp tình cờ
+KHÁM NGAY             ĐÃ PHÁT HIỆN POLYP TÌNH CỜ?
+Đánh giá buồng tử          │
+cung đầy đủ: TVS      ┌────┴────┐
+→ SIS hoặc soi        CÓ        KHÔNG
+kèm kế hoạch cắt      │ có      │ không
+                      ▼ chuyển  ▼ không tầm soát
+                 Chuyển phụ   KHÔNG tầm soát
+                 khoa cân     siêu âm thường
+                 nhắc cắt,    quy (ACOG 601,
+                 gửi mô học   ISUOG 2026);
+                 nếu cắt      khám thường quy,
+                              quay lại ngay
+                              khi ra huyết
 ```
 
-### 6.5. Lưu đồ phụ — polyp phát hiện trước IVF
+### 6.5. Lưu đồ phụ — polyp và IVF
 
 ```text
-PHÁT HIỆN POLYP TRƯỚC IVF
+PHÁT HIỆN POLYP Ở BỆNH NHÂN IVF
+        │
+        ▼ đã kích thích chưa
+ĐÃ BẮT ĐẦU KÍCH THÍCH BUỒNG TRỨNG CHƯA?
+        │
+   ┌────┴─────────────────────────┐
+   CHƯA                           RỒI
+   │                              │
+   ▼                              ▼
+Cân nhắc cắt polyp          Kích thước + yếu tố nguy cơ
+theo kích thước, vị trí,    bệnh nội mạc + kết quả
+số phôi tốt, nguyên nhân    sinh sản trước?
+vô sinh, tiền sử sinh sản         │
+   │                    ┌─────────┬──────────────────┐
+   ▼                    ▼         ▼                  ▼
+Chuyển phôi trữ     Trên 20 mm  Đúng 20 mm:      Dưới 20 mm:
+trong 4 tháng       cân nhắc    bàn cả chuyển    không yếu tố nguy cơ
+sau cắt polyp       trữ đông    tươi và trữ đông thì chuyển tươi
+                    toàn bộ +   toàn bộ + cắt;   hợp lý; có yếu tố
+                    cắt polyp   có yếu tố nguy cơ nguy cơ hoặc kết
+                                thì nghiêng trữ   quả trước kém thì
+                                đông toàn bộ      cân nhắc trữ đông
         │
         ▼
-KÍCH THƯỚC + VỊ TRÍ?
-        │
-   ┌────┼────────────────┐
-   ▼    ▼                ▼
-≥1,5 cm  1–1,5 cm    <1 cm, không
-         ở đáy       ở đáy
-   │    │                │
-   ▼    ▼                ▼
- CẮT    CẮT          CÁ THỂ HÓA
- trước  trước        (tuổi, dự trữ
- chuyển chuyển      buồng trứng,
- phôi   phôi        số phôi)
-   │    │
-   ▼    ▼
- Chuyển phôi từ chu kỳ kế tiếp sau cắt,
- miễn là nội mạc không dính, không sẹo
+Bàn cả 3 lựa chọn hủy chu kỳ / trữ đông toàn bộ / chuyển phôi
+Không có bằng chứng bắt buộc hủy chu kỳ (SOGC 447)
 ```
 
-&emsp;**Lưu ý về nhãn bằng chứng:** Các ngưỡng trong lưu đồ §6.5 là ý kiến chuyên gia / thực hành [Ý KIẾN CHUYÊN GIA] — Jee 2021 nói rõ chưa có nghiên cứu nào định nghĩa tiêu chí kích thước polyp cần cắt ở phụ nữ vô sinh; xem §5.5 và §11b.1, mục 5.
-
+&emsp;Không dùng mốc 1,5 cm trong lưu đồ IVF, vì mốc đó thuộc nghiên cứu ác tính, không thuộc thử nghiệm sinh sản.
 
 ## 7. SAI LẦM THƯỜNG GẶP — LÂM SÀNG
 
@@ -1546,13 +1826,13 @@ KÍCH THƯỚC + VỊ TRÍ?
 
 &emsp;**Bẫy 1 — TVS không thấy polyp nên kết luận "không có polyp".**
 
-&emsp;Độ nhạy của TVS chỉ 55% — gần một nửa số polyp bị TVS bỏ sót, đặc biệt polyp nhỏ hoặc polyp bị ép dẹp giữa hai mặt nội mạc.
+&emsp;Độ nhạy của TVS là 55% theo Sanin-Ramirez (2020) và 62% trong phân tích gộp khác — một tỉ lệ đáng kể polyp bị TVS bỏ sót, đặc biệt polyp nhỏ hoặc polyp bị ép dẹp giữa hai mặt nội mạc.
 
 &emsp;Ví dụ: Bệnh nhân 40 tuổi rong kinh 4 tháng, TVS báo nội mạc dày 9 mm không thấy tổn thương khu trú; làm SIS thấy 1 polyp 11 mm ở đáy tử cung — TVS âm tính đã suýt làm bỏ sót polyp.
 
 &emsp;**Bẫy 2 — Không thấy mạch nuôi trung tâm nên kết luận "không phải polyp".**
 
-&emsp;Mạch nuôi đơn độc chỉ nhạy 40% — nhiều polyp, đặc biệt polyp nhỏ, không hiện rõ mạch nuôi trên Doppler thường.
+&emsp;Mạch nuôi đơn độc nhạy 40% trong một nghiên cứu quanh mãn kinh và 94% trong nghiên cứu khác được British Fertility Society trích dẫn; lệch nhau theo quần thể và kỹ thuật, nên không thấy mạch nuôi không loại trừ polyp ở bất kỳ con số nào.
 
 &emsp;Ví dụ: Bệnh nhân 35 tuổi có khối tăng âm 9 mm trong buồng tử cung, Doppler không thấy mạch nuôi; SIS xác nhận polyp 9 mm có cuống — chẩn đoán polyp không phụ thuộc vào việc có thấy mạch nuôi hay không.
 
@@ -1594,50 +1874,60 @@ KÍCH THƯỚC + VỊ TRÍ?
 
 ### 7.2. Bẫy thi — những điểm giám khảo hay hỏi
 
-&emsp;**Điểm thi 1:** Vì sao TVS âm tính không loại trừ polyp? — Vì độ nhạy TVS chỉ 55% (Sanin-Ramirez 2020).
+&emsp;**Điểm thi 1:** Vì sao TVS âm tính không loại trừ polyp? — Vì độ nhạy TVS chỉ 55% theo Sanin-Ramirez (2020) và 62% trong phân tích gộp khác.
 
-&emsp;**Điểm thi 2:** Dấu hiệu Doppler đặc hiệu nhất của polyp là gì, và độ nhạy riêng của nó là bao nhiêu? — Mạch nuôi trung tâm (feeding vessel / pedicle-artery sign), độ nhạy riêng chỉ 40%.
+&emsp;**Điểm thi 2:** Dấu hiệu Doppler đặc trưng của polyp là gì, và độ nhạy riêng của nó ra sao? — Mạch nuôi trung tâm (feeding vessel / pedicle-artery sign); độ nhạy riêng 40% trong một nghiên cứu và 94% trong nghiên cứu khác, nên không thấy mạch nuôi không loại trừ polyp.
 
 &emsp;**Điểm thi 3:** Vì sao nạo mù bị cấm trong điều trị polyp? — Vì nạo mù bỏ sót phần lớn polyp và không lấy được mẫu mô bệnh học đáng tin cậy (AAGL 2012).
 
-&emsp;**Điểm thi 4:** Polyp nào bắt buộc phải cắt? — Polyp ở bệnh nhân ra huyết sau mãn kinh, vì nguy cơ ác tính trong polyp là 2,75% và tăng sản có atypia 1,8% (Al-Rayes 2025).
+&emsp;**Điểm thi 4:** Polyp nào bắt buộc phải cắt? — Polyp ở bệnh nhân ra huyết sau mãn kinh; ác tính trong polyp là 4,93% ở phụ nữ mãn kinh và 5,14% ở người có ra huyết theo Uglietti (2019), còn 2,75% của Al-Rayes chỉ thuộc quần thể trên 45 tuổi quanh mãn kinh và sau mãn kinh.
 
-&emsp;**Điểm thi 5:** Cắt polyp trước IUI và trước IVF khác nhau thế nào về bằng chứng? — Trước IUI bằng chứng mạnh (Perez-Medina 2005, RR 2,1); trước IVF bằng chứng chưa đủ mạnh (Jee 2021), cá thể hóa.
+&emsp;**Điểm thi 5:** Cắt polyp trước IUI và trước IVF khác nhau thế nào về bằng chứng? — Trước IUI bằng chứng trực tiếp nhất (Perez-Medina 2005, RR 2,1) nhưng chất lượng dữ liệu còn lo ngại; trước IVF cân nhắc cắt, trong kích thích theo mốc 20 mm và yếu tố nguy cơ, không trữ đông toàn bộ bắt buộc.
+
+&emsp;**Điểm thi 6:** TXA uống kèm thuốc tránh thai phối hợp và TXA khi suy thận thế nào? — Dùng đồng thời thuốc tránh thai phối hợp là chống chỉ định trên nhãn; suy thận là giảm liều theo creatinin, kể cả creatinin trên 5,7 mg/dL vẫn dùng 650 mg 1 lần/ngày tối đa 5 ngày.
+
+&emsp;**Điểm thi 7:** LNG-IUS sau ung thư vú thế nào? — Nhãn chống chỉ định ung thư vú hiện tại hoặc tiền sử; không đặt thường quy ở người dùng tamoxifen, chỉ quyết định sau hội chẩn ung thư vú.
 
 
-## 8. BẢNG THUỐC VÀ LIỀU DÙNG [THAM KHẢO]
+## 8. BẢNG THUỐC VÀ LIỀU DÙNG
 
 ### 8.1. Bảng thuốc tóm tắt
 
-| Thuốc | Liều đã kiểm chứng | Vai trò trong polyp | Chống chỉ định chính |
-|---|---|---|---|
-| Acid tranexamic | 1,3 g × 3 lần/ngày, tối đa 5 ngày/chu kỳ | Cầm máu cầu nối chờ cắt polyp | Tiền sử huyết khối tĩnh mạch, thuyên tắc phổi |
-| LNG-IUS 52 mg | Đặt 1 lần, hiệu quả tới 5 năm (rong kinh) | Phòng tái phát sau cắt polyp | Nhiễm khuẩn vùng chậu cấp, ung thư cổ tử cung chưa điều trị |
-| Sắt (II) fumarate | 200 mg × 1 lần/ngày | Bù sắt khi thiếu máu do rong kinh | Quá tải sắt, bệnh Hemochromatosis |
-| NSAID | Theo liều chuẩn của từng thuốc | Giảm đau + giảm lượng kinh nhẹ | Loét dạ dày tá tràng, suy thận nặng |
+&emsp;Chống chỉ định đứng trước liều; bảng này không thay rà soát nhãn của thuốc cụ thể được chọn.
 
-&emsp;Liều acid tranexamic trong bảng đã kiểm chứng trong thử nghiệm ngẫu nhiên Lukes và cộng sự 2010 (xem §4.14 và §5.3).
+| Thuốc | Chống chỉ định và tương tác phải rà trước | Liều và vai trò trong polyp |
+|---|---|---|
+| **Acid tranexamic uống** | Dùng đồng thời thuốc tránh thai phối hợp; huyết khối đang hoạt động, tiền sử hoặc nguy cơ nội tại huyết khối gồm tắc mạch võng mạc; quá mẫn; tương tác factor IX complex, anti-inhibitor coagulant, tretinoin uống, thuốc hoạt hóa plasminogen mô; không chỉ định sau mãn kinh | 1.300 mg uống 3 lần/ngày, tối đa 5 ngày trong kỳ kinh; creatinin đúng 1,4 mg/dL dùng liều thường, trên 1,4 mg/dL giảm liều ở §5.3; cầm máu cầu nối chờ cắt polyp |
+| **Acid tranexamic tiêm tĩnh mạch** | Tiêm trục thần kinh, xuất huyết dưới nhện, đông máu nội mạch đang hoạt động, quá mẫn với acid tranexamic hoặc thành phần thuốc; rối loạn sắc giác mắc phải và bệnh huyết khối hiện tại theo ACOG 557; tương tác thuốc tiền huyết khối và thuốc hoạt hóa plasminogen mô; dùng cho ra huyết tử cung cấp là ngoài chỉ định nhãn hemophilia quanh nhổ răng | 10 mg/kg tiêm tĩnh mạch tối đa 600 mg mỗi liều, mỗi 8 giờ khi creatinin dưới 1,36 mg/dL; creatinin từ 1,36 đến dưới 2,83 mg/dL dùng 10 mg/kg tiêm tĩnh mạch 2 lần/ngày, đúng 2,83 mg/dL cũng 2 lần/ngày, trên 2,83 đến 5,66 mg/dL dùng 1 lần/ngày, trên 5,66 mg/dL dùng mỗi 48 giờ hoặc 5 mg/kg mỗi 24 giờ, chi tiết ở §5.8.3; truyền không pha loãng không nhanh hơn 1 mL/phút |
+| **Estrogen liên hợp tĩnh mạch cấp cứu** | Ung thư vú hoặc u phụ thuộc estrogen, huyết khối tĩnh mạch hoặc thuyên tắc động mạch đang hoạt động hoặc tiền sử, bệnh gan, có thai, quá mẫn; thận trọng khi hút thuốc từ 35 tuổi trở lên, đau nửa đầu có aura, tăng huyết áp hoặc yếu tố nguy cơ tim mạch, huyết khối khác | 25 mg tiêm tĩnh mạch mỗi 4–6 giờ, tối đa 24 giờ, rồi cầu nối uống 7 ngày và duy trì dài hạn theo nguyên nhân ở §5.8.3 |
+| **Thuốc tránh thai phối hợp đa liều cấp cứu** | Hút thuốc từ 35 tuổi trở lên, tăng huyết áp, huyết khối tĩnh mạch sâu hoặc thuyên tắc phổi đang hoạt động hoặc tiền sử, rối loạn huyết khối đã biết, bệnh mạch não, bệnh tim thiếu máu, đau nửa đầu có aura, ung thư vú hiện tại hoặc tiền sử, bệnh gan nặng, đái tháo đường có biến chứng mạch, bệnh van tim có biến chứng, mổ lớn bất động kéo dài, có thai; tương tác thuốc cảm ứng enzyme gan và lamotrigine | Ethinyl estradiol 35 mcg, 1 viên uống 3 lần/ngày trong 7 ngày; không cộng acid tranexamic |
+| **Medroxyprogesterone acetate cấp cứu** | Huyết khối tĩnh mạch sâu hoặc thuyên tắc phổi đang hoạt động hoặc tiền sử, thuyên tắc động mạch đang hoạt động hoặc gần đây, ung thư vú hiện tại hoặc tiền sử, bệnh gan, có thai, quá mẫn | 20 mg uống 3 lần/ngày trong 7 ngày theo ACOG 557 |
+| **Norethisterone cấp cứu** | Quá mẫn, có thai, huyết khối tĩnh mạch hoặc thuyên tắc động mạch, bệnh gan, ung thư vú hiện tại hoặc u nhạy hormone, porphyria cấp, ra huyết chưa rõ nguyên nhân theo SmPC; tiền sử ung thư vú phải xin ý kiến chuyên khoa; nguồn SmPC và BNF, không phải ACOG 557 | 5 mg uống 3 lần/ngày trong 10 ngày |
+| **Kháng sinh polyp thò nhiễm khuẩn** | Rà dị ứng beta-lactam, thai kỳ, suy thận và bệnh tiền đình thính giác trước gentamicin, viêm đại tràng do Clostridioides difficile trước clindamycin; có thai không dùng doxycycline ở cả bước tiêm lẫn chuyển uống | Ceftriaxone 1 g tiêm tĩnh mạch mỗi 24 giờ + doxycycline 100 mg mỗi 12 giờ + metronidazole 500 mg mỗi 12 giờ khi không dị ứng beta-lactam nặng và không có thai; chuyển uống tách theo phác đồ khởi đầu và thai kỳ ở §5.8.3, có thai do hội chẩn sản khoa và nhiễm khuẩn quyết định thuốc uống |
+| **LNG-IUS 52 mg** | Thai hoặc nghi thai; biến dạng buồng tử cung; viêm vùng chậu cấp hoặc tiền sử; viêm nội mạc hậu sản hoặc phá thai nhiễm khuẩn trong 3 tháng; ung thư tử cung hoặc cổ tử cung; ung thư vú hoặc ung thư nhạy progestin hiện tại hoặc tiền sử; ra huyết chưa rõ nguyên nhân; viêm cổ tử cung hoặc âm đạo cấp; bệnh gan cấp hoặc u gan; quá mẫn | Đặt 1 lần; tránh thai tới 8 năm, rong kinh tới 5 năm; phòng tái phát polyp là ngoài chỉ định nhãn, hiệu quả hồi cứu ở §4.21 |
+| **Ibuprofen** | Quá mẫn aspirin hoặc NSAID, hen hoặc phản ứng dị ứng do NSAID, loét hoặc xuất huyết tiêu hóa, suy gan, suy thận hoặc suy tim nặng, mất nước đáng kể, rối loạn đông máu đã biết hoặc đang ra huyết nhiều, 3 tháng cuối thai kỳ; tương tác thuốc chống đông, SSRI, corticoid, thuốc ức chế men chuyển, thuốc chẹn thụ thể angiotensin, lợi tiểu, lithium, methotrexate | 400 mg uống 1 liều duy nhất 1 giờ trước soi ngoại trú, hoặc 200–400 mg uống mỗi 6–8 giờ, 1–3 lần/ngày, tổng không kê đơn tối đa 1.200 mg/ngày, tối đa 5 ngày giảm đau bụng kinh |
+| **Ferrous sulfate** | Quá tải sắt, truyền máu lặp lại kèm quá tải sắt, đang dùng sắt tiêm, quá mẫn; uống cách xa levothyroxine, quinolone, tetracycline, doxycycline | 200 mg uống 1 lần/ngày, tương đương 65 mg sắt nguyên tố, khi ferritin xác nhận thiếu sắt; không dung nạp thì cách ngày, kiểm tra lại hemoglobin và ferritin |
+| **Misoprostol chuẩn bị cổ tử cung** | Có thai hoặc chưa loại trừ thai, quá mẫn misoprostol hoặc prostaglandin khác; dùng ngoài chỉ định nhãn, chỉ chọn lọc khi nguy cơ hẹp cổ tử cung hoặc đau nhiều | 400 mcg đặt âm đạo ít nhất 4 giờ trước soi ngoại trú theo ACOG 800; không thường quy |
+| **Estrogen âm đạo chuẩn bị cổ tử cung** | Ung thư vú hoặc u phụ thuộc estrogen hiện tại hoặc nghi ngờ, ra huyết chưa rõ nguyên nhân chưa đánh giá, tiền sử huyết khối, quá mẫn thành phần; rà nhãn chế phẩm cụ thể và hội chẩn khi có các yếu tố này | 25 mcg trong 14 ngày là phác đồ của một nghiên cứu được ACOG 800 trích dẫn kèm misoprostol, không phải chuẩn bị thường quy |
 
-&emsp;NSAID không có liều cụ thể trong bảng này vì không có thử nghiệm riêng trên bệnh nhân polyp để đối chiếu — dùng liều chuẩn của từng thuốc theo tờ hướng dẫn sử dụng.
-
-&emsp;Progestin đường toàn thân và viên tránh thai phối hợp không có trong bảng liều vì chúng không phải điều trị triệt để polyp — chỉ làm teo nội mạc xung quanh và giảm ra huyết tạm thời, không loại bỏ được chân polyp đã xơ hóa.
+&emsp;Progestin toàn thân và thuốc tránh thai phối hợp không phải điều trị triệt để polyp; liều cấp tính và chống chỉ định đầy đủ ở §5.8.3, và không bao giờ cộng acid tranexamic với thuốc tránh thai phối hợp.
 
 ### 8.2. Checklist an toàn khi kê đơn
 
-&emsp;Trước khi kê acid tranexamic: hỏi tiền sử huyết khối tĩnh mạch, thuyên tắc phổi, đột quỵ; hỏi chức năng thận; dặn bệnh nhân chỉ uống trong những ngày ra huyết nhiều, tối đa 5 ngày mỗi chu kỳ.
+&emsp;Trước khi kê acid tranexamic: hỏi thuốc tránh thai phối hợp đang dùng, huyết khối đang hoạt động, tiền sử hoặc nguy cơ nội tại huyết khối, tắc mạch võng mạc, rối loạn sắc giác mắc phải, xuất huyết dưới nhện nếu dùng đường tiêm, quá mẫn, factor IX complex, anti-inhibitor coagulant, tretinoin uống, thuốc hoạt hóa plasminogen mô, tình trạng mãn kinh và creatinin để giảm liều; dặn đường uống chỉ dùng trong kỳ kinh, tối đa 5 ngày.
 
-&emsp;Trước khi đặt LNG-IUS: loại trừ thai; loại trừ nhiễm khuẩn vùng chậu cấp; siêu âm kiểm tra vị trí sau đặt 4–6 tuần; dặn bệnh nhân quay lại ngay nếu không sờ thấy dây dụng cụ.
+&emsp;Trước khi đặt LNG-IUS: rà đủ chống chỉ định nhãn ở §8.1, đặc biệt ung thư vú hiện tại hoặc tiền sử và ra huyết chưa rõ nguyên nhân; xác nhận không muốn có thai sớm; dặn quay lại ngay nếu không sờ thấy dây, ra huyết nhiều, đau dữ dội hoặc sốt.
 
-&emsp;Trước khi cắt polyp qua soi buồng tử cung: xác nhận vị trí, kích thước, số lượng polyp bằng TVS/SIS; công thức máu và nhóm máu; test thai nếu còn khả năng có thai; dặn bệnh nhân về dấu hiệu cần quay lại ngay sau mổ (ra huyết nhiều, đau bụng tăng dần, sốt, dịch âm đạo hôi).
+&emsp;Trước khi cắt polyp qua soi: xác nhận vị trí, kích thước, số lượng polyp; công thức máu, nhóm máu khi cần; loại trừ thai; rà nhiễm khuẩn vùng chậu và herpes; hỏi thuốc chống đông và kháng kết tập, không tự ngừng; thảo luận tổng rủi ro thủ thuật dưới 3% và ngưỡng thâm hụt dịch theo bệnh kèm theo.
 
-&emsp;Sau khi cắt polyp: hẹn lấy kết quả mô bệnh học sau 1–2 tuần — không để bệnh nhân tự chờ ở nhà mà không có lịch hẹn; nếu mô bệnh học ác tính hoặc tiền ác tính thì chuyển chuyên khoa ung thư phụ khoa ngay.
+&emsp;Sau khi cắt polyp: hẹn lấy kết quả mô bệnh học sau 1–2 tuần; mô bệnh học tiền ác tính hoặc ác tính thì chuyển ung thư phụ khoa ngay, và tăng sản không điển hình hoặc ung thư trong polyp ở phụ nữ mãn kinh hoặc không muốn sinh thêm thì cắt tử cung là khuyến cáo của Vitale (2021) sau hội chẩn chuyên khoa.
 
 ## 9. ÁP DỤNG TẠI VIỆT NAM
 
 
 ### 9.1. Bối cảnh thực hành tại Việt Nam
 
-&emsp;Polyp nội mạc tử cung là bệnh lý thường gặp trong thực hành phụ khoa tại Việt Nam, đặc biệt ở bệnh nhân ra huyết tử cung bất thường và bệnh nhân vô sinh đến khám tại các trung tâm hỗ trợ sinh sản.
+&emsp;Polyp nội mạc tử cung là bệnh lý thường gặp trong thực hành phụ khoa tại Việt Nam, đặc biệt ở bệnh nhân ra huyết tử cung bất thường và bệnh nhân vô sinh đến khám tại các trung tâm hỗ trợ sinh sản. Mô tả mức sẵn có của TVS, SIS, soi buồng tử cung và mô bệnh học theo tuyến trong mục 9.1 đến 9.3 là thực hành địa phương cần đối chiếu tại cơ sở và tuyến chuyển đến, không phải số liệu khảo sát toàn quốc.
 
 &emsp;TVS có sẵn ở hầu hết các cơ sở y tế tuyến huyện trở lên — đây là lợi thế lớn, vì TVS là xét nghiệm đầu tay để phát hiện polyp.
 
@@ -1673,15 +1963,15 @@ KÍCH THƯỚC + VỊ TRÍ?
 
 &emsp;**Không gửi mô bệnh học polyp đã cắt:** Một số trường hợp cắt polyp nhưng không gửi mô bệnh học vì "nhìn lành tính" — mọi polyp cắt ra đều phải gửi mô bệnh học, vì siêu âm và soi không phân biệt được polyp lành với polyp ác tính.
 
-&emsp;**Cắt polyp đại trà trước IVF mà không cá thể hóa:** Một số trung tâm cắt mọi polyp dù nhỏ trước IVF — bằng chứng cắt polyp trước IVF chưa đủ mạnh (Jee 2021); cần cá thể hóa theo kích thước, vị trí, tuổi, dự trữ buồng trứng.
+&emsp;**Cắt polyp đại trà trước IVF mà không cá thể hóa, hoặc trữ đông toàn bộ bắt buộc khi polyp phát hiện trong kích thích:** Trước IVF cân nhắc cắt theo kích thước, vị trí, số phôi tốt và tiền sử sinh sản; trong kích thích, polyp dưới 20 mm không yếu tố nguy cơ bệnh nội mạc thì chuyển phôi tươi là hợp lý.
 
-### 9.5. Chi phí và bảo hiểm y tế [NGOÀI ABSTRACT]
+### 9.5. Chi phí và bảo hiểm y tế
 
-&emsp;TVS, SIS và soi buồng tử cung cắt polyp đều nằm trong danh mục dịch vụ kỹ thuật được bảo hiểm y tế chi trả theo quy định hiện hành, với mức chi trả tùy tuyến và tùy cơ sở.
+&emsp;Mức bảo hiểm y tế chi trả cho TVS, SIS và soi buồng tử cung cắt polyp thay đổi theo danh mục kỹ thuật, tuyến, cơ sở và quyền lợi của từng người bệnh; phải kiểm tra danh mục và mức chi trả hiện hành tại cơ sở trước khi tư vấn chi phí, không hứa một mức chi trả cố định.
 
 &emsp;LNG-IUS có giá cao hơn progestin uống — cần tư vấn chi phí trước khi chỉ định, đặc biệt với bệnh nhân không có bảo hiểm y tế hoặc bảo hiểm chi trả hạn chế.
 
-&emsp;Bài này không dạy mức giá cụ thể vì giá dịch vụ thay đổi theo thời gian và theo cơ sở — người học tra cứu bảng giá hiện hành của cơ sở mình.
+&emsp;Giá dịch vụ thay đổi theo thời gian và theo cơ sở — tra cứu bảng giá hiện hành của cơ sở mình trước khi tư vấn.
 
 ---
 
@@ -1720,13 +2010,13 @@ KÍCH THƯỚC + VỊ TRÍ?
 
 &emsp;**Ngay:** Không cho thuốc cầm máu rồi hẹn tái khám muộn — ra huyết sau mãn kinh là dấu hiệu cảnh báo đỏ, phải đánh giá buồng tử cung đầy đủ sớm.
 
-&emsp;**Cận lâm sàng bổ sung:** Sinh thiết nội mạc có hướng dẫn hoặc soi buồng tử cung chẩn đoán + sinh thiết — cần mô bệnh học trước khi quyết định điều trị triệt để.
-
-&emsp;**Điều trị:** Soi buồng tử cung cắt toàn bộ polyp kèm chân polyp, gửi toàn bộ mẫu làm mô bệnh học; kiểm tra toàn bộ buồng tử cung để không bỏ sót tổn thương khác.
+&emsp;**Điều trị và lấy mô học trong cùng một đường:** Soi buồng tử cung cắt toàn bộ polyp kèm chân polyp, gửi toàn bộ mẫu làm mô bệnh học, đồng thời đánh giá nội mạc nền và kiểm tra toàn bộ buồng tử cung để không bỏ sót tổn thương khác; không làm sinh thiết mù riêng trước rồi mới quay lại cắt polyp khi đã có đường soi cắt an toàn.
 
 &emsp;**Chuyển tuyến:** Nếu mô bệnh học ác tính hoặc tiền ác tính → chuyển chuyên khoa ung thư phụ khoa ngay; không trì hoãn.
 
-&emsp;**Tư vấn bệnh nhân:** Giải thích rõ polyp ở người mãn kinh có ra huyết luôn phải cắt và làm mô bệnh học, vì nguy cơ ác tính trong polyp ở nhóm này là 2,75% và tăng sản có atypia 1,8% theo phân tích gộp 2025.
+&emsp;Đánh giá nội mạc nền kèm theo vì bệnh nhân mãn kinh, polyp 18 mm và nhiều yếu tố nguy cơ; tăng sản không điển hình hoặc ung thư trong polyp ở phụ nữ mãn kinh thì cắt tử cung là khuyến cáo của Vitale (2021) sau hội chẩn ung thư phụ khoa.
+
+&emsp;**Tư vấn bệnh nhân:** Giải thích rõ polyp ở người mãn kinh có ra huyết luôn phải cắt và làm mô bệnh học, vì ác tính trong polyp ở phụ nữ mãn kinh là 4,93% và ở người có ra huyết là 5,14% theo Uglietti (2019); cắt polyp đơn thuần không phải điều trị đủ nếu mô bệnh học ác tính, khi đó chuyển ung thư phụ khoa để đánh giá giai đoạn và điều trị tiếp.
 
 **Bước 5, bài học rút ra — ra huyết sau mãn kinh:**
 
@@ -1762,23 +2052,23 @@ KÍCH THƯỚC + VỊ TRÍ?
 
 &emsp;**Chẩn đoán chính:** Polyp nội mạc tử cung 12 mm ở đáy tử cung, phát hiện trong khảo sát vô sinh (không triệu chứng ra huyết).
 
-&emsp;**Yếu tố làm tăng ý nghĩa lâm sàng:** Polyp ở đáy tử cung — vị trí làm tổ tối ưu, nên ảnh hưởng sinh sản nhiều nhất; kích thước 12 mm (trên 10 mm) nên khả năng tự thoái triển thấp.
+&emsp;**Yếu tố làm tăng ý nghĩa lâm sàng:** Polyp ở đáy tử cung về mặt cơ chế nằm ở vị trí làm tổ, kích thước 12 mm, và bệnh nhân chuẩn bị IVF lần đầu; vị trí đáy là suy luận cơ chế, không phải ngưỡng thử nghiệm.
 
 **Bước 4, hướng xử trí — vô sinh chuẩn bị IVF:**
 
 &emsp;**Cắt polyp trước chuyển phôi** — soi buồng tử cung cắt toàn bộ polyp kèm chân, gửi mô bệnh học.
 
-&emsp;Lý do: polyp 12 mm ở đáy tử cung + chuẩn bị IVF lần đầu; SOGC 447 khuyến cáo mạnh cắt polyp cho phụ nữ vô sinh; polyp ở đáy ảnh hưởng trực tiếp vị trí làm tổ.
+&emsp;Lý do: polyp 12 mm ở đáy tử cung và chuẩn bị IVF lần đầu; SOGC đề nghị cắt cho vô sinh bất kể kích thước, British Fertility Society khuyên cân nhắc cắt trước IVF, và quyết định ghi rõ kích thước, vị trí, số phôi dự kiến, nguyên nhân vô sinh và tiền sử sinh sản.
 
-&emsp;**Thời điểm:** Cắt polyp trước chu kỳ kích thích buồng trứng, để nội mạc lành hẳn trước khi chuyển phôi; chuyển phôi từ chu kỳ kế tiếp sau cắt, miễn là nội mạc không dính.
+&emsp;**Thời điểm:** Cắt polyp trước chu kỳ kích thích buồng trứng; nếu chuyển phôi trữ sau cắt thì thực hiện trong 4 tháng sau cắt polyp theo British Fertility Society, khoảng chờ cụ thể do ê-kíp hiếm muộn quyết định theo nội mạc.
 
-&emsp;**Không nên làm:** Không chuyển phôi khi polyp còn nguyên rồi "cắt sau nếu thất bại" — vì đây là IVF lần đầu, loại bỏ yếu tố buồng tử cung trước là chiến lược đúng; chỉ cân nhắc chuyển phôi trước khi bệnh nhân lớn tuổi + dự trữ buồng trứng giảm + ít phôi.
+&emsp;**Không nên làm:** Không hứa cắt polyp chắc chắn tăng tỉ lệ sinh sống trước IVF, và không áp mốc 1,5 cm của nghiên cứu ác tính thành ngưỡng IVF.
 
-&emsp;**Tư vấn bệnh nhân:** Giải thích cắt polyp cải thiện khả năng có thai (bằng chứng mạnh nhất là trước IUI, RR 2,1), nhưng với IVF thì bằng chứng chưa mạnh bằng — cắt polyp ở đây là để loại bỏ yếu tố cản trở đã biết, không phải đảm bảo có thai.
+&emsp;**Tư vấn bệnh nhân:** Giải thích cắt polyp có thể cải thiện khả năng có thai, bằng chứng trực tiếp nhất là trước IUI với RR 2,1 nhưng chất lượng dữ liệu còn lo ngại, và với IVF bằng chứng chưa chắc chắn — cắt polyp ở đây là để loại bỏ yếu tố cản trở đã biết, không phải đảm bảo có thai.
 
 **Bước 5, bài học rút ra — vô sinh chuẩn bị IVF:**
 
-&emsp;Polyp không triệu chứng nhưng ở đáy tử cung + chuẩn bị IVF = vẫn cắt, vì vị trí quyết định ý nghĩa lâm sàng nhiều hơn triệu chứng.
+&emsp;Polyp không triệu chứng ở bệnh nhân chuẩn bị IVF được cân nhắc cắt sau tư vấn mức chắc chắn, không phải lệnh cắt tuyệt đối cho mọi kích thước và mọi bối cảnh.
 
 &emsp;Ngưỡng cắt trước IVF không có định nghĩa thử nghiệm cứng — quyết định dựa trên kích thước + vị trí + tuổi + dự trữ buồng trứng, cá thể hóa từng ca.
 
@@ -1794,7 +2084,7 @@ KÍCH THƯỚC + VỊ TRÍ?
 
 &emsp;Không có triệu chứng ra huyết bất thường, kinh nguyệt vẫn đều.
 
-&emsp;Siêu âm định kỳ: nội mạc dày 12 mm, nghi polyp 15 mm.
+&emsp;Siêu âm vì một chỉ định khác, không phải tầm soát nội mạc thường quy do tamoxifen: nội mạc dày 12 mm, nghi polyp 15 mm.
 
 **Bước 2, thăm khám và cận lâm sàng — tamoxifen:**
 
@@ -1816,21 +2106,23 @@ KÍCH THƯỚC + VỊ TRÍ?
 
 &emsp;**Cắt polyp** — soi buồng tử cung cắt toàn bộ polyp kèm chân, gửi mô bệnh học.
 
-&emsp;Lý do: polyp 15 mm (đúng ngưỡng 1,5 cm), ở bệnh nhân dùng tamoxifen — cần mô bệnh học để loại trừ ác tính, vì siêu âm không phân biệt được polyp lành với polyp ác tính.
+&emsp;Lý do: đang dùng tamoxifen thuộc nhóm nguy cơ cao của SOGC, polyp 15 mm đã phát hiện rõ trên siêu âm bơm dịch, và cần mô bệnh học để loại trừ ác tính vì siêu âm không phân biệt được polyp lành với polyp ác tính; lý do cắt không dựa vào mốc 1,5 cm đơn độc.
 
 &emsp;**Không nên làm:** Không tầm soát siêu âm thường quy hằng năm ở người dùng tamoxifen không triệu chứng — ACOG 601 và ISUOG 2026 đều không khuyến cáo; polyp này được phát hiện tình cờ, không phải nhờ tầm soát thường quy.
 
 &emsp;**Tư vấn bệnh nhân:** Giải thích tamoxifen làm tăng khả năng có polyp nhưng không có nghĩa polyp này là ác tính; cắt polyp là để chắc chắn về mô bệnh học; sau cắt polyp, nếu không có triệu chứng thì không cần siêu âm định kỳ chỉ vì đang dùng tamoxifen — khám ngay khi có ra huyết bất thường.
 
-&emsp;**Theo dõi sau cắt:** Vì bệnh nhân dùng tamoxifen (yếu tố nguy cơ tái phát, OR 6,1), cân nhắc LNG-IUS sau cắt polyp để phòng tái phát — nhưng phải thảo luận với bác sĩ ung thư vú vì bệnh nhân có tiền sử ung thư vú nhạy cảm hormone; LNG-IUS giải phóng tại chỗ, hấp thu toàn thân rất thấp, nhưng quyết định cần cá thể hóa và có sự đồng thuận của cả hai chuyên khoa.
+&emsp;**Theo dõi sau cắt:** Không đặt LNG-IUS thường quy để phòng tái phát, vì nhãn Mirena chống chỉ định ung thư vú hiện tại hoặc tiền sử và bệnh nhân đang dùng tamoxifen sau ung thư vú; Cochrane cho thấy LNG-IUS giảm polyp ở người dùng tamoxifen nhưng chưa đủ bằng chứng về tái phát ung thư vú, nên chỉ quyết định sau hội chẩn ung thư vú, mặc định là khám ngay khi ra huyết bất thường và cắt lại khi tái phát có triệu chứng; siêu âm theo dõi sau cắt chỉ ấn định khi có lý do tái phát hoặc triệu chứng, không siêu âm định kỳ chỉ vì tamoxifen.
 
 **Bước 5, bài học rút ra — tamoxifen:**
 
-&emsp;Tamoxifen + polyp không triệu chứng = vẫn cắt khi polyp từ 1,5 cm, vì cần mô bệnh học.
+&emsp;Tamoxifen + polyp đã phát hiện = chuyển phụ khoa cân nhắc cắt theo tiêu chí chuyển tuyến của SOGC và cần mô bệnh học, không chờ polyp đạt một ngưỡng kích thước cố định.
 
 &emsp;Không tầm soát siêu âm thường quy ở người dùng tamoxifen không triệu chứng — đây là lỗi hay gặp trong thực hành, và cả ACOG 601 lẫn ISUOG 2026 đều nói không.
 
 &emsp;OR 0,50 cho ác tính trong polyp ở người dùng tamoxifen là con số ngược trực giác — phải giải thích bằng surveillance bias, không được dạy thành "tamoxifen bảo vệ".
+
+&emsp;Không tự ngừng tamoxifen vì polyp; tăng sản không điển hình trên mô bệnh học thì đánh giá lại tamoxifen cùng chuyên khoa ung thư vú.
 
 ---
 
@@ -1847,19 +2139,19 @@ KÍCH THƯỚC + VỊ TRÍ?
 
 > 3. Độ nhạy của TVS trong phát hiện polyp là bao nhiêu, và hệ quả thực hành là gì?
 >
-> *(Đáp án: 55% theo Sanin-Ramirez 2020 — TVS âm tính không loại trừ polyp; khi lâm sàng vẫn nghi ngờ phải làm SIS hoặc soi buồng tử cung.)*
+> *(Đáp án: 55% theo Sanin-Ramirez (2020) và 62% trong phân tích gộp khác — TVS âm tính không loại trừ polyp; khi lâm sàng vẫn nghi ngờ phải làm SIS hoặc soi buồng tử cung.)*
 
 > 4. Độ nhạy của riêng mạch nuôi trung tâm (feeding vessel) là bao nhiêu?
 >
-> *(Đáp án: Chỉ 40% — không thấy mạch nuôi không loại trừ polyp; kết hợp SIS + mạch nuôi thì độ nhạy 84%, độ đặc hiệu 95%.)*
+&emsp;*(Đáp án: 40% trong nghiên cứu quanh mãn kinh của Anioł (2017) và 94% trong nghiên cứu khác được British Fertility Society trích dẫn; không thấy mạch nuôi không loại trừ polyp, kết hợp siêu âm bơm dịch và mạch nuôi trong nghiên cứu Anioł cho độ nhạy 84%, độ đặc hiệu 95%.)*
 
 > 5. Polyp nào phải cắt, polyp nào có thể theo dõi?
 >
-> *(Đáp án: Phải cắt — có triệu chứng AUB, ra huyết sau mãn kinh, polyp trên 1,5 cm, mãn kinh, dùng tamoxifen có triệu chứng, vô sinh, nghi ác tính. Có thể theo dõi — polyp dưới 10 mm, không triệu chứng, dưới 40 tuổi, không vô sinh; tái khám siêu âm 6–12 tháng.)*
+&emsp;*(Đáp án: Cắt khi ra huyết sau mãn kinh, có triệu chứng, mãn kinh không triệu chứng polyp trên 2 cm hoặc yếu tố nguy cơ ung thư, vô sinh, nghi ác tính; từ 60 tuổi, đã mãn kinh, ra huyết sau mãn kinh hoặc tamoxifen là tiêu chí chuyển phụ khoa cân nhắc cắt của SOGC, không phải mãn kinh đơn độc tự thành lệnh cắt. Theo dõi khi nguy cơ thấp, gồm tiền mãn kinh polyp dưới 10 mm không triệu chứng, tiền mãn kinh 40–50 tuổi polyp 10–20 mm không yếu tố nguy cơ, và mãn kinh không triệu chứng polyp dưới 2 cm không yếu tố nguy cơ, đều kèm lịch hẹn và tiêu chí chuyển cắt; đúng 2 cm phải bàn riêng.)*
 
 > 6. Tỉ lệ ác tính và tăng sản có atypia trong polyp theo phân tích gộp mới nhất là bao nhiêu?
 >
-> *(Đáp án: Ác tính 2,75%, tăng sản có atypia 1,8%, tăng sản không atypia 5,2% theo Al-Rayes 2025, phân tích gộp 20 nghiên cứu, 11.204 bệnh nhân.)*
+&emsp;*(Đáp án: Theo Uglietti (2019), ác tính trong polyp là 2,73% nói chung, 1,12% tiền mãn kinh, 4,93% mãn kinh, 5,14% có ra huyết, 1,89% không triệu chứng. Tăng sản có atypia là 1,8% và ác tính 2,75% trong Al-Rayes (2025), nhưng chỉ ở quần thể trên 45 tuổi quanh mãn kinh và sau mãn kinh, không áp cho mọi polyp.)*
 
 > 7. Vì sao không được nạo buồng tử cung mù để điều trị polyp?
 >
@@ -1867,11 +2159,11 @@ KÍCH THƯỚC + VỊ TRÍ?
 
 > 8. Cắt polyp trước IUI và trước IVF — bằng chứng khác nhau thế nào?
 >
-> *(Đáp án: Trước IUI bằng chứng mạnh — Perez-Medina 2005, RR 2,1. Trước IVF bằng chứng chưa đủ mạnh — Jee 2021; cắt polyp là chính đáng ở bệnh nhân thất bại IVF lặp lại, còn lại cá thể hóa. RR 1,30 trong Wang 2024 là của soi buồng tử cung nói chung, không phải của cắt polyp.)*
+&emsp;*(Đáp án: Trước IUI bằng chứng trực tiếp nhất, Perez-Medina (2005) RR 2,1, nhưng chất lượng dữ liệu còn lo ngại; trước IVF cân nhắc cắt, trong kích thích polyp trên 20 mm cân nhắc trữ đông toàn bộ và cắt, đúng 20 mm bàn cả hai lựa chọn, dưới 20 mm không yếu tố nguy cơ thì chuyển phôi tươi hợp lý.)*
 
 > 9. Tỉ lệ tái phát sau cắt polyp là bao nhiêu, và biện pháp nào phòng tái phát hiệu quả nhất?
 >
-> *(Đáp án: Tái phát 8%, thời gian tái phát trung vị 42,5 tháng theo Tuncer 2025; LNG-IUS giảm tái phát mạnh nhất, OR 0,043.)*
+&emsp;*(Đáp án: Tái phát 8%, thời gian tái phát trung vị 42,5 tháng theo nghiên cứu hồi cứu Tuncer (2025); LNG-IUS liên quan giảm tái phát với OR 0,043 trong nghiên cứu đó, đối chiếu RR 0,218 và RR gộp 0,36 độ chắc chắn rất thấp, và chỉ đặt khi không chống chỉ định nhãn.)*
 
 > 10. Bệnh nhân dùng tamoxifen có cần siêu âm tầm soát nội mạc thường quy không?
 >
@@ -1885,32 +2177,33 @@ KÍCH THƯỚC + VỊ TRÍ?
 
 > **Tình huống 2:** Bệnh nhân 30 tuổi, vô sinh 1 năm, SIS thấy polyp 8 mm ở thành bên, không ở đáy tử cung, không triệu chứng ra huyết. Hỏi: cắt hay theo dõi?
 >
-> *(Đáp án: Cá thể hóa — polyp 8 mm dưới 10 mm, không ở đáy, không triệu chứng; có thể theo dõi hoặc cắt tùy tuổi, dự trữ buồng trứng và số lần thất bại; không có ngưỡng cứng bắt buộc cắt ở kích thước này.)*
+> *(Đáp án: Đề nghị cắt polyp bất kể kích thước theo SOGC vì bệnh nhân vô sinh, đồng thời tư vấn British Fertility Society chỉ ghi cân nhắc cắt và Jee khuyên cá thể hóa vì bằng chứng sinh sản chưa chắc chắn; polyp 8 mm ở thành bên không tự thành lý do theo dõi mặc định. Nếu bệnh nhân từ chối hoặc trì hoãn cắt sau tư vấn, ghi rõ lý do, lịch siêu âm lại 6–12 tháng và tiêu chí quay lại cắt.)*
 
 > **Tình huống 3:** Bệnh nhân 45 tuổi, rong kinh 6 tháng, TVS nghi polyp nhưng không rõ, hemoglobin 98 g/L. Hỏi: bước tiếp theo là gì?
 >
-> *(Đáp án: Làm SIS để xác nhận polyp — TVS nghi ngờ nhưng không rõ thì SIS tăng độ nhạy phát hiện lên 92%; đồng thời cầm máu cầu nối bằng acid tranexamic 1,3 g × 3 lần/ngày tối đa 5 ngày mỗi chu kỳ và bù sắt vì đã thiếu máu.)*
+&emsp;*(Đáp án: Làm siêu âm bơm dịch để xác nhận polyp nếu không chống chỉ định; đồng thời rà chống chỉ định TXA gồm thuốc tránh thai phối hợp đang dùng, huyết khối, tắc mạch võng mạc, quá mẫn và creatinin, rồi mới cầm máu cầu nối bằng TXA 1.300 mg uống 3 lần/ngày tối đa 5 ngày trong kỳ kinh nếu đủ điều kiện, kèm đánh giá thiếu máu và lịch cắt polyp.)*
 
 ---
 
 
-## 11. TIPS THỰC HÀNH (CLINICAL PEARLS) [THAM KHẢO]
+## 11. TIPS THỰC HÀNH (CLINICAL PEARLS)
 
 1. **Polyp là tổn thương khu trú, không phải nội mạc dày lan tỏa** — khi đọc TVS, hãy tìm 1 khối tách biệt có ranh giới rõ, đừng chỉ đo độ dày nội mạc rồi kết luận.
 2. **Ba dấu hiệu ISUOG 2026 phải thuộc lòng** — bright edge, pedicle-artery sign (mạch nuôi trung tâm), sliding sign; thấy 1 trong 3 dấu hiệu đã đủ nghi ngờ polyp.
-3. **TVS âm tính không loại trừ polyp** — độ nhạy chỉ 55%; khi lâm sàng vẫn nghi ngờ, làm SIS hoặc soi buồng tử cung.
-4. **Không thấy mạch nuôi không loại trừ polyp** — mạch nuôi đơn độc chỉ nhạy 40%; sức mạnh của nó nằm ở sự kết hợp với SIS (nhạy 84%, đặc hiệu 95%).
+3. **TVS âm tính không loại trừ polyp** — độ nhạy 55% theo Sanin-Ramirez (2020), 62% trong phân tích gộp khác; khi lâm sàng vẫn nghi ngờ, làm SIS hoặc soi buồng tử cung.
+4. **Không thấy mạch nuôi không loại trừ polyp** — độ nhạy riêng 40% trong một nghiên cứu và 94% trong nghiên cứu khác; sức mạnh nằm ở kết hợp với siêu âm bơm dịch và hình ảnh tổn thương khu trú.
 5. **Ấn nhẹ đầu dò để tìm sliding sign** — polyp trượt và dài ra khi ấn nhẹ; u xơ dưới niêm mạc dính chặt vào cơ, không trượt.
 6. **Ra huyết sau mãn kinh + polyp = luôn cắt và làm mô bệnh học** — không có ngoại lệ theo dõi, không cho thuốc cầm máu rồi hẹn tái khám muộn.
 7. **Mọi polyp cắt ra đều phải gửi mô bệnh học** — siêu âm và soi không phân biệt được polyp lành với polyp ác tính.
 8. **Cắt polyp phải cắt kèm chân polyp** — cắt sót chân là nguyên nhân tái phát thường gặp nhất có thể phòng được.
 9. **Nạo mù bị cấm khi đã có dụng cụ soi** — nạo mù bỏ sót phần lớn polyp và không lấy được mẫu đáng tin cậy.
 10. **Không tầm soát siêu âm thường quy ở người dùng tamoxifen không triệu chứng** — khám ngay khi có bất kỳ ra huyết âm đạo bất thường nào thay cho siêu âm định kỳ.
-11. **Ngưỡng 1,5 cm là mốc thực hành, không phải ranh giới sinh học cứng** — polyp 1,4 cm ở phụ nữ 65 tuổi có ra huyết vẫn phải cắt; polyp 1,8 cm ở phụ nữ 30 tuổi không triệu chứng vẫn có thể theo dõi sau tư vấn kỹ.
-12. **Cắt polyp trước IUI có bằng chứng mạnh, trước IVF thì chưa** — đừng hứa với bệnh nhân IVF bằng con số của IUI, và tuyệt đối đừng dạy "cắt polyp tăng tỉ lệ sinh sống 30%".
-13. **LNG-IUS là biện pháp phòng tái phát mạnh nhất sau cắt polyp** — OR 0,043; cân nhắc ở bệnh nhân có adenomyosis, PCOS, béo phì hoặc dùng tamoxifen.
-14. **Polyp ở đáy tử cung quan trọng hơn polyp ở thành bên** — đáy là vị trí làm tổ tối ưu, nên polyp ở đáy ảnh hưởng sinh sản nhiều nhất dù kích thước tương đương.
+11. **Không một ngưỡng kích thước duy nhất tự quyết định** — 1,5 cm là mốc liên quan ác tính của Ben-Arie, trên 2 cm là mốc cắt ở mãn kinh không triệu chứng của Vitale, 20 mm là mốc trong kích thích IVF của British Fertility Society; đúng 2 cm và đúng 20 mm phải bàn riêng, polyp 1,4 cm ở phụ nữ 65 tuổi ra huyết vẫn cắt, polyp 1,8 cm ở phụ nữ 30 tuổi không triệu chứng vẫn có thể bàn theo dõi.
+12. **Cắt polyp trước IUI có bằng chứng trực tiếp nhất nhưng chất lượng dữ liệu còn lo ngại, trước IVF thì chưa chắc chắn** — đừng hứa với bệnh nhân IVF bằng con số của IUI, và tuyệt đối đừng dạy "cắt polyp tăng tỉ lệ sinh sống 30%".
+13. **LNG-IUS liên quan giảm tái phát, bằng chứng hồi cứu** — OR 0,043 trong một nghiên cứu, RR gộp 0,36 độ chắc chắn rất thấp; chỉ đặt khi rà đủ chống chỉ định nhãn, đặc biệt ung thư vú hiện tại hoặc tiền sử, và không muốn có thai sớm.
+14. **Vị trí đáy là suy luận cơ chế, không phải ngưỡng thử nghiệm** — quyết định sinh sản dựa trên kích thước, vị trí, số phôi tốt, nguyên nhân vô sinh và tiền sử sinh sản.
 15. **Hẹn lấy kết quả mô bệnh học sau 1–2 tuần** — không để bệnh nhân tự chờ ở nhà mà không có lịch hẹn; kết quả ác tính phải chuyển chuyên khoa ung thư phụ khoa ngay.
+16. **TXA kèm thuốc tránh thai phối hợp là chống chỉ định, suy thận là giảm liều** — creatinin trên 5,7 mg/dL vẫn dùng TXA uống 650 mg 1 lần/ngày tối đa 5 ngày khi không có chống chỉ định khác.
 
 ## 11b. BỆNH HỌC CHUYÊN SÂU & MÂU THUẪN [NÂNG CAO]
 
@@ -1923,7 +2216,7 @@ KÍCH THƯỚC + VỊ TRÍ?
 
 &emsp;Videosurgery MA 2020 (11 nghiên cứu, bệnh nhân ra huyết bất thường): TVS nhạy 62%.
 
-&emsp;Chênh lệch 7 điểm là do quần thể khác nhau: Sanin-Ramirez bao gồm cả bệnh nhân không triệu chứng (polyp nhỏ, khó thấy hơn), Videosurgery chỉ gồm bệnh nhân ra huyết bất thường (polyp lớn hơn, dễ thấy hơn).
+&emsp;Chênh lệch 7 điểm có thể liên quan khác quần thể, tiêu chuẩn chọn nghiên cứu và chuẩn vàng; Videosurgery gồm bệnh nhân ra huyết bất thường, còn không suy diễn một nguyên nhân quần thể cụ thể cho Sanin-Ramirez khi chưa đối chiếu toàn bộ tiêu chuẩn chọn bệnh của từng nghiên cứu thành phần.
 
 &emsp;Dạy thế nào: Dạy cả hai con số kèm quần thể, và dạy hệ quả chung — TVS nhạy thấp (55–62%), không loại trừ được polyp.
 
@@ -1949,32 +2242,34 @@ KÍCH THƯỚC + VỊ TRÍ?
 
 &emsp;Dạy thế nào: Dạy cả hai mặt, phân biệt rõ "cắt polyp riêng" với "soi buồng tử cung nói chung", và cá thể hóa quyết định theo kích thước + vị trí + tuổi + dự trữ buồng trứng.
 
-#### 4. Tỉ lệ ác tính trong polyp: 2,75% hay tới 12,9%? — Khoảng dao động rộng giữa các nghiên cứu
+#### 4. Tỉ lệ ác tính trong polyp: số nào dạy cho ai?
 
-&emsp;Al-Rayes 2025 (phân tích gộp 20 nghiên cứu, 11.204 bệnh nhân): ác tính 2,75%.
+&emsp;Uglietti (2019): ác tính 2,73% nói chung, 1,12% tiền mãn kinh, 4,93% mãn kinh, 5,14% có ra huyết, 1,89% không triệu chứng, trong quần thể đã cắt polyp.
 
-&emsp;Lieng 2010 (tổng quan hệ thống 46 nghiên cứu): ác tính dao động 0–12,9% giữa các nghiên cứu.
+&emsp;Al-Rayes (2025): ác tính 2,75% nhưng chỉ ở phụ nữ trên 45 tuổi quanh mãn kinh và sau mãn kinh.
 
-&emsp;Khoảng dao động rộng là do quần thể khác nhau: nghiên cứu ở bệnh nhân mãn kinh có triệu chứng cho tỉ lệ cao hơn nhiều so với nghiên cứu ở dân số chung.
+&emsp;Lieng (2010): ác tính dao động 0–12,9% giữa các nghiên cứu vì quần thể chọn bệnh khác nhau.
 
-&emsp;Dạy thế nào: Dạy con số 2,75% làm số chính (phân tích gộp mới nhất, mẫu lớn nhất), và giải thích khoảng 0–12,9% là do quần thể khác nhau — nguy cơ cao nhất ở phụ nữ mãn kinh có triệu chứng.
+&emsp;Dạy thế nào: Dạy số phân tầng của Uglietti kèm quần thể, và chỉ nói 2,75% kèm điều kiện trên 45 tuổi quanh mãn kinh và sau mãn kinh.
 
-#### 5. Ngưỡng cắt polyp trước IVF: 1 cm, 1,5 cm, hay không có ngưỡng? — Không có ngưỡng thử nghiệm cứng
+#### 5. Ngưỡng cắt polyp và IVF: 1,5 cm, 2 cm hay 20 mm?
 
-&emsp;Ben-Arie 2004: polyp trên 1,5 cm liên quan tiền ác tính/ác tính — đây là ngưỡng về ác tính, không phải về sinh sản.
+&emsp;1,5 cm là mốc liên quan tiền ác tính và ác tính trong nghiên cứu Ben-Arie, không phải ngưỡng sinh sản.
 
-&emsp;Jee 2021: chưa có nghiên cứu nào định nghĩa tiêu chí kích thước polyp cần cắt ở phụ nữ vô sinh.
+&emsp;Trên 2 cm là mốc Vitale khuyên cắt ở phụ nữ mãn kinh không triệu chứng, kèm yếu tố nguy cơ ung thư; đúng 2 cm phải bàn cắt và theo dõi, không tự xếp vào nhánh dưới 2 cm.
 
-&emsp;Thực hành hiện nay dùng 1,5 cm làm mốc (từ Ben-Arie) và 1–1,5 cm ở đáy tử cung làm mốc thứ hai — cả hai đều là ý kiến chuyên gia, không phải ngưỡng thử nghiệm.
+&emsp;20 mm là mốc British Fertility Society dùng trong kích thích IVF: trên 20 mm cân nhắc trữ đông toàn bộ và cắt, dưới 20 mm không yếu tố nguy cơ thì chuyển phôi tươi hợp lý, đúng 20 mm phải bàn cả hai lựa chọn theo yếu tố nguy cơ và tiên lượng như ở §5.5.
 
-&emsp;Dạy thế nào: Dạy rõ các ngưỡng trong bảng §5.5 là ý kiến chuyên gia [Ý KIẾN CHUYÊN GIA], không phải số từ thử nghiệm, và quyết định cuối cùng là cá thể hóa.
+&emsp;SOGC đồng thời đề nghị cắt cho vô sinh bất kể kích thước và bàn 3 lựa chọn khi polyp phát hiện trong kích thích, không bắt buộc hủy chu kỳ.
 
+&emsp;Dạy thế nào: Ba mốc thuộc ba câu hỏi khác nhau, không gộp thành một ngưỡng cắt chung.
 
 ### 11b.2. Polyp ở trẻ vị thành niên [NÂNG CAO]
+&emsp;Trước khi kết luận polyp ở vị thành niên, loại trừ thai, rối loạn đông máu, dị vật và khối u khác; bảo tồn nội mạc, bảo đảm đồng thuận và bảo mật phù hợp tuổi, và tránh soi xâm lấn không cần thiết.
 
 &emsp;Polyp nội mạc tử cung hiếm gặp ở trẻ vị thành niên và phụ nữ rất trẻ.
 
-&emsp;Khi gặp polyp ở nhóm tuổi này, cần nghĩ đến nguyên nhân khác trước: polyp có thể là biểu hiện của hội chứng di truyền (ví dụ hội chứng Peutz–Jeghers có polyp đường tiêu hóa kèm sắc tố môi — nhưng polyp nội mạc tử cung không phải biểu hiện điển hình của hội chứng này), hoặc là u xơ dưới niêm mạc bị chẩn đoán nhầm thành polyp.
+&emsp;Khi gặp tổn thương nghi polyp ở nhóm tuổi này, cần nghĩ đến chẩn đoán phân biệt trước, gồm u xơ dưới niêm mạc và các khối u khác, thay vì kết luận polyp chỉ bằng một hình ảnh siêu âm.
 
 &emsp;Quản lý: ưu tiên bảo tồn khả năng sinh sản, cắt polyp qua soi với kỹ thuật ít xâm lấn nhất, tránh tổn thương nội mạc lành; theo dõi chặt sau cắt vì dữ liệu dài hạn ở nhóm tuổi này rất ít.
 
@@ -1982,39 +2277,38 @@ KÍCH THƯỚC + VỊ TRÍ?
 
 &emsp;Polyp nội mạc tử cung phát hiện trong thai kỳ thường là polyp đã có từ trước, được phát hiện tình cờ trên siêu âm thai.
 
-&emsp;Đa số polyp trong thai kỳ không gây triệu chứng và không cần can thiệp trong thai kỳ.
+&emsp;Polyp phát hiện tình cờ trong thai kỳ không cắt thường quy trong thai kỳ.
 
-&emsp;Polyp lớn trong thai kỳ có thể liên quan tăng nguy cơ sảy thai hoặc sinh non trong một số nghiên cứu quan sát, nhưng bằng chứng chưa đủ mạnh để khuyến cáo cắt polyp thường quy trong thai kỳ.
+&emsp;Nguyên tắc: ra huyết nhiều, nhiễm khuẩn, đau dữ dội hoặc tổn thương nghi ngờ bất thường trong thai kỳ phải hội chẩn sản khoa ngay để xác định nguồn chảy máu và nguy cơ cho thai; không tự cắt polyp chỉ vì kích thước lớn hoặc chỉ vì nghi ngờ trên siêu âm khi chưa có đánh giá chuyên khoa.
 
-&emsp;Nguyên tắc: không cắt polyp trong thai kỳ trừ khi có biến chứng cấp (ra huyết nhiều không kiểm soát được, nghi ngờ ác tính) — quyết định phải có hội chẩn sản khoa và nội soi buồng tử cung.
-
-&emsp;Sau sinh, đánh giá lại polyp bằng siêu âm sau 6 đến 8 tuần; nếu polyp còn và có triệu chứng thì cắt.
+&emsp;Trong thai kỳ không làm siêu âm bơm dịch và không soi cắt polyp thường quy, phân biệt polyp cổ tử cung và polyp màng rụng (decidual polyp), ra huyết thai kỳ đánh giá theo sản khoa; sau sinh đánh giá lại polyp và chỉ cắt khi còn polyp kèm triệu chứng hoặc chỉ định rõ.
 
 ### 11b.4. Polyp tái phát nhiều lần [NÂNG CAO]
 
-&emsp;Tỉ lệ tái phát sau cắt polyp là 8%, thời gian tái phát trung vị 42,5 tháng (Tuncer và cộng sự 2025) [DATA VERIFIED].
+&emsp;Tỉ lệ tái phát sau cắt polyp là 8%, thời gian tái phát trung vị 42,5 tháng (Tuncer và cộng sự 2025).
 
 &emsp;Polyp tái phát nhiều lần dù đã cắt đúng kỹ thuật (cắt kèm chân polyp) gợi ý có yếu tố thúc đẩy tăng sinh nội mạc mạn tính chưa được xử trí: adenomyosis, PCOS, béo phì, dùng tamoxifen, hoặc tăng estrogen nội sinh không được đối kháng bởi progesterone.
 
-&emsp;Hướng xử trí: đánh giá lại toàn diện yếu tố nguy cơ (BMI, PCOS, adenomyosis, thuốc đang dùng), cân nhắc LNG-IUS để ức chế tăng sinh nội mạc lâu dài, và hội chẩn chuyên khoa sâu về nội soi buồng tử cung nếu đã tái phát 2 lần trở lên.
+&emsp;Hướng xử trí: đánh giá lại toàn diện yếu tố nguy cơ, cân nhắc LNG-IUS chỉ khi không chống chỉ định nhãn và không muốn có thai sớm, và hội chẩn chuyên khoa soi buồng tử cung khi tái phát nhiều lần.
 
 &emsp;Mỗi lần tái phát đều phải gửi mô bệnh học — không được giả định polyp tái phát là lành tính vì lần trước lành tính.
 
 ### 11b.5. Polyp và ung thư vú — bệnh nhân đang dùng tamoxifen [NÂNG CAO]
 
-&emsp;Đã dạy chi tiết ở Case 3 (§10) và §4.8.
+&emsp;Đã dạy chi tiết ở Case 3 (§10.3) và §4.8.
 
 &emsp;Tóm lại 3 điểm phải nhớ: tamoxifen làm tăng tỉ lệ có polyp (8–36%); tamoxifen làm tăng nguy cơ ung thư nội mạc tử cung nói chung (HR 3,77 ở phụ nữ tiền mãn kinh); nhưng odds tiền ác tính/ác tính trong polyp ở người dùng tamoxifen không tăng (OR 0,50 trong phân tích gộp 2025).
 
-&emsp;Thực hành: không tầm soát siêu âm thường quy ở người dùng tamoxifen không triệu chứng (ACOG 601, ISUOG 2026); khám ngay khi có bất kỳ ra huyết âm đạo bất thường nào; cắt polyp khi có chỉ định và gửi mô bệnh học; quyết định dùng LNG-IUS phòng tái phát cần hội chẩn với bác sĩ ung thư vú.
+&emsp;Thực hành: không tầm soát siêu âm thường quy ở người dùng tamoxifen không triệu chứng, khám ngay khi ra huyết bất thường, đã phát hiện polyp thì chuyển phụ khoa cân nhắc cắt, không tự ngừng tamoxifen, và không đặt LNG-IUS thường quy vì nhãn chống chỉ định ung thư vú hiện tại hoặc tiền sử.
 
-### 11b.6. Polyp ở bệnh nhân suy giảm miễn dịch / sau ghép tạng [THAM KHẢO]
+### 11b.6. Polyp ở bệnh nhân suy giảm miễn dịch / sau ghép tạng
+&emsp;Nhóm đặc biệt phải ghi lối ra riêng: suy thận thì acid tranexamic uống và tiêm đều giảm liều theo creatinin ở §5.3 và §5.8.3, ngưỡng thâm hụt dịch đẳng trương hạ xuống 1.500 mL; suy gan thì LNG-IUS chống chỉ định khi bệnh gan cấp hoặc u gan, estrogen, thuốc tránh thai phối hợp, medroxyprogesterone và norethisterone đều phải tránh hoặc hội chẩn khi bệnh gan; cho con bú thì ibuprofen và ferrous sulfate dùng được theo nhãn khi không chống chỉ định khác, acid tranexamic và LNG-IUS rà nhãn hiện hành và tình trạng hậu sản trước khi kê.
 
 &emsp;Dữ liệu về polyp nội mạc tử cung ở bệnh nhân suy giảm miễn dịch hoặc sau ghép tạng rất hạn chế.
 
-&emsp;Nguyên tắc chung: nguy cơ nhiễm khuẩn sau soi buồng tử cung cao hơn, nên cân nhắc kháng sinh dự phòng theo phác đồ của chuyên khoa ghép tạng; nguy cơ ác tính có thể cao hơn do suy giảm giám sát miễn dịch, nên ngưỡng cắt polyp và làm mô bệnh học thấp hơn; theo dõi sát hơn sau cắt polyp.
+&emsp;Nguyên tắc chung: hội chẩn chuyên khoa ghép tạng hoặc miễn dịch trước thủ thuật, không tự thêm kháng sinh dự phòng trái khuyến cáo ACOG 800, và đánh giá nguy cơ nhiễm khuẩn, lành thương và ác tính theo bệnh nền, thuốc ức chế miễn dịch đang dùng.
 
-&emsp;Bài này không dạy chi tiết nhóm này vì bằng chứng quá ít — chỉ ghi nguyên tắc để người học biết cần hội chẩn chuyên khoa khi gặp.
+&emsp;Bằng chứng ở nhóm này còn ít, nên nguyên tắc an toàn là hội chẩn chuyên khoa khi gặp, không tự mở rộng phác đồ thường quy.
 
 ---
 
@@ -2023,43 +2317,44 @@ KÍCH THƯỚC + VỊ TRÍ?
 
 1. **Ngưỡng kích thước polyp cần cắt trước IVF là bao nhiêu?** Chưa có thử nghiệm ngẫu nhiên nào định nghĩa ngưỡng này. Cần một thử nghiệm ngẫu nhiên so sánh cắt polyp với không cắt ở các nhóm kích thước khác nhau trước IVF.
 
-2. **Thời gian chờ tối ưu sau cắt polyp trước khi chuyển phôi là bao lâu?** Chuyển phôi từ chu kỳ kế tiếp là thực hành phổ biến, nhưng chưa có thử nghiệm so sánh chuyển sớm với chuyển muộn. Nghiên cứu Dunn 2018 gợi ý chuyển muộn có tỉ lệ sinh sống cao hơn, nhưng chưa được kiểm chứng độc lập.
+2. **Thời gian chờ tối ưu sau cắt polyp trước khi chuyển phôi là bao lâu?** Chuyển phôi trữ trong 4 tháng sau cắt theo British Fertility Society, nhưng khoảng chờ tối thiểu theo từng mức cắt chưa có thử nghiệm so sánh trực tiếp.
 
-3. **LNG-IUS có phòng tái phát polyp ở mọi nhóm bệnh nhân hay chỉ nhóm nguy cơ cao?** Tuncer 2025 cho thấy hiệu quả rất mạnh (OR 0,043) nhưng đây là nghiên cứu hồi cứu, chưa có thử nghiệm ngẫu nhiên xác nhận.
+3. **LNG-IUS có phòng tái phát polyp ở mọi nhóm bệnh nhân hay chỉ nhóm nguy cơ cao?** Bằng chứng hiện tại chủ yếu hồi cứu, độ chắc chắn rất thấp, và nhãn chống chỉ định một số nhóm như ung thư vú tiền sử, nên chưa dạy thành lựa chọn cho mọi nhóm.
 
 4. **Có cần soi buồng tử cung thường quy trước IVF ở mọi bệnh nhân, hay chỉ khi nghi ngờ bệnh lý buồng tử cung?** Wang 2024 cho thấy soi trước IVF tăng tỉ lệ có thai, nhưng chưa rõ lợi ích này đến từ cắt polyp, phát hiện dính buồng tử cung, hay các can thiệp khác trong lúc soi.
 
-5. **Tỉ lệ thoái triển tự nhiên thật sự của polyp nhỏ là bao nhiêu?** AAGL 2012 nói tới 25% với polyp dưới 10 mm, nhưng đây là mức tối đa từ các nghiên cứu quan sát nhỏ, chưa có nghiên cứu tiền cứu lớn đo chính xác tỉ lệ này theo thời gian.
+5. **Tỉ lệ thoái triển tự nhiên thật sự của polyp nhỏ là bao nhiêu?** Các con số tới 25%, 6,3% trong 28 tháng và 27,0% sau 12 tháng lệch nhau theo quần thể và thời gian theo dõi, nên chưa có một tỉ lệ duy nhất cho mọi bệnh nhân.
 
 ---
 
-## 11c. BẢNG TRA NHANH — 1 PHÚT TẠI PHÒNG KHÁM [THAM KHẢO]
+## 11c. BẢNG TRA NHANH — 1 PHÚT TẠI PHÒNG KHÁM
 
 
 | Câu hỏi nhanh | Đáp án nhớ ngay |
 |---|---|
 | Polyp là gì? | Tăng sinh khu trú của tuyến + mô đệm nội mạc, có cuống mạch máu, lồi vào lòng buồng tử cung |
-| Nguyên nhân chính? | Estrogen không đối kháng + đột biến KRAS / mất ARID1A-PTEN |
+| Nguyên nhân chính? | Estrogen không đối kháng kéo dài trên nền tăng sinh khu trú của nội mạc |
 | Triệu chứng thường gặp nhất? | Ra huyết tử cung bất thường (AUB-P theo FIGO) |
 | Xét nghiệm đầu tay? | TVS — tìm tổn thương khu trú + bright edge + mạch nuôi + sliding sign |
-| Độ nhạy TVS / SIS / soi? | TVS 55% / SIS 92% / soi 92% (Sanin-Ramirez 2020; Videosurgery MA 2020) |
-| Dấu hiệu Doppler đặc trưng? | 1 mạch nuôi trung tâm duy nhất (nhạy riêng chỉ 40%) |
-| Ác tính trong polyp? | 2,75% ác tính, 1,8% tăng sản có atypia (Al-Rayes 2025) |
-| Yếu tố nguy cơ ác tính mạnh nhất? | Mãn kinh (OR 5,63), tiếp theo là ra huyết bất thường (OR 7,42 trong Jang 2024) |
-| Cắt hay theo dõi? | Cắt khi có triệu chứng / PMB / trên 1,5 cm / mãn kinh / vô sinh; theo dõi khi dưới 10 mm, không triệu chứng, dưới 40 tuổi |
+| Độ nhạy TVS / SIS / soi? | TVS 55% theo Sanin-Ramirez (2020), 62% trong phân tích gộp khác; SIS 92%; soi 92% (Videosurgery MA 2020) |
+| Dấu hiệu Doppler đặc trưng? | 1 mạch nuôi trung tâm; độ nhạy riêng 40% trong một nghiên cứu và 94% trong nghiên cứu khác |
+| Ác tính trong polyp? | 2,73% nói chung; 1,12% tiền mãn kinh, 4,93% mãn kinh, 5,14% có ra huyết, 1,89% không triệu chứng (Uglietti 2019) |
+| Yếu tố liên quan tiền ác tính và ác tính? | Mãn kinh OR 5,63 trong Al-Rayes 2025 ở quần thể trên 45 tuổi; ra huyết bất thường OR 7,42 trong Jang 2024; hai OR thuộc hai nghiên cứu khác nhau, không xếp hạng chéo |
+| Cắt hay theo dõi? | Cắt khi ra huyết sau mãn kinh, có triệu chứng, mãn kinh không triệu chứng trên 2 cm hoặc yếu tố nguy cơ, vô sinh, nghi ác tính; từ 60 tuổi, mãn kinh, ra huyết sau mãn kinh hoặc tamoxifen thì chuyển phụ khoa cân nhắc cắt, mãn kinh đơn độc không triệu chứng polyp dưới 2 cm không yếu tố nguy cơ thì theo dõi kèm lịch hẹn |
 | Điều trị chính? | Cắt polyp qua soi buồng tử cung kèm chân polyp + mô bệnh học |
 | Cấm tuyệt đối? | Nạo buồng tử cung mù khi đã có dụng cụ soi |
-| Tái phát? | 8%, trung vị 42,5 tháng; LNG-IUS phòng tái phát (OR 0,043) |
-| Tamoxifen? | Tăng tỉ lệ có polyp (8–36%) nhưng không tầm soát siêu âm thường quy nếu không triệu chứng |
+| Tái phát? | 8%, trung vị 42,5 tháng; LNG-IUS liên quan giảm tái phát, bằng chứng hồi cứu, chỉ khi không chống chỉ định nhãn |
+| Tamoxifen? | Tăng tỉ lệ có polyp, không tầm soát siêu âm thường quy nếu không triệu chứng, đã phát hiện polyp thì chuyển phụ khoa cân nhắc cắt, không đặt LNG-IUS thường quy |
+| TXA uống? | Chống chỉ định dùng đồng thời thuốc tránh thai phối hợp và huyết khối; suy thận giảm liều theo creatinin, không cấm hẳn |
 
-## 11d. SO SÁNH CÁC PHÁC ĐỒ — Khi nào chọn cái nào? [THAM KHẢO]
+## 11d. SO SÁNH CÁC PHÁC ĐỒ — Khi nào chọn cái nào?
 
 
 | Phương pháp | Khi chọn | Hạn chế chính |
 |---|---|---|
-| Theo dõi (expectant) | Polyp dưới 10 mm, không triệu chứng, dưới 40 tuổi, không vô sinh | Cần tái khám siêu âm 6–12 tháng; không loại trừ được ác tính |
+| Theo dõi (expectant) | Nguy cơ thấp: tiền mãn kinh dưới 10 mm không triệu chứng, 40–50 tuổi 10–20 mm không yếu tố nguy cơ và không vô sinh, mãn kinh không triệu chứng dưới 2 cm không yếu tố nguy cơ | Cần lịch hẹn 6–12 tháng và tiêu chí chuyển cắt; đúng 2 cm phải bàn riêng; không loại trừ ác tính |
 | Nội khoa (TXA / LNG-IUS / progestin) | Cầm máu cầu nối chờ cắt polyp; phòng tái phát sau cắt (LNG-IUS) | Không loại bỏ được polyp; không loại trừ được ác tính |
-| Cắt polyp qua soi (polypectomy) | Có triệu chứng, PMB, trên 1,5 cm, mãn kinh, vô sinh, nghi ác tính | Cần tuyến có soi buồng tử cung; tái phát 8% |
+| Cắt polyp qua soi (polypectomy) | Ra huyết sau mãn kinh, có triệu chứng, mãn kinh không triệu chứng trên 2 cm hoặc yếu tố nguy cơ, vô sinh, nghi ác tính; nhóm chuyển phụ khoa cân nhắc cắt chốt cắt theo triệu chứng, kích thước, yếu tố nguy cơ và lựa chọn | Cần tuyến có soi buồng tử cung; tổng rủi ro thủ thuật dưới 3%; tái phát 8% |
 
 ## 11e. DẤU HIỆU ĐÁP ỨNG ĐIỀU TRỊ
 
@@ -2082,36 +2377,36 @@ KÍCH THƯỚC + VỊ TRÍ?
 
 &emsp;**Sau đặt LNG-IUS phòng tái phát — đáp ứng tốt khi:**
 
-&emsp;Ra huyết lấm tấm trong 3–6 tháng đầu giảm dần rồi hết.
+&emsp;Ra huyết hoặc đốm bất thường có thể gặp trong những tháng đầu sau đặt và thường giảm dần; ra huyết nhiều, kéo dài, đau dữ dội, sốt hoặc không sờ thấy dây thì tái khám ngay.
 
 &emsp;Siêu âm sau 6–12 tháng không thấy polyp tái phát và dụng cụ đúng vị trí.
 
 &emsp;**Sau điều trị nội khoa cầu nối (TXA) — đáp ứng tốt khi:**
 
-&emsp;Lượng máu kinh giảm rõ sau 1–2 chu kỳ dùng thuốc và hemoglobin cải thiện sau 4 tuần bù sắt.
+&emsp;Lượng máu kinh giảm trong kỳ kinh dùng thuốc; hemoglobin và ferritin kiểm tra lại sau điều trị thiếu sắt để đánh giá đáp ứng, không hứa một mốc cải thiện cố định cho mọi người.
 
-## 11f. CÂU HỎI BỆNH NHÂN THƯỜNG HỎI (Patient FAQ) [THAM KHẢO]
+## 11f. CÂU HỎI BỆNH NHÂN THƯỜNG HỎI (Patient FAQ)
 
 
 &emsp;**Hỏi: Polyp nội mạc tử cung có phải là ung thư không?**
 
-&emsp;Đáp: Không — polyp đa số là lành tính. Tỉ lệ ác tính trong polyp là 2,75% và tăng sản có atypia là 1,8% theo phân tích gộp mới nhất. Vì không thể biết chắc bằng siêu âm hay soi, mọi polyp cắt ra đều phải làm mô bệnh học để khẳng định.
+&emsp;Đáp: Không — polyp đa số là lành tính. Ác tính trong polyp là 2,73% nói chung trong các nghiên cứu đã cắt polyp, thấp hơn ở phụ nữ tiền mãn kinh và cao hơn ở phụ nữ mãn kinh có ra huyết, vì vậy polyp cắt ra luôn gửi mô bệnh học để biết chắc.
 
 &emsp;**Hỏi: Polyp có tự hết không, có cần mổ không?**
 
-&emsp;Đáp: Polyp nhỏ dưới 10 mm có thể tự thoái triển tới 25% trong 6–12 tháng. Polyp lớn, gây ra huyết, hoặc ở phụ nữ mãn kinh có ra huyết thì nên cắt qua soi buồng tử cung — đây là thủ thuật nhẹ nhàng, thường về trong ngày.
+&emsp;Đáp: Polyp nhỏ dưới 10 mm có thể tự thoái triển, nhưng tỉ lệ dao động theo tuổi và thời gian theo dõi nên bác sĩ sẽ hẹn siêu âm lại và dặn dấu hiệu quay lại thay vì hứa polyp chắc chắn tự hết. Polyp gây ra huyết, ra huyết sau mãn kinh, hoặc nguy cơ cao thì nên cắt qua soi buồng tử cung.
 
 &emsp;**Hỏi: Cắt polyp có đau không, có ảnh hưởng sinh con sau này không?**
 
-&emsp;Đáp: Cắt polyp qua soi buồng tử cung thường được gây mê hoặc gây tê, đau sau mổ nhẹ và hết trong vài ngày. Cắt đúng kỹ thuật (chỉ cắt chân polyp, không tổn thương nội mạc lành) không ảnh hưởng khả năng sinh con — ngược lại, cắt polyp còn giúp dễ có thai hơn ở phụ nữ vô sinh.
+&emsp;Đáp: Cắt polyp qua soi buồng tử cung thường được gây mê hoặc gây tê, đau sau mổ nhẹ và hết trong vài ngày. Cắt đúng kỹ thuật nhằm hạn chế tổn thương nội mạc lành, nhưng mọi thủ thuật trong buồng tử cung đều có rủi ro nhỏ như dính buồng tử cung; cắt polyp có thể cải thiện khả năng có thai ở một số phụ nữ vô sinh, rõ nhất trước bơm tinh trùng vào buồng tử cung, nhưng không bảo đảm có thai và bằng chứng trước thụ tinh trong ống nghiệm còn chưa chắc chắn.
 
 &emsp;**Hỏi: Sau cắt polyp bao lâu thì có thai được?**
 
-&emsp;Đáp: Thường có thể thử có thai từ chu kỳ kế tiếp sau cắt polyp, miễn là nội mạc đã lành và không dính. Nếu cắt polyp rộng, bác sĩ có thể khuyên đợi 2–3 tháng. Với thụ tinh trong ống nghiệm, bác sĩ sẽ hẹn chuyển phôi sau khi nội mạc hồi phục.
+&emsp;Đáp: Thời điểm thử có thai hoặc chuyển phôi sau cắt polyp do bác sĩ điều trị quyết định theo mức độ cắt và tình trạng nội mạc; chuyển phôi trữ được khuyến nghị trong 4 tháng sau cắt polyp.
 
 &emsp;**Hỏi: Polyp có tái phát không?**
 
-&emsp;Đáp: Có — tỉ lệ tái phát khoảng 8%, thường sau khoảng 3–4 năm. Nguy cơ tái phát cao hơn ở người có adenomyosis, buồng trứng đa nang, béo phì hoặc đang dùng tamoxifen. Đặt dụng cụ tử cung chứa levonorgestrel sau cắt polyp giúp phòng tái phát rất hiệu quả.
+&emsp;Đáp: Có — tỉ lệ tái phát khoảng 8%, thời gian tái phát trung vị 42,5 tháng trong một nghiên cứu hồi cứu. Nguy cơ tái phát cao hơn ở người có adenomyosis, buồng trứng đa nang, béo phì hoặc đang dùng tamoxifen. Đặt dụng cụ tử cung chứa levonorgestrel sau cắt polyp liên quan giảm tái phát trong nghiên cứu hồi cứu, nhưng độ chắc chắn bằng chứng rất thấp, phòng tái phát là dùng ngoài chỉ định nhãn, và không đặt khi có chống chỉ định như ung thư vú hiện tại hoặc tiền sử, bệnh gan cấp hoặc u gan, nhiễm khuẩn vùng chậu, ra huyết chưa rõ nguyên nhân, hoặc muốn có thai sớm.
 
 &emsp;**Hỏi: Tôi đang dùng tamoxifen, có cần siêu âm tử cung định kỳ không?**
 
@@ -2122,29 +2417,29 @@ KÍCH THƯỚC + VỊ TRÍ?
 
 &emsp;**1. Polyp nội mạc tử cung là gì:** Tăng sinh khu trú của tuyến nội mạc và mô đệm, lồi vào lòng buồng tử cung, có cuống mạch máu riêng — là nguyên nhân cấu trúc AUB-P theo FIGO PALM-COEIN.
 
-&emsp;**2. Cơ chế chính:** Estrogen không đối kháng bởi progesterone thúc đẩy tăng sinh nội mạc; đột biến KRAS và mất biểu hiện ARID1A/PTEN là hai con đường phân tử chính; polyp hình thành theo 4 giai đoạn từ tăng sinh khu trú đến cuống xơ hóa.
+&emsp;**2. Cơ chế chính:** Estrogen không đối kháng bởi progesterone thúc đẩy tăng sinh nội mạc khu trú; tamoxifen đồng vận estrogen ở nội mạc tử cung dù đối kháng ở vú.
 
-&emsp;**3. Triệu chứng:** Ra huyết tử cung bất thường là triệu chứng thường gặp nhất trong loạt ca lâm sàng (68%), nhưng trong dân số chung tới 82% polyp không có triệu chứng — luôn ghi rõ quần thể khi dạy số triệu chứng.
+&emsp;**3. Triệu chứng:** Ra huyết tử cung bất thường là triệu chứng thường gặp nhất trong loạt ca lâm sàng, nhưng trong dân số chung tới 82% polyp không có triệu chứng.
 
 &emsp;**4. Ba dấu hiệu siêu âm ISUOG 2026:** Bright edge (viền tăng âm sắc nét), pedicle-artery sign (1 mạch nuôi trung tâm duy nhất), sliding sign (polyp trượt khi ấn đầu dò).
 
-&emsp;**5. Độ chính xác chẩn đoán:** TVS nhạy chỉ 55% — âm tính không loại trừ polyp; SIS nhạy 92%, đặc hiệu 93% — là bước xác nhận; soi buồng tử cung + sinh thiết có hướng dẫn mới là chuẩn vàng loại trừ ác tính.
+&emsp;**5. Độ chính xác chẩn đoán:** TVS nhạy 55% theo Sanin-Ramirez (2020), 62% trong phân tích gộp khác — âm tính không loại trừ polyp; SIS nhạy 92%, đặc hiệu 93% — là bước xác nhận; soi buồng tử cung + sinh thiết có hướng dẫn mới là chuẩn vàng loại trừ ác tính.
 
-&emsp;**6. Mạch nuôi trung tâm:** Độ nhạy riêng chỉ 40% — không thấy mạch nuôi không loại trừ polyp; kết hợp SIS + mạch nuôi thì nhạy 84%, đặc hiệu 95%.
+&emsp;**6. Mạch nuôi trung tâm:** Độ nhạy riêng 40% trong một nghiên cứu và 94% trong nghiên cứu khác; không thấy mạch nuôi không loại trừ polyp.
 
-&emsp;**7. Nguy cơ ác tính:** Ác tính 2,75%, tăng sản có atypia 1,8% (Al-Rayes 2025); mãn kinh là yếu tố nguy cơ mạnh nhất (OR 5,63); polyp trên 1,5 cm ở phụ nữ mãn kinh nên cắt.
+&emsp;**7. Nguy cơ ác tính:** Ác tính trong polyp 2,73% nói chung, 1,12% tiền mãn kinh, 4,93% mãn kinh, 5,14% có ra huyết, 1,89% không triệu chứng (Uglietti 2019); SOGC 447 xếp nguy cơ cao nhất ở người từ 60 tuổi, đã mãn kinh, có ra huyết sau mãn kinh và dùng tamoxifen, còn tiêu chí chuyển phụ khoa cân nhắc cắt gồm từ 60 tuổi, đã mãn kinh, có ra huyết sau mãn kinh hoặc đang dùng tamoxifen.
 
-&emsp;**8. Cắt hay theo dõi:** Cắt khi có triệu chứng, ra huyết sau mãn kinh, polyp trên 1,5 cm, mãn kinh, vô sinh, nghi ác tính; theo dõi khi polyp dưới 10 mm, không triệu chứng, dưới 40 tuổi — thoái triển tự nhiên tới 25%.
+&emsp;**8. Cắt hay theo dõi:** Cắt khi ra huyết sau mãn kinh, có triệu chứng, mãn kinh không triệu chứng trên 2 cm hoặc yếu tố nguy cơ, vô sinh, nghi ác tính; mãn kinh đơn độc không triệu chứng, polyp dưới 2 cm, không yếu tố nguy cơ thì theo dõi nguy cơ thấp kèm lịch hẹn 6–12 tháng và tiêu chí chuyển cắt, đúng 2 cm phải bàn riêng.
 
 &emsp;**9. Nạo mù bị cấm:** Nạo buồng tử cung mù không được chỉ định khi đã có dụng cụ soi (AAGL 2012) — polyp phải cắt dưới soi và gửi mô bệnh học.
 
-&emsp;**10. Polyp và sinh sản:** Cắt polyp trước IUI tăng gấp đôi tỉ lệ có thai (RR 2,1, Perez-Medina 2005); trước IVF bằng chứng chưa đủ mạnh (Jee 2021) — cá thể hóa theo kích thước, vị trí, tuổi, dự trữ buồng trứng; tuyệt đối không dạy "cắt polyp tăng tỉ lệ sinh sống 30% trước IVF".
+&emsp;**10. Polyp và sinh sản:** Vô sinh thì SOGC đề nghị cắt bất kể kích thước, bằng chứng trực tiếp nhất trước IUI nhưng chất lượng còn lo ngại; trước IVF cân nhắc cắt, trong kích thích trên 20 mm cân nhắc trữ đông toàn bộ và cắt, đúng 20 mm bàn cả hai lựa chọn, dưới 20 mm không yếu tố nguy cơ thì chuyển phôi tươi hợp lý, không trữ đông toàn bộ bắt buộc và không hứa tăng tỉ lệ sinh sống bằng con số của soi buồng tử cung nói chung.
 
 ---
 
 ## 13. TÀI LIỆU THAM KHẢO
 
-### 13.1. Tài liệu có trong bundle bằng chứng
+### 13.1. Tài liệu có số định danh PubMed
 
 1. Van den Bosch T và cộng sự, Ultrasound Obstet Gynecol, 2026 — Xem §14, mục 1
 2. Goc G và cộng sự, Medicina (Kaunas), 2026 — Xem §14, mục 2
@@ -2169,179 +2464,167 @@ KÍCH THƯỚC + VỊ TRÍ?
 21. Kamińska AI và cộng sự, Prz Menopauzalny, 2025 — Xem §14, mục 21
 22. Munro MG và cộng sự, Int J Gynaecol Obstet, 2018 — Xem §14, mục 22
 23. Lukes AS và cộng sự, Obstet Gynecol, 2010 — Xem §14, mục 23
+24. French College of Gynaecologists and Obstetricians, Eur J Obstet Gynecol Reprod Biol, 2014 — Xem §14, mục 24
+25. Uglietti A và cộng sự, Eur J Obstet Gynecol Reprod Biol, 2019 — Xem §14, mục 25
+26. Vitale SG và cộng sự, Eur J Obstet Gynecol Reprod Biol, 2021 — Xem §14, mục 26
+27. Umranikar S và cộng sự, Gynecol Surg, 2016 — Xem §14, mục 27
+28. Wang Y và cộng sự, J Minim Invasive Gynecol, 2020 — Xem §14, mục 28
+29. American College of Obstetricians and Gynecologists, Obstet Gynecol, 2013 — Xem §14, mục 29
 
-### 13.2. Tài liệu chỉ trích dẫn theo tên (không có số định danh trong bài)
+### 13.2. Guideline và nhãn thuốc trích theo tên
 
-- Lahti và cộng sự, Acta Obstetricia et Gynecologica Scandinavica, 1993 — nghiên cứu về polyp ở người dùng tamoxifen; không có DOI nên không đưa vào bundle bằng chứng, trích dẫn theo tên tác giả và năm.
-- Dunn và cộng sự, 2018 — nghiên cứu hồi cứu về chuyển phôi sớm so với muộn sau cắt polyp; chỉ được biết qua bảng tóm tắt trong tổng quan Medicina, chưa kiểm chứng độc lập, bài này chỉ ghi nhận như một gợi ý.
-- Best Pract Res Clin Obstet Gynaecol, 2015 — bài tổng quan "Hysteroscopy and treatment of uterine polyps", nguồn của con số ra huyết bất thường gặp ở khoảng 68% trường hợp polyp trong các loạt ca lâm sàng.
+- RCOG Green-top Guideline No. 59, bản 2, BJOG, 2024;131:e86–e110 — soi buồng tử cung ngoại trú, kỹ thuật qua âm đạo, thuốc kháng viêm không steroid trước hẹn và ưu tiên hệ thống cắt-hút cơ học.
+- ACOG Committee Opinion 800, Obstet Gynecol, 2020, DOI 10.1097/AOG.0000000000003712 — soi buồng tử cung, chống chỉ định, kháng sinh dự phòng và chuẩn bị cổ tử cung chọn lọc.
+- ACOG Committee Opinion 557, Obstet Gynecol, 2013 — ra huyết tử cung bất thường cấp tính ở phụ nữ tuổi sinh sản không mang thai, bảng liều bốn đường cầm máu nội khoa; trang ACOG: https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2013/04/management-of-acute-abnormal-uterine-bleeding-in-nonpregnant-reproductive-aged-women
+- British Fertility Society, Human Fertility, 2026, DOI 10.1080/14647273.2026.2633925 — mốc 20 mm trong kích thích IVF và chuyển phôi trữ trong 4 tháng sau cắt polyp.
+- CDC Sexually Transmitted Infections Treatment Guidelines, 2021, mục Pelvic Inflammatory Disease — phác đồ tiêm ceftriaxone, doxycycline, metronidazole và phác đồ thay thế clindamycin, gentamicin: https://www.cdc.gov/std/treatment-guidelines/pid.htm
+- Surviving Sepsis Campaign, hướng dẫn nhiễm khuẩn huyết và sốc nhiễm khuẩn, 2021 — kháng sinh trong 1 giờ khi sốc hoặc khả năng sốc và trong 3 giờ khi nhiễm khuẩn huyết chưa sốc; dịch tinh thể 30 mL/kg trong 3 giờ khi giảm tưới máu hoặc sốc là gợi ý yếu, bằng chứng chất lượng thấp; norepinephrine hàng đầu, huyết áp động mạch trung bình mục tiêu ban đầu 65 mmHg, liều khởi đầu norepinephrine 0,05 mcg/kg/phút là liều thực hành thường dùng, không phải con số nguyên văn của hướng dẫn.
+- Nhãn acid tranexamic tiêm Cyklokapron, DailyMed sửa 08/2025 — chống chỉ định, bảng giảm liều theo creatinin và tốc độ truyền: https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6e89a7d9-4da4-42aa-b7f8-c602c24eefe5
+- SmPC và BNF norethisterone 5 mg — liều 5 mg uống 3 lần/ngày trong 10 ngày cho ra huyết tử cung bất thường và chống chỉ định riêng: https://www.medicines.org.uk/emc/medicine/7257
+- Cochrane, 2020 — dụng cụ tử cung chứa levonorgestrel ở phụ nữ dùng tamoxifen, giảm polyp nhưng chưa đủ bằng chứng về tái phát ung thư vú: https://pmc.ncbi.nlm.nih.gov/articles/PMC8092675/
+- Nhãn acid tranexamic uống Lysteda, sửa 12/2020 — chống chỉ định, tương tác, giảm liều theo creatinin và không chỉ định sau mãn kinh: https://lysteda.com/wp-content/uploads/2021/03/LYSTEDA-PI-12-2020.pdf
+- Nhãn dụng cụ tử cung chứa levonorgestrel 52 mg Mirena, DailyMed sửa 08/2022 và SmPC Anh — chống chỉ định, tốc độ giải phóng và thời gian chỉ định tránh thai, rong kinh: https://www.medicines.org.uk/emc/medicine/1829
+- SmPC và BNF ibuprofen — liều đau bụng kinh nguyên phát 200–400 mg mỗi 6–8 giờ, 1–3 lần/ngày, trần không kê đơn 1.200 mg/ngày, chống chỉ định và tương tác ở §5.3 và §8.1.
+- BNF ferrous sulfate — 200 mg uống 1 lần/ngày tương đương 65 mg sắt nguyên tố, không dung nạp thì uống cách ngày, chống chỉ định và tương tác ở §5.3 và §8.1.
 
 ### 13.3. Giới hạn bằng chứng
-&emsp;Bài này được xây dựng từ các nguồn đã kiểm chứng trực tiếp (abstract PubMed hoặc toàn văn gốc) và ghi rõ nhãn verification cho từng khẳng định có số liệu.
 
-&emsp;Các giới hạn sau đây cần được người học biết rõ:
+&emsp;Một số khuyến cáo guideline được trích từ phần khuyến cáo và tóm tắt công bố; không suy ra guideline không ghi một chi tiết nào ngoài phần khuyến cáo đã trích tại chỗ.
 
-**Toàn văn paywall — chưa đọc được nguyên văn
+&emsp;Số liệu ác tính trong polyp đến từ quần thể đã được chọn cắt polyp, có triệu chứng hoặc đã mãn kinh nhiều hơn dân số chung, nên không áp trực tiếp cho mọi polyp phát hiện tình cờ.
 
-&emsp;Ba nguồn quan trọng là paywall và đã thử hết các tuyến hợp pháp (fetch_oa, Unpaywall, Semantic Scholar) nhưng không lấy được bản mở: Fadl và cộng sự (so sánh TVS với SIS, xem §14, mục 5); Jang và Hwang (yếu tố nguy cơ tiền ác tính/ác tính, xem §14, mục 3); SOGC Guideline về polyp nội mạc tử cung (xem §14, mục 13).
+&emsp;Hiệu quả phòng tái phát của dụng cụ tử cung chứa levonorgestrel chủ yếu từ nghiên cứu hồi cứu, độ chắc chắn rất thấp trong phân tích gộp, và phòng tái phát polyp là dùng ngoài chỉ định nhãn.
 
-&emsp;Với ba nguồn này, bài này chỉ dùng số liệu và khuyến cáo đã có trong abstract (Fadl, Jang) hoặc trong phần tóm tắt của tổng quan Medicina (SOGC) — các khuyến cáo chi tiết chưa đọc được nguyên văn.
+&emsp;Bằng chứng cắt polyp vì sinh sản trực tiếp nhất trước bơm tinh trùng vào buồng tử cung nhưng chất lượng dữ liệu còn lo ngại; trước thụ tinh trong ống nghiệm và trong kích thích buồng trứng, các guideline lệch nhau về mức khuyến cáo và bài này ghi cả hai phía kèm hướng dạy ở §5.5.
 
-&emsp;Các tuyến chưa thử cho ba nguồn này: CORE, ResearchGate, trang nhà xuất bản (bị chặn bot), và hỏi Hưng gửi PDF qua tài khoản thư viện trường.
+&emsp;Phác đồ kháng sinh cho polyp thò hoại tử nhiễm khuẩn mượn khung viêm vùng chậu nặng của CDC 2021 và hồi sức nhiễm khuẩn huyết của Surviving Sepsis Campaign 2021; đây là phác đồ kinh nghiệm theo ổ nhiễm vùng chậu, phải điều chỉnh theo cấy, kháng sinh đồ, kháng thuốc tại cơ sở, thai kỳ, dị ứng và chức năng thận.
 
-&emsp;Tương tự, toàn văn AAGL Practice Report về polyp nội mạc tử cung (xem §14, mục 12) không có trong Europe PMC và Unpaywall không mở — bài này dùng abstract; các số liệu chi tiết trong toàn văn được dossier nghiên cứu báo cáo qua bản mirror chưa đối chiếu độc lập nên bài này không dạy chúng như số liệu đã kiểm chứng.
+&emsp;Liều ibuprofen, ferrous sulfate và misoprostol là liều của thuốc cụ thể đã nêu; đổi sang thuốc khác trong cùng nhóm phải rà lại nhãn, chống chỉ định, tương tác và tình trạng cho con bú của thuốc đó.
 
-**Nguồn Lahti 1993 — không có DOI, không vào bundle
+&emsp;Liều bốn đường cầm máu của ACOG Committee Opinion 557, Obstet Gynecol, 2013, mục 29 ở §13.1, lấy từ Bảng 2 toàn văn và không ghi trong abstract [NGOÀI ABSTRACT]; liều đã đối chiếu Bảng 2 và nhãn thuốc tại §4.22 và §5.8.3.
 
-&emsp;Lahti và cộng sự, nghiên cứu về polyp ở người dùng tamoxifen (Acta Obstetricia et Gynecologica Scandinavica), không có DOI nên không thể đưa vào evidence bundle theo yêu cầu kỹ thuật của bộ xây dựng bundle.
-
-&emsp;Bài này trích dẫn Lahti 1993 bằng tên tác giả và năm trong thân bài, không ghi số định danh PubMed, và không đưa vào §14.
-
-&emsp;Con số "tamoxifen 36% so với 10% ở nhóm chứng" từ Lahti 1993 được dùng trong §1.3 với ghi chú nguồn rõ ràng.
-
-**Hai nghiên cứu không giải quyết được định danh
-
-&emsp;Exacoustos 2014 (được trích trong một số tổng quan về polyp và vô sinh) không giải quyết được thành số định danh PubMed nào — DOI của nó trỏ tới một bài báo khác; bài này không trích dẫn Exacoustos 2014.
-
-&emsp;Dunn 2018 (chuyển phôi sớm so với muộn sau cắt polyp) chỉ được biết qua bảng tóm tắt trong tổng quan Medicina, chưa kiểm chứng độc lập — bài này chỉ ghi nhận như một gợi ý trong §5.5, không dạy như kết luận chắc chắn.
-
-**Các số liệu đã bỏ khỏi bản cũ vì không kiểm chứng được
-
-&emsp;Bản cũ dạy một số con số không tìm thấy nguồn kiểm chứng, và bản này đã bỏ toàn bộ: tỉ lệ từng kiểu ra huyết (rong kinh, ra huyết giữa kỳ, ra huyết sau mãn kinh); tỉ lệ không triệu chứng 10–30%; độ nhạy/độ đặc hiệu TVS/SIS/soi buồng tử cung trong bảng cũ; "nạo mù bỏ sót 50–90%"; "tamoxifen ác tính 3–10%"; "tầm soát siêu âm hằng năm cho người dùng tamoxifen"; khung thời gian "polyp lớn nhanh trong 3–6 tháng"; "Doppler RI dưới 0,4 gợi ý ác tính"; các ô số trong bảng phân tầng ác tính và bảng kích thước–ác tính cũ.
-
-&emsp;Người học dùng bản cũ cần biết: các số liệu trên đã bị loại bỏ, không phải được cập nhật bằng số mới — chúng được thay bằng số liệu đã kiểm chứng trong §3.5, §4.6, §4.7 và §4.16, hoặc được dạy định tính.
-
-**Các khẳng định dạy định tính [NGOÀI ABSTRACT]
-
-&emsp;Một số khẳng định trong bài này được dạy định tính vì không nằm trong abstract hoặc chưa đối chiếu được toàn văn: khoảng dao động độ nhạy/độ đặc hiệu của soi chẩn đoán đơn thuần theo AAGL (xem §3.5); khoảng tái khám siêu âm 6–12 tháng sau phát hiện polyp nhỏ không triệu chứng (xem §5.2); "polyp lớn hơn 1,5 cm hiếm khi tự thoái triển" (xem §5.2); các ngưỡng trong bảng khuyến cáo polyp và IVF — 1,5 cm, 1–1,5 cm ở đáy, freeze-all, thời gian chờ sau cắt polyp (xem §5.5); tần suất biến chứng soi buồng tử cung (xem §5.8.2).
-
-&emsp;Các khẳng định này được gắn nhãn [Ý KIẾN CHUYÊN GIA] hoặc [NGOÀI ABSTRACT] tại chỗ trong thân bài.
-
-**Giới hạn về quần thể nghiên cứu
-
-&emsp;Phần lớn số liệu về ác tính trong polyp đến từ các nghiên cứu ở bệnh nhân đã được chọn lọc (có triệu chứng, đã mãn kinh, hoặc đã được soi buồng tử cung) — tỉ lệ ác tính 2,75% không áp dụng trực tiếp cho polyp phát hiện tình cờ ở phụ nữ trẻ không triệu chứng.
-
-&emsp;Số liệu về tái phát (Tuncer, xem §14, mục 15) đến từ một nghiên cứu hồi cứu đơn trung tâm ở Thổ Nhĩ Kỳ — tỉ lệ tái phát 8% và hiệu quả LNG-IUS chưa được xác nhận bằng thử nghiệm ngẫu nhiên.
-
-&emsp;Số liệu về polyp ở người dùng tamoxifen (Lahti, xem §13.2) đến từ một nghiên cứu nhỏ ở Phần Lan từ thập niên 1990, khi liều tamoxifen và phác đồ điều trị ung thư vú khác hiện nay.
-
-**Hình ảnh trong bài
-
-&emsp;Bài này có 7 hình ảnh, tất cả đều là ảnh thật từ các bài báo đã công bố có giấy phép mở (CC BY-NC-SA hoặc CC0), đã kiểm tra bằng mắt so với chú thích gốc.
-
-&emsp;Không có ảnh chụp quá trình cắt polyp đang diễn ra — đã tìm trong các bài báo về kỹ thuật cắt polyp nhưng không tìm được ảnh phù hợp có giấy phép mở; bước cắt polyp được dạy bằng chữ và lưu đồ trong §3.7.
-
-&emsp;Ảnh mô bệnh học (Hình 02) là ảnh nhuộm H&E ở độ phóng đại thấp — người học cần đối chiếu với tiêu bản thật dưới kính hiển vi để học nhận diện mô bệnh học polyp.
-
-**Cảnh báo audit (sẽ cập nhật sau khi chạy citation_audit)
-
-&emsp;Mục này sẽ liệt kê toàn bộ WARN từ citation_audit sau khi chạy gate — số thứ tự, citation, verdict — theo quy tắc 14 của skill.
+&emsp;Mốc đúng 20 mm trong kích thích IVF và đúng 2 cm ở mãn kinh không triệu chứng không nằm trong nhánh trên và dưới của guideline gốc; hướng bàn cả hai lựa chọn theo yếu tố nguy cơ là cách xử trí điểm bằng để không để trống quyết định, không phải khuyến cáo nguyên văn của British Fertility Society hay Vitale.
 
 ---
-
-&emsp;**Cảnh báo kiểm định trích dẫn:** Không có cảnh báo (WARN) nào từ kiểm định trích dẫn cần liệt kê thêm ngoài các giới hạn nêu trên — kết quả kiểm định: 23/23 PASS, 0 WARN, 0 BLOCK; báo cáo đầy đủ nằm trong báo cáo kiểm định kèm theo bài.
 
 ## 14. TÓM TẮT PMID
 
-
-&emsp;Mục này liệt kê toàn bộ số định danh PubMed được dùng trong bài, kèm tóm tắt định tính không chứa số liệu.
+&emsp;Mục này liệt kê toàn bộ số định danh PubMed được dùng trong bài, kèm tóm tắt định tính.
 
 &emsp;PMID: 41542753
 
-&emsp;ISUOG Consensus Statement về siêu âm nội mạc tử cung. Bài báo định nghĩa ba dấu hiệu siêu âm polyp — viền sáng, dấu hiệu động mạch cuống, dấu hiệu trượt — và khuyến cáo soi buồng tử cung khi phát hiện tổn thương khu trú, đồng thời không khuyến cáo tầm soát nội mạc thường quy ở phụ nữ không triệu chứng đang dùng tamoxifen. Nguồn toàn văn mở, đã đọc nguyên văn.
+&emsp;Đồng thuận ISUOG về siêu âm nội mạc tử cung, định nghĩa các dấu hiệu siêu âm của polyp và chống chỉ định siêu âm bơm dịch.
 
 &emsp;PMID: 42075564
 
-&emsp;Tổng quan narrativa về polyp nội mạc tử cung trên tạp chí Medicina, bao quát dịch tễ, sinh bệnh học, chẩn đoán, điều trị và sinh sản. Bài tổng quan hữu ích cho khung tổng thể, nhưng bảng tóm tắt của nó có hai hàng số liệu sai so với bài gốc — bài này không sao chép số liệu từ bảng đó mà đối chiếu trực tiếp từng bài gốc.
+&emsp;Tổng quan về polyp nội mạc tử cung bao quát dịch tễ, cơ chế, chẩn đoán, điều trị và sinh sản.
 
 &emsp;PMID: 38354603
 
-&emsp;Nghiên cứu hồi cứu trên phụ nữ Hàn Quốc, xác định các yếu tố nguy cơ tiền ác tính và ác tính trong polyp nội mạc tử cung — mãn kinh và ra huyết bất thường là hai yếu tố mạnh nhất, tiếp theo là béo phì, nhiều polyp và không con.
+&emsp;Nghiên cứu yếu tố nguy cơ tiền ác tính và ác tính trong polyp ở phụ nữ Hàn Quốc.
 
 &emsp;PMID: 34352167
 
-&emsp;Mini-review về polyp nội mạc tử cung và vô sinh. Bài báo nhấn mạnh polyp nhỏ có thể thoái triển tự nhiên, chưa có bằng chứng mạnh ủng hộ cắt polyp trước thụ tinh trong ống nghiệm, và quản lý polyp ở phụ nữ vô sinh nên cá thể hóa.
+&emsp;Tổng quan ngắn về polyp và vô sinh, nhấn mạnh cá thể hóa quyết định trước thụ tinh trong ống nghiệm.
 
 &emsp;PMID: 30300320
 
-&emsp;Nghiên cứu so sánh siêu âm ngã âm đạo với siêu âm bơm dịch buồng tử cung trong chẩn đoán polyp nội mạc tử cung. Kết quả cho thấy siêu âm bơm dịch có giá trị dự báo dương tính cao hơn hẳn, và tác giả khuyến cáo vẫn cần siêu âm bơm dịch để xác nhận trước khi soi buồng tử cung.
+&emsp;Nghiên cứu so sánh siêu âm ngã âm đạo với siêu âm bơm dịch trong chẩn đoán polyp.
 
 &emsp;PMID: 30655928
 
-&emsp;Nghiên cứu so sánh siêu âm bơm dịch ba chiều với soi buồng tử cung chẩn đoán trong phát hiện bệnh lý buồng tử cung. Siêu âm bơm dịch ba chiều đạt độ chính xác rất cao trong phát hiện polyp và đạt độ chính xác tuyệt đối trong phát hiện u xơ dưới niêm mạc.
+&emsp;Nghiên cứu siêu âm bơm dịch ba chiều so với soi buồng tử cung chẩn đoán.
 
 &emsp;PMID: 15760959
 
-&emsp;Thử nghiệm ngẫu nhiên landmark: cắt polyp nội mạc tử cung trước bơm tinh trùng vào buồng tử cung làm tăng gấp đôi tỉ lệ có thai. Đây là bằng chứng mạnh nhất cho việc cắt polyp vì mục đích sinh sản, nhưng chỉ áp dụng cho bơm tinh trùng vào buồng tử cung, không ngoại suy sang thụ tinh trong ống nghiệm.
+&emsp;Thử nghiệm ngẫu nhiên cắt polyp trước bơm tinh trùng vào buồng tử cung.
 
 &emsp;PMID: 32730635
 
-&emsp;Phân tích gộp về độ chính xác của siêu âm ngã âm đạo và siêu âm bơm dịch trong chẩn đoán polyp nội mạc tử cung, với chuẩn vàng là mô bệnh học. Kết quả cho thấy siêu âm ngã âm đạo có độ nhạy thấp trong khi siêu âm bơm dịch có độ nhạy và độ đặc hiệu đều cao.
+&emsp;Phân tích gộp độ chính xác của siêu âm ngã âm đạo và siêu âm bơm dịch, chuẩn vàng mô bệnh học.
 
 &emsp;PMID: 32904526
 
-&emsp;Phân tích gộp về độ chính xác chẩn đoán polyp nội mạc tử cung ở phụ nữ ra huyết bất thường, so sánh siêu âm ngã âm đạo, siêu âm bơm dịch và soi buồng tử cung. Nghiên cứu cũng báo cáo tỉ lệ polyp trong nhóm ra huyết bất thường và nguy cơ ác tính khu trú trong polyp.
+&emsp;Phân tích gộp độ chính xác chẩn đoán polyp ở phụ nữ ra huyết bất thường.
 
 &emsp;PMID: 40143979
 
-&emsp;Phân tích gộp mới nhất về nguy cơ ác tính trong polyp nội mạc tử cung, với mẫu lớn. Nghiên cứu báo cáo tỉ lệ ác tính, tăng sản có atypia và tăng sản không atypia, đồng thời xác định mãn kinh là yếu tố nguy cơ mạnh nhất và tamoxifen không làm tăng odds tiền ác tính hay ác tính trong polyp.
+&emsp;Phân tích gộp nguy cơ ác tính trong polyp ở phụ nữ quanh mãn kinh và sau mãn kinh.
 
 &emsp;PMID: 19115236
 
-&emsp;Nghiên cứu cắt ngang trên phụ nữ Đan Mạch trong dân số chung. Nghiên cứu cho thấy polyp nội mạc tử cung khá phổ biến, tỉ lệ tăng sau mãn kinh, và đa số phụ nữ có polyp không có triệu chứng — trái ngược với hình ảnh trong loạt ca lâm sàng.
+&emsp;Nghiên cứu cắt ngang dân số Đan Mạch về tần suất polyp và tỉ lệ không triệu chứng.
 
 &emsp;PMID: 22196255
 
-&emsp;Báo cáo thực hành của AAGL về chẩn đoán và quản lý polyp nội mạc tử cung. Báo cáo khẳng định polyp nhỏ có thể thoái triển tự nhiên, polyp mãn kinh có triệu chứng phải cắt để làm mô bệnh học, cắt polyp qua soi buồng tử cung là điều trị chính, và nạo mù không được chỉ định khi đã có dụng cụ soi.
+&emsp;Báo cáo thực hành về chẩn đoán và quản lý polyp nội mạc tử cung.
 
 &emsp;PMID: 38325734
 
-&emsp;Hướng dẫn của Hội Sản phụ khoa Canada về chẩn đoán và quản lý polyp nội mạc tử cung, dùng phương pháp GRADE. Hướng dẫn đưa ra khung quản lý ba lựa chọn — theo dõi, điều trị nội khoa, phẫu thuật — và khuyến cáo mạnh cắt polyp cho phụ nữ vô sinh có polyp.
+&emsp;Hướng dẫn SOGC về chẩn đoán và quản lý polyp, phân tầng nguy cơ và lựa chọn điều trị.
 
 &emsp;PMID: 28727125
 
-&emsp;Nghiên cứu về vai trò của động mạch nuôi trong chẩn đoán polyp nội mạc tử cung ở phụ nữ quanh mãn kinh. Nghiên cứu cho thấy phát hiện polyp chỉ bằng mạch nuôi có độ nhạy thấp, nhưng kết hợp siêu âm bơm dịch với hình ảnh mạch nuôi cho độ nhạy và độ đặc hiệu đều cao.
+&emsp;Nghiên cứu mạch nuôi trong chẩn đoán polyp ở phụ nữ quanh mãn kinh.
 
 &emsp;PMID: 41097829
 
-&emsp;Nghiên cứu hồi cứu trên phụ nữ độ tuổi sinh sản sau cắt polyp qua soi buồng tử cung, khảo sát tỉ lệ tái phát và yếu tố nguy cơ. Nghiên cứu cho thấy tái phát không hiếm, và dụng cụ tử cung chứa levonorgestrel giảm tái phát rất mạnh.
+&emsp;Nghiên cứu hồi cứu tái phát sau cắt polyp và yếu tố nguy cơ tái phát.
 
 &emsp;PMID: 39736864
 
-&emsp;Phân tích gộp các thử nghiệm ngẫu nhiên về soi buồng tử cung trước thụ tinh trong ống nghiệm hoặc tiêm tinh trùng vào bào tương. Kết quả cho thấy soi buồng tử cung trước thụ tinh trong ống nghiệm làm tăng tỉ lệ có thai lâm sàng và tỉ lệ sinh sống — nhưng đây là hiệu quả của soi buồng tử cung nói chung, không phải của riêng cắt polyp.
+&emsp;Phân tích gộp soi buồng tử cung trước thụ tinh trong ống nghiệm hoặc tiêm tinh trùng vào bào tương trứng.
 
 &emsp;PMID: 20528202
 
-&emsp;Tổng quan hệ thống về chẩn đoán và điều trị polyp nội mạc tử cung. Tổng quan cho thấy tỉ lệ tiền ác tính và ác tính trong polyp dao động rất rộng giữa các nghiên cứu, phụ nữ mãn kinh có triệu chứng có nguy cơ cao nhất, và bằng chứng chứng minh việc cắt polyp còn hạn chế.
+&emsp;Tổng quan hệ thống về chẩn đoán và điều trị polyp, cho thấy khoảng dao động rộng giữa các nghiên cứu.
 
 &emsp;PMID: 15262357
 
-&emsp;Nghiên cứu hồi cứu trên phụ nữ có polyp nội mạc tử cung, khảo sát yếu tố nguy cơ biến đổi tiền ác tính và ác tính. Nghiên cứu cho thấy tuổi cao, mãn kinh và polyp lớn liên quan có ý nghĩa với biến đổi tiền ác tính hay ác tính, và mọi polyp ác tính đều chỉ gặp ở phụ nữ mãn kinh.
+&emsp;Nghiên cứu yếu tố nguy cơ biến đổi tiền ác tính và ác tính trong polyp.
 
 &emsp;PMID: 36441547
 
-&emsp;Nghiên cứu đoàn hệ trên dữ liệu bảo hiểm y tế, khảo sát nguy cơ ung thư nội mạc tử cung ở phụ nữ dùng tamoxifen. Nghiên cứu cho thấy tamoxifen làm tăng nguy cơ ung thư nội mạc tử cung, đặc biệt ở phụ nữ tiền mãn kinh.
+&emsp;Nghiên cứu đoàn hệ nguy cơ ung thư nội mạc tử cung ở phụ nữ dùng tamoxifen.
 
 &emsp;PMID: 24848920
 
-&emsp;Ý kiến ủy ban của Hội Sản phụ khoa Hoa Kỳ về tamoxifen và ung thư tử cung. Ý kiến khẳng định tầm soát nội mạc thường quy chưa chứng minh hiệu quả và không được khuyến cáo ở phụ nữ dùng tamoxifen, đồng thời mọi ra huyết âm đạo bất thường đều phải được khảo sát.
+&emsp;Ý kiến ủy ban về tamoxifen và ung thư tử cung, không tầm soát nội mạc thường quy khi không triệu chứng.
 
 &emsp;PMID: 41114416
 
-&emsp;Bài tổng quan trên tạp chí Menopause Review về nội mạc tử cung ở phụ nữ dùng tamoxifen. Bài báo đồng thuận với khuyến cáo không tầm soát siêu âm thường quy ở phụ nữ không triệu chứng đang dùng tamoxifen.
+&emsp;Tổng quan nội mạc tử cung ở phụ nữ dùng tamoxifen.
 
 &emsp;PMID: 30198563
 
-&emsp;Bài báo của FIGO về hai hệ thống phân loại ra huyết tử cung bình thường và bất thường, bản sửa đổi. Bài báo định nghĩa các thông số chu kỳ bình thường và phân loại nguyên nhân ra huyết bất thường — polyp nội mạc tử cung thuộc nhóm nguyên nhân cấu trúc.
+&emsp;Hệ thống FIGO phân loại ra huyết tử cung bình thường và bất thường.
 
 &emsp;PMID: 20859150
 
-&emsp;Thử nghiệm ngẫu nhiên mù đôi có đối chứng giả dược về acid tranexamic trong điều trị rong kinh. Nghiên cứu cho thấy acid tranexamic liều đã kiểm chứng làm giảm lượng máu kinh rõ rệt so với giả dược.
-
-&emsp;Hướng dẫn thực hành nội soi buồng tử cung của French College of Gynaecologists and Obstetricians, dùng trong bài này cho nguyên tắc an toàn dung dịch căng buồng theo loại dao điện và theo dõi quá tải dịch; chi tiết liều/dung dịch gắn nhãn ngoài abstract tại chỗ dạy.
+&emsp;Thử nghiệm ngẫu nhiên acid tranexamic trong điều trị rong kinh.
 
 &emsp;PMID: 24835861
 
----
+&emsp;Hướng dẫn thực hành nội soi buồng tử cung, nguyên tắc an toàn dung dịch căng buồng theo loại dao.
+
+&emsp;PMID: 31009859
+
+&emsp;Phân tích gộp ác tính trong polyp theo mãn kinh và triệu chứng ra huyết.
+
+&emsp;PMID: 33756339
+
+&emsp;Hướng dẫn chẩn đoán và quản lý polyp dựa trên bằng chứng, gồm mốc kích thước ở mãn kinh không triệu chứng.
+
+&emsp;PMID: 28003797
+
+&emsp;Hướng dẫn BSGE và ESGE về dịch căng buồng và ngưỡng quá tải dịch trong soi buồng tử cung.
+
+&emsp;PMID: 32446971
+
+&emsp;Nghiên cứu đoàn hệ hồi cứu tái phát polyp sau cắt ở phụ nữ tiền mãn kinh có và không có dụng cụ tử cung chứa levonorgestrel.
+
+&emsp;PMID: 23635706
+
+&emsp;Ý kiến ủy ban về ra huyết tử cung bất thường cấp tính ở phụ nữ tuổi sinh sản không mang thai, gồm các đường cầm máu nội khoa và nguyên tắc chuyển duy trì sau khi kiểm soát chảy máu.
 
 *— Hết bài —*
