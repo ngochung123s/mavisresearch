@@ -283,7 +283,7 @@ Kháng insulin, tăng androgen, rối loạn trục hạ đồi tuyến yên bu�
 ```text
 PCOS kinh thưa nhưng chồng tinh trùng nặng
 → Letrozole đơn độc không giải quyết điều kiện thụ tinh, đánh giá cả hai vợ chồng song song
-→ Letrozole bắt đầu ngày 3 đến 5, uống 5 ngày khi rụng trứng là mắt xích thiếu [NGOÀI ABSTRACT]
+→ Letrozole theo câu chuẩn mục 8 khi rụng trứng là mắt xích thiếu và không có chống chỉ định
 → Tinh trùng nặng chuyển ICSI và khám nam khoa, không lặp thuốc rụng trứng vô hạn
 ```
 
@@ -357,6 +357,8 @@ Tinh dịch đồ bất thường sau sốt cao
 
 &emsp;Bằng chứng cắt vách ngăn thường quy còn tranh luận
 
+&emsp;Thử nghiệm ngẫu nhiên TRUST 2021 ở phụ nữ vách ngăn tử cung kèm hiếm muộn, sảy thai hoặc sinh non cho sinh sống 31% sau cắt vách so với 35% theo dõi, không cải thiện kết cục sinh sản trong abstract (PMID: 33793794).
+
 &emsp;Quyết định dựa trên tiền sử sảy thai
 
 &emsp;Hình thái vách và tư vấn trung thực thay vì mổ mọi vách ngăn phát hiện tình cờ (PMID: 28093720).
@@ -400,7 +402,7 @@ Vô kinh nguyên phát, vú phát triển bình thường, không có tử cung
 
 > 1. Letrozole và clomiphene liều, ngày dùng?
 >
-> *(Đáp án: Letrozole 2,5 mg mỗi ngày trong 5 ngày, bắt đầu ngày 3 đến 5 của chu kỳ, tăng tới 7,5 mg; clomiphene 50 mg mỗi ngày trong 5 ngày, bắt đầu ngày 3 đến 5, tăng tới 150 mg [NGOÀI ABSTRACT].)*
+> *(Đáp án: xem mục 8 — letrozole là lựa chọn đầu tay ở PCOS, clomiphene trần nhãn 100 mg mỗi ngày, cả hai loại trừ thai trước chu kỳ và theo dõi nang.)*
 
 ## 3. CHẨN ĐOÁN VÀ PHÂN LUỒNG [CỐT LÕI]
 
@@ -463,9 +465,15 @@ Vô kinh nguyên phát, vú phát triển bình thường, không có tử cung
 
 &emsp;Ví dụ: vợ 38 tuổi, AMH 2,8 ng/mL, AFC 14 vẫn có tiên lượng thai thấp hơn vợ 29 tuổi AMH thấp hơn, vì tuổi quyết định chất lượng trứng và lệch bội nhiều hơn số lượng [NGOÀI ABSTRACT].
 
-- **Sức khỏe tiền thai:** acid folic, tiêm chủng, bệnh mạn, sàng lọc nhiễm trùng trước ART theo quy định trung tâm.
+- **Sức khỏe tiền thai:** acid folic theo câu chuẩn mục 8, tiêm chủng, bệnh mạn, sàng lọc nhiễm trùng trước ART theo quy định trung tâm.
 
-> 🚨 **BOX ĐỎ — CHUYỂN CHUYÊN KHOA NGAY:** vô kinh nguyên phát kèm đau bụng chu kỳ → tắc đường ra ứ máu kinh → siêu âm và MRI, phẫu thuật chọn lọc. Vô tinh hoặc tinh trùng rất ít → yếu tố nam nặng → nam khoa và di truyền, không lặp IUI vô ích. Đau bụng cấp khi kích thích buồng trứng, bụng chướng, khó thở → quá kích buồng trứng nặng → cấp cứu và trung tâm ART ngay. Ra huyết đau bụng khi có thai sau ART → thai ngoài tử cung kể cả sau chuyển phôi → siêu âm và hCG cấp cứu.
+> 🚨 **BOX ĐỎ — VIỆC ĐẦU TIÊN, MỖI DÒNG MỘT VIỆC:**
+> 1. Vô kinh nguyên phát kèm đau bụng chu kỳ: siêu âm ngay, nghi tắc đường ra ứ máu kinh thì chuyển chuyên khoa, không nong mù.
+> 2. Vô tinh hoặc tinh trùng rất ít: ngừng lặp IUI, chuyển nam khoa và tư vấn di truyền.
+> 3. Đang kích thích buồng trứng mà đau bụng tăng, bụng chướng, khó thở hoặc tiểu ít: hủy trigger, kiêng quan hệ, đến cấp cứu và báo trung tâm ART ngay.
+> 4. Có thai sau ART mà đau bụng hoặc ra huyết: siêu âm và hCG cấp cứu để loại trừ thai ngoài tử cung, kể cả sau chuyển phôi.
+> 5. Đau bụng cấp một bên khi đang kích thích: loại trừ xoắn hoặc vỡ nang bằng siêu âm cấp cứu, không tiêm trigger để giữ lịch.
+> Chi tiết thuốc và ngưỡng hủy chu kỳ: xem mục 8.
 
 ### 3.3. Đánh giá dị tật Müller
 
@@ -534,7 +542,7 @@ Vô kinh nguyên phát, vú phát triển bình thường, không có tử cung
 
 ### 4.3. Evidence-based treatments for couples with unexplained infertility: a guideline.
 
-&emsp;Hướng dẫn ASRM điều trị hiếm muộn không rõ nguyên nhân khuyến cáo kích thích rụng trứng kèm IUI giới hạn số chu kỳ trước IVF theo tuổi, thường cân nhắc chuyển IVF sau khoảng 3 đến 4 chu kỳ IUI có kích thích không thành công [NGOÀI ABSTRACT cho khoảng số chu kỳ này]. (PMID: 32106976).
+&emsp;Hướng dẫn ASRM điều trị hiếm muộn không rõ nguyên nhân khuyến cáo kích thích rụng trứng kèm IUI giới hạn số chu kỳ trước IVF theo tuổi, thường cân nhắc chuyển IVF sau khoảng 3 đến 4 chu kỳ IUI có kích thích không thành công, đúng câu trong abstract ASRM 2020. (PMID: 32106976).
 
 &emsp;Điểm đổi quyết định: IUI có trần số chu kỳ
 
@@ -550,7 +558,7 @@ Vô kinh nguyên phát, vú phát triển bình thường, không có tử cung
 
 &emsp;ESHRE khuyến cáo AMH hoặc AFC để dự báo đáp ứng thấp hoặc cao, không khuyến cáo các chỉ dấu này để dự báo thai hoặc sinh sống, theo toàn văn ESHRE cập nhật 2025 (PMID: 41732035).
 
-&emsp;Liều gonadotropin giảm 100 đến dưới 150 IU được cân nhắc cho dự báo đáp ứng cao, liều thường quy 150 đến 225 IU cho đáp ứng bình thường và không dùng trên 300 IU cho dự báo đáp ứng thấp, theo toàn văn ESHRE cập nhật 2025.
+&emsp;Liều gonadotropin theo dự báo đáp ứng: xem câu chuẩn mục 8, theo toàn văn ESHRE cập nhật 2025.
 
 &emsp;Điểm đổi quyết định: AMH và AFC chọn liều khởi đầu và phòng quá kích, tuổi và nguyên nhân hiếm muộn chọn bậc thang điều trị.
 
@@ -559,6 +567,24 @@ Vô kinh nguyên phát, vú phát triển bình thường, không có tử cung
 &emsp;Dự trữ buồng trứng là số lượng trứng còn lại; chỉ dấu dự trữ dự báo số trứng thu được nhưng dự báo kém khả năng sinh sản độc lập với tuổi, theo abstract ASRM (PMID: 33280722).
 
 &emsp;Điểm đổi quyết định: AMH rất thấp là lý do tư vấn số trứng kỳ vọng và thời gian, không phải lý do duy nhất để từ chối ART hoặc kết luận không có thai tự nhiên.
+
+### 4.7. ESHRE guideline: unexplained infertility 2023.
+
+&emsp;ESHRE 2023 coi IUI kèm kích thích buồng trứng là điều trị đầu tay cho hiếm muộn không rõ nguyên nhân, và tinh dịch đồ dưới giới hạn bách phân vị 5 WHO ấn bản 6 thì lặp lại sau khoảng 3 tháng, theo toàn văn guideline (PMID: 37599566).
+
+&emsp;Điểm đổi quyết định: không dùng thuốc uống kích thích đơn độc kéo dài cho không rõ nguyên nhân thay cho IUI có kích thích hoặc IVF đúng lúc.
+
+### 4.8. International evidence-based guideline PCOS 2023.
+
+&emsp;Guideline quốc tế PCOS 2023 đặt letrozole là thuốc uống đầu tay gây rụng trứng ở PCOS không rụng trứng khi đã loại trừ nguyên nhân khác, theo abstract guideline (PMID: 37580037).
+
+&emsp;Điểm đổi quyết định: PCOS kinh thưa chọn letrozole trước clomiphene, nhưng vẫn phải có tinh dịch đồ và đánh giá vòi khi chỉ định.
+
+### 4.9. Acid folic trước thụ thai, USPSTF 2023.
+
+&emsp;USPSTF 2023 khuyến cáo người dự định hoặc có thể mang thai uống acid folic hằng ngày, liều và thời gian theo câu chuẩn mục 8 (PMID: 37526713).
+
+&emsp;Điểm đổi quyết định: bắt đầu trước thụ thai, không chờ thử thai dương tính mới uống.
 
 ## 5. ĐIỀU TRỊ, QUẢN LÝ VÀ THEO DÕI [CỐT LÕI]
 
@@ -606,13 +632,19 @@ Vô kinh nguyên phát, vú phát triển bình thường, không có tử cung
 
 - **Không rõ nguyên nhân:** kích thích rụng trứng kèm IUI giới hạn chu kỳ rồi IVF theo tuổi và thời gian.
 
+- **Vô kinh do suy hạ đồi, tăng prolactin hoặc bệnh tuyến giáp chưa kiểm soát:** letrozole và clomiphene không sửa được trục nội tiết gốc, điều trị nguyên nhân và chuyển nội tiết sinh sản để cân nhắc gonadotropin có hoạt tính LH hoặc bơm GnRH xung tại trung tâm.
+
+- **Nam đang dùng testosterone hoặc steroid đồng hóa:** thuốc ngoại sinh ức chế sinh tinh, ngừng theo chỉ định nam khoa và không dùng để tăng tinh trùng khi đang tìm con, đánh giá lại tinh dịch đồ sau khoảng 3 tháng.
+
+- **Suy buồng trứng sớm hoặc FSH cao do suy buồng trứng nguyên phát:** thuốc gây rụng trứng thường không hiệu quả, tư vấn dự trữ, hiến trứng theo pháp lý và sức khỏe xương, tim mạch tại chuyên khoa.
+
 ### 5.3. Phác đồ mẫu 1: PCOS kinh thưa, chồng bình thường, vòi thông
 
 **Kế hoạch:**
 
 1. Tối ưu cân nặng
   - Đường huyết, huyết áp
-  - Acid folic, loại trừ thai và bệnh tuyến giáp prolactin khi chỉ định.
+  - Acid folic theo câu chuẩn mục 8, loại trừ thai và bệnh tuyến giáp, prolactin khi chỉ định.
 
 2. Letrozole kích thích rụng trứng theo phác đồ
   - Siêu âm theo dõi nang và nội mạc
@@ -687,7 +719,7 @@ Vô kinh nguyên phát, vú phát triển bình thường, không có tử cung
 
 > 1. Không rõ nguyên nhân bậc thang nào?
 >
-> *(Đáp án: Kích thích buồng trứng thuốc uống kèm IUI 3 đến 4 chu kỳ rồi IVF nếu thất bại [NGOÀI ABSTRACT].)*
+> *(Đáp án: Kích thích buồng trứng thuốc uống kèm IUI 3 đến 4 chu kỳ rồi IVF (xem mục 8) nếu thất bại.)*
 
 ### 5.6. Tình huống đổi kế hoạch và mốc đánh giá lại — hiếm muộn và dị tật Müller
 
@@ -696,7 +728,7 @@ Vô kinh nguyên phát, vú phát triển bình thường, không có tử cung
 - Bẫy hay nhầm: AMH thấp kết luận hiếm muộn tuyệt đối.
 - Bẫy hay nhầm: HSG phân biệt chắc vách ngăn với tử cung hai sừng.
 - Bẫy hay nhầm: chỉ điều trị vợ khi chưa có tinh dịch đồ.
-- Mốc đánh giá lại: thuốc uống kèm IUI 3 đến 4 chu kỳ rồi chuyển IVF [NGOÀI ABSTRACT].
+- Mốc đánh giá lại: thuốc uống kèm IUI 3 đến 4 chu kỳ rồi chuyển IVF (xem mục 8).
 - Mốc đánh giá lại: tinh dịch đồ bất thường lặp lại sau ít nhất 3 tháng [NGOÀI ABSTRACT].
 - Điểm dừng: quá nhiều nang, nguy cơ quá kích hoặc đa thai bậc cao hủy chu kỳ kích thích.
 
@@ -705,12 +737,12 @@ Vô kinh nguyên phát, vú phát triển bình thường, không có tử cung
 | Tháng 0 | Đánh giá cả hai vợ chồng | Tinh dịch đồ ngay từ đầu |
 | 6 tháng từ 35 tuổi | Bắt đầu đánh giá hiếm muộn | Từ 40 tuổi đánh giá ngay [NGOÀI ABSTRACT] |
 | 12 tháng dưới 35 tuổi | Đánh giá đầy đủ 4 điều kiện thụ thai | Vô kinh hoặc tắc vòi không chờ [NGOÀI ABSTRACT] |
-| Ngày 3 đến 5 chu kỳ | Letrozole hoặc clomiphene 5 ngày | Loại trừ thai trước chu kỳ [NGOÀI ABSTRACT] |
+| Ngày 3 đến 5 chu kỳ | Letrozole hoặc clomiphene theo mục 8 | Loại trừ thai và rà chống chỉ định trước chu kỳ |
 | Ngày 10 đến 12 chu kỳ | Siêu âm nang | Nhiều nang hủy chu kỳ [NGOÀI ABSTRACT] |
-| Nang từ 18 mm | Trigger hCG và hẹn IUI hoặc quan hệ | Quá kích hủy trigger [NGOÀI ABSTRACT] |
-| 3 đến 4 chu kỳ | Thuốc uống kèm IUI không rõ nguyên nhân | Thất bại chuyển IVF [NGOÀI ABSTRACT] |
+| Nang từ 18 mm | Trigger hCG theo mục 8 và hẹn IUI hoặc quan hệ | Quá nhiều nang hoặc quá kích hủy trigger dù đạt 18 mm |
+| 3 đến 4 chu kỳ | Thuốc uống kèm IUI không rõ nguyên nhân | Thất bại chuyển IVF |
 | Trước IVF | Đánh giá ứ dịch vòi, buồng tử cung | Ứ dịch cân nhắc xử trí vòi |
-| Sau chuyển phôi | Progesterone tới 8 đến 10 tuần thai | Không tự ngừng khi thử thai dương tính [NGOÀI ABSTRACT] |
+| Sau chuyển phôi | Progesterone theo chế phẩm ở mục 8 | Không tự ngừng khi thử thai dương tính, cấm một đường thì đổi đường theo mục 8 |
 
 ## 6. LƯU ĐỒ QUYẾT ĐỊNH LÂM SÀNG [CỐT LÕI]
 
@@ -751,36 +783,76 @@ Vô kinh nguyên phát, vú phát triển bình thường, không có tử cung
 
 ## 8. BẢNG THUỐC, LIỀU, MỐC VÀ ĐIỂM DỪNG [THAM KHẢO]
 
-&emsp;Quy ước nhãn: số không nằm trong abstract đã fetch gắn [NGOÀI ABSTRACT] ngay tại chỗ, đối chiếu ASRM, ESHRE và phác đồ trung tâm ART trước khi kê.
+&emsp;Mỗi thuốc dưới đây có một câu chuẩn đủ điều kiện ở mục này.
 
-- **Mốc đánh giá:**
-  - *Thời điểm:* 12 tháng dưới 35 tuổi, 6 tháng từ 35 tuổi, ngay khi vô kinh, bệnh vòi, tinh trùng nặng hoặc từ 40 tuổi [NGOÀI ABSTRACT].
-  - *Tinh dịch đồ:* kiêng xuất tinh 2 đến 7 ngày; bất thường lặp lại sau ít nhất 3 tháng vì chu kỳ sinh tinh, sớm hơn khi vô tinh hoặc bất thường nặng [NGOÀI ABSTRACT].
+&emsp;Box, lưu đồ, ca, Tips và tóm tắt chỉ chép câu chuẩn đó hoặc ghi xem mục 8, không rút gọn mất điều kiện.
+
+&emsp;Chống chỉ định đứng trước liều trong từng mục thuốc.
+
+&emsp;Số nào abstract không chứa thì gắn [NGOÀI ABSTRACT] tại chỗ và phải đối chiếu toàn văn hướng dẫn hoặc nhãn chế phẩm trước khi áp dụng.
+
+- **Mốc đánh giá, câu chuẩn:**
+  - *Thời điểm:* đánh giá sau 12 tháng quan hệ đều không tránh thai ở tuổi dưới 35, sau 6 tháng ở tuổi từ 35 trở lên, và ngay khi vô kinh, bệnh vòi trứng, yếu tố nam rõ hoặc tuổi từ 40; abstract ACOG 781 năm 2019 viết mốc trên 35 và trên 40 (PMID: 31135764), nên mốc từ 35 và đúng 40 là chốt vận hành của bài, không phải nguyên văn abstract.
+  - *Ca biên:* đúng 35 tuổi thuộc nhóm từ 35 trở lên nên mốc là 6 tháng, đúng 40 tuổi đánh giá ngay theo chốt vận hành trên, đúng 12 tháng ở tuổi dưới 35 đã đủ định nghĩa.
+  - *Tinh dịch đồ:* kiêng xuất tinh 2 đến 7 ngày, lấy đủ mẫu, phân tích sớm; kết quả dưới giới hạn bách phân vị 5 WHO ấn bản 6 thì lặp lại sau khoảng 3 tháng, sớm hơn khi vô tinh hoặc bất thường nặng, theo toàn văn ESHRE 2023 (PMID: 37599566) [NGOÀI ABSTRACT cho khoảng kiêng].
   - *Giới hạn WHO 2021:* thể tích 1,4 mL, nồng độ 16 triệu mỗi mL, tổng số 39 triệu, di động toàn bộ 42%, tiến tới 30%, sống 54%, hình thái bình thường 4% [NGOÀI ABSTRACT].
-- **Letrozole:**
-  - *Liều:* 2,5 mg uống mỗi ngày trong 5 ngày, bắt đầu ngày 3 đến 5 của chu kỳ, tăng từng nấc tới 7,5 mg khi không rụng trứng [NGOÀI ABSTRACT].
-  - *Điểm dừng:* loại trừ thai trước chu kỳ, hủy khi quá nhiều nang trưởng thành.
-- **Clomiphene citrate:**
-  - *Liều:* 50 mg uống mỗi ngày trong 5 ngày, bắt đầu ngày 3 đến 5, tăng tới 100 đến 150 mg khi không rụng trứng [NGOÀI ABSTRACT].
-  - *Điểm dừng:* rối loạn thị giác ngừng thuốc, giới hạn chu kỳ và theo dõi nội mạc mỏng, đa thai.
-- **AMH và AFC dự báo đáp ứng:**
-  - *Dự trữ thấp vận hành:* POSEIDON AMH dưới 1,2 ng/mL và hoặc AFC dưới 5; Bologna AMH dưới 0,5 đến 1,1 ng/mL hoặc AFC dưới 5 đến 7 là một đặc điểm đáp ứng kém [NGOÀI ABSTRACT].
+  - *Ca biên tinh dịch đồ:* đúng bằng giới hạn là không dưới giới hạn, nhưng một chỉ số đúng ngưỡng không bảo đảm có thai và không tự chỉ định ICSI, phải đọc cả mẫu lặp lại và yếu tố nữ.
+- **Acid folic, câu chuẩn:**
+  - *Chống chỉ định và thận trọng:* quá mẫn với acid folic; tiền sử thai dị tật ống thần kinh, dùng thuốc kháng folate như methotrexate, valproate hoặc carbamazepine, hoặc nguy cơ rất cao khác thì không tự dùng liều thường mà hội chẩn để chọn liều cao hơn, vì khuyến cáo USPSTF không áp cho nhóm này.
+  - *Liều:* người dự định hoặc có thể mang thai uống 0,4 đến 0,8 mg, tức 400 đến 800 microgam, mỗi ngày, bắt đầu ít nhất 1 tháng trước thụ thai và tiếp tục qua 2 đến 3 tháng đầu thai kỳ, theo abstract USPSTF 2023 (PMID: 37526713).
+  - *Tương tác đích danh:* methotrexate đối kháng folate nên phải do bác sĩ chỉ định phối hợp, phenytoin có thể giảm nồng độ khi bổ sung folate nên theo dõi nồng độ thuốc chống động kinh.
+  - *Lối ra khi cấm:* quá mẫn thật thì hội chẩn dinh dưỡng và sản khoa để tối ưu folate từ thức ăn và chọn chế phẩm khác, không bỏ qua dự phòng dị tật ống thần kinh.
+- **Letrozole, câu chuẩn:**
+  - *Chống chỉ định:* đang có thai, quá mẫn với letrozole hoặc tá dược; nhãn ung thư vú ghi chống chỉ định ở phụ nữ tiền mãn kinh và cho con bú vì chỉ định nhãn là ung thư vú sau mãn kinh, còn gây rụng trứng ở PCOS là dùng ngoài nhãn theo guideline nên phải tư vấn rõ và loại trừ thai trước mỗi chu kỳ [NGOÀI ABSTRACT].
+  - *Thận trọng:* xơ gan và suy gan nặng làm tăng phơi nhiễm, suy thận nặng chưa nghiên cứu đầy đủ, đang cho con bú thì không tự dùng mà hội chẩn.
+  - *Liều:* PCOS không rụng trứng, đã loại trừ thai và nguyên nhân khác, letrozole 2,5 mg uống mỗi ngày trong 5 ngày bắt đầu ngày 3 đến 5 của chu kỳ, tăng từng nấc 2,5 mg tới tối đa 7,5 mg mỗi ngày ở chu kỳ sau khi không rụng trứng, theo guideline PCOS 2023 và phác đồ trung tâm [NGOÀI ABSTRACT].
+  - *Tương tác đích danh:* tamoxifen làm giảm nồng độ letrozole, estrogen ngoại sinh đối kháng mục tiêu giảm estrogen, thuốc ức chế hoặc cảm ứng CYP3A4 và CYP2A6 mạnh cần rà soát trước kê.
+  - *Điểm dừng:* thử thai dương tính, quá nhiều nang trưởng thành, đau bụng cấp hoặc dấu hiệu quá kích thì hủy chu kỳ, kiêng quan hệ và báo trung tâm.
+  - *Lối ra khi cấm:* cấm letrozole thì xét clomiphene nếu không cấm, hoặc gonadotropin liều thấp có giám sát, hoặc IVF tại trung tâm tùy tuổi và yếu tố kèm.
+- **Clomiphene citrate, câu chuẩn:**
+  - *Chống chỉ định đủ nhãn:* quá mẫn, đang có thai, bệnh gan hoặc tiền sử rối loạn chức năng gan, ra huyết tử cung bất thường chưa rõ nguyên nhân, u phụ thuộc hormone, nang buồng trứng không phải đa nang, rối loạn tuyến giáp hoặc thượng thận chưa kiểm soát, u tuyến yên, và tiền sử rối loạn thị giác đáng kể liên quan clomiphene [NGOÀI ABSTRACT].
+  - *Liều:* rối loạn rụng trứng đã chứng minh, đã loại trừ thai, clomiphene 50 mg uống mỗi ngày trong 5 ngày bắt đầu khoảng ngày 5 hoặc ngày 3 đến 5 theo phác đồ, không rụng trứng thì chu kỳ sau 100 mg mỗi ngày trong 5 ngày, không tăng quá 100 mg mỗi ngày và không dùng quá 6 chu kỳ, theo nhãn FDA và SmPC [NGOÀI ABSTRACT].
+  - *Tương tác và thuốc kèm:* không phối hợp tùy tiện với letrozole hoặc gonadotropin ngoài phác đồ trung tâm vì tăng đa thai và quá kích, rà soát thuốc gây tăng prolactin nếu vô kinh do prolactin thì điều trị nguyên nhân trước.
+  - *Điểm dừng:* rối loạn thị giác ngừng thuốc và khám mắt, buồng trứng to hoặc đau bụng thì ngừng và siêu âm, quá nhiều nang thì hủy chu kỳ và kiêng quan hệ.
+  - *Lối ra khi cấm:* cấm clomiphene, nhất là bệnh gan hoặc rối loạn thị giác cũ, thì xét letrozole nếu không cấm, hoặc gonadotropin liều thấp giám sát, hoặc IVF tại trung tâm.
+  - *Cấm cả letrozole và clomiphene:* không lặp thuốc uống, chuyển nội tiết sinh sản để gonadotropin liều thấp có siêu âm và tiêu chí hủy, hoặc IVF, đồng thời điều trị nguyên nhân gốc như tăng prolactin, bệnh tuyến giáp, suy hạ đồi.
+- **AMH và AFC dự báo đáp ứng, câu chuẩn:**
+  - *Dự trữ thấp vận hành:* POSEIDON AMH dưới 1,2 ng/mL và hoặc AFC dưới 5, Bologna AMH dưới 0,5 đến 1,1 ng/mL hoặc AFC dưới 5 đến 7 là một đặc điểm đáp ứng kém [NGOÀI ABSTRACT].
+  - *Ca biên:* AMH đúng 1,2 ng/mL không phải dưới 1,2, AFC đúng 5 không phải dưới 5, nên không tự xếp dự trữ thấp chỉ vì chạm ngưỡng, phải đọc tuổi, xét nghiệm và đáp ứng trước.
   - *Đáp ứng cao vận hành:* AMH trên 3,5 ng/mL hoặc AFC trên 15 đến 20 gợi ý nguy cơ quá kích, giảm liều khởi đầu và phòng quá kích [NGOÀI ABSTRACT].
-  - *Điểm dừng diễn giải:* không chẩn đoán hiếm muộn, không dự báo thai tự nhiên hoặc sinh sống và không từ chối ART chỉ bằng AMH hoặc AFC đơn độc.
-- **Gonadotropin và trigger:**
-  - *Liều IUI:* khởi đầu 37,5 đến 75 IU mỗi ngày [NGOÀI ABSTRACT].
-  - *Liều IVF theo dự báo đáp ứng:* đáp ứng cao 100 đến dưới 150 IU, đáp ứng bình thường 150 đến 225 IU, đáp ứng thấp không trên 300 IU mỗi ngày, theo toàn văn ESHRE cập nhật 2025.
-  - *Trigger:* hCG 5.000 đến 10.000 IU hoặc recombinant hCG 250 microgam khi nang dẫn đầu từ 18 mm [NGOÀI ABSTRACT].
-  - *Điểm dừng:* hủy chu kỳ khi nguy cơ đa thai bậc cao hoặc quá kích buồng trứng.
-- **Progesterone hỗ trợ hoàng thể:**
-  - *Liều:* đặt âm đạo 200 mg 2 đến 3 lần mỗi ngày hoặc tiêm theo phác đồ chuyển phôi, tiếp tục tới 8 đến 10 tuần thai nếu có thai [NGOÀI ABSTRACT].
-- **Bậc thang không rõ nguyên nhân:**
-  - *Mốc:* thuốc uống kích thích buồng trứng kèm IUI 3 đến 4 chu kỳ, rồi IVF nếu thất bại [NGOÀI ABSTRACT].
+  - *Ca biên:* AMH đúng 3,5 ng/mL không phải trên 3,5, nhưng PCOS hoặc đáp ứng cao trước vẫn phòng quá kích như nhóm nguy cơ.
+  - *Điểm dừng diễn giải:* không chẩn đoán hiếm muộn, không dự báo thai tự nhiên hoặc sinh sống và không từ chối ART chỉ bằng AMH hoặc AFC đơn độc, theo toàn văn ESHRE cập nhật 2025 (PMID: 41732035).
+- **Gonadotropin, câu chuẩn:**
+  - *Chống chỉ định đủ nhãn follitropin alfa:* quá mẫn với FSH tái tổ hợp hoặc tá dược, FSH cao do suy tuyến sinh dục nguyên phát, bệnh nội tiết ngoài tuyến sinh dục chưa kiểm soát như tuyến giáp, thượng thận, tuyến yên, u phụ thuộc hormone sinh dục ở đường sinh dục và cơ quan phụ, u tuyến yên hoặc hạ đồi, ra huyết tử cung bất thường chưa rõ nguyên nhân, nang hoặc buồng trứng to chưa rõ nguyên nhân không do PCOS [NGOÀI ABSTRACT].
+  - *Liều gây rụng trứng hoặc IUI:* chỉ tại cơ sở có siêu âm theo dõi và tiêu chí hủy, khởi đầu liều thấp 37,5 đến 75 IU tiêm dưới da mỗi ngày rồi chỉnh theo đáp ứng, nhãn follitropin alfa khởi đầu 75 IU mỗi ngày và không khuyến cáo dưới 37,5 IU vì chưa nghiên cứu, tối đa 300 IU mỗi ngày cho gây rụng trứng [NGOÀI ABSTRACT].
+  - *Liều IVF theo dự báo đáp ứng:* đáp ứng cao 100 đến dưới 150 IU, đáp ứng bình thường 150 đến 225 IU, đáp ứng thấp không trên 300 IU mỗi ngày, theo toàn văn ESHRE cập nhật 2025 (PMID: 41732035).
+  - *Tương tác:* không có tương tác thuốc đích danh thường gặp làm đổi liều, nguy cơ chính là phối hợp thêm thuốc kích thích, hCG trigger và quan hệ khi quá nhiều nang làm tăng đa thai và quá kích.
+  - *Điểm dừng:* buồng trứng to bất thường, đau bụng, quá nhiều nang trưởng thành hoặc nguy cơ quá kích thì ngừng gonadotropin, không tiêm hCG, kiêng quan hệ và báo trung tâm ngay.
+  - *Lối ra khi cấm:* cấm gonadotropin thì hủy chu kỳ kích thích, điều trị nguyên nhân gốc, xét thuốc uống nếu không cấm và phù hợp nguyên nhân, hoặc hội chẩn ART về chu kỳ tự nhiên, hiến trứng theo pháp lý khi suy buồng trứng.
+- **Trigger hCG, câu chuẩn:**
+  - *Chống chỉ định đủ nhãn Ovidrel/Ovitrelle và hCG theo chế phẩm:* quá mẫn với hCG hoặc tá dược, đang có thai, suy buồng trứng nguyên phát, rối loạn tuyến giáp hoặc thượng thận chưa kiểm soát, u hạ đồi, tuyến yên hoặc tổn thương nội sọ chưa kiểm soát, ung thư buồng trứng, tử cung hoặc vú và u phụ thuộc hormone khác [NGOÀI ABSTRACT].
+  - *Chống chỉ định còn lại, SmPC và điểm dừng:* ra huyết tử cung chưa rõ nguyên nhân, nang hoặc buồng trứng to bất thường không do PCOS, huyết khối đang hoạt động, thai ngoài tử cung trong 3 tháng trước, quá kích buồng trứng nặng hoặc nguy cơ quá kích cao thì không trigger để giữ lịch [NGOÀI ABSTRACT].
+  - *Không thể đáp ứng hiệu quả:* dị tật sinh dục hoặc u xơ tử cung không tương thích thai và sau mãn kinh thì hội chẩn lại thay vì trigger [NGOÀI ABSTRACT].
+  - *Liều:* khi nang dẫn đầu từ 18 mm và số nang trưởng thành trong giới hạn an toàn của trung tâm, hCG 5.000 đến 10.000 IU tiêm hoặc recombinant hCG 250 microgam theo phác đồ trung tâm [NGOÀI ABSTRACT].
+  - *Ca biên:* nang đúng 18 mm đạt mốc kích thước, nhưng quá nhiều nang kèm theo vẫn hủy trigger vì an toàn đa thai và quá kích thắng mốc kích thước.
+  - *Tương tác:* hCG làm xét nghiệm thai dương tính giả trong thời gian thuốc còn lưu hành, báo phòng xét nghiệm và trung tâm khi thử thai sớm.
+  - *Lối ra khi cấm hCG:* trong IVF phác đồ antagonist, trung tâm có thể cân nhắc trigger bằng GnRH agonist và đông phôi toàn bộ để giảm quá kích, còn chu kỳ IUI thì hủy chu kỳ và kiêng quan hệ.
+  - *Cấm cả gonadotropin và hCG:* hủy chu kỳ, không quan hệ không bảo vệ khi nhiều nang, theo dõi quá kích và hội chẩn lại bậc điều trị.
+- **Progesterone hỗ trợ hoàng thể, câu chuẩn:**
+  - *Chống chỉ định theo nhãn Crinone, Endometrin và Prometrium:* quá mẫn với progesterone hoặc tá dược, ra huyết âm đạo chưa chẩn đoán, ung thư vú hoặc sinh dục đã biết, nghi ngờ hoặc tiền sử, sảy thai lưu, thai ngoài tử cung với gel và viên đặt [NGOÀI ABSTRACT].
+  - *Gan và huyết khối:* rối loạn chức năng hoặc bệnh gan — không chỉ bệnh gan nặng — và huyết khối động mạch hoặc tĩnh mạch, thuyên tắc huyết khối hoặc viêm tĩnh mạch huyết khối nặng đang hoạt động hoặc tiền sử [NGOÀI ABSTRACT].
+  - *Khác biệt theo chế phẩm:* Endometrin còn chống chỉ định u gan, viêm gan cấp và xơ gan mất bù; viên nang Prometrium chứa dầu đậu phộng nên cấm khi dị ứng đậu phộng, thuốc tiêm trong dầu mè cấm khi dị ứng mè [NGOÀI ABSTRACT].
+  - *Liều:* hỗ trợ hoàng thể ART theo đúng chế phẩm, viên đặt âm đạo progesterone 100 mg 2 đến 3 lần mỗi ngày từ ngày sau chọc hút trứng tới tối đa 10 tuần, hoặc gel âm đạo 8% 90 mg 1 lần mỗi ngày khi bổ sung và 2 lần mỗi ngày khi thay thế, tiếp tục tới khi nhau tự chủ, tối đa 10 đến 12 tuần nếu có thai, theo nhãn chế phẩm [NGOÀI ABSTRACT].
+  - *Tương tác đích danh:* thuốc cảm ứng CYP3A4 như rifampin, carbamazepine, phenytoin và St John wort có thể làm giảm progesterone, thuốc ức chế CYP3A4 như ketoconazole có thể làm tăng phơi nhiễm, không dùng đồng thời chế phẩm âm đạo khác trừ khi trung tâm hướng dẫn cách khoảng.
+  - *Lối ra khi cấm một đường:* dị ứng đậu phộng thì tránh viên nang dầu đậu phộng và xét gel hoặc viên đặt không chứa đậu phộng, dị ứng mè thì tránh thuốc tiêm dầu mè, không dung nạp âm đạo thì hội chẩn trung tâm về đường tiêm hoặc uống đúng chế phẩm, cấm mọi progesterone thì hội chẩn ART ngay, không tự ngừng khi thử thai dương tính.
+- **Bậc thang không rõ nguyên nhân, câu chuẩn:**
+  - *Mốc:* thuốc uống kích thích buồng trứng kèm IUI 3 đến 4 chu kỳ, rồi IVF nếu thất bại, theo abstract ASRM 2020 (PMID: 32106976), chuyển sớm hơn khi tuổi cao, thời gian hiếm muộn dài hoặc yếu tố kèm.
+  - *Lối ra:* cấm thuốc uống và gonadotropin thì bàn IVF, chu kỳ tự nhiên chọn lọc hoặc dừng điều trị theo mong muốn, ghi rõ giới hạn và mốc đánh giá lại.
 
 ### 8.1. Checklist an toàn trước khi kê đơn
 
 - [ ] Cả hai vợ chồng, vòi trứng và buồng tử cung đã đánh giá chưa?
-- [ ] Thai đã loại trừ trước chu kỳ kích thích chưa?
+- [ ] Thai đã loại trừ, chống chỉ định và tương tác đích danh của thuốc sắp kê đã rà theo mục 8 chưa, kể cả cấm hai đường cùng lúc?
 - [ ] Siêu âm nang và tiêu chí hủy chu kỳ đã ghi chưa?
 - [ ] Tư vấn đa thai, quá kích và chuyển phôi đơn đã rõ chưa?
 
@@ -788,10 +860,10 @@ Vô kinh nguyên phát, vú phát triển bình thường, không có tử cung
 
 | Tầng | Quyết định, liều, mốc và ngưỡng | Điểm dừng hoặc leo thang |
 |---|---|---|
-| R1 letrozole | 2,5 mg mỗi ngày 5 ngày, tăng tới 7,5 mg [NGOÀI ABSTRACT] | Nhiều nang trưởng thành hủy chu kỳ |
-| R1 clomiphene | 50 mg mỗi ngày 5 ngày, tăng tới 150 mg [NGOÀI ABSTRACT] | Rối loạn thị giác ngừng ngay |
-| R1 gonadotropin IUI | 37,5 đến 75 IU mỗi ngày [NGOÀI ABSTRACT] | Quá kích hoặc đa thai hủy trigger |
-| R1 gonadotropin IVF | Đáp ứng cao 100 đến dưới 150 IU, bình thường 150 đến 225 IU, thấp không trên 300 IU theo ESHRE 2025 | AMH hoặc AFC cao thì phòng quá kích, không tăng liều để bù số trứng |
+| R1 letrozole | Xem mục 8 | Nhiều nang trưởng thành hủy chu kỳ |
+| R1 clomiphene | Xem mục 8, trần nhãn 100 mg mỗi ngày, tối đa 6 chu kỳ | Rối loạn thị giác ngừng ngay, khám mắt |
+| R1 gonadotropin IUI | Xem mục 8 | Quá kích hoặc đa thai hủy trigger |
+| R1 gonadotropin IVF | Xem mục 8 | AMH hoặc AFC cao thì phòng quá kích, không tăng liều để bù số trứng |
 | R0 tinh trùng nặng | Chuyển ART và ICSI, khám nam khoa di truyền | Không lặp thuốc rụng trứng đơn độc |
 | R0 dị tật Müller | MRI hoặc siêu âm 3D mặt ngoài đáy tử cung trước mổ | Không mổ dựa HSG đơn độc |
 
@@ -928,7 +1000,7 @@ Vô kinh nguyên phát, vú phát triển bình thường, không có tử cung
 
 ### Case 3: Biến thể đổi một dữ kiện — Kích thích buồng trứng, nhiều nang và đau bụng căng
 
-&emsp;Phụ nữ PCOS dùng gonadotropin 75 IU mỗi ngày, siêu âm ngày 10 có 6 nang từ 16 mm trở lên, estradiol tăng nhanh, bụng căng và buồn nôn.
+&emsp;Phụ nữ PCOS dùng gonadotropin theo câu chuẩn mục 8, siêu âm ngày 10 có 6 nang từ 16 mm trở lên, estradiol tăng nhanh, bụng căng và buồn nôn.
 
 **Mốc 1 — dữ kiện đầu: — Kích thích buồng trứng**
 
@@ -967,7 +1039,7 @@ Vô kinh nguyên phát, vú phát triển bình thường, không có tử cung
 10. **Phẫu thuật dị tật Müller chỉ khi chỉ định rõ.**
 11. **AMH và AFC dự báo đáp ứng kích thích, không chẩn đoán hiếm muộn và không kết luận khả năng có thai tự nhiên đơn độc.**
 
-12. **Gonadotropin trên 300 IU mỗi ngày không khuyến cáo cho dự báo đáp ứng thấp theo toàn văn ESHRE.**
+12. **Liều gonadotropin theo dự báo đáp ứng: xem mục 8, không tăng liều để bù số trứng.**
 
 ### 11b. MÂU THUẪN VÀ GIỚI HẠN THỰC HÀNH [NÂNG CAO]
 
@@ -976,7 +1048,7 @@ Vô kinh nguyên phát, vú phát triển bình thường, không có tử cung
 - Ngưỡng AMH và AFC khác nhau giữa Bologna và POSEIDON vì mục đích phân loại khác nhau, xét nghiệm AMH cũng khác nhau giữa phòng lab [NGOÀI ABSTRACT].
   - Chốt áp dụng: ghi khung đang dùng, đơn vị và xét nghiệm; AMH hoặc AFC dự báo đáp ứng kích thích, không dự báo thai, sinh sống hay chẩn đoán hiếm muộn đơn độc.
 - IUI so IVF sớm ở không rõ nguyên nhân cân bằng chi phí, tuổi và thời gian hiếm muộn.
-  - Chốt áp dụng: thuốc uống kèm IUI 3 đến 4 chu kỳ, chuyển IVF sớm hơn khi tuổi cao hoặc thời gian hiếm muộn dài [NGOÀI ABSTRACT].
+  - Chốt áp dụng: thuốc uống kèm IUI 3 đến 4 chu kỳ, chuyển IVF sớm hơn khi tuổi cao hoặc thời gian hiếm muộn dài.
 
 ### 11c. BẢNG TRA NHANH — 1 PHÚT TẠI PHÒNG KHÁM [THAM KHẢO]
 
@@ -1043,8 +1115,10 @@ Vô kinh nguyên phát, vú phát triển bình thường, không có tử cung
 - Hiệu quả ART thay đổi theo tuổi, nguyên nhân, lab và chính sách chuyển phôi từng trung tâm.
 - Bằng chứng phẫu thuật vách ngăn và một số dị tật Müller còn hạn chế.
 - Pháp lý ART và mang thai hộ khác nhau theo quốc gia và thời gian.
-- Các khuyến cáo định tính trong bài dựa trên abstract guideline và bài tổng quan đã fetch, chi tiết liều và ngưỡng cụ thể cần đối chiếu toàn văn hướng dẫn hiện hành tại cơ sở trước khi áp dụng, phần chưa đọc toàn văn ghi nhận là giới hạn bằng chứng của bài.
-- WARN citation audit của bài này: 2 WARN, 0 BLOCK — mục 4, Practice Committee ASRM, Fertility and Sterility 2020 (xem §14, mục 8), verdict Q1/Q2 + specific claim; mục 10, ESHRE Guideline Group, Human Reproduction 2026 (xem §14, mục 9), verdict Q3 + specific claim, journal map ghi provisional Q3 chưa đối chiếu JCR/SJR dù là guideline ESHRE toàn văn PMC13061131. Ngưỡng Bologna, POSEIDON và đáp ứng cao gắn [NGOÀI ABSTRACT] tại chỗ.
+- Một số khuyến cáo định tính chỉ đối chiếu được abstract guideline và bài tổng quan, chi tiết liều và ngưỡng cụ thể cần đối chiếu toàn văn hướng dẫn hiện hành và nhãn chế phẩm tại cơ sở trước khi áp dụng; ngưỡng Bologna, POSEIDON và đáp ứng cao gắn [NGOÀI ABSTRACT] tại chỗ.
+- Nguồn còn giới hạn đối chiếu tại một số nhận định gồm ASRM định nghĩa hiếm muộn 2020, ASRM dự trữ buồng trứng 2020, ASRM không rõ nguyên nhân 2020, ACOG 781 năm 2019, Pfeifer và cộng sự 2021, Rikken và cộng sự 2021, Rikken và cộng sự trên Cochrane 2017, Ludwin và cộng sự 2022, USPSTF 2023, ESHRE không rõ nguyên nhân 2023 và ESHRE kích thích buồng trứng cập nhật 2025, xem mục 14.
+- Letrozole gây rụng trứng là dùng ngoài nhãn ung thư vú, clomiphene trần nhãn 100 mg mỗi ngày, liều progesterone phụ thuộc chế phẩm, nên kê đơn phải đối chiếu nhãn chế phẩm tại cơ sở.
+- Chưa kiểm: toàn văn ASRM và ACOG một số mục chỉ có abstract, nhãn thuốc Việt Nam từng chế phẩm, giá và khả dụng ART tại Việt Nam.
 - AMH phụ thuộc xét nghiệm và đơn vị, AFC phụ thuộc người siêu âm; ngưỡng Bologna và POSEIDON phục vụ dự báo đáp ứng và phân nhóm, không phải ngưỡng chẩn đoán hiếm muộn [NGOÀI ABSTRACT].
 - ESHRE khuyến cáo AMH hoặc AFC dự báo đáp ứng kích thích nhưng không dùng dự báo thai hoặc sinh sống; tuổi vẫn là yếu tố tiên lượng chính.
 
@@ -1078,3 +1152,15 @@ Vô kinh nguyên phát, vú phát triển bình thường, không có tử cung
 
 9. **ESHRE Guideline Group on Ovarian Stimulation, Ata B, Bosch E (2026)** "ESHRE guideline: ovarian stimulation for IVF/ICSI: an update in 2025." *Human reproduction (Oxford, England).* PMID: 41732035. [FULL TEXT — PMC13061131]
 &emsp;Tóm tắt định tính: AMH hoặc AFC dự báo đáp ứng kích thích và chọn liều gonadotropin, không dự báo thai hoặc sinh sống.
+
+10. **Guideline Group on Unexplained Infertility (2023)** "Evidence-based guideline: unexplained infertility." *Human reproduction (Oxford, England).* PMID: 37599566. [FULL TEXT — PMC10546081]
+&emsp;Tóm tắt định tính: IUI kèm kích thích buồng trứng là điều trị đầu tay cho hiếm muộn không rõ nguyên nhân, tinh dịch đồ thấp lặp lại sau khoảng ba tháng.
+
+11. **Teede HJ, Tay CT, Laven J (2023)** "Recommendations from the 2023 International Evidence-based Guideline for the Assessment and Management of Polycystic Ovary Syndrome." *Human reproduction (Oxford, England).* PMID: 37580037. [FETCHED — abstract PubMed]
+&emsp;Tóm tắt định tính: guideline quốc tế PCOS cập nhật đánh giá và quản lý, letrozole là thuốc uống đầu tay gây rụng trứng ở PCOS không rụng trứng.
+
+12. **Rikken JFW, Verhoeve HR, Emanuel MH (2021)** "Septum resection versus expectant management in women with a septate uterus: an international multicentre open-label randomized controlled trial." *Human reproduction (Oxford, England).* PMID: 33793794. [FETCHED — abstract PubMed]
+&emsp;Tóm tắt định tính: cắt vách ngăn không cải thiện sinh sống so với theo dõi trong thử nghiệm ngẫu nhiên, tư vấn trung thực trước mổ.
+
+13. **US Preventive Services Task Force (2023)** "Folic Acid Supplementation to Prevent Neural Tube Defects: US Preventive Services Task Force Reaffirmation Recommendation Statement." *JAMA.* PMID: 37526713. [FETCHED — abstract PubMed]
+&emsp;Tóm tắt định tính: acid folic hằng ngày trước thụ thai và đầu thai kỳ phòng dị tật ống thần kinh, liều theo mục thuốc của bài.
