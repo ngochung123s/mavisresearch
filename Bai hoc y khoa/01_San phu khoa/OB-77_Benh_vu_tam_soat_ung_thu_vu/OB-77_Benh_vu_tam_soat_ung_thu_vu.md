@@ -4,6 +4,18 @@
 
 ---
 
+> **BOX ĐỎ — 10 việc phút đầu, không trấn an sai:**
+> 1. Khối cứng, bờ không đều hoặc cố định: khám hệ thống, hình ảnh chẩn đoán đích, chuyển chuyên khoa vú.
+> 2. Da cam, da lõm, loét da vú: đường chẩn đoán khẩn, không hẹn theo dõi thường.
+> 3. Núm tụt mới hoặc tổn thương chàm loét một bên ở núm: sinh thiết da núm kèm hình ảnh, nghĩ bệnh Paget.
+> 4. Tiết dịch một bên, tự chảy, một ống hoặc lẫn máu: hình ảnh chẩn đoán đích, không bóp núm lặp lại.
+> 5. Đỏ vú lan nhanh trong vòng 6 tháng kèm phù da cam: loại trừ ung thư viêm, xem câu chuẩn ở mục 5.5.
+> 6. Hạch nách hoặc trên đòn cứng, cố định: hình ảnh đích và chuyển chuyên khoa, cân nhắc lấy mẫu hạch.
+> 7. Áp xe kèm sốt cao, hoại tử da hoặc chảy máu khối loét: cấp cứu, siêu âm, dẫn lưu và kháng sinh theo OB-76.
+> 8. BI-RADS 4 hoặc 5: sinh thiết, không theo dõi thường.
+> 9. Khám, hình ảnh, mô học không khớp: hội chẩn và lấy mẫu lại, không kết luận yên tâm.
+> 10. Có triệu chứng khu trú: đường chẩn đoán ngay, không chờ lịch tầm soát.
+
 ## 0. TỔNG QUAN — VÌ SAO BÀI NÀY QUAN TRỌNG?
 
 &emsp;Bệnh vú thường gặp, phần lớn lành tính.
@@ -84,13 +96,13 @@
 
 &emsp;Câu nói mẫu: “Mình chỉ kết luận chắc khi khám, hình ảnh và mô học khớp nhau.”
 
-### 0.2. BOX ĐỎ — không trấn an, vào đường chẩn đoán khẩn
+### 0.2. Điểm dừng cờ đỏ
 
-> **BOX ĐỎ:** khối cứng bờ không đều hoặc cố định; da cam, da lõm, loét da vú; núm tụt mới hoặc tổn thương chàm loét một bên ở núm; tiết dịch một bên tự chảy lẫn máu; đỏ vú lan nhanh kèm phù da cam; hạch nách cứng cố định.
->
-> Gặp một dấu trong BOX ĐỎ thì khám hệ thống, chụp hình ảnh chẩn đoán đích và chuyển chuyên khoa vú, không hẹn theo dõi thường và không chờ lịch tầm soát.
->
-> Câu nói mẫu khi gặp cờ đỏ: “Dấu hiệu này chưa khẳng định ung thư, nhưng đủ để mình kiểm tra nhanh bằng hình ảnh và lấy mẫu mô nếu cần.”
+&emsp;BOX ĐỎ ở đầu bài là danh sách việc phút đầu.
+
+&emsp;Gặp một dấu trong BOX ĐỎ thì khám hệ thống, chụp hình ảnh chẩn đoán đích và chuyển chuyên khoa vú, không hẹn theo dõi thường và không chờ lịch tầm soát.
+
+&emsp;Câu nói mẫu khi gặp cờ đỏ: “Dấu hiệu này chưa khẳng định ung thư, nhưng đủ để mình kiểm tra nhanh bằng hình ảnh và lấy mẫu mô nếu cần.”
 
 **Checkpoint 1 — tự kiểm tra nhanh:** người bệnh có khối sờ thấy nhưng chưa đến tuổi tầm soát, đi đường nào?
 
@@ -158,7 +170,7 @@
 | U diệp thể | Khối lớn nhanh, có thể giống u xơ tuyến | Mô học quyết định, vì hình ảnh khó phân biệt chắc với u xơ tuyến |
 | Ung thư biểu mô xâm lấn | Khối cứng, bờ không đều, cố định, có thể kèm hạch | Sinh thiết lõi cho loại mô, độ và thụ thể để lập kế hoạch điều trị |
 | Bệnh Paget núm vú | Đỏ, vảy, loét một bên ở núm và quầng giống chàm | Sinh thiết da núm và hình ảnh tìm ung thư bên dưới |
-| Ung thư viêm | Đỏ lan nhanh, phù da cam, có thể không sờ thấy khối | Sinh thiết lõi mô vú kèm punch da, chuyển chuyên khoa khẩn |
+| Ung thư viêm | Đỏ lan nhanh trong vòng 6 tháng, phù da cam, có thể không sờ thấy khối | Sinh thiết lõi mô vú kèm ít nhất 2 punch da vùng đỏ, chuyển chuyên khoa khẩn, xem mục 5.5 |
 
 &emsp;Ví dụ: khối tròn di động ở người trẻ gợi u xơ tuyến, nhưng khối lớn nhanh vẫn cần mô học để loại trừ u diệp thể.
 
@@ -204,7 +216,7 @@
 
 &emsp;Ung thư viêm tiến triển nhanh, đỏ lan, phù, da cam, có thể không sờ thấy khối rõ.
 
-&emsp;Không đáp ứng ít nhất 1 tuần kháng sinh phù hợp, hoặc đỏ chiếm ít nhất 1/3 vú kèm da cam, là điểm dừng để sinh thiết lõi mô vú, punch da và đánh giá chuyên khoa khẩn, chi tiết ở mục 5.5.
+&emsp;Đỏ, phù hoặc da cam khởi phát trong vòng 6 tháng, đỏ chiếm ít nhất 1/3 vú, hoặc không đáp ứng ít nhất 1 tuần kháng sinh phù hợp, là điểm dừng để sinh thiết lõi mô vú kèm ít nhất 2 punch da vùng đỏ và đánh giá chuyên khoa khẩn, chi tiết ở mục 5.5.
 
 ### 2.3. Chuỗi cơ chế cần thuộc
 
@@ -407,10 +419,12 @@
 | 0 | Chưa hoàn chỉnh | Chụp thêm, siêu âm hoặc so phim cũ |
 | 1 | Âm tính | Tầm soát thường quy nếu không triệu chứng |
 | 2 | Lành tính | Tầm soát thường quy, vẫn xử trí triệu chứng nếu có |
-| 3 | Nhiều khả năng lành, nguy cơ ác tính không quá 2% | Theo dõi hình ảnh ngắn hạn, thường bắt đầu sau 6 tháng |
-| 4 | Nghi ngờ, chia 4A, 4B, 4C | Sinh thiết |
-| 5 | Rất gợi ý ác tính, nguy cơ ít nhất 95% | Sinh thiết và chuyển chuyên khoa |
+| 3 | Nhiều khả năng lành, nguy cơ ác tính trên 0% đến không quá 2% [NGOÀI ABSTRACT] | Theo dõi hình ảnh ngắn hạn ở mốc 6, 12 và 24 tháng [NGOÀI ABSTRACT] |
+| 4 | Nghi ngờ: 4A trên 2% đến 10%, 4B trên 10% đến 50%, 4C trên 50% đến dưới 95% [NGOÀI ABSTRACT] | Sinh thiết ở cả 4A, 4B và 4C |
+| 5 | Rất gợi ý ác tính, nguy cơ ít nhất 95% [NGOÀI ABSTRACT] | Sinh thiết và chuyển chuyên khoa |
 | 6 | Ung thư đã chứng minh bằng sinh thiết | Điều trị và đánh giá giai đoạn |
+
+&emsp;Hệ thống phân loại hiện hành là BI-RADS v2025 của ACR, bản mở rộng của ấn bản thứ năm, dùng cho nhũ ảnh, siêu âm, nhũ ảnh tăng cường cản quang và MRI.
 
 &emsp;BI-RADS 3 không phải kết luận lành tuyệt đối.
 
@@ -517,9 +531,9 @@
 
 &emsp;Bẫy hay nhầm: chỉ đọc dòng BI-RADS cuối, bỏ mô tả vị trí nên sinh thiết nhầm tổn thương lành bên cạnh.
 
-**Checkpoint 7 — tự kiểm tra nhanh:** hình ảnh lành tính ở vị trí khác khối cứng sờ thấy, đã yên tâm chưa?
+**Checkpoint 5 — tự kiểm tra nhanh:** hình ảnh lành tính ở vị trí khác khối cứng sờ thấy, đã yên tâm chưa?
 
-&emsp;Đáp án checkpoint 7: chưa, vì tổn thương lành đó không giải thích khối khám, ba chân chưa khớp vị trí.
+&emsp;Đáp án checkpoint 5: chưa, vì tổn thương lành đó không giải thích khối khám, ba chân chưa khớp vị trí.
 
 ## 4. BẰNG CHỨNG & GUIDELINES — CHỈ GIỮ ĐIỂM ĐỔI QUYẾT ĐỊNH [CỐT LÕI]
 
@@ -527,13 +541,15 @@
 
 &emsp;USPSTF kết luận bằng chứng chưa đủ cho tầm soát từ 75 tuổi và cho siêu âm hoặc MRI bổ sung chỉ vì vú đặc.
 
-&emsp;ACOG Clinical Practice Update năm 2025, cập nhật tập trung của Practice Bulletin 179, khuyến cáo người nguy cơ trung bình bắt đầu nhũ ảnh tầm soát ở tuổi 40 [NGOÀI ABSTRACT]. PMID: 39388713
+&emsp;ACOG Clinical Practice Update năm 2025, cập nhật tập trung của Practice Bulletin 179, khuyến cáo người nguy cơ trung bình bắt đầu nhũ ảnh tầm soát ở tuổi 40. PMID: 39388713
+
+&emsp;Trích nguyên văn ACOG 2025: “Individuals at average risk of breast cancer should initiate screening mammography at age 40 years” và “ACOG continues to recommend screening mammography every 1 or 2 years based on an informed, shared decision-making process” (Obstetrics and Gynecology, 2025; https://journals.lww.com/greenjournal/fulltext/10.1097/aog.0000000000005757~acog-clinical-practice-update-age-to-initiate-routine-breast).
 
 &emsp;ACOG tiếp tục khuyến cáo chụp mỗi 1 hoặc 2 năm theo quyết định chung có thông tin, cân lợi ích và hại của chụp hằng năm so với mỗi 2 năm cùng mong muốn của người bệnh.
 
 &emsp;Khuyến cáo bắt đầu ở tuổi 40 này là cập nhật tập trung thay phần tuổi bắt đầu linh hoạt hơn của Practice Bulletin 179 năm 2017; tư vấn hiện hành theo ACOG 2025 là bắt đầu ở 40 tuổi.
 
-&emsp;ACOG nêu tiếp tục tầm soát ít nhất đến 75 tuổi, sau đó quyết định theo sức khỏe, tuổi thọ kỳ vọng và mong muốn.
+&emsp;Mốc tiếp tục ít nhất đến 75 tuổi không nằm trong bản cập nhật 2025 mà giữ từ Practice Bulletin 179 năm 2017, trích nguyên văn: “Women at average risk of breast cancer should continue screening mammography until at least age 75 years”; sau 75 tuổi, quyết định theo sức khỏe và tuổi thọ kỳ vọng, không chỉ theo tuổi (Obstetrics and Gynecology, 2017; https://journals.lww.com/greenjournal/fulltext/10.1097/aog.0000000000002151~practice-bulletin-no-179-summary-breast-cancer-risk, xem §14 mục 2).
 
 &emsp;Khác biệt chính là USPSTF chốt mỗi 2 năm trong 40 đến 74 tuổi, còn ACOG 2025 bắt đầu ở 40 tuổi và để khoảng mỗi 1 đến 2 năm qua quyết định chung.
 
@@ -549,9 +565,15 @@
 
 &emsp;Bẫy hay nhầm: dùng xét nghiệm tế bào dịch núm âm tính để loại trừ ung thư ở tiết dịch máu một bên.
 
-**Checkpoint 5 — tự kiểm tra nhanh:** USPSTF 2024 và ACOG 2025 khác nhau chính ở điểm nào?
+**Checkpoint 6 — tự kiểm tra nhanh:** USPSTF 2024 và ACOG 2025 khác nhau chính ở điểm nào?
 
-&emsp;Đáp án checkpoint 5: USPSTF chốt nhũ ảnh mỗi 2 năm ở 40 đến 74 tuổi, ACOG bắt đầu ở 40 tuổi và để khoảng mỗi 1 đến 2 năm qua quyết định chung [NGOÀI ABSTRACT].
+&emsp;Đáp án checkpoint 6: USPSTF chốt nhũ ảnh mỗi 2 năm ở 40 đến 74 tuổi, ACOG bắt đầu ở 40 tuổi và để khoảng mỗi 1 đến 2 năm qua quyết định chung, trích nguyên văn ở mục 4.
+
+&emsp;ACS 2015, trang hiện hành sửa năm 2026, lệch với USPSTF và ACOG: 40 đến 44 tuổi có lựa chọn bắt đầu chụp hằng năm, 45 đến 54 tuổi chụp hằng năm, từ 55 tuổi chuyển mỗi 2 năm hoặc tiếp tục hằng năm, và tiếp tục khi sức khỏe tốt, tuổi thọ kỳ vọng ít nhất 10 năm. PMID: 26501536
+
+&emsp;Ba nguồn lệch nhau thật: USPSTF chốt mỗi 2 năm ở 40 đến 74 tuổi, ACOG 2025 bắt đầu ở 40 tuổi và mỗi 1 đến 2 năm qua quyết định chung, ACS bắt đầu thường quy muộn hơn nhưng chụp hằng năm ở tuổi trung niên.
+
+&emsp;Dạy thế nào: trình bày cả ba lịch, ghi lịch người bệnh chọn và lý do vào hồ sơ, không trộn thành một lịch chung không nguồn.
 
 &emsp;ACR Appropriateness Criteria về khối vú sờ thấy, cập nhật 2022, đặt ngưỡng hình ảnh chẩn đoán đầu tiên: dưới 30 tuổi siêu âm, 30 đến 39 tuổi siêu âm hoặc nhũ ảnh chẩn đoán, từ 40 tuổi nhũ ảnh chẩn đoán và thường thêm siêu âm đích. PMID: 37236740
 
@@ -568,6 +590,22 @@
 &emsp;Hỏi xạ trị vùng ngực khi còn trẻ và sinh thiết vú trước đây có tổn thương không điển hình không.
 
 &emsp;Người nguy cơ cao cần chương trình theo dõi chuyên khoa, không tự áp lịch tầm soát nguy cơ trung bình.
+
+&emsp;Câu chuẩn nguy cơ cao: người có nguy cơ di truyền tăng, nguy cơ trọn đời tính được từ 20% trở lên, hoặc xạ trị ngực khi còn trẻ cần MRI giám sát bắt đầu ở tuổi 25 đến 30 kèm nhũ ảnh hằng năm, tuổi bắt đầu nhũ ảnh thay đổi theo loại nguy cơ. PMID: 37150275
+
+&emsp;Đánh giá nguy cơ nên làm chậm nhất ở tuổi 25 để nhận diện người nguy cơ cao hơn trung bình trước tuổi tầm soát thường quy.
+
+&emsp;Không làm được MRI dù đủ điều kiện thì lối ra tách theo lý do cấm, không mặc định nhũ ảnh tăng cường cản quang (CEM) cho mọi người.
+
+&emsp;Đang mang thai thì không dùng CEM vì cản quang iod qua nhau thai và ACR xếp nhũ ảnh có cản quang tĩnh mạch là thường không phù hợp trong thai kỳ, thay bằng siêu âm và nhũ ảnh không cản quang theo tuổi và variant ở mục 3.5.
+
+&emsp;Suy thận nặng hoặc tiền sử dị ứng gadolinium hay cản quang iod thì siêu âm trước, CEM chỉ cân nhắc sau khi đã sàng lọc chức năng thận và tiền sử dị ứng cản quang iod theo ACR Manual on Contrast Media năm 2023 và chuyên khoa hình ảnh quyết định.
+
+&emsp;Lý do khác như sợ không gian kín hoặc thiết bị cấy ghép không tương thích MRI thì chuyên khoa cân nhắc CEM hoặc siêu âm thay thế sau sàng lọc cản quang iod như trên, không bỏ giám sát (xem §14 mục 9 và 15).
+
+&emsp;Vú đặc: USPSTF kết luận bằng chứng chưa đủ cho siêu âm hoặc MRI bổ sung chỉ vì vú đặc sau nhũ ảnh âm tính, trong khi ACR phân tầng bổ sung theo mật độ và nguy cơ trọn đời trung bình dưới 15%, trung gian 15% đến 20% gồm đúng 20%, cao trên 20% không gồm đúng 20% [NGOÀI ABSTRACT]. PMID: 40409891
+
+&emsp;Hai nguồn lệch ở vú đặc: dạy cả hai, quyết định bổ sung qua tư vấn lợi ích, dương tính giả và khả năng tiếp cận tại cơ sở, không hứa MRI bổ sung cho mọi vú đặc.
 
 &emsp;MRI vú trong chương trình nguy cơ cao do chuyên khoa chỉ định, kèm tư vấn dương tính giả.
 
@@ -591,7 +629,7 @@
 
 &emsp;Tư vấn quyết định chung ghi lại lựa chọn của người bệnh sau khi đã nghe cả lợi ích và hại.
 
-&emsp;Ví dụ: người bệnh chọn chụp hằng năm sau khi hiểu gọi lại nhiều hơn là quyết định chung hợp lệ theo lịch ACOG [NGOÀI ABSTRACT].
+&emsp;Ví dụ: người bệnh chọn chụp hằng năm sau khi hiểu gọi lại nhiều hơn là quyết định chung hợp lệ theo lịch ACOG, xem mục 4.
 
 &emsp;Bẫy hay nhầm: chỉ nói lợi ích, giấu hại dương tính giả, làm người bệnh mất niềm tin khi bị gọi lại.
 
@@ -616,6 +654,10 @@
 &emsp;Vú đặc cần tư vấn nguy cơ và giới hạn nhũ ảnh, quyết định bổ sung theo chuyên khoa và quy định cơ sở.
 
 &emsp;Từ 75 tuổi, quyết định dựa sức khỏe, tuổi thọ kỳ vọng, bệnh kèm và mong muốn, không tự động dừng hoặc tiếp tục.
+
+&emsp;Nếu người bệnh chọn lịch ACS, ghi rõ lựa chọn 40 đến 44 tuổi, chụp hằng năm 45 đến 54 tuổi và từ 55 tuổi mỗi 2 năm hoặc hằng năm khi sức khỏe tốt, tuổi thọ kỳ vọng ít nhất 10 năm, xem mục 4.
+
+&emsp;Khuyến cáo tầm soát áp dụng cho phụ nữ hợp giới và mọi người được gán giới nữ khi sinh, gồm nam chuyển giới và người phi nhị nguyên, ở nguy cơ trung bình.
 
 
 &emsp;Trước khi hẹn chụp, hỏi người bệnh có khối, tiết dịch, thay đổi da núm hoặc hạch mới không.
@@ -661,6 +703,20 @@
 
 &emsp;Áp xe có ổ mủ thì chọc hút hoặc dẫn lưu mủ gửi nuôi cấy, kết hợp kháng sinh và theo dõi ổ còn lại; nhánh này khác nang đơn thuần không triệu chứng.
 
+&emsp;Chống chỉ định và lối ra đứng trước thủ thuật: hỏi chống đông, kháng kết tập tiểu cầu, dị ứng thuốc tê, thai kỳ, suy thận và khả năng nằm yên trước khi hẹn sinh thiết hoặc MRI.
+
+&emsp;Không tự ngừng thuốc chống đông hoặc kháng kết tập trước sinh thiết lõi, vì ngừng thuốc có nguy cơ huyết khối đe dọa tính mạng và tụ máu đáng kể sau sinh thiết lõi ít gặp; quyết định tiếp tục hay ngừng do bác sĩ hình ảnh hội chẩn bác sĩ kê thuốc, riêng warfarin cần kiểm tra INR theo quy trình cơ sở [NGOÀI ABSTRACT].
+
+&emsp;Dị ứng thuốc tê tại chỗ thật thì không gây tê mù tại tuyến thiếu hồi sức, chuyển cơ sở có gây mê và thuốc thay thế theo chuyên khoa.
+
+&emsp;MRI có gadolinium cần hỏi suy thận nặng, dị ứng gadolinium và thai kỳ trước khi hẹn.
+
+&emsp;Bị cấm MRI vì thai kỳ: không thay bằng nhũ ảnh tăng cường cản quang (CEM), vì cản quang iod qua nhau thai, chưa có dữ liệu an toàn cho thai và ACR xếp nhũ ảnh có cản quang tĩnh mạch là thường không phù hợp trong thai kỳ; lối ra là siêu âm và nhũ ảnh không cản quang theo tuổi và variant ở mục 3.5 và 3.9, kèm sinh thiết khi có chỉ định, không bỏ đánh giá (ACR Appropriateness Criteria về hình ảnh vú trong thai kỳ, 2025, xem §14 mục 9).
+
+&emsp;Bị cấm MRI vì suy thận nặng hoặc dị ứng gadolinium: siêu âm trước; CEM dùng cản quang iod nên chỉ cân nhắc sau khi đã sàng lọc chức năng thận và tiền sử dị ứng cản quang iod theo ACR Manual on Contrast Media năm 2023, và chuyên khoa hình ảnh quyết định cân bằng lợi ích, hại, không hẹn CEM vô điều kiện thay MRI (xem §14 mục 15).
+
+&emsp;Bị cấm MRI vì lý do khác như sợ không gian kín hoặc thiết bị cấy ghép: chuyên khoa hình ảnh cân nhắc CEM hoặc siêu âm sau sàng lọc cản quang iod như trên, không bỏ đánh giá.
+
 &emsp;Trước thủ thuật hỏi chống đông, dị ứng thuốc tê, thai kỳ và khả năng nằm yên.
 
 &emsp;Sau thủ thuật dặn chườm lạnh, dấu chảy máu, sốt, đau tăng và ngày trả kết quả.
@@ -687,13 +743,13 @@
 
 &emsp;Viêm nhiễm khuẩn điều trị kháng sinh, dẫn lưu áp xe và hẹn đánh giá lại gần.
 
-&emsp;Đỏ lan nhanh, phù da cam, đau, sốt hoặc không cải thiện sau điều trị phù hợp cần loại trừ ung thư viêm.
+&emsp;Đỏ lan nhanh trong vòng 6 tháng, phù da cam, đau, sốt hoặc không cải thiện sau điều trị phù hợp cần loại trừ ung thư viêm, xem câu chuẩn ngay dưới đây.
 
 &emsp;Ung thư viêm nghĩ đến khi đỏ và phù khởi phát nhanh trong vòng 6 tháng, đỏ chiếm ít nhất 1/3 bề mặt vú, da cam, núm dẹt hoặc tụt mới, có thể không sờ thấy khối rõ và có thể kèm hạch vùng.
 
-&emsp;Mốc sinh thiết: viêm vú được chẩn đoán là nhiễm khuẩn nhưng không đáp ứng ít nhất 1 tuần kháng sinh phù hợp, hoặc đỏ phù lan rộng ngay từ đầu, không cho bú, kèm da cam, hạch cứng hay núm tụt mới, thì chuyển chuyên khoa vú khẩn và sinh thiết ngay, không lặp thêm đợt kháng sinh để chờ.
+&emsp;Câu chuẩn ung thư viêm: đỏ, phù hoặc da cam khởi phát nhanh trong vòng 6 tháng, đỏ chiếm ít nhất 1/3 bề mặt vú, hoặc viêm vú không đáp ứng ít nhất 1 tuần kháng sinh phù hợp [NGOÀI ABSTRACT], thì chuyển chuyên khoa vú khẩn, sinh thiết lõi mô vú kèm ít nhất 2 punch da vùng đỏ và không lặp thêm đợt kháng sinh để chờ. PMID: 20603440
 
-&emsp;Sinh thiết gồm sinh thiết lõi mô vú để khẳng định ung thư biểu mô xâm lấn và thụ thể, kèm sinh thiết punch da vùng đỏ để tìm tế bào ung thư trong mạch bạch huyết bì; punch da âm tính không loại trừ ung thư viêm nếu lâm sàng vẫn điển hình.
+&emsp;Sinh thiết gồm sinh thiết lõi mô vú để khẳng định ung thư biểu mô xâm lấn và thụ thể, kèm ít nhất 2 sinh thiết punch da vùng đỏ để tìm tế bào ung thư trong mạch bạch huyết bì; punch da âm tính không loại trừ ung thư viêm nếu lâm sàng vẫn điển hình.
 
 &emsp;Không lặp kháng sinh nhiều đợt cho vùng đỏ tồn tại mà không hình ảnh và mô học.
 
@@ -717,9 +773,9 @@
 
 &emsp;Bẫy hay nhầm: hẹn theo dõi BI-RADS 3 nhưng không ghi ngày cụ thể và không dặn dấu quay lại sớm.
 
-**Checkpoint 6 — tự kiểm tra nhanh:** sinh thiết lõi lành tính nhưng hình ảnh BI-RADS 5, bước tiếp theo là gì?
+**Checkpoint 7 — tự kiểm tra nhanh:** sinh thiết lõi lành tính nhưng hình ảnh BI-RADS 5, bước tiếp theo là gì?
 
-&emsp;Đáp án checkpoint 6: hội chẩn hình ảnh và bệnh học, xem lại vị trí lấy mẫu và lấy mẫu lại, vì ba chân không khớp.
+&emsp;Đáp án checkpoint 7: hội chẩn hình ảnh và bệnh học, xem lại vị trí lấy mẫu và lấy mẫu lại, vì ba chân không khớp.
 
 ### 5.7. Chuyển tuyến khẩn
 
@@ -765,6 +821,48 @@
 
 &emsp;Đáp án checkpoint 8: lý do chuyển, mô tả khám và vị trí khối, hình ảnh gốc kèm BI-RADS, mô học nếu có, thai kỳ và cho bú, thuốc chống đông, ngày hẹn và người liên lạc.
 
+### 5.9. Thuốc giảm nguy cơ — chống chỉ định trước, không kê ngoài chuyên khoa
+
+&emsp;Tamoxifen, chống chỉ định và điểm dừng đích danh trong chỉ định giảm nguy cơ: không dùng khi đang mang thai, phải tránh thai hiệu quả không hormone trong khi dùng và 2 tháng sau liều cuối, không cho bú trong khi dùng và 3 tháng sau liều cuối; tiền sử huyết khối tĩnh mạch sâu hoặc thuyên tắc phổi, hoặc đang cần warfarin đồng thời, là chống chỉ định khi dùng để giảm nguy cơ; tiền sử đột quỵ và nguy cơ huyết khối là cảnh báo nặng phải cân nhắc, không kê ngoài chuyên khoa; tamoxifen còn tăng nguy cơ ung thư nội mạc ở người còn tử cung và đục thủy tinh thể (xem §14 mục 16).
+
+&emsp;Tương tác tamoxifen phải hỏi trước khi kê: thuốc ức chế mạnh CYP2D6 như paroxetine và fluoxetine làm giảm endoxifen, chất chuyển hóa hoạt tính của tamoxifen, nên tránh phối hợp khi có thể và hội chẩn tâm thần, dược lâm sàng để đổi thuốc chống trầm cảm, không tự ngừng thuốc tâm thần; warfarin phối hợp làm tăng tác dụng chống đông, và trong chỉ định giảm nguy cơ thì đang cần warfarin là chống chỉ định như trên.
+
+&emsp;Raloxifene, chống chỉ định đích danh: huyết khối tĩnh mạch đang hoạt động hoặc tiền sử huyết khối tĩnh mạch gồm huyết khối tĩnh mạch sâu, thuyên tắc phổi và huyết khối tĩnh mạch võng mạc; thai kỳ; và không khuyến cáo ở tiền mãn kinh, chỉ dùng sau mãn kinh (xem §14 mục 17).
+
+&emsp;Thuốc ức chế aromatase, điểm dừng đích danh: không dùng trong thai kỳ vì có thể gây hại thai, và không chỉ định ở tiền mãn kinh, chỉ dùng sau mãn kinh; loãng xương hoặc nguy cơ gãy xương cao là chống chỉ định tương đối, không phải tuyệt đối, phải đánh giá mật độ xương, bổ sung và điều trị xương theo chuyên khoa trước khi quyết định, kèm đau cơ xương và triệu chứng vận mạch (xem §14 mục 18).
+
+&emsp;Tiền mãn kinh chỉ tamoxifen là lựa chọn giảm nguy cơ được chỉ định trong ba nhóm trên, raloxifene và thuốc ức chế aromatase đều chỉ sau mãn kinh.
+
+&emsp;USPSTF khuyến cáo đề nghị thuốc giảm nguy cơ cho người nguy cơ tăng và nguy cơ tác dụng phụ thấp, mức B, và khuyến cáo chống dùng thường quy ở người không tăng nguy cơ, mức D, áp dụng từ 35 tuổi, gồm tổn thương không điển hình hoặc ung thư biểu mô tiểu thùy tại chỗ trên sinh thiết trước. PMID: 31479144
+
+&emsp;Người bị cấm cả hai đường, ví dụ tiền sử huyết khối tĩnh mạch cấm tamoxifen và raloxifene đồng thời loãng xương nặng làm ức chế aromatase bất lợi tương đối, thì lối ra là không kê thuốc giảm nguy cơ tại tuyến này, chuyển chương trình theo dõi nguy cơ cao, tư vấn di truyền khi chỉ định và để chuyên khoa cân nhắc lại cân bằng xương nếu vẫn xét ức chế aromatase.
+
+&emsp;Bài này không dạy liều thuốc giảm nguy cơ, quyết định kê thuộc chuyên khoa sau tính nguy cơ và sàng lọc chống chỉ định.
+
+### 5.10. Ca biên đúng ngưỡng — tự chọn bước kế tiếp
+
+&emsp;Ca biên tuổi tầm soát: người không triệu chứng đúng 40 tuổi, nguy cơ trung bình, đã đến mốc bắt đầu theo USPSTF và ACOG, không chờ thêm, xem mục 4.
+
+&emsp;Ca biên tuổi dừng: đúng 74 tuổi còn trong khoảng USPSTF, đúng 75 tuổi chuyển quyết định theo sức khỏe, tuổi thọ kỳ vọng và mong muốn, không tự động dừng.
+
+&emsp;Ca biên hình ảnh: khối sờ thấy đúng 30 tuổi thuộc nhóm 30 đến 39 tuổi của ACR, siêu âm hoặc nhũ ảnh chẩn đoán đều thường phù hợp, cờ đỏ vẫn sinh thiết.
+
+&emsp;Ca biên nguy cơ, đúng 20% ở hai hệ khác nhau: nguy cơ trọn đời tính được đúng 20% đã đạt ngưỡng từ 20% trở lên của câu chuẩn nguy cơ cao ở mục 4.1 nên vào chương trình MRI chuyên khoa; nhưng trong phân tầng bổ sung vú đặc của ACR ở mục 4.1, đúng 20% vẫn thuộc tầng trung gian 15% đến 20%, chưa thuộc tầng cao trên 20%, không lẫn hai hệ ngưỡng.
+
+&emsp;Ca biên ung thư viêm: đỏ khởi phát đúng 6 tháng, đỏ đúng 1/3 bề mặt vú và không đáp ứng đúng 1 tuần kháng sinh phù hợp đã đạt câu chuẩn ung thư viêm ở mục 5.5, sinh thiết lõi kèm ít nhất 2 punch da ngay.
+
+&emsp;Ca biên BI-RADS: nguy cơ ác tính đúng 2% còn thuộc BI-RADS 3 theo dõi 6, 12 và 24 tháng [NGOÀI ABSTRACT], trên 2% thuộc BI-RADS 4 và cần sinh thiết.
+
+**Tự chọn bước kế tiếp — ca biên cấm hai đường:** người bệnh 58 tuổi, đã mãn kinh, nguy cơ ung thư vú tăng, tiền sử huyết khối tĩnh mạch sâu, loãng xương nặng kèm gãy xương do loãng xương, không mang thai, không cho bú.
+- A. Kê tamoxifen vì nguy cơ tăng, bỏ qua tiền sử huyết khối tĩnh mạch.
+- B. Kê raloxifene thay tamoxifen vì cùng nhóm giảm nguy cơ.
+- C. Không kê thuốc giảm nguy cơ, chuyển chương trình theo dõi nguy cơ cao và tư vấn chuyên khoa.
+- D. Trấn an và hẹn tầm soát nguy cơ trung bình mỗi 2 năm.
+
+&emsp;Lời giải ca biên cấm hai đường: đáp án C, vì tiền sử huyết khối tĩnh mạch sâu cấm tamoxifen và raloxifene trong giảm nguy cơ, loãng xương nặng kèm gãy xương làm ức chế aromatase bất lợi tương đối cần chuyên khoa cân nhắc xương, người nguy cơ cao vẫn cần theo dõi chuyên khoa, không hạ xuống lịch trung bình.
+
+&emsp;Lỗi hay mắc ở ca biên là đổi sang thuốc cùng hại huyết khối hoặc bỏ theo dõi khi không kê được thuốc.
+
 ## 6. LƯU ĐỒ QUYẾT ĐỊNH LÂM SÀNG [CỐT LÕI]
 
 ```text
@@ -773,12 +871,12 @@ Người bệnh đến vì vú
   → Có: khám hệ thống, hình ảnh chẩn đoán đích
     → Nang đơn thuần điển hình, không triệu chứng: không chọc thường quy, dặn dấu quay lại; đau, căng hoặc chỉ định khác mới chọc hút, ghi màu dịch, khám khối còn lại
     → Viêm có ổ áp xe hoặc mủ rõ: kháng sinh, chọc hút hoặc dẫn lưu ổ mủ, nuôi cấy, hẹn đánh giá lại gần
-    → Đỏ vú không ổ áp xe rõ nhưng không cải thiện: đánh giá lại khẩn, sinh thiết loại trừ ung thư viêm theo mục 5.5
+    → Đỏ vú khởi phát trong vòng 6 tháng, không ổ áp xe rõ nhưng không cải thiện: đánh giá lại khẩn, sinh thiết lõi kèm ít nhất 2 punch da loại trừ ung thư viêm theo mục 5.5
     → BI-RADS 3 và khớp khám: theo dõi hình ảnh ngắn hạn, dặn dấu quay lại
     → BI-RADS 4 hoặc 5, khối cố định, tiết dịch máu, Paget: sinh thiết lõi hoặc da, chuyển chuyên khoa
     → Khám, hình ảnh, mô học không khớp: hội chẩn, lấy mẫu lại, không trấn an
   → Không: đánh giá nguy cơ
-    → Nguy cơ trung bình: USPSTF 40-74 tuổi nhũ ảnh mỗi 2 năm, hoặc ACOG 2025 bắt đầu 40 tuổi mỗi 1-2 năm qua quyết định chung
+    → Nguy cơ trung bình: USPSTF 40-74 tuổi mỗi 2 năm, hoặc ACOG 2025 bắt đầu 40 tuổi mỗi 1-2 năm, hoặc ACS 40-44 tùy chọn, 45-54 hằng năm, từ 55 mỗi 2 năm hoặc hằng năm; ghi lịch đã chọn
     → Nguy cơ cao: chương trình chuyên khoa, MRI khi chỉ định
     → Tự nhận biết thay đổi, không thay tầm soát
 ```
@@ -811,14 +909,17 @@ Người bệnh đến vì vú
 | Mốc | Hành động | Điểm dừng |
 |---|---|---|
 | 40 đến 74 tuổi, nguy cơ trung bình | Nhũ ảnh mỗi 2 năm theo USPSTF 2024 | Có triệu chứng thì chẩn đoán ngay |
-| ACOG 2025 bắt đầu ở 40 tuổi | Chụp mỗi 1 đến 2 năm theo quyết định chung, ít nhất đến 75 tuổi | Không trì hoãn tuổi bắt đầu |
-| BI-RADS 3 | Theo dõi hình ảnh, thường bắt đầu sau 6 tháng | Khối lớn, da đổi, tiết dịch máu |
+| ACOG 2025 bắt đầu ở 40 tuổi | Chụp mỗi 1 đến 2 năm theo quyết định chung; mốc ít nhất đến 75 tuổi giữ từ Practice Bulletin 179 năm 2017, xem mục 4 | Không trì hoãn tuổi bắt đầu |
+| ACS 40 đến 44 / 45 đến 54 / từ 55 tuổi | Tùy chọn hằng năm / hằng năm / mỗi 2 năm hoặc hằng năm khi tuổi thọ kỳ vọng ít nhất 10 năm | Ghi lịch đã chọn, không trộn ba nguồn |
+| Nguy cơ trọn đời từ 20%, gen nguy cơ hoặc xạ trị ngực trẻ | MRI giám sát từ 25 đến 30 tuổi kèm nhũ ảnh hằng năm theo chuyên khoa | Không áp lịch nguy cơ trung bình |
+| Thuốc giảm nguy cơ | Chỉ đề nghị khi nguy cơ tăng và nguy cơ tác dụng phụ thấp, chuyên khoa kê, xem mục 5.9 | Tiền sử huyết khối cấm tamoxifen và raloxifene trong giảm nguy cơ; loãng xương nặng là chống chỉ định tương đối với ức chế aromatase, chuyên khoa cân nhắc xương, không kê tại tuyến này |
+| BI-RADS 3 | Theo dõi hình ảnh ở mốc 6, 12 và 24 tháng [NGOÀI ABSTRACT] | Khối lớn, da đổi, tiết dịch máu |
 | BI-RADS 4 hoặc 5 | Sinh thiết | Không theo dõi thường |
 | Tiết dịch một bên, tự chảy, máu | Hình ảnh chẩn đoán, chuyên khoa | Tế bào dịch âm tính không loại trừ |
 | Khối sờ thấy dưới 30 tuổi / 30 đến 39 tuổi / từ 40 tuổi | Siêu âm / siêu âm hoặc nhũ ảnh chẩn đoán / nhũ ảnh chẩn đoán và thường thêm siêu âm đích, theo ACR | Cờ đỏ ở mọi tuổi: chẩn đoán và sinh thiết, không chờ tầm soát |
 | Đau khu trú hoặc khối sờ thấy khi mang thai, dưới 30 tuổi / từ 30 tuổi | ACR Pregnancy variant 4: siêu âm trước / variant 5: siêu âm và nhũ ảnh hoặc DBT chẩn đoán thường phù hợp ngay theo bối cảnh | Che bụng không phải điều kiện chụp; lộ trình siêu âm trước kiểu Anh ghi nhãn RCR 2025 |
 | Đau khu trú hoặc khối sờ thấy khi đang cho bú, dưới 30 tuổi / từ 30 tuổi | ACR Lactation variant 4: siêu âm trước / variant 5: nhũ ảnh hoặc DBT chẩn đoán đầu tay, siêu âm đích bổ sung/phối hợp | Không gọi siêu âm đứng riêng là tương đương đầu tay ở variant 5; không chờ cai sữa |
-| Viêm không đáp ứng ít nhất 1 tuần kháng sinh, hoặc đỏ ít nhất 1/3 vú, da cam | Chuyển chuyên khoa vú khẩn, sinh thiết lõi mô vú và punch da loại trừ ung thư viêm | Không lặp kháng sinh nhiều đợt; punch da âm tính không loại trừ |
+| Đỏ, phù hoặc da cam khởi phát trong vòng 6 tháng, đỏ ít nhất 1/3 vú, hoặc viêm không đáp ứng ít nhất 1 tuần kháng sinh phù hợp, xem mục 5.5 | Chuyển chuyên khoa vú khẩn, sinh thiết lõi mô vú và ít nhất 2 punch da vùng đỏ loại trừ ung thư viêm | Không lặp kháng sinh nhiều đợt; punch da âm tính không loại trừ |
 
 &emsp;Thuốc giảm đau, kháng sinh viêm vú và thuốc nội tiết phải theo chẩn đoán, dị ứng, thai kỳ, cho bú và phác đồ cơ sở.
 
@@ -981,18 +1082,18 @@ Người bệnh đến vì vú
 &emsp;Siêu âm không thấy ổ áp xe khu trú để dẫn lưu.
 
 **Tự chọn bước kế tiếp — đỏ vú cho bú không cải thiện:**
-- A. Chuyển chuyên khoa vú khẩn, sinh thiết lõi mô vú kèm punch da vùng đỏ để loại trừ ung thư viêm.
+- A. Chuyển chuyên khoa vú khẩn, sinh thiết lõi mô vú kèm ít nhất 2 punch da vùng đỏ để loại trừ ung thư viêm, xem mục 5.5.
 - B. Đổi kháng sinh đợt nữa và hẹn 2 tuần sau khám lại.
 - C. Dặn ngừng cho bú hoàn toàn rồi theo dõi tại nhà.
 - D. Chườm ấm và xoa bóp mạnh vùng đỏ cho tan sữa.
 
-&emsp;Lời giải Case 3: đáp án A, vì đỏ kèm da cam không đáp ứng ít nhất 1 tuần kháng sinh phù hợp là mốc sinh thiết loại trừ ung thư viêm [NGOÀI ABSTRACT].
+&emsp;Lời giải Case 3: đáp án A, vì đỏ kèm da cam khởi phát trong vòng 6 tháng và không đáp ứng ít nhất 1 tuần kháng sinh phù hợp là mốc sinh thiết loại trừ ung thư viêm, xem mục 5.5.
 
 &emsp;Phân tích lựa chọn sai: lặp kháng sinh chờ đợi làm chậm chẩn đoán ung thư viêm, xoa bóp mạnh gây đau và tổn thương mô phù.
 
 &emsp;Lỗi hay mắc ở Case 3 là nghĩ đang cho bú thì đỏ vú luôn là viêm nhiễm khuẩn.
 
-&emsp;Kết quả diễn tiến: sinh thiết lõi và punch da được lấy tại chuyên khoa, hình ảnh vú được chụp bổ sung theo chỉ định.
+&emsp;Kết quả diễn tiến: sinh thiết lõi và ít nhất 2 punch da vùng đỏ được lấy tại chuyên khoa, hình ảnh vú được chụp bổ sung theo chỉ định.
 
 &emsp;Nếu mô học khẳng định ung thư viêm, người bệnh vào đường điều trị đa mô thức tại chuyên khoa ung thư vú.
 
@@ -1067,7 +1168,7 @@ Người bệnh đến vì vú
 
 &emsp;Bẫy hay nhầm: nói “không sao đâu” trước khi ba chân khớp, tạo trấn an sai khó sửa về sau.
 
-## 12. TÓM TẮT — 10 ĐIỂM CẦN NHỚ [CỐT LÕI]
+## 12. TÓM TẮT — 14 ĐIỂM CẦN NHỚ [CỐT LÕI]
 
 1. Đánh giá vú bằng ba chân khám, hình ảnh và mô bệnh học.
 2. Khối cứng cố định, da cam, núm tụt mới, tiết dịch máu và hạch cứng là cờ đỏ.
@@ -1077,10 +1178,12 @@ Người bệnh đến vì vú
 6. Thai kỳ và cho bú tách theo ACR variant 4 và 5: dưới 30 tuổi siêu âm trước; từ 30 tuổi, cho bú theo Lactation variant 5 lấy nhũ ảnh hoặc DBT chẩn đoán làm đầu tay với siêu âm đích bổ sung/phối hợp, thai kỳ theo Pregnancy variant 5 riêng; che bụng không phải điều kiện chụp, lộ trình siêu âm trước kiểu Anh là RCR.
 7. BI-RADS 4 và 5 cần sinh thiết, BI-RADS 3 cần theo dõi có hẹn.
 8. USPSTF 2024: nhũ ảnh mỗi 2 năm ở 40 đến 74 tuổi nguy cơ trung bình.
-9. ACOG 2025: bắt đầu tầm soát ở 40 tuổi, chụp mỗi 1 đến 2 năm theo quyết định chung lợi ích, hại.
-10. Tự khám không thay tầm soát và không trấn an khi ba chân không khớp.
-11. Đỏ vú kèm da cam không đáp ứng kháng sinh phù hợp là mốc sinh thiết loại trừ ung thư viêm.
-12. Hồ sơ chuyển tuyến ghi đủ vị trí khối, BI-RADS, mô học, ngày hẹn và người thông báo kết quả.
+9. ACOG 2025: bắt đầu tầm soát ở 40 tuổi, chụp mỗi 1 đến 2 năm theo quyết định chung lợi ích, hại, xem mục 4.
+10. ACS lệch hai nguồn trên: 40 đến 44 tuổi tùy chọn hằng năm, 45 đến 54 tuổi hằng năm, từ 55 tuổi mỗi 2 năm hoặc hằng năm khi tuổi thọ kỳ vọng ít nhất 10 năm.
+11. Nguy cơ trọn đời từ 20% trở lên, gen nguy cơ hoặc xạ trị ngực trẻ: MRI giám sát từ 25 đến 30 tuổi kèm nhũ ảnh hằng năm theo chuyên khoa, xem mục 4.1.
+12. Tự khám không thay tầm soát và không trấn an khi ba chân không khớp.
+13. Đỏ vú kèm da cam khởi phát trong vòng 6 tháng, không đáp ứng kháng sinh phù hợp, là mốc sinh thiết lõi kèm ít nhất 2 punch da loại trừ ung thư viêm, xem mục 5.5.
+14. Hồ sơ chuyển tuyến ghi đủ vị trí khối, BI-RADS, mô học, ngày hẹn và người thông báo kết quả.
 
 ### 12.1. Tự kiểm tra cuối bài trước khi áp dụng
 
@@ -1102,45 +1205,41 @@ Người bệnh đến vì vú
 
 ## 13. GIỚI HẠN BẰNG CHỨNG
 
-&emsp;WARN 1 — Tuổi bắt đầu và khoảng chụp lấy từ USPSTF 2024 và ACOG Clinical Practice Update 2025 của Hoa Kỳ cho người nguy cơ trung bình; bài chưa trích chương trình tầm soát tại Việt Nam, nên tuổi, khoảng chụp và khả năng tiếp cận tại cơ sở có thể khác và phải đối chiếu quy định địa phương.
+&emsp;Tuổi bắt đầu và khoảng chụp lấy từ USPSTF, ACOG và ACS của Hoa Kỳ cho người nguy cơ trung bình, ba nguồn lệch nhau như mục 4; bài chưa trích chương trình tầm soát tại Việt Nam, nên tuổi, khoảng chụp và khả năng tiếp cận tại cơ sở có thể khác và phải đối chiếu quy định địa phương.
 
-&emsp;WARN 2 — Ngưỡng tuổi hình ảnh khối sờ thấy lấy từ ACR Appropriateness Criteria cập nhật 2022; đau khu trú hoặc khối sờ thấy trong thai kỳ và cho bú đã đối chiếu bảng variant 4 và 5 trên cổng ACR và khuyến cáo siêu âm đầu tay của RCR 2025 trong lượt sửa hậu kiểm này, nhưng narrative đầy đủ, tình huống sau hình ảnh đầu tiên, nguy cơ cao và quy trình kỹ thuật tại cơ sở, gồm che chắn bụng nếu cơ sở dùng, vẫn cần chuyên khoa hình ảnh quyết định, không suy từ ngưỡng tuổi đơn thuần.
+&emsp;Ngưỡng tuổi hình ảnh khối sờ thấy lấy từ ACR; đau khu trú hoặc khối sờ thấy trong thai kỳ và cho bú đã đối chiếu bảng variant trên cổng ACR và khuyến cáo của RCR, nhưng narrative đầy đủ, tình huống sau hình ảnh đầu tiên, nguy cơ cao và quy trình kỹ thuật tại cơ sở vẫn cần chuyên khoa hình ảnh quyết định.
 
-&emsp;WARN 3 — Mốc sinh thiết ung thư viêm dựa trên đồng thuận chuyên gia quốc tế, trong đó không đáp ứng ít nhất 1 tuần kháng sinh là một dấu hiệu trong bộ tiêu chí lâm sàng, không phải xét nghiệm loại trừ độc lập; sinh thiết punch da âm tính không loại trừ ung thư viêm.
+&emsp;Mốc sinh thiết ung thư viêm dựa trên đồng thuận chuyên gia quốc tế, trong đó không đáp ứng kháng sinh là một dấu hiệu trong bộ tiêu chí lâm sàng, không phải xét nghiệm loại trừ độc lập; sinh thiết punch da âm tính không loại trừ ung thư viêm.
 
-&emsp;WARN 4 — Nguy cơ ác tính theo BI-RADS là khoảng nguy cơ của hệ thống phân loại, nguy cơ cá nhân còn phụ thuộc khám, tiền sử và chất lượng lấy mẫu sinh thiết.
+&emsp;Nguy cơ ác tính theo BI-RADS là khoảng nguy cơ của hệ thống phân loại, nguy cơ cá nhân còn phụ thuộc khám, tiền sử và chất lượng lấy mẫu sinh thiết; manual BI-RADS hiện hành là ấn phẩm trả phí chưa mở toàn văn nên ngưỡng số đã gắn nhãn [NGOÀI ABSTRACT] tại chỗ dạy.
 
-&emsp;Ảnh nhũ ảnh, siêu âm và MRI là ảnh giáo dục y tế, không thay đọc phim gốc và hội chẩn chuyên khoa.
+&emsp;Tuổi bắt đầu và khoảng chụp của ACOG đã đối chiếu toàn văn bản cập nhật năm 2025 và trích nguyên văn ở mục 4; mốc ít nhất đến 75 tuổi thuộc Practice Bulletin 179 năm 2017 như đã ghi ở mục 4; phân tầng bổ sung vú đặc của ACR và ngưỡng INR sinh thiết vẫn gắn nhãn [NGOÀI ABSTRACT] tại chỗ dạy.
 
-&emsp;WARN 5 — Chi tiết tuổi bắt đầu và khoảng chụp của ACOG 2025 không nằm trong abstract PubMed đã đối chiếu nên đã gắn nhãn [NGOÀI ABSTRACT] tại chỗ dạy.
+&emsp;Ảnh nhũ ảnh, siêu âm và MRI là ảnh giáo dục y tế, không thay đọc phim gốc và hội chẩn chuyên khoa; bài chưa có ảnh da cam và bệnh Paget từ hiệp hội chuyên ngành.
 
-&emsp;WARN 6 — Tiêu chí định lượng của ung thư viêm gồm mức lan đỏ, thời gian khởi phát và mốc đáp ứng kháng sinh không nằm trong abstract đồng thuận đã đối chiếu nên đã gắn nhãn [NGOÀI ABSTRACT] tại chỗ dạy.
+&emsp;Bài không dạy liều kháng sinh, giảm đau, nội tiết hay thuốc giảm nguy cơ cụ thể vì lựa chọn thuốc phụ thuộc chẩn đoán, dị ứng, thai kỳ, cho bú, chống chỉ định và phác đồ cơ sở; viêm vú xem OB-76.
 
-&emsp;WARN 7 — Ngưỡng nguy cơ ác tính theo BI-RADS lấy từ hệ thống phân loại của ACR, không kèm PMID trong bài, nguy cơ cá nhân còn phụ thuộc khám và chất lượng lấy mẫu.
+&emsp;Một số khuyến cáo trong bài là nhận định cụ thể theo tuổi, khoảng chụp hoặc tỉ lệ nguy cơ nên người đọc cần đối chiếu toàn văn nguồn khi áp dụng số chi tiết: USPSTF trên JAMA, xem §14 mục 1; ACS trên JAMA, xem §14 mục 11, lịch chụp đối chiếu abstract và trang hiện hành của hội; ACR nguy cơ cao hơn trung bình, xem §14 mục 13, ngưỡng đối chiếu abstract; ACR hình ảnh bổ sung theo mật độ vú, xem §14 mục 14, phân tầng chi tiết đã gắn nhãn [NGOÀI ABSTRACT] tại chỗ dạy.
 
-&emsp;Bài không dạy liều kháng sinh, giảm đau hay nội tiết cụ thể vì lựa chọn thuốc phụ thuộc chẩn đoán, dị ứng, thai kỳ, cho bú và phác đồ cơ sở.
-
-&emsp;Kết quả citation_audit vòng hậu kiểm này: 10 lượt trích dẫn, 5 đạt, 5 WARN, 0 BLOCK; toàn bộ WARN liệt kê ngay dưới đây theo lượt trích dẫn trong bài.
-
-&emsp;WARN lượt 1 — USPSTF, JAMA 2024, xem §14 mục 1: Q1 kèm nhận định cụ thể theo năm, cần đối chiếu toàn văn khi dùng số chi tiết ngoài abstract.
-
-&emsp;WARN lượt 2 — ACOG Clinical Practice Update, Obstetrics and Gynecology 2025, xem §14 mục 3: Q1 kèm nhận định cụ thể theo năm, chi tiết tuổi bắt đầu ngoài abstract đã gắn nhãn tại chỗ dạy.
-
-&emsp;WARN lượt 4 — ACR khối vú sờ thấy, Journal of the American College of Radiology 2023, xem §14 mục 4: Q2 kèm nhận định cụ thể theo năm, ngưỡng tuổi đối chiếu abstract và cần bảng biến thể đầy đủ cho tình huống sau hình ảnh đầu tiên.
-
-&emsp;WARN lượt 7 — ACOG Clinical Practice Update, Obstetrics and Gynecology 2025, xem §14 mục 3, lượt trích dẫn thứ hai trong §14: cùng giới hạn ngoài abstract như WARN lượt 2.
-
-&emsp;WARN lượt 8 — ACR khối vú sờ thấy, Journal of the American College of Radiology 2023, xem §14 mục 4, lượt trích dẫn thứ hai trong §14: cùng giới hạn bảng biến thể như WARN lượt 4.
+&emsp;Riêng ACOG, tuổi bắt đầu và khoảng chụp đã đối chiếu toàn văn và trích nguyên văn ở mục 4, xem §14 mục 2 và 3.
 
 ## 14. TÀI LIỆU THAM KHẢO
 
-1. US Preventive Services Task Force. Screening for Breast Cancer: Recommendation Statement. JAMA, 2024. PMID: 38687503 — Tóm tắt: khuyến cáo nhũ ảnh tầm soát định kỳ cho nhóm tuổi trung niên và lớn tuổi ở nguy cơ trung bình.
-2. American College of Obstetricians and Gynecologists. Breast Cancer Risk Assessment and Screening in Average-Risk Women. Obstetrics and Gynecology, 2017. PMID: 28644328 — Tóm tắt: Practice Bulletin 179 về đánh giá nguy cơ và tầm soát nguy cơ trung bình, phần tuổi bắt đầu đã được cập nhật năm 2025.
-3. American College of Obstetricians and Gynecologists. Age to Initiate Routine Breast Cancer Screening: Clinical Practice Update. Obstetrics and Gynecology, 2025. PMID: 39388713 — Tóm tắt: người nguy cơ trung bình bắt đầu nhũ ảnh tầm soát ở tuổi 40 và chụp mỗi 1 hoặc 2 năm theo quyết định chung.
-4. Klein KA và cộng sự, American College of Radiology. ACR Appropriateness Criteria: Palpable Breast Masses, 2022 Update. Journal of the American College of Radiology, 2023. PMID: 37236740 — Tóm tắt: ngưỡng hình ảnh đầu tiên cho khối sờ thấy theo tuổi, siêu âm ở người trẻ và nhũ ảnh chẩn đoán ở người từ 40 tuổi.
+1. US Preventive Services Task Force. Screening for Breast Cancer: Recommendation Statement. JAMA, 2024. PMID: 38687503 — Tóm tắt: khuyến cáo nhũ ảnh tầm soát định kỳ cho nhóm tuổi trung niên và lớn tuổi ở nguy cơ trung bình, bằng chứng chưa đủ ở tuổi rất cao và cho hình ảnh bổ sung chỉ vì vú đặc.
+2. American College of Obstetricians and Gynecologists. Breast Cancer Risk Assessment and Screening in Average-Risk Women, Practice Bulletin 179. Obstetrics and Gynecology, 2017. https://journals.lww.com/greenjournal/fulltext/10.1097/aog.0000000000002151~practice-bulletin-no-179-summary-breast-cancer-risk PMID: 28644328 — Tóm tắt: đánh giá nguy cơ và tầm soát nguy cơ trung bình, phần tuổi bắt đầu đã được cập nhật sau đó.
+3. American College of Obstetricians and Gynecologists. Age to Initiate Routine Breast Cancer Screening: Clinical Practice Update. Obstetrics and Gynecology, 2025. https://journals.lww.com/greenjournal/fulltext/10.1097/aog.0000000000005757~acog-clinical-practice-update-age-to-initiate-routine-breast PMID: 39388713 — Tóm tắt: cập nhật tuổi bắt đầu nhũ ảnh tầm soát ở nguy cơ trung bình và khoảng chụp qua quyết định chung.
+4. Klein KA và cộng sự, American College of Radiology. ACR Appropriateness Criteria: Palpable Breast Masses, 2022 Update. Journal of the American College of Radiology, 2023. PMID: 37236740 — Tóm tắt: ngưỡng hình ảnh đầu tiên cho khối sờ thấy theo tuổi.
 5. American College of Radiology. ACR Appropriateness Criteria: Evaluation of Nipple Discharge. Journal of the American College of Radiology, 2022. PMID: 36436958 — Tóm tắt: chọn hình ảnh đánh giá tiết dịch núm theo tính chất dịch và nguy cơ.
-6. Dawood S và cộng sự. International expert panel on inflammatory breast cancer: consensus statement for standardized diagnosis and treatment. Annals of Oncology, 2011. PMID: 20603440 — Tóm tắt: tiêu chí lâm sàng tối thiểu của ung thư viêm và khẳng định bằng mô bệnh học, gồm sinh thiết lõi và punch da.
-7. American College of Radiology. BI-RADS Atlas. Tài liệu hệ thống phân loại hình ảnh vú — Tóm tắt: chuẩn hóa mô tả, phân loại nguy cơ và khuyến cáo bước tiếp theo.
-8. American College of Radiology. ACR Appropriateness Criteria: Breast Imaging During Lactation. https://gravitas.acr.org/ACPortal/TopicNarrativePdf?topicId=363 — Tóm tắt: variant 4 dưới 30 tuổi siêu âm trước và variant 5 từ 30 tuổi nhũ ảnh hoặc DBT chẩn đoán đầu tay, siêu âm đích bổ sung/phối hợp, cho đau khu trú hoặc khối sờ thấy khi đang cho bú, cùng variant tiết dịch núm nghi ngờ có bảng riêng.
-9. American College of Radiology. ACR Appropriateness Criteria: Breast Imaging During Pregnancy. https://gravitas.acr.org/ACPortal/TopicNarrativePdf?topicId=396 — Tóm tắt: variant 4 dưới 30 tuổi và variant 5 từ 30 tuổi cho đau khu trú hoặc khối sờ thấy trong thai kỳ, cùng variant tiết dịch núm nghi ngờ.
-10. The Royal College of Radiologists. Guidance on screening and symptomatic breast imaging, fifth edition, 2025. https://www.rcr.ac.uk/media/043jyjqj/guidance-on-screening-and-symptomatic-breast-imaging-2025.pdf — Tóm tắt: lộ trình Anh dùng siêu âm đầu tay trong thai kỳ và cho bú, thêm nhũ ảnh khi khám hoặc siêu âm nghi ngờ hay ung thư đã xác nhận.
+6. Dawood S và cộng sự. International expert panel on inflammatory breast cancer: consensus statement for standardized diagnosis and treatment. Annals of Oncology, 2011. PMID: 20603440 — Tóm tắt: tiêu chí lâm sàng tối thiểu của ung thư viêm và khẳng định bằng mô bệnh học.
+7. Newell MS và cộng sự, American College of Radiology. ACR BI-RADS v2025 Manual. American College of Radiology, 2025. https://www.acr.org/clinical-resources/clinical-tools-and-reference/reporting-and-data-systems/bi-rads — Tài liệu hệ thống phân loại hình ảnh vú — Tóm tắt: chuẩn hóa mô tả, phân loại nguy cơ và khuyến cáo bước tiếp theo.
+8. American College of Radiology. ACR Appropriateness Criteria: Breast Imaging During Lactation. https://gravitas.acr.org/ACPortal/TopicNarrativePdf?topicId=363 — Tóm tắt: hình ảnh đau khu trú, khối sờ thấy và tiết dịch núm nghi ngờ khi đang cho bú, tách theo tuổi.
+9. American College of Radiology. ACR Appropriateness Criteria: Breast Imaging During Pregnancy, 2025. https://gravitas.acr.org/ACPortal/TopicNarrativePdf?topicId=396 — Tóm tắt: hình ảnh đau khu trú, khối sờ thấy và tiết dịch núm nghi ngờ trong thai kỳ, tách theo tuổi.
+10. The Royal College of Radiologists. Guidance on screening and symptomatic breast imaging, ấn bản hiện hành. https://www.rcr.ac.uk/media/043jyjqj/guidance-on-screening-and-symptomatic-breast-imaging-2025.pdf — Tóm tắt: lộ trình Anh dùng siêu âm đầu tay trong thai kỳ và cho bú, thêm nhũ ảnh khi nghi ngờ.
+11. Oeffinger KC và cộng sự, American Cancer Society. Breast Cancer Screening for Women at Average Risk. JAMA, 2015. PMID: 26501536 — Tóm tắt: lịch tầm soát nguy cơ trung bình của ACS, lệch tuổi bắt đầu và khoảng chụp so với USPSTF và ACOG.
+12. US Preventive Services Task Force. Medication Use to Reduce Risk of Breast Cancer: Recommendation Statement. JAMA, 2019. PMID: 31479144 — Tóm tắt: đề nghị thuốc giảm nguy cơ khi nguy cơ tăng và nguy cơ tác dụng phụ thấp, chống dùng thường quy khi không tăng nguy cơ.
+13. Monticciolo DL và cộng sự, American College of Radiology. Breast Cancer Screening for Women at Higher-Than-Average Risk: Updated Recommendations From the ACR. Journal of the American College of Radiology, 2023. PMID: 37150275 — Tóm tắt: giám sát MRI và nhũ ảnh cho nhóm nguy cơ cao hơn trung bình, đánh giá nguy cơ sớm.
+14. Paulis LV và cộng sự, American College of Radiology. ACR Appropriateness Criteria: Supplemental Breast Cancer Screening Based on Breast Density, bản cập nhật. Journal of the American College of Radiology, 2025. PMID: 40409891 — Tóm tắt: hình ảnh bổ sung theo mật độ vú và tầng nguy cơ.
+15. American College of Radiology, Committee on Drugs and Contrast Media. ACR Manual on Contrast Media, 2023. https://qa.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Contrast-Manual — Tóm tắt: sàng lọc chức năng thận và tiền sử dị ứng trước cản quang iod, cân bằng lợi ích và hại khi chọn hình ảnh có cản quang.
+16. Tamoxifen citrate, thông tin kê đơn tại Hoa Kỳ, DailyMed, bản sửa năm 2020. https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=1e6ff055-590c-41e6-9530-1fdf04cdbd02&type=pdf — Tóm tắt: chống chỉ định và cảnh báo khi dùng giảm nguy cơ, gồm huyết khối, thuốc chống đông đồng thời, thai kỳ, cho bú và tương tác làm giảm chất chuyển hóa hoạt tính.
+17. Raloxifene hydrochloride, thông tin kê đơn tại Hoa Kỳ, DailyMed, bản sửa năm 2020. https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ae557c81-e206-47fd-881e-b8f7fca2a3b0 — Tóm tắt: chống chỉ định huyết khối tĩnh mạch và thai kỳ, không khuyến cáo trước mãn kinh.
+18. Anastrozole và exemestane, thông tin kê đơn thuốc ức chế aromatase tại Hoa Kỳ. https://www.accessdata.fda.gov/drugsatfda_docs/label/2011/020541s026lbl.pdf — Tóm tắt: chỉ dùng sau mãn kinh, tránh thai kỳ và theo dõi xương khi dùng thuốc ức chế aromatase.
