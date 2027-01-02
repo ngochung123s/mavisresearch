@@ -14,7 +14,7 @@
 
 &emsp;Tử cung căng quá mức gây khó thở, đau, sinh non, vỡ ối, ngôi bất thường, sa dây rốn, nhau bong sau vỡ ối và đờ tử cung gây băng huyết sau sinh.
 
-&emsp;Bài này dạy đo khoang ối sâu nhất và chỉ số ối, phân độ, xét nghiệm nguyên nhân, Doppler động mạch não giữa, vì sao không dùng indomethacin chỉ để giảm ối, khi nào chọc giảm ối và kế hoạch sinh.
+&emsp;Bài này dạy đo khoang ối sâu nhất và chỉ số ối, phân độ, xét nghiệm nguyên nhân, Doppler động mạch não giữa, vì sao không dùng indomethacin chỉ để giảm ối, khi nào chọc tháo ối và kế hoạch sinh.
 
 &emsp;Bài liên kết OB-51 giám sát thai nguy cơ cao, OB-10 vỡ ối, OB-54 đa thai, OB-55 thai quá ngày và OB-61 ra huyết nửa sau thai kỳ.
 
@@ -22,26 +22,20 @@
 - Đo đúng DVP và AFI, tránh túi chứa dây rốn hoặc chi thai, phân độ nhẹ vừa nặng.
 - Tìm đái tháo đường, dị tật tiêu hóa và thần kinh trung ương, lệch bội, nhiễm trùng, phù thai và TTTS.
 - Dùng siêu âm giải phẫu, tăng trưởng và Doppler động mạch não giữa đúng câu hỏi.
-- Quyết định giám sát, chọc giảm ối, thời điểm và nơi sinh.
+- Quyết định giám sát, chọc tháo ối, thời điểm và nơi sinh.
 - Chuẩn bị sa dây rốn, nhau bong và băng huyết sau sinh trong chuyển dạ.
 
-### BOX ĐỎ — DẤU HIỆU KHÔNG CHỜ LỊCH KHÁM THƯỜNG
-
-- Khó thở nặng, đau bụng dữ hoặc bụng căng tăng nhanh.
-- Vỡ ối, rỉ ối, ra huyết hoặc cơn co đều.
-- Giảm cử động thai hoặc tim thai bất thường.
-- Phù thai, tràn dịch thai hoặc MCA-PSV vượt 1,5 MoM.
-- Song thai 1 bánh nhau có 1 túi đa ối và 1 túi thiểu ối.
-- Ngôi ngang, ngôi mông hoặc đầu chưa lọt kèm vỡ ối.
-- Sờ thấy hoặc nhìn thấy dây rốn trong âm đạo.
-
-&emsp;Gặp 1 dấu hiệu trong BOX ĐỎ thì gọi hỗ trợ sản khoa ngay, đồng thời đánh giá mẹ, tim thai, ngôi thai và dây rốn.
-
-&emsp;Không trì hoãn cấp cứu để hoàn thành xét nghiệm nguyên nhân.
-
-&emsp;Câu nói: “Chị đang có dấu hiệu cần xử trí ngay. Tôi gọi ê kíp hỗ trợ và theo dõi tim thai trong lúc chuẩn bị bước tiếp theo.”
-
-&emsp;Bẫy hay nhầm là chỉ nhìn con số nước ối mà bỏ qua triệu chứng của mẹ và tình trạng thai.
+### BOX ĐỎ — 10 VIỆC PHÚT ĐẦU, KHÔNG CHỜ LỊCH KHÁM THƯỜNG
+- Gọi hỗ trợ sản khoa ngay khi khó thở nặng, đau bụng dữ hoặc bụng căng tăng nhanh, đồng thời đánh giá mẹ và tim thai.
+- Vỡ ối, rỉ ối, ra huyết hoặc cơn co đều: khám ngôi thai và dây rốn ngay, theo dõi tim thai liên tục.
+- Giảm cử động thai hoặc tim thai bất thường: đánh giá thai cấp cứu, không chờ xét nghiệm nguyên nhân.
+- Phù thai, tràn dịch thai hoặc MCA-PSV vượt 1,5 MoM: chuyển ngay trung tâm lấy máu thai và truyền máu trong tử cung.
+- Song thai 1 bánh nhau có 1 túi đa ối và 1 túi thiểu ối: đánh giá truyền máu song thai ngay tại trung tâm can thiệp bào thai.
+- Ngôi ngang, ngôi mông hoặc đầu chưa lọt kèm vỡ ối: chuẩn bị sinh cấp cứu vì nguy cơ sa dây rốn cao.
+- Sờ thấy hoặc nhìn thấy dây rốn: nâng phần trình diện bằng 2 ngón tay đeo găng, giữ nguyên tay và chuẩn bị mổ khẩn, chi tiết ở mục 5.5.
+- Đa ối nặng kèm khó thở hoặc khó chịu nặng: nhập viện trung tâm chuyên khoa và chỉ cân nhắc chọc tháo ối điều trị tại đó, xem mục 5.4.
+- Không dùng indomethacin chỉ để giảm nước ối; chỉ cân nhắc chọc tháo ối khi đa ối nặng kèm khó thở hoặc khó chịu nặng.
+- Câu nói: “Chị đang có dấu hiệu cần xử trí ngay. Tôi gọi ê kíp hỗ trợ và theo dõi tim thai trong lúc chuẩn bị bước tiếp theo.”
 
 ### 0.1. Nền tảng tối thiểu cần dùng ngay
 
@@ -49,11 +43,7 @@
 
 &emsp;Đa ối xảy ra khi thai nuốt kém, ruột tắc, thai tiểu nhiều do đường huyết mẹ cao, hoặc thai phù và thiếu máu làm tăng dịch.
 
-&emsp;Đa ối được định nghĩa DVP từ 8 cm trở lên hoặc AFI từ 24 cm trở lên.
-
-&emsp;Nhẹ là DVP 8,0 đến 11,9 cm, vừa 12,0 đến 15,9 cm, nặng từ 16,0 cm trở lên; theo AFI nhẹ 24 đến 29,9 cm, vừa 30 đến 34,9 cm, nặng từ 35 cm trở lên.
-
-&emsp;Khoang đo phải rộng ít nhất 1 cm, không chứa dây rốn và không chứa chi thai.
+&emsp;Ngưỡng và phân độ theo câu chuẩn ở mục 1.1, đo khoang sạch rộng ít nhất 1 cm.
 
 &emsp;Đa ối vô căn là chẩn đoán loại trừ sau khi đã kiểm tra đường huyết, giải phẫu và các nguyên nhân cần thiết theo mức độ.
 
@@ -63,16 +53,16 @@
 &emsp;Đa ối nhẹ và không triệu chứng khác hẳn đa ối nặng kèm khó thở, đau bụng hoặc cơn co; triệu chứng của mẹ đổi tốc độ xử trí.
 
 
-&emsp;Đường huyết mẹ cao làm thai tăng insulin, tăng trưởng và tiểu nhiều, nên đa ối kèm thai to phải kiểm tra và kiểm soát đường huyết trước khi nghĩ tới chọc giảm ối.
+&emsp;Đường huyết mẹ cao làm thai tăng insulin, tăng trưởng và tiểu nhiều, nên đa ối kèm thai to phải kiểm tra và kiểm soát đường huyết trước khi nghĩ tới chọc tháo ối.
 
 
 &emsp;Khó thở, đau bụng, cơn co, ra huyết, rỉ ối hoặc giảm cử động thai là điểm dừng để đánh giá ngay, không chờ lịch khám thường.
 
 
-&emsp;Chọc giảm ối chỉ cân nhắc tại trung tâm chuyên khoa khi đa ối nặng gây khó thở hoặc khó chịu nặng, không làm chỉ vì con số đo.
+&emsp;Chọc tháo ối điều trị theo câu chuẩn ở mục 5.4, không làm chỉ vì con số đo.
 
 
-&emsp;Thuốc làm giảm nước ối có nguy cơ cho thai nên không dùng chỉ để đưa con số về bình thường; quyết định thuộc chuyên khoa khi lợi ích thật sự rõ.
+&emsp;Indomethacin theo câu chuẩn ở mục 5.3, không dùng chỉ để đưa con số nước ối về bình thường.
 
 
 &emsp;Kế hoạch sinh phải dự phòng ngôi bất thường, sa dây rốn khi vỡ ối và đờ tử cung gây băng huyết sau sinh.
@@ -87,11 +77,17 @@
 
 ### 1.1. Ngưỡng và phân độ
 
+&emsp;Đa ối thai một là DVP từ 8,0 cm hoặc AFI từ 24,0 cm; nhẹ là DVP 8,0 đến dưới 12,0 cm hoặc AFI 24,0 đến 29,9 cm, vừa là DVP 12,0 đến dưới 16,0 cm hoặc AFI 30,0 đến 34,9 cm, nặng là DVP từ 16,0 cm hoặc AFI từ 35,0 cm, và khoang đo phải rộng ít nhất 1 cm, không chứa dây rốn hay chi thai.
+
 | Mức | DVP | AFI | Ý nghĩa thực hành |
 |---|---|---|---|
-| Nhẹ | 8,0 đến 11,9 cm | 24 đến 29,9 cm | Tìm nguyên nhân, thường kỳ vọng nếu vô căn |
-| Vừa | 12,0 đến 15,9 cm | 30 đến 34,9 cm | Giải phẫu chi tiết, giám sát thai |
-| Nặng | Từ 16,0 cm | Từ 35 cm | Y học bào thai, sinh nơi chuyên khoa |
+| Nhẹ | 8,0 đến dưới 12,0 cm | 24,0 đến 29,9 cm | Tìm nguyên nhân, thường kỳ vọng nếu vô căn |
+| Vừa | 12,0 đến dưới 16,0 cm | 30,0 đến 34,9 cm | Giải phẫu chi tiết, giám sát thai |
+| Nặng | Từ 16,0 cm | Từ 35,0 cm | Y học bào thai, sinh nơi chuyên khoa |
+
+&emsp;SMFM viết DVP theo số nguyên là nhẹ 8 đến 11 cm, vừa 12 đến 15 cm, nặng từ 16 cm, còn AFI viết 24,0 đến 29,9 cm, 30,0 đến 34,9 cm và từ 35 cm [NGOÀI ABSTRACT].
+
+&emsp;Máy siêu âm báo 1 chữ số thập phân nên bài chốt cách đọc vận hành là DVP 11,9 cm vẫn nhẹ vì chưa chạm 12,0 cm và DVP 15,9 cm vẫn vừa vì chưa chạm 16,0 cm; chốt này không phải câu trích nguyên văn của guideline.
 
 &emsp;Ghi phương pháp đo và từng góc AFI, không chỉ ghi “đa ối”.
 
@@ -116,9 +112,7 @@
 
 ### 1.4. Ranh giới phân độ và ví dụ đọc số
 
-&emsp;SMFM ghi DVP nhẹ 8 đến 11 cm, vừa 12 đến 15 cm và nặng từ 16 cm; khi máy báo 1 chữ số thập phân, DVP 11,9 cm vẫn nhẹ vì chưa tới 12,0 cm và DVP 15,9 cm vẫn vừa vì chưa tới 16,0 cm.
-
-&emsp;AFI nhẹ 24,0 đến 29,9 cm, vừa 30,0 đến 34,9 cm và nặng từ 35,0 cm.
+&emsp;Câu chuẩn ngưỡng và phân độ ở mục 1.1, áp nguyên văn cho mọi ví dụ ranh giới dưới đây.
 
 - Ví dụ giả định 1: DVP 11,9 cm và AFI 28,0 cm là đa ối nhẹ.
 - Ví dụ giả định 2: DVP 12,0 cm và AFI 28,0 cm đi đường đa ối vừa vì 1 chỉ số đã chạm mức vừa.
@@ -135,9 +129,9 @@
 
 ### 🛑 DỪNG 1 PHÚT — TỰ KIỂM TRA
 
-&emsp;DVP 9 cm, đường huyết bình thường, giải phẫu bình thường, thai tăng trưởng bình thường. Có cần chọc giảm ối không?
+&emsp;DVP 9 cm, đường huyết bình thường, giải phẫu bình thường, thai tăng trưởng bình thường. Có cần chọc tháo ối không?
 
-&emsp;Không. Đây là đa ối nhẹ, chọc giảm ối chỉ khi nặng kèm khó thở hoặc khó chịu nặng.
+&emsp;Không. Đây là đa ối nhẹ, chọc tháo ối chỉ khi nặng kèm khó thở hoặc khó chịu nặng.
 
 ## 2. CƠ CHẾ — TỪ SINH LÝ BÌNH THƯỜNG ĐẾN BIẾN CHỨNG [CỐT LÕI]
 
@@ -331,7 +325,7 @@ Sau sinh: dự phòng đờ tử cung và băng huyết
 
 
 
-![Bốn ô siêu âm đo AFI, số in trên ảnh Q1 5,56 cm, Q2 8,49 cm, Q3 6,86 cm, Q4 8,17 cm, AFI tổng 29,08 cm — điểm dạy: AFI là tổng 4 góc, mức này là đa ối nhẹ theo AFI và phải ghi từng góc; nguồn giáo dục y tế Medbullets](images/01_medbullets_afi_bon_goc.jpg)
+![Bốn ô siêu âm đo AFI, số in trên ảnh Q1 5,56 cm, Q2 8,49 cm, Q3 6,86 cm, Q4 8,17 cm, AFI tổng 29,08 cm — điểm dạy: AFI là tổng 4 góc, mức này là đa ối nhẹ theo AFI và phải ghi từng góc; nguồn giáo dục y tế Medbullets](san_khoa_media/OB-75_Da_oi/images/01_medbullets_afi_bon_goc.jpg)
 
 ### 3.2. Hỏi bệnh và khám
 
@@ -382,9 +376,9 @@ Sau sinh: dự phòng đờ tử cung và băng huyết
 
 
 
-![Siêu âm bụng thai mặt cắt ngang có nhãn Stomach là dạ dày và Duodenum là tá tràng, hai cấu trúc giãn cạnh nhau tạo bóng đôi — điểm dạy: bóng đôi gợi ý tắc tá tràng, thai nuốt dịch không qua được nên đa ối và cần sinh nơi có phẫu thuật nhi; nguồn bệnh viện nhi Children’s Minnesota](images/02_childrensmn_double_bubble.jpg)
+![Siêu âm bụng thai mặt cắt ngang có nhãn Stomach là dạ dày và Duodenum là tá tràng, hai cấu trúc giãn cạnh nhau tạo bóng đôi — điểm dạy: bóng đôi gợi ý tắc tá tràng, thai nuốt dịch không qua được nên đa ối và cần sinh nơi có phẫu thuật nhi; nguồn bệnh viện nhi Children’s Minnesota](san_khoa_media/OB-75_Da_oi/images/02_childrensmn_double_bubble.jpg)
 
-![Hai ô siêu âm: ô A mặt cắt bụng thai không thấy bóng dạ dày rõ, ô B khoang ối lớn đánh dấu sao cạnh mặt thai — điểm dạy: đa ối kèm dạ dày nhỏ hoặc không thấy gợi ý teo thực quản, cần siêu âm chi tiết và kế hoạch sơ sinh; nguồn tạp chí y tế trên PubMed Central](images/03_pmc_teo_thuc_quan_da_oi.jpg)
+![Hai ô siêu âm: ô A mặt cắt bụng thai không thấy bóng dạ dày rõ, ô B khoang ối lớn đánh dấu sao cạnh mặt thai — điểm dạy: đa ối kèm dạ dày nhỏ hoặc không thấy gợi ý teo thực quản, cần siêu âm chi tiết và kế hoạch sơ sinh; nguồn tạp chí y tế trên PubMed Central](san_khoa_media/OB-75_Da_oi/images/03_pmc_teo_thuc_quan_da_oi.jpg)
 
 ### 3.4. Xét nghiệm nguyên nhân
 
@@ -430,7 +424,7 @@ Sau sinh: dự phòng đờ tử cung và băng huyết
 
 &emsp;Câu bàn giao mẫu: “Thai có đa ối và phù thai, MCA-PSV vượt 1,5 MoM, cần trung tâm lấy máu thai và chuẩn bị truyền máu trong tử cung.”
 
-![Doppler động mạch não giữa thai, phổ sóng đều và số in trên ảnh Rt MCA-PS 42,22 cm/s, nhịp 152 lần mỗi phút — điểm dạy: phải ghi vận tốc đỉnh tâm thu kèm tuổi thai và bội số trung vị mới kết luận thiếu máu thai, ảnh không in tuổi thai nên không tự phân loại và không đối chiếu được mốc 1,5 MoM; nguồn giáo dục y tế Đại học Chiang Mai](images/04_cmu_mca_doppler.jpg)
+![Doppler động mạch não giữa thai, phổ sóng đều và số in trên ảnh Rt MCA-PS 42,22 cm/s, nhịp 152 lần mỗi phút — điểm dạy: phải ghi vận tốc đỉnh tâm thu kèm tuổi thai và bội số trung vị mới kết luận thiếu máu thai, ảnh không in tuổi thai nên không tự phân loại và không đối chiếu được mốc 1,5 MoM; nguồn giáo dục y tế Đại học Chiang Mai](san_khoa_media/OB-75_Da_oi/images/04_cmu_mca_doppler.jpg)
 
 ### 3.6. Phân luồng nguy cơ
 
@@ -440,14 +434,15 @@ Sau sinh: dự phòng đờ tử cung và băng huyết
 | Vừa hoặc nặng | Giải phẫu chi tiết, đường huyết, giám sát thai, y học bào thai |
 | Phù thai hoặc MCA gợi ý thiếu máu | Chuyển cấp cứu trung tâm truyền máu trong tử cung |
 | Song thai một bánh nhau đa ối và thiểu ối | Đánh giá TTTS ngay, OB-54 |
-| Khó thở nặng | Nhập viện, cân nhắc chọc giảm ối |
+| Đa ối nặng kèm khó thở hoặc khó chịu nặng | Nhập viện trung tâm chuyên khoa, cân nhắc chọc tháo ối, xem mục 5.4 |
+| Đa ối nhẹ hoặc vừa kèm khó thở nặng | Nhập viện tìm nguyên nhân khó thở khác, không tự mở rộng chỉ định chọc tháo, xem mục 5.9 |
 | Vỡ ối, sa dây, ra huyết | Cấp cứu sản khoa, OB-10 và OB-61 |
 
 ### 🛑 DỪNG 1 PHÚT — TỰ KIỂM TRA
 
-&emsp;Đa ối vừa kèm thai to và đường huyết cao. Điều trị gốc là chọc giảm ối hay kiểm soát đường huyết?
+&emsp;Đa ối vừa kèm thai to và đường huyết cao. Điều trị gốc là chọc tháo ối hay kiểm soát đường huyết?
 
-&emsp;Kiểm soát đường huyết và giám sát thai; chọc giảm ối chỉ khi khó thở hoặc khó chịu nặng.
+&emsp;Kiểm soát đường huyết và giám sát thai; chọc tháo ối chỉ khi đa ối nặng kèm khó thở hoặc khó chịu nặng.
 
 
 ### 🛑 DỪNG 1 PHÚT — TỰ KIỂM TRA
@@ -484,23 +479,21 @@ Sau sinh: dự phòng đờ tử cung và băng huyết
 
 ### 4.1. SMFM Consult Series về đa ối
 
-&emsp;SMFM định nghĩa đa ối thai một bằng DVP từ 8 cm hoặc AFI từ 24 cm và phân độ nhẹ, vừa, nặng theo DVP và AFI.
+&emsp;Ngưỡng, phân độ, chọc tháo, indomethacin và thời điểm sinh theo câu chuẩn ở mục 1.1, 5.3, 5.4 và 5.5.
 
-&emsp;SMFM khuyến cáo chọc giảm ối chỉ cân nhắc khi đa ối nặng kèm khó chịu nặng hoặc khó thở của mẹ.
+&emsp;Chọc tháo ối điều trị theo câu chuẩn ở mục 5.4.
 
-&emsp;SMFM khuyến cáo không dùng indomethacin chỉ với mục đích giảm nước ối vì lợi ích không đủ và nguy cơ cho trẻ sơ sinh tăng.
+&emsp;Indomethacin theo câu chuẩn ở mục 5.3, cổng chống chỉ định ở mục 4.4 và 5.3.
 
-&emsp;Đa ối nhẹ vô căn không cần giám sát thai chỉ vì đa ối, chờ chuyển dạ tự nhiên đủ tháng và không khởi phát trước 39 tuần nếu không có chỉ định khác.
-
-&emsp;Đa ối nặng nên sinh ở trung tâm chuyên khoa vì khả năng dị tật thai đi kèm đáng kể.
+&emsp;Thời điểm sinh theo câu chuẩn ở mục 5.5.
 
 &emsp;Dạy thế nào: dùng ngưỡng và 6 khuyến cáo trong abstract SMFM làm xương sống, còn bảng phân độ chi tiết nằm ngoài abstract và được đối chiếu trong toàn văn SMFM [NGOÀI ABSTRACT].
 
-&emsp;Dạy thế nào: chọc giảm ối là điều trị triệu chứng mẹ trong đa ối nặng, không phải điều trị nguyên nhân và không dùng để làm đẹp con số.
+&emsp;Dạy thế nào: chọc tháo ối là điều trị triệu chứng mẹ trong đa ối nặng, không phải điều trị nguyên nhân và không dùng để làm đẹp con số.
 
 ### 4.2. Giám sát thai và thời điểm sinh
 
-&emsp;ACOG Committee Opinion 828 gợi ý giám sát thai trước sinh cho đa ối vừa đến nặng, tức DVP từ 12,0 cm hoặc AFI từ 30,0 cm, bắt đầu ở 32 tuần 0 ngày đến 34 tuần 0 ngày với tần suất 1 đến 2 lần mỗi tuần.
+&emsp;Giám sát thai theo câu chuẩn ở mục 5.2.
 
 &emsp;Đây là gợi ý để cá thể hóa theo nguyên nhân, triệu chứng và diễn tiến, không phải lệnh cứng cho mọi ca; đa ối nặng, tăng nhanh, phù thai, dị tật hoặc bệnh mẹ đi kèm có thể cần giám sát sớm hơn và dày hơn tại trung tâm chuyên khoa.
 
@@ -508,9 +501,11 @@ Sau sinh: dự phòng đờ tử cung và băng huyết
 
 &emsp;Mốc sinh phụ thuộc nguyên nhân: đái tháo đường, thai to, dị tật, phù thai và TTTS có mốc riêng, không dùng một mốc cho mọi đa ối.
 
-&emsp;Đa ối nhẹ vô căn không sinh sớm chỉ vì nước ối nhiều.
+&emsp;Mốc sinh nhẹ vô căn và vừa đến nặng theo câu chuẩn ở mục 5.5.
 
-&emsp;Đa ối nặng, triệu chứng mẹ nặng hoặc thai bất thường cần cá thể hóa tại trung tâm chuyên khoa, cân bằng sinh non và nguy cơ vỡ ối, sa dây, nhau bong.
+&emsp;Bảng thời điểm sinh của ACOG chỉ có hàng đa ối nhẹ vô căn, không có hàng riêng cho đa ối vừa đến nặng, nên không dạy mốc cố định cho vừa đến nặng như khuyến cáo ACOG hay SMFM [NGOÀI ABSTRACT].
+
+&emsp;Đa ối vừa đến nặng mà mẹ suy hô hấp, vỡ ối, chuyển dạ, giám sát thai bất thường hoặc nguyên nhân buộc sinh thì sinh sớm hơn theo chỉ định đó, không chờ mốc nhẹ vô căn.
 
 &emsp;Dạy thế nào: lịch giám sát đa ối vừa đến nặng nằm trong bảng của ACOG Committee Opinion 828 và không ghi trong abstract, nên khi dạy số cụ thể phải gắn nhãn [NGOÀI ABSTRACT] và cá thể hóa.
 
@@ -522,9 +517,53 @@ Sau sinh: dự phòng đờ tử cung và băng huyết
 
 &emsp;Bấm ối kiểm soát trong đa ối vừa nặng chưa chứng minh lợi thế rõ, nên không dạy như kỹ thuật bắt buộc; tránh bấm ối thường quy khi phần trình diện còn cao hoặc di động theo RCOG Green-top Guideline No. 50, chi tiết ở mục 5.5.
 
-&emsp;Thể tích và tốc độ rút dịch khi chọc giảm ối không có 1 công thức duy nhất trong bài này, nên thuộc quyết định chuyên khoa và phác đồ cơ sở.
+&emsp;Thể tích và tốc độ rút dịch khi chọc tháo ối không có 1 công thức duy nhất trong bài này, nên thuộc quyết định chuyên khoa và phác đồ cơ sở.
 
 &emsp;Dạy thế nào: điểm chưa chắc chắn phải nói là chưa chắc chắn, không biến thói quen cơ sở thành khuyến cáo guideline.
+
+### 4.4. Indomethacin giảm co và lối ra giảm co theo ACOG và NICE
+
+&emsp;ACOG Practice Bulletin 171 về sinh non và NICE NG25 về sinh non không phải guideline đa ối; 2 nguồn này chỉ trả lời câu hỏi khi đa ối kèm cơn co sinh non thì giảm co bằng gì và cấm thuốc này thì đi đường nào.
+
+&emsp;Chống chỉ định indomethacin phải qua trước liều, gồm rối loạn tiểu cầu hoặc chảy máu, rối loạn chức năng gan, bệnh loét đường tiêu hóa, rối loạn chức năng thận và hen ở người quá mẫn aspirin theo ACOG Practice Bulletin 171, cộng quá mẫn indomethacin hoặc hen, mày đay, phản ứng dị ứng sau aspirin hay thuốc kháng viêm không steroid khác theo nhãn thuốc.
+
+&emsp;Cổng này gồm chống chỉ định giảm co của ACOG cộng quá mẫn theo nhãn, không thay toàn bộ nhãn thuốc: nhãn còn chống chỉ định trong bối cảnh phẫu thuật bắc cầu mạch vành và cảnh báo tránh ở suy tim nặng và bệnh thận tiến triển, nên các tình trạng đó cũng phải rà trước liều.
+
+&emsp;Tương tác đích danh cần rà trước liều là warfarin và thuốc kháng đông khác, aspirin và thuốc chống kết tập tiểu cầu, thuốc ức chế tái hấp thu serotonin và serotonin norepinephrine làm tăng nguy cơ chảy máu, cùng thuốc lợi tiểu và thuốc ức chế men chuyển hay chẹn thụ thể angiotensin làm tăng nguy cơ thận và giảm tác dụng hạ áp.
+
+&emsp;Indomethacin theo câu chuẩn ở mục 5.3.
+
+&emsp;Liều indomethacin và nifedipine không nằm trong bảng thuốc của ACOG Practice Bulletin 171, vì bảng đó chỉ ghi tác dụng phụ và chống chỉ định; liều trong bài lấy từ bảng tóm tắt thuốc giảm co của Rundell và Panchal trên American Family Physician năm 2017, riêng đầu thấp 20 mg trong khoảng nạp nifedipine là chốt vận hành của bài khi huyết áp sát ngưỡng, vì nguồn liều ghi nạp 30 mg, và mọi số liều đều gắn nhãn [NGOÀI ABSTRACT].
+
+&emsp;Trần liều indomethacin là chốt vận hành của bài theo nhãn thuốc: cộng cả liều nạp và liều duy trì, tổng liều không quá 200 mg mỗi ngày, nên không đọc máy móc thành 50 mg mỗi 4 giờ suốt ngày; mặc định liều duy trì đầu thấp 25 mg và chỉ tăng trong khoảng khi cơn co còn, huyết áp, thận, ống động mạch và nước ối cho phép.
+
+&emsp;Cổng nifedipine phải qua trước liều: không dùng khi hạ huyết áp hoặc bệnh tim phụ thuộc tiền tải như hở van động mạch chủ, đo huyết áp và mạch trước và sau liều nạp, và thận trọng hạ huyết áp cùng ức chế tim mạch cộng dồn khi đang dùng magnesium sulfate.
+
+&emsp;Nifedipine giảm co: nạp 20 đến 30 mg uống (đầu thấp 20 mg là chốt vận hành của bài) rồi 10 đến 20 mg uống mỗi 4 đến 6 giờ, tổng liều không quá 180 mg mỗi ngày, dùng dạng uống tác dụng ngay, không dùng dạng kéo dài hay ngậm dưới lưỡi [NGOÀI ABSTRACT].
+
+&emsp;Hai nguồn lệch mốc tuổi thai phải ghi cả hai: ACOG cho giảm co trước 32 tuần 0 ngày tối đa 48 giờ, còn nhãn thuốc chặt hơn là tránh thuốc kháng viêm không steroid từ khoảng 30 tuần vì đóng sớm ống động mạch và giới hạn liều thấp nhất, thời gian ngắn nhất ở khoảng 20 đến 30 tuần.
+
+&emsp;Bài theo ACOG cho chỉ định giảm co sinh non, nhưng ở 30 tuần 0 ngày đến 31 tuần 6 ngày phải hội chẩn y học bào thai, đi trình tự nifedipine trước, atosiban chỉ khi nifedipine bị chống chỉ định và đã chẩn đoán đủ tiêu chí chỉ định nhãn ở dưới, không dùng cho sinh non mới nghi ngờ, và siêu âm ống động mạch cùng nước ối; từ 32 tuần 0 ngày thì không dùng indomethacin giảm co.
+
+&emsp;NICE NG25 cho thai một, màng ối còn nguyên: cân nhắc nifedipine ở 24 tuần 0 ngày đến 25 tuần 6 ngày khi sinh non nghi ngờ, đề nghị nifedipine ở 26 tuần 0 ngày đến 33 tuần 6 ngày khi sinh non nghi ngờ hoặc đã chẩn đoán, chỉ khi nifedipine bị chống chỉ định mới đề nghị thuốc đối kháng thụ thể oxytocin, riêng atosiban chỉ khi đã chẩn đoán chuyển dạ sinh non sắp xảy ra đủ tiêu chí nhãn ở dưới, không dùng cho sinh non mới nghi ngờ, và không dùng thuốc giống beta để giảm co.
+
+&emsp;Cổng atosiban theo nhãn phải qua trước liều: người trưởng thành, thai một, màng ối còn nguyên theo trình tự NICE ở 24 tuần 0 ngày đến 33 tuần 6 ngày, đã chẩn đoán chuyển dạ sinh non sắp xảy ra với cơn co đều ít nhất 30 giây, tần suất từ 4 lần mỗi 30 phút, cổ tử cung mở 1 đến 3 cm (0 đến 3 cm ở con so) và xóa từ 50%, tim thai bình thường; chưa đủ tiêu chí chỉ định này thì không dùng atosiban chỉ vì sinh non nghi ngờ, mà theo dõi, corticosteroid theo điều kiện và chuyển viện.
+
+&emsp;Trong trình tự của bài, vỡ ối ở bất kỳ tuổi thai nào cũng ngoài nhánh atosiban; không dùng khi dưới 24 tuần 0 ngày hoặc từ 34 tuần 0 ngày, vỡ ối trên 30 tuần theo chống chỉ định nhãn, tim thai bất thường, chảy máu trước sinh cần sinh ngay, sản giật hoặc tiền sản giật nặng cần sinh, thai chết trong tử cung, nghi nhiễm trùng trong tử cung, nhau tiền đạo, nhau bong, tình trạng mẹ hoặc thai khiến tiếp tục thai kỳ nguy hiểm, hoặc quá mẫn atosiban.
+
+&emsp;Atosiban là thuốc đối kháng thụ thể oxytocin dùng trong trình tự trên, chỉ khi đã chẩn đoán đủ tiêu chí nhãn ở trên, cơ sở có thuốc, có truyền tĩnh mạch và theo dõi được: tiêm tĩnh mạch 6,75 mg trong 1 phút, rồi truyền 18 mg mỗi giờ trong 3 giờ, rồi 6 mg mỗi giờ tối đa 45 giờ, tổng thời gian không quá 48 giờ, tổng liều ưu tiên không quá 330,75 mg theo nhãn Tractocile [NGOÀI ABSTRACT].
+
+&emsp;Steroid và magnesium đi kèm giảm co theo điều kiện riêng của NICE NG25, không tự động cho mọi ca: đề nghị corticosteroid mẹ ở 24 tuần 0 ngày đến 33 tuần 6 ngày khi sinh non nghi ngờ, đã chẩn đoán hoặc đã vào chuyển dạ, sinh non theo kế hoạch hoặc vỡ ối non tháng, cân nhắc ở 34 tuần 0 ngày đến 35 tuần 6 ngày và không quá 2 đợt.
+
+&emsp;Thuốc là betamethasone 12 mg tiêm bắp, 2 liều cách nhau 24 giờ, hoặc dexamethasone 6 mg tiêm bắp mỗi 12 giờ, 4 liều [NGOÀI ABSTRACT]; chỉ cân nhắc 1 đợt lặp duy nhất khi dưới 34 tuần 0 ngày, đợt trước cách trên 7 ngày và nguy cơ sinh trong 48 giờ rất cao, đồng thời cân nhắc ảnh hưởng tăng trưởng thai khi dưới 30 tuần 0 ngày hoặc nghi thai chậm tăng trưởng.
+
+&emsp;Mẹ đái tháo đường dùng corticosteroid khi đủ điều kiện tuổi thai và tình trạng sinh non ở trên thì không bỏ corticosteroid chỉ vì đái tháo đường; theo dõi đường huyết sát, và nếu đang điều trị insulin thì cho thêm hoặc chỉnh insulin theo phác đồ đái tháo đường thai kỳ đã thống nhất.
+
+&emsp;Magnesium sulfate bảo vệ thần kinh đề nghị ở 24 tuần 0 ngày đến 29 tuần 6 ngày và cân nhắc ở 30 tuần 0 ngày đến 33 tuần 6 ngày khi đã vào chuyển dạ sinh non hoặc sinh theo kế hoạch trong 24 giờ, liều 4 g tiêm tĩnh mạch trong 15 phút rồi truyền 1 g mỗi giờ tới lúc sinh hoặc tối đa 24 giờ, theo dõi mạch, huyết áp, nhịp thở và phản xạ gân ít nhất mỗi 4 giờ; khi thiểu niệu hoặc suy thận thì theo dõi dày hơn đồng thời giảm hoặc dừng liều [NGOÀI ABSTRACT].
+
+&emsp;Terbutaline trong sa dây rốn ở mục 5.5 là chỉ định giảm co cấp cứu khác theo RCOG, không mâu thuẫn với câu không dùng thuốc giống beta để giảm co sinh non của NICE.
+
+&emsp;Dạy thế nào: cấm indomethacin không có nghĩa là hết đường giảm co, nhưng mọi đường giảm co đều phải qua cổng chống chỉ định giảm co chung ở mục 5.3 và không đường nào được dùng chỉ để giảm nước ối.
 
 
 
@@ -538,43 +577,59 @@ Sau sinh: dự phòng đờ tử cung và băng huyết
 
 &emsp;Thiếu máu thai cần trung tâm truyền máu trong tử cung; nhiễm trùng cần điều trị và theo dõi chuyên khoa.
 
-&emsp;TTTS cần trung tâm can thiệp bào thai, không chọc giảm ối đơn thuần thay đánh giá laser khi có chỉ định.
+&emsp;TTTS cần trung tâm can thiệp bào thai, không chọc tháo ối đơn thuần thay đánh giá laser khi có chỉ định.
 
 ### 5.2. Giám sát nối tiếp
 
 &emsp;Đa ối nhẹ vô căn: siêu âm lại nước ối và tăng trưởng theo lịch khám thai, dặn dấu hiệu sinh non và vỡ ối.
 
-&emsp;Đa ối vừa đến nặng: bắt đầu giám sát NST hoặc BPP 1 đến 2 lần mỗi tuần từ 32 tuần 0 ngày đến 34 tuần 0 ngày theo gợi ý ACOG 828, kèm siêu âm nối tiếp nước ối, tăng trưởng và giải phẫu; bắt đầu sớm hơn hoặc dày hơn khi nặng, tăng nhanh hoặc có nguyên nhân nguy cơ cao.
+&emsp;Đa ối vừa đến nặng, tức DVP từ 12,0 cm hoặc AFI từ 30,0 cm, cân nhắc giám sát thai 1 đến 2 lần mỗi tuần bắt đầu ở 32 tuần 0 ngày đến 34 tuần 0 ngày; đa ối nhẹ vô căn không cần giám sát thai chỉ vì đa ối.
+
+&emsp;Giám sát bằng NST hoặc BPP kèm siêu âm nối tiếp nước ối, tăng trưởng và giải phẫu; bắt đầu sớm hơn hoặc dày hơn khi nặng, tăng nhanh hoặc có nguyên nhân nguy cơ cao.
 
 &emsp;Mỗi lần khám hỏi khó thở, đau bụng, cơn co, rỉ ối, ra huyết và cử động thai; khám ngôi thai và cổ tử cung khi có triệu chứng.
 
 &emsp;Điểm dừng theo dõi ngoại trú là khó thở, cơn co đều, vỡ ối, ra huyết, giảm cử động, phù thai mới hoặc cổ tử cung ngắn kèm triệu chứng.
 
-### 5.3. Indomethacin: vì sao không dùng chỉ để giảm ối
+### 5.3. Indomethacin: cổng chống chỉ định trước liều, vì sao không dùng chỉ để giảm ối
 
-&emsp;Indomethacin giảm nước tiểu thai nên làm ối giảm, nhưng đồng thời có thể gây thiểu ối, đóng sớm ống động mạch, suy thận thai và biến chứng sơ sinh.
+&emsp;Cổng chống chỉ định indomethacin, hỏi và ghi trước bất kỳ liều nào: rối loạn tiểu cầu hoặc chảy máu, rối loạn chức năng gan, bệnh loét đường tiêu hóa, rối loạn chức năng thận, hen ở người quá mẫn aspirin, quá mẫn indomethacin, hen, mày đay hoặc phản ứng dị ứng sau aspirin hay thuốc kháng viêm không steroid khác, bối cảnh phẫu thuật bắc cầu mạch vành, suy tim nặng và bệnh thận tiến triển.
 
-&emsp;SMFM khuyến cáo không dùng indomethacin chỉ để giảm nước ối trong đa ối.
+&emsp;Rà tương tác đích danh trước liều: warfarin và thuốc kháng đông khác, aspirin và thuốc chống kết tập tiểu cầu, thuốc ức chế tái hấp thu serotonin và serotonin norepinephrine, thuốc lợi tiểu, thuốc ức chế men chuyển và thuốc chẹn thụ thể angiotensin.
 
-&emsp;Indomethacin giảm co trong sinh non là chỉ định khác, phải theo tuổi thai, thời gian dùng và siêu âm ống động mạch cùng nước ối theo phác đồ.
+&emsp;Cổng chống chỉ định giảm co chung cũng phải qua trước liều: thai chết trong tử cung, dị tật thai gây tử vong, tình trạng thai không yên tâm, tiền sản giật nặng hoặc sản giật, mẹ chảy máu mất ổn định huyết động, viêm màng ối, và chống chỉ định riêng của thuốc; vỡ ối non tháng chỉ cân nhắc giảm co để chuyển viện hoặc dùng steroid khi không nhiễm trùng mẹ.
 
-&emsp;Câu nói: “Thuốc này làm em bé tiểu ít đi nhưng có thể gây hại tim và thận em bé, nên không dùng chỉ để làm nước ối trông ít hơn.”
+&emsp;Indomethacin giảm nước tiểu thai nên làm ối giảm, nhưng đồng thời có thể gây thiểu ối, co thắt hoặc đóng sớm ống động mạch, suy thận thai, viêm ruột hoại tử ở trẻ non tháng và còn ống động mạch ở trẻ sơ sinh.
 
-### 5.4. Chọc giảm ối
+&emsp;Không dùng indomethacin chỉ để giảm nước ối; indomethacin giảm co sinh non là chỉ định khác, chỉ cân nhắc trước 32 tuần 0 ngày với liều nạp 50 đến 100 mg uống hoặc đặt trực tràng rồi 25 đến 50 mg uống mỗi 4 đến 6 giờ, tổng liều không quá 200 mg mỗi ngày và không quá 48 giờ, sau cổng chống chỉ định, theo dõi ống động mạch và nước ối.
 
-&emsp;Chỉ định chọc tháo ối điều trị là đa ối nặng kèm khó thở hoặc khó chịu nặng của mẹ theo SMFM Consult Series số 46.
+&emsp;Đúng 32 tuần 0 ngày là đã qua cổng tuổi thai của bài, không dùng indomethacin giảm co; đúng 48 giờ là điểm dừng, không kéo dài để giữ nước ối thấp.
+
+&emsp;Ở 30 tuần 0 ngày đến 31 tuần 6 ngày, nhãn thuốc chặt hơn ACOG nên hội chẩn y học bào thai, đi trình tự nifedipine trước và chỉ dùng atosiban khi nifedipine bị chống chỉ định và đã chẩn đoán đủ tiêu chí chỉ định nhãn theo mục 4.4, không dùng cho sinh non mới nghi ngờ, và nếu vẫn dùng indomethacin thì siêu âm ống động mạch cùng nước ối trước và trong lúc dùng, dừng ngay khi ống động mạch co thắt hoặc nước ối giảm thành thiểu ối.
+
+&emsp;Sau liều cuối vẫn theo dõi cơn co, nước ối và ống động mạch theo tuổi thai, đồng thời báo sơ sinh về phơi nhiễm indomethacin để theo dõi nước tiểu và creatinin trẻ.
+
+&emsp;Câu nói: “Thuốc này làm em bé tiểu ít đi nhưng có thể gây hại tim và thận em bé, nên không dùng chỉ để làm nước ối trông ít hơn. Nếu dùng để giảm cơn co sinh non thì chỉ dùng ngắn ngày trước mốc tuổi thai và phải siêu âm kiểm tra ống động mạch của em bé.”
+
+### 5.4. Chọc tháo ối
+
+&emsp;Chỉ cân nhắc chọc tháo ối điều trị khi đa ối nặng kèm khó thở hoặc khó chịu nặng của mẹ tại trung tâm chuyên khoa; lấy dịch xét nghiệm di truyền là quyết định chẩn đoán riêng và không tự nó là chỉ định rút dịch thể tích lớn.
 
 &emsp;Tách rõ hai việc: lấy dịch xét nghiệm di truyền là chọc ối chẩn đoán theo tư vấn di truyền, còn chọc tháo là điều trị triệu chứng mẹ; nhu cầu xét nghiệm di truyền không tự nó là chỉ định chọc tháo thể tích lớn, và nếu chuyên khoa quyết định làm cùng một thủ thuật thì phải ghi rõ hai mục đích riêng cùng thể tích dự kiến rút.
 
 &emsp;Thủ thuật do người có kinh nghiệm, siêu âm dẫn đường, vô trùng, tránh bánh nhau và dây rốn, theo dõi tim thai trước, trong và sau thủ thuật.
 
-&emsp;Không có đồng thuận duy nhất về tốc độ và thể tích rút dịch; rút chậm, dừng khi triệu chứng mẹ cải thiện hoặc có cơn co, đau, ra huyết, CTG bất thường.
+&emsp;Không có đồng thuận duy nhất về tốc độ và thể tích rút dịch, nên không dạy một thể tích đích cố định; số thể tích trung bình trong loạt ca SMFM trích dẫn chỉ là mô tả thực hành, không phải mục tiêu phải rút đủ.
+
+&emsp;Rút chậm theo phác đồ trung tâm, dừng khi triệu chứng mẹ cải thiện hoặc có cơn co, đau, ra huyết, rỉ ối, CTG bất thường.
+
+&emsp;Điểm dừng hội chẩn trước thủ thuật là vỡ ối, nhiễm trùng, nhau bong, chuyển dạ tiến triển, thai không yên tâm, không có cửa sổ chọc an toàn tránh nhau và dây rốn, rối loạn đông máu chưa xử trí, hoặc người bệnh không đồng ý; các điểm này buộc hội chẩn y học bào thai quyết định lại thay vì cố chọc.
 
 &emsp;Nguy cơ gồm vỡ ối, sinh non, nhau bong, nhiễm trùng và dây rốn bị chèn; dịch thường tích tụ lại nếu nguyên nhân chưa hết.
 
 &emsp;Sau thủ thuật theo dõi cơn co, rỉ ối, ra huyết, nhiệt độ, cử động thai và CTG theo tuổi thai; dặn quay lại ngay khi đau bụng, rỉ nước hoặc giảm cử động.
 
-&emsp;Không chọc giảm ối lặp lại theo lịch cố định chỉ để giữ con số đẹp.
+&emsp;Không chọc tháo ối lặp lại theo lịch cố định chỉ để giữ con số đẹp.
 
 &emsp;Cầm tay trước thủ thuật: khẳng định chỉ định, tuổi thai, ngôi thai, vị trí nhau, đường vào tránh nhau và dây rốn, tình trạng tim thai và kế hoạch sinh non hoặc vỡ ối nếu tai biến xảy ra.
 
@@ -582,15 +637,15 @@ Sau sinh: dự phòng đờ tử cung và băng huyết
 
 &emsp;Cầm tay sau thủ thuật: ghi triệu chứng mẹ trước và sau, tình trạng tim thai, cơn co, rỉ ối, ra huyết và dấu hiệu quay lại đã dặn.
 
-&emsp;Câu nói trước thủ thuật: “Chọc giảm ối giúp chị dễ thở hơn trong thời gian ngắn, nhưng nước ối có thể tích tụ lại và thủ thuật có nguy cơ vỡ ối, sinh non, nhau bong và nhiễm trùng.”
+&emsp;Câu nói trước thủ thuật: “Chọc tháo ối giúp chị dễ thở hơn trong thời gian ngắn, nhưng nước ối có thể tích tụ lại và thủ thuật có nguy cơ vỡ ối, sinh non, nhau bong và nhiễm trùng.”
 
-&emsp;Bẫy là hứa chọc giảm ối sẽ chữa nguyên nhân, vì dị tật, đái tháo đường, thiếu máu thai và TTTS vẫn cần điều trị riêng.
+&emsp;Bẫy là hứa chọc tháo ối sẽ chữa nguyên nhân, vì dị tật, đái tháo đường, thiếu máu thai và TTTS vẫn cần điều trị riêng.
 
 ### 5.5. Kế hoạch sinh
 
-&emsp;Đa ối nhẹ vô căn: chờ chuyển dạ tự nhiên đủ tháng, khởi phát không trước 39 tuần nếu không chỉ định khác, phương thức sinh theo chỉ định sản khoa thường quy.
+&emsp;Đa ối nhẹ vô căn chờ chuyển dạ tự nhiên đủ tháng, không khởi phát trước 39 tuần 0 ngày nếu không có chỉ định khác, mốc sinh theo kế hoạch 39 tuần 0 ngày đến 40 tuần 6 ngày và phương thức sinh theo chỉ định sản khoa thường quy; đa ối nặng sinh tại trung tâm chuyên khoa, còn mốc sinh đa ối vừa đến nặng cá thể hóa theo nguyên nhân, triệu chứng mẹ và giám sát thai.
 
-&emsp;Đa ối vừa, nặng hoặc có dị tật: sinh nơi có sơ sinh, phẫu thuật nhi và ngân hàng máu phù hợp.
+&emsp;Đa ối vừa, nặng hoặc có dị tật: sinh nơi có sơ sinh, phẫu thuật nhi và ngân hàng máu phù hợp; đa ối đơn thuần không tự nó là chỉ định mổ lấy thai.
 
 &emsp;Trước sinh khẳng định ngôi thai bằng siêu âm; ngôi ngang, ngôi mông hoặc đầu chưa lọt kèm vỡ ối làm nguy cơ sa dây rốn cao.
 
@@ -646,7 +701,7 @@ Sau sinh: dự phòng đờ tử cung và băng huyết
 
 &emsp;Giải thích đa ối nhẹ vô căn, theo dõi cử động thai, dấu hiệu vỡ ối và sinh non, siêu âm lại theo lịch.
 
-&emsp;Không chọc giảm ối, không indomethacin, không khởi phát sinh sớm chỉ vì đa ối.
+&emsp;Không chọc tháo ối, không indomethacin, không khởi phát sinh sớm chỉ vì đa ối.
 
 &emsp;Kế hoạch sinh đủ tháng, khẳng định ngôi khi chuyển dạ và dự phòng băng huyết sau sinh.
 
@@ -658,7 +713,7 @@ Sau sinh: dự phòng đờ tử cung và băng huyết
 - Phân luồng: nhẹ vô căn theo dõi, vừa đến nặng giám sát và y học bào thai, phù thai hoặc TTTS chuyển cấp cứu.
 - Giải thích: nói mức độ, nguyên nhân đang tìm, điều chưa chắc chắn và dấu hiệu quay lại.
 - Điều trị gốc: kiểm soát đường huyết, hội chẩn dị tật, truyền máu thai hoặc can thiệp TTTS theo nguyên nhân.
-- Không làm: không indomethacin chỉ để giảm ối, không chọc giảm ối cho mức nhẹ không triệu chứng và không sinh sớm cho nhẹ vô căn.
+- Không làm: không indomethacin chỉ để giảm ối, không chọc tháo ối cho mức nhẹ không triệu chứng và không sinh sớm cho nhẹ vô căn.
 - Kế hoạch sinh: nơi sinh, ngôi thai, hỗ trợ sơ sinh, phẫu thuật nhi khi cần, thuốc co tử cung và máu.
 - Khi vỡ ối: kiểm tra dây rốn và ngôi, CTG liên tục, chuẩn bị sinh cấp cứu khi sa dây hoặc CTG xấu.
 - Sau sinh: dự phòng đờ tử cung, kiểm tra nhau và đường sinh dục, đánh giá trẻ và đường huyết trẻ khi mẹ đái tháo đường.
@@ -668,6 +723,55 @@ Sau sinh: dự phòng đờ tử cung và băng huyết
 &emsp;Ví dụ giả định: ca nhẹ vô căn đổi nhánh ngay khi mẹ khó thở nặng, vỡ ối hoặc giảm cử động, dù con số nước ối chưa đổi mức.
 
 &emsp;Bẫy bàn giao là chỉ nói “đa ối” mà không nói phân độ, nguyên nhân, ngôi thai và việc cần làm tiếp theo.
+
+### 5.9. Ca biên và lối ra khi cấm hai đường cùng lúc
+
+&emsp;Ca biên phân độ: DVP 7,9 cm và AFI 23,9 cm chưa phải đa ối; DVP 8,0 cm hoặc AFI 24,0 cm đã chạm định nghĩa; DVP 11,9 cm và AFI 29,9 cm vẫn nhẹ; DVP 12,0 cm hoặc AFI 30,0 cm đã sang vừa; DVP 15,9 cm và AFI 34,9 cm vẫn vừa; DVP 16,0 cm hoặc AFI 35,0 cm đã sang nặng.
+
+&emsp;Ca biên triệu chứng: đa ối nặng không khó thở và không khó chịu nặng thì không chọc tháo chỉ vì con số; đa ối vừa kèm khó thở nặng thì nhập viện tìm nguyên nhân khó thở khác như bệnh phổi, tim, thiếu máu, tiền sản giật và hội chẩn y học bào thai, không tự mở rộng chỉ định chọc tháo của SMFM xuống mức vừa.
+
+&emsp;Ca biên tuổi thai và thời gian: indomethacin giảm co đúng 32 tuần 0 ngày là không dùng, đúng 48 giờ là dừng; đa ối nhẹ vô căn đúng 38 tuần 6 ngày vẫn chưa khởi phát nếu không chỉ định khác, đúng 39 tuần 0 ngày mới vào mốc sinh theo kế hoạch.
+
+&emsp;Cấm hai đường 1, cấm indomethacin và không chọc tháo được: ví dụ thai 31 tuần đa ối nặng khó thở, mẹ suy thận và loét dạ dày nên cấm indomethacin, đồng thời không có cửa sổ chọc an toàn nên không chọc tháo được; lối ra là nhập viện trung tâm chuyên khoa, nâng đầu giường hoặc nghiêng trái, oxy khi thiếu oxy, điều trị nguyên nhân và giám sát thai.
+
+&emsp;Tiếp theo là corticosteroid theo điều kiện tuổi thai ở mục 4.4, gồm cả vỡ ối non tháng và sinh non theo kế hoạch, không đòi màng ối còn nguyên; điều kiện thai một, màng ối còn nguyên, 24 tuần 0 ngày đến 33 tuần 6 ngày và sinh non nghi ngờ hoặc đã chẩn đoán theo đúng cửa sổ ở mục 4.4 là điều kiện của nhánh giảm co ở dưới; mẹ đái tháo đường: theo dõi đường huyết sát, chỉnh insulin nếu đang điều trị insulin, xem mục 4.4.
+
+&emsp;Giảm co bằng nifedipine nạp 20 đến 30 mg uống (đầu thấp 20 mg là chốt vận hành của bài, dạng uống tác dụng ngay, không dạng kéo dài hay ngậm dưới lưỡi) rồi 10 đến 20 mg uống mỗi 4 đến 6 giờ, tổng liều không quá 180 mg mỗi ngày, đo huyết áp và mạch trước và sau liều nạp, nếu không hạ huyết áp, không bệnh tim phụ thuộc tiền tải và thận trọng khi đang dùng magnesium sulfate.
+
+&emsp;Chỉ khi nifedipine bị chống chỉ định và đã chẩn đoán đủ tiêu chí chỉ định nhãn mới xét atosiban nếu cơ sở có thuốc và qua cổng nhãn ở mục 4.4, không xét cho sinh non mới nghi ngờ.
+
+&emsp;Đồng thời bàn mốc sinh cá thể hóa sớm hơn khi suy hô hấp mẹ không kiểm soát được hoặc thai bất thường.
+
+&emsp;Cấm hai đường 2, cấm indomethacin và cấm nifedipine khi có cơn co sinh non: chỉ xét atosiban theo trình tự NICE NG25 khi người trưởng thành, thai một, màng ối còn nguyên, 24 tuần 0 ngày đến 33 tuần 6 ngày, đã chẩn đoán chuyển dạ sinh non sắp xảy ra đủ tiêu chí nhãn gồm cơn co đều ít nhất 30 giây, tần suất từ 4 lần mỗi 30 phút, cổ tử cung mở 1 đến 3 cm (0 đến 3 cm ở con so) và xóa từ 50%, tim thai bình thường, không xét khi mới nghi ngờ.
+
+&emsp;Cơ sở phải có thuốc và ca phải qua cổng chống chỉ định giảm co chung cùng cổng nhãn atosiban ở mục 4.4.
+
+&emsp;Liều atosiban là tiêm tĩnh mạch 6,75 mg trong 1 phút rồi truyền 18 mg mỗi giờ trong 3 giờ rồi 6 mg mỗi giờ tối đa 45 giờ, không quá 48 giờ, tổng liều ưu tiên không quá 330,75 mg theo nhãn.
+
+&emsp;Ngoài phạm vi trên, không có atosiban, hoặc giảm co bị chống chỉ định thì không cố giảm co và không kéo ca vỡ ối, đa thai hay từ 34 tuần 0 ngày vào nhánh atosiban; thay vào đó cho corticosteroid khi 24 tuần 0 ngày đến 33 tuần 6 ngày và sinh non nghi ngờ, đã chẩn đoán hoặc đã vào chuyển dạ, sinh non theo kế hoạch hoặc vỡ ối non tháng theo thuốc, liều và điều kiện đợt lặp ở mục 4.4, cân nhắc ở 34 tuần 0 ngày đến 35 tuần 6 ngày; mẹ đái tháo đường: theo dõi đường huyết sát, chỉnh insulin nếu đang điều trị insulin, xem mục 4.4.
+
+&emsp;Ca vỡ ối đồng thời đi chăm sóc vỡ ối non tháng gồm kháng sinh dự phòng và đánh giá nhiễm trùng trong tử cung theo OB-10.
+
+&emsp;Magnesium sulfate bảo vệ thần kinh khi đã vào chuyển dạ hoặc sinh theo kế hoạch trong 24 giờ với đề nghị ở 24 tuần 0 ngày đến 29 tuần 6 ngày và cân nhắc ở 30 tuần 0 ngày đến 33 tuần 6 ngày theo liều và theo dõi ở mục 4.4, chuyển viện.
+
+&emsp;Đồng thời chuẩn bị sinh cùng hồi sức sơ sinh và hội chẩn y học bào thai, gây mê, sơ sinh.
+
+&emsp;Cấm hai đường 3, cấm chọc tháo và cấm chờ đủ tháng: ví dụ đa ối nặng khó thở tăng, vỡ ối kèm ngôi ngang; lối ra không phải chọc tháo hay chờ, mà là cấp cứu sản khoa, kiểm tra sa dây rốn, theo dõi tim thai liên tục và sinh theo đường nhanh nhất an toàn tại nơi có sơ sinh.
+
+&emsp;Mọi lối ra cấm hai đường đều kết bằng hội chẩn y học bào thai, gây mê, sơ sinh và phẫu thuật nhi khi có dị tật, kèm câu nói rõ điều chưa làm được và việc sẽ làm thay thế.
+
+### Tự chọn bước kế tiếp 5
+
+&emsp;Thai 31 tuần, đa ối nặng, mẹ khó thở, suy thận và tiền sử loét dạ dày, siêu âm không có cửa sổ chọc an toàn, màng ối còn nguyên và có cơn co sinh non. Bước đúng nhất là gì?
+
+- A. Indomethacin liều cao kéo dài để giảm ối vì mẹ khó thở.
+- B. Cố chọc tháo qua bánh nhau vì đa ối nặng.
+- C. Nhập viện trung tâm chuyên khoa, tư thế và oxy khi thiếu oxy, điều trị nguyên nhân, giám sát thai, corticosteroid theo điều kiện tuổi thai và giảm co bằng nifedipine nếu không hạ huyết áp và không bệnh tim phụ thuộc tiền tải, đồng thời bàn mốc sinh cá thể hóa.
+- D. Cho về chờ đủ tháng vì chưa sinh được.
+
+&emsp;Lời giải: C. Đây là ca cấm hai đường, indomethacin bị chống chỉ định và chọc tháo không an toàn, nên lối ra là chăm sóc hỗ trợ, điều trị nguyên nhân, giảm co đường khác và kế hoạch sinh cá thể hóa tại trung tâm chuyên khoa.
+
+&emsp;Lỗi hay mắc: phá cổng chống chỉ định indomethacin vì triệu chứng nặng, cố chọc khi không có cửa sổ an toàn, hoặc bỏ mặc chờ đủ tháng khi mẹ đang khó thở.
 
 
 
@@ -686,7 +790,8 @@ DVP ≥ 8 cm hoặc AFI ≥ 24 cm
         +-- Đái tháo đường --> kiểm soát đường huyết, mốc sinh riêng
         +-- Nhẹ vô căn --> theo dõi, sinh đủ tháng, không sinh sớm
         +-- Vừa/nặng --> giám sát thai, y học bào thai
-        +-- Nặng + khó thở --> cân nhắc chọc giảm ối
+        +-- Nặng + khó thở hoặc khó chịu nặng --> cân nhắc chọc tháo ối, xem mục 5.4
+        +-- Cấm indomethacin + không chọc tháo được --> lối ra cấm hai đường, xem mục 5.9
         |
 Vỡ ối / sa dây / ra huyết / CTG xấu --> cấp cứu sản khoa
 ```
@@ -697,7 +802,7 @@ Vỡ ối / sa dây / ra huyết / CTG xấu --> cấp cứu sản khoa
 - Gọi vô căn khi chưa kiểm tra đường huyết và giải phẫu.
 - Bỏ qua dạ dày không thấy, bóng đôi, phù thai và thai nhỏ đi kèm.
 - Dùng indomethacin chỉ để giảm ối.
-- Chọc giảm ối cho đa ối nhẹ không triệu chứng.
+- Chọc tháo ối cho đa ối nhẹ không triệu chứng.
 - Khởi phát sinh sớm cho đa ối nhẹ vô căn.
 - Bấm ối thường quy khi phần trình diện còn cao hoặc di động, kể cả khi ghi “áp sát”, hoặc buộc bấm khi phần trình diện cao mà chưa sẵn sàng mổ ngay.
 - Quên dự phòng đờ tử cung và băng huyết sau sinh.
@@ -707,7 +812,7 @@ Vỡ ối / sa dây / ra huyết / CTG xấu --> cấp cứu sản khoa
 - Bẫy ranh giới: làm tròn DVP 11,9 cm thành mức vừa hoặc MCA-PSV đúng 1,5 MoM thành đã vượt ngưỡng.
 - Bẫy kỹ thuật: đầu dò nghiêng theo bụng, thước xiên và khoang chứa dây rốn làm số đo cao giả.
 - Bẫy nguyên nhân: gọi vô căn khi chưa kiểm tra đường huyết, giải phẫu, tăng trưởng và bối cảnh song thai.
-- Bẫy điều trị: dùng indomethacin hoặc chọc giảm ối để điều trị con số thay vì triệu chứng và nguyên nhân.
+- Bẫy điều trị: dùng indomethacin hoặc chọc tháo ối để điều trị con số thay vì triệu chứng và nguyên nhân.
 - Bẫy sinh: bấm ối khi ngôi chưa ổn định hoặc phần trình diện cao, di động, quên khẳng định ngôi và quên chuẩn bị băng huyết sau sinh; bẫy sau sinh là xoa đáy tử cung kéo dài thường quy thay cho oxytocin dự phòng và sờ trương lực.
 - Bẫy sa dây: đẩy dây rốn vào trong, rút tay nâng sớm hoặc cộng dồn đầy bàng quang khi tay đã nâng hiệu quả.
 - Lỗi thường gặp là ghi “đa ối” mà không ghi DVP, AFI từng góc, phân độ, ngôi thai và triệu chứng mẹ.
@@ -717,19 +822,22 @@ Vỡ ối / sa dây / ra huyết / CTG xấu --> cấp cứu sản khoa
 
 | Việc | Mốc | Điểm dừng |
 |---|---|---|
-| Đa ối | DVP từ 8 cm hoặc AFI từ 24 cm | Khoang sạch, rộng ít nhất 1 cm |
-| Nhẹ | DVP 8,0 đến 11,9 cm, AFI 24 đến 29,9 cm | Vô căn thì không sinh sớm |
-| Vừa | DVP 12,0 đến 15,9 cm, AFI 30 đến 34,9 cm | Giám sát và y học bào thai |
-| Nặng | DVP từ 16,0 cm, AFI từ 35 cm | Sinh trung tâm chuyên khoa |
-| Giám sát vừa đến nặng | NST hoặc BPP 1 đến 2 lần mỗi tuần từ 32 tuần 0 ngày đến 34 tuần 0 ngày | Cá thể hóa theo nguyên nhân; nặng hoặc tăng nhanh thì sớm và dày hơn |
+| Đa ối | DVP từ 8,0 cm hoặc AFI từ 24,0 cm | Khoang rộng ít nhất 1 cm, không dây rốn hay chi thai |
+| Nhẹ | DVP 8,0 đến dưới 12,0 cm, AFI 24,0 đến 29,9 cm | Vô căn thì không sinh sớm |
+| Vừa | DVP 12,0 đến dưới 16,0 cm, AFI 30,0 đến 34,9 cm | Giám sát và y học bào thai |
+| Nặng | DVP từ 16,0 cm, AFI từ 35,0 cm | Sinh trung tâm chuyên khoa |
+| Giám sát vừa đến nặng | DVP từ 12,0 cm hoặc AFI từ 30,0 cm: NST hoặc BPP 1 đến 2 lần mỗi tuần bắt đầu 32 tuần 0 ngày đến 34 tuần 0 ngày | Nhẹ vô căn không giám sát chỉ vì đa ối; nặng hoặc tăng nhanh thì sớm và dày hơn |
 | MCA-PSV | Vượt 1,5 MoM là ngưỡng nguy cơ thiếu máu vừa đến nặng | Chuyển ngay trung tâm lấy máu thai và truyền máu trong tử cung |
-| Indomethacin | Không dùng chỉ để giảm ối | Chỉ định giảm co là đường khác |
+| Indomethacin | Không dùng chỉ để giảm ối; giảm co sinh non chỉ trước 32 tuần 0 ngày, nạp 50 đến 100 mg uống hoặc đặt trực tràng rồi 25 đến 50 mg uống mỗi 4 đến 6 giờ, tổng liều không quá 200 mg mỗi ngày, không quá 48 giờ [NGOÀI ABSTRACT] | Cổng chống chỉ định ở mục 5.3 trước liều, gồm rối loạn chức năng gan và thận; 30 tuần 0 ngày đến 31 tuần 6 ngày hội chẩn và đi trình tự đường khác; theo dõi ống động mạch và nước ối |
+| Nifedipine giảm co | Thai một, màng ối nguyên: cân nhắc 24 tuần 0 ngày đến 25 tuần 6 ngày khi sinh non nghi ngờ, đề nghị 26 tuần 0 ngày đến 33 tuần 6 ngày khi sinh non nghi ngờ hoặc đã chẩn đoán; nạp 20 đến 30 mg uống (đầu thấp 20 mg là chốt vận hành của bài, dạng uống tác dụng ngay, không dạng kéo dài hay ngậm dưới lưỡi) rồi 10 đến 20 mg uống mỗi 4 đến 6 giờ, không quá 180 mg mỗi ngày [NGOÀI ABSTRACT] | Không dùng khi hạ huyết áp hoặc bệnh tim phụ thuộc tiền tải; đo huyết áp và mạch trước và sau liều nạp; thận trọng khi đang dùng magnesium sulfate; không dùng thuốc giống beta để giảm co sinh non, terbutaline sa dây rốn là chỉ định khác ở mục 5.5 |
+| Atosiban giảm co | Chỉ sau nifedipine bị chống chỉ định, người trưởng thành, thai một, màng ối nguyên, 24 tuần 0 ngày đến 33 tuần 6 ngày, đã chẩn đoán đủ tiêu chí nhãn gồm cơn co đều ít nhất 30 giây, tần suất từ 4 lần mỗi 30 phút, cổ tử cung mở 1 đến 3 cm (0 đến 3 cm ở con so) và xóa từ 50%, tim thai bình thường, không dùng khi mới nghi ngờ, và cơ sở có thuốc: 6,75 mg tiêm tĩnh mạch trong 1 phút, truyền 18 mg mỗi giờ trong 3 giờ, rồi 6 mg mỗi giờ tối đa 45 giờ, không quá 48 giờ, tổng liều ưu tiên không quá 330,75 mg theo nhãn [NGOÀI ABSTRACT] | Cổng nhãn ở mục 4.4 trước liều; không có thuốc hoặc ngoài phạm vi thì không cố giảm co, đi corticosteroid, magnesium bảo vệ thần kinh và chuyển viện theo điều kiện ở mục 4.4 |
+| Corticosteroid và magnesium | Corticosteroid đề nghị 24 tuần 0 ngày đến 33 tuần 6 ngày khi sinh non nghi ngờ, đã chẩn đoán hoặc đã vào chuyển dạ, sinh non theo kế hoạch hoặc vỡ ối non tháng, cân nhắc 34 tuần 0 ngày đến 35 tuần 6 ngày, không quá 2 đợt; betamethasone 12 mg tiêm bắp, 2 liều cách nhau 24 giờ, hoặc dexamethasone 6 mg tiêm bắp mỗi 12 giờ, 4 liều [NGOÀI ABSTRACT]; đợt lặp duy nhất chỉ cân nhắc khi dưới 34 tuần 0 ngày, đợt trước cách trên 7 ngày và nguy cơ sinh trong 48 giờ rất cao, đồng thời cân nhắc ảnh hưởng tăng trưởng thai khi dưới 30 tuần 0 ngày hoặc nghi thai chậm tăng trưởng; magnesium bảo vệ thần kinh đề nghị 24 tuần 0 ngày đến 29 tuần 6 ngày, cân nhắc 30 tuần 0 ngày đến 33 tuần 6 ngày khi đã vào chuyển dạ hoặc sinh theo kế hoạch trong 24 giờ, 4 g tiêm tĩnh mạch trong 15 phút rồi 1 g mỗi giờ tối đa 24 giờ [NGOÀI ABSTRACT] | Mẹ đái tháo đường: không bỏ corticosteroid chỉ vì đái tháo đường khi đủ điều kiện, theo dõi đường huyết sát và nếu đang điều trị insulin thì cho thêm hoặc chỉnh insulin theo phác đồ đái tháo đường thai kỳ đã thống nhất, xem mục 4.4; theo dõi mạch, huyết áp, nhịp thở và phản xạ gân ít nhất mỗi 4 giờ khi truyền magnesium; khi thiểu niệu hoặc suy thận thì theo dõi dày hơn đồng thời giảm hoặc dừng liều |
 | Chọc tháo ối điều trị | Nặng kèm khó thở hoặc khó chịu nặng; tách khỏi lấy dịch xét nghiệm di truyền | Dừng khi cơn co, đau, ra huyết, CTG xấu |
 | Bấm ối | Tránh thường quy khi phần trình diện cao hoặc di động, không chỉ dựa vào “áp sát” | Buộc bấm khi phần trình diện cao: sẵn sàng mổ lấy thai ngay theo GTG 50 |
 | Dự phòng đờ tử cung | Oxytocin dự phòng + sờ trương lực định kỳ | Không xoa kéo dài thường quy sau oxytocin dự phòng; xoa khi đờ hoặc băng huyết |
-| Sinh nhẹ vô căn | Không khởi phát trước 39 tuần nếu không chỉ định khác | Nguyên nhân đi kèm đổi mốc |
+| Sinh nhẹ vô căn | Không khởi phát trước 39 tuần 0 ngày nếu không chỉ định khác; mốc theo kế hoạch 39 tuần 0 ngày đến 40 tuần 6 ngày | Vừa đến nặng không có mốc cố định, cá thể hóa; nguyên nhân đi kèm đổi mốc |
 
-&emsp;Bài này không đưa liều indomethacin, oxytocin hay thể tích chọc giảm ối vì quyết định thuộc phác đồ cơ sở và chuyên khoa; không tự kê theo bài học.
+&emsp;Indomethacin theo câu chuẩn ở mục 5.3; liều oxytocin dự phòng và thể tích đích chọc tháo thuộc phác đồ cơ sở và chuyên khoa, không tự kê theo bài học.
 
 ### 8.1. Checklist an toàn trước khi cho về
 
@@ -763,7 +871,8 @@ Vỡ ối / sa dây / ra huyết / CTG xấu --> cấp cứu sản khoa
 - Dị tật tiêu hóa: “Em bé có dấu hiệu tắc đường tiêu hóa, cần sinh nơi có hồi sức sơ sinh và phẫu thuật nhi.”
 - Phù thai: “Em bé có dấu hiệu thiếu máu và phù thai, cần chuyển ngay tới trung tâm có thể lấy máu thai và truyền máu trong tử cung.”
 - Song thai chênh ối: “Hai túi ối chênh nhau trong song thai 1 bánh nhau, cần đánh giá truyền máu song thai ngay.”
-- Khó thở nặng: “Chị khó thở do bụng căng, cần nhập viện theo dõi và cân nhắc chọc giảm ối tại trung tâm chuyên khoa.”
+- Đa ối nặng kèm khó thở nặng: “Chị khó thở do bụng căng, cần nhập viện trung tâm chuyên khoa theo dõi và cân nhắc chọc tháo ối tại đó.”
+- Đa ối nhẹ hoặc vừa kèm khó thở nặng: “Chị khó thở cần nhập viện tìm nguyên nhân khác ngay, chưa tự chọc tháo ối khi đa ối chưa ở mức nặng.”
 - Vỡ ối sa dây: “Dây rốn đang bị chèn ép, ê kíp đang nâng phần trình diện và chuẩn bị sinh cấp cứu ngay.”
 
 &emsp;Mỗi câu nói chuyển tuyến phải kèm thời gian cần đi, hồ sơ mang theo và dấu hiệu báo ngay trên đường chuyển.
@@ -786,7 +895,7 @@ Vỡ ối / sa dây / ra huyết / CTG xấu --> cấp cứu sản khoa
 
 &emsp;Kế hoạch nhập viện hoặc theo dõi sát, kiểm soát đường huyết, giám sát thai, siêu âm nối tiếp và bàn mốc sinh theo đái tháo đường cùng tăng trưởng.
 
-&emsp;Không indomethacin, không chọc giảm ối vì khó thở nhẹ và chưa phải đa ối nặng khó chịu nặng.
+&emsp;Không indomethacin, không chọc tháo ối vì khó thở nhẹ và chưa phải đa ối nặng khó chịu nặng.
 
 &emsp;Khi chuyển dạ, siêu âm ngôi thai, theo dõi tim thai, chuẩn bị sa dây khi vỡ ối và dự phòng đờ tử cung.
 
@@ -796,7 +905,7 @@ Vỡ ối / sa dây / ra huyết / CTG xấu --> cấp cứu sản khoa
 
 &emsp;Đánh giá lại Case 1: khó thở tăng, cơn co, vỡ ối, ra huyết hoặc CTG bất thường thì nhập viện và đổi kế hoạch sinh ngay.
 
-&emsp;Lỗi hay mắc Case 1 là chọc giảm ối hoặc dùng indomethacin thay vì điều trị đường huyết.
+&emsp;Lỗi hay mắc Case 1 là chọc tháo ối hoặc dùng indomethacin thay vì điều trị đường huyết.
 
 ### Case 2: Đa ối nặng, dạ dày không thấy
 
@@ -806,11 +915,11 @@ Vỡ ối / sa dây / ra huyết / CTG xấu --> cấp cứu sản khoa
 
 &emsp;Mẹ khó thở tăng, bụng căng đau.
 
-&emsp;Chọc giảm ối được cân nhắc tại trung tâm chuyên khoa để giảm triệu chứng mẹ, đồng thời theo dõi sinh non và vỡ ối.
+&emsp;Chọc tháo ối được cân nhắc tại trung tâm chuyên khoa để giảm triệu chứng mẹ, đồng thời theo dõi sinh non và vỡ ối.
 
 &emsp;Không sinh sớm chỉ vì đa ối nếu thai ổn và triệu chứng mẹ kiểm soát được.
 
-&emsp;Lời giải Case 2: siêu âm chi tiết lặp lại dạ dày, tư vấn di truyền, hội chẩn sơ sinh và phẫu thuật nhi, sinh trung tâm chuyên khoa và chỉ cân nhắc chọc giảm ối khi triệu chứng mẹ nặng.
+&emsp;Lời giải Case 2: siêu âm chi tiết lặp lại dạ dày, tư vấn di truyền, hội chẩn sơ sinh và phẫu thuật nhi, sinh trung tâm chuyên khoa và chỉ cân nhắc chọc tháo ối khi triệu chứng mẹ nặng.
 
 &emsp;Đánh giá lại Case 2: khó thở tăng, cơn co, vỡ ối hoặc thai bất thường thì nhập viện, theo dõi sinh non và bàn lại thời điểm sinh.
 
@@ -824,7 +933,7 @@ Vỡ ối / sa dây / ra huyết / CTG xấu --> cấp cứu sản khoa
 
 &emsp;Lời giải Case 3: gọi trung tâm y học bào thai ngay, chuyển cấp cứu tới nơi lấy máu thai và chuẩn bị truyền máu trong tử cung, đồng thời gửi nhóm máu, kháng thể và xét nghiệm nhiễm trùng theo chỉ định chuyên khoa.
 
-&emsp;Không chờ lịch khám thường, không chọc giảm ối đơn thuần và không tự lặp lại Doppler nhiều lần ở cơ sở không can thiệp được.
+&emsp;Không chờ lịch khám thường, không chọc tháo ối đơn thuần và không tự lặp lại Doppler nhiều lần ở cơ sở không can thiệp được.
 
 &emsp;Đánh giá lại Case 3: tại trung tâm, quyết định lấy máu thai kèm chuẩn bị truyền máu hay sinh phụ thuộc tuổi thai, mức thiếu máu xác nhận và nguy cơ thủ thuật.
 
@@ -850,12 +959,12 @@ Vỡ ối / sa dây / ra huyết / CTG xấu --> cấp cứu sản khoa
 
 &emsp;Thai 37 tuần, DVP 9 cm, AFI 26 cm, đường huyết và giải phẫu bình thường, thai ổn, mẹ không khó thở. Bước đúng nhất là gì?
 
-- A. Chọc giảm ối ngay.
+- A. Chọc tháo ối ngay.
 - B. Indomethacin để giảm ối.
-- C. Theo dõi, chờ sinh đủ tháng, không khởi phát trước 39 tuần nếu không chỉ định khác.
+- C. Theo dõi, chờ sinh đủ tháng, không khởi phát trước 39 tuần 0 ngày nếu không chỉ định khác.
 - D. Mổ lấy thai chủ động vì đa ối.
 
-&emsp;Lời giải: C. Đa ối nhẹ vô căn không cần chọc giảm ối, indomethacin hay sinh sớm.
+&emsp;Lời giải: C. Đa ối nhẹ vô căn không cần chọc tháo ối, indomethacin hay sinh sớm.
 
 &emsp;Lỗi hay mắc: điều trị con số thay vì nguyên nhân và triệu chứng, quên nguy cơ thủ thuật và thuốc.
 
@@ -864,7 +973,7 @@ Vỡ ối / sa dây / ra huyết / CTG xấu --> cấp cứu sản khoa
 &emsp;Thai có đa ối, phù thai và MCA-PSV vượt 1,5 MoM. Bước đúng nhất là gì?
 
 - A. Chuyển cấp cứu trung tâm lấy máu thai và chuẩn bị truyền máu trong tử cung.
-- B. Chọc giảm ối tại cơ sở không có can thiệp bào thai rồi hẹn khám thường.
+- B. Chọc tháo ối tại cơ sở không có can thiệp bào thai rồi hẹn khám thường.
 - C. Dùng indomethacin để giảm nước ối.
 - D. Trấn an và siêu âm lại theo lịch khám thai thường.
 
@@ -905,7 +1014,7 @@ Vỡ ối / sa dây / ra huyết / CTG xấu --> cấp cứu sản khoa
 - Thai to cộng đa ối phải kiểm tra đường huyết.
 - Phù thai cộng đa ối là thiếu máu thai cho tới khi chứng minh ngược lại.
 - Song thai một bánh nhau chênh ối là TTTS cho tới khi chứng minh ngược lại.
-- Indomethacin không phải thuốc giảm ối thường quy.
+- Không dùng indomethacin chỉ để giảm nước ối; indomethacin giảm co sinh non là chỉ định khác, chỉ cân nhắc trước 32 tuần 0 ngày với liều nạp 50 đến 100 mg uống hoặc đặt trực tràng rồi 25 đến 50 mg uống mỗi 4 đến 6 giờ, tổng liều không quá 200 mg mỗi ngày và không quá 48 giờ, sau cổng chống chỉ định, theo dõi ống động mạch và nước ối.
 - Vỡ ối đa ối phải nghĩ sa dây rốn, nhau bong và đờ tử cung.
 
 - Ghi DVP, AFI từng góc, phân độ, ngôi thai và triệu chứng mẹ trong mọi lần khám.
@@ -914,45 +1023,47 @@ Vỡ ối / sa dây / ra huyết / CTG xấu --> cấp cứu sản khoa
 - Dạ dày nhỏ, bóng đôi, phù thai và thai nhỏ là 4 dấu hiệu đổi đường đi ngay.
 - MCA-PSV phải kèm tuổi thai và MoM, vận tốc đơn độc không đủ kết luận.
 - Đúng 1,5 MoM là ranh giới cần đo lại và hỏi chuyên khoa, không tự trấn an.
-- Chọc giảm ối chỉ giảm triệu chứng mẹ, dịch có thể tích tụ lại.
+- Chỉ cân nhắc chọc tháo ối điều trị khi đa ối nặng kèm khó thở hoặc khó chịu nặng của mẹ tại trung tâm chuyên khoa; lấy dịch xét nghiệm di truyền là quyết định chẩn đoán riêng và không tự nó là chỉ định rút dịch thể tích lớn.
+- Chọc tháo ối chỉ giảm triệu chứng mẹ, dịch có thể tích tụ lại.
 - Trước sinh luôn khẳng định ngôi thai và chuẩn bị thuốc co tử cung, máu và hỗ trợ sơ sinh.
 
 ### 11c. BẢNG TRA NHANH — 1 PHÚT TẠI PHÒNG KHÁM
 
 | Thấy gì | Làm gì |
 |---|---|
-| DVP từ 8 cm | Phân độ, đường huyết, giải phẫu |
+| DVP từ 8,0 cm hoặc AFI từ 24,0 cm | Phân độ theo mục 1.1, đường huyết, giải phẫu |
 | Bóng đôi | Phẫu thuật nhi, sinh chuyên khoa |
 | Phù thai | MCA, trung tâm truyền máu thai |
-| Khó thở nặng, đa ối nặng | Cân nhắc chọc giảm ối |
+| Đa ối nặng kèm khó thở hoặc khó chịu nặng | Cân nhắc chọc tháo ối tại trung tâm chuyên khoa, xem mục 5.4 |
+| Cấm indomethacin và không chọc tháo được | Lối ra cấm hai đường ở mục 5.9 |
 | Nhẹ vô căn | Theo dõi, sinh đủ tháng |
 | Vỡ ối | Kiểm tra sa dây, CTG, chuẩn bị mổ |
 | Sa dây rốn | Nâng phần trình diện và giữ tay, gối ngực hoặc Trendelenburg, đầy bàng quang 500 đến 750 mL khi phải chờ, giảm co khi CTG còn xấu, mổ khẩn |
 
 ## 12. TÓM TẮT — 10 ĐIỂM CẦN NHỚ [CỐT LÕI]
 
-1. DVP từ 8 cm hoặc AFI từ 24 cm là đa ối.
-2. Nhẹ DVP 8,0 đến 11,9 cm, vừa 12,0 đến 15,9 cm, nặng từ 16,0 cm.
+1. Đa ối thai một là DVP từ 8,0 cm hoặc AFI từ 24,0 cm; nhẹ là DVP 8,0 đến dưới 12,0 cm hoặc AFI 24,0 đến 29,9 cm, vừa là DVP 12,0 đến dưới 16,0 cm hoặc AFI 30,0 đến 34,9 cm, nặng là DVP từ 16,0 cm hoặc AFI từ 35,0 cm, và khoang đo phải rộng ít nhất 1 cm, không chứa dây rốn hay chi thai.
+2. DVP và AFI khác mức thì ghi cả 2 số, kiểm tra kỹ thuật và đi theo mức cao hơn.
 3. Chỉ đo khoang sạch dây rốn và chi thai, rộng ít nhất 1 cm.
 4. Nguyên nhân chính là đái tháo đường, dị tật nuốt và tiêu hóa, thần kinh trung ương, lệch bội, nhiễm trùng, phù thai và TTTS.
 5. Đánh giá đường huyết, giải phẫu, tăng trưởng và MCA khi nghi thiếu máu; MCA-PSV vượt 1,5 MoM chuyển ngay trung tâm truyền máu trong tử cung.
-6. Đa ối nhẹ vô căn không giám sát chỉ vì đa ối và không sinh sớm; đa ối vừa đến nặng giám sát NST hoặc BPP 1 đến 2 lần mỗi tuần từ 32 tuần 0 ngày đến 34 tuần 0 ngày.
-7. Không dùng indomethacin chỉ để giảm ối.
-8. Chọc tháo ối điều trị chỉ khi nặng kèm khó thở hoặc khó chịu nặng; lấy dịch xét nghiệm di truyền là quyết định chẩn đoán riêng, không tự nó là chỉ định chọc tháo.
-9. Đa ối nặng sinh trung tâm chuyên khoa.
+6. Đa ối vừa đến nặng, tức DVP từ 12,0 cm hoặc AFI từ 30,0 cm, cân nhắc giám sát thai 1 đến 2 lần mỗi tuần bắt đầu ở 32 tuần 0 ngày đến 34 tuần 0 ngày; đa ối nhẹ vô căn không cần giám sát thai chỉ vì đa ối.
+7. Không dùng indomethacin chỉ để giảm nước ối; indomethacin giảm co sinh non là chỉ định khác, chỉ cân nhắc trước 32 tuần 0 ngày với liều nạp 50 đến 100 mg uống hoặc đặt trực tràng rồi 25 đến 50 mg uống mỗi 4 đến 6 giờ, tổng liều không quá 200 mg mỗi ngày và không quá 48 giờ, sau cổng chống chỉ định, theo dõi ống động mạch và nước ối.
+8. Chỉ cân nhắc chọc tháo ối điều trị khi đa ối nặng kèm khó thở hoặc khó chịu nặng của mẹ tại trung tâm chuyên khoa; lấy dịch xét nghiệm di truyền là quyết định chẩn đoán riêng và không tự nó là chỉ định rút dịch thể tích lớn.
+9. Đa ối nhẹ vô căn chờ chuyển dạ tự nhiên đủ tháng, không khởi phát trước 39 tuần 0 ngày nếu không có chỉ định khác, mốc sinh theo kế hoạch 39 tuần 0 ngày đến 40 tuần 6 ngày và phương thức sinh theo chỉ định sản khoa thường quy; đa ối nặng sinh tại trung tâm chuyên khoa, còn mốc sinh đa ối vừa đến nặng cá thể hóa theo nguyên nhân, triệu chứng mẹ và giám sát thai.
 10. Chuẩn bị sa dây rốn, nhau bong và băng huyết sau sinh; tránh bấm ối thường quy khi phần trình diện cao hoặc di động, buộc bấm khi cao thì sẵn sàng mổ ngay; sau sinh oxytocin dự phòng và sờ trương lực, không xoa kéo dài thường quy, xoa khi đờ hoặc băng huyết; sa dây thì nâng phần trình diện, gối ngực hoặc Trendelenburg, đầy bàng quang khi phải chờ, giảm co khi CTG còn xấu và mổ khẩn.
 
 ### 🛑 DỪNG 1 PHÚT — TỰ KIỂM TRA
 
 &emsp;Đa ối nặng kèm khó thở, thai ổn. Hai việc song song là gì?
 
-&emsp;Chuyển trung tâm chuyên khoa, đánh giá nguyên nhân và cân nhắc chọc giảm ối giảm triệu chứng, đồng thời theo dõi sinh non và vỡ ối.
+&emsp;Chuyển trung tâm chuyên khoa, đánh giá nguyên nhân và cân nhắc chọc tháo ối giảm triệu chứng, đồng thời theo dõi sinh non và vỡ ối.
 
 ### 🛑 DỪNG 1 PHÚT — TỰ KIỂM TRA
 
-&emsp;Đa ối nặng, mẹ khó thở nặng, thai ổn. Chọc giảm ối nhằm mục đích gì và không nhằm mục đích gì?
+&emsp;Đa ối nặng, mẹ khó thở nặng, thai ổn. Chọc tháo ối nhằm mục đích gì và không nhằm mục đích gì?
 
-&emsp;Chọc giảm ối nhằm giảm triệu chứng mẹ trong đa ối nặng, không nhằm chữa nguyên nhân và không thay đánh giá dị tật, đường huyết, thiếu máu thai hay TTTS.
+&emsp;Chọc tháo ối nhằm giảm triệu chứng mẹ trong đa ối nặng, không nhằm chữa nguyên nhân và không thay đánh giá dị tật, đường huyết, thiếu máu thai hay TTTS.
 
 
 
@@ -960,46 +1071,71 @@ Vỡ ối / sa dây / ra huyết / CTG xấu --> cấp cứu sản khoa
 
 - Ngưỡng, phân độ và khuyến cáo đối chiếu SMFM và nguồn ghi ở mục tài liệu; tóm tắt tài liệu viết định tính, không ghi số lâm sàng.
 - Mốc sinh đa ối vừa nặng phụ thuộc nguyên nhân, bài không thay quyết định y học bào thai.
-- Ảnh đã soi mắt từng ảnh, caption mô tả nội dung trong khung và điểm dạy; URL trang gốc và file gốc ghi trong images/SOURCES.md.
-- Liều thuốc và thể tích chọc giảm ối thuộc phác đồ cơ sở, bài không thay phác đồ hiện hành.
+- Ảnh đã soi mắt từng ảnh, chú thích mô tả nội dung trong khung, điểm dạy và nguồn của từng ảnh.
+- Liều oxytocin dự phòng, thể tích và tốc độ chọc tháo ối thuộc phác đồ cơ sở; liều indomethacin, nifedipine, atosiban và corticosteroid theo mục 4.4, 5.3 và bảng mục 8, bài không thay phác đồ hiện hành; đầu thấp 20 mg nifedipine là chốt vận hành của bài, không phải liều nạp ghi trong nguồn liều.
 
 - Phân độ DVP và AFI chi tiết cùng lịch giám sát đa ối vừa đến nặng nằm trong bảng toàn văn guideline và không ghi trong abstract, nên các chỗ dạy số này gắn nhãn [NGOÀI ABSTRACT] ở mục bằng chứng.
 - Số liệu sa dây rốn đối chiếu toàn văn RCOG Green-top Guideline No. 50, gồm tránh bấm ối khi phần trình diện di động và/hoặc cao, sẵn sàng mổ ngay nếu buộc bấm khi phần trình diện cao, đầy bàng quang, terbutaline và mục tiêu thời gian sinh khi tim thai nghi ngờ hoặc bệnh lý.
 - Phân biệt oxytocin dự phòng, sờ trương lực và xoa tử cung theo WHO, FIGO và ICM năm 2025, xem mục tài liệu tham khảo cuối bài; liều oxytocin cụ thể vẫn theo phác đồ cơ sở.
 - MCA-PSV đúng 1,5 MoM là ranh giới chưa vượt ngưỡng trong abstract SMFM, nên bài dạy đo lại đúng kỹ thuật và hỏi trung tâm chuyên khoa thay vì tự kết luận.
-- Citation audit vòng hậu kiểm này với evidence_bundle.json cạnh bài: 9 lượt trích PMID, 8 đạt, 1 WARN, 0 BLOCK — WARN lượt 1 là SMFM Consult Series về đa ối, American Journal of Obstetrics and Gynecology, xem mục 14 số 1, verdict WARN Q1 kèm nhận định cụ thể cần đối chiếu toàn văn; mục 14 số 5 đã sửa đúng định danh Practice Bulletin vỡ ối trước chuyển dạ.
+- Còn 1 cảnh báo trích dẫn cần minh bạch: tài liệu SMFM Consult Series về đa ối trên American Journal of Obstetrics and Gynecology, xem mục 14 số 1, được cảnh báo vì nhận định cụ thể cần đối chiếu toàn văn; toàn văn đã mở và phân độ, chọc tháo, indomethacin, sinh nhẹ vô căn đã đối chiếu tại mục 1.1, 4.1, 5.3, 5.4 và 5.5.
+- Đọc DVP thập phân 11,9 và 15,9 cm là chốt vận hành của bài vì guideline viết DVP theo số nguyên; AFI và ngưỡng giám sát, sinh nhẹ vô căn đối chiếu toàn văn guideline.
+- Mốc indomethacin lệch giữa ACOG giảm co trước 32 tuần và nhãn thuốc tránh từ khoảng 30 tuần được ghi cả hai ở mục 4.4 và 5.3, bài theo ACOG kèm cổng hội chẩn ở khoảng lệch.
+- NICE NG25 là guideline sinh non thai một, không phải guideline đa ối, chỉ dùng cho nhánh giảm co thay thế.
+- Đa ối vừa đến nặng không có mốc sinh cố định trong SMFM và bảng ACOG, thể tích và tốc độ chọc tháo không có đồng thuận duy nhất, nên 2 quyết định này thuộc y học bào thai.
 
 ## 14. TÀI LIỆU THAM KHẢO
 
-1. **Society for Maternal-Fetal Medicine, Dashe JS, Pressman EK, Hibbard JU** "SMFM Consult Series #46: Evaluation and management of polyhydramnios." *American Journal of Obstetrics and Gynecology.* PMID: 30048635 — Toàn văn: https://www.ajog.org/article/S0002-9378(18)30589-1/fulltext
-&emsp;Tóm tắt định tính: Định nghĩa, phân độ, đánh giá nguyên nhân, chọc giảm ối, indomethacin, giám sát và nơi sinh trong đa ối.
+1. **Society for Maternal-Fetal Medicine, Dashe JS, Pressman EK, Hibbard JU** "SMFM Consult Series #46: Evaluation and management of polyhydramnios." *American Journal of Obstetrics and Gynecology.* Năm 2018. PMID: 30048635 — Toàn văn: https://www.ajog.org/article/S0002-9378(18)30589-1/fulltext
+&emsp;Tóm tắt định tính: Định nghĩa, phân độ, đánh giá nguyên nhân, chọc tháo ối, indomethacin, giám sát và nơi sinh trong đa ối.
 
-2. **American College of Obstetricians and Gynecologists** "Antepartum Fetal Surveillance: ACOG Practice Bulletin, Number 229." *Obstetrics and Gynecology.* PMID: 34011889
+2. **American College of Obstetricians and Gynecologists** "Antepartum Fetal Surveillance: ACOG Practice Bulletin, Number 229." *Obstetrics and Gynecology.* Năm 2021. PMID: 34011889
 &emsp;Tóm tắt định tính: Giám sát thai trước sinh bằng NST, BPP, Doppler và nước ối.
 
-3. **American College of Obstetricians and Gynecologists** "Practice Bulletin No. 175: Ultrasound in Pregnancy." *Obstetrics and Gynecology.* PMID: 27875472
+3. **American College of Obstetricians and Gynecologists** "Practice Bulletin No. 175: Ultrasound in Pregnancy." *Obstetrics and Gynecology.* Năm 2016. PMID: 27875472
 &emsp;Tóm tắt định tính: Siêu âm thai, đo nước ối, giải phẫu và tăng trưởng.
 
-4. **American College of Obstetricians and Gynecologists** "Medically Indicated Late-Preterm and Early-Term Deliveries: ACOG Committee Opinion, Number 831." *Obstetrics and Gynecology.* PMID: 34259491
+4. **American College of Obstetricians and Gynecologists** "Medically Indicated Late-Preterm and Early-Term Deliveries: ACOG Committee Opinion, Number 831." *Obstetrics and Gynecology.* Năm 2021. PMID: 34259491
 &emsp;Tóm tắt định tính: Thời điểm sinh có chỉ định y khoa theo bệnh mẹ và thai đi kèm.
 
-5. **American College of Obstetricians and Gynecologists** "Prelabor Rupture of Membranes: ACOG Practice Bulletin, Number 217." *Obstetrics and Gynecology.* PMID: 32080050 — ACOG: https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2020/03/prelabor-rupture-of-membranes
+5. **American College of Obstetricians and Gynecologists** "Prelabor Rupture of Membranes: ACOG Practice Bulletin, Number 217." *Obstetrics and Gynecology.* Năm 2020. PMID: 32080050 — ACOG: https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2020/03/prelabor-rupture-of-membranes
 &emsp;Tóm tắt định tính: Vỡ ối trước chuyển dạ, nhiễm trùng, sinh non và kế hoạch sinh.
 
-6. **Abou-Ghannam G, Usta IM, Nassar AH** "Indomethacin in pregnancy: applications and safety." *American Journal of Perinatology.* PMID: 21786219
+6. **Abou-Ghannam G, Usta IM, Nassar AH** "Indomethacin in pregnancy: applications and safety." *American Journal of Perinatology.* Năm 2012. PMID: 21786219
 &emsp;Tóm tắt định tính: Tác dụng và nguy cơ indomethacin trong thai kỳ, gồm nước ối và ống động mạch thai.
 
-7. **Boissiere J, Watkins V, Kuller JA, Dotters-Katz SK** "Parvovirus B19 in Pregnancy." *Obstetrical and Gynecological Survey.* PMID: 38764205
+7. **Boissiere J, Watkins V, Kuller JA, Dotters-Katz SK** "Parvovirus B19 in Pregnancy." *Obstetrical and Gynecological Survey.* Năm 2024. PMID: 38764205
 &emsp;Tóm tắt định tính: Nhiễm parvovirus thai kỳ, thiếu máu thai, phù thai và Doppler não giữa.
 
-8. **American College of Obstetricians and Gynecologists** "Indications for Outpatient Antenatal Fetal Surveillance: ACOG Committee Opinion, Number 828." *Obstetrics and Gynecology.* PMID: 34011892
+8. **American College of Obstetricians and Gynecologists** "Indications for Outpatient Antenatal Fetal Surveillance: ACOG Committee Opinion, Number 828." *Obstetrics and Gynecology.* Năm 2021. PMID: 34011892
 &emsp;Tóm tắt định tính: Gợi ý thời điểm bắt đầu và tần suất giám sát thai trước sinh theo từng tình trạng, gồm đa ối vừa đến nặng.
 
-9. **Society for Maternal-Fetal Medicine, Mari G, Norton ME, Stone J, Berghella V, Sciscione AC, Tate D, Schenone MH** "Society for Maternal-Fetal Medicine (SMFM) Clinical Guideline #8: the fetus at risk for anemia--diagnosis and management." *American Journal of Obstetrics and Gynecology.* PMID: 25824811
+9. **Society for Maternal-Fetal Medicine, Mari G, Norton ME, Stone J, Berghella V, Sciscione AC, Tate D, Schenone MH** "Society for Maternal-Fetal Medicine (SMFM) Clinical Guideline #8: the fetus at risk for anemia--diagnosis and management." *American Journal of Obstetrics and Gynecology.* Năm 2015. PMID: 25824811
 &emsp;Tóm tắt định tính: MCA-PSV là kỹ thuật chính phát hiện thiếu máu thai, ngưỡng nguy cơ cao và chuyển trung tâm có kinh nghiệm can thiệp bào thai.
 
-10. **Royal College of Obstetricians and Gynaecologists** "Umbilical Cord Prolapse: Green-top Guideline No. 50." *RCOG.*
+10. **Royal College of Obstetricians and Gynaecologists** "Umbilical Cord Prolapse: Green-top Guideline No. 50." *RCOG.* Năm 2014.
 &emsp;Tóm tắt định tính: Tránh bấm ối khi phần trình diện di động hoặc cao, sẵn sàng mổ ngay nếu buộc bấm khi phần trình diện cao, nâng phần trình diện bằng tay hoặc làm đầy bàng quang, tư thế gối ngực hoặc nghiêng trái đầu thấp, giảm co khi còn bất thường tim thai và sinh cấp cứu.
 
-11. **World Health Organization, International Federation of Gynecology and Obstetrics, International Confederation of Midwives** "Consolidated guidelines for the prevention, diagnosis and treatment of postpartum haemorrhage." *WHO.*
+11. **World Health Organization, International Federation of Gynecology and Obstetrics, International Confederation of Midwives** "Consolidated guidelines for the prevention, diagnosis and treatment of postpartum haemorrhage." *WHO.* Năm 2025. https://www.who.int/publications/i/item/9789240115637
 &emsp;Tóm tắt định tính: Dự phòng băng huyết bằng thuốc co tử cung, sờ đánh giá trương lực tử cung, không xoa kéo dài thường quy để dự phòng sau oxytocin và xoa tử cung trong điều trị băng huyết.
+
+12. **American College of Obstetricians and Gynecologists** "Practice Bulletin No. 171: Management of Preterm Labor." *Obstetrics and Gynecology.* Năm 2016. PMID: 27661654 — ACOG: https://www.acog.org/clinical/guidance/practice-bulletin/2016/10/management-of-preterm-labor/
+&emsp;Tóm tắt định tính: Giảm co sinh non, chống chỉ định thuốc giảm co, ống động mạch và nước ối; bảng thuốc của tài liệu này không ghi liều indomethacin hay nifedipine.
+
+13. **National Institute for Health and Care Excellence** "Preterm labour and birth." *NICE Guideline NG25.* Năm 2015, cập nhật 10/06/2022. https://www.nice.org.uk/guidance/ng25/chapter/Recommendations
+&emsp;Tóm tắt định tính: Giảm co sinh non thai một bằng nifedipine theo cửa sổ tuổi thai và tình trạng nghi ngờ hay đã chẩn đoán, thuốc đối kháng thụ thể oxytocin khi nifedipine bị chống chỉ định, corticosteroid và magnesium bảo vệ thần kinh theo điều kiện riêng, và không dùng thuốc giống beta để giảm co.
+
+14. **DailyMed, U.S. National Library of Medicine** "Indomethacin Capsules prescribing information." *DailyMed.* Nhãn sửa 11/2024. https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=1ce9c3c5-0cf7-4760-988d-2559adcfb200&type=pdf
+&emsp;Tóm tắt định tính: Chống chỉ định nhãn, tương tác chảy máu và thận, cảnh báo ống động mạch và thiểu ối trong thai kỳ.
+
+15. **Rundell K, Panchal B** "Preterm Labor: Prevention and Management." *American Family Physician.* Năm 2017. https://www.aafp.org/afp/2017/0315/p366.pdf
+&emsp;Tóm tắt định tính: Bảng tóm tắt thuốc giảm co dùng làm nguồn liều riêng cho indomethacin và nifedipine trong bài, tách khỏi bảng chống chỉ định của ACOG.
+
+16. **Ferring Pharmaceuticals** "Tractocile solution for injection: Summary of Product Characteristics." *Electronic Medicines Compendium.* Nhãn sửa 01/01/2021. https://www.medicines.org.uk/emc/product/1290/smpc
+&emsp;Tóm tắt định tính: Chỉ định, cách dùng và chống chỉ định atosiban theo nhãn thuốc.
+
+17. **American College of Obstetricians and Gynecologists** "Committee Opinion No. 713: Antenatal Corticosteroid Therapy for Fetal Maturation." *Obstetrics and Gynecology.* Năm 2017. https://doi.org/10.1097/AOG.0000000000002237
+&emsp;Tóm tắt định tính: Thuốc và phác đồ corticosteroid trước sinh cho trưởng thành thai, tách khỏi điều kiện tuổi thai và đợt lặp của NICE NG25.
+
+18. **National Institute for Health and Care Excellence** "Diabetes in pregnancy: management from preconception to the postnatal period." *NICE Guideline NG3.* Năm 2015, cập nhật 16/12/2020. https://www.nice.org.uk/guidance/ng3/chapter/Recommendations
+&emsp;Tóm tắt định tính: Đái tháo đường không phải chống chỉ định corticosteroid trước sinh cho trưởng thành phổi thai; người đang điều trị insulin được theo dõi sát và cho thêm insulin theo phác đồ đã thống nhất.
