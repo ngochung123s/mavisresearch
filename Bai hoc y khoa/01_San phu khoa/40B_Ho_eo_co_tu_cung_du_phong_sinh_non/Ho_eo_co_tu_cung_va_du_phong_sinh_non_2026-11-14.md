@@ -1,12 +1,12 @@
 # BÀI HỌC Y KHOA: HỞ EO CỔ TỬ CUNG & DỰ PHÒNG SINH NON (PROGESTERONE, CERCLAGE, PESSARY)
-**Ngày:** 2026-11-14 | **Chuyên khoa:** Sản phụ khoa — Dự phòng sinh non | **Đối tượng:** Bác sĩ, học viên sau đại học và người học mất gốc cần học từ nền tảng
+**Ngày cập nhật:** 2027-01-02 | **Chuyên khoa:** Sản phụ khoa — Dự phòng sinh non | **Đối tượng:** Bác sĩ, học viên sau đại học và người học mất gốc cần học từ nền tảng
 
 ---
 
 ## 0. TỔNG QUAN — VÌ SAO BÀI NÀY QUAN TRỌNG? [CỐT LÕI]
 
 &emsp;Sinh non là nguyên nhân hàng đầu gây tử vong chu sinh trên toàn cầu.
-Ước tính toàn cầu năm 2020 có 13,4 triệu trẻ sinh non, chiếm 9,9% tổng số sinh [DATA VERIFIED].
+Ước tính toàn cầu năm 2020 có 13,4 triệu trẻ sinh non, chiếm 9,9% tổng số sinh.
 Phần lớn các ca sinh non là sinh non tự phát, tức là chuyển dạ tự khởi phát hoặc vỡ ối sớm mà không có chỉ định y khoa phải lấy thai ra.
 
 &emsp;Trong số các cơ chế gây sinh non tự phát, hở eo cổ tử cung là cơ chế đặc biệt nguy hiểm vì nó diễn ra âm thầm.
@@ -25,8 +25,6 @@ Toàn bộ bài học xoay quanh một câu hỏi duy nhất: thai phụ này th
 - Chọn đúng giữa progesterone đặt âm đạo, cerclage và pessary theo tiền sử và chiều dài cổ tử cung.
 - Biết khi nào KHÔNG được dùng một biện pháp, đặc biệt là 17-OHPC tiêm đã bị rút phê duyệt.
 - Ra được quyết định cấp cứu khi cổ tử cung đã mở và màng ối đã lộ.
-
-> **TIÊU CHUẨN BẮT BUỘC — DẠY TỪ GỐC, KHÔNG GIỚI HẠN ĐỘ DÀI:** Viết để một người học mất gốc vẫn theo được. Trước khi dùng một thuật ngữ, chữ viết tắt, chỉ số, cơ quan, cơ chế, thủ thuật hoặc quyết định điều trị lần đầu, phải giải thích bằng tiếng Việt đơn giản: **nó là gì → bình thường hoạt động ra sao → vì sao bất thường này quan trọng → nhận ra bằng cách nào → làm gì tiếp theo**. Sau lần giải thích đầu tiên, mới dùng viết tắt/thuật ngữ ngắn. Không dùng "rõ ràng", "thường quy", "theo protocol" hoặc danh sách bước trần nếu chưa giải thích lý do và ý nghĩa của hành động. Độ dài không có giới hạn tối đa: tiếp tục viết khi còn một mắt xích cần thiết để người học hiểu hoặc ra quyết định an toàn; ưu tiên chia nhỏ bằng tiêu đề, ví dụ và checkpoint thay vì cắt bỏ nền tảng.
 
 ### 0.1. Nền tảng tối thiểu cần dùng ngay [CỐT LÕI]
 
@@ -50,11 +48,9 @@ Bài này dạy chủ yếu cho đơn thai, phần song thai được tách riê
 **Mở cổ tử cung không đau (painless cervical dilation)** là cổ tử cung mở ra mà thai phụ không cảm thấy cơn co hay đau bụng.
 Đây là dấu hiệu đặc trưng của hở eo cổ tử cung, khác hẳn với chuyển dạ thật vốn luôn đi kèm cơn co đều và đau tăng dần.
 
-&emsp;Bài này lấy ngưỡng chiều dài cổ tử cung từ bài siêu âm **FUS-09A (Chiều dài cổ tử cung trong sàng lọc sinh non)**.
-Bài này không dạy lại kỹ thuật đo CL, cách đặt đầu dò hay cách đọc hình ảnh siêu âm.
-Khi thai phụ chuyển sang giai đoạn doạ đẻ non, việc quản lý thuộc bài **OB40 (Quản lý dự phòng đẻ non, doạ đẻ non)**.
-Bài này không dạy lại thuốc giảm co, corticosteroid, magie sulfat hay kháng sinh trong doạ đẻ non.
-Hai bài gắn chéo đó là ranh giới của bài này, người học cần đọc đủ cả 3 bài để có bức tranh trọn vẹn.
+&emsp;Quyết định trong bài này chỉ dựa trên CL đo qua ngã âm đạo đúng quy trình chuẩn: bàng quang trống, cổ tử cung chiếm 50–75% màn hình, giảm áp đầu dò tới mức tối thiểu còn tiếp xúc, đo 3 lần và lấy số ngắn nhất đúng kỹ thuật (ISUOG 2022).
+Số đo qua thành bụng không thay thế số đo qua ngã âm đạo khi quyết định progesterone hay cerclage; số đo qua thành bụng từ 36 mm trở xuống hoặc không thấy rõ cổ tử cung thì phải xác nhận bằng siêu âm qua ngã âm đạo, và thai phụ có tiền sử nguy cơ cao hay triệu chứng mở cổ vẫn cần đánh giá qua ngã âm đạo hoặc hội chẩn bất kể số đo qua thành bụng.
+Khi thai phụ chuyển sang doạ đẻ non, quản lý thuốc giảm co, corticosteroid, magnesium sulfate và kháng sinh thuộc bài OB-40; khi màng ối đã vỡ, thuật toán tuổi thai và điểm dừng chờ đợi thuộc bài OB-10.
 
 ### 0.2. Ba biện pháp dự phòng — nhìn một lượt trước khi đi vào chi tiết [CỐT LÕI]
 
@@ -76,27 +72,25 @@ Riêng pessary cần nói ngay từ đầu: bằng chứng mới nhất đã l�
 Trial PECEP năm 2012 từng cho kết quả rất tốt, nhưng trial TOPS năm 2023 cho thấy pessary không giảm sinh non và còn liên quan tử vong thai cao hơn.
 Vì vậy các guideline mới nhất khuyến cáo không dùng pessary cho đơn thai có cổ tử cung ngắn.
 
-### 0.3. Nguồn gốc bài này và những gì đã sửa [CỐT LÕI]
+### 0.3. Việc đầu tiên — loại trừ cấp cứu trước khi dự phòng [CỐT LÕI]
 
-&emsp;Bài này được xây dựng từ tài liệu nguồn **FUS-09A (Chiều dài cổ tử cung trong sàng lọc sinh non)**, là tài liệu người học sẽ thi.
-Theo quy tắc cứng của bài thi, toàn bộ chi tiết trong nguồn gốc được giữ nguyên, chỉ sắp xếp và giải thích lại cho dễ hiểu.
-Mọi điểm nguồn sai hoặc lệch đều được sửa bằng khối riêng gắn nhãn 🆕 CẬP NHẬT MỚI, đặt ngay cạnh nội dung liên quan, không lặng lẽ sửa chữ gốc và không bỏ qua im lặng.
-Người học đọc bài này sẽ thấy cả chữ gốc đã được dạy lại và khối vá mới, phân biệt rõ ràng với nhau.
+> 🚨 **BOX ĐỎ — CỔ MỞ, MÀNG LỘ, RA DỊCH HOẶC RA MÁU: LÀM NGAY**
+> 1. Đánh giá mẹ, thai, cơn co, chảy máu, sốt và tình trạng màng ối.
+> 2. Không đặt cerclage, pessary hay bắt đầu progesterone dự phòng trước khi loại trừ nhiễm trùng, chảy máu đang diễn ra, cơn co/chuyển dạ và vỡ ối sớm.
+> 3. Cổ đã mở, màng nguyên, không nhiễm trùng/chuyển dạ/chảy máu: hội chẩn sản cấp cao, y học bà mẹ–thai nhi và sơ sinh ngay để xét cerclage theo khám.
+> 4. Đang có cerclage mà chuyển dạ xác lập, nhiễm trùng hoặc có chỉ định sinh: tháo chỉ ngay.
+> 5. Đang dùng progesterone mà vỡ ối: dừng progesterone và chuyển thuật toán vỡ ối sớm.
+> 6. Đang có pessary mà vỡ ối, cơn co, nhiễm trùng, chảy máu hoặc đau: đánh giá ngay và tháo pessary, phân biệt dịch do pessary với nước ối.
+> 7. Cần cerclage cấp cứu, cerclage bụng hoặc chăm sóc sơ sinh vượt khả năng cơ sở: chuyển tuyến ngay, không trì hoãn để đo lại CL.
 
-> 🆕 **CẬP NHẬT MỚI — Mã số PubMed và tên trial trong nguồn gốc: chỉ 2 trong 8 mã là đúng.**
->
-> &emsp;Tài liệu nguồn liệt kê 8 mã số PubMed cho các trial chính, nhưng khi đối chiếu lại chỉ có 2 mã trỏ đúng bài (trial pessary so với progesterone ở song thai năm 2025 và phân tích gộp Hughes năm 2026).
-> &emsp;5 mã còn lại trỏ sang bài hoàn toàn khác chủ đề: một bài về lao, một bài về phẫu thuật khớp vai, một bài về phẫu thuật ung thư trong đại dịch, một bài về mạch máu và một bài về băng cổ chân.
-> &emsp;1 mã không tồn tại trên PubMed.
-> &emsp;Ngoài ra nguồn còn bịa tên trial "PROM-PROM", ghi sai năm của trial Fonseca và trial ProTWIN, ghi sai tên trial OPPTIMUM thành trial khác.
-> &emsp;Bài này đã đối chiếu lại toàn bộ và dạy đúng tên trial, đúng năm, đúng tạp chí cho từng nghiên cứu.
-> &emsp;Mã số PubMed đúng của từng trial được ghi đầy đủ ở §14 tài liệu tham khảo.
-> &emsp;Trong thân bài không ghi mã số, chỉ ghi tên tác giả, năm và tạp chí để người học đối chiếu.
+&emsp;Ba câu hỏi quyết định toàn bài là: đơn thai hay song thai, có tiền sử sinh non tự phát hoặc mất thai quý 2 không, và cổ tử cung chỉ ngắn hay đã mở.
+Cổ chỉ ngắn đi nhánh progesterone hoặc cerclage theo siêu âm.
+Cổ đã mở đi nhánh cerclage theo khám sau khi loại trừ chống chỉ định.
+Song thai chỉ cổ ngắn chưa mở không áp biện pháp của đơn thai, nhưng song thai đã mở cổ là nhánh riêng ở §4.2, bảng §6.1 và Case 5.
 
-&emsp;Hai điểm bắt buộc phải sửa trong bài này được tách thành 2 khối 🆕 lớn.
-Khối thứ nhất nằm ở §3, về thuốc tiêm 17-OHPC đã bị rút phê duyệt.
-Khối thứ hai nằm ở §4, về ngưỡng cerclage theo tiền sử.
-Cả 2 khối đều là những điểm nếu học sai sẽ trả lời sai trong thi và xử trí sai trên lâm sàng.
+&emsp;**Mức đối chiếu của ACOG 2026 trong bài này phải đọc đúng:** trang chính thức của ACOG xác nhận Clinical Practice Guideline số 12 về cerclage thay thế Practice Bulletin 142 và được SMFM xác nhận, nhưng chi tiết khuyến cáo (ngưỡng, mức mạnh hay có điều kiện, cửa sổ tuổi thai, tỉ số odds khi vỡ ối còn chỉ) trong bài lấy từ 2 tóm tắt thứ cấp độc lập khớp nhau, chưa đối chiếu toàn văn và không phải trích nguyên văn ACOG.
+Vì vậy mọi câu ghi ACOG 2026 dưới đây là hướng vận hành có điều kiện: ca biên, ca song thai mở cổ và ca lệch với nguồn toàn văn phải hội chẩn và đối chiếu toàn văn hoặc protocol cơ sở trước khi quyết định, không dạy các ngưỡng đó như chuẩn dứt khoát duy nhất.
+Nơi SMFM, NICE, RCOG, ISUOG hoặc tờ hướng dẫn thuốc đã có văn bản đối chiếu trực tiếp, các nguồn đó là căn cứ chính cho liều, chống chỉ định và biên của chúng.
 
 ---
 
@@ -104,13 +98,14 @@ Cả 2 khối đều là những điểm nếu học sai sẽ trả lời sai tr
 
 ### 1.1. Định nghĩa — cổ tử cung không giữ được thai [CỐT LÕI]
 
-&emsp;**Hở eo cổ tử cung (cervical insufficiency)** là tình trạng cổ tử cung không giữ được thai trong tử cung khi chưa có dấu hiệu chuyển dạ ở quý 2 thai kỳ [NGOÀI ABSTRACT].
+&emsp;**Hở eo cổ tử cung (cervical insufficiency)** là tình trạng cổ tử cung không giữ được thai trong tử cung khi chưa có dấu hiệu chuyển dạ ở quý 2 thai kỳ.
 Định nghĩa này của ACOG nhấn mạnh 2 yếu tố: thai vẫn còn trong tử cung đáng lẽ phải được giữ, và không hề có cơn co hay dấu hiệu chuyển dạ nào.
 Nói cách khác, cổ tử cung tự mở ra trong khi tử cung vẫn yên lặng.
 Đây chính là điểm khác biệt căn bản với sinh non do cơn co, nơi tử cung co bóp mạnh và cổ tử cung mở ra vì bị cơn co đẩy.
 
 &emsp;Trong thực hành, hở eo cổ tử cung được chẩn đoán bằng 1 trong 2 cách.
-Cách thứ nhất là chẩn đoán theo tiền sử kinh điển: thai phụ đã có từ 2 lần sảy thai quý 2 liên tiếp trở lên, hoặc sinh cực non trước 28 tuần, mà không có hoặc chỉ có triệu chứng rất nhẹ [NGOÀI ABSTRACT].
+Cách thứ nhất là tiền sử: mất thai quý 2 hoặc sinh cực non sau cổ tử cung mở không đau, không có hoặc chỉ có triệu chứng rất nhẹ.
+Chẩn đoán kinh điển thường nhấn mạnh từ 2 lần liên tiếp, nhưng chỉ định cerclage theo tiền sử theo tóm tắt thứ cấp của ACOG 2026 chỉ cần từ 1 lần sảy quý 2 do mở không đau (xem §4.2) — hai con số phục vụ hai mục đích khác nhau.
 
 &emsp;Cách thứ hai là chẩn đoán theo khám và siêu âm: cổ tử cung ngắn dần trên siêu âm, hoặc cổ tử cung đã mở khi thăm khám mà không có cơn co.
 Hai cách này bổ sung cho nhau, không thay thế nhau.
@@ -196,7 +191,7 @@ Bảng dưới đây liệt kê các cơ chế đã biết, mỗi cơ chế đi 
 Áp lực càng lớn thì cổ tử cung vốn đã yếu càng ngắn nhanh.
 Tiền sử can thiệp cổ tử cung như khoét chóp (cone biopsy) hoặc cắt vòng điện (LEEP) làm mô sợi bình thường bị thay bằng mô sẹo yếu hơn.
 
-&emsp;Phân tích gộp Hughes năm 2026 cho thấy ở nhóm có tiền sử phẫu thuật cổ tử cung, giá trị tiên lượng của chiều dài cổ tử cung mạnh hơn khi CL dưới 28 mm [FULL TEXT VERIFIED].
+&emsp;Phân tích gộp Hughes năm 2026 cho thấy ở nhóm có tiền sử phẫu thuật cổ tử cung, giá trị tiên lượng của chiều dài cổ tử cung mạnh hơn khi CL dưới 28 mm.
 Điều này có nghĩa là cùng một độ dài cổ tử cung, người có tiền sử phẫu thuật cổ tử cung có nguy cơ cao hơn người không có tiền sử.
 Yếu tố di truyền như đa hình thụ thể beta-2 adrenergic và tiền sử phơi nhiễm DES hoặc dị tật Müllerian bẩm sinh cũng được ghi nhận, nhưng bằng chứng còn ít và không thay đổi quyết định điều trị trong bài này.
 
@@ -221,7 +216,7 @@ Thai phụ chuyển dạ sinh non thì kể đau bụng từng cơn, đều đ�
 Nếu cho thuốc giảm co trong trường hợp này thì không giải quyết được vấn đề, vì tử cung vốn không co.
 
 &emsp;Biện pháp đúng là cerclage cấp cứu sau khi loại trừ nhiễm trùng, vỡ ối và cơn co thật sự.
-Ngược lại, thai phụ đau bụng từng cơn 10 phút 1 lần, cổ tử cung mở 3 cm, đó là chuyển dạ sinh non và thuộc quản lý của bài OB40.
+Ngược lại, thai phụ đau bụng từng cơn 10 phút 1 lần, cổ tử cung mở 3 cm, đó là chuyển dạ sinh non và thuộc quản lý của bài OB-40.
 
 ### 1.6. Hỏi bệnh sử là xét nghiệm chẩn đoán [CỐT LÕI]
 
@@ -246,71 +241,61 @@ Phân biệt này quyết định thai phụ có được xếp vào nhóm hở 
 > 1. Thai phụ sảy 2 lần ở tuần 20, cả 2 lần đều không đau bụng, vỡ ối rồi thai tự ra — chẩn đoán nghĩ tới đầu tiên là gì?
 > 2. Vì sao hở eo cổ tử cung thường không có triệu chứng cho tới khi đã muộn?
 >
-> *(Đáp án: 1. Hở eo cổ tử cung, chẩn đoán theo tiền sử kinh điển từ 2 lần sảy thai quý 2 liên tiếp không đau. 2. Vì quá trình chín sớm của cổ tử cung diễn ra mà không có cơn co tử cung, thai phụ không đau nên không biết cổ tử cung đang mở dần.)*
+> *(Đáp án: 1. Hở eo cổ tử cung; tiền sử này cũng đã vượt ngưỡng từ 1 lần theo tóm tắt thứ cấp của ACOG 2026 cho cerclage theo tiền sử ở thai kỳ sau. 2. Vì quá trình chín sớm của cổ tử cung diễn ra mà không có cơn co tử cung, thai phụ không đau nên không biết cổ tử cung đang mở dần.)*
 
 ---
 
 ## 2. CHẨN ĐOÁN VÀ TIÊN LƯỢNG THEO CHIỀU DÀI CỔ TỬ CUNG [CỐT LÕI]
 
-### 2.1. Ngưỡng chiều dài cổ tử cung lấy từ bài FUS-09A [CỐT LÕI]
+### 2.1. Ngưỡng chiều dài cổ tử cung — tách biên của từng guideline [CỐT LÕI]
 
-&emsp;Bài này không dạy lại kỹ thuật đo chiều dài cổ tử cung.
-Kỹ thuật đo, cách đặt đầu dò, các mốc hình ảnh và lỗi thường gặp thuộc bài siêu âm **FUS-09A**.
-Bài này chỉ lấy các ngưỡng đã được FUS-09A dạy và dùng chúng làm mốc quyết định điều trị.
-Người học chưa nắm kỹ thuật đo phải quay lại đọc FUS-09A trước, vì một số đo sai có thể dẫn tới quyết định sai hoàn toàn.
+&emsp;Ngưỡng hành động phụ thuộc đồng thời vào số đo, tiền sử và biện pháp đang xét; không có một con số duy nhất cho mọi quyết định.
+SMFM 2024 dùng CL **≤25 mm** để chẩn đoán cổ tử cung ngắn ở đơn thai không tiền sử sinh non tự phát, đo qua ngã âm đạo đúng quy trình chuẩn trước 24 tuần.
+Trong nhóm không tiền sử đó, CL **≤20 mm** là nhóm khuyến cáo mạnh progesterone đặt âm đạo, còn CL **21–25 mm** là nhóm cân nhắc progesterone bằng quyết định chung.
+SMFM đồng thời khuyến cáo chống cerclage khi đơn thai không tiền sử, cổ ngắn **10–25 mm** và chưa mở.
 
-&emsp;Ngưỡng quan trọng nhất là **25 mm**.
-Cổ tử cung dưới 25 mm ở tuổi thai 18–24 tuần được coi là "cổ tử cung ngắn" (short cervix), và đây là ngưỡng can thiệp [GUIDELINE VERIFIED].
-Cổ tử cung dưới 15 mm là nguy cơ rất cao, cần can thiệp ngay và theo dõi sát.
+&emsp;NICE NG25 dùng biên **≤25 mm** lúc 16+0–24+0 tuần: có cả tiền sử sinh non tự phát tới 34+0 tuần hoặc mất thai từ 16+0 tuần **và** CL ≤25 mm thì chọn progesterone hoặc cerclage; chỉ có một trong hai yếu tố thì cân nhắc progesterone.
+Tóm tắt thứ cấp của ACOG 2026 dùng biên cerclage theo siêu âm **<25 mm** lúc 16 0/7–24 0/7 tuần ở đơn thai có tiền sử sinh non tự phát.
+Vì vậy tại đúng **25,0 mm**, thai phụ đủ biên ≤25 mm của SMFM/NICE nhưng chưa tự đủ biên <25 mm của ACOG cho cerclage theo siêu âm; trước hết kiểm lại kỹ thuật đo và số ngắn nhất trong 3 lần đo đúng kỹ thuật, rồi quyết định progesterone hoặc theo dõi theo tiền sử, không ghi thành cerclage ACOG chỉ vì làm tròn số.
 
-&emsp;Cổ tử cung từ 25 tới 34 mm là vùng trung gian, quyết định phụ thuộc vào tiền sử của thai phụ.
-Cổ tử cung từ 35 mm trở lên thường được coi là bình thường, nguy cơ sinh non thấp.
-Cổ tử cung từ 40 mm trở lên gần như không còn giá trị tiên lượng thêm, nghĩa là dài hơn 40 mm cũng không giảm nguy cơ thêm bao nhiêu.
+&emsp;CL **<10 mm** là cổ rất ngắn nhưng không tự biến mọi trường hợp thành cerclage, và phải tách 2 vùng: vùng **10–25 mm** chưa mở ở người không tiền sử là vùng SMFM khuyến cáo chống cerclage; vùng **dưới 10 mm** không nằm trong câu chống đó, tóm tắt thứ cấp của ACOG 2026 ghi chưa đủ bằng chứng thuận hay chống cerclage khi không tiền sử, nên hội chẩn y học bà mẹ–thai nhi cá thể hóa, không mặc định khâu và không mặc định cấm khâu.
+Đang dùng progesterone mà ngắn thêm xuống <10 mm, ISUOG 2022 cho cân nhắc cerclage mức C, vẫn là quyết định cá thể hóa sau hội chẩn chứ không phải mặc định.
+CL trên 25 mm không tự kích hoạt progesterone hay cerclage theo các ngưỡng trên; tiền sử điển hình vẫn có thể đi nhánh cerclage theo tiền sử hoặc theo dõi CL nối tiếp.
+Các mốc 28 mm, 35 mm và 40 mm ở §2.2 là mốc tiên lượng trong phân tích Hughes, không phải ngưỡng hành động thay cho ≤20, 21–25, ≤25 và <25 mm ở trên.
 
 ![Siêu âm qua ngã âm đạo cho thấy lỗ trong giãn thành hình phễu (funneling), không có vạch đo chiều dài trên hình; điểm dạy là phễu hóa kèm cổ tử cung ngắn tăng nguy cơ sinh non, nhưng quyết định điều trị dựa trên chiều dài ống còn đóng đo chuẩn. Nguồn: Malik và cộng sự, Clinical Case Reports 2026, Hình 1, PMC, CC BY-NC-ND 4.0.](images/sieu-am-co-tu-cung-ngan-phieu-hoa.png)
 
 ![Siêu âm âm đạo tiến triển phễu hóa lỗ trong theo ISUOG: (a) phễu chữ Y, (b) phễu chữ V kèm tách màng ối và cặn ối, (c) phễu chữ U kèm mở lỗ ngoài; điểm dạy là hình phễu càng mở tiên lượng càng xấu, nhưng chiều dài ống còn đóng mới là số quyết định. Nguồn: ISUOG Practice Guidelines, Ultrasound Obstet Gynecol 2022;60:435–456, Hình 8.](images/ob40b_isuog_pheu_hoa_y_v_u.jpg)
 
-&emsp;**Ví dụ:** thai phụ 26 tuổi, con so, siêu âm hình thái lúc 20 tuần đo CL 32 mm.
-Con số này nằm trong vùng trung gian, chưa đủ để can thiệp ngay.
-Nếu thai phụ không có tiền sử sinh non hay sảy thai, chỉ cần theo dõi và đo lại sau 2 tới 4 tuần.
-Nếu lần đo sau CL giảm xuống dưới 25 mm thì bắt đầu progesterone.
-Ngược lại, thai phụ khác cũng 20 tuần nhưng CL chỉ 18 mm thì can thiệp ngay, không chờ đo lại.
+&emsp;**Ví dụ biên:** đơn thai có tiền sử sinh non tự phát tới 34+0 tuần, CL đúng 25,0 mm lúc 20 tuần; tiền sử sinh non sau 34+0 tuần kèm CL <25 mm xem hội chẩn ở K3 §8.3.
+Theo NICE, thai phụ đủ điều kiện chọn progesterone hoặc cerclage vì biên là ≤25 mm; theo ACOG, cerclage theo siêu âm cần <25 mm nên 25,0 mm chưa tự đủ ngưỡng cerclage.
+Hành động khớp cả hai nguồn là kiểm lại phép đo, tư vấn progesterone là lựa chọn đủ biên, và chỉ xét cerclage khi số đo đúng kỹ thuật xuống dưới 25 mm hoặc có chỉ định khác.
+Ngược lại, đơn thai không tiền sử, CL 18 mm lúc 20 tuần thuộc nhóm ≤20 mm: bắt đầu progesterone ngay, không chờ đo lại và không đặt cerclage khi cổ chưa mở.
 
 ### 2.2. Tiên lượng theo chiều dài — phân tích gộp Hughes 2026 [CỐT LÕI]
 
 &emsp;Bằng chứng mạnh nhất về giá trị tiên lượng của chiều dài cổ tử cung là phân tích gộp dữ liệu từng thai phụ Hughes năm 2026.
-Phân tích này gộp dữ liệu của 27 nghiên cứu, với 91.404 thai phụ đơn thai không triệu chứng [DATA VERIFIED].
+Phân tích này gộp dữ liệu của 27 nghiên cứu, với 91.404 thai phụ đơn thai không triệu chứng.
 Chiều dài cổ tử cung trung bình là 40 mm, độ lệch chuẩn 9 mm, đo lúc khoảng 20 tuần.
 Sinh non tự phát trước 37 tuần xảy ra ở 4.442 người, chiếm 5,2% tổng số.
 
 &emsp;Kết quả chính cho thấy mối liên hệ hình chữ L giữa chiều dài cổ tử cung và nguy cơ sinh non.
-So với thai phụ có CL 40 mm, thai phụ có CL 20 mm có tỉ số odds sinh non cao hơn 6,22 lần, khoảng tin cậy 95% từ 4,76 tới 8,13 [DATA VERIFIED].
+So với thai phụ có CL 40 mm, thai phụ có CL 20 mm có tỉ số odds sinh non cao hơn 6,22 lần, khoảng tin cậy 95% từ 4,76 tới 8,13.
 
-&emsp;Thai phụ có CL 30 mm có tỉ số odds cao hơn 2,10 lần, khoảng tin cậy 95% từ 1,85 tới 2,38 [DATA VERIFIED].
+&emsp;Thai phụ có CL 30 mm có tỉ số odds cao hơn 2,10 lần, khoảng tin cậy 95% từ 1,85 tới 2,38.
 Hình chữ L có nghĩa là nguy cơ tăng rất dốc khi CL giảm từ 40 mm xuống 20 mm, nhưng khi CL đã trên 40 mm thì nguy cơ gần như không đổi.
-Đây là cơ sở cho ngưỡng "bình thường" mới là 40 mm, thay vì chỉ nhìn ngưỡng 25 mm như trước đây.
+Đây là quan hệ tiên lượng liên tục, không đổi ngưỡng hành động ≤25 mm của SMFM/NICE hay <25 mm của ACOG cho cerclage.
 
 &emsp;Phân tích phân nhóm của Hughes cho thấy giá trị tiên lượng của CL thay đổi theo tiền sử.
-Ở thai phụ có tiền sử phẫu thuật cổ tử cung như khoét chóp hoặc cắt vòng điện, CL có giá trị tiên lượng mạnh hơn khi CL dưới 28 mm [FULL TEXT VERIFIED].
-Ở thai phụ có tiền sử sinh non, giá trị tiên lượng của CL yếu hơn khi CL dưới 25 mm, vì nhóm này vốn đã có nguy cơ nền cao [FULL TEXT VERIFIED].
+Ở thai phụ có tiền sử phẫu thuật cổ tử cung như khoét chóp hoặc cắt vòng điện, CL có giá trị tiên lượng mạnh hơn khi CL dưới 28 mm.
+Ở thai phụ có tiền sử sinh non, giá trị tiên lượng của CL yếu hơn khi CL dưới 25 mm, vì nhóm này vốn đã có nguy cơ nền cao.
 Dị tật tử cung, tiền sử sinh đủ tháng và con so không cho thấy bằng chứng tương tác với giá trị tiên lượng của CL.
 
-> 🆕 **CẬP NHẬT MỚI — Sửa số liệu phân tích gộp Hughes 2026 trong nguồn gốc.**
->
-> &emsp;Nguồn gốc ghi mẫu nghiên cứu là 91.204 thai phụ, nhưng abstract của bài Hughes ghi rõ mẫu phân tích là 91.404 thai phụ.
-> &emsp;Con số 91.204 xuất hiện ở phần thảo luận của bài báo với mẫu số ước tính khác, và 2 mẫu số ước tính trong bài cũng không khớp nhau.
-> &emsp;Bài này dạy mẫu phân tích là 91.404 thai phụ theo abstract.
-> &emsp;Nguồn gốc cũng ghi nghiên cứu từ 12 quốc gia trong giai đoạn 2001–2019, nhưng thông tin này không có trong abstract và chưa kiểm chứng được.
-> &emsp;Bài này không dạy "12 quốc gia, 2001–2019".
-> &emsp;Bảng tỉ số odds theo từng mốc CL trong nguồn (35 mm khoảng 1,4; 25 mm khoảng 3,5; 15 mm khoảng 10; 10 mm khoảng 18) là số ước tính từ hình đường cong, không phải số trong abstract.
-> &emsp;Bài này chỉ dạy 2 số đã kiểm chứng từ abstract là CL 20 mm (tỉ số odds 6,22) và CL 30 mm (tỉ số odds 2,10), cả 2 đều so với CL 40 mm.
-
 &emsp;Ở song thai, mối liên hệ giữa CL và sinh non có hình dạng khác hẳn.
-Phân tích gộp Hughes song thai năm 2025 gộp 17 nghiên cứu với 6.437 thai phụ song thai [DATA VERIFIED].
+Phân tích gộp Hughes song thai năm 2025 gộp 17 nghiên cứu với 6.437 thai phụ song thai.
 Tỉ lệ sinh non trước 37 tuần ở song thai là 44,9%, và trước 34 tuần là 14,9%.
-Mỗi 1 mm CL tăng lên làm giảm 4,0% tỉ lệ sinh non tự phát trước 37 tuần, tỉ số hazard 0,96 [DATA VERIFIED].
-Mỗi 1 mm CL tăng lên làm giảm 6,8% tỉ lệ sinh non tự phát trước 34 tuần, tỉ số hazard 0,93 [DATA VERIFIED].
+Mỗi 1 mm CL tăng lên làm giảm 4,0% tỉ lệ sinh non tự phát trước 37 tuần, tỉ số hazard 0,96.
+Mỗi 1 mm CL tăng lên làm giảm 6,8% tỉ lệ sinh non tự phát trước 34 tuần, tỉ số hazard 0,93.
 
 &emsp;Mối liên hệ ở song thai là tuyến tính, không có hình chữ L và không có ngưỡng cắt rõ ràng nào.
 Kết luận của tác giả là không có một độ dài cổ tử cung cụ thể nào dự báo hay loại trừ được mọi ca sinh non tự phát ở song thai.
@@ -319,7 +304,7 @@ Kết luận của tác giả là không có một độ dài cổ tử cung c�
 ### 2.3. Nền lịch sử — nghiên cứu Iams 1996 [CỐT LÕI]
 
 &emsp;Trước Hughes 2026, nghiên cứu nền tảng về CL là Iams năm 1996.
-Nghiên cứu này đo CL qua ngã âm đạo ở 2.915 thai phụ đơn thai lúc khoảng 24 tuần và 2.531 thai phụ lúc khoảng 28 tuần [DATA VERIFIED].
+Nghiên cứu này đo CL qua ngã âm đạo ở 2.915 thai phụ đơn thai lúc khoảng 24 tuần và 2.531 thai phụ lúc khoảng 28 tuần.
 Chiều dài cổ tử cung trung bình lúc 24 tuần là 35,2 mm, độ lệch chuẩn 8,3 mm.
 Sinh tự phát trước 35 tuần xảy ra ở 126 người, chiếm 4,3%.
 
@@ -329,36 +314,19 @@ Khi CL từ 35 mm trở xuống, tức phân vị 50, nguy cơ tương đối l�
 Ở mốc phân vị 25 với CL 30 mm, nguy cơ tương đối tăng lên 3,79.
 Phân vị 10 có CL 26 mm, nguy cơ tương đối là 6,19.
 CL 22 mm ở phân vị 5 đi kèm nguy cơ tương đối 9,49.
-Ở phân vị 1, CL chỉ còn 13 mm, nguy cơ tương đối lên tới 13,99 [DATA VERIFIED].
-
-> 🆕 **CẬP NHẬT MỚI — Sửa phân vị 10 của Iams 1996.**
->
-> &emsp;Nguồn gốc ghi phân vị 10 của CL là khoảng 25 mm, nhưng abstract của Iams ghi rõ phân vị 10 là 26 mm với nguy cơ tương đối 6,19.
-> &emsp;Bài này dạy 26 mm.
-> &emsp;Sai số 1 mm nghe thì nhỏ, nhưng ở vùng ngưỡng quyết định thì 1 mm có thể đổi cả hướng xử trí.
+Ở phân vị 1, CL chỉ còn 13 mm, nguy cơ tương đối lên tới 13,99.
 
 &emsp;**Ví dụ:** thai phụ có CL 26 mm lúc 24 tuần thuộc đúng phân vị 10, nghĩa là nguy cơ sinh non của thai phụ này cao gấp khoảng 6 lần so với nhóm chung.
 Con số này giúp người học hiểu vì sao ngưỡng 25 mm được chọn làm ngưỡng can thiệp: nó nằm ngay quanh phân vị 10, nơi nguy cơ bắt đầu tăng dốc.
 
-> 🆕 **CẬP NHẬT MỚI — Sửa tỉ lệ sinh non toàn cầu trong nguồn gốc.**
->
-> &emsp;Nguồn gốc ghi tỉ lệ sinh non toàn cầu khoảng 10,5% và gắn mã số PubMed của một bài khảo sát phẫu thuật.
-> &emsp;Số liệu đúng là của Ohuma và cộng sự, Lancet 2023: ước tính 13,4 triệu trẻ sinh non năm 2020, chiếm 9,9% tổng số sinh [DATA VERIFIED].
-> &emsp;Bài này dạy 9,9%, không dạy 10,5%.
-> &emsp;Con số khoảng 1 triệu tử vong do sinh non mỗi năm không có trong abstract của Ohuma, bài này không dạy kèm số đó.
+### 2.4. Dịch tễ toàn cầu và cách dùng mốc tiên lượng [CỐT LÕI]
 
-### 2.4. Dịch tễ toàn cầu và ý nghĩa của ngưỡng 40 mm [CỐT LÕI]
+&emsp;Ước tính toàn cầu năm 2020 có 13,4 triệu trẻ sinh non, chiếm 9,9% tổng số sinh, so với 13,8 triệu ca năm 2010 chiếm 9,8% (Ohuma và cộng sự, Lancet 2023).
+Tỉ lệ sinh non toàn cầu gần như không giảm trong 10 năm, nên chọn đúng người để can thiệp vẫn là khâu quan trọng nhất.
+Mốc CL 40 mm trong Hughes là điểm so sánh tiên lượng: dài hơn mốc này nguy cơ gần như không giảm thêm, nhưng không gọi CL 26–39 mm là bình thường để bỏ qua tiền sử, và không dùng 40 mm làm ngưỡng bắt đầu hay dừng điều trị.
 
-&emsp;Ước tính toàn cầu năm 2020 có 13,4 triệu trẻ sinh non, chiếm 9,9% tổng số sinh, so với 13,8 triệu ca năm 2010 chiếm 9,8% [DATA VERIFIED].
-Tỉ lệ sinh non toàn cầu gần như không giảm trong 10 năm, dù y học đã tiến bộ nhiều.
-Điều này cho thấy dự phòng sinh non vẫn là thách thức lớn, và việc chọn đúng người để can thiệp là khâu quan trọng nhất.
-
-&emsp;Phân tích Hughes 2026 gợi ý ngưỡng "bình thường" mới nên là 40 mm thay vì 25 mm.
-Thai phụ có CL trên 40 mm gần như không còn giá trị tiên lượng thêm, nghĩa là không cần theo dõi sát hay can thiệp.
-Thai phụ có CL từ 25 tới 35 mm nằm trong vùng xám, cần đánh giá nguy cơ nền và cân nhắc theo dõi sát.
-Thai phụ có CL dưới 25 mm cần can thiệp, và càng ngắn thì can thiệp càng khẩn.
-
-> 🚨 **BOX ĐỎ — AN TOÀN TRƯỚC KHI QUYẾT ĐỊNH DỰ PHÒNG:** Trước khi chọn bất kỳ biện pháp dự phòng nào, phải loại trừ các dấu hiệu cấp cứu sau: ra máu âm đạo nhiều, vỡ ối, cơn co tử cung đều và đau, sốt hoặc dấu hiệu nhiễm trùng, thai suy. Nếu có bất kỳ dấu hiệu nào trong số này, đây không còn là dự phòng nữa mà là tình huống cấp cứu hoặc doạ đẻ non, phải xử trí theo bài OB40 và chuyển tuyến ngay. Không được đặt cerclage hay pessary khi đang có nhiễm trùng, chảy máu nhiều hoặc cơn co thật sự. Không được trì hoãn chuyển viện để chờ đo lại chiều dài cổ tử cung.
+> 🚨 **BOX ĐỎ — TRƯỚC KHI CHỌN DỰ PHÒNG:** Ra máu nhiều, vỡ ối, cơn co đều và đau, sốt/nhiễm trùng hoặc thai suy đều đưa thai phụ ra khỏi nhánh dự phòng.
+> Không đặt cerclage hay pessary khi đang nhiễm trùng, chảy máu đang diễn ra hoặc cơn co thật sự; xử trí cấp cứu/doạ đẻ non và chuyển tuyến ngay, không trì hoãn để đo lại CL.
 
 ### 🛑 DỪNG 1 PHÚT — TỰ KIỂM TRA
 
@@ -411,20 +379,26 @@ Cổ tử cung ngắn lại ──→ Lỗ trong mở ──→ Màng ối lộ
 ### 3.2. Chỉ định — ai được dùng, ai không được dùng [CỐT LÕI]
 
 &emsp;Chỉ định progesterone đặt âm đạo được chuẩn hóa rõ nhất trong khuyến cáo SMFM Consult Series số 70 năm 2024.
-Khuyến cáo này chỉ áp cho thai phụ KHÔNG có tiền sử sinh non tự phát, và mọi khuyến cáo dưới đây đều nằm trong phạm vi đó [ABSTRACT VERIFIED].
+Khuyến cáo này chỉ áp cho thai phụ KHÔNG có tiền sử sinh non tự phát, và mọi khuyến cáo dưới đây đều nằm trong phạm vi đó.
 Nhóm có tiền sử sinh non hoặc sảy thai thì theo ACOG và NICE, được dạy ở §3.3 và §4.
 
-&emsp;Khuyến cáo mạnh nhất của SMFM là với đơn thai, không tiền sử sinh non, CL từ 20 mm trở xuống được chẩn đoán trước 24 tuần thì kê progesterone đặt âm đạo để giảm nguy cơ sinh non, mức khuyến cáo 1A [ABSTRACT VERIFIED].
-Với CL từ 21 tới 25 mm, SMFM khuyến cáo cân nhắc điều trị bằng progesterone dựa trên quyết định chung với thai phụ, mức khuyến cáo 1B [ABSTRACT VERIFIED].
+&emsp;Khuyến cáo mạnh nhất của SMFM là với đơn thai, không tiền sử sinh non, CL từ 20 mm trở xuống được chẩn đoán trước 24 tuần thì kê progesterone đặt âm đạo để giảm nguy cơ sinh non, mức khuyến cáo 1A.
+Với CL từ 21 tới 25 mm, SMFM khuyến cáo cân nhắc điều trị bằng progesterone dựa trên quyết định chung với thai phụ, mức khuyến cáo 1B.
 
-&emsp;SMFM cũng khuyến cáo dùng CL từ 25 mm trở xuống để chẩn đoán cổ tử cung ngắn ở đơn thai không có tiền sử sinh non, mức 1C [ABSTRACT VERIFIED].
-Mọi phép đo CL dùng để ra quyết định điều trị phải được thực hiện qua ngã âm đạo và theo quy trình chuẩn, mức 1C [ABSTRACT VERIFIED].
+&emsp;SMFM cũng khuyến cáo dùng CL từ 25 mm trở xuống để chẩn đoán cổ tử cung ngắn ở đơn thai không có tiền sử sinh non, mức 1C.
+Mọi phép đo CL dùng để ra quyết định điều trị phải được thực hiện qua ngã âm đạo và theo quy trình chuẩn, mức 1C.
 
 &emsp;NICE NG25 cho phép rộng hơn một chút.
-NICE khuyến cáo cân nhắc progesterone đặt âm đạo cho thai phụ có tiền sử sinh non tự phát tới 34+0 tuần hoặc mất thai từ 16+0 tuần trở đi, HOẶC có CL từ 25 mm trở xuống lúc 16+0 tới 24+0 tuần [GUIDELINE VERIFIED].
-Nghĩa là theo NICE, chỉ cần có 1 trong 2 yếu tố (tiền sử hoặc CL ngắn) là đã có thể cân nhắc progesterone.
-NICE cũng khuyến cáo bắt đầu điều trị lúc 16+0 tới 24+0 tuần và tiếp tục ít nhất tới 34 tuần [GUIDELINE VERIFIED].
-Điểm này của NICE mâu thuẫn với ACOG, được dạy đầy đủ ở §8 (mâu thuẫn K8).
+
+&emsp;NICE khuyến cáo cân nhắc progesterone đặt âm đạo cho thai phụ có tiền sử sinh non tự phát tới 34+0 tuần hoặc mất thai từ 16+0 tuần trở đi, HOẶC có CL từ 25 mm trở xuống lúc 16+0 tới 24+0 tuần.
+
+&emsp;Nghĩa là theo NICE, chỉ cần có 1 trong 2 yếu tố (tiền sử hoặc CL ngắn) là đã có thể cân nhắc progesterone.
+
+&emsp;NICE cũng khuyến cáo bắt đầu điều trị lúc 16+0 tới 24+0 tuần và tiếp tục ít nhất tới 34 tuần; mốc dừng vận hành của bài này là 36+0 tuần ở §3.5.
+
+&emsp;Điểm này của NICE mâu thuẫn với ACOG, được dạy đầy đủ ở §8 (mâu thuẫn K8).
+
+&emsp;**Biên đúng 24+0 tuần:** SMFM ghi progesterone cho CL ≤20 mm khi chẩn đoán **trước 24 tuần**, tức trước 24+0, còn NICE ghi bắt đầu lúc **16+0–24+0 tuần** gồm cả đúng 24+0; vì vậy đơn thai không tiền sử, CL ≤20 mm phát hiện đúng 24+0 thì bắt đầu ngay theo biên bao gồm của NICE sau kiểm chống chỉ định, nhưng không ghi ca đúng ngày này là khuyến cáo mạnh 1A của SMFM, và sau 24+0 không tự bắt đầu dự phòng mới mà hội chẩn cá thể hóa.
 
 &emsp;**Ví dụ:** thai phụ 24 tuổi, con so, CL 17 mm lúc 22 tuần, không tiền sử sinh non.
 Thai phụ này thuộc nhóm khuyến cáo mạnh của SMFM (CL từ 20 mm trở xuống, trước 24 tuần).
@@ -438,31 +412,31 @@ Không có đáp án duy nhất đúng cho nhóm này, quyết định chung là
 ### 3.3. Bằng chứng — Fonseca, Hassan, OPPTIMUM và EPPPIC [CỐT LÕI]
 
 &emsp;Bằng chứng gốc cho progesterone đặt âm đạo là trial Fonseca năm 2007.
-Trial này sàng lọc 24.620 thai phụ bằng siêu âm CL qua ngã âm đạo ở trung vị 22 tuần [DATA VERIFIED].
+Trial này sàng lọc 24.620 thai phụ bằng siêu âm CL qua ngã âm đạo ở trung vị 22 tuần.
 CL từ 15 mm trở xuống gặp ở 413 người, chiếm 1,7%.
 Trong số đó, 250 người được random nhận progesterone đặt âm đạo 200 mg mỗi tối hoặc giả dược từ 24 tới 34 tuần.
 
-&emsp;Sinh tự phát trước 34 tuần ít hơn ở nhóm progesterone: 19,2% so với 34,4%, tỉ số nguy cơ 0,56, khoảng tin cậy 95% từ 0,36 tới 0,86 [DATA VERIFIED].
-Bệnh suất sơ sinh là 8,1% so với 13,8%, tỉ số nguy cơ 0,59, khoảng tin cậy 95% từ 0,26 tới 1,25, p bằng 0,17, không có ý nghĩa thống kê [DATA VERIFIED].
+&emsp;Sinh tự phát trước 34 tuần ít hơn ở nhóm progesterone: 19,2% so với 34,4%, tỉ số nguy cơ 0,56, khoảng tin cậy 95% từ 0,36 tới 0,86.
+Bệnh suất sơ sinh là 8,1% so với 13,8%, tỉ số nguy cơ 0,59, khoảng tin cậy 95% từ 0,26 tới 1,25, p bằng 0,17, không có ý nghĩa thống kê.
 Không có tác dụng phụ nghiêm trọng nào liên quan tới progesterone được ghi nhận.
 
 &emsp;Trial Hassan năm 2011, còn gọi là trial PREGNANT, dùng dạng gel progesterone đặt âm đạo.
-Trial này tuyển đơn thai không triệu chứng, CL từ 10 tới 20 mm lúc 19+0 tới 23+6 tuần [DATA VERIFIED].
+Trial này tuyển đơn thai không triệu chứng, CL từ 10 tới 20 mm lúc 19+0 tới 23+6 tuần.
 Gel progesterone được dùng mỗi ngày từ 20 tới 23+6 tuần cho tới 36+6 tuần, vỡ ối hoặc sinh.
 Tổng số 465 người được random, 458 người được phân tích (235 progesterone, 223 giả dược).
 
-&emsp;Đẻ trước 33 tuần là 8,9% so với 16,1%, tỉ số nguy cơ 0,55, khoảng tin cậy 95% từ 0,33 tới 0,92, p bằng 0,02 [DATA VERIFIED].
+&emsp;Đẻ trước 33 tuần là 8,9% so với 16,1%, tỉ số nguy cơ 0,55, khoảng tin cậy 95% từ 0,33 tới 0,92, p bằng 0,02.
 Sau hiệu chỉnh, tỉ số nguy cơ là 0,52, khoảng tin cậy 95% từ 0,31 tới 0,91.
 Đẻ trước 28 tuần là 5,1% so với 10,3%, tỉ số nguy cơ 0,50.
 Đẻ trước 35 tuần là 14,5% so với 23,3%, tỉ số nguy cơ 0,62.
-Hội chứng suy hô hấp sơ sinh là 3,0% so với 7,6%, tỉ số nguy cơ 0,39 [DATA VERIFIED].
+Hội chứng suy hô hấp sơ sinh là 3,0% so với 7,6%, tỉ số nguy cơ 0,39.
 
 &emsp;Trial OPPTIMUM năm 2016 cho kết quả âm tính, và đây là mâu thuẫn chính của cả bài.
-Trial này dùng progesterone đặt âm đạo 200 mg mỗi ngày từ 22 tới 24 tuần tới 34 tuần, so với giả dược [DATA VERIFIED].
+Trial này dùng progesterone đặt âm đạo 200 mg mỗi ngày từ 22 tới 24 tuần tới 34 tuần, so với giả dược.
 Quần thể là nguy cơ cao hỗn hợp: tiền sử sinh tự phát tới 34+0, hoặc CL từ 25 mm trở xuống, hoặc fibronectin dương kèm yếu tố nguy cơ khác.
 
 &emsp;Tổng số 1.228 người (618 progesterone, 610 giả dược).
-Sau hiệu chỉnh cho nhiều kết cục, progesterone không có tác dụng có ý nghĩa trên kết cục sản khoa chính: tỉ số odds hiệu chỉnh 0,86, khoảng tin cậy 95% từ 0,61 tới 1,22 [DATA VERIFIED].
+Sau hiệu chỉnh cho nhiều kết cục, progesterone không có tác dụng có ý nghĩa trên kết cục sản khoa chính: tỉ số odds hiệu chỉnh 0,86, khoảng tin cậy 95% từ 0,61 tới 1,22.
 Kết cục sơ sinh cũng không có ý nghĩa: tỉ số odds 0,62, khoảng tin cậy 95% từ 0,38 tới 1,03.
 
 &emsp;Điểm nhận thức của trẻ lúc 2 tuổi là 97,3 so với 97,7, chênh lệch trung bình âm 0,48.
@@ -470,89 +444,92 @@ Kết luận của tác giả là progesterone đặt âm đạo không làm gi�
 Cách giải thích mâu thuẫn này nằm ở §8 (mâu thuẫn K7): lợi ích của progesterone tập trung ở nhóm cổ tử cung ngắn, còn OPPTIMUM tuyển cả người không có cổ tử cung ngắn nên hiệu quả bị pha loãng.
 
 &emsp;Tổng hợp cao nhất hiện nay là phân tích gộp dữ liệu từng thai phụ EPPPIC năm 2021.
-Phân tích này gộp 31 trial với 11.644 phụ nữ và 16.185 trẻ [DATA VERIFIED].
-Ở đơn thai nguy cơ cao, progesterone đặt âm đạo làm giảm sinh non trước 34 tuần: 9 trial, 3.769 phụ nữ, tỉ số nguy cơ 0,78, khoảng tin cậy 95% từ 0,68 tới 0,90 [DATA VERIFIED].
+Phân tích này gộp 31 trial với 11.644 phụ nữ và 16.185 trẻ.
+Ở đơn thai nguy cơ cao, progesterone đặt âm đạo làm giảm sinh non trước 34 tuần: 9 trial, 3.769 phụ nữ, tỉ số nguy cơ 0,78, khoảng tin cậy 95% từ 0,68 tới 0,90.
 
-&emsp;Ở song thai, progesterone đặt âm đạo không giảm sinh non trước 34 tuần: 8 trial, 2.046 phụ nữ, tỉ số nguy cơ 1,01, khoảng tin cậy 95% từ 0,84 tới 1,20 [DATA VERIFIED].
+&emsp;Ở song thai, progesterone đặt âm đạo không giảm sinh non trước 34 tuần: 8 trial, 2.046 phụ nữ, tỉ số nguy cơ 1,01, khoảng tin cậy 95% từ 0,84 tới 1,20.
 Kết luận của tác giả là progesterone đặt âm đạo có lợi nhất ở thai phụ có cổ tử cung ngắn, vì mức giảm nguy cơ tuyệt đối lớn nhất ở nhóm này.
 
-> 🆕 **CẬP NHẬT MỚI — Sửa tên trial và dạng bào chế trong nguồn gốc.**
->
-> &emsp;Nguồn gốc gọi trial Fonseca 2007 là "PROM-PROM 2011".
-> &emsp;Tên này không tồn tại trong y văn, và cả năm lẫn tên đều sai.
-> &emsp;Trial thật là Fonseca và cộng sự, N Engl J Med 2007, sàng lọc 24.620 thai phụ, progesterone viên vi hạt 200 mg mỗi tối, tỉ số nguy cơ 0,56 cho sinh tự phát trước 34 tuần.
-> &emsp;Nguồn gốc cũng bịa một trial "Hassan 2021" với 1.582 phụ nữ, CL 20–28 mm, tỉ số nguy cơ 0,79.
-> &emsp;Trial này không tồn tại sau 3 lần tìm kiếm PubMed và Europe PMC.
-> &emsp;Trial Hassan thật là trial PREGNANT 2011, 465 người, CL 10–20 mm, dùng dạng gel progesterone chứ không phải viên 200 mg.
-> &emsp;Con số gần nhất với 0,79 là tỉ số nguy cơ 0,78 của EPPPIC 2021, nhiều khả năng nguồn đã trộn Hassan 2011 với EPPPIC 2021.
-> &emsp;Bài này không dạy "Hassan 2021, 1.582 phụ nữ, tỉ số nguy cơ 0,79".
-> &emsp;Nguồn gốc cũng ghi sai số của OPPTIMUM là tỉ số nguy cơ 0,97.
-> &emsp;Con số này không có trong abstract, số đúng là tỉ số odds hiệu chỉnh 0,86 cho kết cục sản khoa chính.
-> &emsp;Khẳng định OPPTIMUM "có xu hướng giảm ở phân nhóm CL dưới 25 mm" cũng không có trong abstract và chưa kiểm chứng được, bài này không dạy khẳng định đó.
+### 3.4. Chống chỉ định, tương tác và lối ra — đọc trước liều [CỐT LÕI]
 
-### 3.4. Liều dùng và thời gian điều trị [CỐT LÕI]
+&emsp;Danh sách dưới đây là chống chỉ định của viên đặt âm đạo progesterone vi hạt theo tờ hướng dẫn Cyclogest 200 mg, bản sửa 05/02/2026; sản phẩm thực tế tại cơ sở có thể khác tá dược nên phải kiểm đúng hộp thuốc sẽ kê.
 
-&emsp;Liều đã được kiểm chứng qua các trial là progesterone vi hạt 200 mg đặt âm đạo mỗi tối [DATA VERIFIED].
-Bắt đầu lúc 16 tới 24 tuần và tiếp tục ít nhất tới 34 tuần theo NICE, hoặc tới 36 tuần theo tóm tắt thứ cấp của ISUOG [NGOÀI ABSTRACT].
-Trong trial Fonseca, thuốc được dùng từ 24 tới 34 tuần.
-Trong trial OPPTIMUM, thuốc được dùng từ 22 tới 24 tuần tới 34 tuần.
+&emsp;Không dùng khi quá mẫn với progesterone hoặc tá dược; chảy máu âm đạo chưa rõ nguyên nhân; u ác tính nhạy cảm progesterone đã biết hoặc nghi ngờ; rối loạn chuyển hóa porphyrin (porphyria); suy gan nặng hoặc bệnh gan nặng; thai lưu hoặc thai ngoài tử cung đã biết; huyết khối động mạch/tĩnh mạch đang hoạt động, viêm tắc tĩnh mạch nặng hoặc tiền sử các tình trạng này; và vỡ ối sớm trước chuyển dạ (PPROM).
 
-&emsp;Trong thực hành, mốc bắt đầu thường là ngay khi phát hiện cổ tử cung ngắn, miễn là còn trong cửa sổ 16 tới 24 tuần.
-Dạng gel progesterone là một lựa chọn khác, liều trong thực hành là 90 mg mỗi ngày, nhưng con số 90 mg không có trong abstract của Hassan nên bài này ghi nhãn [NGOÀI ABSTRACT] khi dạy liều gel.
-Tác dụng phụ của progesterone đặt âm đạo nhìn chung ít, chủ yếu là tăng tiết dịch âm đạo.
-Trial Fonseca ghi nhận không có tác dụng phụ nghiêm trọng nào liên quan tới thuốc.
+&emsp;Chảy máu xuất hiện sau khi đã bắt đầu thuốc phải được điều tra nguyên nhân, không tự cho là tác dụng phụ.
 
-### 3.5. Phác đồ mẫu — 2 tình huống điển hình [CỐT LÕI]
+&emsp;Nếu vỡ ối trong lúc điều trị thì dừng progesterone và chuyển thuật toán vỡ ối sớm; nghi nhồi máu cơ tim, bệnh mạch máu não, huyết khối, viêm tắc tĩnh mạch hoặc huyết khối võng mạc thì dừng thuốc và đánh giá cấp cứu.
+
+&emsp;Thận trọng khi có trầm cảm, đái tháo đường, suy gan, hoặc tình trạng dễ giữ nước như động kinh, migraine, hen, bệnh tim và bệnh thận; tờ hướng dẫn ghi chưa có kinh nghiệm ở suy gan và suy thận, nên nhóm này cần hội chẩn trước khi kê.
+
+&emsp;Thuốc cảm ứng hệ cytochrome P450 3A4 (CYP3A4) như rifampicin, carbamazepine và phenytoin có thể tăng thải trừ và giảm sinh khả dụng của progesterone — hỏi đích danh ba thuốc này và các thuốc chống động kinh cảm ứng men khác, không tự tăng liều progesterone để bù.
+Sản phẩm đặt âm đạo dùng đồng thời chưa được đánh giá ảnh hưởng lên hấp thu progesterone nên không khuyến cáo dùng kèm; tách giờ đặt với thuốc đặt âm đạo khác chỉ khi có hướng dẫn của sản phẩm cụ thể.
+
+&emsp;Tá dược khác nhau theo sản phẩm: Cyclogest dùng mỡ cứng (hard fat), trong khi một số viên nang progesterone chứa lecithin đậu nành hoặc dầu đậu phộng và chống chỉ định khi quá mẫn đậu nành/đậu phộng — dị ứng hai thực phẩm này phải kiểm đúng sản phẩm, không suy ra mọi viên đặt đều cấm.
+Progesterone bài tiết vào sữa và tờ hướng dẫn ghi không dùng khi cho con bú; chỉ định dự phòng sinh non kết thúc trước sinh nên không kéo thuốc sang giai đoạn cho con bú.
+
+&emsp;**Gel progesterone 90 mg có danh sách chống chỉ định riêng, không mượn nguyên danh sách viên đặt:** tờ hướng dẫn Crinone 8% ghi chống chỉ định khi quá mẫn với progesterone hoặc tá dược, chảy máu âm đạo chưa chẩn đoán, u ác tính nhạy cảm progesterone đã biết hoặc nghi ngờ, porphyria, viêm tắc tĩnh mạch, rối loạn huyết khối, đột quỵ não hoặc tiền sử các tình trạng này, và thai lưu; nhãn FDA của cùng dạng gel ghi thêm suy gan hoặc bệnh gan và u ác tính vú hoặc cơ quan sinh dục đã biết hoặc nghi ngờ, nên vận hành lấy hợp nhất thận trọng của hai nhãn.
+
+&emsp;Chảy máu bất thường khi đang dùng gel phải điều tra, nghi huyết khối thì dừng và đánh giá cấp cứu như viên đặt.
+
+&emsp;Nhãn gel hiện hành là chỉ định hỗ trợ sinh sản và vô kinh thứ phát, không phải dự phòng sinh non, nên gel 90 mg mỗi ngày chỉ là dạng bào chế của trial Hassan và chỉ xét khi cơ sở không có viên 200 mg, có protocol riêng và đã kiểm chống chỉ định gel ở trên; không tự đổi viên 200 mg sang gel 90 mg, và mốc dừng vận hành nếu ê-kíp chọn gel vẫn là 36+0 tuần như §3.5 trừ khi phải dừng sớm.
+
+&emsp;**Lối ra khi bị cấm progesterone:** nếu thai phụ có tiền sử sinh non tự phát tới 34+0 tuần và CL <25 mm, xét cerclage theo siêu âm; tiền sử sinh non sau 34+0 tuần kèm CL <25 mm là vùng lệch nguồn ở K3 §8.3, phải hội chẩn quyết định chung thay vì ghi cerclage ngang hàng dứt khoát; nếu cổ đã mở, xét cerclage theo khám sau khi loại trừ chống chỉ định cerclage; nếu chỉ cổ ngắn không tiền sử và cổ chưa mở, cerclage không thành lựa chọn thay thế thường quy và pessary cũng không, nên theo dõi sát, dặn dấu hiệu báo động, hội chẩn y học bà mẹ–thai nhi và xét trial lâm sàng nếu có.
+**Lối ra khi bị cấm cả progesterone và cerclage:** không tự thay bằng pessary thường quy, không dùng 17-OHPC tiêm, và không dùng kháng sinh hay thuốc giảm co dự phòng; việc để làm là theo dõi sát, kế hoạch vào viện sớm khi nặng chậu, ra dịch/máu, cơn co hoặc vỡ ối, và hội chẩn chuyên khoa.
+
+### 3.5. Liều dùng, mốc bắt đầu và mốc dừng rõ ràng [CỐT LÕI]
+
+&emsp;Liều vận hành của bài này là progesterone vi hạt **200 mg đặt âm đạo 1 lần mỗi tối lúc đi ngủ**, bắt đầu ngay khi phát hiện đủ chỉ định trong cửa sổ 16+0–24+0 tuần.
+
+&emsp;Mốc dừng vận hành là **36+0 tuần**: dùng liên tục tới 36+0 tuần rồi dừng, trừ khi phải dừng sớm theo đoạn dưới.
+NICE NG25 và tờ hướng dẫn Cyclogest ghi tiếp tục **ít nhất tới 34 tuần**, ISUOG 2022 ghi tới **36 tuần**; mốc 36+0 của bài này thỏa yêu cầu tối thiểu 34 tuần và cho một ngày dừng duy nhất để thân bài, bảng, lưu đồ và ca bệnh khớp nhau.
+
+&emsp;Dừng sớm và đánh giá ngay khi vỡ ối, chuyển dạ, chảy máu cần điều tra, nghi huyết khối hoặc biến cố mạch máu, thai lưu, hoặc có chỉ định sinh; không kéo dài progesterone dự phòng qua các tình huống đó.
+
+&emsp;Gel progesterone 90 mg mỗi ngày là dạng bào chế của trial Hassan ở CL 10–20 mm; SMFM ghi chưa đủ dữ liệu chọn dạng bào chế hay liều tối ưu giữa gel 90 mg và viên 200 mg, nên bài này kê viên 200 mg, chỉ xét gel khi không có viên và đủ điều kiện ở §3.4, không tự đổi hai dạng cho nhau.
+Tác dụng phụ thường gặp nhất là tăng tiết dịch âm đạo; dịch tăng kèm sốt, hôi, đau bụng, ra máu hoặc nghi vỡ ối phải khám ngay, không tự trấn an là do thuốc.
+
+### 3.6. Phác đồ mẫu — 2 tình huống điển hình [CỐT LÕI]
 
 #### Phác đồ 1: Đơn thai, không tiền sử, cổ tử cung 18 mm lúc 21 tuần
 
 **Đơn thuốc:**
 
-1. Progesterone vi hạt 200 mg — đặt âm đạo — mỗi tối trước khi ngủ — từ lúc phát hiện tới 34–36 tuần.
+1. Progesterone vi hạt 200 mg — đặt âm đạo — 1 lần mỗi tối lúc đi ngủ — bắt đầu ngay, dừng lúc 36+0 tuần hoặc sớm hơn nếu vỡ ối, chuyển dạ, chảy máu cần điều tra hay nghi huyết khối.
 
 **Giải thích đơn:**
 
-- **Tại sao chọn progesterone đặt âm đạo:** Thai phụ thuộc nhóm khuyến cáo mạnh của SMFM, CL từ 20 mm trở xuống trước 24 tuần, không có tiền sử sinh non.
-- **Tại sao không chọn cerclage:** SMFM khuyến cáo chống cerclage khi không có tiền sử sinh non và cổ tử cung chưa mở, dù CL ngắn.
-- **Dặn thai phụ:** Đặt thuốc vào buổi tối, nằm nghỉ sau khi đặt, báo ngay nếu ra máu, vỡ ối, đau bụng từng cơn hoặc sốt.
-- **Mốc đánh giá đáp ứng:** Đo lại CL sau 2 tới 4 tuần, nếu CL tiếp tục ngắn dưới 10 mm dù đang dùng thuốc thì cân nhắc thêm cerclage theo §6.
+- **Tại sao chọn progesterone đặt âm đạo:** CL ≤20 mm trước 24 tuần, không tiền sử, là nhóm khuyến cáo mạnh SMFM 1A, sau khi đã kiểm chống chỉ định ở §3.4.
+- **Tại sao không chọn cerclage hay pessary:** SMFM chống cerclage khi không tiền sử, cổ ngắn 10–25 mm chưa mở, và chống pessary ở đơn thai cổ ngắn.
+- **Dặn thai phụ:** Đặt thuốc buổi tối; báo ngay nếu ra máu, vỡ ối, đau bụng từng cơn, sốt hoặc dịch hôi. Không cần nằm nghỉ tuyệt đối sau khi đặt thuốc.
+- **Mốc đánh giá đáp ứng:** Đo lại CL mỗi 1–2 tuần tới 24 tuần theo ISUOG; nếu ngắn thêm xuống <10 mm dù đang dùng thuốc, hội chẩn y học bà mẹ–thai nhi để cân nhắc cerclage cá thể hóa, không tự thêm mặc định.
 
 #### Phác đồ 2: Đơn thai, có tiền sử sinh non, cổ tử cung 22 mm lúc 19 tuần
 
 **Đơn thuốc:**
 
-1. Progesterone vi hạt 200 mg — đặt âm đạo — mỗi tối trước khi ngủ — từ lúc phát hiện tới 34–36 tuần, HOẶC cerclage theo siêu âm (chọn 1 trong 2, quyết định chung với thai phụ).
+1. Progesterone vi hạt 200 mg — đặt âm đạo — 1 lần mỗi tối lúc đi ngủ — bắt đầu ngay, dừng lúc 36+0 tuần hoặc sớm hơn theo điều kiện dừng ở §3.5, HOẶC cerclage theo siêu âm (chọn 1 trong 2, quyết định chung).
 
 **Giải thích đơn:**
 
-- **Tại sao có 2 lựa chọn ngang nhau:** Thai phụ có cả tiền sử sinh non tự phát và CL từ 25 mm trở xuống, NICE cho phép chọn progesterone hoặc cerclage, ACOG 2026 cũng coi 2 biện pháp là ngang hàng.
-- **Tại sao không bắt đầu cả 2 cùng lúc:** ACOG 2026 khuyến cáo không bắt đầu đồng thời progesterone và cerclage khi chọn theo siêu âm.
-- **Dặn thai phụ:** Giải thích lợi ích và bất tiện của từng biện pháp, bao gồm việc cerclage là thủ thuật cần gây tê và có nguy cơ vỡ ối, còn progesterone cần đặt thuốc mỗi tối trong nhiều tuần.
-- **Mốc đánh giá đáp ứng:** Nếu chọn progesterone, đo lại CL sau 2 tới 4 tuần; nếu CL tiếp tục ngắn thì chuyển sang cân nhắc thêm cerclage như biện pháp cứu vãn.
+- **Tại sao có 2 lựa chọn ngang nhau:** Phác đồ này giả định tiền sử sinh non tự phát tới 34+0 tuần và CL 22 mm, tức <25 mm của ACOG và ≤25 mm của NICE, nên progesterone và cerclage theo siêu âm đều đủ biên; tiền sử sinh non sau 34+0 tuần không áp phác đồ ngang nhau này mà hội chẩn theo K3 §8.3.
+- **Tại sao không bắt đầu cả 2 cùng lúc:** Tóm tắt thứ cấp của ACOG 2026 coi progesterone là lựa chọn thay thế ngang hàng cerclage theo siêu âm và không khuyến cáo phối hợp thường quy.
+- **Dặn thai phụ:** Giải thích cerclage là thủ thuật cần gây tê, có nguy cơ vỡ màng ối, chảy máu, nhiễm trùng và rách cổ nếu chuyển dạ còn chỉ; progesterone cần đặt mỗi tối tới 36+0 tuần và có chống chỉ định riêng ở §3.4.
+- **Mốc đánh giá đáp ứng:** Nếu chọn progesterone, đo lại CL mỗi 1–2 tuần tới 24 tuần; ngắn thêm xuống <10 mm thì hội chẩn cân nhắc cerclage cứu vãn cá thể hóa, không phải bước mặc định.
 
-> 🆕 **CẬP NHẬT MỚI — Thuốc tiêm 17-OHPC (Makena) đã bị rút phê duyệt, CẤM dạy như chuẩn.**
->
-> &emsp;Ngày 06/04/2023, Cục Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) công bố quyết định cuối cùng rút phê duyệt Makena, tức 17-alpha hydroxyprogesterone caproate (17-OHPC), có hiệu lực ngay [FULL TEXT VERIFIED].
-> &emsp;Thông báo của FDA viết nguyên văn rằng Makena và các thuốc generic của nó không còn được phê duyệt và không được phân phối hợp pháp trong thương mại liên bang.
-> &emsp;Lý do rút là thuốc không còn cho thấy hiệu quả và lợi ích không vượt trội rủi ro cho chỉ định đã phê duyệt.
-> &emsp;Makena được phê duyệt tăng tốc năm 2011 dựa trên 1 trial duy nhất, kèm yêu cầu phải làm trial xác nhận sau lưu hành.
-> &emsp;Trial xác nhận PROLONG đã không chứng minh được lợi ích lâm sàng, trung tâm đánh giá thuốc của FDA đề xuất rút từ năm 2020, và phiên điều trần diễn ra tháng 10/2022 trước khi có quyết định cuối.
->
-> &emsp;Trial PROLONG tuyển 1.708 thai phụ đơn thai có tiền sử sinh non tự phát, 1.130 người nhận 17-OHPC và 578 người nhận giả dược [DATA VERIFIED].
-> &emsp;Sinh non trước 35 tuần là 11,0% ở nhóm 17-OHPC so với 11,5% ở nhóm giả dược, tỉ số nguy cơ 0,95, khoảng tin cậy 95% từ 0,71 tới 1,26, không có khác biệt có ý nghĩa [DATA VERIFIED].
-> &emsp;Chỉ số bệnh suất sơ sinh gộp là 5,6% so với 5,0%, tỉ số nguy cơ 1,12, khoảng tin cậy 95% từ 0,68 tới 1,61 [DATA VERIFIED].
-> &emsp;Tử vong thai và tử vong sơ sinh sớm là 1,7% so với 1,9%, tỉ số nguy cơ 0,87 [DATA VERIFIED].
-> &emsp;Kết luận của tác giả là 17-OHPC không làm giảm sinh non tái phát trong quần thể nghiên cứu này.
->
-> &emsp;Hội Sản phụ khoa bà mẹ và thai nhi Hoa Kỳ (SMFM) đồng ý với quyết định của FDA và khuyên không tiếp tục kê 17-OHPC, kể cả dạng bào chế tại nhà thuốc [ABSTRACT VERIFIED].
-> &emsp;ACOG trong Practice Advisory tháng 04/2023, cập nhật 11/04/2025, viết rõ rằng 17-OHPC tiêm bắp không được khuyến cáo để dự phòng sinh non tái phát lần đầu [GUIDELINE VERIFIED].
-> &emsp;ACOG cũng nói rõ progesterone đặt âm đạo chưa được chứng minh hiệu quả khi không có cổ tử cung ngắn, và không nên coi nó là thuốc thay thế 17-OHPC.
-> &emsp;Việc rút 17-OHPC không thay đổi chỉ định cerclage, không thay đổi chỉ định progesterone đặt âm đạo khi cổ tử cung ngắn, và không thay đổi khuyến cáo chống hạn chế vận động.
->
-> &emsp;Tài liệu nguồn không nhắc tới 17-OHPC, đây là khoảng trống lớn vì trong thực hành cũ thuốc tiêm hàng tuần này từng là chuẩn ở Mỹ.
-> &emsp;Người học đọc nguồn gốc sẽ tưởng progesterone chỉ có dạng đặt âm đạo, và không biết dạng tiêm đã bị rút.
-> &emsp;Bài này lấp khoảng trống đó bằng khối cập nhật này.
-> &emsp;Quy tắc nhớ: progesterone đặt âm đạo khi cổ tử cung ngắn thì vẫn dùng, progesterone tiêm 17-OHPC thì không dùng nữa, dù thai phụ có tiền sử sinh non tái phát.
+### 3.7. Thuốc tiêm 17-OHPC đã bị rút — không dạy như chuẩn [CỐT LÕI]
+
+&emsp;Ngày 06/04/2023, Cục Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) rút phê duyệt Makena, tức 17-alpha hydroxyprogesterone caproate (17-OHPC) tiêm bắp; thuốc và dạng generic không còn được phân phối hợp pháp cho chỉ định dự phòng sinh non tái phát tại Mỹ.
+
+&emsp;Trial xác nhận PROLONG với 1.708 thai phụ đơn thai có tiền sử sinh non tự phát cho sinh non trước 35 tuần 11,0% ở nhóm 17-OHPC so với 11,5% ở nhóm giả dược, tỉ số nguy cơ 0,95, khoảng tin cậy 95% từ 0,71 tới 1,26.
+
+&emsp;ACOG Practice Advisory tháng 04/2023, cập nhật 11/04/2025, ghi 17-OHPC tiêm bắp không được khuyến cáo dự phòng sinh non tái phát, và progesterone đặt âm đạo không phải thuốc thay thế 17-OHPC khi cổ tử cung không ngắn.
+
+&emsp;SMFM 2024 cũng khuyến cáo không kê 17-OHPC, kể cả dạng bào chế tại nhà thuốc, cho cổ tử cung ngắn.
+
+&emsp;EPPPIC 2021 từng cho tỉ số nguy cơ sinh non trước 34 tuần của 17-OHPC là 0,83 với khoảng tin cậy chạm 1, tức không có ý nghĩa thống kê, và phân tích đó gộp các trial trước PROLONG; con số này không cứu được thuốc tiêm sau khi PROLONG âm tính và FDA rút phê duyệt.
+
+&emsp;Quy tắc nhớ: cổ ngắn đủ chỉ định thì progesterone **đặt âm đạo**; tiền sử sinh non mà cổ không ngắn thì theo dõi CL nối tiếp, không tiêm 17-OHPC và không tự thay bằng progesterone đặt âm đạo.
 
 ### 🛑 DỪNG 1 PHÚT — TỰ KIỂM TRA
 
@@ -600,51 +577,54 @@ Progesterone chặn ở khâu sinh học (ức chế MMP và COX-2) ──→ Ce
                           Hai biện pháp chặn 2 khâu khác nhau, vì vậy không bắt đầu cả 2 cùng lúc khi chọn theo siêu âm
 ```
 
-### 4.2. Ba chỉ định — theo tiền sử, theo siêu âm, cấp cứu [CỐT LÕI]
+### 4.2. Ba chỉ định — theo tiền sử, theo siêu âm, theo khám [CỐT LÕI]
 
 &emsp;Cerclage có 3 loại chỉ định, phân biệt bằng thời điểm đặt và bằng chứng dùng để quyết định.
-Loại 1 là cerclage theo tiền sử (history-indicated), đặt theo kế hoạch lúc 12 tới 14 tuần, dựa hoàn toàn vào tiền sử mà không cần siêu âm.
-Loại 2 là cerclage theo siêu âm (ultrasound-indicated), đặt khi siêu âm thấy cổ tử cung ngắn ở thai phụ đã có tiền sử.
+Loại 1 là cerclage theo tiền sử (history-indicated), đặt theo kế hoạch lúc 12 0/7–14 6/7 tuần dựa vào tiền sử.
+Loại 2 là cerclage theo siêu âm (ultrasound-indicated), đặt khi siêu âm thấy cổ ngắn ở thai phụ đã có tiền sử.
+Loại 3 là cerclage theo khám (exam-indicated), đặt khi thăm khám đã thấy cổ mở và màng ối lộ nhưng chưa vỡ.
 
-&emsp;Loại 3 là cerclage cấp cứu (exam-indicated hay rescue), đặt khi thăm khám đã thấy cổ tử cung mở và màng ối lộ.
-Ba loại này khác nhau về thời điểm, về bằng chứng và về tỉ lệ thành công, không được gộp chung thành một chỉ định duy nhất.
+&emsp;Theo tóm tắt thứ cấp của ACOG Clinical Practice Guideline số 12 năm 2026 (mức đối chiếu ở §0.3), cerclage theo tiền sử được xét khi có từ 1 lần sảy thai quý 2 do mở cổ tử cung không đau, đặt lúc 12 0/7–14 6/7 tuần, khuyến cáo mạnh với bằng chứng chất lượng trung bình; lựa chọn thay thế là hoãn khâu và theo dõi CL nối tiếp lúc 16 0/7–24 0/7 tuần.
+RCOG Green-top Guideline số 75 năm 2022 chặt hơn: đề nghị cerclage theo tiền sử khi có từ 3 lần sinh non trước đó, mức B, và thường đặt lúc 11–14 tuần.
+Bài này vận hành có điều kiện theo hướng ACOG 2026 qua tóm tắt thứ cấp, ghi RCOG là chuẩn đối chiếu chặt hơn và hội chẩn khi ca biên; trước khi đặt theo tiền sử cần siêu âm quý 1 xác nhận thai sống, đơn thai, không dị tật gây chết và sàng lọc lệch bội theo quy trình cơ sở.
 
-> 🆕 **CẬP NHẬT MỚI — Ngưỡng cerclage theo tiền sử: ACOG 2026 dùng từ 1 lần, không phải từ 3 lần.**
->
-> &emsp;Theo ACOG Clinical Practice Guideline số 12 năm 2026, cerclage theo tiền sử được đặt khi thai phụ có từ 1 lần sảy thai quý 2 trở lên do mở cổ tử cung không đau, hoặc đã từng đặt cerclage vì mở cổ tử cung không đau ở quý 2 [NGOÀI ABSTRACT].
-> &emsp;Thời điểm đặt là 12 0/7 tới 14 6/7 tuần, khuyến cáo mạnh, chất lượng bằng chứng trung bình.
-> &emsp;Toàn văn của guideline này chưa lấy được vì trang tạp chí trả lỗi truy cập, nên tiêu chí từ 1 lần này được ghi nhãn ngoài abstract và được củng cố bởi 4 nguồn thứ cấp độc lập cùng khớp với nguyên văn của Practice Bulletin số 142 năm 2014.
-> &emsp;Tiêu chí "một hoặc nhiều lần" đã có từ năm 2014 và được giữ nguyên trong guideline 2026.
->
-> &emsp;RCOG Green-top Guideline số 75 năm 2022 dùng ngưỡng chặt hơn: từ 3 lần sinh non trước đó trở lên mới đề nghị cerclage theo tiền sử, mức khuyến cáo B [GUIDELINE VERIFIED].
-> &emsp;RCOG cũng nói không nên đề nghị cerclage theo tiền sử thường quy cho thai phụ có dưới 3 lần sinh non hoặc sảy thai quý 2 mà không có yếu tố nguy cơ thêm.
-> &emsp;Bài này dạy theo ACOG 2026 vì đây là chuẩn mới nhất và được SMFM xác nhận.
-> &emsp;RCOG 2022 được dạy như chuẩn đối chiếu của Anh, cũ hơn và chặt hơn.
->
-> &emsp;Tài liệu nguồn ghi "từ 3 lần sinh non hoặc sảy thai muộn theo ACOG 2024 và RCOG 2022" là SAI.
-> &emsp;ACOG chưa bao giờ dùng ngưỡng từ 3 lần, số từ 3 lần là của riêng RCOG 2022.
-> &emsp;Nguồn cũng ghi "ACOG 2024", nhưng không có guideline ACOG nào về cerclage năm 2024; Practice Bulletin số 234 là năm 2021 và Clinical Practice Guideline số 12 là năm 2026.
->
-> &emsp;Phân biệt bắt buộc phải nhớ: chẩn đoán hở eo cổ tử cung theo kinh điển cần từ 2 lần sảy thai quý 2 liên tiếp trở lên, nhưng chỉ định cerclage theo tiền sử của ACOG chỉ cần từ 1 lần.
-> &emsp;Hai con số phục vụ 2 mục đích khác nhau, một bên là chẩn đoán, một bên là chỉ định can thiệp.
-> &emsp;Nhầm 2 con số này là bẫy thi loại 1 của bài này.
+&emsp;Cerclage theo siêu âm theo tóm tắt thứ cấp của ACOG 2026: đơn thai, tiền sử sinh non tự phát, CL **<25 mm** đo lúc 16 0/7–24 0/7 tuần gồm cả đúng 24 0/7, khuyến cáo mạnh, bằng chứng trung bình, số cần điều trị khoảng 8 để ngăn 1 sinh non tự phát trước 35 tuần; sau 24 0/7 không có lợi đã chứng minh cho chỉ định siêu âm, nên ca đúng 24 0/7 phải quyết định và đặt cùng ngày nếu chọn khâu, không hẹn qua biên rồi vẫn ghi là trong cửa sổ.
+Biên tiền sử phải đọc kèm: NICE và các trial gốc giới hạn tiền sử sinh non tự phát tới 34+0 tuần, còn giới hạn tiền sử của ACOG chưa đối chiếu toàn văn; tiền sử sinh non sau 34+0 tuần kèm CL <25 mm vì vậy phải hội chẩn quyết định chung theo K3 §8.3, không tự ghi progesterone và cerclage ngang hàng dứt khoát, dù progesterone vẫn có thể cân nhắc theo biên CL ≤25 mm.
 
-&emsp;Cerclage theo siêu âm được đặt khi thai phụ đơn thai có tiền sử sinh non tự phát và siêu âm thấy CL dưới 25 mm lúc 16 0/7 tới 24 0/7 tuần [NGOÀI ABSTRACT].
-Theo ACOG 2026, ngưỡng tiền sử sinh non không còn giới hạn dưới 34 tuần nữa, tức là tiền sử sinh non ở bất kỳ tuổi thai nào cũng được tính.
-Đây là thay đổi so với trước đây, khi các trial gốc và NICE đều ghi tiền sử sinh non tới 34+0 tuần.
+&emsp;NICE NG25 dùng CL **≤25 mm** lúc 16+0–24+0 tuần và tiền sử sinh non tự phát tới 34+0 tuần hoặc mất thai từ 16+0 tuần; tại đúng 25,0 mm, progesterone đủ biên NICE/SMFM nhưng cerclage ACOG chưa tự đủ biên <25 mm như đã tách ở §2.1.
 
-&emsp;NICE NG25 vẫn ghi "tiền sử sinh non tự phát tới 34+0 tuần hoặc mất thai từ 16+0 tuần trở đi" kèm CL từ 25 mm trở xuống [GUIDELINE VERIFIED].
-Khi làm bài thi theo NICE thì trả lời "tới 34+0", khi làm bài theo ACOG 2026 thì trả lời "không còn giới hạn dưới 34 tuần".
-Số cần nhớ để ngăn 1 ca sinh non trước 35 tuần là 8 thai phụ cần đặt cerclage theo siêu âm [NGOÀI ABSTRACT].
-Không có lợi ích đã chứng minh của cerclage theo siêu âm ở tuổi thai từ 24 tuần trở đi.
+&emsp;NICE còn cho cân nhắc cerclage dự phòng khi CL ≤25 mm kèm tiền sử vỡ ối sớm trước chuyển dạ hoặc chấn thương cổ tử cung, kể cả khi không có sinh non tự phát trước đó.
 
-&emsp;Cerclage cấp cứu được đặt khi cổ tử cung đã mở và màng ối đã lộ mà chưa vỡ.
-Cửa sổ tuổi thai của cerclage cấp cứu là điểm mâu thuẫn giữa 2 chuẩn lớn, dạy đầy đủ ở §8 (mâu thuẫn K2).
-ACOG 2026 đặt cửa sổ tới 24 0/7 tuần [NGOÀI ABSTRACT].
+&emsp;Khoét chóp, cắt vòng điện, rách cổ tử cung, dị tật Müllerian hay phơi nhiễm DES không tự là chỉ định cerclage; các yếu tố này chỉ làm tăng cảnh giác và lịch theo dõi CL.
 
-&emsp;NICE NG25 và RCOG 2022 cho phép cân nhắc cerclage cấp cứu từ 16+0 tới 27+6 tuần, với lưu ý lợi ích lớn hơn khi tuổi thai càng sớm [GUIDELINE VERIFIED].
-Phạm vi bài này dùng cửa sổ 16+0 tới 27+6 tuần theo NICE và RCOG, và chú thích rõ ACOG 2026 dừng ở 24 tuần.
-NICE cũng yêu cầu thảo luận với bác sĩ sản khoa tư vấn và bác sĩ nhi tư vấn trước khi đặt cerclage cấp cứu.
+&emsp;Cerclage theo khám ở đơn thai: cổ mở không đau ở quý 2, màng ối nguyên, không nhiễm trùng và không chuyển dạ, tóm tắt thứ cấp của ACOG 2026 ghi khuyến cáo tới gồm cả 24 0/7 tuần với bằng chứng chất lượng cao.
+NICE NG25 và RCOG 2022 cho cân nhắc cerclage cấp cứu lúc 16+0–27+6 tuần khi cổ mở, màng lộ chưa vỡ, sau thảo luận với bác sĩ sản khoa cấp cao và bác sĩ nhi; đúng 24 0/7 vẫn nằm trong cửa sổ ACOG qua tóm tắt thứ cấp, còn khoảng sau 24 0/7 tới 27+6 tuần chỉ quyết định cá thể hóa tại tuyến có y học bà mẹ–thai nhi và sơ sinh, không dạy thành cửa sổ thường quy ngang với ≤24 0/7 tuần.
+Màng sa qua lỗ ngoài hoặc mở trên 4 cm dự báo thất bại cao hơn theo RCOG, phải đưa vào tư vấn chứ không tự loại trừ tuyệt đối.
+
+&emsp;**Song thai đã mở cổ là nhánh riêng, không gộp với song thai chỉ cổ ngắn.**
+
+&emsp;Tóm tắt thứ cấp của ACOG 2026 ghi khuyến cáo mạnh cerclage theo khám cho song thai mở cổ tử cung ở quý 2 khi không nhiễm trùng và không chuyển dạ, bằng chứng chất lượng trung bình, cùng hướng với đơn thai và cửa sổ cerclage theo khám tới 24 0/7 tuần; vì chưa đối chiếu toàn văn, điều kiện vận hành tại giường phải kèm khung bằng chứng gốc dưới đây và hội chẩn ngay, không ghi khung trial thành ngưỡng nguyên văn của ACOG.
+
+&emsp;Trial Roman 2020, bằng chứng ngẫu nhiên chính cho nhánh này, tuyển song thai hai buồng ối, không triệu chứng, cổ mở 1–5 cm và hoặc thấy màng ối khi khám lúc 16 0/7–23 6/7 tuần; trial loại trừ song thai một buồng ối, hội chứng truyền máu song thai, thai chậm tăng trưởng chọn lọc, dị tật nặng hoặc bất thường di truyền đã biết, nhau tiền đạo, dấu hiệu chuyển dạ và viêm màng ối lâm sàng, và đăng ký trial còn loại trừ mở trên 5 cm, màng sa qua lỗ ngoài tới mức không thấy mô cổ, vỡ ối và tuổi thai trên 24 tuần.
+
+&emsp;Vì vậy song thai mở cổ trong khung 16 0/7–23 6/7 tuần, mở 1–5 cm, màng nguyên, không nhiễm trùng, không chuyển dạ, không chảy máu tiếp diễn thì hội chẩn y học bà mẹ–thai nhi và sơ sinh ngay để xét cerclage theo khám; ngoài khung đó, như đúng 24 0/7, mở trên 5 cm, màng sa không thấy mô cổ, song thai một buồng ối, truyền máu song thai hoặc nhau tiền đạo, không tự suy chỉ định từ Roman hay từ đơn thai mà quyết định cá thể hóa tại tuyến chuyên khoa.
+
+&emsp;**Thuốc quanh cerclage theo khám ở song thai phải ghi rõ liều, không để trống:** abstract Roman 2020 kết luận can thiệp là cerclage theo khám kèm indomethacin và kháng sinh, nhưng abstract và đăng ký trial NCT02490384 không ghi tên kháng sinh, liều, đường dùng hay khoảng lặp, nên không dạy một liều nào là liều của Roman.
+
+&emsp;Bài này vận hành áp cùng protocol Miller của cerclage theo khám đơn thai cho song thai mở cổ khi ê-kíp y học bà mẹ–thai nhi quyết định dùng thuốc quanh thủ thuật, và ghi rõ đây là ngoại suy vận hành từ đơn thai, không phải nguyên văn Roman hay ACOG: cefazolin tĩnh mạch 1 g nếu dưới 100 kg hoặc 2 g nếu từ đúng 100 kg tới dưới 120 kg, 1 liều trước thủ thuật rồi mỗi 8 giờ thêm 2 liều sau thủ thuật, tổng 3 liều, chỉnh liều lặp theo độ thanh thải creatinin ở §4.5; từ 120 kg hội chẩn dược.
+
+&emsp;Dị ứng penicillin thì clindamycin 600 mg tĩnh mạch 1 liều trước thủ thuật sau kiểm chống chỉ định, lịch lặp do dược và ê-kíp ghi rõ, không suy thành 3 liều.
+Indomethacin 50 mg uống ngay sau thủ thuật, rồi mỗi 8 giờ thêm 2 liều, tổng 3 liều, nếu không chống chỉ định ở §4.5.
+
+&emsp;Kiểm dị ứng beta-lactam và clindamycin/lincomycin, tiền sử viêm đại tràng, bệnh thận/gan/tim, hen nhạy aspirin và thuốc chống đông/aspirin/heparin trước khi kê; thuốc nào bị cấm thì bỏ thuốc đó, hội chẩn dược và sản cấp cao, không tự thay kháng sinh khác chưa có nguồn và không trì hoãn cerclage đã được ê-kíp quyết định chỉ để tìm thuốc quanh thủ thuật.
+
+&emsp;Cơ sở có protocol song thai riêng thì theo protocol đó và ghi rõ tên thuốc, liều, đường, khoảng lặp trong y lệnh.
+
+&emsp;Ngược lại, song thai chỉ ngắn cổ trên siêu âm, chưa mở, tóm tắt thứ cấp của ACOG ghi khuyến cáo mạnh chống cerclage theo siêu âm và SMFM chống thường quy progesterone, pessary hay cerclage ngoài trial; dữ liệu cũ cho cerclage theo siêu âm ở song thai làm tăng sinh trước 35 tuần, tỉ số nguy cơ 2,15.
+
+&emsp;**Đa thai từ 3 thai trở lên không suy từ song thai:** ACOG Practice Bulletin 231 năm 2021 ghi can thiệp dự phòng thường quy gồm cerclage, nằm viện, nằm nghỉ, giảm co và pessary không nên dùng chỉ vì đa thai; cerclage dự phòng ở song thai hoặc tam thai không có tiền sử hở eo chưa chứng minh lợi, pessary dự phòng không khuyến cáo ở đa thai, và progesterone không giảm sinh non tự phát ở song thai hoặc tam thai không chọn lọc.
+
+&emsp;Tam thai trở lên mà cổ ngắn chưa mở thì không thường quy progesterone, pessary hay cerclage theo ngưỡng đơn thai/song thai; tam thai đã mở cổ, có tiền sử hở eo điển hình hoặc màng lộ là ca ngoài khung bằng chứng trên, hội chẩn y học bà mẹ–thai nhi ngay và quyết định cá thể hóa, không trì hoãn hội chẩn để đo lại CL.
 
 ### 4.3. Kỹ thuật McDonald, Shirodkar và cerclage bụng [CỐT LÕI]
 
@@ -652,7 +632,7 @@ NICE cũng yêu cầu thảo luận với bác sĩ sản khoa tư vấn và bác
 Kỹ thuật McDonald đơn giản hơn: khâu mũi túi quanh cổ tử cung ở 4 vị trí, không cần bóc tách bàng quang hay trực tràng.
 Kỹ thuật Shirodkar khó hơn: bóc tách bàng quang và trực tràng trước, khâu cao hơn qua ngách trước, có thể khâu kín cổ tử cung.
 
-&emsp;ACOG 2026 và RCOG 2022 đều để lựa chọn kỹ thuật tùy thuộc vào phẫu thuật viên và giải phẫu của thai phụ, nhưng cerclage nên được đặt càng cao càng tốt trong giới hạn thực tế [NGOÀI ABSTRACT].
+&emsp;Tóm tắt thứ cấp của ACOG 2026 và RCOG 2022 đều để lựa chọn kỹ thuật tùy thuộc vào phẫu thuật viên và giải phẫu của thai phụ, nhưng cerclage nên được đặt càng cao càng tốt trong giới hạn thực tế.
 Trial C-STICH cho thấy chỉ monofilament và chỉ bện cho kết quả tương đương nhau.
 Một mũi khâu là chuẩn, không có lợi ích nhất quán từ việc khâu 2 mũi.
 Không khâu tăng cường (reinforcing cerclage) sau khi đã đặt 1 mũi.
@@ -664,11 +644,11 @@ Không khâu tăng cường (reinforcing cerclage) sau khi đã đặt 1 mũi.
 ![Siêu âm âm đạo tuần tự trong cerclage cấp cứu theo ISUOG: (a) trước khâu phễu chữ U, (b) phễu chữ Y sau mũi chỉ đầu, (c) sau hai mũi chỉ; điểm dạy là cerclage cấp cứu chỉ cân nhắc khi chưa nhiễm trùng, chưa cơn co và màng ối nguyên. Nguồn: ISUOG Practice Guidelines, Ultrasound Obstet Gynecol 2022;60:435–456, Hình 10.](images/ob40b_isuog_cerclage_cap_cuu.jpg)
 
 &emsp;Cerclage bụng (transabdominal cerclage, TAC) là lựa chọn khi cerclage đường âm đạo đã thất bại.
-Theo ACOG 2026, sau 1 lần cerclage đường âm đạo (theo tiền sử hoặc theo siêu âm) kết thúc bằng sinh trước 28 tuần thì cerclage bụng được khuyến cáo mạnh, chất lượng bằng chứng cao [NGOÀI ABSTRACT].
-Trial MAVRIC cho thấy cerclage bụng làm giảm sinh trước 32 tuần từ 33% xuống 8%, tỉ số nguy cơ 0,23 [NGOÀI ABSTRACT].
+Theo tóm tắt thứ cấp của ACOG 2026, sau 1 lần cerclage đường âm đạo (theo tiền sử hoặc theo siêu âm) kết thúc bằng sinh trước 28 tuần thì cerclage bụng được khuyến cáo mạnh, chất lượng bằng chứng cao.
+Trial MAVRIC cho thấy cerclage bụng làm giảm sinh trước 32 tuần từ 33% xuống 8%, tỉ số nguy cơ 0,23.
 
 &emsp;Đường đặt cerclage bụng ưu tiên xâm lấn tối thiểu (nội soi) hơn mổ mở.
-RCOG 2022 cũng nói rằng ở thai phụ đã thất bại cerclage đường âm đạo trước đó, có thể thảo luận và cân nhắc cerclage bụng, mức khuyến cáo A [GUIDELINE VERIFIED].
+RCOG 2022 cũng nói rằng ở thai phụ đã thất bại cerclage đường âm đạo trước đó, có thể thảo luận và cân nhắc cerclage bụng, mức khuyến cáo A.
 Khác với cerclage đường âm đạo, cerclage bụng thường được giữ nguyên tới lúc sinh mổ, không tháo ra trước sinh.
 
 ![Nội soi ổ bụng cerclage bụng: băng Mersilene đặt ở chỗ nối cổ–eo tử cung, cao hơn vị trí khâu qua âm đạo; điểm dạy là cerclage bụng dành cho trường hợp khâu âm đạo thất bại hoặc cổ tử cung quá ngắn, và sinh phải mổ lấy thai. Nguồn: Vijay, Cureus 2026, Hình 1, PMC, CC-BY 4.0.](images/cerclage-bung-tac.png)
@@ -676,9 +656,9 @@ Khác với cerclage đường âm đạo, cerclage bụng thường được gi
 ### 4.4. Bằng chứng — Owen và 2 phân tích gộp Berghella [CỐT LÕI]
 
 &emsp;Bằng chứng gốc cho cerclage theo siêu âm là trial Owen năm 2009.
-Trial này là thử nghiệm ngẫu nhiên có đối chứng, không phải phân tích gộp như nguồn gốc ghi [DATA VERIFIED].
+Trial này là thử nghiệm ngẫu nhiên có đối chứng, không phải phân tích gộp.
 Trial tuyển thai phụ có tiền sử sinh non tự phát trước 34 tuần, sàng lọc 1.014 người và random 302 người khi CL dưới 25 mm.
-Sinh trước 35 tuần là 42% ở nhóm không được phân cerclage so với 32% ở nhóm cerclage, p bằng 0,09, không có ý nghĩa thống kê [DATA VERIFIED].
+Sinh trước 35 tuần là 42% ở nhóm không được phân cerclage so với 32% ở nhóm cerclage, p bằng 0,09, không có ý nghĩa thống kê.
 
 &emsp;Sinh trước 24 tuần ít hơn có ý nghĩa ở nhóm cerclage, p bằng 0,03.
 Tử vong chu sinh cũng ít hơn ở nhóm cerclage, p bằng 0,046.
@@ -686,57 +666,89 @@ Có tương tác có ý nghĩa giữa chiều dài cổ tử cung và cerclage: 
 Kết luận của tác giả là cerclage làm giảm sinh trước tuổi thai có khả năng sống và tử vong chu sinh, nhưng không ngăn được sinh trước 35 tuần trừ khi CL dưới 15 mm.
 
 &emsp;Phân tích gộp Berghella năm 2005 gộp dữ liệu từng thai phụ của 4 trial.
-Sinh trước 35 tuần toàn thể là 29,2% ở nhóm cerclage so với 34,8% ở nhóm không cerclage, tỉ số nguy cơ 0,84, khoảng tin cậy 95% từ 0,67 tới 1,06, không có ý nghĩa [DATA VERIFIED].
+Sinh trước 35 tuần toàn thể là 29,2% ở nhóm cerclage so với 34,8% ở nhóm không cerclage, tỉ số nguy cơ 0,84, khoảng tin cậy 95% từ 0,67 tới 1,06, không có ý nghĩa.
 Phân nhóm đơn thai cho tỉ số nguy cơ 0,74, khoảng tin cậy 95% từ 0,57 tới 0,96.
 Phân nhóm đơn thai kèm tiền sử sinh non cho tỉ số nguy cơ 0,61, khoảng tin cậy 95% từ 0,40 tới 0,92.
 
 &emsp;Phân nhóm đơn thai kèm tiền sử sảy thai quý 2 cho tỉ số nguy cơ 0,57, khoảng tin cậy 95% từ 0,33 tới 0,99.
-Ở song thai, cerclage làm tăng sinh trước 35 tuần: tỉ số nguy cơ 2,15, khoảng tin cậy 95% từ 1,15 tới 4,01 [DATA VERIFIED].
-Con số 2,15 này chính là gốc của khuyến cáo chống cerclage theo siêu âm ở song thai trong ACOG 2026.
+Ở song thai, cerclage làm tăng sinh trước 35 tuần: tỉ số nguy cơ 2,15, khoảng tin cậy 95% từ 1,15 tới 4,01.
+Con số 2,15 này chính là gốc của khuyến cáo chống cerclage theo siêu âm ở song thai trong tóm tắt thứ cấp của ACOG 2026.
 
 &emsp;Phân tích gộp Berghella năm 2011 chỉ gồm đơn thai có tiền sử sinh non và CL dưới 25 mm trước 24 tuần.
 Phân tích này gộp 5 trial.
-Sinh trước 35 tuần là 28,4% ở nhóm cerclage so với 41,3% ở nhóm không cerclage, tỉ số nguy cơ 0,70, khoảng tin cậy 95% từ 0,55 tới 0,89 [DATA VERIFIED].
+Sinh trước 35 tuần là 28,4% ở nhóm cerclage so với 41,3% ở nhóm không cerclage, tỉ số nguy cơ 0,70, khoảng tin cậy 95% từ 0,55 tới 0,89.
 Cerclage cũng làm giảm có ý nghĩa sinh non trước 37, 32, 28 và 24 tuần.
-Tử vong và bệnh suất chu sinh gộp là 15,6% so với 24,8%, tỉ số nguy cơ 0,64, khoảng tin cậy 95% từ 0,45 tới 0,91 [DATA VERIFIED].
+Tử vong và bệnh suất chu sinh gộp là 15,6% so với 24,8%, tỉ số nguy cơ 0,64, khoảng tin cậy 95% từ 0,45 tới 0,91.
 
-> 🆕 **CẬP NHẬT MỚI — Sửa nguồn gốc của 2 con số cerclage trong nguồn gốc.**
->
-> &emsp;Nguồn gốc ghi "Owen 2009 meta-analysis, tỉ số nguy cơ 0,61 và 0,64" và gắn một mã số PubMed không tồn tại.
-> &emsp;Ba điểm trong câu này đều sai.
-> &emsp;Thứ nhất, Owen 2009 là thử nghiệm ngẫu nhiên, không phải phân tích gộp.
-> &emsp;Thứ hai, con số 0,61 là của Berghella 2005, phân nhóm đơn thai kèm tiền sử sinh non, không phải của Owen.
-> &emsp;Thứ ba, con số 0,64 là của Berghella 2011, và đó là tỉ số nguy cơ của tử vong và bệnh suất chu sinh GỘP, không phải tử vong chu sinh đơn thuần như nguồn ghi.
-> &emsp;Bài này dạy đúng nguồn của từng con số và đúng ý nghĩa của từng kết cục.
-> &emsp;Cỡ mẫu thật của các nghiên cứu này cũng khác hẳn bảng của nguồn: Berghella 2005 gộp 4 trial với 607 phụ nữ, Berghella 2011 gộp 5 trial với 504 phụ nữ, Owen 2009 random 302 người.
-> &emsp;Các con số khoảng 3.000, 3.500 và 1.500 bệnh nhân trong bảng của nguồn không khớp với bất kỳ trial nào đã xác minh, bài này không dạy các con số đó.
+### 4.5. Chống chỉ định, thuốc quanh thủ thuật, tháo chỉ và theo dõi [CỐT LÕI]
 
-### 4.5. Chống chỉ định, tháo chỉ và theo dõi sau đặt [CỐT LÕI]
+&emsp;Chống chỉ định đặt cerclage mới theo RCOG 2022 gồm: chuyển dạ sinh non đang hoạt động, bằng chứng lâm sàng viêm màng ối, chảy máu âm đạo tiếp diễn, vỡ ối sớm trước chuyển dạ, bằng chứng thai suy, dị tật thai gây chết và thai chết.
+NICE NG25 nhấn mạnh không đặt cerclage cấp cứu khi có dấu hiệu nhiễm trùng, chảy máu âm đạo đang diễn ra hoặc cơn co tử cung.
+Trước cerclage theo khám phải đánh giá cơn co, chảy máu, sốt và dấu hiệu nhiễm trùng, siêu âm thai sống, màng ối nguyên và dị tật nặng; bạch cầu và CRP chỉ hỗ trợ, chọc ối không thường quy và chỉ chọn lọc khi nghi nhiễm trùng trong ối.
+Nếu có chống chỉ định, lối ra không phải pessary hay progesterone dự phòng: điều trị nhiễm trùng, đánh giá doạ đẻ non hoặc vỡ ối theo OB-40/OB-10, hội chẩn cấp cao và chuyển tuyến khi cần.
 
-&emsp;Cerclage cấp cứu tuyệt đối không được đặt khi có dấu hiệu nhiễm trùng, chảy máu âm đạo đang diễn ra, hoặc cơn co tử cung [GUIDELINE VERIFIED].
-Đây là khuyến cáo 1.6.1 của NICE NG25.
-Các chống chỉ định khác gồm vỡ ối, thai dị tật nặng không sống được, thai đã chết lưu và ra máu nhiều không rõ nguyên nhân.
-Trước khi đặt cerclage cấp cứu phải làm đủ xét nghiệm loại trừ nhiễm trùng, siêu âm xác nhận thai còn sống và màng ối chưa vỡ, và đo cơn co tử cung.
+> 🚨 **BOX ĐỎ — KHÔNG ĐẶT CERCLAGE KHI CÓ CHỐNG CHỈ ĐỊNH:** Chuyển dạ đang hoạt động, viêm màng ối lâm sàng, chảy máu tiếp diễn, vỡ ối, thai suy, dị tật gây chết hoặc thai chết.
+> Đặt chỉ trong các tình huống này giữ lại ổ nhiễm trùng hoặc cản trở sinh cần thiết; xử trí nguyên nhân, hội chẩn sản cấp cao/sơ sinh và chuyển tuyến ngay.
 
-> 🚨 **BOX ĐỎ — KHÔNG ĐẶT CERCLAGE CẤP CỨU KHI CÓ 3 DẤU HIỆU NÀY:** Nhiễm trùng (sốt, bạch cầu tăng, dịch âm đạo hôi, đau tử cung khi ấn), chảy máu âm đạo đang diễn ra, hoặc cơn co tử cung đều và đau. Nếu có bất kỳ dấu hiệu nào trong 3 dấu hiệu này, cerclage cấp cứu bị chống chỉ định. Đặt cerclage trong tình huống này giữ lại ổ nhiễm trùng, làm nhiễm trùng lan nhanh và đe dọa tính mạng thai phụ. Hành động đúng là điều trị nhiễm trùng, đánh giá doạ đẻ non theo bài OB40 và chuyển tuyến sản khoa tuyến trên ngay.
+&emsp;**Thuốc quanh cerclage dự phòng phải thu hẹp:** Tóm tắt thứ cấp của ACOG 2026 không ủng hộ kháng sinh hay thuốc giảm co thường quy quanh cerclage theo tiền sử hoặc theo siêu âm; RCOG 2022 ghi chưa có bằng chứng ủng hộ giảm co dự phòng thường quy và quyết định kháng sinh dự phòng do ê-kíp mổ cá thể hóa.
+Vì vậy không kê kháng sinh chỉ vì đặt cerclage dự phòng, và không ghi mơ hồ theo cơ sở thay cho chỉ định, thuốc, liều và thời điểm.
+Kháng sinh vẫn dùng khi có chỉ định riêng như nhiễm trùng, vỡ ối hoặc dự phòng liên cầu nhóm B trong chuyển dạ theo bài tương ứng.
 
-&emsp;Tháo chỉ cerclage được lên kế hoạch trước khi đặt, theo khuyến cáo 1.2.5 của NICE.
-Theo ACOG 2026, tháo chỉ đề xuất lúc 36 0/7 tới 37 6/7 tuần, cho phép tới 39 6/7 tuần nếu sinh có kế hoạch [NGOÀI ABSTRACT].
-Theo tóm tắt thứ cấp của RCOG 2022, tháo chỉ theo kế hoạch lúc 36+1 tới 37 tuần [NGOÀI ABSTRACT].
-Nếu chuyển dạ thật sự thì tháo chỉ ngay, không chờ tới lịch.
+&emsp;**Cerclage theo khám là ngoại lệ có protocol thuốc cụ thể, và indomethacin không phải kháng sinh.**
+Indomethacin là thuốc chống viêm không steroid (NSAID) dùng quanh thủ thuật với vai trò giảm co/chống viêm; cefazolin mới là kháng sinh, clindamycin là kháng sinh thay thế trong protocol khi dị ứng penicillin.
+Tóm tắt thứ cấp của ACOG 2026 ghi phối hợp indomethacin và cefazolin quanh cerclage theo khám có thể kéo dài thai kỳ, khuyến cáo có điều kiện, bằng chứng chất lượng thấp; thêm azithromycin không cho lợi thêm.
 
-&emsp;Nếu vỡ ối sớm lúc 24 tới 34 tuần mà không có nhiễm trùng thì được phép trì hoãn tháo chỉ 48 giờ để cho corticosteroid [NGOÀI ABSTRACT].
-Sau tháo chỉ theo kế hoạch, thời gian trung bình tới sinh khoảng 13 ngày, chỉ 11% thai phụ sinh trong 48 giờ [NGOÀI ABSTRACT].
-Con số này quan trọng khi tư vấn: tháo chỉ không có nghĩa là sinh ngay, thai phụ không cần hoảng sợ.
+&emsp;Protocol Miller đã dùng trong thử nghiệm ngẫu nhiên 2014 và đoàn hệ Premkumar 2020 ở đơn thai mở cổ là: cefazolin tĩnh mạch theo cân nặng, 1 g nếu dưới 100 kg hoặc 2 g nếu trên 100 kg, 1 liều trước thủ thuật rồi mỗi 8 giờ thêm 2 liều sau thủ thuật, tổng 3 liều; indomethacin 50 mg uống ngay sau thủ thuật, rồi mỗi 8 giờ thêm 2 liều, tổng 3 liều.
 
-&emsp;Sau khi đặt cerclage, ACOG 2026 khuyến cáo không theo dõi chiều dài cổ tử cung thường quy [NGOÀI ABSTRACT].
-Lý do là đo CL sau khi khâu có thể tiên lượng được nguy cơ, nhưng thay đổi xử trí dựa trên số đo đó chưa chứng minh cải thiện kết cục.
-Khi vỡ ối sớm mà chỉ khâu còn nguyên, giữ hay tháo là quyết định cá thể hóa.
+&emsp;**Đúng 100 kg:** nguyên văn Premkumar chỉ ghi dưới 100 kg và trên 100 kg, không ghi đúng 100 kg; vận hành của bài này là dùng 2 g cho đúng 100 kg, tức mở rộng nhánh trên để bao gồm biên, vì nhãn cefazolin dự phòng phẫu thuật cho người lớn dưới 120 kg là 1–2 g nên 2 g không vượt nhãn, và ghi rõ đây là quyết định vận hành tại biên chứ không phải nguyên văn protocol.
 
-&emsp;Tháo chỉ làm ngắn thời gian chờ sinh, với tỉ số odds kéo dài trên 48 giờ là 0,15.
-Giữ chỉ làm tăng viêm màng ối, với tỉ số odds 1,78 [NGOÀI ABSTRACT].
-Kháng sinh dự phòng quanh thủ thuật cho cerclage cấp cứu gồm indomethacin và cefazolin có thể kéo dài thời gian chờ mà không cải thiện kết cục sơ sinh, mức khuyến cáo có điều kiện, bằng chứng thấp [NGOÀI ABSTRACT].
-Thêm azithromycin không cho thêm lợi ích.
+&emsp;Từ 120 kg trở lên, nhãn dự phòng phẫu thuật ghi 3 g trong khi Miller chỉ ghi 2 g cho trên 100 kg, nên hội chẩn dược và ê-kíp trước khi kê, không tự nâng liều Miller thành 3 g và không tự giữ 2 g như đã đủ cho mọi cân nặng.
+
+&emsp;Dị ứng penicillin thì Premkumar chỉ ghi clindamycin 600 mg tĩnh mạch được dùng thay cefazolin, không ghi số liều hay khoảng lặp; vì vậy không suy lịch 3 liều mỗi 8 giờ của cefazolin sang clindamycin, vận hành là 1 liều 600 mg tĩnh mạch trước thủ thuật và lịch lặp, nếu có, do dược và ê-kíp quyết theo protocol cơ sở rồi ghi rõ trong y lệnh.
+
+&emsp;Liều indomethacin và cefazolin mà toàn văn ACOG 2026 chấp nhận chưa đối chiếu được qua tóm tắt thứ cấp, nên bài này dạy protocol Miller như protocol nghiên cứu có liều rõ ở đơn thai và vận hành ngoại suy cùng liều cho song thai mở cổ như §4.2, không ghi là liều nguyên văn của ACOG hay của Roman 2020; ca lệch protocol, cân nặng từ 120 kg, suy thận hoặc dị ứng thuốc phải hội chẩn dược trước khi kê.
+
+&emsp;Trước protocol Miller phải kiểm chống chỉ định từng thuốc.
+
+&emsp;**Indomethacin — cấm dùng theo nhãn:** quá mẫn với indomethacin hoặc tá dược; từng hen, mày đay hoặc phản ứng dị ứng sau aspirin hoặc NSAID khác; và đau quanh phẫu thuật bắc cầu mạch vành, tình huống không thuộc cerclage nhưng vẫn là chống chỉ định nhãn.
+
+&emsp;**Indomethacin — không dùng trong protocol này khi:** đang xuất huyết tiêu hóa hoặc chảy máu tiếp diễn, rối loạn đông máu chưa kiểm soát, bệnh thận tiến triển hoặc suy thận nặng, suy tim mất bù, hoặc tuổi thai từ 30 tuần trở đi; bỏ indomethacin không tự hủy chỉ định cerclage, ê-kíp vẫn quyết định khâu và thuốc còn lại.
+
+&emsp;**Indomethacin — thận trọng, hội chẩn dược và sản trước dùng, có thể bỏ thuốc:** bệnh thận, bệnh gan, bệnh tim, tăng huyết áp, phù, tiền sử loét hoặc xuất huyết tiêu hóa; đang dùng chống đông, aspirin, heparin hoặc thuốc kháng kết tập tiểu cầu khác, corticosteroid, SSRI/SNRI vì tăng nguy cơ chảy máu; thuốc ức chế men chuyển, chẹn thụ thể, chẹn beta hoặc lợi tiểu vì giảm tác dụng hạ áp và tăng nguy cơ suy thận; lithium hoặc methotrexate vì tăng độc tính; cyclosporine và probenecid cũng cần kiểm tương tác.
+
+&emsp;Aspirin liều thấp đang dùng dự phòng tiền sản giật không tự ngừng chỉ để dùng indomethacin; hội chẩn để cân nguy cơ chảy máu với lợi ích quanh thủ thuật.
+
+&emsp;Ở thai kỳ, NSAID lúc 20–30 tuần cần hạn chế liều thấp nhất và thời gian ngắn nhất vì nguy cơ thiểu ối và rối loạn chức năng thận thai, từ 30 tuần trở đi tránh vì đóng ống động mạch; cerclage theo khám thường ở quý 2 nên vẫn phải cân nhắc độc tính thai và chỉ dùng 3 liều protocol, không kéo dài giảm co tại nhà.
+
+&emsp;Cefazolin chống chỉ định khi quá mẫn cefazolin, cephalosporin hoặc beta-lactam nặng; probenecid làm giảm thải cefazolin nên không khuyến cáo dùng kèm.
+**Cefazolin khi suy thận, theo bảng nhãn sau liều nạp đầu tiên:** độ thanh thải creatinin từ 55 mL/phút trở lên dùng liều đầy đủ theo lịch thường; 35–54 mL/phút dùng liều đầy đủ nhưng khoảng cách ít nhất 8 giờ, khớp lịch mỗi 8 giờ của Miller; 11–34 mL/phút dùng nửa liều thường mỗi 12 giờ; từ 10 mL/phút trở xuống dùng nửa liều thường mỗi 18–24 giờ.
+Áp vào Miller nghĩa là liều trước thủ thuật theo cân nặng là liều đầu, các liều lặp sau thủ thuật mới chỉnh theo độ thanh thải creatinin ở trên, và người lọc máu hoặc suy thận cấp phải hội chẩn dược riêng vì bảng nhãn không thay protocol lọc máu.
+
+&emsp;**Clindamycin — chống chỉ định và cảnh báo nhãn:** cấm dùng khi tiền sử quá mẫn với chế phẩm chứa clindamycin hoặc lincomycin; nhãn cảnh báo tiêu chảy và viêm đại tràng do Clostridioides difficile có thể nặng tới tử vong, phản vệ và phản ứng quá mẫn nặng, nên tránh hoặc thận trọng cao khi tiền sử bệnh tiêu hóa, đặc biệt viêm đại tràng, và thận trọng ở người cơ địa dị ứng.
+
+&emsp;Tương tác cần hỏi: thuốc giãn cơ vì clindamycin có thể tăng tác dụng giãn cơ nên nhãn ghi tránh hoặc thận trọng khi đang dùng thuốc giãn cơ quanh gây mê; thuốc ức chế CYP3A4/CYP3A5 mạnh làm tăng nồng độ clindamycin, thuốc cảm ứng mạnh như rifampicin làm giảm nồng độ và có thể mất hiệu quả.
+
+&emsp;Clindamycin 600 mg tĩnh mạch chỉ là nhánh dị ứng penicillin của protocol Miller với lịch lặp chưa ghi trong Premkumar như trên; dị ứng cả cefazolin và clindamycin, tiền sử viêm đại tràng giả mạc, hoặc cấm indomethacin, thì hội chẩn sản cấp cao và dược để quyết định đặt cerclage không kèm thuốc đó hay thay thế có nguồn, không tự thay kháng sinh khác và không hoãn cerclage cấp cứu chỉ để tìm thuốc quanh thủ thuật khi ê-kíp đã quyết định khâu.
+
+&emsp;**Nằm nghỉ tuyệt đối không phải điều trị giữ thai sau cerclage.**
+RCOG 2022 ghi nằm nghỉ sau cerclage không khuyến cáo thường quy, phải cá thể hóa theo hoàn cảnh và tác hại của bất động.
+Theo dõi ngắn sau thủ thuật để phát hiện chảy máu, cơn co, vỡ ối và nhiễm trùng khác với nằm nghỉ tuyệt đối nhiều ngày; thai phụ vận động lại khi ê-kíp thủ thuật cho phép và không có biến chứng.
+Sau cerclage không đo CL nối tiếp thường quy, vì thay đổi xử trí theo số đo sau khâu chưa chứng minh cải thiện kết cục; cổ ngắn thêm sau khâu không tự chỉ định khâu tăng cường.
+
+&emsp;Kế hoạch tháo chỉ phải ghi vào hồ sơ ngay lúc đặt.
+Cerclage âm đạo tháo kế hoạch lúc 36 0/7–37 6/7 tuần theo tóm tắt thứ cấp của ACOG 2026, RCOG ghi thường 36+1–37+0 tuần; có thể để tới sinh mổ theo kế hoạch, ACOG cho phép tới 39 6/7 tuần trong sinh kế hoạch chọn lọc.
+Tháo ngay khi chuyển dạ xác lập để tránh rách cổ tử cung, và tháo khi nhiễm trùng, chảy máu cần sinh, thai suy hoặc có chỉ định sinh khác.
+Cerclage cao có bóc tách bàng quang thường cần gây mê khi tháo; cerclage bụng bắt buộc sinh mổ và chỉ bụng có thể để lại sau sinh.
+
+&emsp;**Vỡ ối sớm khi chỉ còn nguyên:** giữ hay tháo là quyết định cá thể hóa, không mặc định giữ tới chuyển dạ.
+
+&emsp;RCOG 2022: vỡ ối lúc 24–34 tuần, không nhiễm trùng và không chuyển dạ, có thể cân nhắc trì hoãn tháo chỉ tối đa 48 giờ để **chuyển viện trong tử cung** tới cơ sở có sơ sinh phù hợp; mục đích của 48 giờ này là chuyển viện, không ghi thành trì hoãn chỉ để cho corticosteroid.
+
+&emsp;Trì hoãn tháo tới khi chuyển dạ hoặc tới khi có chỉ định sinh làm tăng nguy cơ nhiễm trùng huyết mẹ/thai và không được khuyến cáo; trước 23 tuần hoặc sau 34 tuần, lợi ích trì hoãn tháo ít.
+
+&emsp;Tóm tắt thứ cấp của ACOG 2026 ghi tháo chỉ làm giảm khả năng kéo dài trên 48 giờ, tỉ số odds 0,15, giữ chỉ làm tăng viêm màng ối, tỉ số odds 1,78; các tỉ số này chưa đối chiếu toàn văn nên chỉ dùng để tư vấn hai phía giữ và tháo, không dùng như ngưỡng quyết định duy nhất, và nếu quyết định giữ chỉ thì kháng sinh dự phòng không kéo dài quá 7 ngày chỉ vì còn chỉ.
+
+&emsp;Xuất hiện nhiễm trùng, chuyển dạ, chảy máu hoặc thai suy trong lúc chờ là điểm dừng: tháo chỉ và xử trí sinh/nhiễm trùng ngay, không chờ đủ 48 giờ.
 
 ### 4.6. Phác đồ mẫu — 2 tình huống cerclage [CỐT LÕI]
 
@@ -744,41 +756,42 @@ Thêm azithromycin không cho thêm lợi ích.
 
 **Quy trình:**
 
-1. Xác nhận thai sống bằng siêu âm và sàng lọc quý 1 bình thường trước khi đặt.
-2. Đặt cerclage McDonald hoặc Shirodkar lúc 12 0/7 tới 14 6/7 tuần, dưới gây tê tại chỗ hoặc gây tê tủy sống.
-3. Ghi kế hoạch tháo chỉ vào hồ sơ: tháo lúc 36 0/7 tới 37 6/7 tuần, hoặc tháo ngay nếu chuyển dạ thật.
-4. Theo dõi sau đặt: nghỉ ngơi 24 giờ, kháng sinh dự phòng theo phác đồ của cơ sở, tái khám sau 1 tuần.
+1. Xác nhận thai sống, đơn thai, không dị tật gây chết bằng siêu âm quý 1 và sàng lọc lệch bội theo quy trình cơ sở.
+2. Kiểm chống chỉ định đặt mới ở §4.5; đặt McDonald hoặc Shirodkar lúc 12 0/7–14 6/7 tuần, càng cao càng tốt trong giới hạn thực tế, 1 mũi chỉ chuẩn.
+3. Không kháng sinh và không giảm co thường quy chỉ vì cerclage dự phòng; chỉ dùng khi có chỉ định riêng ghi rõ thuốc, liều, đường và thời điểm.
+4. Ghi kế hoạch tháo chỉ: 36 0/7–37 6/7 tuần, hoặc tháo ngay nếu chuyển dạ xác lập, nhiễm trùng, chảy máu cần sinh hay thai suy.
+5. Theo dõi ngắn sau thủ thuật; không nằm nghỉ tuyệt đối thường quy và không đo CL nối tiếp thường quy.
 
 **Giải thích quy trình đặt theo tiền sử:**
 
-- **Tại sao đặt lúc 12 tới 14 tuần:** Thai đã qua giai đoạn sảy thai sớm do bất thường nhiễm sắc thể, và sàng lọc quý 1 đã loại trừ dị tật nặng.
-- **Tại sao không cần siêu âm CL trước khi đặt:** Chỉ định này dựa hoàn toàn vào tiền sử, không cần đợi CL ngắn mới đặt.
-- **Dặn thai phụ:** Báo ngay nếu ra máu, vỡ ối, đau bụng từng cơn hoặc sốt sau khi đặt chỉ.
-- **Mốc đánh giá:** Không đo CL thường quy sau đặt, theo dõi lâm sàng và siêu âm thai định kỳ.
+- **Tại sao đặt lúc 12 tới 14 tuần:** Đã qua giai đoạn sảy sớm thường gặp và có siêu âm quý 1 trước khi khâu.
+- **Dặn thai phụ:** Báo ngay nếu ra máu, vỡ ối, đau bụng từng cơn, sốt hoặc dịch hôi; vận động lại theo hướng dẫn ê-kíp khi không biến chứng.
+- **Mốc đánh giá:** Tái khám lâm sàng theo thai kỳ nguy cơ cao; số đo CL sau khâu không tự đổi xử trí.
 
-#### Phác đồ 2: Cerclage cấp cứu khi cổ tử cung đã mở
+#### Phác đồ 2: Cerclage theo khám, đơn thai mở 2 cm lúc 22 tuần
 
 **Quy trình:**
 
-1. Loại trừ chống chỉ định: không nhiễm trùng, không chảy máu nhiều, không cơn co, màng ối chưa vỡ, thai còn sống.
-2. Hội chẩn bác sĩ sản khoa tư vấn và bác sĩ nhi tư vấn, giải thích lợi ích và rủi ro cho thai phụ và gia đình.
-3. Đặt cerclage cấp cứu, cân nhắc indomethacin và cefazolin quanh thủ thuật theo ACOG 2026.
-4. Sau đặt: corticosteroid theo bài OB40 nếu tuổi thai phù hợp, theo dõi nhiễm trùng và cơn co sát sao.
-5. Ghi kế hoạch tháo chỉ vào hồ sơ ngay sau khi đặt.
+1. Loại trừ chống chỉ định: không chuyển dạ, không viêm màng ối, không chảy máu tiếp diễn, màng nguyên, thai không suy, không dị tật gây chết.
+2. Hội chẩn sản cấp cao, y học bà mẹ–thai nhi và sơ sinh; tư vấn lợi ích, nguy cơ vỡ màng, chảy máu, nhiễm trùng, tổn thương bàng quang và rách cổ nếu chuyển dạ còn chỉ.
+3. Kiểm dị ứng beta-lactam và clindamycin/lincomycin, tiền sử viêm đại tràng, bệnh thận/gan/tim, hen nhạy aspirin, thuốc chống đông/aspirin/heparin/hạ áp, thuốc giãn cơ và rifampicin trước protocol Miller.
+4. Cefazolin 1 g tĩnh mạch nếu dưới 100 kg, 2 g nếu từ đúng 100 kg tới dưới 120 kg, trước thủ thuật, rồi mỗi 8 giờ thêm 2 liều, tổng 3 liều, chỉnh liều lặp theo độ thanh thải creatinin ở §4.5; từ 120 kg hội chẩn dược vì nhãn và Miller lệch nhau. Dị ứng penicillin thay bằng clindamycin 600 mg tĩnh mạch 1 liều trước thủ thuật sau kiểm chống chỉ định clindamycin, lịch lặp do dược và ê-kíp ghi rõ, không suy thành 3 liều.
+5. Đặt cerclage theo khám; indomethacin 50 mg uống ngay sau thủ thuật, rồi mỗi 8 giờ thêm 2 liều, tổng 3 liều, nếu không chống chỉ định.
+6. Corticosteroid, magnesium sulfate, kháng sinh khác và giảm co khác chỉ khi đủ điều kiện riêng theo OB-40/OB-10, không tự thêm azithromycin.
+7. Ghi kế hoạch tháo chỉ và điểm dừng: tháo ngay khi chuyển dạ xác lập, nhiễm trùng, chảy máu cần sinh hoặc thai suy.
 
-**Giải thích quy trình đặt cấp cứu:**
+**Giải thích quy trình đặt theo khám:**
 
-- **Tại sao phải hội chẩn trước:** Cerclage cấp cứu có tỉ lệ thành công thấp hơn và rủi ro cao hơn cerclage dự phòng, thai phụ cần hiểu rõ trước khi đồng ý.
-- **Tại sao dùng indomethacin và cefazolin:** Theo ACOG 2026, phối hợp này có thể kéo dài thời gian chờ sinh, dù chưa chứng minh cải thiện kết cục sơ sinh.
-- **Dặn thai phụ:** Nằm nghỉ tuyệt đối trong 24 giờ đầu, báo ngay nếu sốt, đau bụng tăng hoặc ra dịch hôi.
-- **Mốc đánh giá:** Nếu sau đặt vẫn có cơn co hoặc dấu hiệu nhiễm trùng thì tháo chỉ và chuyển sang quản lý doạ đẻ non theo OB40.
+- **Tại sao indomethacin và cefazolin khác nhóm:** Indomethacin là NSAID giảm co/chống viêm, cefazolin là kháng sinh; gọi cả hai là kháng sinh là sai và làm bỏ sót chống chỉ định NSAID.
+- **Dặn thai phụ:** Không nằm nghỉ tuyệt đối thường quy; theo dõi sát sốt, đau tăng, ra dịch hôi, chảy máu, vỡ ối và cơn co trong giai đoạn hậu thủ thuật.
+- **Mốc đánh giá:** Còn cơn co, nhiễm trùng hoặc vỡ ối sau đặt thì tháo chỉ theo điểm dừng ở §4.5 và chuyển thuật toán doạ đẻ non/vỡ ối.
 
 ### 🛑 DỪNG 1 PHÚT — TỰ KIỂM TRA
 
-> 1. Thai phụ có 1 lần sảy thai quý 2 do mở cổ tử cung không đau, đang thai 13 tuần — theo ACOG 2026 có đặt cerclage theo tiền sử được không?
+> 1. Thai phụ có 1 lần sảy thai quý 2 do mở cổ tử cung không đau, đang thai 13 tuần — theo hướng ACOG 2026 qua tóm tắt thứ cấp có đặt cerclage theo tiền sử được không?
 > 2. Vì sao không đặt cerclage cho thai phụ đơn thai, không tiền sử sinh non, CL 18 mm?
 >
-> *(Đáp án: 1. Được, ACOG 2026 chỉ cần từ 1 lần sảy thai quý 2 do mở không đau, đặt lúc 12 0/7 tới 14 6/7 tuần; thay vào đó theo dõi CL từ 16 tới 24 tuần cũng là lựa chọn được chấp nhận. 2. Vì SMFM khuyến cáo chống cerclage khi không có tiền sử sinh non và cổ tử cung chưa mở, và trial Owen cho thấy cerclage không có lợi ở nhóm không có tiền sử.)*
+> *(Đáp án: 1. Được theo hướng tóm tắt thứ cấp của ACOG 2026, chỉ cần từ 1 lần sảy thai quý 2 do mở không đau, đặt lúc 12 0/7 tới 14 6/7 tuần; thay vào đó theo dõi CL từ 16 tới 24 tuần cũng là lựa chọn được chấp nhận. 2. Vì SMFM khuyến cáo chống cerclage khi không có tiền sử sinh non, cổ ngắn 10–25 mm và chưa mở; trial Owen không tuyển nhóm không tiền sử nên không dùng Owen làm căn cứ cho nhóm này.)*
 
 ---
 
@@ -799,7 +812,6 @@ Việc đặt pessary không cần phẫu thuật, không cần gây mê, có th
 Đây là những ưu điểm khiến pessary từng được kỳ vọng nhiều.
 
 &emsp;**Tầng 4 — Quyết định:** Từ chối hoặc không thể dùng progesterone và cerclage **không** làm pessary thành biện pháp thay thế được khuyến cáo; không đặt pessary thường quy, chỉ xét trong trial lâm sàng (xem §5.4).
-Tuy nhiên quyết định này phải dựa trên bằng chứng, không dựa trên sự tiện lợi của thủ thuật.
 
 &emsp;**Tầng 5 — Phản chứng:** Cơ chế nghe hợp lý không đồng nghĩa với hiệu quả thực tế.
 Trial TOPS 2023 cho thấy dù cơ chế đổi trục là đúng về mặt vật lý, pessary vẫn không làm giảm sinh non ở đơn thai và còn liên quan tử vong thai cao hơn.
@@ -821,21 +833,21 @@ Viêm màng ối ──→ Prostaglandin tăng ──→ Cơn co xuất hiện �
 ### 5.2. Bằng chứng — PECEP dương tính đối đầu TOPS âm tính [CỐT LÕI]
 
 &emsp;Trial PECEP năm 2012 là bằng chứng dương tính duy nhất về pessary ở đơn thai.
-Trial này làm ở 5 bệnh viện Tây Ban Nha, tuyển thai phụ CL từ 25 mm trở xuống lúc 20 tới 23 tuần [DATA VERIFIED].
+Trial này làm ở 5 bệnh viện Tây Ban Nha, tuyển thai phụ CL từ 25 mm trở xuống lúc 20 tới 23 tuần.
 Pessary được so sánh với theo dõi chờ đợi, không dùng pessary.
 Tổng số 385 người (192 pessary, 193 chờ đợi).
-Sinh tự phát trước 34 tuần là 6% ở nhóm pessary so với 27% ở nhóm chờ đợi, tỉ số odds 0,18, khoảng tin cậy 95% từ 0,08 tới 0,37, p nhỏ hơn 0,0001 [DATA VERIFIED].
+Sinh tự phát trước 34 tuần là 6% ở nhóm pessary so với 27% ở nhóm chờ đợi, tỉ số odds 0,18, khoảng tin cậy 95% từ 0,08 tới 0,37, p nhỏ hơn 0,0001.
 Không có tác dụng phụ nghiêm trọng nào liên quan tới pessary được báo cáo.
 
 &emsp;Trial TOPS năm 2023 cho kết quả ngược lại hoàn toàn, và đây là trial quan trọng nhất về pessary hiện nay.
-Trial này làm ở 12 trung tâm tại Mỹ, tuyển đơn thai không chuyển dạ, CL từ 20 mm trở xuống lúc 16+0 tới 23+6 tuần [DATA VERIFIED].
+Trial này làm ở 12 trung tâm tại Mỹ, tuyển đơn thai không chuyển dạ, CL từ 20 mm trở xuống lúc 16+0 tới 23+6 tuần.
 Trial loại trừ thai phụ có tiền sử sinh non tự phát.
 
 &emsp;Tổng số 544 người được tuyển trong kế hoạch 850 người, trial dừng sớm sau phân tích giữa kỳ lần 3 vì lo ngại tử vong thai và sơ sinh kèm vô ích.
 Pessary 280 người so với chăm sóc thường 264 người, và 98,9% cả 2 nhóm đều dùng progesterone đặt âm đạo.
 
-&emsp;Kết cục chính là sinh hoặc thai chết trước 37 tuần: 45,5% ở nhóm pessary so với 45,6% ở nhóm chăm sóc thường, tỉ số nguy cơ 1,00, khoảng tin cậy 95% từ 0,83 tới 1,20 [DATA VERIFIED].
-Tử vong thai hoặc tử vong sơ sinh và trẻ nhỏ là 13,3% ở nhóm pessary so với 6,8% ở nhóm chăm sóc thường, tỉ số nguy cơ 1,94, khoảng tin cậy 95% từ 1,13 tới 3,32 [DATA VERIFIED].
+&emsp;Kết cục chính là sinh hoặc thai chết trước 37 tuần: 45,5% ở nhóm pessary so với 45,6% ở nhóm chăm sóc thường, tỉ số nguy cơ 1,00, khoảng tin cậy 95% từ 0,83 tới 1,20.
+Tử vong thai hoặc tử vong sơ sinh và trẻ nhỏ là 13,3% ở nhóm pessary so với 6,8% ở nhóm chăm sóc thường, tỉ số nguy cơ 1,94, khoảng tin cậy 95% từ 1,13 tới 3,32.
 Kết luận của tác giả là pessary không làm giảm nguy cơ sinh non và liên quan tỉ lệ tử vong thai hoặc sơ sinh cao hơn.
 
 &emsp;Điểm khác biệt then chốt giữa 2 trial nằm ở nhóm đối chứng.
@@ -844,59 +856,55 @@ TOPS so sánh pessary thêm vào progesterone với progesterone đơn thuần, 
 TOPS phản ánh thực hành hiện nay tốt hơn, khi progesterone đã là điều trị nền cho cổ tử cung ngắn.
 PECEP là trial mở nhãn, chỉ làm ở 5 trung tâm Tây Ban Nha, và kết quả của nó chưa từng được lặp lại ở trial lớn nào sau đó.
 
-> 🆕 **CẬP NHẬT MỚI — Sửa số liệu PECEP và thêm trial TOPS 2023.**
->
-> &emsp;Nguồn gốc ghi PECEP 2012 có tỉ số nguy cơ 0,18 với khoảng tin cậy 0,04 tới 0,78.
-> &emsp;Cả thước đo lẫn khoảng tin cậy đều sai.
-> &emsp;Số đúng là tỉ số odds 0,18, khoảng tin cậy 95% từ 0,08 tới 0,37, cho sinh tự phát trước 34 tuần là 6% so với 27%.
-> &emsp;Nguồn gốc cũng không nhắc tới trial TOPS 2023, đây là bằng chứng âm tính quan trọng nhất về pessary ở đơn thai.
-> &emsp;TOPS cho thấy pessary không giảm sinh non trước 37 tuần và tử vong thai hoặc sơ sinh cao gần gấp đôi.
-> &emsp;Bài này thêm TOPS vào vì không có nó, người học sẽ tưởng pessary là biện pháp hiệu quả dựa trên PECEP đơn độc.
+> 🚨 **BOX ĐỎ — PESSARY KHÔNG GIẢM SINH NON Ở ĐƠN THAI CÓ CỔ TỬ CUNG NGẮN:** Trial TOPS 2023 dừng sớm vì pessary không giảm sinh non trước 37 tuần (tỉ số nguy cơ 1,00) và tử vong thai hoặc sơ sinh cao hơn gần gấp đôi (13,3% so với 6,8%). SMFM 2024 khuyến cáo không đặt pessary cho đơn thai có cổ tử cung ngắn, mức 1B. tóm tắt thứ cấp của ACOG 2026 ghi khuyến cáo mạnh chống pessary, bằng chứng chất lượng cao. Không được dùng PECEP 2012 để bênh vực pessary khi TOPS 2023 và 2 guideline mới nhất đều chống lại nó.
 
-> 🚨 **BOX ĐỎ — PESSARY KHÔNG GIẢM SINH NON Ở ĐƠN THAI CÓ CỔ TỬ CUNG NGẮN:** Trial TOPS 2023 dừng sớm vì pessary không giảm sinh non trước 37 tuần (tỉ số nguy cơ 1,00) và tử vong thai hoặc sơ sinh cao hơn gần gấp đôi (13,3% so với 6,8%). SMFM 2024 khuyến cáo không đặt pessary cho đơn thai có cổ tử cung ngắn, mức 1B. ACOG 2026 khuyến cáo mạnh chống pessary, bằng chứng chất lượng cao. Không được dùng PECEP 2012 để bênh vực pessary khi TOPS 2023 và 2 guideline mới nhất đều chống lại nó.
+&emsp;Trial SuPPoRT năm 2024 so sánh trực tiếp 3 biện pháp ở đơn thai không triệu chứng, CL <25 mm lúc 14+0–23+6 tuần: cerclage 128 người, pessary 126 người và progesterone 132 người.
+Sinh trước 37 tuần là 39/127 ở nhóm cerclage, 38/122 ở nhóm pessary và 32/132 ở nhóm progesterone, p bằng 0,4, không khác nhau có ý nghĩa; trial không có nhóm không điều trị, biên tương đương 20% rất rộng và dừng sớm trong đại dịch COVID-19 nên thiếu lực cho kết cục sơ sinh.
+Vì vậy SuPPoRT không chứng minh pessary hơn không điều trị và không lật khuyến cáo chống pessary thường quy của SMFM, ACOG và ISUOG; khi tư vấn phải nói cả SuPPoRT lẫn TOPS, không giấu trial nào.
+Đính chính SuPPoRT năm 2025 chỉ bổ sung thông tin tài trợ còn thiếu trong tuyên bố tài trợ, không sửa số kết cục chính ở trên; bài này vì vậy giữ các số chính đã đối chiếu và không dạy thêm số phụ ngoài abstract.
 
 ### 5.3. Pessary ở song thai — ProTWIN và van Dijk 2025 [CỐT LÕI]
 
 &emsp;Ở song thai, bằng chứng về pessary cũng âm tính.
-Trial ProTWIN năm 2013 làm ở 40 bệnh viện Hà Lan, tuyển đa thai lúc 12 tới 20 tuần, đặt pessary lúc 16 tới 20 tuần so với đối chứng [DATA VERIFIED].
+Trial ProTWIN năm 2013 làm ở 40 bệnh viện Hà Lan, tuyển đa thai lúc 12 tới 20 tuần, đặt pessary lúc 16 tới 20 tuần so với đối chứng.
 Tổng số 813 người được random, 808 người được phân tích (401 pessary, 407 đối chứng).
 Kết cục chính là kết cục xấu chu sinh gộp, bao gồm thai chết, tổn thương chất trắng quanh não thất, suy hô hấp nặng, loạn sản phế quản phổi, xuất huyết não thất, viêm ruột hoại tử, nhiễm trùng huyết đã chứng minh và tử vong sơ sinh.
 
-&emsp;Kết cục xấu gộp xảy ra ở ít nhất 1 trẻ của 13% thai phụ nhóm pessary so với 14% nhóm đối chứng, tỉ số nguy cơ 0,98, khoảng tin cậy 95% từ 0,69 tới 1,39 [DATA VERIFIED].
+&emsp;Kết cục xấu gộp xảy ra ở ít nhất 1 trẻ của 13% thai phụ nhóm pessary so với 14% nhóm đối chứng, tỉ số nguy cơ 0,98, khoảng tin cậy 95% từ 0,69 tới 1,39.
 Kết luận là dùng pessary dự phòng ở đa thai không chọn lọc không làm giảm kết cục xấu chu sinh.
-Nguồn gốc ghi kết cục chính của ProTWIN là sinh non tự phát là sai, kết cục chính là kết cục xấu chu sinh gộp.
 
 &emsp;Trial van Dijk năm 2025 so sánh pessary với progesterone đặt âm đạo ở song thai có cổ tử cung ngắn.
-Trial này tuyển đa thai khỏe mạnh, không tiền sử sinh non tự phát trước 34 tuần, CL dưới 38 mm lúc 16 tới 22 tuần, ở 20 bệnh viện Hà Lan [DATA VERIFIED].
+Trial này tuyển đa thai khỏe mạnh, không tiền sử sinh non tự phát trước 34 tuần, CL dưới 38 mm lúc 16 tới 22 tuần, ở 20 bệnh viện Hà Lan.
 Trial dừng sớm vì vô ích sau phân tích giữa kỳ, tổng số 276 người random (138 pessary Arabin, 138 progesterone đặt âm đạo 200 mg mỗi ngày tới 36 tuần).
 
-&emsp;Kết cục xấu chu sinh gộp ở 531 trẻ sơ sinh là 19,7% ở nhóm pessary so với 13,7% ở nhóm progesterone, tỉ số nguy cơ thô 1,43, khoảng tin cậy 95% từ 0,85 tới 2,4, p bằng 0,18, không có ý nghĩa [DATA VERIFIED].
+&emsp;Kết cục xấu chu sinh gộp ở 531 trẻ sơ sinh là 19,7% ở nhóm pessary so với 13,7% ở nhóm progesterone, tỉ số nguy cơ thô 1,43, khoảng tin cậy 95% từ 0,85 tới 2,4, p bằng 0,18, không có ý nghĩa.
 Tỉ lệ sinh non tự phát không khác nhau có ý nghĩa giữa 2 nhóm.
 Ở phân nhóm CL từ 25 mm trở xuống, kết cục gộp là 41,1% so với 34,7%, tỉ số nguy cơ 1,18, khoảng tin cậy 95% từ 0,60 tới 2,33, không có tương tác có ý nghĩa.
 
-> 🆕 **CẬP NHẬT MỚI — Sửa ngưỡng tuyển của trial van Dijk 2025.**
->
-> &emsp;Nguồn gốc viết trial van Dijk tuyển "song thai có cổ tử cung ngắn" mà không ghi ngưỡng tuyển.
-> &emsp;Ngưỡng tuyển thật là CL dưới 38 mm, không phải từ 25 mm trở xuống.
-> &emsp;Phân nhóm CL từ 25 mm trở xuống chỉ là phân nhóm phụ với cỡ mẫu nhỏ và kết quả không có ý nghĩa.
-> &emsp;Bài này ghi rõ ngưỡng dưới 38 mm khi dạy trial này.
-> &emsp;Một điểm khác cần lưu ý là phân nhóm con so trong trial cho thấy kết cục gộp cao hơn ở nhóm pessary, nhưng kiểm định tương tác không có ý nghĩa nên không được diễn giải là pessary gây hại cho con so.
-
 &emsp;Kết luận chung cho song thai là pessary không có vai trò ngoài trial lâm sàng.
-Điều này khớp với khuyến cáo số 8 của SMFM 2024: không dùng thường quy progesterone, pessary hay cerclage cho song thai có cổ tử cung ngắn ngoài bối cảnh trial lâm sàng, mức 1B [ABSTRACT VERIFIED].
-Nguồn gốc viết pessary ở song thai "hiệu quả không rõ, không thay progesterone" là đúng hướng nhưng chưa đủ mạnh.
-Bài này nâng lên thành không khuyến cáo, theo đúng SMFM và ACOG 2026.
+Điều này khớp với khuyến cáo số 8 của SMFM 2024: không dùng thường quy progesterone, pessary hay cerclage cho song thai có cổ tử cung ngắn ngoài bối cảnh trial lâm sàng, mức 1B.
+Kết luận vận hành là không khuyến cáo thường quy, theo SMFM 2024 và hướng ACOG 2026 qua tóm tắt thứ cấp.
 
 ![Vòng pessary Arabin bằng silicon có lỗ, chụp rời chưa đặt vào âm đạo: vòng hình chuông úp quanh cổ tử cung để đổi trục và giảm áp lực lên lỗ trong; điểm dạy là bằng chứng pessary đơn thai mâu thuẫn PECEP và TOPS nên không dùng thường quy. Nguồn: Garg và cộng sự, J South Asian Feder Obst Gynae 2020, Hình 6, CC BY-NC 4.0.](images/pessary-arabin.png)
 
 ### 5.4. Vị trí của pessary trong thực hành hiện nay [CỐT LÕI]
 
 &emsp;Pessary không thay thế progesterone và không thay thế cerclage.
-Ở đơn thai có cổ tử cung ngắn, SMFM 2024 khuyến cáo không đặt pessary, mức 1B [ABSTRACT VERIFIED].
-ACOG 2026 khuyến cáo mạnh chống pessary, bằng chứng chất lượng cao [NGOÀI ABSTRACT].
+Ở đơn thai có cổ tử cung ngắn, SMFM 2024 khuyến cáo không đặt pessary, mức 1B.
+Tóm tắt thứ cấp của ACOG 2026 ghi khuyến cáo mạnh chống pessary, bằng chứng chất lượng cao.
 NICE NG25 không khuyến cáo pessary ở bất kỳ chỗ nào trong guideline.
-ISUOG 2022 qua tóm tắt thứ cấp cũng chỉ cho pessary trong nghiên cứu [NGOÀI ABSTRACT].
+ISUOG 2022 ghi bằng chứng hiện nay không ủng hộ pessary ngoài quy trình nghiên cứu ở thai phụ không triệu chứng, CL <25 mm.
 Từ chối progesterone và cerclage **không** biến pessary thành biện pháp thay thế được khuyến cáo: bằng chứng TOPS và khuyến cáo SMFM/ACOG ở trên vẫn áp dụng, nên không đặt pessary thường quy kể cả khi thai phụ từ chối hai biện pháp kia; pessary chỉ xét trong bối cảnh trial lâm sàng nếu có.
+
+&emsp;**Chống chỉ định và tháo pessary theo hướng dẫn sử dụng Dr. Arabin, bản sửa 24/03/2025, chỉ để xử trí người đã có pessary hoặc trong trial, không biến pessary thành chỉ định thường quy:** thiết bị đăng ký cho dự phòng thứ phát sinh non ở đơn thai và đa thai lúc 12–34 tuần khi siêu âm âm đạo thấy cổ ngắn và hoặc phễu hóa, nhưng đăng ký thiết bị không thay khuyến cáo chống thường quy của SMFM, ACOG qua tóm tắt thứ cấp và ISUOG ở trên.
+
+&emsp;Chống chỉ định đặt theo hướng dẫn sử dụng gồm nghi viêm màng ối, cơn co đều đang hoạt động, chảy máu âm đạo nặng, sa sinh dục độ III–IV, tử cung hai cổ, vỡ ối sớm đã chứng minh và đã cắt cổ tử cung.
+
+&emsp;Sau đặt lần đầu phải khám lại trong 1 tuần để xác nhận cổ tử cung còn nằm trong vòng trong của pessary; tăng tiết dịch đơn thuần không phải chỉ định tháo, nhưng phải phân biệt với nước ối bằng khám và xét nghiệm chẩn đoán vỡ ối khi nghi ngờ.
+
+&emsp;Nếu không có chỉ định tháo sớm, pessary để tới khoảng 37 tuần rồi tháo, đẩy cổ tử cung ra sau nhẹ nhàng trước khi tháo, mổ lấy thai theo kế hoạch thì có thể tháo trong phòng mổ; đây là mốc của hướng dẫn thiết bị, không phải mốc guideline cho mọi người.
+
+&emsp;Vỡ ối sớm, viêm màng ối, chảy máu âm đạo, cơn co đau, đau, cơn co đều, nghi vỡ ối hoặc nhiễm trùng huyết là điểm dừng: khám mỏ vịt và tháo pessary để tránh nhiễm trùng ngược dòng và tổn thương cổ tử cung, ngoại lệ ở ngưỡng khả năng sống hoặc khi đang chuyển viện phải ghi rõ lý do; pessary kẹt do phù, cơn co hoặc sa sinh dục thì tháo không bạo lực, có thể cắt một bên bằng kéo cắt tầng sinh môn không sang chấn.
 
 &emsp;**Ví dụ:** thai phụ 28 tuổi, đơn thai, CL 16 mm lúc 21 tuần, không tiền sử, từ chối dùng thuốc đặt âm đạo mỗi tối vì khó chịu và từ chối thủ thuật khâu vì sợ đau.
 Sau khi giải thích PECEP và TOPS, vẫn **không** đặt pessary làm Plan B; thay vào đó theo dõi sát, tư vấn dấu hiệu báo động, hẹn đo lại CL và mở lại quyết định chung về progesterone ở mỗi lần khám, ghi rõ trong hồ sơ rằng thai phụ đã được tư vấn đầy đủ và tự nguyện từ chối.
@@ -907,84 +915,81 @@ Sau khi giải thích PECEP và TOPS, vẫn **không** đặt pessary làm Plan 
 
 ### 6.1. Thuật toán chọn — bảng quyết định theo tình huống [CỐT LÕI]
 
-&emsp;Bảng dưới đây là thuật toán chọn biện pháp theo tình huống, tổng hợp từ SMFM 2024, NICE NG25 và ACOG 2026.
+&emsp;Bảng dưới đây là thuật toán chọn biện pháp theo tình huống, tổng hợp từ SMFM 2024, NICE NG25 và hướng ACOG 2026 qua tóm tắt thứ cấp.
 Mỗi hàng là một tình huống lâm sàng cụ thể, cột giữa là biện pháp được chọn, cột cuối là ghi chú quan trọng nhất.
 Người học nên thuộc bảng này trước khi đi vào lưu đồ, vì lưu đồ chỉ là cách trình bày lại bảng dưới dạng câu hỏi phân nhánh.
 
 | Tình huống | Biện pháp được chọn | Ghi chú quan trọng |
 |---|---|---|
-| Đơn thai, không tiền sử, CL từ 20 mm trở xuống | Progesterone đặt âm đạo | Khuyến cáo mạnh SMFM 1A |
-| Đơn thai, không tiền sử, CL 21 tới 25 mm | Cân nhắc progesterone | Quyết định chung, SMFM 1B |
-| Đơn thai, có tiền sử sinh non, CL từ 25 mm trở xuống | Progesterone hoặc cerclage | 2 lựa chọn ngang nhau |
-| Đơn thai, tiền sử sảy quý 2 từ 1 lần do mở không đau | Cerclage theo tiền sử lúc 12 tới 14 tuần | Hoặc theo dõi CL 16 tới 24 tuần |
-| Đơn thai, cổ tử cung đã mở, màng ối lộ | Cerclage cấp cứu | Loại trừ nhiễm trùng, vỡ ối, cơn co |
-| Song thai, cổ tử cung ngắn, chưa mở | Không can thiệp thường quy | Chỉ trong trial lâm sàng |
+| Đơn thai, không tiền sử, CL ≤20 mm trước 24 tuần; đúng 24+0 tuần vẫn bắt đầu | Progesterone 200 mg đặt âm đạo mỗi tối tới 36+0 tuần | Trước 24+0 là khuyến cáo mạnh SMFM 1A; đúng 24+0 bắt đầu ngay theo biên bao gồm của NICE, không ghi là SMFM 1A; sau 24+0 hội chẩn, không tự bắt đầu dự phòng mới; kiểm chống chỉ định §3.4 |
+| Đơn thai, không tiền sử, CL 21–25 mm lúc 16+0–24+0 tuần, gồm cả đúng 24+0 | Cân nhắc progesterone | Quyết định chung, SMFM 1B; đúng 24+0 vẫn trong cửa sổ bắt đầu của NICE, sau 24+0 hội chẩn; không cerclage khi chưa mở |
+| Đơn thai, tiền sử sinh non tự phát tới 34+0 tuần, CL <25 mm lúc 16–24 tuần | Progesterone hoặc cerclage theo siêu âm | Ngang nhau, chọn 1, không phối hợp thường quy; tiền sử sinh non sau 34+0 tuần kèm CL <25 mm thì hội chẩn theo K3 §8.3, không ghi ngang nhau dứt khoát |
+| Đơn thai, tiền sử sinh non tới 34+0 tuần hoặc mất thai, CL đúng 25,0 mm | Progesterone đủ biên NICE/SMFM; cerclage ACOG chưa tự đủ biên | Kiểm lại phép đo; cerclage chỉ khi <25 mm đúng kỹ thuật hoặc chỉ định khác; tiền sử sinh non sau 34+0 tuần thì hội chẩn theo K3 §8.3 |
+| Đơn thai, 1 lần sảy quý 2 mở không đau, thai 12–14 tuần | Cerclage theo tiền sử hoặc theo dõi CL 16–24 tuần | ACOG từ 1 lần; RCOG chặt hơn từ 3 lần sinh non |
+| Đơn thai, cổ mở, màng nguyên, không nhiễm trùng/chuyển dạ/chảy máu | Cerclage theo khám, protocol Miller nếu không chống chỉ định | ACOG qua tóm tắt thứ cấp tới gồm cả 24 0/7 tuần; sau 24 0/7 tới 27+6 chỉ cá thể hóa tuyến trên |
+| Song thai, cổ ngắn, chưa mở | Không progesterone/pessary/cerclage thường quy | Chỉ trong trial; cerclage siêu âm có tín hiệu hại |
+| Song thai hai buồng ối, cổ mở 1–5 cm lúc 16 0/7–23 6/7 tuần, màng nguyên, không nhiễm trùng/chuyển dạ/chảy máu | Hội chẩn y học bà mẹ–thai nhi và sơ sinh ngay, xét cerclage theo khám theo hướng ACOG 2026 qua tóm tắt thứ cấp, kèm thuốc quanh thủ thuật vận hành theo Miller: cefazolin tĩnh mạch 1–2 g theo cân nặng trước thủ thuật rồi mỗi 8 giờ 2 liều, indomethacin 50 mg uống sau thủ thuật rồi mỗi 8 giờ 2 liều | Khung bằng chứng Roman 2020 kèm kháng sinh và indomethacin nhưng Roman không ghi liều; liều Miller là ngoại suy vận hành từ đơn thai, kiểm chống chỉ định §4.5, ngoài khung này quyết định cá thể hóa tại tuyến chuyên khoa |
+| Đa thai từ 3 thai, cổ ngắn chưa mở | Không progesterone/pessary/cerclage thường quy chỉ vì đa thai hoặc theo ngưỡng đơn thai | Đã mở cổ hoặc tiền sử hở eo điển hình thì hội chẩn ngay, cá thể hóa |
+| Cấm progesterone nhưng đủ cerclage | Xét cerclage theo chỉ định tương ứng | Không tự thay pessary |
+| Cấm cerclage nhưng đủ progesterone và cổ ngắn, chưa vỡ ối | Xét progesterone sau kiểm chống chỉ định | Chảy máu chưa rõ nguyên nhân phải điều tra trước |
+| Cấm cả progesterone và cerclage | Theo dõi sát, kế hoạch vào viện sớm, hội chẩn, xét trial | Không pessary thường quy, không 17-OHPC |
 
 &emsp;Nguyên tắc xuyên suốt bảng là chọn 1 biện pháp trước, không bắt đầu 2 biện pháp cùng lúc.
-ACOG 2026 coi progesterone đặt âm đạo là lựa chọn ngang hàng với cerclage theo siêu âm, và khuyến cáo không bắt đầu cả 2 cùng lúc [NGOÀI ABSTRACT].
+Tóm tắt thứ cấp của ACOG 2026 coi progesterone đặt âm đạo là lựa chọn ngang hàng với cerclage theo siêu âm, và khuyến cáo không bắt đầu cả 2 cùng lúc.
 Phối hợp cerclage và progesterone được bàn tới trong guideline nhưng không đưa vào khuyến cáo, dù dữ liệu cohort gợi ý tỉ số nguy cơ 0,51 cho sinh trước 37 tuần.
 
 &emsp;Lý do là chất lượng nghiên cứu chưa đủ để thành khuyến cáo.
-Việc thêm biện pháp thứ 2 khi CL tiếp tục ngắn dù đang dùng progesterone là chiến lược cứu vãn theo từng trường hợp, theo ISUOG mức C [NGOÀI ABSTRACT].
+Việc thêm biện pháp thứ 2 khi CL tiếp tục ngắn dù đang dùng progesterone là chiến lược cứu vãn theo từng trường hợp, theo ISUOG mức C.
 Chiến lược cứu vãn này khác với việc bắt đầu 2 biện pháp cùng lúc ngay từ đầu, người học phải tách rõ 2 bước này.
 
-> 🆕 **CẬP NHẬT MỚI — Sửa thuật toán của nguồn gốc ở 2 điểm.**
->
-> &emsp;Điểm thứ nhất, nguồn gốc ghi "progesterone và cerclage nếu CL tiếp tục ngắn lại" và "phối hợp progesterone đặt âm đạo với cerclage nếu CL vẫn từ 25 mm trở xuống".
-> &emsp;Cách ghi này làm người học tưởng phối hợp 2 biện pháp là bước đầu tiên.
-> &emsp;Theo ACOG 2026, bước đầu tiên là chọn 1 trong 2 biện pháp, không bắt đầu cả 2 cùng lúc.
-> &emsp;Việc thêm biện pháp thứ 2 chỉ là chiến lược cứu vãn khi CL tiếp tục ngắn dù đang dùng biện pháp đầu tiên, và đây không phải khuyến cáo mạnh của ACOG.
-> &emsp;Điểm thứ hai, nguồn gốc ghi tiền sử "giữa 16 tới 34 tuần" cho cerclage theo tiền sử.
-> &emsp;Cách ghi này trộn 2 cửa sổ khác nhau của NICE thành 1 khoảng.
-> &emsp;NICE dùng 2 cửa sổ riêng: mất thai từ 16+0 tuần trở đi, và sinh non tự phát tới 34+0 tuần.
-> &emsp;Bài này dạy tách 2 cửa sổ, không dạy gộp thành "giữa 16 tới 34 tuần".
 
-![Thuật toán quản lý phổ hở eo cổ tử cung theo tiền sử và chiều dài cổ tử cung; lưu ý ô cerclage theo tiền sử trong hình ghi từ 2 lần sảy thai theo chuẩn cũ, trong khi bài dạy theo ACOG là từ 1 lần, nên đọc hình phải đối chiếu chữ của bài. Nguồn: Baroutis và cộng sự, J Clin Med 2025, Hình 1, PMC, CC-BY 4.0.](images/thuat-toan-chon-bien-phap.png)
+![Thuật toán FIGO — GLOWM đo chiều dài cổ tử cung qua siêu âm âm đạo ở đơn thai: không tiền sử sinh non thì đo 19–23+6 tuần, từ 25 mm trở xuống dùng progesterone; có tiền sử thì đo sớm và lặp lại, từ 25 mm trở xuống chọn progesterone hoặc cerclage theo FIGO; điểm dạy là tiền sử đổi lịch đo; caption theo FIGO dùng biên từ 25 mm trở xuống, còn bài này vận hành cerclage ACOG qua tóm tắt thứ cấp ở CL dưới 25 mm, đúng 25,0 mm xem §2.1 và mâu thuẫn K11 ở §8. Nguồn: FIGO — GLOWM, chương Prevention of Preterm Birth, Hình 1.](images/ob40b_figo_thuat_toan_co_ngan.jpg)
 
-![Thuật toán FIGO — GLOWM đo chiều dài cổ tử cung qua siêu âm âm đạo ở đơn thai: không tiền sử sinh non thì đo 19–23+6 tuần, từ 25 mm trở xuống dùng progesterone; có tiền sử thì đo sớm và lặp lại, từ 25 mm trở xuống chọn progesterone hoặc cerclage; điểm dạy là tiền sử đổi lịch đo và lựa chọn can thiệp. Nguồn: FIGO — GLOWM, chương Prevention of Preterm Birth, Hình 1.](images/ob40b_figo_thuat_toan_co_ngan.jpg)
-
-![Lưu đồ sàng lọc chiều dài cổ tử cung qua siêu âm âm đạo ở đơn thai không tiền sử sinh non tự phát theo ISUOG: đo một lần 18–24 tuần, từ 25 mm trở xuống dùng progesterone đặt âm đạo hằng ngày và đo lại, dưới 10 mm cân nhắc cerclage; điểm dạy là ngưỡng và lịch đo lại quyết định can thiệp. Nguồn: ISUOG Practice Guidelines, Ultrasound Obstet Gynecol 2022;60:435–456, Hình 11.](images/ob40b_isuog_luu_do_sang_loc_cl.jpg)
+![Lưu đồ sàng lọc chiều dài cổ tử cung qua siêu âm âm đạo ở đơn thai không tiền sử sinh non tự phát theo ISUOG: đo một lần 18–24 tuần, từ 25 mm trở xuống dùng progesterone đặt âm đạo hằng ngày và đo lại, dưới 10 mm cân nhắc cerclage; điểm dạy là ngưỡng ISUOG và lịch đo lại; bài này vận hành phân tầng SMFM ở 21–25 mm là cân nhắc quyết định chung chứ không mặc định progesterone cho mọi người, xem mâu thuẫn K11 ở §8, và quyết định dưới 10 mm phải hội chẩn cá thể hóa như §2.1. Nguồn: ISUOG Practice Guidelines, Ultrasound Obstet Gynecol 2022;60:435–456, Hình 11.](images/ob40b_isuog_luu_do_sang_loc_cl.jpg)
 
 ### 6.2. Lưu đồ quyết định lâm sàng [CỐT LÕI]
 
 ```text
-Thai phụ đơn thai, 16 tới 24 tuần, đã đo CL qua ngã âm đạo
+Thai phụ 12 tới 24 tuần: đơn thai đã đo CL qua ngã âm đạo, hoặc song thai cổ ngắn hay đã mở cổ (nhánh 12–14 tuần chỉ cho cerclage theo tiền sử; các nhánh CL và song thai theo tuổi thai ghi ở từng nhánh)
 │
 ├── CÓ dấu hiệu cấp cứu? (ra máu nhiều / vỡ ối / cơn co đều / sốt / thai suy)
-│     ├── CÓ → 🛑 DỪNG dự phòng → Xử trí cấp cứu / doạ đẻ non theo OB40 → Chuyển tuyến ngay
+│     ├── CÓ → 🛑 DỪNG dự phòng → Xử trí cấp cứu / doạ đẻ non theo OB-40 → Chuyển tuyến ngay
 │     └── KHÔNG → Hỏi tiền sử sinh non và sảy thai quý 2
 │           │
 │           ├── Tiền sử sảy quý 2 do mở không đau từ 1 lần trở lên, đang 12 tới 14 tuần
 │           │     ├── Plan A: Cerclage theo tiền sử lúc 12 0/7 tới 14 6/7 tuần
 │           │     └── Plan B: Theo dõi CL mỗi 1 tới 2 tuần từ 16 tới 24 tuần, đặt cerclage theo siêu âm nếu CL dưới 25 mm
 │           │
-│           ├── CL từ 20 mm trở xuống, không tiền sử sinh non
-│           │     ├── Plan A: Progesterone đặt âm đạo 200 mg mỗi tối tới 34 tới 36 tuần
-│           │     └── Plan B: Nếu không dùng được thuốc đặt → theo dõi sát, quyết định chung; KHÔNG đặt pessary thường quy (TOPS: không giảm sinh non, tín hiệu tử vong thai cao hơn — đính chính 27/12/2026, bản trước để pessary làm Plan B trái BOX ĐỎ của chính bài)
+│           ├── CL từ 20 mm trở xuống, không tiền sử sinh non, trước 24 tuần hoặc đúng 24+0 tuần
+│           │     ├── Plan A: Progesterone đặt âm đạo 200 mg mỗi tối (trước 24+0 là SMFM 1A; đúng 24+0 bắt đầu theo NICE), dừng lúc 36+0 tuần hoặc sớm hơn nếu vỡ ối/chuyển dạ/chảy máu/huyết khối
+│           │     └── Plan B: Nếu không dùng được thuốc đặt → theo dõi sát, quyết định chung; KHÔNG đặt pessary thường quy (TOPS: không giảm sinh non, tín hiệu tử vong thai cao hơn)
 │           │
 │           ├── CL 21 tới 25 mm, không tiền sử sinh non
 │           │     ├── Plan A: Cân nhắc progesterone, quyết định chung với thai phụ
-│           │     └── Plan B: Theo dõi CL mỗi 2 tới 4 tuần, bắt đầu progesterone nếu CL giảm dưới 20 mm
+│           │     └── Plan B: Theo dõi CL mỗi 1–2 tuần tới 24 tuần, bắt đầu progesterone nếu CL xuống ≤20 mm hoặc quyết định chung đổi
 │           │
-│           ├── CL từ 25 mm trở xuống kèm tiền sử sinh non tự phát
-│           │     ├── Plan A: Progesterone đặt âm đạo HOẶC cerclage theo siêu âm (ngang nhau, quyết định chung)
-│           │     └── Plan B: Nếu CL tiếp tục ngắn dưới 10 mm dù đang dùng biện pháp đầu → thêm biện pháp thứ 2 như cứu vãn
+│           ├── Tiền sử sinh non tự phát tới 34+0 tuần, CL dưới 25 mm
+│           │     ├── Plan A: Progesterone đặt âm đạo HOẶC cerclage theo siêu âm (ngang nhau, quyết định chung); tiền sử sau 34+0 tuần → hội chẩn theo K3, không ghi ngang nhau dứt khoát
+│           │     └── Đúng 25,0 mm: progesterone đủ biên NICE/SMFM, cerclage ACOG chưa tự đủ biên; kiểm lại phép đo, hội chẩn
+│           │     └── CL xuống dưới 10 mm dù đang progesterone → hội chẩn cân nhắc cerclage cá thể hóa, không mặc định
 │           │
 │           ├── Cổ tử cung đã mở, màng ối lộ, chưa vỡ ối
-│           │     ├── Plan A: Cerclage cấp cứu sau khi loại trừ nhiễm trùng, vỡ ối và cơn co (cửa sổ 16+0 tới 27+6 theo NICE)
-│           │     └── Plan B: Nếu không đủ điều kiện đặt cerclage → nằm nghỉ, corticosteroid và kháng sinh theo OB40, chuyển tuyến trên
+│           │     ├── Plan A: Cerclage theo khám sau khi loại trừ chống chỉ định (ACOG qua tóm tắt thứ cấp tới gồm cả 24 0/7 tuần; sau 24 0/7 tới 27+6 chỉ cá thể hóa tuyến trên), protocol Miller nếu không chống chỉ định
+│           │     └── Plan B: Không đủ điều kiện khâu → hội chẩn cấp cao/sơ sinh, chuyển tuyến ngay; corticosteroid/kháng sinh/giảm co chỉ khi đủ điều kiện riêng theo OB-40/OB-10, không nằm nghỉ tuyệt đối
 │           │
-│           └── Song thai, cổ tử cung ngắn, chưa mở
-│                 ├── Plan A: Không can thiệp thường quy ngoài trial lâm sàng
-│                 └── Plan B: Theo dõi sát, tư vấn nguy cơ, chỉ đặt cerclage cấp cứu khi đã mở và không nhiễm trùng
+│           ├── Song thai, cổ tử cung ngắn, chưa mở
+│           │     └── Plan A: Không can thiệp thường quy ngoài trial lâm sàng
+│           │
+│           └── Song thai đã mở cổ 1–5 cm lúc 16 0/7–23 6/7 tuần, màng nguyên, không nhiễm trùng/chuyển dạ/chảy máu
+│                 └── Hội chẩn y học bà mẹ–thai nhi và sơ sinh ngay, xét cerclage theo khám theo hướng ACOG 2026 qua tóm tắt thứ cấp (Case 5), thuốc quanh thủ thuật vận hành theo Miller như §4.2/§4.5; ngoài khung này cá thể hóa tại tuyến chuyên khoa
 ```
 
 &emsp;**Giải thích từng bước của lưu đồ:**
-1. **Bước 1 — Có dấu hiệu cấp cứu không:** Đây là câu hỏi đầu tiên vì nó đổi toàn bộ hướng xử trí. Nếu có dấu hiệu cấp cứu thì không còn là dự phòng nữa, phải xử trí theo bài OB40 và chuyển tuyến ngay.
+1. **Bước 1 — Có dấu hiệu cấp cứu không:** Đây là câu hỏi đầu tiên vì nó đổi toàn bộ hướng xử trí. Nếu có dấu hiệu cấp cứu thì không còn là dự phòng nữa, phải xử trí theo bài OB-40 và chuyển tuyến ngay.
 
-2. **Bước 2 — Hỏi tiền sử:** Tiền sử quyết định thai phụ thuộc nhóm nào. Tiền sử sảy quý 2 do mở không đau dẫn tới nhánh cerclage theo tiền sử, tiền sử sinh non dẫn tới nhánh lựa chọn ngang nhau, không có tiền sử thì chỉ dựa vào CL.
+2. **Bước 2 — Hỏi tiền sử:** Tiền sử quyết định thai phụ thuộc nhóm nào. Tiền sử sảy quý 2 do mở không đau dẫn tới nhánh cerclage theo tiền sử, tiền sử sinh non tự phát tới 34+0 tuần kèm CL <25 mm dẫn tới nhánh lựa chọn ngang nhau, tiền sử sinh non sau 34+0 tuần kèm CL <25 mm phải hội chẩn theo K3 §8.3, không có tiền sử thì chỉ dựa vào CL.
 
-3. **Bước 3 — Đọc CL:** CL là con số quyết định biện pháp và thời điểm. Không tiền sử: CL từ 20 mm trở xuống thì khuyến cáo mạnh progesterone, 21 tới 25 mm thì cân nhắc progesterone. **Có tiền sử sinh non tự phát và CL từ 25 mm trở xuống** (đo trong cửa sổ 16 tới 24 tuần) thì chọn giữa progesterone đặt âm đạo và cerclage theo siêu âm — hai lựa chọn ngang nhau, quyết định chung. CL trên 25 mm không tự nó kích hoạt lựa chọn progesterone/cerclage này. Lưu ý biên: một số guideline viết ngưỡng cerclage là CL **dưới** 25 mm; đúng 25 mm là điểm biên, quyết định chung theo phác đồ cơ sở đã chọn, không suy ngược thành trên 25 mm.
+3. **Bước 3 — Đọc CL:** CL là con số quyết định biện pháp và thời điểm. Không tiền sử: CL từ 20 mm trở xuống thì khuyến cáo mạnh progesterone, 21 tới 25 mm thì cân nhắc progesterone. **Có tiền sử sinh non tự phát tới 34+0 tuần và CL <25 mm** (đo lúc 16–24 tuần) thì chọn giữa progesterone và cerclage theo siêu âm, ngang nhau; tiền sử sinh non sau 34+0 tuần kèm CL <25 mm thì hội chẩn quyết định chung theo K3 §8.3 thay vì ghi ngang nhau dứt khoát, và đúng 24+0 tuần vẫn trong cửa sổ bắt đầu progesterone của NICE. Tại đúng 25,0 mm, progesterone đủ biên ≤25 mm của NICE/SMFM nhưng cerclage ACOG cần <25 mm nên chưa tự đủ ngưỡng; kiểm lại phép đo trước khi quyết định.
 
 4. **Bước 4 — Cổ tử cung đã mở chưa:** Nếu đã mở và màng ối lộ thì đây là nhánh cấp cứu, không còn là dự phòng thường quy nữa.
 
@@ -995,7 +1000,7 @@ Thai phụ đơn thai, 16 tới 24 tuần, đã đo CL qua ngã âm đạo
 > 1. Thai phụ đơn thai, tiền sử 1 lần sinh non lúc 32 tuần, CL 22 mm lúc 19 tuần — chọn biện pháp nào?
 > 2. Thai phụ đang dùng progesterone, CL giảm từ 22 mm xuống 9 mm sau 3 tuần — làm gì tiếp theo?
 >
-> *(Đáp án: 1. Progesterone đặt âm đạo hoặc cerclage theo siêu âm, 2 lựa chọn ngang nhau, quyết định chung với thai phụ; không bắt đầu cả 2 cùng lúc. 2. Cân nhắc thêm cerclage như biện pháp cứu vãn theo ISUOG mức C, vì CL tiếp tục ngắn dưới 10 mm dù đang dùng progesterone; đây là bước cứu vãn, không phải bước chọn ban đầu.)*
+> *(Đáp án: 1. Progesterone đặt âm đạo hoặc cerclage theo siêu âm, 2 lựa chọn ngang nhau, quyết định chung với thai phụ; không bắt đầu cả 2 cùng lúc. 2. Hội chẩn y học bà mẹ–thai nhi cá thể hóa để cân nhắc thêm cerclage như biện pháp cứu vãn theo ISUOG mức C, vì CL tiếp tục ngắn dưới 10 mm dù đang dùng progesterone; đây là bước cứu vãn sau hội chẩn, không phải bước chọn ban đầu và không tự thêm mặc định.)*
 
 ---
 
@@ -1003,54 +1008,42 @@ Thai phụ đơn thai, 16 tới 24 tuần, đã đo CL qua ngã âm đạo
 
 ### 7.1. Theo dõi sau progesterone [CỐT LÕI]
 
-&emsp;Sau khi bắt đầu progesterone đặt âm đạo, thai phụ được tái khám mỗi 2 tới 4 tuần.
-Mỗi lần tái khám cần hỏi về tuân thủ đặt thuốc, tác dụng phụ như tăng tiết dịch, và dấu hiệu báo động như ra máu, vỡ ối, đau bụng từng cơn hoặc sốt.
-Đo lại CL mỗi 2 tới 4 tuần nếu CL ban đầu từ 20 tới 30 mm, để phát hiện sớm trường hợp CL tiếp tục ngắn.
-
-&emsp;Nếu CL ổn định hoặc dài ra thì tiếp tục progesterone tới 34 tới 36 tuần rồi dừng.
-Nếu CL giảm xuống dưới 10 mm dù đang dùng thuốc thì cân nhắc thêm cerclage như biện pháp cứu vãn.
-Không cần xét nghiệm máu đặc hiệu nào để theo dõi progesterone đặt âm đạo.
-Thai phụ cần được dặn rõ rằng progesterone không ngăn được mọi ca sinh non, và việc xuất hiện cơn co hay vỡ ối vẫn cần vào viện ngay dù đang dùng thuốc.
+&emsp;Sau khi bắt đầu progesterone, đo lại CL mỗi 1–2 tuần tới 24 tuần theo ISUOG để phát hiện ngắn thêm; mỗi lần khám hỏi tuân thủ, tăng tiết dịch, ra máu, vỡ ối, cơn co và sốt.
+Tiếp tục 200 mg mỗi tối tới 36+0 tuần rồi dừng, trừ khi vỡ ối, chuyển dạ, chảy máu cần điều tra, nghi huyết khối hoặc có chỉ định sinh phải dừng sớm hơn.
+Ngắn thêm xuống <10 mm dù đang dùng thuốc thì hội chẩn y học bà mẹ–thai nhi cân nhắc cerclage cá thể hóa theo ISUOG mức C, đối chiếu với ACOG chưa đủ bằng chứng ở người không tiền sử; không tự thêm cerclage mặc định và không đổi sang pessary.
+Không cần xét nghiệm máu đặc hiệu để theo dõi progesterone đặt âm đạo.
 
 ### 7.2. Theo dõi sau cerclage [CỐT LÕI]
 
-&emsp;Sau khi đặt cerclage, thai phụ nằm nghỉ 24 giờ đầu và được theo dõi dấu hiệu nhiễm trùng, chảy máu và cơn co.
-Tái khám sau 1 tuần để kiểm tra vị trí chỉ khâu và loại trừ biến chứng sớm.
-Sau đó tái khám định kỳ như thai kỳ nguy cơ cao, siêu âm thai định kỳ và theo dõi chiều dài cổ tử cung khi cần.
-
-&emsp;ACOG 2026 khuyến cáo không đo CL thường quy sau khi đặt cerclage, vì số đo sau khâu chưa chứng minh giúp cải thiện kết cục dù có tiên lượng được nguy cơ [NGOÀI ABSTRACT].
-Kế hoạch tháo chỉ đã được ghi vào hồ sơ từ lúc đặt, tháo lúc 36 0/7 tới 37 6/7 tuần hoặc tháo ngay nếu chuyển dạ thật.
-Thai phụ cần biết rằng sau tháo chỉ theo kế hoạch, trung bình khoảng 13 ngày mới sinh và chỉ 11% sinh trong 48 giờ, nên không cần hoảng sợ khi tháo chỉ [NGOÀI ABSTRACT].
+&emsp;Sau đặt cerclage, theo dõi ngắn hậu thủ thuật để phát hiện chảy máu, cơn co, vỡ ối và nhiễm trùng; không nằm nghỉ tuyệt đối thường quy và không kháng sinh/giảm co thường quy cho cerclage dự phòng.
+Không đo CL nối tiếp thường quy sau khâu và không khâu tăng cường khi cổ ngắn thêm, vì thay đổi xử trí theo số đo sau khâu chưa chứng minh cải thiện kết cục.
+Kế hoạch tháo chỉ ghi từ lúc đặt: 36 0/7–37 6/7 tuần, tháo ngay khi chuyển dạ xác lập, nhiễm trùng, chảy máu cần sinh hoặc thai suy; vỡ ối lúc 24–34 tuần không nhiễm trùng/chuyển dạ chỉ cân nhắc trì hoãn tháo tối đa 48 giờ để chuyển viện trong tử cung, kháng sinh không quá 7 ngày chỉ vì giữ chỉ.
 
 ![Siêu âm theo dõi sau cerclage ở 23+3 tuần, chỉ khâu còn tại chỗ quanh cổ tử cung; điểm dạy là theo dõi sau đặt gồm vị trí chỉ, dấu hiệu nhiễm trùng và cơn co; không đo chiều dài cổ tử cung thường quy sau khâu, chỉ đo khi có chỉ định cụ thể. Nguồn: Zagdon Keidar và cộng sự, Case Reports in Obstetrics and Gynecology 2026, Hình 4, PMC, CC-BY 4.0.](images/theo-doi-sau-cerclage.png)
 
-### 7.3. Theo dõi sau pessary [CỐT LÕI]
+### 7.3. Theo dõi người đã có pessary [CỐT LÕI]
 
-&emsp;Mục này chỉ áp dụng cho người **đã** đặt pessary từ trước hoặc trong trial lâm sàng; nó không phải chỉ định đặt pessary mới, vì §5.4 và lưu đồ §6 đã bỏ pessary khỏi Plan B thường quy.
+&emsp;Mục này chỉ áp dụng cho người đã đặt pessary từ trước hoặc trong trial, không phải chỉ định đặt mới.
+Tăng tiết dịch là tác dụng phụ thường gặp và phải phân biệt với vỡ ối; nghi vỡ ối thì khám và làm xét nghiệm chẩn đoán, không kết luận vội là dịch pessary.
+Vỡ ối, cơn co, nhiễm trùng, chảy máu hoặc đau là điểm dừng: khám mỏ vịt, đánh giá ngay và tháo pessary theo §5.4.
+Lịch theo hướng dẫn sử dụng Arabin là khám lại trong 1 tuần sau đặt để kiểm vị trí, sau đó khoảng khám tùy mức độ hội chứng sinh non và do ê-kíp có kinh nghiệm quyết định; nếu không có chỉ định tháo sớm thì tháo khoảng 37 tuần, mổ lấy thai theo kế hoạch có thể tháo trong phòng mổ, và tăng tiết dịch đơn thuần không tự là chỉ định tháo.
 
-&emsp;Sau khi đặt pessary, thai phụ được hướng dẫn cách nhận biết vòng bị lệch hoặc rơi ra.
-Tái khám sau 1 tới 2 tuần để kiểm tra vị trí vòng và loại trừ viêm âm đạo.
-Tăng tiết dịch âm đạo là tác dụng phụ thường gặp nhất của pessary, cần phân biệt với vỡ ối.
-Nếu nghi ngờ vỡ ối thì phải làm xét nghiệm chẩn đoán vỡ ối, không được kết luận vội là dịch do pessary.
-Pessary thường được tháo ra lúc 36 tới 37 tuần hoặc sớm hơn nếu có cơn co, vỡ ối hoặc nhiễm trùng.
-Việc tháo pessary đơn giản, không cần gây mê, có thể làm ngoại trú.
-
-### 7.4. Khi nào chuyển sang quản lý doạ đẻ non — gắn chéo bài OB40 [CỐT LÕI]
+### 7.4. Khi nào chuyển sang quản lý doạ đẻ non — gắn chéo bài OB-40 [CỐT LÕI]
 
 &emsp;Dự phòng sinh non và quản lý doạ đẻ non là 2 giai đoạn nối tiếp nhau.
-Bài này dừng ở khâu dự phòng, khi thai phụ chuyển sang doạ đẻ non thì quản lý thuộc bài **OB40 (Quản lý dự phòng đẻ non, doạ đẻ non)**.
-Bài OB40 dạy đầy đủ thuốc giảm co, corticosteroid, magie sulfat, kháng sinh và chuyển viện.
+Bài này dừng ở khâu dự phòng, khi thai phụ chuyển sang doạ đẻ non thì quản lý thuộc bài **OB-40 (Quản lý dự phòng đẻ non, doạ đẻ non)**.
+Bài OB-40 dạy đầy đủ thuốc giảm co, corticosteroid, magie sulfat, kháng sinh và chuyển viện.
 Bài này không dạy lại liều hay chỉ định của các thuốc đó, chỉ nêu dấu hiệu chuyển giai đoạn.
 
 &emsp;Thai phụ đang dự phòng được coi là chuyển sang doạ đẻ non khi xuất hiện cơn co tử cung đều và đau kèm cổ tử cung thay đổi, hoặc khi vỡ ối sớm.
 Khi đó, việc đầu tiên là đánh giá tuổi thai, tình trạng thai, dấu hiệu nhiễm trùng và mức độ mở cổ tử cung.
-Nếu cerclage còn nguyên mà xuất hiện cơn co thật sự thì tháo chỉ ngay, vì giữ chỉ khi tử cung đang co có thể gây rách cổ tử cung.
+Nếu cerclage còn nguyên mà chuyển dạ đã xác lập thì tháo chỉ ngay, vì giữ chỉ khi chuyển dạ đang tiến triển có thể gây rách cổ tử cung.
+Cơn co hoặc doạ đẻ non chưa thành chuyển dạ xác lập, chưa nhiễm trùng và chưa có chỉ định sinh thì chưa tự tháo chỉ chỉ vì có cơn co: đánh giá lại, hội chẩn sản cấp cao và chuyển quản lý doạ đẻ non theo OB-40, đồng thời tháo ngay nếu chuyển dạ xác lập, nhiễm trùng, chảy máu cần sinh, thai suy hoặc có chỉ định sinh khác.
 
-&emsp;Nếu vỡ ối sớm mà chỉ khâu còn nguyên thì quyết định giữ hay tháo chỉ được cá thể hóa theo ACOG 2026, như đã dạy ở §4.5.
+&emsp;Nếu vỡ ối sớm mà chỉ khâu còn nguyên thì quyết định giữ hay tháo chỉ được cá thể hóa theo hướng ACOG 2026 qua tóm tắt thứ cấp, như đã dạy ở §4.5.
 Sau khi chuyển sang quản lý doạ đẻ non, mọi quyết định về thuốc giảm co, corticosteroid, magie sulfat, kháng sinh và chuyển viện đều theo bài OB-40; nếu màng ối đã vỡ thì thuật toán tuổi thai, nhiễm trùng và điểm dừng chờ đợi theo bài OB-10, không tự kéo dài dự phòng.
 
 &emsp;Khi chuyển giai đoạn phải bàn giao cho sơ sinh: tuổi thai, thời gian vỡ ối nếu có, sốt/viêm màng ối, GBS, kháng sinh mẹ đã nhận và giờ cho, corticosteroid/magnesium đã đủ chưa, cerclage/pessary còn hay đã tháo — vì các dữ kiện này đổi quyết định theo dõi nhiễm trùng sơ sinh sau sinh.
-Bài OB40 cũng đã ghi rõ ranh giới này: bài đó không dạy siêu âm cổ tử cung, không dạy progesterone, cerclage hay pessary, mà chỉ gắn chéo sang bài siêu âm FUS-09A và chuyên đề OB-40B này.
 
 ---
 
@@ -1058,59 +1051,60 @@ Bài OB40 cũng đã ghi rõ ranh giới này: bài đó không dạy siêu âm 
 
 ### 8.1. Mâu thuẫn K1 — Ngưỡng cerclage theo tiền sử: ACOG từ 1 lần đối đầu RCOG từ 3 lần [NÂNG CAO]
 
-&emsp;Phía ACOG: Clinical Practice Guideline số 12 năm 2026 dùng ngưỡng từ 1 lần sảy thai quý 2 do mở cổ tử cung không đau, đặt lúc 12 0/7 tới 14 6/7 tuần, khuyến cáo mạnh [NGOÀI ABSTRACT].
-Phía RCOG: Green-top Guideline số 75 năm 2022 dùng ngưỡng từ 3 lần sinh non trước đó, mức khuyến cáo B [GUIDELINE VERIFIED].
+&emsp;Phía ACOG: Clinical Practice Guideline số 12 năm 2026 qua tóm tắt thứ cấp dùng ngưỡng từ 1 lần sảy thai quý 2 do mở cổ tử cung không đau, đặt lúc 12 0/7 tới 14 6/7 tuần, khuyến cáo mạnh.
+Phía RCOG: Green-top Guideline số 75 năm 2022 dùng ngưỡng từ 3 lần sinh non trước đó, mức khuyến cáo B.
 
-&emsp;Kết luận: dạy theo ACOG 2026 vì đây là chuẩn mới nhất và được SMFM xác nhận.
+&emsp;Kết luận: vận hành có điều kiện theo hướng ACOG 2026 qua tóm tắt thứ cấp vì đây là chuẩn mới nhất và được SMFM xác nhận trên trang chính thức, đồng thời ghi rõ chưa đối chiếu toàn văn và hội chẩn khi tiền sử không điển hình.
 RCOG 2022 được ghi rõ là chuẩn Anh chặt hơn và cũ hơn.
 Điểm khác thực chất chỉ là ngưỡng số lần, vì RCOG cũng mở cửa cho theo dõi CL nối tiếp thay cho cerclage theo tiền sử, giống hướng của ACOG.
 
 ### 8.2. Mâu thuẫn K2 — Cửa sổ cerclage cấp cứu: ACOG tới 24 tuần đối đầu NICE và RCOG tới 27+6 tuần [NÂNG CAO]
 
-&emsp;Phía ACOG: CPG 12 năm 2026 đặt cửa sổ cerclage cấp cứu tới 24 0/7 tuần, và không có lợi ích đã chứng minh ở tuổi thai từ 24 tuần trở đi cho cerclage theo siêu âm [NGOÀI ABSTRACT].
-Phía NICE và RCOG: NICE NG25 1.6.2 và RCOG GTG 75 cho phép cân nhắc cerclage cấp cứu từ 16+0 tới 27+6 tuần, lợi ích lớn hơn khi tuổi thai càng sớm [GUIDELINE VERIFIED].
+&emsp;Phía ACOG: tóm tắt thứ cấp của CPG 12 năm 2026 đặt cửa sổ cerclage theo khám tới gồm cả 24 0/7 tuần và cửa sổ cerclage theo siêu âm 16 0/7–24 0/7 tuần, sau 24 0/7 không có lợi ích đã chứng minh cho cerclage theo siêu âm.
+Phía NICE và RCOG: NICE NG25 1.6.2 và RCOG GTG 75 cho phép cân nhắc cerclage cấp cứu từ 16+0 tới 27+6 tuần, lợi ích lớn hơn khi tuổi thai càng sớm.
 
 &emsp;Kết luận: dạy cả 2 con số, ghi rõ nguồn của từng con số.
-Phạm vi bài này dùng cửa sổ 16+0 tới 27+6 tuần theo NICE và RCOG như lệnh nghiên cứu đã ghi, và chú thích ACOG 2026 dừng ở 24 tuần.
+Vận hành thường quy theo hướng ACOG qua tóm tắt thứ cấp tới gồm cả 24 0/7 tuần; khoảng sau 24 0/7 tới 27+6 tuần chỉ cá thể hóa tại tuyến trên theo NICE/RCOG, và đúng 24+0 cho progesterone xem biên NICE ở §3.2.
 Đây là mâu thuẫn thật giữa 2 chuẩn, không gộp thành 1 con số.
 
 ### 8.3. Mâu thuẫn K3 — Ngưỡng tiền sử sinh non cho cerclage theo siêu âm: có giới hạn dưới 34 tuần hay không [NÂNG CAO]
 
-&emsp;Phía ACOG: CPG 12 năm 2026 bỏ ngưỡng dưới 34 tuần, tiền sử sinh non tự phát ở bất kỳ tuổi thai nào kèm CL dưới 25 mm trước 24 tuần thì đặt cerclage [NGOÀI ABSTRACT].
-Phía NICE và các trial gốc: NICE NG25 1.2.1 ghi "tiền sử sinh non tự phát tới 34+0 tuần", các trial Owen 2009 và Berghella 2011 đều tuyển tiền sử sinh non trước 34 tuần [GUIDELINE VERIFIED].
-Kết luận: dạy theo ACOG 2026 là bỏ ngưỡng, và chú thích NICE 2019 và 2022 cùng các trial vẫn ghi dưới 34 tuần.
-Khi làm bài thi theo NICE thì trả lời "tới 34+0".
+&emsp;Phía ACOG: tóm tắt CPG 12 năm 2026 gợi ý bỏ ngưỡng dưới 34 tuần cho tiền sử sinh non tự phát kèm CL dưới 25 mm trước 24 tuần, nhưng giới hạn tiền sử chính xác chưa đối chiếu toàn văn.
+Phía NICE và các trial gốc: NICE NG25 1.2.1 ghi "tiền sử sinh non tự phát tới 34+0 tuần", các trial Owen 2009 và Berghella 2011 đều tuyển tiền sử sinh non trước 34 tuần.
+Kết luận: ghi cả hai; đúng 34+0 tuần vẫn thuộc biên tới 34+0 của NICE, còn tiền sử sinh non sau 34+0 tuần kèm CL <25 mm là vùng hai nguồn lệch nhau, cần quyết định chung/hội chẩn thay vì tự khẳng định một nguồn đã thắng hay ghi progesterone và cerclage ngang hàng dứt khoát, vì giới hạn tiền sử của ACOG chưa đối chiếu toàn văn; progesterone vẫn có thể cân nhắc theo biên CL ≤25 mm trong lúc hội chẩn về cerclage.
 
 ### 8.4. Mâu thuẫn K4 — Phối hợp progesterone và cerclage cùng lúc [NÂNG CAO]
 
-&emsp;Phía nguồn gốc: thuật toán của nguồn ghi phối hợp progesterone đặt âm đạo với cerclage nếu CL vẫn từ 25 mm trở xuống.
-Phía ACOG: CPG 12 năm 2026 coi progesterone đặt âm đạo là lựa chọn ngang hàng với cerclage theo siêu âm, và khuyến cáo không bắt đầu cả 2 cùng lúc [NGOÀI ABSTRACT].
-Phía trung gian: ISUOG 2022 qua tóm tắt thứ cấp cho phép thêm cerclage khi cổ tử cung tiếp tục ngắn dù đang dùng progesterone, mức C [NGOÀI ABSTRACT].
+&emsp;Phía phối hợp: một số thuật toán ghi thêm cerclage nếu CL vẫn ngắn khi đang dùng progesterone.
+Phía ACOG: tóm tắt thứ cấp của CPG 12 năm 2026 coi progesterone đặt âm đạo là lựa chọn ngang hàng với cerclage theo siêu âm, và khuyến cáo không bắt đầu cả 2 cùng lúc.
+Phía trung gian: ISUOG 2022 cho cân nhắc thêm cerclage khi cổ ngắn thêm xuống <10 mm dù đang dùng progesterone, mức C.
 
-&emsp;Kết luận: dạy "chọn 1 trong 2 trước" theo ACOG 2026 và SMFM.
-Việc thêm biện pháp thứ 2 khi CL tiếp tục ngắn là chiến lược cứu vãn theo từng trường hợp, không phải khuyến cáo mạnh của ACOG.
+&emsp;Kết luận: dạy "chọn 1 trong 2 trước" theo hướng ACOG 2026 qua tóm tắt thứ cấp và SMFM.
+Việc thêm biện pháp thứ hai khi CL xuống <10 mm là cứu vãn cá thể hóa sau hội chẩn, không phải khuyến cáo mạnh của ACOG và không áp cho mọi CL ≤25 mm.
 Người học phải tách rõ bước chọn ban đầu (chọn 1 trong 2) với bước cứu vãn (thêm biện pháp thứ 2).
 
 ### 8.5. Mâu thuẫn K5 — Pessary ở đơn thai: PECEP dương tính đối đầu TOPS và 2 guideline âm tính [NÂNG CAO]
 
-&emsp;Phía PECEP: trial năm 2012, 385 người, sinh tự phát trước 34 tuần 6% so với 27%, tỉ số odds 0,18, khoảng tin cậy 95% từ 0,08 tới 0,37 [DATA VERIFIED].
-Phía TOPS: trial năm 2023, 544 người, không giảm sinh trước 37 tuần với tỉ số nguy cơ 1,00, và tử vong thai hoặc sơ sinh cao hơn với tỉ số nguy cơ 1,94 [DATA VERIFIED].
+&emsp;Phía PECEP: trial năm 2012, 385 người, sinh tự phát trước 34 tuần 6% so với 27%, tỉ số odds 0,18, khoảng tin cậy 95% từ 0,08 tới 0,37.
+Phía TOPS: trial năm 2023, 544 người, không giảm sinh trước 37 tuần với tỉ số nguy cơ 1,00, và tử vong thai hoặc sơ sinh cao hơn với tỉ số nguy cơ 1,94.
 
-&emsp;Phía guideline: SMFM 2024 khuyến cáo không đặt pessary cho đơn thai có cổ tử cung ngắn, mức 1B; ACOG 2026 khuyến cáo mạnh chống pessary, bằng chứng chất lượng cao.
+&emsp;Phía guideline: SMFM 2024 khuyến cáo không đặt pessary cho đơn thai có cổ tử cung ngắn, mức 1B; tóm tắt thứ cấp của ACOG 2026 ghi khuyến cáo mạnh chống pessary, bằng chứng chất lượng cao.
 Kết luận: dạy pessary không được khuyến cáo cho đơn thai có cổ tử cung ngắn.
 PECEP là ngoại lệ vì trial mở nhãn, nhóm đối chứng là theo dõi chờ đợi không dùng progesterone thường quy, và chỉ làm ở 5 trung tâm Tây Ban Nha.
 TOPS phản ánh thực hành hiện nay tốt hơn vì gần như mọi thai phụ trong trial đều dùng progesterone.
+SuPPoRT 2024 không khác nhau giữa cerclage, pessary và progesterone nhưng không có nhóm không điều trị và biên tương đương 20% rất rộng, nên không chứng minh pessary hơn không điều trị.
+Dạy thế nào: không đặt pessary thường quy, tư vấn cả PECEP, TOPS và SuPPoRT.
 
 ### 8.6. Mâu thuẫn K6 — Pessary ở song thai: ProTWIN và van Dijk 2025 đều âm tính [NÂNG CAO]
 
-&emsp;ProTWIN 2013 với 808 người phân tích cho thấy kết cục xấu chu sinh gộp là 13% so với 14%, tỉ số nguy cơ 0,98, không giảm [DATA VERIFIED].
-Van Dijk 2025 với 276 người cho thấy kết cục xấu chu sinh gộp là 19,7% so với 13,7%, tỉ số nguy cơ 1,43, không có ý nghĩa, và trial dừng sớm vì vô ích [DATA VERIFIED].
+&emsp;ProTWIN 2013 với 808 người phân tích cho thấy kết cục xấu chu sinh gộp là 13% so với 14%, tỉ số nguy cơ 0,98, không giảm.
+Van Dijk 2025 với 276 người cho thấy kết cục xấu chu sinh gộp là 19,7% so với 13,7%, tỉ số nguy cơ 1,43, không có ý nghĩa, và trial dừng sớm vì vô ích.
 Kết luận: pessary không có vai trò ở song thai ngoài trial lâm sàng, khớp với khuyến cáo số 8 của SMFM 2024.
 
 ### 8.7. Mâu thuẫn K7 — Hiệu quả progesterone: Fonseca, Hassan và EPPPIC dương tính đối đầu OPPTIMUM âm tính [NÂNG CAO]
 
-&emsp;Phía dương tính: Fonseca 2007 với CL từ 15 mm trở xuống cho tỉ số nguy cơ 0,56; Hassan 2011 với CL 10 tới 20 mm cho tỉ số nguy cơ 0,55 cho đẻ trước 33 tuần; EPPPIC 2021 gộp 31 trial cho tỉ số nguy cơ 0,78 ở đơn thai nguy cơ cao [DATA VERIFIED].
-Phía âm tính: OPPTIMUM 2016 với 1.228 người cho tỉ số odds hiệu chỉnh 0,86, không có ý nghĩa [DATA VERIFIED].
+&emsp;Phía dương tính: Fonseca 2007 với CL từ 15 mm trở xuống cho tỉ số nguy cơ 0,56; Hassan 2011 với CL 10 tới 20 mm cho tỉ số nguy cơ 0,55 cho đẻ trước 33 tuần; EPPPIC 2021 gộp 31 trial cho tỉ số nguy cơ 0,78 ở đơn thai nguy cơ cao.
+Phía âm tính: OPPTIMUM 2016 với 1.228 người cho tỉ số odds hiệu chỉnh 0,86, không có ý nghĩa.
 
 &emsp;Kết luận: lợi ích của progesterone tập trung ở nhóm cổ tử cung ngắn.
 Fonseca, Hassan và EPPPIC đều cho thấy hiệu quả lớn nhất ở nhóm CL ngắn.
@@ -1119,178 +1113,93 @@ Dạy theo SMFM 2024: CL từ 20 mm trở xuống thì khuyến cáo dùng, mứ
 
 ### 8.8. Mâu thuẫn K8 — Progesterone khi có tiền sử sinh non nhưng không có cổ tử cung ngắn: NICE đối đầu ACOG [NÂNG CAO]
 
-&emsp;Phía NICE: NG25 1.2.2 cho phép cân nhắc progesterone khi chỉ có tiền sử sinh non mà không cần cổ tử cung ngắn [GUIDELINE VERIFIED].
-Phía ACOG: Practice Advisory tháng 04/2023, cập nhật 11/04/2025, nói progesterone đặt âm đạo chưa được chứng minh hiệu quả khi không có cổ tử cung ngắn và không nên dùng trong trường hợp này [GUIDELINE VERIFIED].
+&emsp;Phía NICE: NG25 1.2.2 cho phép cân nhắc progesterone khi chỉ có tiền sử sinh non tự phát tới 34+0 tuần hoặc mất thai từ 16+0 tuần mà không cần cổ tử cung ngắn.
+Phía ACOG: Practice Advisory tháng 04/2023, cập nhật 11/04/2025, nói progesterone đặt âm đạo chưa được chứng minh hiệu quả khi không có cổ tử cung ngắn và không nên dùng trong trường hợp này.
 
-&emsp;SMFM 2023 cũng chỉ nói nên thảo luận bằng quyết định chung nếu dùng, không khuyến cáo mạnh.
-Kết luận: dạy theo ACOG 2023 và 2025 vì mới hơn, không dùng progesterone khi không có cổ tử cung ngắn.
-Ghi chú NICE 2019 và 2022 cho phép cân nhắc là chuẩn cũ hơn, chưa cập nhật sau PROLONG và Practice Advisory của ACOG.
+&emsp;Kết luận: dạy theo ACOG 2023 và 2025 vì mới hơn, không dùng progesterone khi không có cổ tử cung ngắn.
+Ghi cả hai nguồn: vận hành theo ACOG cho cổ không ngắn, đồng thời nói rõ NICE cho cân nhắc và ISUOG cũng cân nhắc progesterone 16–36 tuần ở tiền sử sinh non, nên quyết định phải là quyết định chung có ghi lý do.
 
-### 8.9. Mâu thuẫn K9 — Sàng lọc CL đại trà: ACOG ủng hộ, tuyên bố USPSTF chưa tìm thấy [NÂNG CAO]
+### 8.9. Mâu thuẫn K9 — Mốc dừng progesterone 34 hay 36 tuần [NÂNG CAO]
 
-&emsp;Phía ACOG: Practice Bulletin số 234 năm 2021 ủng hộ đo CL qua ngã âm đạo cho đơn thai không tiền sử, theo tóm tắt thứ cấp [NGOÀI ABSTRACT].
-Phía nguồn gốc: nguồn ghi "USPSTF 2023 I-statement" chống sàng lọc đại trà, nhưng tìm kiếm ngày 2026-11-14 không tìm thấy tuyên bố nào như vậy.
-Kết luận: chỉ ghi "đang tranh cãi".
-Phần sàng lọc thuộc bài FUS-09A, bài OB-40B này chỉ nhắc 1 dòng.
-Không dạy tuyên bố USPSTF 2023 I-statement cho tới khi tìm được văn bản gốc.
+&emsp;NICE NG25 và tờ hướng dẫn Cyclogest ghi bắt đầu 16+0–24+0 tuần và tiếp tục ít nhất tới 34 tuần.
+ISUOG 2022 ghi progesterone 200 mg mỗi tối từ khi phát hiện cổ ngắn tới 36 tuần.
+Dạy thế nào: bài này chọn mốc dừng vận hành duy nhất 36+0 tuần, thỏa tối thiểu 34 tuần, và dừng sớm khi vỡ ối, chuyển dạ, chảy máu cần điều tra, nghi huyết khối hoặc có chỉ định sinh.
+
+### 8.10. Mâu thuẫn K10 — Thuốc quanh cerclage theo khám [NÂNG CAO]
+
+&emsp;Tóm tắt thứ cấp của ACOG 2026 ghi indomethacin và cefazolin quanh cerclage theo khám có thể kéo dài thai kỳ, khuyến cáo có điều kiện, bằng chứng thấp; azithromycin thêm không lợi.
+RCOG 2022 ghi chưa có bằng chứng giảm co dự phòng thường quy và kháng sinh dự phòng do ê-kíp mổ cá thể hóa.
+Dạy thế nào: chỉ xét protocol Miller cho cerclage theo khám sau kiểm chống chỉ định, trong đó cefazolin và indomethacin mỗi thuốc 3 liều còn lịch lặp clindamycin chưa ghi trong Premkumar, không mở rộng thành kháng sinh/giảm co thường quy cho cerclage dự phòng; ở song thai mở cổ, Roman 2020 kèm kháng sinh và indomethacin nhưng không ghi liều, nên bài vận hành ngoại suy cùng liều Miller từ đơn thai và ghi rõ là ngoại suy ở §4.2.
+
+### 8.11. Mâu thuẫn K11 — Progesterone ở CL 21–25 mm: ISUOG từ 25 mm trở xuống đối đầu SMFM phân tầng [NÂNG CAO]
+
+&emsp;Phía ISUOG: guideline 2022 khuyến cáo progesterone đặt âm đạo 200 mg mỗi tối cho đơn thai không triệu chứng, không tiền sử sinh non tự phát, CL từ 25 mm trở xuống trước 24 tuần, từ khi phát hiện tới 36 tuần, mức A; lưu đồ ISUOG ở §6.1 vì vậy ghi từ 25 mm trở xuống dùng progesterone.
+Phía SMFM: Consult số 70 năm 2024 phân tầng cùng nhóm không tiền sử thành CL ≤20 mm trước 24 tuần khuyến cáo mạnh progesterone mức 1A, còn CL 21–25 mm chỉ cân nhắc bằng quyết định chung mức 1B.
+Kết luận: bài này vận hành theo phân tầng SMFM, tức 21–25 mm không mặc định kê cho mọi người mà giải thích lợi ích, bất tiện và quyết định chung, đồng thời ghi ISUOG rộng hơn ở đúng khoảng này; caption lưu đồ ISUOG và FIGO dùng biên từ 25 mm trở xuống không được đọc thành quy tắc vận hành của bài ở 21–25 mm.
 
 ---
 
 ## 9. ÁP DỤNG TẠI VIỆT NAM [CỐT LÕI]
 
-&emsp;Số liệu dịch tễ sinh non của Việt Nam còn rất hạn chế.
-Số duy nhất đã kiểm chứng được là cohort Bệnh viện Phụ sản Hà Nội năm 2002 với 1.709 thai phụ, tỉ lệ sinh non 11,8% [DATA VERIFIED].
-Đây là số của 1 trung tâm duy nhất, đã cũ hơn 20 năm, và không phải tỉ lệ quốc gia.
-Bài này dùng số này vì đó là số duy nhất đã kiểm chứng, lấy chung từ bài OB40.
+&emsp;Bài này không dạy tỉ lệ sinh non của Việt Nam hay của một bệnh viện cụ thể, vì chưa có tài liệu tham khảo đối chiếu được cho số đó trong bài; quyết định dự phòng vì vậy dựa trên tiền sử, CL đo chuẩn và chống chỉ định của từng thai phụ, không dựa trên tỉ lệ nền chưa nguồn.
+**CHƯA VIẾT:** tỉ lệ sinh non quốc gia hiện nay, mức sẵn có thực tế của từng dạng progesterone, pessary và cerclage bụng theo tuyến, và tỉ lệ hình ảnh CL đạt chuẩn tại Việt Nam; bài này không dạy các số đó khi chưa có nguồn đối chiếu.
+Kiểm đúng sản phẩm progesterone sẽ kê tại cơ sở, gồm hàm lượng, đường dùng và tá dược đậu nành/đậu phộng, trước khi áp danh sách chống chỉ định ở §3.4.
 
-> 🆕 **CẬP NHẬT MỚI — Tỉ lệ sinh non Việt Nam 7 tới 9% trong nguồn gốc chưa kiểm chứng được.**
->
-> &emsp;Nguồn gốc ghi tỉ lệ sinh non Việt Nam khoảng 7 tới 9% theo số liệu Bộ Y tế 2022, tương đương khoảng 100.000 tới 130.000 ca mỗi năm.
-> &emsp;Khi tra cứu ngày 2026-11-14, không tìm thấy số liệu này trong nguồn chính thức.
-> &emsp;Bài này không dạy "7 tới 9% Bộ Y tế 2022" và không dạy số ca mỗi năm đi kèm.
-> &emsp;Người học chỉ dùng cohort Hà Nội 2002 với tỉ lệ 11,8%, và ghi rõ đó là số đơn trung tâm, cũ, không phải tỉ lệ quốc gia.
-
-&emsp;Về thuốc và thủ thuật, progesterone đặt âm đạo dạng viên vi hạt 200 mg có sẵn tại Việt Nam ở các bệnh viện sản khoa lớn.
-Dạng gel progesterone ít phổ biến hơn dạng viên.
-Thuốc tiêm 17-OHPC không còn được phê duyệt tại Mỹ, và bài này khuyến cáo không dùng, dù thai phụ có hỏi về dạng tiêm.
-
-&emsp;Căn dặn này quan trọng vì nhiều thai phụ Việt Nam từng được nghe về "thuốc tiêm giữ thai" từ người quen hoặc mạng xã hội.
-Cerclage đường âm đạo kỹ thuật McDonald được thực hiện thường quy tại các bệnh viện sản khoa tuyến tỉnh trở lên.
-Kỹ thuật Shirodkar và cerclage bụng cần phẫu thuật viên có kinh nghiệm, thường chỉ có ở tuyến trung ương.
-Pessary Arabin có bán tại Việt Nam nhưng không nằm trong danh mục khuyến cáo thường quy, và bài này không khuyến cáo dùng thường quy.
-
-&emsp;Siêu âm đo CL qua ngã âm đạo có sẵn ở hầu hết bệnh viện sản khoa, nhưng chất lượng đo phụ thuộc nhiều vào đào tạo của người đo.
-Bài FUS-09A đã dạy rằng chỉ 35 tới 55% hình ảnh CL trong thực hành đạt chuẩn, nên đào tạo lại là khâu cần đầu tư.
-
-&emsp;**Plan A và Plan B cho bối cảnh Việt Nam:**
-
-- **Plan A (đủ nguồn lực):** Đo CL qua ngã âm đạo lúc 18 tới 22 tuần cho thai phụ có tiền sử, bắt đầu progesterone hoặc cerclage đúng chỉ định, theo dõi CL mỗi 2 tới 4 tuần.
-- **Plan B (thiếu nguồn lực):** Nếu không đo được CL qua ngã âm đạo thì đo qua thành bụng để sàng lọc, nếu qua thành bụng thấy CL ngắn thì chuyển tuyến trên để xác nhận bằng siêu âm qua ngã âm đạo, không tự quyết định điều trị dựa trên số đo qua thành bụng.
-- **Ngưỡng chuyển tuyến:** Chuyển lên tuyến trung ương khi thai phụ cần cerclage cấp cứu, cần cerclage bụng, hoặc song thai có cổ tử cung ngắn kèm dấu hiệu doạ sinh non.
+&emsp;**Plan A khi đủ nguồn lực:** đo CL qua ngã âm đạo đúng quy trình ở thai phụ có tiền sử hoặc siêu âm hình thái 18–22 tuần phát hiện cổ ngắn, chọn progesterone hoặc cerclage theo bảng §6.1, đo lại CL mỗi 1–2 tuần tới 24 tuần khi đang dùng progesterone.
+**Plan B khi thiếu nguồn lực:** số đo qua thành bụng từ 36 mm trở xuống hoặc không thấy rõ cổ tử cung là ngưỡng kích hoạt chuyển tuyến xác nhận bằng siêu âm qua ngã âm đạo; số đo qua thành bụng chỉ để sàng lọc, không tự quyết định progesterone hay cerclage từ số đo đó, và tiền sử nguy cơ cao, nặng chậu, ra dịch/máu hay nghi cổ mở vẫn chuyển tuyến hoặc hội chẩn bất kể số đo qua thành bụng trên 36 mm.
+Chuyển tuyến trên ngay khi cổ đã mở, song thai mở cổ, cần cerclage bụng, vỡ ối còn chỉ, nhiễm trùng, chảy máu, cơn co hoặc tuổi thai cần chăm sóc sơ sinh vượt khả năng cơ sở; không trì hoãn chuyển viện để đo lại CL và không thay chuyển viện bằng nằm nghỉ tuyệt đối.
 
 ---
 
-## 10. BẪY THI — NHỮNG ĐIỂM NGUỒN GỐC SAI [CỐT LÕI]
+## 10. BẪY LÂM SÀNG VÀ BẪY THI [CỐT LÕI]
 
-&emsp;Mục này tập hợp toàn bộ bẫy thi của bài, gồm các điểm nguồn gốc sai và các điểm học viên hay nhầm.
-Mỗi bẫy đều nêu rõ nguồn gốc sai ở đâu, số đúng là gì và vì sao hay nhầm.
-Người học nên đọc mục này sau khi đã nắm toàn bộ bài, dùng như danh sách kiểm tra trước khi thi.
+### 10.1. Chẩn đoán kinh điển từ 2 lần, cerclage ACOG từ 1 lần [CỐT LÕI]
+&emsp;**Bẫy:** chờ đủ 2 lần sảy quý 2 mới xét cerclage theo tiền sử.
+**Cách tránh:** tóm tắt thứ cấp của ACOG 2026 xét cerclage từ 1 lần sảy quý 2 do mở không đau, đặt 12 0/7–14 6/7 tuần hoặc theo dõi CL 16–24 tuần; ngưỡng từ 3 lần sinh non là của RCOG 2022.
 
-### 10.1. Bẫy 1 — Chẩn đoán hở eo cần từ 2 lần, chỉ định cerclage chỉ cần từ 1 lần [CỐT LÕI]
+### 10.2. Đúng 25,0 mm không tự đủ cerclage ACOG [CỐT LÕI]
+&emsp;**Bẫy:** làm tròn 25,0 mm thành dưới 25 mm.
+**Cách tránh:** SMFM/NICE dùng ≤25 mm, ACOG cerclage theo siêu âm dùng <25 mm; kiểm lại phép đo, progesterone đủ biên tại 25,0 mm, cerclage cần số đo đúng kỹ thuật <25 mm hoặc chỉ định khác.
 
-&emsp;**Bẫy:** Nhầm lẫn 2 con số với nhau, trả lời rằng cần từ 2 lần sảy thai mới được đặt cerclage theo tiền sử.
-**Hậu quả:** Bỏ sót thai phụ đủ điều kiện đặt cerclage, hoặc trả lời sai câu hỏi thi về ngưỡng ACOG.
-**Cách tránh:** Nhớ tách bạch 2 mục đích: chẩn đoán hở eo theo kinh điển cần từ 2 lần sảy thai quý 2 liên tiếp, còn chỉ định cerclage theo tiền sử của ACOG 2026 chỉ cần từ 1 lần sảy thai quý 2 do mở cổ tử cung không đau.
+### 10.3. Indomethacin không phải kháng sinh [CỐT LÕI]
+&emsp;**Bẫy:** gọi indomethacin và cefazolin đều là kháng sinh dự phòng.
+**Cách tránh:** indomethacin là NSAID giảm co/chống viêm, cefazolin là kháng sinh, clindamycin 600 mg tĩnh mạch là nhánh dị ứng penicillin của protocol Miller; kiểm chống chỉ định NSAID riêng.
 
-### 10.2. Bẫy 2 — Tên trial "PROM-PROM" không tồn tại [CỐT LÕI]
+### 10.4. Kháng sinh quanh cerclage dự phòng không thường quy [CỐT LÕI]
+&emsp;**Bẫy:** kê kháng sinh hoặc giảm co cho mọi cerclage theo tiền sử/siêu âm.
+**Cách tránh:** ACOG không ủng hộ thường quy ngoài cerclage theo khám; RCOG cá thể hóa, và mọi thuốc kê phải có chỉ định, liều, đường, thời điểm.
 
-&emsp;**Bẫy:** Học thuộc tên "PROM-PROM 2011" và "PROM-PROM 2021" từ nguồn gốc rồi ghi vào bài thi.
-**Hậu quả:** Ghi tên trial không tồn tại, mất điểm câu hỏi về bằng chứng.
-**Cách tránh:** Nhớ tên thật là Fonseca 2007 và Hassan 2011 (trial PREGNANT), không có trial nào tên PROM-PROM trong y văn.
+### 10.5. Nằm nghỉ tuyệt đối không giữ thai [CỐT LÕI]
+&emsp;**Bẫy:** dặn nằm nghỉ tuyệt đối sau cerclage, sau đặt progesterone hoặc khi không khâu được.
+**Cách tránh:** RCOG không khuyến cáo nằm nghỉ thường quy sau cerclage; theo dõi hậu thủ thuật ngắn khác với bất động điều trị, và không thay chuyển viện bằng nằm nghỉ.
 
-### 10.3. Bẫy 3 — Hassan dùng gel, không phải viên 200 mg [CỐT LÕI]
+### 10.6. Progesterone dừng khi vỡ ối, mốc dừng 36+0 tuần [CỐT LÕI]
+&emsp;**Bẫy:** tiếp tục progesterone sau vỡ ối hoặc ghi dừng mơ hồ 34–36 tuần.
+**Cách tránh:** vận hành 200 mg mỗi tối tới 36+0 tuần; vỡ ối, chuyển dạ, chảy máu cần điều tra, nghi huyết khối hoặc chỉ định sinh thì dừng sớm và đánh giá ngay. Rifampicin, carbamazepine, phenytoin cảm ứng CYP3A4 làm giảm sinh khả dụng.
 
-&emsp;**Bẫy:** Gộp 2 dạng bào chế thành 1 liều, nói Hassan dùng progesterone 200 mg.
-**Hậu quả:** Sai dạng bào chế, sai liều khi thi hỏi về trial PREGNANT.
-**Cách tránh:** Nhớ Fonseca dùng viên vi hạt 200 mg mỗi tối, Hassan dùng gel progesterone đặt âm đạo, liều gel trong thực hành là 90 mg mỗi ngày và không có trong abstract.
+### 10.7. 17-OHPC tiêm đã bị rút [CỐT LÕI]
+&emsp;**Bẫy:** thay progesterone đặt âm đạo bằng 17-OHPC tiêm khi cổ không ngắn hoặc khi bị cấm đặt âm đạo.
+**Cách tránh:** FDA rút Makena ngày 06/04/2023, PROLONG âm tính, ACOG/SMFM không khuyến cáo kể cả dạng bào chế tại nhà thuốc.
 
-### 10.4. Bẫy 4 — Số OPPTIMUM 0,97 là sai, số đúng là odds 0,86 [CỐT LÕI]
+### 10.8. Song thai cổ ngắn khác song thai mở cổ [CỐT LÕI]
+&emsp;**Bẫy:** áp một quy tắc cho cả hai tình huống song thai.
+**Cách tránh:** chỉ cổ ngắn chưa mở thì không thường quy progesterone, pessary hay cerclage; song thai hai buồng ối đã mở cổ 1–5 cm lúc 16 0/7–23 6/7 tuần, màng nguyên, không nhiễm trùng/chuyển dạ/chảy máu thì hội chẩn ngay để xét cerclage theo khám theo hướng ACOG 2026 qua tóm tắt thứ cấp kèm thuốc quanh thủ thuật vận hành theo Miller như §4.2, ngoài khung này cá thể hóa.
 
-&emsp;**Bẫy:** Ghi OPPTIMUM có tỉ số nguy cơ 0,97 và kết luận thuốc "gần có hiệu quả".
-**Hậu quả:** Sai cả thước đo lẫn con số, hiểu sai kết quả trial âm tính.
-**Cách tránh:** Nhớ OPPTIMUM báo cáo tỉ số odds hiệu chỉnh 0,86 với khoảng tin cậy 0,61 tới 1,22, không có ý nghĩa thống kê, và khẳng định "có xu hướng giảm ở phân nhóm CL dưới 25 mm" không có trong abstract.
+### 10.9. Pessary không phải Plan B [CỐT LÕI]
+&emsp;**Bẫy:** dùng PECEP hoặc SuPPoRT để đặt pessary khi thai phụ từ chối progesterone/cerclage.
+**Cách tránh:** TOPS không giảm sinh non và có tín hiệu tử vong cao hơn, SuPPoRT không có nhóm không điều trị; SMFM/ACOG/ISUOG không ủng hộ thường quy ngoài nghiên cứu.
 
-### 10.5. Bẫy 5 — PECEP dùng odds, không phải nguy cơ, khoảng tin cậy cũng sai [CỐT LÕI]
+### 10.10. Trì hoãn tháo chỉ 48 giờ là để chuyển viện [CỐT LÕI]
+&emsp;**Bẫy:** giữ chỉ sau vỡ ối tới chuyển dạ hoặc ghi 48 giờ chỉ để cho corticosteroid.
+**Cách tránh:** vỡ ối 24–34 tuần, không nhiễm trùng/chuyển dạ, cân nhắc trì hoãn tháo tối đa 48 giờ để chuyển viện trong tử cung; nhiễm trùng, chuyển dạ, chảy máu hay thai suy thì tháo ngay, kháng sinh không quá 7 ngày chỉ vì giữ chỉ.
 
-&emsp;**Bẫy:** Ghi PECEP có tỉ số nguy cơ 0,18 với khoảng tin cậy 0,04 tới 0,78.
-**Hậu quả:** Sai thước đo và sai khoảng tin cậy, mất điểm câu hỏi về pessary.
-**Cách tránh:** Nhớ PECEP báo cáo tỉ số odds 0,18 với khoảng tin cậy 95% từ 0,08 tới 0,37 cho sinh tự phát trước 34 tuần.
+### 10.11. Hassan dùng gel, Fonseca dùng viên 200 mg [CỐT LÕI]
+&emsp;**Bẫy:** gộp hai dạng bào chế thành một liều.
+**Cách tránh:** Fonseca dùng viên vi hạt 200 mg mỗi tối ở CL ≤15 mm; Hassan dùng gel 90 mg mỗi ngày ở CL 10–20 mm, chống chỉ định gel riêng ở §3.4 và không tự đổi hai dạng cho nhau.
 
-### 10.6. Bẫy 6 — Tỉ số nguy cơ 0,61 và 0,64 thuộc về Berghella, không phải Owen [CỐT LÕI]
-
-&emsp;**Bẫy:** Gán 2 con số này cho Owen 2009 và gọi Owen là phân tích gộp.
-**Hậu quả:** Sai tác giả, sai loại nghiên cứu, sai ý nghĩa kết cục.
-**Cách tránh:** Nhớ Owen 2009 là thử nghiệm ngẫu nhiên với 302 người được random, 0,61 là của Berghella 2005 cho đơn thai kèm tiền sử sinh non, 0,64 là của Berghella 2011 cho tử vong và bệnh suất chu sinh gộp chứ không phải tử vong đơn thuần.
-
-### 10.7. Bẫy 7 — 17-OHPC tiêm đã bị rút, không còn là chuẩn [CỐT LÕI]
-
-&emsp;**Bẫy:** Dạy 17-OHPC tiêm hàng tuần như một lựa chọn dự phòng sinh non tái phát.
-**Hậu quả:** Kê thuốc đã bị rút phê duyệt, vi phạm chuẩn hiện hành.
-**Cách tránh:** Nhớ FDA rút phê duyệt Makena ngày 06/04/2023, trial PROLONG âm tính, SMFM và ACOG đều không còn khuyến cáo dạng tiêm này.
-
-### 10.8. Bẫy 8 — Dùng PECEP để bênh pessary mà quên TOPS [CỐT LÕI]
-
-&emsp;**Bẫy:** Chỉ nhớ PECEP 2012 dương tính rồi kết luận pessary hiệu quả.
-**Hậu quả:** Bỏ qua trial TOPS 2023 âm tính và khuyến cáo chống pessary của SMFM và ACOG.
-**Cách tránh:** Nhớ TOPS 2023 với 544 người cho thấy pessary không giảm sinh non và tử vong thai cao gần gấp đôi, và đây là bằng chứng mới nhất quyết định vị trí của pessary.
-
-### 10.9. Bẫy 9 — NICE cho progesterone khi không có cổ tử cung ngắn, ACOG thì không [CỐT LÕI]
-
-&emsp;**Bẫy:** Áp dụng khuyến cáo NICE 1.2.2 mà không biết ACOG 2023 và 2025 đã đi ngược lại.
-**Hậu quả:** Dùng progesterone cho thai phụ có tiền sử nhưng cổ tử cung không ngắn, trong khi bằng chứng mới nói không có lợi.
-**Cách tránh:** Nhớ dạy theo ACOG mới hơn, chỉ dùng progesterone khi có cổ tử cung ngắn, và ghi chú NICE là chuẩn cũ hơn.
-
-### 10.10. Bẫy 10 — Ngưỡng từ 3 lần là của RCOG, không phải của ACOG [CỐT LÕI]
-
-&emsp;**Bẫy:** Ghi "từ 3 lần theo ACOG 2024 và RCOG 2022" như nguồn gốc.
-**Hậu quả:** Sai cả nguồn lẫn năm, vì ACOG chưa bao giờ dùng ngưỡng từ 3 lần và không có guideline ACOG nào về cerclage năm 2024.
-**Cách tránh:** Nhớ ACOG dùng từ 1 lần từ năm 2014 tới nay, số từ 3 lần là của riêng RCOG 2022, và guideline ACOG mới nhất là CPG số 12 năm 2026.
-
-### 10.11. Bẫy 11 — Cửa sổ cerclage cấp cứu có 2 con số khác nhau [CỐT LÕI]
-
-&emsp;**Bẫy:** Gộp 2 cửa sổ thành 1 con số duy nhất, hoặc dạy cửa sổ tới 27+6 tuần mà không biết ACOG dừng ở 24 tuần.
-**Hậu quả:** Trả lời thiếu khi thi hỏi về mâu thuẫn giữa các guideline.
-**Cách tránh:** Nhớ ACOG 2026 tới 24 0/7 tuần, NICE và RCOG tới 27+6 tuần, và ghi rõ nguồn của từng con số.
-
-### 10.12. Bẫy 12 — Số liệu Hughes 2026: mẫu 91.404, chỉ 2 số odds đã kiểm chứng [CỐT LÕI]
-
-&emsp;**Bẫy:** Dạy mẫu 91.204 thai phụ, dạy bảng odds ước tính từ hình đường cong như số trong abstract, dạy "12 quốc gia, 2001–2019" như thông tin đã kiểm chứng.
-**Hậu quả:** Sai số liệu của phân tích gộp lớn nhất về CL.
-**Cách tránh:** Nhớ mẫu phân tích là 91.404 thai phụ, chỉ 2 số odds đã kiểm chứng là CL 20 mm (6,22) và CL 30 mm (2,10) so với CL 40 mm, và không dạy metadata chưa kiểm chứng.
-
-### 10.13. Bẫy 13 — Tỉ lệ sinh non Việt Nam 7 tới 9% chưa kiểm chứng [CỐT LÕI]
-
-&emsp;**Bẫy:** Dạy tỉ lệ Việt Nam 7 tới 9% theo Bộ Y tế 2022 như số liệu chính thức.
-**Hậu quả:** Trích số liệu không tìm thấy nguồn.
-**Cách tránh:** Chỉ dùng cohort Bệnh viện Phụ sản Hà Nội 2002 với tỉ lệ 11,8%, ghi rõ đơn trung tâm, cũ, không phải tỉ lệ quốc gia.
-
-### 10.14. Bẫy 14 — Tuyên bố USPSTF 2023 về sàng lọc CL không tìm thấy [CỐT LÕI]
-
-&emsp;**Bẫy:** Dạy "USPSTF 2023 I-statement" như một tuyên bố có thật.
-**Hậu quả:** Trích guideline không tồn tại.
-**Cách tránh:** Chỉ ghi sàng lọc đại trà "đang tranh cãi", không dạy tuyên bố USPSTF cho tới khi tìm được văn bản gốc.
-
-### 10.15. Bẫy 15 — Cerclage chỉ có lợi rõ ở tầng CL dưới 15 mm trong trial Owen [CỐT LÕI]
-
-&emsp;**Bẫy:** Nói Owen 2009 chứng minh cerclage giảm sinh trước 35 tuần nói chung.
-**Hậu quả:** Hiểu sai kết quả trial, vì kết cục chính toàn thể không có ý nghĩa với p bằng 0,09.
-**Cách tránh:** Nhớ cerclage trong Owen chỉ giảm sinh trước 35 tuần ở tầng CL dưới 15 mm, còn tầng 15 tới 24 mm không có tác dụng.
-
-### 10.16. Bẫy 16 — Van Dijk tuyển CL dưới 38 mm, không phải từ 25 mm trở xuống [CỐT LÕI]
-
-&emsp;**Bẫy:** Dạy trial van Dijk tuyển song thai có CL từ 25 mm trở xuống.
-**Hậu quả:** Sai tiêu chí tuyển, hiểu sai phân nhóm.
-**Cách tránh:** Nhớ ngưỡng tuyển là CL dưới 38 mm, phân nhóm từ 25 mm trở xuống chỉ là phân nhóm phụ với kết quả không có ý nghĩa, và phân nhóm con so có kiểm định tương tác không có ý nghĩa nên không được diễn giải là pessary gây hại cho con so.
-
-### 10.17. Bẫy 17 — Cỡ mẫu trong bảng so sánh của nguồn là sai [CỐT LÕI]
-
-&emsp;**Bẫy:** Dạy cỡ mẫu tổng khoảng 3.000 cho progesterone, khoảng 3.500 cho cerclage và khoảng 1.500 cho pessary theo bảng của nguồn.
-**Hậu quả:** Dạy số không khớp với bất kỳ trial nào đã xác minh.
-**Cách tránh:** Nhớ cỡ mẫu thật: Berghella 2005 gộp 4 trial với 607 phụ nữ, Berghella 2011 gộp 5 trial với 504 phụ nữ, Owen 2009 random 302 người, Fonseca 250 người, Hassan 465 người, PECEP 385 người, TOPS 544 người.
-
-### 10.18. Bẫy 18 — Các số không nguồn khác trong nguồn gốc không được dạy [CỐT LÕI]
-
-&emsp;**Bẫy:** Dạy các con số sau như sự thật: "10 tới 25% sinh non do hở eo", "vỡ ối sau cerclage 5 tới 10%, viêm nội mạc 1 tới 5%", "nguy cơ tuyệt đối theo dải CL là 1 tới 2%, 5 tới 10%, 20 tới 40%, 40 tới 60%".
-**Hậu quả:** Dạy số không có nguồn, không kiểm chứng được.
-**Cách tránh:** Nhớ toàn bộ các số này đều chưa kiểm chứng, bài này không dạy chúng.
-Người học muốn dùng các số này phải tự tìm nguồn gốc và kiểm chứng trước.
-
-> 🆕 **CẬP NHẬT MỚI — Tóm tắt các điểm nguồn gốc sai đã sửa trong bài này.**
->
-> &emsp;Bài này đã sửa 26 điểm sai hoặc lệch của nguồn gốc, từ mã số PubMed sai chủ đề, tên trial bịa, năm guideline sai, số liệu sai, tới các con số không có nguồn.
-> &emsp;Danh sách đầy đủ nằm ở dossier nghiên cứu của bài, mục E1 tới E26.
-> &emsp;Người học thi theo bài này sẽ dùng tên trial đúng, năm đúng, số đúng và ngưỡng đúng.
-> &emsp;Mọi khối cập nhật trong bài đều ghi rõ nguồn gốc sai ở đâu và số đúng là gì, để người học đối chiếu lại với tài liệu nguồn khi cần.
+### 10.12. Số tiên lượng Hughes không phải ngưỡng hành động [CỐT LÕI]
+&emsp;**Bẫy:** gọi CL 35 mm là bình thường hoặc dùng 40 mm để quyết định điều trị.
+**Cách tránh:** Hughes mô tả nguy cơ liên tục; hành động theo ≤20, 21–25, ≤25 và <25 mm tùy tiền sử và biện pháp.
 
 ---
 
@@ -1308,9 +1217,9 @@ Người học muốn dùng các số này phải tự tìm nguồn gốc và ki
 
 - **Bước 3 — Hành động ngay cho thai phụ con so này:** Bắt đầu progesterone đặt âm đạo 200 mg mỗi tối ngay, giải thích cách đặt thuốc và dấu hiệu cần vào viện sớm.
 
-- **Bước 4, hướng xử trí: tiếp tục progesterone tới 34 tới 36 tuần và đo lại CL sau 2 tới 4 tuần để theo dõi đáp ứng.**
+- **Bước 4, hướng xử trí: tiếp tục progesterone 200 mg mỗi tối tới 36+0 tuần, đo lại CL mỗi 1–2 tuần tới 24 tuần để theo dõi đáp ứng.**
 
-- **Bước 5 — Vì sao không chọn cerclage hay pessary cho thai phụ này:** Cerclage bị SMFM khuyến cáo chống khi không có tiền sử sinh non và cổ tử cung chưa mở, trial Owen cũng cho thấy không có lợi ở nhóm này; pessary bị SMFM và ACOG khuyến cáo chống ở đơn thai có cổ tử cung ngắn sau trial TOPS.
+- **Bước 5 — Vì sao không chọn cerclage hay pessary cho thai phụ này:** Cerclage bị SMFM khuyến cáo chống khi không có tiền sử sinh non, cổ ngắn 10–25 mm và chưa mở; trial Owen chỉ tuyển người có tiền sử sinh non tự phát trước 34 tuần nên không phải căn cứ cho nhóm không tiền sử này; pessary bị SMFM và ACOG khuyến cáo chống ở đơn thai có cổ tử cung ngắn sau trial TOPS.
 
 ### Case 2: Tiền sử 1 lần sảy thai quý 2 do mở không đau, đang thai 13 tuần [NÂNG CAO]
 
@@ -1320,13 +1229,13 @@ Người học muốn dùng các số này phải tự tìm nguồn gốc và ki
 **Lời giải 5 bước:**
 - **Bước 1 — Nhận diện nguy cơ ở thai phụ có tiền sử sảy quý 2 điển hình:** Tiền sử sảy thai quý 2 do mở cổ tử cung không đau là tiền sử kinh điển của hở eo, nguy cơ tái phát cao nếu không dự phòng.
 
-- **Bước 2 — Dữ kiện thay đổi quyết định ở thai phụ 33 tuổi này:** Chỉ có 1 lần sảy thai quý 2, nhưng ACOG 2026 chỉ cần từ 1 lần là đủ chỉ định cerclage theo tiền sử; tuổi thai 12 tuần 5 ngày đang trong cửa sổ đặt 12 0/7 tới 14 6/7 tuần.
+- **Bước 2 — Dữ kiện thay đổi quyết định ở thai phụ 33 tuổi này:** Chỉ có 1 lần sảy thai quý 2, nhưng tóm tắt thứ cấp của ACOG 2026 chỉ cần từ 1 lần là đủ chỉ định cerclage theo tiền sử; tuổi thai 12 tuần 5 ngày đang trong cửa sổ đặt 12 0/7 tới 14 6/7 tuần.
 
 - **Bước 3 — Hành động ngay cho thai phụ này:** Tư vấn cả 2 lựa chọn là đặt cerclage theo tiền sử ngay trong cửa sổ 12 tới 14 tuần, hoặc theo dõi CL mỗi 1 tới 2 tuần từ 16 tới 24 tuần rồi đặt cerclage theo siêu âm nếu CL dưới 25 mm.
 
-- **Bước 4, hướng xử trí: nếu thai phụ chọn cerclage thì đặt McDonald hoặc Shirodkar trong cửa sổ 12 tới 14 tuần và ghi kế hoạch tháo chỉ lúc 36 tới 37 tuần vào hồ sơ.**
+- **Bước 4, hướng xử trí: nếu thai phụ chọn cerclage thì đặt McDonald hoặc Shirodkar trong cửa sổ 12 tới 14 tuần và ghi kế hoạch tháo chỉ lúc 36 0/7–37 6/7 tuần vào hồ sơ.**
 
-- **Bước 5 — Vì sao không áp ngưỡng từ 3 lần cho thai phụ này:** Ngưỡng từ 3 lần là của RCOG 2022, không phải của ACOG; ACOG dùng ngưỡng từ 1 lần từ năm 2014 tới nay, và thai phụ này đã đủ điều kiện theo chuẩn mới nhất.
+- **Bước 5 — Vì sao không áp ngưỡng từ 3 lần cho thai phụ này:** Ngưỡng từ 3 lần là của RCOG 2022, không phải của ACOG; tóm tắt thứ cấp của ACOG 2026 dùng ngưỡng từ 1 lần sảy quý 2 mở không đau, thai phụ này đủ điều kiện theo hướng đó sau tư vấn và hội chẩn nếu tiền sử không điển hình, và bài này không khẳng định ngưỡng của guideline cũ khi chưa đối chiếu toàn văn cũ.
 
 ### Case 3: Cổ tử cung mở 2 cm, màng ối lộ lúc 22 tuần [NÂNG CAO]
 
@@ -1340,7 +1249,7 @@ Người học muốn dùng các số này phải tự tìm nguồn gốc và ki
 
 - **Bước 3 — Hành động ngay cho thai phụ có màng ối lộ này:** Làm xét nghiệm loại trừ nhiễm trùng, siêu âm xác nhận thai sống và màng ối chưa vỡ, đo cơn co tử cung, hội chẩn bác sĩ sản khoa tư vấn và bác sĩ nhi tư vấn.
 
-- **Bước 4, hướng xử trí: đặt cerclage cấp cứu sau khi loại trừ chống chỉ định, cân nhắc indomethacin và cefazolin quanh thủ thuật, cho corticosteroid theo bài OB40 và theo dõi sát nhiễm trùng cùng cơn co.**
+- **Bước 4, hướng xử trí: đặt cerclage theo khám; nếu cân nặng dưới 100 kg và không dị ứng beta-lactam, cefazolin 1 g tĩnh mạch trước thủ thuật rồi mỗi 8 giờ thêm 2 liều, tổng 3 liều, đúng 100 kg thì 2 g theo vận hành tại biên ở §4.5 và liều lặp chỉnh theo độ thanh thải creatinin; indomethacin 50 mg uống ngay sau thủ thuật rồi mỗi 8 giờ thêm 2 liều, tổng 3 liều, nếu không chống chỉ định NSAID. Corticosteroid chỉ khi đủ điều kiện riêng theo OB-40.**
 
 - **Bước 5 — Vì sao không cho thuốc giảm co đơn thuần hay chờ đợi cho thai phụ này:** Thuốc giảm co không giải quyết được cổ tử cung đã mở vì tử cung vốn không co, và chờ đợi sẽ để màng ối lộ tiếp xúc vi khuẩn âm đạo dẫn tới viêm màng ối rồi vỡ ối; pessary cũng không thay thế được cerclage cấp cứu trong tình huống này.
 
@@ -1358,7 +1267,33 @@ Người học muốn dùng các số này phải tự tìm nguồn gốc và ki
 
 - **Bước 4, hướng xử trí: không dùng thường quy progesterone, pessary hay cerclage ngoài bối cảnh trial lâm sàng, theo khuyến cáo số 8 của SMFM 2024.**
 
-- **Bước 5 — Vì sao không can thiệp dự phòng cho thai phụ này:** Progesterone không hiệu quả ở song thai theo EPPPIC, pessary không giảm kết cục xấu theo ProTWIN và van Dijk, cerclage theo siêu âm ở song thai còn làm tăng sinh non theo Berghella 2005; chỉ đặt cerclage cấp cứu khi cổ tử cung đã mở và không có nhiễm trùng, theo ACOG 2026.
+- **Bước 5 — Vì sao không can thiệp dự phòng cho thai phụ này:** Progesterone không hiệu quả ở song thai theo EPPPIC, pessary không giảm kết cục xấu theo ProTWIN và van Dijk, cerclage theo siêu âm ở song thai còn làm tăng sinh non theo Berghella 2005; nếu cổ tử cung mở ở quý 2 và không nhiễm trùng/chuyển dạ thì chuyển nhánh cerclage theo khám theo hướng ACOG 2026 qua tóm tắt thứ cấp như Case 5.
+
+### Case 5: Song thai mở cổ tử cung lúc 22 tuần — tự chọn bước kế tiếp [NÂNG CAO]
+
+**Bệnh nhân:** Thai phụ 31 tuổi, song thai 22 tuần, nặng chậu, không đau bụng từng cơn, không sốt, không ra máu; khám cổ tử cung mở 2 cm, màng ối nguyên và lồi, siêu âm hai thai sống.
+**Tự chọn bước kế tiếp:** A. Không can thiệp vì song thai không dùng cerclage. B. Đặt pessary. C. Hội chẩn y học bà mẹ–thai nhi và sơ sinh ngay, loại trừ nhiễm trùng/chuyển dạ/chảy máu rồi xét cerclage theo khám theo hướng ACOG 2026 qua tóm tắt thứ cấp. D. Progesterone đặt âm đạo rồi cho về.
+
+**Lời giải Case 5:** Đáp án đúng là C.
+
+Song thai chỉ cổ ngắn chưa mở mới là nhánh không can thiệp thường quy; ca này song thai 22 tuần, mở 2 cm, màng nguyên, không nhiễm trùng và không chuyển dạ nằm trong khung bằng chứng Roman 2020 và là nhánh tóm tắt thứ cấp của ACOG 2026 ghi khuyến cáo mạnh cerclage theo khám, sau khi xác nhận song thai hai buồng ối và loại trừ nhau tiền đạo, truyền máu song thai, dị tật nặng, chảy máu tiếp diễn và vỡ ối.
+
+Hỏi tiếp cơn co, chảy máu, sốt, dịch hôi và tình trạng màng; khám và siêu âm xác nhận màng nguyên, thai sống, không dị tật gây chết; kiểm dị ứng beta-lactam và clindamycin/lincomycin, tiền sử viêm đại tràng, bệnh thận/gan/tim, hen nhạy aspirin và thuốc chống đông/aspirin/heparin trước thuốc quanh thủ thuật.
+Thuốc vận hành theo Miller ngoại suy từ đơn thai như §4.2, vì Roman 2020 kèm kháng sinh và indomethacin nhưng không ghi liều: cefazolin tĩnh mạch 1 g nếu dưới 100 kg hoặc 2 g nếu từ đúng 100 kg tới dưới 120 kg trước thủ thuật, rồi mỗi 8 giờ thêm 2 liều, tổng 3 liều, chỉnh liều lặp theo độ thanh thải creatinin; dị ứng penicillin thay bằng clindamycin 600 mg tĩnh mạch 1 liều trước thủ thuật, lịch lặp do dược ghi rõ; indomethacin 50 mg uống ngay sau thủ thuật, rồi mỗi 8 giờ thêm 2 liều, tổng 3 liều, nếu không chống chỉ định.
+Thuốc nào bị cấm thì bỏ thuốc đó và hội chẩn dược, không tự thay kháng sinh khác và không trì hoãn cerclage đã được ê-kíp quyết định chỉ để tìm thuốc.
+
+**Lỗi hay mắc:** chọn A vì nhớ quy tắc song thai cổ ngắn, chọn B/D vì tránh thủ thuật, hoặc trì hoãn hội chẩn để đo lại CL trong khi cổ đã mở.
+Nếu xuất hiện nhiễm trùng, chuyển dạ, chảy máu tiếp diễn hoặc vỡ ối, cerclage bị chống chỉ định và phải chuyển thuật toán cấp cứu/doạ đẻ non, không cố khâu.
+
+### Case 6: CL đúng 25,0 mm và bị cấm progesterone [NÂNG CAO]
+
+**Bệnh nhân:** Đơn thai 20 tuần, tiền sử sinh non tự phát lúc 30 tuần, CL đo đúng kỹ thuật 25,0 mm, cổ chưa mở, không vỡ ối; thai phụ có tiền sử huyết khối tĩnh mạch nên progesterone đặt âm đạo chống chỉ định theo tờ hướng dẫn Cyclogest.
+**Tự chọn bước kế tiếp:** A. Làm tròn thành 24 mm rồi ghi cerclage ACOG. B. Đặt pessary thay progesterone. C. Kiểm lại phép đo, tư vấn rằng 25,0 mm chưa tự đủ biên cerclage <25 mm của ACOG, theo dõi CL nối tiếp và xét cerclage khi số đo đúng kỹ thuật xuống <25 mm hoặc có chỉ định khác, kèm hội chẩn. D. Tiêm 17-OHPC.
+
+**Lời giải Case 6:** Đáp án đúng là C.
+NICE dùng ≤25 mm nên progesterone hoặc cerclage đều đủ biên NICE, nhưng progesterone bị cấm ở ca này và ACOG cerclage cần <25 mm; hai nguồn lệch tại đúng biên nên không tự làm tròn và không ghi một nguồn thắng tuyệt đối.
+Lối ra là theo dõi sát, dặn dấu hiệu báo động, đo lại CL mỗi 1–2 tuần tới 24 tuần và hội chẩn để quyết định cerclage ngay theo NICE hay chờ dưới 25 mm theo ACOG, ghi rõ lý do quyết định chung.
+**Lỗi hay mắc:** chọn pessary làm thuốc thay thế, tiêm 17-OHPC đã bị rút, hoặc bỏ theo dõi vì CL chưa dưới 25 mm.
 
 ---
 
@@ -1366,122 +1301,124 @@ Người học muốn dùng các số này phải tự tìm nguồn gốc và ki
 
 ### 12.1. TIPS THỰC HÀNH (CLINICAL PEARLS) [THAM KHẢO]
 
-- Tip 1: Hỏi bệnh sử sảy thai quý 2 không đau là xét nghiệm chẩn đoán quan trọng nhất của hở eo, đừng chỉ trông chờ vào siêu âm.
-- Tip 2: CL 18 mm ở thai phụ không tiền sử thì bắt đầu progesterone ngay, đừng chờ đo lại mới quyết định.
-- Tip 3: CL 23 mm ở thai phụ không tiền sử thì ngồi lại quyết định chung, đừng ép 1 đáp án duy nhất.
-- Tip 4: Nhớ tách 2 con số: chẩn đoán hở eo cần từ 2 lần sảy quý 2, chỉ định cerclage của ACOG chỉ cần từ 1 lần.
-- Tip 5: Thai phụ hỏi về thuốc tiêm giữ thai thì giải thích 17-OHPC đã bị rút phê duyệt từ tháng 04/2023.
-- Tip 6: Đừng đặt cerclage khi đang sốt, ra máu nhiều hay có cơn co thật sự, dù cổ tử cung đã mở.
-- Tip 7: Sau tháo chỉ theo kế hoạch, thai phụ thường chưa sinh ngay, trung bình khoảng 13 ngày mới sinh.
-- Tip 8: Pessary không thay progesterone và không thay cerclage, đừng dùng PECEP để bênh vực pessary khi TOPS đã ngược lại.
-- Tip 9: Ở song thai, đừng áp ngưỡng CL của đơn thai, vì mối liên hệ ở song thai là tuyến tính và không có ngưỡng cắt rõ ràng.
-- Tip 10: Khi CL tiếp tục ngắn dưới 10 mm dù đang dùng progesterone thì cân nhắc thêm cerclage như cứu vãn, đừng đổi thuốc vô tội vạ.
-- Tip 11: Ghi kế hoạch tháo chỉ vào hồ sơ ngay lúc đặt cerclage, đừng để tới lúc chuyển dạ mới hỏi tháo khi nào.
-- Tip 12: Progesterone đặt âm đạo chỉ có lợi khi cổ tử cung ngắn, đừng dùng cho thai phụ có tiền sử mà CL bình thường.
-- Tip 13: Cerclage theo siêu âm chỉ có lợi rõ ở tầng CL dưới 15 mm trong trial Owen, đừng kỳ vọng quá mức ở tầng 15 tới 24 mm.
-- Tip 14: Khi thai phụ chuyển sang doạ đẻ non thì chuyển sang quản lý theo bài OB40, đừng cố giữ ở khâu dự phòng.
+- Tip 1: Hỏi sảy thai quý 2 mở không đau ở mọi thai phụ; 1 lần đã đủ xét cerclage ACOG, không chờ 2–3 lần.
+- Tip 2: Tách biên 25,0 mm: ≤25 mm là SMFM/NICE, <25 mm mới là cerclage ACOG.
+- Tip 3: CL ≤20 mm không tiền sử thì progesterone ngay sau kiểm chống chỉ định, đúng 24+0 vẫn bắt đầu theo NICE; 21–25 mm quyết định chung.
+- Tip 4: Progesterone 200 mg mỗi tối dừng lúc 36+0 tuần, dừng sớm khi vỡ ối, chuyển dạ, chảy máu cần điều tra hoặc nghi huyết khối.
+- Tip 5: Hỏi rifampicin, carbamazepine, phenytoin và dị ứng đậu nành/đậu phộng theo đúng sản phẩm trước khi kê progesterone.
+- Tip 6: Indomethacin là NSAID, không phải kháng sinh; protocol Miller là 3 liều indomethacin 50 mg uống và 3 liều cefazolin theo cân nặng, đúng 100 kg dùng 2 g, clindamycin 600 mg tĩnh mạch 1 liều trước thủ thuật khi dị ứng penicillin và lịch lặp không suy thành 3 liều; song thai mở cổ vận hành ngoại suy cùng liều Miller vì Roman không ghi liều, xem §4.2.
+- Tip 7: Không kháng sinh, giảm co hay nằm nghỉ tuyệt đối thường quy quanh cerclage dự phòng.
+- Tip 8: Song thai cổ ngắn chưa mở khác song thai mở cổ; song thai hai buồng ối mở 1–5 cm lúc 16 0/7–23 6/7 tuần, màng nguyên, không nhiễm trùng/chuyển dạ/chảy máu thì hội chẩn cerclage theo khám ngay kèm thuốc quanh thủ thuật vận hành theo Miller như §4.2, đa thai từ 3 thai không suy từ song thai.
+- Tip 9: Pessary không phải Plan B khi từ chối hoặc bị cấm progesterone/cerclage.
+- Tip 10: Vỡ ối còn chỉ, trì hoãn tháo tối đa 48 giờ chỉ để chuyển viện trong tử cung khi 24–34 tuần và không nhiễm trùng/chuyển dạ.
+- Tip 11: Ghi kế hoạch tháo chỉ ngay lúc đặt; chuyển dạ xác lập, nhiễm trùng, chảy máu cần sinh hoặc thai suy thì tháo ngay.
+- Tip 12: Sau cerclage không đo CL thường quy và không khâu tăng cường khi cổ ngắn thêm.
+- Tip 13: Đang progesterone mà CL xuống <10 mm thì hội chẩn cá thể hóa, không tự thêm cerclage mặc định.
+- Tip 14: 17-OHPC tiêm đã bị rút, không dùng làm lối ra khi bị cấm thuốc đặt âm đạo.
 
 ### 12.2. TỔNG KẾT — 10 ĐIỂM CẦN NHỚ [CỐT LÕI]
 
-1. **Hở eo cổ tử cung là cổ tử cung tự mở mà không có cơn co, thường âm thầm tới khi màng ối lộ hoặc vỡ ối.**
-2. **Chẩn đoán dựa vào tiền sử sảy thai quý 2 không đau từ 2 lần trở lên, hoặc siêu âm thấy cổ tử cung ngắn dần.**
-3. **Ngưỡng can thiệp chính là CL dưới 25 mm, với CL từ 20 mm trở xuống là nhóm khuyến cáo mạnh dùng progesterone.**
-4. **Progesterone đặt âm đạo 200 mg mỗi tối là biện pháp đầu tay cho đơn thai có cổ tử cung ngắn.**
-5. **Thuốc tiêm 17-OHPC đã bị FDA rút phê duyệt tháng 04/2023, không còn được khuyến cáo.**
-6. **Cerclage theo tiền sử của ACOG 2026 chỉ cần từ 1 lần sảy thai quý 2 do mở không đau, đặt lúc 12 tới 14 tuần.**
-7. **Cerclage và progesterone là 2 lựa chọn ngang nhau khi có tiền sử sinh non kèm CL từ 25 mm trở xuống, không bắt đầu cả 2 cùng lúc.**
-8. **Pessary không được khuyến cáo cho đơn thai có cổ tử cung ngắn sau trial TOPS 2023.**
-9. **Ở song thai, không dùng thường quy progesterone, pessary hay cerclage ngoài trial lâm sàng, trừ cerclage cấp cứu khi đã mở.**
-10. **Khi cổ tử cung đã mở và màng ối lộ mà không có nhiễm trùng, vỡ ối hay cơn co thì đặt cerclage cấp cứu, cửa sổ 16+0 tới 27+6 tuần theo NICE.**
+1. **Hở eo là cổ tử cung tự mở không đau ở quý 2, khác sinh non do cơn co.**
+2. **SMFM/NICE dùng CL ≤25 mm; ACOG cerclage theo siêu âm dùng CL <25 mm, đúng 25,0 mm chưa tự đủ cerclage ACOG.**
+3. **Đơn thai không tiền sử, CL ≤20 mm trước 24 tuần là SMFM 1A, đúng 24+0 vẫn bắt đầu ngay progesterone 200 mg đặt âm đạo mỗi tối tới 36+0 tuần theo biên bao gồm của NICE; CL 21–25 mm cân nhắc quyết định chung, sau 24+0 hội chẩn.**
+4. **Progesterone chống chỉ định gồm chảy máu chưa rõ nguyên nhân, PPROM, suy gan nặng, huyết khối động mạch/tĩnh mạch đang hoạt động hoặc viêm tắc tĩnh mạch nặng, hoặc tiền sử các tình trạng huyết khối này, và các mục ở §3.4; rifampicin, carbamazepine, phenytoin cảm ứng CYP3A4.**
+5. **17-OHPC tiêm đã bị FDA rút ngày 06/04/2023, không còn là chuẩn và không phải lối ra thay thế.**
+6. **Cerclage theo tiền sử ACOG từ 1 lần sảy quý 2 mở không đau, đặt 12 0/7–14 6/7 tuần hoặc theo dõi CL 16–24 tuần; RCOG chặt hơn từ 3 lần sinh non.**
+7. **Tiền sử sinh non tự phát tới 34+0 tuần kèm CL <25 mm: progesterone hoặc cerclage ngang nhau, chọn 1, không phối hợp thường quy; tiền sử sinh non sau 34+0 tuần kèm CL <25 mm thì hội chẩn theo K3, không ghi ngang nhau dứt khoát.**
+8. **Cerclage theo khám cần loại trừ chuyển dạ, viêm màng ối, chảy máu tiếp diễn, vỡ ối, thai suy, dị tật gây chết và thai chết; protocol Miller gốc đơn thai gồm cefazolin 3 liều theo cân nặng và độ thanh thải creatinin, indomethacin 50 mg uống 3 liều, còn clindamycin 600 mg tĩnh mạch khi dị ứng penicillin chưa có lịch lặp trong Premkumar nên không suy thành 3 liều, và song thai mở cổ vận hành ngoại suy cùng liều Miller vì Roman không ghi liều.**
+9. **Song thai chỉ cổ ngắn chưa mở không can thiệp thường quy; song thai hai buồng ối mở cổ 1–5 cm lúc 16 0/7–23 6/7 tuần, màng nguyên, không nhiễm trùng/chuyển dạ/chảy máu thì hội chẩn cerclage theo khám theo hướng ACOG 2026 qua tóm tắt thứ cấp kèm thuốc quanh thủ thuật vận hành theo Miller như §4.2, đa thai từ 3 thai không suy từ song thai.**
+10. **Pessary không thường quy; vỡ ối còn chỉ chỉ trì hoãn tháo tối đa 48 giờ để chuyển viện trong tử cung khi đủ điều kiện, và tháo ngay khi nhiễm trùng, chuyển dạ, chảy máu hoặc thai suy.**
 
 ### 🛑 TỰ KIỂM TRA CUỐI BÀI
 
-> 1. Thai phụ đơn thai, không tiền sử, CL 19 mm lúc 20 tuần — chọn biện pháp nào và vì sao không chọn cerclage?
-> 2. Thai phụ có 1 lần sảy thai quý 2 do mở không đau, đang thai 13 tuần — theo ACOG 2026 xử trí ra sao?
-> 3. Thai phụ song thai, CL 28 mm, không tiền sử — có dùng progesterone thường quy không?
+> 1. Đơn thai, không tiền sử, CL 19 mm lúc 20 tuần — chọn biện pháp nào, dừng khi nào?
+> 2. Song thai 22 tuần, cổ mở 2 cm, màng nguyên, không nhiễm trùng/chuyển dạ — nhánh nào?
+> 3. Tiền sử sinh non, CL đúng 25,0 mm — cerclage ACOG đã tự đủ ngưỡng chưa?
 >
-> *(Đáp án: 1. Progesterone đặt âm đạo 200 mg mỗi tối, vì thuộc nhóm khuyến cáo mạnh của SMFM và cerclage bị chống khi không có tiền sử sinh non. 2. Đủ điều kiện cerclage theo tiền sử lúc 12 tới 14 tuần, hoặc theo dõi CL từ 16 tới 24 tuần thay cho khâu ngay. 3. Không, SMFM khuyến cáo không dùng thường quy progesterone, pessary hay cerclage cho song thai ngoài trial lâm sàng.)*
+> *(Đáp án: 1. Progesterone 200 mg đặt âm đạo mỗi tối tới 36+0 tuần sau kiểm chống chỉ định; không cerclage khi không tiền sử và cổ chưa mở. 2. Cerclage theo khám theo hướng ACOG 2026 qua tóm tắt thứ cấp sau hội chẩn và loại trừ chống chỉ định, khác song thai chỉ cổ ngắn. 3. Chưa, ACOG cần <25 mm; 25,0 mm đủ biên ≤25 mm của NICE/SMFM cho progesterone, kiểm lại phép đo và quyết định chung.)*
 
 ---
 
 ## 13. GIỚI HẠN BẰNG CHỨNG [CỐT LÕI]
 
-&emsp;Mục này ghi rõ mọi giới hạn bằng chứng của bài, để người học biết phần nào đã đọc toàn văn, phần nào chỉ đọc abstract, và phần nào chưa đối chiếu được.
-Mọi khuyến cáo chi tiết của ACOG Clinical Practice Guideline số 12 năm 2026 trong bài này đều ghi nhãn ngoài abstract, vì toàn văn không lấy được do trang tạp chí trả lỗi truy cập ngày 2026-11-14.
-Tiêu chí cerclage theo tiền sử từ 1 lần được củng cố bởi 4 nguồn thứ cấp độc lập và khớp nguyên văn với Practice Bulletin số 142 năm 2014, nhưng vẫn không phải trích nguyên văn từ toàn văn guideline 2026.
+&emsp;ACOG 2026 là chuẩn vận hành mới nhất cho cerclage trong bài này, nhưng mức đối chiếu chỉ là trang chính thức xác nhận guideline và SMFM xác nhận, cộng 2 tóm tắt thứ cấp khớp nhau cho chi tiết khuyến cáo; toàn văn chưa đối chiếu nên tiêu chí tiền sử chính xác, liều thuốc quanh thủ thuật mà guideline chấp nhận, danh sách chống chỉ định đầy đủ của ACOG và giới hạn tiền sử sinh non sau 34+0 tuần cho cerclage theo siêu âm vẫn là vùng có điều kiện, không dạy dứt khoát như trích nguyên văn.
+Điều kiện song thai mở cổ trong bài vì vậy ghi theo khung bằng chứng Roman 2020 kèm hướng ACOG qua tóm tắt thứ cấp, không ghi khung trial thành ngưỡng nguyên văn của ACOG.
+RCOG 2022, NICE NG25, SMFM 2024 và ISUOG 2022 lệch nhau ở ngưỡng tiền sử, biên CL, cửa sổ cerclage theo khám, progesterone ở CL 21–25 mm và mốc dừng progesterone; bài này ghi cả hai phía và nêu mốc vận hành đã chọn ở §8.
 
-&emsp;Mọi điểm của ISUOG Practice Guidelines 2022 trong bài cũng ghi nhãn ngoài abstract, vì toàn văn không mở truy cập và abstract trên PubMed có 0 ký tự, mọi điểm đều qua tóm tắt thứ cấp.
-Khuyến cáo chính của RCOG Green-top Guideline số 75 năm 2022 được đọc qua bản sao PDF của guideline, chi tiết tháo chỉ qua tóm tắt thứ cấp.
-
-&emsp;Toàn văn ACOG Practice Bulletin số 234 năm 2021 chưa được đọc, bài này chỉ trích dẫn qua Practice Advisory và tóm tắt thứ cấp.
-Khuyến cáo FIGO về progestogen năm 2021 chưa được tra cứu, bài này không dạy điểm nào từ FIGO.
-Liều gel progesterone 90 mg mỗi ngày trong thực hành không có trong abstract của Hassan, bài này ghi nhãn ngoài abstract khi dạy liều này.
-
-&emsp;Kết quả kiểm tra trích dẫn của bài này có đúng 1 cảnh báo (1 WARN, 0 BLOCK), là tạp chí chưa có trong bảng phân hạng của hệ thống kiểm tra, không phải lỗi về chủ đề hay số liệu.
-
-&emsp;Danh sách đầy đủ 1 cảnh báo:
-- Cảnh báo 1: Hughes và cộng sự, BMJ Medicine 2025 — WARN (Unknown journal - verify relevance), xem mục 16 ở §14.
-&emsp;Bài này đã được xác minh đúng chủ đề và đúng số liệu qua abstract, chỉ là tên tạp chí chưa có trong bảng phân hạng nên hệ thống kiểm tra gắn cảnh báo. Ba mục từng bị gắn cảnh báo ở bản trước (Hughes và cộng sự, PLoS Medicine 2026; van Dijk và cộng sự, PLoS Medicine 2025; Blackwell và cộng sự, American Journal of Perinatology 2020) nay đã có trong bảng phân hạng ở mức Q3 và qua kiểm tra, không còn là WARN.
-
-&emsp;Không có cảnh báo nào ở mức chặn, và không có mã số PubMed nào trong bài trỏ sai chủ đề hay không tồn tại.
-
-&emsp;Các mục sau đây chưa kiểm chứng được và bài này không dạy số hay liều từ chúng.
-U1: Toàn văn ACOG CPG 12 năm 2026.
-U2: Toàn văn ISUOG Practice Guidelines 2022.
-U3: Toàn văn RCOG GTG 75 năm 2022, chi tiết tháo chỉ qua tóm tắt thứ cấp.
-
-&emsp;U4: Toàn văn ACOG PB 234 năm 2021.
-
-&emsp;U5: FIGO Good Practice Recommendations về progestogen năm 2021.
-U6: Trial "Hassan 2021" với cỡ mẫu lớn và cổ tử cung 20 tới 28 mm, không tìm thấy sau nhiều lần tìm kiếm.
-U7: Tỉ lệ sinh non quốc gia của Việt Nam, chỉ có cohort Hà Nội 2002.
-U8: Số tử vong do sinh non mỗi năm trên toàn cầu, không có trong abstract của Ohuma 2023.
-U9: Tuyên bố USPSTF 2023 về sàng lọc chiều dài cổ tử cung, không tìm thấy.
-
-&emsp;U10: Phân nhóm CL dưới 25 mm của OPPTIMUM, khẳng định siêu âm qua thành bụng sau 24 tuần dự báo mạnh hơn, và các số liệu mới năm 2026 về AI đo CL.
-U11: Các số không nguồn trong nguồn gốc, gồm tỉ lệ sinh non do hở eo, biến chứng cerclage và nguy cơ tuyệt đối theo dải CL.
-U12: Thông tin EMA đình chỉ 17-OHPC tháng 06/2024, chưa kiểm chứng độc lập.
-U13: Liều gel progesterone trong thực hành (xem §3.4) và liều progesterone trong thực hành Việt Nam, không có dữ liệu Việt Nam về progesterone, cerclage hay pessary.
+&emsp;**CHƯA VIẾT:** tỉ lệ sinh non quốc gia hiện nay, mức sẵn có thực tế của từng dạng progesterone, pessary và cerclage bụng theo tuyến, và tỉ lệ hình ảnh CL đạt chuẩn tại Việt Nam.
+Khi các mục này quyết định một ca cụ thể, hội chẩn chuyên khoa và kiểm nguồn gốc tại thời điểm kê đơn/thủ thuật, không lấp khoảng trống bằng thói quen cơ sở.
+Số tiên lượng song thai Hughes 2025 trên BMJ Medicine trong bài chỉ dùng cho tiên lượng, không đổi ngưỡng hành động.
+Bằng chứng pessary vẫn mâu thuẫn giữa PECEP, TOPS và SuPPoRT; kết luận không thường quy dựa trên TOPS cùng SMFM, ACOG và ISUOG, đồng thời công khai SuPPoRT không có nhóm không điều trị.
 
 ---
 
 ## 14. TÀI LIỆU THAM KHẢO
 
-1. **Fonseca EB et al. (2007)** "Progesterone and the risk of preterm birth among women with a short cervix." *N Engl J Med.* PMID: 17671254. [DATA VERIFIED]
+1. **Fonseca EB et al. (2007)** "Progesterone and the risk of preterm birth among women with a short cervix." *N Engl J Med.* PMID: 17671254.
 - Tóm tắt: thử nghiệm ngẫu nhiên cho thấy progesterone đặt âm đạo làm giảm sinh tự phát trước khi đủ tháng ở thai phụ đơn thai có cổ tử cung ngắn, không ghi nhận tác dụng phụ nghiêm trọng.
-2. **Hassan SS et al. (2011)** "Vaginal progesterone reduces the rate of preterm birth in women with a sonographic short cervix: a multicenter, randomized, double-blind, placebo-controlled trial." *Ultrasound Obstet Gynecol.* PMID: 21472815. [DATA VERIFIED]
+2. **Hassan SS et al. (2011)** "Vaginal progesterone reduces the rate of preterm birth in women with a sonographic short cervix: a multicenter, randomized, double-blind, placebo-controlled trial." *Ultrasound Obstet Gynecol.* PMID: 21472815.
 - Tóm tắt: thử nghiệm PREGNANT cho thấy gel progesterone đặt âm đạo làm giảm sinh non ở thai phụ đơn thai có cổ tử cung ngắn, đồng thời làm giảm suy hô hấp ở trẻ sơ sinh.
-3. **Norman JE et al. (2016)** "Vaginal progesterone prophylaxis for preterm birth (the OPPTIMUM study): a multicentre, randomised, double-blind trial." *Lancet.* PMID: 26921136. [DATA VERIFIED]
+3. **Norman JE et al. (2016)** "Vaginal progesterone prophylaxis for preterm birth (the OPPTIMUM study): a multicentre, randomised, double-blind trial." *Lancet.* PMID: 26921136.
 - Tóm tắt: thử nghiệm OPPTIMUM cho thấy progesterone đặt âm đạo không làm giảm sinh non hay kết cục xấu gộp ở trẻ sơ sinh trong quần thể nguy cơ cao hỗn hợp, và không có lợi hay hại dài hạn trên trẻ nhỏ.
-4. **EPPPIC Collaborative (2021)** "Evaluating Progestogens for Preventing Preterm birth International Collaborative (EPPPIC): meta-analysis of individual participant data from randomised controlled trials." *Lancet.* PMID: 33773630. [DATA VERIFIED]
+4. **EPPPIC Collaborative (2021)** "Evaluating Progestogens for Preventing Preterm birth International Collaborative (EPPPIC): meta-analysis of individual participant data from randomised controlled trials." *Lancet.* PMID: 33773630.
 - Tóm tắt: phân tích gộp dữ liệu từng thai phụ cho thấy progesterone đặt âm đạo làm giảm sinh non ở đơn thai nguy cơ cao, lợi nhất ở nhóm cổ tử cung ngắn, và không hiệu quả ở song thai.
-5. **Goya M et al. (2012)** "Cervical pessary in pregnant women with a short cervix (PECEP): an open-label randomised controlled trial." *Lancet.* PMID: 22475493. [DATA VERIFIED]
+5. **Goya M et al. (2012)** "Cervical pessary in pregnant women with a short cervix (PECEP): an open-label randomised controlled trial." *Lancet.* PMID: 22475493.
 - Tóm tắt: thử nghiệm PECEP cho thấy pessary làm giảm sinh tự phát ở thai phụ đơn thai có cổ tử cung ngắn so với theo dõi chờ đợi, không ghi nhận tác dụng phụ nghiêm trọng.
-6. **Hoffman MK et al. (2023)** "Cervical Pessary for Prevention of Preterm Birth in Individuals With a Short Cervix: The TOPS Randomized Clinical Trial." *JAMA.* PMID: 37490086. [DATA VERIFIED]
+6. **Hoffman MK et al. (2023)** "Cervical Pessary for Prevention of Preterm Birth in Individuals With a Short Cervix: The TOPS Randomized Clinical Trial." *JAMA.* PMID: 37490086.
 - Tóm tắt: thử nghiệm TOPS cho thấy pessary không làm giảm sinh non ở thai phụ đơn thai có cổ tử cung ngắn và liên quan tử vong thai hoặc sơ sinh cao hơn, nên trial dừng sớm.
-7. **Liem S et al. (2013)** "Cervical pessaries for prevention of preterm birth in women with a multiple pregnancy (ProTWIN): a multicentre, open-label randomised controlled trial." *Lancet.* PMID: 23924878. [DATA VERIFIED]
+7. **Liem S et al. (2013)** "Cervical pessaries for prevention of preterm birth in women with a multiple pregnancy (ProTWIN): a multicentre, open-label randomised controlled trial." *Lancet.* PMID: 23924878.
 - Tóm tắt: thử nghiệm ProTWIN cho thấy dùng pessary dự phòng ở đa thai không chọn lọc không làm giảm kết cục xấu chu sinh gộp.
-8. **van Dijk CE et al. (2025)** "Cervical pessary versus vaginal progesterone in women with a multiple pregnancy and a short cervix: A randomised controlled trial." *PLoS Med.* PMID: 41183078. [DATA VERIFIED]
+8. **van Dijk CE et al. (2025)** "Cervical pessary versus vaginal progesterone in women with a multiple pregnancy and a short cervix: A randomised controlled trial." *PLoS Med.* PMID: 41183078.
 - Tóm tắt: thử nghiệm so sánh pessary với progesterone đặt âm đạo ở song thai có cổ tử cung ngắn cho thấy pessary không vượt trội, và trial dừng sớm vì vô ích.
-9. **Owen J et al. (2009)** "Multicenter randomized trial of cerclage for preterm birth prevention in high-risk women with shortened midtrimester cervical length." *Am J Obstet Gynecol.* PMID: 19788970. [DATA VERIFIED]
+9. **Owen J et al. (2009)** "Multicenter randomized trial of cerclage for preterm birth prevention in high-risk women with shortened midtrimester cervical length." *Am J Obstet Gynecol.* PMID: 19788970.
 - Tóm tắt: thử nghiệm ngẫu nhiên cho thấy cerclage làm giảm sinh trước tuổi thai có khả năng sống và tử vong chu sinh ở thai phụ có tiền sử sinh non kèm cổ tử cung ngắn, hiệu quả tập trung ở tầng cổ tử cung rất ngắn.
-10. **Berghella V et al. (2005)** "Cerclage for short cervix on ultrasonography: meta-analysis of trials using individual patient-level data." *Obstet Gynecol.* PMID: 15994635. [DATA VERIFIED]
+10. **Berghella V et al. (2005)** "Cerclage for short cervix on ultrasonography: meta-analysis of trials using individual patient-level data." *Obstet Gynecol.* PMID: 15994635.
 - Tóm tắt: phân tích gộp dữ liệu từng thai phụ cho thấy cerclage làm giảm sinh non ở đơn thai có tiền sử sinh non, nhưng làm tăng sinh non ở song thai.
-11. **Berghella V et al. (2011)** "Cerclage for short cervix on ultrasonography in women with singleton gestations and previous preterm birth: a meta-analysis." *Obstet Gynecol.* PMID: 21446209. [DATA VERIFIED]
+11. **Berghella V et al. (2011)** "Cerclage for short cervix on ultrasonography in women with singleton gestations and previous preterm birth: a meta-analysis." *Obstet Gynecol.* PMID: 21446209.
 - Tóm tắt: phân tích gộp cho thấy cerclage làm giảm sinh non và tử vong kèm bệnh suất chu sinh gộp ở thai phụ đơn thai có tiền sử sinh non và cổ tử cung ngắn.
-12. **Blackwell SC et al. (2020)** "17-OHPC to Prevent Recurrent Preterm Birth in Singleton Gestations (PROLONG Study): A Multicenter, International, Randomized Double-Blind Trial." *Am J Perinatol.* PMID: 31652479. [DATA VERIFIED]
+12. **Blackwell SC et al. (2020)** "17-OHPC to Prevent Recurrent Preterm Birth in Singleton Gestations (PROLONG Study): A Multicenter, International, Randomized Double-Blind Trial." *Am J Perinatol.* PMID: 31652479.
 - Tóm tắt: thử nghiệm PROLONG cho thấy thuốc tiêm 17-OHPC không làm giảm sinh non tái phát và không làm tăng tử vong thai hay sơ sinh sớm.
-13. **Society for Maternal-Fetal Medicine (2023)** "SMFM Statement: Response to the Food and Drug Administration's withdrawal of 17-alpha hydroxyprogesterone caproate." *Am J Obstet Gynecol.* PMID: 37061078. [ABSTRACT VERIFIED]
+13. **Society for Maternal-Fetal Medicine (2023)** "SMFM Statement: Response to the Food and Drug Administration's withdrawal of 17-alpha hydroxyprogesterone caproate." *Am J Obstet Gynecol.* PMID: 37061078.
 - Tóm tắt: tuyên bố đồng ý với quyết định rút phê duyệt 17-OHPC của FDA và khuyên không tiếp tục kê thuốc này, kể cả dạng bào chế tại nhà thuốc.
-14. **Biggio JR et al. (2024)** "SMFM Consult Series #70: Management of short cervix in individuals without a history of spontaneous preterm birth." *Am J Obstet Gynecol.* PMID: 38754603. [ABSTRACT VERIFIED]
+14. **Biggio JR et al. (2024)** "SMFM Consult Series #70: Management of short cervix in individuals without a history of spontaneous preterm birth." *Am J Obstet Gynecol.* PMID: 38754603.
 - Tóm tắt: tài liệu tư vấn của SMFM đưa ra khuyến cáo về quản lý cổ tử cung ngắn ở thai phụ đơn thai không có tiền sử sinh non tự phát.
-15. **Hughes K et al. (2026)** "Prognostic value of cervical length for spontaneous preterm birth in asymptomatic women with singleton pregnancy: An individual participant data meta-analysis." *PLoS Med.* PMID: 42228679. [DATA VERIFIED]
+15. **Hughes K et al. (2026)** "Prognostic value of cervical length for spontaneous preterm birth in asymptomatic women with singleton pregnancy: An individual participant data meta-analysis." *PLoS Med.* PMID: 42228679.
 - Tóm tắt: phân tích gộp dữ liệu từng thai phụ cho thấy mối liên hệ hình chữ L giữa chiều dài cổ tử cung và sinh non tự phát ở thai phụ đơn thai không triệu chứng.
-16. **Hughes K et al. (2025)** "Prognostic value of cervical length for spontaneous preterm birth in asymptomatic women with twin pregnancy: meta-analysis of individual participant data." *BMJ Med.* PMID: 40336574. [DATA VERIFIED]
+16. **Hughes K et al. (2025)** "Prognostic value of cervical length for spontaneous preterm birth in asymptomatic women with twin pregnancy: meta-analysis of individual participant data." *BMJ Med.* PMID: 40336574.
 - Tóm tắt: phân tích gộp dữ liệu từng thai phụ cho thấy mối liên hệ tuyến tính giữa chiều dài cổ tử cung và sinh non tự phát ở song thai, không có ngưỡng cắt rõ ràng.
-17. **Iams JD et al. (1996)** "The length of the cervix and the risk of spontaneous premature delivery. National Institute of Child Health and Human Development Maternal Fetal Medicine Unit Network." *N Engl J Med.* PMID: 8569824. [DATA VERIFIED]
+17. **Iams JD et al. (1996)** "The length of the cervix and the risk of spontaneous premature delivery. National Institute of Child Health and Human Development Maternal Fetal Medicine Unit Network." *N Engl J Med.* PMID: 8569824.
 - Tóm tắt: nghiên cứu đoàn hệ đa trung tâm cho thấy nguy cơ sinh non tăng dần theo từng phân vị chiều dài cổ tử cung đo lúc giữa thai kỳ.
-18. **Ohuma EO et al. (2023)** "National, regional, and global estimates of preterm birth in 2020, with trends from 2010: a systematic analysis." *Lancet.* PMID: 37805217. [DATA VERIFIED]
+18. **Ohuma EO et al. (2023)** "National, regional, and global estimates of preterm birth in 2020, with trends from 2010: a systematic analysis." *Lancet.* PMID: 37805217.
 - Tóm tắt: phân tích hệ thống toàn cầu ước tính số ca sinh non và tỉ lệ sinh non trên toàn cầu cùng xu hướng thay đổi theo thời gian.
-19. **American College of Obstetricians and Gynecologists (2026)** "Obstetric Cerclage. Clinical Practice Guideline No. 12." *Obstet Gynecol.* PMID: 42623688. [ABSTRACT VERIFIED]
-- Tóm tắt: guideline về cerclage thay thế Practice Bulletin cũ và được SMFM xác nhận; abstract chỉ có mục đích và phương pháp nên mọi khuyến cáo chi tiết trong bài ghi nhãn ngoài abstract.
+19. **American College of Obstetricians and Gynecologists (2026)** "Obstetric Cerclage. Clinical Practice Guideline No. 12." *Obstet Gynecol.* PMID: 42623688.
+- Tóm tắt: guideline cerclage hiện hành thay thế Practice Bulletin cũ và được SMFM xác nhận; bài này đối chiếu trang chính thức và tóm tắt thứ cấp, chưa đối chiếu toàn văn nên các chi tiết khuyến cáo được dạy có điều kiện.
+20. **National Institute for Health and Care Excellence (NG25, cập nhật 02/2026)** "Preterm labour and birth." https://www.nice.org.uk/guidance/ng25/chapter/Recommendations
+- Tóm tắt: khuyến cáo progesterone hoặc cerclage khi có cả tiền sử và cổ ngắn, bắt đầu trong cửa sổ giữa thai kỳ và tiếp tục ít nhất tới mốc tối thiểu đã nêu trong bài; cerclage cấp cứu chỉ cân nhắc khi màng lộ chưa vỡ và không nhiễm trùng, chảy máu hay cơn co.
+21. **Royal College of Obstetricians and Gynaecologists (2022)** "Cervical Cerclage: Green-top Guideline No. 75." *BJOG.* DOI: 10.1111/1471-0528.17003
+- Tóm tắt: ngưỡng tiền sử chặt hơn, chống chỉ định đặt cerclage, không nằm nghỉ thường quy, tháo chỉ kế hoạch và trì hoãn tháo khi vỡ ối để chuyển viện trong tử cung.
+22. **International Society of Ultrasound in Obstetrics and Gynecology (2022)** "ISUOG Practice Guidelines: role of ultrasound in prediction of spontaneous preterm birth." *Ultrasound Obstet Gynecol.* DOI: 10.1002/uog.26020
+- Tóm tắt: kỹ thuật đo chiều dài cổ tử cung, progesterone tới mốc cuối đã chọn trong bài, đo lại khi đang điều trị và không ủng hộ pessary ngoài nghiên cứu.
+23. **American College of Obstetricians and Gynecologists (2023, cập nhật 11/04/2025)** "Updated Guidance on the Use of Progestogen Supplementation for Prevention of Recurrent Preterm Birth." https://www.acog.org/clinical/guidance/practice-advisory/2023/04/updated-guidance-use-of-progestogen-supplementation-for-prevention-of-recurrent-preterm-birth/
+- Tóm tắt: không khuyến cáo thuốc tiêm dự phòng sinh non tái phát và không dùng progesterone đặt âm đạo thay thế khi cổ tử cung không ngắn.
+24. **Cyclogest Summary of Product Characteristics (bản sửa 05/02/2026)** https://www.medicines.org.uk/emc/product/5568/smpc
+- Tóm tắt: liều đặt âm đạo mỗi tối, chống chỉ định, cảnh báo chảy máu và vỡ ối, tương tác cảm ứng men gan và tá dược của sản phẩm.
+25. **Miller ES et al. (2014)** "Indomethacin and antibiotics in combination prolong latency after physical exam-indicated cerclage." *Obstet Gynecol.* DOI: 10.1097/AOG.0000000000000228
+- Tóm tắt: thử nghiệm ngẫu nhiên về phối hợp thuốc quanh cerclage theo khám và kéo dài thời gian chờ sinh.
+26. **Premkumar A et al. (2020)** "Combination of Indomethacin and Antibiotics After Physical Exam-Indicated Cerclage." *Obstet Gynecol.* https://pmc.ncbi.nlm.nih.gov/articles/PMC7291850/
+- Tóm tắt: đoàn hệ mô tả protocol cefazolin theo cân nặng và indomethacin uống theo lịch lặp, còn clindamycin khi dị ứng penicillin chỉ ghi liều dùng mà không ghi lịch lặp.
+27. **Hezelgrave NL et al. (2024)** "Cervical cerclage, pessary, or vaginal progesterone in women with short cervix (SuPPoRT)." *PLoS Med.* PMID: 39012912
+- Tóm tắt: so sánh trực tiếp ba biện pháp ở đơn thai cổ ngắn, không khác nhau về sinh non, nhưng không có nhóm không điều trị và biên tương đương rộng.
+28. **Roman A et al. (2020)** "Physical examination-indicated cerclage in twin pregnancy: a randomized controlled trial." *Am J Obstet Gynecol.* PMID: 32592693.
+- Tóm tắt: thử nghiệm ngẫu nhiên ở song thai mở cổ không triệu chứng trước ngưỡng tuổi thai của trial, cho thấy cerclage theo khám kèm thuốc quanh thủ thuật làm giảm sinh non và tử vong chu sinh trong quần thể đã tuyển.
+29. **Hezelgrave NL et al. (2025)** "Correction: Comparing cervical cerclage, pessary and vaginal progesterone for prevention of preterm birth in women with a short cervix (SuPPoRT)." *PLoS Med.* PMID: 40244933.
+- Tóm tắt: đính chính bổ sung thông tin tài trợ còn thiếu, không sửa kết cục chính của SuPPoRT.
+30. **Dr. Arabin GmbH & Co KG (bản sửa 24/03/2025)** "Instructions for Use of Dr. Arabin Cerclage Pessary Perforated." https://dr-arabin.de/wp-content/uploads/Instructions-for-use-Dr.-Arabin-Cerclage-pessary-perforated.pdf
+- Tóm tắt: hướng dẫn sử dụng thiết bị ghi chỉ định đăng ký, chống chỉ định đặt, khám lại sau đặt, mốc tháo kế hoạch và điều kiện tháo sớm khi vỡ ối, nhiễm trùng, chảy máu hoặc cơn co đau.
+31. **Crinone Progesterone Vaginal Gel, Summary of Product Characteristics** https://www.medicines.org.uk/emc/product/1283/smpc/print
+- Tóm tắt: tờ hướng dẫn gel progesterone ghi chống chỉ định, cảnh báo chảy máu và huyết khối, và chỉ định nhãn không phải dự phòng sinh non.
+32. **Cefazolin for Injection, nhãn FDA và DailyMed** https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=79787707-c84f-f229-e053-2a91aa0a1f16&type=display
+- Tóm tắt: nhãn cefazolin ghi liều dự phòng phẫu thuật theo cân nặng và bảng chỉnh liều lặp theo độ thanh thải creatinin sau liều đầu.
+33. **Clindamycin Phosphate in Sodium Chloride Injection, nhãn FDA và DailyMed** https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=44fa506b-90ac-42de-831b-5f3f1a500fc0&version=18
+- Tóm tắt: nhãn clindamycin tiêm ghi chống chỉ định quá mẫn clindamycin hoặc lincomycin, cảnh báo viêm đại tràng do Clostridioides difficile và tương tác thuốc giãn cơ cùng hệ men gan.
+34. **American College of Obstetricians and Gynecologists (2021)** "Multifetal Gestations: Twin, Triplet, and Higher-Order Multifetal Pregnancies. Practice Bulletin No. 231." *Obstet Gynecol.* DOI: 10.1097/AOG.0000000000004398
+- Tóm tắt: guideline đa thai ghi can thiệp dự phòng thường quy chỉ vì đa thai không được khuyến cáo, gồm cerclage dự phòng, pessary dự phòng và progesterone ở đa thai không chọn lọc.
