@@ -1,6 +1,6 @@
 # OB-43. KHÁM THAI THƯỜNG QUY VÀ SÀNG LỌC TRƯỚC SINH
 
-**Ngày:** 2026-12-29 | **Chuyên khoa:** Sản phụ khoa | **Đối tượng:** Bác sĩ mới đi làm, học viên sau đại học và người học mất gốc cần học từ nền tảng
+**Ngày:** 2027-01-02 | **Chuyên khoa:** Sản phụ khoa | **Đối tượng:** Bác sĩ mới đi làm, học viên sau đại học và người học mất gốc cần học từ nền tảng
 
 ---
 
@@ -102,13 +102,13 @@
 
 ### 1.3. Lịch tiếp xúc tối thiểu cho thai kỳ nguy cơ thấp
 
-&emsp;Tổ chức Y tế Thế giới (World Health Organization, WHO) khuyến cáo tối thiểu 8 lần tiếp xúc khám thai cho thai kỳ không biến chứng, thay cho mô hình 4 lần cũ (PMID: 28190290) [NGOÀI ABSTRACT].
+&emsp;Tổ chức Y tế Thế giới (World Health Organization, WHO) khuyến cáo tối thiểu 8 lần tiếp xúc khám thai cho thai kỳ không biến chứng, thay cho mô hình 4 lần cũ (PMID: 28190290).
 
 &emsp;Chữ tiếp xúc (contact) được dùng có chủ ý, vì mỗi lần gặp phải có nội dung chăm sóc chủ động chứ không chỉ cân và đo huyết áp.
 
 | Mốc tuổi thai | Việc trọng tâm | Quyết định thay đổi |
 |---|---|---|
-| Trước 12 tuần | Định tuổi thai, phân tầng nguy cơ, xét nghiệm nền, tư vấn sàng lọc | Chọn đường sàng lọc di truyền và nơi theo dõi |
+| Đến 12 tuần (trong 12 tuần đầu) | Định tuổi thai, phân tầng nguy cơ, xét nghiệm nền, tư vấn sàng lọc | Chọn đường sàng lọc di truyền và nơi theo dõi |
 | 20 tuần | Siêu âm hình thái, đánh giá bánh rau và tăng trưởng | Phát hiện dị tật, rau tiền đạo, thai nhỏ |
 | 26 tuần | Rà thiếu máu, sàng lọc đái tháo đường thai kỳ theo mốc 24–28 tuần | Điều trị thiếu máu, quản lý đường huyết |
 | 30 tuần | Huyết áp, tăng trưởng thai, kế hoạch sinh | Nhận diện tiền sản giật và thai chậm tăng trưởng |
@@ -158,7 +158,7 @@ Phá hủy hồng cầu thai → thiếu máu thai → phù thai
 Dự phòng: globulin miễn dịch Rh D TRƯỚC khi mẹ tạo kháng thể
 ```
 
-&emsp;Cập nhật thực hành của Hội Sản Phụ khoa Hoa Kỳ (American College of Obstetricians and Gynecologists, ACOG) năm 2024 sửa hướng dẫn xét nghiệm Rh và globulin miễn dịch sau phá thai hoặc mất thai dưới 12 tuần (PMID: 39255498) [ABSTRACT VERIFIED].
+&emsp;Cập nhật thực hành của Hội Sản Phụ khoa Hoa Kỳ (American College of Obstetricians and Gynecologists, ACOG) năm 2024 sửa hướng dẫn xét nghiệm Rh và globulin miễn dịch sau phá thai hoặc mất thai dưới 12 tuần (PMID: 39255498).
 
 &emsp;Điểm dạy là không áp dụng máy móc một quy tắc cho mọi tuổi thai và mọi tình huống mất thai, mà phải đối chiếu hướng dẫn hiện hành tại cơ sở.
 
@@ -172,7 +172,7 @@ Dự phòng: globulin miễn dịch Rh D TRƯỚC khi mẹ tạo kháng thể
 
 &emsp;Thiếu sắt kéo dài làm giảm hemoglobin, giảm khả năng vận chuyển oxy, và liên quan đến mệt mỏi, giảm dung nạp mất máu khi sinh và kết cục thai bất lợi.
 
-&emsp;ACOG nêu thiếu sắt và mất máu cấp là 2 nguyên nhân thường gặp nhất của thiếu máu trong thai kỳ và hậu sản (PMID: 34293770) [ABSTRACT VERIFIED].
+&emsp;ACOG nêu thiếu sắt và mất máu cấp là 2 nguyên nhân thường gặp nhất của thiếu máu trong thai kỳ và hậu sản (PMID: 34293770).
 
 ```text
 Nhu cầu sắt tăng (mẹ + thai + bánh rau)
@@ -183,6 +183,14 @@ Mệt, khó thở gắng sức, dung nạp băng huyết kém
 ```
 
 &emsp;Vì vậy công thức máu và ferritin khi có chỉ định không phải xét nghiệm cho đủ bộ, mà để phân biệt thiếu sắt với thiếu máu do bệnh mạn, thalassemia hoặc mất máu.
+
+&emsp;Ngưỡng chẩn đoán thiếu máu thai kỳ là hemoglobin <11 g/dL ở 3 tháng đầu và 3 tháng cuối, <10,5 g/dL ở 3 tháng giữa; ferritin <30 ng/mL khẳng định thiếu sắt, và công thức máu được lặp lại ở mốc 24–28 tuần theo ACOG (PMID: 34293770).
+
+&emsp;Ca ranh giới: hemoglobin 10,7 g/dL ở 3 tháng giữa kèm ferritin <30 ng/mL là thiếu sắt chưa thiếu máu theo ngưỡng trên, không gọi là thiếu máu và không tự áp liều điều trị thiếu máu 60–120 mg/ngày chỉ vì hemoglobin dưới 11 g/dL; theo hướng dẫn huyết học Anh Pavord 2020, người chưa thiếu máu có ferritin <30 µg/L (tương đương <30 ng/mL) được cho sắt nguyên tố 40–80 mg uống 1 lần/ngày, trích nguyên văn: "In non-anaemic women at increased risk of iron depletion, 40–80 mg elemental iron once a day should be offered empirically, or serum ferritin should be checked and iron offered if the ferritin is <30 μg/l (1B)" (https://onlinelibrary.wiley.com/doi/epdf/10.1111/bjh.16221).
+
+&emsp;Pavord 2020 không cố định liều 65 mg, con số 65 mg chỉ là hàm lượng sắt nguyên tố của một số chế phẩm, và không quy định lặp lại hemoglobin cùng ferritin sau 8 tuần cho nhóm chưa thiếu máu này, vì câu 65 mg kèm mốc 8 tuần thuộc bản Pavord 2012 đã bị bản 2020 thay thế; 
+
+&emsp;Mốc lặp hemoglobin 2–3 tuần của Pavord 2020 dành cho thiếu máu đã xác lập, không mượn cho ca chưa thiếu máu, nên mốc theo dõi lại hemoglobin và ferritin ở ca này theo lịch khám thai thường quy, gồm công thức máu lặp lại ở mốc 24–28 tuần, và quy định của cơ sở, ghi rõ trong hồ sơ; cơ sở áp hệ dự phòng WHO 30–60 mg/ngày ở mục 8 thì ghi rõ hệ đang dùng, chọn 1 liều sắt duy nhất không cộng dồn 2 hệ, đồng thời tìm nguyên nhân thiếu sắt.
 
 &emsp;Ví dụ 5: thai phụ hemoglobin thấp, MCV nhỏ, ferritin thấp gợi ý thiếu sắt, trong khi MCV rất nhỏ nhưng ferritin bình thường và hemoglobin chỉ giảm nhẹ phải nghĩ đến thalassemia thể ẩn.
 
@@ -198,7 +206,7 @@ Mệt, khó thở gắng sức, dung nạp băng huyết kém
 
 &emsp;Hậu quả là thai to, kẹt vai, hạ đường huyết sơ sinh và tăng nguy cơ mổ lấy thai.
 
-&emsp;ACOG gọi đái tháo đường thai kỳ (gestational diabetes mellitus) là một trong những biến chứng nội khoa thường gặp nhất của thai kỳ (PMID: 29370047) [ABSTRACT VERIFIED].
+&emsp;ACOG gọi đái tháo đường thai kỳ (gestational diabetes mellitus) là một trong những biến chứng nội khoa thường gặp nhất của thai kỳ (PMID: 29370047).
 
 ```text
 Hormone bánh rau → kháng insulin ở mẹ
@@ -208,18 +216,32 @@ Glucose mẹ tăng → glucose qua bánh rau
 Thai to, đa ối, hạ đường huyết sau sinh
 ```
 
-&emsp;Sàng lọc đặt ở mốc 24–28 tuần vì kháng insulin do bánh rau rõ nhất ở giai đoạn này, làm xét nghiệm nhạy hơn so với làm quá sớm ở người nguy cơ thấp [NGOÀI ABSTRACT].
+&emsp;Sàng lọc đặt ở mốc 24–28 tuần vì kháng insulin do bánh rau rõ nhất ở giai đoạn này, làm xét nghiệm nhạy hơn so với làm quá sớm ở người nguy cơ thấp.
 
 &emsp;Người có nguy cơ cao hoặc nghi đái tháo đường có trước thai kỳ cần đánh giá sớm ngay lần khám đầu, không chờ đến mốc thường quy.
 
-**Ngưỡng chẩn đoán đái tháo đường thai kỳ ở mốc 24–28 tuần — chọn 1 chiến lược, không trộn ngưỡng của 2 chiến lược trong cùng hồ sơ [NGOÀI ABSTRACT]:**
+**Ngưỡng chẩn đoán đái tháo đường thai kỳ ở mốc 24–28 tuần — chọn 1 chiến lược, không trộn ngưỡng của 2 chiến lược trong cùng hồ sơ:**
 
 | Chiến lược | Cách làm | Ngưỡng chẩn đoán |
 |---|---|---|
 | 1 bước (IADPSG/WHO/FIGO) | Nghiệm pháp dung nạp glucose 75 g lúc đói, đo đói, 1 giờ, 2 giờ | Đói ≥92 mg/dL (5,1 mmol/L), 1 giờ ≥180 mg/dL (10,0 mmol/L), 2 giờ ≥153 mg/dL (8,5 mmol/L); chỉ cần ≥1 giá trị đạt ngưỡng |
-| 2 bước (ACOG) | Bước 1: glucose 50 g không cần đói, đo sau 1 giờ; bước 2 khi bước 1 dương tính: nghiệm pháp 100 g lúc đói, đo đói, 1, 2, 3 giờ | Bước 1 dương tính khi ≥130, 135 hoặc 140 mg/dL tùy ngưỡng cơ sở chọn; bước 2 theo Carpenter–Coustan: đói ≥95 mg/dL (5,3 mmol/L), 1 giờ ≥180 mg/dL (10,0 mmol/L), 2 giờ ≥155 mg/dL (8,6 mmol/L), 3 giờ ≥140 mg/dL (7,8 mmol/L); cần ≥2 giá trị đạt ngưỡng |
+| 2 bước (ACOG) | Bước 1: glucose 50 g không cần đói, đo sau 1 giờ; bước 2 khi bước 1 dương tính: nghiệm pháp 100 g lúc đói, đo đói, 1, 2, 3 giờ | Bước 1 dương tính khi ≥130, 135 hoặc 140 mg/dL tùy ngưỡng cơ sở chọn; bước 2 theo Carpenter–Coustan: đói ≥95 mg/dL (5,3 mmol/L), 1 giờ ≥180 mg/dL (10,0 mmol/L), 2 giờ ≥155 mg/dL (8,6 mmol/L), 3 giờ ≥140 mg/dL (7,8 mmol/L); cần ≥2 giá trị đạt ngưỡng, hoặc ≥1 giá trị nếu cơ sở đã chốt trước quy tắc 1 giá trị của ACOG và ghi rõ trong hồ sơ |
 
-&emsp;Đường huyết đói ≥126 mg/dL (7,0 mmol/L) hoặc HbA1c ≥6,5% ngay lần khám đầu gợi ý đái tháo đường có trước thai kỳ chứ không phải đái tháo đường thai kỳ đơn thuần, và cần quản lý như đái tháo đường trước thai kỳ [NGOÀI ABSTRACT].
+&emsp;ACOG ghi nhận 1 giá trị bất thường trong nghiệm pháp 100 g cũng có thể dùng để chẩn đoán trong thực hành, nhưng cơ sở phải chốt trước quy tắc ≥1 hay ≥2 giá trị và ghi rõ trong hồ sơ, không đổi quy tắc theo từng bệnh nhân.
+
+&emsp;Sau sinh, người từng đái tháo đường thai kỳ cần nghiệm pháp dung nạp glucose 75 g ở 4–12 tuần hậu sản để phát hiện đái tháo đường tồn lưu, rồi sàng lọc định kỳ lâu dài.
+
+&emsp;Đường huyết đói ≥126 mg/dL (7,0 mmol/L) hoặc HbA1c ≥6,5% ngay lần khám đầu gợi ý đái tháo đường có trước thai kỳ chứ không phải đái tháo đường thai kỳ đơn thuần, và cần quản lý như đái tháo đường trước thai kỳ; khi không có tăng đường huyết rõ, 1 kết quả đơn độc ở ngưỡng này cần khẳng định bằng kết quả bất thường thứ hai, tức 2 xét nghiệm khác nhau cùng lúc hoặc lặp lại cùng xét nghiệm, trước khi chốt chẩn đoán, nhưng trong lúc chờ vẫn xếp nguy cơ cao và chuyển chuyên khoa, không chờ thụ động.
+
+&emsp;Ca ranh giới đường huyết sớm phải tách 3 băng, vì ngưỡng đói 92 mg/dL của mốc 24–28 tuần không dùng để chẩn đoán ở lần khám đầu và đói 92–99 mg/dL chưa phải tiền đái tháo đường theo tiêu chuẩn ngoài thai kỳ (tiền đái tháo đường là đói 100–125 mg/dL hoặc HbA1c 5,7–6,4%).
+
+&emsp;Băng thấp, đói 92–99 mg/dL và HbA1c dưới 5,7%, hoặc băng tiền đái tháo đường chưa vào băng nguy cơ cao dưới đây, tức đói 100–109 mg/dL hoặc HbA1c 5,7–5,8%, thì xác nhận kết quả, tư vấn dinh dưỡng và nguy cơ, và sàng lọc lại ở mốc 24–28 tuần nếu chưa chẩn đoán đái tháo đường rõ.
+
+&emsp;Băng nguy cơ cao trước 15 tuần là đói 110–125 mg/dL hoặc HbA1c 5,9–6,4%, gọi là rối loạn chuyển hóa glucose sớm nguy cơ cao theo ADA 2026, trích nguyên văn ADA 2026 mục 2: "Before 15 weeks of gestation—A1C 5.9–6.4% (41–47 mmol/mol) or FPG 110–125 mg/dL (6.1–6.9 mmol/L)" (https://diabetesjournals.org/care/article-split/49/Supplement_1/S27/163926/2-Diagnosis-and-Classification-of-Diabetes).
+
+&emsp;Người ở băng nguy cơ cao được tư vấn dinh dưỡng ngay, đo glucose đói định kỳ 3–4 lần/tuần, và tăng tần suất đo, cân nhắc điều trị theo quyết định chung với thai phụ khi glucose đói chủ yếu từ 110 mg/dL trở lên, vì lợi ích điều trị sớm còn chưa chắc chắn theo ADA 2026 mục 15.
+
+&emsp;Mốc sàng lọc 24–28 tuần của ADA 2026 dành cho người chưa phát hiện đái tháo đường rõ hoặc rối loạn glucose sớm nguy cơ cao, nên ca đói 115 mg/dL lúc 10 tuần không được quản lý bằng cách chỉ chờ đến 24–28 tuần mà phải vào nhánh theo dõi sớm ở trên và hội chẩn chuyên khoa nội tiết sản khoa.
 
 ![Thai phụ tự đo đường huyết mao mạch tại nhà bằng máy đo cầm tay — điểm dạy: đo tại nhà là theo dõi sau chẩn đoán, không thay nghiệm pháp dung nạp glucose 75 g hoặc 100 g dùng để sàng lọc và chẩn đoán đái tháo đường thai kỳ ở mốc 24–28 tuần; nguồn ảnh hiệp hội ACOG](images/11_duong_huyet_acog.jpg)
 
@@ -231,7 +253,7 @@ Thai to, đa ối, hạ đường huyết sau sinh
 
 &emsp;Nội mô tổn thương làm mạch co, tăng tính thấm và kích hoạt đông máu, biểu hiện bằng tăng huyết áp, đạm niệu, phù, tổn thương gan thận và co giật khi nặng.
 
-&emsp;ACOG ước tính tiền sản giật ảnh hưởng 2–8% thai kỳ trên toàn cầu trong bản tóm tắt hướng dẫn (PMID: 32443079) [DATA VERIFIED].
+&emsp;ACOG ước tính tiền sản giật ảnh hưởng 2–8% thai kỳ trên toàn cầu trong bản tóm tắt hướng dẫn (PMID: 32443079).
 
 &emsp;Vì bệnh có thể khởi phát nhanh ở nửa sau thai kỳ, huyết áp mỗi lần khám là xét nghiệm sàng lọc rẻ nhất nhưng quyết định nhất của lịch thường quy.
 
@@ -243,26 +265,64 @@ Co mạch + tăng thấm thành mạch + kích hoạt đông máu
 Tăng huyết áp, đạm niệu, tổn thương cơ quan đích
 ```
 
-**Ngưỡng chẩn đoán tiền sản giật (ACOG) [NGOÀI ABSTRACT]:**
+**Ngưỡng chẩn đoán tiền sản giật (ACOG):**
 
 | Thành phần | Ngưỡng |
 |---|---|
 | Huyết áp | Tâm thu ≥140 mmHg hoặc tâm trương ≥90 mmHg, 2 lần cách nhau ≥4 giờ, sau 20 tuần, ở người trước đó huyết áp bình thường |
 | Kèm đạm niệu | ≥300 mg/24 giờ, hoặc tỉ số đạm/creatinin nước tiểu ≥0,3, hoặc que thử ≥2+ chỉ khi không có xét nghiệm định lượng |
-| Hoặc tổn thương cơ quan đích khi không có đạm niệu | Tiểu cầu <100.000/µL, creatinin >1,1 mg/dL hoặc tăng gấp đôi, men gan ≥2 lần giới hạn trên, phù phổi, đau đầu mới không đáp ứng thuốc hoặc rối loạn thị giác |
-| Dấu hiệu nặng | Huyết áp ≥160/110 mmHg (khẳng định trong vài phút để điều trị kịp thời), hoặc bất kỳ tổn thương cơ quan đích nào ở hàng trên |
+| Hoặc tổn thương cơ quan đích khi không có đạm niệu | Tiểu cầu <100.000/µL, creatinin >1,1 mg/dL hoặc tăng gấp đôi, men gan ≥2 lần giới hạn trên, đau hạ sườn phải hoặc thượng vị nặng dai dẳng không giải thích được bằng chẩn đoán khác, phù phổi, đau đầu mới không đáp ứng thuốc và không giải thích được bằng chẩn đoán khác, hoặc rối loạn thị giác |
+| Dấu hiệu nặng | Huyết áp ≥160/110 mmHg (khẳng định trong vài phút để điều trị kịp thời), tiểu cầu <100.000/µL, creatinin >1,1 mg/dL hoặc tăng gấp đôi, men gan trên 2 lần giới hạn trên, đau hạ sườn phải hoặc thượng vị nặng dai dẳng không giải thích được bằng chẩn đoán khác và không đáp ứng thuốc, phù phổi, đau đầu mới không đáp ứng thuốc và không giải thích được bằng chẩn đoán khác, hoặc rối loạn thị giác |
 
-&emsp;Điểm dạy quyết định: đạm niệu không bắt buộc để chẩn đoán tiền sản giật khi đã có tăng huyết áp kèm tổn thương cơ quan đích, và huyết áp ≥160/110 mmHg là cấp cứu sản khoa, không hẹn đo lại sau vài ngày [NGOÀI ABSTRACT].
+&emsp;Điểm dạy quyết định: đạm niệu không bắt buộc để chẩn đoán tiền sản giật khi đã có tăng huyết áp kèm tổn thương cơ quan đích, và huyết áp ≥160/110 mmHg là cấp cứu sản khoa, không hẹn đo lại sau vài ngày.
+
+&emsp;Ca ranh giới qua bảng: huyết áp 146/96 mmHg 2 lần sau 20 tuần, đau thượng vị nặng dai dẳng không giải thích được bằng chẩn đoán khác và không đáp ứng thuốc, không đạm niệu và men gan chưa tăng 2 lần vẫn là tiền sản giật có dấu hiệu nặng.
+
+&emsp;Thiếu 1 trong 2 điều kiện của cơn đau thì chưa đủ kết luận theo ca này, vì ACOG Practice Bulletin 222 (2020) ghi nguyên văn ở tiêu chí chẩn đoán khi không có đạm niệu "severe persistent right upper quadrant or epigastric pain and not accounted for by alternative diagnoses" và ở dấu hiệu nặng "severe persistent right upper quadrant or epigastric pain unresponsive to medications" trong cụm suy gan không giải thích được bằng chẩn đoán khác (PMID: 32443079).
 
 ![Bác sĩ đo huyết áp cho thai phụ bằng máy đo cơ và ống nghe, băng quấn ở cánh tay — điểm dạy: huyết áp đo đúng kỹ thuật ở mọi lần tiếp xúc là sàng lọc tiền sản giật, ngưỡng hành động bắt đầu từ 140/90 mmHg và cấp cứu từ 160/110 mmHg; nguồn ảnh hiệp hội ACOG](images/10_do_huyet_ap_acog.jpg)
 
-&emsp;Aspirin liều thấp dự phòng tiền sản giật được Lực lượng Đặc nhiệm Dịch vụ Dự phòng Hoa Kỳ khuyến cáo cho người mang thai có nguy cơ cao, không có chống chỉ định (PMID: 34581729) [ABSTRACT VERIFIED].
+&emsp;Aspirin dự phòng tiền sản giật đi theo 2 đường vào, và liều đi cặp với đường vào, không ghép ngưỡng của hệ này với liều của hệ kia.
 
-&emsp;Liều cụ thể theo USPSTF và ACOG là aspirin 81 mg uống 1 lần/ngày, bắt đầu sau 12 tuần, tối ưu trước 16 tuần và trong cửa sổ 12–28 tuần, uống buổi tối và tiếp tục đến lúc sinh (PMID: 34581729) [DATA VERIFIED cho liều 81 mg/ngày sau 12 tuần; mốc tối ưu trước 16 tuần và uống buổi tối là NGOÀI ABSTRACT].
+&emsp;Đường 1 là sàng lọc kết hợp quý 1 kiểu FMF cho tiền sản giật ở đơn thai, gồm yếu tố mẹ, huyết áp động mạch trung bình, Doppler động mạch tử cung và PlGF, khác sàng lọc kết hợp trisomy gồm độ mờ da gáy, PAPP-A và free β-hCG ở mục 5.2; nguy cơ tiền sản giật sinh trước 37 tuần ≥1:100 ở 11 tuần 0 ngày–13 tuần 6 ngày thì aspirin khoảng 150 mg uống mỗi đêm từ 11–14 tuần 6 ngày tới 36 tuần, hoặc tới lúc sinh, hoặc tới khi chẩn đoán tiền sản giật, theo FIGO 2019 và thử nghiệm ASPRE.
 
-&emsp;Nguy cơ cao gồm ≥1 yếu tố: tiền sử tiền sản giật, đa thai, tăng huyết áp mạn, đái tháo đường trước thai kỳ, bệnh thận mạn, bệnh tự miễn như lupus hoặc hội chứng kháng phospholipid; hoặc >1 yếu tố nguy cơ trung bình như con so, tuổi mẹ ≥35, chỉ số khối cơ thể >30, tiền sử gia đình tiền sản giật [NGOÀI ABSTRACT].
+&emsp;Đường 2 là checklist yếu tố nguy cơ: đủ ngưỡng của hệ cơ sở đang áp dụng thì aspirin theo liều của chính hệ đó, bất kể FMF dưới 1:100, chưa làm được FMF hoặc là đa thai, vì đa thai không nhập vào máy tính FMF của đơn thai.
 
-&emsp;Một số hướng dẫn ngoài Hoa Kỳ dùng aspirin 75–150 mg/ngày buổi tối; cơ sở phải chốt 1 liều trong phác đồ của mình và ghi rõ liều, ngày bắt đầu trong hồ sơ, không để thai phụ tự đổi liều [NGOÀI ABSTRACT].
+&emsp;Thứ tự ưu tiên khi dương tính cả 2 đường, bài chốt 1 thứ tự duy nhất để 1 người chỉ nhận 1 liều: FMF đơn thai từ 1:100 trở lên thắng checklist, dùng khoảng 150 mg uống mỗi đêm từ 11–14 tuần 6 ngày tới 36 tuần, hoặc tới lúc sinh, hoặc tới khi chẩn đoán tiền sản giật, bất kể checklist ACOG dương tính ở liều 81 mg hay checklist NICE dương tính ở liều 75–150 mg.
+
+&emsp;Liều checklist chỉ dùng khi FMF dưới 1:100, chưa làm hoặc không làm được FMF, hoặc đa thai không nhập vào máy tính FMF của đơn thai, và cơ sở không áp dụng FMF thì chỉ đi đường checklist, không dùng ngưỡng FMF để kê liều 150 mg.
+
+&emsp;Ghi rõ đường vào thắng, liều và ngày dừng trong hồ sơ; không cộng dồn 150 mg với 81 mg hoặc 75–150 mg, không kê 2 liều aspirin dự phòng trong cùng 1 ngày.
+
+&emsp;Theo ACOG/SMFM, checklist dương tính dùng aspirin 81 mg uống 1 lần/ngày, bắt đầu 12–28 tuần, tối ưu trước 16 tuần và tiếp tục đến lúc sinh, trích nguyên văn Practice Advisory 2021: "low-dose aspirin should be initiated between 12 weeks and 28 weeks of gestation (optimally before 16 weeks) and continued daily until delivery" (https://www.acog.org/clinical/guidance/practice-advisory/2021/12/low-dose-aspirin-use-for-the-prevention-of-preeclampsia-and-related-morbidity-and-mortality/).
+
+&emsp;USPSTF khuyến cáo aspirin 81 mg/ngày sau 12 tuần cho người nguy cơ cao và nay cũng khuyến cáo khi có trên 1 yếu tố trung bình, không gán cửa sổ 12–28 tuần của ACOG/SMFM cho USPSTF (PMID: 34581729).
+
+&emsp;ACOG/SMFM và USPSTF đều không quy định uống buổi tối; uống buổi tối cùng giờ mỗi ngày chỉ là thói quen dễ nhớ theo thực hành và thử nghiệm ASPRE, uống sáng đều đặn vẫn hơn bỏ liều vì chờ buổi tối.
+
+&emsp;Theo NICE NG133, checklist dương tính dùng aspirin 75–150 mg uống 1 lần/ngày từ 12 tuần đến lúc sinh, và NICE không quy định giờ uống nên uống buổi tối nếu chọn chỉ là thói quen dễ nhớ của cơ sở, không phải yêu cầu của NICE; viên 100 mg tại Việt Nam nằm trong khoảng này khi cơ sở áp hệ NICE, và không tự nhân đôi thành 162 mg.
+
+&emsp;Tiêu chí NICE riêng, không dùng danh sách ACOG/USPSTF ở dưới để ghép liều NICE: nguy cơ cao là ≥1 yếu tố gồm bệnh tăng huyết áp thai kỳ trước, bệnh thận mạn, bệnh tự miễn như lupus hoặc hội chứng kháng phospholipid, đái tháo đường type 1 hoặc type 2, tăng huyết áp mạn; nguy cơ trung bình cần >1 yếu tố gồm con so, tuổi ≥40, khoảng cách thai >10 năm, chỉ số khối cơ thể ≥35 lúc khám đầu, tiền sử gia đình tiền sản giật, đa thai.
+
+&emsp;Vì vậy đa thai đơn thuần chỉ là 1 yếu tố trung bình của NICE, và tuổi 36 kèm chỉ số khối cơ thể 31 chưa đủ ngưỡng NICE dù đã là 2 yếu tố trung bình của ACOG/USPSTF.
+
+&emsp;Nguy cơ cao theo ACOG/USPSTF, chỉ đi với liều 81 mg của hệ đó, gồm ≥1 yếu tố: tiền sử tiền sản giật, đa thai, tăng huyết áp mạn, đái tháo đường type 1 hoặc type 2 trước thai kỳ, bệnh thận mạn, bệnh tự miễn như lupus hoặc hội chứng kháng phospholipid.
+
+&emsp;Yếu tố trung bình của ACOG/SMFM và USPSTF gồm con so, tuổi mẹ ≥35, chỉ số khối cơ thể >30, tiền sử gia đình tiền sản giật ở mẹ hoặc chị em gái, thụ tinh trong ống nghiệm, tiền sử cá nhân gồm con nhẹ cân hoặc nhỏ so với tuổi thai, kết cục thai kỳ bất lợi trước đó hoặc khoảng cách thai >10 năm, thu nhập thấp, và chủng tộc da đen như đại diện cho bất bình đẳng xã hội trong hệ Hoa Kỳ.
+
+&emsp;Có trên 1 yếu tố trung bình thì cả ACOG/SMFM và USPSTF đều khuyến cáo aspirin, riêng thu nhập thấp hoặc chủng tộc da đen đơn độc thì cân nhắc aspirin dù chưa đủ 2 yếu tố, trong đó yếu tố chủng tộc là chỉ dấu bất bình đẳng của Hoa Kỳ, không dịch máy móc thành dân tộc tại Việt Nam, còn thu nhập thấp phải đánh giá theo bối cảnh địa phương và tư vấn chung theo văn bản cơ sở đã chốt.
+
+&emsp;Không dùng aspirin khi quá mẫn với aspirin hoặc thuốc chống viêm không steroid khác, đặc biệt hen, mày đay hoặc phù mạch nặng lên bởi aspirin hoặc thuốc chống viêm không steroid, khi đang có loét tiêu hóa hoạt động hoặc đang xuất huyết, khi có rối loạn đông máu hoặc tạng xuất huyết, hoặc khi suy gan nặng hay suy thận nặng; dị ứng paracetamol đơn thuần không phải chống chỉ định aspirin.
+
+&emsp;Hen không kèm phản ứng với aspirin hoặc thuốc chống viêm không steroid, tiền sử loét hoặc xuất huyết tiêu hóa đã ổn định, đang dùng thuốc chống đông, steroid hoặc thuốc chống viêm không steroid khác, bệnh gan hoặc bệnh thận chưa nặng là tình huống hỏi bác sĩ trước khi dùng, cân nhắc thuốc bảo vệ dạ dày và hội chẩn khi cần, tách rõ khỏi loét đang hoạt động, xuất huyết đang diễn ra và suy gan hay suy thận nặng ở câu trên, và không tự ngừng thuốc chống đông vì aspirin.
+
+&emsp;Không dùng được aspirin thì không có thuốc thay thế tương đương: tăng theo dõi huyết áp và triệu chứng, lập kế hoạch phát hiện sớm tiền sản giật, và khi khẩu phần calci thấp thì bổ sung calci nguyên tố 1,5–2,0 g uống mỗi ngày chia 3 liều cùng bữa ăn từ 20 tuần đến lúc sinh theo WHO, uống cách sắt vài giờ; calci không thay thế aspirin.
+
+&emsp;Đang xuất huyết, tiêu phân đen hoặc nôn máu thì dừng aspirin và cấp cứu, đánh giá lại trước khi dùng lại.
+
+&emsp;Tránh thuốc chống viêm không steroid giảm đau như ibuprofen hoặc diclofenac từ 20 tuần vì nguy cơ rối loạn chức năng thận thai gây thiểu ối theo FDA 2020; nếu thật cần ở 20 đến dưới 30 tuần thì liều thấp nhất, thời gian ngắn nhất, dùng trên 48 giờ cân nhắc siêu âm nước ối và dừng thuốc nếu thiểu ối, từ 30 tuần tránh vì thêm nguy cơ đóng sớm ống động mạch.
+
+&emsp;Ngoại lệ FDA nêu đích danh chỉ là aspirin 81 mg theo chỉ định, còn aspirin khoảng 150 mg theo đường FMF hoặc 75–150 mg theo NICE là chỉ định chuyên khoa theo FIGO và NICE, không suy ra từ ngoại lệ của FDA, không tự dừng khi đang đúng phác đồ đã chọn và cũng không dùng câu của FDA để biện minh tăng liều.
 
 > ⚠️ HỌC VIÊN HAY NHẦM: Huyết áp bình thường ở lần khám trước không bảo đảm lần khám sau vẫn bình thường, nên đau đầu, nhìn mờ, đau thượng vị hoặc phù nhanh luôn phải đo huyết áp ngay dù chưa đến lịch hẹn.
 
@@ -276,18 +336,26 @@ Tăng huyết áp, đạm niệu, tổn thương cơ quan đích
 
 ## 3. CHẨN ĐOÁN VÀ PHÂN TẦNG — XÉT NGHIỆM MẸ, RH, TIÊM CHỦNG
 
-> 🚨 **BOX ĐỎ — DỪNG LỊCH THƯỜNG QUY, ĐÁNH GIÁ CẤP CỨU NGAY:** Ra huyết âm đạo nhiều hoặc đau bụng dữ dội → nguy cơ sẩy thai, thai ngoài tử cung, rau bong non → đánh giá cấp cứu ngay, không chờ lịch hẹn. Đau đầu dữ dội, nhìn mờ, đau thượng vị, huyết áp cao → nguy cơ tiền sản giật nặng → đo huyết áp, xét nghiệm và chuyển tuyến có khả năng xử trí ngay. Giảm hoặc mất cử động thai → nguy cơ thai suy hoặc thai chết lưu → đánh giá sức khỏe thai ngay trong ngày. Vỡ ối, sốt, đau bụng và khí hư hôi → nguy cơ nhiễm trùng ối → nhập viện đánh giá ngay. Co giật, khó thở, đau ngực, ngất → cấp cứu mẹ trước, đồng thời đánh giá thai sau khi mẹ ổn định.
+> 🚨 **BOX ĐỎ — DỪNG LỊCH THƯỜNG QUY, ĐÁNH GIÁ CẤP CỨU NGAY:**
+> 1. Ra huyết nhiều hoặc đau bụng dữ dội → cấp cứu ngay, không chờ lịch hẹn.
+> 2. Đau đầu dữ dội, nhìn mờ, đau thượng vị hoặc huyết áp ≥160/110 mmHg → đo lại trong vài phút, xét nghiệm và chuyển tuyến xử trí tiền sản giật nặng ngay.
+> 3. Giảm hoặc mất cử động thai → đánh giá sức khỏe thai ngay trong ngày.
+> 4. Vỡ ối kèm sốt, đau bụng hoặc khí hư hôi → nhập viện đánh giá nhiễm trùng ối ngay.
+> 5. Co giật, khó thở, đau ngực hoặc ngất → cấp cứu mẹ trước, đánh giá thai khi mẹ ổn định.
 
 ### 3.1. Bộ xét nghiệm nền của mẹ ở lần khám đầu
 
 - **Công thức máu:** phát hiện thiếu máu và bất thường tiểu cầu nền trước khi sinh.
 - **Nhóm máu ABO, Rh D và sàng lọc kháng thể bất thường:** quyết định dự phòng Rh và chuẩn bị truyền máu khi cần.
-- **HIV, giang mai, viêm gan B:** phát hiện nhiễm trùng có can thiệp dự phòng lây truyền mẹ con và điều trị cho mẹ.
+- **HIV, giang mai, viêm gan B và viêm gan C:** sàng lọc cho mọi thai phụ ở lần khám đầu của mỗi thai kỳ, ưu tiên 3 tháng đầu, vì mỗi kết quả dương tính đều có can thiệp cho mẹ, dự phòng lây truyền mẹ con hoặc kế hoạch xét nghiệm và điều trị sau sinh cho con theo CDC 2024.
+- **Viêm gan B và C chi tiết:** viêm gan B dùng bộ 3 xét nghiệm HBsAg, anti-HBs và anti-HBc toàn phần ít nhất 1 lần, nếu đã có bộ 3 đúng thời điểm và không phơi nhiễm mới thì thai kỳ sau chỉ cần HBsAg, còn viêm gan C xét nghiệm kháng thể kèm xét nghiệm RNA tự động khi kháng thể dương tính.
+- **Lặp lại xét nghiệm nhiễm trùng khi có nguy cơ:** giang mai lặp lại ở 28 tuần và lúc sinh khi sống ở cộng đồng lưu hành cao, nguy cơ mắc mới trong thai kỳ hoặc chưa từng xét nghiệm trong thai kỳ này; HIV lặp lại ở 3 tháng cuối, ưu tiên trước 36 tuần nếu làm được, khi nguy cơ cao; chlamydia và lậu xét nghiệm khi tuổi <25 hoặc nguy cơ cao, xét nghiệm lại ở 3 tháng cuối khi còn dưới 25 tuổi hoặc còn nguy cơ cao, chlamydia dương tính thì điều trị ngay, xét nghiệm khỏi bệnh bằng NAAT sau điều trị 4 tuần và sàng lọc lại sau điều trị 3 tháng, lậu dương tính thì điều trị ngay và sàng lọc lại sau điều trị 3 tháng, theo CDC (https://www.cdc.gov/std/treatment-guidelines/pregnant.htm).
 - **Đường huyết hoặc HbA1c khi có nguy cơ:** phát hiện đái tháo đường có trước thai kỳ bị bỏ sót.
-- **Tổng phân tích nước tiểu và cấy nước tiểu khi có chỉ định:** phát hiện nhiễm trùng tiểu không triệu chứng, vì nhiễm trùng tiểu trong thai kỳ tăng nguy cơ viêm thận bể thận và sinh non.
+- **Cấy nước tiểu sàng lọc khuẩn niệu không triệu chứng ở lần khám đầu:** nhiễm trùng tiểu trong thai kỳ tăng nguy cơ viêm thận bể thận và sinh non, và que thử nước tiểu không thay thế cấy nước tiểu cho mục đích này; điều trị khi cấy ra 1 tác nhân ≥100.000 CFU/mL bằng kháng sinh đích theo kháng sinh đồ trong 5–7 ngày, bằng chứng chưa đủ để bắt buộc cấy lặp lại thường quy sau điều trị nên mốc cấy lại theo hướng dẫn cơ sở.
+- **Khuẩn niệu GBS khác ngưỡng điều trị:** khuẩn niệu GBS ở bất kỳ số khuẩn lạc nào cũng phải ghi để dự phòng kháng sinh trong chuyển dạ, nhưng ngưỡng điều trị trước sinh còn lệch giữa hướng dẫn, hệ ACOG chốt dấu từ 100.000 CFU/mL trở lên, tức ca đúng 100.000 CFU/mL GBS không triệu chứng vẫn điều trị trước sinh theo ACOG, còn USPSTF ghi trên 10.000 CFU/mL cho GBS, nên cơ sở phải chốt hệ đang áp dụng và ghi nhất quán, không tự điều trị mọi khuẩn niệu GBS số lượng thấp theo hệ ACOG và cũng không xóa chỉ định dự phòng trong chuyển dạ vì số khuẩn lạc thấp.
 - **Rubella và các xét nghiệm miễn dịch theo bối cảnh địa phương:** xác định người chưa có miễn dịch để tiêm sau sinh, vì vắc xin sống giảm độc lực không tiêm trong thai kỳ.
 
-![Nhân viên y tế lấy máu tĩnh mạch cho thai phụ, khay ống nghiệm ở phía sau — điểm dạy: bộ xét nghiệm nền lần khám đầu gồm công thức máu, nhóm máu Rh và kháng thể, HIV, giang mai, viêm gan B, và mỗi kết quả phải có người đọc và hành động; nguồn ảnh hiệp hội ACOG](images/09_xet_nghiem_mau_acog.jpg)
+![Nhân viên y tế lấy máu tĩnh mạch cho thai phụ, khay ống nghiệm ở phía sau — điểm dạy: bộ xét nghiệm nền lần khám đầu gồm công thức máu, nhóm máu Rh và kháng thể, HIV, giang mai, viêm gan B, viêm gan C và cấy nước tiểu, và mỗi kết quả phải có người đọc và hành động; nguồn ảnh hiệp hội ACOG](images/09_xet_nghiem_mau_acog.jpg)
 
 &emsp;Mỗi xét nghiệm phải có người chịu trách nhiệm đọc kết quả và liên lạc lại, kể cả khi kết quả bình thường.
 
@@ -295,36 +363,39 @@ Tăng huyết áp, đạm niệu, tổn thương cơ quan đích
 
 &emsp;Ví dụ 6: kết quả giang mai dương tính trả về sau lần khám đầu 2 tuần mà không ai gọi lại làm lỡ cửa sổ điều trị dự phòng giang mai bẩm sinh.
 
-> ⚠️ HỌC VIÊN HAY NHẦM: Sàng lọc HIV, giang mai và viêm gan B không phải xét nghiệm cho đủ thủ tục, vì mỗi kết quả dương tính đều có can thiệp làm thay đổi kết cục cho con.
+> ⚠️ HỌC VIÊN HAY NHẦM: Sàng lọc HIV, giang mai, viêm gan B và viêm gan C không phải xét nghiệm cho đủ thủ tục, vì mỗi kết quả dương tính đều có can thiệp làm thay đổi kết cục cho con.
 
 ### 3.2. Rh âm: làm gì ở từng mốc
 
 - **Lần khám đầu:** xác định nhóm máu Rh D và sàng lọc kháng thể bất thường cho mọi thai phụ.
-- **Mẹ Rh âm, chưa bất đồng miễn dịch:** tư vấn các tình huống cần globulin miễn dịch như ra huyết, thủ thuật xâm lấn, chấn thương bụng, sẩy thai, thai chết lưu và sau sinh con Rh dương.
-- **Mốc dự phòng thường quy cuối thai kỳ:** globulin miễn dịch Rh D 300 mcg (1.500 IU) tiêm bắp ở mốc 28 tuần cho mẹ Rh âm chưa bất đồng miễn dịch, ghi rõ ngày, liều, số lô thuốc trong hồ sơ [NGOÀI ABSTRACT].
-- **Sau sinh:** xác định nhóm máu con; nếu con Rh dương và mẹ chưa bất đồng miễn dịch, cho globulin miễn dịch Rh D 300 mcg tiêm bắp trong vòng 72 giờ sau sinh; lỡ cửa sổ 72 giờ vẫn cho càng sớm càng tốt theo hướng dẫn cơ sở, không bỏ hẳn vì đã quá 72 giờ [NGOÀI ABSTRACT].
-- **Sau biến cố nhạy cảm từ 12 tuần trở đi** như ra huyết, chọc ối, sinh thiết gai nhau, chấn thương bụng, ngoại xoay thai, sẩy thai hoặc thai chết lưu: globulin miễn dịch Rh D 300 mcg tiêm bắp trong vòng 72 giờ [NGOÀI ABSTRACT].
-- **Bao phủ của 1 liều:** 300 mcg bao phủ 30 mL máu thai toàn phần hoặc 15 mL hồng cầu thai; xuất huyết mẹ con lớn hơn cần định lượng và thêm liều theo ngân hàng máu [NGOÀI ABSTRACT].
-- **Mất thai hoặc phá thai dưới 12 0/7 tuần:** cập nhật ACOG 2024 không còn khuyến cáo thường quy xét nghiệm Rh và globulin miễn dịch ở tình huống này, quyết định theo tư vấn chung và hướng dẫn cơ sở (PMID: 39255498) [ABSTRACT VERIFIED].
+- **Mẹ Rh âm, chưa bất đồng miễn dịch:** tư vấn các tình huống cần globulin miễn dịch như ra huyết, thủ thuật xâm lấn, chấn thương bụng, sẩy thai, thai chết lưu và sau sinh con Rh dương hoặc chưa rõ nhóm máu con.
+- **Lặp lại sàng lọc kháng thể trước liều 28 tuần:** lấy máu xét nghiệm trước khi tiêm để không bỏ sót bất đồng miễn dịch mới xuất hiện; người có nhóm máu weak D vẫn cho globulin miễn dịch như Rh âm, trừ khi xét nghiệm phân tử khẳng định không cần.
+- **Mốc dự phòng thường quy cuối thai kỳ:** globulin miễn dịch Rh D 300 mcg (1.500 IU) tiêm bắp ở mốc 28 tuần cho mẹ Rh âm chưa bất đồng miễn dịch, ghi rõ ngày, liều, số lô thuốc trong hồ sơ.
+- **Sau sinh:** xác định nhóm máu con; nếu con Rh dương hoặc chưa rõ nhóm máu con và mẹ chưa bất đồng miễn dịch, cho globulin miễn dịch Rh D 300 mcg tiêm bắp trong vòng 72 giờ sau sinh, không chờ kết quả nhóm máu con quá cửa sổ 72 giờ, còn con Rh âm đã khẳng định thì không cần liều sau sinh; mọi trường hợp sinh con Rh dương đều phải sàng lọc xuất huyết mẹ con sau sinh, không chỉ ca nguy cơ cao, để biết xuất huyết có vượt bao phủ của 1 liều 300 mcg hay không, lỡ cửa sổ 72 giờ vẫn cho càng sớm càng tốt theo hướng dẫn cơ sở, không bỏ hẳn vì đã quá 72 giờ.
+- **Sau biến cố nhạy cảm từ 12 tuần trở đi** như ra huyết, chọc ối, sinh thiết gai nhau, chấn thương bụng, ngoại xoay thai, sẩy thai hoặc thai chết lưu: globulin miễn dịch Rh D 300 mcg tiêm bắp trong vòng 72 giờ.
+- **Bao phủ của 1 liều và sàng lọc xuất huyết mẹ con:** 300 mcg bao phủ 30 mL máu thai toàn phần hoặc 15 mL hồng cầu thai; sau sinh con Rh dương, sàng lọc xuất huyết mẹ con thường quy bằng test sàng lọc hồng cầu thai, dương tính thì định lượng bằng Kleihauer–Betke hoặc đếm tế bào dòng chảy và thêm liều theo ngân hàng máu khi vượt 30 mL máu thai toàn phần hoặc 15 mL hồng cầu thai, theo ACOG Practice Bulletin 181 (2017) (https://www.acog.org/clinical/guidance/practice-bulletin/2017/08/prevention-of-rh-d-alloimmunization/); sau biến cố trên 20 tuần hoặc chấn thương bụng cũng định lượng như vậy, xem Case 3.
+- **Mất thai hoặc phá thai dưới 12 0/7 tuần:** cập nhật ACOG 2024 không còn khuyến cáo thường quy xét nghiệm Rh và globulin miễn dịch chỉ ở tình huống phá thai hoặc mất thai này, quyết định theo tư vấn chung và hướng dẫn cơ sở (PMID: 39255498).
+- **Phạm vi cập nhật Rh 2024:** cập nhật này không tự mở rộng sang thai ngoài tử cung, thai trứng, ra huyết khi thai còn tiếp diễn hoặc thủ thuật xâm lấn và chấn thương dưới 12 tuần, các tình huống đó hướng dẫn còn khác nhau nên phải theo văn bản cơ sở và tư vấn chung, không đọc thành dưới 12 tuần mọi biến cố đều không cho.
 - **Mẹ đã có kháng thể chống D:** không dùng globulin miễn dịch để dự phòng nữa, chuyển tuyến chuyên sâu theo dõi thiếu máu thai.
 
 &emsp;Cha Rh âm thật sự và chắc chắn về quan hệ cha con là tình huống hiếm cần tư vấn riêng, không tự ý bỏ dự phòng khi chưa chắc chắn.
 
 ### 3.3. Tiêm chủng trong thai kỳ
 
-&emsp;ACOG nêu tiêm chủng là phần thiết yếu của chăm sóc người lớn, kể cả thai phụ, và bác sĩ sản khoa phải đánh giá tình trạng tiêm chủng thường quy (PMID: 29794683) [ABSTRACT VERIFIED].
+&emsp;ACOG nêu tiêm chủng là phần thiết yếu của chăm sóc người lớn, kể cả thai phụ, và bác sĩ sản khoa phải đánh giá tình trạng tiêm chủng thường quy (PMID: 29794683).
 
-&emsp;Cúm ở thai phụ làm tăng nguy cơ bệnh nặng cho mẹ và kết cục xấu cho thai, nên vắc xin cúm bất hoạt được khuyến cáo trong mùa cúm [NGOÀI ABSTRACT].
+&emsp;Cúm ở thai phụ làm tăng nguy cơ bệnh nặng cho mẹ và kết cục xấu cho thai, nên vắc xin cúm bất hoạt được khuyến cáo trong mùa cúm.
 
-&emsp;Vắc xin uốn ván, bạch hầu, ho gà (Tdap) trong thai kỳ nhằm truyền kháng thể qua bánh rau bảo vệ trẻ sơ sinh khỏi ho gà trong những tháng đầu đời [NGOÀI ABSTRACT].
+&emsp;Vắc xin uốn ván, bạch hầu, ho gà (Tdap) trong thai kỳ nhằm truyền kháng thể qua bánh rau bảo vệ trẻ sơ sinh khỏi ho gà trong những tháng đầu đời.
 
 | Vắc xin | Mốc tiêm trong thai kỳ | Điểm dạy |
 |---|---|---|
 | Cúm bất hoạt hoặc tái tổ hợp | Bất kỳ tam cá nguyệt nào, hằng năm trong mùa cúm | Không dùng vắc xin cúm sống giảm độc lực dạng xịt mũi trong thai kỳ |
 | Tdap (uốn ván, bạch hầu, ho gà) | 27–36 tuần, càng sớm trong cửa sổ này càng tốt, ở mọi thai kỳ | Kháng thể qua bánh rau bảo vệ trẻ sơ sinh khỏi ho gà trước khi trẻ đủ tuổi tiêm |
-| RSV (Abrysvo) | 32 0/7–36 6/7 tuần, 1 liều, trong mùa RSV theo khuyến cáo ACOG/CDC của Hoa Kỳ | Chỉ tiêm khi chưa tiêm ở thai kỳ trước; trẻ sinh trong vòng 14 ngày sau tiêm hoặc mẹ không tiêm thì cân nhắc kháng thể đơn dòng cho trẻ; tại Việt Nam phải đối chiếu mùa RSV, tính sẵn có và lịch tiêm quốc gia trước khi áp dụng mốc này |
+| COVID-19 | Bất kỳ tam cá nguyệt nào theo khuyến cáo ACOG | ACOG khuyến cáo vắc xin COVID-19 trong thai kỳ; sản phẩm và lịch cụ thể đối chiếu lịch tiêm chủng quốc gia tại cơ sở |
+| RSV (Abrysvo) | 32 0/7–36 6/7 tuần, 1 liều, trong mùa RSV theo khuyến cáo ACOG/CDC của Hoa Kỳ | Chỉ tiêm khi chưa tiêm ở thai kỳ trước và không có kế hoạch sinh trong vòng 2 tuần tới, tư vấn cả lựa chọn kháng thể đơn dòng cho trẻ sau sinh thay thế; trẻ sinh trong vòng 14 ngày sau tiêm, mẹ không tiêm hoặc đã tiêm ở thai kỳ trước thì cân nhắc kháng thể đơn dòng cho trẻ, theo ACOG (https://www.acog.org/clinical/resources/physician-faqs/maternal-rsv-vaccination/); tại Việt Nam phải đối chiếu mùa RSV, tính sẵn có và lịch tiêm quốc gia trước khi áp dụng mốc này |
 
-&emsp;Ba mốc trên là khuyến cáo ACOG/CDC, gắn nhãn [NGOÀI ABSTRACT] vì bản tóm tắt nguồn tiêm chủng trong bundle không chứa lịch chi tiết, và lịch tiêm chủng quốc gia tại cơ sở là văn bản quyết định cuối cùng khi có khác biệt.
+&emsp;Các mốc cúm, Tdap và RSV trên là khuyến cáo ACOG và CDC của Hoa Kỳ, còn COVID-19 ở mọi tam cá nguyệt là khuyến cáo ACOG và không gán cho CDC; lịch tiêm chủng quốc gia tại cơ sở là văn bản quyết định cuối cùng khi có khác biệt, đặc biệt với mùa RSV và tính sẵn có của vắc xin tại Việt Nam.
 
 &emsp;Thời điểm tiêm Tdap và các vắc xin khác phải theo lịch tiêm chủng quốc gia và hướng dẫn hiện hành tại cơ sở, ghi vào sổ khám thai.
 
@@ -336,21 +407,35 @@ Tăng huyết áp, đạm niệu, tổn thương cơ quan đích
 
 ### 3.4. Sàng lọc liên cầu nhóm B cuối thai kỳ
 
-&emsp;Liên cầu nhóm B (group B streptococcus, GBS) là nguyên nhân hàng đầu gây nhiễm trùng sơ sinh khởi phát sớm, và yếu tố nguy cơ chính là mẹ mang vi khuẩn ở đường sinh dục và tiêu hóa (PMID: 31977795) [ABSTRACT VERIFIED].
+&emsp;Liên cầu nhóm B (group B streptococcus, GBS) là nguyên nhân hàng đầu gây nhiễm trùng sơ sinh khởi phát sớm, và yếu tố nguy cơ chính là mẹ mang vi khuẩn ở đường sinh dục và tiêu hóa (PMID: 31977795).
 
-&emsp;ACOG nêu khoảng 50% thai phụ mang GBS truyền vi khuẩn cho con, và khi không dự phòng kháng sinh trong chuyển dạ, 1–2% trẻ đó phát triển bệnh khởi phát sớm (PMID: 31977795) [DATA VERIFIED].
+&emsp;ACOG nêu khoảng 50% thai phụ mang GBS truyền vi khuẩn cho con, và khi không dự phòng kháng sinh trong chuyển dạ, 1–2% trẻ đó phát triển bệnh khởi phát sớm (PMID: 31977795).
 
-&emsp;Sàng lọc bằng cấy âm đạo trực tràng ở mốc 36 0/7–37 6/7 tuần giúp quyết định dự phòng kháng sinh trong chuyển dạ, và kết quả còn giá trị dự báo khoảng 5 tuần [NGOÀI ABSTRACT].
+&emsp;Sàng lọc bằng cấy âm đạo trực tràng ở mốc 36 0/7–37 6/7 tuần giúp quyết định dự phòng kháng sinh trong chuyển dạ, và kết quả còn giá trị dự báo khoảng 5 tuần.
 
-&emsp;Không cần cấy sàng lọc mà vẫn dự phòng kháng sinh trong chuyển dạ khi mẹ có khuẩn niệu GBS bất kỳ số lượng khuẩn lạc nào trong thai kỳ này, hoặc con trước mắc bệnh GBS xâm lấn [NGOÀI ABSTRACT].
+&emsp;Không cần cấy sàng lọc mà vẫn dự phòng kháng sinh trong chuyển dạ khi mẹ có khuẩn niệu GBS bất kỳ số lượng khuẩn lạc nào trong thai kỳ này, hoặc con trước mắc bệnh GBS xâm lấn; chỉ định dự phòng trong chuyển dạ này khác ngưỡng điều trị khuẩn niệu trước sinh ở mục 3.1.
 
-&emsp;Khi chưa biết tình trạng GBS lúc chuyển dạ, dự phòng kháng sinh khi chuyển dạ hoặc vỡ ối trước 37 tuần, vỡ ối ≥18 giờ, hoặc sốt trong chuyển dạ ≥38,0°C [NGOÀI ABSTRACT].
+&emsp;Khi chưa biết tình trạng GBS lúc chuyển dạ, dự phòng kháng sinh khi chuyển dạ hoặc vỡ ối trước 37 tuần, vỡ ối ≥18 giờ, hoặc sốt trong chuyển dạ ≥38,0°C.
 
-&emsp;Thuốc dự phòng lựa chọn đầu là penicillin G 5 triệu đơn vị truyền tĩnh mạch liều đầu, sau đó 2,5–3 triệu đơn vị mỗi 4 giờ đến lúc sinh; thay thế là ampicillin 2 g liều đầu rồi 1 g mỗi 4 giờ, và dị ứng penicillin phải phân tầng nguy cơ phản vệ để chọn cefazolin, clindamycin theo kháng sinh đồ hoặc vancomycin theo hướng dẫn cơ sở [NGOÀI ABSTRACT].
+&emsp;Chuyển dạ đủ tháng, chưa biết tình trạng GBS thai kỳ này, không có yếu tố nguy cơ trên nhưng thai kỳ trước từng mang GBS thì đề nghị dự phòng kháng sinh trong chuyển dạ theo quyết định chung, trích nguyên văn ACOG Committee Opinion 797 (2020): "it is reasonable to offer intrapartum antibiotic prophylaxis based on the woman’s history of colonization" (PMID: 31977795).
 
-&emsp;Dự phòng được coi là đủ khi penicillin, ampicillin hoặc cefazolin đã cho ≥4 giờ trước sinh, nhưng không trì hoãn can thiệp sản khoa cần thiết chỉ để đủ 4 giờ [NGOÀI ABSTRACT].
+&emsp;Thuốc dự phòng lựa chọn đầu là penicillin G 5 triệu đơn vị truyền tĩnh mạch liều đầu, sau đó 2,5–3 triệu đơn vị mỗi 4 giờ đến lúc sinh; thay thế là ampicillin 2 g liều đầu rồi 1 g mỗi 4 giờ.
 
-&emsp;Mổ lấy thai chủ động khi chưa chuyển dạ và màng ối còn nguyên thì không cần dự phòng kháng sinh GBS, kể cả khi cấy dương tính [NGOÀI ABSTRACT].
+&emsp;Dị ứng penicillin phải phân tầng trước chuyển dạ: nguy cơ phản vệ cao gồm phản vệ, phù mạch, suy hô hấp, mày đay, ban ngứa, đỏ bừng ngay sau thuốc, tụt huyết áp, phản ứng tái diễn hoặc với nhiều thuốc beta-lactam, test dị ứng penicillin dương tính, hoặc phản ứng muộn nặng; nhóm này không dùng penicillin, ampicillin hoặc cefazolin.
+
+&emsp;Nguy cơ phản vệ thấp là không có các dấu hiệu cao trên, ví dụ ban dát sẩn đơn độc không ngứa, không mày đay, phù mạch hoặc khó thở, thì dùng cefazolin 2 g truyền tĩnh mạch liều đầu rồi 1 g mỗi 8 giờ.
+
+&emsp;Ngay khi lấy cấy GBS phải ghi dị ứng penicillin và mức nguy cơ lên phiếu xét nghiệm để phòng xét nghiệm làm kháng sinh đồ clindamycin và erythromycin, kèm test kháng cảm ứng D-zone khi chủng kháng erythromycin, cho chủng GBS dương tính ở nhóm nguy cơ cao.
+
+&emsp;Nguy cơ phản vệ cao dùng clindamycin 900 mg truyền tĩnh mạch mỗi 8 giờ chỉ khi chủng GBS nhạy clindamycin và, nếu chủng kháng erythromycin, test kháng cảm ứng D-zone âm tính; chủng nhạy cảm ứng, không nhạy, chưa có kháng sinh đồ hoặc không dùng được clindamycin thì không dùng clindamycin.
+
+&emsp;Khi không dùng được clindamycin, vancomycin liều theo cân nặng và chức năng thận nền, 20 mg/kg truyền tĩnh mạch mỗi 8 giờ ở người chức năng thận bình thường, tối đa 2 g mỗi liều, truyền tối thiểu 1 giờ và với liều trên 1 g thì tốc độ 500 mg trong 30 phút; suy thận thì không áp nguyên khoảng cách 8 giờ mà điều chỉnh liều và khoảng cách theo dược lâm sàng và phác đồ cơ sở.
+
+&emsp;Câu chuẩn vancomycin trích nguyên văn ACOG Committee Opinion 797 (2020): "The vancomycin dosage for intrapartum GBS prophylaxis should be based on weight and baseline renal function (20 mg/kg intravenously every 8 hours, with a maximum of 2 g per single dose.)" (PMID: 31977795).
+
+&emsp;Dự phòng được coi là đủ khi penicillin, ampicillin hoặc cefazolin đã cho ≥4 giờ trước sinh, nhưng không trì hoãn can thiệp sản khoa cần thiết chỉ để đủ 4 giờ.
+
+&emsp;Mổ lấy thai chủ động khi chưa chuyển dạ và màng ối còn nguyên thì không cần dự phòng kháng sinh GBS, kể cả khi cấy dương tính.
 
 &emsp;Lấy mẫu sai vị trí hoặc chỉ lấy âm đạo làm giảm độ nhạy, nên kỹ thuật lấy mẫu là một phần của xét nghiệm chứ không phải việc phụ.
 
@@ -368,49 +453,49 @@ Tăng huyết áp, đạm niệu, tổn thương cơ quan đích
 
 ### 4.1. WHO: tối thiểu 8 lần tiếp xúc
 
-&emsp;Bài tổng hợp khuyến cáo WHO về khám thai thường quy nhấn mạnh chăm sóc lấy con người làm trung tâm và vượt qua mục tiêu sống còn đơn thuần (PMID: 28190290) [ABSTRACT VERIFIED].
+&emsp;Bài tổng hợp khuyến cáo WHO về khám thai thường quy nhấn mạnh chăm sóc lấy con người làm trung tâm và vượt qua mục tiêu sống còn đơn thuần (PMID: 28190290).
 
-&emsp;Dạy thế nào: dùng 8 lần tiếp xúc làm sàn tối thiểu cho nguy cơ thấp và tăng lịch ngay khi có nguy cơ mới [NGOÀI ABSTRACT].
+&emsp;Dạy thế nào: dùng 8 lần tiếp xúc làm sàn tối thiểu cho nguy cơ thấp và tăng lịch ngay khi có nguy cơ mới.
 
 ### 4.2. ACOG: sàng lọc bất thường nhiễm sắc thể cho mọi thai phụ
 
-&emsp;ACOG nêu mỗi thai phụ cần được tư vấn ở mỗi thai kỳ về các lựa chọn xét nghiệm bất thường nhiễm sắc thể thai (PMID: 32976375) [ABSTRACT VERIFIED].
+&emsp;ACOG nêu mỗi thai phụ cần được tư vấn ở mỗi thai kỳ về các lựa chọn xét nghiệm bất thường nhiễm sắc thể thai (PMID: 32976375).
 
-&emsp;ACOG cũng nêu không xét nghiệm sàng lọc nào vượt trội trong mọi hoàn cảnh, nên tư vấn phải lấy thai phụ làm trung tâm (PMID: 32976375) [ABSTRACT VERIFIED].
+&emsp;ACOG cũng nêu không xét nghiệm sàng lọc nào vượt trội trong mọi hoàn cảnh, nên tư vấn phải lấy thai phụ làm trung tâm (PMID: 32976375).
 
 &emsp;Dạy thế nào: trình bày lựa chọn, lợi ích, hạn chế và quyền từ chối, thay vì chỉ định một xét nghiệm duy nhất cho mọi người.
 
 ### 4.3. ACOG: siêu âm trong thai kỳ
 
-&emsp;Bản hướng dẫn siêu âm trong thai kỳ của ACOG là tài liệu gốc về chỉ định và vai trò siêu âm sản khoa (PMID: 27875472) [FETCHED].
+&emsp;Bản hướng dẫn siêu âm trong thai kỳ của ACOG là tài liệu gốc về chỉ định và vai trò siêu âm sản khoa (PMID: 27875472).
 
-&emsp;Dạy thế nào: siêu âm định tuổi thai sớm và siêu âm hình thái giữa thai kỳ là 2 mốc cấu trúc của lịch thường quy, siêu âm thêm khi có chỉ định lâm sàng [NGOÀI ABSTRACT].
+&emsp;Dạy thế nào: siêu âm định tuổi thai sớm và siêu âm hình thái giữa thai kỳ là 2 mốc cấu trúc của lịch thường quy, siêu âm thêm khi có chỉ định lâm sàng.
 
 ### 4.4. ACOG: thiếu máu, đái tháo đường thai kỳ, tiền sản giật
 
-&emsp;Thiếu sắt và mất máu cấp là 2 nguyên nhân thường gặp nhất của thiếu máu thai kỳ theo ACOG (PMID: 34293770) [ABSTRACT VERIFIED].
+&emsp;Thiếu sắt và mất máu cấp là 2 nguyên nhân thường gặp nhất của thiếu máu thai kỳ theo ACOG (PMID: 34293770).
 
 &emsp;Dạy thế nào: thiếu máu phải tìm nguyên nhân, không chỉ phát viên sắt rồi hẹn lại.
 
-&emsp;Đái tháo đường thai kỳ là biến chứng nội khoa thường gặp và còn tranh luận về chẩn đoán, điều trị theo ACOG (PMID: 29370047) [ABSTRACT VERIFIED].
+&emsp;Đái tháo đường thai kỳ là biến chứng nội khoa thường gặp và còn tranh luận về chẩn đoán, điều trị theo ACOG (PMID: 29370047).
 
-&emsp;Dạy thế nào: ghi rõ tiêu chuẩn chẩn đoán cơ sở đang dùng trong hồ sơ, vì các tiêu chuẩn khác nhau cho tỉ lệ chẩn đoán khác nhau [NGOÀI ABSTRACT].
+&emsp;Dạy thế nào: ghi rõ tiêu chuẩn chẩn đoán cơ sở đang dùng trong hồ sơ, vì các tiêu chuẩn khác nhau cho tỉ lệ chẩn đoán khác nhau.
 
-&emsp;Rối loạn tăng huyết áp thai kỳ là nguyên nhân hàng đầu gây tử vong mẹ và chu sinh trên thế giới theo ACOG (PMID: 32443079) [ABSTRACT VERIFIED].
+&emsp;Rối loạn tăng huyết áp thai kỳ là nguyên nhân hàng đầu gây tử vong mẹ và chu sinh trên thế giới theo ACOG (PMID: 32443079).
 
 &emsp;Dạy thế nào: huyết áp là dấu hiệu sinh tồn bắt buộc ở mọi lần tiếp xúc, không bỏ qua vì thai phụ trông khỏe.
 
 ### 4.5. Tiêm chủng, GBS và Rh
 
-&emsp;Đánh giá tiêm chủng thường quy và tiêm vắc xin cần thiết cho thai phụ là khuyến cáo của ACOG (PMID: 29794683) [ABSTRACT VERIFIED].
+&emsp;Đánh giá tiêm chủng thường quy và tiêm vắc xin cần thiết cho thai phụ là khuyến cáo của ACOG (PMID: 29794683).
 
 &emsp;Dạy thế nào: hỏi tiêm chủng ngay lần khám đầu và ghi kế hoạch tiêm vào sổ khám thai.
 
-&emsp;Cấy sàng lọc âm đạo trực tràng phổ quát là biện pháp chính dự phòng bệnh GBS khởi phát sớm ở trẻ sơ sinh theo ACOG (PMID: 31977795) [ABSTRACT VERIFIED].
+&emsp;Cấy sàng lọc âm đạo trực tràng phổ quát là biện pháp chính dự phòng bệnh GBS khởi phát sớm ở trẻ sơ sinh theo ACOG (PMID: 31977795).
 
 &emsp;Dạy thế nào: kết quả GBS phải đến được phòng sinh trước hoặc trong chuyển dạ, nếu không xét nghiệm mất giá trị quyết định.
 
-&emsp;Cập nhật Rh năm 2024 của ACOG sửa hướng dẫn cho tình huống phá thai hoặc mất thai dưới 12 tuần (PMID: 39255498) [ABSTRACT VERIFIED].
+&emsp;Cập nhật Rh năm 2024 của ACOG sửa hướng dẫn cho tình huống phá thai hoặc mất thai dưới 12 tuần (PMID: 39255498).
 
 &emsp;Dạy thế nào: đối chiếu hướng dẫn hiện hành theo đúng tình huống, không áp một quy tắc Rh cho mọi tuổi thai.
 
@@ -437,13 +522,15 @@ Tăng huyết áp, đạm niệu, tổn thương cơ quan đích
 
 ### 5.2. Các lựa chọn sàng lọc di truyền theo mốc thời gian
 
-- **ADN tự do trong máu mẹ (cell-free DNA, cfDNA):** làm từ mốc 10 tuần, sàng lọc các trisomy thường gặp với hiệu năng cao nhất trong các xét nghiệm sàng lọc, nhưng vẫn là sàng lọc [NGOÀI ABSTRACT].
-- **Sàng lọc kết hợp 3 tháng đầu:** siêu âm độ mờ da gáy kết hợp xét nghiệm máu mẹ ở cửa sổ cuối 3 tháng đầu, đồng thời cho thông tin hình thái sớm [NGOÀI ABSTRACT].
-- **Sàng lọc huyết thanh 3 tháng giữa:** lựa chọn khi đến khám muộn hoặc không tiếp cận được cfDNA, hiệu năng thấp hơn và cần tư vấn rõ hạn chế [NGOÀI ABSTRACT].
-- **Siêu âm hình thái:** đánh giá cấu trúc thai, bánh rau, nước ối và tăng trưởng ở mốc giữa thai kỳ, thường 18–22 tuần [NGOÀI ABSTRACT].
-- **Xét nghiệm chẩn đoán:** sinh thiết gai nhau ở cuối 3 tháng đầu hoặc chọc ối từ giữa thai kỳ, kỹ thuật dạy ở KN-SK-16 và KN-SK-15 [NGOÀI ABSTRACT].
+- **ADN tự do trong máu mẹ (cell-free DNA, cfDNA):** làm từ mốc 10 tuần, sàng lọc các trisomy thường gặp với hiệu năng cao nhất trong các xét nghiệm sàng lọc, nhưng vẫn là sàng lọc.
+- **Sàng lọc kết hợp 3 tháng đầu cho trisomy:** độ mờ da gáy kết hợp PAPP-A và free β-hCG trong máu mẹ ở cửa sổ 11 tuần 0 ngày–13 tuần 6 ngày, đồng thời cho thông tin hình thái sớm; bộ này không cho nguy cơ FMF tiền sản giật ở mục 2.4, và kết quả FMF tiền sản giật cũng không thay sàng lọc trisomy.
+- **Sàng lọc huyết thanh 3 tháng giữa:** xét nghiệm quad ở 15–22 tuần khi đến khám muộn hoặc không tiếp cận được cfDNA, hiệu năng thấp hơn và cần tư vấn rõ hạn chế; alpha-fetoprotein (AFP) trong bộ này còn sàng lọc dị tật ống thần kinh hở, việc cfDNA và sàng lọc kết hợp 3 tháng đầu không làm được, nên người đã chọn cfDNA hoặc sàng lọc kết hợp vẫn được đề nghị AFP huyết thanh mẹ ở 15–22 tuần hoặc dựa vào siêu âm hình thái 18–22 tuần để sàng lọc dị tật ống thần kinh hở, ghi rõ lựa chọn trong hồ sơ.
+- **Siêu âm hình thái:** đánh giá cấu trúc thai, bánh rau, nước ối và tăng trưởng ở mốc giữa thai kỳ, thường 18–22 tuần.
+- **Xét nghiệm chẩn đoán:** sinh thiết gai nhau ở 10–13 tuần 6 ngày hoặc chọc ối từ 15 tuần, kỹ thuật dạy ở KN-SK-16 và KN-SK-15.
 
 &emsp;Không làm đồng thời nhiều xét nghiệm sàng lọc chồng chéo cho cùng một câu hỏi nếu không có lý do rõ, vì kết quả mâu thuẫn gây lo âu và khó tư vấn.
+
+&emsp;Độ mờ da gáy ≥3,0 mm hoặc trên bách phân vị 99 theo chiều dài đầu mông, hoặc bất thường cấu trúc trên siêu âm, là ngưỡng chuyển đơn vị chẩn đoán trước sinh, tư vấn di truyền, đề nghị xét nghiệm chẩn đoán và siêu âm chi tiết gồm tim thai, kể cả khi sàng lọc khác âm tính; không lặp lại một xét nghiệm sàng lọc khác để trì hoãn, và ngưỡng của cơ sở phải ghi rõ nếu khác ngưỡng này.
 
 &emsp;Kết quả cfDNA không có kết quả (no-call) không phải kết quả âm tính.
 
@@ -496,7 +583,9 @@ Tăng huyết áp, đạm niệu, tổn thương cơ quan đích
 
 &emsp;Vận động vừa phải ở thai kỳ không biến chứng giúp kiểm soát đường huyết, huyết áp và tâm trạng.
 
-&emsp;Chống chỉ định vận động gồm ra huyết, rau tiền đạo có triệu chứng, dọa sinh non, vỡ ối và tiền sản giật.
+&emsp;Chống chỉ định tuyệt đối với vận động aerobic theo ACOG Committee Opinion 804 (2020) gồm bệnh tim có ý nghĩa huyết động, bệnh phổi hạn chế, cổ tử cung không đủ hoặc khâu vòng cổ tử cung, đa thai có nguy cơ sinh non, ra huyết dai dẳng ở 3 tháng giữa hoặc 3 tháng cuối, rau tiền đạo sau 26 tuần không kèm điều kiện có triệu chứng, chuyển dạ sinh non ở thai kỳ này, vỡ ối, tiền sản giật hoặc tăng huyết áp thai kỳ, và thiếu máu nặng, trích nguyên văn danh sách ACOG 804: "Placenta previa after 26 weeks of gestation" và "Severe anemia" đều nằm trong chống chỉ định tuyệt đối (doi: 10.1097/AOG.0000000000003772).
+
+&emsp;Ca ranh giới: rau tiền đạo 28 tuần chưa ra huyết, thiếu máu nặng hoặc đang khâu vòng cổ tử cung đều không khuyên vận động aerobic vừa phải; lối ra là dừng vận động aerobic, hội chẩn chuyên khoa để cá thể hóa hoạt động sinh hoạt hằng ngày và điều trị nguyên nhân, rà lại danh sách này trước mọi lời khuyên vận động.
 
 &emsp;Rượu không có ngưỡng an toàn đã khẳng định trong thai kỳ, nên tư vấn ngừng rượu hoàn toàn.
 
@@ -594,7 +683,7 @@ ghi rõ xét nghiệm còn thiếu, hẹn mốc bổ sung hoặc chuyển nơi c
 | Sai lầm | Hậu quả | Cách tránh |
 |---|---|---|
 | Gọi sàng lọc dương tính là chẩn đoán | Quyết định không thể đảo ngược trên kết quả giả | Luôn tư vấn xét nghiệm khẳng định |
-| Không ai đọc kết quả xét nghiệm nền | Lỡ điều trị HIV, giang mai, viêm gan B | Chỉ định người đọc và liên lạc lại |
+| Không ai đọc kết quả xét nghiệm nền | Lỡ điều trị HIV, giang mai, viêm gan B, viêm gan C | Chỉ định người đọc và liên lạc lại |
 | Bỏ đo huyết áp vì thai phụ trông khỏe | Bỏ sót tiền sản giật | Huyết áp ở mọi lần tiếp xúc |
 | Làm nhiều sàng lọc chồng chéo | Kết quả mâu thuẫn, lo âu không cần thiết | Chọn 1 chiến lược sàng lọc rõ ràng |
 | Cho globulin Rh khi đã bất đồng miễn dịch | Tốn thuốc, chậm chuyển tuyến chuyên sâu | Đọc sàng lọc kháng thể trước |
@@ -610,33 +699,38 @@ ghi rõ xét nghiệm còn thiếu, hẹn mốc bổ sung hoặc chuyển nơi c
 
 - **Acid folic (folic acid) — một nguồn folate duy nhất:** mục này và mục Sắt dưới đây là **hai cách chọn thay thế nhau**, không kê cộng dồn: hoặc acid folic riêng kèm sắt đơn độc, hoặc viên phối hợp sắt–folate (khi đó không thêm acid folic riêng).
   - *Mục tiêu:* dự phòng dị tật ống thần kinh khi dùng trước thụ thai và trong 3 tháng đầu.
-  - *Liều thường quy:* 400–800 mcg uống 1 lần/ngày, bắt đầu ít nhất 1 tháng trước thụ thai và tiếp tục qua 2–3 tháng đầu thai kỳ (PMID: 37526713) [DATA VERIFIED cho liều 400–800 mcg/ngày; mốc bắt đầu là NGOÀI ABSTRACT].
-  - *Lưu ý:* người có tiền sử con dị tật ống thần kinh, dùng thuốc chống động kinh hoặc nguy cơ rất cao cần tư vấn liều cao riêng ở tuyến chuyên sâu, thường 4–5 mg/ngày trước thụ thai đến 12 tuần theo hướng dẫn cơ sở, không tự dùng liều cao cho mọi thai phụ [NGOÀI ABSTRACT].
+  - *Liều thường quy:* 400–800 mcg uống 1 lần/ngày, bắt đầu ít nhất 1 tháng trước thụ thai và tiếp tục qua 2–3 tháng đầu thai kỳ (PMID: 37526713); nếu folate nằm trong viên phối hợp sắt–folate thì viên phối hợp vẫn tiếp tục trong thai kỳ vì sắt dự phòng.
+  - *Lưu ý:* người có tiền sử thai kỳ dị tật ống thần kinh cần tư vấn chuyên sâu và dùng acid folic 4 mg/ngày, tức 4.000 mcg/ngày, từ ít nhất 1 tháng trước thụ thai qua 3 tháng đầu theo CDC, còn dùng thuốc chống động kinh hoặc nguy cơ rất cao khác cần liều riêng ở tuyến chuyên sâu, không tự suy liều 4 mg cho mọi nhóm và không tự dùng liều cao cho mọi thai phụ; acid folic liều cao có thể che biểu hiện thiếu máu của thiếu vitamin B12 trong khi tổn thương thần kinh vẫn tiến triển, nên thiếu máu hồng cầu to, triệu chứng thần kinh hoặc nguy cơ thiếu B12 phải kiểm tra B12 thay vì chỉ tăng folate.
 - **Sắt (iron):**
-  - *Mục tiêu:* dự phòng và điều trị thiếu sắt, thiếu máu thiếu sắt; FIGO và WHO khuyến cáo bổ sung sắt và acid folic thường quy trong thai kỳ (PMID: 41031541) [ABSTRACT VERIFIED].
-  - *Liều dự phòng:* sắt nguyên tố 30–60 mg uống 1 lần/ngày; folate lấy từ **một nguồn duy nhất** — hoặc viên phối hợp sắt–folate chứa acid folic 400 mcg/ngày (không thêm acid folic riêng), hoặc sắt đơn độc cộng acid folic riêng ở mục trên — trong thai kỳ, ưu tiên 60 mg khi thiếu máu là vấn đề sức khỏe cộng đồng nặng hoặc thai phụ nguy cơ thiếu sắt cao [NGOÀI ABSTRACT].
-  - *Liều điều trị thiếu máu thiếu sắt:* sắt nguyên tố 60–120 mg uống 1 lần/ngày đến khi hemoglobin về ≥11 g/dL, sau đó giảm về liều dự phòng và tiếp tục bổ sung dự trữ theo hướng dẫn cơ sở; kiểm tra lại hemoglobin sau 2–4 tuần để đánh giá đáp ứng [NGOÀI ABSTRACT].
+  - *Mục tiêu:* dự phòng và điều trị thiếu sắt, thiếu máu thiếu sắt; FIGO và WHO khuyến cáo bổ sung sắt và acid folic thường quy trong thai kỳ (PMID: 41031541).
+  - *Liều dự phòng:* sắt nguyên tố 30–60 mg uống 1 lần/ngày; folate lấy từ **một nguồn duy nhất** — hoặc viên phối hợp sắt–folate chứa acid folic 400 mcg/ngày (không thêm acid folic riêng), hoặc sắt đơn độc cộng acid folic riêng ở mục trên — sắt dự phòng tiếp tục trong thai kỳ, kể cả sau 2–3 tháng đầu, ưu tiên 60 mg khi thiếu máu là vấn đề sức khỏe cộng đồng nặng hoặc thai phụ nguy cơ thiếu sắt cao.
+  - *Thiếu sắt chưa thiếu máu:* ferritin <30 µg/L ở người chưa thiếu máu thì sắt nguyên tố 40–80 mg uống 1 lần/ngày theo Pavord 2020, không cố định 65 mg, không mốc lặp lại sau 8 tuần của bản 2012, theo dõi lại theo lịch thường quy, xem mục 2.2; chọn 1 liều duy nhất, không cộng dồn liều dự phòng WHO.
+  - *Liều điều trị thiếu máu thiếu sắt:* sắt nguyên tố 60–120 mg uống 1 lần/ngày đến khi hemoglobin về ≥11 g/dL, đây là mốc đích điều trị chứ không phải ngưỡng chẩn đoán ở mọi tam cá nguyệt, sau đó giảm về liều dự phòng và tiếp tục bổ sung dự trữ theo hướng dẫn cơ sở; kiểm tra lại hemoglobin sau 2–4 tuần để đánh giá đáp ứng.
   - *Cách dùng:* uống xa trà, cà phê và calci để tăng hấp thu; táo bón và phân đen là tác dụng phụ thường gặp.
-  - *Lưu ý:* thiếu máu không đáp ứng phải tìm nguyên nhân khác, không tăng liều mù quáng; hemoglobin <11 g/dL là ngưỡng thiếu máu thai kỳ theo FIGO (PMID: 41031541) [DATA VERIFIED].
+  - *Lưu ý:* ngưỡng chẩn đoán thiếu máu là hemoglobin <11 g/dL ở 3 tháng đầu và 3 tháng cuối, <10,5 g/dL ở 3 tháng giữa, đồng bộ mục 2.2; thiếu máu không đáp ứng phải tìm nguyên nhân khác, không tăng liều mù quáng, và hội chẩn sắt tĩnh mạch sau 3 tháng đầu khi không dung nạp sắt uống, kém hấp thu, không đáp ứng sau 2–4 tuần uống đúng, thiếu máu nặng hoặc chẩn đoán muộn cuối thai kỳ không đủ thời gian cho sắt uống, liều tĩnh mạch theo chế phẩm, cân nặng và hemoglobin tại cơ sở truyền.
 - **Aspirin liều thấp:**
-  - *Mục tiêu:* dự phòng tiền sản giật ở người nguy cơ cao, theo khuyến cáo USPSTF (PMID: 34581729) [ABSTRACT VERIFIED].
-  - *Liều:* 81 mg uống 1 lần/ngày buổi tối, bắt đầu sau 12 tuần, tối ưu trước 16 tuần trong cửa sổ 12–28 tuần, tiếp tục đến lúc sinh (PMID: 34581729) [DATA VERIFIED cho 81 mg/ngày sau 12 tuần; phần còn lại NGOÀI ABSTRACT].
-  - *Lưu ý:* kiểm tra dị ứng aspirin, hen, loét dạ dày và rối loạn đông máu trước khi kê; một số hướng dẫn ngoài Hoa Kỳ dùng 75–150 mg/ngày, cơ sở chốt 1 liều duy nhất trong phác đồ [NGOÀI ABSTRACT].
+  - *Mục tiêu:* dự phòng tiền sản giật ở người nguy cơ cao, theo USPSTF (PMID: 34581729), ACOG, FIGO 2019 và NICE NG133.
+  - *Liều theo đường vào:* FMF đơn thai ≥1:100 dùng khoảng 150 mg uống mỗi đêm từ 11–14 tuần 6 ngày tới 36 tuần, hoặc tới lúc sinh, hoặc tới khi chẩn đoán tiền sản giật; checklist ACOG/SMFM dùng 81 mg uống 1 lần/ngày, bắt đầu 12–28 tuần, tối ưu trước 16 tuần, tới lúc sinh, USPSTF 81 mg/ngày sau 12 tuần, ACOG/SMFM và USPSTF không quy định buổi tối; checklist NICE, theo tiêu chí NICE riêng ở mục 2.4, dùng 75–150 mg uống 1 lần/ngày từ 12 tuần tới lúc sinh và NICE không quy định giờ uống, viên 100 mg tại Việt Nam thuộc khoảng NICE; dương tính cả FMF và checklist thì FMF từ 1:100 trở lên thắng, dùng khoảng 150 mg/đêm, liều checklist chỉ khi FMF dưới 1:100, chưa làm được FMF hoặc đa thai, xem mục 2.4, không cộng dồn 2 liều.
+  - *Chống chỉ định và lối ra:* không dùng khi quá mẫn với aspirin hoặc thuốc chống viêm không steroid khác, đặc biệt hen, mày đay hoặc phù mạch nặng lên bởi các thuốc này, đang loét tiêu hóa hoạt động hoặc đang xuất huyết, rối loạn đông máu hoặc tạng xuất huyết, suy gan nặng hay suy thận nặng, dị ứng paracetamol đơn thuần không phải chống chỉ định; hen không kèm phản ứng thuốc trên, tiền sử loét hoặc xuất huyết đã ổn định, thuốc chống đông, steroid, thuốc chống viêm không steroid khác, bệnh gan hoặc thận chưa nặng thì hỏi bác sĩ, cân nhắc bảo vệ dạ dày và hội chẩn; không dùng được thì tăng theo dõi huyết áp, calci nguyên tố 1,5–2,0 g/ngày chia 3 liều từ 20 tuần đến lúc sinh nếu ăn ít calci, cách sắt vài giờ, và lập kế hoạch phát hiện sớm; tránh thuốc chống viêm không steroid giảm đau từ 20 tuần, ngoại lệ FDA chỉ nêu đích danh aspirin 81 mg theo chỉ định, còn liều FMF và NICE theo FIGO và NICE riêng.
 - **Globulin miễn dịch Rh D:**
   - *Mục tiêu:* dự phòng bất đồng miễn dịch ở mẹ Rh âm chưa có kháng thể.
-  - *Liều:* 300 mcg (1.500 IU) tiêm bắp ở 28 tuần, trong 72 giờ sau sinh con Rh dương, và trong 72 giờ sau biến cố nhạy cảm từ 12 tuần trở đi [NGOÀI ABSTRACT].
-  - *Lưu ý:* cập nhật ACOG 2024 sửa hướng dẫn cho mất thai dưới 12 tuần (PMID: 39255498) [ABSTRACT VERIFIED].
+  - *Liều:* 300 mcg (1.500 IU) tiêm bắp ở 28 tuần, trong 72 giờ sau sinh con Rh dương hoặc chưa rõ nhóm máu con, và trong 72 giờ sau biến cố nhạy cảm từ 12 tuần trở đi.
+  - *Lưu ý:* sau sinh con Rh dương phải sàng lọc xuất huyết mẹ con thường quy, dương tính thì định lượng và thêm liều khi vượt 30 mL máu thai toàn phần hoặc 15 mL hồng cầu thai, xem mục 3.2; cập nhật ACOG 2024 chỉ sửa hướng dẫn cho phá thai hoặc mất thai dưới 12 0/7 tuần, không tự mở rộng sang thai ngoài tử cung, thai trứng, ra huyết khi thai còn tiếp diễn hoặc thủ thuật xâm lấn dưới 12 tuần (PMID: 39255498).
 - **Penicillin G dự phòng GBS trong chuyển dạ:**
-  - *Chỉ định:* cấy GBS dương tính, khuẩn niệu GBS trong thai kỳ này, con trước bệnh GBS xâm lấn, hoặc chưa biết tình trạng GBS kèm chuyển dạ trước 37 tuần, vỡ ối ≥18 giờ hay sốt ≥38,0°C [NGOÀI ABSTRACT].
-  - *Liều:* 5 triệu đơn vị truyền tĩnh mạch liều đầu, sau đó 2,5–3 triệu đơn vị mỗi 4 giờ đến lúc sinh [NGOÀI ABSTRACT].
+  - *Chỉ định:* cấy GBS dương tính, khuẩn niệu GBS bất kỳ số khuẩn lạc nào trong thai kỳ này, con trước bệnh GBS xâm lấn, chưa biết tình trạng GBS kèm chuyển dạ hoặc vỡ ối trước 37 tuần, vỡ ối ≥18 giờ hay sốt ≥38,0°C, hoặc chuyển dạ đủ tháng chưa biết GBS, không yếu tố nguy cơ khác nhưng thai kỳ trước từng mang GBS thì đề nghị dự phòng theo quyết định chung, xem mục 3.4.
+  - *Liều:* 5 triệu đơn vị truyền tĩnh mạch liều đầu, sau đó 2,5–3 triệu đơn vị mỗi 4 giờ đến lúc sinh.
+  - *Dị ứng penicillin:* nguy cơ phản vệ cao như phản vệ, phù mạch, suy hô hấp, mày đay, ban ngứa, phản ứng nhiều beta-lactam hoặc test dương tính thì không dùng penicillin, ampicillin, cefazolin, ghi dị ứng lên phiếu cấy để làm kháng sinh đồ clindamycin; clindamycin 900 mg mỗi 8 giờ chỉ khi nhạy clindamycin và D-zone âm tính nếu chủng kháng erythromycin, không nhạy, nhạy cảm ứng hoặc chưa có kết quả thì vancomycin theo cân nặng và chức năng thận nền, 20 mg/kg mỗi 8 giờ khi thận bình thường, tối đa 2 g, truyền tối thiểu 1 giờ, suy thận điều chỉnh theo dược lâm sàng, xem mục 3.4; nguy cơ thấp không có dấu hiệu cao trên, ví dụ ban dát sẩn đơn độc không ngứa, dùng cefazolin 2 g liều đầu rồi 1 g mỗi 8 giờ.
 
 ### 8.1. Phác đồ mẫu 1: thai kỳ nguy cơ thấp, lần khám đầu
 
 **Đơn và kế hoạch mẫu:**
 
-1. **Một nguồn folate dự phòng duy nhất, chọn một trong hai cách và ghi rõ trong đơn, không kê cả hai dòng rồi cộng dồn:** hoặc (a) viên phối hợp sắt–folate chứa sắt nguyên tố 30–60 mg kèm acid folic 400 mcg uống 1 lần/ngày, khi đó không thêm viên acid folic riêng; hoặc (b) sắt nguyên tố 30–60 mg uống 1 lần/ngày dạng viên sắt đơn độc **cộng** acid folic 400–800 mcg uống 1 lần/ngày. Acid folic bắt đầu ít nhất 1 tháng trước thụ thai nếu có thể và tiếp tục qua 2–3 tháng đầu thai kỳ; thiếu máu thiếu sắt thì sắt 60–120 mg/ngày và kiểm tra lại hemoglobin sau 2–4 tuần, vẫn tính tổng folate từ mọi viên đang dùng.
-3. Lịch hẹn tiếp xúc theo mốc 8 lần, kèm ngày siêu âm hình thái và mốc sàng lọc đái tháo đường thai kỳ.
-4. Dặn dấu hiệu quay lại ngay: ra huyết, đau bụng, đau đầu, nhìn mờ, giảm cử động thai, vỡ ối, sốt.
+1. **Một nguồn folate dự phòng duy nhất, chọn một trong hai cách và ghi rõ trong đơn, không kê cả hai dòng rồi cộng dồn:**
+   - Cách (a): viên phối hợp sắt–folate chứa sắt nguyên tố 30–60 mg kèm acid folic 400 mcg uống 1 lần/ngày, không thêm viên acid folic riêng; viên phối hợp tiếp tục trong thai kỳ vì sắt dự phòng vẫn cần sau 2–3 tháng đầu, không dừng viên phối hợp chỉ vì đã qua mốc folate dự phòng ống thần kinh.
+   - Cách (b): sắt nguyên tố 30–60 mg uống 1 lần/ngày dạng viên sắt đơn độc **cộng** acid folic 400–800 mcg uống 1 lần/ngày; acid folic riêng bắt đầu ít nhất 1 tháng trước thụ thai nếu có thể và tiếp tục qua 2–3 tháng đầu thai kỳ, còn sắt tiếp tục trong thai kỳ.
+   - Thiếu máu thiếu sắt thì sắt 60–120 mg/ngày và kiểm tra lại hemoglobin sau 2–4 tuần, vẫn tính tổng folate từ mọi viên đang dùng.
+2. Lịch hẹn tiếp xúc theo mốc 8 lần, kèm ngày siêu âm hình thái và mốc sàng lọc đái tháo đường thai kỳ.
+3. Dặn dấu hiệu quay lại ngay: ra huyết, đau bụng, đau đầu, nhìn mờ, giảm cử động thai, vỡ ối, sốt.
 
 **Giải thích đơn:**
 
@@ -648,14 +742,14 @@ ghi rõ xét nghiệm còn thiếu, hẹn mốc bổ sung hoặc chuyển nơi c
 
 **Đơn và kế hoạch mẫu:**
 
-1. Aspirin 81 mg uống 1 lần/ngày buổi tối, bắt đầu sau 12 tuần, tối ưu trước 16 tuần, tiếp tục đến lúc sinh; cơ sở dùng liều 75–150 mg/ngày theo hướng dẫn ngoài Hoa Kỳ thì ghi rõ liều đã chốt trong hồ sơ.
+1. Aspirin theo thứ tự ưu tiên ở mục 2.4, chỉ 1 phác đồ duy nhất và không cộng dồn 2 liều: FMF đơn thai ≥1:100 thắng checklist, khoảng 150 mg uống mỗi đêm từ 11–14 tuần 6 ngày tới 36 tuần, hoặc tới lúc sinh, hoặc tới khi chẩn đoán tiền sản giật; chỉ khi FMF dưới 1:100, chưa làm được FMF hoặc đa thai mới dùng liều checklist, ACOG/SMFM 81 mg uống 1 lần/ngày bắt đầu 12–28 tuần, tối ưu trước 16 tuần, tới lúc sinh, USPSTF 81 mg/ngày sau 12 tuần, không hệ nào quy định buổi tối, hoặc checklist NICE theo tiêu chí NICE riêng ở mục 2.4 thì 75–150 mg uống 1 lần/ngày từ 12 tuần tới lúc sinh.
 2. Lịch khám dày hơn lịch nguy cơ thấp, huyết áp và triệu chứng rà ở mỗi lần.
 3. Siêu âm tăng trưởng thai theo chỉ định chuyên khoa.
 4. Kế hoạch nơi sinh tại cơ sở có khả năng xử trí tiền sản giật nặng và hồi sức sơ sinh.
 
 **Giải thích đơn:**
 
-- **Tại sao aspirin:** Aspirin ức chế kết tập tiểu cầu và cân bằng prostaglandin, làm giảm nguy cơ tiền sản giật ở nhóm nguy cơ cao theo khuyến cáo USPSTF (PMID: 34581729) [ABSTRACT VERIFIED].
+- **Tại sao aspirin:** Aspirin ức chế kết tập tiểu cầu và cân bằng prostaglandin, làm giảm nguy cơ tiền sản giật ở nhóm nguy cơ cao theo USPSTF (PMID: 34581729), FIGO 2019 và NICE NG133, với liều đi cặp đường vào như trên.
 - **Tại sao vẫn khám dày:** Aspirin giảm nguy cơ chứ không loại trừ bệnh, nên huyết áp và tăng trưởng thai vẫn phải theo dõi sát.
 - **Dấu hiệu dừng lịch thường quy:** Đau đầu, nhìn mờ, đau thượng vị, huyết áp tăng nhanh hoặc giảm cử động thai đều cần đánh giá ngay.
 
@@ -664,7 +758,7 @@ ghi rõ xét nghiệm còn thiếu, hẹn mốc bổ sung hoặc chuyển nơi c
 - [ ] Đã xác định tuổi thai và nguy cơ nền chưa?
 - [ ] Có dị ứng aspirin, hen, loét dạ dày hoặc rối loạn đông máu không?
 - [ ] Nhóm máu Rh và sàng lọc kháng thể đã có kết quả chưa?
-- [ ] Thuốc đang dùng có tương tác hoặc gây quái thai cần đổi không?
+- [ ] Thuốc đang dùng có tương tác hoặc gây quái thai cần đổi không, đặc biệt thuốc chống viêm không steroid giảm đau từ 20 tuần và acid folic liều cao che thiếu vitamin B12?
 - [ ] Thai phụ đã hiểu dấu hiệu quay lại ngay chưa?
 - [ ] Ngày hẹn và người đọc kết quả xét nghiệm đã ghi rõ chưa?
 
@@ -676,7 +770,7 @@ ghi rõ xét nghiệm còn thiếu, hẹn mốc bổ sung hoặc chuyển nơi c
 
 &emsp;Plan A khi đủ nguồn lực là lịch tiếp xúc tối thiểu 8 lần, xét nghiệm nền đầy đủ, siêu âm định tuổi thai và hình thái, sàng lọc di truyền theo lựa chọn, sàng lọc đái tháo đường thai kỳ, GBS và dự phòng Rh đúng mốc.
 
-&emsp;Plan B khi thiếu nguồn lực là ưu tiên huyết áp mỗi lần khám, xét nghiệm HIV, giang mai, viêm gan B, nhóm máu Rh, công thức máu, siêu âm định tuổi thai và hình thái, đồng thời chuyển tuyến sớm khi có bất thường.
+&emsp;Plan B khi thiếu nguồn lực là ưu tiên huyết áp mỗi lần khám, xét nghiệm HIV, giang mai, viêm gan B, viêm gan C, nhóm máu Rh, công thức máu, siêu âm định tuổi thai và hình thái, đồng thời chuyển tuyến sớm khi có bất thường; xét nghiệm nào chưa làm được tại chỗ, kể cả viêm gan C, phải ghi rõ kế hoạch bổ sung hoặc chuyển nơi làm được, không bỏ hẳn.
 
 &emsp;Plan B không được dùng xét nghiệm kém phù hợp chỉ để tạo cảm giác yên tâm.
 
@@ -686,7 +780,7 @@ ghi rõ xét nghiệm còn thiếu, hẹn mốc bổ sung hoặc chuyển nơi c
 
 &emsp;Sổ khám thai giấy vẫn là hồ sơ di động quan trọng khi thai phụ chuyển nơi khám hoặc nhập viện sinh ở cơ sở khác.
 
-&emsp;Kết quả nhóm máu Rh, kháng thể bất thường, HIV, giang mai, viêm gan B, GBS và sàng lọc di truyền phải ghi nổi bật, dễ tìm trong sổ.
+&emsp;Kết quả nhóm máu Rh, kháng thể bất thường, HIV, giang mai, viêm gan B, viêm gan C, GBS và sàng lọc di truyền phải ghi nổi bật, dễ tìm trong sổ.
 
 > ⚠️ HỌC VIÊN HAY NHẦM: Khác biệt nguồn lực không biện minh cho việc không đo huyết áp, không đọc kết quả xét nghiệm hoặc không chuyển tuyến khi có cờ đỏ, vì đó là phần chăm sóc tối thiểu ở mọi tuyến.
 
@@ -698,7 +792,7 @@ ghi rõ xét nghiệm còn thiếu, hẹn mốc bổ sung hoặc chuyển nơi c
 
 **Bệnh nhân:** Thai phụ 27 tuổi, thai lần đầu, 12 tuần, cfDNA dương tính với trisomy 21, siêu âm độ mờ da gáy bình thường.
 
-**Câu hỏi:** Tư vấn và bước tiếp theo là gì?
+**Tự chọn bước kế tiếp:** A. Kết luận thai bị Down và tư vấn đình chỉ thai. B. Tư vấn di truyền, siêu âm chi tiết và đề nghị xét nghiệm chẩn đoán. C. Lặp lại cfDNA để khẳng định. Đáp án đúng là B, vì cfDNA là sàng lọc; A và C là lỗi hay mắc nhất.
 
 **Lời giải 5 bước:**
 
@@ -733,7 +827,7 @@ ghi rõ xét nghiệm còn thiếu, hẹn mốc bổ sung hoặc chuyển nơi c
 1. **Nhận diện nguy cơ:** Chấn thương bụng trong thai kỳ có nguy cơ rau bong non, chuyển dạ sinh non và xuất huyết mẹ con.
 2. **Dữ kiện thay đổi quyết định:** Sinh hiệu mẹ, cơn co, tim thai, siêu âm, xét nghiệm máu và sàng lọc kháng thể quyết định mức theo dõi.
 3. **Hành động ngay:** Đánh giá cấp cứu mẹ trước, theo dõi thai, nhập viện quan sát theo mức độ chấn thương.
-4. **Theo dõi và chuyển tuyến:** Cho globulin miễn dịch Rh D theo hướng dẫn hiện hành vì mẹ Rh âm chưa bất đồng miễn dịch, ghi ngày và số lô thuốc.
+4. **Theo dõi và chuyển tuyến:** Cho globulin miễn dịch Rh D 300 mcg tiêm bắp trong vòng 72 giờ vì mẹ Rh âm chưa bất đồng miễn dịch và biến cố ở 26 tuần, định lượng xuất huyết mẹ con vì thai trên 20 tuần kèm chấn thương bụng và thêm liều theo ngân hàng máu nếu xuất huyết vượt 30 mL máu thai toàn phần hoặc 15 mL hồng cầu thai, lỡ 72 giờ vẫn cho càng sớm càng tốt, ghi ngày, liều và số lô thuốc.
 5. **Loại phương án sai:** Không cho về ngay vì tim thai còn, không bỏ dự phòng Rh vì lượng huyết ra ít, không cho globulin nếu đã có kháng thể chống D thật sự.
 
 ### 🛑 DỪNG 1 PHÚT — TỰ KIỂM TRA (Checkpoint 6)
@@ -763,10 +857,10 @@ ghi rõ xét nghiệm còn thiếu, hẹn mốc bổ sung hoặc chuyển nơi c
 
 ## 11.1. MÂU THUẪN VÀ GIỚI HẠN BẰNG CHỨNG THỰC HÀNH
 
-- **Tiêu chuẩn chẩn đoán đái tháo đường thai kỳ khác nhau giữa các hướng dẫn:** Dạy thế nào là ghi rõ tiêu chuẩn cơ sở đang dùng và không trộn ngưỡng của 2 tiêu chuẩn trong cùng hồ sơ [NGOÀI ABSTRACT].
-- **Hiệu năng cfDNA với bất thường nhiễm sắc thể giới tính và vi mất đoạn thấp hơn trisomy thường gặp:** Dạy thế nào là tư vấn riêng trước khi mở rộng panel sàng lọc [NGOÀI ABSTRACT].
-- **Lịch khám tối ưu cho nguy cơ thấp còn khác nhau giữa WHO và từng quốc gia:** Dạy thế nào là dùng 8 lần tiếp xúc làm sàn tối thiểu và tăng lịch theo nguy cơ [NGOÀI ABSTRACT].
-- **Dự phòng Rh ở mất thai rất sớm đã thay đổi trong cập nhật gần đây:** Dạy thế nào là đối chiếu hướng dẫn hiện hành theo đúng tuổi thai và tình huống (PMID: 39255498) [ABSTRACT VERIFIED].
+- **Tiêu chuẩn chẩn đoán đái tháo đường thai kỳ khác nhau giữa các hướng dẫn:** Dạy thế nào là ghi rõ tiêu chuẩn cơ sở đang dùng và không trộn ngưỡng của 2 tiêu chuẩn trong cùng hồ sơ.
+- **Hiệu năng cfDNA với bất thường nhiễm sắc thể giới tính và vi mất đoạn thấp hơn trisomy thường gặp:** Dạy thế nào là tư vấn riêng trước khi mở rộng panel sàng lọc.
+- **Lịch khám tối ưu cho nguy cơ thấp còn khác nhau giữa WHO và từng quốc gia:** Dạy thế nào là dùng 8 lần tiếp xúc làm sàn tối thiểu và tăng lịch theo nguy cơ.
+- **Dự phòng Rh ở mất thai rất sớm đã thay đổi trong cập nhật gần đây:** Dạy thế nào là đối chiếu hướng dẫn hiện hành theo đúng tuổi thai và tình huống (PMID: 39255498).
 
 ---
 
@@ -775,15 +869,15 @@ ghi rõ xét nghiệm còn thiếu, hẹn mốc bổ sung hoặc chuyển nơi c
 | Câu hỏi lâm sàng | Trả lời nhanh |
 |---|---|
 | **Lịch nguy cơ thấp tối thiểu?** | 8 lần tiếp xúc, phân tầng lại mỗi lần |
-| **Xét nghiệm nền lần đầu?** | Công thức máu, nhóm máu Rh, kháng thể, HIV, giang mai, viêm gan B |
+| **Xét nghiệm nền lần đầu?** | Công thức máu, nhóm máu Rh, kháng thể, HIV, giang mai, viêm gan B và viêm gan C mỗi thai kỳ, cấy nước tiểu và điều trị khuẩn niệu không triệu chứng khi 1 tác nhân ≥100.000 CFU/mL |
 | **Sàng lọc di truyền?** | Tư vấn mọi thai phụ, chọn 1 chiến lược, dương tính cần chẩn đoán |
 | **Siêu âm hình thái?** | Mốc giữa thai kỳ, bất thường cấu trúc chuyển chuyên sâu |
-| **Đái tháo đường thai kỳ?** | Mốc 24–28 tuần: 75 g ngưỡng đói 92, 1 giờ 180, 2 giờ 153 mg/dL, cần ≥1 giá trị; hoặc 2 bước ACOG 50 g rồi 100 g Carpenter–Coustan 95/180/155/140 mg/dL, cần ≥2 giá trị |
-| **GBS?** | Cấy âm đạo trực tràng 36 0/7–37 6/7 tuần; dự phòng penicillin G 5 triệu đơn vị rồi 2,5–3 triệu đơn vị mỗi 4 giờ trong chuyển dạ |
-| **Rh âm?** | Globulin miễn dịch Rh D 300 mcg tiêm bắp ở 28 tuần, trong 72 giờ sau sinh con Rh dương và sau biến cố nhạy cảm từ 12 tuần |
-| **Tiền sản giật?** | Huyết áp ≥140/90 mmHg 2 lần cách ≥4 giờ sau 20 tuần kèm đạm niệu ≥300 mg/24 giờ hoặc tỉ số đạm/creatinin ≥0,3 hoặc tổn thương cơ quan đích; ≥160/110 mmHg là nặng |
-| **Aspirin, acid folic, sắt?** | Aspirin 81 mg/ngày buổi tối sau 12 tuần đến sinh khi nguy cơ cao; **một nguồn folate duy nhất** (viên phối hợp sắt–folate hoặc sắt đơn + acid folic 400–800 mcg/ngày trước thụ thai qua 2–3 tháng đầu, không cộng dồn hai nguồn); sắt nguyên tố dự phòng 30–60 mg/ngày, điều trị thiếu máu 60–120 mg/ngày |
-| **Tiêm chủng?** | Cúm bất hoạt mọi tam cá nguyệt trong mùa cúm; Tdap 27–36 tuần mọi thai kỳ; RSV 32 0/7–36 6/7 tuần trong mùa RSV theo ACOG/CDC, đối chiếu lịch Việt Nam |
+| **Đái tháo đường thai kỳ?** | Đường huyết sớm trước 15 tuần đói 110–125 mg/dL hoặc HbA1c 5,9–6,4% là băng nguy cơ cao, tư vấn dinh dưỡng, đo đói 3–4 lần/tuần, cân nhắc điều trị quyết định chung khi đói chủ yếu từ 110 mg/dL, không chỉ chờ 24–28 tuần, xem mục 2.3; mốc 24–28 tuần: 75 g ngưỡng đói 92, 1 giờ 180, 2 giờ 153 mg/dL, cần ≥1 giá trị; hoặc 2 bước ACOG 50 g rồi 100 g Carpenter–Coustan 95/180/155/140 mg/dL, cần ≥2 giá trị, hoặc ≥1 nếu cơ sở đã chốt trước quy tắc 1 giá trị ACOG |
+| **GBS?** | Cấy âm đạo trực tràng 36 0/7–37 6/7 tuần, ghi dị ứng penicillin lên phiếu cấy; dự phòng penicillin G 5 triệu đơn vị rồi 2,5–3 triệu đơn vị mỗi 4 giờ trong chuyển dạ, kể cả khi chưa biết tình trạng GBS mà chuyển dạ hoặc vỡ ối trước 37 tuần, vỡ ối ≥18 giờ hay sốt ≥38,0°C, và đề nghị dự phòng quyết định chung khi chuyển dạ đủ tháng chưa biết GBS nhưng thai kỳ trước từng mang GBS; dị ứng nguy cơ cao không dùng cefazolin, clindamycin 900 mg mỗi 8 giờ chỉ khi nhạy và D-zone âm tính nếu kháng erythromycin, không nhạy, nhạy cảm ứng hoặc chưa có kháng sinh đồ thì vancomycin theo cân nặng và chức năng thận nền, 20 mg/kg mỗi 8 giờ khi thận bình thường, tối đa 2 g, truyền tối thiểu 1 giờ, suy thận điều chỉnh theo dược lâm sàng |
+| **Rh âm?** | Globulin miễn dịch Rh D 300 mcg tiêm bắp ở 28 tuần, trong 72 giờ sau sinh con Rh dương hoặc chưa rõ nhóm máu con và sau biến cố nhạy cảm từ 12 tuần; sinh con Rh dương thì sàng lọc xuất huyết mẹ con thường quy, định lượng và thêm liều khi vượt 30 mL máu thai toàn phần hoặc 15 mL hồng cầu thai; cập nhật dưới 12 0/7 tuần chỉ cho phá thai hoặc mất thai |
+| **Tiền sản giật?** | Huyết áp ≥140/90 mmHg 2 lần cách ≥4 giờ sau 20 tuần kèm đạm niệu ≥300 mg/24 giờ hoặc tỉ số đạm/creatinin ≥0,3 hoặc tổn thương cơ quan đích gồm đau hạ sườn phải hoặc thượng vị nặng dai dẳng không giải thích được bằng chẩn đoán khác; ≥160/110 mmHg hoặc đau hạ sườn phải hoặc thượng vị nặng dai dẳng không giải thích được bằng chẩn đoán khác và không đáp ứng thuốc là dấu hiệu nặng, xem mục 2.4 |
+| **Aspirin, acid folic, sắt?** | Aspirin chỉ 1 phác đồ duy nhất, FMF ≥1:100 thắng checklist, khoảng 150 mg/đêm 11–14 tuần 6 ngày tới 36 tuần, hoặc tới lúc sinh, hoặc tới khi chẩn đoán tiền sản giật, liều checklist chỉ khi FMF dưới 1:100, chưa làm được FMF hoặc đa thai; checklist ACOG/SMFM 81 mg/ngày bắt đầu 12–28 tuần tới sinh, USPSTF 81 mg/ngày sau 12 tuần, không hệ nào quy định buổi tối; checklist NICE theo tiêu chí NICE riêng 75–150 mg/ngày từ 12 tuần tới sinh; tránh thuốc chống viêm không steroid giảm đau từ 20 tuần, ngoại lệ FDA đích danh aspirin 81 mg; **một nguồn folate duy nhất**, acid folic 400–800 mcg/ngày trước thụ thai qua 2–3 tháng đầu, viên phối hợp sắt–folate không dừng sau 2–3 tháng đầu vì sắt dự phòng tiếp tục trong thai kỳ; sắt nguyên tố dự phòng 30–60 mg/ngày, thiếu sắt chưa thiếu máu ferritin <30 µg/L thì 40–80 mg/ngày theo Pavord 2020 không cố định 65 mg và không mốc lặp lại sau 8 tuần, điều trị thiếu máu 60–120 mg/ngày, chọn 1 liều sắt duy nhất không cộng dồn, xem mục 2.2 và mục 8 |
+| **Tiêm chủng?** | Cúm bất hoạt và COVID-19 mọi tam cá nguyệt theo ACOG; Tdap 27–36 tuần mọi thai kỳ; RSV 32 0/7–36 6/7 tuần trong mùa RSV theo ACOG/CDC khi chưa tiêm thai kỳ trước và không có kế hoạch sinh trong 2 tuần, đối chiếu lịch Việt Nam |
 | **Khi nào chuyển tuyến?** | Cờ đỏ, huyết áp tăng, thai nhỏ, bất thường cấu trúc, giảm cử động thai |
 
 ---
@@ -834,33 +928,48 @@ ghi rõ xét nghiệm còn thiếu, hẹn mốc bổ sung hoặc chuyển nơi c
 
 ## 13. GIỚI HẠN BẰNG CHỨNG
 
-&emsp;Bài này dạy khung khám thai nguy cơ thấp và sàng lọc trước sinh kèm liều và ngưỡng cụ thể để học và tra cứu, nhưng không thay thế hướng dẫn hiện hành tại cơ sở về liều thuốc, ngưỡng xét nghiệm và lịch tiêm chủng quốc gia khi có khác biệt.
+&emsp;Bài này dạy khung khám thai nguy cơ thấp và sàng lọc trước sinh kèm liều và ngưỡng cụ thể, nhưng không thay thế hướng dẫn hiện hành tại cơ sở về liều thuốc, ngưỡng xét nghiệm và lịch tiêm chủng quốc gia khi có khác biệt.
 
-&emsp;Các mốc tuần và liều cụ thể của sàng lọc, siêu âm hình thái, đái tháo đường thai kỳ, GBS, tiêm chủng, aspirin, sắt và globulin miễn dịch Rh D được gắn nhãn ngoài abstract khi bản tóm tắt nguồn không chứa số đó, dù đã đối chiếu với nội dung hướng dẫn ACOG, WHO, FIGO, CDC và USPSTF khi sửa bài; liều acid folic, liều aspirin, ngưỡng hemoglobin thiếu máu và tỉ lệ tiền sản giật, GBS nằm trong abstract nên gắn nhãn dữ kiện đã đối chiếu.
+&emsp;Các guideline lệch nhau thật sự ở liều aspirin, tiêu chuẩn chẩn đoán đái tháo đường thai kỳ, ngưỡng thiếu máu và lịch tiếp xúc tối thiểu; bài dùng ngưỡng thiếu máu theo tam cá nguyệt của ACOG, trong khi FIGO 2025 dùng hemoglobin dưới 11 g/dL ở mọi tam cá nguyệt, nên cơ sở phải chốt hệ ngưỡng đang áp dụng và không trộn hai hệ trong cùng hồ sơ; bài ghi cả các hệ và nói rõ liều đi cặp với đường vào hoặc tiêu chuẩn cơ sở đã chốt, thay vì trộn ngưỡng của hệ này với liều của hệ kia.
 
-&emsp;Mốc vắc xin RSV theo mùa của Hoa Kỳ và liều aspirin của Hoa Kỳ có thể khác lịch tiêm chủng và phác đồ tại Việt Nam, nên cơ sở phải chốt văn bản áp dụng tại địa phương trước khi kê hoặc tiêm.
+&emsp;Mốc vắc xin RSV theo mùa của Hoa Kỳ, vắc xin COVID-19 và liều aspirin 81 mg của Hoa Kỳ có thể khác lịch tiêm chủng và dạng viên thuốc tại Việt Nam, nên cơ sở phải chốt văn bản áp dụng tại địa phương trước khi kê hoặc tiêm.
 
-&emsp;Hướng dẫn siêu âm của ACOG được trích ở mức định danh tài liệu vì bản ghi nguồn không có tóm tắt, nên chi tiết siêu âm trong bài là kiến thức thực hành chuẩn cần đối chiếu toàn văn [NGOÀI ABSTRACT].
+&emsp;Hiệu năng sàng lọc cfDNA với bất thường nhiễm sắc thể giới tính và vi mất đoạn thấp hơn với trisomy thường gặp, nên mở rộng panel sàng lọc cần tư vấn riêng trước khi lấy mẫu.
 
-&emsp;Ảnh trong bài gồm 4 ảnh hiệp hội ACOG (tiêm chủng, lấy máu xét nghiệm nền, đo huyết áp, đo đường huyết) và 5 ảnh giáo dục y tế dự phòng cho que thử thai, que thử nước tiểu, siêu âm và thạch máu GBS, vì ảnh hiệp hội trực tiếp cho các điểm dạy đó hoặc không có, hoặc chỉ là ảnh trang trí không dạy được nội dung nên đã loại.
+&emsp;Ảnh trong bài gồm ảnh hiệp hội ACOG cho tiêm chủng, lấy máu xét nghiệm nền, đo huyết áp và đo đường huyết, cùng ảnh giáo dục y tế cho que thử thai, que thử nước tiểu, siêu âm và thạch máu GBS; chú thích dưới mỗi ảnh ghi điểm dạy và nguồn.
 
-&emsp;Citation audit ghi nhận WARN ở các nhận định tỉ lệ % của hướng dẫn tiền sản giật và GBS của ACOG trên Obstetrics and Gynecology dù tỉ lệ đó nằm trong abstract, và WARN số liệu ngoài abstract ở các câu liều aspirin, acid folic và sắt của USPSTF trên JAMA cùng FIGO trên International Journal of Gynecology and Obstetrics; các số ngoài abstract đã đối chiếu nội dung hướng dẫn và gắn nhãn ngay tại chỗ dạy, WARN được liệt kê đầy đủ trong báo cáo audit kèm bài.
-
-&emsp;Mọi cảnh báo an toàn, cờ đỏ và tiêu chí chuyển tuyến trong bài không gắn nhãn tham khảo và phải áp dụng ngay khi gặp tình huống tương ứng.
+&emsp;Mọi cảnh báo an toàn, cờ đỏ và tiêu chí chuyển tuyến trong bài phải áp dụng ngay khi gặp tình huống tương ứng.
 
 ---
 
 ## 14. TÀI LIỆU THAM KHẢO
 
-1. **Tunçalp et al. (2017)** "WHO recommendations on antenatal care for a positive pregnancy experience—going beyond survival." *BJOG.* PMID: 28190290. [ABSTRACT VERIFIED]
-2. **American College of Obstetricians and Gynecologists (2020)** "Screening for Fetal Chromosomal Abnormalities: ACOG Practice Bulletin Summary, Number 226." *Obstetrics and Gynecology.* PMID: 32976375. [ABSTRACT VERIFIED]
-3. **American College of Obstetricians and Gynecologists (2016)** "Practice Bulletin No. 175: Ultrasound in Pregnancy." *Obstetrics and Gynecology.* PMID: 27875472. [FETCHED]
-4. **American College of Obstetricians and Gynecologists (2021)** "Anemia in Pregnancy: ACOG Practice Bulletin, Number 233." *Obstetrics and Gynecology.* PMID: 34293770. [ABSTRACT VERIFIED]
-5. **American College of Obstetricians and Gynecologists (2018)** "ACOG Practice Bulletin No. 190: Gestational Diabetes Mellitus." *Obstetrics and Gynecology.* PMID: 29370047. [ABSTRACT VERIFIED]
-6. **American College of Obstetricians and Gynecologists (2020)** "Gestational Hypertension and Preeclampsia: ACOG Practice Bulletin, Number 222." *Obstetrics and Gynecology.* PMID: 32443079. [ABSTRACT VERIFIED]
-7. **US Preventive Services Task Force (2021)** "Aspirin Use to Prevent Preeclampsia and Related Morbidity and Mortality." *JAMA.* PMID: 34581729. [ABSTRACT VERIFIED]
-8. **American College of Obstetricians and Gynecologists (2018)** "ACOG Committee Opinion No. 741: Maternal Immunization." *Obstetrics and Gynecology.* PMID: 29794683. [ABSTRACT VERIFIED]
-9. **American College of Obstetricians and Gynecologists (2020)** "Prevention of Group B Streptococcal Early-Onset Disease in Newborns: ACOG Committee Opinion, Number 797." *Obstetrics and Gynecology.* PMID: 31977795. [ABSTRACT VERIFIED]
-10. **American College of Obstetricians and Gynecologists (2024)** "ACOG Clinical Practice Update: Rh D Immune Globulin Administration After Abortion or Pregnancy Loss at Less Than 12 Weeks of Gestation." *Obstetrics and Gynecology.* PMID: 39255498. [ABSTRACT VERIFIED]
-11. **US Preventive Services Task Force (2023)** "Folic Acid Supplementation to Prevent Neural Tube Defects: US Preventive Services Task Force Reaffirmation Recommendation Statement." *JAMA.* PMID: 37526713. [ABSTRACT VERIFIED]
-12. **International Federation of Gynecology and Obstetrics (2025)** "FIGO good practice recommendations on anemia in pregnancy, to reduce the incidence and impact of postpartum hemorrhage." *International Journal of Gynecology and Obstetrics.* PMID: 41031541. [ABSTRACT VERIFIED]
+1. **Tunçalp et al. (2017)** "WHO recommendations on antenatal care for a positive pregnancy experience—going beyond survival." *BJOG.* PMID: 28190290.
+2. **American College of Obstetricians and Gynecologists (2020)** "Screening for Fetal Chromosomal Abnormalities: ACOG Practice Bulletin Summary, Number 226." *Obstetrics and Gynecology.* PMID: 32976375.
+3. **American College of Obstetricians and Gynecologists (2016)** "Practice Bulletin No. 175: Ultrasound in Pregnancy." *Obstetrics and Gynecology.* PMID: 27875472.
+4. **American College of Obstetricians and Gynecologists (2021)** "Anemia in Pregnancy: ACOG Practice Bulletin, Number 233." *Obstetrics and Gynecology.* PMID: 34293770.
+5. **American College of Obstetricians and Gynecologists (2018)** "ACOG Practice Bulletin No. 190: Gestational Diabetes Mellitus." *Obstetrics and Gynecology.* PMID: 29370047.
+6. **American College of Obstetricians and Gynecologists (2020)** "Gestational Hypertension and Preeclampsia: ACOG Practice Bulletin, Number 222." *Obstetrics and Gynecology.* PMID: 32443079.
+7. **US Preventive Services Task Force (2021)** "Aspirin Use to Prevent Preeclampsia and Related Morbidity and Mortality." *JAMA.* PMID: 34581729.
+8. **American College of Obstetricians and Gynecologists (2018)** "ACOG Committee Opinion No. 741: Maternal Immunization." *Obstetrics and Gynecology.* PMID: 29794683.
+9. **American College of Obstetricians and Gynecologists (2020)** "Prevention of Group B Streptococcal Early-Onset Disease in Newborns: ACOG Committee Opinion, Number 797." *Obstetrics and Gynecology.* PMID: 31977795.
+10. **American College of Obstetricians and Gynecologists (2024)** "ACOG Clinical Practice Update: Rh D Immune Globulin Administration After Abortion or Pregnancy Loss at Less Than 12 Weeks of Gestation." *Obstetrics and Gynecology.* PMID: 39255498.
+11. **US Preventive Services Task Force (2023)** "Folic Acid Supplementation to Prevent Neural Tube Defects: US Preventive Services Task Force Reaffirmation Recommendation Statement." *JAMA.* PMID: 37526713.
+12. **Poon et al. (2019)** "The International Federation of Gynecology and Obstetrics (FIGO) initiative on pre-eclampsia: A pragmatic guide for first-trimester screening and prevention." *International Journal of Gynecology and Obstetrics.* PMID: 31111484.
+13. **National Institute for Health and Care Excellence (2019, cập nhật 2023)** "Hypertension in pregnancy: diagnosis and management." *NICE Guideline NG133.* https://www.nice.org.uk/guidance/NG133/chapter/Recommendations
+14. **Centers for Disease Control and Prevention (2024)** "HIV, Viral Hepatitis, STD & Tuberculosis Prevention in Pregnancy." https://www.cdc.gov/pregnancy-hiv-std-tb-hepatitis/about/index.html
+15. **American Diabetes Association (2026)** "Diagnosis and Classification of Diabetes: Standards of Care in Diabetes—2026," bảng sàng lọc và chẩn đoán đái tháo đường thai kỳ. https://diabetesjournals.org/care/article-split/49/Supplement_1/S27/163926/2-Diagnosis-and-Classification-of-Diabetes
+16. **International Federation of Gynecology and Obstetrics (2025)** "FIGO good practice recommendations on anemia in pregnancy, to reduce the incidence and impact of postpartum hemorrhage." *International Journal of Gynecology and Obstetrics.* PMID: 41031541.
+17. **US Food and Drug Administration (2020)** "FDA recommends avoiding use of NSAIDs in pregnancy at 20 weeks or later because they can result in low amniotic fluid." https://www.fda.gov/media/142967/download
+18. **World Health Organization (2023)** "Calcium supplementation during pregnancy to reduce the risk of pre-eclampsia." https://www.who.int/tools/elena/interventions/calcium-pregnancy
+19. **American College of Obstetricians and Gynecologists and Society for Maternal-Fetal Medicine (2021, reaffirmed 2022)** "Low-Dose Aspirin Use for the Prevention of Preeclampsia and Related Morbidity and Mortality." https://www.acog.org/clinical/guidance/practice-advisory/2021/12/low-dose-aspirin-use-for-the-prevention-of-preeclampsia-and-related-morbidity-and-mortality/
+20. **American College of Obstetricians and Gynecologists (2023)** "Urinary Tract Infections in Pregnant Individuals." https://www.acog.org/clinical/clinical-guidance/clinical-consensus/articles/2023/08/urinary-tract-infections-in-pregnant-individuals
+21. **US Preventive Services Task Force (2019)** "Asymptomatic Bacteriuria in Adults: Screening." https://uspstf.ahrq.gov/uspstf/document/ClinicalSummaryFinal/asymptomatic-bacteriuria-in-adults-screening
+22. **Centers for Disease Control and Prevention (2026)** "About Folic Acid." https://www.cdc.gov/folic-acid/about/index.html
+23. **American College of Obstetricians and Gynecologists (2026)** "2026 Maternal Immunization Schedule." https://dam.acog.org/download/assets/maternal-immunization-schedule.pdf/3937a78064d811f1a3716ea82fd3e91e
+24. **Pavord et al. (2020)** "UK guidelines on the management of iron deficiency in pregnancy." *British Journal of Haematology* 188:819–830, bản cập nhật thay bản 2012; dùng cho nhánh thiếu sắt chưa thiếu máu ở mục 2.2 và mục 8, liều theo khoảng của bản hiện hành chứ không cố định theo chế phẩm và không kèm mốc lặp lại của bản cũ. https://onlinelibrary.wiley.com/doi/epdf/10.1111/bjh.16221
+25. **American College of Obstetricians and Gynecologists (2017)** "Practice Bulletin No. 181: Prevention of Rh D Alloimmunization." https://www.acog.org/clinical/guidance/practice-bulletin/2017/08/prevention-of-rh-d-alloimmunization/
+26. **American College of Obstetricians and Gynecologists (2020)** "Physical Activity and Exercise During Pregnancy and the Postpartum Period: ACOG Committee Opinion, Number 804." *Obstetrics and Gynecology* 135:e178–e188, doi: 10.1097/AOG.0000000000003772.
+27. **Centers for Disease Control and Prevention** "Sexually Transmitted Infections Treatment Guidelines: Pregnant Women." https://www.cdc.gov/std/treatment-guidelines/pregnant.htm
+28. **American College of Obstetricians and Gynecologists** "Maternal RSV Vaccination." https://www.acog.org/clinical/resources/physician-faqs/maternal-rsv-vaccination/
+29. **American Diabetes Association (2026)** "Management of Diabetes in Pregnancy: Standards of Care in Diabetes—2026." *Diabetes Care* 49(Supplement 1):S321–S338.
