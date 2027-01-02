@@ -263,7 +263,7 @@ Sai lớp giải phẫu → chảy máu hoặc nhiễm trùng → điểm dừng
 4. Sát khuẩn da và trải khăn vô khuẩn.
 5. Gây tê dưới da dọc đường đặt que và chờ tác dụng.
 
-![Đặt que trên mô hình và vị trí que ở mặt trong cánh tay trên. Điểm dạy: luyện thao tác dụng cụ đặt và đánh dấu vị trí trước khi làm trên người thật. Nguồn: PMC, bài về que cấy tránh thai.](images/10_dat-que-tren-mo-hinh.jpg)
+![Cấy que tránh thai ở mặt trong cánh tay trên: khuỷu gập, dụng cụ đặt Nexplanon thân xanh nhạt với nút trượt tím đặt sát da mặt trong cánh tay, tay còn lại của người làm giữ và kéo căng da quanh điểm vào. Điểm dạy: kim chỉ đi ngay dưới da tại cửa sổ sau rãnh giữa cơ nhị đầu và cơ tam đầu, nhìn dụng cụ từ phía bên để thấy kim nâng da. Nguồn: The Pharmaceutical Journal, ảnh Shutterstock đăng kèm bài dịch vụ cấy que NHS 2025.](images/10_cay-que-mat-trong-canh-tay.jpg)
 
 ### 6.2. Đưa kim đặt que
 
