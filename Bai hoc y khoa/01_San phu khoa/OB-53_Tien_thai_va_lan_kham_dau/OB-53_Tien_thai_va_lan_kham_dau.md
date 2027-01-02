@@ -1,6 +1,6 @@
 # OB-53 — TIỀN THAI VÀ LẦN KHÁM ĐẦU — TỐI ƯU HÓA TRƯỚC KHI MANG THAI, PHÂN TẦNG NGUY CƠ NGAY TỪ LẦN GẶP ĐẦU
 
-**Ngày:** 2026-12-29 | **Chuyên khoa:** Sản phụ khoa | **Đối tượng:** Bác sĩ, học viên sau đại học và người học mất gốc cần học từ nền tảng
+**Ngày:** 2027-01-02 | **Chuyên khoa:** Sản phụ khoa | **Đối tượng:** Bác sĩ điều trị chính, học viên sau đại học và người học mất gốc cần học từ nền tảng
 
 ---
 
@@ -38,6 +38,14 @@
 - Thực hiện lần khám đầu đầy đủ: tính tuổi thai, khám, bộ xét nghiệm nền, sàng lọc, tư vấn và phân tầng nguy cơ.
 - Nhận diện cờ đỏ cần chuyển tuyến ngay thay vì hẹn tái khám thường quy.
 - Viết được kế hoạch theo dõi có mốc thời gian, tiêu chí đổi kế hoạch và dặn dò quay lại.
+
+> 🚨 **BOX ĐỎ — VIỆC ĐẦU TIÊN, KHÔNG HẸN THƯỜNG QUY:**
+> - Đau bụng kèm ra huyết, choáng hoặc đau vai: nghi thai ngoài tử cung vỡ, hồi sức và chuyển cấp cứu sản khoa ngay.
+> - Huyết áp nặng: tâm thu từ 160 mmHg **hoặc** tâm trương từ 110 mmHg (chỉ cần một trong hai, ví dụ 165/85 hoặc 150/112), hoặc đau đầu dữ dội, mờ mắt, đau thượng vị, khó thở: đánh giá cấp cứu cùng ngày.
+> - Sốt cao, khó thở, đau ngực, co giật, lơ mơ: cấp cứu nội khoa và sản khoa song song.
+> - Ý nghĩ tự hại, bạo lực đang diễn ra, không an toàn khi về nhà: bảo vệ an toàn và hỗ trợ tâm thần ngay.
+> - Đang dùng valproate, isotretinoin, methotrexate, warfarin mà thử thai dương tính: liên hệ chuyên khoa ngay, không tự ngừng thuốc động kinh hay tâm thần đột ngột.
+> - Sàng lọc nguy cơ cao chưa phải chẩn đoán: tư vấn di truyền và đề nghị xét nghiệm chẩn đoán, không kết luận thai bất thường chỉ từ sàng lọc.
 
 ### 0.1. Nền tảng tối thiểu cần dùng ngay
 
@@ -173,7 +181,7 @@
 
 &emsp;Khám phụ khoa hay tư vấn tránh thai
 
-&emsp;Tư vấn tiền thai (prepregnancy counseling: optimize health, address modifiable risk factors, provide education about healthy pregnancy) nhằm tối ưu hóa sức khỏe cho người phụ nữ, thai và trẻ sơ sinh, nên bắt đầu ở mọi lần gặp người trong độ tuổi sinh sản theo abstract (PMID: 30575679).
+&emsp;Tư vấn tiền thai (prepregnancy counseling: optimize health, address modifiable risk factors, provide education about healthy pregnancy) nhằm tối ưu hóa sức khỏe cho người phụ nữ, thai và trẻ sơ sinh, nên bắt đầu ở mọi lần gặp người trong độ tuổi sinh sản theo khuyến cáo (PMID: 30575679).
 
 ### 1.2. Lần khám đầu gồm 4 nhiệm vụ [CỐT LÕI]
 
@@ -217,7 +225,7 @@
 
 > 1. Acid folic phải bắt đầu khi nào và liều thường bao nhiêu?
 >
-> *(Đáp án: Ít nhất 1 tháng trước thụ thai, 400 đến 800 microgam mỗi ngày qua 12 tuần đầu (khoảng liều theo abstract USPSTF, xem §14, mục 2); mốc thời gian theo abstract AAP và toàn văn ADA (xem §14, mục 14) (xem §14, mục 13), khoảng liều có trong abstract USPSTF.)*
+> *(Đáp án: Ít nhất 1 tháng trước thụ thai, 400 đến 800 microgam mỗi ngày qua 12 tuần đầu (khoảng liều theo USPSTF, xem §14, mục 2); mốc thời gian theo AAP và ADA (§14, mục 13, 14).)*
 
 ## 2. CƠ CHẾ — TỪ SINH LÝ BÌNH THƯỜNG ĐẾN BIẾN CHỨNG
 
@@ -234,21 +242,21 @@ Thiếu folat quanh thụ thai
 → Tổng hợp DNA và phân chia tế bào thần kinh phôi chậm lại
 → Ống thần kinh không đóng kín ở đầu hoặc đuôi
 → Vô sọ hoặc nứt đốt sống
-→ Bổ sung acid folic trước thai ít nhất 1 tháng và tiếp tục qua quý đầu theo abstract AAP (xem §14, mục 14)
+→ Bổ sung acid folic trước thai ít nhất 1 tháng và tiếp tục qua quý đầu theo AAP (§14, mục 14)
 ```
 
 &emsp;Điểm quyết định là thời gian: ống thần kinh đóng xong trước khi phần lớn thai phụ đi khám đầu
 
 &emsp;Nên bắt đầu acid folic sau khi thử thai dương tính vẫn cần thiết nhưng đã bỏ lỡ phần lớn cửa sổ phòng ngừa
 
-&emsp;Và đây là lý do khuyến cáo acid folic áp dụng cho mọi người có kế hoạch hoặc có khả năng mang thai chứ không chỉ người đang cố thụ thai (xem §14, mục 2).
+&emsp;Và đây là lý do khuyến cáo acid folic áp dụng cho mọi người có kế hoạch hoặc có khả năng mang thai chứ không chỉ người đang cố thụ thai (§14, mục 2).
 
-&emsp;Ví dụ: phụ nữ tiền sử con dị tật ống thần kinh không dùng liều thường 400 microgam mà cần liều cao chuyên khoa bắt đầu trước thụ thai (theo abstract AAP folic acid (xem §14, mục 14)).
+&emsp;Ví dụ: phụ nữ tiền sử con dị tật ống thần kinh không dùng liều thường 400 microgam mà cần liều cao chuyên khoa bắt đầu trước thụ thai (theo AAP folic acid (§14, mục 14)).
 
 ```text
-Tiền sử dị tật ống thần kinh: acid folic 4 mg mỗi ngày theo chuyên khoa, bắt đầu trước thụ thai (theo abstract AAP folic acid (xem §14, mục 14))
-→ Thuốc chống động kinh: liều acid folic cá thể hóa theo thuốc cụ thể, không tự áp 4 mg cho mọi thuốc, liều do chuyên khoa quyết định theo thuốc cụ thể
-→ Tiếp tục qua quý đầu theo abstract AAP (xem §14, mục 14), siêu âm hình thái 18 tuần 0 ngày đến 20 tuần 6 ngày theo NICE NG201 (xem §14, mục 23)
+Tiền sử dị tật ống thần kinh: acid folic 4 mg mỗi ngày theo chuyên khoa, bắt đầu trước thụ thai (theo AAP folic acid (§14, mục 14))
+→ Thuốc chống động kinh: nhiều hướng dẫn dùng acid folic 4 đến 5 mg mỗi ngày khi cố thụ thai và quý đầu, bằng chứng liều tối ưu chưa chắc và không thay việc đổi valproate (§14, mục 28)
+→ Tiếp tục qua quý đầu theo AAP (§14, mục 14), siêu âm hình thái 18 tuần 0 ngày đến 20 tuần 6 ngày theo NICE NG201 (§14, mục 23)
 → Đã có thai mới bắt đầu thì vẫn uống, nhưng không hứa đã phòng ngừa như bắt đầu trước thai
 ```
 
@@ -271,7 +279,7 @@ Tiền sử dị tật ống thần kinh: acid folic 4 mg mỗi ngày theo chuy�
 &emsp;Ví dụ: HbA1c cao trước thai kèm béo phì thì trì hoãn thụ thai ngắn hạn để kiểm soát đường huyết có lợi hơn mang thai ngay.
 
 ```text
-Mục tiêu HbA1c cá thể hóa, thường dưới 6,5% nếu đạt được không hạ đường huyết nặng; trên mục tiêu thì tối ưu trước thụ thai (theo toàn văn ADA (xem §14, mục 13))
+Mục tiêu HbA1c cá thể hóa, thường dưới 6,5% nếu đạt được không hạ đường huyết nặng; trên mục tiêu thì tối ưu trước thụ thai (theo ADA (§14, mục 13))
 → Tránh thai tạm thời trong lúc tối ưu đường huyết, khám mắt và thận
 → Đổi thuốc hạ đường huyết sang phác đồ an toàn trong thai cùng nội tiết
 → Tuổi cao hoặc tổn thương cơ quan đích thì cân bằng thời gian trì hoãn, không trì hoãn vô hạn
@@ -289,15 +297,15 @@ Tăng huyết áp mạn trước thai
 
 &emsp;Thuốc ức chế men chuyển và chẹn thụ thể angiotensin gây hại thận thai nên phải đổi trước thai
 
-&emsp;Tăng huyết áp mạn trong thai kỳ (chronic hypertension in pregnancy) gây bệnh tật và tử vong mẹ, thai và trẻ sơ sinh, theo abstract; cân bằng kiểm soát huyết áp với an toàn thai thay vì ngừng mọi thuốc hạ áp (theo flowchart Queensland (xem §14, mục 20)) (PMID: 30575676).
+&emsp;Tăng huyết áp mạn trong thai kỳ (chronic hypertension in pregnancy) gây bệnh tật và tử vong mẹ, thai và trẻ sơ sinh, theo khuyến cáo; cân bằng kiểm soát huyết áp với an toàn thai thay vì ngừng mọi thuốc hạ áp (theo Queensland Clinical Guidelines (§14, mục 20)) (PMID: 30575676).
 
 &emsp;Ví dụ: tăng huyết áp mạn dùng thuốc ức chế men chuyển phải đổi thuốc trước thai, không đợi que thử thai dương tính.
 
 ```text
-Huyết áp từ 140/90 mmHg ở lần khám đầu (theo abstract CHAP (xem §14, mục 11))
+Tâm thu từ 140 mmHg **hoặc** tâm trương từ 90 mmHg ở lần khám đầu là vào ngưỡng tăng huyết áp, cần xác nhận lặp lại (ví dụ 145/85 hoặc 135/95 đều vào ngưỡng)
 → Xác nhận huyết áp, đạm niệu, thận và rà soát thuốc ức chế men chuyển hoặc chẹn thụ thể angiotensin
-→ Đổi thuốc trước thai, aspirin 81 mg hằng ngày bắt đầu 12 đến 28 tuần, tối ưu trước 16 tuần, tới khi sinh khi có từ 1 yếu tố nguy cơ cao hoặc trên 1 yếu tố nguy cơ trung bình (theo abstract ACOG aspirin (xem §14, mục 12))
-→ Huyết áp từ 160/110 mmHg hoặc đau đầu, mờ mắt là cấp cứu, không hẹn thường quy (theo flowchart Queensland (xem §14, mục 20))
+→ Đổi thuốc trước thai, aspirin 81 mg hằng ngày bắt đầu 12 đến 28 tuần, tối ưu trước 16 tuần, tới khi sinh khi có từ 1 yếu tố nguy cơ cao hoặc trên 1 yếu tố nguy cơ trung bình (theo ACOG aspirin (§14, mục 12))
+→ Tâm thu từ 160 mmHg **hoặc** tâm trương từ 110 mmHg (chỉ cần một trong hai), hoặc đau đầu, mờ mắt là cấp cứu, không hẹn thường quy (theo Queensland Clinical Guidelines (§14, mục 20))
 ```
 
 ### 2.4. Chuỗi cơ chế 4: thuốc gây quái thai và cửa sổ phơi nhiễm
@@ -339,7 +347,7 @@ BMI cao trước thai
 
 &emsp;Vì trong thai kỳ mục tiêu là tăng cân hợp lý theo BMI nền chứ không phải giảm cân
 
-&emsp;Béo phì trong thai kỳ (obesity in pregnancy: management should begin before pregnancy and continue through the postpartum period, integrated approach) cần quản lý bắt đầu trước thai và tiếp tục sau sinh, theo abstract; tư vấn tránh kỳ thị để thai phụ quay lại theo dõi (PMID: 34011882).
+&emsp;Béo phì trong thai kỳ (obesity in pregnancy: management should begin before pregnancy and continue through the postpartum period, integrated approach) cần quản lý bắt đầu trước thai và tiếp tục sau sinh, theo khuyến cáo; tư vấn tránh kỳ thị để thai phụ quay lại theo dõi (PMID: 34011882).
 
 &emsp;Ví dụ: BMI cao kèm ngưng thở khi ngủ cần sàng lọc đái tháo đường và huyết áp ngay lần khám đầu, không hẹn quý hai.
 
@@ -357,7 +365,7 @@ BMI cao kèm ngưng thở khi ngủ hoặc huyết áp cao
 
 > 1. Dấu hiệu nào ở lần khám đầu buộc phân tầng nguy cơ cao ngay?
 >
-> *(Đáp án: Bệnh mạn chưa kiểm soát, tiền sử tiền sản giật nặng hoặc thai chết, thuốc gây quái thai, huyết áp từ 140/90 mmHg trở lên (theo abstract CHAP (xem §14, mục 11)).)*
+> *(Đáp án: Bệnh mạn chưa kiểm soát, tiền sử tiền sản giật nặng hoặc thai chết, thuốc gây quái thai, tâm thu từ 140 mmHg hoặc tâm trương từ 90 mmHg trở lên.)*
 
 ## 3. CHẨN ĐOÁN VÀ PHÂN LUỒNG
 
@@ -374,6 +382,16 @@ BMI cao kèm ngưng thở khi ngủ hoặc huyết áp cao
   - **Nhiễm trùng và tiêm chủng:** rubella, thủy đậu, viêm gan B, HIV, giang mai, lao, vắc xin đã tiêm và thời điểm.
 
   - **Lối sống và môi trường:** hút thuốc, rượu, chất gây nghiện, nghề nghiệp phơi nhiễm hóa chất, bạo lực bạn đời, sức khỏe tâm thần.
+
+  - **Khoảng cách thai kỳ và tử cung:** lần sinh trước cách bao lâu, mổ lấy thai loại đường rạch nào nếu biết, phẫu thuật tử cung hoặc cổ tử cung, u xơ, dị dạng tử cung.
+
+  - **Gia đình và bạn đời:** dị tật bẩm sinh, bệnh di truyền, người mang gen đã biết, tuổi bạn đời, thuốc và chất gây nghiện của bạn đời.
+
+  - **An toàn và điều kiện sống:** bạo lực bạn đời hỏi riêng khi không có bạn đời bên cạnh, trầm cảm, lo âu, ý nghĩ tự hại, khả năng mua thuốc, đi lại tái khám và bảo hiểm.
+
+&emsp;Hỏi theo trình tự cố định để không sót: kế hoạch sinh sản, bệnh mạn, thuốc, tiền sử sản khoa, nhiễm trùng và tiêm chủng, lối sống, tâm thần và an toàn.
+
+&emsp;Mỗi câu trả lời bất thường phải đổi thành hành động có mốc: xét nghiệm, đổi thuốc, hội chẩn, tiêm chủng hoặc lịch theo dõi riêng.
 
 ### 3.2. Khám và xét nghiệm tiền thai
 
@@ -417,15 +435,15 @@ BMI cao kèm ngưng thở khi ngủ hoặc huyết áp cao
 
 &emsp;Và mỗi câu trả lời đều đổi lịch theo dõi tiếp theo.
 
-&emsp;CRL định tuổi chính xác nhất ở quý đầu: sai số khoảng 5 ngày tới 8 tuần 6 ngày và khoảng 7 ngày ở 9 tuần 0 ngày đến 13 tuần 6 ngày, càng sớm càng chính xác (theo toàn văn ACOG định tuổi (xem §14, mục 16)).
+&emsp;CRL định tuổi chính xác nhất ở quý đầu: sai số khoảng 5 ngày tới 8 tuần 6 ngày và khoảng 7 ngày ở 9 tuần 0 ngày đến 13 tuần 6 ngày, càng sớm càng chính xác (theo ACOG định tuổi (§14, mục 16)).
 
-&emsp;Chỉ định lại tuổi thai theo siêu âm khi chênh lệch với kinh cuối vượt ngưỡng theo mốc kinh cuối: trên 5 ngày nếu tới 8 tuần 6 ngày, trên 7 ngày nếu 9 tuần 0 ngày đến 13 tuần 6 ngày (theo toàn văn ACOG định tuổi (xem §14, mục 16)).
+&emsp;Chỉ định lại tuổi thai theo siêu âm khi chênh lệch với kinh cuối vượt ngưỡng theo mốc kinh cuối: trên 5 ngày nếu tới 8 tuần 6 ngày, trên 7 ngày nếu 9 tuần 0 ngày đến 13 tuần 6 ngày (theo ACOG định tuổi (§14, mục 16)).
 
 &emsp;Chênh lệch bằng hoặc dưới ngưỡng thì giữ tuổi thai theo kinh cuối đáng tin cậy, không đổi ngày dự sinh theo mỗi lần siêu âm sau.
 
-&emsp;CRL trên 84 mm thì không dùng CRL định tuổi nữa mà dùng sinh trắc học thai (theo toàn văn ACOG định tuổi (xem §14, mục 16)).
+&emsp;CRL trên 84 mm thì không dùng CRL định tuổi nữa mà dùng sinh trắc học thai (theo ACOG định tuổi (§14, mục 16)).
 
-&emsp;Độ mờ da gáy đo ở 11 tuần 0 ngày đến 13 tuần 6 ngày khi CRL 45 đến 84 mm (theo toàn văn ACOG định tuổi (xem §14, mục 16)).
+&emsp;Độ mờ da gáy đo ở 11 tuần 0 ngày đến 13 tuần 6 ngày khi CRL 45 đến 84 mm (theo ACOG định tuổi (§14, mục 16)).
 
 ![Siêu âm mặt cắt dọc giữa thai quý đầu, đường đỏ liền nối cực đầu tới cực mông là chiều dài đầu mông (crown-rump length, CRL) đúng, đường đỏ chấm ngắn hơn phía trên là cách đo sai không tới hai cực — điểm dạy: CRL đo ở tư thế trung tính, hai cực rõ, là mốc định tuổi chính xác nhất quý đầu. Nguồn: tạp chí khoa học qua PubMed Central.](images/06_crl_measurement.jpg)
 
@@ -437,13 +455,24 @@ BMI cao kèm ngưng thở khi ngủ hoặc huyết áp cao
 
   - **Nhóm máu ABO, RhD và kháng thể bất thường:** quyết định dự phòng anti-D và theo dõi đồng miễn dịch.
 
-  - **HIV, giang mai, viêm gan B:** điều trị mẹ và dự phòng lây truyền cho con, làm sớm để kịp can thiệp.
+  - **HIV, giang mai, viêm gan B và viêm gan C:** xét nghiệm mọi thai phụ ở lần khám đầu mỗi thai kỳ; viêm gan C trừ nơi tỉ lệ nhiễm rất thấp theo CDC (§14, mục 24).
 
-  - **Đường huyết:** sàng lọc đái tháo đường có từ trước ở người nguy cơ cao ngay lần khám đầu, không chờ mốc 24 đến 28 tuần (theo toàn văn ADA (xem §14, mục 13)).
+  - **Giang mai lặp lại:** ACOG 2024 khuyên sàng lọc lại phổ quát ở quý 3 và lúc sinh; CDC 2021 lặp lại ở 28 tuần và lúc sinh khi cộng đồng tỉ lệ cao hoặc có nguy cơ (§14, mục 24, 25). Bài theo ACOG phổ quát, cơ sở theo CDC phải ghi rõ tiêu chí nguy cơ và không bỏ sót lúc sinh khi chưa rõ tình trạng.
+
+  - **Chlamydia và lậu:** xét nghiệm lần khám đầu khi dưới 25 tuổi hoặc nguy cơ tăng, lặp lại quý 3 khi dưới 25 tuổi hoặc nguy cơ còn — thai phụ 22 tuổi nguy cơ thấp vẫn lặp quý 3 vì tiêu chí tuổi; bạn tình cần điều trị và tư vấn kiêng quan hệ tới khi điều trị xong theo CDC (§14, mục 24).
+
+  - **Thiếu máu:** hemoglobin dưới 11 g/dL ở quý 1 và quý 3, dưới 10,5 g/dL ở quý 2 là thiếu máu; ferritin dưới 30 ng/mL gợi ý thiếu sắt khi có thiếu máu hoặc nguy cơ (§14, mục 10). Đúng 11,0 hoặc đúng 10,5 g/dL chưa dưới ngưỡng, vẫn đọc cùng ferritin, chỉ số hồng cầu và triệu chứng.
+
+  - **Đường huyết:** sàng lọc đái tháo đường có từ trước ở người nguy cơ cao ngay lần khám đầu, không chờ mốc 24 đến 28 tuần (theo ADA (§14, mục 13)).
 
   - **Nước tiểu và cấy nước tiểu:** nhiễm khuẩn niệu không triệu chứng trong thai cần điều trị vì nguy cơ viêm thận bể thận và sinh non.
 
   - **Rubella và thủy đậu:** biết tình trạng miễn dịch để tiêm sau sinh nếu chưa có miễn dịch, không tiêm vắc xin sống trong thai.
+
+  - **Sàng lọc người mang gen:** đề nghị cho mọi người chuẩn bị mang thai hoặc đang mang thai xét nghiệm xơ nang, teo cơ tủy và bệnh huyết sắc tố gồm thalassemia bằng công thức máu, thêm điện di hemoglobin khi nguy cơ hoặc hồng cầu nhỏ không do thiếu sắt (§14, mục 26).
+  - Người mang gen dương tính thì xét nghiệm bạn đời và tư vấn di truyền; âm tính làm giảm nguy cơ chứ không loại trừ tuyệt đối.
+
+  - **Ung thư cổ tử cung:** tầm soát cổ tử cung nếu đến hạn, không hoãn chỉ vì đang mang thai khi có chỉ định.
 
 ![Lấy máu tĩnh mạch cho thai phụ, garô ở cánh tay và tay còn lại đặt trên bụng — điểm dạy: bộ xét nghiệm nền gồm nhóm máu, thiếu máu và sàng lọc nhiễm trùng. Nguồn: March of Dimes.](images/02_marchofdimes_blood.jpg)
 
@@ -457,22 +486,26 @@ BMI cao kèm ngưng thở khi ngủ hoặc huyết áp cao
 
 &emsp;Hoặc không sàng lọc
 
-&emsp;Sàng lọc bất thường nhiễm sắc thể thai (screening for fetal chromosomal abnormalities) là lựa chọn có thông tin của thai phụ sau tư vấn lợi ích và giới hạn của xét nghiệm sàng lọc và chẩn đoán theo abstract (PMID: 32976375).
+&emsp;Sàng lọc bất thường nhiễm sắc thể thai (screening for fetal chromosomal abnormalities) là lựa chọn có thông tin của thai phụ sau tư vấn lợi ích và giới hạn của xét nghiệm sàng lọc và chẩn đoán theo khuyến cáo (PMID: 32976375).
 
 &emsp;Kết quả sàng lọc nguy cơ cao cần tư vấn di truyền và đề nghị xét nghiệm chẩn đoán như chọc ối hoặc sinh thiết gai nhau
+
+&emsp;DNA tự do làm từ 10 tuần, kết quả không ra mẫu hoặc nguy cơ cao đều cần tư vấn di truyền; song thai, thai biến mất, béo phì và phân đoạn thai thấp làm giảm độ tin cậy.
+
+&emsp;Siêu âm hình thái theo NICE ở 18 tuần 0 ngày đến 20 tuần 6 ngày (§14, mục 23); nhiều hệ ACOG hẹn 18 đến 22 tuần. Bài ghi cửa sổ của hệ đang dùng vào sổ khám, không để thai phụ tự đoán mốc.
 
 &emsp;Không được kết luận thai bất thường chỉ từ cfDNA
 
 &emsp;Đặc biệt khi siêu âm hình thái bình thường.
 
-> 🚨 **BOX ĐỎ — CHUYỂN TUYẾN NGAY Ở LẦN KHÁM ĐẦU:** đau bụng kèm ra huyết nghi thai ngoài tử cung → nguy cơ vỡ và sốc mất máu → hồi sức và chuyển cấp cứu sản khoa ngay. Huyết áp từ 160/110 mmHg hoặc đau đầu, mờ mắt, đau thượng vị → nguy cơ tiền sản giật nặng và sản giật → đánh giá cấp cứu cùng ngày. Sốt cao, khó thở, đau ngực → nhiễm trùng hoặc bệnh tim phổi mất bù → cấp cứu nội khoa và sản khoa. Ý nghĩ tự hại hoặc bạo lực đang diễn ra → nguy cơ an toàn tức thì → hỗ trợ tâm thần và bảo vệ an toàn ngay, không hẹn tái khám thường quy (theo flowchart Queensland (xem §14, mục 20)).
+&emsp;Cờ đỏ ở lần khám đầu xử trí theo BOX ĐỎ đầu bài: cấp cứu mẹ đi trước xét nghiệm thường quy và sàng lọc.
 
 ### 3.6. Chẩn đoán phân biệt các tình huống hay nhầm ở lần khám đầu
 
 | Tình huống | Giống | Khác — điểm quyết định |
 |---|---|---|
 | **Thai sớm chưa thấy phôi** | Ra huyết nhẹ, hCG dương tính | Siêu âm theo dõi và hCG định lượng phân biệt thai sớm bình thường với thai ngừng phát triển hoặc thai ngoài tử cung |
-| **Tăng huyết áp mạn** | Huyết áp cao ở lần khám đầu | Có từ trước thai hoặc trước 20 tuần thì là mạn; từ 20 tuần trở lên không đạm niệu và không dấu hiệu nặng là tăng huyết áp thai kỳ, kèm đạm niệu hoặc dấu hiệu nặng là tiền sản giật (theo flowchart Queensland (xem §14, mục 20)) |
+| **Tăng huyết áp mạn** | Huyết áp cao ở lần khám đầu | Có từ trước thai hoặc trước 20 tuần thì là mạn; từ 20 tuần trở lên không đạm niệu và không dấu hiệu nặng là tăng huyết áp thai kỳ, kèm đạm niệu hoặc dấu hiệu nặng là tiền sản giật (theo Queensland Clinical Guidelines (§14, mục 20)) |
 | **Đái tháo đường có từ trước** | Đường huyết cao lần khám đầu | Đạt tiêu chuẩn đái tháo đường ngoài thai kỳ ngay quý đầu thì là bệnh có từ trước, không gọi là đái tháo đường thai kỳ |
 | **Thiếu máu do thiếu sắt** | Hb thấp, mệt | Ferritin thấp và hồng cầu nhỏ nhược sắc, phân biệt với thalassemia bằng chỉ số hồng cầu và điện di khi cần |
 
@@ -491,14 +524,14 @@ BMI cao kèm ngưng thở khi ngủ hoặc huyết áp cao
 
 &emsp;Thuốc, tiêm chủng
 
-&emsp;Tư vấn tiền thai (prepregnancy counseling: diabetes, hypertension, psychiatric illness, and thyroid disease should be optimally managed before pregnancy) tối ưu hóa bệnh mạn như đái tháo đường, tăng huyết áp, bệnh tâm thần và tuyến giáp trước thai, theo abstract; kèm dinh dưỡng và lối sống trước thụ thai (theo toàn văn ADA (xem §14, mục 13)) (PMID: 30575679).
+&emsp;Tư vấn tiền thai (prepregnancy counseling: diabetes, hypertension, psychiatric illness, and thyroid disease should be optimally managed before pregnancy) tối ưu hóa bệnh mạn như đái tháo đường, tăng huyết áp, bệnh tâm thần và tuyến giáp trước thai, theo khuyến cáo; kèm dinh dưỡng và lối sống trước thụ thai (theo ADA (§14, mục 13)) (PMID: 30575679).
 
 &emsp;Dạy thế nào: tiền thai là việc của mọi phòng khám tiếp xúc người trong độ tuổi sinh sản, không chờ bệnh nhân tự xin khám tiền thai.
 
 
 ### 4.2. Folic Acid Supplementation to Prevent Neural Tube Defects: US Preventive Services Task Force Reaffirmation Recommendation Statement.
 
-&emsp;USPSTF khuyến cáo bổ sung acid folic cho mọi người có kế hoạch hoặc có khả năng mang thai để phòng dị tật ống thần kinh. theo abstract (PMID: 37526713).
+&emsp;USPSTF khuyến cáo bổ sung acid folic cho mọi người có kế hoạch hoặc có khả năng mang thai để phòng dị tật ống thần kinh. theo khuyến cáo (PMID: 37526713).
 
 &emsp;Dạy thế nào: kê acid folic theo nguy cơ và thời điểm bắt đầu trước thai, ghi rõ liều thường và liều cao khi có tiền sử dị tật ống thần kinh hoặc thuốc chống động kinh theo hướng dẫn chuyên khoa.
 
@@ -509,7 +542,7 @@ BMI cao kèm ngưng thở khi ngủ hoặc huyết áp cao
 
 &emsp;Dự phòng và tư vấn
 
-&emsp;Chăm sóc thai kỳ (antenatal care) lấy trải nghiệm thai kỳ tích cực (positive pregnancy experience) làm trung tâm thay vì chỉ đếm số lần khám; abstract PubMed của mục này trống nên bài không dạy chi tiết mô hình khám từ mục này (xem §14, mục 7).
+&emsp;Chăm sóc thai kỳ (antenatal care) lấy trải nghiệm thai kỳ tích cực (positive pregnancy experience) làm trung tâm thay vì chỉ đếm số lần khám; bài chỉ dùng mục này cho nguyên tắc lấy thai phụ làm trung tâm, không dạy chi tiết mô hình khám từ mục này (§14, mục 7).
 
 &emsp;Dạy thế nào: chất lượng mỗi lần tiếp xúc quan trọng hơn con số, mỗi lần khám phải có mục tiêu và hành động rõ ràng.
 
@@ -518,7 +551,7 @@ BMI cao kèm ngưng thở khi ngủ hoặc huyết áp cao
 
 &emsp;ACOG khẳng định mọi thai phụ cần được tư vấn lựa chọn sàng lọc và chẩn đoán bất thường nhiễm sắc thể
 
-&emsp;Không xét nghiệm sàng lọc nhiễm sắc thể nào vượt trội trong mọi hoàn cảnh (no one test is superior in all circumstances), nên tư vấn phải lấy thai phụ làm trung tâm (patient-centered counseling) theo abstract (PMID: 32976375).
+&emsp;Không xét nghiệm sàng lọc nhiễm sắc thể nào vượt trội trong mọi hoàn cảnh (no one test is superior in all circumstances), nên tư vấn phải lấy thai phụ làm trung tâm (patient-centered counseling) theo khuyến cáo (PMID: 32976375).
 
 &emsp;Dạy thế nào: tư vấn theo giá trị và lựa chọn của thai phụ, ghi lại quyết định và kế hoạch khi kết quả bất thường.
 
@@ -527,14 +560,14 @@ BMI cao kèm ngưng thở khi ngủ hoặc huyết áp cao
 
 &emsp;ACOG khuyến cáo sàng lọc trầm cảm và lo âu trong thai và sau sinh bằng công cụ chuẩn hóa
 
-&emsp;Sàng lọc và chẩn đoán sức khỏe tâm thần trong thai và sau sinh (mental health conditions during pregnancy and postpartum) gồm trầm cảm, lo âu, rối loạn lưỡng cực, ý tưởng tự hại và loạn thần sau sinh, theo abstract; kèm hệ thống chuyển tuyến và điều trị tại cơ sở (PMID: 37486660).
+&emsp;Sàng lọc và chẩn đoán sức khỏe tâm thần trong thai và sau sinh (mental health conditions during pregnancy and postpartum) gồm trầm cảm, lo âu, rối loạn lưỡng cực, ý tưởng tự hại và loạn thần sau sinh, theo khuyến cáo; kèm hệ thống chuyển tuyến và điều trị tại cơ sở (PMID: 37486660).
 
 &emsp;Dạy thế nào: sàng lọc mà không có đường chuyển tuyến thì chưa hoàn thành, phải hỏi cả an toàn và bạo lực bạn đời.
 
 
 ### 4.6. Tobacco and Nicotine Cessation During Pregnancy: ACOG Committee Opinion, Number 807.
 
-&emsp;Cai thuốc lá và nicotine trong thai kỳ (tobacco and nicotine cessation during pregnancy) có lợi ở bất kỳ tuổi thai nào, lợi ích lớn nhất khi cai trước 15 tuần, nên sàng lọc hút thuốc ở mọi thai phụ và hỗ trợ cai thuốc theo abstract (PMID: 32332417).
+&emsp;Cai thuốc lá và nicotine trong thai kỳ (tobacco and nicotine cessation during pregnancy) có lợi ở bất kỳ tuổi thai nào, lợi ích lớn nhất khi cai trước 15 tuần, nên sàng lọc hút thuốc ở mọi thai phụ và hỗ trợ cai thuốc theo khuyến cáo (PMID: 32332417).
 
 &emsp;Dạy thế nào: hỏi không phán xét, đặt ngày cai, hẹn đánh giá lại và ghi nhận tiến bộ thay vì chỉ khuyên bỏ thuốc chung chung.
 
@@ -542,19 +575,50 @@ BMI cao kèm ngưng thở khi ngủ hoặc huyết áp cao
 
 ### 4.7. Nguồn đối chiếu: huyết áp, aspirin, đái tháo đường, folat, tuyến giáp, định tuổi, GBS, tiêm chủng và anti-D.
 
-&emsp;Huyết áp mạn nhẹ trong thai điều trị tới đích dưới 140/90 mmHg theo abstract CHAP (xem §14, mục 11); ngưỡng nặng từ 160/110 mmHg và liều uống khởi đầu labetalol 100 mg 2 lần mỗi ngày, nifedipine phóng thích chậm 30 mg 1 lần mỗi ngày, methyldopa 125 đến 250 mg 2 lần mỗi ngày theo flowchart Queensland (xem §14, mục 20), với lưu ý mục tiêu không nặng của Queensland khác CHAP.
+&emsp;Định nghĩa ngưỡng huyết áp dùng chữ **hoặc**: tăng huyết áp khi tâm thu từ 140 mmHg hoặc tâm trương từ 90 mmHg; nặng khi tâm thu từ 160 mmHg hoặc tâm trương từ 110 mmHg, chỉ cần một trong hai (165/85 và 150/112 đều nặng).
 
-&emsp;Aspirin 81 mg mỗi ngày bắt đầu 12 đến 28 tuần, tối ưu trước 16 tuần, dùng hằng ngày tới sinh ở nhóm nguy cơ cao theo abstract ACOG (xem §14, mục 12); bài không dạy uống buổi tối vì abstract không ghi thời điểm trong ngày.
+&emsp;Huyết áp mạn nhẹ trong thai bắt đầu hoặc tăng thuốc từ ngưỡng 140/90 mmHg theo CHAP và ACOG — 140/90 mmHg là ngưỡng bắt đầu hoặc tăng liều, CHAP không thiết lập một đích huyết áp nên không dạy 140/90 mmHg thành đích của CHAP hay ACOG (§14, mục 11, 40); đích vận hành của bài là 135/85 mmHg hoặc thấp hơn theo NICE NG133 khi dung nạp và thai tăng trưởng tốt (§14, mục 33).
 
-&emsp;HbA1c trước thụ thai dưới 6,5% nếu đạt được an toàn và folic acid 400 đến 800 microgam mỗi ngày trước thụ thai theo toàn văn ADA (xem §14, mục 13); tiền sử thai dị tật ống thần kinh dùng 4.000 microgam mỗi ngày từ ít nhất 1 tháng trước thụ thai qua quý đầu theo abstract AAP (xem §14, mục 14).
+&emsp;Ngưỡng nặng và liều uống khởi đầu labetalol 100 mg 2 lần mỗi ngày, nifedipine phóng thích chậm 30 mg 1 lần mỗi ngày, methyldopa 125 đến 250 mg 2 lần mỗi ngày theo Queensland Clinical Guidelines (§14, mục 20).
 
-&emsp;Suy giáp đã biết tăng thyroxine 20 đến 40% khi xác nhận có thai, kiểm tra chức năng tuyến giáp mỗi 4 tuần quý đầu rồi mỗi 6 đến 8 tuần theo toàn văn Australian Prescriber (xem §14, mục 15); tách levothyroxine ít nhất 4 giờ khỏi sắt và canxi theo nhãn DailyMed (xem §14, mục 21).
+&emsp;Aspirin 81 mg mỗi ngày bắt đầu 12 đến 28 tuần, tối ưu trước 16 tuần, dùng hằng ngày tới sinh khi có từ 1 yếu tố nguy cơ cao hoặc trên 1 yếu tố nguy cơ trung bình theo ACOG/SMFM (§14, mục 12, 32); advisory ACOG không ghi uống buổi tối, buổi tối là cách dùng của hệ FIGO/ISSHP và thực hành một số cơ sở, không gán cho ACOG. Hệ khác: NICE 75 đến 150 mg mỗi ngày từ 12 tuần tới sinh (§14, mục 33), FIGO khoảng 150 mg mỗi tối bắt đầu 11 tuần đến 14 tuần 6 ngày, dừng ở 36 tuần (§14, mục 34); không trộn hệ.
 
-&emsp;CRL chính xác khoảng cộng trừ 5 đến 7 ngày, CRL trên 84 mm thì dùng sinh trắc quý hai, ngưỡng định lại trên 5 ngày tới 8 tuần 6 ngày và trên 7 ngày ở 9 tuần 0 ngày đến 13 tuần 6 ngày theo toàn văn ACOG (xem §14, mục 16); sàng lọc GBS 36 tuần 0 ngày đến 37 tuần 6 ngày theo abstract ACOG (xem §14, mục 17).
+&emsp;HbA1c trước thụ thai dưới 6,5% nếu đạt được an toàn theo ADA (§14, mục 13). Folat ở đái tháo đường trước thai có hai khung không trộn: ADA ghi liều thường quy 400 đến 800 microgam mỗi ngày, còn NICE NG247 khuyên 5 mg mỗi ngày cho đái tháo đường type 1 hoặc type 2 khi chuẩn bị mang thai và 12 tuần đầu (§14, mục 35); bài vận hành khung ADA và ghi rõ khung đã chọn trong hồ sơ, cơ sở theo NICE dùng trọn khung NICE. Tiền sử thai dị tật ống thần kinh dùng 4.000 microgam mỗi ngày từ ít nhất 1 tháng trước thụ thai qua quý đầu theo AAP (§14, mục 14).
 
-&emsp;Cúm IIV hoặc RIV theo mùa, Tdap mỗi thai kỳ ưu tiên sớm 27 đến 36 tuần, RSV Abrysvo 32 tuần 0 ngày đến 36 tuần 6 ngày theo mùa và không nhắc lại thai kỳ sau, MMR sau sinh và tránh thai 28 ngày theo CDC (xem §14, mục 18); anti-D 300 microgam lúc 26 đến 28 tuần và trong 72 giờ sau sinh trẻ RhD dương hoặc sau phơi nhiễm theo nhãn RhoGAM (xem §14, mục 19).
+&emsp;Suy giáp đã biết tăng levothyroxine 20 đến 30% khi thử thai dương tính, kiểm tra TSH mỗi 4 tuần tới giữa thai kỳ rồi ít nhất 1 lần ở 26 đến 32 tuần theo khung ATA (§14, mục 27) [NGOÀI ABSTRACT — chưa đọc toàn văn ATA 2026, con số đối chiếu qua bài đối chiếu RCOG/ATA thứ cấp]; Australian Prescriber 2017 ghi khoảng tăng rộng hơn và lịch TSH khác nên không dùng làm nguồn cho lịch này (§14, mục 15). Tách levothyroxine ít nhất 4 giờ khỏi sắt và canxi theo nhãn DailyMed (§14, mục 21).
 
-&emsp;Dạy thế nào: số nào đã có nguồn chứa đúng số thì ghi nguồn tại ô dạy; mốc sàng lọc còn thiếu nguồn chứa số vẫn gắn nhãn tại từng ô, không dùng một câu quy ước chung.
+&emsp;CRL chính xác khoảng cộng trừ 5 đến 7 ngày, CRL trên 84 mm thì dùng sinh trắc quý hai, ngưỡng định lại trên 5 ngày tới 8 tuần 6 ngày và trên 7 ngày ở 9 tuần 0 ngày đến 13 tuần 6 ngày theo ACOG (§14, mục 16); sàng lọc GBS 36 tuần 0 ngày đến 37 tuần 6 ngày theo ACOG (§14, mục 17).
+
+&emsp;Cúm IIV hoặc RIV theo mùa, Tdap mỗi thai kỳ ưu tiên sớm 27 đến 36 tuần, RSV Abrysvo 32 tuần 0 ngày đến 36 tuần 6 ngày theo mùa và không nhắc lại thai kỳ sau, MMR sau sinh và tránh thai 28 ngày theo CDC (§14, mục 18). COVID-19 hai khung: ACOG strongly recommends tiêm cho thai phụ và liều cập nhật theo mùa ở bất kỳ thời điểm nào trong thai, trong khi ngôn ngữ liên bang Hoa Kỳ hiện chuyển sang quyết định lâm sàng chung và CDC không còn khuyến cáo riêng thường quy cho thai kỳ như trước; bài vận hành khung ACOG, đối chiếu lịch và nguồn vắc xin Việt Nam hiện hành tại cơ sở trước khi hẹn (§14, mục 38); anti-D 300 microgam lúc 28 tuần theo ACOG PB181, nhãn RhoGAM cho cửa sổ 26 đến 28 tuần, và trong 72 giờ sau sinh trẻ RhD dương hoặc chưa biết hoặc sau phơi nhiễm (§14, mục 19, 36).
+
+
+### 4.8. Sàng lọc giang mai và nhiễm trùng lần khám đầu.
+
+&emsp;ACOG 2024, tái khẳng định 2025, khuyên sàng lọc giang mai mọi thai phụ ở lần khám đầu, lặp lại phổ quát quý 3 và lúc sinh thay cho chỉ theo nguy cơ (§14, mục 25).
+
+&emsp;CDC 2021 vẫn là nền điều trị bệnh lây truyền qua đường tình dục và lặp lại theo nguy cơ cộng đồng hoặc cá nhân (§14, mục 24).
+
+&emsp;Dạy thế nào: chọn một khung vận hành cho cơ sở, ghi mốc lặp lại vào kế hoạch ngay lần khám đầu; giang mai trong thai chỉ benzathine penicillin G là điều trị hiệu quả đã biết, dị ứng penicillin nặng thì giải mẫn cảm rồi dùng penicillin (§14, mục 25).
+
+### 4.9. Sàng lọc người mang gen và thiếu máu.
+
+&emsp;Mọi người chuẩn bị mang thai hoặc đang mang thai được đề nghị sàng lọc xơ nang, teo cơ tủy và bệnh huyết sắc tố, không chỉ nhóm dân tộc nguy cơ (§14, mục 26).
+
+&emsp;Thiếu máu đọc theo quý thai, ferritin giúp phân biệt thiếu sắt với thalassemia khi hồng cầu nhỏ (§14, mục 10).
+
+&emsp;Dạy thế nào: kết quả người mang gen phải kéo theo xét nghiệm bạn đời và tư vấn di truyền, kết quả thiếu máu phải kéo theo tìm nguyên nhân chứ không chỉ phát sắt.
+
+### 4.10. Yếu tố nguy cơ aspirin phải gọi tên từng yếu tố.
+
+&emsp;Nguy cơ cao gồm tiền sử tiền sản giật, đa thai, tăng huyết áp mạn, đái tháo đường type 1 hoặc type 2 trước thai, bệnh thận, bệnh tự miễn như lupus hoặc hội chứng kháng phospholipid; chỉ cần 1 yếu tố (§14, mục 12).
+
+&emsp;Nguy cơ trung bình gồm con so, BMI trên 30, mẹ hoặc chị em tiền sản giật, tuổi từ 35, thụ tinh trong ống nghiệm, và **tiền sử cá nhân tính là 1 yếu tố duy nhất** gồm thai nhẹ cân hoặc nhỏ so tuổi thai, kết cục thai kỳ xấu trước đó, khoảng cách thai trên 10 năm — có cả thai nhẹ cân lẫn khoảng cách trên 10 năm vẫn chỉ đếm 1 yếu tố này, không đếm thành 2. 
+
+&emsp;Hai yếu tố xã hội tách riêng trong khung ACOG là người da đen (đại diện cho phân biệt chủng tộc trong bối cảnh Hoa Kỳ) và thu nhập thấp, và aspirin **có thể cân nhắc khi chỉ có 1 trong 2 yếu tố xã hội này**. Áp tại Việt Nam: không tự gán yếu tố chủng tộc của Hoa Kỳ cho người Việt; thu nhập thấp hoặc khó tiếp cận chăm sóc là yếu tố xã hội để cân nhắc cá thể và hội chẩn khi chỉ có yếu tố này, ghi rõ lý do thay vì đếm máy móc như yếu tố trung bình thường. Ngoài ngoại lệ xã hội trên, cần trên 1 yếu tố trung bình (§14, mục 32).
+
+&emsp;Biên đúng mốc: BMI đúng 30,0 chưa phải trên 30; tuổi đúng 35 tính là yếu tố trung bình; đúng 12 tuần 0 ngày và đúng 28 tuần 0 ngày còn trong cửa sổ bắt đầu theo advisory ACOG ghi bắt đầu giữa 12 và 28 tuần. Advisory không định nghĩa theo ngày cho 28 tuần 1 ngày đến 28 tuần 6 ngày và không ghi lệnh cấm tuyệt đối bắt đầu sau 28 tuần: bài vận hành tới hết 28 tuần 6 ngày vẫn xét bắt đầu ngay nếu đủ chỉ định, còn đến muộn sau 28 tuần 6 ngày thì quyết định cá thể và hội chẩn sản khoa nguy cơ cao thay vì tự cấm hoặc tự bắt đầu, ghi rõ lợi ích kỳ vọng giảm khi bắt đầu muộn (§14, mục 32).
+
+&emsp;Dạy thế nào: đếm yếu tố ngay lần khám đầu và ghi ngày bắt đầu aspirin vào lịch, không chờ huyết áp tăng mới xét dự phòng.
 
 ## 5. ĐIỀU TRỊ, QUẢN LÝ VÀ THEO DÕI
 
@@ -578,17 +642,21 @@ BMI cao kèm ngưng thở khi ngủ hoặc huyết áp cao
 
 ### 5.2. Tối ưu hóa theo bệnh mạn thường gặp
 
-  - **Đái tháo đường:** tối ưu HbA1c trước thụ thai theo mục tiêu cá thể hóa, khám mắt và thận, đổi thuốc uống sang insulin khi cần, acid folic liều theo nguy cơ.
+  - **Đái tháo đường:** HbA1c dưới 6,5% trước thụ thai nếu đạt được không hạ đường huyết nặng; đúng 6,5% chưa đạt mục tiêu dưới 6,5% (§14, mục 13). Folat hai khung: ADA 400 đến 800 microgam mỗi ngày thường quy, NICE NG247 5 mg mỗi ngày cho type 1 hoặc type 2 khi chuẩn bị mang thai và 12 tuần đầu; bài theo ADA, ghi khung đã chọn, không trộn (§14, mục 13, 35). Khám mắt, thận và albumin niệu, tránh thai hiệu quả tới khi tối ưu, insulin là thuốc ưu tiên trong thai, metformin và glyburide không phải lựa chọn đầu tay (§14, mục 13).
+
+  - **Thuốc chuyển hóa phải đổi trước thai:** ngừng thuốc ức chế men chuyển, chẹn thụ thể angiotensin, đối kháng thụ thể mineralocorticoid, thuốc đồng vận GLP-1 và GLP-1/GIP trước thụ thai; đa số trường hợp ngừng statin và thuốc hạ lipid khác trước thụ thai cùng chuyên khoa (§14, mục 13). Rửa thuốc GLP-1 theo nhãn từng thuốc, không dùng một mốc chung: semaglutide ngừng ít nhất 2 tháng trước thai kỳ dự kiến vì thời gian rửa dài; tirzepatide nhãn không ghi mốc rửa cố định trước thụ thai nên phải hỏi chuyên khoa và dược lâm sàng trước khi chốt ngày ngừng tránh thai, đồng thời tránh thai không uống hoặc thêm biện pháp rào chắn trong 4 tuần sau bắt đầu và sau mỗi lần tăng liều tirzepatide vì giảm hấp thu thuốc tránh thai uống (§14, mục 37). Ca đang dùng GLP-1 muốn thụ thai tháng sau: chưa ngừng tránh thai ngay, chốt thuốc cụ thể, ngày ngừng thuốc, thuốc thay thế kiểm soát đường huyết hoặc cân nặng và ngày được thụ thai trong hồ sơ. Không tự ngừng khi đã có thai mà chưa có thuốc thay thế cho bệnh mẹ.
 
   - **Tăng huyết áp:** đổi thuốc ức chế men chuyển và chẹn thụ thể angiotensin sang thuốc an toàn trong thai, đánh giá thận và tim, dự phòng tiền sản giật theo nguy cơ.
 
-  - **Bệnh tuyến giáp:** đưa TSH về mục tiêu trước thai, chỉnh levothyroxine sớm khi có thai vì nhu cầu tăng ngay quý đầu.
+  - **Bệnh tuyến giáp:** người đang dùng levothyroxine hướng TSH tiền thai 0,5 đến 2,5 mU/L; thử thai dương tính tăng liều 20 đến 30% ngay, cách dễ nhớ là thêm 2 liều ngày mỗi tuần, rồi kiểm tra TSH mỗi 4 tuần tới giữa thai và ít nhất 1 lần ở 26 đến 32 tuần theo khung ATA (§14, mục 27) [NGOÀI ABSTRACT — chưa đọc toàn văn ATA 2026, số qua bài đối chiếu thứ cấp]. Sau sinh quay về liều trước thai và kiểm tra lại khoảng 6 tuần.
 
-  - **Động kinh:** hội chẩn thần kinh đổi khỏi valproate khi có thể, acid folic liều cao theo hướng dẫn, không tự ngừng thuốc.
+  - **Động kinh:** hội chẩn thần kinh đổi khỏi valproate và topiramate khi có thể trước thai, tránh thai hiệu quả trong lúc chuyển đổi và tới khi phác đồ ổn định; valproate chỉ dùng ở người có khả năng mang thai khi chương trình phòng thai được tuân thủ và không có lựa chọn hiệu quả khác: thành phần tối thiểu gồm tư vấn nguy cơ dị tật và phát triển thần kinh, tránh thai hiệu quả cao, thử thai trước bắt đầu và khi cần, rà soát chuyên khoa hằng năm và ký xác nhận nguy cơ hằng năm theo MHRA; thiếu một thành phần thì chưa đạt chương trình (§14, mục 28, 39).
+
+  - **Folat khi dùng thuốc chống động kinh:** nhiều hướng dẫn dùng acid folic 4 đến 5 mg mỗi ngày khi đang cố thụ thai và quý đầu rồi giảm về liều thường, nhưng bằng chứng liều tối ưu chưa chắc; ghi rõ đây là thực hành hướng dẫn, không hứa đã loại trừ dị tật và không thay việc đổi valproate (§14, mục 28).
 
   - **Bệnh tâm thần:** cân bằng nguy cơ thuốc với nguy cơ tái phát, lập kế hoạch theo dõi sau sinh vì giai đoạn hậu sản là lúc dễ tái phát nhất.
 
-  - **Béo phì và thiếu cân:** mục tiêu cân nặng thực tế, sàng lọc đái tháo đường và ngưng thở khi ngủ, tư vấn tăng cân trong thai theo BMI nền.
+  - **Béo phì và thiếu cân:** mục tiêu cân nặng thực tế, sàng lọc đái tháo đường và ngưng thở khi ngủ; tăng cân đơn thai theo BMI trước thai là 12,5 đến 18 kg khi BMI dưới 18,5, 11,5 đến 16 kg khi BMI 18,5 đến 24,9, 7 đến 11,5 kg khi BMI 25 đến 29,9 và 5 đến 9 kg khi BMI từ 30 (§14, mục 29). Trong thai không đặt mục tiêu giảm cân.
 
 ### 5.3. Phác đồ mẫu 1: tiền thai khỏe mạnh, lần khám đầu nguy cơ thấp
 
@@ -596,16 +664,16 @@ BMI cao kèm ngưng thở khi ngủ hoặc huyết áp cao
 
 ![Tiêm vắc xin vào cơ delta cánh tay thai phụ mặc áo xanh — điểm dạy: vắc xin trong thai theo mốc tuần, ảnh thai phụ không minh họa vắc xin sống giảm độc lực vốn làm trước thai hoặc sau sinh. Nguồn: Bingham Memorial Hospital.](images/04_vaccine.jpg)
 
-1. Acid folic 400 đến 800 microgam uống mỗi ngày cho nguy cơ thường, thường dùng 400 microgam (khoảng liều theo abstract USPSTF)
-  - Bắt đầu trước thai ít nhất 1 tháng và tiếp tục qua quý đầu theo abstract AAP (xem §14, mục 14).
+1. Acid folic 400 đến 800 microgam uống mỗi ngày cho nguy cơ thường, thường dùng 400 microgam (khoảng liều theo USPSTF)
+  - Bắt đầu trước thai ít nhất 1 tháng và tiếp tục qua quý đầu theo AAP (§14, mục 14).
 
 2. Bộ xét nghiệm nền lần khám đầu
   - Siêu âm định tuổi thai
   - Tư vấn sàng lọc nhiễm sắc thể và lịch khám tiếp theo.
 
 3. Tiêm cúm bất hoạt theo mùa
- - Tdap 27 đến 36 tuần mỗi thai kỳ, ưu tiên sớm trong cửa sổ (theo guideline CDC tiêm chủng (xem §14, mục 18))
- - Hẹn tiêm MMR sau sinh nếu chưa có miễn dịch rubella, tránh thai 28 ngày sau tiêm vắc xin sống giảm độc lực (theo guideline CDC tiêm chủng (xem §14, mục 18)).
+ - Tdap 27 đến 36 tuần mỗi thai kỳ, ưu tiên sớm trong cửa sổ (theo CDC tiêm chủng (§14, mục 18))
+ - Hẹn tiêm MMR sau sinh nếu chưa có miễn dịch rubella, tránh thai 28 ngày sau tiêm vắc xin sống giảm độc lực (theo CDC tiêm chủng (§14, mục 18)).
 
 **Giải thích:**
 
@@ -629,8 +697,8 @@ BMI cao kèm ngưng thở khi ngủ hoặc huyết áp cao
   - Chuyển phác đồ hạ đường huyết theo hướng dẫn chuyên khoa
   - Tránh thai hiệu quả trong lúc chuyển đổi.
 
-3. Acid folic theo nguy cơ dị tật ống thần kinh: nguy cơ thường 400 đến 800 microgam mỗi ngày, tiền sử thai dị tật ống thần kinh 4 mg mỗi ngày theo chuyên khoa, bắt đầu ít nhất 1 tháng trước thụ thai qua quý đầu theo abstract AAP (xem §14, mục 14), sau đó chuyên khoa quyết định liều duy trì
- - Aspirin 81 mg hằng ngày bắt đầu 12 đến 28 tuần, tối ưu trước 16 tuần, tới khi sinh khi có từ 1 yếu tố nguy cơ cao hoặc trên 1 yếu tố nguy cơ trung bình (theo abstract ACOG aspirin (xem §14, mục 12)).
+3. Acid folic theo nguy cơ dị tật ống thần kinh: nguy cơ thường 400 đến 800 microgam mỗi ngày, tiền sử thai dị tật ống thần kinh 4 mg mỗi ngày theo chuyên khoa, bắt đầu ít nhất 1 tháng trước thụ thai qua quý đầu theo AAP (§14, mục 14), sau đó chuyên khoa quyết định liều duy trì
+ - Aspirin 81 mg hằng ngày bắt đầu 12 đến 28 tuần, tối ưu trước 16 tuần, tới khi sinh khi có từ 1 yếu tố nguy cơ cao hoặc trên 1 yếu tố nguy cơ trung bình (theo ACOG aspirin (§14, mục 12)).
 
 **Giải thích:**
 
@@ -652,6 +720,10 @@ BMI cao kèm ngưng thở khi ngủ hoặc huyết áp cao
 
 &emsp;Chuyển tuyến ngay khi có cờ đỏ
 
+&emsp;Lịch thường quy phải có mốc xét nghiệm và người chịu trách nhiệm đọc kết quả: sàng lọc nhiễm sắc thể, siêu âm hình thái, sàng lọc đái tháo đường và công thức máu lặp lại 24 đến 28 tuần, giang mai lặp lại quý 3 và lúc sinh theo khung ACOG, anti-D và kháng thể ở 28 tuần khi RhD âm (nhãn RhoGAM cho cửa sổ 26 đến 28 tuần), Tdap, RSV theo mùa và liên cầu nhóm B cuối thai kỳ.
+
+&emsp;Thai phụ đến muộn vẫn làm bộ xét nghiệm nền ngay lần gặp đầu, không bỏ qua vì đã qua quý đầu; mốc sàng lọc đã qua cửa sổ thì tư vấn lựa chọn còn lại và ghi rõ giới hạn.
+
 &emsp;Bệnh mạn mất kiểm soát
 
 &emsp;Kết quả sàng lọc nguy cơ cao cần tư vấn di truyền
@@ -665,32 +737,33 @@ BMI cao kèm ngưng thở khi ngủ hoặc huyết áp cao
 
 > 1. Aspirin dự phòng tiền sản giật bắt đầu và ngừng khi nào?
 >
-> *(Đáp án: 81 mg hằng ngày, bắt đầu 12 đến 28 tuần, tối ưu trước 16 tuần, tới khi sinh ở nhóm từ 1 yếu tố nguy cơ cao hoặc trên 1 yếu tố nguy cơ trung bình theo ACOG (theo abstract ACOG aspirin (xem §14, mục 12)); đến muộn trong cửa sổ 12 đến 28 tuần vẫn bắt đầu ngay, không bắt đầu sau 28 tuần chỉ để dự phòng tiên phát và không tự ngừng trước sinh chỉ vì huyết áp đang ổn (theo abstract ACOG aspirin (xem §14, mục 12)).)*
+> *(Đáp án: 81 mg hằng ngày, bắt đầu 12 đến 28 tuần, tối ưu trước 16 tuần, tới khi sinh ở nhóm từ 1 yếu tố nguy cơ cao hoặc trên 1 yếu tố nguy cơ trung bình theo ACOG (theo ACOG aspirin (§14, mục 12)); đến muộn trong cửa sổ vẫn bắt đầu ngay, đến sau 28 tuần 6 ngày quyết định cá thể và hội chẩn thay vì cấm tuyệt đối, và không tự ngừng trước sinh chỉ vì huyết áp đang ổn (theo ACOG aspirin (§14, mục 12)).)*
 
 ### 5.6. Tình huống đổi kế hoạch và mốc đánh giá lại — tiền thai và lần khám đầu
 
 - Ví dụ: phụ nữ 38 tuổi, kinh đều, chưa bệnh mạn vẫn cần tư vấn tuổi mẹ, sàng lọc nhiễm sắc thể và dự trữ buồng trứng theo mong muốn.
-- Ví dụ: thai phụ RhD âm chưa đồng miễn dịch, kháng thể âm tính cần kế hoạch anti-D 300 microgam lúc 28 tuần và 300 microgam trong 72 giờ sau sinh nếu trẻ RhD dương hoặc chưa biết (theo nhãn DailyMed RhoGAM (xem §14, mục 19)).
+- Ví dụ: thai phụ RhD âm chưa đồng miễn dịch, kháng thể âm tính cần kế hoạch anti-D 300 microgam lúc 28 tuần theo ACOG PB181 (nhãn RhoGAM cho cửa sổ 26 đến 28 tuần, đến khám ở 26 đến 27 tuần vẫn trong cửa sổ nhãn) và 300 microgam trong 72 giờ sau sinh nếu trẻ RhD dương hoặc chưa biết (§14, mục 19, 36).
 - Bẫy hay nhầm: coi BMI cao là lý do cấm mang thai thay vì tối ưu đường huyết, huyết áp và ngưng thở khi ngủ.
 - Bẫy hay nhầm: đổi thuốc tâm thần hoặc động kinh đột ngột khi que thử thai dương tính gây bùng phát bệnh mẹ.
 - Bẫy hay nhầm: sàng lọc dương tính bị thông báo như chẩn đoán chắc chắn làm gia đình quyết định vội.
 - Mốc đánh giá lại: bệnh mạn tối ưu kiểm tra định kỳ trước thụ thai theo bệnh nền và đáp ứng điều trị.
 - Mốc đánh giá lại: lần khám đầu thiếu xét nghiệm nền phải bổ sung sớm, không chờ quý hai.
-- Điểm dừng: huyết áp từ 160/110 mmHg, đau bụng ra huyết hoặc ý định tự hại chuyển cấp cứu ngay (theo flowchart Queensland (xem §14, mục 20)).
+- Điểm dừng: tâm thu từ 160 mmHg hoặc tâm trương từ 110 mmHg, đau bụng ra huyết hoặc ý định tự hại chuyển cấp cứu ngay (theo Queensland Clinical Guidelines (§14, mục 20)).
 
 
 | Mốc | Việc phải làm | Ngưỡng đổi quyết định |
 |---|---|---|
-| Trước thai ít nhất 1 tháng | Acid folic 400 đến 800 microgam mỗi ngày cho nguy cơ thường (khoảng liều theo abstract USPSTF), đổi thuốc gây quái thai | Chưa tối ưu bệnh mạn thì trì hoãn thụ thai (theo toàn văn ADA (xem §14, mục 13)) |
-| Lần khám đầu | CRL, nhóm máu RhD, sàng lọc nhiễm trùng, huyết áp | Huyết áp từ 140/90 mmHg phân tầng nguy cơ cao (theo abstract CHAP (xem §14, mục 11)) |
-| Từ 10 tuần theo abstract guideline Hàn Quốc (xem §14, mục 22) | cfDNA nếu chọn sàng lọc | Dương tính tư vấn chẩn đoán |
-| 11 tuần 0 ngày đến 13 tuần 6 ngày, CRL 45 đến 84 mm | Độ mờ da gáy | Bất thường chuyển chẩn đoán (theo toàn văn ACOG định tuổi (xem §14, mục 16)) |
-| 12 đến 28 tuần | Bắt đầu aspirin nhóm nguy cơ, tối ưu trước 16 tuần | 81 mg hằng ngày tới khi sinh (theo abstract ACOG aspirin (xem §14, mục 12)) |
-| 18 tuần 0 ngày đến 20 tuần 6 ngày theo NICE NG201 (xem §14, mục 23) | Siêu âm hình thái | Dị tật hội chẩn đa chuyên khoa |
-| 24 đến 28 tuần | Sàng lọc đái tháo đường thai kỳ | Đường huyết cao đổi lịch theo dõi (theo toàn văn ADA (xem §14, mục 13)) |
-| 27 đến 36 tuần | Tdap, ưu tiên sớm trong cửa sổ | Dị ứng nặng với thành phần là chống chỉ định, bệnh cấp tính vừa hoặc nặng thì hoãn tới khi ổn (theo guideline CDC tiêm chủng (xem §14, mục 18)) |
-| 28 tuần | Lặp lại kháng thể và anti-D 300 microgam nếu RhD âm chưa đồng miễn dịch (theo nhãn DailyMed RhoGAM (xem §14, mục 19)) | Đã đồng miễn dịch thì theo dõi chuyên khoa, không tiêm dự phòng; sau sinh trẻ RhD dương hoặc chưa biết tiêm lại 300 microgam trong 72 giờ (theo nhãn DailyMed RhoGAM (xem §14, mục 19)) |
-| 36 tuần 0 ngày đến 37 tuần 6 ngày | Liên cầu nhóm B | Dương tính kháng sinh khi chuyển dạ (theo abstract ACOG GBS (xem §14, mục 17)) |
+| Trước thai ít nhất 1 tháng | Acid folic 400 đến 800 microgam mỗi ngày cho nguy cơ thường (khoảng liều theo USPSTF), đổi thuốc gây quái thai | Chưa tối ưu bệnh mạn thì trì hoãn thụ thai (theo ADA (§14, mục 13)) |
+| Lần khám đầu | CRL, nhóm máu RhD, sàng lọc nhiễm trùng, huyết áp | Tâm thu từ 140 hoặc tâm trương từ 90 mmHg: xác nhận lặp lại, phân tầng nguy cơ cao |
+| Từ 10 tuần theo guideline Hàn Quốc (§14, mục 22) | cfDNA nếu chọn sàng lọc | Dương tính tư vấn chẩn đoán |
+| 11 tuần 0 ngày đến 13 tuần 6 ngày, CRL 45 đến 84 mm | Độ mờ da gáy | Bất thường chuyển chẩn đoán (theo ACOG định tuổi (§14, mục 16)) |
+| 12 đến 28 tuần | Bắt đầu aspirin nhóm nguy cơ, tối ưu trước 16 tuần | 81 mg hằng ngày tới khi sinh (theo ACOG aspirin (§14, mục 12)) |
+| 18 tuần 0 ngày đến 20 tuần 6 ngày theo NICE NG201 (§14, mục 23) | Siêu âm hình thái | Dị tật hội chẩn đa chuyên khoa |
+| 24 đến 28 tuần | Sàng lọc đái tháo đường thai kỳ | Đường huyết cao đổi lịch theo dõi (theo ADA (§14, mục 13)) |
+| 27 đến 36 tuần | Tdap, ưu tiên sớm trong cửa sổ | Dị ứng nặng với thành phần là chống chỉ định, bệnh cấp tính vừa hoặc nặng thì hoãn tới khi ổn (theo CDC tiêm chủng (§14, mục 18)) |
+| 28 tuần (nhãn RhoGAM: 26 đến 28 tuần) | Lặp lại kháng thể và anti-D 300 microgam nếu RhD âm chưa đồng miễn dịch, mốc 28 tuần theo ACOG PB181 (§14, mục 19, 36) | Đã đồng miễn dịch thì theo dõi chuyên khoa, không tiêm dự phòng; sau sinh trẻ RhD dương hoặc chưa biết tiêm lại 300 microgam trong 72 giờ (theo nhãn DailyMed RhoGAM (§14, mục 19)) |
+| Quý 3 và lúc sinh | Giang mai lặp lại phổ quát theo ACOG | Dương tính điều trị benzathine penicillin G, dị ứng nặng giải mẫn cảm (§14, mục 25) |
+| 36 tuần 0 ngày đến 37 tuần 6 ngày | Liên cầu nhóm B | Dương tính kháng sinh khi chuyển dạ (theo ACOG GBS (§14, mục 17)) |
 
 ## 6. LƯU ĐỒ QUYẾT ĐỊNH LÂM SÀNG
 
@@ -703,6 +776,9 @@ BMI cao kèm ngưng thở khi ngủ hoặc huyết áp cao
     └── Đã có thai → **Bước 3: Tuổi thai và thai trong tử cung đã chắc chắn chưa?**
         ├── CHƯA → Siêu âm và hCG theo dõi, loại trừ thai ngoài tử cung và thai ngừng phát triển
         └── RỒI → Bộ xét nghiệm nền, sàng lọc, phân tầng nguy cơ, lập lịch theo dõi cá thể hóa
+            ├── Kết quả bất thường → Điều trị hoặc hội chẩn đúng chuyên khoa, hẹn đánh giá lại có ngày cụ thể
+            ├── RhD âm chưa đồng miễn dịch → Lặp kháng thể và anti-D 300 microgam lúc 28 tuần (nhãn 26 đến 28 tuần), sau sinh nếu trẻ RhD dương hoặc chưa biết nhóm máu
+            └── Sàng lọc nguy cơ cao → Tư vấn di truyền, đề nghị xét nghiệm chẩn đoán, không kết luận chỉ từ sàng lọc
 **Giải thích từng bước:**
 1. **Bước 1 — Cờ đỏ trước:** cấp cứu mẹ luôn đi trước mọi xét nghiệm thường quy và sàng lọc.
 2. **Bước 2 — Tiền thai hay đã có thai:** cửa sổ can thiệp khác nhau hoàn toàn, tiền thai sửa được nguyên nhân còn trong thai chủ yếu là phát hiện sớm và giảm hậu quả.
@@ -733,31 +809,42 @@ BMI cao kèm ngưng thở khi ngủ hoặc huyết áp cao
 
 
   - **Acid folic:**
-  - *Liều và mốc:* 400 đến 800 microgam uống mỗi ngày theo USPSTF và ADA, bắt đầu ít nhất 1 tháng trước thụ thai và tiếp tục qua quý đầu theo abstract AAP (xem §14, mục 13) (xem §14, mục 14).
-  - *Nguy cơ cao:* 4 mg mỗi ngày khi tiền sử thai dị tật ống thần kinh, bắt đầu ít nhất 1 tháng trước thụ thai và qua 12 tuần đầu, sau đó giảm về liều thường theo chuyên khoa (theo abstract AAP folic acid (xem §14, mục 14)).
-  - *Điểm dừng:* không tự tăng liều vô hạn; rà soát vitamin B12 khi thiếu máu hoặc bệnh thần kinh.
+  - *Liều và mốc:* 400 đến 800 microgam uống mỗi ngày theo USPSTF và ADA, bắt đầu ít nhất 1 tháng trước thụ thai và tiếp tục qua quý đầu theo AAP (§14, mục 13) (§14, mục 14).
+  - *Nguy cơ cao:* 4 mg mỗi ngày khi tiền sử thai dị tật ống thần kinh, bắt đầu ít nhất 1 tháng trước thụ thai và qua 12 tuần đầu, sau đó giảm về liều thường theo chuyên khoa (theo AAP folic acid (§14, mục 14)). Đái tháo đường trước thai: ADA 400 đến 800 microgam thường quy, NICE NG247 5 mg mỗi ngày khi chuẩn bị mang thai và 12 tuần đầu; chọn một khung và ghi hồ sơ (§14, mục 13, 35). Thuốc chống động kinh 4 đến 5 mg khi cố thụ thai và quý đầu rồi giảm về liều thường sau quý đầu theo chuyên khoa, bằng chứng liều chưa chắc (§14, mục 28).
+  - *Điểm dừng:* không tự tăng liều vô hạn; rà soát vitamin B12 khi thiếu máu hoặc bệnh thần kinh. Folat liều cao không thay đổi thuốc gây quái thai và có thể che thiếu B12 về huyết học, nên thiếu máu hồng cầu to phải tìm nguyên nhân.
+  - *Tương tác gọi tên:* methotrexate và thuốc chống động kinh làm thay đổi chuyển hóa folat, quyết định liều cùng chuyên khoa kê thuốc đó.
   - **Aspirin dự phòng tiền sản giật:**
-  - *Liều và mốc:* 81 mg uống hằng ngày, bắt đầu 12 đến 28 tuần, tối ưu trước 16 tuần, tiếp tục tới khi sinh khi có từ 1 yếu tố nguy cơ cao hoặc trên 1 yếu tố nguy cơ trung bình theo abstract ACOG aspirin (xem §14, mục 12).
-  - *Chống chỉ định và điểm dừng:* dị ứng aspirin, nguy cơ chảy máu cao; không bắt đầu sau 28 tuần chỉ để dự phòng tiên phát và không tự ngừng trước sinh chỉ vì huyết áp đang ổn; đến khám muộn trong cửa sổ 12 đến 28 tuần vẫn bắt đầu ngay (theo abstract ACOG aspirin (xem §14, mục 12)).
+  - *Liều và mốc:* 81 mg uống hằng ngày, bắt đầu 12 đến 28 tuần, tối ưu trước 16 tuần, tiếp tục tới khi sinh khi có từ 1 yếu tố nguy cơ cao hoặc trên 1 yếu tố nguy cơ trung bình theo ACOG aspirin (§14, mục 12). Ngoại lệ yếu tố xã hội: aspirin có thể cân nhắc khi chỉ có 1 trong 2 yếu tố xã hội của khung ACOG — áp tại Việt Nam, thu nhập thấp hoặc khó tiếp cận chăm sóc là cân nhắc cá thể và hội chẩn, không gán yếu tố chủng tộc Hoa Kỳ, xem §4.10 (§14, mục 32).
+  - *Chống chỉ định và điểm dừng:* dị ứng aspirin hoặc thuốc chống viêm không steroid, hen kèm viêm mũi và polyp mũi do aspirin, loét hoặc chảy máu đang hoạt động; advisory ACOG ghi cửa sổ bắt đầu 12 đến 28 tuần, tối ưu trước 16 tuần, không ghi lệnh cấm tuyệt đối sau 28 tuần — bài vận hành tới hết 28 tuần 6 ngày vẫn xét bắt đầu ngay, sau mốc đó quyết định cá thể và hội chẩn; không tự ngừng trước sinh chỉ vì huyết áp đang ổn (§14, mục 32).
+  - *Tương tác gọi tên:* thuốc chống đông, thuốc kháng kết tập khác, thuốc chống viêm không steroid, corticosteroid và thuốc ức chế tái hấp thu serotonin tăng nguy cơ chảy máu; đang dùng các thuốc này thì hội chẩn trước khi thêm aspirin.
+  - *Lối ra khi bị cấm aspirin:* không thay bằng heparin trọng lượng phân tử thấp chỉ để dự phòng tiền sản giật; tăng theo dõi huyết áp, triệu chứng, tăng trưởng thai và kiểm soát bệnh nền.
   - **Thuốc hạ áp trong thai:**
-  - *Liều:* labetalol khởi đầu 100 mg uống 2 lần mỗi ngày rồi chỉnh liều theo đáp ứng, methyldopa khởi đầu 125 đến 250 mg uống 2 lần mỗi ngày rồi chỉnh liều theo đáp ứng, hoặc nifedipine phóng thích kéo dài 30 đến 60 mg mỗi ngày, chỉnh theo huyết áp (theo flowchart Queensland (xem §14, mục 20)).
-  - *Mục tiêu và điểm dừng:* huyết áp dưới 140/90 mmHg ở tăng huyết áp mạn; từ 160/110 mmHg là cấp cứu (theo abstract CHAP (xem §14, mục 11)).
+  - *Liều:* labetalol khởi đầu 100 mg uống 2 lần mỗi ngày rồi chỉnh liều theo đáp ứng, methyldopa khởi đầu 125 đến 250 mg uống 2 lần mỗi ngày rồi chỉnh liều theo đáp ứng, hoặc nifedipine phóng thích kéo dài 30 đến 60 mg mỗi ngày, chỉnh theo huyết áp (theo Queensland Clinical Guidelines (§14, mục 20)).
+  - *Ngưỡng, đích và điểm dừng:* tăng huyết áp mạn nhẹ bắt đầu hoặc tăng thuốc từ ngưỡng 140/90 mmHg theo CHAP và ACOG, CHAP không thiết lập đích nên 140/90 mmHg không phải đích (§14, mục 11, 40); đích vận hành 135/85 mmHg hoặc thấp hơn theo NICE NG133 khi dung nạp và thai tăng trưởng tốt (§14, mục 33); tâm thu từ 160 mmHg hoặc tâm trương từ 110 mmHg (chỉ cần một trong hai) là cấp cứu theo Queensland (§14, mục 20).
   - *Cấm:* thuốc ức chế men chuyển và chẹn thụ thể angiotensin trong thai.
+  - *Chống chỉ định labetalol:* hen phế quản hoặc bệnh đường thở tắc nghẽn, suy tim mất bù, block tim trên độ 1, sốc tim, nhịp chậm nặng, hạ huyết áp nặng kéo dài, quá mẫn thành phần (§14, mục 30). Tương tác: digoxin, diltiazem, verapamil và thuốc chẹn beta khác làm chậm dẫn truyền nhĩ thất; labetalol đối kháng thuốc giãn phế quản đồng vận beta.
+  - *Chống chỉ định theo nhãn:* methyldopa chống chỉ định khi bệnh gan đang hoạt động như viêm gan cấp hoặc xơ gan đang hoạt động, rối loạn gan từng liên quan methyldopa, quá mẫn thành phần, hoặc đang dùng thuốc ức chế monoamine oxidase; trầm cảm là thận trọng, theo dõi men gan và tâm trạng. Nifedipine phóng thích kéo dài chống chỉ định khi quá mẫn thành phần, sốc tim, hoặc dùng cùng thuốc cảm ứng CYP3A4 mạnh như rifampin; tránh khi hạ huyết áp hoặc nhịp nhanh mất kiểm soát, hỏi thuốc ức chế CYP3A4 mạnh và nước bưởi (§14, mục 37). Chưa chắc chống chỉ định thì hội chẩn, không tự thử thuốc.
+  - *Lối ra khi cấm 2 đường:* hen cấm labetalol và bệnh gan cấm methyldopa thì xét nifedipine phóng thích kéo dài nếu huyết áp và nhịp tim cho phép; cấm cả 3 đường hoặc huyết áp nặng thì nhập viện hội chẩn sản khoa và nội khoa, không để thai phụ không thuốc hạ áp.
   - **Levothyroxine:**
-  - *Liều và mốc:* ở người đang dùng levothyroxine trước thai, tăng 20 đến 40% ngay khi thử thai dương tính theo nội tiết, kiểm tra chức năng tuyến giáp mỗi 4 tuần quý đầu rồi mỗi 6 đến 8 tuần, sau sinh quay về liều trước thai và kiểm tra lại (theo toàn văn Australian Prescriber (xem §14, mục 15)).
-  - *Điểm dừng:* uống lúc đói, tách sắt và canxi ít nhất 4 giờ theo nhãn DailyMed levothyroxine (xem §14, mục 21).
+  - *Liều và mốc:* ở người đang dùng levothyroxine trước thai, tăng 20 đến 30% ngay khi thử thai dương tính theo nội tiết, kiểm tra TSH mỗi 4 tuần tới giữa thai kỳ rồi ít nhất 1 lần ở 26 đến 32 tuần, sau sinh quay về liều trước thai và kiểm tra lại khoảng 6 tuần, theo khung ATA (§14, mục 27) [NGOÀI ABSTRACT — chưa đọc toàn văn ATA 2026, số qua bài đối chiếu thứ cấp; lịch TSH dày 2 đến 4 tuần trong bài đối chiếu là cho cường giáp, không áp cho suy giáp].
+  - *Điểm dừng:* uống lúc đói, tách sắt và canxi ít nhất 4 giờ theo nhãn DailyMed levothyroxine (§14, mục 21).
+  - *Tương tác và quá liều:* thuốc ức chế bơm proton, thuốc gắn acid mật và sắt làm giảm hấp thu; warfarin cần theo dõi đông máu khi chỉnh levothyroxine. Quá liều gây hồi hộp, run, sụt cân và loạn nhịp, cần đánh giá lại TSH thay vì tự bỏ thuốc.
   - **Định tuổi thai bằng CRL:**
-  - *Mốc:* CRL định tuổi tới 13 tuần 6 ngày, sai số khoảng 5 ngày tới 8 tuần 6 ngày và khoảng 7 ngày ở 9 tuần 0 ngày đến 13 tuần 6 ngày; CRL trên 84 mm dùng sinh trắc học thai (theo toàn văn ACOG định tuổi (xem §14, mục 16)).
-  - *Ngưỡng định lại:* chênh kinh cuối trên 5 ngày tới 8 tuần 6 ngày, trên 7 ngày ở 9 tuần 0 ngày đến 13 tuần 6 ngày (theo toàn văn ACOG định tuổi (xem §14, mục 16)).
+  - *Mốc:* CRL định tuổi tới 13 tuần 6 ngày, sai số khoảng 5 ngày tới 8 tuần 6 ngày và khoảng 7 ngày ở 9 tuần 0 ngày đến 13 tuần 6 ngày; CRL trên 84 mm dùng sinh trắc học thai (theo ACOG định tuổi (§14, mục 16)).
+  - *Ngưỡng định lại:* chênh kinh cuối trên 5 ngày tới 8 tuần 6 ngày, trên 7 ngày ở 9 tuần 0 ngày đến 13 tuần 6 ngày (theo ACOG định tuổi (§14, mục 16)).
   - *Điểm dừng:* đã chốt ngày dự sinh bằng siêu âm sớm đáng tin cậy thì không định lại theo siêu âm muộn, trừ tình huống hiếm có hội chẩn.
   - **Anti-D dự phòng:**
   - *Quần thể:* mẹ RhD âm chưa đồng miễn dịch, thai hoặc trẻ RhD dương hoặc chưa biết.
-  - *Mốc:* 300 microgam lúc 28 tuần sau khi lặp lại sàng lọc kháng thể, và 300 microgam trong 72 giờ sau sinh nếu trẻ RhD dương hoặc chưa biết (theo nhãn DailyMed RhoGAM (xem §14, mục 19)).
-  - *Sự kiện:* ra huyết, chấn thương, thủ thuật xâm lấn hoặc thai chết từ 12 tuần tiêm 300 microgam trong 72 giờ, quá hạn vẫn tiêm sớm nhất có thể và hỏi ngân hàng máu (theo nhãn DailyMed RhoGAM (xem §14, mục 19)); liều sự kiện không tự thay liều 28 tuần và liều sau sinh, ngân hàng máu quyết định lịch lặp lại (theo nhãn DailyMed RhoGAM (xem §14, mục 19)).
-  - *Giới hạn:* bỏ qua xét nghiệm RhD và anti-D thường quy chỉ cho phá thai hoặc mất thai dưới 12 tuần 0 ngày theo cập nhật ACOG, không áp cho thai ngoài tử cung, thai trứng hút nạo, thai chết lưu, ra huyết nửa sau hay sau sinh (theo nhãn DailyMed RhoGAM (xem §14, mục 19)).
+  - *Mốc:* 300 microgam lúc 28 tuần theo ACOG PB181 sau khi lặp lại sàng lọc kháng thể; nhãn RhoGAM ghi dự phòng trước sinh ở 26 đến 28 tuần nên đến khám 26 đến 27 tuần vẫn trong cửa sổ nhãn, không chờ qua 28 tuần mới tính. Sau sinh 300 microgam trong 72 giờ nếu trẻ RhD dương hoặc chưa biết (§14, mục 19, 36).
+  - *Sự kiện:* ra huyết, chấn thương, thủ thuật xâm lấn hoặc thai chết từ 12 tuần tiêm 300 microgam trong 72 giờ, quá hạn vẫn tiêm sớm nhất có thể và hỏi ngân hàng máu (theo nhãn DailyMed RhoGAM (§14, mục 19)); liều sự kiện không tự thay liều 28 tuần và liều sau sinh, ngân hàng máu quyết định lịch lặp lại (theo nhãn DailyMed RhoGAM (§14, mục 19)).
+  - *Giới hạn:* bỏ qua xét nghiệm RhD và anti-D thường quy chỉ cho phá thai hoặc mất thai dưới 12 tuần 0 ngày theo cập nhật ACOG 2024; không áp ngoại lệ này cho thai ngoài tử cung, thai trứng hút nạo, thai chết từ 12 tuần, ra huyết nửa sau hay sau sinh (§14, mục 31). Mất thai dưới 12 tuần 0 ngày thuộc ngoại lệ, thai chết từ 12 tuần thì tiêm.
+  - *Biên đúng mốc:* đúng 12 tuần 0 ngày thuộc nhánh từ 12 tuần, xét nghiệm RhD và anti-D 300 microgam trong 72 giờ khi mẹ RhD âm chưa đồng miễn dịch và có sự kiện mất thai hoặc phá thai; dưới 12 tuần 0 ngày ACOG bỏ thường quy nhưng vẫn cân nhắc cá thể, SMFM thận trọng hơn khi khả thi (§14, mục 31).
+  - *Chống chỉ định và tương tác:* quá mẫn globulin miễn dịch người, thiếu IgA có kháng thể chống IgA cần hỏi ngân hàng máu; vắc xin sống sau anti-D có thể giảm đáp ứng, lịch tiêm sau sinh hỏi cơ sở tiêm chủng và ngân hàng máu. Đã đồng miễn dịch anti-D thì anti-D dự phòng không còn ích, chuyển theo dõi thiếu máu thai chuyên khoa.
   - **Tiêm chủng và sàng lọc theo mốc:**
-  - *Mốc:* cúm mọi quý, Tdap 27 đến 36 tuần mỗi thai kỳ, RSV 32 tuần 0 ngày đến 36 tuần 6 ngày trong mùa RSV theo hướng dẫn địa phương, không tiêm nhắc lại ở thai kỳ sau nếu đã tiêm ở thai kỳ trước theo hướng dẫn hiện hành (theo guideline CDC tiêm chủng (xem §14, mục 18)).
-  - *Mốc:* cfDNA từ 10 tuần theo abstract guideline Hàn Quốc (xem §14, mục 22), độ mờ da gáy 11 tuần 0 ngày đến 13 tuần 6 ngày khi CRL 45 đến 84 mm theo toàn văn ACOG định tuổi (xem §14, mục 16), siêu âm hình thái 18 tuần 0 ngày đến 20 tuần 6 ngày theo NICE NG201 (xem §14, mục 23), sàng lọc đái tháo đường thai kỳ 24 đến 28 tuần theo toàn văn ADA (xem §14, mục 13), liên cầu nhóm B 36 tuần 0 ngày đến 37 tuần 6 ngày theo abstract ACOG GBS (xem §14, mục 17).
+  - *Mốc:* cúm tiêm mọi quý theo mùa, không dùng xịt mũi sống; Tdap 27 đến 36 tuần mỗi thai kỳ; RSV 32 tuần 0 ngày đến 36 tuần 6 ngày trong mùa RSV, không tiêm nhắc lại ở thai kỳ sau nếu đã tiêm ở thai kỳ trước; HPV hoãn sau sinh (theo CDC tiêm chủng (§14, mục 18)). COVID-19: ACOG strongly recommends tiêm và liều cập nhật theo mùa ở bất kỳ thời điểm nào trong thai, CDC hiện theo quyết định lâm sàng chung không khuyến cáo riêng thường quy cho thai kỳ; bài theo ACOG, đối chiếu lịch Việt Nam tại cơ sở (§14, mục 38).
+  - *Chống chỉ định và lối ra:* phản vệ với liều trước hoặc thành phần là chống chỉ định, bệnh cấp tính vừa hoặc nặng thì hoãn tới khi ổn; vắc xin sống MMR và thủy đậu không tiêm trong thai, tiêm trước thai hoặc sau sinh và tránh thai 28 ngày sau MMR. Tiêm nhầm MMR trong thai không phải lý do chấm dứt thai, tư vấn và ghi hồ sơ.
+  - *Mốc:* cfDNA từ 10 tuần theo guideline Hàn Quốc (§14, mục 22), độ mờ da gáy 11 tuần 0 ngày đến 13 tuần 6 ngày khi CRL 45 đến 84 mm theo ACOG định tuổi (§14, mục 16)
+  - *Mốc hình thái:* siêu âm hình thái 18 tuần 0 ngày đến 20 tuần 6 ngày theo NICE NG201 (§14, mục 23), sàng lọc đái tháo đường thai kỳ 24 đến 28 tuần theo ADA (§14, mục 13), liên cầu nhóm B 36 tuần 0 ngày đến 37 tuần 6 ngày theo ACOG GBS (§14, mục 17).
 
 ### 8.1. Checklist an toàn trước khi kê đơn
 
@@ -771,11 +858,11 @@ BMI cao kèm ngưng thở khi ngủ hoặc huyết áp cao
 
 | Tầng | Quyết định, liều, mốc và ngưỡng | Điểm dừng hoặc leo thang |
 |---|---|---|
-| R1 folat | 400 đến 800 microgam mỗi ngày trước thai ít nhất 1 tháng (khoảng liều theo abstract USPSTF, xem §14, mục 2) | Tiền sử dị tật ống thần kinh chuyển liều 4 mg chuyên khoa (theo abstract AAP folic acid (xem §14, mục 14)) |
-| R1 aspirin | 81 mg hằng ngày bắt đầu 12 đến 28 tuần, tối ưu trước 16 tuần, tới sinh khi có từ 1 yếu tố nguy cơ cao hoặc trên 1 yếu tố nguy cơ trung bình (theo abstract ACOG aspirin (xem §14, mục 12)) | Chảy máu hoặc dị ứng thì ngừng và hội chẩn (theo abstract ACOG aspirin (xem §14, mục 12)) |
-| R1 huyết áp | Mục tiêu dưới 140/90 mmHg | Từ 160/110 mmHg xử trí cấp cứu (theo abstract CHAP (xem §14, mục 11)) |
+| R1 folat | 400 đến 800 microgam mỗi ngày trước thai ít nhất 1 tháng (khoảng liều theo USPSTF, xem §14, mục 2) | Tiền sử dị tật ống thần kinh chuyển liều 4 mg chuyên khoa (theo AAP folic acid (§14, mục 14)) |
+| R1 aspirin | 81 mg hằng ngày bắt đầu 12 đến 28 tuần, tối ưu trước 16 tuần, tới sinh khi có từ 1 yếu tố nguy cơ cao hoặc trên 1 yếu tố nguy cơ trung bình, hoặc cân nhắc khi chỉ có 1 yếu tố xã hội theo ngoại lệ §4.10 (theo ACOG aspirin (§14, mục 12, 32)) | Chảy máu hoặc dị ứng thì ngừng và hội chẩn (theo ACOG aspirin (§14, mục 12)) |
+| R1 huyết áp | Tăng huyết áp mạn nhẹ bắt đầu hoặc tăng thuốc từ ngưỡng 140/90 mmHg theo CHAP và ACOG (140/90 là ngưỡng, không phải đích CHAP (§14, mục 11, 40)); đích vận hành 135/85 mmHg hoặc thấp hơn theo NICE NG133 khi dung nạp (§14, mục 33) | Tâm thu từ 160 hoặc tâm trương từ 110 mmHg xử trí cấp cứu (theo Queensland (§14, mục 20)) |
 | R0 thuốc gây quái thai | Valproate, thuốc ức chế men chuyển, isotretinoin cần đổi trước thai | Không ngừng đột ngột thuốc động kinh hoặc tâm thần, hội chẩn chuyên khoa |
-| R0 đường huyết | HbA1c mục tiêu dưới 6,5% trước thai nếu an toàn | HbA1c cao kèm tổn thương cơ quan đích trì hoãn thụ thai ngắn hạn (theo toàn văn ADA (xem §14, mục 13)) |
+| R0 đường huyết | HbA1c mục tiêu dưới 6,5% trước thai nếu an toàn | HbA1c cao kèm tổn thương cơ quan đích trì hoãn thụ thai ngắn hạn (theo ADA (§14, mục 13)) |
 
 ## 9. ÁP DỤNG TẠI VIỆT NAM
 
@@ -805,7 +892,7 @@ BMI cao kèm ngưng thở khi ngủ hoặc huyết áp cao
 
   - [ ] Ngày dự sinh chốt bằng CRL quý đầu, ghi căn cứ định tuổi vào sổ khám thai.
   - [ ] Huyết áp, BMI, bệnh mạn, thuốc đang dùng và dị ứng đã rà soát.
-  - [ ] Nhóm máu, RhD, hemoglobin, viêm gan, HIV, giang mai và đường huyết theo lịch đã có kết quả hoặc hẹn trả.
+  - [ ] Nhóm máu, RhD và kháng thể, hemoglobin, viêm gan B, viêm gan C, HIV, giang mai, chlamydia và lậu khi dưới 25 tuổi hoặc nguy cơ, sàng lọc người mang gen và đường huyết theo lịch đã có kết quả hoặc hẹn trả.
   - [ ] Sàng lọc lệch bội và siêu âm hình thái đúng cửa sổ, kết quả bất thường có nơi hội chẩn.
   - [ ] Aspirin, acid folic, sắt, tiêm chủng và anti-D khi RhD âm đã ghi liều và mốc dùng.
   - [ ] Thai phụ cầm bản tóm tắt nguy cơ để cơ sở tiếp theo không bỏ sót kết quả cũ.
@@ -840,7 +927,7 @@ BMI cao kèm ngưng thở khi ngủ hoặc huyết áp cao
 
 &emsp;Tránh thai hiệu quả trong lúc chuyển đổi
 
-&emsp;Acid folic liều cao theo thuốc chống động kinh cụ thể và hướng dẫn chuyên khoa, không tự áp 4 mg cho mọi thuốc, bắt đầu ít nhất 1 tháng trước thụ thai qua 12 tuần đầu (theo abstract AAP folic acid (xem §14, mục 14)) và đặt mốc đánh giá lại trước khi cho phép thụ thai.
+&emsp;Acid folic 4 đến 5 mg mỗi ngày theo hướng dẫn động kinh khi cố thụ thai và quý đầu rồi giảm về liều thường sau quý đầu, bằng chứng liều tối ưu chưa chắc, bắt đầu trước thụ thai (§14, mục 28) và đặt mốc đánh giá lại trước khi cho phép thụ thai; nếu vẫn phải dùng valproate thì chương trình phòng thai phải đủ tránh thai hiệu quả cao, thử thai, rà soát và xác nhận nguy cơ hằng năm (§14, mục 39).
 
 **Mốc 4 — theo dõi và chuyển tuyến — valproate tiền thai**
 
@@ -874,7 +961,7 @@ BMI cao kèm ngưng thở khi ngủ hoặc huyết áp cao
 
 **Mốc 1 — dữ kiện đầu — lần khám đầu nhiều nguy cơ**
 
-&emsp;Huyết áp 152/96 mmHg trước 20 tuần gợi ý tăng huyết áp mạn chưa chẩn đoán (theo flowchart Queensland (xem §14, mục 20))
+&emsp;Huyết áp 152/96 mmHg trước 20 tuần gợi ý tăng huyết áp mạn chưa chẩn đoán (theo Queensland Clinical Guidelines (§14, mục 20))
 
 &emsp;Béo phì và tiền sử gia đình làm tăng nguy cơ đái tháo đường có từ trước
 
@@ -890,15 +977,28 @@ BMI cao kèm ngưng thở khi ngủ hoặc huyết áp cao
 
 **Mốc 3 — hành động ngay — lần khám đầu nhiều nguy cơ**
 
-&emsp;Không định lại tuổi thai: chênh lệch 5 ngày chưa vượt ngưỡng trên 7 ngày ở mốc 9 tuần 0 ngày đến 13 tuần 6 ngày, giữ ngày dự sinh theo kinh cuối và ghi rõ căn cứ (theo toàn văn ACOG định tuổi (xem §14, mục 16))
+&emsp;Không định lại tuổi thai: chênh lệch 5 ngày chưa vượt ngưỡng trên 7 ngày ở mốc 9 tuần 0 ngày đến 13 tuần 6 ngày, giữ ngày dự sinh theo kinh cuối và ghi rõ căn cứ (theo ACOG định tuổi (§14, mục 16))
 
 &emsp;Hội chẩn nội tiết và sản khoa nguy cơ cao
 
-&emsp;Bắt đầu kiểm soát đường huyết và huyết áp bằng thuốc an toàn trong thai: labetalol khởi đầu 100 mg uống 2 lần mỗi ngày rồi chỉnh liều theo đáp ứng, methyldopa khởi đầu 125 đến 250 mg uống 2 lần mỗi ngày rồi chỉnh liều theo đáp ứng hoặc nifedipine phóng thích kéo dài 30 đến 60 mg mỗi ngày, mục tiêu huyết áp dưới 140/90 mmHg (theo flowchart Queensland (xem §14, mục 20) và abstract CHAP (xem §14, mục 11))
+&emsp;Bắt đầu kiểm soát đường huyết và huyết áp bằng thuốc an toàn trong thai: chọn mẫu labetalol khởi đầu 100 mg uống 2 lần mỗi ngày rồi chỉnh liều theo đáp ứng nếu không hen, không suy tim mất bù, không block tim và không nhịp chậm nặng, bắt đầu hoặc tăng thuốc từ ngưỡng 140/90 mmHg theo CHAP và ACOG (140/90 là ngưỡng bắt đầu hoặc tăng liều, không phải đích của CHAP), đích vận hành 135/85 mmHg hoặc thấp hơn theo NICE NG133 khi dung nạp và thai tăng trưởng tốt.
+
+&emsp;Đổi sang nifedipine phóng thích kéo dài 30 đến 60 mg mỗi ngày khi labetalol bị cấm hoặc không dung nạp, methyldopa 125 đến 250 mg uống 2 lần mỗi ngày khi hai đường kia không dùng được và không có bệnh gan đang hoạt động (liều theo Queensland Clinical Guidelines (§14, mục 20), ngưỡng theo CHAP và ACOG (§14, mục 11, 40), đích theo NICE NG133 (§14, mục 33))
 
 &emsp;Đánh giá thận và đáy mắt
 
-&emsp;Hẹn bắt đầu dự phòng tiền sản giật bằng aspirin 81 mg hằng ngày từ 12 tuần, trong cửa sổ bắt đầu 12 đến 28 tuần, tối ưu trước 16 tuần, tới khi sinh vì tăng huyết áp mạn là yếu tố nguy cơ cao (theo abstract ACOG aspirin (xem §14, mục 12)).
+&emsp;Hẹn bắt đầu dự phòng tiền sản giật bằng aspirin 81 mg hằng ngày từ 12 tuần, trong cửa sổ bắt đầu 12 đến 28 tuần, tối ưu trước 16 tuần, tới khi sinh vì tăng huyết áp mạn là yếu tố nguy cơ cao (theo ACOG aspirin (§14, mục 12)).
+
+**Tự chọn bước kế tiếp — lần khám đầu nhiều nguy cơ**
+
+&emsp;Thai phụ 11 tuần 0 ngày theo kinh cuối, CRL cho 10 tuần 2 ngày, huyết áp 152/96 mmHg, HbA1c đạt tiêu chuẩn đái tháo đường, đạm niệu dương tính. Bước nào đúng nhất?
+
+- A. Định lại ngày dự sinh theo CRL và hẹn sàng lọc đái tháo đường ở 24 tuần.
+- B. Giữ ngày dự sinh theo kinh cuối, hội chẩn nội tiết và sản khoa nguy cơ cao, kiểm soát huyết áp và đường huyết, đánh giá thận và đáy mắt, hẹn aspirin từ 12 tuần.
+- C. Cho về lịch nguy cơ thấp vì chưa tới 20 tuần nên chưa phải tiền sản giật.
+- D. Bắt đầu aspirin ngay ở 11 tuần và ngừng mọi thuốc hạ áp để tránh hại thai.
+
+&emsp;Đáp án đúng là B. Chênh lệch 5 ngày chưa vượt ngưỡng trên 7 ngày ở mốc 9 tuần 0 ngày đến 13 tuần 6 ngày; đái tháo đường có từ trước và tăng huyết áp mạn đều đổi kế hoạch ngay. Lỗi hay mắc là gọi bệnh có từ trước là đái tháo đường thai kỳ, định lại tuổi thai theo cảm tính và bắt đầu aspirin trước cửa sổ 12 tuần.
 
 **Mốc 4 — theo dõi và chuyển tuyến — lần khám đầu nhiều nguy cơ**
 
@@ -912,7 +1012,7 @@ BMI cao kèm ngưng thở khi ngủ hoặc huyết áp cao
 
 **Mốc 5 — vì sao phương án sai không phù hợp — lần khám đầu nhiều nguy cơ**
 
-&emsp;Gọi đây là đái tháo đường thai kỳ và hẹn sàng lọc ở 24 tuần sẽ bỏ lỡ dị tật và biến chứng của bệnh có từ trước (theo toàn văn ADA (xem §14, mục 13))
+&emsp;Gọi đây là đái tháo đường thai kỳ và hẹn sàng lọc ở 24 tuần sẽ bỏ lỡ dị tật và biến chứng của bệnh có từ trước (theo ADA (§14, mục 13))
 
 &emsp;Còn giữ lịch khám nguy cơ thấp là không tương xứng với nguy cơ thực tế.
 
@@ -930,15 +1030,19 @@ BMI cao kèm ngưng thở khi ngủ hoặc huyết áp cao
 
 **Mốc 3 — hành động ngay: — đái tháo đường HbA1c cao dùng ức chế men chuyển**
 
-&emsp;Giữ tránh thai hiệu quả, đổi sang labetalol khởi đầu 100 mg uống 2 lần mỗi ngày rồi chỉnh liều theo đáp ứng hoặc nifedipine phóng thích kéo dài 30 đến 60 mg mỗi ngày, tối ưu đường huyết, acid folic 400 đến 800 microgam mỗi ngày (khoảng liều theo abstract USPSTF), liều cao hơn ở đái tháo đường trước thai theo hướng dẫn chuyên khoa và cơ sở chứ không tự áp 4 mg như tiền sử dị tật ống thần kinh (theo toàn văn ADA (xem §14, mục 13)), khám mắt và thận, hẹn đánh giá lại sớm theo đáp ứng đường huyết và huyết áp.
+&emsp;Giữ tránh thai hiệu quả, đổi sang labetalol khởi đầu 100 mg uống 2 lần mỗi ngày rồi chỉnh liều theo đáp ứng hoặc nifedipine phóng thích kéo dài 30 đến 60 mg mỗi ngày, tối ưu đường huyết, acid folic theo khung đã chọn và ghi hồ sơ: bài vận hành ADA 400 đến 800 microgam mỗi ngày cho đái tháo đường trước thai, trong khi NICE NG247 khuyên 5 mg mỗi ngày cho type 1 hoặc type 2 khi chuẩn bị mang thai và 12 tuần đầu — hai khung đều có guideline, không tự trộn và không nói khung còn lại là sai (§14, mục 13, 35), khám mắt và thận, hẹn đánh giá lại sớm theo đáp ứng đường huyết và huyết áp.
 
 **Mốc 4 — theo dõi và điểm dừng: — đái tháo đường HbA1c cao dùng ức chế men chuyển**
 
-&emsp;Chỉ ngừng tránh thai khi HbA1c dưới 6,5% hoặc mức chuyên khoa chấp nhận, huyết áp kiểm soát và thuốc đã an toàn cho thai (theo toàn văn ADA (xem §14, mục 13)).
+&emsp;Chỉ ngừng tránh thai khi HbA1c dưới 6,5% hoặc mức chuyên khoa chấp nhận, huyết áp kiểm soát và thuốc đã an toàn cho thai (theo ADA (§14, mục 13)).
 
 **Mốc 5 — vì sao phương án sai không phù hợp: — đái tháo đường HbA1c cao dùng ức chế men chuyển**
 
 &emsp;Mang thai ngay rồi chỉnh thuốc sau bỏ qua cửa sổ hình thành cơ quan; cấm mang thai vĩnh viễn lại quá mức khi tối ưu hóa vài tháng đổi được nguy cơ.
+
+&emsp;Ca biên để tự chạy lại: HbA1c đúng 6,5% chưa đạt mục tiêu dưới 6,5%; huyết áp đúng 140/90 mmHg, và cả 145/85 hay 135/95, đều vào ngưỡng tăng huyết áp cần xác nhận và phân tầng vì ngưỡng dùng chữ hoặc; BMI đúng 30,0 chưa phải yếu tố trung bình BMI trên 30 nhưng đái tháo đường trước thai đã là yếu tố nguy cơ cao đủ chỉ định aspirin.
+
+&emsp;Đánh giá lại sau tối ưu: chỉ ngừng tránh thai khi đường huyết, huyết áp, thuốc, mắt và thận đã có kế hoạch thống nhất; nếu tuổi hoặc dự trữ buồng trứng làm thời gian chờ có hại, hội chẩn đa chuyên khoa cân bằng nguy cơ thay vì trì hoãn vô hạn.
 
 
 ## 11. TIPS THỰC HÀNH (CLINICAL PEARLS) [THAM KHẢO]
@@ -954,18 +1058,29 @@ BMI cao kèm ngưng thở khi ngủ hoặc huyết áp cao
 9. **Hỏi hút thuốc, rượu — bạo lực bạn đời và sức khỏe tâm thần không phán xét.**
 10. **Viết lịch theo dõi và dặn quay lại ra giấy cho thai phụ cầm về.**
 11. **Ghi ngày dự sinh chốt bằng CRL quý đầu và không định lại tuổi thai theo siêu âm muộn.**
-12. **Anti-D 300 microgam lúc 28 tuần cho mẹ RhD âm chưa đồng miễn dịch tách riêng khỏi sàng lọc đái tháo đường 24 đến 28 tuần, hai mốc khác nhau (theo nhãn DailyMed RhoGAM (xem §14, mục 19)).**
+12. **Đếm yếu tố aspirin đích danh ngay lần khám đầu — đúng BMI 30,0 chưa phải trên 30, đúng tuổi 35 đã tính yếu tố trung bình.**
+13. **Giang mai lặp lại quý 3 và lúc sinh theo ACOG — ghi mốc vào kế hoạch ngay lần khám đầu.**
+14. **Anti-D 300 microgam lúc 28 tuần theo ACOG PB181 (nhãn RhoGAM: 26 đến 28 tuần) cho mẹ RhD âm chưa đồng miễn dịch, tách riêng khỏi sàng lọc đái tháo đường 24 đến 28 tuần (§14, mục 19, 36).**
 
 ### 11b. MÂU THUẪN VÀ GIỚI HẠN THỰC HÀNH [NÂNG CAO]
 
 - Liều acid folic tối ưu cho nhóm nguy cơ trung gian còn khác nhau giữa hướng dẫn, dạy theo nguy cơ cụ thể và ghi nguồn hướng dẫn đã dùng.
-  - Chốt áp dụng: nguy cơ thường 400 đến 800 microgam (khoảng liều theo abstract USPSTF); tiền sử dị tật ống thần kinh dùng 4 mg theo chuyên khoa (theo abstract AAP folic acid (xem §14, mục 14)); thuốc chống động kinh cá thể hóa theo thuốc cụ thể, không tự áp 4 mg cho mọi thuốc, liều do chuyên khoa quyết định theo thuốc cụ thể.
+  - Chốt áp dụng: nguy cơ thường 400 đến 800 microgam (khoảng liều theo USPSTF); đái tháo đường trước thai ADA 400 đến 800 microgam thường quy còn NICE NG247 5 mg mỗi ngày khi chuẩn bị mang thai và 12 tuần đầu, bài theo ADA và ghi khung đã chọn (§14, mục 35); tiền sử dị tật ống thần kinh dùng 4 mg theo chuyên khoa (theo AAP folic acid (§14, mục 14)); thuốc chống động kinh nhiều hướng dẫn dùng 4 đến 5 mg khi cố thụ thai và quý đầu, bằng chứng liều chưa chắc (§14, mục 28).
 - Ngưỡng HbA1c tiền thai phải cân bằng lợi ích giảm dị tật với nguy cơ hạ đường huyết và thời gian trì hoãn mang thai theo tuổi.
-  - Chốt áp dụng: mục tiêu HbA1c dưới 6,5% trước thai nếu đạt được không hạ đường huyết nặng, cá thể hóa theo tuổi (theo toàn văn ADA (xem §14, mục 13)).
+  - Chốt áp dụng: mục tiêu HbA1c dưới 6,5% trước thai nếu đạt được không hạ đường huyết nặng, cá thể hóa theo tuổi (theo ADA (§14, mục 13)).
 - Aspirin dự phòng tiền sản giật hiệu quả nhất khi đúng nhóm nguy cơ và bắt đầu sớm, không dùng tràn lan cho mọi thai phụ.
-  - Chốt áp dụng: từ 1 yếu tố nguy cơ cao hoặc trên 1 yếu tố nguy cơ trung bình, aspirin 81 mg hằng ngày bắt đầu 12 đến 28 tuần, tối ưu trước 16 tuần, tới khi sinh (theo abstract ACOG aspirin (xem §14, mục 12)).
+  - Chốt áp dụng: từ 1 yếu tố nguy cơ cao hoặc trên 1 yếu tố nguy cơ trung bình, aspirin 81 mg hằng ngày bắt đầu 12 đến 28 tuần, tối ưu trước 16 tuần, tới khi sinh (theo ACOG aspirin (§14, mục 12)). Ngoại lệ yếu tố xã hội: aspirin có thể cân nhắc khi chỉ có 1 trong 2 yếu tố xã hội của khung ACOG — áp tại Việt Nam, thu nhập thấp hoặc khó tiếp cận chăm sóc là cân nhắc cá thể và hội chẩn, không gán yếu tố chủng tộc Hoa Kỳ, xem §4.10 (§14, mục 32).
 - cfDNA chính xác cao cho một số trisomy nhưng vẫn là sàng lọc và không thay siêu âm hình thái.
-  - Chốt áp dụng: cfDNA từ 10 tuần sàng lọc trisomy phổ biến theo abstract guideline Hàn Quốc (xem §14, mục 22), vẫn cần siêu âm hình thái 18 tuần 0 ngày đến 20 tuần 6 ngày theo NICE NG201 (xem §14, mục 23) và xét nghiệm chẩn đoán khi dương tính.
+  - Chốt áp dụng: cfDNA từ 10 tuần sàng lọc trisomy phổ biến theo guideline Hàn Quốc (§14, mục 22), vẫn cần siêu âm hình thái 18 tuần 0 ngày đến 20 tuần 6 ngày theo NICE NG201 (§14, mục 23) và xét nghiệm chẩn đoán khi dương tính.
+
+- Aspirin liều khác nhau giữa hệ guideline: ACOG và USPSTF dùng 81 mg hằng ngày (advisory ACOG không ghi buổi tối; buổi tối thuộc hệ FIGO/ISSHP hoặc thực hành cơ sở), NICE dùng 75 đến 150 mg mỗi ngày từ 12 tuần tới sinh (§14, mục 33), FIGO dùng khoảng 150 mg mỗi tối bắt đầu 11 tuần đến 14 tuần 6 ngày và dừng ở 36 tuần (§14, mục 34).
+  - Chốt áp dụng: bài vận hành theo ACOG 81 mg bắt đầu 12 đến 28 tuần tối ưu trước 16 tuần tới sinh; cơ sở theo NICE hoặc FIGO phải dùng trọn khung, tiêu chí và mốc dừng của hệ đó, không trộn liều của hệ này với tiêu chí của hệ kia.
+- Giang mai lặp lại khác nhau: ACOG phổ quát quý 3 và lúc sinh, CDC theo nguy cơ cộng đồng hoặc cá nhân.
+  - Chốt áp dụng: bài theo ACOG phổ quát vì bỏ sót giang mai bẩm sinh có hậu quả nặng; cơ sở theo CDC phải ghi tiêu chí nguy cơ và xét nghiệm lúc sinh khi chưa rõ tình trạng.
+- Anti-D dưới 12 tuần khác nhau: ACOG bỏ thường quy khi phá thai hoặc mất thai dưới 12 tuần 0 ngày, SMFM thận trọng hơn khi khả thi.
+  - Chốt áp dụng: đúng 12 tuần 0 ngày thuộc nhánh từ 12 tuần; dưới mốc này quyết định cá thể và ghi lý do, không áp ngoại lệ cho thai ngoài tử cung, thai trứng, chấn thương hay ra huyết nửa sau.
+- Levothyroxine tăng liều khác nhau: ATA tăng 20 đến 30% khi thử thai dương tính, một số nguồn cũ ghi khoảng rộng hơn.
+  - Chốt áp dụng: theo khung ATA tăng 20 đến 30% rồi kiểm tra TSH mỗi 4 tuần tới giữa thai và ít nhất 1 lần ở 26 đến 32 tuần, chỉnh theo kết quả thay vì tăng cố định mãi [NGOÀI ABSTRACT — chưa đọc toàn văn ATA 2026] (§14, mục 27).
 
 ### 11c. BẢNG TRA NHANH — 1 PHÚT TẠI PHÒNG KHÁM [THAM KHẢO]
 
@@ -973,9 +1088,10 @@ BMI cao kèm ngưng thở khi ngủ hoặc huyết áp cao
 | Câu hỏi lâm sàng | Trả lời nhanh |
 |---|---|
 | **Việc đầu tiên của tiền thai?** | Kế hoạch sinh sản, bệnh mạn, thuốc, tiêm chủng, acid folic |
-| **Acid folic bắt đầu khi nào?** | Trước thai ít nhất 1 tháng, tiếp tục qua quý đầu theo abstract AAP (xem §14, mục 14); nguy cơ thường 400 đến 800 microgam mỗi ngày (khoảng liều theo abstract USPSTF) |
+| **Acid folic bắt đầu khi nào?** | Trước thai ít nhất 1 tháng, tiếp tục qua quý đầu theo AAP (§14, mục 14); nguy cơ thường 400 đến 800 microgam mỗi ngày (khoảng liều theo USPSTF) |
 | **Định tuổi thai chính xác nhất?** | Siêu âm CRL sớm khi kinh không chắc chắn |
-| **Bộ xét nghiệm nền gồm gì?** | Công thức máu, nhóm máu Rh kháng thể, HIV, giang mai, viêm gan B, nước tiểu |
+| **Bộ xét nghiệm nền gồm gì?** | Công thức máu, nhóm máu RhD và kháng thể, HIV, giang mai, viêm gan B, viêm gan C, chlamydia và lậu khi dưới 25 tuổi hoặc nguy cơ, sàng lọc người mang gen, nước tiểu và cấy nước tiểu |
+| **Aspirin, anti-D, giang mai lặp?** | Aspirin 81 mg từ 12 đến 28 tuần tới sinh khi đủ yếu tố; anti-D 300 microgam lúc 28 tuần (nhãn 26 đến 28) và 72 giờ sau sinh trẻ RhD dương hoặc chưa biết; giang mai lặp quý 3 và lúc sinh theo ACOG |
 | **Cờ đỏ chuyển ngay?** | Ra huyết đau bụng, huyết áp nặng, sốt khó thở, ý nghĩ tự hại |
 
 ### 11d. CÂU HỎI NGƯỜI BỆNH THƯỜNG HỎI [THAM KHẢO]
@@ -1021,6 +1137,7 @@ BMI cao kèm ngưng thở khi ngủ hoặc huyết áp cao
   - Không chốt một lần cho cả thai kỳ.
 10. Kế hoạch tốt có mốc đánh giá lại
   - Ngưỡng chuyển tuyến và dặn quay lại.
+11. Ba mốc đổi quyết định: aspirin 81 mg từ 12 đến 28 tuần tới sinh khi đủ yếu tố, anti-D 300 microgam lúc 28 tuần (nhãn 26 đến 28) và 72 giờ sau sinh trẻ RhD dương hoặc chưa biết, giang mai lặp quý 3 và lúc sinh theo ACOG.
 
 
 ### 🛑 DỪNG 1 PHÚT — TỰ KIỂM TRA
@@ -1031,17 +1148,19 @@ BMI cao kèm ngưng thở khi ngủ hoặc huyết áp cao
 
 ## 13. GIỚI HẠN BẰNG CHỨNG
 
-- Nguồn đối chiếu đã bổ nguồn chứa đúng số cho huyết áp mục tiêu, liều uống khởi đầu, aspirin, HbA1c, folat thường và folat liều cao, levothyroxine, CRL, GBS, tiêm chủng và anti-D; các ô đã nguồn hóa ghi pointer §14 tại chỗ.
-- Aspirin trong bài là hằng ngày, không dạy buổi tối; hệ thống dùng liều aspirin dự phòng khác cần đối chiếu hướng dẫn cơ sở.
-- Mục tiêu huyết áp không nặng của Queensland khác CHAP; bài giữ đích CHAP cho tăng huyết áp mạn nhẹ và chỉ dùng Queensland cho ngưỡng nặng, liều khởi đầu.
-- Vòng sửa P0 này đã bổ nguồn chứa đúng số cho cfDNA và siêu âm hình thái, ảnh CRL và độ mờ da gáy, sửa pointer aspirin, huyết áp và bảng mốc; lịch tái khám định kỳ và đạm niệu sớm đã hạ định tính vì chưa có nguồn chứa đúng khoảng số.
-- Abstract WHO chăm sóc thai kỳ trống nên bài không dạy chi tiết mô hình khám từ mục đó; số còn lại trong bài đều có pointer nguồn chứa đúng số hoặc đã hạ định tính.
-- WARN citation audit: 1 WARN, 0 BLOCK — occurrence 16, Tunçalp và cộng sự, BJOG 2017 (xem §14, mục 7), verdict claim_abstract vì abstract trống; Australian Prescriber và Journal of Korean Medical Science là provisional Q3 chưa đối chiếu JCR/SJR, ghi tại §14 mục 15 và mục 22.
-- Lịch tiêm chủng và sàng lọc cần đối chiếu chương trình tại Việt Nam và nguồn vắc xin tại thời điểm khám.
+- Aspirin trong bài vận hành theo khung ACOG 81 mg, advisory ACOG không ghi buổi tối; NICE 75 đến 150 mg tới sinh và FIGO khoảng 150 mg mỗi tối tới 36 tuần là hai hệ khác, cần áp trọn tiêu chí và lịch của hệ đó, không trộn khung.
+- Ngưỡng và đích huyết áp không trộn: CHAP và ACOG dùng 140/90 mmHg làm ngưỡng bắt đầu hoặc tăng thuốc ở tăng huyết áp mạn nhẹ và CHAP không thiết lập đích; bài vận hành đích 135/85 mmHg hoặc thấp hơn theo NICE NG133 khi dung nạp và thai tăng trưởng tốt, dùng Queensland cho ngưỡng nặng cùng liều uống khởi đầu.
+- Folat liều cao khi dùng thuốc chống động kinh là thực hành hướng dẫn, bằng chứng liều tối ưu và mức phòng dị tật chưa chắc; đổi thuốc gây quái thai vẫn là việc chính.
+- Folat ở đái tháo đường trước thai khác nhau giữa ADA liều thường quy và NICE NG247 liều cao; bài theo ADA, cơ sở theo NICE ghi rõ khung đã chọn, không trộn.
+- COVID-19 trong thai: ACOG khuyến cáo mạnh tiêm và liều cập nhật theo mùa, CDC hiện theo quyết định lâm sàng chung; bài theo ACOG và đối chiếu lịch Việt Nam tại cơ sở.
+- Levothyroxine và lịch TSH theo khung ATA chưa đọc toàn văn ATA 2026, số đối chiếu qua bài đối chiếu thứ cấp và đã gắn nhãn tại chỗ dạy.
+- Sàng lọc giang mai lặp lại, anti-D dưới 12 tuần và cửa sổ siêu âm hình thái còn khác nhau giữa các hệ guideline; bài đã ghi khung vận hành và khung còn lại tại chỗ dạy.
+- Lịch tiêm chủng, sàng lọc, giá và khả dụng xét nghiệm di truyền, anti-D và benzathine penicillin tại Việt Nam cần đối chiếu chương trình và nguồn lực cơ sở tại thời điểm khám.
+- Một số khuyến cáo chuyên khoa trong bài dựa trên tóm tắt chính thức của hiệp hội; quyết định cá thể phức tạp cần hội chẩn chuyên khoa và đọc hướng dẫn hiện hành của cơ sở.
 
 ## 14. TÀI LIỆU THAM KHẢO
 
-&emsp;Tóm tắt dưới mỗi mục là định tính; nhãn kiểm chứng ghi tại từng mục, không dùng nhãn chung cho cả danh sách.
+&emsp;Tóm tắt dưới mỗi mục là định tính.
 
 1. **American College of Obstetricians and Gynecologists (2019)** "ACOG Committee Opinion No. 762: Prepregnancy Counseling." *Obstetrics and gynecology.* PMID: 30575679. [ABSTRACT VERIFIED — abstract PubMed, chưa đọc toàn văn]
 
@@ -1067,9 +1186,9 @@ BMI cao kèm ngưng thở khi ngủ hoặc huyết áp cao
 
 &emsp;Tóm tắt định tính: sàng lọc và chẩn đoán sức khỏe tâm thần quanh sinh giúp phát hiện sớm trầm cảm, lo âu và nguy cơ tự hại.
 
-7. **Tunçalp Ӧ, Pena-Rosas JP, Lawrie T (2017)** "WHO recommendations on antenatal care for a positive pregnancy experience-going beyond survival." *BJOG : an international journal of obstetrics and gynaecology.* PMID: 28190290. [FETCHED — metadata PubMed, abstract trống, chưa đọc toàn văn]
+7. **Tunçalp Ӧ, Pena-Rosas JP, Lawrie T (2017)** "WHO recommendations on antenatal care for a positive pregnancy experience-going beyond survival." *BJOG : an international journal of obstetrics and gynaecology.* PMID: 28190290. [FETCHED — thông tin thư mục đã kiểm chứng]
 
-&emsp;Tóm tắt định tính: chăm sóc thai kỳ (antenatal care) lấy trải nghiệm thai kỳ tích cực (positive pregnancy experience) của người phụ nữ làm trung tâm, bên cạnh an toàn lâm sàng; abstract PubMed trống, chỉ metadata đã fetch.
+&emsp;Tóm tắt định tính: chăm sóc thai kỳ (antenatal care) lấy trải nghiệm thai kỳ tích cực (positive pregnancy experience) của người phụ nữ làm trung tâm, bên cạnh an toàn lâm sàng; bài chỉ dùng nguyên tắc chăm sóc lấy thai phụ làm trung tâm từ mục này.
 
 8. **American College of Obstetricians and Gynecologists (2020)** "Screening for Fetal Chromosomal Abnormalities: ACOG Practice Bulletin Summary, Number 226." *Obstetrics and gynecology.* PMID: 32976375. [ABSTRACT VERIFIED — abstract PubMed, chưa đọc toàn văn]
 
@@ -1083,9 +1202,9 @@ BMI cao kèm ngưng thở khi ngủ hoặc huyết áp cao
 
 &emsp;Tóm tắt định tính: thiếu máu trong thai (anemia in pregnancy) là giảm hồng cầu hoặc hemoglobin, hai nguyên nhân thường gặp là thiếu sắt (iron deficiency) và mất máu cấp (acute blood loss), cần tìm nguyên nhân và bổ sung sắt khi thiếu sắt.
 
-11. **Tita ATN và cộng sự (2022)** "Treatment for Mild Chronic Hypertension during Pregnancy." *The New England journal of medicine.* PMID: 35363951. [ABSTRACT VERIFIED — abstract PubMed chứa ngưỡng đích và ngưỡng điều trị nhóm chứng, chưa dùng làm ngưỡng cấp cứu]
+11. **Tita ATN và cộng sự (2022)** "Treatment for Mild Chronic Hypertension during Pregnancy." *The New England journal of medicine.* PMID: 35363951. [ABSTRACT VERIFIED — abstract PubMed chứa ngưỡng bắt đầu hoặc tăng thuốc của nhóm điều trị tích cực và ngưỡng chờ của nhóm chứng, chưa dùng làm ngưỡng cấp cứu; CHAP không thiết lập đích huyết áp theo ACOG Practice Advisory, xem mục 40]
 
-&emsp;Tóm tắt định tính: Điều trị tăng huyết áp mạn nhẹ trong thai tới đích thấp hơn giúp giảm kết cục bất lợi gộp mà không làm tăng rõ thai nhỏ so với tuổi thai trong quần thể nghiên cứu.
+&emsp;Tóm tắt định tính: Điều trị tăng huyết áp mạn nhẹ trong thai từ ngưỡng bắt đầu hoặc tăng thuốc thấp hơn giúp giảm kết cục bất lợi gộp mà không làm tăng rõ thai nhỏ so với tuổi thai trong quần thể nghiên cứu; thử nghiệm không thiết lập một đích huyết áp.
 
 12. **American College of Obstetricians and Gynecologists (2018)** "ACOG Committee Opinion No. 743: Low-Dose Aspirin Use During Pregnancy." *Obstetrics and gynecology.* PMID: 29939940. [ABSTRACT VERIFIED — abstract PubMed chứa liều, cửa sổ bắt đầu và nhóm nguy cơ]
 
@@ -1099,11 +1218,11 @@ BMI cao kèm ngưng thở khi ngủ hoặc huyết áp cao
 
 &emsp;Tóm tắt định tính: Acid folic quanh thụ thai phòng dị tật ống thần kinh, và người từng có thai dị tật ống thần kinh cần liều cao hơn dưới giám sát chuyên khoa.
 
-15. **Smith A, Eccles-Smith J, D’Emden M (2017)** "Thyroid disorders in pregnancy and postpartum." *Australian prescriber.* PMID: 29375183. [FULL TEXT VERIFIED — toàn văn PDF Australian Prescriber đã fetch từ nhà xuất bản]
+15. **Smith A, Eccles-Smith J, D’Emden M (2017)** "Thyroid disorders in pregnancy and postpartum." *Australian prescriber.* PMID: 29375183. [FULL TEXT VERIFIED — toàn văn PDF Australian Prescriber đã kiểm chứng từ nhà xuất bản]
 
 &emsp;Tóm tắt định tính: Suy giáp đã biết cần tăng liều thyroxine khi xác nhận có thai và theo dõi chức năng tuyến giáp sát trong thai kỳ, rồi giảm liều sau sinh theo xét nghiệm.
 
-16. **American College of Obstetricians and Gynecologists (2017)** "Committee Opinion No 700: Methods for Estimating the Due Date." *Obstetrics and gynecology.* PMID: 28426621. [FULL TEXT VERIFIED — bản toàn văn ACOG lưu raw, host copy ghi rõ trong raw và ledger]
+16. **American College of Obstetricians and Gynecologists (2017)** "Committee Opinion No 700: Methods for Estimating the Due Date." *Obstetrics and gynecology.* PMID: 28426621. [FULL TEXT VERIFIED — bản toàn văn ACOG lưu raw, bản chính thức hiệp hội]
 
 &emsp;Tóm tắt định tính: Định tuổi thai bằng chiều dài đầu mông quý đầu chính xác hơn các mốc muộn hơn, và chỉ định lại ngày dự sinh khi chênh lệch vượt ngưỡng theo tuổi thai.
 
@@ -1111,19 +1230,19 @@ BMI cao kèm ngưng thở khi ngủ hoặc huyết áp cao
 
 &emsp;Tóm tắt định tính: Sàng lọc liên cầu nhóm B cuối thai kỳ xác định người cần kháng sinh dự phòng khi chuyển dạ để phòng bệnh khởi phát sớm ở trẻ sơ sinh.
 
-18. **Centers for Disease Control and Prevention (2026)** "Guidelines for Vaccinating Pregnant Women" *CDC.* URL: https://www.cdc.gov/vaccines-pregnancy/hcp/vaccination-guidelines/index.html [FULL TEXT VERIFIED — trang guideline CDC đã fetch, quote lưu raw]
+18. **Centers for Disease Control and Prevention (2026)** "Guidelines for Vaccinating Pregnant Women" *CDC.* URL: https://www.cdc.gov/vaccines-pregnancy/hcp/vaccination-guidelines/index.html [FETCHED — bản lưu và nguồn tiêm chủng chính thức đối chiếu trước, lần sửa này truy cập trực tiếp bị giới hạn, chưa mở lại toàn văn lần này]
 
 &emsp;Tóm tắt định tính: Tiêm chủng trong thai ưu tiên cúm bất hoạt theo mùa, Tdap mỗi thai kỳ, RSV theo mùa và tuổi thai, tránh vắc xin sống trong thai và tiêm sau sinh khi có chỉ định.
 
-19. **DailyMed, RhoGAM label (2026)** "RhoGAM RhD Immune Globulin label" *DailyMed.* URL: https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=d87e4d0b-2442-4135-b3f9-5c4f74845b87&type=pdf [FULL TEXT VERIFIED — nhãn thuốc DailyMed đã fetch, quote lưu raw]
+19. **DailyMed, RhoGAM label (2026)** "RhoGAM RhD Immune Globulin label" *DailyMed.* URL: https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=d87e4d0b-2442-4135-b3f9-5c4f74845b87&type=pdf [FULL TEXT VERIFIED — nhãn thuốc DailyMed đã kiểm chứng, trang chính thức]
 
 &emsp;Tóm tắt định tính: Anti-D dự phòng dùng cho mẹ RhD âm chưa đồng miễn dịch trước sinh, sau sinh trẻ RhD dương và sau sự kiện phơi nhiễm máu RhD dương, bổ sung theo thể tích hồng cầu thai.
 
-20. **Queensland Clinical Guidelines (2026)** "Hypertension and pregnancy flowchart" *Queensland Health.* URL: https://www.health.qld.gov.au/__data/assets/pdf_file/0024/144168/f-hdp-summary.pdf [FULL TEXT VERIFIED — flowchart guideline Queensland đã fetch qua trang chính thức, quote lưu raw]
+20. **Queensland Clinical Guidelines (2026)** "Hypertension and pregnancy flowchart" *Queensland Health.* URL: https://www.health.qld.gov.au/__data/assets/pdf_file/0024/144168/f-hdp-summary.pdf [FETCHED — flowchart Queensland bản đã fetch trước, lần sửa này truy cập trực tiếp bị giới hạn, chưa mở lại toàn văn lần này]
 
 &emsp;Tóm tắt định tính: Tăng huyết áp trong thai cần thuốc uống tuyến đầu an toàn, ngưỡng nặng xử trí khẩn và mục tiêu huyết áp theo hệ guideline đang dùng.
 
-21. **DailyMed, levothyroxine label (2026)** "Levothyroxine sodium label" *DailyMed.* URL: https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=levothyroxine [FULL TEXT VERIFIED — nhãn thuốc DailyMed đã fetch, quote lưu raw]
+21. **DailyMed, levothyroxine label (2026)** "Levothyroxine sodium label" *DailyMed.* URL: https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=levothyroxine [FULL TEXT VERIFIED — nhãn thuốc DailyMed đã kiểm chứng, trang chính thức]
 
 &emsp;Tóm tắt định tính: Levothyroxine hấp thu giảm bởi sắt, canxi và thuốc cản trở hấp thu, cần tách thời gian dùng.
 
@@ -1131,6 +1250,74 @@ BMI cao kèm ngưng thở khi ngủ hoặc huyết áp cao
 
 &emsp;Tóm tắt định tính: sàng lọc cfDNA là xét nghiệm sàng lọc, không phải chẩn đoán, cần tư vấn trước và sau xét nghiệm.
 
-23. **National Institute for Health and Care Excellence (2021)** "Antenatal care, NICE guideline NG201" *NICE.* URL: https://www.nice.org.uk/guidance/ng201 [FULL TEXT VERIFIED — toàn văn HTML NICE đã fetch, quote lưu raw]
+23. **National Institute for Health and Care Excellence (2021)** "Antenatal care, NICE guideline NG201" *NICE.* URL: https://www.nice.org.uk/guidance/ng201 [FULL TEXT VERIFIED — toàn văn HTML NICE đã kiểm chứng, trang chính thức]
 
 &emsp;Tóm tắt định tính: chăm sóc thai kỳ thường quy gồm siêu âm định tuổi quý đầu và siêu âm hình thái giữa thai kỳ theo lịch hẹn chuẩn.
+
+24. **Workowski KA và cộng sự, Centers for Disease Control and Prevention (2021)** "Sexually Transmitted Infections Treatment Guidelines, 2021." *MMWR Recommendations and Reports.* PMID: 34292926. [ABSTRACT VERIFIED — tóm tắt chính thức và trang thai kỳ CDC]
+
+&emsp;Tóm tắt định tính: sàng lọc HIV, giang mai, viêm gan và bệnh lây truyền qua đường tình dục trong thai kỳ giúp điều trị mẹ và phòng lây cho con.
+
+25. **American College of Obstetricians and Gynecologists (2024, tái khẳng định 2025)** "Screening for Syphilis in Pregnancy." *ACOG Practice Advisory.* URL: https://www.acog.org/clinical/guidance/practice-advisory/2024/04/screening-for-syphilis-in-pregnancy/ [GUIDELINE VERIFIED — trang chính thức ACOG]
+
+&emsp;Tóm tắt định tính: sàng lọc giang mai lặp lại phổ quát trong thai kỳ và lúc sinh, điều trị bằng penicillin và giải mẫn cảm khi dị ứng nặng.
+
+26. **American College of Obstetricians and Gynecologists (2017)** "Committee Opinion No. 690: Carrier Screening in the Age of Genomic Medicine" và "Committee Opinion No. 691: Carrier Screening for Genetic Conditions." *Obstetrics and gynecology.* PMID: 28225425 và PMID: 28225426. [ABSTRACT VERIFIED — tóm tắt chính thức]
+
+&emsp;Tóm tắt định tính: đề nghị sàng lọc người mang gen cho mọi người chuẩn bị mang thai hoặc đang mang thai, kèm tư vấn giới hạn xét nghiệm và xét nghiệm bạn đời khi cần.
+
+27. **Korevaar TIM và cộng sự, American Thyroid Association (2026)** "American Thyroid Association 2026 Guidelines for Thyroid Disease in Preconception, Pregnancy, and Postpartum." *Thyroid.* PMID: 42219800. [ABSTRACT VERIFIED — tóm tắt chính thức, chưa đọc toàn văn; con số liều và lịch TSH trong bài đối chiếu qua bài đối chiếu RCOG/ATA thứ cấp, gắn nhãn tại chỗ dạy]
+
+&emsp;Tóm tắt định tính: tối ưu tuyến giáp trước thai, tăng levothyroxine sớm khi có thai và theo dõi TSH định kỳ.
+
+28. **National Institute for Health and Care Excellence** "Epilepsies in children, young people and adults, NICE guideline NG217" và **Medicines and Healthcare products Regulatory Agency** "Valproate reproductive risks." *NICE và GOV.UK.* URL: https://www.nice.org.uk/guidance/ng217 [FETCHED — chưa mở trực tiếp toàn văn NG217 và MHRA trong lần sửa đầu, chi tiết liều đối chiếu qua hướng dẫn cơ sở và trang MHRA; chương trình phòng thai valproate xem mục 39]
+
+&emsp;Tóm tắt định tính: tư vấn tiền thai cho người động kinh, tránh valproate khi có lựa chọn khác và dùng folat liều cao theo hướng dẫn chuyên khoa.
+
+29. **American College of Obstetricians and Gynecologists (2013)** "Committee Opinion No. 548: Weight Gain During Pregnancy." *Obstetrics and gynecology.* [ABSTRACT VERIFIED — chưa mở toàn văn ACOG, bảng tăng cân đối chiếu bảng Viện Y học Hoa Kỳ qua nguồn thứ cấp]
+
+&emsp;Tóm tắt định tính: tăng cân trong thai theo chỉ số khối cơ thể trước thai, tư vấn dinh dưỡng và vận động không kỳ thị.
+
+30. **DailyMed, labetalol hydrochloride label** "Labetalol hydrochloride tablets label." *DailyMed.* URL: https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f9af85d3-a5a7-49d6-aff6-1ca2b2d75450 [FULL TEXT VERIFIED — nhãn thuốc]
+
+&emsp;Tóm tắt định tính: chống chỉ định và tương tác của labetalol, đặc biệt bệnh đường thở, suy tim, block tim và nhịp chậm.
+
+31. **American College of Obstetricians and Gynecologists (2024)** "ACOG Clinical Practice Update: Rh D Immune Globulin Administration After Abortion or Pregnancy Loss at Less Than 12 Weeks of Gestation." *Obstetrics and gynecology.* PMID: 39255498. [ABSTRACT VERIFIED — tóm tắt chính thức]
+
+&emsp;Tóm tắt định tính: bỏ thường quy xét nghiệm Rh và anti-D khi phá thai hoặc mất thai rất sớm, vẫn cân nhắc cá thể và giữ dự phòng ở mốc muộn hơn.
+
+32. **American College of Obstetricians and Gynecologists và Society for Maternal-Fetal Medicine (2021, tái khẳng định 2022)** "Low-Dose Aspirin Use for the Prevention of Preeclampsia and Related Morbidity and Mortality." *ACOG Practice Advisory.* URL: https://www.acog.org/clinical/guidance/practice-advisory/2021/12/low-dose-aspirin-use-for-the-prevention-of-preeclampsia-and-related-morbidity-and-mortality/ [GUIDELINE VERIFIED — toàn văn trang chính thức ACOG, chứa danh sách yếu tố, ngoại lệ yếu tố xã hội và cửa sổ bắt đầu]
+
+&emsp;Tóm tắt định tính: aspirin liều thấp dự phòng tiền sản giật theo yếu tố nguy cơ cao và trung bình, bắt đầu sớm trong thai và dùng tới sinh.
+
+33. **National Institute for Health and Care Excellence** "Hypertension in pregnancy: diagnosis and management, NICE guideline NG133." *NICE.* URL: https://www.nice.org.uk/guidance/ng133/chapter/recommendations [GUIDELINE VERIFIED — toàn văn HTML chính thức NICE, chứa khoảng liều aspirin, mốc dùng và đích huyết áp khi điều trị tăng huyết áp trong thai]
+
+&emsp;Tóm tắt định tính: aspirin dự phòng cho nhóm nguy cơ cao tiền sản giật theo khung NICE, không trộn với khung ACOG; đích huyết áp khi đã dùng thuốc hạ áp theo khung NICE, tách khỏi ngưỡng bắt đầu hoặc tăng thuốc của CHAP.
+
+34. **Poon LC và cộng sự, International Federation of Gynecology and Obstetrics (2019)** "The International Federation of Gynecology and Obstetrics (FIGO) initiative on pre-eclampsia: A pragmatic guide for first-trimester screening and prevention." *International journal of gynaecology and obstetrics.* PMID: 31111484. [ABSTRACT VERIFIED — tóm tắt chính thức, mốc liều buổi tối đối chiếu thêm qua bài OB-52 cùng hệ]
+
+&emsp;Tóm tắt định tính: sàng lọc quý đầu và aspirin buổi tối cho nhóm nguy cơ cao theo khung FIGO.
+
+35. **National Institute for Health and Care Excellence (2025)** "Maternal and child nutrition, NICE guideline NG247." *NICE.* URL: https://www.nice.org.uk/guidance/ng247/chapter/recommendations [GUIDELINE VERIFIED — toàn văn HTML chính thức NICE, chứa khuyến cáo folat liều cao cho đái tháo đường]
+
+&emsp;Tóm tắt định tính: folat trước và trong thai, nhóm nguy cơ dị tật dùng liều cao theo khung NICE.
+
+36. **American College of Obstetricians and Gynecologists (2017)** "Practice Bulletin No. 181: Prevention of Rh D Alloimmunization." *Obstetrics and gynecology.* PMID: 28742673. [ABSTRACT VERIFIED — tóm tắt chính thức; mốc tiêm trước sinh đối chiếu nhãn RhoGAM mục 19]
+
+&emsp;Tóm tắt định tính: dự phòng đồng miễn dịch RhD trước sinh, sau sinh và sau sự kiện phơi nhiễm.
+
+37. **DailyMed, nhãn methyldopa, nifedipine phóng thích kéo dài, semaglutide và tirzepatide** "Nhãn thuốc chính thức DailyMed." *DailyMed.* URL: https://dailymed.nlm.nih.gov/dailymed/ [FULL TEXT VERIFIED — nhãn chính thức đã mở, chứa chống chỉ định và mốc rửa thuốc]
+
+&emsp;Tóm tắt định tính: chống chỉ định thuốc hạ áp và rửa thuốc chuyển hóa trước thai kỳ dự kiến theo từng nhãn.
+
+38. **American College of Obstetricians and Gynecologists** "COVID-19 Vaccination Considerations for Obstetric-Gynecologic Care." *ACOG Practice Advisory.* URL: https://www.acog.org/clinical/clinical-guidance/practice-advisory/articles/2020/12/covid-19-vaccination-considerations-for-obstetric-gynecologic-care [GUIDELINE VERIFIED — toàn văn trang chính thức ACOG]
+
+&emsp;Tóm tắt định tính: tiêm COVID-19 trước, trong và sau thai theo khung ACOG, đối chiếu lịch cơ sở.
+
+39. **Medicines and Healthcare products Regulatory Agency** "Valproate use by women and girls." *GOV.UK.* URL: https://www.gov.uk/guidance/valproate-use-by-women-and-girls [GUIDELINE VERIFIED — trang chính thức GOV.UK, chứa chương trình phòng thai]
+
+&emsp;Tóm tắt định tính: valproate ở người có khả năng mang thai chỉ khi chương trình phòng thai được tuân thủ đầy đủ.
+
+40. **American College of Obstetricians and Gynecologists (2022, tái khẳng định 2025)** "Clinical Guidance for the Integration of the Findings of the Chronic Hypertension and Pregnancy (CHAP) Study." *ACOG Practice Advisory.* URL: https://www.acog.org/clinical/guidance/practice-advisory/2022/04/clinical-guidance-for-the-integration-of-the-findings-of-the-chronic-hypertension-and-pregnancy-chap-study/ [GUIDELINE VERIFIED — toàn văn trang chính thức ACOG, chứa ngưỡng bắt đầu hoặc tăng thuốc và câu CHAP không thiết lập đích huyết áp]
+
+&emsp;Tóm tắt định tính: dùng ngưỡng bắt đầu hoặc tăng thuốc hạ áp cho tăng huyết áp mạn trong thai thay vì chờ huyết áp nặng, và không suy ra một đích huyết áp từ thử nghiệm.
