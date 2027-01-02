@@ -1142,7 +1142,7 @@ Kết luận: bài này vận hành theo phân tầng SMFM, tức 21–25 mm kh�
 ## 9. ÁP DỤNG TẠI VIỆT NAM [CỐT LÕI]
 
 &emsp;Bài này không dạy tỉ lệ sinh non của Việt Nam hay của một bệnh viện cụ thể, vì chưa có tài liệu tham khảo đối chiếu được cho số đó trong bài; quyết định dự phòng vì vậy dựa trên tiền sử, CL đo chuẩn và chống chỉ định của từng thai phụ, không dựa trên tỉ lệ nền chưa nguồn.
-**CHƯA VIẾT:** tỉ lệ sinh non quốc gia hiện nay, mức sẵn có thực tế của từng dạng progesterone, pessary và cerclage bụng theo tuyến, và tỉ lệ hình ảnh CL đạt chuẩn tại Việt Nam; bài này không dạy các số đó khi chưa có nguồn đối chiếu.
+**Giới hạn:** tỉ lệ sinh non quốc gia hiện nay, mức sẵn có thực tế của từng dạng progesterone, pessary và cerclage bụng theo tuyến, và tỉ lệ hình ảnh chiều dài cổ tử cung đạt chuẩn tại Việt Nam chưa có số đối chiếu được; bài này không dạy các số đó.
 Kiểm đúng sản phẩm progesterone sẽ kê tại cơ sở, gồm hàm lượng, đường dùng và tá dược đậu nành/đậu phộng, trước khi áp danh sách chống chỉ định ở §3.4.
 
 &emsp;**Plan A khi đủ nguồn lực:** đo CL qua ngã âm đạo đúng quy trình ở thai phụ có tiền sử hoặc siêu âm hình thái 18–22 tuần phát hiện cổ ngắn, chọn progesterone hoặc cerclage theo bảng §6.1, đo lại CL mỗi 1–2 tuần tới 24 tuần khi đang dùng progesterone.
@@ -1345,7 +1345,7 @@ Lối ra là theo dõi sát, dặn dấu hiệu báo động, đo lại CL mỗi
 Điều kiện song thai mở cổ trong bài vì vậy ghi theo khung bằng chứng Roman 2020 kèm hướng ACOG qua tóm tắt thứ cấp, không ghi khung trial thành ngưỡng nguyên văn của ACOG.
 RCOG 2022, NICE NG25, SMFM 2024 và ISUOG 2022 lệch nhau ở ngưỡng tiền sử, biên CL, cửa sổ cerclage theo khám, progesterone ở CL 21–25 mm và mốc dừng progesterone; bài này ghi cả hai phía và nêu mốc vận hành đã chọn ở §8.
 
-&emsp;**CHƯA VIẾT:** tỉ lệ sinh non quốc gia hiện nay, mức sẵn có thực tế của từng dạng progesterone, pessary và cerclage bụng theo tuyến, và tỉ lệ hình ảnh CL đạt chuẩn tại Việt Nam.
+&emsp;**Giới hạn:** tỉ lệ sinh non quốc gia hiện nay, mức sẵn có thực tế của từng dạng progesterone, pessary và cerclage bụng theo tuyến, và tỉ lệ hình ảnh chiều dài cổ tử cung đạt chuẩn tại Việt Nam chưa có số đối chiếu được.
 Khi các mục này quyết định một ca cụ thể, hội chẩn chuyên khoa và kiểm nguồn gốc tại thời điểm kê đơn/thủ thuật, không lấp khoảng trống bằng thói quen cơ sở.
 Số tiên lượng song thai Hughes 2025 trên BMJ Medicine trong bài chỉ dùng cho tiên lượng, không đổi ngưỡng hành động.
 Bằng chứng pessary vẫn mâu thuẫn giữa PECEP, TOPS và SuPPoRT; kết luận không thường quy dựa trên TOPS cùng SMFM, ACOG và ISUOG, đồng thời công khai SuPPoRT không có nhóm không điều trị.
