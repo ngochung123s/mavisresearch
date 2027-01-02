@@ -133,6 +133,24 @@
 
 &emsp;Giai đoạn 2 kéo dài theo ACOG 2024: rặn hơn 3 giờ ở con so, hơn 2 giờ ở con rạ; đây là mốc kéo dài buộc đánh giá lại và gọi cấp cao, không mặc định đồng nghĩa đình trệ hay tự động mổ, và đình trệ hoặc chậm giai đoạn 2 có thể nhận diện sớm hơn mốc khi đầu không xoay, không xuống dù cơn co và nỗ lực rặn đủ, mẹ hoặc thai nguy thì không chờ mốc.
 
+&emsp;Pha tiềm tàng kéo dài theo ACOG 2024 có thể định nghĩa là hơn 16 giờ, mốc 16 giờ này là ước lượng bách phân vị 95 bảo thủ nhất của khoảng từ lúc nhập viện đến giai đoạn hoạt động ở con so, không phải đồng hồ tính từ cơn đau đầu tiên ở nhà cho mọi người; không có định nghĩa đình trệ pha tiềm tàng dựa trên bằng chứng, và không mổ chỉ vì pha tiềm tàng kéo dài khi mẹ và thai ổn [NGOÀI ABSTRACT].
+
+&emsp;Khởi phát thất bại theo ACOG 2024 chỉ nên kết luận sau khi đã truyền oxytocin ít nhất 12 đến 18 giờ sau vỡ ối mà vẫn không tiến triển pha tiềm tàng, khi mẹ và thai ổn; tiếp tục quá 18 giờ cá thể hóa theo đặc điểm lâm sàng, mong muốn người mẹ và bàn luận nguy cơ lợi ích, 12 giờ không phải lệnh mổ tự động và 18 giờ không phải trần cứng [NGOÀI ABSTRACT].
+
+&emsp;Đồng bộ OB-44 mục 5.10 và 12: NICE NG207 gọi khởi phát không thành công là chuyển dạ không bắt đầu sau 1 chu trình điều trị, định nghĩa nghiên cứu là mổ dưới 6 cm sau ít nhất 12 giờ oxytocin từ khi vỡ ối, 2 định nghĩa này khác mốc ACOG 12 đến 18 giờ ở trên nên hồ sơ phải ghi đang dùng định nghĩa nào.
+
+&emsp;Chậm giai đoạn hoạt động có thể định nghĩa thận trọng là mở ít hơn 1 cm trong 2 giờ sau 6 cm, nhưng mở chậm mà vẫn có thay đổi cổ tử cung ít nhất mỗi 4 giờ và mẹ thai ổn thì không phải chỉ định mổ.
+
+&emsp;NICE NG235 mục 1.8.1 định nghĩa giai đoạn 1 đã thiết lập (established first stage) là cơn co đều kèm cổ tử cung mở tiến triển từ 4 cm, thiếu 1 trong 3 ý cơn co đều, mở tiến triển và từ 4 cm thì chưa gọi đã thiết lập theo NICE.
+
+&emsp;NICE NG235 mục 1.8.42 nghi chậm giai đoạn 1 đã thiết lập khi mở ít hơn 2 cm trong 4 giờ ở con so, và ở con rạ là mở ít hơn 2 cm trong 4 giờ hoặc tiến triển chậm dần so với trước, kèm đánh giá độ xuống, độ xoay và thay đổi cơn co.
+
+&emsp;NICE NG235 mục 1.8.45: nghi chậm thì khám âm đạo lại sau 2 giờ và chẩn đoán chậm khi tiến triển ít hơn 1 cm trong 2 giờ đó; đây là chẩn đoán chậm của NICE, không phải đình trệ ACOG 2024.
+
+&emsp;Excerpt nguyên văn NICE NG235 mục 1.8.45 (2023, cập nhật 2026): "Advise all women with suspected delay in the established first stage of labour to have a vaginal examination 2 hours later, and diagnose delay if progress is less than 1 cm" (https://www.nice.org.uk/guidance/NG235/chapter/recommendations).
+
+&emsp;Ba mốc 4 cm của NICE, 5 cm của WHO và 6 cm của ACOG khác mục đích; bài này dùng ACOG 2024 cho đình trệ và WHO Labour Care Guide cho ngưỡng cảnh báo, cơ sở theo NICE phải ghi rõ đang theo NICE và không trộn mốc.
+
 &emsp;Cơn co quá dày (tachysystole) theo định nghĩa ACOG là hơn 5 cơn co trong 10 phút, tính trung bình trong 30 phút, và phải ghi kèm có hay không có giảm tốc nhịp tim thai, vì 2 tình huống này khác hẳn mức khẩn; định nghĩa này không tự cho ngưỡng truyền lại oxytocin, ngưỡng vận hành theo SOP cơ sở, nếu SOP theo NICE NG235 thì hơn 4 cơn trong 10 phút đã giảm hoặc ngừng oxytocin đến khi còn 4 cơn trở xuống và CTG bệnh lý thì ngừng ngay, chi tiết ở mục 5.2.
 
 ### 🛑 DỪNG 1 PHÚT — TỰ KIỂM TRA
@@ -263,11 +281,13 @@
 - **Độ mềm:** cứng 0 điểm, trung bình 1 điểm, mềm 2 điểm.
 - **Hướng:** sau 0 điểm, giữa 1 điểm, trước 2 điểm.
 
-&emsp;Bishop từ 8 điểm coi là thuận lợi, khả năng sinh âm đạo sau khởi phát gần chuyển dạ tự nhiên.
+&emsp;Bishop từ 6 điểm trở xuống coi là chưa thuận lợi theo ACOG và NICE NG207, cần làm mềm cổ tử cung trước tăng co theo OB-44 mục 3.4 [NGOÀI ABSTRACT].
 
-&emsp;Bishop từ 6 điểm trở xuống coi là chưa thuận lợi trong nhiều nghiên cứu làm mềm cổ tử cung, cần làm mềm trước tăng co theo OB-44.
+&emsp;Bishop 7 đến 8 điểm là vùng quyết định theo khung cơ sở đã chốt: NICE NG207 coi trên 6 điểm là bấm ối kèm oxytocin, ACOG chỉ coi trên 8 điểm mới có khả năng sinh âm đạo sau khởi phát gần chuyển dạ tự nhiên, nên đúng 8 điểm vẫn thuộc vùng quyết định 7 đến 8, chưa phải trên 8 [NGOÀI ABSTRACT].
 
-&emsp;Bishop 7 điểm là vùng giữa, quyết định theo con so con rạ, chỉ định khởi phát và tình trạng thai.
+&emsp;Biến thể ngưỡng trong nghiên cứu: một số nghiên cứu dùng dưới 6 điểm, tức từ 5 điểm trở xuống, làm ngưỡng chưa thuận lợi, khác ngưỡng từ 6 điểm trở xuống của ACOG và NICE ở trên; ghi hồ sơ phải ghi khung đang dùng, không đổi ngưỡng giữa ca [NGOÀI ABSTRACT].
+
+&emsp;Quyết định ở Bishop 7 đến 8 điểm đọc cùng con so hay con rạ, độ lọt, chỉ định khởi phát, sẹo cũ và tình trạng thai.
 
 | Thành phần Bishop | 0 điểm | 1 điểm | 2 điểm | 3 điểm |
 |---|---|---|---|---|
@@ -287,7 +307,7 @@
 
 &emsp;Ngưỡng Bishop trong bài này là quy ước thực hành, không phải ranh giới tuyệt đối cho mọi cơ sở và mọi nghiên cứu.
 
-&emsp;Quyết định ở Bishop 7 điểm phải đọc cùng con so hay con rạ, chỉ định khởi phát, sẹo cũ và tình trạng thai [NGOÀI ABSTRACT].
+&emsp;Quyết định ở Bishop 7 đến 8 điểm phải đọc cùng con so hay con rạ, độ lọt, chỉ định khởi phát, sẹo cũ và tình trạng thai, đồng thời ghi khung NICE trên 6 điểm hay ACOG trên 8 điểm đang chi phối ca [NGOÀI ABSTRACT].
 
 &emsp;Ví dụ Bishop thuận lợi: mở 3 cm được 2 điểm, xóa 80% được 3 điểm, độ lọt -1 được 2 điểm, mềm được 2 điểm, hướng trước được 2 điểm, tổng 11 điểm.
 
@@ -357,7 +377,7 @@
 | 8 cm | Từ 2,5 giờ không tiến triển | Quyết định hỗ trợ, tăng co, thủ thuật hay mổ theo nhánh |
 | 9 cm | Từ 2 giờ không tiến triển | Đánh giá giai đoạn sắp mở hết và độ xuống thật |
 
-&emsp;Ngưỡng trên chép từ cột cảnh báo in trên biểu mẫu WHO Labour Care Guide trong ảnh mục này và đối chiếu manual WHO năm 2020 [FULL TEXT VERIFIED] (https://iris.who.int/server/api/core/bitstreams/94326918-1f91-49a2-a857-12831cd51b91/content), xem mục 14 số 11.
+&emsp;Ngưỡng trên chép từ cột cảnh báo in trên biểu mẫu WHO Labour Care Guide trong ảnh mục này và đối chiếu manual WHO năm 2020 (https://iris.who.int/server/api/core/bitstreams/94326918-1f91-49a2-a857-12831cd51b91/content), xem mục 14 số 11.
 
 &emsp;Cầm tay vẽ partograph cổ điển bước 1: ghi giờ bắt đầu vẽ khi cổ tử cung 4 cm, chấm độ mở và độ xuống đúng cột giờ.
 
@@ -381,6 +401,10 @@
 
 &emsp;Bẫy hay nhầm thứ hai là đổi biểu mẫu giữa ca làm mất mốc thời gian, nếu đổi phải ghi rõ giờ đổi và mốc mở lúc đổi.
 
+&emsp;Cảnh báo cơn co in trên biểu mẫu WHO Labour Care Guide: cơn co từ 2 cơn trở xuống hoặc hơn 5 cơn trong 10 phút, hoặc mỗi cơn ngắn hơn 20 giây hay dài hơn 60 giây, đều khoanh cảnh báo, báo hộ sinh trưởng hoặc bác sĩ cấp cao và ghi đánh giá cùng hành động; cảnh báo hơn 5 cơn này là ngưỡng cảnh báo của biểu mẫu, không tự thay ngưỡng vận hành giảm, ngừng oxytocin của SOP ở mục 5.2.
+
+&emsp;Giai đoạn 2 theo WHO: giai đoạn 2 thường hoàn thành trong 3 giờ ở lần sinh đầu và 2 giờ ở lần sinh sau, chạm hoặc vượt mốc này là cảnh báo đánh giá lại và gọi cấp cao, viết là từ 3 giờ và từ 2 giờ khi dùng làm mốc cảnh báo; khác ACOG 2024 định nghĩa giai đoạn 2 kéo dài là rặn hơn 3 giờ ở con so và hơn 2 giờ ở con rạ, dấu hơn của ACOG không đổi thành dấu từ khi chép sang khung WHO và ngược lại.
+
 
 ### 3.5. Phân luồng khi tiến triển chậm
 
@@ -398,7 +422,9 @@
 >
 > Không dùng mốc 5 cm, 6 cm, ngưỡng Labour Care Guide hay giờ đình trệ để trì hoãn xử trí các dấu hiệu trên.
 >
-> Cơn co quá dày kèm giảm tốc hoặc CTG bệnh lý: ngừng oxytocin ngay, hồi sức trong tử cung và gọi hỗ trợ trước khi bàn bước tiếp theo; nếu SOP theo NICE NG235, hơn 4 cơn trong 10 phút đã là ngưỡng giảm hoặc ngừng oxytocin dù chưa đủ định nghĩa tachysystole của ACOG.
+> Cơn co quá dày kèm giảm tốc hoặc CTG bệnh lý, hoặc cơn co dài hơn 2 phút hay tăng trương lực không giãn hết: ngừng oxytocin ngay, hồi sức trong tử cung, cân nhắc giảm co cấp và gọi hỗ trợ trước khi bàn bước tiếp theo; nếu SOP theo NICE NG235, hơn 4 cơn trong 10 phút đã là ngưỡng giảm hoặc ngừng oxytocin dù chưa đủ định nghĩa tachysystole của ACOG.
+>
+> Tim thai vẫn bất thường sau khi ngừng thuốc gây co: terbutaline 0,25 mg tiêm dưới da nếu không chống chỉ định, đồng thời chuẩn bị mổ, chi tiết ở mục 5.2.
 
 
 &emsp;Thứ tự hỏi cầm tay khi chậm tiến triển: thai ổn không, mẹ ổn không, cơn co đủ không, cổ tử cung đổi không, đầu xuống và xoay không.
@@ -456,7 +482,7 @@
 
 &emsp;Sau 6 cm chuyển dạ tăng tốc, con rạ nhanh hơn con so rõ.
 
-&emsp;Excerpt nguồn tại chỗ, Zhang và cộng sự 2010: "Labor may take more than 6 hours to progress from 4 to 5 cm and more than 3 hours to progress from 5 to 6 cm" (PMID: 21099592).
+&emsp;Excerpt nguyên văn tại chỗ, Zhang và cộng sự 2010: "Labor may take more than 6 hours to progress from 4 to 5 cm and more than 3 hours to progress from 5 to 6 cm" (PMID: 21099592).
 
 &emsp;Đọc excerpt đúng cách: đây là thời gian chậm vẫn gặp ở chuyển dạ sinh thường, không phải lệnh chờ đủ số giờ đó ở mọi ca.
 
@@ -469,19 +495,19 @@
 
 &emsp;Đình trệ giai đoạn hoạt động: ít nhất 6 cm, vỡ ối, không mở thêm dù 4 giờ cơn co đủ hoặc 6 giờ cơn co chưa đủ kèm oxytocin.
 
-&emsp;Cơn co đủ khi đo áp lực buồng tử cung hơn 200 đơn vị Montevideo, nhưng ngưỡng này từ nghiên cứu nhỏ, phải đọc cùng lâm sàng.
+&emsp;Cơn co đủ thường lấy mốc hơn 200 đơn vị Montevideo (Montevideo units, MVU) trong cửa sổ 10 phút, MVU là tổng biên độ các cơn co trên trương lực nền đo bằng catheter áp lực buồng tử cung (intrauterine pressure catheter) sau vỡ ối, không tính được từ máy đo cơn co ngoài thành bụng; ngưỡng này từ nghiên cứu nhỏ, phải đọc cùng lâm sàng và không bắt buộc đặt catheter chỉ để đủ số khi lâm sàng đã rõ.
 
 &emsp;Giai đoạn 2 kéo dài: rặn hơn 3 giờ con so, hơn 2 giờ con rạ; mốc này không mặc định là đình trệ, phải đọc cùng xoay, xuống, cơn co, nỗ lực rặn và tình trạng mẹ thai.
 
-&emsp;Excerpt nguồn tại chỗ, ACOG Clinical Practice Guideline số 8 năm 2024 [FULL TEXT VERIFIED]: "cervical dilation of 6 cm be considered the start of the active phase of labor" (PMID: 38096556), https://www.acog.org/clinical/guidance/clinical-practice-guideline/2024/01/first-and-second-stage-labor-management.
+&emsp;Excerpt nguyên văn tại chỗ, ACOG Clinical Practice Guideline số 8 năm 2024 [NGOÀI ABSTRACT]: "cervical dilation of 6 cm be considered the start of the active phase of labor" (PMID: 38096556), https://www.acog.org/clinical/guidance/clinical-practice-guideline/2024/01/first-and-second-stage-labor-management.
 
-&emsp;Excerpt đình trệ cùng guideline [FULL TEXT VERIFIED]: "at least 6-cm dilated with rupture of membranes despite 4 hours of adequate uterine activity or 6 hours of inadequate uterine activity with oxytocin augmentation" (PMID: 38096556), https://www.acog.org/clinical/guidance/clinical-practice-guideline/2024/01/first-and-second-stage-labor-management.
+&emsp;Excerpt nguyên văn đình trệ cùng guideline [NGOÀI ABSTRACT]: "at least 6-cm dilated with rupture of membranes despite 4 hours of adequate uterine activity or 6 hours of inadequate uterine activity with oxytocin augmentation" (PMID: 38096556), https://www.acog.org/clinical/guidance/clinical-practice-guideline/2024/01/first-and-second-stage-labor-management.
 
-&emsp;Excerpt giai đoạn 2 cùng guideline [FULL TEXT VERIFIED]: "more than 3 hours of pushing in nulliparous individuals and 2 hours of pushing in multiparous individuals" (PMID: 38096556), https://www.acog.org/clinical/guidance/clinical-practice-guideline/2024/01/first-and-second-stage-labor-management.
+&emsp;Excerpt nguyên văn giai đoạn 2 cùng guideline [NGOÀI ABSTRACT]: "more than 3 hours of pushing in nulliparous individuals and 2 hours of pushing in multiparous individuals" (PMID: 38096556), https://www.acog.org/clinical/guidance/clinical-practice-guideline/2024/01/first-and-second-stage-labor-management.
 
-&emsp;Excerpt cơn co đủ cùng guideline [FULL TEXT VERIFIED]: cơn co đủ khi đo áp lực buồng tử cung hơn 200 đơn vị Montevideo (Montevideo units, MVU) (PMID: 38096556), https://www.acog.org/clinical/guidance/clinical-practice-guideline/2024/01/first-and-second-stage-labor-management.
+&emsp;Diễn đạt nguồn, không phải excerpt nguyên văn, ACOG Clinical Practice Guideline số 8 năm 2024: cơn co đủ thường lấy mốc hơn 200 MVU trong cửa sổ 10 phút đo bằng catheter áp lực buồng tử cung, pha tiềm tàng kéo dài có thể định nghĩa hơn 16 giờ với mốc 16 giờ là bách phân vị 95 từ nhập viện đến giai đoạn hoạt động ở con so, không mổ chỉ vì pha tiềm tàng kéo dài khi mẹ thai ổn, và oxytocin ít nhất 12 đến 18 giờ sau vỡ ối trước khi kết luận khởi phát không thành công [NGOÀI ABSTRACT] (PMID: 38096556), https://www.acog.org/clinical/guidance/clinical-practice-guideline/2024/01/first-and-second-stage-labor-management.
 
-&emsp;Bốn excerpt trên là nguồn của các mốc quyết định trong bài và đã đối chiếu toàn văn LWW của guideline, abstract của guideline không ghi các số này nên bài không dựa vào abstract cho các mốc này mà gắn nhãn [FULL TEXT VERIFIED] kèm URL ACOG tại chỗ; riêng excerpt giai đoạn 2 chỉ định nghĩa mốc kéo dài, không nói chờ đủ 3 giờ hoặc 2 giờ mới được nhận diện đình trệ, đầu không xoay hoặc không xuống dù cơn co và rặn đủ, hoặc mẹ thai nguy, phải gọi cấp cao và đổi kế hoạch sớm hơn mốc.
+&emsp;Ba excerpt tiếng Anh trong ngoặc kép ở trên là nguyên văn khuyến cáo, đoạn diễn đạt ngay trên không đặt trong ngoặc kép và không gọi là excerpt; abstract của guideline không ghi các số này nên bài gắn nhãn [NGOÀI ABSTRACT] kèm URL ACOG tại chỗ; riêng excerpt giai đoạn 2 chỉ định nghĩa mốc kéo dài, không nói chờ đủ 3 giờ hoặc 2 giờ mới được nhận diện đình trệ, đầu không xoay hoặc không xuống dù cơn co và rặn đủ, hoặc mẹ thai nguy, phải gọi cấp cao và đổi kế hoạch sớm hơn mốc.
 
 
 ### 4.3. WHO 2018 và Labour Care Guide 2020
@@ -490,13 +516,13 @@
 
 &emsp;Labour Care Guide thay partograph cổ điển bằng ngưỡng cảnh báo từng cm, chăm sóc hỗ trợ và quyết định chung.
 
-&emsp;Excerpt WHO Labour Care Guide manual năm 2020 [FULL TEXT VERIFIED]: biểu mẫu được bắt đầu ở giai đoạn hoạt động khi cổ tử cung mở 5 cm trở lên, ngưỡng cảnh báo in trên biểu mẫu ở ảnh mục 3.4 là 5 cm từ 6 giờ, 6 cm từ 5 giờ, 7 cm từ 3 giờ, 8 cm từ 2,5 giờ, 9 cm từ 2 giờ (https://iris.who.int/server/api/core/bitstreams/94326918-1f91-49a2-a857-12831cd51b91/content), xem mục 14 số 11.
+&emsp;Diễn đạt nguồn, không phải excerpt nguyên văn, WHO Labour Care Guide manual năm 2020: biểu mẫu được bắt đầu ở giai đoạn hoạt động khi cổ tử cung mở 5 cm trở lên, ngưỡng cảnh báo in trên biểu mẫu ở ảnh mục 3.4 là 5 cm từ 6 giờ, 6 cm từ 5 giờ, 7 cm từ 3 giờ, 8 cm từ 2,5 giờ, 9 cm từ 2 giờ, cảnh báo cơn co từ 2 cơn trở xuống hoặc hơn 5 cơn trong 10 phút và mỗi cơn ngắn hơn 20 giây hay dài hơn 60 giây (https://iris.who.int/server/api/core/bitstreams/94326918-1f91-49a2-a857-12831cd51b91/content), xem mục 14 số 11.
 
 &emsp;Hofmeyr và cộng sự năm 2021 giới thiệu Labour Care Guide, bài này không gán số in trên biểu mẫu cho bài đó, số biểu mẫu lấy từ manual WHO ở mục 14 số 11, xem thêm mục 14 số 4.
 
 &emsp;Ngưỡng cảnh báo buộc đánh giá lại, không phải ngưỡng mổ tự động.
 
-&emsp;Excerpt toàn văn WHO 2018 [NGOÀI ABSTRACT]: "more rapid cervical dilatation from 5 cm until full dilatation" và can thiệp tăng tốc trước ngưỡng này không được khuyến cáo khi mẹ và thai ổn (PMID: 30070803).
+&emsp;Excerpt nguyên văn WHO 2018 [NGOÀI ABSTRACT]: "more rapid cervical dilatation from 5 cm until full dilatation" (PMID: 30070803); diễn đạt kèm theo, không phải nguyên văn: can thiệp tăng tốc trước ngưỡng 5 cm không được khuyến cáo khi mẹ và thai ổn, và giai đoạn 2 thường hoàn thành trong 3 giờ ở lần sinh đầu và 2 giờ ở lần sinh sau.
 
 
 ### 4.4. Bishop 1964
@@ -507,9 +533,9 @@
 
 &emsp;ACOG Clinical Practice Guideline số 9 năm 2025 về làm mềm cổ tử cung áp dụng chủ yếu cho thai đủ tháng, đơn thai, ngôi đầu, ối còn nguyên theo abstract (PMID: 40924411).
 
-&emsp;Ngưỡng Bishop từ 8 điểm thuận lợi và từ 6 điểm trở xuống chưa thuận lợi là quy ước thực hành trong bài và OB-44, abstract guideline không ghi ngưỡng này [NGOÀI ABSTRACT].
+&emsp;Ngưỡng Bishop là quy ước thực hành, abstract guideline không ghi ngưỡng này [NGOÀI ABSTRACT]: từ 6 điểm trở xuống chưa thuận lợi theo ACOG và NICE NG207, 7 đến 8 điểm là vùng quyết định, trên 8 điểm mới gần chuyển dạ tự nhiên theo ACOG, và một số nghiên cứu dùng biến thể dưới 6 điểm làm ngưỡng chưa thuận lợi, đồng bộ OB-44 mục 3.4.
 
-&emsp;Vì vậy Bishop 7 điểm không tự quyết định, phải đọc cùng con so con rạ, chỉ định và tình trạng thai.
+&emsp;Vì vậy Bishop 7 đến 8 điểm không tự quyết định, phải đọc cùng con so con rạ, độ lọt, chỉ định, sẹo cũ, tình trạng thai và khung cơ sở đã chốt.
 
 &emsp;Cơn co quá dày được ACOG định nghĩa hơn 5 cơn co trong 10 phút tính trung bình trong 30 phút và phải ghi kèm giảm tốc hay không [NGOÀI ABSTRACT] (PMID: 40966736); đây là ngưỡng định nghĩa, còn ngưỡng vận hành giảm, ngừng và truyền lại oxytocin theo SOP cơ sở, ví dụ SOP theo NICE NG235 dùng hơn 4 cơn trong 10 phút và CTG bệnh lý, xem mục 5.2 và mục 14 số 9.
 
@@ -545,7 +571,61 @@
 
 &emsp;Trước tăng co phải trả lời: ngôi thế đã rõ chưa, đầu lọt chưa, có sẹo mổ cũ không, có dấu bất tương xứng không, tim thai ổn không.
 
-&emsp;Thuốc tăng co và liều theo phác đồ cơ sở, bài này không chép liều, phải có theo dõi cơn co và tim thai.
+&emsp;CÂU CHUẨN OXYTOCIN TĂNG CO: ghi tên SOP và khung liều đang theo trong đơn trước khi truyền; khung nhãn bắt đầu 0,5 đến 1 miliđơn vị mỗi phút truyền tĩnh mạch bằng bơm, tăng 1 đến 2 miliđơn vị mỗi phút mỗi 30 đến 60 phút.
+
+&emsp;Khung liều thấp ACOG đồng bộ OB-44 mục 5.7 bắt đầu 0,5 đến 2 miliđơn vị mỗi phút, tăng 1 đến 2 miliđơn vị mỗi phút mỗi 15 đến 40 phút; khung NICE NG235 mục 1.8.54 tăng không thường xuyên hơn mỗi 30 phút tới 3 đến 4 cơn co trong 10 phút.
+
+&emsp;CÂU CHUẨN WHO-PQ 2025, nhãn RH083 bản tháng 3 năm 2025 thay khung bản tháng 2 năm 2020, không trộn liều khởi đầu, khoảng tăng hay trần của 2 bản: pha 2,5 đơn vị oxytocin trong 500 mL, bắt đầu 2,5 miliđơn vị mỗi phút, tăng bước 2,5 miliđơn vị mỗi phút mỗi 30 phút tới khi đạt 3 cơn co trong 10 phút, mỗi cơn kéo dài 40 giây, rồi giữ tốc độ đó.
+
+&emsp;Chưa đạt kiểu cơn co tốt ở 15 miliđơn vị mỗi phút thì đổi nồng độ thành 5 đơn vị trong 500 mL, chỉnh tốc độ về đúng 15 miliđơn vị mỗi phút, rồi tăng bước 5 miliđơn vị mỗi phút mỗi 30 phút tới 30 miliđơn vị mỗi phút; người mang thai từ lần thứ 2 trở lên (multigravida) chưa đạt kiểu cơn co tốt ở 30 miliđơn vị mỗi phút thì sắp xếp mổ lấy thai, không tăng tiếp theo khung này.
+
+&emsp;Người mang thai lần đầu (primigravida) chưa đạt kiểu cơn co tốt sau 30 phút ở 30 miliđơn vị mỗi phút thì đổi nồng độ thành 10 đơn vị trong 500 mL, chỉnh tốc độ thành 40 miliđơn vị mỗi phút, tăng sau 30 phút tới tối đa 60 miliđơn vị mỗi phút; chưa đạt kiểu cơn co tốt sau 1 giờ ở tốc độ tối đa 60 miliđơn vị mỗi phút thì sắp xếp mổ lấy thai.
+
+&emsp;Phân loại trần WHO-PQ 2025 theo lần mang thai, không đồng nghĩa con so hay con rạ theo lần sinh: primigravida là mang thai lần đầu, multigravida là mang thai từ lần thứ 2 trở lên; ví dụ người G2P0, tức đã mang thai trước đó nhưng chưa từng đẻ, thuộc nhóm multigravida với trần 30 miliđơn vị mỗi phút, chưa đạt cơn co tốt ở 30 miliđơn vị mỗi phút thì sắp xếp mổ, không leo lên 40 đến 60 miliđơn vị mỗi phút như nhóm mang thai lần đầu.
+
+&emsp;Excerpt nguyên văn nhãn WHO-PQ oxytocin RH083 bản tháng 3 năm 2025, mục 4.2: "In multigravida women, if a good contraction pattern has not been established with oxytocin infusion rate of 30 milliunits/minute a caesarean section should be arranged" và "In primigravida women, if a good contraction pattern has not been established after 30 minutes with oxytocin infusion rate of 30 milliunits/minute" và "If a good contraction pattern has not been established after 1 hour at the maximum rate, a caesarean section should be arranged" (https://extranet.who.int/prequal/sites/default/files/whopar_files/RH083part4v2_1.pdf), xem mục 14 số 16.
+
+&emsp;Điểm dừng WHO-PQ 2025: ngừng truyền ngay nếu hơn 5 cơn co trong 10 phút, bất kỳ cơn co nào dài hơn 60 giây, hoặc tim thai dưới 100 lần mỗi phút hay trên 180 lần mỗi phút; bắt đầu oxytocin ít nhất 6 giờ sau prostaglandin đặt âm đạo.
+
+&emsp;Excerpt nguyên văn nhãn WHO-PQ oxytocin RH083, bản tháng 3 năm 2025: "The initial infusion rate of oxytocin should be set at 2.5 milliunits/minute" và "increased at 30-minute intervals until a contraction pattern similar to that of normal labour is established (i.e. 3 contractions in 10 minutes, each lasting 40 seconds)" và "increased in steps of 2.5 milliunits/minute" 
+
+&emsp;Excerpt nguyên văn điểm dừng cùng nhãn: "If there are more than 5 contractions in 10 minutes or if any contraction lasts longer than 60 seconds, the infusion must be stopped" và "If the fetal heart rate is less than 100 beats/minute or more than 180 beats/minute, the infusion must be stopped" và "Oxytocin should be started at least 6 hours after use of any vaginal prostaglandins" (https://extranet.who.int/prequal/sites/default/files/whopar_files/RH083part4v2_1.pdf), xem mục 14 số 16; mọi khung đều kèm theo dõi liên tục cơn co và tim thai, không trộn liều khởi đầu của khung này với khoảng tăng của khung kia.
+
+&emsp;Excerpt nguyên văn nhãn oxytocin DailyMed: "The initial dose should be 0.5–1 mU/min" và "At 30–60 minute intervals the dose should be gradually increased in increments of 1–2 mU/min until the desired contraction pattern has been established" và "rates exceeding 9–10 mU/min are rarely required" ở thai đủ tháng (https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6e5a66fc-e507-497c-b5ce-44a8c95898ad), xem mục 14 số 12.
+
+&emsp;Mốc hơn 9 đến 10 miliđơn vị mỗi phút hiếm khi cần ở thai đủ tháng là cảnh báo rà soát của nhãn, không phải trần cứng; đồng bộ OB-44 mục 5.7, bác sĩ cấp cao phải khám lại NGAY khi vượt 20 miliđơn vị mỗi phút, tức trước khi tăng qua 20 miliđơn vị mỗi phút, không chờ tới 30 miliđơn vị mỗi phút mới khám lại; 20 miliđơn vị mỗi phút là mốc khám lại của bài, không phải trần của nhãn.
+
+&emsp;WHO-PQ 2025 cho phép tới 30 miliđơn vị mỗi phút ở người mang thai từ lần thứ 2 trở lên (multigravida) và tối đa 60 miliđơn vị mỗi phút ở người mang thai lần đầu (primigravida) nên 20 miliđơn vị mỗi phút không phải trần nhãn mà là mốc cấp cao khám lại NGAY của bài, khám trước khi tăng qua 20 và không chờ tới 30; tiếp tục trên 20 phải ghi lý do, cơn co, tim thai và mốc đánh giá lại, riêng nhóm phân tầng sẹo vẫn giữ trần 15 miliđơn vị mỗi phút ở dưới, không nâng theo trần primigravida hay multigravida của WHO-PQ 2025.
+
+&emsp;Phác đồ liều cao là lựa chọn hợp lý theo ACOG 2024 nhưng bài này lấy liều thấp làm mặc định và không dùng liều cao khi có sẹo tử cung, đa thai, đa ối, sinh nhiều lần từ 5 lần đẻ trở lên hoặc thai dự trữ kém, đồng bộ OB-44 mục 5.7.
+
+&emsp;CÂU CHUẨN PHÂN TẦNG SẸO VÀ TRẦN 15, chép theo OB-44 mục 3.3 và 5.7: 1 sẹo đoạn dưới, hoặc sẹo không rõ loại nghi ngờ thấp sẹo dọc thân, hoặc đúng 2 sẹo đoạn dưới đã xác định và đã được hội chẩn cấp cao duyệt kế hoạch tại cơ sở mổ cấp cứu ngay được, thì oxytocin liều thấp tối đa 15 miliđơn vị mỗi phút, tăng cách ít nhất 30 phút, theo dõi liên tục cơn co và tim thai, đánh giá mẹ và thai trước mỗi lần tăng.
+
+&emsp;Trên 2 lần mổ lấy thai, sẹo dọc thân, hoặc sẹo không rõ loại nghi ngờ cao hay không phân tầng được sau truy hồ sơ: không khởi phát và không tăng co bằng oxytocin trong chuyển dạ, hội chẩn cấp cao bàn mổ lấy thai hoặc chuyển tuyến, trần 15 không áp dụng cho nhóm này vì nhóm này không dùng oxytocin.
+
+&emsp;Sinh nhiều lần từ 5 lần đẻ trở lên và tử cung căng quá mức do đa thai hoặc đa ối: ghi rõ khung đang theo trong đơn, cơ sở theo nhãn chặt thì không dùng oxytocin cho đa thai, đa ối hoặc sinh nhiều lần, cơ sở theo khung thận trọng cấp cao đồng bộ OB-44 mục 5.7 thì chỉ cấp cao quyết định khi đẻ đường âm đạo được phép, liều thấp tối đa 15 miliđơn vị mỗi phút, tăng cách ít nhất 30 phút, theo dõi liên tục và mổ cấp cứu sẵn sàng.
+
+&emsp;Thai dự trữ kém tách khỏi trần 15: chỉ cấm khung liều cao, dùng liều thấp tăng chậm và theo dõi tim thai liên tục, không tự gán trần 15 miliđơn vị mỗi phút cho thai dự trữ kém nếu không kèm nhóm sẹo, sinh nhiều lần, đa thai hoặc đa ối ở trên.
+
+&emsp;Thận trọng đặc biệt của nhãn, trừ hoàn cảnh bất thường phải cân nhắc lợi ích nguy cơ bởi bác sĩ cấp cao: đa ối, nhau tiền đạo bán phần, thai non tháng, bất tương xứng đầu chậu ranh giới, thai suy, và mọi tình trạng dễ vỡ tử cung như phẫu thuật lớn ở cổ tử cung hoặc tử cung trước đó, tử cung căng quá mức, sinh nhiều lần, tiền sử nhiễm trùng tử cung hoặc đẻ chấn thương.
+
+&emsp;Tiền sử vỡ tử cung không xếp vào thận trọng thường: không thử chuyển dạ và không tăng co bằng oxytocin, hội chẩn cấp cao bàn mổ chủ động hoặc chuyển tuyến, vì nguy cơ vỡ lại không sửa được bằng trần liều thấp.
+
+&emsp;Excerpt nguyên văn nhãn oxytocin DailyMed: "Except in unusual circumstances, oxytocin should not be administered in the following conditions: fetal distress, hydramnios, partial placenta previa, prematurity, borderline cephalopelvic disproportion, and any condition in which there is a predisposition for uterine rupture" (https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6e5a66fc-e507-497c-b5ce-44a8c95898ad).
+
+&emsp;Chống chỉ định oxytocin trước sinh theo nhãn: bất tương xứng đầu chậu rõ, ngôi thế bất thường không đẻ đường âm đạo được, cấp cứu sản khoa mà mổ lợi hơn cho mẹ hoặc thai, thai suy khi đẻ chưa cận kề, cơn co đủ mà không tiến triển, tử cung đã cường tính hoặc tăng trương lực, chống chỉ định đẻ đường âm đạo như nhau tiền đạo toàn phần, mạch máu tiền đạo, sa hoặc trình diện dây rốn, ung thư cổ tử cung xâm lấn, herpes sinh dục đang hoạt động, và quá mẫn với thuốc.
+
+&emsp;Người thuộc nhóm này có lối ra là gọi cấp cao, hồi sức và mổ hoặc chuyển tuyến, không tăng co.
+
+&emsp;Tương tác prostaglandin và oxytocin: prostaglandin hiệp đồng gây co nên chờ đủ khoảng cách theo dạng thuốc trước oxytocin, không chồng liều, đồng bộ OB-44 mục 5.4 và 5.5: misoprostol uống theo khung OB-44 mục 5.4 và 5.5 chờ ít nhất 4 giờ sau liều cuối, còn misoprostol đặt âm đạo là prostaglandin đặt âm đạo nên cơ sở theo nhãn oxytocin WHO-PQ 2025 phải chờ ít nhất 6 giờ sau liều cuối theo câu nhãn "Oxytocin should be started at least 6 hours after use of any vaginal prostaglandins", không áp mốc 4 giờ của đường uống cho đường đặt âm đạo trong khung WHO-PQ 2025.
+
+&emsp;Dinoprostone dụng cụ đặt âm đạo chờ ít nhất 30 phút sau rút theo nhãn dụng cụ nhưng cơ sở theo nhãn oxytocin WHO-PQ 2025 chờ ít nhất 6 giờ sau prostaglandin âm đạo; dinoprostone gel cổ tử cung chờ 6 đến 12 giờ sau liều cuối; dinoprostone gel âm đạo nhãn Anh chờ ít nhất 6 giờ, nhãn Canada chờ 12 đến 24 giờ.
+
+&emsp;Đơn ghi dạng thuốc, liều, giờ liều cuối, khung nhãn đang theo và giờ sớm nhất được bắt đầu oxytocin, không rõ nhãn sản phẩm thì hỏi dược và chờ theo khung dài hơn.
+
+&emsp;Tương tác co mạch và gây tê: tăng huyết áp nặng đã được báo cáo khi oxytocin dùng 3 đến 4 giờ sau thuốc co mạch dự phòng kèm gây tê đuôi (caudal block), nên hỏi gây mê thuốc co mạch và kỹ thuật gây tê đã dùng, theo dõi huyết áp sát khi bắt đầu và tăng liều oxytocin; excerpt nguyên văn nhãn oxytocin DailyMed: "Severe hypertension has been reported when oxytocin was given three to four hours following prophylactic administration of a vasoconstrictor in conjunction with caudal block anesthesia" (https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6e5a66fc-e507-497c-b5ce-44a8c95898ad).
+
+&emsp;Oxytocin liều cao kéo dài kèm dịch nhược trương gây ngộ độc nước và hạ natri máu, phòng bằng dịch chứa điện giải, theo dõi cân bằng dịch và không tiêm tĩnh mạch nhanh liều lớn.
 
 &emsp;Điểm dừng giảm hoặc ngừng tăng co: cơn co quá dày, trương lực tăng, tim thai bất thường, đau sẹo mổ, chảy máu, nghi vỡ tử cung.
 
@@ -555,7 +635,11 @@
 
 &emsp;Nếu SOP cơ sở theo NICE NG235 mục 1.8.55: hơn 4 cơn co trong 10 phút thì giảm hoặc ngừng oxytocin cho đến khi còn 4 cơn trở xuống trong 10 phút; mục 1.8.56: CTG bệnh lý thì ngừng oxytocin ngay và gọi bác sĩ sản khoa hoặc hộ sinh trưởng đánh giá khẩn.
 
-&emsp;Nếu SOP cơ sở không theo NICE, dùng đúng ngưỡng giảm, ngừng và truyền lại của SOP đó; không dạy “về 5 cơn trở xuống là đủ truyền lại” như quy tắc chung, vì mốc 5 chỉ là biên của định nghĩa ACOG và không đủ nếu SOP đang dùng ngưỡng NICE 4 cơn.
+&emsp;Nếu SOP cơ sở không theo NICE, dùng đúng ngưỡng giảm, ngừng và truyền lại của SOP đó và ghi tên SOP trong hồ sơ; không dạy “về 5 cơn trở xuống là đủ truyền lại” như quy tắc chung, vì mốc 5 chỉ là biên của định nghĩa ACOG và không đủ nếu SOP đang dùng ngưỡng NICE 4 cơn.
+
+&emsp;Khung vận hành đồng bộ OB-44 mục 2.3 và 5.8 khác khung NICE ở đúng 5 cơn: từ 5 cơn trong 10 phút kèm tim thai bất thường hoặc giảm tốc muộn lặp lại thì dừng thuốc gây co ngay không chờ trung bình 30 phút, đúng 5 cơn nhịp bình thường thì giữ nguyên liều không tăng và đánh giá sát, kéo dài đủ 20 phút thì giảm hoặc dừng và rút dụng cụ đặt, trên 5 cơn nhịp bình thường thì giảm liều hoặc tạm dừng và rút dụng cụ đặt ngay.
+
+&emsp;Khung NICE NG235 chặt hơn ở chỗ hơn 4 cơn đã giảm hoặc ngừng đến khi còn 4 cơn trở xuống, nên cùng 1 ca đúng 5 cơn nhịp bình thường sẽ giữ liều theo khung OB-44 nhưng giảm hoặc ngừng theo khung NICE, hồ sơ phải ghi tên SOP và khung vận hành đang chi phối ca.
 
 &emsp;Xử trí theo trình tự sau và ghi giờ bắt đầu mỗi bước.
 
@@ -565,7 +649,43 @@
 
 &emsp;Bước 3, tachysystole kèm giảm tốc, tim thai bất thường hoặc CTG bệnh lý: ngừng oxytocin ngay chứ không chỉ giảm, tháo dụng cụ làm mềm cổ tử cung nếu tháo được, đổi tư thế mẹ nghiêng trái hoặc phải tránh nằm ngửa, sửa tụt huyết áp, truyền dịch tĩnh mạch khi có chỉ định và không quá tải dịch, oxy chỉ khi mẹ thiếu oxy, khám âm đạo khi chỉ định để loại trừ sa dây rốn hoặc tiến triển nhanh, cân nhắc giảm co cấp theo phác đồ cơ sở.
 
-&emsp;Bài này không chép liều mẫu giảm, ngừng hay truyền lại oxytocin và không chép liều thuốc giảm co cấp, vì liều chưa đối chiếu toàn văn ACOG trong lượt viết này, mọi liều theo phác đồ cơ sở và y lệnh bác sĩ cấp cao tại giường.
+&emsp;CÂU CHUẨN TERBUTALINE GIẢM CO CẤP: tim thai vẫn bất thường sau khi đã ngừng thuốc gây co và hồi sức trong tử cung thì terbutaline 0,25 mg tiêm dưới da 1 liều, còn lo ngại sức khỏe thai sau 15 phút thì lặp 1 lần duy nhất, tổng 0,5 mg trong đợt cấp, đồng thời chuẩn bị mổ và không lặp thêm; chỉ định giảm co cấp này là dùng ngoài nhãn của terbutaline, ghi đồng thuận hoặc lý do cấp cứu không chờ đồng thuận được, tên phác đồ cơ sở và người quyết định.
+
+&emsp;Chống chỉ định terbutaline là quá mẫn với amin cường giao cảm hoặc thành phần của thuốc; thận trọng hoặc tránh, hội chẩn cấp cao và gây mê, khi bệnh tim thiếu máu, loạn nhịp, tăng huyết áp, cường giáp, đái tháo đường, rối loạn co giật, hoặc nhạy bất thường với amin cường giao cảm; không dùng terbutaline để trì hoãn mổ khi băng huyết, nghi bong rau, vỡ tử cung hoặc sa dây rốn.
+
+&emsp;Tương tác terbutaline: không dùng đồng thời amin cường giao cảm khác; thận trọng cực độ với thuốc ức chế monoamine oxidase hoặc thuốc chống trầm cảm 3 vòng đang dùng hoặc trong 2 tuần sau ngừng; thuốc chẹn beta chặn tác dụng beta và có thể gây co thắt phế quản nặng ở người hen; thuốc lợi tiểu không giữ kali, gồm lợi tiểu quai và thiazid, làm nặng hạ kali và thay đổi điện tâm đồ do beta-agonist.
+
+&emsp;Excerpt nguyên văn nhãn terbutaline DailyMed, sửa tháng 4 năm 2022: "Terbutaline should be administered with extreme caution to patients being treated with monoamine oxidase inhibitors or tricyclic antidepressants, or within 2 weeks of discontinuation of such agents" và "Increased fetal heart rate and neonatal hypoglycemia may occur as a result of maternal administration" (https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9f4b177e-4d7d-4255-afeb-522c7d4594c6), xem mục 14 số 12.
+
+&emsp;Người bị cấm terbutaline có lối ra: ngừng thuốc gây co, tư thế nghiêng, sửa tụt huyết áp, gọi cấp cao và gây mê, cân nhắc glyceryl trinitrat 200 microgam tiêm tĩnh mạch bolus hoặc 400 microgam xịt dưới lưỡi theo phác đồ cấp cứu cơ sở; glyceryl trinitrat giảm co cấp cũng là dùng ngoài nhãn cho chỉ định này, ghi đồng thuận hoặc lý do cấp cứu, tên phác đồ và người quyết định, như terbutaline.
+
+&emsp;Chống chỉ định glyceryl trinitrat phải tách 3 tầng, không gộp thận trọng và phác đồ cơ sở thành chống chỉ định nhãn.
+
+&emsp;Tầng 1, chống chỉ định mục 4.3 SmPC xịt dưới lưỡi 400 microgam, sửa ngày 05/06/2023: quá mẫn với hoạt chất hoặc tá dược; tụt huyết áp nặng với huyết áp tâm thu dưới 90 mmHg; sốc tụt huyết áp; thiếu máu nặng; viêm màng ngoài tim co thắt; nhịp chậm cực độ; xuất huyết não và chấn thương sọ não.
+
+&emsp;Tầng 1 tiếp: hẹp van động mạch chủ và hoặc van 2 lá; đau thắt ngực do bệnh cơ tim phì đại tắc nghẽn; trụy tuần hoàn; sốc tim, trừ khi áp lực cuối tâm trương thất trái đủ cao được đảm bảo bằng bơm bóng đối xung động mạch chủ hoặc thuốc tăng co bóp dương tính; phù phổi độc; dùng đồng thời thuốc ức chế phosphodiesterase như sildenafil, tadalafil, vardenafil; riêng riociguat là thuốc kích thích guanylate cyclase hòa tan, không phải thuốc ức chế phosphodiesterase, dùng đồng thời cũng chống chỉ định vì gây tụt huyết áp.
+
+&emsp;Tầng 2, thận trọng đặc biệt mục 4.4 cùng SmPC, không phải chống chỉ định mục 4.3: giảm oxy máu động mạch do thiếu máu nặng, kể cả thể do thiếu men G6PD, trong khi thiếu máu nặng tự nó đã là chống chỉ định mục 4.3 ở tầng 1; tránh rượu vì rượu làm nặng tác dụng hạ huyết áp.
+
+&emsp;Tầng 2 tiếp: chèn ép tim; áp lực đổ đầy thấp, ví dụ nhồi máu cơ tim cấp hoặc suy thất trái, và giảm thể tích do lợi tiểu; bệnh kèm tăng áp nội sọ, trong đó tăng thêm áp lực mới ghi nhận ở liều cao glyceryl trinitrat; rối loạn điều hòa huyết áp tư thế, suy gan hoặc suy thận nặng, suy giáp và glôcôm cũng thuộc thận trọng mục này.
+
+&emsp;Tầng 3, chống chỉ định bổ sung của phác đồ NHS Scotland: giảm thể tích chưa sửa; thiếu máu nặng với hemoglobin dưới 60 g/L; viêm màng ngoài tim co thắt hoặc chèn ép tim; tăng áp nội sọ; quá mẫn với glyceryl trinitrat, nitrat, dầu dừa, ethanol, glycerol monocaprylocaprat hoặc dầu bạc hà; tầng này chặt hơn nhãn ở chèn ép tim, tăng áp nội sọ và giảm thể tích chưa sửa nên hồ sơ phải ghi đang áp tầng nào.
+
+&emsp;Điều kiện huyết áp trước glyceryl trinitrat: chỉ cân nhắc khi huyết áp tâm thu từ 90 mmHg trở lên, đã có đường truyền tĩnh mạch, theo dõi huyết áp và mạch liên tục hoặc rất sát, thuốc vận mạch và dịch sẵn sàng, gây mê hoặc cấp cao có mặt hoặc đang tới; huyết áp tâm thu dưới 90 mmHg, đang sốc, mất máu hoặc giảm thể tích chưa sửa thì không cho glyceryl trinitrat mà hồi sức và mổ cấp theo nhánh.
+
+&emsp;Lặp và trần glyceryl trinitrat: phác đồ NHS Scotland về giãn cổ tử cung và tử cung cấp cứu, rà soát ngày 01/12/2026, cho xịt dưới lưỡi 1 đến 2 nhát, tức 400 đến 800 microgam, lặp sau 5 phút nếu tăng trương lực còn kéo dài, tác dụng trong 1 đến 2 phút và kéo dài 3 đến 5 phút, dùng ngoài nhãn.
+
+&emsp;Phác đồ Scotland chỉ ghi điều kiện tăng trương lực còn kéo dài, không ghi ngưỡng huyết áp cho liều lặp, nên điều kiện chỉ lặp khi huyết áp tâm thu còn từ 90 mmHg trở lên, không sốc và không giảm thể tích chưa sửa là điều kiện của bài này và phải được cơ sở chốt trong phác đồ tại chỗ, không gán cho Scotland.
+
+&emsp;Chỉ định gốc của phác đồ NHS Scotland là đầu thai kẹt trong sinh ngôi mông đường âm đạo, cần giãn tử cung trong mổ lấy thai khó và xử trí lộn tử cung, khác chỉ định giảm co khi tăng trương lực hoặc cơn co quá dày trong bài này; mượn liều lặp của phác đồ đó cho tăng trương lực là ngoại suy ngoài chỉ định gốc, cơ sở phải chốt phác đồ tăng trương lực riêng và ghi tên phác đồ trong hồ sơ.
+
+&emsp;Trần nhãn xịt cho đau thắt ngực là tối đa 3 nhát, tức 1,2 mg trong 15 phút, trần nhãn này không phải trần giảm co đã được phê duyệt nên không vượt trần nhãn nếu không có quyết định cấp cao và gây mê ghi rõ, và liều tiêm tĩnh mạch 200 microgam trong bài không tự lặp theo lịch xịt dưới lưỡi.
+
+&emsp;Cả terbutaline và glyceryl trinitrat đều bị cấm hoặc không an toàn thì không chờ thuốc giảm co: ngừng thuốc gây co, hồi sức trong tử cung, gọi cấp cao và gây mê, chuẩn bị và tiến hành mổ cấp nếu tim thai không hồi phục ngay, thuốc giảm co chỉ là cầu nối và không thay mổ.
+
+&emsp;Theo dõi sau terbutaline: mạch, huyết áp, đau ngực, khó thở, dấu phù phổi, đường huyết và kali khi có nguy cơ, tim thai liên tục vì thuốc có thể làm tăng nhịp tim thai, và báo nhi sơ sinh nguy cơ hạ đường huyết sơ sinh sau khi mẹ dùng terbutaline để theo dõi đường huyết trẻ; thuốc còn gây nhịp tim nhanh, tăng đường huyết thoáng qua ở mẹ, hạ kali, loạn nhịp, phù phổi và thiếu máu cơ tim.
+
+&emsp;Theo dõi sau glyceryl trinitrat: huyết áp, mạch, đau đầu, chóng mặt, tim thai và trương lực tử cung, sẵn sàng xử trí tụt huyết áp bằng tư thế, dịch khi không quá tải và thuốc vận mạch theo gây mê; liều giảm, ngừng và truyền lại oxytocin theo câu chuẩn ở trên và ngưỡng vận hành của SOP đã ghi tên, không tự đặt liều truyền lại cố định.
 
 &emsp;Bước 4, đánh giá lại và truyền lại: chỉ truyền lại oxytocin khi đã qua điều kiện của SOP cơ sở, bác sĩ cấp cao đã đánh giá và liều truyền lại dựa trên đánh giá toàn diện cùng liều trước đó; nếu SOP theo NICE NG235 mục 1.8.57, chỉ cân nhắc truyền lại khi đã có đánh giá sản khoa, CTG không còn bệnh lý và người mẹ đồng ý, đồng thời cơn co phải về 4 cơn trở xuống trong 10 phút theo mục 1.8.55, không dùng mốc 5 cơn trở xuống thay cho ngưỡng NICE; tim thai không hồi phục thì rời nhánh chờ và sang phân loại khẩn OB-73.
 
@@ -584,6 +704,7 @@
 | Hơn 4 cơn co trong 10 phút khi SOP theo NICE, CTG chưa bệnh lý | Không tăng liều nữa, giảm hoặc ngừng oxytocin đến khi còn 4 cơn trở xuống, theo dõi liên tục | Vẫn hơn 4 cơn hoặc CTG xấu đi thì ngừng oxytocin và gọi cấp cao |
 | Hơn 5 cơn co trong 10 phút tính trung bình 30 phút, tức tachysystole theo ACOG, không giảm tốc | Không tăng liều nữa, giảm hoặc ngừng oxytocin theo ngưỡng vận hành của SOP, theo dõi liên tục | Vẫn vượt ngưỡng SOP hoặc tim thai xấu thì ngừng oxytocin |
 | Tachysystole kèm giảm tốc, tim thai bất thường hoặc CTG bệnh lý | Ngừng oxytocin ngay, gọi cấp cao, hồi sức trong tử cung | Tim thai không hồi phục thì phân loại khẩn OB-73; truyền lại chỉ theo điều kiện SOP, với NICE là CTG không còn bệnh lý, đã đánh giá sản khoa và mẹ đồng ý |
+| Cơn co dài hơn 2 phút hoặc tăng trương lực, tử cung không giãn hết giữa các cơn, dù tần số chưa hơn 5 cơn | Ngừng oxytocin ngay, rút dụng cụ đặt nếu có, gọi cấp cao, hồi sức trong tử cung, cân nhắc giảm co cấp terbutaline hoặc glyceryl trinitrat theo câu chuẩn và chống chỉ định ở trên | Tim thai không hồi phục hoặc cả 2 thuốc giảm co đều bị cấm thì mổ cấp, không chờ cơn co tự giãn và không truyền lại khi trương lực chưa về bình thường |
 
 &emsp;Ví dụ đếm cơn co: 3 cửa sổ 10 phút liên tiếp có 6 cơn, 6 cơn và 5 cơn, trung bình hơn 5 cơn trong 10 phút trong 30 phút là tachysystole theo ACOG; nếu SOP theo NICE, ngưỡng vận hành hơn 4 cơn đã bị vượt từ cửa sổ đầu tiên nên phải giảm hoặc ngừng oxytocin sớm hơn lúc đủ định nghĩa ACOG.
 
@@ -639,6 +760,18 @@
 
 &emsp;Ví dụ ranh giới giai đoạn 2: con so rặn đúng 3 giờ chưa phải hơn 3 giờ nên chưa chạm mốc kéo dài ACOG, nhưng đầu không xoay, không xuống dù cơn co và rặn đủ, hoặc tim thai xấu, vẫn phải gọi cấp cao và đổi kế hoạch ngay; ngược lại vừa qua mốc kéo dài cũng không tự kết luận đình trệ nếu còn xoay, xuống thật và mẹ thai ổn, mà phải đánh giá toàn diện tại giường.
 
+&emsp;Giảm đau ngoài màng cứng làm giai đoạn 2 dài hơn, ngưỡng phân vị cao trong dữ liệu ACOG 2024 dài hơn khoảng 1 giờ ở người có giảm đau ngoài màng cứng, nhưng định nghĩa mốc kéo dài của ACOG không đổi theo giảm đau; NICE NG235 cho pha thụ động sau mở hết tới 2 giờ ở con so và 1 giờ ở con rạ có giảm đau ngoài màng cứng trước khi rặn chủ động.
+
+&emsp;NICE NG235 mục 1.9.25 đến 1.9.28 chẩn đoán chậm giai đoạn 2 sớm hơn mốc kéo dài ACOG: sau 1 giờ rặn chủ động ở con so hoặc 30 phút rặn chủ động ở con rạ mà không có dấu tiến triển xoay hoặc xuống thì khám âm đạo, cân nhắc bấm ối nếu ối còn, vẫn không tiến triển thì chẩn đoán chậm và escalate cấp cao; nếu sinh chưa cận kề sau 2 giờ rặn ở con so hoặc 1 giờ rặn ở con rạ thì chuyển cấp cao quyết định nơi và cách sinh, áp dụng cả khi có và không có giảm đau ngoài màng cứng, khác nhau ở pha thụ động cho phép trước rặn.
+
+&emsp;Excerpt nguyên văn NICE NG235 mục 1.9.25 (2023, cập nhật 2026): "after 1 hour of active pushing, reassess the clinical picture" và "if birth is not imminent after 2 hours of pushing, refer the woman for a senior review" (https://www.nice.org.uk/guidance/NG235/chapter/recommendations).
+
+&emsp;WHO giai đoạn 2 thường hoàn thành trong 3 giờ ở lần sinh đầu và 2 giờ ở lần sinh sau, dùng làm mốc cảnh báo từ 3 giờ và từ 2 giờ để đánh giá lại và gọi cấp cao; ACOG 2024 định nghĩa kéo dài là rặn hơn 3 giờ và hơn 2 giờ, nên đúng 3 giờ ở con so đã chạm cảnh báo WHO nhưng chưa qua định nghĩa kéo dài ACOG, quyết định vẫn dựa trên xoay, xuống, cơn co, rặn và mẹ thai.
+
+&emsp;Oxytocin giai đoạn 2 theo NICE NG235 mục 1.9.31: bác sĩ sản khoa khám trực tiếp người đã xác nhận chậm giai đoạn 2 trước khi cân nhắc oxytocin, gồm xác nhận thai ổn về ngôi, thế và tim thai, phân biệt tim thai với mạch mẹ, xác nhận không có dấu chuyển dạ tắc nghẽn, và xác nhận cơn co thưa hoặc không hiệu quả; thiếu 1 ý thì không bắt đầu oxytocin giai đoạn 2 thường quy.
+
+&emsp;NICE NG235 mục 1.9.32: quyết định bắt đầu oxytocin giai đoạn 2 thì khoảng tăng liều không thường xuyên hơn mỗi 30 phút, tăng tới 3 đến 4 cơn co trong 10 phút, đồng thời vẫn áp trần phân tầng sẹo và khung nhãn ở mục 5.2 và điểm dừng cơn co quá dày của SOP đã ghi tên.
+
 &emsp;Bẫy hay nhầm giai đoạn 2 là chờ đủ giờ kéo dài mới gọi cấp cao, trong khi đầu cao, thế không rõ, không xoay hoặc không xuống dù cơn co và rặn đủ, và mẹ thai nguy đã là dấu gọi sớm; bẫy ngược lại là coi mốc kéo dài như lệnh mổ tự động.
 
 
@@ -654,7 +787,7 @@
 - Rồi nêu thuốc tăng co đang dùng, đáp ứng và cơn co quá dày có hay không.
 - Cuối cùng nêu yếu tố giới hạn, kế hoạch, giờ khám lại và điều kiện gọi mổ hoặc chuyển tuyến.
 
-&emsp;Ví dụ bàn giao ngắn: "Con so, cổ tử cung 7 cm, đầu -2 thế chỏm sau, bướu lớn chồng xương rõ, cơn co đủ kèm oxytocin, không mở thêm 4 giờ, tim thai ổn, em kết luận đình trệ và đề nghị mổ."
+&emsp;Ví dụ bàn giao ngắn: "Con so, cổ tử cung 7 cm, ối đã vỡ lúc 6 giờ và ghi rõ giờ vỡ ối trong hồ sơ, đầu -2 thế chỏm sau, bướu lớn chồng xương rõ, cơn co đủ kèm oxytocin, không mở thêm 4 giờ kể từ khi đủ điều kiện đình trệ, tim thai ổn, em kết luận đình trệ giai đoạn hoạt động ACOG 2024 vì đã ít nhất 6 cm, đã vỡ ối và đủ 4 giờ cơn co đủ, em đề nghị mổ."
 
 
 ### 🛑 DỪNG 1 PHÚT — TỰ KIỂM TRA
@@ -721,6 +854,7 @@
 → Ổn: khám 3P cộng tâm lý, Bishop hoặc mở cổ tử cung, thế độ lọt, cơn co
 → Trước 5 cm theo WHO hoặc trước 6 cm theo ACOG: pha tiềm tàng, hỗ trợ, không gọi đình trệ
 → Từ 5 cm: ghi Labour Care Guide, cảnh báo từng cm buộc đánh giá lại
+→ 5 cm đến dưới 6 cm: đã vào Labour Care Guide của WHO nhưng chưa đủ mốc đình trệ ACOG 2024, chậm ở vùng này đánh giá lại 3P và mẹ thai, không gọi đình trệ ACOG và không mổ chỉ vì chạm cảnh báo WHO
 → Chậm tiến triển: cơn co chưa đủ và không dấu cơ học thì hỗ trợ, tăng co theo phác đồ, bấm ối chỉ khi qua đủ checklist ngôi đầu rõ, đầu không cao và không di động, không chống chỉ định ở mục 5.2
 → Cơn co đủ, đầu không xuống, dấu cơ học: gọi cấp cao, cân nhắc mổ
 → Ít nhất 6 cm, vỡ ối, không mở thêm 4 giờ co đủ hoặc 6 giờ co chưa đủ kèm oxytocin: đình trệ ACOG 2024, cân nhắc mổ OB-73
@@ -734,7 +868,7 @@
 - Dấu bất tương xứng cơ học: dừng tăng co, gọi cấp cao.
 - Bishop thấp cần khởi phát: sang OB-44 làm mềm cổ tử cung, không tăng co thẳng.
 
-- Hơn 4 cơn trong 10 phút khi SOP theo NICE: giảm hoặc ngừng oxytocin đến khi còn 4 cơn trở xuống; tachysystole kèm giảm tốc hoặc CTG bệnh lý: ngừng oxytocin ngay, hồi sức trong tử cung, gọi cấp cao, không chờ mốc mở và không truyền lại chỉ vì về 5 cơn trở xuống.
+- Hơn 4 cơn trong 10 phút khi SOP theo NICE: giảm hoặc ngừng oxytocin đến khi còn 4 cơn trở xuống; tachysystole kèm giảm tốc hoặc CTG bệnh lý: ngừng oxytocin ngay, hồi sức trong tử cung, gọi cấp cao, tim thai vẫn bất thường thì terbutaline theo câu chuẩn mục 5.2 và chuẩn bị mổ, không chờ mốc mở và không truyền lại chỉ vì về 5 cơn trở xuống.
 - Mẹ kiệt sức, sốt hoặc bàng quang đầy chưa xử trí: sửa yếu tố hỗ trợ trước khi kết luận đình trệ.
 - Đầu xuống thêm và xoay tốt dù mở chậm: còn tiến triển thật, cân nhắc chờ có theo dõi khi mẹ thai ổn.
 - Cổ tử cung phù, bướu lớn, chồng xương tăng: dấu cơ học, dừng tăng co và đánh giá mổ.
@@ -772,11 +906,13 @@
 
 ## 8. BẢNG THUỐC, LIỀU, MỐC VÀ ĐIỂM DỪNG
 
-&emsp;Thuốc tăng co, làm mềm cổ tử cung và giảm đau theo phác đồ cơ sở, bài này giữ mốc quyết định đã đối chiếu nguồn.
+&emsp;Thuốc tăng co và giảm co cấp theo câu chuẩn mục 5.2, làm mềm cổ tử cung và giảm đau theo OB-44 và phác đồ cơ sở, bài này giữ mốc quyết định đã đối chiếu nguồn.
 
-- **Bishop từ 8 điểm:** cổ tử cung thuận lợi, khởi phát trực tiếp theo OB-44.
+- **Bishop trên 8 điểm:** cổ tử cung thuận lợi rõ theo ACOG, khởi phát trực tiếp theo OB-44 [NGOÀI ABSTRACT].
   - *Điểm dừng:* thai không ổn hoặc ngôi thế bất thường thì không khởi phát thường quy.
-- **Bishop từ 6 điểm trở xuống:** chưa thuận lợi, làm mềm cổ tử cung trước theo OB-44.
+- **Bishop 7 đến 8 điểm:** vùng quyết định theo khung cơ sở, NICE trên 6 điểm bấm ối kèm oxytocin, ACOG chưa trên 8 điểm nên cân nhắc làm mềm tùy con so con rạ và độ lọt [NGOÀI ABSTRACT].
+  - *Điểm dừng:* đúng 8 điểm vẫn thuộc vùng này, ghi khung đang dùng.
+- **Bishop từ 6 điểm trở xuống:** chưa thuận lợi theo ACOG và NICE, làm mềm cổ tử cung trước theo OB-44; biến thể nghiên cứu dùng dưới 6 điểm [NGOÀI ABSTRACT].
   - *Điểm dừng:* chấm lại Bishop sau làm mềm, không dùng điểm cũ.
 - **WHO Labour Care Guide:** bắt đầu 5 cm, cảnh báo 5 cm từ 6 giờ, 6 cm từ 5 giờ, 7 cm từ 3 giờ, 8 cm từ 2,5 giờ, 9 cm từ 2 giờ.
   - *Điểm dừng:* cảnh báo buộc đánh giá lại 3P, không tự động mổ.
@@ -788,6 +924,19 @@
   - *Điểm dừng:* đây là ngưỡng định nghĩa, không phải ngưỡng truyền lại; kèm giảm tốc hoặc CTG bệnh lý thì ngừng oxytocin ngay và hồi sức trong tử cung.
 - **Ngưỡng vận hành oxytocin theo SOP, ví dụ NICE NG235:** hơn 4 cơn trong 10 phút giảm hoặc ngừng đến khi còn 4 cơn trở xuống, CTG bệnh lý ngừng ngay; truyền lại khi đã đánh giá sản khoa, CTG không còn bệnh lý và mẹ đồng ý.
   - *Điểm dừng:* ghi tên SOP đang dùng; nếu SOP không theo NICE thì dùng ngưỡng của SOP đó, không dạy 5 cơn trở xuống là đủ cho mọi SOP; liều giảm, ngừng, truyền lại và thuốc giảm co cấp theo phác đồ cơ sở.
+- **Oxytocin tăng co, câu chuẩn mục 5.2:** ghi tên SOP và khung liều; nhãn bắt đầu 0,5 đến 1, ACOG liều thấp 0,5 đến 2, NICE tăng mỗi ít nhất 30 phút tới 3 đến 4 cơn trong 10 phút; hơn 9 đến 10 miliđơn vị mỗi phút hiếm cần ở đủ tháng, cấp cao khám NGAY khi vượt 20, trước khi tăng qua 20, không chờ 30; 20 là mốc bài, không phải trần nhãn.
+  - *Khung WHO-PQ 2025 thay khung 2020, không trộn 2 bản:* bắt đầu 2,5 miliđơn vị mỗi phút, tăng bước 2,5 mỗi 30 phút tới 3 cơn trong 10 phút, mỗi cơn 40 giây; chưa đạt ở 15 thì đổi nồng độ, tăng bước 5 mỗi 30 phút tới 30.
+  - *Trần WHO-PQ 2025 theo lần mang thai, không phải con so hay con rạ theo lần sinh:* mang thai từ lần thứ 2 trở lên (multigravida, gồm G2P0 chưa từng đẻ) chưa đạt ở 30 thì sắp xếp mổ, không leo 40 đến 60; mang thai lần đầu (primigravida) tối đa 60 và chưa đạt sau 1 giờ ở trần 60 thì sắp xếp mổ.
+  - *Dừng WHO-PQ 2025:* ngừng ngay nếu hơn 5 cơn trong 10 phút, cơn dài hơn 60 giây, tim thai dưới 100 hay trên 180 lần mỗi phút; oxytocin bắt đầu ít nhất 6 giờ sau mọi prostaglandin đặt âm đạo, gồm misoprostol đặt âm đạo, mốc 4 giờ chỉ là misoprostol uống theo OB-44; cấp cao khám NGAY khi vượt 20, không chờ 30; 20 là mốc bài, trần sẹo 15 giữ nguyên.
+  - *Excerpt WHO-PQ 2025:* tại mục 5.2 và mục 14 số 16.
+  - *Điểm dừng:* 1 sẹo đoạn dưới, sẹo không rõ nghi thấp, đúng 2 sẹo đoạn dưới đã duyệt, sinh nhiều lần từ 5 lần đẻ, đa thai hoặc đa ối theo khung thận trọng cấp cao tối đa 15 miliđơn vị mỗi phút tăng cách ít nhất 30 phút.
+  - *Điểm dừng tiếp:* Trên 2 lần mổ, sẹo dọc thân, sẹo không rõ nghi cao hoặc không phân tầng được, tiền sử vỡ tử cung thì không oxytocin chuyển dạ; thai dự trữ kém chỉ cấm liều cao, không tự gán trần 15.
+- **Terbutaline và glyceryl trinitrat giảm co cấp, câu chuẩn mục 5.2:** cả 2 đều ngoài nhãn cho chỉ định này, ghi đồng thuận hoặc lý do cấp cứu; terbutaline 0,25 mg tiêm dưới da, lặp 1 lần duy nhất sau 15 phút, tổng 0,5 mg; glyceryl trinitrat 200 microgam tĩnh mạch bolus hoặc 400 microgam xịt dưới lưỡi khi huyết áp tâm thu từ 90 mmHg trở lên.
+  - *Kiểm glyceryl trinitrat:* qua đủ 3 tầng mục 5.2, gồm giảm thể tích chưa sửa, hemoglobin dưới 60 g/L, chèn ép tim theo NHS Scotland; riociguat tách khỏi ức chế phosphodiesterase, thận trọng giảm oxy máu do thiếu máu nặng kể cả thiếu men G6PD, tránh rượu.
+  - *Lặp glyceryl trinitrat:* chỉ khi tăng trương lực còn và huyết áp tâm thu từ 90 mmHg trở lên theo điều kiện bài và cơ sở, Scotland không ghi ngưỡng huyết áp liều lặp.
+  - *Điểm dừng:* cả 2 đều bị cấm thì ngừng thuốc gây co, hồi sức, gọi cấp cao và gây mê, mổ cấp nếu tim thai không hồi phục; không trì hoãn mổ khi băng huyết, bong rau, vỡ tử cung, sa dây.
+- **Khởi phát thất bại ACOG 2024:** oxytocin ít nhất 12 đến 18 giờ sau vỡ ối mới kết luận khởi phát không thành công khi mẹ thai ổn.
+  - *Điểm dừng:* mẹ hoặc thai không ổn thì đổi kế hoạch sớm, không chờ đủ giờ.
 - **Zhang 2010:** 4 đến 5 cm có thể hơn 6 giờ, 5 đến 6 cm hơn 3 giờ vẫn sinh thường.
   - *Điểm dừng:* mẹ thai ổn mới được chờ, bất ổn thì đổi kế hoạch.
 
@@ -808,11 +957,11 @@
 
 &emsp;Ranh giới mở 6 cm: đủ mốc bắt đầu giai đoạn hoạt động ACOG, nhưng còn cần vỡ ối và đủ giờ cơn co mới gọi đình trệ.
 
-&emsp;Ranh giới Bishop 6 điểm: thuộc nhóm chưa thuận lợi theo quy ước từ 6 điểm trở xuống, bàn làm mềm cổ tử cung.
+&emsp;Ranh giới Bishop 6 điểm: thuộc nhóm chưa thuận lợi theo ACOG và NICE từ 6 điểm trở xuống nên bàn làm mềm cổ tử cung, nhưng không thuộc biến thể nghiên cứu dưới 6 điểm, ghi khung đang dùng [NGOÀI ABSTRACT].
 
-&emsp;Ranh giới Bishop 7 điểm: vùng giữa, không tự quyết định, đọc cùng con so con rạ và chỉ định.
+&emsp;Ranh giới Bishop 7 đến 8 điểm: vùng quyết định, không tự quyết định, đọc cùng con so con rạ, độ lọt, chỉ định và khung NICE trên 6 điểm hay ACOG trên 8 điểm [NGOÀI ABSTRACT].
 
-&emsp;Ranh giới Bishop 8 điểm: thuộc nhóm thuận lợi theo quy ước từ 8 điểm, vẫn phải kiểm tra ngôi thế và tim thai.
+&emsp;Ranh giới Bishop đúng 8 điểm: vẫn thuộc vùng quyết định 7 đến 8, chưa phải trên 8 điểm của ACOG, vẫn phải kiểm tra ngôi thế và tim thai.
 
 &emsp;Ranh giới cơn co đúng 5 cơn trong 10 phút tính trung bình 30 phút: chưa phải hơn 5 cơn nên chưa gọi tachysystole theo ACOG, nhưng nếu SOP theo NICE thì vẫn hơn 4 cơn và phải giảm hoặc ngừng oxytocin đến khi còn 4 cơn trở xuống, đồng thời theo dõi tim thai và trương lực.
 
@@ -821,6 +970,8 @@
 &emsp;Ví dụ áp ranh giới: cổ tử cung 6 cm, ối còn nguyên, không mở thêm, chưa đủ đình trệ vì thiếu điều kiện vỡ ối trong định nghĩa ACOG 2024.
 
 &emsp;Ví dụ áp ranh giới khác: cổ tử cung 7 cm, vỡ ối, cơn co đủ, không mở thêm 4 giờ là đủ đình trệ giai đoạn hoạt động ACOG 2024.
+
+&emsp;Ranh giới khởi phát thất bại: oxytocin sau vỡ ối chưa đủ 12 giờ mà mẹ thai ổn thì chưa kết luận khởi phát thất bại, từ 12 đến 18 giờ là vùng quyết định theo tiến triển và bàn luận, quá 18 giờ tiếp tục phải cá thể hóa và ghi lý do.
 
 
 ## 9. ÁP DỤNG TẠI VIỆT NAM [CỐT LÕI]
@@ -883,12 +1034,16 @@
 **Bước 4, tự chọn bước kế tiếp cho ca chậm trước 6 cm:** Chọn 1 phương án.
 
 - A. Mổ ngay vì 4 cm nhiều giờ chưa mở thêm nhanh.
-- B. Hỗ trợ chuyển dạ, giảm đau, đi lại, làm rỗng bàng quang, theo dõi tim thai cơn co, đánh giá lại, chưa bấm ối khi đầu còn -2 và chưa qua checklist bấm ối, cân nhắc tăng co theo phác đồ khi phù hợp.
+- B. Hỗ trợ chuyển dạ, giảm đau, đi lại, làm rỗng bàng quang, theo dõi tim thai cơn co, đánh giá lại, chưa bấm ối khi đầu còn -2 và chưa qua checklist bấm ối, chưa tăng co thường quy ở 4 cm khi cơn co còn thưa và chưa chứng minh mở tiến triển.
 - C. Tăng co liều cao ngay không cần theo dõi cơn co.
 
 &emsp;**Lời giải ca 1:** Phương án B đúng vì sửa đúng yếu tố giới hạn và giữ điểm dừng an toàn.
 
 &emsp;Zhang 2010 cho thấy 4 đến 5 cm có thể hơn 6 giờ vẫn sinh thường, ACOG 2024 chỉ định nghĩa đình trệ từ 6 cm kèm vỡ ối và đủ thời gian cơn co.
+
+&emsp;Khóa khung tăng co trước giai đoạn hoạt động ở ca này: 4 cm mới là mốc giai đoạn 1 đã thiết lập của NICE khi có đủ cơn co đều và cổ tử cung mở tiến triển từ 4 cm, ca này cơn co thưa và chưa có khám lại chứng minh mở tiến triển nên chưa đủ khung NICE để tăng co thường quy, đồng thời chưa tới 5 cm của WHO và 6 cm của ACOG.
+
+&emsp;Bước đúng là hỗ trợ, giảm đau, làm rỗng bàng quang, theo dõi và khám lại theo mốc, chỉ cân nhắc tăng co khi đã vào khung của SOP đã ghi tên, cơn co chưa đủ là yếu tố giới hạn, không dấu cơ học và qua checklist an toàn mục 5.2.
 
 &emsp;Lỗi hay mắc ca 1: chọn A theo đường thẳng partograph cổ điển, chọn C gây cơn co quá dày và suy thai.
 
@@ -896,7 +1051,7 @@
 
 &emsp;Chỉ cân nhắc bấm ối khi qua đủ checklist mục 5.2: ngôi đầu, thế và độ lọt rõ; đầu không cao, không di động và áp sát cổ tử cung; không dây rốn tiền đạo, sa dây, khối hoặc nhau tiền đạo hay chống chỉ định khác; kế hoạch theo dõi, tăng co và sẵn sàng xử trí sa dây rõ ràng.
 
-**Bước 5, kết quả và đánh giá lại:** Sau hỗ trợ, cổ tử cung 6 cm, vỡ ối trong, đầu -1, tim thai ổn, mở tiếp 8 cm rồi sinh thường theo KN-SK-17.
+**Bước 5, kết quả và đánh giá lại:** Sau hỗ trợ, cổ tử cung 6 cm, ối đã vỡ và nước ối trong, đầu -1, tim thai ổn, mở tiếp 8 cm rồi sinh thường theo KN-SK-17.
 
 &emsp;Đánh giá lại cho thấy đầu xuống thêm và mở thêm, yếu tố giới hạn ban đầu đã được sửa.
 
@@ -987,7 +1142,7 @@
 
 - Ghi giờ bắt đầu ở mỗi mức mở để tính ngưỡng Labour Care Guide, không tính từ giờ nhập viện.
 - Chạm ngưỡng cảnh báo là viết đánh giá và kế hoạch, không chỉ khoanh đỏ trên biểu đồ.
-- Bishop 7 điểm là vùng giữa, quyết định theo người bệnh cụ thể chứ không theo 1 con số.
+- Bishop 7 đến 8 điểm là vùng quyết định theo khung cơ sở, NICE trên 6 điểm và ACOG trên 8 điểm, quyết định theo người bệnh cụ thể chứ không theo 1 con số [NGOÀI ABSTRACT].
 - Chưa qua checklist bấm ối, nhất là đầu còn cao hoặc di động, ngôi chưa rõ hay còn chống chỉ định, thì chưa bấm ối dù gia đình xin làm nhanh.
 - Bàn giao nêu yếu tố giới hạn trước, rồi mới nêu thuốc và giờ khám lại.
 
@@ -998,12 +1153,12 @@
 
 &emsp;Ba thang độ lọt đo 3 việc khác nhau nên cùng 1 đầu thai có thể ghi số khác nhau ở khám bụng, chấm Bishop và khám âm đạo, mâu thuẫn thường do trộn thang chứ không phải đầu thai di chuyển, ghi rõ thang và mốc khám để so sánh được theo thời gian.
 
-&emsp;Định nghĩa tachysystole của ACOG và ngưỡng vận hành của SOP là hai việc khác nhau: hơn 5 cơn trung bình 30 phút để gọi tên, còn giảm, ngừng và truyền lại theo SOP cơ sở; nếu SOP theo NICE, hơn 4 cơn đã giảm hoặc ngừng đến khi còn 4 cơn trở xuống, CTG bệnh lý ngừng ngay và truyền lại cần đánh giá sản khoa, CTG không còn bệnh lý và mẹ đồng ý, liều cụ thể theo phác đồ cơ sở vì bài chưa đối chiếu liều mẫu toàn văn ACOG.
+&emsp;Định nghĩa tachysystole của ACOG và ngưỡng vận hành của SOP là hai việc khác nhau: hơn 5 cơn trung bình 30 phút để gọi tên, còn giảm, ngừng và truyền lại theo SOP cơ sở; nếu SOP theo NICE, hơn 4 cơn đã giảm hoặc ngừng đến khi còn 4 cơn trở xuống, CTG bệnh lý ngừng ngay và truyền lại cần đánh giá sản khoa, CTG không còn bệnh lý và mẹ đồng ý, liều oxytocin và terbutaline theo câu chuẩn mục 5.2 đã đối chiếu nhãn thuốc, NICE NG235 và phác đồ cấp cứu NHS.
 
 ### 11c. BẢNG TRA NHANH — 1 PHÚT TẠI PHÒNG SINH
 
 - 3P cộng tâm lý: lực co, đường sinh, thai, tâm lý mẹ.
-- Bishop từ 8 thuận lợi, từ 6 trở xuống chưa thuận lợi.
+- Bishop từ 6 trở xuống chưa thuận lợi, 7 đến 8 vùng quyết định, trên 8 thuận lợi rõ theo ACOG; biến thể nghiên cứu dưới 6 điểm [NGOÀI ABSTRACT].
 - WHO Labour Care Guide bắt đầu 5 cm.
 - Đình trệ ACOG 2024: 6 cm, vỡ ối, 4 giờ co đủ hoặc 6 giờ co chưa đủ kèm oxytocin.
 - Giai đoạn 2 kéo dài: rặn hơn 3 giờ con so, hơn 2 giờ con rạ; mốc kéo dài không mặc định đình trệ, nhận diện sớm hơn khi không xoay, không xuống dù co và rặn đủ, không chờ khi mẹ thai nguy.
@@ -1014,7 +1169,7 @@
 ## 12. TÓM TẮT — 10 ĐIỂM CẦN NHỚ [CỐT LÕI]
 
 1. Tiên lượng cuộc đẻ bằng 3P cộng tâm lý, cập nhật mỗi lần khám.
-2. Bishop 5 thành phần, từ 8 thuận lợi, từ 6 trở xuống chưa thuận lợi.
+2. Bishop 5 thành phần, từ 6 trở xuống chưa thuận lợi, 7 đến 8 vùng quyết định, trên 8 thuận lợi rõ theo ACOG [NGOÀI ABSTRACT].
 3. Partograph cổ điển từ 4 cm, WHO Labour Care Guide từ 5 cm.
 4. ACOG 2024 coi 6 cm là bắt đầu giai đoạn hoạt động cho đình trệ.
 5. Zhang cho thấy trước 6 cm mở chậm vẫn có thể sinh thường.
@@ -1032,32 +1187,26 @@
 
 ## 13. GIỚI HẠN BẰNG CHỨNG
 
-- Mốc WHO 5 cm và ACOG 6 cm khác mục đích, bài ghi rõ công cụ mỗi lần dùng để tránh trộn mốc.
+- Mốc WHO 5 cm, ACOG 6 cm và NICE 4 cm khác mục đích, bài ghi rõ công cụ mỗi lần dùng để tránh trộn mốc, và mốc chậm giai đoạn 2 của NICE sớm hơn định nghĩa kéo dài của ACOG.
 - Ngưỡng cơn co đủ bằng áp lực buồng tử cung dựa trên nghiên cứu nhỏ, phải đọc cùng lâm sàng và không thay khám 3P cộng tâm lý.
 - Bishop và ước lượng cân thai có sai số giữa người khám, tiên lượng phải cập nhật theo tiến triển thật.
 - Ngưỡng Bishop thuận lợi và chưa thuận lợi là quy ước thực hành, vùng giữa phải cá thể hóa theo con so con rạ, chỉ định và tình trạng thai.
-- Thuốc tăng co, làm mềm cổ tử cung, giảm đau không ghi liều trong bài, theo phác đồ cơ sở và theo dõi kèm theo.
-- Liều giảm, ngừng, truyền lại oxytocin và thuốc giảm co cấp không chép trong bài vì chưa đối chiếu liều mẫu toàn văn tại chỗ.
-- Ảnh đã soi mắt từng ảnh, caption ghi điểm dạy và nguồn, URL trang gốc và file gốc ghi trong images/SOURCES.md.
-- Ngưỡng Labour Care Guide chép từ số in trên biểu mẫu WHO trong ảnh mục 3.4 và đối chiếu manual WHO năm 2020 dạng PDF [FULL TEXT VERIFIED], URL ghi tại mục 3.4, mục 4.3 và mục 14 số 11; số in trên biểu mẫu không gán cho Hofmeyr và cộng sự ở mục 14 số 4.
-- Evidence bundle evidence_bundle.json nằm cạnh bài, raw Europe PMC nằm trong thư mục raw cạnh bài, manifest.json ghi nguồn từng bản ghi.
-- Ngưỡng vận hành oxytocin trong bài tách khỏi định nghĩa ACOG và nêu ví dụ SOP theo NICE NG235 mục 1.8.55 đến 1.8.57 đã đối chiếu trên trang NICE trong lượt sửa hậu kiểm này; SOP thật của từng cơ sở chưa được nêu tên trong bài nên khi áp dụng phải ghi tên SOP và dùng ngưỡng của SOP đó, không mặc định mọi cơ sở theo NICE.
-- Checklist bấm ối trong bài gồm ngôi, đầu không cao và không di động, chống chỉ định và sẵn sàng xử trí sa dây; kỹ thuật bấm ối chi tiết và tình huống buộc phải bấm khi phần trình diện cao thuộc OB-44 và quyết định cấp cao tại giường, bài này không dạy bấm ối thường quy khi đầu cao hoặc di động.
-- Citation audit chạy lại ngày 2026-12-30 sau lượt sửa này với bundle cạnh bài cho 0 BLOCK, 6 WARN và 10 PASS trên 16 lượt trích dẫn có số định danh PMID, liệt kê đủ WARN dưới đây; không có BLOCK nào để xử lý, và bài không nới gate, không sửa hay xóa số để lách parser.
-- Giải thích WARN numeric_full_text còn lại: parser lấy cửa sổ 300 ký tự hai phía quanh mỗi số định danh PMID làm cửa sổ claim, gom mọi số trong cửa sổ rồi đòi tất cả nằm trong abstract hoặc excerpt lưu ở bundle; cửa sổ đó chứa cả số định danh PMID, năm xuất bản, số thứ tự guideline, các số trong URL và số của excerpt kề bên, những số này không phải số lâm sàng nên WARN ở các excerpt đã đối chiếu là dương tính giả của parser, không có nghĩa số lâm sàng chưa được kiểm chứng.
-- Cách kiểm để phân biệt dương tính giả với số chưa đối chiếu: tách riêng số lâm sàng trong từng excerpt rồi đối chiếu tại chỗ, Zhang ở mục 4.1 với abstract gốc, ACOG ở mục 4.2 với toàn văn LWW và URL guideline ghi tại chỗ, ngưỡng Labour Care Guide ở mục 3.4 và mục 4.3 với manual WHO dạng PDF và URL ghi tại chỗ cùng mục 14 số 11; các số còn lại trong cửa sổ claim chỉ là định danh, năm, số guideline hoặc số trong URL.
-- WARN audit số 1: Zhang và cộng sự, Obstetrics and Gynecology 2010, xem mục 14 số 2, verdict WARN evidence gates numeric_full_text, excerpt giữ nguyên từ abstract gốc tại mục 4.1, WARN do số định danh và năm trong cửa sổ claim không nằm trong abstract.
-- WARN audit số 2: ACOG Clinical Practice Guideline số 8, Obstetrics and Gynecology 2024, xem mục 14 số 1, verdict WARN evidence gates numeric_full_text, excerpt mốc giai đoạn hoạt động đã đối chiếu toàn văn LWW và gắn nhãn [FULL TEXT VERIFIED] kèm URL tại mục 4.2, WARN do số định danh, năm, số guideline và số trong URL nằm trong cửa sổ claim.
-- WARN audit số 3: ACOG Clinical Practice Guideline số 8, Obstetrics and Gynecology 2024, xem mục 14 số 1, verdict WARN evidence gates numeric_full_text, excerpt định nghĩa đình trệ đã đối chiếu toàn văn LWW và gắn nhãn [FULL TEXT VERIFIED] kèm URL tại mục 4.2, WARN cùng cơ chế dương tính giả như số 2.
-- WARN audit số 6: World Health Organization 2018, xem mục 14 số 3, verdict WARN evidence gates numeric_full_text, excerpt mốc giai đoạn hoạt động tại mục 4.3 giữ nhãn [NGOÀI ABSTRACT] vì abstract không ghi mốc này, WARN do số định danh và năm trong cửa sổ claim.
-- WARN audit số 7: ACOG Clinical Practice Guideline số 9, Obstetrics and Gynecology 2025, xem mục 14 số 7, verdict WARN Q1 kèm nhận định cụ thể cần đối chiếu toàn văn, ngưỡng Bishop trong bài là quy ước thực hành gắn nhãn [NGOÀI ABSTRACT] tại mục 4.4, WARN này không phải dương tính giả của cửa sổ claim.
-- WARN audit số 11: World Health Organization 2018, xem mục 14 số 3, verdict WARN unknown journal cần kiểm chứng liên quan, đây là guideline của tổ chức quốc tế chứ không phải tạp chí trong bảng quartile.
-- Các lượt trích dẫn còn lại trong audit đạt PASS, gồm excerpt giai đoạn 2 kéo dài và excerpt cơn co đủ ở mục 4.2 cùng lượt Hofmeyr và cộng sự ở mục 14 số 4, không có BLOCK.
-- Depth check profile disease và citation audit là gate cấu trúc và trích dẫn, không tự chứng minh mọi quyết định lâm sàng đúng cho từng ca cụ thể.
+- Liều oxytocin, terbutaline và glyceryl trinitrat trong bài đã đối chiếu nhãn thuốc, NICE NG235 và phác đồ cấp cứu, sản phẩm và SOP tại từng cơ sở có thể khác nên đơn phải ghi tên SOP, khung liều và khung vận hành đang theo.
+- Ngưỡng vận hành oxytocin tách khỏi định nghĩa ACOG: khung NICE hơn 4 cơn giảm hoặc ngừng, khung đồng bộ OB-44 từ 5 cơn kèm tim thai bất thường dừng ngay và đúng 5 cơn nhịp bình thường giữ liều, 2 khung cho hành động khác nhau ở đúng 5 cơn nên không trộn trong cùng 1 ca.
+- Checklist bấm ối gồm ngôi, đầu không cao và không di động, chống chỉ định và sẵn sàng xử trí sa dây; kỹ thuật bấm ối chi tiết và tình huống buộc phải bấm khi phần trình diện cao thuộc OB-44 và quyết định cấp cao tại giường.
+- Ảnh đã soi mắt từng ảnh, caption ghi điểm dạy và nguồn, ngưỡng Labour Care Guide khớp số in trên biểu mẫu WHO và manual WHO năm 2020.
+- Một số nhận định gắn nhãn ngoài abstract tại chỗ dạy vì abstract của guideline tương ứng không ghi số đó, số đã đối chiếu toàn văn, nhãn thuốc hoặc phác đồ và ghi nguồn tại chỗ; đoạn diễn đạt nguồn được ghi là diễn đạt, chỉ câu trong ngoặc kép mới là excerpt nguyên văn.
+- Ngưỡng Bishop, MVU hơn 200 trong 10 phút và mốc giai đoạn 2 đều là quy ước quyết định có biến thiên giữa nghiên cứu và khung cơ sở, không thay khám xoay, xuống, cơn co, tim thai và tình trạng mẹ.
+- Terbutaline và glyceryl trinitrat giảm co cấp đều ngoài nhãn cho chỉ định này; chống chỉ định glyceryl trinitrat tách 3 tầng SmPC mục 4.3, thận trọng SmPC mục 4.4 và bổ sung NHS Scotland.
+- Liều lặp glyceryl trinitrat mượn từ Scotland, chỉ định gốc đầu kẹt ngôi mông, mổ khó, lộn tử cung, khác tăng trương lực; Scotland không ghi ngưỡng huyết áp liều lặp, điều kiện đó là của bài và cơ sở phải chốt, trần nhãn đau thắt ngực không phải trần giảm co đã phê duyệt.
+- Khung oxytocin WHO-PQ trong bài theo nhãn RH083 bản tháng 3 năm 2025, đã thay khung bản tháng 2 năm 2020 và không trộn 2 bản; khung này khác khung nhãn DailyMed, ACOG liều thấp và NICE ở cùng mục 5.2 nên đơn phải ghi khung và SOP đang theo; mốc vượt 20 cấp cao khám NGAY, không chờ 30, là mốc bài, không phải trần WHO-PQ 2025.
+- Trần WHO-PQ 2025 phân loại theo lần mang thai, primigravida là mang thai lần đầu và multigravida là mang thai từ lần thứ 2 trở lên, không đồng nghĩa con so hay con rạ theo lần sinh, người G2P0 thuộc nhóm multigravida với trần 30 miliđơn vị mỗi phút.
+- Trần 15 miliđơn vị mỗi phút cho nhóm phân tầng sẹo vẫn giữ, không nâng theo trần primigravida hay multigravida của WHO-PQ 2025; khoảng chờ oxytocin sau misoprostol đặt âm đạo trong khung WHO-PQ 2025 là ít nhất 6 giờ như mọi prostaglandin đặt âm đạo, mốc ít nhất 4 giờ chỉ áp cho misoprostol uống theo OB-44.
+- Trần 15 miliđơn vị mỗi phút chỉ áp cho nhóm phân tầng ở mục 5.2, không áp cho nhóm cấm oxytocin và không tự áp cho thai dự trữ kém; đa thai, đa ối và sinh nhiều lần phải ghi khung nhãn chặt hay khung thận trọng cấp cao đang theo.
 
 ## 14. TÀI LIỆU THAM KHẢO
 
-1. **American College of Obstetricians and Gynecologists (2024)** "First and Second Stage Labor Management: ACOG Clinical Practice Guideline No. 8." *Obstetrics and Gynecology.* PMID: 38096556. [FULL TEXT VERIFIED — toàn văn LWW] https://www.acog.org/clinical/guidance/clinical-practice-guideline/2024/01/first-and-second-stage-labor-management
+1. **American College of Obstetricians and Gynecologists (2024)** "First and Second Stage Labor Management: ACOG Clinical Practice Guideline No. 8." *Obstetrics and Gynecology.* PMID: 38096556. [NGOÀI ABSTRACT — khuyến cáo nguyên văn tại chỗ dạy] https://www.acog.org/clinical/guidance/clinical-practice-guideline/2024/01/first-and-second-stage-labor-management
 &emsp;Tóm tắt định tính: Hướng dẫn định nghĩa giai đoạn hoạt động, đình trệ, giai đoạn sau kéo dài và quản lý rối loạn chuyển dạ.
 
 2. **Zhang J, Landy HJ, Ware Branch D, Burkman R, Haberman S, Gregory KD (2010)** "Contemporary patterns of spontaneous labor with normal neonatal outcomes." *Obstetrics and Gynecology.* PMID: 21099592. [ABSTRACT ĐÃ ĐỌC]
@@ -1081,14 +1230,29 @@
 8. **American College of Obstetricians and Gynecologists (2025)** "Intrapartum Fetal Heart Rate Monitoring: Interpretation and Management: ACOG Clinical Practice Guideline No. 10." *Obstetrics and Gynecology.* PMID: 40966736. [FETCHED — metadata và abstract]
 &emsp;Tóm tắt định tính: Khung diễn giải và xử trí nhịp tim thai trong chuyển dạ, gồm cơn co quá dày kèm thay đổi nhịp tim thai.
 
-9. **National Institute for Health and Care Excellence** "Intrapartum care: NICE guideline NG235", recommendations 1.8.55 đến 1.8.57. https://www.nice.org.uk/guidance/NG235/chapter/recommendations
-&emsp;Tóm tắt định tính: Ngưỡng vận hành oxytocin khi cơn co quá thường xuyên, ngừng ngay khi CTG bệnh lý và điều kiện cân nhắc truyền lại.
+9. **National Institute for Health and Care Excellence (2023, cập nhật 2026)** "Intrapartum care: NICE guideline NG235", recommendations 1.8.1, 1.8.42, 1.8.45, 1.8.54 đến 1.8.57, 1.9.25 đến 1.9.32. https://www.nice.org.uk/guidance/NG235/chapter/recommendations
+&emsp;Tóm tắt định tính: Định nghĩa giai đoạn đã thiết lập, nghi và chẩn đoán chậm giai đoạn đầu và giai đoạn sau, ngưỡng vận hành oxytocin, ngừng ngay khi CTG bệnh lý, điều kiện truyền lại và oxytocin giai đoạn sau; phạm vi là chăm sóc trong chuyển dạ tại hệ thống Anh, không tự thay SOP cơ sở tại Việt Nam.
 
-10. **Royal College of Obstetricians and Gynaecologists** "Umbilical Cord Prolapse: Green-top Guideline No. 50." https://www.rcog.org.uk/media/3wykswng/gtg-50-umbilicalcordprolapse-2014.pdf
+10. **Royal College of Obstetricians and Gynaecologists (2014)** "Umbilical Cord Prolapse: Green-top Guideline No. 50." https://www.rcog.org.uk/media/3wykswng/gtg-50-umbilicalcordprolapse-2014.pdf
 &emsp;Tóm tắt định tính: Nguy cơ và xử trí sa dây rốn, nền cho checklist không bấm ối thường quy khi phần trình diện cao hoặc di động.
 
-11. **World Health Organization (2020)** "WHO Labour Care Guide: user's manual." WHO. https://iris.who.int/server/api/core/bitstreams/94326918-1f91-49a2-a857-12831cd51b91/content [FULL TEXT VERIFIED — manual dạng PDF]
+11. **World Health Organization (2020)** "WHO Labour Care Guide: user's manual." WHO. https://iris.who.int/server/api/core/bitstreams/94326918-1f91-49a2-a857-12831cd51b91/content [manual dạng PDF đã đối chiếu]
 &emsp;Tóm tắt định tính: Hướng dẫn bắt đầu biểu mẫu ở giai đoạn hoạt động, ngưỡng cảnh báo theo từng mức mở cổ tử cung, chăm sóc hỗ trợ, theo dõi mẹ và thai, thuốc và quyết định chung.
 
+
+12. **Nhãn oxytocin injection và terbutaline sulfate injection, DailyMed, nhãn terbutaline sửa năm 2022.** https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6e5a66fc-e507-497c-b5ce-44a8c95898ad và https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9f4b177e-4d7d-4255-afeb-522c7d4594c6
+&emsp;Tóm tắt định tính: Liều khởi đầu và tăng liều oxytocin, thận trọng và tương tác co mạch gây tê, chống chỉ định trước sinh, tương tác và biến cố tim mạch chuyển hóa của terbutaline, tăng nhịp tim thai và hạ đường huyết sơ sinh; phạm vi nhãn terbutaline là hen và cảnh báo giảm co kéo dài, giảm co cấp trong bài là ngoài nhãn.
+
+13. **NHS Swansea Bay (2024)** "Management of Uterine Hyperstimulation." https://wisdom.nhs.wales/health-board-guidelines/swansea-bay-maternity-file/hyperstimulation-uterine-management-of/
+&emsp;Tóm tắt định tính: Liều giảm co cấp, liều lặp terbutaline và glyceryl trinitrat thay thế khi thuốc đầu bị cấm; phạm vi phác đồ cơ sở NHS, không phải nhãn thuốc.
+
+14. **Glyceryl Trinitrate Spray 400 micrograms/metered dose, sublingual spray, Summary of Product Characteristics, sửa ngày 05/06/2023.** https://www.medicines.org.uk/emc/product/674/smpc/print
+&emsp;Tóm tắt định tính: Chống chỉ định và thận trọng đặc biệt tách riêng theo mục nhãn, ngưỡng huyết áp tâm thu, tương tác thuốc ức chế phosphodiesterase tách riêng riociguat, thận trọng giảm oxy máu do thiếu máu và tránh rượu, trần nhãn xịt cho đau thắt ngực; phạm vi nhãn là đau thắt ngực, giảm co cấp là ngoài nhãn.
+
+15. **NHS Scotland, Right Decisions (rà soát ngày 01/12/2026)** "GTN Nitroglycerin for Emergency Cervico-Uterine Relaxation." https://www.rightdecisions.scot.nhs.uk/maternity-gynaecology-guidelines/maternity/allergy-anaphylaxis-and-critical-care/gtn-nitroglycerin-for-emergency-cervico-uterine-relaxation-492/
+&emsp;Tóm tắt định tính: Xịt dưới lưỡi giãn cổ tử cung và tử cung cấp cứu ngoài nhãn cho đầu kẹt ngôi mông, mổ lấy thai khó và lộn tử cung, chống chỉ định bổ sung riêng của phác đồ, lặp sau ít phút nếu tăng trương lực còn, theo dõi huyết áp và thuốc vận mạch sẵn sàng; phạm vi phác đồ cơ sở NHS Scotland, khác chỉ định tăng trương lực trong bài.
+
+16. **WHO Prequalification, oxytocin solution for injection, RH083, Summary of Product Characteristics (2025).** https://extranet.who.int/prequal/sites/default/files/whopar_files/RH083part4v2_1.pdf
+&emsp;Tóm tắt định tính: Khung truyền oxytocin khởi phát và tăng co, đổi nồng độ khi chưa đạt kiểu cơn co tốt, trần riêng cho người mang thai lần đầu (primigravida) và người mang thai các lần sau (multigravida), phân loại theo lần mang thai chứ không theo lần sinh, điểm dừng theo số cơn, độ dài cơn và tim thai, khoảng chờ sau prostaglandin đặt âm đạo và chống chỉ định khi cơn co tăng trương lực, tắc cơ học hoặc thai suy; bản này thay khung bản cũ cùng mã tiền thẩm định nên không trộn 2 bản.
 
 **Bài liên quan:** OB-05 chuyển dạ, OB-44 khởi phát chuyển dạ, OB-73 chỉ định mổ lấy thai, OB-49 VBAC hay mổ lại, OB-48 ngôi bất thường và xoay thai ngoài, KN-SK-17 đỡ đẻ thường, KN-SK-09 kỹ thuật mổ lấy thai, OGS-03 đầu thai kẹt trong mổ.
