@@ -1,5 +1,5 @@
 # BÀI HỌC Y KHOA: UNG THƯ CỔ TỬ CUNG VÀ TẦM SOÁT — TỪ HPV ĐẾN ĐIỀU TRỊ THEO GIAI ĐOẠN
-**Ngày:** 2026-12-27 | **Chuyên khoa:** Sản phụ khoa | **Đối tượng:** Bác sĩ, học viên sau đại học và người học mất gốc cần học từ nền tảng
+**Ngày:** 2027-01-02 | **Chuyên khoa:** Sản phụ khoa | **Đối tượng:** Bác sĩ, học viên sau đại học và người học mất gốc cần học từ nền tảng
 
 ---
 
@@ -249,9 +249,47 @@ CIN 1 -> CIN 2 -> CIN 3 -> phá màng đáy -> ung thư xâm lấn
 
 &emsp;Hiệp hội Ung thư Hoa Kỳ (American Cancer Society, ACS) đẩy tuổi bắt đầu lên 25 và ưu tiên HPV đơn thuần vì ung thư ở tuổi dưới 25 rất hiếm trong khi dương tính giả và điều trị quá mức gây hại cho thai kỳ sau này (PMID: 32729638).
 
-&emsp;Dừng tầm soát sau 65 tuổi khi đã có tầm soát đầy đủ trước đó âm tính và không có tiền sử CIN 2 trở lên trong 25 năm gần nhất, theo logic ACS và USPSTF.
+&emsp;Tuổi bắt đầu khác nhau giữa các tổ chức và phải dạy tách bạch, không gộp thành một mốc.
 
-&emsp;Không tầm soát người dưới 21 tuổi, không tầm soát người đã cắt tử cung toàn bộ vì bệnh lành tính và không còn cổ tử cung, vì nguy cơ còn lại cực thấp trong khi hại của xét nghiệm giả vẫn có.
+&emsp;USPSTF và ACOG bắt đầu ở 21 tuổi, ACS bắt đầu ở 25 tuổi, còn WHO cho dân số chung bắt đầu ở 30 tuổi bằng xét nghiệm DNA HPV.
+
+&emsp;ACOG chứng thực USPSTF và giữ mốc 21 tuổi, không theo mốc 25 tuổi của ACS.
+
+&emsp;Dừng tầm soát cũng phải tách theo từng tổ chức, vì điều kiện của mỗi tổ chức không giống nhau.
+
+&emsp;Theo USPSTF 2018, không tầm soát người trên 65 tuổi khi đã có tầm soát đầy đủ trước đó và không thuộc nhóm nguy cơ cao.
+
+&emsp;Theo ACS 2020, người trên 65 tuổi dừng tầm soát khi không có tiền sử CIN 2 trở lên trong 25 năm gần nhất và có tầm soát âm tính đầy đủ trong 10 năm trước.
+
+&emsp;Đầy đủ theo ACS 2020 nghĩa là 2 lần xét nghiệm HPV đơn thuần âm tính liên tiếp, hoặc 2 lần đồng xét nghiệm âm tính, hoặc 3 lần Pap âm tính trong 10 năm, với lần gần nhất trong 5 năm.
+
+&emsp;ACS cập nhật tháng 12 năm 2025 thay tiêu chuẩn thoát tầm soát của ACS 2020, nhưng chỉ áp dụng cho người nguy cơ trung bình.
+
+&emsp;Người nguy cơ trung bình thoát tầm soát theo ACS 2025 khi xét nghiệm HPV đơn thuần âm tính, ưu tiên, hoặc đồng xét nghiệm âm tính, chấp nhận được, ở tuổi 60 và ở tuổi 65.
+
+&emsp;Nếu các lần âm tính ở mốc thoát là mẫu tự lấy thì vẫn phải theo khoảng lặp 3 năm của tự lấy mẫu và lần cuối không sớm hơn 65 tuổi, chẳng hạn âm tính ở 62 và 65 tuổi; hai lần tự lấy âm tính cách nhau 5 năm, như ở 60 và 65 tuổi, không đủ điều kiện thoát.
+
+&emsp;Nếu không có xét nghiệm HPV đơn thuần hoặc đồng xét nghiệm, ACS 2025 chấp nhận 3 lần Pap âm tính liên tiếp đúng khoảng cách khuyến cáo, với lần cuối ở tuổi 65, vẫn chỉ ở người nguy cơ trung bình.
+
+&emsp;Âm tính ở tuổi 60 và 65 không cho phép dừng nếu người bệnh thuộc nhóm nguy cơ cao, chẳng hạn tiền sử CIN 2 trở lên trong 25 năm hoặc suy giảm miễn dịch; các nhóm này theo lịch riêng ở dưới.
+
+&emsp;Phơi nhiễm diethylstilbestrol trong tử cung theo lịch riêng hằng năm tới 65 tuổi, sau 65 tuổi có thể dừng nếu thỏa các tiêu chuẩn dừng còn lại như dạy ở mục 3.5.
+
+&emsp;Ví dụ ranh giới: phụ nữ 66 tuổi âm tính ở tuổi 60 và 65 nhưng từng điều trị CIN 3 cách đây 20 năm thì không dừng, mà tiếp tục theo dõi ít nhất 25 năm sau điều trị.
+
+&emsp;Theo WHO 2021, dân số chung có thể dừng sau 50 tuổi khi đã có 2 lần âm tính liên tiếp đúng khoảng cách.
+
+&emsp;Không tầm soát người dưới 21 tuổi theo USPSTF.
+
+&emsp;Người đã cắt tử cung toàn bộ, không còn cổ tử cung, vì bệnh lành tính và không có tiền sử tổn thương tiền ung thư độ cao hay ung thư cổ tử cung thì không tầm soát nữa theo USPSTF.
+
+&emsp;Ngoại lệ bắt buộc: người đã cắt tử cung nhưng có tiền sử CIN 2 trở lên hoặc ung thư cổ tử cung vẫn phải theo dõi mỏm cắt âm đạo.
+
+&emsp;Theo dõi sau điều trị CIN 2 trở lên kéo dài ít nhất 25 năm, kể cả khi đã cắt tử cung và kể cả khi đã qua tuổi 65, như dạy ở mục theo dõi sau điều trị.
+
+&emsp;Bản nháp USPSTF tháng 12 năm 2024 đề xuất xét nghiệm HPV ưu tiên và tự lấy mẫu ở tuổi 30 đến 65, nhưng tính tới cuối năm 2026 bản nháp này chưa thành khuyến cáo cuối cùng.
+
+&emsp;Vì vậy không dạy bản nháp USPSTF thành chuẩn; chuẩn USPSTF hiện hành vẫn là bản 2018, còn tự lấy mẫu dạy theo ACS 2025 và đồng thuận tự lấy mẫu 2025 ở mục dưới.
 
 &emsp;Ví dụ: phụ nữ 68 tuổi, Pap âm tính đều đặn suốt 20 năm, không tiền sử tổn thương độ cao, thì dừng tầm soát và giải thích rõ lý do thay vì làm tiếp cho yên tâm.
 
@@ -269,6 +307,24 @@ CIN 1 -> CIN 2 -> CIN 3 -> phá màng đáy -> ung thư xâm lấn
 
 &emsp;Tự lấy mẫu giải quyết rào cản ngại khám, nhưng không giải quyết rào cản mất theo dõi sau kết quả dương tính.
 
+&emsp;ACS 2025 nói mẫu cổ tử cung do nhân viên y tế lấy là ưu tiên, còn mẫu âm đạo tự lấy là chấp nhận được cho người nguy cơ trung bình từ 25 đến 65 tuổi.
+
+&emsp;Đồng thuận tự lấy mẫu 2025 cũng giới hạn tự lấy mẫu cho người nguy cơ trung bình, không triệu chứng, trong tầm soát HPV đơn thuần.
+
+&emsp;Kết quả tự lấy mẫu âm tính thì lặp lại xét nghiệm sau 3 năm, không phải 5 năm như mẫu do nhân viên y tế lấy.
+
+&emsp;Khoảng 3 năm này cũng áp dụng ở mốc thoát tầm soát: lần tự lấy âm tính cuối không sớm hơn 65 tuổi và lần trước cách 3 năm, không lấy hai lần tự lấy cách nhau 5 năm làm đủ điều kiện thoát.
+
+&emsp;Tự lấy mẫu dương tính HPV 16 hoặc HPV 18 thì soi cổ tử cung kèm lấy tế bào học và sinh thiết.
+
+&emsp;Tự lấy mẫu dương tính các type gây ung thư khác, gồm HPV 45, 33 hoặc 58, 31, 52, 35 hoặc 39 hoặc 68, 51, hoặc nhóm type gộp dương tính mà HPV 16 và 18 âm tính, thì phân tầng bằng tế bào học hoặc nhuộm kép trên mẫu do nhân viên y tế lấy.
+
+&emsp;Ngoại lệ phải tách riêng: tự lấy mẫu chỉ dương tính HPV 56, 59 hoặc 66 và không có type gây ung thư nào khác thì lặp lại xét nghiệm HPV sau 1 năm, không phân tầng tế bào học hoặc nhuộm kép ngay.
+
+&emsp;Không dùng tự lấy mẫu để theo dõi sau kết quả bất thường hoặc sau điều trị; các tình huống đó ưu tiên mẫu do nhân viên y tế lấy.
+
+&emsp;Ví dụ: phụ nữ 40 tuổi nguy cơ trung bình, tự lấy mẫu âm tính, thì hẹn lặp lại sau 3 năm và ghi rõ đây là lịch của tự lấy mẫu, không hẹn 5 năm.
+
 ### 3.4. Đọc kết quả tế bào học theo hệ Bethesda
 
 - **NILM:** âm tính với tổn thương nội biểu mô hoặc ác tính.
@@ -283,12 +339,70 @@ CIN 1 -> CIN 2 -> CIN 3 -> phá màng đáy -> ung thư xâm lấn
 
 &emsp;ASC-US chỉ là mô tả tế bào trông hơi lạ, phần lớn do viêm hoặc HPV thoáng qua, và quyết định tiếp theo phụ thuộc kết quả HPV đi kèm.
 
+### 3.5. Người sống với HIV và suy giảm miễn dịch — lịch riêng, không dừng ở 65 tuổi
+
+&emsp;Suy giảm miễn dịch làm HPV khó thanh thải, nên lịch tầm soát của người sống với HIV khác hẳn dân số chung và không được áp lịch dừng theo tuổi của người nguy cơ trung bình.
+
+&emsp;Theo cập nhật DHHS được ASCCP chứng thực tới năm 2023, người sống với HIV bắt đầu tầm soát ở 21 tuổi, hoặc làm tế bào học ngay khi chẩn đoán HIV nếu chẩn đoán sau 21 tuổi.
+
+&emsp;Mốc bắt đầu 21 tuổi này thay cho khuyến cáo cũ bắt đầu 1 năm sau quan hệ tình dục lần đầu, và không dạy mốc cũ nữa.
+
+&emsp;Người dưới 30 tuổi sống với HIV làm tế bào học hằng năm từ mốc bắt đầu trên; chỉ khi đủ 3 lần tế bào học bình thường liên tiếp mới giãn sang mỗi 3 năm.
+
+&emsp;Ví dụ: tế bào học bình thường ở 21 và 22 tuổi mới là 2 lần liên tiếp, chưa giãn; cần lần bình thường thứ ba liên tiếp ở 23 tuổi rồi mới hẹn mỗi 3 năm.
+
+&emsp;Người từ 30 tuổi sống với HIV làm đồng xét nghiệm, âm tính cả hai thì lặp lại mỗi 3 năm; hoặc chỉ làm tế bào học hằng năm và chỉ giãn sang mỗi 3 năm khi đủ 3 lần bình thường liên tiếp.
+
+&emsp;Người từ 30 tuổi sống với HIV có tế bào học bình thường (NILM) nhưng HPV dương tính thì đồng xét nghiệm lại sau 1 năm, hoặc định type HPV ngay: HPV 16 hoặc HPV 18 dương tính thì soi cổ tử cung, âm tính với HPV 16 và HPV 18 thì đồng xét nghiệm lại sau 1 năm.
+
+&emsp;Ở lần đồng xét nghiệm lại sau 1 năm đó, tế bào học bất thường hoặc HPV còn dương tính thì soi cổ tử cung.
+
+&emsp;Không dùng xét nghiệm HPV đơn thuần cho người sống với HIV dưới 30 tuổi.
+
+&emsp;Người sống với HIV tiếp tục tầm soát sau 65 tuổi, không dừng như dân số chung.
+
+&emsp;Ngưỡng soi cổ tử cung ở người suy giảm miễn dịch thấp hơn và phải đọc đủ hai nhánh: ASC-US kèm HPV dương tính trở lên, ở bất kỳ tuổi nào, đều chuyển soi cổ tử cung.
+
+&emsp;Mọi tế bào học LSIL hoặc nặng hơn, gồm ASC-H, AGC, AIS và HSIL, ở người suy giảm miễn dịch đều soi cổ tử cung bất kể kết quả HPV nếu đã làm.
+
+&emsp;ASC-US ở người suy giảm miễn dịch kèm HPV âm tính hoặc chưa làm HPV thì lặp lại tế bào học sau 6 đến 12 tháng, không trở về lịch giãn 3 năm như dân số chung; tế bào học lặp lại từ ASC-US trở lên hoặc HPV dương tính thì soi cổ tử cung.
+
+&emsp;WHO cho người sống với HIV bắt đầu ở 25 tuổi bằng xét nghiệm DNA HPV mỗi 3 đến 5 năm.
+
+&emsp;Tuổi bắt đầu 21 theo DHHS và 25 theo WHO là điểm lệch phải nói rõ, và cơ sở áp dụng hệ thống nào thì theo lịch của hệ thống đó.
+
+&emsp;Người ghép tạng đặc, ghép tế bào gốc tạo máu đồng loài, lupus ban đỏ hệ thống, bệnh viêm ruột hoặc bệnh khớp đang dùng thuốc ức chế miễn dịch thuộc nhóm suy giảm miễn dịch không do HIV và theo lịch riêng của ASCCP 2019 cho suy giảm miễn dịch không do HIV, với ngưỡng soi như nhóm sống với HIV ở trên.
+
+&emsp;Lịch suy giảm miễn dịch không do HIV theo ASCCP 2019: bắt đầu trong 1 năm sau quan hệ thâm nhập lần đầu, tiếp tục suốt đời, tế bào học hằng năm trong 3 năm rồi mỗi 3 năm tới tuổi 30.
+
+&emsp;Từ tuổi 30, người suy giảm miễn dịch không do HIV tiếp tục tế bào học đơn thuần hoặc đồng xét nghiệm mỗi 3 năm và không dừng ở tuổi 65 chỉ vì tuổi.
+
+&emsp;Người phơi nhiễm diethylstilbestrol trong tử cung, gọi tắt là DES, cần tế bào học hằng năm tới tuổi 65 kèm khám vùng chậu hằng năm, chú ý cổ tử cung, phần trên âm đạo và thành bên âm đạo.
+
+&emsp;Mẫu tế bào học ở người phơi nhiễm DES lấy riêng cổ tử cung và thành bên âm đạo; mọi tổn thương nhìn thấy ở cổ tử cung hoặc âm đạo đều sinh thiết, và soi cổ tử cung để tìm thêm tổn thương cần sinh thiết.
+
+&emsp;Sau tuổi 65, người phơi nhiễm DES có thể dừng tầm soát nếu thỏa các tiêu chuẩn dừng còn lại; tiếp tục tế bào học hằng năm sau 65 là lựa chọn chấp nhận được sau quyết định chung, vì bằng chứng hiệu quả còn thiếu và tế bào học sau mãn kinh có hại tiềm ẩn.
+
+&emsp;Người phơi nhiễm DES đã cắt tử cung kèm cổ tử cung và không có chỉ định tầm soát khác thì ưu tiên dừng tầm soát; tiếp tục tế bào học âm đạo hằng năm chỉ sau quyết định chung.
+
+&emsp;Ví dụ: phụ nữ 67 tuổi sống với HIV, tầm soát âm tính đều, vẫn tiếp tục tầm soát theo lịch HIV, không dừng vì đã qua 65 tuổi.
+
+### 3.6. Sau mãn kinh — ba bẫy riêng
+
+&emsp;Teo niêm mạc sau mãn kinh có thể gây hình ảnh ASC-US giả, nên kết quả ASC-US ở người sau mãn kinh phải đọc cùng kết quả HPV và tiền sử, không kết luận vội là tổn thương độ cao.
+
+&emsp;AGC ở người lớn tuổi và sau mãn kinh phải đánh giá cả ống cổ tử cung lẫn nội mạc tử cung, như dạy ở mục AGC.
+
+&emsp;Người sau mãn kinh chưa từng tầm soát đầy đủ thì không được dừng tầm soát chỉ vì đã qua tuổi dừng.
+
+&emsp;Chảy máu sau mãn kinh phải loại trừ cả ung thư cổ tử cung lẫn ung thư nội mạc tử cung.
+
 ### 🛑 DỪNG 1 PHÚT — TỰ KIỂM TRA (Checkpoint 3)
 
-> 1. Vì sao xét nghiệm HPV âm tính cho phép giãn khoảng cách tầm soát tới 5 năm?
+> 1. Vì sao xét nghiệm HPV âm tính trên mẫu do nhân viên y tế lấy ở người nguy cơ trung bình cho phép giãn khoảng cách tầm soát tới 5 năm, trong khi tự lấy mẫu âm tính chỉ hẹn 3 năm?
 > 2. Phụ nữ 70 tuổi chưa từng tầm soát có được dừng tầm soát không?
 >
-> *(Đáp án: 1. HPV đi trước tổn thương nhiều năm nên âm tính nghĩa là nguy cơ CIN 3 trở lên trong những năm tới rất thấp. 2. Không, điều kiện dừng là đã tầm soát đầy đủ âm tính trước đó.)*
+> *(Đáp án: 1. HPV đi trước tổn thương nhiều năm nên âm tính trên mẫu do nhân viên y tế lấy nghĩa là nguy cơ CIN 3 trở lên trong những năm tới rất thấp; mẫu tự lấy âm tính chỉ cho yên tâm 3 năm theo ACS 2025 và đồng thuận tự lấy mẫu 2025. 2. Không, điều kiện dừng là đã tầm soát đầy đủ âm tính trước đó.)*
 
 ---
 
@@ -316,11 +430,52 @@ CIN 1 -> CIN 2 -> CIN 3 -> phá màng đáy -> ung thư xâm lấn
 
 ### 4.2. Các tình huống thường gặp
 
-- **HPV dương tính, tế bào học NILM:** phân tầng theo genotype; HPV 16 hoặc 18 dương tính thì soi cổ tử cung, các type nguy cơ cao khác thì xét nghiệm lại sau 1 năm hoặc phân tầng bằng tế bào học.
-- **ASC-US kèm HPV dương tính:** nguy cơ đủ ngưỡng soi cổ tử cung ở người từ 25 tuổi trở lên.
-- **LSIL:** thường soi cổ tử cung ở người trưởng thành, nhưng ở người trẻ dưới 25 tuổi ưu tiên theo dõi vì tự thoái lui cao.
-- **HSIL, ASC-H, AGC:** soi cổ tử cung kèm sinh thiết, và AGC còn cần đánh giá ống cổ tử cung và nội mạc tử cung tùy tuổi và nguy cơ.
-- **HPV 16 hoặc 18 dương tính bất kể tế bào học:** soi cổ tử cung vì hai type này gây phần lớn ung thư và nguy cơ tức thì cao.
+- **Nguyên tắc tiền sử:** cùng một kết quả hiện tại, tiền sử tầm soát khác nhau cho nguy cơ khác nhau, nên không áp máy móc một kết quả thành một hành động.
+- **HPV dương tính, tế bào học NILM:** phân tầng theo genotype; HPV 16 hoặc HPV 18 dương tính thì soi cổ tử cung kể cả khi tế bào học NILM, các type nguy cơ cao khác thì xét nghiệm lại sau 1 năm.
+- **ASC-US kèm HPV dương tính:** thường đủ ngưỡng soi cổ tử cung ở người từ 25 tuổi trở lên, trừ khi xét nghiệm HPV hoặc đồng xét nghiệm âm tính trước đó được làm cho tầm soát trong khoảng 5 năm trước, khi đó nguy cơ tụt dưới ngưỡng 4% và xét nghiệm lại sau 1 năm.
+- **LSIL kèm HPV dương tính:** thường soi cổ tử cung, trừ khi xét nghiệm HPV hoặc đồng xét nghiệm âm tính trước đó được làm cho tầm soát trong khoảng 5 năm trước, khi đó xét nghiệm lại sau 1 năm.
+- **Điều kiện hoãn soi phải đủ cả bối cảnh:** kết quả âm tính trước chỉ hạ nguy cơ đủ để hoãn soi khi làm cho tầm soát trong khoảng 5 năm; âm tính trong theo dõi sau một kết quả bất thường trước đó thì vẫn soi cổ tử cung.
+- **LSIL kèm HPV âm tính:** nguy cơ tức thì dưới ngưỡng 4%, kể cả khi tiền sử không rõ, nên xét nghiệm HPV, kèm hoặc không kèm Pap, lại sau 1 năm và không soi ngay chỉ vì LSIL này.
+- **LSIL không rõ HPV:** ở người từ 25 tuổi trở lên thuộc nhóm soi cổ tử cung theo ngưỡng nguy cơ; không gộp với LSIL kèm HPV âm tính, còn tuổi 21 đến 24 theo nhánh lặp tế bào học ở dưới.
+- **ASC-H:** soi cổ tử cung bất kể kết quả HPV.
+- **HSIL:** soi cổ tử cung kèm sinh thiết, hoặc điều trị tăng tốc khi đủ ngưỡng và đủ điều kiện tuổi, thai kỳ như mục trên.
+- **Tuổi 21 đến 24:** ASC-US kèm HPV dương tính hoặc LSIL thì lặp lại tế bào học ở 1 năm và 2 năm, không soi ngay như người lớn tuổi hơn, vì tự thoái lui cao.
+- **CIN 2 trên mô học ở người từ 25 tuổi:** điều trị, trừ khi lo ngại ảnh hưởng thai kỳ tương lai lớn hơn lo ngại ung thư và đủ cả hai điều kiện an toàn: nhìn hết ranh giới lát trụ, mẫu ống cổ tử cung không có CIN 2 trở lên hoặc CIN không phân độ được; khi đó theo dõi soi cổ tử cung và xét nghiệm dựa trên HPV mỗi 6 tháng.
+- **CIN 2 trên mô học ở người dưới 25 tuổi:** theo dõi là ưu tiên và điều trị là chấp nhận được, không mặc định điều trị như từ 25 tuổi; chỉ theo dõi khi nhìn hết ranh giới lát trụ và giới hạn tổn thương, đồng thời mẫu ống cổ tử cung không có CIN 2 trở lên hoặc CIN không phân độ được.
+- **Lịch theo dõi CIN 2 dưới 25 tuổi:** soi cổ tử cung và tế bào học mỗi 6 tháng, không dùng lịch xét nghiệm dựa trên HPV mỗi 6 tháng của người từ 25 tuổi; tế bào học dưới ASC-H và mô học dưới CIN 2 ở cả lần 6 tháng và 12 tháng thì xét nghiệm lại sau 1 năm kể từ lần thứ hai.
+- **Khi nào điều trị CIN 2 dưới 25 tuổi:** CIN 2 còn tồn tại đủ 2 năm hoặc tiến triển thành CIN 3 thì điều trị; không nhìn hết ranh giới lát trụ hoặc giới hạn tổn thương thì cắt bỏ chẩn đoán, không theo dõi tiếp.
+- **CIN 3 trên mô học:** bắt buộc điều trị ngoài thai kỳ, theo dõi không phải lựa chọn chấp nhận được.
+- **HSIL mô học:** phương pháp cắt bỏ được ưu tiên hơn phá hủy tại chỗ.
+
+&emsp;Nhánh thoái lui của theo dõi CIN 2 từ 25 tuổi: 2 lần liên tiếp cách nhau 6 tháng đều mô học dưới CIN 2, kèm tế bào học dưới ASC-H nếu đồng xét nghiệm hoặc HPV âm tính nếu chỉ xét nghiệm HPV, thì xét nghiệm dựa trên HPV lại sau 1 năm kể từ lần thứ hai.
+
+&emsp;Ở người từ 25 tuổi, đủ 3 lần theo dõi hằng năm âm tính liên tiếp thì chuyển theo dõi dài hạn; ở mọi tuổi đang theo dõi CIN 2, còn tồn tại đủ 2 năm thì điều trị.
+
+&emsp;AGC cần một đoạn riêng vì bẫy của nó khác hẳn ASC-US và LSIL.
+
+&emsp;Ở người không mang thai, mọi phân nhóm AGC và AIS, trừ tế bào nội mạc không điển hình, đều soi cổ tử cung ngay từ đầu bất kể kết quả HPV, kèm lấy mẫu ống cổ tử cung tại lần soi đầu.
+
+&emsp;Ở người không mang thai từ 35 tuổi trở lên, lấy mẫu nội mạc tử cung cùng lúc với soi cổ tử cung và lấy mẫu ống cổ tử cung cho mọi phân nhóm AGC và AIS.
+
+&emsp;Người không mang thai dưới 35 tuổi cũng lấy mẫu nội mạc khi có yếu tố nguy cơ ung thư nội mạc: chảy máu tử cung bất thường, béo phì, hoặc tình trạng gợi ý không phóng noãn mạn tính.
+
+&emsp;Riêng tế bào nội mạc không điển hình ở người không mang thai: việc ưu tiên ban đầu là lấy mẫu nội mạc tử cung và lấy mẫu ống cổ tử cung, soi cổ tử cung ngay lúc đầu cũng chấp nhận được.
+
+&emsp;Nếu đã hoãn soi cổ tử cung ở tế bào nội mạc không điển hình mà lấy mẫu nội mạc không thấy bệnh lý nội mạc thì phải soi cổ tử cung tiếp, không dừng đánh giá.
+
+&emsp;AGC trong thai kỳ không áp nhánh lấy mẫu trên: soi cổ tử cung theo cùng ngưỡng hành động như người không mang thai và sinh thiết tổn thương nghi ngờ, nhưng không nạo ống cổ tử cung, không sinh thiết nội mạc và không điều trị khi chưa sinh thiết.
+
+&emsp;AGC nghiêng về tân sản hoặc AIS trên tế bào học mà đánh giá soi cổ tử cung ban đầu không thấy bệnh xâm lấn thì làm thủ thuật cắt bỏ chẩn đoán lấy bệnh phẩm nguyên vẹn, đọc được bờ cắt, ưu tiên lấy mẫu ống cổ tử cung phía trên giường cắt.
+
+&emsp;AGC không đặc hiệu khác hoặc tế bào ống cổ tử cung không điển hình không đặc hiệu, mà mô học không thấy HSIL, AIS hoặc ung thư, thì đồng xét nghiệm ở 1 năm và 2 năm.
+
+&emsp;Cả hai lần đồng xét nghiệm sau AGC không đặc hiệu đều âm tính thì lặp lại đồng xét nghiệm ở 3 năm; bất kỳ lần nào bất thường thì soi cổ tử cung.
+
+&emsp;AIS phải đánh giá bờ cắt của bệnh phẩm khoét chóp, và cắt tử cung là xử trí ưu tiên khi đã hết mong con.
+
+&emsp;Bảo tồn sinh sản ở AIS chỉ chấp nhận khi bờ cắt âm tính; khi đó đồng xét nghiệm kèm lấy mẫu ống cổ tử cung mỗi 6 tháng trong ít nhất 3 năm, rồi hằng năm ít nhất 2 năm hoặc tới khi cắt tử cung.
+
+&emsp;Sau 5 năm theo dõi AIS bảo tồn mà mọi kết quả đều âm tính liên tục thì giãn sang mỗi 3 năm là chấp nhận được; kết quả dương tính trong theo dõi làm cắt tử cung khi hết mong con thành lựa chọn ưu tiên.
 
 ![Lưu đồ ASCCP cho tế bào học NILM nhưng thiếu vùng chuyển tiếp hoặc tế bào nội mạc ống cổ tử cung, phân theo tuổi 21 đến 29 và từ 30 trở lên, với ghi chú không dùng xét nghiệm HPV để phân tầng dưới 30 tuổi; điểm dạy là thiếu tế bào vùng chuyển tiếp không tự động thành chỉ định soi cổ tử cung mà phải xét tuổi và kết quả HPV. Nguồn: ASCCP 2019, Journal of Lower Genital Tract Disease, qua PMC7147428.](images/08_asccp_screening_age.jpg)
 
@@ -354,7 +509,11 @@ CIN 1 -> CIN 2 -> CIN 3 -> phá màng đáy -> ung thư xâm lấn
 
 &emsp;Khoét chóp quá sâu hoặc lặp lại nhiều lần làm tăng nguy cơ sinh non ở thai kỳ sau, nên độ sâu cắt phải vừa đủ lấy hết vùng chuyển tiếp chứ không cắt thừa cho chắc.
 
-&emsp;CIN 2 ở người trẻ mong con có thể theo dõi tích cực bằng soi cổ tử cung và xét nghiệm lặp lại theo ASCCP, vì khả năng thoái lui đáng kể và tránh được hại sản khoa của khoét chóp.
+&emsp;CIN 2 ở người dưới 25 tuổi thì theo dõi là ưu tiên, điều trị là chấp nhận được; theo dõi bằng soi cổ tử cung và tế bào học mỗi 6 tháng khi nhìn hết ranh giới lát trụ và giới hạn tổn thương, mẫu ống cổ tử cung không có CIN 2 trở lên hoặc CIN không phân độ được.
+
+&emsp;Tế bào học dưới ASC-H và mô học dưới CIN 2 ở cả 6 tháng và 12 tháng thì xét nghiệm lại sau 1 năm kể từ lần thứ hai; CIN 2 tồn tại đủ 2 năm hoặc tiến triển CIN 3 thì điều trị, không nhìn hết ranh giới lát trụ hoặc giới hạn tổn thương thì cắt bỏ chẩn đoán.
+
+&emsp;CIN 2 ở người từ 25 tuổi mong con chỉ theo dõi tích cực khi lo ngại thai kỳ tương lai lớn hơn lo ngại ung thư và đủ hai điều kiện an toàn trên, bằng soi cổ tử cung và xét nghiệm dựa trên HPV mỗi 6 tháng, vì khả năng thoái lui đáng kể và tránh được hại sản khoa của khoét chóp; không đủ điều kiện thì điều trị, và CIN 2 còn tồn tại đủ 2 năm cũng điều trị.
 
 &emsp;Sau điều trị CIN 2 trở lên, xét nghiệm dựa trên HPV tại 6, 18 và 30 tháng; khi đã có 3 lần âm tính liên tiếp mới giãn sang mỗi 3 năm và theo dõi kéo dài ít nhất 25 năm theo ASCCP, kể cả sau tuổi 65.
 
@@ -398,10 +557,10 @@ CIN 1 -> CIN 2 -> CIN 3 -> phá màng đáy -> ung thư xâm lấn
 &emsp;Hệ thống của Liên đoàn Sản Phụ khoa Quốc tế (International Federation of Gynecology and Obstetrics, FIGO) bản 2018 cho phép dùng hình ảnh học và mô bệnh học để phân giai đoạn, khác bản cũ thuần lâm sàng (PMID: 30656645).
 
 - **Giai đoạn I:** ung thư khu trú ở cổ tử cung.
-- **IA:** vi xâm lấn, độ sâu xâm lấn dưới 5 mm; IA1 dưới 3 mm, IA2 từ 3 mm đến dưới 5 mm.
-- **IB:** xâm lấn sâu từ 5 mm trở lên và còn khu trú cổ tử cung; IB1 dưới 2 cm, IB2 từ 2 cm đến dưới 4 cm, IB3 từ 4 cm trở lên.
+- **IA:** vi xâm lấn, độ sâu xâm lấn tối đa 5 mm; IA1 sâu tối đa 3 mm, IA2 sâu trên 3 mm đến tối đa 5 mm.
+- **IB:** xâm lấn sâu trên 5 mm và còn khu trú cổ tử cung; IB1 u tối đa 2 cm, IB2 u trên 2 cm đến tối đa 4 cm, IB3 u trên 4 cm.
 - **Giai đoạn II:** lan ra ngoài cổ tử cung nhưng chưa tới thành chậu và chưa tới 1 phần 3 dưới âm đạo.
-- **IIA:** lan phần trên âm đạo, chưa xâm lấn parametrium; IIA1 dưới 4 cm, IIA2 từ 4 cm trở lên.
+- **IIA:** lan phần trên âm đạo, chưa xâm lấn parametrium; IIA1 u tối đa 4 cm, IIA2 u trên 4 cm.
 - **IIB:** xâm lấn parametrium nhưng chưa tới thành chậu.
 - **Giai đoạn III:** lan tới 1 phần 3 dưới âm đạo, thành chậu, gây ứ nước thận, hoặc di căn hạch vùng.
 - **IIIA:** lan 1 phần 3 dưới âm đạo, chưa tới thành chậu.
@@ -411,6 +570,10 @@ CIN 1 -> CIN 2 -> CIN 3 -> phá màng đáy -> ung thư xâm lấn
 - **Giai đoạn IVB:** di căn xa ngoài vùng chậu.
 
 &emsp;Ba thay đổi dễ thi nhất của FIGO 2018: bỏ đo chiều ngang ở IA, chia IB thành 3 nhóm theo mốc 2 cm và 4 cm, và thêm IIIC cho di căn hạch.
+
+&emsp;Mốc biên theo bản đính chính FIGO 2018 phải thuộc đúng dấu bằng: sâu đúng 3 mm là IA1, sâu đúng 5 mm là IA2, u đúng 2 cm là IB1, u đúng 4 cm là IB2 hoặc IIA1 tùy lan âm đạo.
+
+&emsp;Chỉ khi vượt mốc mới lên nhóm trên: sâu trên 5 mm mới là IB, u trên 4 cm mới là IB3 hoặc IIA2, nên u đúng 4 cm không tự động sang nhánh hóa xạ triệt căn chỉ vì kích thước.
 
 &emsp;Ví dụ: u 1,5 cm khu trú cổ tử cung, hạch chậu dương tính trên PET-CT thì giai đoạn là IIIC1r chứ không còn là IB1, và điều trị chuyển từ phẫu thuật sang hóa xạ trị triệt căn.
 
@@ -441,13 +604,29 @@ CIN 1 -> CIN 2 -> CIN 3 -> phá màng đáy -> ung thư xâm lấn
 
 &emsp;IA1 không mong con có thể cắt tử cung đơn giản.
 
-&emsp;IA1 có xâm lấn mạch bạch huyết cần cân nhắc đánh giá hạch chậu bằng sinh thiết hạch gác; IA2 cần đánh giá hạch chậu, ưu tiên hạch gác khi xâm lấn mạch bạch huyết, kèm khoét chóp hoặc cắt cổ tử cung đơn giản nếu mong con, hoặc cắt tử cung đơn giản nếu không mong con; cắt triệt căn là quá mức cho IA2 thông thường.
+&emsp;IA1 không xâm lấn mạch bạch huyết thì không đánh giá hạch.
+
+&emsp;IA1 có xâm lấn mạch bạch huyết thì có thể cân nhắc sinh thiết hạch gác, không nạo hạch thêm.
+
+&emsp;IA2 không xâm lấn mạch bạch huyết thì có thể cân nhắc sinh thiết hạch gác.
+
+&emsp;IA2 có xâm lấn mạch bạch huyết thì phải làm sinh thiết hạch gác, không nạo hạch thêm.
+
+&emsp;IA2 khoét chóp bờ âm tính hoặc cắt tử cung đơn giản là đủ, không cắt mô parametrium; cắt triệt căn là quá mức cho IA2 thông thường.
+
+&emsp;Cắt triệt căn, cắt cổ tử cung triệt căn hoặc cắt parametrium cho IA1 là điều trị quá mức và không được làm, kể cả khi người bệnh không mong con.
+
+&emsp;Ung thư biểu mô tuyến IA1 và IA2 đã hết mong con đều được đề nghị cắt tử cung đơn giản, khác với ung thư biểu mô vảy IA1 khoét chóp bờ âm tính có thể là điều trị dứt điểm.
 
 &emsp;Hạch gác (sentinel lymph node) là hạch đầu tiên nhận dẫn lưu bạch huyết từ u; hạch gác âm tính giúp tránh nạo hạch toàn bộ và giảm phù chân.
 
-### 6.3. Giai đoạn IB1 và IB2 chọn lọc — phẫu thuật triệt căn
+### 6.3. Giai đoạn IB1, IB2 và IIA1 chọn lọc — phẫu thuật triệt căn
 
 &emsp;Điều trị chuẩn cho u nhỏ khu trú, hạch âm tính là cắt tử cung triệt căn kèm đánh giá hạch chậu, hoặc xạ trị triệt căn ở người không mổ được.
+
+&emsp;IIA1 là u tối đa 4 cm đã lan phần trên âm đạo, chưa lan parametrium và hạch âm tính trên hình ảnh; khi chọn điều trị, cắt tử cung triệt căn kèm đánh giá hạch chậu là phương thức ưu tiên, hóa xạ trị triệt căn cộng xạ áp sát là lựa chọn thay thế, và tránh phối hợp cả hai phương thức triệt căn khi có thể.
+
+&emsp;IIA1 không thuộc quần thể SHAPE vì đã lan âm đạo, nên không giảm xuống cắt tử cung đơn giản theo SHAPE; khi chọn mổ thì cắt triệt căn mổ mở là chuẩn như IB1 và IB2.
 
 &emsp;Cắt tử cung triệt căn lấy tử cung, phần trên âm đạo và mô parametrium quanh cổ tử cung với mức độ rộng tùy nguy cơ.
 
@@ -455,15 +634,50 @@ CIN 1 -> CIN 2 -> CIN 3 -> phá màng đáy -> ung thư xâm lấn
 
 &emsp;Đây là bẫy thi kinh điển: vết mổ nhỏ hơn không đồng nghĩa tốt hơn trong ung thư cổ tử cung.
 
-&emsp;Ở nhóm nguy cơ thấp chọn lọc, cắt tử cung đơn giản không thua kém cắt triệt căn về kiểm soát ung thư theo bằng chứng thử nghiệm SHAPE (PMID: 38416430), và thử nghiệm ConCerv ủng hộ phẫu thuật bảo tồn ở nhóm nguy cơ thấp rất chọn lọc (PMID: 34493587).
+&emsp;Ngoại lệ xâm lấn tối thiểu theo ESGO 2023 rất hẹp: chỉ cân nhắc ở u nguy cơ thấp dưới 2 cm, bờ khoét chóp âm tính, tại trung tâm khối lượng lớn đạt chuẩn ESGO và sau thảo luận đầy đủ; ngoài đủ các điều kiện đó, mổ mở vẫn là chuẩn.
 
-&emsp;Sau mổ, hóa xạ bổ trợ chỉ định khi có yếu tố nguy cơ cao như hạch dương tính, bờ cắt dương tính hoặc parametrium dương tính; xạ trị bổ trợ đơn thuần được cân nhắc ở nhóm nguy cơ trung gian với tổ hợp kích thước u, xâm lấn mạch bạch huyết và độ sâu xâm lấn mô đệm.
+&emsp;Ở nhóm nguy cơ thấp chọn lọc, cắt tử cung đơn giản không thua kém cắt triệt căn về tái phát vùng chậu theo thử nghiệm SHAPE (PMID: 38416430).
+
+&emsp;Tiêu chuẩn SHAPE phải thuộc đủ mới được suy ra thực hành: thử nghiệm tuyển FIGO 2009 IA2 đến IB1, tương ứng IA2 đến IB1 khu trú cổ tử cung u tối đa 2 cm theo FIGO 2018, mô học vảy, tuyến hoặc tuyến vảy, xâm lấn mô đệm hạn chế, tức sâu dưới 10 mm trên bệnh phẩm khoét chóp hoặc LEEP, hoặc MRI trước mổ cho thấy xâm lấn dưới 50% mô đệm cổ tử cung, và hạch âm tính trên hình ảnh.
+
+&emsp;Bệnh đã lan âm đạo từ IIA trở lên, hoặc mô học thần kinh nội tiết, tế bào sáng hay thanh dịch, nằm ngoài quần thể SHAPE nên không giảm xuống cắt đơn giản theo SHAPE.
+
+&emsp;Xâm lấn mạch bạch huyết không phải tiêu chuẩn loại trừ của SHAPE.
+
+&emsp;Thử nghiệm ConCerv ủng hộ phẫu thuật bảo tồn ở nhóm nguy cơ thấp rất chọn lọc (PMID: 34493587) và tiêu chuẩn chọn lọc phải đủ mọi mốc, không mượn tiêu chuẩn SHAPE.
+
+&emsp;Tiêu chuẩn ConCerv: FIGO 2009 IA2 đến IB1, u tối đa 2 cm, không xâm lấn mạch bạch huyết, độ sâu xâm lấn tối đa 10 mm và hình ảnh học âm tính với di căn.
+
+&emsp;ConCerv còn đòi bờ khoét chóp và nạo ống cổ tử cung âm tính với ác tính hoặc loạn sản độ cao, mô học vảy mọi độ hoặc ung thư biểu mô tuyến chỉ độ 1 đến 2.
+
+&emsp;Ca IB2, dù không xâm lấn mạch bạch huyết, bờ âm tính và tuyến độ 1, vẫn không đủ tiêu chuẩn ConCerv vì đã vượt giai đoạn và kích thước chọn lọc.
+
+&emsp;Thiếu một tiêu chuẩn chọn lọc thì không gọi là nhóm SHAPE hay ConCerv, và không giảm mức phẫu thuật theo hai thử nghiệm này.
+
+&emsp;Sau mổ, tiêu chuẩn Peters là nhóm nguy cơ cao phải hóa xạ bổ trợ: hạch chậu dương tính, hoặc bờ cắt dương tính, hoặc parametrium dương tính.
+
+&emsp;Tiêu chuẩn Sedlis là nhóm nguy cơ trung gian cân nhắc xạ bổ trợ, có thể kèm hóa trị, theo 4 tổ hợp sau.
+
+- **Sedlis 1:** xâm lấn mạch bạch huyết dương tính, xâm lấn 1 phần 3 sâu mô đệm, u mọi kích thước.
+- **Sedlis 2:** xâm lấn mạch bạch huyết dương tính, xâm lấn 1 phần 3 giữa mô đệm, u trên 2 cm.
+- **Sedlis 3:** xâm lấn mạch bạch huyết dương tính, xâm lấn 1 phần 3 nông mô đệm, u trên 5 cm.
+- **Sedlis 4:** không xâm lấn mạch bạch huyết, xâm lấn 1 phần 3 giữa hoặc sâu mô đệm, u trên 4 cm.
 
 ### 6.4. Bảo tồn sinh sản
 
 &emsp;Cắt cổ tử cung triệt căn (radical trachelectomy) lấy cổ tử cung, parametrium và phần trên âm đạo nhưng giữ thân tử cung để mang thai sau này.
 
-&emsp;Chỉ định điển hình: u không quá 2 cm, hạch âm tính, mô học ung thư biểu mô vảy hoặc ung thư biểu mô tuyến liên quan HPV và người bệnh mong con mạnh mẽ; xâm lấn mạch bạch huyết không tự loại trừ bảo tồn mà lái mức triệt căn, với IB1 có xâm lấn mạch bạch huyết thường cần cắt cổ tử cung triệt căn thay vì khoét chóp hoặc cắt đơn giản.
+&emsp;Chỉ định điển hình: u không quá 2 cm, hạch âm tính, mô học ung thư biểu mô vảy hoặc ung thư biểu mô tuyến liên quan HPV và người bệnh mong con mạnh mẽ.
+
+&emsp;Mô học thần kinh nội tiết và ung thư biểu mô tuyến type dạ dày bị loại khỏi bảo tồn sinh sản chuẩn.
+
+&emsp;Đánh giá hạch chậu bằng hạch gác là bước đầu tiên của mọi thủ thuật bảo tồn sinh sản, trừ IA1 không xâm lấn mạch bạch huyết.
+
+&emsp;IA1 và IA2 bất kể xâm lấn mạch bạch huyết, và IB1 không xâm lấn mạch bạch huyết, thì khoét chóp hoặc cắt cổ tử cung đơn giản là đủ.
+
+&emsp;IB1 có xâm lấn mạch bạch huyết thì cắt cổ tử cung triệt căn type B.
+
+&emsp;U trên 2 cm không phải chuẩn bảo tồn sinh sản, và hạch dương tính hoặc u trên 2 cm thì không khuyến cáo bảo tồn như điều trị chuẩn.
 
 &emsp;Sau cắt cổ tử cung triệt căn, thai kỳ là thai kỳ nguy cơ cao, thường cần khâu vòng cổ tử cung và sinh mổ chủ động.
 
@@ -473,13 +687,35 @@ CIN 1 -> CIN 2 -> CIN 3 -> phá màng đáy -> ung thư xâm lấn
 
 ### 6.5. Giai đoạn IB3, IIA2, IIB đến IVA — hóa xạ trị triệt căn
 
+&emsp;IIA1 u tối đa 4 cm không nằm trong mục này mà ở mục 6.3; chỉ IIA2 u trên 4 cm mới vào hóa xạ trị triệt căn theo mục này.
+
 &emsp;U lớn hoặc đã lan parametrium thì điều trị chuẩn là xạ trị ngoài vùng chậu đồng thời hóa trị cisplatin 40 mg/m2 hàng tuần khi chức năng thận và toàn trạng cho phép, tiếp nối xạ trị áp sát (brachytherapy) đưa nguồn phóng xạ sát khối u.
 
 &emsp;Xạ trị áp sát là mắt xích không thay thế được và không được thay bằng xạ ngoài tăng liều: bỏ xạ áp sát hoặc kéo dài tổng thời gian hóa xạ và xạ áp sát quá 7 tuần làm giảm kiểm soát tại chỗ và sống còn.
 
-&emsp;Hóa trị cảm ứng trước hóa xạ theo phác đồ INTERLACE gồm paclitaxel 80 mg/m2 cộng carboplatin AUC 2 hàng tuần trong 6 tuần rồi hóa xạ ngay, cải thiện sống còn ở bệnh tiến triển tại chỗ chọn lọc không có di căn hạch cạnh động mạch chủ, là một trong các tiến bộ lớn gần đây (PMID: 39419054).
+&emsp;Hóa trị cảm ứng trước hóa xạ theo phác đồ INTERLACE gồm paclitaxel 80 mg/m2 cộng carboplatin AUC 2 hàng tuần trong 6 tuần rồi hóa xạ ngay, cải thiện sống còn ở bệnh tiến triển tại chỗ chọn lọc (PMID: 39419054).
 
-&emsp;Pembrolizumab phối hợp hóa xạ rồi duy trì sau đó cải thiện kết quả ở bệnh tiến triển tại chỗ nguy cơ cao theo KEYNOTE-A18, với quần thể thử nghiệm là IB2 đến IIB có hạch dương tính hoặc III đến IVA theo FIGO 2014, không phải mọi ca IB3 hoặc IIA2 hạch âm tính (PMID: 38521086).
+&emsp;Quần thể INTERLACE tính theo FIGO 2008: IB1 có hạch dương tính, hoặc IB2, IIA, IIB, IIIB, IVA.
+
+&emsp;INTERLACE loại trừ giai đoạn IIIA và loại trừ hạch dương tính trên chỗ chia động mạch chủ, tức hạch cạnh động mạch chủ.
+
+&emsp;Pembrolizumab phối hợp hóa xạ rồi duy trì sau đó cải thiện kết quả ở bệnh tiến triển tại chỗ nguy cơ cao theo KEYNOTE-A18 (PMID: 38521086).
+
+&emsp;Liều KEYNOTE-A18 là pembrolizumab 200 mg mỗi 3 tuần trong 5 chu kỳ cùng hóa xạ, rồi 400 mg mỗi 6 tuần trong 15 chu kỳ duy trì.
+
+&emsp;Quần thể thử nghiệm KEYNOTE-A18 là IB2 đến IIB có hạch dương tính hoặc III đến IVA theo FIGO 2014.
+
+&emsp;Chỉ định phê duyệt của FDA hẹp hơn quần thể thử nghiệm: chỉ FIGO 2014 giai đoạn III đến IVA.
+
+&emsp;Phân nhóm IB2 đến IIB hạch dương tính không rõ lợi ích, với tỉ số nguy cơ khoảng 0,91, nên không dạy KEYNOTE-A18 cho mọi ca IB3 hoặc IIA2 hạch âm tính và không suy rộng phê duyệt FDA ra ngoài III đến IVA.
+
+&emsp;Cisplatin đồng thời xạ trị chống chỉ định hoặc phải cân nhắc rất chặt khi suy thận, giảm thính lực, bệnh thần kinh ngoại vi, hoặc suy tim không chịu được truyền dịch lớn.
+
+&emsp;Người không phù hợp cisplatin thì hội chẩn trung tâm ung bướu về carboplatin AUC 2 hàng tuần đồng thời xạ trị, hoặc tăng thân nhiệt tại trung tâm có kỹ thuật này, theo ESGO 2023.
+
+&emsp;Carboplatin AUC 2 hàng tuần trong hóa xạ là lối ra khi cấm cisplatin, khác vai trò carboplatin AUC 2 trong hóa trị cảm ứng INTERLACE và kém chuẩn hơn cisplatin đồng thời xạ trị.
+
+&emsp;Người không phù hợp mọi hóa trị đồng thời thì xạ trị đơn thuần là lối ra còn lại sau hội chẩn; không tự bỏ hóa trị đồng thời mà không có kế hoạch thay thế ghi rõ.
 
 &emsp;Chuyển vị buồng trứng (ovarian transposition) đưa buồng trứng ra khỏi trường chiếu ở người trẻ cần xạ trị vùng chậu để bảo tồn chức năng nội tiết; không khuyến cáo khi đã có di căn hạch vì trường chiếu và nguy cơ bệnh ngoài vùng chậu làm lợi ích không còn rõ.
 
@@ -491,7 +727,31 @@ CIN 1 -> CIN 2 -> CIN 3 -> phá màng đáy -> ung thư xâm lấn
 
 &emsp;Điều trị toàn thân nền tảng là hóa trị platinum phối hợp paclitaxel, có thể thêm bevacizumab chống tạo mạch và pembrolizumab ở người bệnh đủ điều kiện theo biểu hiện PD-L1 và tiền sử điều trị.
 
+&emsp;Phác đồ tuyến đầu theo KEYNOTE-826 gồm paclitaxel 175 mg/m2 cộng cisplatin 50 mg/m2 hoặc carboplatin AUC 5, có thể thêm bevacizumab.
+
+&emsp;Pembrolizumab ở bệnh tái phát hoặc di căn chỉ khi PD-L1 có điểm dương tính kết hợp, gọi là CPS, từ 1 trở lên.
+
+&emsp;Liều pembrolizumab là 200 mg mỗi 3 tuần hoặc 400 mg mỗi 6 tuần, tối đa 24 tháng.
+
+&emsp;Pembrolizumab phải cân nhắc rất chặt, thường tránh, khi bệnh tự miễn đang hoạt động, sau ghép tạng, và chống chỉ định trong thai kỳ.
+
+&emsp;Bevacizumab liều 15 mg/kg mỗi 3 tuần.
+
+&emsp;Bevacizumab nguy cơ rò và thủng ruột, tăng huyết áp, protein niệu, chảy máu, huyết khối và vết thương không lành; rò tiêu hóa độ 3 trở lên khoảng 3% so với 0% ở nhóm không dùng trong dữ liệu được trích.
+
+&emsp;Bevacizumab phải chọn lọc kỹ sau xạ trị vùng chậu, khi có tiền sử rò, xâm lấn bàng quang hoặc trực tràng đang hoạt động, chảy máu hoạt động, tăng huyết áp không kiểm soát, protein niệu nặng, vết thương không lành, và chống chỉ định trong thai kỳ.
+
 &emsp;Tisotumab vedotin, một liên hợp kháng thể thuốc nhắm yếu tố mô, cải thiện sống còn ở bệnh tái phát hoặc di căn sau hóa trị trước đó (PMID: 38959480).
+
+&emsp;Liều tisotumab vedotin là 2 mg/kg truyền tĩnh mạch trong 30 phút mỗi 3 tuần, tối đa 200 mg cho người từ 100 kg trở lên.
+
+&emsp;Tisotumab vedotin có cảnh báo đóng hộp về độc tính mắt: khám mắt trước điều trị và trước mỗi chu kỳ trong 9 chu kỳ đầu.
+
+&emsp;Tisotumab vedotin còn cần cảnh giác bệnh thần kinh ngoại vi và chảy máu.
+
+&emsp;Cemiplimab 350 mg mỗi 3 tuần là lựa chọn tuyến sau ở bệnh tái phát tiến triển trong hoặc sau hóa trị platinum, bất kể PD-L1, nhất là người chưa dùng thuốc ức chế điểm kiểm soát và PD-L1 CPS dưới 1 (PMID: 35139273).
+
+&emsp;Cemiplimab vẫn là thuốc ức chế điểm kiểm soát nên bệnh tự miễn đang hoạt động, ghép tạng và thai kỳ phải cân nhắc rất chặt hoặc tránh, và chỉ dùng theo phê duyệt tại địa phương cùng hội chẩn trung tâm.
 
 &emsp;Tái phát tại vùng chậu sau xạ trị triệt căn là tình huống khó, đôi khi xét đoạn chậu (pelvic exenteration) ở trung tâm chuyên sâu khi bệnh còn khu trú trung tâm.
 
@@ -505,20 +765,69 @@ CIN 1 -> CIN 2 -> CIN 3 -> phá màng đáy -> ung thư xâm lấn
 Sinh thiết xác nhận ung thư + MRI chậu + đánh giá hạch
         |
         v
-Hạch dương tính hoặc lan parametrium hoặc u từ 4 cm?
-   |                          |
-  Có                         Không
-   |                           |
-   v                         v
-Hóa xạ trị triệt căn     U nhỏ khu trú, hạch âm tính
-+ xạ áp sát              -> phẫu thuật triệt căn mổ mở
-+ cân nhắc hóa trị       -> hoặc bảo tồn sinh sản chọn lọc
-  cảm ứng / miễn dịch    -> bổ trợ chỉ khi nguy cơ cao
-        |
-        v
+Di căn xa ngoài vùng chậu (IVB)?
+   Có -> Điều trị toàn thân mục 6.6 + chăm sóc giảm nhẹ
+   Không -> Hạch dương tính, lan parametrium, u trên 4 cm,
+         lan 1 phần 3 dưới âm đạo hoặc thành chậu, ứ nước thận,
+         hoặc xâm lấn niêm mạc bàng quang hay trực tràng
+         (bệnh tiến triển tại chỗ, gồm IIIA và IVA)?
+      Có -> Hóa xạ trị triệt căn + xạ áp sát
+            + cân nhắc hóa trị cảm ứng / miễn dịch theo điều kiện
+      Không -> U tối đa 4 cm, hạch âm tính, chưa lan parametrium,
+            chưa lan 1 phần 3 dưới âm đạo, chưa xâm lấn bàng quang
+            hay trực tràng
+            -> IA1: khoét chóp bờ âm tính là đủ khi mong con,
+               cắt tử cung đơn giản là lựa chọn khi không mong con
+               hoặc tuyến đã hết mong con; không cắt triệt căn;
+               hạch gác chỉ cân nhắc khi có xâm lấn mạch bạch huyết
+            -> IA2: khoét chóp bờ âm tính hoặc cắt tử cung đơn giản
+               là đủ, không cắt parametrium; hạch gác theo xâm lấn
+               mạch bạch huyết như mục 6.2
+            -> hội đồng đa chuyên khoa chọn mổ hoặc hóa xạ theo giai đoạn
+            -> IB1 còn lại đủ SHAPE (thử nghiệm tuyển FIGO 2009
+               IA2 đến IB1, tương ứng IA2 đến IB1 khu trú cổ tử cung
+               theo FIGO 2018, mô học vảy, tuyến hoặc tuyến vảy,
+               u tối đa 2 cm, xâm lấn mô đệm hạn chế,
+               hạch âm tính trên hình ảnh): cắt đơn giản chọn lọc
+            -> lan phần trên âm đạo (IIA1 u tối đa 4 cm) hoặc mô học
+               thần kinh nội tiết, tế bào sáng hay thanh dịch:
+               không áp SHAPE; khi chọn mổ thì cắt triệt căn mổ mở,
+               hóa xạ trị triệt căn là lựa chọn thay thế theo hội đồng
+            -> IB1 đến IB2 hoặc IIA1 chọn mổ mà không đủ SHAPE:
+               cắt triệt căn mổ mở
+            -> hoặc bảo tồn sinh sản chọn lọc theo mục 6.4
+            -> sau mổ: Peters dương tính thì hóa xạ bổ trợ
+            -> sau mổ: Sedlis dương tính thì cân nhắc xạ bổ trợ,
+               có thể kèm hóa trị
+            -> sau mổ: không Peters, không Sedlis thì theo dõi
 Kế hoạch B: chảy máu ồ ạt -> chèn gạc, hồi sức,
 xạ trị cầm máu hoặc can thiệp mạch, chuyển tuyến
 ```
+
+### 6.8. Nhánh cấp cứu — việc đầu tiên theo từng nhánh
+
+| Nhánh cấp cứu | Việc đầu tiên | Trong lúc chờ |
+|---|---|---|
+| Chảy máu ồ ạt từ khối u | Đánh giá huyết động, chèn gạc, hồi sức, định nhóm và dự trù máu, chuyển tuyến có xạ trị cầm máu và can thiệp mạch | Chảy máu đang hoạt động kèm huyết động không ổn định thì truyền hồng cầu ngay theo lâm sàng, không chờ hemoglobin; theo dõi mạch, huyết áp, lượng máu mất |
+| Ứ nước thận kèm suy thận | Dẫn lưu đường tiểu bằng ống thông niệu quản hoặc mở thận ra da trước cisplatin | Theo dõi creatinine, nước tiểu, điện giải; không cho cisplatin khi thận chưa được giải phóng tắc nghẽn |
+| Ứ nước thận kèm nhiễm trùng tắc nghẽn | Cấy máu và nước tiểu nếu không làm chậm kháng sinh, kháng sinh phổ rộng tĩnh mạch ngay và dẫn lưu đường tiểu khẩn bằng ống thông niệu quản hoặc mở thận ra da | Ví dụ phác đồ khi chưa rõ kháng thuốc: piperacillin-tazobactam 4,5 g tĩnh mạch mỗi 6 giờ, liều đầu đầy đủ rồi chỉnh theo chức năng thận và kháng sinh đồ tại cơ sở |
+| Đau lưng kèm phù chân một bên | Đánh giá chèn ép niệu quản và hạch chậu bằng khám và hình ảnh học | Kiểm tra chức năng thận trước mọi quyết định hóa trị |
+
+&emsp;Nhiễm trùng tắc nghẽn kèm sốc nhiễm trùng hoặc khả năng nhiễm trùng huyết cao thì kháng sinh phổ rộng tĩnh mạch trong 1 giờ đầu, đồng thời hồi sức và kiểm soát nguồn nhiễm trùng bằng dẫn lưu càng sớm càng tốt.
+
+&emsp;Nguy cơ vi khuẩn sinh men beta-lactam phổ rộng, gọi tắt là ESBL, hoặc sốc nặng thì ví dụ thay thế là meropenem 1 g tĩnh mạch mỗi 8 giờ, liều đầu đầy đủ rồi chỉnh theo chức năng thận và cấy.
+
+&emsp;Dị ứng penicillin nặng, tiền sử cấy kháng thuốc hoặc kháng sinh đồ địa phương khác thường thì chọn kháng sinh thay thế cùng bác sĩ nhiễm trùng, không trì hoãn dẫn lưu để chờ đổi thuốc.
+
+&emsp;Hạ huyết áp do nhiễm trùng huyết thì truyền dịch tinh thể ít nhất 30 mL/kg trong 3 giờ đầu theo từng đợt đánh giá lại, và noradrenaline khi huyết áp động mạch trung bình vẫn dưới 65 mmHg.
+
+&emsp;Kháng sinh không thay dẫn lưu: thận tắc nghẽn nhiễm trùng vẫn phải giải phóng tắc nghẽn khẩn, và không cho cisplatin khi tắc nghẽn nhiễm trùng chưa được kiểm soát.
+
+&emsp;Ngưỡng truyền máu theo AABB 2023 ở người bệnh nội trú huyết động ổn định: cân nhắc truyền hồng cầu khi hemoglobin dưới 7 g/dL (PMID: 37824153).
+
+&emsp;Ngưỡng 8 g/dL có thể chọn ở người có bệnh tim mạch từ trước; phẫu thuật tim có thể chọn ngưỡng 7,5 g/dL theo cùng khuyến cáo AABB 2023.
+
+&emsp;Chảy máu ồ ạt kèm huyết động không ổn định là ngoại lệ của ngưỡng hemoglobin: truyền máu ngay theo huyết động, lượng máu mất và đáp ứng hồi sức, vì hemoglobin ban đầu có thể chưa phản ánh mất máu cấp.
 
 ### 🛑 DỪNG 1 PHÚT — TỰ KIỂM TRA (Checkpoint 6)
 
@@ -541,15 +850,41 @@ xạ trị cầm máu hoặc can thiệp mạch, chuyển tuyến
 
 &emsp;MRI không tiêm gadolinium là hình ảnh học ưu tiên để đánh giá u và hạch trong thai kỳ.
 
-&emsp;Tổn thương tiền ung thư trong thai kỳ thường theo dõi và xử trí sau sinh, vì tiến triển thành xâm lấn trong vài tháng là hiếm và khoét chóp trong thai kỳ gây chảy máu, sảy thai và sinh non.
+&emsp;Trong thai kỳ, ngưỡng hành động ASCCP giữ nguyên như người không mang thai: nguy cơ CIN 3 trở lên tức thì từ 4% trở lên thì soi cổ tử cung.
+
+&emsp;Nạo ống cổ tử cung, sinh thiết nội mạc tử cung và điều trị không sinh thiết đều không chấp nhận được trong thai kỳ.
+
+&emsp;Thủ thuật cắt bỏ chẩn đoán hoặc sinh thiết lặp lại trong thai kỳ chỉ khi nghi ung thư.
+
+&emsp;CIN 2 hoặc CIN 3 trên mô học trong thai kỳ thì soi cổ tử cung theo dõi và xét nghiệm mỗi 12 đến 24 tuần là ưu tiên, hoặc hoãn soi tới sau sinh cũng chấp nhận được.
+
+&emsp;Sinh thiết lại trong thai kỳ khi tổn thương nặng lên hoặc nghi xâm lấn.
+
+&emsp;Không điều trị CIN trong thai kỳ, vì tiến triển thành xâm lấn trong vài tháng là hiếm và khoét chóp trong thai kỳ gây chảy máu, sảy thai và sinh non.
+
+&emsp;Soi cổ tử cung sau sinh không sớm hơn 4 tuần sau đẻ.
 
 ### 7.2. Điều trị theo tuổi thai và giai đoạn
 
 &emsp;Bệnh vi xâm lấn bờ cắt âm tính có thể theo dõi tới sau sinh rồi điều trị dứt điểm.
 
-&emsp;U nhỏ giai đoạn sớm mà cắt trọn được bằng khoét chóp hoặc cắt cổ tử cung đơn giản thì thủ thuật thường để sau tam cá nguyệt đầu, ưu tiên tam cá nguyệt thứ hai ở trung tâm chuyên sâu kèm khâu vòng và đánh giá hạch khi cần, hoặc trì hoãn điều trị tới khi thai đủ trưởng thành nếu bệnh rất sớm và theo dõi sát.
+&emsp;Khoét chóp nhỏ để xác nhận mô học trong thai kỳ theo ESGO 2023 chỉ phù hợp trong tam cá nguyệt đầu và nạo ống cổ tử cung chống chỉ định; đây là thủ thuật chẩn đoán, không phải cắt trọn điều trị.
 
-&emsp;Bệnh tiến triển tại chỗ mà người mẹ muốn giữ thai: hóa trị tân bổ trợ bằng platinum từ tuần 14 trở đi là cầu nối kéo dài thai kỳ tới khi sinh được, sau đó điều trị triệt căn; bevacizumab và thuốc ức chế điểm kiểm soát miễn dịch chống chỉ định trong thai kỳ.
+&emsp;Khoét chóp hoặc cắt cổ tử cung đơn giản để lấy trọn u nhỏ giai đoạn sớm là lựa chọn điều trị riêng ở ca chọn lọc rất chặt tại trung tâm chuyên sâu, kèm đánh giá hạch khi cần và khâu vòng cá thể hóa, không ghim mọi ca vào tam cá nguyệt thứ hai.
+
+&emsp;Bệnh rất sớm, bờ cắt âm tính và theo dõi sát được thì trì hoãn điều trị dứt điểm tới khi thai đủ trưởng thành hoặc sau sinh cũng là nhánh phải ghi rõ trong kế hoạch đa chuyên khoa.
+
+&emsp;Bệnh tiến triển tại chỗ mà người mẹ muốn giữ thai: hóa trị tân bổ trợ bằng cisplatin hoặc carboplatin, có thể kèm paclitaxel, từ sau tuần 14 là cầu nối kéo dài thai kỳ tới khi sinh được, sau đó điều trị triệt căn.
+
+&emsp;Theo ESGO 2023, hóa trị có thể tiếp tục tới thai đủ tháng ở tuần 37 và cần khoảng cách ít nhất 2 tuần giữa hóa trị với phẫu thuật.
+
+&emsp;Một số nguồn thực hành thận trọng hơn, dừng hóa trị khoảng 3 tuần trước sinh và không hóa trị sau khoảng tuần 34 đến 35 để tránh sinh đúng lúc tủy xương bị ức chế.
+
+&emsp;Dạy thế nào: ghi cả hai mốc, lấy ESGO 2023 làm khung, nhưng trung tâm chuyên sâu phải tính ngược từ ngày sinh dự kiến để chu kỳ cuối cách sinh hoặc phẫu thuật ít nhất 2 tuần, thường chừa khoảng hồi phục tủy dài hơn khi lịch cho phép.
+
+&emsp;Liều hóa trị tân bổ trợ cụ thể trong thai kỳ do trung tâm chuyên sâu quyết định theo thuốc platinum chọn dùng, chức năng thận, thính lực và tuổi thai, không ghim một phác đồ duy nhất trong bài này.
+
+&emsp;Bevacizumab và thuốc ức chế điểm kiểm soát miễn dịch chống chỉ định trong thai kỳ.
 
 &emsp;Xạ trị vùng chậu không tương thích với giữ thai, nên khi bệnh cần hóa xạ ngay thì phải thảo luận chấm dứt thai kỳ tùy tuổi thai và lựa chọn của người mẹ.
 
@@ -586,6 +921,32 @@ xạ trị cầm máu hoặc can thiệp mạch, chuyển tuyến
 &emsp;Đã quan hệ tình dục vẫn tiêm được vì hiếm ai đã nhiễm đủ mọi type trong vaccine, nhưng lợi ích giảm dần theo tuổi và mức phơi nhiễm trước đó.
 
 &emsp;Đã tiêm vaccine vẫn phải tầm soát, vì vaccine không bao phủ mọi type gây ung thư và không xóa nhiễm đã có trước tiêm.
+
+&emsp;Lịch liều theo CDC và ACIP phải dạy tách khỏi lịch của WHO, vì hai lịch lệch nhau.
+
+&emsp;Theo CDC, tiêm thường quy 2 liều ở tuổi 11 đến 12, có thể bắt đầu từ 9 tuổi.
+
+&emsp;Bắt đầu trước sinh nhật 15 tuổi thì chỉ cần 2 liều, cách nhau 6 đến 12 tháng, tối thiểu 5 tháng.
+
+&emsp;Bắt đầu từ 15 đến 26 tuổi thì cần 3 liều, theo lịch 0, 1 đến 2, và 6 tháng.
+
+&emsp;Người suy giảm miễn dịch từ 9 đến 26 tuổi cần 3 liều, và người suy giảm miễn dịch trên 26 tuổi mà quyết định tiêm theo trao đổi cá thể cũng dùng lịch 3 liều vì bắt đầu từ 15 tuổi trở lên.
+
+&emsp;Lịch 3 liều theo CDC là 0, 1 đến 2, và 6 tháng, khoảng cách tối thiểu 4 tuần giữa liều 1 và 2, 12 tuần giữa liều 2 và 3, và 5 tháng giữa liều 1 và 3.
+
+&emsp;Người lớn 27 đến 45 tuổi chưa tiêm có thể quyết định tiêm sau khi trao đổi với bác sĩ, và nếu bắt đầu tiêm ở tuổi này thì dùng lịch 3 liều 0, 1 đến 2, và 6 tháng.
+
+&emsp;Theo WHO năm 2022, trẻ gái 9 đến 14 tuổi dùng lịch 1 hoặc 2 liều, trẻ gái và phụ nữ 15 đến 20 tuổi dùng lịch 1 hoặc 2 liều, phụ nữ từ 21 tuổi trở lên dùng 2 liều cách nhau 6 tháng.
+
+&emsp;Người suy giảm miễn dịch theo WHO nhận tối thiểu 2 liều và khi có thể thì 3 liều.
+
+&emsp;Dạy thế nào: chương trình quốc gia theo WHO có thể dùng 1 đến 2 liều ở tuổi 9 đến 20, còn tư vấn cá nhân theo nhãn và CDC là 2 liều nếu bắt đầu dưới 15 tuổi, 3 liều nếu bắt đầu từ 15 tuổi hoặc suy giảm miễn dịch; ghi cả hai và nói rõ đang theo lịch nào.
+
+&emsp;Không tiêm vaccine HPV khi dị ứng đe dọa tính mạng với thành phần vaccine hoặc liều trước, và không tiêm Gardasil hoặc Gardasil 9 khi dị ứng men.
+
+&emsp;Thai kỳ là lý do trì hoãn tiêm tới sau sinh, không phải chống chỉ định tuyệt đối gây hại, và không cần xét nghiệm thai trước tiêm theo lịch CDC được trích.
+
+&emsp;Vaccine 9 giá Gardasil-9 gồm HPV type 6, 11, 16, 18, 31, 33, 45, 52 và 58; trong đó 6 và 11 chủ yếu gây mụn cóc sinh dục, còn 16, 18, 31, 33, 45, 52 và 58 là các type gây ung thư được bao phủ.
 
 ### 8.2. Tư vấn thực hành và bẫy thường gặp
 
@@ -649,7 +1010,7 @@ xạ trị cầm máu hoặc can thiệp mạch, chuyển tuyến
 
 &emsp;Bước 4, thực hiện: khoét chóp lấy hết vùng chuyển tiếp, gửi mô học, dặn kiêng giao hợp và hẹn trả kết quả.
 
-&emsp;Bước 5, theo dõi: mô học CIN 3 bờ âm tính thì xét nghiệm HPV sau 6 tháng và theo dõi dài hạn ít nhất 25 năm.
+&emsp;Bước 5, theo dõi: mô học CIN 3 bờ âm tính thì xét nghiệm dựa trên HPV ở 6, 18 và 30 tháng, đủ 3 lần âm tính liên tiếp mới giãn sang mỗi 3 năm và theo dõi dài hạn ít nhất 25 năm.
 
 ### 10.2. Case 2 — Chảy máu sau giao hợp
 
@@ -675,6 +1036,31 @@ xạ trị cầm máu hoặc can thiệp mạch, chuyển tuyến
 
 &emsp;Bước 5, điều trị triệt căn: hóa xạ đồng thời cisplatin, xạ áp sát, cân nhắc hóa trị cảm ứng hoặc miễn dịch theo điều kiện và phác đồ trung tâm.
 
+### 10.4. Ca tự chọn bước kế tiếp — hỏi, khám, kết quả, nhánh, đánh giá lại, chuyển
+
+&emsp;Hỏi: phụ nữ 66 tuổi, đã cắt tử cung toàn bộ vì u xơ 10 năm trước, tiền sử khoét chóp CIN 3 trước đó, đến khám vì ra dịch âm đạo lẫn máu và hỏi có cần tầm soát nữa không.
+
+&emsp;Khám: mỏ vịt thấy mỏm cắt âm đạo sùi, chạm vào chảy máu; khám hai tay không sờ thấy khối vùng chậu.
+
+&emsp;Kết quả đã có: chưa có mô học của tổn thương mỏm cắt, và người bệnh chưa theo dõi mỏm cắt đều sau cắt tử cung.
+
+&emsp;Tự chọn bước kế tiếp, chỉ chọn 1 đáp án:
+
+- **A.** Dừng mọi theo dõi vì đã cắt tử cung và đã qua 65 tuổi.
+- **B.** Làm xét nghiệm HPV tự lấy mẫu rồi hẹn 5 năm nếu âm tính.
+- **C.** Sinh thiết tổn thương mỏm cắt ngay và chuyển chuyên khoa ung thư phụ khoa, đồng thời khôi phục lịch theo dõi mỏm cắt ít nhất 25 năm sau điều trị CIN 3.
+- **D.** Đặt thuốc âm đạo 2 tuần rồi khám lại nếu còn ra máu.
+
+&emsp;Lời giải: đáp án đúng là C.
+
+&emsp;Nhánh đúng vì tiền sử CIN 3 làm mất điều kiện dừng tầm soát sau cắt tử cung, tổn thương sùi chảy máu là chỉ định sinh thiết chẩn đoán chứ không phải tầm soát, và tự lấy mẫu không dùng để theo dõi sau bất thường hay sau điều trị.
+
+&emsp;Đánh giá lại sau sinh thiết: mô học lành tính thì tiếp tục theo dõi mỏm cắt theo lịch sau điều trị CIN 2 trở lên; mô học tái phát hoặc xâm lấn thì phân giai đoạn và điều trị tại trung tâm ung bướu.
+
+&emsp;Chuyển tuyến kèm hồ sơ khoét chóp cũ, kết quả mô học bờ cắt, lịch theo dõi đã làm và mô học mỏm cắt mới.
+
+&emsp;Lỗi hay mắc: chọn A vì nhớ câu cắt tử cung thì dừng tầm soát mà quên ngoại lệ tiền sử CIN 2 trở lên; chọn B vì nhớ tự lấy mẫu âm tính hẹn dài mà quên tự lấy mẫu âm tính chỉ hẹn 3 năm ở người nguy cơ trung bình không triệu chứng và không dùng cho theo dõi sau điều trị; chọn D vì quy chảy máu cho viêm mà không sinh thiết tổn thương nhìn thấy.
+
 ### 🛑 DỪNG 1 PHÚT — TỰ KIỂM TRA (Checkpoint 8)
 
 > 1. Case 1 vì sao không hẹn 1 năm xét nghiệm lại?
@@ -688,7 +1074,8 @@ xạ trị cầm máu hoặc can thiệp mạch, chuyển tuyến
 
 - **Tuổi bắt đầu tầm soát 21, 25 hay 30:** các tổ chức cân bằng khác nhau giữa bắt bệnh sớm và tránh điều trị quá mức. Dạy thế nào: nêu rõ khuyến cáo nào đang áp dụng tại cơ sở và không trộn lẫn.
 - **HPV đơn thuần hay đồng xét nghiệm:** đồng xét nghiệm tăng nhạy ít nhưng tăng dương tính giả và chi phí. Dạy thế nào: HPV đơn thuần mỗi 5 năm là lựa chọn ưu tiên khi có xét nghiệm chuẩn hóa.
-- **CIN 2 điều trị ngay hay theo dõi:** một phần CIN 2 tự thoái lui, nhất là người trẻ, nhưng theo dõi đòi hỏi tuân thủ chặt. Dạy thế nào: quyết định cá thể hóa theo tuổi, mong con và khả năng theo dõi.
+- **CIN 2 dưới 25 tuổi:** theo dõi là ưu tiên bằng soi cổ tử cung và tế bào học mỗi 6 tháng khi đủ điều kiện an toàn, thoái lui ở 6 và 12 tháng thì xét nghiệm lại sau 1 năm kể từ lần thứ hai. Dạy thế nào: tồn tại đủ 2 năm hoặc tiến triển CIN 3 thì điều trị, không nhìn hết ranh giới tổn thương thì cắt bỏ chẩn đoán.
+- **CIN 2 từ 25 tuổi điều trị ngay hay theo dõi:** điều trị, chỉ theo dõi khi lo ngại thai kỳ tương lai lớn hơn lo ngại ung thư và đủ điều kiện an toàn. Dạy thế nào: quyết định cá thể hóa theo mong con và khả năng tuân thủ, tồn tại đủ 2 năm thì điều trị.
 - **Phẫu thuật bảo tồn ở u nhỏ:** bằng chứng ủng hộ giảm mức triệt căn ở nhóm nguy cơ thấp chọn lọc. Dạy thế nào: chỉ áp dụng đúng tiêu chuẩn chọn lọc, không suy rộng cho mọi u IB1.
 - **Hóa trị cảm ứng và miễn dịch quanh hóa xạ:** hai tiến bộ lớn nhưng chỉ định, chi phí và độc tính cần chọn lọc. Dạy thế nào: quyết định tại hội đồng đa chuyên khoa trung tâm ung bướu.
 - **Tự lấy mẫu HPV:** tăng bao phủ rõ rệt nhưng khâu phân tầng sau dương tính còn là điểm nghẽn. Dạy thế nào: triển khai kèm hệ thống trả kết quả và chuyển tuyến, không phát bộ kit rồi bỏ mặc.
@@ -790,7 +1177,9 @@ xạ trị cầm máu hoặc can thiệp mạch, chuyển tuyến
 
 &emsp;Dạy thế nào: ít xâm lấn hơn không tự động tốt hơn trong ung thư.
 
-&emsp;INTERLACE và KEYNOTE-A18 mở thêm lựa chọn quanh hóa xạ trị (PMID: 39419054).
+&emsp;INTERLACE mở thêm lựa chọn hóa trị cảm ứng trước hóa xạ trị ở nhóm chọn lọc (PMID: 39419054).
+
+&emsp;KEYNOTE-A18 mở thêm lựa chọn pembrolizumab quanh hóa xạ trị ở nhóm nguy cơ cao, với phê duyệt FDA hẹp hơn quần thể thử nghiệm (PMID: 38521086).
 
 &emsp;Dạy thế nào: tiến bộ mới chỉ áp dụng đúng nhóm chọn lọc tại trung tâm ung bướu.
 
@@ -859,7 +1248,7 @@ xạ trị cầm máu hoặc can thiệp mạch, chuyển tuyến
 | CIN 2 | Mô học | Loạn sản vừa |
 | CIN 3 | Mô học | Loạn sản nặng và ung thư tại chỗ |
 | AIS | Mô học | Ung thư biểu mô tuyến tại chỗ |
-| IA1 | Phân giai đoạn | Vi xâm lấn sâu dưới 3 mm |
+| IA1 | Phân giai đoạn | Vi xâm lấn sâu tối đa 3 mm |
 | IIIC1 | Phân giai đoạn | Di căn hạch chậu |
 
 &emsp;Nhớ một câu: tế bào học gợi ý, mô học khẳng định, phân giai đoạn quyết định điều trị.
@@ -979,11 +1368,11 @@ xạ trị cầm máu hoặc can thiệp mạch, chuyển tuyến
 
 1. **HPV nguy cơ cao kéo dài là nguyên nhân cần thiết của hầu hết ung thư cổ tử cung, qua E6 phân hủy p53 và E7 vô hiệu hóa Rb.**
 2. **Tiền ung thư im lặng nhiều năm là cửa sổ vàng của tầm soát.**
-3. **Xét nghiệm HPV âm tính cho yên tâm 5 năm vì virus đi trước tổn thương.**
-4. **ASCCP 2019 quyết định theo ngưỡng nguy cơ CIN 3 trở lên, soi cổ tử cung từ 4% và điều trị tăng tốc ưu tiên từ 60%.**
+3. **Xét nghiệm HPV âm tính trên mẫu nhân viên y tế lấy cho yên tâm 5 năm vì virus đi trước tổn thương; tự lấy mẫu âm tính chỉ hẹn 3 năm, kể cả ở mốc thoát với lần cuối không sớm hơn 65 tuổi.**
+4. **ASCCP 2019 quyết định theo ngưỡng nguy cơ CIN 3 trở lên, soi cổ tử cung từ 4% và điều trị tăng tốc ưu tiên từ 60%; CIN 2 dưới 25 tuổi theo dõi là ưu tiên bằng soi cổ tử cung và tế bào học mỗi 6 tháng khi đủ điều kiện an toàn.**
 5. **Chảy máu sau giao hợp là chỉ định khám và sinh thiết, không phải chỉ định tầm soát rồi chờ.**
-6. **FIGO 2018 chia IB theo mốc 2 cm và 4 cm, và di căn hạch thành giai đoạn IIIC.**
-7. **U nhỏ hạch âm tính mổ mở triệt căn; LACC cho thấy xâm lấn tối thiểu kém hơn về sống còn.**
+6. **FIGO 2018 chia IB theo mốc 2 cm và 4 cm với dấu bằng thuộc nhóm dưới, u đúng 4 cm là IB2 hoặc IIA1, và di căn hạch thành giai đoạn IIIC.**
+7. **IA1 khoét chóp hoặc cắt đơn giản, không cắt triệt căn; chỉ IA2 đến IB1 khu trú cổ tử cung theo FIGO 2018, tương ứng quần thể SHAPE tuyển theo FIGO 2009, mô học vảy, tuyến hoặc tuyến vảy và đủ mọi mốc SHAPE mới cắt đơn giản chọn lọc; cắt triệt căn thì mổ mở là chuẩn vì LACC cho thấy xâm lấn tối thiểu kém hơn về sống còn.**
 8. **Bệnh tiến triển tại chỗ điều trị bằng hóa xạ đồng thời cộng xạ áp sát, không bỏ xạ áp sát.**
 9. **Vaccine HPV phòng nhiễm mới, không trị bệnh đã có, và đã tiêm vẫn phải tầm soát.**
 10. **Kết quả bất thường mà mất theo dõi thì mọi tiến bộ tầm soát đều vô nghĩa.**
@@ -1006,6 +1395,20 @@ xạ trị cầm máu hoặc can thiệp mạch, chuyển tuyến
 - **Tip:** Ghi ngày hẹn trả kết quả cụ thể cho mọi xét nghiệm tầm soát đã lấy mẫu.
 - **Tip:** Giải thích dương tính HPV bằng ngôn ngữ nguy cơ, không bằng ngôn ngữ ung thư.
 - **Tip:** Khoét chóp vừa đủ sâu, cắt thừa hôm nay là sinh non ngày mai.
+- **Bẫy:** Cắt tử cung rồi thì không bao giờ theo dõi nữa. **Đúng:** tiền sử CIN 2 trở lên vẫn theo dõi mỏm cắt ít nhất 25 năm.
+- **Bẫy:** Tự lấy mẫu âm tính hẹn 5 năm. **Đúng:** tự lấy mẫu âm tính hẹn 3 năm, kể cả ở mốc thoát với lần cuối không sớm hơn 65 tuổi, và không dùng tự lấy mẫu cho theo dõi sau bất thường hoặc sau điều trị.
+- **Bẫy:** CIN 2 dưới 25 tuổi là điều trị ngay. **Đúng:** theo dõi là ưu tiên bằng soi cổ tử cung và tế bào học mỗi 6 tháng khi nhìn hết ranh giới lát trụ và giới hạn tổn thương, mẫu ống không CIN 2 trở lên hoặc CIN không phân độ được.
+- **Bẫy:** Theo dõi CIN 2 dưới 25 tuổi là theo dõi vô hạn. **Đúng:** thoái lui ở 6 và 12 tháng thì xét nghiệm lại sau 1 năm kể từ lần thứ hai; tồn tại đủ 2 năm hoặc tiến triển CIN 3 thì điều trị, không nhìn hết ranh giới lát trụ hoặc giới hạn tổn thương thì cắt bỏ chẩn đoán.
+- **Bẫy:** U IIA1 nhỏ, hạch âm tính là đủ SHAPE. **Đúng:** SHAPE tuyển FIGO 2009 IA2 đến IB1, tương ứng IA2 đến IB1 khu trú cổ tử cung theo FIGO 2018, mô học vảy, tuyến hoặc tuyến vảy; IIA1 đã lan âm đạo nên không giảm xuống cắt đơn giản theo SHAPE, khi chọn mổ thì cắt triệt căn mổ mở, hóa xạ trị triệt căn là lựa chọn thay thế.
+- **Bẫy:** DES là không bao giờ dừng tầm soát. **Đúng:** tế bào học hằng năm tới 65 tuổi, sau 65 tuổi có thể dừng nếu thỏa các tiêu chuẩn dừng còn lại; tiếp tục sau 65 tuổi là quyết định chung.
+- **Bẫy:** HIV âm tính 2 lần là giãn mỗi 3 năm. **Đúng:** dưới 30 tuổi làm tế bào học hằng năm, đủ 3 lần bình thường liên tiếp mới giãn mỗi 3 năm.
+- **Bẫy:** ASC-US kèm HPV dương tính luôn soi ngay. **Đúng:** nếu HPV hoặc đồng xét nghiệm âm tính trước đó làm cho tầm soát trong khoảng 5 năm thì xét nghiệm lại sau 1 năm; âm tính trong theo dõi sau bất thường trước đó thì vẫn soi.
+- **Bẫy:** AGC chờ HPV dương tính mới soi. **Đúng:** ở người không mang thai, AGC soi kèm lấy mẫu ống cổ tử cung bất kể HPV, trừ tế bào nội mạc không điển hình ưu tiên lấy mẫu nội mạc và ống cổ tử cung trước.
+- **Bẫy:** AGC ở thai 36 tuổi thì lấy mẫu ống cổ tử cung và nội mạc như người không mang thai. **Đúng:** thai kỳ không nạo ống cổ tử cung và không sinh thiết nội mạc, chỉ soi và sinh thiết tổn thương nghi ngờ.
+- **Bẫy:** Tự lấy mẫu dương tính type khác nào cũng phân tầng ngay. **Đúng:** chỉ dương tính HPV 56, 59 hoặc 66 và không type gây ung thư khác thì lặp lại HPV sau 1 năm.
+- **Bẫy:** KEYNOTE-A18 áp cho mọi bệnh tiến triển tại chỗ. **Đúng:** phê duyệt FDA chỉ FIGO 2014 III đến IVA.
+- **Bẫy:** INTERLACE áp cho IIIA. **Đúng:** INTERLACE loại trừ IIIA và hạch trên chỗ chia động mạch chủ.
+- **Bẫy:** Vaccine 1 liều là sai lịch ở mọi nơi. **Đúng:** WHO 2022 cho phép 1 hoặc 2 liều ở tuổi 9 đến 20, còn CDC là 2 liều nếu bắt đầu dưới 15 tuổi và 3 liều nếu từ 15 tuổi hoặc suy giảm miễn dịch.
 
 ### Giới hạn bằng chứng
 
@@ -1015,6 +1418,9 @@ xạ trị cầm máu hoặc can thiệp mạch, chuyển tuyến
 
 &emsp;Số liệu dịch tễ toàn cầu thay đổi theo năm và nguồn ước lượng, vì vậy bài chỉ dạy định tính về gánh nặng và bất bình đẳng thay vì ghim một con số duy nhất.
 
+&emsp;Một số khuyến cáo trong bài đến từ thử nghiệm ở nhóm chọn lọc rất chặt, như SHAPE, ConCerv, INTERLACE và KEYNOTE-A18, nên không suy rộng cho người bệnh ngoài tiêu chuẩn chọn lọc.
+
+&emsp;Khả năng áp dụng còn phụ thuộc thuốc, xạ áp sát, tăng thân nhiệt, xét nghiệm HPV và đội ngũ đa chuyên khoa sẵn có tại cơ sở, nên quyết định cuối cùng cần đối chiếu phác đồ hiện hành tại trung tâm điều trị.
 ---
 
 ## 14. TÀI LIỆU THAM KHẢO
@@ -1035,3 +1441,7 @@ xạ trị cầm máu hoặc can thiệp mạch, chuyển tuyến
 14. Vergote I và cộng sự, New England Journal of Medicine. Tisotumab vedotin ở tuyến điều trị sau hóa trị cho ung thư cổ tử cung tái phát. Tóm tắt: liên hợp kháng thể thuốc cải thiện sống còn so với hóa trị chọn lựa. PMID: 38959480
 15. Singh D và cộng sự, Lancet Global Health. Ước lượng toàn cầu mắc và tử vong ung thư cổ tử cung làm nền cho chiến lược loại trừ của WHO. Tóm tắt: gánh nặng bệnh phân bố không đều và gắn chặt với độ bao phủ tầm soát, vaccine. PMID: 36528031
 16. Plante M và cộng sự, New England Journal of Medicine. Cắt tử cung đơn giản so với triệt căn ở ung thư cổ tử cung nguy cơ thấp, thử nghiệm SHAPE. Tóm tắt: cắt đơn giản không thua kém cắt triệt căn về tái phát vùng chậu ở nhóm chọn lọc u không quá 2 cm xâm lấn mô đệm hạn chế, đồng thời ít biến chứng tiết niệu hơn. PMID: 38416430
+17. Hiệp hội Ung thư Hoa Kỳ, CA: A Cancer Journal for Clinicians. Cập nhật hướng dẫn tầm soát ung thư cổ tử cung. Tóm tắt: mẫu do nhân viên y tế lấy là ưu tiên, mẫu tự lấy là chấp nhận được ở người nguy cơ trung bình, và tiêu chuẩn dừng tầm soát dựa trên kết quả âm tính ở các mốc tuổi cuối của lịch tầm soát. PMID: 41342729
+18. Đồng thuận tự lấy mẫu xét nghiệm HPV, Journal of Lower Genital Tract Disease. Tóm tắt: tự lấy mẫu cho người nguy cơ trung bình không triệu chứng, khoảng lặp lại sau âm tính ngắn hơn mẫu nhân viên y tế lấy, và dương tính type nguy cơ cao nhất cần soi cổ tử cung. PMID: 39982254
+19. Carson JL và cộng sự, JAMA. Hướng dẫn quốc tế AABB về truyền hồng cầu. Tóm tắt: chiến lược truyền máu hạn chế ở người bệnh nội trú huyết động ổn định, với ngưỡng cao hơn ở một số nhóm tim mạch và phẫu thuật. PMID: 37824153
+20. Tewari KS và cộng sự, New England Journal of Medicine. Cemiplimab ở ung thư cổ tử cung tái phát sau hóa trị platinum. Tóm tắt: thuốc ức chế điểm kiểm soát cải thiện sống còn so với hóa trị chọn lựa, bất kể biểu hiện PD-L1. PMID: 35139273
