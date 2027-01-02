@@ -427,7 +427,7 @@ Cắt chuỗi cơ chế theo tầng:
 | Protein niệu định lượng hoặc tỉ số protein/creatinin | Khẳng định protein niệu chẩn đoán | Không chờ kết quả mới điều trị ca nặng |
 | Đông máu và fibrinogen | Phát hiện đông máu nội mạch lan tỏa | Đặc biệt khi rau bong non, HELLP, băng huyết |
 | Nhóm máu và dự trù máu | Chuẩn bị mổ và băng huyết | Ca nặng, HELLP, rau bong non cần dự trù sẵn |
-| Magnesium huyết thanh | Khi nghi độc tính hoặc suy thận | Không đo thường quy ở mọi ca truyền MgSO4 |
+| Magnesium huyết thanh | Khi nghi độc tính hoặc suy thận, đo mỗi 4 giờ ở tầng thận nhẹ và nặng, đo lại mỗi 2 giờ khi trên 9,6 mg/dL | Không đo thường quy ở mọi ca truyền MgSO4 khi thận bình thường và không dấu độc tính |
 | Khí máu và lactate | Khi phù phổi, co giật kéo dài, sốc | Đánh giá toan máu và oxy hóa |
 
 &emsp;Acid uric tăng phản ánh giảm thải qua thận và tăng luân chuyển tế bào, hỗ trợ chẩn đoán nhưng không tự nó là tiêu chuẩn nặng.
@@ -703,9 +703,9 @@ Cắt chuỗi cơ chế theo tầng:
 > - Gọi hỗ trợ ngay: bác sĩ sản, gây mê hồi sức, nữ hộ sinh, bác sĩ sơ sinh khi thai có khả năng sống.
 > - Bảo vệ thai phụ khỏi chấn thương, nới lỏng quần áo chật, không nhét vật vào miệng, không ghì chặt tay chân.
 > - Đặt nằm nghiêng trái, hút đờm dãi khi cần, cho oxy, bảo vệ đường thở sau cơn co giật.
-> - MgSO4 là thuốc chống co giật chính, cho liều tải ngay khi đường truyền sẵn sàng.
+> - MgSO4 là thuốc chống co giật chính, cho liều tải ngay khi đường truyền sẵn sàng; creatinin 1,0–1,5 mg/dL hoặc nước tiểu dưới 30 mL/giờ trên 4 giờ nạp 4–6 g rồi duy trì chỉ 1 g/giờ, đo magnesium mỗi 4 giờ; creatinin trên 1,5 mg/dL, nước tiểu dưới 100 mL/4 giờ, creatinin tăng nhanh hoặc thiểu niệu đến vô niệu kéo dài vẫn nạp 4 g tĩnh mạch, không nạp 10 g tiêm bắp, giữ duy trì khi nước tiểu dưới 100 mL/4 giờ hoặc creatinin tăng, duy trì không quá 1 g/giờ khi nước tiểu từ 100 mL/4 giờ và creatinin không tăng, tổng không vượt 20 g/48 giờ, chi tiết ở §5.2.
 > - Hạ huyết áp nặng bằng thuốc hàng đầu trong 1 giờ sau xác nhận, càng sớm càng tốt trong 30–60 phút khi làm được.
-> - MgSO4 chống chỉ định: levetiracetam 500 mg tĩnh mạch hoặc uống khi nuốt an toàn, có thể lặp sau 12 giờ, chỉnh liều khi suy thận, theo checklist tiền sản giật hậu sản cấp cứu của ACOG sửa tháng 3/2025; co giật dai dẳng sau MgSO4 đi nhánh benzodiazepine rồi fosphenytoin ở §5.2 sau khi kiểm tra chống chỉ định từng thuốc, đồng thời gọi gây mê hồi sức và chuẩn bị bảo vệ đường thở.
+> - MgSO4 chống chỉ định thật (nhược cơ, block tim hoặc tổn thương cơ tim, hôn mê đái tháo đường theo nhãn; hạ calci máu, thiếu máu cơ tim, viêm cơ tim theo Practice Bulletin 222; tránh khi phù phổi; suy thận nặng đơn độc không tự là chống chỉ định theo phác đồ thận ở §5.2): levetiracetam 500 mg tĩnh mạch hoặc uống khi nuốt an toàn, có thể lặp sau 12 giờ, chỉnh liều khi suy thận, theo checklist tiền sản giật hậu sản cấp cứu của ACOG sửa tháng 3/2025; co giật dai dẳng sau MgSO4 đi nhánh benzodiazepine rồi fosphenytoin ở §5.2 sau khi kiểm tra chống chỉ định từng thuốc, đồng thời gọi gây mê hồi sức và chuẩn bị bảo vệ đường thở.
 > - Ổn định mẹ trước, rồi mới quyết định chấm dứt thai kỳ, không mổ lấy thai trong cơn co giật chưa ổn định.
 > - Theo dõi nhịp tim thai liên tục sau ổn định mẹ, nhịp giảm thoáng qua thường hồi phục.
 
@@ -729,11 +729,11 @@ Cắt chuỗi cơ chế theo tầng:
 
 &emsp;Hai guideline lệch nhau ở co giật tái phát khi đang dùng MgSO4, và bài dạy cả hai đường kèm điều kiện chọn đường.
 
-&emsp;Đường NICE là cho thêm bolus MgSO4 2–4 g tĩnh mạch trong 5–15 phút, chọn đầu thấp 2 g khi cân nặng thấp, suy thận, thiểu niệu hoặc phản xạ và hô hấp đã giảm, đồng thời bảo vệ đường thở và hội chẩn gây mê hồi sức.
+&emsp;Đường NICE là cho thêm bolus MgSO4 2–4 g tĩnh mạch trong 5–15 phút, chọn đầu thấp 2 g khi cân nặng thấp hoặc suy thận; ở tầng thận nặng chỉ bổ sung 2 g sau khi đã kiểm tra magnesium huyết thanh và dấu độc tính, tính vào trần tổng 20 g trong 48 giờ, đồng thời bảo vệ đường thở và hội chẩn gây mê hồi sức, thận; mất phản xạ hoặc ức chế hô hấp thì không bolus MgSO4 mà dừng truyền, hỗ trợ hô hấp, cho benzodiazepine và hội chẩn ngay.
 
 &emsp;Đường thuật toán sản giật ACOG năm 2023 là tiếp tục MgSO4 duy trì, chuẩn bị đặt nội khí quản, cho benzodiazepine, còn co giật thì cho fosphenytoin sau khi kiểm tra chống chỉ định từng thuốc ở §5.2, vẫn dai dẳng thì cho levetiracetam 60 mg/kg và cân nhắc propofol cùng đặt nội khí quản với hội chẩn thần kinh, gây mê, hồi sức và y học mẹ thai.
 
-&emsp;Bài theo đường NICE khi co giật tái phát ngắn, MgSO4 chưa chống chỉ định, phản xạ và hô hấp còn an toàn và ê-kíp theo dõi được độc tính magnesium.
+&emsp;Bài theo đường NICE khi co giật tái phát ngắn, MgSO4 chưa chống chỉ định thật, phản xạ và hô hấp còn an toàn, đã kiểm tra magnesium huyết thanh và dấu độc tính ở tầng thận nặng, chưa chạm trần 20 g trong 48 giờ và ê-kíp theo dõi được độc tính magnesium.
 
 &emsp;Bài theo đường ACOG khi co giật dai dẳng, co giật tái phát nhiều lần, MgSO4 chống chỉ định hoặc không đáp ứng, hoặc đường thở không an toàn.
 
@@ -753,31 +753,37 @@ Cắt chuỗi cơ chế theo tầng:
 
 &emsp;Bài ghi rõ hai hệ liều trên và yêu cầu ghi hệ đang dùng vào hồ sơ, không trộn liều nạp của hệ này với duy trì của hệ kia mà không có quyết định hội chẩn.
 
-&emsp;Thời gian MgSO4 theo ISSHP và NICE là tới 24 giờ sau cơn sản giật cuối hoặc sau sinh, lấy mốc muộn hơn.
+&emsp;Thời gian MgSO4 theo ISSHP và NICE là tới 24 giờ sau cơn sản giật cuối hoặc sau sinh, lấy mốc muộn hơn; ở tầng thận nặng trần tổng 20 g trong 48 giờ thắng mốc 24 giờ này.
 
 &emsp;Thuật toán sản giật ACOG năm 2023 ghi ít nhất 24–48 giờ sau cơn cuối hoặc sau sinh trong bối cảnh không chuyển ngay được, và tài liệu này là tài liệu giáo dục nên bài theo mốc 24 giờ của ISSHP và NICE, kéo dài hơn chỉ khi hội chẩn chuyên khoa quyết định.
 
-&emsp;Chống chỉ định MgSO4 phải đọc trước liều: checklist cấp cứu tăng huyết áp của ACOG sửa tháng 3/2025 nêu chống chỉ định nhược cơ (myasthenia gravis), tránh dùng khi phù phổi và thận trọng tối đa khi suy thận; ACOG Practice Bulletin 222 liệt kê thêm các tình trạng MgSO4 chống chỉ định hoặc không dùng được gồm hạ calci máu, suy thận trung bình đến nặng, thiếu máu cơ tim, block tim và viêm cơ tim.
+&emsp;Chống chỉ định MgSO4 phải đọc trước liều và tách khỏi suy thận: nhược cơ, block tim hoặc tổn thương cơ tim và hôn mê đái tháo đường là chống chỉ định theo nhãn; hạ calci máu, thiếu máu cơ tim và viêm cơ tim là chống chỉ định theo ACOG Practice Bulletin 222; tránh MgSO4 khi phù phổi theo checklist cấp cứu tăng huyết áp của ACOG sửa tháng 3/2025. Có một ý trên thì không cho MgSO4, đi levetiracetam hàng hai, benzodiazepine và bảo vệ đường thở ở đoạn lối ra dưới đây; suy thận xử riêng ngay dưới đây, không tự gộp vào hàng chống chỉ định tuyệt đối của bài.
 
-&emsp;Nhãn magnesium sulfate còn ghi chống chỉ định khi block tim hoặc tổn thương cơ tim, khi hôn mê đái tháo đường, và khi nhược cơ; nhược cơ, block tim, tổn thương cơ tim và hôn mê đái tháo đường là chống chỉ định theo nhãn, nghĩa là cấm cho MgSO4; đi ngay nhánh chống co giật thay thế và hội chẩn chuyên khoa.
+&emsp;Tầng thận nhẹ: creatinin 1,0–1,5 mg/dL hoặc nước tiểu dưới 30 mL mỗi giờ trên 4 giờ thì nạp MgSO4 4–6 g tĩnh mạch rồi duy trì chỉ 1 g mỗi giờ, đo magnesium huyết thanh mỗi 4 giờ theo Practice Bulletin 222, đồng thời theo dõi phản xạ bánh chè, nhịp thở và nước tiểu mỗi giờ; nếu đồng thời nước tiểu dưới 100 mL mỗi 4 giờ thì tầng nặng dưới đây thắng ở liều nạp và duy trì.
 
-&emsp;Hòa giải suy thận: Practice Bulletin 222 xếp suy thận trung bình đến nặng vào nhóm MgSO4 chống chỉ định hoặc không dùng được, nhưng cũng cho liều giảm cụ thể khi suy thận nhẹ hoặc thiểu niệu và nhãn cho trần khi suy thận nặng; bài theo cách sau: creatinin 1,0–1,5 mg/dL hoặc thiểu niệu thì nạp rồi duy trì chỉ 1 g mỗi giờ và đo magnesium mỗi 4 giờ như ở đoạn độc tính dưới đây, suy thận trung bình đến nặng, creatinin tăng nhanh, thiểu niệu kéo dài hoặc không đo được magnesium thì bài theo Practice Bulletin 222: không dùng MgSO4, chuyển thuốc hàng hai ở đoạn dưới và hội chẩn hồi sức, thần kinh; nhãn thuốc lệch ở điểm này vì nhãn vẫn cho liều giảm với trần 20 g trong 48 giờ khi suy thận nặng, con số trần đó không phải chỉ định dùng trong bài này.
+&emsp;Tầng thận nặng: creatinin trên 1,5 mg/dL (mốc vận hành suy ra từ trần tầng nhẹ, Practice Bulletin 222 không tự định nghĩa tầng trung bình đến nặng bằng con số này), nước tiểu dưới 100 mL mỗi 4 giờ, creatinin tăng nhanh hoặc thiểu niệu đến vô niệu kéo dài thì ở sản giật và tiền sản giật nặng vẫn nạp MgSO4 4 g tĩnh mạch, không nạp 10 g tiêm bắp và không duy trì tiêm bắp ở tầng này. Vế nạp 4 g theo nhãn FDA magnesium sulfate sửa năm 2024 cho suy thận nặng và checklist ACOG sửa tháng 3/2025 chỉ ghi thận trọng khi suy thận; Practice Bulletin 222 xếp suy thận trung bình đến nặng vào chống chỉ định MgSO4, đây là mâu thuẫn nguồn phải ghi rõ, bài theo nhãn và checklist ở liều nạp rồi cắt ở duy trì, không viết vế nạp thành theo Practice Bulletin 222.
 
-&emsp;Phù phổi kèm tiền sản giật nặng chưa co giật: tránh MgSO4 theo ACOG, ưu tiên oxy và thông khí, hạ áp, furosemide, hạn chế dịch và hội chẩn hồi sức để quyết định dự phòng co giật thay thế; phù phổi kèm sản giật: bảo vệ đường thở và hội chẩn gây mê hồi sức ngay, phù phổi là mức tránh dùng theo ACOG, không phải chống chỉ định nhãn tuyệt đối: ưu tiên levetiracetam 500 mg và benzodiazepine ở đoạn dưới cùng thông khí, chỉ cân nhắc MgSO4 khi co giật tái phát hoặc dai dẳng dù đã dùng thuốc thay thế, đường thở và thông khí đã kiểm soát, và ê-kíp hồi sức cùng quyết định.
+&emsp;Giữ duy trì khi nước tiểu còn dưới 100 mL mỗi 4 giờ hoặc creatinin đang tăng theo nhãn mục 5.2; chỉ chạy duy trì không quá 1 g mỗi giờ, chỉnh theo magnesium huyết thanh đo mỗi 4 giờ, phản xạ bánh chè, nhịp thở và nước tiểu, khi nước tiểu từ 100 mL mỗi 4 giờ trở lên và creatinin không tăng tiếp, kèm hội chẩn hồi sức, thận và sản khoa song song.
+
+&emsp;Tổng liều nạp cộng duy trì cộng liều bổ sung ở tầng thận nặng không vượt 20 g trong 48 giờ, trần này thắng mốc duy trì 24 giờ vì nạp 4 g cộng duy trì 1 g mỗi giờ đã chạm trần sau 16 giờ duy trì. Ngừng truyền khi magnesium huyết thanh trên 9,6 mg/dL, mất phản xạ bánh chè hoặc ức chế hô hấp, đo lại magnesium mỗi 2 giờ và chỉ khởi lại liều thấp hơn khi dưới 8,4 mg/dL theo Practice Bulletin 222.
+
+&emsp;Co giật tái phát ở tầng thận nặng chỉ bổ sung MgSO4 2 g tĩnh mạch sau khi đã kiểm tra magnesium huyết thanh và dấu độc tính, tính vào trần 20 g, hội chẩn hồi sức, thận và sản khoa song song; chưa kiểm được magnesium hoặc đã có dấu độc thì không bổ sung MgSO4 mà bảo vệ đường thở, cho benzodiazepine và hội chẩn gây mê hồi sức ngay. Không có đường tĩnh mạch ở tầng thận nặng thì bảo vệ đường thở, lập đường tĩnh mạch khẩn cấp và chuyển tuyến khẩn, không thay bằng nạp 10 g tiêm bắp; cấm MgSO4 thật thì levetiracetam hàng hai kèm liều ở đoạn lối ra dưới đây, đang co giật dai dẳng thì benzodiazepine và bảo vệ đường thở ngay.
+
+&emsp;Phù phổi kèm tiền sản giật nặng chưa co giật: tránh MgSO4 theo ACOG, ưu tiên oxy và thông khí, hạ áp, furosemide, hạn chế dịch và hội chẩn hồi sức để quyết định dự phòng co giật thay thế; phù phổi kèm sản giật: bảo vệ đường thở và hội chẩn gây mê hồi sức ngay, phù phổi là mức tránh dùng theo ACOG, không phải chống chỉ định nhãn tuyệt đối: ưu tiên levetiracetam 500 mg và benzodiazepine ở đoạn dưới cùng thông khí, chỉ cân nhắc MgSO4 khi co giật tái phát hoặc dai dẳng dù đã dùng thuốc thay thế, đường thở và thông khí đã kiểm soát, và ê-kíp hồi sức cùng quyết định; phù phổi kèm suy thận nặng vẫn là mức tránh riêng, không tự nạp 4 g theo tầng thận khi chưa kiểm soát thông khí và chưa hội chẩn hồi sức.
 
 &emsp;Chỉ định MgSO4 dự phòng gồm sản giật để phòng tái phát, tiền sản giật có protein niệu kèm huyết áp nặng, hoặc tăng huyết áp kèm triệu chứng thần kinh theo ISSHP.
 
 &emsp;NICE yêu cầu cân nhắc MgSO4 khi tiền sản giật nặng và dự kiến sinh trong 24 giờ, hoặc khi có đau đầu nặng dai dẳng hay tái phát, ám điểm, buồn nôn hoặc nôn, đau thượng vị, thiểu niệu kèm huyết áp nặng, hay xét nghiệm xấu đi tiến triển.
 
-&emsp;Khi không có đường tĩnh mạch, phác đồ MgSO4 tiêm bắp theo ACOG là nạp 10 g dung dịch 50% tiêm bắp, chia 5 g mỗi mông, rồi duy trì 5 g tiêm bắp mỗi 4 giờ luân phiên mông; phác đồ này không có liều 4 g tĩnh mạch, có thể trộn lidocaine giảm đau theo thuật toán ACOG, và tiếp tục tới 24 giờ sau sinh hoặc sau cơn co giật cuối, lấy mốc muộn hơn.
+&emsp;Khi không có đường tĩnh mạch và ngoài tầng thận nặng, phác đồ MgSO4 tiêm bắp theo ACOG là nạp 10 g dung dịch 50% tiêm bắp, chia 5 g mỗi mông, rồi duy trì 5 g tiêm bắp mỗi 4 giờ luân phiên mông; phác đồ này không có liều 4 g tĩnh mạch, có thể trộn lidocaine giảm đau theo thuật toán ACOG, và tiếp tục tới 24 giờ sau sinh hoặc sau cơn co giật cuối, lấy mốc muộn hơn; ở tầng thận nặng không nạp 10 g tiêm bắp và không duy trì tiêm bắp, bảo vệ đường thở, lập đường tĩnh mạch khẩn cấp để nạp 4 g tĩnh mạch và chuyển tuyến khẩn.
 
-&emsp;Trước mỗi liều duy trì 5 g tiêm bắp mỗi 4 giờ phải kiểm tra phản xạ gân sâu còn, nhịp thở và nước tiểu đạt ngưỡng an toàn ở đoạn theo dõi dưới đây và không suy thận hoặc thiểu niệu tiến triển; không đạt thì giữ liều, hội chẩn và đo magnesium huyết thanh, không tiêm tiếp theo lịch mù.
+&emsp;Duy trì 5 g tiêm bắp mỗi 4 giờ chỉ khi creatinin dưới 1,0 mg/dL, nước tiểu từ 100 mL mỗi 4 giờ trở lên, phản xạ gân sâu còn, nhịp thở đủ và không dấu độc tính; creatinin từ 1,0 mg/dL trở lên không tự lặp duy trì tiêm bắp mà chuyển duy trì tĩnh mạch theo tầng thận ở trên, không đạt các điều kiện trên thì giữ liều, hội chẩn và đo magnesium huyết thanh, không tiêm tiếp theo lịch mù.
 
-&emsp;Phác đồ phối hợp tĩnh mạch và tiêm bắp kiểu Pritchard theo ISSHP là nạp 4 g tĩnh mạch trong 20 phút và đồng thời 5 g tiêm bắp mỗi mông, tổng 10 g tiêm bắp, rồi duy trì 5 g tiêm bắp một mông mỗi 4 giờ luân phiên mông với cùng kiểm tra phản xạ, nhịp thở, nước tiểu và chức năng thận trước mỗi liều duy trì như trên; phác đồ phối hợp này chỉ dùng khi có đường tĩnh mạch và không được gọi là phác đồ khi không có đường tĩnh mạch.
+&emsp;Phác đồ phối hợp tĩnh mạch và tiêm bắp kiểu Pritchard theo ISSHP là nạp 4 g tĩnh mạch trong 20 phút và đồng thời 5 g tiêm bắp mỗi mông, tổng 10 g tiêm bắp, rồi duy trì 5 g tiêm bắp một mông mỗi 4 giờ luân phiên mông, chỉ ngoài tầng thận nặng và duy trì tiêm bắp chỉ khi creatinin dưới 1,0 mg/dL, nước tiểu từ 100 mL mỗi 4 giờ trở lên, phản xạ còn, nhịp thở đủ và không dấu độc tính; ở tầng thận nặng không dùng phần tiêm bắp của phác đồ này mà nạp 4 g tĩnh mạch và giữ hoặc chỉnh duy trì tĩnh mạch theo tầng thận ở trên; phác đồ phối hợp này chỉ dùng khi có đường tĩnh mạch và không được gọi là phác đồ khi không có đường tĩnh mạch.
 
-&emsp;Tiêm bắp hữu ích khi không có bơm tiêm điện, không có đường tĩnh mạch hoặc khi chuyển tuyến, nhưng đau tại chỗ tiêm, hấp thu kém dự báo hơn đường tĩnh mạch và nguy cơ tụ máu tăng khi giảm tiểu cầu hoặc rối loạn đông máu.
+&emsp;Tiêm bắp hữu ích khi không có bơm tiêm điện, không có đường tĩnh mạch hoặc khi chuyển tuyến ở ngoài tầng thận nặng, nhưng đau tại chỗ tiêm, hấp thu kém dự báo hơn đường tĩnh mạch, kho tiêm bắp không rút lại và không chỉnh tốc độ được, và nguy cơ tụ máu tăng khi giảm tiểu cầu hoặc rối loạn đông máu; cấm nạp và duy trì tiêm bắp ở tầng thận nặng là ngoại suy an toàn của bài vì nhãn liều suy thận nặng chỉ cho đường tĩnh mạch 4 g.
 
-&emsp;Nơi không làm được phác đồ tiêm bắp đầy đủ thì cho liều nạp rồi chuyển tuyến ngay kèm nhân viên y tế, oxy và calcium gluconate, không chờ tại cơ sở thiếu hồi sức.
+&emsp;Nơi không làm được phác đồ tiêm bắp đầy đủ thì cho liều nạp đúng tầng thận rồi chuyển tuyến ngay kèm nhân viên y tế, oxy và calcium gluconate, không chờ tại cơ sở thiếu hồi sức; tầng thận nặng mà chưa có đường tĩnh mạch thì bảo vệ đường thở, benzodiazepine khi đang co giật dai dẳng theo đoạn lối ra, lập đường tĩnh mạch khẩn cấp và chuyển tuyến khẩn, không nạp 10 g tiêm bắp.
 
 ### Khi MgSO4 chống chỉ định hoặc co giật dai dẳng — lối ra bắt buộc
 
@@ -785,7 +791,7 @@ Cắt chuỗi cơ chế theo tầng:
 
 &emsp;Hai bối cảnh levetiracetam phải tách rõ, không dùng một liều cho cả hai: checklist cấp cứu tăng huyết áp của ACOG sửa tháng 3/2025 nêu levetiracetam là thuốc hàng hai cần cân nhắc khi MgSO4 chống chỉ định nhưng không cho liều, còn checklist tiền sản giật hậu sản cấp cứu của ACOG sửa tháng 3/2025 cho liều cụ thể cho đúng bối cảnh MgSO4 chống chỉ định.
 
-&emsp;Khi MgSO4 chống chỉ định, liều thay thế dạy trong bài là levetiracetam 500 mg tĩnh mạch hoặc uống, có thể lặp sau 12 giờ, chỉnh liều khi suy thận, theo checklist tiền sản giật hậu sản cấp cứu của ACOG sửa tháng 3/2025, kèm hội chẩn gây mê hồi sức, thần kinh và y học mẹ thai; đường uống chỉ khi người bệnh tỉnh, bảo vệ được đường thở và nuốt an toàn, đang co giật hoặc hôn mê thì không cho uống.
+&emsp;Suy thận nặng đơn độc không tự đưa người bệnh vào đoạn này vì tầng thận nặng vẫn nạp MgSO4 4 g tĩnh mạch theo phác đồ ở trên; khi MgSO4 chống chỉ định thật hoặc tránh dùng vì phù phổi, liều thay thế dạy trong bài là levetiracetam 500 mg tĩnh mạch hoặc uống, có thể lặp sau 12 giờ, chỉnh liều khi suy thận, theo checklist tiền sản giật hậu sản cấp cứu của ACOG sửa tháng 3/2025, kèm hội chẩn gây mê hồi sức, thần kinh và y học mẹ thai; đường uống chỉ khi người bệnh tỉnh, bảo vệ được đường thở và nuốt an toàn, đang co giật hoặc hôn mê thì không cho uống.
 
 &emsp;Liều levetiracetam 60 mg/kg tĩnh mạch, tối đa 4.500 mg, chỉ thuộc bước co giật dai dẳng vẫn tiếp diễn sau MgSO4, benzodiazepine và fosphenytoin theo thuật toán sản giật ACOG năm 2023; đây là liều ngoài nhãn cho sản giật, gốc từ thực hành trạng thái động kinh, thuật toán ACOG ghi rõ là tài liệu giáo dục, không phải hướng dẫn lâm sàng chính thức hay chuẩn chăm sóc, và không dùng liều này làm liều thay thế thường quy khi MgSO4 chống chỉ định.
 
@@ -799,13 +805,13 @@ Cắt chuỗi cơ chế theo tầng:
 
 &emsp;Chỉnh liều duy trì levetiracetam theo độ thanh thải creatinin tính theo mL/phút/1,73 m² gồm trên 80: 500–1.500 mg mỗi 12 giờ; 50–80: 500–1.000 mg mỗi 12 giờ; 30–50: 250–750 mg mỗi 12 giờ; dưới 30: 250–500 mg mỗi 12 giờ; lọc máu: 500–1.000 mg mỗi 24 giờ và bổ sung 250–500 mg sau lọc máu, theo nhãn thuốc.
 
-&emsp;Khi co giật dai dẳng sau MgSO4, thuật toán sản giật ACOG năm 2023 dạy tiếp tục MgSO4 duy trì nếu không chống chỉ định, chuẩn bị đặt nội khí quản, rồi cho lorazepam 4 mg tĩnh mạch trong 3–5 phút hoặc diazepam 5–10 mg tĩnh mạch chậm, với theo dõi hô hấp và huyết áp liên tục vì ức chế hô hấp là rủi ro quan trọng nhất của benzodiazepine trong trạng thái co giật.
+&emsp;Khi co giật dai dẳng sau MgSO4, thuật toán sản giật ACOG năm 2023 dạy tiếp tục MgSO4 duy trì nếu không chống chỉ định thật, không thuộc điều kiện giữ duy trì của tầng thận nặng, không có dấu độc tính và chưa chạm trần 20 g trong 48 giờ ở tầng thận nặng, chuẩn bị đặt nội khí quản, rồi cho lorazepam 4 mg tĩnh mạch trong 3–5 phút hoặc diazepam 5–10 mg tĩnh mạch chậm, với theo dõi hô hấp và huyết áp liên tục vì ức chế hô hấp là rủi ro quan trọng nhất của benzodiazepine trong trạng thái co giật.
 
 &emsp;Chống chỉ định benzodiazepine theo nhãn phải hỏi trước liều: lorazepam tiêm chống chỉ định khi mẫn cảm với benzodiazepine hoặc tá dược, glôcôm góc đóng cấp, hội chứng ngưng thở khi ngủ, suy hô hấp nặng trừ người đang thở máy cần giảm lo âu hoặc mất nhớ, và cấm tiêm động mạch; diazepam chống chỉ định khi quá mẫn với thuốc, glôcôm góc đóng cấp, và glôcôm góc mở chưa được điều trị thích hợp; midazolam chống chỉ định khi quá mẫn với thuốc và glôcôm góc đóng cấp, không tiêm tủy sống hoặc ngoài màng cứng.
 
 &emsp;Khi không có đường tĩnh mạch trong co giật dai dẳng, thuật toán ACOG dạy midazolam 10 mg tiêm bắp trong lúc bảo vệ đường thở và thiết lập đường tĩnh mạch hoặc đường trong xương khẩn cấp; sau midazolam tiêm bắp mà vẫn co giật thì không chờ trống và không tự lặp midazolam tiêm bắp, vì midazolam 10 mg tiêm bắp là liều đơn theo thuật toán sản giật ACOG năm 2023: bảo vệ đường thở, chuẩn bị thông khí, theo dõi hô hấp và huyết áp liên tục, lập đường tĩnh mạch hoặc trong xương khẩn cấp và hội chẩn hồi sức; khi đã có đường tĩnh mạch và còn co giật, lorazepam 4 mg tĩnh mạch chậm, còn hoặc tái co giật sau 10–15 phút quan sát thì chỉ thêm 4 mg tĩnh mạch chậm một lần, kinh nghiệm liều lorazepam tiếp theo rất hạn chế, hoặc diazepam 5–10 mg tĩnh mạch chậm, lặp 5–10 mg tĩnh mạch chậm mỗi 10–15 phút, tối đa 30 mg, theo nhãn từng thuốc; đồng thời chuyển tuyến có hồi sức đi kèm.
 
-&emsp;MgSO4 chống chỉ định đồng thời không có đường tĩnh mạch cũng không để ô trống: bảo vệ đường thở, midazolam 10 mg tiêm bắp liều đơn, không tự lặp tiêm bắp, khi co giật dai dẳng, lập đường tĩnh mạch hoặc trong xương khẩn cấp và chuyển tuyến hoặc hội chẩn chuyên khoa ngay; khi người bệnh tỉnh lại, bảo vệ được đường thở và nuốt an toàn thì levetiracetam 500 mg uống, có thể lặp sau 12 giờ, chỉnh liều khi suy thận, theo checklist tiền sản giật hậu sản cấp cứu của ACOG sửa tháng 3/2025, còn levetiracetam tĩnh mạch và fosphenytoin chỉ cho khi đã có đường tĩnh mạch.
+&emsp;MgSO4 chống chỉ định thật, không gồm suy thận nặng đơn độc, đồng thời không có đường tĩnh mạch cũng không để ô trống: bảo vệ đường thở, midazolam 10 mg tiêm bắp liều đơn, không tự lặp tiêm bắp, khi co giật dai dẳng, lập đường tĩnh mạch hoặc trong xương khẩn cấp và chuyển tuyến hoặc hội chẩn chuyên khoa ngay; khi người bệnh tỉnh lại, bảo vệ được đường thở và nuốt an toàn thì levetiracetam 500 mg uống, có thể lặp sau 12 giờ, chỉnh liều khi suy thận, theo checklist tiền sản giật hậu sản cấp cứu của ACOG sửa tháng 3/2025, còn levetiracetam tĩnh mạch và fosphenytoin chỉ cho khi đã có đường tĩnh mạch.
 
 &emsp;Còn co giật sau benzodiazepine thì cho fosphenytoin 20 mg PE/kg tĩnh mạch, tối đa 1.500 mg PE cho một liều nạp, tốc độ 100–150 mg PE/phút và không vượt 150 mg PE/phút; nhãn và thuật toán ACOG không ghi trần tổng liều, trần 1.500 mg PE là trần thực hành trạng thái động kinh bài áp dụng, cân nặng trên 75 kg hội chẩn thần kinh trước khi vượt trần, trong đó PE là đương lượng phenytoin, đồng thời theo dõi liên tục điện tâm đồ, huyết áp và hô hấp vì truyền nhanh gây hạ huyết áp nặng, loạn nhịp, block tim và ngừng tim.
 
@@ -817,17 +823,17 @@ Cắt chuỗi cơ chế theo tầng:
 
 &emsp;Khi fosphenytoin cũng chống chỉ định, không tự chế liều thay thế: bảo vệ đường thở, chuẩn bị thông khí và đặt nội khí quản, theo dõi hô hấp và huyết áp liên tục, đồng thời lặp đúng thuốc benzodiazepine đã dùng theo nhãn, gồm lorazepam chỉ thêm 4 mg tĩnh mạch chậm một lần khi còn hoặc tái co giật sau 10–15 phút quan sát, kinh nghiệm liều lorazepam tiếp theo rất hạn chế, hoặc diazepam lặp 5–10 mg tĩnh mạch chậm mỗi 10–15 phút, tối đa 30 mg; midazolam 10 mg tiêm bắp là liều đơn theo thuật toán sản giật ACOG năm 2023, không tự lặp tiêm bắp mà lập đường tĩnh mạch hoặc trong xương để cho thuốc tĩnh mạch như trên; hội chẩn thần kinh, gây mê và hồi sức ngay để cân nhắc gây mê như propofol theo thuật toán ACOG và chuyển cơ sở hồi sức chuyên sâu.
 
-&emsp;Người suy thận kèm MgSO4 chống chỉ định dùng levetiracetam 500 mg tĩnh mạch hoặc uống khi nuốt an toàn, có thể lặp sau 12 giờ với chỉnh liều theo độ thanh thải creatinin của nhãn ở trên và hội chẩn thần kinh, theo dõi sát ý thức, hô hấp và huyết áp; liều 60 mg/kg chỉ khi co giật dai dẳng sau benzodiazepine và fosphenytoin như ở trên.
+&emsp;Người suy thận kèm MgSO4 chống chỉ định thật dùng levetiracetam 500 mg tĩnh mạch hoặc uống khi nuốt an toàn, có thể lặp sau 12 giờ với chỉnh liều theo độ thanh thải creatinin của nhãn ở trên và hội chẩn thần kinh, theo dõi sát ý thức, hô hấp và huyết áp; liều 60 mg/kg chỉ khi co giật dai dẳng sau benzodiazepine và fosphenytoin như ở trên; suy thận nặng đơn độc thì vẫn nạp MgSO4 4 g tĩnh mạch, giữ hoặc chỉnh duy trì và tính trần 20 g trong 48 giờ theo phác đồ thận ở trên.
 
 &emsp;Khoảng nồng độ magnesium điều trị còn tranh cãi: ACOG Practice Bulletin 222, bảng 2, ghi khoảng điều trị 2–3,5 mmol/L, tương đương 5–9 mg/dL, đồng thời cảnh báo khoảng điều trị trích trong y văn còn đáng ngờ và nồng độ hiệu quả chính xác cho dự phòng chưa được xác lập, nên không chỉnh liều chỉ để đuổi theo một con số nồng độ khi lâm sàng ổn.
 
 &emsp;Magnesium thải gần như chỉ qua nước tiểu, 90% liều thải trong 24 giờ đầu sau truyền tĩnh mạch.
 
-&emsp;Vì vậy suy thận và thiểu niệu làm magnesium tích lũy nhanh và cần giảm liều duy trì theo số cụ thể, theo dõi nồng độ huyết thanh và hội chẩn hồi sức: suy thận nhẹ với creatinin 1,0–1,5 mg/dL hoặc thiểu niệu dưới 30 mL mỗi giờ trên 4 giờ thì nạp 4–6 g rồi duy trì chỉ 1 g mỗi giờ và đo magnesium huyết thanh mỗi 4 giờ khi có rối loạn thận, theo Practice Bulletin 222.
+&emsp;Vì vậy suy thận và thiểu niệu làm magnesium tích lũy nhanh và cần cắt ở duy trì theo số cụ thể, theo dõi nồng độ huyết thanh và hội chẩn hồi sức, thận: tầng nhẹ creatinin 1,0–1,5 mg/dL hoặc nước tiểu dưới 30 mL mỗi giờ trên 4 giờ nạp 4–6 g rồi duy trì chỉ 1 g mỗi giờ, đo magnesium mỗi 4 giờ; tầng nặng creatinin trên 1,5 mg/dL, nước tiểu dưới 100 mL mỗi 4 giờ, creatinin tăng nhanh hoặc thiểu niệu đến vô niệu kéo dài vẫn nạp 4 g tĩnh mạch, không tiêm bắp, giữ duy trì khi nước tiểu dưới 100 mL mỗi 4 giờ hoặc creatinin tăng, duy trì không quá 1 g mỗi giờ khi nước tiểu từ 100 mL mỗi 4 giờ trở lên và creatinin không tăng, tổng không vượt 20 g trong 48 giờ.
 
-&emsp;Nhãn magnesium sulfate lệch Practice Bulletin 222 ở suy thận nặng: nhãn cho nạp 4 g, duy trì 1 g mỗi giờ, không vượt 20 g trong 48 giờ khi suy thận nặng hoặc nước tiểu dưới 0,5 mL/kg mỗi giờ, trần chung 30–40 g trong 24 giờ, không truyền kéo dài quá 5–7 ngày; bài theo Practice Bulletin 222, suy thận nhẹ hoặc thiểu niệu dùng liều giảm 1 g mỗi giờ kèm đo nồng độ, suy thận trung bình đến nặng, creatinin tăng nhanh hoặc không đo được magnesium thì không dùng MgSO4, chuyển thuốc hàng hai như ở đoạn chống chỉ định trên, trần nhãn chỉ ghi để biết hai nguồn lệch nhau.
+&emsp;Ba nguồn lệch nhau ở suy thận nặng và bài ghi rõ mâu thuẫn này: Practice Bulletin 222 xếp suy thận trung bình đến nặng vào chống chỉ định MgSO4, checklist ACOG sửa tháng 3/2025 chỉ ghi thận trọng khi suy thận và nêu levetiracetam hàng hai khi MgSO4 chống chỉ định, còn nhãn FDA sửa năm 2024 không chống chỉ định suy thận mà cho khởi đầu nạp 4 g rồi duy trì 1 g mỗi giờ ở suy thận nặng hoặc nước tiểu dưới 0,5 mL/kg mỗi giờ, không vượt 20 g trong 48 giờ và khuyến cáo ngừng truyền khi nước tiểu dưới 100 mL mỗi 4 giờ, nhất là khi creatinin đang tăng; bài theo nhãn và checklist ở liều nạp 4 g tĩnh mạch, cắt ở duy trì và trần 20 g như phác đồ thận ở trên, trần chung của nhãn 30–40 g trong 24 giờ và không truyền kéo dài quá 5–7 ngày không thắng trần thận nặng 20 g trong 48 giờ.
 
-&emsp;Thuật toán ACOG yêu cầu chỉnh liều MgSO4 duy trì khi creatinin từ 1 mg/dL trở lên, còn ISSHP không yêu cầu đo magnesium huyết thanh thường quy trừ khi giảm chức năng thận hoặc có dấu hiệu độc tính; khi chờ đợi trước 34 tuần chưa sinh ngay, ISSHP cho phép dừng MgSO4 và đánh giá lại thay vì truyền liên tục nhiều ngày, quyết định cùng hội chẩn chuyên khoa.
+&emsp;Thuật toán ACOG yêu cầu chỉnh liều MgSO4 duy trì khi creatinin từ 1,0 mg/dL trở lên theo tầng thận ở trên, còn ISSHP không yêu cầu đo magnesium huyết thanh thường quy trừ khi giảm chức năng thận hoặc có dấu hiệu độc tính; khi chờ đợi trước 34 tuần chưa sinh ngay, ISSHP cho phép dừng MgSO4 và đánh giá lại thay vì truyền liên tục nhiều ngày, quyết định cùng hội chẩn chuyên khoa.
 
 &emsp;Theo dõi bắt buộc gồm phản xạ gân sâu, nhịp thở, nước tiểu mỗi giờ và nồng độ magnesium huyết thanh khi cần.
 
@@ -837,13 +843,13 @@ Cắt chuỗi cơ chế theo tầng:
 
 &emsp;Mất phản xạ đơn độc chưa suy hô hấp thì dừng truyền MgSO4, hỗ trợ và theo dõi hô hấp, đo magnesium huyết thanh và hội chẩn hồi sức, chưa nhất thiết cho calcium gluconate ngay; calcium dành cho độc tính nặng kèm suy hô hấp như ở đoạn dưới.
 
-&emsp;Thuật toán ACOG còn ghi dừng truyền khi magnesium trên 9,6 mg/dL và chỉ khởi lại liều thấp hơn khi dưới 8,4 mg/dL, áp dụng cùng đánh giá phản xạ, hô hấp và nước tiểu chứ không thay đánh giá lâm sàng.
+&emsp;Ngừng truyền khi magnesium trên 9,6 mg/dL, mất phản xạ bánh chè hoặc ức chế hô hấp, đo lại magnesium mỗi 2 giờ và chỉ khởi lại liều thấp hơn khi dưới 8,4 mg/dL theo Practice Bulletin 222, áp dụng cùng đánh giá phản xạ, hô hấp và nước tiểu chứ không thay đánh giá lâm sàng.
 
 &emsp;Bốc hỏa, cảm giác nóng, buồn nôn, yếu cơ và hạ huyết áp nhẹ là tác dụng phụ thường gặp, gặp ở 24% người dùng MgSO4 so với 5% giả dược trong Magpie.
 
 &emsp;Dấu hiệu cảnh báo độc tính MgSO4 theo ISSHP gồm phản xạ giảm hoặc mất, nhịp thở dưới 12 lần mỗi phút trong 15 phút, độ bão hòa oxy dưới 94% trong 15 phút, nước tiểu dưới 30 mL mỗi giờ trong 4 giờ, buồn ngủ quá mức, nói líu hoặc yếu cơ.
 
-&emsp;Khi có các dấu hiệu trên, dừng hoặc giảm MgSO4 theo mức nặng, hỗ trợ hô hấp và hội chẩn hồi sức ngay, không chờ nồng độ magnesium huyết thanh mới hành động.
+&emsp;Khi có các dấu hiệu trên, mất phản xạ hoặc ức chế hô hấp thì dừng truyền MgSO4, hỗ trợ hô hấp và hội chẩn hồi sức ngay; nước tiểu dưới 100 mL mỗi 4 giờ hoặc creatinin đang tăng thì giữ duy trì theo tầng thận nặng; không chờ nồng độ magnesium huyết thanh mới hành động.
 
 &emsp;Khi nghi độc tính, dừng truyền MgSO4 ngay, hỗ trợ hô hấp, cho oxy và đánh giá phản xạ cùng nhịp thở trước khi nghĩ tới thuốc giải độc.
 
@@ -889,7 +895,7 @@ Cắt chuỗi cơ chế theo tầng:
 
 &emsp;Sau 2 liều hydralazine mà huyết áp vẫn nặng, thuật toán ACOG đổi sang labetalol 20 mg tĩnh mạch nếu không chống chỉ định, còn nặng thì labetalol 40 mg tĩnh mạch tiếp theo, rồi hội chẩn chuyên khoa khẩn, không vượt trần hydralazine 20 mg trong 24 giờ và trần labetalol 300 mg trong 24 giờ.
 
-&emsp;Nifedipine uống tác dụng nhanh 10 mg, lặp 20 mg sau 20 phút và thêm 20 mg sau 20 phút nữa khi huyết áp vẫn nặng, tổng 50 mg cho một đợt thuật toán, trần 180 mg trong 24 giờ theo ACOG sửa tháng 3/2025; nifedipine uống chỉ khi người bệnh tỉnh, bảo vệ được đường thở và nuốt an toàn, đang co giật, hôn mê hoặc nguy cơ hít sặc thì không cho uống, ưu tiên bảo vệ đường thở, MgSO4 tiêm bắp khi có chỉ định, thiết lập đường tĩnh mạch hoặc trong xương và chuyển tuyến có hồi sức đi kèm.
+&emsp;Nifedipine uống tác dụng nhanh 10 mg, lặp 20 mg sau 20 phút và thêm 20 mg sau 20 phút nữa khi huyết áp vẫn nặng, tổng 50 mg cho một đợt thuật toán, trần 180 mg trong 24 giờ theo ACOG sửa tháng 3/2025; nifedipine uống chỉ khi người bệnh tỉnh, bảo vệ được đường thở và nuốt an toàn, đang co giật, hôn mê hoặc nguy cơ hít sặc thì không cho uống, ưu tiên bảo vệ đường thở, MgSO4 tiêm bắp chỉ khi có chỉ định và ngoài tầng thận nặng, thiết lập đường tĩnh mạch khẩn cấp, đường trong xương cho thuốc hồi sức khi cần, và chuyển tuyến có hồi sức đi kèm; tầng thận nặng không nạp 10 g tiêm bắp.
 
 &emsp;Sau 3 liều nifedipine uống mà huyết áp vẫn nặng, thuật toán ACOG chuyển labetalol 20 mg tĩnh mạch khi có đường truyền, còn nặng thì labetalol 40 mg tĩnh mạch tiếp theo, và hội chẩn chuyên khoa khẩn; viên nang nuốt nguyên, không chọc thủng và không ngậm dưới lưỡi.
 
@@ -988,7 +994,7 @@ Cắt chuỗi cơ chế theo tầng:
 
 &emsp;Trước 34 tuần, tiền sản giật nặng có thể chờ đợi chọn lọc tại trung tâm chuyên sâu khi mẹ và thai ổn định, huyết áp kiểm soát được, xét nghiệm không xấu đi, monitoring thai yên tâm (reassuring) và không có chỉ định sinh bất kể tuổi thai ở trên.
 
-&emsp;Chờ đợi trước 34 tuần đòi hỏi MgSO4, hạ áp duy trì, corticosteroid trưởng thành phổi, xét nghiệm lặp lại, monitoring thai thường xuyên và khả năng mổ cấp cứu ngay khi xấu đi.
+&emsp;Chờ đợi trước 34 tuần đòi hỏi MgSO4 theo tầng thận và trần liều ở §5.2, hạ áp duy trì, corticosteroid trưởng thành phổi, xét nghiệm lặp lại, monitoring thai thường xuyên và khả năng mổ cấp cứu ngay khi xấu đi.
 
 &emsp;Điều kiện dừng chờ đợi gồm huyết áp nặng kháng trị, triệu chứng thần kinh, đau hạ sườn phải dữ dội, tiểu cầu rơi, transaminase leo, creatinin tăng, phù phổi, rau bong non, chuyển dạ hoặc suy thai.
 
@@ -1094,7 +1100,7 @@ Cắt chuỗi cơ chế theo tầng:
 
 &emsp;Thuốc chống viêm không steroid hậu sản chỉ dùng khi giảm đau khác không hiệu quả và không có tổn thương thận cấp hoặc yếu tố nguy cơ tổn thương thận cấp, theo ISSHP.
 
-&emsp;MgSO4 duy trì tới 24 giờ sau sinh hoặc sau cơn co giật cuối, lấy mốc muộn hơn, ở tiền sản giật nặng và sản giật theo ISSHP và NICE.
+&emsp;MgSO4 duy trì tới 24 giờ sau sinh hoặc sau cơn co giật cuối, lấy mốc muộn hơn, ở tiền sản giật nặng và sản giật theo ISSHP và NICE; ở tầng thận nặng trần tổng 20 g trong 48 giờ thắng mốc 24 giờ và duy trì chỉ chạy không quá 1 g mỗi giờ khi nước tiểu từ 100 mL mỗi 4 giờ trở lên và creatinin không tăng.
 
 &emsp;Tư vấn dấu hiệu cảnh báo hậu sản gồm đau đầu dữ dội, rối loạn thị giác, khó thở, đau hạ sườn phải, phù nhanh và huyết áp đo tại nhà cao.
 
@@ -1107,7 +1113,7 @@ Cắt chuỗi cơ chế theo tầng:
 #### Phác đồ 1: Sản giật 36 tuần, huyết áp 172/114 mmHg, chưa sinh
 
 - Gọi hỗ trợ, nghiêng trái, oxy mặt nạ, hút đờm dãi, 2 đường truyền lớn, ống thông tiểu, monitoring mẹ và thai.
-- MgSO4 4 g tĩnh mạch trong 20–30 phút, rồi truyền 1 g mỗi giờ bằng bơm tiêm điện.
+- Kiểm tra chống chỉ định MgSO4 thật và tầng thận ở §5.2 trước liều, rồi MgSO4 4 g tĩnh mạch trong 20–30 phút và truyền 1 g mỗi giờ bằng bơm tiêm điện; creatinin trên 1,5 mg/dL, nước tiểu dưới 100 mL/4 giờ, creatinin tăng nhanh hoặc thiểu niệu đến vô niệu kéo dài vẫn nạp 4 g tĩnh mạch, không nạp 10 g tiêm bắp, giữ duy trì khi nước tiểu dưới 100 mL/4 giờ hoặc creatinin tăng, tổng không vượt 20 g/48 giờ.
 - Labetalol 20 mg tĩnh mạch, đo huyết áp mỗi 10 phút, tăng liều 40 mg rồi 80 mg khi vẫn từ 160/110 mmHg trở lên.
 - Tổng dịch vào hạn chế khoảng 80 mL mỗi giờ theo NICE tính cả MgSO4, calcium gluconate để sẵn tại giường.
 - Xét nghiệm công thức máu, AST, ALT, LDH, creatinin, đông máu, nhóm máu và dự trù máu.
@@ -1117,7 +1123,7 @@ Cắt chuỗi cơ chế theo tầng:
 #### Phác đồ 2: Tiền sản giật nặng 33 tuần, HELLP, huyết áp 158/104 mmHg, thai ổn
 
 - Nhập viện trung tâm chuyên sâu, monitoring huyết áp và thai, hạn chế dịch, ống thông tiểu theo dõi nước tiểu mỗi giờ.
-- MgSO4 tải 4 g tĩnh mạch rồi duy trì 1 g mỗi giờ, theo dõi phản xạ, nhịp thở, nước tiểu.
+- Kiểm tra chống chỉ định MgSO4 thật và tầng thận ở §5.2 trước liều, rồi MgSO4 tải 4 g tĩnh mạch và duy trì 1 g mỗi giờ, theo dõi phản xạ, nhịp thở, nước tiểu; tầng thận nặng giữ duy trì khi nước tiểu dưới 100 mL/4 giờ hoặc creatinin tăng và tổng không vượt 20 g/48 giờ.
 - Labetalol uống 100 mg 2 lần mỗi ngày theo nhãn hoặc nifedipine phóng thích kéo dài 30 mg 1 lần mỗi ngày theo nhãn để duy trì huyết áp dưới ngưỡng nặng, chỉnh liều theo huyết áp, mạch, chống chỉ định và hội chẩn.
 - Betamethasone 12 mg tiêm bắp, liều thứ hai sau 24 giờ khi tình trạng cho phép.
 - Xét nghiệm lặp lại theo diễn biến và hội chẩn, siêu âm tăng trưởng, Doppler và monitoring thai thường xuyên; HELLP tiến triển thì chấm dứt thai kỳ sau ổn định mẹ, không chờ đợi kéo dài.
@@ -1147,8 +1153,9 @@ Cắt chuỗi cơ chế theo tầng:
 > 2. Kể 3 dấu hiệu độc tính MgSO4 cần dừng truyền.
 > 3. Vì sao tránh ergometrine sau sinh ở tiền sản giật nặng?
 > 4. Sản giật ở người nhược cơ chống chỉ định MgSO4 thì cho thuốc chống co giật gì, liều nào, và liều levetiracetam 60 mg/kg thuộc bối cảnh nào?
+> 5. Sản giật với creatinin 1,8 mg/dL và nước tiểu 60 mL trong 4 giờ, không chống chỉ định MgSO4 thật, thì nạp MgSO4 thế nào, duy trì ra sao và trần tổng là bao nhiêu?
 >
-> *(Đáp án: 1. Bảo vệ đường thở, nghiêng trái, oxy, MgSO4, hạ áp nặng, ổn định mẹ rồi mới quyết định chấm dứt thai kỳ, nhịp thai giảm thường hồi phục. 2. Mất phản xạ gân xương, nhịp thở chậm dưới ngưỡng dạy, thiểu niệu kéo dài, kèm yếu cơ và suy hô hấp. 3. Vì ergometrine co mạch làm tăng huyết áp nguy hiểm và chống chỉ định khi tăng huyết áp nặng, tiền sản giật, sản giật, ưu tiên oxytocin 10 IU tiêm bắp hoặc 5 IU tĩnh mạch chậm. 4. Levetiracetam 500 mg tĩnh mạch hoặc uống khi nuốt an toàn, có thể lặp sau 12 giờ, chỉnh liều khi suy thận, theo checklist tiền sản giật hậu sản cấp cứu của ACOG sửa tháng 3/2025, kèm bảo vệ đường thở và hạ áp song song; liều 60 mg/kg tĩnh mạch tối đa 4.500 mg chỉ khi co giật dai dẳng sau benzodiazepine và fosphenytoin theo thuật toán giáo dục ACOG 2023, xem §5.2.)*
+> *(Đáp án: 1. Bảo vệ đường thở, nghiêng trái, oxy, MgSO4, hạ áp nặng, ổn định mẹ rồi mới quyết định chấm dứt thai kỳ, nhịp thai giảm thường hồi phục. 2. Mất phản xạ gân xương, nhịp thở chậm dưới ngưỡng dạy, thiểu niệu kéo dài, kèm yếu cơ và suy hô hấp. 3. Vì ergometrine co mạch làm tăng huyết áp nguy hiểm và chống chỉ định khi tăng huyết áp nặng, tiền sản giật, sản giật, ưu tiên oxytocin 10 IU tiêm bắp hoặc 5 IU tĩnh mạch chậm. 4. Levetiracetam 500 mg tĩnh mạch hoặc uống khi nuốt an toàn, có thể lặp sau 12 giờ, chỉnh liều khi suy thận, theo checklist tiền sản giật hậu sản cấp cứu của ACOG sửa tháng 3/2025, kèm bảo vệ đường thở và hạ áp song song; liều 60 mg/kg tĩnh mạch tối đa 4.500 mg chỉ khi co giật dai dẳng sau benzodiazepine và fosphenytoin theo thuật toán giáo dục ACOG 2023, xem §5.2. 5. Vẫn nạp MgSO4 4 g tĩnh mạch, không nạp 10 g tiêm bắp, giữ duy trì vì nước tiểu dưới 100 mL/4 giờ, đo magnesium mỗi 4 giờ, chỉ duy trì không quá 1 g/giờ khi nước tiểu từ 100 mL/4 giờ trở lên và creatinin không tăng, tổng nạp cộng duy trì cộng bổ sung không vượt 20 g/48 giờ, xem §5.2.)*
 
 ---
 
@@ -1165,7 +1172,15 @@ Huyết áp từ 140/90 mmHg trở lên
   |
   +-- Có co giật? -- CÓ --> BOX ĐỎ sản giật ABCDE
   |                         MgSO4 dùng được: MgSO4 + hạ áp
-  |                         MgSO4 chống chỉ định:
+  |                           Creatinin 1,0-1,5 hoặc nước tiểu <30 mL/giờ >4 giờ:
+  |                             nạp 4-6 g IV, duy trì chỉ 1 g/giờ, đo Mg mỗi 4 giờ
+  |                           Creatinin >1,5, nước tiểu <100 mL/4 giờ, creatinin
+  |                             tăng nhanh hoặc thiểu-vô niệu: vẫn nạp 4 g IV,
+  |                             không 10 g IM, giữ duy trì khi nước tiểu
+  |                             <100 mL/4 giờ hoặc creatinin tăng, duy trì
+  |                             <=1 g/giờ khi nước tiểu >=100 mL/4 giờ và
+  |                             creatinin không tăng, tổng <=20 g/48 giờ
+  |                         MgSO4 chống chỉ định thật:
   |                           levetiracetam 500 mg IV/uống
   |                           lặp sau 12 giờ, chỉnh thận
   |                         Co giật dai dẳng:
@@ -1224,9 +1239,9 @@ Tăng huyết áp thai kỳ/mạn tính
 
 &emsp;Plan A cho phép chờ đợi chọn lọc trước 34 tuần, gây tê trục thần kinh khi an toàn, siêu âm tim khi phù phổi và xét nghiệm sFlt-1 trên PlGF hỗ trợ phân tầng khi phù hợp.
 
-&emsp;Plan B khi thiếu nguồn lực gồm MgSO4 tiêm bắp 10 g nạp rồi 5 g mỗi 4 giờ luân phiên mông với kiểm tra phản xạ, nhịp thở, nước tiểu và chức năng thận trước mỗi liều duy trì khi không có đường tĩnh mạch, phác đồ phối hợp 4 g tĩnh mạch và 10 g tiêm bắp rồi 5 g mỗi 4 giờ khi có đường tĩnh mạch nhưng không có bơm tiêm điện, nifedipine uống chỉ khi tỉnh, bảo vệ được đường thở và nuốt an toàn khi không có đường tĩnh mạch, hạn chế dịch khoảng 80 mL mỗi giờ theo NICE và chuyển tuyến sớm sau liều MgSO4 nạp và hạ áp đầu tiên.
+&emsp;Plan B khi thiếu nguồn lực gồm MgSO4 tiêm bắp 10 g nạp rồi 5 g mỗi 4 giờ luân phiên mông chỉ ngoài tầng thận nặng, duy trì tiêm bắp chỉ khi creatinin dưới 1,0 mg/dL, nước tiểu từ 100 mL mỗi 4 giờ trở lên, phản xạ còn, nhịp thở đủ và không dấu độc tính, phác đồ phối hợp 4 g tĩnh mạch và 10 g tiêm bắp rồi 5 g mỗi 4 giờ cũng chỉ ngoài tầng thận nặng khi có đường tĩnh mạch nhưng không có bơm tiêm điện; tầng thận nặng không nạp 10 g tiêm bắp, lập đường tĩnh mạch khẩn cấp để nạp 4 g tĩnh mạch, giữ hoặc chỉnh duy trì theo §5.2 và chuyển tuyến khẩn, nifedipine uống chỉ khi tỉnh, bảo vệ được đường thở và nuốt an toàn khi không có đường tĩnh mạch, hạn chế dịch khoảng 80 mL mỗi giờ theo NICE và chuyển tuyến sớm sau liều MgSO4 nạp và hạ áp đầu tiên.
 
-&emsp;Plan B khi MgSO4 chống chỉ định là levetiracetam 500 mg tĩnh mạch hoặc uống khi nuốt an toàn, có thể lặp sau 12 giờ, chỉnh liều khi suy thận, theo checklist tiền sản giật hậu sản cấp cứu của ACOG sửa tháng 3/2025; nếu đồng thời không có đường tĩnh mạch và đang co giật dai dẳng thì midazolam 10 mg tiêm bắp là liều đơn theo thuật toán sản giật ACOG năm 2023, không tự lặp tiêm bắp: bảo vệ đường thở, chuẩn bị thông khí, theo dõi hô hấp và huyết áp liên tục, lập đường tĩnh mạch hoặc trong xương khẩn cấp; khi đã có đường tĩnh mạch và còn co giật, lorazepam 4 mg tĩnh mạch chậm, còn hoặc tái co giật sau 10–15 phút quan sát thì chỉ thêm 4 mg tĩnh mạch chậm một lần, kinh nghiệm liều lorazepam tiếp theo rất hạn chế, hoặc diazepam 5–10 mg tĩnh mạch chậm, lặp 5–10 mg tĩnh mạch chậm mỗi 10–15 phút, tối đa 30 mg, theo nhãn từng thuốc.
+&emsp;Plan B khi MgSO4 chống chỉ định thật, không gồm suy thận nặng đơn độc, là levetiracetam 500 mg tĩnh mạch hoặc uống khi nuốt an toàn, có thể lặp sau 12 giờ, chỉnh liều khi suy thận, theo checklist tiền sản giật hậu sản cấp cứu của ACOG sửa tháng 3/2025; nếu đồng thời không có đường tĩnh mạch và đang co giật dai dẳng thì midazolam 10 mg tiêm bắp là liều đơn theo thuật toán sản giật ACOG năm 2023, không tự lặp tiêm bắp: bảo vệ đường thở, chuẩn bị thông khí, theo dõi hô hấp và huyết áp liên tục, lập đường tĩnh mạch hoặc trong xương khẩn cấp; khi đã có đường tĩnh mạch và còn co giật, lorazepam 4 mg tĩnh mạch chậm, còn hoặc tái co giật sau 10–15 phút quan sát thì chỉ thêm 4 mg tĩnh mạch chậm một lần, kinh nghiệm liều lorazepam tiếp theo rất hạn chế, hoặc diazepam 5–10 mg tĩnh mạch chậm, lặp 5–10 mg tĩnh mạch chậm mỗi 10–15 phút, tối đa 30 mg, theo nhãn từng thuốc.
 
 &emsp;Chuyển tuyến có nhân viên hồi sức đi kèm, levetiracetam uống 500 mg khi tỉnh và nuốt an toàn, levetiracetam tĩnh mạch và fosphenytoin chỉ khi đã có đường tĩnh mạch và đã kiểm tra chống chỉ định từng thuốc ở §5.2.
 
@@ -1250,7 +1265,7 @@ Tăng huyết áp thai kỳ/mạn tính
 - Hạ huyết áp quá nhanh xuống bình thường gây giảm tưới máu bánh nhau và suy thai.
 - Truyền dịch bolus lặp lại vì thiểu niệu gây phù phổi cấp.
 - Truyền MgSO4 không theo dõi phản xạ, nhịp thở và nước tiểu, không để calcium gluconate tại giường.
-- Tiếp tục MgSO4 duy trì liều đầy đủ khi suy thận và thiểu niệu kéo dài.
+- Tiếp tục MgSO4 duy trì liều đầy đủ khi suy thận và thiểu niệu kéo dài; hoặc ngược lại cấm MgSO4 chỉ vì creatinin trên 1,5 mg/dL rồi bỏ thuốc đầu tay ở sản giật, hay nạp 10 g tiêm bắp ở tầng thận nặng thay vì nạp 4 g tĩnh mạch, giữ duy trì khi nước tiểu dưới 100 mL/4 giờ hoặc creatinin tăng và tính trần 20 g/48 giờ.
 - Dùng ergometrine co hồi tử cung ở tiền sản giật nặng gây tăng huyết áp nguy hiểm.
 - Chờ đủ liệu trình corticosteroid khi mẹ hoặc thai đang xấu đi.
 - Chờ đợi tiền sản giật nặng trước 34 tuần tại cơ sở không có hồi sức, máu và sơ sinh.
@@ -1270,15 +1285,15 @@ Tăng huyết áp thai kỳ/mạn tính
 
 | Thuốc | Liều dạy trong bài | Cảnh báo chính |
 |---|---|---|
-| MgSO4 nạp tĩnh mạch | ACOG 4–6 g trong 20 phút; ISSHP và NICE 4 g, duy trì theo hệ ở §5.2 | Chống chỉ định nhược cơ, block tim, tổn thương cơ tim, hôn mê đái tháo đường theo nhãn; hạ calci máu, suy thận trung bình đến nặng, thiếu máu cơ tim, viêm cơ tim theo Practice Bulletin 222; tránh phù phổi |
-| MgSO4 duy trì | ACOG 1–2 g mỗi giờ; ISSHP và NICE 1 g mỗi giờ, tới 24 giờ sau sinh hoặc cơn cuối | Creatinin 1,0–1,5 mg/dL hoặc thiểu niệu: duy trì chỉ 1 g mỗi giờ, đo magnesium mỗi 4 giờ; suy thận trung bình đến nặng không dùng MgSO4 theo Practice Bulletin 222, chuyển hàng hai (nhãn lệch: trần 20 g trong 48 giờ); theo dõi phản xạ, nhịp thở, nước tiểu |
-| MgSO4 bolus tái phát theo NICE | Thêm 2–4 g tĩnh mạch trong 5–15 phút | Đầu thấp 2 g khi suy thận, thiểu niệu, phản xạ hoặc hô hấp giảm; co giật dai dẳng đi đường ACOG ở §5.2 |
+| MgSO4 nạp tĩnh mạch | ACOG 4–6 g trong 20 phút; ISSHP và NICE 4 g, duy trì theo hệ ở §5.2; tầng thận nhẹ creatinin 1,0–1,5 mg/dL hoặc nước tiểu dưới 30 mL/giờ trên 4 giờ nạp 4–6 g; tầng thận nặng creatinin trên 1,5 mg/dL, nước tiểu dưới 100 mL/4 giờ, creatinin tăng nhanh hoặc thiểu niệu đến vô niệu kéo dài vẫn nạp 4 g tĩnh mạch | Chống chỉ định nhược cơ, block tim hoặc tổn thương cơ tim, hôn mê đái tháo đường theo nhãn; hạ calci máu, thiếu máu cơ tim, viêm cơ tim theo Practice Bulletin 222; tránh phù phổi; suy thận nặng đơn độc không tự là chống chỉ định theo bài, Practice Bulletin 222 xếp suy thận trung bình đến nặng vào chống chỉ định còn nhãn và checklist 2025 cho nạp thận trọng, ghi rõ mâu thuẫn nguồn ở §5.2; không nạp 10 g tiêm bắp ở tầng thận nặng |
+| MgSO4 duy trì | ACOG 1–2 g mỗi giờ; ISSHP và NICE 1 g mỗi giờ, tới 24 giờ sau sinh hoặc cơn cuối; tầng thận nhẹ duy trì chỉ 1 g/giờ; tầng thận nặng giữ duy trì khi nước tiểu dưới 100 mL/4 giờ hoặc creatinin tăng, chỉ duy trì không quá 1 g/giờ khi nước tiểu từ 100 mL/4 giờ trở lên và creatinin không tăng | Creatinin 1,0–1,5 mg/dL hoặc nước tiểu dưới 30 mL/giờ trên 4 giờ đo magnesium mỗi 4 giờ; tầng thận nặng đo magnesium mỗi 4 giờ, tổng nạp cộng duy trì cộng bổ sung không vượt 20 g/48 giờ và trần này thắng mốc 24 giờ; ngừng truyền khi magnesium trên 9,6 mg/dL, mất phản xạ hoặc ức chế hô hấp, đo lại mỗi 2 giờ, khởi lại liều thấp hơn khi dưới 8,4 mg/dL; theo dõi phản xạ, nhịp thở, nước tiểu |
+| MgSO4 bolus tái phát theo NICE | Thêm 2–4 g tĩnh mạch trong 5–15 phút; tầng thận nặng chỉ 2 g | Đầu thấp 2 g khi cân nặng thấp hoặc suy thận; tầng thận nặng chỉ bổ sung sau kiểm tra magnesium huyết thanh và dấu độc tính, tính vào trần 20 g/48 giờ; mất phản xạ hoặc ức chế hô hấp thì không bolus, dừng truyền, benzodiazepine và đường thở; co giật dai dẳng đi đường ACOG ở §5.2 |
 | Levetiracetam khi MgSO4 chống chỉ định | 500 mg tĩnh mạch pha 100 mL truyền 15 phút hoặc uống khi nuốt an toàn, lặp sau 12 giờ, chỉnh suy thận, theo checklist hậu sản ACOG sửa tháng 3/2025 | Chống chỉ định quá mẫn gồm phản vệ, phù mạch; hội chẩn thần kinh, gây mê hồi sức |
 | Levetiracetam co giật dai dẳng sau benzodiazepine và fosphenytoin | 60 mg/kg tĩnh mạch, tối đa 4.500 mg, ngoài nhãn, truyền 15 phút, nồng độ tối đa 15 mg/mL, tính dịch pha | Chỉ bối cảnh dai dẳng theo thuật toán giáo dục ACOG 2023, không thay thế thường quy |
 | Benzodiazepine co giật dai dẳng | Lorazepam 4 mg tĩnh mạch trong 3–5 phút, còn hoặc tái co giật sau 10–15 phút chỉ thêm 4 mg một lần; hoặc diazepam 5–10 mg tĩnh mạch chậm, lặp mỗi 10–15 phút tối đa 30 mg; không đường tĩnh mạch midazolam 10 mg tiêm bắp liều đơn, không tự lặp, rồi lập đường tĩnh mạch hoặc trong xương | Chống chỉ định nhãn ở §5.2: quá mẫn, glôcôm góc đóng cấp, lorazepam thêm ngưng thở khi ngủ và suy hô hấp nặng chưa thở máy; chuẩn bị đặt nội khí quản, theo dõi hô hấp |
 | Fosphenytoin co giật dai dẳng | 20 mg PE/kg tĩnh mạch, tối đa 1.500 mg PE một liều nạp, tốc độ 100–150 mg PE/phút, không vượt 150 mg PE/phút | Chống chỉ định quá mẫn hydantoin, nhịp chậm xoang, block xoang nhĩ, block nhĩ thất độ II–III, Adams-Stokes, độc gan cấp trước do phenytoin, delavirdine; theo dõi điện tâm đồ, huyết áp, hô hấp |
-| MgSO4 tiêm bắp khi không có đường tĩnh mạch | Nạp 10 g tiêm bắp chia 5 g mỗi mông, rồi 5 g tiêm bắp mỗi 4 giờ luân phiên mông tới 24 giờ sau sinh hoặc cơn cuối | Kiểm tra phản xạ, nhịp thở, nước tiểu, thận trước mỗi liều duy trì; không có liều tĩnh mạch; đau chỗ tiêm, tụ máu khi giảm tiểu cầu |
-| MgSO4 phối hợp tĩnh mạch và tiêm bắp kiểu Pritchard | Nạp 4 g tĩnh mạch trong 20 phút và 5 g tiêm bắp mỗi mông, rồi 5 g tiêm bắp mỗi 4 giờ luân phiên mông | Chỉ khi có đường tĩnh mạch; kiểm tra trước mỗi liều duy trì như trên; đau chỗ tiêm |
+| MgSO4 tiêm bắp khi không có đường tĩnh mạch | Chỉ ngoài tầng thận nặng: nạp 10 g tiêm bắp chia 5 g mỗi mông, rồi 5 g tiêm bắp mỗi 4 giờ luân phiên mông tới 24 giờ sau sinh hoặc cơn cuối | Duy trì tiêm bắp chỉ khi creatinin dưới 1,0 mg/dL, nước tiểu từ 100 mL/4 giờ trở lên, phản xạ còn, nhịp thở đủ, không dấu độc tính; tầng thận nặng không nạp 10 g tiêm bắp và không duy trì tiêm bắp, lập đường tĩnh mạch nạp 4 g và chuyển khẩn; đau chỗ tiêm, tụ máu khi giảm tiểu cầu |
+| MgSO4 phối hợp tĩnh mạch và tiêm bắp kiểu Pritchard | Chỉ ngoài tầng thận nặng: nạp 4 g tĩnh mạch trong 20 phút và 5 g tiêm bắp mỗi mông, rồi 5 g tiêm bắp mỗi 4 giờ luân phiên mông | Chỉ khi có đường tĩnh mạch; duy trì tiêm bắp chỉ khi creatinin dưới 1,0 mg/dL, nước tiểu từ 100 mL/4 giờ trở lên, phản xạ còn, nhịp thở đủ, không dấu độc tính; tầng thận nặng không dùng phần tiêm bắp; đau chỗ tiêm |
 | Calcium gluconate | 1 g pha 100 mL NaCl truyền tĩnh mạch trong 10 phút theo ISSHP, không vượt 200 mg mỗi phút theo nhãn | Chỉ khi độc tính nặng kèm suy hô hấp, dừng MgSO4, thông khí trước; theo dõi điện tâm đồ, huyết áp; lặp liều chỉ theo hội chẩn hồi sức; chống chỉ định tăng calci máu, tránh cùng digoxin |
 | Labetalol tĩnh mạch | 20 mg, rồi 40 mg, rồi 80 mg mỗi 10 phút; trần tích lũy 300 mg trong 24 giờ; đích cấp 140–150/90–100 mmHg | Chống chỉ định hen đang hoạt động hoặc bệnh đường thở tắc nghẽn, suy tim mất bù hoặc rõ, block tim trên độ I, sốc tim, nhịp chậm nặng, hạ huyết áp nặng kéo dài, quá mẫn gồm phản vệ, dùng cùng verapamil hoặc diltiazem; giữ khi mạch dưới 60 lần/phút |
 | Hydralazine tĩnh mạch | 5–10 mg, lặp 10 mg sau 20 phút; trần tích lũy 20 mg trong 24 giờ, rồi labetalol 20 mg, còn nặng 40 mg theo thuật toán | Chống chỉ định quá mẫn, bệnh mạch vành, bệnh van hai lá thấp tim; 500 mL tinh thể NICE là ngoại lệ một lần, theo dõi phổi; nhịp nhanh, đau đầu, hạ áp khó đoán |
@@ -1299,11 +1314,11 @@ Tăng huyết áp thai kỳ/mạn tính
 - Đã hỏi hen đang hoạt động theo định nghĩa ACOG, tiền sử hen, bệnh đường thở tắc nghẽn, bệnh tim, suy tim mất bù hoặc rõ, block tim trên độ I, sốc tim, nhịp chậm nặng, hạ huyết áp nặng kéo dài, quá mẫn gồm phản vệ, đang dùng verapamil hoặc diltiazem và mạch mẹ có từ 60 lần/phút trở lên trước labetalol chưa, tổng liều tích lũy đã chạm trần 300 mg labetalol, 20 mg hydralazine hoặc 180 mg nifedipine trong 24 giờ chưa, đích cấp 140–150/90–100 mmHg đã ghi chưa?
 - Đã hỏi bệnh mạch vành, bệnh van hai lá thấp tim, đau thắt ngực, nhồi máu cơ tim và quá mẫn trước hydralazine chưa?
 - Đã hỏi quá mẫn nifedipine, hội chứng vành cấp và nhồi máu cơ tim trong 1–2 tuần qua trước nifedipine uống nhanh chưa, người bệnh có tỉnh, bảo vệ được đường thở và nuốt an toàn không, và viên nang sẽ nuốt nguyên, không chọc hoặc ngậm dưới lưỡi chưa?
-- Đã hỏi nhược cơ, block tim, tổn thương cơ tim, hôn mê đái tháo đường, hạ calci máu, suy thận trung bình đến nặng, thiếu máu cơ tim, viêm cơ tim và phù phổi trước MgSO4 chưa, và nếu MgSO4 chống chỉ định thì levetiracetam 500 mg tĩnh mạch hoặc uống khi nuốt an toàn, lặp sau 12 giờ, chỉnh suy thận đã sẵn sàng chưa?
+- Đã hỏi nhược cơ, block tim hoặc tổn thương cơ tim, hôn mê đái tháo đường, hạ calci máu, thiếu máu cơ tim, viêm cơ tim và phù phổi trước MgSO4 chưa, đã tách suy thận nặng đơn độc khỏi chống chỉ định thật chưa, và nếu MgSO4 chống chỉ định thật thì levetiracetam 500 mg tĩnh mạch hoặc uống khi nuốt an toàn, lặp sau 12 giờ, chỉnh suy thận, kèm benzodiazepine và đường thở khi co giật dai dẳng đã sẵn sàng chưa?
 - Đã hỏi chống chỉ định benzodiazepine gồm quá mẫn, glôcôm góc đóng cấp, ngưng thở khi ngủ và suy hô hấp nặng chưa thở máy, và chống chỉ định fosphenytoin gồm quá mẫn hydantoin, nhịp chậm xoang, block xoang nhĩ, block nhĩ thất độ II–III, Adams-Stokes, độc gan cấp trước do phenytoin và delavirdine chưa, điện tâm đồ, huyết áp và hô hấp có theo dõi liên tục khi truyền fosphenytoin không, lối ra khi fosphenytoin cũng chống chỉ định đã gọi hội chẩn thần kinh, gây mê hồi sức chưa?
 - Đã hỏi quá mẫn levetiracetam gồm phản vệ và phù mạch, và độ thanh thải creatinin để duy trì levetiracetam theo nhãn chưa?
 - Đã hỏi tăng calci máu và thuốc glycosid tim như digoxin trước calcium gluconate chưa?
-- Đã kiểm tra phản xạ, nhịp thở, nước tiểu và chức năng thận trước mỗi liều MgSO4 duy trì, kể cả mỗi liều tiêm bắp 5 g mỗi 4 giờ, chưa, creatinin 1,0–1,5 mg/dL hoặc thiểu niệu đã giảm duy trì xuống 1 g mỗi giờ và đo magnesium mỗi 4 giờ chưa?
+- Đã kiểm tra phản xạ, nhịp thở, nước tiểu và chức năng thận trước mỗi liều MgSO4 duy trì chưa; creatinin 1,0–1,5 mg/dL hoặc nước tiểu dưới 30 mL/giờ trên 4 giờ đã duy trì chỉ 1 g/giờ và đo magnesium mỗi 4 giờ chưa; tầng thận nặng đã nạp 4 g tĩnh mạch không nạp 10 g tiêm bắp, giữ duy trì khi nước tiểu dưới 100 mL/4 giờ hoặc creatinin tăng, duy trì không quá 1 g/giờ khi nước tiểu từ 100 mL/4 giờ trở lên và creatinin không tăng, tổng không vượt 20 g/48 giờ chưa; duy trì tiêm bắp 5 g mỗi 4 giờ có creatinin dưới 1,0 mg/dL và nước tiểu từ 100 mL/4 giờ trở lên chưa?
 - Calcium gluconate có sẵn tại giường và còn hạn dùng không?
 - Tổng dịch vào mỗi giờ đã tính cả dịch pha MgSO4 chưa?
 - Tiểu cầu và đông máu đã có trước quyết định gây tê trục thần kinh chưa, tiểu cầu có từ 70 × 10⁹/L trở lên, ổn định và không yếu tố nguy cơ chảy máu khác không?
@@ -1314,13 +1329,13 @@ Tăng huyết áp thai kỳ/mạn tính
 
 ### 8.2 Điều chỉnh liều theo dân số đặc biệt [THAM KHẢO]
 
-&emsp;Suy thận nhẹ creatinin 1,0–1,5 mg/dL hoặc thiểu niệu dưới 30 mL mỗi giờ trên 4 giờ: MgSO4 nạp rồi duy trì chỉ 1 g mỗi giờ, đo magnesium huyết thanh mỗi 4 giờ; suy thận trung bình đến nặng hoặc creatinin tăng nhanh thì không dùng MgSO4 theo Practice Bulletin 222, chuyển thuốc hàng hai và hội chẩn hồi sức, thần kinh vì magnesium thải qua thận; nhãn lệch ở trần 20 g trong 48 giờ cho suy thận nặng, bài không theo trần đó làm chỉ định dùng.
+&emsp;Suy thận nhẹ creatinin 1,0–1,5 mg/dL hoặc nước tiểu dưới 30 mL mỗi giờ trên 4 giờ: MgSO4 nạp 4–6 g tĩnh mạch rồi duy trì chỉ 1 g mỗi giờ, đo magnesium huyết thanh mỗi 4 giờ; tầng thận nặng creatinin trên 1,5 mg/dL, nước tiểu dưới 100 mL mỗi 4 giờ, creatinin tăng nhanh hoặc thiểu niệu đến vô niệu kéo dài vẫn nạp 4 g tĩnh mạch, không nạp 10 g tiêm bắp và không duy trì tiêm bắp, giữ duy trì khi nước tiểu dưới 100 mL mỗi 4 giờ hoặc creatinin tăng, chỉ duy trì không quá 1 g mỗi giờ khi nước tiểu từ 100 mL mỗi 4 giờ trở lên và creatinin không tăng, tổng không vượt 20 g trong 48 giờ, hội chẩn hồi sức, thận và sản khoa vì magnesium thải qua thận; Practice Bulletin 222 xếp suy thận trung bình đến nặng vào chống chỉ định còn nhãn và checklist 2025 cho nạp thận trọng, mâu thuẫn nguồn ghi rõ ở §5.2.
 
 &emsp;Hen đang hoạt động tránh labetalol, tiền sử hen thận trọng với labetalol theo ACOG và nhãn thuốc, chọn hydralazine hoặc nifedipine khi không chống chỉ định với các thuốc đó.
 
-&emsp;Nhược cơ, block tim, tổn thương cơ tim hoặc hôn mê đái tháo đường thuộc chống chỉ định MgSO4 theo nhãn, hạ calci máu, suy thận trung bình đến nặng, thiếu máu cơ tim và viêm cơ tim thuộc nhóm MgSO4 chống chỉ định hoặc không dùng được theo Practice Bulletin 222; lối ra là levetiracetam 500 mg tĩnh mạch hoặc uống khi nuốt an toàn, lặp sau 12 giờ, chỉnh suy thận, rồi benzodiazepine và fosphenytoin khi co giật dai dẳng sau khi kiểm tra chống chỉ định từng thuốc ở §5.2, kèm hội chẩn chuyên khoa.
+&emsp;Nhược cơ, block tim hoặc tổn thương cơ tim và hôn mê đái tháo đường thuộc chống chỉ định MgSO4 theo nhãn, hạ calci máu, thiếu máu cơ tim và viêm cơ tim thuộc chống chỉ định theo Practice Bulletin 222, tránh khi phù phổi; suy thận nặng đơn độc không tự là chống chỉ định theo bài mà theo tầng thận ở §5.2; lối ra khi chống chỉ định thật là levetiracetam 500 mg tĩnh mạch hoặc uống khi nuốt an toàn, lặp sau 12 giờ, chỉnh suy thận, rồi benzodiazepine và bảo vệ đường thở, fosphenytoin khi co giật dai dẳng sau khi kiểm tra chống chỉ định từng thuốc ở §5.2, kèm hội chẩn chuyên khoa.
 
-&emsp;Suy thận kèm MgSO4 chống chỉ định dùng levetiracetam 500 mg, lặp sau 12 giờ với chỉnh liều theo độ thanh thải creatinin của nhãn ở §5.2 và theo dõi sát ý thức, hô hấp và huyết áp.
+&emsp;Suy thận kèm MgSO4 chống chỉ định thật dùng levetiracetam 500 mg, lặp sau 12 giờ với chỉnh liều theo độ thanh thải creatinin của nhãn ở §5.2 và theo dõi sát ý thức, hô hấp và huyết áp; suy thận nặng đơn độc vẫn nạp MgSO4 4 g tĩnh mạch theo tầng thận ở §5.2.
 
 &emsp;Suy tim và phù phổi cần hạ áp thận trọng, hạn chế dịch nghiêm ngặt, furosemide khi phù phổi và siêu âm tim phân tầng; phù phổi chưa co giật tránh MgSO4 và hội chẩn quyết định dự phòng thay thế, phù phổi kèm sản giật ưu tiên levetiracetam 500 mg và benzodiazepine cùng thông khí vì phù phổi là mức tránh MgSO4 theo ACOG, chỉ cân nhắc MgSO4 khi co giật tái phát hoặc dai dẳng dù thuốc thay thế, đường thở và thông khí đã kiểm soát, ê-kíp hồi sức cùng quyết định.
 
@@ -1430,6 +1445,7 @@ Tăng huyết áp thai kỳ/mạn tính
 12. Ví dụ hộp cấp cứu đặt sẵn giúp liều MgSO4 đầu tiên không chờ kho dược, bẫy hay nhầm là chờ đủ xét nghiệm mới điều trị.
 13. Ví dụ ghi giờ huyết áp nặng lên bảng phòng cấp cứu giúp cả ê-kíp thấy cửa sổ hạ áp đang trôi.
 14. Chuyển tuyến sau liều MgSO4 tải và hạ áp đầu tiên tốt hơn chuyển tuyến tay không sớm hơn vài phút.
+15. **Đừng bỏ liều nạp tĩnh mạch chỉ vì thận nặng:** cắt ở duy trì và trần liều theo §5.2, đường tiêm bắp không dùng ở tầng này.
 
 ---
 
@@ -1446,6 +1462,7 @@ Tăng huyết áp thai kỳ/mạn tính
 7. Ngưỡng huyết áp HELLP dưới 155/105 mmHg trong tổng quan năm 2009 cũ hơn thực hành hạ áp cấp hiện hành. Dạy thế nào: dạy kèm năm, ưu tiên hạ áp hàng đầu trong 1 giờ khi huyết áp nặng, càng sớm càng tốt trong 30–60 phút khi làm được.
 8. Co giật tái phát sau MgSO4 lệch giữa NICE bolus MgSO4 thêm 2–4 g trong 5–15 phút và thuật toán ACOG benzodiazepine, fosphenytoin sau kiểm chống chỉ định rồi levetiracetam 60 mg/kg. Dạy thế nào: chọn đường NICE khi tái phát ngắn và MgSO4 còn an toàn, chọn đường ACOG khi dai dẳng, tái phát nhiều lần, MgSO4 chống chỉ định hoặc đường thở không an toàn.
 9. Thời điểm sinh 34 tuần tới 36 tuần 6 ngày lệch giữa ACOG chấm dứt khi có dấu hiệu nặng từ 34 tuần và ISSHP, NICE bàn hoặc theo dõi chọn lọc khi không chỉ định sinh. Dạy thế nào: mặc định bài là ACOG tại cơ sở không chuyên sâu, chỉ theo dõi chọn lọc tại trung tâm chuyên sâu khi mẹ thai ổn, không chỉ định sinh và ghi rõ hệ đang áp dụng; chỉ định sinh bất kể tuổi thai và HELLP tiến triển luôn thắng chờ đợi.
+10. Ba nguồn về MgSO4 khi thận suy nặng không khớp nhau ở hàng chống chỉ định. Dạy thế nào: nêu tên từng nguồn tại §5.2, chọn nạp tĩnh mạch và giới hạn duy trì, không gán quyết định này cho nguồn xếp suy thận vào chống chỉ định.
 
 ### Cơ chế phân tử chuyên sâu
 
@@ -1468,13 +1485,14 @@ Tăng huyết áp thai kỳ/mạn tính
 | Tình huống | Hành động ngay | Không làm |
 |---|---|---|
 | Huyết áp từ 160/110 mmHg | Đo lại 15 phút theo ISSHP hoặc 2 giá trị cách 15–60 phút theo ACOG, hạ áp trong 1 giờ | Chờ xét nghiệm xong mới hạ áp |
-| MgSO4 chống chỉ định, co giật | Levetiracetam 500 mg tĩnh mạch hoặc uống khi nuốt an toàn, lặp sau 12 giờ, chỉnh suy thận, bảo vệ đường thở, hạ áp song song | Dùng liều 60 mg/kg làm thay thế thường quy, để trống thuốc chống co giật |
+| MgSO4 chống chỉ định thật, co giật | Levetiracetam 500 mg tĩnh mạch hoặc uống khi nuốt an toàn, lặp sau 12 giờ, chỉnh suy thận, bảo vệ đường thở, benzodiazepine khi dai dẳng, hạ áp song song | Dùng liều 60 mg/kg làm thay thế thường quy, để trống thuốc chống co giật, cấm MgSO4 chỉ vì suy thận nặng đơn độc |
+| Sản giật hoặc tiền sản giật nặng kèm suy thận nặng | Vẫn nạp MgSO4 4 g tĩnh mạch, không nạp 10 g tiêm bắp, giữ duy trì khi nước tiểu dưới 100 mL/4 giờ hoặc creatinin tăng, duy trì không quá 1 g/giờ khi nước tiểu từ 100 mL/4 giờ trở lên và creatinin không tăng, đo magnesium mỗi 4 giờ, tổng không vượt 20 g/48 giờ | Bỏ MgSO4 chỉ vì creatinin trên 1,5 mg/dL, chạy duy trì đầy đủ, nạp hoặc duy trì tiêm bắp ở tầng thận nặng |
 | Co giật dai dẳng sau MgSO4 | Benzodiazepine lặp và trần như §5.2, fosphenytoin 20 mg PE/kg tối đa 1.500 mg PE tốc độ 100–150 mg PE/phút sau kiểm chống chỉ định, rồi levetiracetam 60 mg/kg, chuẩn bị đặt nội khí quản | Lặp MgSO4 vô hạn, cho fosphenytoin khi block tim |
 | Co giật thai kỳ muộn | ABCDE, nghiêng trái, MgSO4 | Nhét vật vào miệng, mổ trong cơn giật |
 | Đau thượng vị, men gan tăng | Xét nghiệm HELLP, MgSO4, kế hoạch sinh | Điều trị viêm dạ dày đơn thuần |
 | Khó thở, ran ẩm, giảm oxy | Ngồi dậy, oxy, dừng dịch, furosemide | Truyền dịch bolus vì thiểu niệu |
 | Tiểu cầu dưới 100 × 10⁹/L | Phân loại nặng, dự trù máu, hội chẩn gây mê | Gây tê trục thần kinh không hỏi gây mê |
-| Mất phản xạ khi truyền MgSO4 | Dừng truyền, hỗ trợ hô hấp, calcium khi nặng | Tiếp tục truyền chờ xét nghiệm |
+| Mất phản xạ khi truyền MgSO4 | Dừng truyền, hỗ trợ hô hấp, calcium khi nặng, đo magnesium mỗi 2 giờ khi trên 9,6 mg/dL, chỉ khởi lại liều thấp hơn khi dưới 8,4 mg/dL và phản xạ, hô hấp an toàn | Tiếp tục truyền chờ xét nghiệm, bolus MgSO4 khi tái phát mà chưa kiểm tra magnesium và dấu độc tính |
 | Thai phụ nguy cơ cao 12 tuần | Chọn hệ aspirin, calci khi ăn ít | Trộn liều aspirin tự chế |
 | Hậu sản đau đầu, huyết áp cao | Đánh giá tiền sản giật hậu sản ngay | Yên tâm vì đã sinh xong |
 
@@ -1488,8 +1506,8 @@ Tăng huyết áp thai kỳ/mạn tính
 | Hydralazine tĩnh mạch | Quen thuộc, sẵn có nhiều cơ sở | Hạ áp khó dự báo, nhịp nhanh, đau đầu |
 | Nifedipine uống nhanh | Không cần đường tĩnh mạch khi tỉnh và nuốt an toàn | Cho uống khi co giật hoặc hôn mê, ngậm dưới lưỡi, đau đầu, đỏ bừng |
 | MgSO4 tĩnh mạch bơm điện | Kiểm soát tốc độ, dễ dừng khi độc tính | Cần bơm tiêm điện và theo dõi sát |
-| MgSO4 tiêm bắp khi không có đường tĩnh mạch | Nạp 10 g rồi 5 g mỗi 4 giờ luân phiên mông, kiểm tra trước mỗi liều, chuyển tuyến | Đau, hấp thu kém dự báo, tụ máu khi giảm tiểu cầu |
-| MgSO4 phối hợp tĩnh mạch và tiêm bắp | Dùng khi có đường tĩnh mạch, thiếu bơm điện | Đau, hấp thu kém dự báo, tụ máu khi giảm tiểu cầu |
+| MgSO4 tiêm bắp khi không có đường tĩnh mạch | Chỉ ngoài tầng thận nặng: nạp 10 g rồi 5 g mỗi 4 giờ luân phiên mông khi creatinin dưới 1,0 mg/dL và nước tiểu từ 100 mL/4 giờ trở lên, kiểm tra trước mỗi liều, chuyển tuyến | Đau, hấp thu kém dự báo, tụ máu khi giảm tiểu cầu, kho tiêm bắp không rút lại được ở tầng thận nặng |
+| MgSO4 phối hợp tĩnh mạch và tiêm bắp | Dùng khi có đường tĩnh mạch, thiếu bơm điện và ngoài tầng thận nặng | Đau, hấp thu kém dự báo, tụ máu khi giảm tiểu cầu, phần tiêm bắp cấm ở tầng thận nặng |
 | Levetiracetam | 500 mg khi MgSO4 chống chỉ định; 60 mg/kg chỉ khi dai dẳng sau benzodiazepine và fosphenytoin | Trộn hai bối cảnh liều, chỉnh duy trì theo thận |
 | Sinh ngả âm đạo | Ít mất máu, hồi phục nhanh | Cần cổ tử cung thuận lợi, thời gian chờ |
 | Mổ lấy thai | Chấm dứt nhanh khi suy thai hoặc cổ tử cung xấu | Mất máu, gây mê, nhiễm trùng cao hơn |
@@ -1549,7 +1567,7 @@ Tăng huyết áp thai kỳ/mạn tính
 2. Chẩn đoán cần tăng huyết áp sau 20 tuần kèm protein niệu hoặc tổn thương cơ quan đích, protein niệu không bắt buộc.
 3. Chỉ cần 1 dấu hiệu nặng là đổi cấp độ bệnh: huyết áp nặng, tiểu cầu thấp, creatinin tăng, men gan tăng gấp đôi, phù phổi, đau đầu dữ dội hoặc rối loạn thị giác.
 4. Sản giật xử trí ABCDE, nghiêng trái, bảo vệ đường thở, MgSO4 chống co giật, ổn định mẹ trước khi chấm dứt thai kỳ.
-5. MgSO4 nạp rồi duy trì bằng bơm tiêm điện, theo dõi phản xạ, nhịp thở, nước tiểu, calcium gluconate sẵn tại giường; MgSO4 chống chỉ định thì levetiracetam 500 mg tĩnh mạch hoặc uống khi nuốt an toàn, lặp sau 12 giờ, chỉnh suy thận, co giật dai dẳng thì benzodiazepine lặp và trần như §5.2 rồi fosphenytoin 20 mg PE/kg tối đa 1.500 mg PE tốc độ 100–150 mg PE/phút sau kiểm chống chỉ định, vẫn dai dẳng mới levetiracetam 60 mg/kg.
+5. MgSO4 nạp rồi duy trì bằng bơm tiêm điện, theo dõi phản xạ, nhịp thở, nước tiểu, calcium gluconate sẵn tại giường; suy thận nhẹ duy trì chỉ 1 g/giờ và đo magnesium mỗi 4 giờ, suy thận nặng vẫn nạp 4 g tĩnh mạch, không nạp 10 g tiêm bắp, giữ duy trì khi nước tiểu dưới 100 mL/4 giờ hoặc creatinin tăng, tổng không vượt 20 g/48 giờ; suy thận nhẹ duy trì chỉ 1 g/giờ và đo magnesium mỗi 4 giờ, suy thận nặng vẫn nạp 4 g tĩnh mạch, không nạp 10 g tiêm bắp, giữ duy trì khi nước tiểu dưới 100 mL/4 giờ hoặc creatinin tăng, tổng không vượt 20 g/48 giờ; MgSO4 chống chỉ định thì levetiracetam 500 mg tĩnh mạch hoặc uống khi nuốt an toàn, lặp sau 12 giờ, chỉnh suy thận, co giật dai dẳng thì benzodiazepine lặp và trần như §5.2 rồi fosphenytoin 20 mg PE/kg tối đa 1.500 mg PE tốc độ 100–150 mg PE/phút sau kiểm chống chỉ định, vẫn dai dẳng mới levetiracetam 60 mg/kg.
 6. Huyết áp nặng hạ bằng labetalol, hydralazine hoặc nifedipine trong 1 giờ, càng sớm càng tốt trong 30–60 phút khi làm được, đích cấp ACOG là khoảng 140–150/90–100 mmHg, không đưa về bình thường, tránh hạ quá nhanh và quá thấp.
 7. Hạn chế dịch nghiêm ngặt ở ca nặng, phù phổi điều trị bằng oxy, dừng dịch, hạ áp và furosemide.
 8. Chấm dứt thai kỳ sau ổn định mẹ theo tuổi thai, mức nặng và HELLP: mặc định bài là ACOG, nặng từ 34 tuần chấm dứt thai kỳ, chỉ trung tâm chuyên sâu mới bàn hoặc theo dõi chọn lọc 34 tuần tới 36 tuần 6 ngày theo ISSHP và NICE khi mẹ thai ổn và không chỉ định sinh, không nặng từ 37 tuần, chỉ định sinh bất kể tuổi thai và HELLP tiến triển luôn thắng chờ đợi.
@@ -1587,6 +1605,9 @@ Tăng huyết áp thai kỳ/mạn tính
 &emsp;Giới hạn thứ tám là CHAP nghiên cứu tăng huyết áp mạn nhẹ, không phải tiền sản giật nặng cấp cứu, nên đích huyết áp duy trì của CHAP không thay đích hạ áp cấp cứu và không thay đích duy trì của NICE hay ISSHP.
 
 &emsp;Giới hạn thứ chín là đích hạ áp cấp của ACOG và đích duy trì của NICE và ISSHP là hai loại đích khác nhau, không được trộn lẫn: đích cấp để thoát ngưỡng nặng an toàn trong đợt cấp cứu, đích duy trì để kiểm soát huyết áp những ngày sau.
+
+&emsp;Giới hạn thứ mười là quyết định MgSO4 khi thận suy nặng dựa trên hòa giải ba nguồn lệch nhau chứ không có một guideline duy nhất đỡ trọn phác đồ; phần cấm tiêm bắp là suy luận an toàn của bài, chi tiết nguồn ở §5.2 và §14, mục 1, mục 23 và mục 28.
+
 
 **Tài liệu tham khảo chính, xem §14 theo số thứ tự tương ứng:**
 1. American College of Obstetricians and Gynecologists (2020), Practice Bulletin về tăng huyết áp thai kỳ và tiền sản giật, Obstetrics and Gynecology. Xem §14, mục 1.
@@ -1654,7 +1675,7 @@ Tăng huyết áp thai kỳ/mạn tính
 *Tóm tắt dưới đây viết định tính, không ghi số liệu cụ thể, số liệu đã dạy trong thân bài kèm nguồn guideline hoặc nhãn thuốc.*
 
 1. **American College of Obstetricians and Gynecologists.** "Gestational Hypertension and Preeclampsia: ACOG Practice Bulletin, Number 222." *Obstetrics and Gynecology*. PMID: 32443079.
-&emsp;Bản tin thực hành về tăng huyết áp thai kỳ và tiền sản giật, nêu gánh nặng bệnh tật toàn cầu và mục đích hướng dẫn chẩn đoán cùng xử trí, tóm tắt không chứa ngưỡng hay liều cụ thể.
+&emsp;Bản tin thực hành về tăng huyết áp thai kỳ và tiền sản giật, nền tầng thận nhẹ, mốc dừng và khởi lại magnesium, đồng thời xếp suy thận trung bình đến nặng vào chống chỉ định trong mâu thuẫn nguồn mà bài hòa giải theo checklist thận trọng khi suy thận và nhãn cho nạp ở suy thận nặng, cắt ở duy trì và trần liều, tóm tắt không chứa ngưỡng hay liều cụ thể.
 2. **American College of Obstetricians and Gynecologists.** "ACOG Committee Opinion No. 767: Emergent Therapy for Acute-Onset, Severe Hypertension During Pregnancy and the Postpartum Period." *Obstetrics and Gynecology*. PMID: 30575639.
 &emsp;Ý kiến ủy ban về hạ áp cấp cứu khi tăng huyết áp nặng khởi phát cấp, nhấn mạnh điều trị thuốc hàng đầu khẩn trương để giảm nguy cơ đột quỵ mẹ và hội chẩn chuyên khoa khi thuốc hàng đầu thất bại.
 3. **American College of Obstetricians and Gynecologists.** "ACOG Committee Opinion No. 743: Low-Dose Aspirin Use During Pregnancy." *Obstetrics and Gynecology*. PMID: 29939940.
