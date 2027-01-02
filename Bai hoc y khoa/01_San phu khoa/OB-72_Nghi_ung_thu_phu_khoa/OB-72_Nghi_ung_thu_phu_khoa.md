@@ -2,6 +2,18 @@
 
 **Ngày:** 2026-12-29 | **Chuyên khoa:** Sản phụ khoa | **Đối tượng:** Bác sĩ, học viên sau đại học và người học mất gốc cần học từ nền tảng
 
+> 🚨 **BOX ĐỎ — VIỆC PHÚT ĐẦU KHI NGHI UNG THƯ PHỤ KHOA:**
+> 1. Chảy máu nhiều, huyết động không ổn: hồi sức, xác định nguồn chảy máu, hội chẩn phụ khoa khẩn.
+> 2. Ra huyết sau mãn kinh dù một lần dây máu: khám nguồn máu và vào đường đánh giá nội mạc, không trấn an teo niêm mạc.
+> 3. Mẫu nội mạc không đủ hoặc ra huyết tái phát: soi buồng tử cung sinh thiết đích, không kết luận loại trừ ung thư.
+> 4. Khối bụng chậu kèm cổ trướng, sụt cân: chuyển đường nghi ung thư trước chọc hút hoặc mổ ngoài kế hoạch.
+> 5. Đau bụng cấp, khối phần phụ lớn: cấp cứu nghi xoắn hoặc vỡ khối, hội chẩn song song.
+> 6. Tắc ruột, bí tiểu, khó thở do cổ trướng hoặc tràn dịch: cấp cứu và hội chẩn ung thư phụ khoa.
+> 7. Cổ tử cung sùi loét chảy máu khi chạm: sinh thiết tổn thương nhìn thấy, không đốt trước mô học.
+> 8. Âm hộ loét, sùi, mảng trắng đỏ không lành: sinh thiết và khám hạch bẹn hai bên, không bôi thuốc lặp lại.
+> 9. Hạch bẹn to cứng cố định: ghi vị trí kích thước, hình ảnh và sinh thiết theo chuyên khoa.
+> 10. Mọi mẫu sinh thiết: ghi người đọc kết quả, ngày hẹn kết quả và người liên lạc trước khi người bệnh ra về.
+
 ---
 
 ## 0. TỔNG QUAN — VÌ SAO BÀI NÀY QUAN TRỌNG?
@@ -58,7 +70,7 @@
 
 &emsp;Siêu âm đầu dò đo độ dày nội mạc hỗ trợ phân tầng
 
-&emsp;Theo ACOG 2026, đa số ra huyết sau mãn kinh đánh giá đầu bằng cả siêu âm qua âm đạo (TVUS) và lấy mẫu nội mạc; nội mạc không dày hơn 4 mm chỉ khi đủ **tất cả** điều kiện mới được cân nhắc TVUS đơn thuần không lấy mẫu ở lần đánh giá đầu: đúng một đợt ra huyết, nội mạc thấy rõ toàn bộ và không dày hơn 4 mm, không yếu tố liên quan mạnh với tăng nguy cơ ung thư nội mạc, đã tư vấn ra huyết tiếp diễn hoặc tái phát phải đánh giá lại ngay, và không có rào cản đáng kể tới khám phụ khoa kịp thời; thiếu một điều kiện thì lấy mẫu, ra huyết tái phát vẫn phải lấy mẫu hoặc soi buồng tử cung sinh thiết đích.
+&emsp;Xem câu chuẩn nội mạc ở mục 4.1.
 
 &emsp;Lấy mẫu nội mạc bằng ống hút là thủ thuật phòng khám
 
@@ -178,7 +190,7 @@
 
 &emsp;Khám đường sinh dục
 
-&emsp;Theo ACOG 2026, đa số trường hợp làm cả TVUS và lấy mẫu nội mạc ngay ở đánh giá đầu; TVUS đơn thuần chỉ là ngoại lệ đủ điều kiện ở mục 4.1 và 5.6.
+&emsp;Xem câu chuẩn nội mạc ở mục 4.1. Yếu tố liên quan mạnh liệt kê ở mục 4.1.
 
 ### 1.2. Khối nghi ác phân tầng bằng hình ảnh, khẳng định bằng mô học
 
@@ -198,7 +210,7 @@
 
 &emsp;Ngứa đau không lành sau điều trị viêm nấm hợp lý cần sinh thiết
 
-&emsp;Hướng dẫn ung thư âm hộ ESGO nhấn mạnh chẩn đoán mô học sớm (PMID: 37369376). [FETCHED — chỉ abstract/metadata PubMed, chưa đọc toàn văn]
+&emsp;Hướng dẫn ung thư âm hộ ESGO nhấn mạnh chẩn đoán mô học sớm bằng sinh thiết bấm hoặc rạch (PMID: 37369376).
 
 ### 1.4. Mẫu không đủ không đồng nghĩa loại trừ ung thư
 
@@ -239,11 +251,11 @@ Estrogen không đối kháng, béo phì, tamoxifen kích thích nội mạc
 
 &emsp;Điểm quyết định là ra huyết là triệu chứng sớm có giá trị
 
-&emsp;Lượng máu ít không làm giảm nhu cầu đánh giá (PMID: 25798986). [FETCHED — chỉ abstract/metadata PubMed, chưa đọc toàn văn]
+&emsp;Lượng máu ít không làm giảm nhu cầu đánh giá (PMID: 25798986). [NGOÀI ABSTRACT]
 
 &emsp;Nội mạc tăng sản và ung thư nội mạc thường ra huyết sớm khi bệnh còn khu trú, ra huyết sau mãn kinh vì vậy là triệu chứng cảnh báo có giá trị, lượng ít không làm giảm ý nghĩa.
 
-&emsp;Nội mạc mỏng không tự nó cho phép bỏ lấy mẫu; chỉ khi đủ **tất cả** điều kiện mới được cân nhắc TVUS đơn thuần không lấy mẫu ở lần đánh giá đầu: đúng một đợt ra huyết, nội mạc thấy rõ toàn bộ và không dày hơn 4 mm, không yếu tố liên quan mạnh với tăng nguy cơ ung thư nội mạc, đã tư vấn ra huyết tiếp diễn hoặc tái phát phải đánh giá lại ngay, và không có rào cản đáng kể tới khám phụ khoa kịp thời; thiếu một điều kiện thì lấy mẫu, ra huyết tái diễn vẫn cần mô học bất kể độ dày.
+&emsp;Nội mạc mỏng không tự nó cho phép bỏ lấy mẫu: xem câu chuẩn nội mạc ở mục 4.1.
 
 ```text
 Ra huyết sau mãn kinh, dù chỉ ra dây máu
@@ -378,7 +390,7 @@ Triệu chứng còn, mẫu không đủ hoặc kết quả chưa ai đọc
 
 ### 3.2. Khối phần phụ nghi ác
 
-![Bệnh phẩm đại thể hai buồng trứng ung thư thanh dịch kèm tử cung ở giữa — điểm dạy: khối phần phụ đặc hai bên gợi ác tính, ảnh bệnh phẩm không cho thấy cổ trướng, chẩn đoán khẳng định bằng mô bệnh học và phân giai đoạn phẫu thuật; nguồn ảnh giáo dục y tế Wikimedia Commons](images/01_ovarian_gross.jpg)
+![Bệnh phẩm đại thể hai buồng trứng ung thư thanh dịch kèm tử cung ở giữa — điểm dạy: khối phần phụ đặc hai bên gợi ác tính, ảnh bệnh phẩm không cho thấy cổ trướng, chẩn đoán khẳng định bằng mô bệnh học và phân giai đoạn phẫu thuật; nguồn ảnh giáo dục y tế Wikimedia Commons](san_khoa_media/OB-72_Nghi_ung_thu_phu_khoa/images/01_ovarian_gross.jpg)
 
 
 - **Hỏi khám:** tốc độ lớn,
@@ -399,7 +411,7 @@ Triệu chứng còn, mẫu không đủ hoặc kết quả chưa ai đọc
 
 ### 3.3. Tổn thương âm hộ âm đạo cổ tử cung
 
-![Sơ đồ âm hộ ghi nhãn tiếng Anh gồm âm vật, môi, âm đạo, tầng sinh môn và vị trí cơ thắt hậu môn — điểm dạy: khám âm hộ hệ thống mô tả vị trí, kích thước, màu và bề mặt tổn thương trước sinh thiết; nguồn ảnh hiệp hội RCOG](images/02_rcog_perineum.jpg)
+![Sơ đồ âm hộ ghi nhãn tiếng Anh gồm âm vật, môi, âm đạo, tầng sinh môn và vị trí cơ thắt hậu môn — điểm dạy: khám âm hộ hệ thống mô tả vị trí, kích thước, màu và bề mặt tổn thương trước sinh thiết; nguồn ảnh hiệp hội RCOG](san_khoa_media/OB-72_Nghi_ung_thu_phu_khoa/images/02_rcog_perineum.jpg)
 
 - **Mô tả:** vị trí,
   - Kích thước
@@ -415,29 +427,21 @@ Triệu chứng còn, mẫu không đủ hoặc kết quả chưa ai đọc
 - **Cổ tử cung:** soi cổ tử cung sinh thiết khi tổn thương hoặc tầm soát bất thường,
   - Không đốt khi chưa loại trừ ung thư.
 
-> 🚨 **BOX ĐỎ — CHUYỂN NHANH NGAY:** ra huyết sau mãn kinh dù một lần dây máu → đường đánh giá nội mạc khẩn. Khối vùng chậu kèm cổ trướng, sụt cân, tắc ruột, bí tiểu → hội chẩn ung thư phụ khoa và cấp cứu khi tắc. Cổ tử cung, âm hộ, âm đạo khối sùi loét chảy máu dễ chảy máu khi chạm → sinh thiết và chuyển nhanh. Hạch bẹn cổ to, đau xương, khó thở nghi di căn → hình ảnh phân giai đoạn và hội chẩn ung thư ngay.
+&emsp;Việc phút đầu xem BOX ĐỎ đầu bài; chi tiết phân luồng ở bảng mục 3.4.
 
 ### 3.4. Chẩn đoán phân biệt ra huyết sau mãn kinh
 
-![Bác sĩ tư vấn phụ nữ lớn tuổi với máy siêu âm phía sau — điểm dạy: ra huyết sau mãn kinh đa số cần cả TVUS và lấy mẫu nội mạc ở đánh giá đầu theo ACOG 2026, xét nghiệm hỗ trợ không thay mô bệnh học; nguồn ảnh hiệp hội ACOG](images/03_acog_endometrial.jpg)
+![Bác sĩ tư vấn phụ nữ lớn tuổi với máy siêu âm phía sau — điểm dạy: ra huyết sau mãn kinh đa số cần cả TVUS và lấy mẫu nội mạc ở đánh giá đầu theo ACOG 2026, xét nghiệm hỗ trợ không thay mô bệnh học; nguồn ảnh hiệp hội ACOG](san_khoa_media/OB-72_Nghi_ung_thu_phu_khoa/images/03_acog_endometrial.jpg)
 
-| Tình huống | Giống | Khác — điểm quyết định |
-|---|---|---|
-| **Teo niêm mạc** | Ra dây máu ít | Nội mạc mỏng, mẫu lành tính, không tái phát sau đánh giá đủ |
-| **Polyp nội mạc** | Ra huyết, siêu âm khối trong buồng | Soi buồng tử cung cắt polyp mô bệnh học |
-| **Ung thư nội mạc** | Ra huyết sau mãn kinh | Nội mạc dày bất thường, mẫu tăng sản không điển hình hoặc ung thư |
-| **Tổn thương cổ tử cung âm đạo** | Ra huyết sau quan hệ | Khám thấy tổn thương, sinh thiết tại chỗ khẳng định |
-
-
-### 3.5. Phân luồng đường nghi ung thư theo nguồn triệu chứng
-
-| Tình huống | Ngưỡng hoặc xu hướng quyết định | Hành động | Điểm dừng |
+| Tình huống | Giống | Khác — điểm quyết định | Hành động và điểm dừng |
 |---|---|---|---|
-| Ra huyết sau mãn kinh | Đa số làm cả TVUS và lấy mẫu nội mạc ở đánh giá đầu theo ACOG 2026; nội mạc không dày hơn 4 mm chỉ khi đủ **tất cả** điều kiện mới được cân nhắc TVUS đơn thuần không lấy mẫu ở lần đánh giá đầu: đúng một đợt ra huyết, nội mạc thấy rõ toàn bộ và không dày hơn 4 mm, không yếu tố liên quan mạnh với tăng nguy cơ ung thư nội mạc, đã tư vấn ra huyết tiếp diễn hoặc tái phát phải đánh giá lại ngay, và không có rào cản đáng kể tới khám phụ khoa kịp thời; thiếu một điều kiện thì lấy mẫu | TVUS và lấy mẫu nội mạc, hẹn kết quả rõ ràng | Ra huyết tiếp diễn hoặc tái phát là mô học bất kể độ dày, đánh giá lại ngay |
-| Mẫu nội mạc không đủ | Không nhìn rõ nội mạc, polyp, nội mạc không đều | Soi buồng tử cung và sinh thiết đích | Không kết luận loại trừ ung thư |
-| Khối phần phụ nghi ác | Khối đặc, hai bên, cổ trướng, CA125 trên 35 IU/mL chỉ hỗ trợ | Chuyển tuyến ung thư phụ khoa trước thủ thuật | Đau cấp, vỡ khối là cấp cứu |
-| Tổn thương âm hộ, cổ tử cung | Loét không lành, mảng trắng đỏ, chảy máu tiếp xúc | Sinh thiết và khám hạch | Không đốt hoặc bôi lặp lại trước mô học |
-| Chảy máu nhiều, thiếu máu | Huyết động không ổn, Hb giảm | Hồi sức, tìm nguồn chảy máu, hội chẩn | Không dùng thuốc che triệu chứng thay đánh giá |
+| **Teo niêm mạc** | Ra dây máu ít | Nội mạc mỏng, mẫu lành tính, không tái phát sau đánh giá đủ | Chỉ yên tâm sau đánh giá đủ; tái phát là đánh giá lại |
+| **Polyp nội mạc** | Ra huyết, siêu âm khối trong buồng | Khối khu trú trong buồng tử cung | Soi buồng tử cung cắt polyp mô bệnh học |
+| **Ung thư nội mạc** | Ra huyết sau mãn kinh | Ra huyết tiếp diễn hoặc tái phát bất kể độ dày nội mạc, hoặc yếu tố liên quan mạnh; xem câu chuẩn nội mạc ở mục 4.1 | TVUS và lấy mẫu nội mạc, hẹn kết quả rõ ràng; ra huyết tiếp diễn hoặc tái phát là mô học bất kể độ dày, đánh giá lại ngay |
+| Mẫu nội mạc không đủ | Ra huyết sau mãn kinh như ung thư nội mạc | Không nhìn rõ nội mạc, polyp, nội mạc không đều hoặc mẫu không đủ | Soi buồng tử cung và sinh thiết đích; không kết luận loại trừ ung thư |
+| Khối phần phụ nghi ác | Khối bụng chậu, chướng bụng | Khối đặc, hai bên, cổ trướng; xem câu chuẩn CA125 ở mục 4.7 | Chuyển tuyến ung thư phụ khoa trước thủ thuật; đau cấp, vỡ khối là cấp cứu |
+| Tổn thương âm hộ, cổ tử cung | Tổn thương nhìn thấy, chảy máu tiếp xúc như viêm lành tính | Loét không lành, mảng trắng đỏ, khối cứng | Sinh thiết và khám hạch; không đốt hoặc bôi lặp lại trước mô học |
+| Chảy máu nhiều, thiếu máu | Ra huyết sau mãn kinh | Huyết động không ổn, Hb giảm | Hồi sức, tìm nguồn chảy máu, hội chẩn; không dùng thuốc che triệu chứng thay đánh giá |
 
 ### 🛑 DỪNG 1 PHÚT — TỰ KIỂM TRA
 
@@ -448,57 +452,123 @@ Triệu chứng còn, mẫu không đủ hoặc kết quả chưa ai đọc
 
 ### 4.1. ACOG 2026 Clinical Practice Update về TVUS trong ra huyết sau mãn kinh, cập nhật Committee Opinion No. 734 (2018).
 
-&emsp;Khuyến cáo cập nhật ACOG 2026: kết hợp cả TVUS và lấy mẫu mô nội mạc trong đánh giá đầu ở đa số người bệnh ra huyết sau mãn kinh (DOI: 10.1097/AOG.0000000000006275).
+&emsp;Câu chuẩn nội mạc: ở người ra huyết sau mãn kinh không quy được cho liệu pháp hormone, đa số làm cả siêu âm qua âm đạo (transvaginal ultrasonography, TVUS) và lấy mẫu mô nội mạc ở đánh giá đầu theo ACOG 2026; TVUS đơn thuần không lấy mẫu chỉ được cân nhắc khi đủ tất cả điều kiện: đúng một đợt ra huyết, nội mạc thấy rõ toàn bộ và không dày hơn 4 mm, không yếu tố liên quan mạnh với tăng nguy cơ ung thư nội mạc, đã tư vấn ra huyết tiếp diễn hoặc tái phát phải đánh giá lại ngay, và không có rào cản đáng kể tới khám phụ khoa kịp thời; thiếu một điều kiện thì lấy mẫu, ra huyết tiếp diễn hoặc tái phát vẫn cần mô học bất kể độ dày.
 
-&emsp;TVUS không kèm lấy mẫu chỉ khi đủ **tất cả** điều kiện mới được cân nhắc TVUS đơn thuần không lấy mẫu ở lần đánh giá đầu: đúng một đợt ra huyết, nội mạc thấy rõ toàn bộ và không dày hơn 4 mm, không yếu tố liên quan mạnh với tăng nguy cơ ung thư nội mạc, đã tư vấn ra huyết tiếp diễn hoặc tái phát phải đánh giá lại ngay, và không có rào cản đáng kể tới khám phụ khoa kịp thời; thiếu một điều kiện thì lấy mẫu.
+&emsp;Yếu tố liên quan mạnh với tăng nguy cơ ung thư nội mạc theo Box 1 của ACOG 2026 gồm estrogen ngoại sinh (kể cả liệu pháp hormone có hoặc không progestin), thuốc điều biến thụ thể estrogen chọn lọc như tamoxifen, chỉ số khối cơ thể (body mass index, BMI) trên 30, chưa sinh con, khuynh hướng di truyền như hội chứng Lynch hoặc Cowden đã biết hoặc nghi ngờ hay tiền sử gia đình ung thư nội mạc, chủng tộc da đen (liên quan độc lập với ung thư nội mạc độ cao), và đái tháo đường; danh sách này không đầy đủ.
 
-&emsp;Yếu tố liên quan mạnh với tăng nguy cơ ung thư nội mạc phải rà theo Box 1 của ACOG 2026 và hồ sơ người bệnh, không tự rút gọn thành chỉ độ dày nội mạc.
+&emsp;Ra huyết không hẹn trên liệu pháp hormone trên 6 tháng sau khi bắt đầu cần đánh giá thêm theo ghi chú của Box 1; đường riêng cho ra huyết trên liệu pháp hormone ở mục 4.9.
 
-&emsp;Ngưỡng 4 mm của ACOG 734 năm 2018 vì vậy không còn dùng như quy tắc đơn độc để bỏ lấy mẫu, và siêu âm mỏng không xóa nhu cầu đánh giá khi ra huyết tái phát.
+&emsp;Thống nhất ACOG và BMS ở người đang dùng liệu pháp hormone: câu chuẩn trên chỉ áp cho ra huyết không quy được cho liệu pháp hormone, và estrogen ngoại sinh là yếu tố liên quan mạnh nên không dùng ngoại lệ TVUS đơn thuần của ACOG để bỏ qua đánh giá; thay vào đó đi đường BMS ở mục 4.9.
+
+&emsp;Theo BMS, 1 yếu tố chính hoặc 3 yếu tố phụ hoặc nội mạc vượt ngưỡng theo phác đồ hoặc không thấy rõ toàn bộ thì vào đường nghi ung thư đánh giá nội mạc, còn nội mạc đồng nhất thấy rõ toàn bộ từ 4 mm trở xuống với phác đồ liên tục phối hợp hoặc từ 7 mm trở xuống với phác đồ tuần tự và không đủ yếu tố đếm thì nguy cơ thấp, tối ưu liệu pháp hormone và đánh giá lại nếu ra huyết tăng hoặc còn sau mốc theo dõi ở mục 4.9.
+
+&emsp;Dạy thế nào: ngưỡng 4 mm của ACOG 734 năm 2018 không còn là quy tắc đơn độc để bỏ lấy mẫu; đúng 4 mm vẫn nằm trong điều kiện độ dày, nhưng thiếu bất kỳ điều kiện nào khác thì lấy mẫu.
 
 ### 4.2. Practice Bulletin No. 149: Endometrial cancer.
 
-&emsp;ACOG Practice Bulletin ung thư nội mạc dạy chẩn đoán
+&emsp;ACOG Practice Bulletin ung thư nội mạc dạy chẩn đoán, phân giai đoạn và điều trị chuẩn (PMID: 25798986). [NGOÀI ABSTRACT]
 
-&emsp;Phân giai đoạn và điều trị chuẩn. (PMID: 25798986). [FETCHED — chỉ abstract/metadata PubMed, chưa đọc toàn văn]
-
-&emsp;Ra huyết sau mãn kinh là triệu chứng sớm
-
-&emsp;Mô học quyết định.
+&emsp;Dạy thế nào: ra huyết sau mãn kinh là triệu chứng sớm, mô học quyết định; chi tiết điều trị thuộc trung tâm ung thư phụ khoa.
 
 ### 4.3. ESGO-ESTRO-ESP guidelines for the management of patients with endometrial carcinoma: update 2025.
 
-&emsp;ESGO ESTRO ESP 2025 hướng dẫn ung thư nội mạc cập nhật phân loại phân tử và điều trị. (PMID: 40744042). [FETCHED — chỉ abstract/metadata PubMed, chưa đọc toàn văn]
+&emsp;ESGO-ESTRO-ESP 2025 cập nhật ung thư nội mạc theo phân giai đoạn FIGO 2023, mô học, xâm nhập khoảng lympho mạch và phân loại phân tử (PMID: 40744042). [NGOÀI ABSTRACT]
 
-&emsp;Chuyển trung tâm ung thư để phân loại và điều trị chuẩn
-
-&emsp;Không mổ ngoài kế hoạch.
+&emsp;Dạy thế nào: chuyển trung tâm ung thư để phân loại và điều trị chuẩn, không mổ ngoài kế hoạch; bài này không dạy liều điều trị bổ trợ.
 
 ### 4.4. FIGO staging of endometrial cancer: 2023.
 
-&emsp;FIGO phân giai đoạn ung thư nội mạc 2023 cập nhật giai đoạn theo mô học
+&emsp;FIGO 2023 phân giai đoạn ung thư nội mạc tích hợp mô học, phân tử và lan tràn (PMID: 37337978). [NGOÀI ABSTRACT]
 
-&emsp;Phân tử và lan tràn. (PMID: 37337978). [FETCHED — chỉ abstract/metadata PubMed, chưa đọc toàn văn]
-
-&emsp;Hồ sơ chuyển tuyến đủ mô học hình ảnh giúp phân giai đoạn chính xác.
+&emsp;Dạy thế nào: hồ sơ chuyển tuyến đủ mô học và hình ảnh giúp phân giai đoạn chính xác.
 
 ### 4.5. European Society of Gynaecological Oncology Guidelines for the Management of Patients with Vulvar Cancer - Update 2023.
 
-&emsp;ESGO hướng dẫn ung thư âm hộ 2023 dạy sinh thiết
+&emsp;ESGO 2023: nghi ung thư âm hộ thì chẩn đoán bằng sinh thiết bấm hoặc sinh thiết rạch, tránh sinh thiết cắt trọn lúc đầu vì cản trở lập kế hoạch điều trị; nhiều tổn thương thì sinh thiết riêng từng tổn thương kèm sơ đồ vị trí (PMID: 37369376).
 
-&emsp;Hạch bẹn và điều trị chuẩn. (PMID: 37369376). [FETCHED — chỉ abstract/metadata PubMed, chưa đọc toàn văn]
+&emsp;Câu chuẩn hạch âm hộ theo ESGO 2023: chỉ u T1a, tức khu trú âm hộ/tầng sinh môn với đường kính từ 2 cm trở xuống và xâm nhập đệm từ 1 mm trở xuống, kể cả đúng 2,0 cm và đúng 1,0 mm, mới không cần điều trị hạch bẹn; u trên T1a, tức đường kính trên 2 cm, xâm nhập trên 1 mm hoặc lan ngoài âm hộ/tầng sinh môn, cần đánh giá và điều trị hạch bẹn tại chuyên khoa.
 
-&emsp;Tổn thương âm hộ kéo dài sinh thiết sớm
+&emsp;Hạch gác chỉ xét ở trung tâm chuyên khoa khi u một ổ dưới 4 cm, trên T1a do đường kính trên 2 cm, xâm nhập trên 1 mm hoặc lan ngoài âm hộ/tầng sinh môn, và không hạch bẹn nghi ngờ; u từ 4 cm hoặc nhiều ổ xâm nhập thì nạo hạch bẹn đùi theo kế hoạch chuyên khoa, không hứa hạch gác.
 
-&emsp;Khám hạch hai bên.
+&emsp;U không lệch bên, tức bờ trong cách đường giữa dưới 1 cm, cần đánh giá phẫu thuật hạch hai bên; bờ trong từ 1 cm trở lên mới là u lệch bên để chuyên khoa xét hạch cùng bên.
 
-### 4.6. ACOG Practice Bulletin. Management of adnexal masses.
+&emsp;Dạy thế nào: tổn thương âm hộ kéo dài sinh thiết sớm, khám hạch hai bên, ghi khoảng cách bờ trong tới đường giữa cùng khoảng cách tới niệu đạo, âm đạo, hậu môn, vì mốc dưới 1 cm đổi kế hoạch hạch thành hai bên.
 
-&emsp;ACOG quản lý khối phần phụ dạy phân tầng lành ác và chỉ định phẫu thuật. (PMID: 17601923). [FETCHED — chỉ abstract/metadata PubMed, chưa đọc toàn văn]
+### 4.6. ACOG Practice Bulletin No. 174: Evaluation and Management of Adnexal Masses.
 
-&emsp;Khối nghi ác hội chẩn trước mổ
+&emsp;ACOG PB174 năm 2016 thay PB83 năm 2007, mục tiêu chính là loại trừ ác tính và nhận diện khối cần hội chẩn hoặc chuyển ung thư phụ khoa (PMID: 27776072). [NGOÀI ABSTRACT]
 
-&emsp;Tránh chọc hút gieo rắc.
+&emsp;Siêu âm đáng lo gồm khối trên 10 cm, thành phần nhú hoặc đặc, bờ không đều, cổ trướng và dòng Doppler màu cao; khối cứng, cố định, dạng nốt, hai bên hoặc kèm cổ trướng cũng tăng nghi ngờ.
+
+&emsp;Dạy thế nào: khối nghi ác hội chẩn trước mổ, tránh chọc hút gieo rắc; bản 2007 không còn dùng.
+
+### 4.7. NICE NG12 nghi ung thư, cập nhật 2026 và RCOG Green-top Guideline No. 34 nang buồng trứng sau mãn kinh.
+
+&emsp;Câu chuẩn CA125: CA125 không tự chẩn đoán hay loại trừ ung thư buồng trứng; ở người từ 40 tuổi có triệu chứng dai dẳng gợi ung thư buồng trứng, NICE NG12 2026 dùng ngưỡng theo tuổi để sắp siêu âm bụng chậu khẩn (40–49 tuổi từ 35 IU/mL, 50–59 tuổi từ 31 IU/mL, 60–69 tuổi từ 24 IU/mL, 70–79 tuổi từ 25 IU/mL, từ 80 tuổi từ 31 IU/mL), dưới 40 tuổi không dùng CA125 đơn độc để quyết định, còn cổ trướng hoặc khối bụng chậu không rõ u xơ thì chuyển đường nghi ung thư bất kể CA125.
+
+&emsp;Dưới 40 tuổi có triệu chứng dai dẳng gợi ung thư buồng trứng thì cân nhắc siêu âm bụng chậu khẩn trực tiếp thay vì dựa vào CA125 đơn độc.
+
+&emsp;Triệu chứng gợi ung thư buồng trứng dai dẳng hoặc thường xuyên, đặc biệt trên 12 lần mỗi tháng, gồm chướng bụng dai dẳng, no sớm hoặc chán ăn, đau bụng chậu, tiểu gấp hoặc tiểu nhiều; sụt cân, mệt, thay đổi đại tiện không giải thích cũng cân nhắc xét nghiệm.
+
+&emsp;NICE NG12: từ 55 tuổi ra huyết sau mãn kinh không giải thích và không quy được cho liệu pháp hormone thì chuyển đường nghi ung thư; dưới 55 tuổi cân nhắc chuyển; cổ tử cung nhìn như ung thư, âm hộ khối loét chảy máu không giải thích, hoặc khối sờ thấy trong hay ở cửa âm đạo không giải thích đều cân nhắc chuyển đường nghi ung thư.
+
+&emsp;RCOG GTG34 cho nang buồng trứng sau mãn kinh đã thấy trên hình ảnh: CA125 và TVUS đầu tay, CA125 là dấu ấn chính để tính chỉ số nguy cơ ác tính (Risk of Malignancy Index, RMI), không dùng CA125 đơn độc kết luận ác tính.
+
+&emsp;Cách tính RMI I theo RCOG GTG34: RMI = U × M × CA125, trong đó CA125 tính bằng IU/mL, M bằng 3 sau mãn kinh và bằng 1 trước mãn kinh, còn U chấm từ 5 đặc điểm siêu âm gồm nang nhiều thùy, vùng đặc, di căn, cổ trướng và tổn thương hai bên, mỗi đặc điểm 1 điểm, rồi quy đổi tổng điểm 0 thành U bằng 0, tổng điểm 1 thành U bằng 1, tổng điểm 2–5 thành U bằng 3.
+
+&emsp;RMI từ 200, kể cả đúng 200, là nguy cơ tăng, chụp cắt lớp bụng chậu và hội chẩn ung thư phụ khoa; lưu đồ của RCOG GTG34 ghi RMI I trên 200 ở nhánh nguy cơ tăng, còn câu khuyến cáo ghi từ 200 trở lên, bài dạy theo câu khuyến cáo nên đúng 200 vẫn là nguy cơ tăng; RMI dưới 200 là nguy cơ thấp nhưng triệu chứng, hình thái không đơn giản, khối trên 5 cm, nhiều thùy hoặc hai bên vẫn cần đánh giá phẫu thuật.
+
+&emsp;Nang không triệu chứng, đơn giản, một bên, một thùy từ 3 cm trở xuống sau mãn kinh không cần theo dõi thường quy theo sửa đổi RCOG 2025.
+
+&emsp;Nang không triệu chứng, đơn giản, một bên, một thùy trên 3 cm tới 5 cm và CA125 bình thường thì quản lý bảo tồn, lặp TVUS và CA125 sau 4–6 tháng theo chuyên khoa, và cân nhắc ra viện khỏi theo dõi thường quy sau 1 năm nếu nang không đổi hoặc nhỏ lại, CA125 bình thường, có xét nguyện vọng người bệnh và khả năng phẫu thuật; điểm dừng là có triệu chứng, nang không đơn giản, hai bên, nhiều thùy hoặc trên 5 cm thì đánh giá phẫu thuật, không đi nhánh bảo tồn này.
+
+&emsp;Dạy thế nào: ngưỡng CA125 theo tuổi của NICE dùng cho triệu chứng dai dẳng ở chăm sóc ban đầu, RMI của RCOG dùng cho nang đã thấy sau mãn kinh; hai ngưỡng khác mục đích, không trộn thành một con số 35 cho mọi tuổi.
+
+### 4.8. ASCCP 2019, cập nhật tới 2023 và ESGO-ESTRO-ESP ung thư cổ tử cung 2023.
+
+&emsp;ASCCP quản lý kết quả sàng lọc cổ tử cung bất thường theo nguy cơ, cập nhật tới 2023 (PMID: 32243307; PMID: 38117563). [NGOÀI ABSTRACT]
+
+&emsp;ESGO-ESTRO-ESP 2023 là guideline chẩn đoán và điều trị ung thư cổ tử cung toàn diện (PMID: 37127326). [NGOÀI ABSTRACT]
+
+&emsp;Dạy thế nào: tổn thương cổ tử cung nhìn thấy nghi ác thì sinh thiết trực tiếp và chuyển tuyến, kết quả sàng lọc trước đây bình thường không thay sinh thiết tổn thương hiện tại; không đốt, không khoét chóp mù khi chưa loại trừ xâm nhập.
+
+### 4.9. Ra huyết không hẹn trên liệu pháp hormone theo BMS 2024, NICE NG12 2026 dẫn tới.
+
+&emsp;NICE NG12 2026 ghi bằng chứng còn hạn chế cho ra huyết không hẹn trên liệu pháp hormone tuần tự hoặc liên tục phối hợp và dẫn tới hướng dẫn của British Menopause Society (BMS) 2024.
+
+&emsp;BMS 2024: siêu âm qua âm đạo khẩn trong 6 tuần khi ra huyết nhiều hoặc dai dẳng, có 2 yếu tố nguy cơ phụ, trên 6 tháng từ khi bắt đầu liệu pháp hormone, hoặc trên 3 tháng sau đổi liều hay chế phẩm; ra huyết nhiều hoặc dai dẳng đơn độc chỉ là chỉ định siêu âm khẩn, chưa tự vào đường nghi ung thư; chỉ chuyển đường nghi ung thư đánh giá nội mạc khi đủ 1 yếu tố chính hoặc 3 yếu tố phụ, hoặc siêu âm thấy nội mạc trên 4 mm với phác đồ liên tục phối hợp, trên 7 mm với phác đồ tuần tự, hoặc nội mạc không thấy rõ toàn bộ.
+
+&emsp;6 yếu tố chính của BMS gồm BMI từ 40; khuynh hướng di truyền hội chứng Lynch hoặc Cowden; estrogen đơn thuần trên 6 tháng ở người còn tử cung; phác đồ tricycling, tức progestogen mỗi quý, trên 12 tháng; phác đồ tuần tự kéo dài trên 5 năm khi bắt đầu từ 45 tuổi; và từ 12 tháng dùng norethisterone hoặc medroxyprogesterone dưới 10 ngày mỗi tháng hay progesterone vi hạt dưới 12 ngày mỗi tháng trong phác đồ tuần tự.
+
+&emsp;7 yếu tố phụ của BMS gồm BMI 30–39; estrogen không đối kháng trên 3 tháng tới dưới 6 tháng; tricycling trên 6 tháng tới dưới 12 tháng; trên 6 tháng tới dưới 12 tháng dùng progestogen ngắn ngày như trên; liều progestogen không tương xứng liều estrogen trên 12 tháng, kể cả vòng levonorgestrel 52 mg đã hết hạn; chu kỳ không rụng trứng như hội chứng buồng trứng đa nang; và đái tháo đường. Tăng huyết áp và bệnh gan mạn không nằm trong danh sách đếm của BMS, vẫn ghi là bệnh kèm nhưng không đếm thành yếu tố phụ.
+
+&emsp;Ca biên đếm progestogen ngắn ngày: đúng 6 tháng không đếm yếu tố phụ này; trên 6 tháng tới dưới 12 tháng đếm 1 yếu tố phụ; đúng 12 tháng trở lên chỉ đếm 1 yếu tố chính, không đếm thêm yếu tố phụ.
+
+&emsp;Đếm đủ 1 yếu tố chính hoặc 3 yếu tố phụ là vào thẳng đường nghi ung thư để đánh giá nội mạc, không chỉ siêu âm khẩn rồi chờ.
+
+&emsp;Nhánh yên tâm của BMS: nội mạc đồng nhất, thấy rõ toàn bộ, từ 4 mm trở xuống với phác đồ liên tục phối hợp hoặc từ 7 mm trở xuống với phác đồ tuần tự, và không đủ 1 yếu tố chính hay 3 yếu tố phụ, là nguy cơ thấp; tối ưu liệu pháp hormone trong 6 tháng, đánh giá lại nếu ra huyết tăng về lượng hay tần suất, không cải thiện, hoặc còn sau 6 tháng tối ưu; nếu chọn ngừng liệu pháp hormone mà ra huyết còn sau 4 tuần thì chuyển đường nghi ung thư.
+
+&emsp;Khởi động lại liệu pháp hormone sau khi đã ngừng: nếu ra huyết đã hết sau ngừng và người bệnh muốn dùng lại, BMS cho điều chỉnh liệu pháp hormone tổng cộng 6 tháng rồi đánh giá lại nếu ra huyết cải thiện nhưng còn sau 6 tháng hoặc không cải thiện về lượng hay tần suất trong 6 tháng.
+
+&emsp;Riêng nhóm đã được khuyến cáo đường nghi ung thư nhưng từ chối xét nghiệm, nếu ngừng liệu pháp hormone làm hết ra huyết và muốn khởi động lại thì điều chỉnh trong 3 tháng, còn ra huyết sau khoảng này thì siêu âm qua âm đạo theo đường khẩn, vì đây là nhóm nguy cơ ung thư nội mạc cao hơn.
+
+&emsp;Ví dụ nội mạc 5 mm: với phác đồ liên tục phối hợp, 5 mm vượt ngưỡng trên 4 mm nên chuyển đánh giá nội mạc; với phác đồ tuần tự, 5 mm chưa vượt ngưỡng trên 7 mm, nếu nội mạc đồng nhất thấy rõ toàn bộ và không đủ yếu tố đếm thì tối ưu liệu pháp hormone theo nhánh yên tâm, kể cả khi ra huyết dai dẳng là lý do đã siêu âm khẩn trước đó.
+
+&emsp;Dạy thế nào: thống nhất với mục 4.1 — ACOG 2026 coi estrogen ngoại sinh là yếu tố liên quan mạnh và ra huyết không hẹn trên 6 tháng sau bắt đầu liệu pháp hormone cần đánh giá thêm, nên không dùng ngoại lệ TVUS đơn thuần để bỏ qua; BMS 2024 cho cách đánh giá thêm đó theo phác đồ, gồm đếm yếu tố chính và phụ, ngưỡng 4 mm hay 7 mm, nhánh yên tâm tối ưu hormone và các mốc đánh giá lại.
+
+### 🛑 DỪNG 1 PHÚT — TỰ KIỂM TRA
+
+> 1. Nội mạc đúng 4 mm nhưng BMI trên 30 thì bỏ lấy mẫu được không?
+>
+> *(Đáp án: Không, BMI trên 30 là yếu tố liên quan mạnh, xem câu chuẩn nội mạc ở mục 4.1.)*
+>
+> 2. Ra huyết dai dẳng trên phác đồ tuần tự, siêu âm khẩn thấy nội mạc 5 mm đồng nhất thấy rõ toàn bộ, không đủ yếu tố đếm, vào thẳng đường nghi ung thư không?
+>
+> *(Đáp án: Không, ra huyết dai dẳng là chỉ định siêu âm khẩn; 5 mm tuần tự chưa vượt ngưỡng trên 7 mm nên tối ưu hormone và đánh giá lại theo mốc ở mục 4.9.)*
+>
+> 3. Dùng progestogen ngắn ngày đúng 6 tháng và đúng 12 tháng đếm thế nào?
+>
+> *(Đáp án: Đúng 6 tháng không đếm yếu tố phụ này; đúng 12 tháng chỉ đếm 1 yếu tố chính, không đếm cả hai, xem mục 4.9.)*
 
 ## 5. ĐIỀU TRỊ, QUẢN LÝ VÀ THEO DÕI [CỐT LÕI]
 
@@ -614,9 +684,9 @@ Triệu chứng còn, mẫu không đủ hoặc kết quả chưa ai đọc
 &emsp;Chậm chuyển tuyến và thủ thuật che triệu chứng là hai cách mất cửa sổ điều trị sớm.
 
 - **Ra huyết sau mãn kinh:** đa số làm cả TVUS và lấy mẫu nội mạc ở đánh giá đầu theo ACOG 2026;
-  - Nội mạc không dày hơn 4 mm chỉ khi đủ **tất cả** điều kiện mới được cân nhắc TVUS đơn thuần không lấy mẫu ở lần đánh giá đầu: đúng một đợt ra huyết, nội mạc thấy rõ toàn bộ và không dày hơn 4 mm, không yếu tố liên quan mạnh với tăng nguy cơ ung thư nội mạc, đã tư vấn ra huyết tiếp diễn hoặc tái phát phải đánh giá lại ngay, và không có rào cản đáng kể tới khám phụ khoa kịp thời; thiếu một điều kiện thì lấy mẫu; ra huyết tái diễn hoặc kéo dài vẫn cần mô học bất kể độ dày, ngưỡng 4 mm này chỉ nằm trong ngoại lệ đủ điều kiện của ra huyết sau mãn kinh, không dùng loại trừ bệnh nội mạc ở ra huyết bất thường tiền mãn kinh.
+  - Xem câu chuẩn nội mạc ở mục 4.1; ngưỡng này chỉ nằm trong ngoại lệ đủ điều kiện của ra huyết sau mãn kinh, không dùng loại trừ bệnh nội mạc ở ra huyết bất thường tiền mãn kinh.
 - **Mẫu không đủ:** không nhìn rõ nội mạc, nội mạc dày hoặc không đều, polyp, nguy cơ cao hoặc mẫu không đủ phải soi buồng tử cung và sinh thiết đích, không kết luận loại trừ ung thư.
-- **Khối phần phụ:** siêu âm phân tầng nguy cơ, CA125 trên 35 IU/mL chỉ là dữ kiện hỗ trợ và không tự chẩn đoán ung thư buồng trứng;
+- **Khối phần phụ:** siêu âm phân tầng nguy cơ, xem câu chuẩn CA125 ở mục 4.7;
   - Khối đặc, hai bên, cổ trướng, sụt cân là chuyển tuyến ung thư phụ khoa trước chọc hút hoặc mổ ngoài kế hoạch.
 - **Âm hộ, âm đạo, cổ tử cung:** loét không lành, mảng trắng đỏ, khối cứng, chảy máu tiếp xúc phải sinh thiết và khám hạch bẹn, không đốt, không bôi thuốc lặp lại trước mô bệnh học.
 - **Không che triệu chứng:** không dùng hormone hoặc thuốc cầm máu để che ra huyết nghi ung thư khi chưa đánh giá nội mạc;
@@ -624,9 +694,9 @@ Triệu chứng còn, mẫu không đủ hoặc kết quả chưa ai đọc
 - **Hồ sơ chuyển tuyến:** hình ảnh gốc, kết quả mô học, xét nghiệm, bệnh kèm, thuốc chống đông và người liên lạc đi cùng người bệnh;
   - Kết quả sinh thiết phải có người đọc và hành động, hẹn kết quả rõ ràng.
 
-**Điểm dừng R1:** triệu chứng tái phát sau một lần đánh giá yên tâm, mẫu mô học không đủ, hoặc tổn thương không lành sau điều trị tại chỗ là leo thang soi, sinh thiết đích và chuyển tuyến.
+**Điểm dừng leo thang:** triệu chứng tái phát sau một lần đánh giá yên tâm, mẫu mô học không đủ, hoặc tổn thương không lành sau điều trị tại chỗ là leo thang soi, sinh thiết đích và chuyển tuyến.
 
-**Điểm dừng R0:** đau bụng cấp nghi xoắn hoặc vỡ khối, cổ trướng tăng nhanh, chảy máu nhiều, huyết động không ổn là cấp cứu và hội chẩn ung thư phụ khoa.
+**Điểm dừng khẩn:** đau bụng cấp nghi xoắn hoặc vỡ khối, cổ trướng tăng nhanh, chảy máu nhiều, huyết động không ổn là cấp cứu và hội chẩn ung thư phụ khoa.
 
 
 **Ví dụ quyết định tại giường bệnh:**
@@ -659,6 +729,49 @@ Triệu chứng còn, mẫu không đủ hoặc kết quả chưa ai đọc
 - **Khối phần phụ:** siêu âm phân tầng nguy cơ, dấu ấn chỉ hỗ trợ, khối nghi ác chuyển tuyến trước chọc hút hoặc mổ ngoài kế hoạch phân giai đoạn.
 - **Điểm dừng leo thang:** đau bụng cấp nghi xoắn hoặc vỡ khối, cổ trướng tăng nhanh, chảy máu nhiều, huyết động không ổn là cấp cứu và hội chẩn ung thư phụ khoa.
 
+### 5.8. Ca biên đúng ngưỡng, cấm hai đường và cầm tay sinh thiết
+
+- **Ví dụ đúng 4 mm:** nội mạc thấy rõ toàn bộ đúng 4 mm, một đợt ra huyết, không yếu tố liên quan mạnh, đã tư vấn tái phát và không rào cản khám lại thì mới được cân nhắc TVUS đơn thuần; đúng 4 mm kèm BMI trên 30, tamoxifen, đái tháo đường, chưa sinh con, Lynch hoặc estrogen ngoại sinh thì lấy mẫu.
+- **Ví dụ trên 4 mm hoặc không thấy rõ:** lấy mẫu; polyp, nội mạc không đều hoặc mẫu không đủ thì soi buồng tử cung sinh thiết đích.
+- **Ví dụ đúng 12 tháng vô kinh:** ra huyết từ 12 tháng sau kỳ kinh cuối là ra huyết sau mãn kinh; dưới mốc này vẫn đánh giá theo ra huyết bất thường, không dùng ngưỡng 4 mm để loại trừ.
+- **Ví dụ đúng 55 tuổi và dưới 55 tuổi:** NICE chuyển đường nghi ung thư từ 55 tuổi, cân nhắc chuyển dưới 55 tuổi khi ra huyết sau mãn kinh không quy được cho liệu pháp hormone; tuổi không xóa nhu cầu lấy mẫu theo câu chuẩn nội mạc ở mục 4.1.
+- **Ví dụ HRT đúng ngưỡng và 5 mm:** nội mạc đồng nhất thấy rõ toàn bộ đúng 4 mm với phác đồ liên tục phối hợp hoặc đúng 7 mm với phác đồ tuần tự chưa vượt ngưỡng BMS, không đủ 1 yếu tố chính hay 3 yếu tố phụ thì nguy cơ thấp, tối ưu liệu pháp hormone.
+  - Đánh giá lại nếu ra huyết tăng, không cải thiện hoặc còn sau 6 tháng tối ưu hay còn sau 4 tuần ngừng hormone.
+- **Ví dụ HRT ra huyết nhiều hoặc dai dẳng:** đây là chỉ định siêu âm qua âm đạo khẩn trong 6 tuần theo BMS, chưa tự vào đường nghi ung thư; chỉ vào đường nghi ung thư khi đủ 1 yếu tố chính hoặc 3 yếu tố phụ, hoặc nội mạc trên 4 mm liên tục phối hợp, trên 7 mm tuần tự, hoặc không thấy rõ toàn bộ.
+- **Ví dụ HRT 5 mm:** 5 mm liên tục phối hợp là vượt ngưỡng chuyển đánh giá nội mạc; 5 mm tuần tự đồng nhất thấy rõ toàn bộ, không đủ yếu tố đếm thì chưa vượt ngưỡng, tối ưu hormone 6 tháng và đánh giá lại theo mốc ở mục 4.9, không phân tầng thẳng vào đường nghi ung thư chỉ vì ra huyết dai dẳng.
+- **Ví dụ CA125 đúng ngưỡng tuổi:** 62 tuổi CA125 đúng 24 IU/mL là đạt ngưỡng NICE để sắp siêu âm bụng chậu khẩn; 45 tuổi CA125 34 IU/mL chưa đạt ngưỡng 35 IU/mL nhưng cổ trướng hoặc khối không rõ u xơ vẫn chuyển đường nghi ung thư bất kể CA125.
+- **Ví dụ RMI đúng 200:** RMI = U × M × CA125; ví dụ số học thuần túy U bằng 1, M bằng 1, CA125 200 IU/mL cho RMI đúng 200 để thấy đúng ngưỡng vẫn thuộc nhóm từ 200, còn hành động chụp cắt lớp bụng chậu và hội chẩn ung thư phụ khoa của RCOG GTG34 áp cho nang buồng trứng sau mãn kinh.
+  - Sau mãn kinh M bằng 3 nên U bằng 1 với CA125 khoảng 66,7 IU/mL đã chạm ngưỡng 200; U bằng 3 và CA125 25 IU/mL cho RMI 225; RMI 199 không trấn an khi khối đặc, cổ trướng hoặc sụt cân.
+- **Ví dụ nang trên 3 cm tới 5 cm:** chỉ khi không triệu chứng, đơn giản, một bên, một thùy và CA125 bình thường mới quản lý bảo tồn, lặp TVUS và CA125 sau 4–6 tháng, cân nhắc ra viện sau 1 năm nếu nang không đổi hoặc nhỏ lại và CA125 bình thường; có triệu chứng, hai bên hoặc nhiều thùy thì đánh giá phẫu thuật.
+- **Ví dụ âm hộ 2,0 cm và xâm nhập 1,0 mm:** u một ổ khu trú âm hộ tầng sinh môn là T1a, không cần điều trị hạch bẹn; vẫn chuyển chuyên khoa cho u nguyên phát, xem câu chuẩn hạch âm hộ ở mục 4.5.
+- **Ví dụ âm hộ 2,0 cm, xâm nhập 1,0 mm nhưng lan ngoài âm hộ/tầng sinh môn:** không còn T1a vì mất điều kiện khu trú, nên phải đánh giá hạch, không miễn điều trị hạch; u một ổ dưới 4 cm và không hạch nghi ngờ thì xét hạch gác tại trung tâm chuyên khoa.
+- **Ví dụ âm hộ 2,1 cm và xâm nhập 1,0 mm:** trên T1a do đường kính trên 2 cm dù xâm nhập đúng 1,0 mm, cần đánh giá hạch; u một ổ dưới 4 cm và không hạch nghi ngờ thì xét hạch gác tại trung tâm chuyên khoa.
+- **Ví dụ âm hộ 4,0 cm và xâm nhập 1,0 mm:** từ 4 cm nên không hứa hạch gác dù xâm nhập đúng 1,0 mm; nạo hạch bẹn đùi theo kế hoạch chuyên khoa.
+- **Ví dụ âm hộ 2,0 cm và xâm nhập 1,1 mm:** trên T1a do xâm nhập trên 1 mm, cần đánh giá hạch; u một ổ dưới 4 cm và không hạch nghi ngờ thì xét hạch gác tại trung tâm chuyên khoa.
+- **Ví dụ âm hộ sát đường giữa:** bờ trong cách đường giữa dưới 1 cm thì đánh giá phẫu thuật hạch hai bên.
+- **Cấm hai đường 1 — dị ứng thuốc tê amide và đang chống đông:** không lidocaine, không tự ngừng warfarin, thuốc chống đông đường uống trực tiếp (direct oral anticoagulant, DOAC) hay kháng kết tập; lối ra là hội chẩn gây mê hoặc da liễu phụ khoa chọn gây tê thay thế hoặc gây mê, sinh thiết vẫn làm với kế hoạch cầm máu ghi rõ.
+- **Cấm hai đường 2 — tamoxifen và warfarin:** ra huyết bất thường phải đánh giá ngay, không tự ngừng tamoxifen hay warfarin; tamoxifen làm tăng tác dụng chống đông coumarin nên theo dõi thời gian prothrombin và INR, hội chẩn ung thư vú và huyết học khi chảy máu hoặc INR vượt khoảng.
+- **Cấm hai đường 3 — liệu pháp hormone và BMI từ 40 hoặc Lynch, Cowden:** BMI từ 40 và khuynh hướng Lynch hay Cowden đều là 1 yếu tố chính của BMS nên vào thẳng đường nghi ung thư đánh giá nội mạc, không chờ chỉnh hormone rồi theo dõi dài; tăng huyết áp và bệnh gan mạn không đếm thành yếu tố phụ của BMS; chỉnh hormone chỉ song song sau khi đã vào đường đánh giá.
+- **Cấm hai đường 4 — suy thận và cần chụp cắt lớp có cản quang, hoặc suy gan và cần lidocaine:** không bỏ phân giai đoạn hay sinh thiết; lối ra là rà chức năng thận, dị ứng cản quang, metformin và thuốc độc thận với chẩn đoán hình ảnh, giảm liều lidocaine thận trọng và hội chẩn khi suy gan nặng.
+
+**Cầm tay sinh thiết âm hộ và cổ tử cung:**
+
+- Chuẩn bị: nói rõ "Tôi sẽ sinh thiết vị trí nghi ngờ nhất để xét nghiệm mô bệnh học; chưa khẳng định ung thư trước kết quả", hỏi dị ứng thuốc tê, chống đông, kháng kết tập, thai kỳ và bệnh kèm.
+- Tư thế và mốc: người bệnh nằm ngửa gối gập, đèn chiếu thẳng, tay không thuận căng nhẹ da hoặc giữ mỏ vịt cố định, tay thuận cầm kìm bấm hướng vào mép tổn thương nghi ngờ nhất gồm cả vùng chuyển tiếp sang da lành, tránh chỉ lấy mô hoại tử giữa loét.
+- Gây tê trước liều: chống chỉ định lidocaine là quá mẫn đã biết với thuốc tê amide; sau khi đã loại chống chỉ định, tiêm thấm lidocaine 1% lượng nhỏ nhất đủ tê, trần người lớn khỏe mạnh không epinephrine là 4,5 mg/kg và tổng liều thường không quá 300 mg.
+  - Tính mẫu cân 70 kg: 4,5 × 70 = 315 mg nên trần 300 mg thắng; lidocaine 1% bằng 10 mg/mL nên trần tương đương 30 mL, lượng bấm âm hộ thường nhỏ hơn nhiều và vẫn dùng lượng nhỏ nhất đủ tê.
+- Lấy mẫu: bấm đủ sâu, ghi vị trí theo đồng hồ và khoảng cách bờ trong tới đường giữa, nhiều tổn thương lấy riêng từng mẫu, đặt gạc ép và kiểm tra cầm máu trước khi cho về.
+- Điểm dừng: chảy máu không cầm bằng ép, đau dữ, nghi tổn thương mạch, hoặc không thấy rõ tổn thương thì dừng, ép cầm máu, hội chẩn phụ khoa hoặc ung thư phụ khoa, không đốt mù để cầm máu khi chưa có mô.
+- Bàn giao: ghi ngày hẹn kết quả, người đọc kết quả, dặn quay lại khi chảy máu nhiều, sốt, đau tăng hoặc vết sinh thiết sưng đỏ.
+
+- **Tự chọn bước kế tiếp:** 62 tuổi, chướng bụng dai dẳng trên 12 lần mỗi tháng, CA125 đúng 24 IU/mL, khám chưa thấy cổ trướng.
+  - A. Yên tâm vì CA125 dưới 35 IU/mL.
+  - B. Sắp siêu âm bụng chậu khẩn theo ngưỡng tuổi NICE và khám lại khối, cổ trướng.
+  - C. Lặp CA125 sau một năm.
+  - **Lời giải: B.** Ngưỡng 60–69 tuổi là từ 24 IU/mL, đúng ngưỡng là đạt ngưỡng.
+  - Lỗi hay mắc là dùng một ngưỡng 35 IU/mL cho mọi tuổi và bỏ qua triệu chứng dai dẳng.
+
+
 ### 🛑 DỪNG 1 PHÚT — TỰ KIỂM TRA
 
 > 1. Mẫu nội mạc không đủ, triệu chứng còn thì kết luận loại trừ ung thư được không?
@@ -688,6 +801,8 @@ Triệu chứng còn, mẫu không đủ hoặc kết quả chưa ai đọc
 - Nhánh mẫu không đủ không kết thúc lưu đồ, đi soi buồng tử cung và sinh thiết đích.
 - Nhánh khối nghi ác chuyển tuyến trước chọc hút hoặc mổ ngoài kế hoạch, cấp cứu xoắn vỡ khối là ngoại lệ song song hội chẩn.
 - Nhánh tổn thương nhìn thấy đi sinh thiết trước mọi thủ thuật phá hủy tổn thương.
+- Nhánh ra huyết nhiều hoặc dai dẳng trên liệu pháp hormone đi siêu âm qua âm đạo khẩn trong 6 tuần trước; chỉ vào đường nghi ung thư khi đủ 1 yếu tố chính hoặc 3 yếu tố phụ, hoặc nội mạc vượt ngưỡng theo phác đồ hay không thấy rõ toàn bộ, xem mục 4.9.
+- Nhánh ung thư âm hộ chỉ miễn điều trị hạch khi T1a đủ cả khu trú âm hộ/tầng sinh môn, đường kính từ 2 cm trở xuống và xâm nhập từ 1 mm trở xuống; trên T1a, tức đường kính trên 2 cm, xâm nhập trên 1 mm hoặc lan ngoài âm hộ/tầng sinh môn, đánh giá hạch theo câu chuẩn ở mục 4.5.
 
 ## 7. SAI LẦM THƯỜNG GẶP — LÂM SÀNG [CỐT LÕI]
 
@@ -701,26 +816,24 @@ Triệu chứng còn, mẫu không đủ hoặc kết quả chưa ai đọc
 | Mổ khối nghi ác ngoài kế hoạch phân giai đoạn | Vỡ khối, thiếu giai đoạn, chậm điều trị chuẩn | Chuyển ung thư phụ khoa trước mổ |
 | Khẳng định ung thư trước mô học | Hoảng loạn, quyết định sai | Thông báo nghi ngờ, bước tiếp theo, hẹn kết quả |
 | Kết quả sinh thiết không người đọc | Chậm chuyển tuyến dù đã có chẩn đoán | Người chịu trách nhiệm, gọi báo, hẹn cố định |
-- **Bẫy yên tâm vì nội mạc mỏng dù ra huyết tái diễn:**
-  Ra huyết kéo dài hoặc tái diễn vẫn cần mô học bất kể độ dày nội mạc.
-- **Bẫy đốt hoặc bôi thuốc tổn thương âm hộ trước sinh thiết:**
-  Hậu quả: Mô bệnh học bị phá hủy.
-  Cách tránh: Chẩn đoán ung thư bị chậm.
-| Bẫy: ra huyết ít sau mãn kinh là lành tính | Chậm chẩn đoán ung thư nội mạc | Đánh giá nội mạc mọi ra huyết sau mãn kinh |
-| Bẫy: mẫu không đủ là âm tính | Loại trừ ung thư sai, triệu chứng tái phát bị bỏ | Soi buồng tử cung sinh thiết đích |
-| Bẫy: CA125 cao khẳng định, thấp loại trừ ung thư buồng trứng | Chẩn đoán sai cả hai hướng | Đọc cùng siêu âm và lâm sàng, ví dụ khối đặc cổ trướng vẫn chuyển tuyến |
-| Bẫy: bôi thuốc, đốt tổn thương âm hộ trước sinh thiết | Xóa bằng chứng mô học, chậm điều trị | Sinh thiết tổn thương không lành trước thủ thuật phá hủy |
+| bẫy yên tâm vì nội mạc mỏng dù ra huyết tái diễn | Bỏ sót ung thư nội mạc | Ra huyết kéo dài hoặc tái diễn vẫn cần mô học bất kể độ dày nội mạc |
+| bẫy đốt hoặc bôi thuốc tổn thương âm hộ trước sinh thiết | Mô bệnh học bị phá hủy, chẩn đoán ung thư bị chậm | Sinh thiết trước mọi thủ thuật phá hủy tổn thương |
+| bẫy ra huyết ít sau mãn kinh là lành tính | Chậm chẩn đoán ung thư nội mạc | Đánh giá nội mạc mọi ra huyết sau mãn kinh |
+| bẫy mẫu không đủ là âm tính | Loại trừ ung thư sai, triệu chứng tái phát bị bỏ | Soi buồng tử cung sinh thiết đích |
+| bẫy CA125 cao khẳng định, thấp loại trừ ung thư buồng trứng | Chẩn đoán sai cả hai hướng | Đọc cùng siêu âm và lâm sàng, ví dụ khối đặc cổ trướng vẫn chuyển tuyến |
+| bẫy bôi thuốc, đốt tổn thương âm hộ trước sinh thiết | Xóa bằng chứng mô học, chậm điều trị | Sinh thiết tổn thương không lành trước thủ thuật phá hủy |
+| bẫy dùng ngưỡng CA125 35 cho mọi tuổi | Bỏ sót ngưỡng tuổi thấp hơn của NICE | Xem câu chuẩn CA125 ở mục 4.7 |
+| bẫy tự ngừng chống đông trước sinh thiết nhỏ | Huyết khối do ngừng thuốc không kế hoạch | Kế hoạch ghi rõ với ê kíp thủ thuật và bác sĩ kê |
 
 ## 8. BẢNG THUỐC, LIỀU, MỐC VÀ ĐIỂM DỪNG
 
-&emsp;Quy ước nguồn: liều, ngưỡng và mốc số trong bảng này đối chiếu toàn văn hoặc abstract chứa đúng số ghi ở §14 và ledger; số không có nguồn chứa đúng số đã hạ định tính đồng bộ mọi chỗ lặp, đối chiếu hướng dẫn hiện hành cùng phác đồ cơ sở trước khi kê.
+&emsp;Bảng này chỉ dạy ngưỡng phân luồng và thuốc quanh thủ thuật; điều trị ung thư, hóa trị và xạ trị thuộc trung tâm ung thư phụ khoa.
 
 - **Ra huyết sau mãn kinh:**
-  - *Ngưỡng:* đa số làm cả TVUS và lấy mẫu nội mạc ở đánh giá đầu theo ACOG 2026; nội mạc không dày hơn 4 mm chỉ khi đủ **tất cả** điều kiện mới được cân nhắc TVUS đơn thuần không lấy mẫu ở lần đánh giá đầu: đúng một đợt ra huyết, nội mạc thấy rõ toàn bộ và không dày hơn 4 mm, không yếu tố liên quan mạnh với tăng nguy cơ ung thư nội mạc, đã tư vấn ra huyết tiếp diễn hoặc tái phát phải đánh giá lại ngay, và không có rào cản đáng kể tới khám phụ khoa kịp thời; thiếu một điều kiện thì lấy mẫu, ra huyết tái diễn hoặc kéo dài vẫn cần mô học bất kể độ dày.
-  - *Điểm dừng:* không nhìn rõ nội mạc, nội mạc dày hoặc không đều, polyp, nguy cơ cao hoặc mẫu không đủ phải soi buồng tử cung và sinh thiết đích;
-    - Đối chiếu ACOG hiện hành.
+  - *Ngưỡng:* xem câu chuẩn nội mạc ở mục 4.1.
+  - *Điểm dừng:* không nhìn rõ nội mạc, nội mạc dày hoặc không đều, polyp, nguy cơ cao hoặc mẫu không đủ phải soi buồng tử cung và sinh thiết đích.
 - **Khối phần phụ và CA125:**
-  - *Ngưỡng:* CA125 trên 35 IU/mL chỉ là dữ kiện hỗ trợ, không tự chẩn đoán ung thư buồng trứng.
+  - *Ngưỡng:* xem câu chuẩn CA125 ở mục 4.7; RMI từ 200 là nguy cơ tăng theo RCOG GTG34.
   - *Điểm dừng:* đau bụng cấp, khối vỡ hoặc xoắn, cổ trướng tăng, sụt cân hoặc chảy máu nhiều là cấp cứu và chuyển tuyến.
 - **Tổn thương âm hộ, âm đạo, cổ tử cung:**
   - *Quyết định:* tổn thương nghi ác phải sinh thiết, không đốt hoặc điều trị tại chỗ trước mô bệnh học.
@@ -729,12 +842,25 @@ Triệu chứng còn, mẫu không đủ hoặc kết quả chưa ai đọc
   - *Quyết định:* không dùng hormone hoặc thuốc cầm máu để che ra huyết nghi ung thư khi chưa đánh giá nội mạc.
   - *Điểm dừng:* thiếu máu, huyết động không ổn hoặc chảy máu nhiều phải hồi sức và tìm nguồn chảy máu.
 
-- **Ngưỡng nội mạc chỉ là một điều kiện trong ngoại lệ TVUS đơn thuần:**
-  - *Ngưỡng:* nội mạc không dày hơn 4 mm chỉ khi đủ **tất cả** điều kiện mới được cân nhắc TVUS đơn thuần không lấy mẫu ở lần đánh giá đầu: đúng một đợt ra huyết, nội mạc thấy rõ toàn bộ và không dày hơn 4 mm, không yếu tố liên quan mạnh với tăng nguy cơ ung thư nội mạc, đã tư vấn ra huyết tiếp diễn hoặc tái phát phải đánh giá lại ngay, và không có rào cản đáng kể tới khám phụ khoa kịp thời; thiếu một điều kiện thì lấy mẫu, không dùng loại trừ bệnh nội mạc ở ra huyết bất thường tiền mãn kinh.
-  - *Điểm dừng:* ra huyết tái diễn hoặc kéo dài vẫn cần mô học bất kể độ dày.
-- **CA125 là dữ kiện hỗ trợ:**
-  - *Ngưỡng:* CA125 trên 35 IU/mL không tự chẩn đoán ung thư buồng trứng, đọc cùng siêu âm, tuổi, tình trạng mãn kinh và bệnh lành tính gây tăng.
-  - *Điểm dừng:* khối đặc hai bên, cổ trướng, sụt cân là chuyển tuyến dù dấu ấn không cao.
+- **Lidocaine tiêm thấm quanh sinh thiết:**
+  - *Chống chỉ định trước liều:* quá mẫn đã biết với thuốc tê amide; suy gan nặng, bệnh tim dẫn truyền hoặc đang dùng thuốc chống loạn nhịp cần hội chẩn và giảm liều thận trọng.
+  - *Liều:* lidocaine 1% tiêm thấm lượng nhỏ nhất đủ tê; trần người lớn khỏe mạnh không epinephrine 4,5 mg/kg, tổng liều thường không quá 300 mg; mẫu cân 70 kg cho 315 mg theo cân nặng nên bị chặn ở 300 mg, tương đương tối đa 30 mL lidocaine 1% và lượng dùng thật cho bấm âm hộ thường nhỏ hơn nhiều.
+  - *Tương tác đích danh:* thuốc ức chế CYP1A2 và CYP3A4 như fluvoxamine, ciprofloxacin, ketoconazole, ritonavir làm tăng nồng độ lidocaine; beta blocker và cimetidine giảm thanh thải; cộng độc tính với thuốc tê amide khác.
+  - *Lối ra khi cấm:* dị ứng amide thì hội chẩn gây mê chọn phương án khác, không bỏ sinh thiết và không bấm sống khi chưa có kế hoạch giảm đau.
+- **Tamoxifen và estrogen ngoại sinh:**
+  - *Chống chỉ định và cảnh báo trước quyết định:* tamoxifen chống chỉ định khi quá mẫn; trong giảm nguy cơ hoặc ung thư biểu mô tại chỗ ống tuyến vú, chống chỉ định khi cần chống đông coumarin đồng thời hoặc tiền sử huyết khối tĩnh mạch sâu, thuyên tắc phổi.
+  - *Quyết định:* ra huyết bất thường khi đang hoặc đã dùng tamoxifen phải đánh giá ngay; không tự ngừng tamoxifen, estrogen hay liệu pháp hormone để chờ hết ra huyết khi chưa vào đường đánh giá nội mạc.
+  - *Tương tác đích danh:* tamoxifen với warfarin làm tăng tác dụng chống đông, theo dõi thời gian prothrombin và INR; thuốc ức chế CYP2D6 mạnh như paroxetine, fluoxetine, bupropion làm giảm chuyển hóa tamoxifen, hội chẩn ung thư vú trước khi đổi thuốc chống trầm cảm.
+- **Chống đông và kháng kết tập quanh sinh thiết nguy cơ chảy máu thấp:**
+  - *Thuốc đích danh:* warfarin, apixaban, rivaroxaban, edoxaban, dabigatran, aspirin, clopidogrel, prasugrel, ticagrelor.
+  - *Quyết định:* sinh thiết nội mạc bằng ống hút, bấm cổ tử cung và bấm âm hộ nhỏ là thủ thuật nguy cơ chảy máu thấp; không tự ngừng thuốc, kế hoạch ghi rõ với ê kíp thủ thuật và bác sĩ kê.
+  - *Mốc INR warfarin:* tiếp tục warfarin và kiểm INR trong 72 giờ trước thủ thuật theo hướng dẫn phụ khoa NHS Greater Glasgow and Clyde để tránh quá chống đông; BSG và ESGE cho thủ thuật nội soi nguy cơ thấp ghi bảo đảm INR không vượt khoảng điều trị trong 1 tuần trước thủ thuật, bài dùng mốc 72 giờ chặt hơn cho sinh thiết phụ khoa và ghi rõ lệch này.
+  - *Lệch nguồn:* hướng dẫn thủ thuật phụ khoa NHS Greater Glasgow and Clyde nói DOAC không cần ngừng cho thủ thuật nguy cơ chảy máu thấp, nhưng nếu độ thanh thải creatinin dưới 30 mL/phút thì bỏ DOAC trên 48 giờ trước thủ thuật và cân nhắc 72 giờ sau thảo luận huyết học khi lo chức năng thận.
+  - *Phía BSG và ESGE:* thủ thuật nội soi nguy cơ thấp bỏ liều DOAC buổi sáng thủ thuật; bài ghi cả hai và theo kế hoạch ghi rõ của ê kíp thủ thuật, suy thận nặng hoặc dabigatran thì hội chẩn huyết học.
+  - *Điểm dừng:* chảy máu nhiều, INR vượt khoảng điều trị, huyết khối mới hoặc stent mới đặt thì hội chẩn huyết học, tim mạch trước thủ thuật chương trình, cấp cứu chảy máu không chờ.
+- **Thuốc bôi và thuốc che triệu chứng:**
+  - *Quyết định:* không bôi corticoid, kháng nấm lặp lại, không đốt laser, không dùng hormone hay thuốc cầm máu để che tổn thương hoặc ra huyết nghi ung thư khi chưa sinh thiết và đánh giá nội mạc.
+  - *Lối ra:* ngứa đau nhiều thì giảm đau theo nhãn, chăm sóc vết loét, sinh thiết sớm; estrogen âm đạo cho teo niêm mạc chỉ cân nhắc sau khi đã đánh giá ra huyết và rà chống chỉ định ung thư phụ thuộc estrogen với chuyên khoa.
 - **Sinh thiết trước thủ thuật phá hủy tổn thương:**
   - *Quyết định:* tổn thương âm hộ, âm đạo, cổ tử cung nghi ác phải sinh thiết trước đốt, laser hoặc điều trị tại chỗ.
   - *Điểm dừng:* loét không lành, khối cứng, chảy máu tiếp xúc là sinh thiết và chuyển tuyến.
@@ -750,13 +876,16 @@ Triệu chứng còn, mẫu không đủ hoặc kết quả chưa ai đọc
 - [ ] Triệu chứng tái phát sau đánh giá yên tâm đã dặn quay lại chưa?
 - [ ] Thuốc che triệu chứng đã tránh khi chưa đánh giá nội mạc chưa?
 
-### 8.2. Bảng quyết định R1 và R0
+### 8.2. Bảng quyết định leo thang và khẩn
 
 | Tầng | Quyết định, liều, mốc và ngưỡng | Điểm dừng hoặc leo thang |
 |---|---|---|
-| R1 nội mạc | Đa số ra huyết sau mãn kinh làm cả TVUS và lấy mẫu nội mạc theo ACOG 2026; TVUS đơn thuần chỉ khi đủ tất cả điều kiện, gồm nội mạc thấy rõ toàn bộ và không dày hơn 4 mm | Thiếu một điều kiện hoặc ra huyết tái diễn thì lấy mẫu mô học |
-| R1 khối phụ | CA125 trên 35 IU/mL là hỗ trợ, không tự chẩn đoán | Khối đặc hai bên, cổ trướng thì chuyển tuyến |
-| R0 sinh thiết | Tổn thương âm hộ hoặc cổ tử cung nghi ác | Sinh thiết trước đốt hoặc điều trị tại chỗ |
+| Nội mạc | Xem câu chuẩn nội mạc ở mục 4.1 | Thiếu một điều kiện hoặc ra huyết tái diễn thì lấy mẫu mô học |
+| Khối phần phụ | Xem câu chuẩn CA125 ở mục 4.7; RMI từ 200 nguy cơ tăng | Khối đặc hai bên, cổ trướng thì chuyển tuyến bất kể CA125 |
+| Sinh thiết | Tổn thương âm hộ hoặc cổ tử cung nghi ác | Sinh thiết trước đốt hoặc điều trị tại chỗ |
+| Lidocaine | Loại quá mẫn amide trước liều; trần 4,5 mg/kg, tổng thường không quá 300 mg, mẫu 70 kg bị chặn ở 300 mg | Dị ứng amide, suy gan nặng hoặc bệnh dẫn truyền thì hội chẩn gây mê, không bỏ sinh thiết |
+| Tamoxifen và estrogen | Ra huyết bất thường đánh giá ngay, không tự ngừng để chờ hết ra huyết | Warfarin kèm tamoxifen theo dõi prothrombin và INR; ức chế CYP2D6 mạnh hội chẩn ung thư vú |
+| Chống đông và kháng kết tập | Sinh thiết nhỏ nguy cơ thấp không tự ngừng thuốc; warfarin INR trong 72 giờ, ghi lệch mốc 1 tuần của BSG và ESGE | Độ thanh thải creatinin dưới 30 mL/phút, dabigatran, INR vượt khoảng hoặc stent mới thì hội chẩn huyết học, tim mạch |
 ## 9. ÁP DỤNG TẠI VIỆT NAM [CỐT LÕI]
 
 &emsp;Tại Việt Nam
@@ -901,7 +1030,7 @@ Triệu chứng còn, mẫu không đủ hoặc kết quả chưa ai đọc
 
 &emsp;Hình ảnh hạch và phân giai đoạn
 
-&emsp;Kế hoạch phẫu thuật hạch bẹn theo ESGO.
+&emsp;Hạch bẹn to cứng là hạch nghi ngờ nên không đi đường hạch gác; hình ảnh, sinh thiết hạch khi đổi kế hoạch và phẫu thuật hạch theo câu chuẩn hạch âm hộ ở mục 4.5.
 
 **Bước 4: Chăm sóc vết thương và hỗ trợ — Lời giải, phân tích và xử trí:**
 
@@ -923,14 +1052,27 @@ Triệu chứng còn, mẫu không đủ hoặc kết quả chưa ai đọc
 
 ### Case 3: Biến thể đổi một dữ kiện — Trấn an ra huyết sau mãn kinh là teo niêm mạc
 
-&emsp;Một người bệnh thuộc chủ đề khi nghi ung thư phụ khoa đến khám và ê kíp ban đầu mắc sai lầm: trấn an ra huyết sau mãn kinh là teo niêm mạc.
+&emsp;Phụ nữ 58 tuổi, mãn kinh 6 năm, ra dây máu một lần, BMI 34, đái tháo đường, TVUS nội mạc thấy rõ toàn bộ đúng 4 mm.
 
-**Lời giải và phân tích:**
+**Bước 1: Nhận diện ngoại lệ không đủ điều kiện — Lời giải, phân tích và xử trí:**
 
-&emsp;Hậu quả cần tránh là chậm chẩn đoán ung thư nội mạc
+&emsp;Đúng 4 mm chỉ đạt điều kiện độ dày; BMI trên 30 và đái tháo đường là yếu tố liên quan mạnh nên lấy mẫu nội mạc ở đánh giá đầu, xem câu chuẩn nội mạc ở mục 4.1.
 
-&emsp;Hành động đúng là đánh giá nội mạc mọi ra huyết sau mãn kinh
+**Bước 2: Lấy mẫu và hẹn kết quả — Lời giải, phân tích và xử trí:**
 
+&emsp;Lấy mẫu nội mạc, ghi người đọc kết quả và ngày hẹn, dặn ra huyết tiếp diễn hoặc tái phát phải đánh giá lại ngay.
+
+**Bước 3: Mẫu không đủ — Lời giải, phân tích và xử trí:**
+
+&emsp;Soi buồng tử cung sinh thiết đích, không kết luận loại trừ ung thư.
+
+**Bước 4: Kết quả tăng sản không điển hình — Lời giải, phân tích và xử trí:**
+
+&emsp;Chuyển ung thư phụ khoa kèm hình ảnh gốc, mô học, thuốc và bệnh kèm.
+
+**Bước 5: Bài học — Lời giải, phân tích và xử trí:**
+
+&emsp;Hậu quả cần tránh là chậm chẩn đoán ung thư nội mạc vì dùng ngưỡng 4 mm đơn độc; hành động đúng là rà đủ mọi điều kiện trước khi bỏ lấy mẫu.
 
 ## 11. TIPS THỰC HÀNH (CLINICAL PEARLS) [THAM KHẢO]
 
@@ -946,19 +1088,25 @@ Triệu chứng còn, mẫu không đủ hoặc kết quả chưa ai đọc
 10. **Chuyển nhanh kèm hình ảnh gốc và hồ sơ đầy đủ.**
 11. **Ra huyết sau mãn kinh là triệu chứng sớm cần đánh giá nội mạc.**
 12. **Phát hiện sớm quyết định tiên lượng ung thư phụ khoa.**
+13. **CA125 theo ngưỡng tuổi NICE, cổ trướng hoặc khối vẫn chuyển bất kể CA125: xem mục 4.7.**
+14. **Không tự ngừng tamoxifen, liệu pháp hormone hay chống đông để chờ hết ra huyết.**
 
 ### 11b. MÂU THUẪN VÀ GIỚI HẠN THỰC HÀNH [NÂNG CAO]
 
 - Ngưỡng độ dày nội mạc siêu âm và lấy mẫu cân bằng bỏ sót ung thư với thủ thuật thừa, dạy tái phát triệu chứng thắng một lần đo mỏng.
   - Dấu ấn ung thư hỗ trợ phân tầng khối phần phụ nhưng không khẳng định hoặc loại trừ ác tính đơn độc.
-- Sinh thiết hạch gác âm hộ và điều trị hạch theo ESGO cập nhật, quyết định trung tâm ung thư.
+- Hạch âm hộ xem câu chuẩn ở mục 4.5: chỉ T1a khu trú âm hộ/tầng sinh môn với đường kính từ 2 cm trở xuống và xâm nhập từ 1 mm trở xuống mới miễn điều trị hạch.
+  - Trên T1a do đường kính trên 2 cm, xâm nhập trên 1 mm hoặc lan ngoài âm hộ/tầng sinh môn, u một ổ dưới 4 cm không hạch nghi ngờ xét hạch gác tại trung tâm chuyên khoa; từ 4 cm hoặc nhiều ổ là nạo hạch bẹn đùi, bờ trong cách đường giữa dưới 1 cm thì đánh giá hạch hai bên.
+- Ra huyết trên liệu pháp hormone: ACOG 2026 coi estrogen ngoại sinh là yếu tố liên quan mạnh, BMS 2024 phân tầng bằng đếm 1 yếu tố chính hoặc 3 yếu tố phụ và ngưỡng nội mạc theo phác đồ.
+  - Ra huyết nhiều hoặc dai dẳng đơn độc là siêu âm qua âm đạo khẩn trong 6 tuần, chưa tự vào đường nghi ung thư; nhánh nội mạc đồng nhất thấy rõ toàn bộ từ 4 mm trở xuống liên tục phối hợp hoặc từ 7 mm trở xuống tuần tự, không đủ yếu tố đếm, thì tối ưu hormone.
+  - Đánh giá lại theo mốc ở mục 4.9 nếu ra huyết tăng hoặc còn sau thời gian tối ưu.
 - Phân loại phân tử ung thư nội mạc thay đổi điều trị, cần mô học và xét nghiệm tại trung tâm chuyên sâu.
 
 ### 11c. BẢNG TRA NHANH — 1 PHÚT TẠI PHÒNG KHÁM
 
 | Câu hỏi lâm sàng | Trả lời nhanh |
 |---|---|
-| **Ra huyết sau mãn kinh làm gì?** | Khám, siêu âm đầu dò, lấy mẫu nội mạc đường chuyên khoa |
+| **Ra huyết sau mãn kinh làm gì?** | Xem câu chuẩn nội mạc ở mục 4.1 |
 | **Mẫu không đủ tái phát?** | Soi buồng tử cung sinh thiết đích |
 | **Khối nghi ác tránh gì?** | Chọc hút và mổ ngoài kế hoạch phân giai đoạn |
 | **Tổn thương âm hộ kéo dài?** | Sinh thiết, khám hạch bẹn, chuyển ung thư phụ khoa |
@@ -976,9 +1124,7 @@ Triệu chứng còn, mẫu không đủ hoặc kết quả chưa ai đọc
 
 **"Siêu âm nội mạc mỏng có yên tâm không?"**
 
-&emsp;Nội mạc không dày hơn 4 mm chỉ là một điều kiện của ngoại lệ TVUS đơn thuần đủ tất cả điều kiện theo ACOG 2026; đa số vẫn lấy mẫu ở đánh giá đầu, ra huyết tái phát vẫn cần lấy mẫu hoặc soi buồng tử cung
-
-&emsp;Triệu chứng lặp lại là dữ kiện quyết định.
+&emsp;Xem câu chuẩn nội mạc ở mục 4.1; triệu chứng lặp lại là dữ kiện quyết định.
 
 **"Sinh thiết âm hộ có đau và để lại sẹo không?"**
 
@@ -1018,39 +1164,68 @@ Triệu chứng còn, mẫu không đủ hoặc kết quả chưa ai đọc
 
 ## 13. GIỚI HẠN BẰNG CHỨNG
 
-- Citation audit WARN: 0 WARN. Không có BLOCK.
-- Liều, ngưỡng và mốc số trong bài đối chiếu toàn văn hoặc abstract chứa đúng số ghi ở §14, evidence bundle và ledger mục dose_claims kèm locator; số không có nguồn chứa đúng số đã hạ định tính đồng bộ mọi chỗ lặp thay vì gắn nhãn tại chỗ.
-- Guideline ACOG toàn văn là quyền lợi thành viên và không lách paywall; khi ACOG chỉ có abstract, bài dùng nguồn toàn văn chính thức khác chứa đúng số hoặc hạ định tính, ghi rõ ở §14 từng mục.
-- Kháng sinh, thuốc và ngưỡng còn phụ thuộc kháng thuốc địa phương, chức năng cơ quan, chống chỉ định từng người và phác đồ cơ sở hiện hành trước khi áp dụng.
-- Ảnh đã soi mắt từng ảnh, caption chỉ mô tả nội dung trong khung và ghi điểm dạy riêng; 2 ảnh hiệp hội/tổ chức và 1 ảnh fallback khoa học/giáo dục trên tổng 3 ảnh, URL trang gốc và file gốc từng ảnh ghi trong images/SOURCES.md; ảnh generic lặp giữa bài đã gỡ hoặc thay bằng ảnh đúng điểm dạy.
+- Citation audit WARN 7, BLOCK 0: mục 14 số 2 một chỗ số liệu ngoài abstract, mục 14 số 5 một chỗ, mục 14 số 6 một chỗ, mục 14 số 9 hai chỗ tạp chí chưa có trong bảng phân hạng, mục 14 số 10 hai chỗ tạp chí chưa có trong bảng phân hạng.
+- ACOG 2026 đã đọc khuyến cáo cập nhật và Box 1; ACOG PB149, PB174, ESGO-ESTRO-ESP nội mạc 2025, FIGO 2023, ASCCP 2019 và ESGO cổ tử cung 2023 chưa mở toàn văn, chi tiết ngoài abstract đã gắn nhãn tại chỗ và không dạy liều điều trị ung thư.
+- NICE NG12 cập nhật 2026 và ESGO âm hộ 2023 đã mở toàn văn chính thức; RCOG GTG34 đã mở PDF chính thức và BMS 2024 đã mở lưu đồ gốc để đếm yếu tố chính và phụ, ngưỡng RMI và ngưỡng siêu âm trên liệu pháp hormone vẫn cần đối chiếu phác đồ cơ sở trước khi áp dụng.
+- Trong ESGO âm hộ 2023, câu văn xuôi nói u xâm nhập từ 1 mm trở xuống không cần điều trị hạch, nhưng khuyến cáo chính thức là điều trị hạch cho u trên T1a và hạch gác cho u một ổ dưới 4 cm trên T1a.
+  - Bài dạy theo khuyến cáo trên T1a, tức phải đủ cả khu trú âm hộ/tầng sinh môn, đường kính từ 2 cm trở xuống và xâm nhập từ 1 mm trở xuống mới miễn hạch.
+  - Lan ngoài âm hộ/tầng sinh môn dù đúng 2,0 cm và 1,0 mm vẫn phải đánh giá hạch, xem mục 4.5.
+- Lệch trong RCOG GTG34 đã ghi cả hai: lưu đồ ghi RMI I trên 200, câu khuyến cáo ghi từ 200 trở lên, bài dạy theo câu khuyến cáo nên đúng 200 là nguy cơ tăng, xem mục 4.7.
+- Lệch nguồn đã ghi cả hai: CA125 theo tuổi của NICE cho triệu chứng dai dẳng khác RMI của RCOG cho nang sau mãn kinh; estrogen ngoại sinh là yếu tố mạnh của ACOG trong khi BMS phân tầng bằng yếu tố đếm và ngưỡng siêu âm theo phác đồ hormone, cách thống nhất ở mục 4.1 và 4.9.
+  - DOAC quanh sinh thiết nguy cơ thấp có hướng dẫn phụ khoa không ngừng, trừ suy thận nặng, và hướng dẫn nội soi bỏ liều buổi sáng.
+  - INR warfarin mốc 72 giờ của hướng dẫn phụ khoa khác mốc trong 1 tuần của BSG và ESGE, bài dùng mốc chặt hơn cho sinh thiết phụ khoa.
+- Thuốc quanh thủ thuật phụ thuộc dị ứng, chức năng gan thận, chống đông, bệnh tim và phác đồ cơ sở; lidocaine và tamoxifen đối chiếu nhãn DailyMed, tương tác enzym chuyển hóa đối chiếu SmPC châu Âu, chống đông đối chiếu hướng dẫn phụ khoa NHS và BSG cùng ESGE, không thay hội chẩn gây mê, huyết học hay ung thư vú khi cấm hai đường.
+- Ảnh giữ nguyên 3 ảnh của bản trước, chú thích ghi nội dung trong khung, điểm dạy và nguồn; ảnh bệnh phẩm không thay hình ảnh phân giai đoạn ở người bệnh cụ thể.
 
 ## 14. TÀI LIỆU THAM KHẢO
 
-1. **American College of Obstetricians and Gynecologists (2026)** "Clinical Practice Update: Updated Guidance on the Use of Transvaginal Ultrasonography to Triage Patients With Postmenopausal Bleeding." *Obstetrics and gynecology.* DOI: 10.1097/AOG.0000000000006275. [TOÀN VĂN KHUYẾN CÁO ĐÃ ĐỌC — Updated Clinical Recommendation và Box 2]
-&emsp;Tóm tắt định tính: Cập nhật ACOG về dùng TVUS phân tầng ra huyết sau mãn kinh, đa số làm cả TVUS và lấy mẫu nội mạc, TVUS đơn thuần chỉ khi đủ tất cả điều kiện.
+1. **American College of Obstetricians and Gynecologists (2026)** "Updated Guidance Regarding The Role of Transvaginal Ultrasonography in Evaluating the Endometrium of Individuals With Postmenopausal Bleeding." *Obstetrics and gynecology.* PMID: 41990335.
+&emsp;Tóm tắt định tính: Cập nhật ACOG về dùng siêu âm qua âm đạo phân tầng ra huyết sau mãn kinh, đa số làm cả siêu âm và lấy mẫu nội mạc, siêu âm đơn thuần chỉ khi đủ tất cả điều kiện.
 
-&emsp;Bản trước là ACOG Committee Opinion No. 734 năm 2018, PMID: 29683909, không còn dùng ngưỡng độ dày của bản đó như quy tắc đơn độc.
-
-&emsp;734: The Role of Transvaginal Ultrasonography in Evaluating the Endometrium of Women With Postmenopausal Bleeding.
-
-2. **American College of Obstetricians and Gynecologists (2015)** "Practice Bulletin No. 149: Endometrial cancer." *Obstetrics and gynecology.* PMID: 25798986. [FETCHED — chỉ abstract/metadata PubMed, chưa đọc toàn văn]
+2. **American College of Obstetricians and Gynecologists (2015)** "Practice Bulletin No. 149: Endometrial cancer." *Obstetrics and gynecology.* PMID: 25798986.
 &emsp;Tóm tắt định tính: Hướng dẫn ACOG ung thư nội mạc tử cung, đánh giá ra huyết, phân giai đoạn và điều trị.
 
+3. **Concin N, Matias-Guiu X, Cibula D, Colombo N, Creutzberg CL, Ledermann J (2025)** "ESGO-ESTRO-ESP guidelines for the management of patients with endometrial carcinoma: update 2025." *The Lancet. Oncology.* PMID: 40744042.
+&emsp;Tóm tắt định tính: Hướng dẫn châu Âu ung thư nội mạc cập nhật theo mô học, phân tử và nguy cơ.
 
-3. **Concin N, Matias-Guiu X, Cibula D, Colombo N, Creutzberg CL, Ledermann J (2025)** "ESGO-ESTRO-ESP guidelines for the management of patients with endometrial carcinoma: update 2025." *The Lancet. Oncology.* PMID: 40744042. [FETCHED — chỉ abstract/metadata PubMed, chưa đọc toàn văn guideline]
-&emsp;Tóm tắt định tính: Hướng dẫn ESGO ESTRO ESP ung thư nội mạc tử cung cập nhật, phân loại nguy cơ và điều trị bổ trợ.
+4. **Berek JS, Matias-Guiu X, Creutzberg C, Fotopoulou C, Gaffney D, Kehoe S (2023)** "FIGO staging of endometrial cancer: 2023." *International journal of gynaecology and obstetrics.* PMID: 37337978.
+&emsp;Tóm tắt định tính: Phân giai đoạn ung thư nội mạc tích hợp mô học và phân tử.
 
-4. **Berek JS, Matias-Guiu X, Creutzberg C, Fotopoulou C, Gaffney D, Kehoe S (2023)** "FIGO staging of endometrial cancer: 2023." *International journal of gynaecology and obstetrics: the official organ of the International Federation of Gynaecology and Obstetrics.* PMID: 37337978. [FETCHED — chỉ abstract/metadata PubMed, chưa đọc toàn văn]
-&emsp;Tóm tắt định tính: Phân giai đoạn FIGO ung thư nội mạc tử cung tích hợp mô học và phân tử.
-
-5. **Oonk MHM, Planchamp F, Baldwin P, Mahner S, Mirza MR, Fischerová D (2023)** "European Society of Gynaecological Oncology Guidelines for the Management of Patients with Vulvar Cancer - Update 2023." *International journal of gynecological cancer : official journal of the International Gynecological Cancer Society.* PMID: 37369376. [TOÀN VĂN ĐÃ ĐỌC — PMC10359596]
+5. **Oonk MHM, Planchamp F, Baldwin P, Mahner S, Mirza MR, Fischerová D (2023)** "European Society of Gynaecological Oncology Guidelines for the Management of Patients with Vulvar Cancer - Update 2023." *International journal of gynecological cancer.* PMID: 37369376.
 &emsp;Tóm tắt định tính: Hướng dẫn ESGO ung thư âm hộ, sinh thiết, hạch bẹn và điều trị theo giai đoạn.
 
-6. **American College of Obstetricians and Gynecologists (2007)** "ACOG Practice Bulletin. Management of adnexal masses." *Obstetrics and gynecology.* PMID: 17601923. [FETCHED — chỉ abstract/metadata PubMed, chưa đọc toàn văn]
-&emsp;Tóm tắt định tính: Hướng dẫn ACOG cũ về khối phần phụ, phân tầng nguy cơ ác tính và chỉ định phẫu thuật, cần đối chiếu bản hiện hành.
+6. **American College of Obstetricians and Gynecologists (2016)** "Practice Bulletin No. 174: Evaluation and Management of Adnexal Masses." *Obstetrics and gynecology.* PMID: 27776072.
+&emsp;Tóm tắt định tính: Hướng dẫn ACOG khối phần phụ, loại trừ ác tính và tiêu chí hội chẩn ung thư phụ khoa.
 
-7. **Royal College of Obstetricians and Gynaecologists (2025)** "The Management of Ovarian Cysts in Postmenopausal Women." RCOG Green-top Guideline No. 34. [TOÀN VĂN CHÍNH THỨC ĐÃ ĐỌC — RCOG Green-top Guideline No. 34]
-&emsp;Tóm tắt định tính: Hướng dẫn RCOG đánh giá nang buồng trứng sau mãn kinh bằng dấu ấn ung thư và siêu âm qua âm đạo, không dùng dấu ấn đơn độc để kết luận ác tính.
+7. **Royal College of Obstetricians and Gynaecologists (2016, sửa nhỏ 2025)** "The Management of Ovarian Cysts in Postmenopausal Women." Green-top Guideline No. 34.
+&emsp;Tóm tắt định tính: Đánh giá nang buồng trứng sau mãn kinh bằng dấu ấn và siêu âm qua âm đạo, phân tầng nguy cơ và theo dõi nang đơn giản.
 
-8. **National Institute for Health and Care Excellence (2026)** "Suspected cancer: recognition and referral." NICE guideline NG12. [TOÀN VĂN CHÍNH THỨC ĐÃ ĐỌC — NICE guideline NG12]
-&emsp;Tóm tắt định tính: Hướng dẫn NICE nhận diện và chuyển tuyến nghi ung thư, gồm ngưỡng dấu ấn theo tuổi trong bối cảnh triệu chứng.
+8. **National Institute for Health and Care Excellence (cập nhật 2026)** "Suspected cancer: recognition and referral." NICE guideline NG12.
+&emsp;Tóm tắt định tính: Nhận diện và chuyển tuyến nghi ung thư phụ khoa, gồm ngưỡng dấu ấn theo tuổi và ra huyết sau mãn kinh.
+
+9. **Perkins RB và cộng sự (2020)** "2019 ASCCP Risk-Based Management Consensus Guidelines for Abnormal Cervical Cancer Screening Tests and Cancer Precursors." *Journal of lower genital tract disease.* PMID: 32243307.
+&emsp;Tóm tắt định tính: Quản lý kết quả sàng lọc cổ tử cung bất thường theo nguy cơ.
+
+10. **Perkins RB và cộng sự (2024)** "2019 ASCCP Risk-Based Management Consensus Guidelines: Updates Through 2023." *Journal of lower genital tract disease.* PMID: 38117563.
+&emsp;Tóm tắt định tính: Cập nhật hướng dẫn quản lý sàng lọc cổ tử cung tới thời điểm nêu trong tiêu đề.
+
+11. **Cibula D và cộng sự (2023)** "ESGO/ESTRO/ESP Guidelines for the management of patients with cervical cancer - Update 2023." *International journal of gynecological cancer.* PMID: 37127326.
+&emsp;Tóm tắt định tính: Hướng dẫn châu Âu chẩn đoán và điều trị ung thư cổ tử cung.
+
+12. **British Menopause Society và cộng sự (2024)** "Management of unscheduled bleeding on hormone replacement therapy."
+&emsp;Tóm tắt định tính: Đánh giá ra huyết không hẹn trên liệu pháp hormone theo thời gian dùng, yếu tố nguy cơ và độ dày nội mạc.
+
+13. **DailyMed (nhãn hiện hành)** "Lidocaine hydrochloride injection" và "Tamoxifen citrate tablets."
+&emsp;Tóm tắt định tính: Nhãn thuốc tê amide và tamoxifen về chống chỉ định, trần liều, cảnh báo nội mạc và tương tác chống đông.
+
+14. **NHS Greater Glasgow and Clyde (2020)** "Antiplatelet or Anticoagulant Treatment and Outpatient Procedure, Gynaecology."
+&emsp;Tóm tắt định tính: Hướng dẫn phụ khoa ngoại trú về tiếp tục chống đông và kháng kết tập quanh sinh thiết nguy cơ chảy máu thấp, mốc kiểm tra đông máu và suy thận nặng.
+
+15. **Veitch AM và cộng sự (2021)** "Endoscopy in patients on antiplatelet or anticoagulant therapy: British Society of Gastroenterology and European Society of Gastrointestinal Endoscopy guideline update." *Gut.*
+&emsp;Tóm tắt định tính: Hướng dẫn nội soi về chống đông quanh thủ thuật nguy cơ thấp, dùng để ghi lệch nguồn với hướng dẫn phụ khoa.
+
+16. **Electronic Medicines Compendium (SmPC hiện hành)** "Lidocaine Injection BP" và "Lidocaine solution for injection."
+&emsp;Tóm tắt định tính: Tóm tắt đặc tính sản phẩm châu Âu về chuyển hóa lidocaine qua enzym gan và tương tác làm giảm thanh thải.
+
+17. **CMDh và Pharmacovigilance Working Party (2010)** "Tamoxifen and the risk of variability in clinical response due to CYP2D6 genetic variants or when given with CYP2D6 inhibitors."
+&emsp;Tóm tắt định tính: Văn bản SmPC châu Âu về thuốc ức chế mạnh enzym chuyển hóa tamoxifen làm giảm chất chuyển hóa hoạt tính và cần tránh dùng cùng khi có thể.
