@@ -1,5 +1,5 @@
 # OB-48 — NGÔI BẤT THƯỜNG VÀ NGOẠI XOAY ECV: XOAY ĐƯỢC, SINH ĐƯỢC HAY PHẢI MỔ?
-**Ngày:** 2026-12-29 | **Chuyên khoa:** Sản phụ khoa | **Đối tượng:** Bác sĩ, học viên sau đại học và người học mất gốc cần học từ nền tảng
+**Ngày:** 2027-01-02 | **Chuyên khoa:** Sản phụ khoa | **Đối tượng:** Bác sĩ, học viên sau đại học và người học mất gốc cần học từ nền tảng
 
 ---
 
@@ -11,7 +11,7 @@
 
 &emsp;Ngoại xoay thai (external cephalic version, ECV) là thủ thuật dùng tay qua thành bụng mẹ xoay thai từ ngôi mông hoặc ngôi ngang thành ngôi đầu.
 
-&emsp;ACOG Practice Bulletin No. 221 nêu ECV giúp giảm mổ lấy thai do ngôi mông và là kỹ thuật có giá trị ở quần thể được chọn đúng (PMID: 32332415).
+&emsp;ACOG Practice Bulletin No. 221 nêu ECV giúp giảm mổ lấy thai do ngôi mông và là kỹ thuật có giá trị ở quần thể được chọn đúng (PMID: 32332415) [NGOÀI ABSTRACT].
 
 &emsp;ACOG Committee Opinion No. 745 khuyên chào ECV cho thai đủ tháng ngôi mông đơn thai khi người bệnh muốn sinh đường âm đạo ngôi đầu và không có chống chỉ định, tại nơi có mổ lấy thai sẵn sàng (PMID: 30045211).
 
@@ -34,10 +34,17 @@
 
 &emsp;Mông thai mềm và nhỏ hơn đầu, nên mông có thể lọt qua cổ tử cung chưa mở hết rồi đầu lớn hơn bị kẹt lại sau.
 
-> 🚨 **BOX ĐỎ — NGÔI NGANG VỠ ỐI, SA DÂY RỐN HOẶC NGÔI MÔNG CHÂN TRONG CHUYỂN DẠ:** Đây là cấp cứu sản khoa.
-> Gọi hỗ trợ, đánh giá tim thai, không đẩy dây rốn vào trong, nâng phần trình diện khỏi dây rốn nếu sa dây rốn và chuẩn bị mổ lấy thai cấp cứu khi còn chỉ định cứu thai.
-> Ngôi ngang đủ tháng không sinh đường âm đạo được, vỡ ối làm tăng nguy cơ sa dây rốn và sa tay.
-> Ngôi mông chân có nguy cơ sa dây rốn cao hơn ngôi mông đủ hoặc mông đùi.
+&emsp;Xuất huyết mẹ–thai là tình trạng máu thai đi vào tuần hoàn mẹ, là lý do mẹ D âm tính cần anti-D sau thủ thuật xoay thai.
+
+> 🚨 **BOX ĐỎ — NGÔI NGANG VỠ ỐI, SA DÂY RỐN HOẶC NGÔI MÔNG CHÂN TRONG CHUYỂN DẠ**
+> 1. Gọi hỗ trợ sản khoa, gây mê và hồi sức sơ sinh ngay.
+> 2. Đánh giá tim thai liên tục, không rời người bệnh.
+> 3. Dây rốn ngoài âm đạo thì chạm càng ít càng tốt để tránh co mạch, cấm đẩy dây rốn lên trên phần trình diện; gạc ngâm nước muối ấm chưa chứng minh lợi ích nên không phải bước bắt buộc và không được làm chậm nâng phần trình diện hay sinh khẩn (RCOG Green-top Guideline No. 50 năm 2014).
+> 4. Nâng phần trình diện khỏi dây rốn bằng tay trong âm đạo, giữ tới khi mổ hoặc tới khi bàng quang đã làm đầy đủ nâng thay tay.
+> 5. Dừng oxytocin nếu đang truyền; mẹ gối–ngực hoặc Sims đầu thấp; khi phải chờ hoặc chuyển phòng mổ, đặt Foley làm đầy bàng quang 500–750 ml nước muối sinh lý rồi kẹp ống, tháo hết ngay trước sinh hoặc mổ (RCOG Green-top Guideline No. 50 năm 2014).
+> 6. Dặn mẹ không rặn; tim thai còn bất thường dù đã giải phóng chèn ép và sinh bị chậm thì cân nhắc terbutaline 0,25 mg tiêm dưới da 1 liều sau rà chống chỉ định beta-mimetic ở mục 8, không để thuốc làm chậm mổ.
+> 7. Chuẩn bị mổ lấy thai cấp cứu ngay khi thai còn cứu được; nếu sinh đường âm đạo sắp xảy ra và nhanh hơn an toàn thì không trì hoãn để mổ.
+> 8. Ngôi ngang đủ tháng không sinh đường âm đạo được, mông chân vỡ ối dễ sa dây rốn hơn mông đủ và mông đùi.
 
 ![Thai nằm ngang trong tử cung với trục thai vuông góc trục mẹ — điểm dạy là không có cực thai trình diện khung chậu nên không sinh đường âm đạo được và vỡ ối dễ sa dây rốn. Nguồn: BMJ qua PMC, bài ngôi bất thường và đa thai.](images/05_ngoi_bat_thuong_5.jpg)
 
@@ -88,11 +95,15 @@
 
 &emsp;Ngôi mặt là đầu ngửa tối đa, mặt trình diện và điểm mốc là cằm.
 
-&emsp;Cằm trước có thể sinh đường âm đạo chọn lọc vì đầu ngửa rồi gấp qua tầng sinh môn, cằm sau thường không sinh được vì đầu không qua được khớp mu.
+&emsp;Cằm trước có thể sinh đường âm đạo chọn lọc vì đầu ngửa rồi gấp qua tầng sinh môn; cằm ngang còn tồn tại không sinh đường âm đạo được, chỉ theo dõi khi còn khả năng xoay thành cằm trước và chuyển dạ tiến triển, không xoay được thì mổ; cằm sau thường không sinh được vì đầu không qua được khớp mu.
+
+&emsp;Giác hút chống chỉ định ở mọi ngôi mặt, kể cả cằm trước; forceps cho cằm trước chỉ là việc của ê-kíp chuyên khoa khi đủ điều kiện sinh dụng cụ.
 
 &emsp;Ngôi trán là đầu ngửa một phần, trán trình diện và đường kính trình diện lớn, thường không sinh đường âm đạo nếu còn tồn tại lúc đủ tháng.
 
 &emsp;Ngôi thóp trước là đầu chưa cúi tốt, thóp trước trình diện và chuyển dạ có thể chậm hoặc đầu tự cúi thêm.
+
+&emsp;Phần ngôi mặt, ngôi trán và ngôi thóp trước trong bài dạy theo giáo trình sản khoa kinh điển và nguyên tắc cơ chế sinh, chưa đối chiếu một guideline riêng cho các ngôi này, nên không dùng số liệu ngôi mông để đỡ cho quyết định ở các ngôi đó.
 
 ![Hai hình thai đầu ngửa bất thường trong khung chậu mẹ — điểm dạy là đầu càng ngửa, đường kính trình diện càng lớn và khả năng sinh đường âm đạo càng phụ thuộc vị trí cằm hoặc trán. Nguồn: BMJ qua PMC, bài ngôi bất thường và đa thai.](images/04_ngoi_bat_thuong_4.jpg)
 
@@ -109,9 +120,9 @@
 ### 🛑 DỪNG 1 PHÚT — TỰ KIỂM TRA
 
 > 1. Kiểu mông nào nguy cơ sa dây rốn cao nhất?
-> 2. Ngôi mặt cằm sau vì sao khó sinh đường âm đạo?
+> 2. Ngôi mặt cằm ngang còn tồn tại và cằm sau vì sao khó sinh đường âm đạo, và có dùng giác hút được không?
 >
-> *(Đáp án: 1. Mông chân hoặc mông gối. 2. Cằm ở phía sau làm đầu ngửa không qua được khớp mu và cơ chế sinh bị chặn.)*
+> *(Đáp án: 1. Mông chân hoặc mông gối. 2. Cằm ngang còn tồn tại hoặc cằm sau làm đầu ngửa không qua được khớp mu và cơ chế sinh bị chặn; giác hút chống chỉ định ở mọi ngôi mặt.)*
 
 ---
 
@@ -210,7 +221,7 @@ Lực xoay quá mạnh hoặc kéo dài
 
 &emsp;Tầng 4: Tim thai chậm, thai thiếu oxy và toan máu nếu không giải phóng chèn ép và sinh nhanh.
 
-&emsp;Tầng 5: Ngôi ngang đủ tháng cần mổ chủ động hoặc ECV chọn lọc trước chuyển dạ, không chờ vỡ ối tại nhà.
+&emsp;Tầng 5: Ngôi ngang đủ tháng cần ECV chọn lọc hoặc mổ chủ động trước chuyển dạ; từ 37 tuần 0 ngày phải thảo luận nhập viện chờ sinh vì vỡ ối tại nhà dễ sa dây rốn, theo RCOG Green-top Guideline No. 50 năm 2014.
 
 ```text
 Ngôi ngang + vỡ ối
@@ -236,6 +247,10 @@ Ngôi ngang chưa vỡ ối
 &emsp;Ví dụ 3: Sản phụ đã sinh thường 1 lần, thai mông đủ, nước ối bình thường thường có cơ hội xoay tốt hơn con so mông lọt sâu và ít ối.
 
 &emsp;Bẫy hay nhầm là hứa chắc ECV thành công, trong khi tư vấn đúng là khoảng một nửa thành công tùy quần thể và yếu tố cá nhân.
+
+&emsp;Béo phì, mông đã lọt và bánh rau mặt trước chỉ làm ECV khó thành công hơn, không tự nó là chống chỉ định ECV.
+
+&emsp;Không dùng mô hình dự đoán thành công thường quy để từ chối chào ECV cho một người cụ thể (PMID: 28299867).
 
 ### 🛑 DỪNG 1 PHÚT — TỰ KIỂM TRA
 
@@ -278,27 +293,45 @@ Ngôi ngang chưa vỡ ối
 
 &emsp;Đồng thuận cần nói rõ lợi ích tránh mổ, khả năng thất bại, đau, tim thai chậm, chảy máu, vỡ ối, chuyển dạ và mổ cấp cứu hiếm gặp.
 
-&emsp;Chuẩn bị đường truyền, phòng mổ và ê kíp mổ lấy thai sẵn sàng theo ACOG (PMID: 30045211).
+&emsp;ECV làm tại nơi có siêu âm, theo dõi tim thai điện tử và mổ lấy thai được ngay khi cần (PMID: 28299867).
 
-### 3.4. Chống chỉ định và thận trọng ECV
+&emsp;Không nhịn ăn thường quy, không tiền mê thường quy và không đặt đường truyền tĩnh mạch thường quy trước ECV, trừ khi đường truyền cần cho thuốc giảm co tĩnh mạch (PMID: 28299867).
+
+### 3.4. Chống chỉ định và thận trọng ECV [CỐT LÕI]
+
+&emsp;Chưa có đồng thuận chung về điều kiện đủ và chống chỉ định ECV giữa các guideline (PMID: 28299867).
+
+&emsp;Chỉ rau bong non, tiền sản giật nặng và Doppler hoặc biểu đồ tim thai bất thường là chống chỉ định được bằng chứng ủng hộ trực tiếp (PMID: 28299867).
+
+&emsp;Các tình huống dưới đây là chống chỉ định hoặc lý do không chào ECV theo thực hành guideline, cần đọc kèm điều kiện của từng người.
 
 | Nhóm | Tình huống | Quyết định |
 |---|---|---|
-| Không ECV | Rau tiền đạo, mạch máu tiền đạo, vỡ ối, chảy máu gần đây | Kế hoạch sinh theo nguyên nhân, thường mổ |
-| Không ECV | Tim thai không yên tâm, đa thai, cần mổ vì lý do khác | Không xoay để tránh mổ đã có chỉ định |
-| Thận trọng | Mổ lấy thai cũ, ít ối, thai nhỏ, tử cung dị dạng | Cá thể hóa và hội chẩn |
-| Thận trọng | Béo phì, mông lọt sâu, bánh rau mặt trước | Tư vấn khả năng thành công thấp hơn |
+| Không ECV | Đã có lý do mổ lấy thai tuyệt đối, ví dụ rau tiền đạo lớn | Không xoay để tránh mổ đã có chỉ định |
+| Không ECV | Rau bong non, tiền sản giật nặng, Doppler hoặc biểu đồ tim thai bất thường | Xử trí nguyên nhân và kế hoạch sinh, không xoay |
+| Không ECV | Đa thai, trừ ngoại lệ sau khi thai thứ nhất đã sinh | Không ECV thường quy cho thai thứ nhất |
+| Không ECV | Mẫn cảm Rh đã hình thành, chảy máu âm đạo hiện tại hoặc gần đây dưới 1 tuần | Không xoay, đánh giá mẹ và thai |
+| Không ECV | Theo dõi tim thai điện tử bất thường, đã vỡ ối | Không xoay, xử trí theo tình trạng thai |
+| Không ECV | Mẹ từ chối hoặc không thể cho đồng thuận có hiểu biết | Tôn trọng từ chối, chốt kế hoạch sinh khác |
+| Thận trọng thêm | Ít ối hoặc tăng huyết áp | Chỉ cân nhắc tại cơ sở đủ điều kiện và ê kíp kinh nghiệm; tăng huyết áp thì không dùng beta-mimetic, lối ra mặc định là ECV không thuốc giảm co hoặc bỏ ECV và chốt kế hoạch sinh; gây tê trục không kèm thuốc giảm co chưa đủ dữ liệu để kết luận hiệu quả nên không dạy như thuốc thay thế, chỉ cân nhắc chọn lọc vì lý do giảm đau hoặc lần thử lại sau đánh giá tim mạch và gây mê, không an toàn thì không gây tê trục; không tự thay nifedipine hay atosiban |
+| Không tự cấm | Mổ lấy thai cũ 1 lần, RhD âm tính chưa mẫn cảm | Cân nhắc chọn lọc, RhD âm tính cần anti-D sau thủ thuật |
 
-&emsp;Mổ lấy thai cũ không tự động cấm ECV ở người phù hợp sinh đường âm đạo sau mổ, nhưng cần tư vấn và chọn lọc kỹ.
+&emsp;Mổ lấy thai cũ 1 lần không tự động cấm ECV ở người phù hợp sinh đường âm đạo sau mổ, nhưng cần tư vấn riêng về sẹo tử cung.
 
-&emsp;RhD âm tính không cấm ECV, mà cần anti-D sau thủ thuật nếu chưa mẫn cảm.
+&emsp;ECV sau 1 lần mổ lấy thai có vẻ không nguy cơ hơn tử cung không sẹo, nhưng số ca đã báo cáo còn ít nên chưa đủ kết luận chắc về nguy cơ vỡ tử cung rất thấp (PMID: 28299867).
+
+&emsp;RhD âm tính chưa mẫn cảm không cấm ECV, mà cần xét nghiệm xuất huyết mẹ–thai và anti-D sau thủ thuật.
+
+&emsp;Ví dụ biên: Thai 37 tuần ngôi mông, huyết áp tăng nhẹ nhưng chưa tiền sản giật nặng và tim thai yên tâm thì thuộc nhóm thận trọng thêm cho ECV, khác hẳn tiền sản giật nặng là không ECV; nhưng tăng huyết áp vẫn là lý do không dùng beta-mimetic, nên lối ra mặc định là ECV không thuốc giảm co hoặc bỏ ECV và chốt kế hoạch sinh; gây tê trục không kèm thuốc giảm co chưa đủ dữ liệu để kết luận hiệu quả nên không dạy như thuốc thay thế, chỉ cân nhắc chọn lọc vì lý do giảm đau hoặc lần thử lại sau đánh giá tim mạch và gây mê, không an toàn thì không gây tê trục; không tự thay nifedipine hay atosiban. Ví dụ biên cấm cả hai đường: bệnh tim đáng kể cấm beta-mimetic và đánh giá gây mê cũng không cho phép gây tê trục thì chỉ còn ECV không thuốc tại nơi mổ ngay được hoặc bỏ ECV và chốt kế hoạch sinh, không tự thay nifedipine hay atosiban.
+
+&emsp;Ví dụ biên: Thai 37 tuần ngôi mông kèm chảy máu âm đạo cách đây 3 ngày thì chưa qua mốc 1 tuần, không chào ECV ở lần khám này.
 
 ### 3.5. Chẩn đoán phân biệt
 
 | Tình huống | Giống nhau | Khác — điểm quyết định |
 |---|---|---|
 | Mông đủ và mông chân | Đều ngôi mông | Chân dưới mông làm sa dây rốn dễ hơn |
-| Ngôi mặt cằm trước và cằm sau | Đều mặt trình diện | Cằm trước có thể sinh chọn lọc, cằm sau thường mổ |
+| Ngôi mặt cằm trước, cằm ngang và cằm sau | Đều mặt trình diện | Cằm trước có thể sinh chọn lọc, cằm ngang còn tồn tại và cằm sau cần mổ; cấm giác hút mọi ngôi mặt |
 | Ngôi trán và ngôi thóp trước | Đầu chưa cúi tốt | Trán trình diện đường kính lớn và khó tự sửa hơn |
 | Ngôi ngang và ngôi chéo | Trục thai không dọc | Ngang vuông góc, chéo còn khả năng thành thế dọc |
 
@@ -315,19 +348,35 @@ Ngôi ngang chưa vỡ ối
 
 ### 4.1. ACOG 221 và RCOG 20a — chào ECV đúng người, đúng nơi
 
-&emsp;ACOG 221 tổng hợp bằng chứng ECV và khuyến cáo thực hành, nhấn mạnh chọn lọc bệnh nhân và sẵn sàng xử trí biến chứng (PMID: 32332415).
+&emsp;ACOG 221 tổng hợp bằng chứng ECV và khuyến cáo thực hành, nhấn mạnh chọn lọc bệnh nhân và sẵn sàng xử trí biến chứng (PMID: 32332415) [NGOÀI ABSTRACT].
 
 &emsp;Dạy thế nào: ECV là thủ thuật phòng sinh có chuẩn bị mổ cấp cứu, không phải thao tác khám thai thường quy tại phòng khám thiếu hỗ trợ.
 
 &emsp;RCOG Green-top Guideline No. 20a là guideline ngoại xoay và giảm ngôi mông đủ tháng (PMID: 28299867).
 
-&emsp;Dạy thế nào: Chào ECV từ 36 tuần ở con so và 37 tuần ở người đã sinh theo RCOG Green-top Guideline No. 20a (PMID: 28299867), đồng thời tôn trọng khung ACOG Practice Bulletin No. 221 từ 37 tuần (PMID: 32332415) [NGOÀI ABSTRACT] và điều kiện cơ sở; mốc RCOG ở câu này không gắn nhãn ngoài abstract vì toàn văn RCOG Green-top Guideline No. 20a đã đọc trực tiếp.
+&emsp;Dạy thế nào: Chào ECV từ 36 tuần 0 ngày ở con so và 37 tuần 0 ngày ở người đã sinh theo RCOG Green-top Guideline No. 20a (PMID: 28299867), đồng thời tôn trọng khung ACOG Practice Bulletin No. 221 từ 37 tuần 0 ngày (PMID: 32332415) [NGOÀI ABSTRACT] và điều kiện cơ sở.
 
 &emsp;Tư vấn thành công phải có mẫu số: RCOG Green-top Guideline No. 20a nêu khoảng 50 trong 100 lần thử ECV thành công, khoảng 40 trong 100 lần thử ở con so và khoảng 60 trong 100 lần thử ở người đã sinh (PMID: 28299867).
 
-&emsp;Phân tích gộp được ACOG Practice Bulletin No. 221 trích dẫn gồm 84 nghiên cứu với mẫu số 12.955 lần thử xoay, tỉ lệ thành công gộp 58%, biến chứng gộp 6,1%, biến chứng nặng 0,24% và mổ lấy thai cấp cứu 0,35% (PMID: 32332415) [NGOÀI ABSTRACT].
+&emsp;Không có trần tuổi thai cho chào ECV, nhưng chống chỉ định có thể gặp nhiều hơn khi thai càng lớn (PMID: 28299867).
 
-&emsp;Quy đổi cùng mẫu số 1.000 lần thử ECV: khoảng 580 lần xoay thành công, khoảng 61 lần có biến chứng đa số là bất thường tim thai thoáng qua, khoảng 2 đến 3 lần biến chứng nặng và khoảng 3 đến 5 lần mổ cấp cứu [NGOÀI ABSTRACT] cho phần quy đổi từ phân tích gộp ACOG, trong đó RCOG nêu nguy cơ mổ cấp cứu trong 24 giờ sau ECV khoảng 0,5%, tức khoảng 1 trong 200 lần thử (PMID: 28299867).
+&emsp;Trước 36 tuần, ECV chưa có lợi ích rõ vì thai còn tự xoay và biến chứng có thể gây sinh non, nên không tự mở rộng cửa sổ xuống sớm hơn (PMID: 28299867).
+
+&emsp;ECV trong chuyển dạ có thể cân nhắc khi màng ối còn nguyên, không chống chỉ định và mẹ đồng thuận được (PMID: 28299867).
+
+&emsp;Ngôi không ổn định chỉ xoay trong khởi phát chuyển dạ ổn định khi đã có chỉ định khởi phát thật, không khởi phát chỉ để xoay hoặc chỉ để ổn định ngôi (PMID: 28299867); với ngôi ngang hoặc không ổn định đủ tháng mà đã có chỉ định khởi phát thật, xoay thành ngôi đầu rồi phá ối có kiểm soát kèm oxytocin chỉ là lựa chọn của ê-kíp đủ điều kiện tại nơi mổ sẵn sàng ngay, vì nguy cơ gồm sa dây rốn, ngôi ngang trong chuyển dạ và biểu đồ tim thai bất thường, và không phải mặc định thay nhập viện và mổ chủ động.
+
+&emsp;Ví dụ biên: Ngôi không ổn định đủ tháng nhưng không có chỉ định khởi phát thật thì không khởi phát để ổn định ngôi, mà thảo luận nhập viện từ 37 tuần 0 ngày, ECV chọn lọc hoặc lịch mổ chủ động theo giao thức cơ sở.
+
+&emsp;Phân tích gộp Grootscholten gồm 84 nghiên cứu với 12.955 lần thử xoay ở thai đơn ngôi mông sau 36 tuần, biến chứng gộp 6,1%, biến chứng nặng 0,24% và mổ lấy thai cấp cứu quanh thủ thuật 0,35% (PMID: 18978117).
+
+&emsp;Tỉ lệ thành công gộp 58% được trích qua guideline và tổng quan thứ cấp, không nằm trong abstract của phân tích gộp gốc [NGOÀI ABSTRACT].
+
+&emsp;Hai con số mổ cấp cứu có cửa sổ khác nhau nên không gộp thành một khoảng chung.
+
+&emsp;Mổ cấp cứu quanh thủ thuật là 0,35% trong phân tích gộp Grootscholten (PMID: 18978117).
+
+&emsp;Mổ cấp cứu trong 24 giờ sau ECV là khoảng 0,5%, tức khoảng 1 trong 200 lần thử, và hơn 90% ca mổ này do chảy máu âm đạo hoặc biểu đồ tim thai bất thường sau thủ thuật (PMID: 28299867).
 
 &emsp;Thuốc giãn tử cung, thường terbutaline, làm tăng khả năng xoay thành công và cần theo dõi mạch, huyết áp, run tay và hồi hộp.
 
@@ -341,13 +390,29 @@ Ngôi ngang chưa vỡ ối
 
 &emsp;Dạy thế nào: Số liệu này giải thích xu hướng mổ chủ động cho ngôi mông đủ tháng, nhưng không xóa lựa chọn sinh ngôi mông chọn lọc tại trung tâm có kinh nghiệm và giao thức chặt.
 
+&emsp;Tư vấn hiện nay phải thêm số tuyệt đối: tử vong chu sinh khoảng 0,5 trên 1.000 với mổ lấy thai sau 39 tuần 0 ngày, khoảng 2,0 trên 1.000 với sinh ngôi mông đường âm đạo chủ động và khoảng 1,0 trên 1.000 với sinh ngôi đầu chủ động, theo RCOG Green-top Guideline No. 20b năm 2017; con số 0,5 trên 1.000 của RCOG tính cho mổ sau mốc 39 tuần 0 ngày và RCOG không tự ấn định ngày mổ hay trần trên, còn lịch mổ chủ động được xếp ở hoặc từ 39 tuần 0 ngày theo giao thức cơ sở, không thường quy trước 39 tuần nếu không có chỉ định sớm hơn theo NICE Guideline NG192 và không chờ vô định qua mốc này.
+
+&emsp;Sinh ngôi mông chủ động làm tăng Apgar thấp và biến chứng nặng ngắn hạn, nhưng chưa cho thấy tăng bệnh tật dài hạn, theo RCOG Green-top Guideline No. 20b năm 2017.
+
+&emsp;Khoảng 40 trong 100 người dự định sinh ngôi mông đường âm đạo cuối cùng cần mổ cấp cứu trong chuyển dạ, theo RCOG Green-top Guideline No. 20b năm 2017.
+
+&emsp;Biến chứng mẹ thấp nhất khi sinh thường thành công, mổ chủ động cao hơn sinh thường thành công một ít và mổ cấp cứu cao nhất, nên tư vấn không chỉ nói nguy cơ cho trẻ, theo RCOG Green-top Guideline No. 20b năm 2017.
+
+&emsp;Tư vấn mổ chủ động còn phải đánh giá cá thể nguy cơ dài hạn của mổ lấy thai cho lần mang thai sau theo hồ sơ và ý định sinh sản của người bệnh, theo RCOG Green-top Guideline No. 20b năm 2017.
+
+&emsp;Dạy thế nào: Term Breech Trial là thử nghiệm năm 2000, chọn lọc và giao thức sinh ngôi mông hiện nay khác, nên đặt số của thử nghiệm cạnh số tuyệt đối hiện nay thay vì dùng một mình để dọa người bệnh.
+
 &emsp;ACOG 745 nêu sinh đường âm đạo thai đơn ngôi mông đủ tháng có thể hợp lý theo giao thức bệnh viện về chọn lọc và xử trí chuyển dạ (PMID: 30045211).
 
 &emsp;Dạy thế nào: Quyết định phụ thuộc mong muốn người bệnh, kinh nghiệm ê kíp và khả năng mổ cấp cứu, không chỉ tên ngôi.
 
 ### 4.3. Sau ECV thành công vẫn cần theo dõi
 
-&emsp;Thai có thể xoay lại thành ngôi mông sau ECV thành công, nên cần khám hoặc siêu âm lại trước sinh và khi vào chuyển dạ.
+&emsp;Thai xoay lại thành ngôi mông sau ECV thành công ở khoảng 3 trong 100 ca, nên cần khám hoặc siêu âm lại trước sinh và khi vào chuyển dạ (PMID: 28299867).
+
+&emsp;Sau ECV thất bại từ 36 tuần 0 ngày, chỉ khoảng 3 đến 7 trong 100 thai tự xoay thành ngôi đầu (PMID: 28299867).
+
+&emsp;Chuyển dạ sau ECV thành công có tỉ lệ mổ lấy thai và sinh dụng cụ hơi cao hơn chuyển dạ ngôi đầu tự nhiên, nên ECV thành công không đồng nghĩa đường sinh chắc chắn dễ (PMID: 28299867).
 
 &emsp;ECV thành công không bảo đảm sinh đường âm đạo, vì chuyển dạ không tiến triển, suy thai hoặc chỉ định khác vẫn có thể xảy ra.
 
@@ -359,7 +424,11 @@ Ngôi ngang chưa vỡ ối
 
 &emsp;Điểm 1: Gây tê trục thần kinh có thể tăng thành công ECV ở một số nghiên cứu nhưng tăng tụt huyết áp và cần nguồn lực gây mê.
 
-&emsp;Dạy thế nào: Không hứa gây tê cho mọi ECV, quyết định theo đau, khả năng xoay và ê kíp gây mê.
+&emsp;Dạy thế nào: Không gây tê trục thần kinh thường quy cho mọi ECV, nhưng cân nhắc ở lần thử lại hoặc khi mẹ không chịu được thủ thuật nếu không giảm đau (PMID: 28299867).
+
+&emsp;ACOG Practice Bulletin No. 221 bản interim update năm 2020 khuyến cáo cân nhắc gây tê trục thần kinh kết hợp thuốc giảm co để tăng thành công ECV, đồng thời ghi dữ liệu chưa đủ để kết luận về gây tê trục không kèm thuốc giảm co [NGOÀI ABSTRACT].
+
+&emsp;Dạy thế nào: Khi beta-mimetic bị cấm, lối ra mặc định là ECV không thuốc giảm co hoặc bỏ ECV và chốt kế hoạch sinh; gây tê trục không kèm thuốc giảm co chưa đủ dữ liệu để kết luận hiệu quả nên không dạy như thuốc thay thế, chỉ cân nhắc chọn lọc vì lý do giảm đau hoặc lần thử lại sau đánh giá tim mạch và gây mê, không an toàn thì không gây tê trục; không tự thay nifedipine hay atosiban.
 
 &emsp;Điểm 2: ECV sớm hơn có thể xoay dễ hơn nhưng thai tự xoay và sinh non nếu biến chứng làm lợi ích chưa rõ.
 
@@ -385,19 +454,39 @@ Ngôi ngang chưa vỡ ối
 
 &emsp;Bước chuẩn bị gồm xác nhận tuổi thai, siêu âm, theo dõi tim thai, huyết áp, mạch, nhóm máu, đồng thuận và phòng mổ sẵn sàng.
 
-&emsp;Bước thuốc gồm cân nhắc terbutaline 0,25 mg, tức 250 microgam, tiêm dưới da trước thủ thuật theo phác đồ cơ sở, theo dõi nhịp tim mẹ và chống chỉ định (liều thực hành theo RCOG Green-top Guideline No. 20a đã đọc toàn văn, PMID: 28299867, nên liều này không gắn nhãn ngoài abstract; thuốc giãn tử cung được ACOG Practice Bulletin No. 221 khuyến cáo cân nhắc, PMID: 32332415) [NGOÀI ABSTRACT] cho phần khuyến cáo ACOG.
+&emsp;Trước thuốc giảm co phải rà chống chỉ định: không dùng thuốc beta-mimetic khi bệnh tim đáng kể hoặc tăng huyết áp, và thuốc mất hiệu quả ở người đang dùng thuốc chẹn beta như labetalol (PMID: 28299867).
+
+&emsp;Terbutaline còn chống chỉ định khi quá mẫn với amin giao cảm hoặc bất kỳ thành phần nào của thuốc theo nhãn terbutaline sulfate tiêm (DailyMed, Hoa Kỳ), và chỉ dùng 1 liều cho ECV, không tự lặp liều vì liều lặp trên nhãn là cho co thắt phế quản, không phải cho ECV.
+
+&emsp;Bước thuốc gồm terbutaline 250 microgam, tức 0,25 mg, tiêm dưới da 1 liều trước thủ thuật, hoặc salbutamol 250 microgam pha trong 25 ml nước muối sinh lý thành 10 microgam mỗi ml, tiêm tĩnh mạch chậm, khi không chống chỉ định (PMID: 28299867).
+
+&emsp;Đường truyền tĩnh mạch chỉ đặt khi cần cho salbutamol tĩnh mạch hoặc xử trí khác, không đặt thường quy cho mọi ECV (PMID: 28299867).
 
 &emsp;Bước xoay gồm mẹ nằm ngửa hơi nghiêng trái, bàng quang trống, gel trên bụng, nâng mông khỏi khung chậu và hướng đầu xuống theo vòng lăn trước.
 
-![Lưu đồ ECV của ACOG: đánh giá ngôi từ 36 tuần 0 ngày, hẹn ECV từ 37 tuần 0 ngày \[NGOÀI ABSTRACT\], xác nhận ngôi bằng siêu âm, đánh giá tim thai bằng NST hoặc BPP, rà chống chỉ định, đồng thuận, cân nhắc gây tê trục thần kinh (ô vàng) và thuốc giãn tử cung beta-agonist đường tiêm, xoay với siêu âm ngắt quãng, theo dõi tim thai và cơn co sau xoay, kèm nhánh thành công và thất bại — điểm dạy là ECV cần chuẩn bị và điểm dừng; RCOG chào từ 36 tuần ở con so. Nguồn: ACOG, Practice Bulletin No. 221 về ngoại xoay thai.](images/12_acog_ecv_quy_trinh.jpg)
+![Lưu đồ ECV của ACOG, số in trên ảnh đã chép: đánh giá ngôi từ 36 tuần 0 ngày trở lên, hẹn ECV từ 37 tuần 0 ngày trở lên \[NGOÀI ABSTRACT\], xác nhận ngôi bằng siêu âm, đánh giá tim thai bằng NST hoặc BPP, rà chống chỉ định, đồng thuận, cân nhắc gây tê trục thần kinh (ô vàng) và thuốc giảm co beta-agonist đường tiêm trừ khi chống chỉ định, xoay với siêu âm ngắt quãng, theo dõi tim thai và cơn co sau xoay, kèm nhánh thành công, xoay lại mông, tự xoay đầu, còn mông và thử lại — điểm dạy là ECV cần chuẩn bị và điểm dừng; RCOG chào từ 36 tuần 0 ngày ở con so và từ 37 tuần 0 ngày ở người đã sinh. Nguồn: ACOG, Practice Bulletin No. 221 về ngoại xoay thai.](images/12_acog_ecv_quy_trinh.jpg)
 
 &emsp;Nếu vòng lăn trước thất bại, vòng lăn sau có thể được thử bởi người có kinh nghiệm, với siêu âm ngắt quãng kiểm tra tim thai và vị trí thai.
 
-&emsp;Dừng khi mẹ đau nhiều, tim thai chậm kéo dài, chảy máu, vỡ ối hoặc thai không xoay dễ dàng.
+&emsp;Tối đa 4 lần thử xoay, tổng thời gian thao tác gợi ý tối đa 10 phút, và chỉ người đã được đào tạo hoặc học viên dưới giám sát trực tiếp mới làm ECV (PMID: 28299867).
+
+&emsp;Dừng sớm hơn trần khi mẹ đau nhiều, thai không xoay dễ dàng, chảy máu, vỡ ối hoặc tim thai bất thường.
+
+&emsp;Theo dõi tim thai điện tử trước và sau ECV, siêu âm trong và sau thủ thuật để xác nhận nhịp tim thai bình thường (PMID: 28299867).
+
+&emsp;Tim thai chậm thoáng qua dưới 3 phút sau ECV thường gặp, nhưng vẫn phải theo dõi liên tục ở tư thế nghiêng trái (PMID: 28299867).
+
+&emsp;Tim thai chậm từ 3 tới 6 phút thì dừng xoay, nghiêng trái, theo dõi liên tục, gọi ê-kíp và chuẩn bị sẵn mổ lấy thai loại I trong lúc chờ hồi phục, không chờ thụ động (PMID: 28299867).
+
+&emsp;Tim thai chậm không cải thiện sau 6 phút thì chuẩn bị mổ lấy thai loại I ngay, tức mổ cấp cứu khẩn nhất, và chỉ dừng chuẩn bị khi tim thai hồi phục rõ trong lúc chuẩn bị và ê-kíp cấp cao quyết định, không cải thiện thì vào mổ (PMID: 28299867); mốc 6 phút này riêng cho ECV, không dùng mốc 9 phút của biểu đồ tim thai trong chuyển dạ để trì hoãn.
+
+&emsp;Chảy máu âm đạo, đau bụng không giải thích được hoặc biểu đồ tim thai bất thường kéo dài sau ECV đều là chỉ định sinh khẩn (PMID: 28299867).
 
 &emsp;Sau thủ thuật, siêu âm xác nhận ngôi, theo dõi tim thai, cho anti-D nếu RhD âm tính chưa mẫn cảm và dặn dấu hiệu quay lại.
 
-&emsp;Ví dụ 7: ECV xoay được nhưng tim thai chậm thoáng qua rồi hồi phục, theo dõi tiếp và ra viện khi tim thai yên tâm, không mổ ngay chỉ vì một đoạn chậm đã hồi phục.
+&emsp;Ví dụ 7: ECV xoay được, tim thai chậm 2 phút rồi hồi phục, mẹ nghiêng trái và theo dõi liên tục tới khi yên tâm, không mổ ngay chỉ vì đoạn chậm dưới 3 phút đã hồi phục.
+
+&emsp;Ví dụ biên: Tim thai chậm đã 4 phút thì đang ở khoảng 3 tới 6 phút, dừng xoay, nghiêng trái, theo dõi liên tục và chuẩn bị sẵn mổ loại I; nếu đã 7 phút và không cải thiện thì qua mốc 6 phút, vào mổ loại I thay vì tiếp tục chờ hoặc thử xoay thêm; nếu ở phút 6 đến 7 tim thai đang hồi phục rõ nhưng chưa bình thường thì vẫn giữ chuẩn bị mổ loại I và chỉ dừng khi hồi phục rõ hẳn theo quyết định ê-kíp cấp cao.
 
 &emsp;Bẫy hay nhầm là cố xoay nhiều lần bằng lực mạnh, trong khi ECV đúng là lực vừa, ngắn và dừng sớm khi khó.
 
@@ -408,14 +497,15 @@ Ngôi ngang chưa vỡ ối
 **Kế hoạch mẫu:**
 1. Siêu âm xác nhận ngôi, nước ối, bánh rau, đầu cúi và cân nặng thai.
 2. Theo dõi tim thai trước thủ thuật, đo mạch và huyết áp mẹ.
-3. Terbutaline 0,25 mg tiêm dưới da trước ECV nếu không chống chỉ định và theo phác đồ cơ sở (RCOG Green-top Guideline No. 20a đã đọc toàn văn, PMID: 28299867).
-4. Xoay vòng lăn trước dưới siêu âm ngắt quãng, dừng nếu đau nhiều hoặc tim thai chậm kéo dài.
-5. Siêu âm lại, theo dõi tim thai sau thủ thuật và hẹn khám lại ngôi thai.
+3. Rà chống chỉ định thuốc beta-mimetic, rồi terbutaline 250 microgam tiêm dưới da 1 liều, không tự lặp, hoặc salbutamol 250 microgam tĩnh mạch chậm khi chọn đường tĩnh mạch (PMID: 28299867).
+4. Xoay vòng lăn trước dưới siêu âm ngắt quãng, tối đa 4 lần thử trong 10 phút, dừng sớm khi đau nhiều, khó xoay hoặc tim thai bất thường.
+5. Siêu âm lại, theo dõi tim thai sau thủ thuật, xử trí tim thai chậm theo mốc dưới 3 phút, từ 3 tới 6 phút chuẩn bị sẵn mổ loại I và không cải thiện sau 6 phút thì chuẩn bị mổ loại I ngay, chỉ dừng khi hồi phục rõ và ê-kíp cấp cao quyết định, không cải thiện thì vào mổ, rồi hẹn khám lại ngôi thai.
 
 **Giải thích kế hoạch:**
 - **Tại sao thuốc giãn tử cung:** Tử cung mềm hơn giúp thai lăn dễ hơn.
 - **Tại sao theo dõi tim thai:** Dây rốn và bánh rau chịu lực kéo ngắn hạn.
-- **Tại sao phòng mổ sẵn sàng:** Hiếm khi cần mổ cấp cứu vì suy thai hoặc chảy máu.
+- **Tại sao nơi mổ được ngay:** Mổ cấp cứu trong 24 giờ khoảng 0,5%, chủ yếu vì chảy máu hoặc biểu đồ tim thai bất thường (PMID: 28299867).
+- **Vì sao không đường truyền thường quy:** Chỉ đặt khi cần thuốc tĩnh mạch hoặc xử trí khác, không nhịn ăn và không tiền mê thường quy (PMID: 28299867).
 - **Dặn quay lại:** Đau bụng, ra huyết, vỡ ối, giảm cử động thai hoặc cơn co đều.
 
 ### 5.4. Phác đồ mẫu 2 — ECV thất bại, ngôi mông còn lại [CỐT LÕI]
@@ -423,37 +513,105 @@ Ngôi ngang chưa vỡ ối
 &emsp;Tình huống mẫu: Thai 37 tuần mông đùi, ECV thất bại, nước ối bình thường, cân nặng ước tính phù hợp, mẹ chưa quyết định đường sinh.
 
 **Kế hoạch mẫu:**
-1. Tư vấn mổ chủ động và sinh ngôi mông đường âm đạo chọn lọc bằng số liệu Term Breech Trial và điều kiện ê kíp tại cơ sở.
-2. Nếu chọn mổ chủ động, lên lịch đủ tháng theo giao thức cơ sở và dặn đến viện ngay khi chuyển dạ hoặc vỡ ối trước lịch.
+1. Tư vấn mổ chủ động và sinh ngôi mông chọn lọc bằng số tuyệt đối tử vong chu sinh 0,5 so với 2,0 trên 1.000, mổ cấp cứu khoảng 40% khi dự định sinh mông, số Term Breech Trial và điều kiện ê kíp tại cơ sở.
+2. Nếu chọn mổ chủ động, lên lịch ở hoặc từ 39 tuần 0 ngày theo giao thức cơ sở nếu không có chỉ định mổ sớm hơn, không chờ vô định qua mốc này, và dặn đến viện ngay khi chuyển dạ hoặc vỡ ối trước lịch.
 3. Nếu chọn sinh ngôi mông, chỉ tại nơi có giao thức chọn lọc, bác sĩ kinh nghiệm, theo dõi tim thai liên tục và mổ cấp cứu sẵn sàng.
 4. Siêu âm lại trước sinh để xác nhận kiểu mông, đầu cúi, cân nặng và bánh rau.
 
 **Giải thích kế hoạch:**
 - **Tại sao không chờ vô định:** Chuyển dạ hoặc vỡ ối bất ngờ làm tăng nguy cơ sa dây rốn và mổ cấp cứu khó hơn.
 - **Tại sao ê kíp quan trọng:** Sinh ngôi mông cần thao tác đầu hậu và xử trí kẹt đầu thành thạo.
-- **Mốc đổi kế hoạch:** Mông chân, đầu ngửa, thai quá lớn hoặc quá nhỏ, suy thai hoặc chuyển dạ không tiến triển.
+- **Mốc đổi kế hoạch:** Mông chân, đầu cổ ngửa quá mức, cân nặng ước tính trên 3,8 kg hoặc dưới bách phân vị 10 theo RCOG, ngoài khung 2.800 đến 4.000 g theo SOGC Guideline No. 384 năm 2019, thai suy trước sinh hoặc chuyển dạ không tiến triển; hồ sơ phải ghi đang theo khung cân nặng nào.
 
 ### 5.5. Ngôi ngang, ngôi mặt, ngôi trán trong chuyển dạ
 
 &emsp;Ngôi ngang trong chuyển dạ đủ tháng cần mổ lấy thai, đặc biệt khi vỡ ối hoặc sa tay, sa dây rốn.
 
-&emsp;Ngôi mặt cằm trước có thể theo dõi sinh đường âm đạo chọn lọc nếu chuyển dạ tiến triển và tim thai yên tâm, cằm sau cần mổ.
+&emsp;Ngôi mặt cằm trước có thể theo dõi sinh đường âm đạo chọn lọc nếu chuyển dạ tiến triển và tim thai yên tâm; cằm ngang còn tồn tại không sinh đường âm đạo được, chỉ theo dõi khi còn khả năng xoay thành cằm trước, không xoay được thì mổ; cằm sau cần mổ; giác hút chống chỉ định ở mọi ngôi mặt.
 
 &emsp;Ngôi trán còn tồn tại, chuyển dạ không tiến triển hoặc suy thai cần mổ, không cố kéo hoặc xoay tay trong âm đạo ngoài ê kíp chuyên sâu.
 
 &emsp;Ngôi phức hợp tay cạnh đầu có thể theo dõi nếu tay rút lên và chuyển dạ tiến triển, nhưng sa dây rốn thì mổ cấp cứu.
 
+&emsp;Sa dây rốn trong lúc chờ mổ, theo RCOG Green-top Guideline No. 50 năm 2014: gọi hỗ trợ, dừng oxytocin nếu đang truyền, nâng phần trình diện khỏi dây rốn bằng tay trong âm đạo, mẹ gối–ngực hoặc Sims đầu thấp, dặn không rặn và theo dõi tim thai liên tục.
+
+&emsp;Dây rốn ngoài âm đạo thì chạm càng ít càng tốt để tránh co mạch, cấm đẩy dây rốn lên trên phần trình diện và không để thao tác với dây rốn làm chậm nâng phần trình diện hay sinh khẩn; gạc ngâm nước muối ấm chỉ là cách một số nơi dùng và chưa chứng minh lợi ích theo RCOG Green-top Guideline No. 50 năm 2014, nên không dạy như bước bắt buộc.
+
+&emsp;Phân loại sinh khẩn khi sa dây rốn theo RCOG Green-top Guideline No. 50 năm 2014: biểu đồ tim thai nghi ngờ hoặc bệnh lý thì mổ lấy thai loại 1 với mục tiêu sinh trong 30 phút hoặc sớm hơn mà không làm mất an toàn cho mẹ; tim thai bình thường có thể cân nhắc mổ loại 2 nhưng phải theo dõi tim thai liên tục và chuyển ngay sang loại 1 nếu biểu đồ bất thường; sinh đường âm đạo chỉ khi cổ tử cung mở hết và sinh nhanh, an toàn hơn mổ.
+
+&emsp;Tư thế gối–ngực không an toàn khi chuyển bằng xe cấp cứu, lúc đó dùng Sims quá mức, tức nghiêng trái kê gối dưới hông, hoặc nghiêng trái đầu thấp, đồng thời vẫn nâng phần trình diện bằng tay hoặc bàng quang đã làm đầy, theo RCOG Green-top Guideline No. 50 năm 2014.
+
+&emsp;Khi phải chờ hoặc chuyển phòng mổ, đặt Foley làm đầy bàng quang 500–750 ml nước muối sinh lý rồi kẹp ống để bàng quang nâng phần trình diện thay tay, và tháo hết bàng quang ngay trước sinh hoặc mổ.
+
+&emsp;Tim thai còn bất thường dù đã giải phóng chèn ép và sinh bị chậm thì cân nhắc terbutaline 0,25 mg tiêm dưới da 1 liều sau rà chống chỉ định beta-mimetic ở mục 8, không để thuốc làm chậm mổ; nếu sinh đường âm đạo sắp xảy ra và nhanh hơn an toàn thì không trì hoãn để mổ.
+
+&emsp;Quyết định ngôi mặt, ngôi trán và ngôi phức hợp theo cơ chế sinh và diễn tiến chuyển dạ; sa dây rốn theo RCOG Green-top Guideline No. 50 năm 2014.
+
 ### 5.6. Sinh ngôi mông đường âm đạo — nguyên tắc an toàn
 
-&emsp;Chọn lọc thường gồm mông đùi hoặc mông đủ, đầu cúi, cân nặng phù hợp, khung chậu đủ, chuyển dạ tự nhiên tiến triển và ê kíp kinh nghiệm.
+&emsp;Chọn lọc thường gồm mông đùi hoặc mông đủ, đầu cúi hoặc trung tính, chuyển dạ tự nhiên tiến triển và ê kíp kinh nghiệm.
 
-&emsp;Không kéo thân thai xuống, để mông và thân sinh tự nhiên tới rốn rồi mới hỗ trợ tay và đầu hậu theo kỹ thuật chuyên khoa.
+&emsp;Yếu tố nguy cơ cao cho sinh ngôi mông đường âm đạo gồm cổ thai ngửa quá mức trên siêu âm, cân nặng ước tính trên 3,8 kg, cân nặng dưới bách phân vị 10, ngôi mông chân và bằng chứng thai suy trước sinh, theo RCOG Green-top Guideline No. 20b năm 2017.
+
+&emsp;SOGC Guideline No. 384 năm 2019 chọn cân nặng ước tính 2.800 đến 4.000 g cho sinh ngôi mông chủ động (PMID: 31331608) [NGOÀI ABSTRACT].
+
+&emsp;Hai ngưỡng cân nặng lệch nhau ở đầu trên, chọn lọc phải ghi rõ ngưỡng của giao thức đang dùng, không viết cân nặng phù hợp chung chung; đầu dưới của SOGC cũng là ngưỡng thật, thai quá nhỏ không được chào sinh mông chỉ vì trên bách phân vị 10.
+
+&emsp;Ví dụ biên: Thai mông đùi ước tính 3,9 kg đã qua ngưỡng trên 3,8 kg của RCOG nên thuộc nhóm nguy cơ cao, dù vẫn dưới 4.000 g của khung SOGC Guideline No. 384 năm 2019.
+
+&emsp;Ví dụ biên: Thai mông ước tính 2.600 g, dù trên bách phân vị 10, vẫn dưới ngưỡng 2.800 g của SOGC Guideline No. 384 năm 2019 nên không thuộc khung chào sinh mông của SOGC.
+
+&emsp;Vai trò đo khung chậu còn chưa rõ, không dùng một phim đo chậu để hứa sinh mông an toàn.
+
+&emsp;Không khởi phát chuyển dạ thường quy cho ngôi mông, theo RCOG Green-top Guideline No. 20b năm 2017; SOGC Guideline No. 384 năm 2019 lệch ở điểm này: khởi phát ngôi mông không cho thấy kết cục xấu hơn chuyển dạ tự nhiên nhưng bằng chứng còn yếu (PMID: 31331608) [NGOÀI ABSTRACT], nên khởi phát chỉ theo giao thức cơ sở đã chọn khung nào, không tự khởi phát như ngôi đầu.
+
+&emsp;Chuyển dạ ngôi mông chậm hoặc không tiến triển thì hội chẩn ngay bác sĩ có kinh nghiệm sinh ngôi mông, đánh giá cơn co, tiến triển cổ tử cung, độ xuống và tim thai để quyết mổ hay tiếp tục theo giao thức của cơ sở.
+
+&emsp;Tăng co oxytocin chỉ cân nhắc khi tần số cơn co thấp trong lúc đang gây tê ngoài màng cứng, qua hội chẩn bác sĩ có kinh nghiệm sinh ngôi mông; RCOG Green-top Guideline No. 20b năm 2017 không định nghĩa tần số thấp bằng một con số cơn trong 10 phút nên không tự đặt ngưỡng số, phải đánh giá cả tần số, cường độ, thời gian cơn co, tiến triển và tim thai theo giao thức cơ sở, và cơn co đã đủ mà không tiến triển thì mổ, liều oxytocin theo giao thức chuyển dạ của cơ sở vì hai guideline không cho liều riêng cho ngôi mông; SOGC Guideline No. 384 năm 2019 chấp nhận oxytocin để sửa cơn co yếu nhưng tiến triển kém dù cơn co đã đủ thì mổ lấy thai (PMID: 31331608) [NGOÀI ABSTRACT].
+
+&emsp;Ví dụ biên: Tần số cơn co thấp nhưng cơn co mạnh, dài và chuyển dạ vẫn tiến triển thì chưa đủ lý do tăng co chỉ vì một con số tần số; ngược lại cơn co đã đủ về tần số, cường độ và thời gian, không gây tê ngoài màng cứng mà chuyển dạ vẫn chậm thì không tăng co, vì chậm lúc này gợi bất tương xứng chứ không phải cơn co yếu, và hướng xử trí là mổ.
+
+&emsp;Điểm dừng tăng co là giảm hoặc dừng oxytocin và hội chẩn lại ngay khi cơn co quá dày hoặc biểu đồ tim thai bất thường; cơn co đã đủ mà vẫn không tiến triển thì mổ, không tăng liều để cố qua.
+
+&emsp;Theo dõi tim thai điện tử liên tục được cân nhắc trong sinh ngôi mông và sinh tại bệnh viện mổ cấp cứu ngay được, không cần thường quy sinh trong phòng mổ.
+
+&emsp;Biểu đồ tim thai bất thường trước giai đoạn 2 hoạt động là lý do mổ lấy thai.
+
+&emsp;Giai đoạn 2 thụ động cần thai xuống đủ mới khuyến khích rặn chủ động, tư thế nửa nằm hoặc quỳ bốn điểm theo mẹ và người đỡ.
+
+&emsp;Hai guideline lệch mốc giai đoạn 2 và giao thức cơ sở phải ghi rõ đang theo mốc nào: RCOG Green-top Guideline No. 20b năm 2017 cho giai đoạn 2 thụ động để mông xuống tầng sinh môn, mông chưa nhìn thấy sau 2 giờ giai đoạn 2 thụ động thì thường khuyến cáo mổ lấy thai; SOGC Guideline No. 384 năm 2019 chặt hơn, giai đoạn 2 thụ động tối đa 90 phút và khi đã rặn chủ động 60 phút mà sinh chưa sắp xảy ra thì mổ lấy thai (PMID: 31331608) [NGOÀI ABSTRACT].
+
+&emsp;Ví dụ biên: Giai đoạn 2 thụ động đã 100 phút, mông đang xuống và tim thai yên tâm thì đã qua mốc 90 phút của SOGC nhưng còn trong mốc 2 giờ của RCOG, nên quyết mổ hay chờ tiếp phải theo mốc giao thức cơ sở đã chọn từ trước, không đổi mốc giữa chừng để biện minh chờ thêm.
+
+&emsp;Hỗ trợ không kéo khi chậm hoặc thai không tốt, và không kéo mông toàn bộ cho thai đơn đủ tháng.
+
+&emsp;Người vào viện chưa lên kế hoạch mà đã gần hoặc đang giai đoạn 2 hoạt động không thường quy mổ ngay, quyết theo giai đoạn, yếu tố nguy cơ, kinh nghiệm ê kíp và đồng thuận, siêu âm cổ, chân và cân nặng khi thời gian cho phép.
+
+&emsp;Chuỗi cầm tay khi sinh ngôi mông, theo RCOG Green-top Guideline No. 20b năm 2017: gọi bác sĩ có kinh nghiệm, gây mê và hồi sức sơ sinh có mặt trước khi mông sắp sinh; ghi giờ khi mông và rốn ra, vì mốc can thiệp thúc đẩy sinh là chậm trên 5 phút từ mông ra tới đầu ra hoặc trên 3 phút từ rốn ra tới đầu ra, theo RCOG Green-top Guideline No. 20b năm 2017.
+
+&emsp;Để mông, chân và thân sinh tự nhiên bằng cơn co và sức rặn tới rốn, giữ lưng thai ở phía trước, không kéo thân thai xuống và không ấn đáy tử cung, vì kéo sớm làm tay giơ lên cạnh đầu và đầu ngửa thêm.
+
+&emsp;Khi thân đã ra tới xương bả vai mà tay chưa ra hoặc tay giơ cạnh đầu, người được đào tạo hỗ trợ tay theo kỹ thuật chuyên khoa như xoay thân kiểu Løvset; đầu hậu được giữ cúi và hỗ trợ theo kỹ thuật chuyên khoa như Mauriceau–Smellie–Veit hoặc forceps đầu hậu, chỉ bởi ê-kíp đã được đào tạo và giám sát.
+
+&emsp;Điểm dừng đổi đường sinh nằm trước khi thân ra: không tiến triển, tim thai bất thường hoặc mông không xuống thì mổ; thân đã ra mà đầu hậu chậm hoặc kẹt thì gọi hỗ trợ khẩn và hoàn tất sinh đường âm đạo bằng ê-kíp chuyên khoa, không kéo mạnh thân hoặc cổ thai.
 
 ![Các bước hỗ trợ sinh ngôi mông với tay người đỡ giữ thân và đầu thai — điểm dạy là hỗ trợ đúng lúc sau khi thân đã ra, không kéo mạnh thân thai từ sớm. Nguồn: Revista Brasileira de Ginecologia e Obstetrícia qua PMC, bài chăm sóc sinh ngôi mông.](images/10_ho_tro_sinh_ngoi_mong.jpg)
 
-&emsp;Kẹt đầu hậu, tay giơ, dây rốn sa hoặc tim thai chậm là tình huống cần thao tác chuyên khoa và sẵn sàng mổ hoặc hồi sức sơ sinh.
+&emsp;Nhận diện kẹt đầu hậu là thân đã ra, rốn đã ra nhưng đầu còn mắc, có thể kèm tay giơ cạnh đầu và tim thai chậm; đã trên 3 phút từ rốn ra hoặc trên 5 phút từ mông ra mà đầu chưa ra thì can thiệp hỗ trợ tay và đầu hậu ngay bởi ê-kíp chuyên khoa, không tiếp tục chờ, và đây là tình huống thao tác chuyên khoa khẩn với hồi sức sơ sinh sẵn sàng, không phải lúc kéo mạnh hơn.
 
 &emsp;Bài này không thay thế đào tạo mô phỏng và giám sát trực tiếp cho sinh ngôi mông.
+
+&emsp;Ngôi mông non tháng trong chuyển dạ tự nhiên không thường quy mổ chỉ vì ngôi mông, cần cá thể hóa theo tuổi thai, tình trạng mẹ và thai, theo RCOG Green-top Guideline No. 20b năm 2017.
+
+&emsp;Ở ngưỡng sống 22 tuần đến 25 tuần 6 ngày, không thường quy mổ vì ngôi mông non tháng, theo RCOG Green-top Guideline No. 20b năm 2017.
+
+&emsp;Khi đã có kế hoạch sinh vì mẹ hoặc thai suy, mổ chủ động được khuyến cáo cho ngôi mông non tháng, theo RCOG Green-top Guideline No. 20b năm 2017.
+
+&emsp;Kẹt đầu hậu non tháng là việc của ê-kíp chuyên khoa: rạch cổ tử cung khi sinh đường âm đạo hoặc mở dọc tử cung khi mổ, có hoặc không thuốc giảm co, không tự kéo đầu, theo RCOG Green-top Guideline No. 20b năm 2017.
+
+&emsp;Song thai thai thứ nhất ngôi mông: mổ chủ động được khuyến cáo dù bằng chứng hạn chế, nhưng chuyển dạ tự nhiên không tự nó bắt mổ cấp cứu thường quy, theo RCOG Green-top Guideline No. 20b năm 2017.
+
+&emsp;Song thai thai thứ hai ngôi mông: không thường quy mổ chỉ vì ngôi mông của thai thứ hai, cả đủ tháng và non tháng, theo RCOG Green-top Guideline No. 20b năm 2017.
 
 ### 5.7. Theo dõi sau ECV và trước sinh
 
@@ -461,7 +619,29 @@ Ngôi ngang chưa vỡ ối
 
 &emsp;Sau ECV thất bại, chốt ngày mổ chủ động hoặc giao thức sinh ngôi mông, không để người bệnh tự chờ tới quá ngày.
 
-&emsp;Anti-D cho RhD âm tính chưa mẫn cảm sau ECV cần xét nghiệm xuất huyết mẹ thai và chào dự phòng theo RCOG Green-top Guideline No. 20a (PMID: 28299867), với liều tối thiểu 500 IU tiêm bắp trong 72 giờ khi tuổi thai trên 20 tuần theo khuyến cáo British Society for Haematology [NGOÀI ABSTRACT], còn chế phẩm và liều đóng gói tại cơ sở có thể khác nên phải đối chiếu quy định truyền máu địa phương.
+&emsp;Mẹ D âm tính chưa mẫn cảm làm xét nghiệm xuất huyết mẹ–thai và được chào anti-D sau ECV bất kể xoay thành công hay thất bại, trừ khi biết thai cũng D âm tính (PMID: 28299867).
+
+&emsp;Lấy mẫu nhóm máu, kháng thể và mẫu định lượng xuất huyết mẹ–thai trước khi tiêm, nhưng không chờ kết quả Kleihauer mới tiêm.
+
+&emsp;Liều tối thiểu 500 IU tiêm bắp, ưu tiên cơ delta, trong 72 giờ, theo guideline anti-D của British Society for Haematology năm 2014 (PMID: 25121158) [NGOÀI ABSTRACT]; giảm tiểu cầu nặng với tiểu cầu từ 30 nhân 10 mũ 9 mỗi lít trở xuống hoặc rối loạn đông máu thì không tiêm bắp, dùng đường tĩnh mạch hoặc tiêm dưới da tùy chế phẩm phù hợp có sẵn, rối loạn đông máu đáng kể thì quản lý cùng trung tâm huyết học, và chế phẩm chỉ tiêm bắp thì không bao giờ tiêm tĩnh mạch.
+
+&emsp;Theo guideline anti-D của British Society for Haematology năm 2014, 500 IU tiêm bắp đủ tới 4 ml hồng cầu thai và tổng liều anti-D cần là 125 IU nhân số ml hồng cầu thai nếu tiêm bắp hoặc 100 IU nhân số ml hồng cầu thai nếu tiêm tĩnh mạch, tối thiểu 500 IU; liều bổ sung bằng tổng liều cần trừ liều đã tiêm cho sự kiện này, không trừ liều dự phòng thường quy trước sinh, làm tròn lên theo chế phẩm và do phòng truyền máu quyết định (PMID: 25121158) [NGOÀI ABSTRACT].
+
+&emsp;Ví dụ tính liều: xuất huyết 8 ml hồng cầu thai thì tổng liều tiêm bắp là 8 nhân 125 IU bằng 1.000 IU, đã tiêm 500 IU thì bổ sung 500 IU; tổng liều tĩnh mạch là 8 nhân 100 IU bằng 800 IU, đã tiêm 500 IU thì bổ sung 300 IU, chưa tiêm liều nào thì cho đủ 800 IU theo chế phẩm tĩnh mạch.
+
+&emsp;Ví dụ biên: Mẹ D âm tính giảm tiểu cầu nặng với tiểu cầu từ 30 nhân 10 mũ 9 mỗi lít trở xuống, xuất huyết 8 ml hồng cầu thai và cơ sở chỉ có chế phẩm tĩnh mạch thì lấy mẫu trước tiêm, không tiêm bắp cơ delta, tổng liều tĩnh mạch là 800 IU và liều bổ sung bằng 800 IU trừ liều đã tiêm cho sự kiện này.
+
+&emsp;Khi xuất huyết trên 4 ml hồng cầu thai, lấy mẫu lại 72 giờ sau liều tiêm bắp, hoặc 48 giờ sau liều tĩnh mạch nếu dùng chế phẩm tĩnh mạch, để kiểm tra tế bào thai đã hết chưa; còn tế bào thai thì thêm liều theo hướng dẫn huyết học và phòng truyền máu, theo guideline anti-D của British Society for Haematology năm 2014 (PMID: 25121158) [NGOÀI ABSTRACT].
+
+&emsp;Quá 72 giờ vẫn cho anti-D tới 10 ngày vì còn ít bảo vệ, không bỏ chỉ vì đã qua mốc 72 giờ, theo guideline anti-D của British Society for Haematology năm 2014 (PMID: 25121158) [NGOÀI ABSTRACT].
+
+&emsp;Xuất huyết mẹ–thai lớn kèm giảm cử động thai, biểu đồ tim thai bất thường hoặc chảy máu âm đạo là dấu hiệu đánh giá thai khẩn, không chờ tới lịch hẹn thường quy.
+
+&emsp;Chế phẩm đóng gói có thể khác hệ đơn vị: RhoGAM 300 microgam tương đương 1.500 IU tiêm bắp, đủ tới 15 ml hồng cầu Rh dương, và 1 microgam tương đương 5 IU nên cấm nhầm microgam với IU.
+
+&emsp;Tách không còn chỉ định khỏi chống chỉ định thật: người Rh dương và mẹ đã mẫn cảm Rh thì anti-D không còn lợi ích nên không tiêm, và không tiêm cho trẻ.
+
+&emsp;Chống chỉ định thật là tiền sử quá mẫn nặng với immunoglobulin người hoặc thành phần chế phẩm; riêng IgA phải theo từng chế phẩm, nhãn RhoGAM Hoa Kỳ chỉ cảnh báo cân nhắc lợi ích và nguy cơ ở người thiếu IgA, còn nhãn Rhophylac Hoa Kỳ chống chỉ định khi thiếu IgA kèm kháng thể kháng IgA và tiền sử quá mẫn với Rhophylac hoặc thành phần của thuốc, nên chỉ có kháng thể kháng IgA mà chưa từng phản ứng thì không tự từ chối anti-D mà hội chẩn phòng truyền máu và đối chiếu nhãn chế phẩm đang có.
 
 &emsp;Bẫy hay nhầm là quên anti-D vì ECV không chảy máu nhìn thấy, trong khi xuất huyết mẹ thai vẫn có thể xảy ra.
 
@@ -476,16 +656,21 @@ Ngôi ngang chưa vỡ ối
 
 ## 6. LƯU ĐỒ QUYẾT ĐỊNH LÂM SÀNG
 
-**Tình huống: Thai 36–37 tuần ngôi mông hoặc ngôi ngang**
+**Tình huống: Thai ngôi mông hoặc ngôi ngang tới mốc chào ECV — từ 36 tuần 0 ngày ở con so và 37 tuần 0 ngày ở người đã sinh theo RCOG, khung ACOG từ 37 tuần 0 ngày**
 
 ```text
 Có vỡ ối, chảy máu, tim thai không yên tâm hoặc cần mổ vì lý do khác?
 ├── CÓ → 🛑 Không ECV, xử trí nguyên nhân và kế hoạch sinh cấp cứu/chủ động
 └── KHÔNG → Siêu âm xác nhận ngôi, nước ối, bánh rau, đầu cúi/ngửa
     ├── Chống chỉ định ECV → Tư vấn mổ chủ động hoặc sinh mông chọn lọc
-    └── Đủ điều kiện ECV → Đồng thuận + theo dõi tim thai + thuốc giãn tử cung
-        ├── Xoay thành công → Theo dõi, anti-D nếu cần, khám lại ngôi
-        └── Xoay thất bại → Mổ chủ động hoặc sinh mông chọn lọc
+    └── Đủ điều kiện ECV → Đồng thuận + theo dõi tim thai trước, thuốc giảm co nếu không chống chỉ định
+        ├── Tối đa 4 lần thử trong 10 phút, dừng sớm khi đau, khó hoặc tim thai bất thường
+        ├── Tim thai chậm dưới 3 phút → Nghiêng trái, theo dõi liên tục
+        ├── Tim thai chậm từ 3 tới 6 phút → Dừng xoay, nghiêng trái, theo dõi liên tục, gọi ê-kíp, chuẩn bị sẵn mổ loại I
+        ├── Tim thai chậm không cải thiện sau 6 phút → Chuẩn bị mổ loại I ngay, chỉ dừng khi hồi phục rõ và ê-kíp cấp cao quyết định, không cải thiện thì vào mổ (mốc riêng ECV, không dùng mốc 9 phút của chuyển dạ)
+        ├── Xoay thành công → Theo dõi sau, anti-D nếu D âm tính, khám lại ngôi
+        ├── Xoay thất bại, ngôi mông → Mổ chủ động ở hoặc từ 39 tuần 0 ngày theo giao thức cơ sở, không chờ vô định, hoặc sinh mông chọn lọc
+        └── Xoay thất bại, ngôi ngang hoặc không ổn định → Thảo luận nhập viện từ 37 tuần 0 ngày (RCOG Green-top Guideline No. 50 năm 2014), lịch mổ chủ động theo giao thức cơ sở, không mượn mốc 39 tuần của ngôi mông để chờ tại nhà
 ```
 
 **Giải thích từng bước:**
@@ -493,7 +678,8 @@ Có vỡ ối, chảy máu, tim thai không yên tâm hoặc cần mổ vì lý 
 2. **Bước 2 — Siêu âm:** Kiểu mông, bánh rau và nước ối quyết định ECV có an toàn không.
 3. **Bước 3 — ECV:** Chỉ làm nơi mổ cấp cứu sẵn sàng và dừng sớm khi khó.
 4. **Plan A:** Có ê kíp ECV và phòng mổ thì chào ECV đúng cửa sổ.
-5. **Plan B:** Không có ê kíp ECV thì chuyển tuyến trước chuyển dạ hoặc lên lịch mổ, không tự xoay tại nơi thiếu hỗ trợ.
+5. **Plan B:** Không có ê kíp ECV thì chuyển tuyến trước chuyển dạ; ngôi mông lên lịch mổ ở hoặc từ 39 tuần 0 ngày theo giao thức cơ sở, không chờ vô định, còn ngôi ngang hoặc không ổn định thảo luận nhập viện từ 37 tuần 0 ngày và lịch mổ theo giao thức cơ sở, không tự xoay tại nơi thiếu hỗ trợ.
+6. **Không thường quy:** Không nhịn ăn, không tiền mê, không đường truyền thường quy, trừ khi cần thuốc tĩnh mạch.
 
 ---
 
@@ -512,23 +698,45 @@ Có vỡ ối, chảy máu, tim thai không yên tâm hoặc cần mổ vì lý 
 
 &emsp;Bẫy hay nhầm thứ chín là nghĩ mổ lấy thai cũ cấm tuyệt đối ECV, trong khi nhiều người phù hợp vẫn được cân nhắc chọn lọc.
 
-&emsp;Bẫy hay nhầm thứ mười là nghĩ ngôi mặt luôn mổ, trong khi cằm trước chọn lọc có thể sinh đường âm đạo.
+&emsp;Bẫy hay nhầm thứ mười là nghĩ ngôi mặt luôn mổ hoặc dùng giác hút cho cằm trước, trong khi cằm trước chọn lọc có thể sinh đường âm đạo nhưng giác hút chống chỉ định ở mọi ngôi mặt, còn cằm ngang còn tồn tại và cằm sau cần mổ.
+
+&emsp;Bẫy hay nhầm thứ 11 là cấm terbutaline rồi tự thay atosiban hoặc nifedipine cho ECV đủ tháng, trong khi atosiban nhãn cấm trên 33 tuần trọn và cả hai chưa đủ dữ liệu cho ECV.
+
+&emsp;Bẫy hay nhầm thứ 12 là khởi phát hoặc tự tăng co ngôi mông như ngôi đầu, trong khi khởi phát không thường quy theo RCOG và tăng co oxytocin chỉ cân nhắc khi tần số cơn co thấp trong lúc đang gây tê ngoài màng cứng, qua hội chẩn bác sĩ có kinh nghiệm sinh ngôi mông; RCOG Green-top Guideline No. 20b năm 2017 không định nghĩa tần số thấp bằng một con số cơn trong 10 phút nên không tự đặt ngưỡng số, phải đánh giá cả tần số, cường độ, thời gian cơn co, tiến triển và tim thai theo giao thức cơ sở, và cơn co đã đủ mà không tiến triển thì mổ.
 
 ---
 
 ## 8. BẢNG THUỐC VÀ LIỀU DÙNG
 
+&emsp;Chống chỉ định đứng trước liều trong bảng này, vì cấm thuốc đầu tay phải có lối ra rõ.
+
 - **Terbutaline:**
-  - *Liều thường dùng:* 0,25 mg, tức 250 microgam, tiêm dưới da trước ECV theo phác đồ cơ sở (RCOG Green-top Guideline No. 20a đã đọc toàn văn, PMID: 28299867).
-  - *Tác dụng:* Giãn cơ tử cung, tăng khả năng xoay.
-  - *Thận trọng:* Nhịp tim nhanh, hồi hộp, run tay, bệnh tim, cường giáp, đái tháo đường.
+  - *Chống chỉ định và thận trọng:* Quá mẫn với amin giao cảm hoặc bất kỳ thành phần nào của thuốc theo nhãn terbutaline tiêm; không dùng khi bệnh tim đáng kể hoặc tăng huyết áp cho ECV chủ động (PMID: 28299867); thận trọng bệnh tim mạch gồm thiếu máu cơ tim và loạn nhịp, cường giáp, đái tháo đường, rối loạn co giật.
+  - *Tương tác đích danh:* Thuốc chẹn beta như labetalol đối kháng và làm thuốc mất hiệu quả; thuốc giao cảm khác không phối hợp thường quy; thuốc ức chế monoamine oxidase và chống trầm cảm ba vòng, kể cả trong 2 tuần sau khi ngừng, tăng tác dụng mạch máu nên chỉ dùng hết sức thận trọng; lợi tiểu không giữ kali làm nặng hạ kali và thay đổi điện tâm đồ.
+  - *Liều:* 250 microgam, tức 0,25 mg, tiêm dưới da 1 liều trước ECV, không tự lặp liều (PMID: 28299867).
+  - *Tác dụng phụ:* Hồi hộp, nhịp tim nhanh mẹ và thai, đỏ bừng, run tay, buồn nôn, tăng đường huyết, hạ kali, loạn nhịp, phù phổi và thiếu máu cơ tim hiếm hơn; trẻ sơ sinh có thể hạ đường huyết.
+  - *Nhãn:* Chỉ định nhãn tại Hoa Kỳ là giãn phế quản, giảm co là ngoài nhãn; cấm giảm co kéo dài trên 48 đến 72 giờ và cấm duy trì tại nhà.
+- **Salbutamol:**
+  - *Chống chỉ định theo nhãn:* Ventolin Injection 500 microgam trong 1 ml, SmPC Anh sửa năm 2026, chỉ chống chỉ định khi quá mẫn với salbutamol hoặc tá dược, và dạng không tiêm tĩnh mạch không dùng để chặn chuyển dạ non không biến chứng hoặc dọa sảy; loạn nhịp nhanh không nằm trong mục chống chỉ định của nhãn này.
+  - *Không dùng cho ECV và thận trọng:* Cùng nhóm beta-mimetic nên không dùng khi bệnh tim đáng kể hoặc tăng huyết áp và mất hiệu quả khi đang chẹn beta như labetalol (PMID: 28299867); nhãn cảnh báo bệnh tim nặng gồm thiếu máu cơ tim, loạn nhịp và suy tim nặng, thận trọng cường giáp, đái tháo đường và hạ kali, theo dõi dịch và tim phổi vì phù phổi mẹ đã được báo cáo khi giảm co; giảm co ECV là ngoài chỉ định nhãn Anh này.
+  - *Tương tác đích danh:* Nhãn Ventolin Injection chỉ ghi salbutamol và thuốc chẹn beta không chọn lọc như propranolol thường không kê cùng nhau; hạ kali có thể nặng thêm khi dùng cùng dẫn chất xanthine, corticosteroid và lợi tiểu theo mục cảnh báo của nhãn, không gán tương tác thuốc ức chế monoamine oxidase hay chống trầm cảm ba vòng của terbutaline cho nhãn salbutamol này.
+  - *Liều:* 250 microgam pha trong 25 ml nước muối sinh lý thành 10 microgam mỗi ml, tiêm tĩnh mạch chậm 1 liều (PMID: 28299867).
+  - *Vai trò:* Lựa chọn thay terbutaline khi cơ sở có salbutamol và đặt được đường truyền, không phải thuốc để lặp thêm sau terbutaline.
+- **Nifedipine và atosiban cho ECV:**
+  - *Quyết định:* Chưa đủ dữ liệu ủng hộ nifedipine hoặc atosiban so với beta-mimetic cho ECV, không dạy liều ECV cho hai thuốc này (PMID: 28299867).
+  - *Atosiban:* Nhãn Tractocile SmPC Anh sửa năm 2021 chỉ trì hoãn sinh non và chống chỉ định khi dưới 24 hoặc trên 33 tuần trọn, vỡ ối non trên 30 tuần, nhịp tim thai bất thường, chảy máu trước sinh cần sinh ngay, sản giật hoặc tiền sản giật nặng cần sinh, thai chết, nghi nhiễm trùng buồng tử cung, rau tiền đạo, rau bong non, tình trạng mẹ hoặc thai mà tiếp tục thai kỳ nguy hiểm, và quá mẫn với hoạt chất hoặc tá dược, nên không dùng giảm co ECV đủ tháng.
+  - *Nifedipine:* Giảm co là ngoài nhãn; theo SmPC Anh của Adipine MR 20 mg sửa năm 2019 và BNF, chống chỉ định gồm quá mẫn với nifedipine, dihydropyridine khác hoặc tá dược, sốc tim, hẹp van động mạch chủ có ý nghĩa lâm sàng, đau thắt ngực không ổn định, trong hoặc trong vòng 4 tuần sau nhồi máu cơ tim, cơn đau thắt ngực cấp và dùng cùng rifampicin; thận trọng huyết áp tâm thu dưới 90 mmHg, suy tim rõ, suy gan, dự trữ tim kém và khi dùng cùng magnesium sulfate tĩnh mạch vì tụt huyết áp quá mức; tương tác qua CYP3A4 gồm rifampicin làm mất hiệu quả và các thuốc ức chế CYP3A4 như erythromycin, ketoconazole, ritonavir, cimetidine làm tăng nồng độ; không ngậm dưới lưỡi.
+  - *Lối ra khi cấm beta-mimetic:* Lối ra mặc định là ECV không thuốc giảm co hoặc bỏ ECV và chốt kế hoạch sinh; gây tê trục không kèm thuốc giảm co chưa đủ dữ liệu để kết luận hiệu quả nên không dạy như thuốc thay thế, chỉ cân nhắc chọn lọc vì lý do giảm đau hoặc lần thử lại sau đánh giá tim mạch và gây mê, không an toàn thì không gây tê trục; không tự thay nifedipine hay atosiban; gây tê trục ở bệnh tim đáng kể còn có nguy cơ tụt huyết áp nguy hiểm nên đánh giá tim mạch và gây mê là điều kiện bắt buộc, không phải thủ tục cho phép mặc định.
 - **Anti-D immunoglobulin:**
-  - *Chỉ định:* Mẹ RhD âm tính chưa mẫn cảm sau ECV.
-  - *Thời gian:* Càng sớm càng tốt, trong 72 giờ sau ECV (khuyến cáo British Society for Haematology) [NGOÀI ABSTRACT].
-  - *Liều tham chiếu:* Tối thiểu 500 IU tiêm bắp khi tuổi thai trên 20 tuần theo British Society for Haematology [NGOÀI ABSTRACT], kèm xét nghiệm xuất huyết mẹ thai theo RCOG Green-top Guideline No. 20a (PMID: 28299867), và đối chiếu chế phẩm tại cơ sở trước khi tiêm.
-- **Thuốc giảm đau hoặc gây tê:**
-  - *Vai trò:* Chọn lọc khi đau hoặc khó xoay và có ê kíp gây mê.
-  - *Ghi chú:* Theo dõi tụt huyết áp và tim thai.
+  - *Chỉ định:* Mẹ D âm tính chưa mẫn cảm sau ECV, bất kể thành công hay thất bại, trừ khi biết thai D âm tính (PMID: 28299867).
+  - *Không còn chỉ định:* Người Rh dương hoặc mẹ đã mẫn cảm Rh thì không còn lợi ích; không tiêm cho trẻ.
+  - *Chống chỉ định thật:* Quá mẫn nặng với immunoglobulin người hoặc thành phần chế phẩm; riêng thiếu IgA kèm kháng thể kháng IgA chỉ chống chỉ định theo nhãn Rhophylac Hoa Kỳ khi kèm tiền sử quá mẫn với Rhophylac hoặc thành phần của thuốc, nhãn RhoGAM Hoa Kỳ chỉ cảnh báo cân nhắc lợi ích và nguy cơ, nên chỉ có kháng thể kháng IgA chưa từng phản ứng thì hội chẩn phòng truyền máu, không tự từ chối.
+  - *Mẫu và đường tiêm:* Lấy mẫu nhóm máu, kháng thể và định lượng xuất huyết mẹ–thai trước khi tiêm, không chờ kết quả Kleihauer; giảm tiểu cầu nặng với tiểu cầu từ 30 nhân 10 mũ 9 mỗi lít trở xuống hoặc rối loạn đông máu thì không tiêm bắp mà dùng đường tĩnh mạch hoặc tiêm dưới da tùy chế phẩm phù hợp, rối loạn đông máu đáng kể thì quản lý cùng trung tâm huyết học, và chế phẩm chỉ tiêm bắp thì không bao giờ tiêm tĩnh mạch.
+  - *Liều và thời gian:* Tối thiểu 500 IU tiêm bắp ưu tiên cơ delta trong 72 giờ; 500 IU tiêm bắp đủ tới 4 ml hồng cầu thai và tổng liều anti-D cần là 125 IU nhân số ml hồng cầu thai nếu tiêm bắp hoặc 100 IU nhân số ml hồng cầu thai nếu tiêm tĩnh mạch, tối thiểu 500 IU; liều bổ sung bằng tổng liều cần trừ liều đã tiêm cho sự kiện này, không trừ liều dự phòng thường quy trước sinh, làm tròn lên theo chế phẩm và do phòng truyền máu quyết định; khi xuất huyết trên 4 ml lấy mẫu lại 72 giờ sau liều tiêm bắp hoặc 48 giờ sau liều tĩnh mạch, và quá 72 giờ vẫn cho tới 10 ngày, theo guideline anti-D của British Society for Haematology năm 2014 (PMID: 25121158) [NGOÀI ABSTRACT].
+  - *Đơn vị:* RhoGAM 300 microgam tương đương 1.500 IU, 1 microgam tương đương 5 IU, đối chiếu chế phẩm tại cơ sở.
+- **Thuốc giảm đau hoặc gây tê trục thần kinh:**
+  - *Vai trò:* Không thường quy, cân nhắc lần thử lại hoặc mẹ không chịu được ECV nếu không giảm đau (PMID: 28299867); gây tê trục không kèm thuốc giảm co chưa đủ dữ liệu để kết luận hiệu quả nên không thay thế thuốc giảm co khi beta-mimetic bị cấm [NGOÀI ABSTRACT].
+  - *Ghi chú:* Theo dõi tụt huyết áp và tim thai, cần ê-kíp gây mê; bệnh tim đáng kể hoặc tăng huyết áp phải đánh giá tim mạch và gây mê trước, không an toàn thì không gây tê trục.
 
 ### 8.1. Checklist an toàn trước ECV [CỐT LÕI]
 
@@ -537,8 +745,10 @@ Có vỡ ối, chảy máu, tim thai không yên tâm hoặc cần mổ vì lý 
 - [ ] Tim thai trước thủ thuật yên tâm chưa?
 - [ ] Chảy máu, vỡ ối hoặc cần mổ vì lý do khác có không?
 - [ ] Nhóm máu RhD và anti-D đã có kế hoạch chưa?
-- [ ] Thuốc giãn tử cung có chống chỉ định không?
-- [ ] Phòng mổ và ê kíp mổ cấp cứu sẵn sàng chưa?
+- [ ] Thuốc beta-mimetic có chống chỉ định, đang chẹn beta, bệnh tim hoặc tăng huyết áp không?
+- [ ] Đã rõ không nhịn ăn, không tiền mê, không đường truyền thường quy, trừ khi cần thuốc tĩnh mạch chưa?
+- [ ] Trần 4 lần thử trong 10 phút và mốc tim thai chậm dưới 3 phút, từ 3 tới 6 phút chuẩn bị sẵn mổ loại I, không cải thiện sau 6 phút chuẩn bị mổ loại I ngay, chỉ dừng khi hồi phục rõ và ê-kíp cấp cao quyết định đã thống nhất chưa?
+- [ ] Nơi mổ cấp cứu ngay và ê-kíp đã sẵn sàng chưa?
 - [ ] Người bệnh đồng thuận và biết dấu hiệu dừng thủ thuật chưa?
 
 ### 8.2. Dân số đặc biệt
@@ -547,7 +757,15 @@ Có vỡ ối, chảy máu, tim thai không yên tâm hoặc cần mổ vì lý 
 
 &emsp;Thai chậm tăng trưởng, ít ối hoặc Doppler bất thường làm ECV và sinh ngôi mông nguy hiểm hơn, cần chuyên khoa thai nhi.
 
-&emsp;Đa thai không ECV thường quy cho thai thứ nhất ngôi mông, quyết định đường sinh theo vị trí 2 thai và ê kíp.
+&emsp;Đa thai không ECV thường quy cho thai thứ nhất ngôi mông, ngoại lệ ECV chỉ sau khi thai thứ nhất đã sinh và ê-kíp quyết định.
+
+&emsp;Song thai thai thứ nhất mông thường mổ chủ động, thai thứ hai mông không thường quy mổ chỉ vì ngôi mông.
+
+&emsp;Ngôi mông non tháng cá thể hóa, không thường quy mổ trong chuyển dạ tự nhiên và không thường quy mổ ở ngưỡng sống 22 tuần đến 25 tuần 6 ngày.
+
+&emsp;Tăng huyết áp là thận trọng thêm cho ECV, tiền sản giật nặng là không ECV; bệnh tim đáng kể và tăng huyết áp cũng là lý do không dùng beta-mimetic, lối ra mặc định là ECV không thuốc giảm co hoặc bỏ ECV và chốt kế hoạch sinh; gây tê trục không kèm thuốc giảm co chưa đủ dữ liệu để kết luận hiệu quả nên không dạy như thuốc thay thế, chỉ cân nhắc chọn lọc vì lý do giảm đau hoặc lần thử lại sau đánh giá tim mạch và gây mê, không an toàn thì không gây tê trục; không tự thay nifedipine hay atosiban.
+
+&emsp;Đái tháo đường và cường giáp làm thận trọng beta-mimetic vì tăng đường huyết và nhịp tim nhanh; nifedipine vốn không dạy cho ECV và chống chỉ định của nó ở mục 8 gồm hẹp van động mạch chủ có ý nghĩa lâm sàng, đau thắt ngực không ổn định và nhồi máu cơ tim trong vòng 4 tuần, không hạ xuống thành thận trọng.
 
 &emsp;Tử cung dị dạng hoặc u xơ lớn có thể chặn đường xoay và làm ECV thất bại hoặc không an toàn.
 
@@ -557,15 +775,19 @@ Có vỡ ối, chảy máu, tim thai không yên tâm hoặc cần mổ vì lý 
 
 &emsp;Tại Việt Nam, siêu âm xác định ngôi sẵn có rộng rãi, nhưng ê kíp ECV và sinh ngôi mông kinh nghiệm không đều giữa các bệnh viện.
 
-&emsp;Plan A là phát hiện ngôi mông ở 36 tuần, chuyển tới nơi có ECV và phòng mổ sẵn sàng trước khi chuyển dạ.
+&emsp;Plan A là phát hiện ngôi mông ở 36 tuần, đánh giá và chuyển tới nơi có ECV và phòng mổ sẵn sàng trước khi chuyển dạ; chào ECV từ 36 tuần 0 ngày ở con so và 37 tuần 0 ngày ở người đã sinh theo RCOG, khung ACOG từ 37 tuần 0 ngày.
 
-&emsp;Plan B khi không có ECV là tư vấn mổ chủ động đủ tháng, dặn đến viện ngay khi đau bụng, vỡ ối hoặc giảm cử động thai, không chờ tại nhà.
+&emsp;Plan B khi không có ECV cho ngôi mông là tư vấn mổ chủ động ở hoặc từ 39 tuần 0 ngày theo giao thức cơ sở nếu không chỉ định sớm hơn, không chờ vô định qua mốc này, dặn đến viện ngay khi đau bụng, vỡ ối hoặc giảm cử động thai, không chờ tại nhà.
 
-&emsp;Không khuyến khích tư thế dân gian, châm cứu hoặc xoay bụng tại nhà thay ECV, vì thiếu bằng chứng và chậm kế hoạch sinh an toàn.
+&emsp;Cứu ngải, tức moxibustion, ở 33 đến 35 tuần có thể được cân nhắc dưới hướng dẫn người được đào tạo cho ngôi mông, theo RCOG Green-top Guideline No. 20a (PMID: 28299867).
+
+&emsp;Tư thế đơn thuần không có bằng chứng giúp thai tự xoay thành ngôi đầu, nên không dùng tư thế quỳ gối thay ECV và kế hoạch sinh (PMID: 28299867).
+
+&emsp;Không xoay bụng tại nhà và không để cứu ngải hay tư thế làm chậm mốc chào ECV, chuyển tuyến hoặc lên lịch mổ.
 
 &emsp;Hồ sơ chuyển tuyến ghi tuổi thai, kiểu mông, nước ối, bánh rau, cân nặng ước tính, nhóm máu, tiền sử mổ tử cung và tim thai.
 
-&emsp;Ví dụ 8: Thai 36 tuần mông chân ở bệnh viện huyện không có ECV thì chuyển tuyến hoặc lên lịch mổ, không hẹn khám lại sau 2 tuần mà không có kế hoạch.
+&emsp;Ví dụ 8: Thai 36 tuần mông chân ở bệnh viện huyện không có ECV thì chuyển tuyến ngay để đánh giá và hẹn mốc ECV theo con so hay đã sinh, hoặc lên lịch mổ, không hẹn khám lại sau 2 tuần mà không có kế hoạch.
 
 ---
 
@@ -575,7 +797,7 @@ Có vỡ ối, chảy máu, tim thai không yên tâm hoặc cần mổ vì lý 
 
 &emsp;Bệnh nhân 28 tuổi, con so, thai 37 tuần mông đủ, nước ối bình thường, bánh rau mặt sau, tim thai yên tâm.
 
-&emsp;Diễn tiến: Terbutaline được dùng, xoay vòng lăn trước thành công, tim thai chậm thoáng qua rồi hồi phục.
+&emsp;Diễn tiến: Đã rà chống chỉ định beta-mimetic, terbutaline 250 microgam tiêm dưới da 1 liều, xoay vòng lăn trước thành công trong trần 4 lần thử và 10 phút, tim thai chậm 2 phút rồi hồi phục khi nghiêng trái và theo dõi liên tục.
 
 **Lời giải 5 bước:**
 1. Nhận diện nguy cơ: Đủ điều kiện ECV và không chống chỉ định.
@@ -592,9 +814,13 @@ Có vỡ ối, chảy máu, tim thai không yên tâm hoặc cần mổ vì lý 
 
 **Lời giải 5 bước:**
 1. Nhận diện nguy cơ: Sa dây rốn gây thiếu oxy thai cấp.
+
 2. Dữ kiện thay đổi quyết định: Mông chân và vỡ ối làm dây rốn sa, tim thai đã chậm.
-3. Hành động ngay: Gọi cấp cứu, nâng phần trình diện khỏi dây rốn, không đẩy dây rốn vào, chuẩn bị mổ lấy thai cấp cứu.
+
+3. Hành động ngay: Gọi cấp cứu, dừng oxytocin nếu đang truyền, nâng phần trình diện khỏi dây rốn, mẹ gối–ngực hoặc Sims đầu thấp, dây rốn ngoài âm đạo chạm càng ít càng tốt, cấm đẩy lên trên phần trình diện, gạc ấm chưa chứng minh lợi ích nên không làm chậm sinh khẩn, dặn không rặn; tim thai đã chậm nên mổ loại 1 với mục tiêu sinh trong 30 phút hoặc sớm hơn; khi phải chờ mổ, Foley làm đầy bàng quang 500–750 ml nước muối sinh lý rồi kẹp ống và tháo hết ngay trước mổ; tim thai còn bất thường và sinh bị chậm thì cân nhắc terbutaline 0,25 mg tiêm dưới da 1 liều sau rà chống chỉ định beta-mimetic, đồng thời chuẩn bị mổ lấy thai cấp cứu.
+
 4. Theo dõi: Tim thai liên tục, hồi sức sơ sinh và chảy máu mẹ.
+
 5. Vì sao phương án sai không phù hợp: Chờ cổ tử cung mở hết hoặc kéo chân thai làm dây rốn bị chèn lâu hơn.
 
 ### Case 3: Ngôi ngang 38 tuần chưa chuyển dạ
@@ -604,11 +830,16 @@ Có vỡ ối, chảy máu, tim thai không yên tâm hoặc cần mổ vì lý 
 &emsp;Diễn tiến: Mẹ muốn chờ tự xoay tại nhà thêm 1 tuần.
 
 **Lời giải 5 bước:**
+
 1. Nhận diện nguy cơ: Ngôi ngang đủ tháng không sinh đường âm đạo và vỡ ối dễ sa dây rốn.
+
 2. Dữ kiện thay đổi quyết định: Đã 38 tuần, khả năng tự xoay thấp và nguy cơ vỡ ối bất ngờ cao.
-3. Hành động ngay: Tư vấn ECV chọn lọc tại nơi đủ điều kiện hoặc mổ chủ động, dặn đến viện ngay khi vỡ ối.
-4. Theo dõi: Cử động thai, cơn co, ra huyết và siêu âm lại nếu chưa sinh.
-5. Vì sao phương án sai không phù hợp: Chờ tại nhà không có kế hoạch biến tình huống chủ động thành cấp cứu sa dây rốn.
+
+3. Hành động ngay: Đã 38 tuần nên thảo luận nhập viện chờ sinh ngay theo mốc từ 37 tuần 0 ngày của RCOG Green-top Guideline No. 50 năm 2014, tư vấn ECV chọn lọc tại nơi đủ điều kiện và lịch mổ chủ động theo giao thức cơ sở, không mượn mốc mổ 39 tuần 0 ngày của ngôi mông để chờ tại nhà; chỉ theo dõi ngoại trú khi đã thảo luận nhập viện, nhà gần viện, đến viện ngay được khi vỡ ối, cơn co hoặc ra huyết, và có lịch siêu âm lại cùng ngày mổ rõ ràng.
+
+4. Theo dõi: Cử động thai, cơn co, ra huyết, siêu âm lại ngôi thai và dấu hiệu vỡ ối; ngôi đổi liên tục, nhà xa viện hoặc không đến viện ngay được thì nhập viện hoặc chuyển tuyến.
+
+5. Vì sao phương án sai không phù hợp: Chờ tại nhà thêm 1 tuần không kế hoạch biến tình huống chủ động thành cấp cứu sa dây rốn, và mốc 39 tuần của ngôi mông không phải lịch chờ cho ngôi ngang.
 
 ### Case 4: Ngôi mặt cằm trước trong chuyển dạ
 
@@ -617,28 +848,59 @@ Có vỡ ối, chảy máu, tim thai không yên tâm hoặc cần mổ vì lý 
 &emsp;Diễn tiến: Cổ tử cung mở dần, đầu xuống chậm nhưng vẫn tiến triển.
 
 **Lời giải 5 bước:**
-1. Nhận diện nguy cơ: Ngôi mặt cần phân biệt cằm trước và cằm sau.
+1. Nhận diện nguy cơ: Ngôi mặt cần phân biệt cằm trước, cằm ngang và cằm sau, và giác hút chống chỉ định ở mọi ngôi mặt.
 2. Dữ kiện thay đổi quyết định: Cằm trước, chuyển dạ tiến triển và tim thai yên tâm cho phép theo dõi chọn lọc.
-3. Hành động ngay: Theo dõi tim thai, tiến triển cổ tử cung và độ xuống, sẵn sàng mổ nếu dừng tiến triển hoặc suy thai.
+3. Hành động ngay: Theo dõi tim thai, tiến triển cổ tử cung và độ xuống, sẵn sàng mổ nếu dừng tiến triển, cằm xoay ngang hoặc sau còn tồn tại, hoặc suy thai.
 4. Theo dõi: Mặt thai sưng sau sinh, đường thở sơ sinh và chảy máu mẹ.
-5. Vì sao phương án sai không phù hợp: Mổ ngay chỉ vì tên ngôi mặt có thể không cần thiết, nhưng cố sinh khi cằm sau hoặc không tiến triển là nguy hiểm.
+5. Vì sao phương án sai không phù hợp: Mổ ngay chỉ vì tên ngôi mặt cằm trước có thể không cần thiết, nhưng cố sinh khi cằm ngang còn tồn tại, cằm sau hoặc không tiến triển là nguy hiểm, và giác hút không phải lối ra.
+
+---
+
+### Case 5: Tự chọn bước kế tiếp — cấm beta-mimetic và thai ước tính 3,9 kg
+
+&emsp;Bệnh nhân 34 tuổi, thai 37 tuần 2 ngày mông đùi, nước ối bình thường, bánh rau mặt sau, tim thai yên tâm, cân nặng ước tính 3,9 kg.
+
+&emsp;Mẹ có bệnh tim đáng kể và đang dùng labetalol, muốn sinh đường âm đạo nếu an toàn.
+
+&emsp;Tự chọn bước kế tiếp: A. Terbutaline rồi ECV; B. Atosiban rồi ECV; C. Tư vấn ECV không thuốc giảm co tại nơi mổ ngay được hoặc bỏ ECV và chốt kế hoạch sinh, nói rõ gây tê trục không kèm thuốc giảm co chưa đủ dữ liệu nên không phải thuốc thay thế và chỉ cân nhắc chọn lọc vì giảm đau hoặc lần thử lại sau đánh giá tim mạch và gây mê, đồng thời nói rõ nếu còn mông thì 3,9 kg là nguy cơ cao cho sinh mông và mổ chủ động ở hoặc từ 39 tuần 0 ngày theo giao thức cơ sở, không chờ vô định, là phương án chính; D. Khởi phát chuyển dạ ngôi mông ngay.
+
+**Lời giải:**
+1. Đáp án đúng là C, vì bệnh tim đáng kể cấm beta-mimetic và labetalol chẹn beta làm thuốc mất hiệu quả; lối ra mặc định là ECV không thuốc hoặc bỏ ECV, còn gây tê trục không kèm thuốc giảm co chưa đủ dữ liệu để kết luận hiệu quả theo ACOG Practice Bulletin No. 221 nên không chấm như thuốc thay thế, chỉ cân nhắc chọn lọc vì giảm đau hoặc lần thử lại sau đánh giá tim mạch và gây mê vì nguy cơ tụt huyết áp, không an toàn thì không gây tê trục.
+2. Atosiban sai vì nhãn cấm trên 33 tuần trọn và chưa đủ dữ liệu cho ECV; nifedipine cũng không tự thay.
+3. Cân nặng 3,9 kg qua ngưỡng trên 3,8 kg nên không hứa sinh mông chọn lọc như ca cân nặng thường.
+4. Khởi phát ngôi mông không thường quy và không giải quyết ngôi bất thường.
+5. Lỗi hay mắc là chỉ nhớ liều terbutaline mà quên chống chỉ định đứng trước liều và quên ngưỡng cân nặng khi tư vấn đường sinh dự phòng.
 
 ---
 
 ## 11. TIPS THỰC HÀNH (CLINICAL PEARLS)
 
 1. **Ghi kiểu mông, không chỉ ghi ngôi mông.**
-2. **Phát hiện ngôi mông ở 36 tuần là mốc hành động.**
+2. **Phát hiện ngôi mông ở 36 tuần là mốc đánh giá và chuyển tuyến; chào ECV từ 36 tuần 0 ngày ở con so, 37 tuần 0 ngày ở người đã sinh theo RCOG.**
 3. **ECV cần phòng mổ sẵn sàng, không làm nơi thiếu hỗ trợ.**
 4. **Dừng ECV khi đau nhiều, khó xoay hoặc tim thai chậm kéo dài.**
 5. **Kiểm tra RhD trước ECV để không quên anti-D.**
 6. **ECV thành công vẫn khám lại ngôi trước sinh.**
 7. **Mông chân vỡ ối là cấp cứu sa dây rốn.**
 8. **Ngôi ngang đủ tháng cần kế hoạch chủ động.**
-9. **Cằm trước và cằm sau quyết định ngôi mặt.**
+9. **Cằm trước, cằm ngang và cằm sau quyết định ngôi mặt; giác hút chống chỉ định ở mọi ngôi mặt.**
 10. **Sinh ngôi mông cần ê kíp kinh nghiệm và chọn lọc chặt.**
 11. **Mổ cũ không tự động cấm ECV nhưng cần chọn lọc.**
 12. **Tư vấn ECV bằng khả năng thành công và phương án dự phòng, không hứa chắc.**
+13. **Trần ECV là 4 lần thử trong 10 phút, dừng sớm hơn khi đau, khó hoặc tim thai bất thường.**
+14. **Tim thai chậm dưới 3 phút nghiêng trái theo dõi liên tục; từ 3 tới 6 phút dừng xoay, gọi ê-kíp và chuẩn bị sẵn mổ loại I; không cải thiện sau 6 phút chuẩn bị mổ loại I ngay, chỉ dừng khi hồi phục rõ và ê-kíp cấp cao quyết định, không dùng mốc 9 phút của chuyển dạ.**
+15. **Không nhịn ăn, không tiền mê, không đường truyền thường quy trước ECV.**
+16. **Terbutaline 250 microgam tiêm dưới da 1 liều, không tự lặp; salbutamol 250 microgam tĩnh mạch chậm là lựa chọn thay thế.**
+17. **Bệnh tim đáng kể, tăng huyết áp hoặc đang chẹn beta thì không trông vào beta-mimetic.**
+18. **Atosiban cấm trên 33 tuần trọn, không thay thuốc giảm co ECV đủ tháng.**
+19. **Anti-D: lấy mẫu trước tiêm, tối thiểu 500 IU tiêm bắp trong 72 giờ cho mẹ D âm tính chưa mẫn cảm, bất kể ECV thành công hay thất bại; tổng liều anti-D cần là 125 IU nhân số ml hồng cầu thai nếu tiêm bắp hoặc 100 IU nhân số ml hồng cầu thai nếu tiêm tĩnh mạch, tối thiểu 500 IU; liều bổ sung bằng tổng liều cần trừ liều đã tiêm cho sự kiện này, không trừ liều dự phòng thường quy trước sinh, làm tròn lên theo chế phẩm và do phòng truyền máu quyết định; giảm tiểu cầu nặng thì không tiêm bắp.**
+20. **Mổ chủ động ngôi mông ở hoặc từ 39 tuần 0 ngày theo giao thức cơ sở nếu không chỉ định sớm hơn, không chờ vô định qua mốc này; RCOG không tự ấn định ngày mổ.**
+21. **Trên 3,8 kg, dưới bách phân vị 10, cổ ngửa, mông chân và thai suy là nguy cơ cao sinh mông theo RCOG; khung SOGC là 2.800 đến 4.000 g nên thai 2.600 g dù trên bách phân vị 10 vẫn ngoài khung SOGC, phải ghi đang theo khung nào.**
+22. **Không khởi phát thường quy ngôi mông theo RCOG; tăng co oxytocin chỉ cân nhắc khi tần số cơn co thấp trong lúc đang gây tê ngoài màng cứng, qua hội chẩn bác sĩ có kinh nghiệm sinh ngôi mông; RCOG Green-top Guideline No. 20b năm 2017 không định nghĩa tần số thấp bằng một con số cơn trong 10 phút nên không tự đặt ngưỡng số, phải đánh giá cả tần số, cường độ, thời gian cơn co, tiến triển và tim thai theo giao thức cơ sở, và cơn co đã đủ mà không tiến triển thì mổ; dừng hoặc giảm oxytocin khi cơn co quá dày hoặc tim thai bất thường.**
+23. **Cứu ngải 33 đến 35 tuần có thể cân nhắc, tư thế đơn thuần không bằng chứng.**
+24. **Giai đoạn 2 ngôi mông lệch mốc: RCOG mông chưa thấy sau 2 giờ thụ động thì thường mổ, SOGC thụ động tối đa 90 phút và rặn chủ động 60 phút chưa sắp sinh thì mổ, theo mốc giao thức cơ sở đã chọn.**
+25. **Sinh ngôi mông ghi giờ mông và rốn ra: trên 5 phút mông tới đầu hoặc trên 3 phút rốn tới đầu là can thiệp hỗ trợ ngay, không chờ thêm.**
+26. **Ngôi ngang hoặc không ổn định từ 37 tuần 0 ngày thảo luận nhập viện, không chờ tại nhà theo mốc 39 tuần của ngôi mông.**
 
 ## 11b. BỆNH HỌC CHUYÊN SÂU
 
@@ -654,16 +916,26 @@ Có vỡ ối, chảy máu, tim thai không yên tâm hoặc cần mổ vì lý 
 
 &emsp;Quyết định đa thai không suy ra từ bài thai đơn, cần giao thức riêng và ê kíp kinh nghiệm.
 
+&emsp;Thai thứ nhất mông thường mổ chủ động, thai thứ hai mông không thường quy mổ; ECV đa thai chỉ là ngoại lệ sau sinh thai thứ nhất.
+
 ## 11c. BẢNG TRA NHANH — 1 PHÚT TẠI PHÒNG KHÁM
 
 | Câu hỏi lâm sàng | Trả lời nhanh |
 |---|---|
-| Thai 36 tuần ngôi mông? | Siêu âm đầy đủ và chào ECV hoặc chuyển tuyến |
+| Thai 36 tuần ngôi mông? | Siêu âm đầy đủ, đánh giá và chuyển tuyến; chào ECV từ 36 tuần 0 ngày nếu con so, từ 37 tuần 0 ngày nếu đã sinh theo RCOG, khung ACOG từ 37 tuần 0 ngày |
 | Mông chân vỡ ối? | Cấp cứu sa dây rốn, mổ khi thai còn cứu được |
-| Ngôi ngang đủ tháng? | ECV chọn lọc hoặc mổ chủ động |
-| ECV thất bại? | Mổ chủ động hoặc sinh mông chọn lọc |
-| RhD âm tính sau ECV? | Anti-D nếu chưa mẫn cảm |
-| Ngôi mặt cằm sau? | Thường mổ lấy thai |
+| Ngôi ngang đủ tháng? | Từ 37 tuần 0 ngày thảo luận nhập viện (RCOG Green-top Guideline No. 50 năm 2014), ECV chọn lọc hoặc mổ chủ động theo giao thức cơ sở, không chờ tại nhà theo mốc 39 tuần của ngôi mông; không khởi phát chỉ để ổn định ngôi khi không có chỉ định khởi phát thật |
+| ECV thất bại? | Mổ chủ động ở hoặc từ 39 tuần 0 ngày theo giao thức cơ sở, không chờ vô định, hoặc sinh mông chọn lọc |
+| Trần thao tác ECV? | Tối đa 4 lần thử trong 10 phút |
+| Tim thai chậm sau ECV? | Dưới 3 phút nghiêng trái theo dõi liên tục; từ 3 tới 6 phút dừng xoay, gọi ê-kíp, chuẩn bị sẵn mổ loại I; không cải thiện sau 6 phút chuẩn bị mổ loại I ngay, chỉ dừng khi hồi phục rõ và ê-kíp cấp cao quyết định |
+| Cấm beta-mimetic? | ECV không thuốc hoặc bỏ ECV và chốt kế hoạch sinh; gây tê trục không kèm thuốc giảm co chưa đủ dữ liệu, chỉ chọn lọc vì giảm đau hoặc lần thử lại sau đánh giá tim mạch và gây mê; không atosiban, không tự thay nifedipine |
+| RhD âm tính sau ECV? | Lấy mẫu trước tiêm, anti-D tối thiểu 500 IU tiêm bắp trong 72 giờ, bất kể thành công hay thất bại; tổng liều anti-D cần là 125 IU nhân số ml hồng cầu thai nếu tiêm bắp hoặc 100 IU nhân số ml hồng cầu thai nếu tiêm tĩnh mạch, tối thiểu 500 IU; liều bổ sung bằng tổng liều cần trừ liều đã tiêm cho sự kiện này, không trừ liều dự phòng thường quy trước sinh, làm tròn lên theo chế phẩm và do phòng truyền máu quyết định; lấy mẫu lại 72 giờ sau tiêm bắp hoặc 48 giờ sau tiêm tĩnh mạch khi trên 4 ml; giảm tiểu cầu nặng không tiêm bắp |
+| Thai mông 3,9 kg? | Qua ngưỡng trên 3,8 kg của RCOG, nguy cơ cao sinh mông dù còn trong khung tới 4.000 g của SOGC, ghi rõ khung đang dùng |
+| Thai mông 2.600 g? | Dưới ngưỡng 2.800 g của SOGC nên ngoài khung SOGC dù trên bách phân vị 10; theo RCOG vẫn phải xét bách phân vị và thai suy |
+| Khởi phát và tăng co ngôi mông? | Khởi phát không thường quy theo RCOG, SOGC bằng chứng yếu; tăng co oxytocin chỉ cân nhắc khi tần số cơn co thấp trong lúc đang gây tê ngoài màng cứng, qua hội chẩn bác sĩ có kinh nghiệm sinh ngôi mông; RCOG Green-top Guideline No. 20b năm 2017 không định nghĩa tần số thấp bằng một con số cơn trong 10 phút nên không tự đặt ngưỡng số, phải đánh giá cả tần số, cường độ, thời gian cơn co, tiến triển và tim thai theo giao thức cơ sở, và cơn co đã đủ mà không tiến triển thì mổ |
+| Giai đoạn 2 ngôi mông quá lâu? | RCOG mông chưa thấy sau 2 giờ thụ động thường mổ; SOGC thụ động tối đa 90 phút, rặn chủ động 60 phút chưa sắp sinh thì mổ; theo mốc giao thức đã chọn |
+| Thân ra mà đầu hậu chưa ra? | Trên 5 phút từ mông ra hoặc trên 3 phút từ rốn ra là can thiệp hỗ trợ tay và đầu hậu ngay |
+| Ngôi mặt cằm ngang còn tồn tại hoặc cằm sau? | Mổ lấy thai; giác hút chống chỉ định ở mọi ngôi mặt |
 | ECV thành công? | Khám lại ngôi trước sinh |
 
 ## 11d. SO SÁNH CÁC LỰA CHỌN — KHI NÀO CHỌN CÁI NÀO?
@@ -671,8 +943,8 @@ Có vỡ ối, chảy máu, tim thai không yên tâm hoặc cần mổ vì lý 
 | Lựa chọn | Lợi ích chính | Điều kiện bắt buộc |
 |---|---|---|
 | ECV | Tăng cơ hội sinh ngôi đầu | Không chống chỉ định, mổ cấp cứu sẵn sàng |
-| Mổ chủ động ngôi mông | Tránh kẹt đầu hậu và sa dây rốn | Lên lịch đủ tháng, dặn đến viện sớm khi chuyển dạ |
-| Sinh ngôi mông chọn lọc | Tránh mổ ở người phù hợp | Ê kíp kinh nghiệm, giao thức chặt, mổ sẵn sàng |
+| Mổ chủ động ngôi mông | Tránh kẹt đầu hậu và sa dây rốn | Ở hoặc từ 39 tuần 0 ngày theo giao thức cơ sở nếu không chỉ định sớm, không chờ vô định, dặn đến viện sớm khi chuyển dạ |
+| Sinh ngôi mông chọn lọc | Tránh mổ ở người phù hợp | Theo RCOG không trên 3,8 kg và không dưới bách phân vị 10, hoặc theo SOGC Guideline No. 384 năm 2019 cân nặng ước tính 2.800 đến 4.000 g, ghi rõ khung đang dùng; không cổ ngửa, không mông chân, ê-kíp kinh nghiệm |
 
 ## 11e. DẤU HIỆU ĐÁP ỨNG VÀ THẤT BẠI
 
@@ -693,181 +965,29 @@ Có vỡ ối, chảy máu, tim thai không yên tâm hoặc cần mổ vì lý 
 → Không nhất thiết mổ ngay nếu mẹ và thai ổn, nhưng cần chốt mổ chủ động hoặc sinh ngôi mông chọn lọc.
 
 **Tư thế quỳ gối có tự xoay thai không?**
-→ Bằng chứng không đủ để thay ECV và kế hoạch sinh an toàn.
+→ Tư thế đơn thuần không có bằng chứng giúp thai tự xoay, không thay ECV và kế hoạch sinh an toàn.
+
+**Cứu ngải có dùng được không?**
+→ Ở 33 đến 35 tuần có thể cân nhắc dưới hướng dẫn người được đào tạo, nhưng không làm chậm mốc ECV hoặc kế hoạch mổ.
+
+**Không dùng được thuốc giảm co thì sao?**
+→ Vẫn có thể cân nhắc ECV không thuốc hoặc bỏ ECV và chốt kế hoạch sinh; gây tê trục không kèm thuốc giảm co chưa đủ dữ liệu để kết luận hiệu quả nên không phải thuốc thay thế, chỉ cân nhắc chọn lọc vì giảm đau hoặc lần thử lại sau đánh giá tim mạch và gây mê; không tự thay atosiban hay nifedipine.
 
 **Đã mổ lấy thai có xoay được không?**
 → Có thể cân nhắc chọn lọc nếu phù hợp sinh đường âm đạo sau mổ và cơ sở đủ điều kiện.
 
-## 11g. CHECKLIST MỞ RỘNG THEO DÕI VÀ BÀN GIAO
-
-- [ ] Khám ngôi từ 36 tuần: kiểm tra và ghi hồ sơ.
-- [ ] Sờ cực đầu và cực mông: đánh giá lại khi diễn tiến đổi.
-- [ ] Nghe tim thai vị trí cao: bàn giao rõ cho ca sau.
-- [ ] Siêu âm xác nhận ngôi: tư vấn người bệnh bằng ngôn ngữ dễ hiểu.
-- [ ] Kiểu mông đùi: đối chiếu kế hoạch đã chốt.
-- [ ] Kiểu mông đủ: ghi mốc đổi kế hoạch.
-- [ ] Kiểu mông chân: kiểm tra nguồn lực cơ sở.
-- [ ] Ngôi ngang: xác nhận với ê kíp liên quan.
-- [ ] Ngôi chéo: kiểm tra và ghi hồ sơ.
-- [ ] Ngôi mặt cằm trước: đánh giá lại khi diễn tiến đổi.
-- [ ] Ngôi mặt cằm sau: bàn giao rõ cho ca sau.
-- [ ] Ngôi trán: tư vấn người bệnh bằng ngôn ngữ dễ hiểu.
-- [ ] Thóp trước: đối chiếu kế hoạch đã chốt.
-- [ ] Phức hợp tay đầu: ghi mốc đổi kế hoạch.
-- [ ] Sa dây rốn: kiểm tra nguồn lực cơ sở.
-- [ ] Lượng nước ối: xác nhận với ê kíp liên quan.
-- [ ] Vị trí bánh rau: kiểm tra và ghi hồ sơ.
-- [ ] Dây rốn quấn cổ: đánh giá lại khi diễn tiến đổi.
-- [ ] Cân nặng ước tính: bàn giao rõ cho ca sau.
-- [ ] Đầu cúi hay ngửa: tư vấn người bệnh bằng ngôn ngữ dễ hiểu.
-- [ ] Khung chậu mẹ: đối chiếu kế hoạch đã chốt.
-- [ ] Sẹo mổ cũ: ghi mốc đổi kế hoạch.
-- [ ] Tiền sử sinh thường: kiểm tra nguồn lực cơ sở.
-- [ ] Mong muốn sinh thường: xác nhận với ê kíp liên quan.
-- [ ] Chào ECV: kiểm tra và ghi hồ sơ.
-- [ ] Tư vấn thành công: đánh giá lại khi diễn tiến đổi.
-- [ ] Tư vấn mổ cấp cứu: bàn giao rõ cho ca sau.
-- [ ] Đồng ý thủ thuật: tư vấn người bệnh bằng ngôn ngữ dễ hiểu.
-- [ ] Nhịn ăn theo cơ sở: đối chiếu kế hoạch đã chốt.
-- [ ] Đường truyền: ghi mốc đổi kế hoạch.
-- [ ] Nhóm máu RhD: kiểm tra nguồn lực cơ sở.
-- [ ] Anti-D sau ECV: xác nhận với ê kíp liên quan.
-- [ ] Theo dõi tim thai trước: kiểm tra và ghi hồ sơ.
-- [ ] Theo dõi tim thai sau: đánh giá lại khi diễn tiến đổi.
-- [ ] Thuốc giãn tử cung: bàn giao rõ cho ca sau.
-- [ ] Mạch huyết áp mẹ: tư vấn người bệnh bằng ngôn ngữ dễ hiểu.
-- [ ] Kỹ thuật vòng lăn: đối chiếu kế hoạch đã chốt.
-- [ ] Không ấn mạnh: ghi mốc đổi kế hoạch.
-- [ ] Dừng khi đau nhiều: kiểm tra nguồn lực cơ sở.
-- [ ] Dừng khi tim thai chậm: xác nhận với ê kíp liên quan.
-- [ ] Siêu âm trong thủ thuật: kiểm tra và ghi hồ sơ.
-- [ ] Vỡ ối khi ECV: đánh giá lại khi diễn tiến đổi.
-- [ ] Ra huyết sau ECV: bàn giao rõ cho ca sau.
-- [ ] Đau bụng sau ECV: tư vấn người bệnh bằng ngôn ngữ dễ hiểu.
-- [ ] Giảm cử động thai: đối chiếu kế hoạch đã chốt.
-- [ ] Hẹn khám lại ngôi: ghi mốc đổi kế hoạch.
-- [ ] ECV thành công: kiểm tra nguồn lực cơ sở.
-- [ ] ECV thất bại: xác nhận với ê kíp liên quan.
-- [ ] Lên lịch mổ chủ động: kiểm tra và ghi hồ sơ.
-- [ ] Sinh mông chọn lọc: đánh giá lại khi diễn tiến đổi.
-- [ ] Ê kíp có kinh nghiệm: bàn giao rõ cho ca sau.
-- [ ] Phòng mổ sẵn sàng: tư vấn người bệnh bằng ngôn ngữ dễ hiểu.
-- [ ] Gây mê sẵn sàng: đối chiếu kế hoạch đã chốt.
-- [ ] Hồi sức sơ sinh: ghi mốc đổi kế hoạch.
-- [ ] Đầu thai lớn: kiểm tra nguồn lực cơ sở.
-- [ ] Thai chậm tăng trưởng: xác nhận với ê kíp liên quan.
-- [ ] Thai to: kiểm tra và ghi hồ sơ.
-- [ ] Quá ngày: đánh giá lại khi diễn tiến đổi.
-- [ ] Tiền sản giật: bàn giao rõ cho ca sau.
-- [ ] Đái tháo đường: tư vấn người bệnh bằng ngôn ngữ dễ hiểu.
-- [ ] Béo phì: đối chiếu kế hoạch đã chốt.
-- [ ] Con so: ghi mốc đổi kế hoạch.
-- [ ] Đã sinh thường: kiểm tra nguồn lực cơ sở.
-- [ ] Tử cung dị dạng: xác nhận với ê kíp liên quan.
-- [ ] U xơ tử cung: kiểm tra và ghi hồ sơ.
-- [ ] Bánh rau tiền đạo: đánh giá lại khi diễn tiến đổi.
-- [ ] Mạch máu tiền đạo: bàn giao rõ cho ca sau.
-- [ ] Đa thai: tư vấn người bệnh bằng ngôn ngữ dễ hiểu.
-- [ ] Thiểu ối: đối chiếu kế hoạch đã chốt.
-- [ ] Đa ối: ghi mốc đổi kế hoạch.
-- [ ] Thai bất thường: kiểm tra nguồn lực cơ sở.
-- [ ] Tim thai không yên tâm: xác nhận với ê kíp liên quan.
-- [ ] Chảy máu gần đây: kiểm tra và ghi hồ sơ.
-- [ ] Vỡ ối: đánh giá lại khi diễn tiến đổi.
-- [ ] Chuyển dạ: bàn giao rõ cho ca sau.
-- [ ] Cổ tử cung mở: tư vấn người bệnh bằng ngôn ngữ dễ hiểu.
-- [ ] Màng ối còn nguyên: đối chiếu kế hoạch đã chốt.
-- [ ] Không chống chỉ định mổ: ghi mốc đổi kế hoạch.
-- [ ] Kế hoạch nếu chuyển dạ sớm: kiểm tra nguồn lực cơ sở.
-- [ ] Đến viện khi vỡ ối: xác nhận với ê kíp liên quan.
-- [ ] Đến viện khi đau bụng: kiểm tra và ghi hồ sơ.
-- [ ] Không chờ ở nhà ngôi ngang: đánh giá lại khi diễn tiến đổi.
-- [ ] Không rặn khi sa dây rốn: bàn giao rõ cho ca sau.
-- [ ] Tư thế gối ngực cấp cứu: tư vấn người bệnh bằng ngôn ngữ dễ hiểu.
-- [ ] Đẩy bàng quang đầy cấp cứu: đối chiếu kế hoạch đã chốt.
-- [ ] Không đẩy dây rốn vào: ghi mốc đổi kế hoạch.
-- [ ] Giữ ấm dây rốn sa: kiểm tra nguồn lực cơ sở.
-- [ ] Mổ cấp cứu sa dây rốn: xác nhận với ê kíp liên quan.
-- [ ] Ngôi mặt cằm sau mổ: kiểm tra và ghi hồ sơ.
-- [ ] Ngôi trán mổ: đánh giá lại khi diễn tiến đổi.
-- [ ] Ngôi ngang mổ: bàn giao rõ cho ca sau.
-- [ ] Mông chân mổ thường: tư vấn người bệnh bằng ngôn ngữ dễ hiểu.
-- [ ] Mông đùi cân nhắc: đối chiếu kế hoạch đã chốt.
-- [ ] Mông đủ cân nhắc: ghi mốc đổi kế hoạch.
-- [ ] Đầu ngửa tránh sinh mông: kiểm tra nguồn lực cơ sở.
-- [ ] Cân nặng quá lớn tránh: xác nhận với ê kíp liên quan.
-- [ ] Cân nặng quá nhỏ thận trọng: kiểm tra và ghi hồ sơ.
-- [ ] Tiến triển chuyển dạ mông: đánh giá lại khi diễn tiến đổi.
-- [ ] Không kéo thai mông: bàn giao rõ cho ca sau.
-- [ ] Hỗ trợ vai mông: tư vấn người bệnh bằng ngôn ngữ dễ hiểu.
-- [ ] Hỗ trợ đầu hậu: đối chiếu kế hoạch đã chốt.
-- [ ] Forceps đầu hậu chọn lọc: ghi mốc đổi kế hoạch.
-- [ ] Cắt tầng sinh môn chọn lọc: kiểm tra nguồn lực cơ sở.
-- [ ] Tư vấn tổn thương thai: xác nhận với ê kíp liên quan.
-- [ ] Tư vấn sa dây rốn: kiểm tra và ghi hồ sơ.
-- [ ] Tư vấn mổ cấp cứu: đánh giá lại khi diễn tiến đổi.
-- [ ] Tư vấn lần sinh sau: bàn giao rõ cho ca sau.
-- [ ] Ghi hồ sơ ngôi thai: tư vấn người bệnh bằng ngôn ngữ dễ hiểu.
-- [ ] Ghi hồ sơ ECV: đối chiếu kế hoạch đã chốt.
-- [ ] Ghi số lần thử xoay: ghi mốc đổi kế hoạch.
-- [ ] Ghi thuốc giãn tử cung: kiểm tra nguồn lực cơ sở.
-- [ ] Ghi tim thai sau xoay: xác nhận với ê kíp liên quan.
-- [ ] Ghi anti-D: kiểm tra và ghi hồ sơ.
-- [ ] Hẹn siêu âm lại: đánh giá lại khi diễn tiến đổi.
-- [ ] Kế hoạch 39 tuần: bàn giao rõ cho ca sau.
-- [ ] Kế hoạch chuyển dạ tự nhiên: tư vấn người bệnh bằng ngôn ngữ dễ hiểu.
-- [ ] Kế hoạch mổ chủ động: đối chiếu kế hoạch đã chốt.
-- [ ] Chuyển tuyến ECV: ghi mốc đổi kế hoạch.
-- [ ] Chuyển tuyến sinh mông: kiểm tra nguồn lực cơ sở.
-- [ ] Không ECV nơi thiếu mổ: xác nhận với ê kíp liên quan.
-- [ ] Không sinh mông thiếu ê kíp: kiểm tra và ghi hồ sơ.
-- [ ] Giải thích khoảng một nửa thành công: đánh giá lại khi diễn tiến đổi.
-- [ ] Yếu tố thuận lợi ECV: bàn giao rõ cho ca sau.
-- [ ] Yếu tố bất lợi ECV: tư vấn người bệnh bằng ngôn ngữ dễ hiểu.
-- [ ] Nước ối đủ thuận lợi: đối chiếu kế hoạch đã chốt.
-- [ ] Mông chưa lọt thuận lợi: ghi mốc đổi kế hoạch.
-- [ ] Đã sinh thuận lợi: kiểm tra nguồn lực cơ sở.
-- [ ] Béo phì bất lợi: xác nhận với ê kíp liên quan.
-- [ ] Thiểu ối bất lợi: kiểm tra và ghi hồ sơ.
-- [ ] Mông lọt sâu bất lợi: đánh giá lại khi diễn tiến đổi.
-- [ ] Tử cung co chặt bất lợi: bàn giao rõ cho ca sau.
-- [ ] Kiểm tra lại sau 1 tuần: tư vấn người bệnh bằng ngôn ngữ dễ hiểu.
-- [ ] Dặn cờ đỏ sau ECV: đối chiếu kế hoạch đã chốt.
-- [ ] Theo dõi cử động thai: ghi mốc đổi kế hoạch.
-- [ ] Khám thai định kỳ: kiểm tra nguồn lực cơ sở.
-- [ ] Siêu âm tăng trưởng: xác nhận với ê kíp liên quan.
-- [ ] Đánh giá bánh rau lại: kiểm tra và ghi hồ sơ.
-- [ ] Đánh giá dây rốn: đánh giá lại khi diễn tiến đổi.
-- [ ] Tư vấn người nhà: bàn giao rõ cho ca sau.
-- [ ] Quyết định chung: tư vấn người bệnh bằng ngôn ngữ dễ hiểu.
-- [ ] Tôn trọng từ chối ECV: đối chiếu kế hoạch đã chốt.
-- [ ] Tôn trọng chọn mổ: ghi mốc đổi kế hoạch.
-- [ ] Không ép sinh mông: kiểm tra nguồn lực cơ sở.
-- [ ] Không hứa thành công: xác nhận với ê kíp liên quan.
-- [ ] An toàn mẹ con trước: kiểm tra và ghi hồ sơ.
-- [ ] Bàn giao ca trực: đánh giá lại khi diễn tiến đổi.
-- [ ] Chuẩn bị máu khi mổ: bàn giao rõ cho ca sau.
-- [ ] Dự phòng huyết khối sau mổ: tư vấn người bệnh bằng ngôn ngữ dễ hiểu.
-- [ ] Kháng sinh dự phòng mổ: đối chiếu kế hoạch đã chốt.
-- [ ] Vận động sớm sau mổ: ghi mốc đổi kế hoạch.
-- [ ] Cho con bú sau mổ: kiểm tra nguồn lực cơ sở.
-- [ ] Kế hoạch thai sau: xác nhận với ê kíp liên quan.
-- [ ] Tránh thai sau sinh: kiểm tra và ghi hồ sơ.
-
----
-
 ## 12. TÓM TẮT — TỔNG KẾT — 10 ĐIỂM CẦN NHỚ
 
 1. Ngôi mông cần ghi kiểu mông, nước ối, bánh rau và tư thế đầu.
-2. Mốc 36–37 tuần là cửa sổ chào ECV.
+2. Chào ECV từ 36 tuần 0 ngày ở con so và 37 tuần 0 ngày ở người đã sinh theo RCOG, khung ACOG từ 37 tuần 0 ngày.
 3. ECV chỉ làm nơi theo dõi tim thai và mổ cấp cứu sẵn sàng.
-4. Thuốc giãn tử cung tăng khả năng xoay nhưng cần theo dõi mẹ.
-5. Dừng ECV khi đau nhiều, khó xoay hoặc tim thai chậm kéo dài.
-6. Anti-D cho RhD âm tính chưa mẫn cảm sau ECV.
-7. ECV thất bại cần mổ chủ động hoặc sinh ngôi mông chọn lọc.
-8. Ngôi ngang đủ tháng không chờ vỡ ối tại nhà.
+4. Beta-mimetic tăng khả năng xoay nhưng cấm khi bệnh tim đáng kể hoặc tăng huyết áp và mất hiệu quả khi chẹn beta.
+5. Trần ECV 4 lần thử trong 10 phút; tim thai chậm dưới 3 phút theo dõi nghiêng trái, từ 3 tới 6 phút chuẩn bị sẵn mổ loại I, không cải thiện sau 6 phút chuẩn bị mổ loại I ngay, chỉ dừng khi hồi phục rõ và ê-kíp cấp cao quyết định.
+6. Anti-D lấy mẫu trước tiêm, tối thiểu 500 IU tiêm bắp trong 72 giờ cho mẹ D âm tính chưa mẫn cảm, bất kể ECV thành công hay thất bại; tổng liều anti-D cần là 125 IU nhân số ml hồng cầu thai nếu tiêm bắp hoặc 100 IU nhân số ml hồng cầu thai nếu tiêm tĩnh mạch, tối thiểu 500 IU; liều bổ sung bằng tổng liều cần trừ liều đã tiêm cho sự kiện này, không trừ liều dự phòng thường quy trước sinh, làm tròn lên theo chế phẩm và do phòng truyền máu quyết định; giảm tiểu cầu nặng không tiêm bắp.
+7. ECV thất bại ngôi mông cần mổ chủ động ở hoặc từ 39 tuần 0 ngày theo giao thức cơ sở, không chờ vô định, hoặc sinh ngôi mông chọn lọc đúng ngưỡng.
+8. Ngôi ngang hoặc không ổn định từ 37 tuần 0 ngày thảo luận nhập viện, không chờ vỡ ối tại nhà theo mốc 39 tuần của ngôi mông.
 9. Mông chân vỡ ối là cấp cứu sa dây rốn.
-10. Ngôi mặt quyết định bởi cằm trước hay cằm sau và tiến triển chuyển dạ.
+10. Ngôi mặt quyết định bởi cằm trước, cằm ngang hay cằm sau và tiến triển chuyển dạ; giác hút chống chỉ định ở mọi ngôi mặt.
 
 ### 🛑 TỰ KIỂM TRA CUỐI BÀI
 
@@ -875,47 +995,33 @@ Có vỡ ối, chảy máu, tim thai không yên tâm hoặc cần mổ vì lý 
 > 2. Thai 39 tuần mông chân vỡ ối, tim thai chậm thì làm gì?
 > 3. ECV thành công rồi có cần khám lại ngôi không?
 >
-> *(Đáp án: 1. Chào ECV tại nơi đủ điều kiện. 2. Cấp cứu sa dây rốn và mổ lấy thai khi thai còn cứu được. 3. Có, vì thai có thể xoay lại.)*
+> *(Đáp án: 1. Chào ECV tại nơi đủ điều kiện, tối đa 4 lần thử trong 10 phút. 2. Dừng oxytocin nếu đang truyền, nâng phần trình diện, gối–ngực hoặc Sims đầu thấp, dây rốn ngoài âm đạo chạm càng ít càng tốt và cấm đẩy lên trên phần trình diện, gạc ấm chưa chứng minh lợi ích nên không làm chậm sinh khẩn, không rặn; tim thai chậm thì mổ loại 1 với mục tiêu sinh trong 30 phút hoặc sớm hơn; khi phải chờ, Foley làm đầy bàng quang 500–750 ml nước muối sinh lý, kẹp ống và tháo hết ngay trước mổ; tim thai còn bất thường và sinh bị chậm thì cân nhắc terbutaline 0,25 mg tiêm dưới da sau rà chống chỉ định, và mổ cấp cứu khi thai còn cứu được. 3. Có, khoảng 3 trong 100 ca xoay lại mông.)*
 
 ---
 
 ## 13. GIỚI HẠN BẰNG CHỨNG
 
-&emsp;Term Breech Trial là nghiên cứu cũ, quần thể và ê kíp sinh ngôi mông hiện nay khác nhau giữa các trung tâm, nên số liệu cần đặt cạnh điều kiện cơ sở.
+&emsp;Term Breech Trial là thử nghiệm năm 2000, quần thể và ê-kíp sinh ngôi mông hiện nay khác nhau giữa các trung tâm, nên số của thử nghiệm phải đặt cạnh số tuyệt đối hiện nay và điều kiện cơ sở.
 
 &emsp;Khả năng ECV thành công thay đổi theo con so, nước ối, kiểu mông, bánh rau và kinh nghiệm người xoay, không dùng một con số cho mọi người.
 
-&emsp;Ảnh RCOG trong bài là sơ đồ giáo dục cho người bệnh, dùng để dạy tư thế thai, không thay siêu âm chẩn đoán. Caption mọi ảnh đã soi mắt lại ở vòng sửa 3, gồm 3 kiểu mông RCOG, lưu đồ ACOG có ô gây tê trục thần kinh và mốc tuổi thai, và các hình ngôi bất thường của tạp chí y khoa dự phòng.
+&emsp;Khuyến cáo ACOG Practice Bulletin No. 221 bản interim update năm 2020 và Committee Opinion No. 745 được đối chiếu qua abstract và trang guideline chính thức; chi tiết chỉ có trong toàn văn ACOG được gắn nhãn [NGOÀI ABSTRACT] tại chỗ.
 
-&emsp;Nhãn kiểm chứng ở mục 14 đã hạ xuống đúng phạm vi đã đọc: hai nguồn ACOG là NGOÀI ABSTRACT vì chưa đọc toàn văn, chỉ RCOG Green-top Guideline No. 20a giữ GUIDELINE VERIFIED vì đã đọc toàn văn guideline.
+&emsp;SOGC Guideline No. 384 năm 2019 lệch RCOG Green-top Guideline No. 20b năm 2017 ở khung cân nặng 2.800 đến 4.000 g, mốc giai đoạn 2 thụ động 90 phút và rặn chủ động 60 phút so với mốc 2 giờ thụ động của RCOG, và khởi phát ngôi mông bằng chứng yếu so với không khởi phát thường quy của RCOG, nên giao thức của cơ sở phải ghi rõ đang theo khung nào ở từng điểm.
 
-&emsp;Từ vòng sửa 3, nhãn [NGOÀI ABSTRACT] được gắn ngay tại chỗ mốc ACOG 37 tuần, tỉ lệ gộp ECV và quy đổi của nó, khuyến cáo thuốc giãn tử cung của ACOG, liều và thời gian anti-D theo British Society for Haematology, và mốc 36 tuần 0 ngày cùng 37 tuần 0 ngày trong caption lưu đồ ACOG; liều terbutaline và mốc RCOG không gắn nhãn này vì lấy từ toàn văn RCOG Green-top Guideline No. 20a đã đọc trực tiếp, và số Term Breech Trial không gắn vì có trong abstract.
+&emsp;Ngôi mặt, ngôi trán và ngôi phức hợp được dạy theo cơ chế sinh và diễn tiến chuyển dạ; sa dây rốn theo RCOG Green-top Guideline No. 50 năm 2014, trong đó gạc ngâm nước muối ấm chưa chứng minh lợi ích.
 
-&emsp;Citation audit của bản này có 0 BLOCK và 13 WARN, liệt kê đầy đủ từng occurrence như sau.
+&emsp;Gây tê trục không kèm thuốc giảm co chưa đủ dữ liệu để kết luận hiệu quả cho ECV, và tăng co ngôi mông không có ngưỡng số cơn co do RCOG ấn định, nên bài không tự đặt hai ngưỡng này.
 
-- WARN occurrence 3: Hannah và cộng sự, Lancet, xem mục 14 tài liệu 3, verdict Q1/Q2 kèm tỉ lệ ngôi mông đủ tháng, cần đối chiếu toàn văn.
-- WARN occurrence 9: RCOG Green-top Guideline No. 20a, BJOG, xem mục 14 tài liệu 2, verdict Q1/Q2 kèm tỉ lệ ECV thành công theo con so và người đã sinh, cần đối chiếu toàn văn guideline.
-- WARN occurrence 10: ACOG Practice Bulletin No. 221, Obstetrics and Gynecology, xem mục 14 tài liệu 1, verdict Q1/Q2 kèm mẫu số và tỉ lệ thành công, biến chứng của phân tích gộp ECV, cần đối chiếu toàn văn guideline.
-- WARN occurrence 11: RCOG Green-top Guideline No. 20a, BJOG, xem mục 14 tài liệu 2, verdict Q1/Q2 kèm quy đổi biến chứng và mổ cấp cứu trên 1.000 lần thử, cần đối chiếu toàn văn guideline.
-- WARN occurrence 12: Hannah và cộng sự, Lancet, xem mục 14 tài liệu 3, verdict Q1/Q2 kèm cỡ mẫu Term Breech Trial, cần đối chiếu toàn văn.
-- WARN occurrence 13: Hannah và cộng sự, Lancet, xem mục 14 tài liệu 3, verdict Q1/Q2 kèm kết cục gộp theo mẫu số từng nhóm, cần đối chiếu toàn văn.
-- WARN occurrence 15: RCOG Green-top Guideline No. 20a, BJOG, xem mục 14 tài liệu 2, verdict evidence gate numeric full text tại liều terbutaline trong quy trình ECV, bàn kèm nhãn giới hạn này.
-- WARN occurrence 17: RCOG Green-top Guideline No. 20a, BJOG, xem mục 14 tài liệu 2, verdict evidence gate numeric full text tại liều terbutaline trong phác đồ mẫu, bàn kèm nhãn giới hạn này.
-- WARN occurrence 18: RCOG Green-top Guideline No. 20a, BJOG, xem mục 14 tài liệu 2, verdict Q1/Q2 kèm liều và thời gian anti-D sau ECV, cần đối chiếu toàn văn guideline và quy định truyền máu.
-- WARN occurrence 19: RCOG Green-top Guideline No. 20a, BJOG, xem mục 14 tài liệu 2, verdict evidence gate numeric full text tại liều terbutaline trong bảng thuốc, bàn kèm nhãn giới hạn này.
-- WARN occurrence 20: RCOG Green-top Guideline No. 20a, BJOG, xem mục 14 tài liệu 2, verdict Q1/Q2 kèm liều anti-D tham chiếu trong bảng thuốc, cần đối chiếu toàn văn guideline và quy định truyền máu.
-- WARN occurrence 24: ACOG Committee Opinion No. 745, Obstetrics and Gynecology, xem mục 14 tài liệu 4, verdict Q1/Q2 do số liệu lân cận trong vùng trích dẫn, cần đối chiếu toàn văn.
-- WARN occurrence 25: Breech birth care, Revista Brasileira de Ginecologia e Obstetrícia, xem mục 14 tài liệu 5, verdict Q3 kèm claim định lượng lân cận, nên tìm nguồn Q1 hoặc Q2 bổ sung.
+&emsp;Khả dụng terbutaline, salbutamol và chế phẩm anti-D đóng gói tại Việt Nam theo từng cơ sở, liều anti-D phải đối chiếu quy định truyền máu địa phương.
 
-&emsp;Occurrence 16 của bản trước không còn WARN ở vòng sửa 3 vì câu liều terbutaline đã tách rõ liều theo toàn văn RCOG và phần khuyến cáo ACOG gắn nhãn tại chỗ.
+&emsp;Ảnh RCOG trong bài là sơ đồ giáo dục cho người bệnh, dùng để dạy tư thế thai, không thay siêu âm chẩn đoán.
 
-&emsp;Kỹ thuật sinh ngôi mông và ECV cần đào tạo trực tiếp, bài viết không cấp quyền thực hành độc lập.
-
----
+&emsp;Kỹ thuật ECV và sinh ngôi mông cần đào tạo trực tiếp và giám sát, bài viết không cấp quyền thực hành độc lập.
 
 ## 14. TÀI LIỆU THAM KHẢO
 
-1. **American College of Obstetricians and Gynecologists** "External Cephalic Version: ACOG Practice Bulletin, Number 221." *Obstetrics and Gynecology.* PMID: 32332415. [NGOÀI ABSTRACT — chỉ đối chiếu abstract và tóm tắt guideline, chưa đọc toàn văn guideline]
+1. **American College of Obstetricians and Gynecologists** "External Cephalic Version: ACOG Practice Bulletin, Number 221." *Obstetrics and Gynecology.* Bản interim update năm 2020. PMID: 32332415. [NGOÀI ABSTRACT — chỉ đối chiếu abstract và tóm tắt guideline]
 &emsp;Tóm tắt định tính: Guideline ngoại xoay thai, chọn lọc bệnh nhân, kỹ thuật và xử trí biến chứng.
 
 2. **Royal College of Obstetricians and Gynaecologists** "External Cephalic Version and Reducing the Incidence of Term Breech Presentation: Green-top Guideline No. 20a." *BJOG.* PMID: 28299867. [GUIDELINE VERIFIED — toàn văn guideline RCOG đọc trực tiếp, abstract PubMed trống]
@@ -927,5 +1033,41 @@ Có vỡ ối, chảy máu, tim thai không yên tâm hoặc cần mổ vì lý 
 4. **American College of Obstetricians and Gynecologists** "ACOG Committee Opinion No. 745: Mode of Term Singleton Breech Delivery." *Obstetrics and Gynecology.* PMID: 30045211. [NGOÀI ABSTRACT — chỉ đối chiếu abstract, chưa đọc toàn văn ý kiến ủy ban]
 &emsp;Tóm tắt định tính: Quan điểm về chào ngoại xoay, mổ chủ động và sinh ngôi mông chọn lọc theo giao thức bệnh viện.
 
-5. **Breech birth care: Number 1 - 2024.** *Revista Brasileira de Ginecologia e Obstetrícia.* PMID: 38765529. [ABSTRACT VERIFIED]
+5. **Alves ALL et al.** "Breech birth care: Number 1 - 2024." *Revista Brasileira de Ginecologia e Obstetrícia.* DOI: 10.61622/rbgo/2024FPS01. PMID: 38765529. [ABSTRACT VERIFIED]
 &emsp;Tóm tắt định tính: Bài chăm sóc sinh ngôi mông, phân loại kiểu mông và điều kiện sinh đường âm đạo chọn lọc.
+
+6. **Royal College of Obstetricians and Gynaecologists** "Management of Breech Presentation: Green-top Guideline No. 20b." *BJOG.* DOI: 10.1111/1471-0528.14465. PMID: 28299904. [GUIDELINE VERIFIED — toàn văn guideline RCOG đọc trực tiếp; có corrigendum BJOG năm 2017, DOI 10.1111/1471-0528.14806, PMID: 28834258, Crossref xác nhận là bản sửa của guideline này nhưng nội dung corrigendum chưa đọc được toàn văn nên chưa khẳng định nó không chạm số liệu trong bài]
+&emsp;Tóm tắt định tính: Guideline xử trí ngôi mông, tư vấn đường sinh, chọn lọc sinh ngôi mông, chuyển dạ và các tình huống đặc biệt.
+
+7. **Grootscholten K et al.** "External cephalic version-related risks: a meta-analysis." *Obstetrics and Gynecology.* PMID: 18978117. [ABSTRACT VERIFIED]
+&emsp;Tóm tắt định tính: Phân tích gộp nguy cơ liên quan ngoại xoay thai ở thai đơn ngôi mông.
+
+8. **Kotaska A, Menticoglou S** "No. 384-Management of Breech Presentation at Term." *Journal of Obstetrics and Gynaecology Canada.* Guideline của Society of Obstetricians and Gynaecologists of Canada, J Obstet Gynaecol Can 2019;41(8):1193-1205. PMID: 31331608. [NGOÀI ABSTRACT — khuyến cáo chi tiết đối chiếu qua trang guideline chính thức]
+&emsp;Tóm tắt định tính: Guideline xử trí ngôi mông đủ tháng, chọn lọc sinh đường âm đạo, theo dõi chuyển dạ và kỹ thuật sinh ngôi mông.
+
+9. **Royal College of Obstetricians and Gynaecologists** "Umbilical Cord Prolapse: Green-top Guideline No. 50." Bản tháng 11 năm 2014, tài liệu PDF của RCOG, không có PMID và không có DOI. Liên kết chính thức: https://www.rcog.org.uk/media/3wykswng/gtg-50-umbilicalcordprolapse-2014.pdf [GUIDELINE VERIFIED — khuyến cáo cấp cứu và nhập viện ngôi ngang đối chiếu qua guideline chính thức]
+&emsp;Tóm tắt định tính: Guideline cấp cứu sa dây rốn, giải phóng chèn ép, làm đầy bàng quang, giảm co có điều kiện và sinh khẩn.
+
+10. **Qureshi H et al.** "BCSH guideline for the use of anti-D immunoglobulin for the prevention of haemolytic disease of the fetus and newborn." *Transfusion Medicine.* Năm 2014, DOI 10.1111/tme.12091. PMID: 25121158. [NGOÀI ABSTRACT — liều bổ sung và mẫu theo dõi đối chiếu qua guideline chính thức]
+&emsp;Tóm tắt định tính: Guideline dự phòng mẫn cảm Rh bằng anti-D immunoglobulin, liều theo xuất huyết mẹ thai và theo dõi sau tiêm.
+
+11. **National Institute for Health and Care Excellence** "Caesarean birth." NICE Guideline NG192, năm 2021, cập nhật năm 2024. Liên kết chính thức: https://www.nice.org.uk/guidance/ng192 [GUIDELINE VERIFIED — mốc lịch mổ chủ động đối chiếu qua trang guideline chính thức]
+&emsp;Tóm tắt định tính: Guideline mổ lấy thai, gồm thời điểm mổ chủ động và phân loại khẩn cấp.
+
+12. **GlaxoSmithKline UK** "Ventolin Injection 500 micrograms in 1 ml, Summary of Product Characteristics." SmPC Anh, sửa năm 2026. Liên kết chính thức: https://www.medicines.org.uk/emc/product/2192/smpc
+&emsp;Tóm tắt định tính: Nhãn salbutamol tiêm, chống chỉ định, cảnh báo tim mạch và tương tác.
+
+13. **Thornton and Ross** "Adipine MR 20 mg Modified Release Tablets, Summary of Product Characteristics." SmPC Anh, sửa năm 2019. Liên kết chính thức: https://www.medicines.org.uk/emc/product/7801/smpc
+&emsp;Tóm tắt định tính: Nhãn nifedipine phóng thích biến đổi, chống chỉ định tim mạch và tương tác qua men gan.
+
+14. **Ferring Pharmaceuticals** "Tractocile 6.75 mg/0.9 ml, Summary of Product Characteristics." SmPC Anh, sửa năm 2021. Liên kết chính thức: https://www.medicines.org.uk/emc/product/1290/smpc
+&emsp;Tóm tắt định tính: Nhãn atosiban, chỉ định trì hoãn sinh non và chống chỉ định theo tuổi thai, tim thai, chảy máu và bánh rau.
+
+15. **DailyMed, United States National Library of Medicine** "Terbutaline sulfate injection, solution." Nhãn Hoa Kỳ. Liên kết chính thức: https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cec31032-f366-4524-9e01-63146e473b2b
+&emsp;Tóm tắt định tính: Nhãn terbutaline tiêm, chống chỉ định quá mẫn, cấm giảm co kéo dài và tương tác thuốc giao cảm, thuốc chẹn beta, lợi tiểu.
+
+16. **Kedrion Biopharma** "RhoGAM Ultra-Filtered PLUS, prescribing information." Nhãn Hoa Kỳ, năm 2024. Liên kết chính thức: https://hcp.rhogam.com/why-rhogam/dosing-and-administration/
+&emsp;Tóm tắt định tính: Nhãn anti-D tiêm bắp, liều đóng gói, chống chỉ định và cảnh báo thiếu IgA.
+
+17. **CSL Behring** "Rhophylac, Rh(D) Immune Globulin Intravenous (Human), prescribing information." Nhãn Hoa Kỳ, năm 2025. Liên kết chính thức: https://labeling.cslbehring.com/PI/US/Rhophylac/EN/Rhophylac-Prescribing-Information.pdf
+&emsp;Tóm tắt định tính: Nhãn anti-D tiêm tĩnh mạch hoặc tiêm bắp, liều theo thể tích hồng cầu thai và chống chỉ định liên quan IgA.
