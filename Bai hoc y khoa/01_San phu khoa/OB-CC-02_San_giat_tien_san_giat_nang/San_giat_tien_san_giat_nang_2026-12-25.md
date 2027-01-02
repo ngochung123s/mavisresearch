@@ -1,6 +1,6 @@
 # BÀI HỌC Y KHOA: SẢN GIẬT VÀ TIỀN SẢN GIẬT NẶNG — CẤP CỨU SẢN PHỤ KHOA 2
-**Ngày:** 2026-12-25 | **Chuyên khoa:** Sản phụ khoa — Cấp cứu | **Đối tượng:** Bác sĩ, học viên sau đại học và người học mất gốc cần học từ nền tảng
-**Mã bài:** OB-CC-02 | **Profile:** disease, L3_BEGINNER
+**Ngày:** 2027-01-02 | **Chuyên khoa:** Sản phụ khoa — Cấp cứu | **Đối tượng:** Bác sĩ, học viên sau đại học và người học mất gốc cần học từ nền tảng
+**Mã bài:** OB-CC-02
 
 ---
 
@@ -12,7 +12,7 @@
 
 &emsp;Hai bệnh này nằm trong nhóm nguyên nhân hàng đầu gây tử vong mẹ trên toàn thế giới, và điểm nguy hiểm nhất là bệnh có thể chuyển nặng trong vài giờ.
 
-&emsp;Tiền sản giật biến chứng 2–8% thai kỳ trên toàn cầu [ABSTRACT VERIFIED].
+&emsp;Tiền sản giật biến chứng 2–8% thai kỳ trên toàn cầu.
 
 &emsp;Con số đó có nghĩa là ở bất kỳ phòng khám thai nào, bác sĩ cũng sẽ gặp tiền sản giật, và ở bất kỳ phòng sinh nào cũng có thể gặp sản giật.
 
@@ -26,11 +26,13 @@
 
 &emsp;Bài viết theo chuẩn quốc tế hiện hành của Trường Sản Phụ khoa Hoa Kỳ (American College of Obstetricians and Gynecologists, ACOG), Hiệp hội Quốc tế Nghiên cứu Tăng huyết áp trong Thai kỳ (International Society for the Study of Hypertension in Pregnancy, ISSHP) và Viện Quốc gia về Sức khỏe và Chăm sóc Xuất sắc của Anh (National Institute for Health and Care Excellence, NICE).
 
-&emsp;Bài mở rộng này không lấy giáo trình làm khung, mà build từ cơ chế, giải phẫu, phân loại quốc tế hiện hành, guideline và quyết định lâm sàng.
+&emsp;Bài này dạy từ cơ chế, phân loại quốc tế hiện hành, guideline và quyết định lâm sàng.
 
-&emsp;Những ngưỡng chẩn đoán, tiêu chuẩn nặng và liều thuốc cấp cứu nằm trong toàn văn guideline đóng, không nằm trong tóm tắt bằng chứng của bài, sẽ được dạy kèm nhãn [NGOÀI ABSTRACT] ngay tại chỗ dạy để người học biết mức kiểm chứng của từng con số.
+&emsp;Khi các guideline quốc tế khác nhau về liều, ngưỡng hoặc thời điểm sinh, bài ghi rõ cả hai cách và nói rõ đang theo cách nào để người học không trộn lẫn các hệ với nhau.
 
-![Gánh nặng tiền sản giật toàn cầu theo ISUOG (số liệu dẫn nguồn WHO ghi trên hình): 46.000 ca tử vong mẹ và 500.000 ca tử vong thai/trẻ sơ sinh mỗi năm; magnesium sulfate làm giảm nguy cơ sản giật. Nguồn: ISUOG (hiệp hội siêu âm sản phụ khoa quốc tế).](images/03_ganh_nang_tien_san_giat_isuog.jpg)
+&emsp;Nhãn trong tiêu đề mục giúp định hướng học: [CỐT LÕI] là phần phải dùng ngay tại giường bệnh, [THAM KHẢO] là bảng tra và điều chỉnh theo dân số, [NÂNG CAO] là case và bệnh học chuyên sâu; nhãn không thay đổi liều hay điều kiện an toàn trong nội dung.
+
+![Gánh nặng tiền sản giật toàn cầu theo ISUOG: tiền sản giật là nguyên nhân tử vong mẹ và tử vong thai/trẻ sơ sinh quan trọng trên thế giới, và magnesium sulfate làm giảm nguy cơ sản giật. Nguồn: ISUOG (hiệp hội siêu âm sản phụ khoa quốc tế).](images/03_ganh_nang_tien_san_giat_isuog.jpg)
 
 **Mục tiêu của bài:**
 - Chẩn đoán tiền sản giật và nhận diện dấu hiệu nặng ngay cả khi không có protein niệu.
@@ -67,11 +69,11 @@
 
 &emsp;Nhưng lấy bánh nhau ra quá sớm khi thai còn non tháng lại gây hại cho trẻ sơ sinh, nên toàn bộ nghệ thuật của bệnh này là cân bằng nguy cơ của mẹ và nguy cơ của thai theo tuổi thai.
 
-&emsp;Huyết áp nặng là huyết áp tâm thu từ 160 mmHg trở lên hoặc huyết áp tâm trương từ 110 mmHg trở lên, và đây là ngưỡng cấp cứu vì mạch não có thể vỡ gây xuất huyết não khi áp lực vượt khả năng tự điều hòa [NGOÀI ABSTRACT].
+&emsp;Huyết áp nặng là huyết áp tâm thu từ 160 mmHg trở lên hoặc huyết áp tâm trương từ 110 mmHg trở lên, và đây là ngưỡng cấp cứu vì mạch não có thể vỡ gây xuất huyết não khi áp lực vượt khả năng tự điều hòa.
 
-&emsp;Sản giật là cơn co giật toàn thể ở người có tiền sản giật không giải thích được bằng bệnh thần kinh khác, và co giật có thể xảy ra cả khi huyết áp chưa đạt ngưỡng nặng [NGOÀI ABSTRACT].
+&emsp;Sản giật là cơn co giật toàn thể ở người có tiền sản giật không giải thích được bằng bệnh thần kinh khác, và co giật có thể xảy ra cả khi huyết áp chưa đạt ngưỡng nặng.
 
-&emsp;Ví dụ một thai phụ đau đầu dữ dội, nhìn mờ và huyết áp 150/100 mmHg kèm tiểu cầu giảm vẫn là tiền sản giật có dấu hiệu nặng cần MgSO4 và kế hoạch chấm dứt thai kỳ, dù huyết áp chưa tới 160/110 mmHg [NGOÀI ABSTRACT].
+&emsp;Ví dụ một thai phụ đau đầu dữ dội, nhìn mờ và huyết áp 150/100 mmHg kèm tiểu cầu giảm vẫn là tiền sản giật có dấu hiệu nặng cần MgSO4 và kế hoạch chấm dứt thai kỳ, dù huyết áp chưa tới 160/110 mmHg.
 
 > ⚠️ HỌC VIÊN HAY NHẦM: Tiền sản giật không đồng nghĩa tăng huyết áp cộng phù, vì phù đơn độc rất thường gặp ở thai kỳ bình thường, còn tiền sản giật là bệnh nội mô toàn thân có thể gây co giật và xuất huyết não ngay cả khi phù không rõ.
 
@@ -89,13 +91,13 @@
 
 ### 1.1 Bốn nhóm tăng huyết áp trong thai kỳ [CỐT LÕI]
 
-&emsp;Tăng huyết áp mạn tính là huyết áp cao có từ trước thai kỳ hoặc xuất hiện trước 20 tuần tuổi thai [NGOÀI ABSTRACT].
+&emsp;Tăng huyết áp mạn tính là huyết áp cao có từ trước thai kỳ hoặc xuất hiện trước 20 tuần tuổi thai.
 
-&emsp;Tăng huyết áp thai kỳ là huyết áp cao xuất hiện sau 20 tuần mà không kèm protein niệu và không kèm tổn thương cơ quan đích [NGOÀI ABSTRACT].
+&emsp;Tăng huyết áp thai kỳ là huyết áp cao xuất hiện sau 20 tuần mà không kèm protein niệu và không kèm tổn thương cơ quan đích.
 
-&emsp;Tiền sản giật là huyết áp cao xuất hiện sau 20 tuần kèm protein niệu hoặc kèm tổn thương cơ quan đích [NGOÀI ABSTRACT].
+&emsp;Tiền sản giật là huyết áp cao xuất hiện sau 20 tuần kèm protein niệu hoặc kèm tổn thương cơ quan đích.
 
-&emsp;Tiền sản giật chồng trên tăng huyết áp mạn tính là khi người đã tăng huyết áp mạn tính xuất hiện thêm protein niệu mới, huyết áp khó kiểm soát đột ngột hoặc tổn thương cơ quan đích mới [NGOÀI ABSTRACT].
+&emsp;Tiền sản giật chồng trên tăng huyết áp mạn tính là khi người đã tăng huyết áp mạn tính xuất hiện thêm protein niệu mới, huyết áp khó kiểm soát đột ngột hoặc tổn thương cơ quan đích mới.
 
 &emsp;Phân biệt bốn nhóm này quan trọng vì nguy cơ biến chứng và thời điểm chấm dứt thai kỳ khác nhau rõ rệt giữa các nhóm.
 
@@ -109,25 +111,29 @@
 
 ### 1.2 Tiêu chuẩn chẩn đoán tiền sản giật [CỐT LÕI]
 
-&emsp;Ngưỡng tăng huyết áp chẩn đoán là huyết áp từ 140/90 mmHg trở lên, đo 2 lần cách nhau ít nhất 4 giờ, sau 20 tuần tuổi thai ở người trước đó huyết áp bình thường [NGOÀI ABSTRACT].
+&emsp;Ngưỡng tăng huyết áp chẩn đoán là huyết áp từ 140/90 mmHg trở lên, đo 2 lần cách nhau ít nhất 4 giờ, sau 20 tuần tuổi thai ở người trước đó huyết áp bình thường.
 
-&emsp;Nếu huyết áp ở mức nặng, khoảng cách đo lại có thể rút ngắn để không trì hoãn điều trị [NGOÀI ABSTRACT].
+&emsp;Nếu huyết áp ở mức nặng từ 160/110 mmHg trở lên, ISSHP yêu cầu đo lại trong 15 phút để khẳng định, còn checklist cấp cứu tăng huyết áp của ACOG (cập nhật tháng 3/2025) yêu cầu 2 giá trị huyết áp nặng cách nhau 15–60 phút, không nhất thiết liên tiếp.
 
-&emsp;Protein niệu đạt ngưỡng chẩn đoán khi protein niệu từ 300 mg trong 24 giờ trở lên [NGOÀI ABSTRACT].
+&emsp;Khi có chỉ định lâm sàng rõ, có thể điều trị ngay trong 15 phút đầu mà không chờ đủ khoảng cách đo lại, và thuốc hạ áp hàng đầu phải được cho trong 1 giờ kể từ khi xác nhận huyết áp nặng bền theo ACOG.
 
-&emsp;Tỉ số protein trên creatinin nước tiểu từ 0,3 trở lên cũng đạt ngưỡng protein niệu chẩn đoán [NGOÀI ABSTRACT].
+&emsp;Protein niệu đạt ngưỡng chẩn đoán khi protein niệu từ 300 mg trong 24 giờ trở lên.
 
-&emsp;Que thử nước tiểu 2+ chỉ dùng khi không định lượng được protein niệu bằng các phương pháp trên [NGOÀI ABSTRACT].
+&emsp;Tỉ số protein trên creatinin nước tiểu (protein/creatinine ratio, PCR) từ 30 mg/mmol trở lên, tương đương khoảng 0,3, cũng đạt ngưỡng protein niệu chẩn đoán theo ISSHP.
 
-&emsp;Khi không có protein niệu, chẩn đoán tiền sản giật vẫn xác lập nếu tăng huyết áp kèm ít nhất 1 tổn thương cơ quan đích [NGOÀI ABSTRACT].
+&emsp;Tỉ số albumin trên creatinin nước tiểu (albumin/creatinine ratio, ACR) từ 8 mg/mmol trở lên cũng đạt ngưỡng protein niệu chẩn đoán theo ISSHP.
 
-&emsp;Các tổn thương cơ quan đích gồm giảm tiểu cầu, suy thận, rối loạn chức năng gan, phù phổi, đau đầu mới khởi phát không đáp ứng thuốc giảm đau thông thường, hoặc rối loạn thị giác mới [NGOÀI ABSTRACT].
+&emsp;Que thử nước tiểu 2+ chỉ dùng khi không định lượng được protein niệu bằng các phương pháp trên theo ISSHP, còn NICE yêu cầu que thử từ 1+ trở lên thì phải định lượng bằng PCR hoặc ACR và không đo protein niệu 24 giờ thường quy.
+
+&emsp;Khi không có protein niệu, chẩn đoán tiền sản giật vẫn xác lập nếu tăng huyết áp kèm ít nhất 1 tổn thương cơ quan đích.
+
+&emsp;Các tổn thương cơ quan đích gồm giảm tiểu cầu, suy thận, rối loạn chức năng gan, phù phổi, đau đầu mới khởi phát không đáp ứng thuốc giảm đau thông thường, hoặc rối loạn thị giác mới.
 
 &emsp;Điểm dạy cốt lõi là protein niệu không còn là điều kiện bắt buộc, và chờ protein niệu xuất hiện mới hành động là sai lầm nguy hiểm.
 
 &emsp;Ngược lại, protein niệu đơn độc không kèm tăng huyết áp không phải tiền sản giật, mà cần tìm nguyên nhân thận hoặc nhiễm trùng đường tiểu.
 
-&emsp;Mức độ protein niệu không tương quan chặt với mức độ nặng của bệnh, nên protein niệu nhiều không tự nó quyết định chấm dứt thai kỳ ngay [NGOÀI ABSTRACT].
+&emsp;Mức độ protein niệu không tương quan chặt với mức độ nặng của bệnh, nên protein niệu nhiều không tự nó quyết định chấm dứt thai kỳ ngay.
 
 ![Đo huyết áp cho thai phụ: bao quấn đúng cỡ, cánh tay ngang tim, ngồi tựa lưng, không nói chuyện khi đo. Nguồn: ACOG (Hiệp hội Sản phụ khoa Hoa Kỳ).](images/04_do_huyet_ap_thai_ky_acog.jpg)
 
@@ -157,15 +163,15 @@
 
 ### 1.3 Dấu hiệu nặng — khi bệnh đổi cấp độ nguy hiểm [CỐT LÕI]
 
-&emsp;Tiền sản giật có dấu hiệu nặng khi xuất hiện bất kỳ một dấu hiệu nặng nào trong danh sách dưới đây [NGOÀI ABSTRACT].
+&emsp;Tiền sản giật có dấu hiệu nặng khi xuất hiện bất kỳ một dấu hiệu nặng nào trong danh sách dưới đây.
 
-- Huyết áp tâm thu từ 160 mmHg trở lên hoặc huyết áp tâm trương từ 110 mmHg trở lên, đo lại sau thời gian ngắn để khẳng định [NGOÀI ABSTRACT].
-- Tiểu cầu dưới 100 × 10⁹/L [NGOÀI ABSTRACT].
-- Creatinin huyết thanh trên 1,1 mg/dL hoặc tăng gấp đôi so với mức nền khi không có bệnh thận khác [NGOÀI ABSTRACT].
-- Transaminase gan tăng gấp ít nhất 2 lần giới hạn trên bình thường, thường kèm đau hạ sườn phải hoặc đau thượng vị dữ dội [NGOÀI ABSTRACT].
-- Phù phổi cấp [NGOÀI ABSTRACT].
-- Đau đầu mới khởi phát, dữ dội, không đáp ứng thuốc giảm đau thông thường và không giải thích bằng nguyên nhân khác [NGOÀI ABSTRACT].
-- Rối loạn thị giác mới như nhìn mờ, đốm sáng, chớp sáng hoặc mất thị trường [NGOÀI ABSTRACT].
+- Huyết áp tâm thu từ 160 mmHg trở lên hoặc huyết áp tâm trương từ 110 mmHg trở lên, đo lại trong 15 phút theo ISSHP hoặc 2 giá trị nặng cách nhau 15–60 phút theo ACOG.
+- Tiểu cầu dưới 100 × 10⁹/L.
+- Creatinin huyết thanh trên 1,1 mg/dL hoặc tăng gấp đôi so với mức nền khi không có bệnh thận khác.
+- Transaminase gan tăng gấp ít nhất 2 lần giới hạn trên bình thường, hoặc đau nặng dai dẳng vùng hạ sườn phải hay thượng vị không đáp ứng thuốc và không giải thích được bằng nguyên nhân khác; hai ý này là quan hệ hoặc, không cần có cả hai.
+- Phù phổi cấp.
+- Đau đầu mới khởi phát, dữ dội, không đáp ứng thuốc giảm đau thông thường và không giải thích bằng nguyên nhân khác.
+- Rối loạn thị giác mới như nhìn mờ, đốm sáng, chớp sáng hoặc mất thị trường.
 
 &emsp;Chỉ cần 1 dấu hiệu nặng là đủ đổi phân loại, không cần chờ đủ bộ tiêu chuẩn.
 
@@ -179,15 +185,21 @@
 
 &emsp;Thiểu niệu kéo dài báo hiệu thận đang suy giảm tưới máu và cũng làm tăng nguy cơ độc tính MgSO4 vì magnesium thải qua thận.
 
-&emsp;Tăng phản xạ gân xương và rung giật bàn chân (clonus) cho thấy hệ thần kinh trung ương đang tăng kích thích, nhưng không tự nó là tiêu chuẩn nặng chính thức [NGOÀI ABSTRACT].
+&emsp;Tăng phản xạ gân xương và rung giật bàn chân (clonus) cho thấy hệ thần kinh trung ương đang tăng kích thích, nhưng không tự nó là tiêu chuẩn nặng chính thức.
 
-&emsp;Thai chậm tăng trưởng, thiểu ối và Doppler bất thường là dấu hiệu bánh nhau suy, làm tăng nguy cơ thai chết và ảnh hưởng quyết định thời điểm chấm dứt thai kỳ, dù không tự nó là dấu hiệu nặng của mẹ [NGOÀI ABSTRACT].
+&emsp;Thai chậm tăng trưởng, thiểu ối và Doppler bất thường là dấu hiệu bánh nhau suy, làm tăng nguy cơ thai chết và ảnh hưởng quyết định thời điểm chấm dứt thai kỳ.
+
+&emsp;ACOG không coi thai chậm tăng trưởng đơn độc là dấu hiệu nặng của mẹ, trong khi ISSHP coi rối loạn chức năng tử cung–bánh nhau là một tiêu chuẩn chẩn đoán tiền sản giật khi kèm tăng huyết áp; bài ghi rõ hai hệ này khác nhau và không trộn thành một tiêu chuẩn duy nhất.
+
+&emsp;NICE dùng ngưỡng lo ngại thấp hơn để nhập viện và theo dõi sát, gồm creatinin từ 90 µmol/L trở lên, ALT trên 70 IU/L hoặc tăng gấp đôi, và tiểu cầu dưới 150 × 10⁹/L; các ngưỡng lo ngại này không đồng nghĩa dấu hiệu nặng theo ACOG.
 
 ### 1.4 Yếu tố nguy cơ và sàng lọc ban đầu
 
-&emsp;Yếu tố nguy cơ cao gồm tiền sử tiền sản giật, đa thai, bệnh thận, bệnh tự miễn, đái tháo đường type 1 hoặc type 2, và tăng huyết áp mạn tính [ABSTRACT VERIFIED].
+&emsp;Theo hệ ACOG, yếu tố nguy cơ cao gồm tiền sử tiền sản giật, đa thai, bệnh thận, bệnh tự miễn, đái tháo đường type 1 hoặc type 2, và tăng huyết áp mạn tính.
 
-&emsp;Yếu tố nguy cơ trung bình gồm thai lần đầu, tuổi mẹ từ 35 tuổi trở lên, chỉ số khối cơ thể trên 30, tiền sử gia đình tiền sản giật và các yếu tố xã hội nhân khẩu khác [ABSTRACT VERIFIED].
+&emsp;Theo hệ ACOG, yếu tố nguy cơ trung bình gồm thai lần đầu, tuổi mẹ từ 35 tuổi trở lên, chỉ số khối cơ thể trên 30, tiền sử gia đình tiền sản giật và các yếu tố xã hội nhân khẩu khác.
+
+&emsp;Theo hệ NICE, ngưỡng tuổi và chỉ số khối cơ thể cao hơn, gồm tuổi mẹ từ 40 tuổi trở lên và chỉ số khối cơ thể từ 35 trở lên, còn đa thai được xếp nguy cơ trung bình; khi tư vấn dự phòng phải nói rõ đang dùng hệ ACOG hay hệ NICE.
 
 &emsp;Nhận diện yếu tố nguy cơ ngay từ lần khám thai đầu tiên quyết định ai được dự phòng aspirin và ai cần lịch theo dõi huyết áp chặt hơn.
 
@@ -202,10 +214,10 @@
 ### 🛑 DỪNG 1 PHÚT — TỰ KIỂM TRA
 
 > 1. Thai phụ 32 tuần, huyết áp 152/98 mmHg đo đúng kỹ thuật 2 lần, không protein niệu, tiểu cầu 82 × 10⁹/L, chẩn đoán và phân loại là gì?
-> 2. Kể 4 dấu hiệu nặng không cần huyết áp đạt 160/110 mmHg.
+> 2. Kể 4 dấu hiệu nặng không cần huyết áp đạt 160/110 mmHg, và nêu quan hệ giữa tăng transaminase với đau vùng gan.
 > 3. Vì sao phù chân đơn độc không chẩn đoán tiền sản giật?
 >
-> *(Đáp án: 1. Tiền sản giật có dấu hiệu nặng vì tăng huyết áp sau 20 tuần kèm giảm tiểu cầu dưới ngưỡng nặng, không cần protein niệu, xem §1.2 và §1.3. 2. Tiểu cầu thấp, creatinin tăng, transaminase tăng gấp đôi kèm đau hạ sườn phải, phù phổi, đau đầu dữ dội mới, rối loạn thị giác mới, chọn 4 ý bất kỳ. 3. Vì phù chi dưới thường gặp sinh lý trong thai kỳ và không đặc hiệu, chẩn đoán cần tăng huyết áp kèm protein niệu hoặc tổn thương cơ quan đích.)*
+> *(Đáp án: 1. Tiền sản giật có dấu hiệu nặng vì tăng huyết áp sau 20 tuần kèm giảm tiểu cầu dưới ngưỡng nặng, không cần protein niệu, xem §1.2 và §1.3. 2. Tiểu cầu thấp, creatinin tăng, transaminase tăng gấp đôi hoặc đau nặng dai dẳng vùng gan, phù phổi, đau đầu dữ dội mới, rối loạn thị giác mới, chọn 4 ý bất kỳ; tăng transaminase và đau vùng gan là quan hệ hoặc, không cần cả hai. 3. Vì phù chi dưới thường gặp sinh lý trong thai kỳ và không đặc hiệu, chẩn đoán cần tăng huyết áp kèm protein niệu hoặc tổn thương cơ quan đích.)*
 
 ---
 
@@ -294,7 +306,7 @@ Cắt chuỗi cơ chế theo tầng:
 
 &emsp;Mô hình này cũng giải thích vì sao tiền sản giật có thể xuất hiện ở thai trứng không có thai nhi, vì nguồn bệnh là mô nguyên bào nuôi chứ không phải thai nhi.
 
-&emsp;Khởi phát sớm trước 34 tuần thường gắn với bệnh bánh nhau nặng, thai chậm tăng trưởng và tỉ số sFlt-1 trên PlGF cao rõ [NGOÀI ABSTRACT].
+&emsp;Khởi phát sớm trước 34 tuần thường gắn với bệnh bánh nhau nặng, thai chậm tăng trưởng và tỉ số sFlt-1 trên PlGF cao rõ.
 
 &emsp;Khởi phát muộn gần đủ tháng thường gắn nhiều hơn với yếu tố chuyển hóa và tim mạch của mẹ, bánh nhau có thể ít tổn thương hơn nhưng mẹ vẫn có thể chuyển nặng nhanh.
 
@@ -342,7 +354,7 @@ Cắt chuỗi cơ chế theo tầng:
 
 &emsp;Truyền dịch quá mức làm tăng áp lực thủy tĩnh và đẩy dịch qua mao mạch phổi đã rò rỉ, nên phù phổi thường bùng phát sau truyền dịch ồ ạt hoặc sau sinh khi dịch khoảng kẽ dồn về tuần hoàn.
 
-&emsp;Nghiên cứu huyết động tim ghi nhận tăng sức cản mạch hệ thống, tổn thương nội mô và tăng hậu tải thất trái kết hợp gây phì đại thất trái với rối loạn đổ đầy tâm trương [ABSTRACT VERIFIED].
+&emsp;Nghiên cứu huyết động tim ghi nhận tăng sức cản mạch hệ thống, tổn thương nội mô và tăng hậu tải thất trái kết hợp gây phì đại thất trái với rối loạn đổ đầy tâm trương.
 
 &emsp;Cơ chế này giải thích vì sao hạn chế dịch và hạ áp đúng là điều trị phù phổi, còn truyền thêm dịch để nâng huyết áp hoặc tăng nước tiểu thường làm bệnh nặng hơn.
 
@@ -372,7 +384,7 @@ Cắt chuỗi cơ chế theo tầng:
 
 &emsp;Không có xét nghiệm nào dự báo chắc chắn thời điểm co giật, nên dấu hiệu nặng là chỉ định hành động chứ không phải chỉ định chờ thêm.
 
-&emsp;Sau sinh, bệnh thường cải thiện trong vài ngày khi sFlt-1 giảm, nhưng huyết áp có thể tăng trở lại ở ngày hậu sản thứ 3 đến thứ 6 do dịch khoảng kẽ dồn về tuần hoàn [NGOÀI ABSTRACT].
+&emsp;Sau sinh, bệnh thường cải thiện trong vài ngày khi sFlt-1 giảm, nhưng huyết áp có thể tăng trở lại ở ngày hậu sản thứ 3 đến thứ 6 do dịch khoảng kẽ dồn về tuần hoàn.
 
 &emsp;Vì vậy hậu sản vẫn là giai đoạn nguy hiểm cho sản giật muộn, phù phổi và xuất huyết não nếu bỏ theo dõi huyết áp quá sớm.
 
@@ -410,8 +422,8 @@ Cắt chuỗi cơ chế theo tầng:
 | Xét nghiệm | Mục đích quyết định | Ghi chú diễn giải |
 |---|---|---|
 | Công thức máu và tiểu cầu | Phát hiện giảm tiểu cầu, thiếu máu tan máu | Tiểu cầu dưới ngưỡng nặng đổi phân loại và ảnh hưởng gây tê |
-| AST, ALT, LDH, bilirubin | Phát hiện tổn thương gan và tan máu HELLP | Transaminase tăng gấp đôi là dấu hiệu nặng [NGOÀI ABSTRACT] |
-| Creatinin, điện giải, acid uric | Đánh giá chức năng thận và nền theo dõi MgSO4 | Creatinin tăng hoặc gấp đôi là dấu hiệu nặng [NGOÀI ABSTRACT] |
+| AST, ALT, LDH, bilirubin | Phát hiện tổn thương gan và tan máu HELLP | Transaminase tăng gấp đôi là dấu hiệu nặng |
+| Creatinin, điện giải, acid uric | Đánh giá chức năng thận và nền theo dõi MgSO4 | Creatinin tăng hoặc gấp đôi là dấu hiệu nặng |
 | Protein niệu định lượng hoặc tỉ số protein/creatinin | Khẳng định protein niệu chẩn đoán | Không chờ kết quả mới điều trị ca nặng |
 | Đông máu và fibrinogen | Phát hiện đông máu nội mạch lan tỏa | Đặc biệt khi rau bong non, HELLP, băng huyết |
 | Nhóm máu và dự trù máu | Chuẩn bị mổ và băng huyết | Ca nặng, HELLP, rau bong non cần dự trù sẵn |
@@ -422,25 +434,29 @@ Cắt chuỗi cơ chế theo tầng:
 
 &emsp;Xu hướng xét nghiệm quan trọng hơn một giá trị đơn lẻ: tiểu cầu đang rơi nhanh, transaminase đang leo nhanh hoặc creatinin đang tăng nhanh đều báo hiệu bệnh đang tiến triển.
 
-&emsp;Lặp lại xét nghiệm cơ quan đích theo mức độ nặng và diễn biến, thường mỗi 6 đến 12 giờ ở ca nặng chưa chấm dứt thai kỳ [NGOÀI ABSTRACT].
+&emsp;Lặp lại xét nghiệm cơ quan đích theo mức độ nặng và diễn biến lâm sàng, không áp một tần suất cố định cho mọi ca.
+
+&emsp;NICE yêu cầu ở tiền sản giật có huyết áp nặng xét nghiệm công thức máu, chức năng gan và chức năng thận 3 lần mỗi tuần trong quản lý nội trú, đo huyết áp mỗi 15–30 phút tới khi xuống dưới 160/110 mmHg rồi ít nhất 4 lần mỗi ngày khi nằm viện.
+
+&emsp;Ở ca cấp cứu, HELLP hoặc xét nghiệm đang xấu đi, lặp lại xét nghiệm sớm hơn theo diễn biến và hội chẩn hồi sức, sản khoa và gây mê để quyết định khoảng lặp phù hợp từng người bệnh; ở ca nặng hoặc HELLP chưa chấm dứt thai kỳ, thực hành theo dõi tích cực thường lặp xét nghiệm cơ quan đích mỗi 6–12 giờ hoặc sớm hơn khi diễn biến xấu, đây là lựa chọn theo dõi theo diễn biến chứ không phải tần suất thường quy của NICE.
 
 &emsp;Điện tâm đồ và siêu âm tim được cân nhắc khi phù phổi, đau ngực, khó thở không giải thích được hoặc huyết áp nặng kháng trị, để phân tầng chức năng tim và chọn thuốc hạ áp.
 
-&emsp;Tác giả bài tổng quan huyết động đề xuất đưa siêu âm tim và điện tâm đồ vào đánh giá tiền sản giật nặng để phân tầng và chọn thuốc hạ áp cấp [ABSTRACT VERIFIED].
+&emsp;Tác giả bài tổng quan huyết động đề xuất đưa siêu âm tim và điện tâm đồ vào đánh giá tiền sản giật nặng để phân tầng và chọn thuốc hạ áp cấp.
 
-&emsp;Chụp cắt lớp vi tính hoặc cộng hưởng từ sọ não chỉ định khi co giật không điển hình, dấu hiệu thần kinh khu trú, hôn mê kéo dài, co giật tái phát dù MgSO4 đủ, hoặc nghi xuất huyết não.
+&emsp;Chụp cắt lớp vi tính hoặc cộng hưởng từ sọ não chỉ định khi co giật không điển hình hoặc không khớp chẩn đoán tiền sản giật, dấu hiệu thần kinh khu trú dai dẳng, hôn mê hoặc mất ý thức kéo dài, co giật tái phát dù đang dùng MgSO4, nghi xuất huyết não, co giật khởi phát trên 48 giờ sau sinh hoặc dưới 20 tuần thai, theo checklist cấp cứu tăng huyết áp của ACOG sửa tháng 3/2025; khi còn nghi ngờ thì chụp sọ.
 
 &emsp;Không trì hoãn MgSO4, hạ áp và ổn định mẹ để chờ chụp sọ ở ca sản giật điển hình.
 
 ### 3.3 Hội chứng HELLP [CỐT LÕI]
 
-&emsp;HELLP gặp ở 0,5–0,9% mọi thai kỳ và 10–20% ca tiền sản giật nặng [ABSTRACT VERIFIED].
+&emsp;HELLP gặp ở 0,5–0,9% mọi thai kỳ và 10–20% ca tiền sản giật nặng.
 
-&emsp;Khoảng 70% ca HELLP xuất hiện trước sinh, đa số ở 27–37 tuần, phần còn lại trong 48 giờ sau sinh [ABSTRACT VERIFIED].
+&emsp;Khoảng 70% ca HELLP xuất hiện trước sinh, đa số ở 27–37 tuần, phần còn lại trong 48 giờ sau sinh.
 
-&emsp;Tiêu chuẩn Tennessee gồm tan máu với LDH trên 600 U/L, AST từ 70 U/L trở lên và tiểu cầu dưới 100 × 10⁹/L [FULL TEXT VERIFIED].
+&emsp;Tiêu chuẩn Tennessee gồm tan máu với LDH trên 600 U/L, AST từ 70 U/L trở lên và tiểu cầu dưới 100 × 10⁹/L.
 
-&emsp;Phân loại Mississippi chia theo tiểu cầu đáy: lớp 1 từ 50 × 10⁹/L trở xuống, lớp 2 trên 50 đến 100 × 10⁹/L, lớp 3 trên 100 đến 150 × 10⁹/L, kèm LDH và transaminase tăng theo từng lớp [FULL TEXT VERIFIED].
+&emsp;Phân loại Mississippi chia theo tiểu cầu đáy: lớp 1 từ 50 × 10⁹/L trở xuống, lớp 2 trên 50 đến 100 × 10⁹/L, lớp 3 trên 100 đến 150 × 10⁹/L, kèm LDH và transaminase tăng theo từng lớp.
 
 &emsp;HELLP không đầy đủ là khi chỉ có 1 hoặc 2 thành phần, vẫn cần theo dõi như bệnh nặng vì có thể tiến triển thành HELLP đầy đủ.
 
@@ -448,9 +464,11 @@ Cắt chuỗi cơ chế theo tầng:
 
 &emsp;Chính vì huyết áp có thể không quá cao, HELLP dễ bị chẩn đoán nhầm thành viêm dạ dày, viêm túi mật, viêm gan hoặc nhiễm virus.
 
-&emsp;Chấm dứt thai kỳ được chỉ định khi HELLP xuất hiện sau 34 tuần hoặc khi tình trạng mẹ hay thai xấu đi [ABSTRACT VERIFIED].
+&emsp;HELLP là biểu hiện nặng của tiền sản giật theo ISSHP, không phải một bệnh tách rời khỏi tiền sản giật.
 
-&emsp;Theo dõi sát mẹ tiếp tục ít nhất 48 giờ sau sinh ở HELLP vì xét nghiệm thường xấu đi thêm trong 24 đến 48 giờ đầu hậu sản rồi mới cải thiện [ABSTRACT VERIFIED].
+&emsp;Chấm dứt thai kỳ được chỉ định khi HELLP xuất hiện từ 34 tuần trở lên hoặc khi tình trạng mẹ hay thai xấu đi, và trước 34 tuần chỉ trì hoãn ngắn để ổn định mẹ và cho corticosteroid khi mẹ và thai thật sự ổn định dưới theo dõi sát tại trung tâm chuyên sâu.
+
+&emsp;Theo dõi sát mẹ tiếp tục ít nhất 48 giờ sau sinh ở HELLP vì xét nghiệm thường xấu đi thêm trong 24 đến 48 giờ đầu hậu sản rồi mới cải thiện.
 
 ![CT bụng cắt dọc: tụ máu dưới bao gan (mũi tên trắng) trong hội chứng HELLP — đau hạ sườn phải dữ dội phải nghĩ tới biến chứng này/vỡ gan. Nguồn: PMC.](images/11_hellp_tu_mau_duoi_bao_gan_ct.jpg)
 
@@ -458,7 +476,13 @@ Cắt chuỗi cơ chế theo tầng:
 
 &emsp;Siêu âm bụng hoặc chụp cắt lớp vi tính bụng có cản quang giúp xác định tụ máu, nhưng thai phụ sốc nghi vỡ gan cần hồi sức và hội chẩn ngoại khoa ngay song song chẩn đoán hình ảnh.
 
-&emsp;Truyền tiểu cầu trong HELLP dựa trên số lượng tiểu cầu, chảy máu lâm sàng và kế hoạch phẫu thuật hoặc gây tê, không truyền chỉ để làm đẹp con số xét nghiệm [NGOÀI ABSTRACT].
+&emsp;Truyền tiểu cầu trong HELLP dựa trên số lượng tiểu cầu, chảy máu lâm sàng và kế hoạch phẫu thuật hoặc gây tê, không truyền chỉ để làm đẹp con số xét nghiệm.
+
+&emsp;Tiểu cầu giảm tiến triển hoặc dưới 50 × 10⁹/L là chỉ định chấm dứt thai kỳ bất kể tuổi thai theo ISSHP, sau khi ổn định mẹ.
+
+&emsp;Đồng thuận SOAP năm 2021 cho rằng nguy cơ tụ máu ngoài màng cứng rất thấp khi tiểu cầu từ 70 × 10⁹/L trở lên ở giảm tiểu cầu thai kỳ, giảm tiểu cầu miễn dịch hoặc rối loạn tăng huyết áp thai kỳ, với điều kiện tiểu cầu ổn định và không có yếu tố nguy cơ chảy máu khác; quyết định gây tê trục thần kinh vẫn phải cùng bác sĩ gây mê theo xu hướng tiểu cầu và đông máu.
+
+&emsp;Khi chảy máu hoạt động hoặc trước mổ lấy thai, truyền tiểu cầu để nâng tiểu cầu tới khoảng 50 × 10⁹/L theo đồng thuận sản khoa và huyết học cùng hội chẩn gây mê, tách khỏi ngưỡng gây tê trục thần kinh từ 70 × 10⁹/L của SOAP ở trên, đồng thời dự trù máu và chế phẩm máu theo tình trạng lâm sàng.
 
 ### 3.4 Hình ảnh học và đánh giá thai
 
@@ -496,17 +520,19 @@ Cắt chuỗi cơ chế theo tầng:
 
 ### 3.5 Tỉ số sFlt-1/PlGF — mạnh để loại trừ, yếu để khẳng định
 
-&emsp;Nghiên cứu PROGNOSIS tuyển thai đơn nghi ngờ tiền sản giật ở 24 tuần 0 ngày đến 36 tuần 6 ngày và xác định ngưỡng tỉ số sFlt-1 trên PlGF là 38 [ABSTRACT VERIFIED].
+&emsp;Nghiên cứu PROGNOSIS tuyển thai đơn nghi ngờ tiền sản giật ở 24 tuần 0 ngày đến 36 tuần 6 ngày và xác định ngưỡng tỉ số sFlt-1 trên PlGF là 38.
 
-&emsp;Tỉ số từ 38 trở xuống có giá trị dự báo âm 99,3% không mắc tiền sản giật trong 1 tuần tiếp theo, với độ nhạy 80,0% và độ đặc hiệu 78,3% [ABSTRACT VERIFIED].
+&emsp;Tỉ số từ 38 trở xuống có giá trị dự báo âm 99,3% không mắc tiền sản giật trong 1 tuần tiếp theo, với độ nhạy 80,0% và độ đặc hiệu 78,3%.
 
-&emsp;Tỉ số trên 38 chỉ có giá trị dự báo dương 36,7% mắc tiền sản giật trong 4 tuần tiếp theo [ABSTRACT VERIFIED].
+&emsp;Tỉ số trên 38 chỉ có giá trị dự báo dương 36,7% mắc tiền sản giật trong 4 tuần tiếp theo.
 
 &emsp;Dạy thế nào: xét nghiệm này mạnh nhất để loại trừ bệnh sắp xảy ra trong ngắn hạn và giảm nhập viện không cần thiết, không dùng đơn độc để khẳng định chẩn đoán hay quyết định chấm dứt thai kỳ.
 
-&emsp;Nghiên cứu PROGNOSIS do Roche Diagnostics tài trợ, cần ghi nhận xung đột lợi ích khi diễn giải [ABSTRACT VERIFIED].
+&emsp;Nghiên cứu PROGNOSIS do Roche Diagnostics tài trợ, cần ghi nhận xung đột lợi ích khi diễn giải.
 
-&emsp;Ngưỡng cao hơn theo tuổi thai và PlGF đơn độc không có trong bundle bằng chứng của bài nên không dạy số cụ thể ở đây.
+&emsp;ISSHP cho phép đánh giá mất cân bằng yếu tố tạo mạch ở người nghi tiền sản giật trước 37 tuần khi xét nghiệm sẵn có, dùng cùng đánh giá lâm sàng và các xét nghiệm khác như một xét nghiệm hỗ trợ.
+
+&emsp;Tỉ số cao đơn độc không quyết định chấm dứt thai kỳ, và quyết định sinh vẫn dựa trên tuổi thai, dấu hiệu nặng, xét nghiệm cơ quan đích và tình trạng thai.
 
 ### 3.6 Chẩn đoán phân biệt co giật và tăng huyết áp nặng
 
@@ -545,103 +571,117 @@ Cắt chuỗi cơ chế theo tầng:
 
 ### 4.1 MgSO4 dự phòng sản giật — Magpie và Cochrane
 
-&emsp;Magpie tuyển 10.141 phụ nữ ở 33 nước, sản giật 0,8% với MgSO4 so với 1,9% với giả dược, giảm nguy cơ 58% và ít hơn 11 ca trên 1.000 phụ nữ [ABSTRACT VERIFIED].
+&emsp;Magpie tuyển 10.141 phụ nữ ở 33 nước, sản giật 0,8% với MgSO4 so với 1,9% với giả dược, giảm nguy cơ 58% và ít hơn 11 ca trên 1.000 phụ nữ.
 
-&emsp;Cochrane cho thấy MgSO4 giảm hơn một nửa nguy cơ sản giật với RR 0,41 và NNTB 100, đồng thời giảm rau bong non [ABSTRACT VERIFIED].
+&emsp;Cochrane cho thấy MgSO4 giảm hơn một nửa nguy cơ sản giật với RR 0,41 và NNTB 100, đồng thời giảm rau bong non.
 
 &emsp;Dạy thế nào: MgSO4 là thuốc dự phòng và điều trị co giật chính ở tiền sản giật nặng và sản giật, cho ngay khi có dấu hiệu nặng, không chờ co giật mới cho.
 
 ### 4.2 Hạ áp cấp cứu trong 30–60 phút
 
-&emsp;Ngưỡng hạ áp cấp cứu là huyết áp tâm thu từ 160 mmHg trở lên hoặc huyết áp tâm trương từ 110 mmHg trở lên, đo lại khẳng định nhanh sau thời gian ngắn, và ACOG khuyến cáo cho thuốc hàng đầu càng sớm càng tốt trong 30–60 phút kể từ khi xác nhận huyết áp nặng để giảm nguy cơ đột quỵ mẹ [ABSTRACT VERIFIED].
+&emsp;Ngưỡng hạ áp cấp cứu là huyết áp tâm thu từ 160 mmHg trở lên hoặc huyết áp tâm trương từ 110 mmHg trở lên.
 
-&emsp;Ba thuốc hàng đầu là labetalol 20 mg tĩnh mạch, hydralazine 5–10 mg tĩnh mạch, hoặc nifedipine tác dụng nhanh 10 mg uống nguyên viên khi chưa có đường tĩnh mạch, đo lại huyết áp sau mỗi liều và tăng liều theo thuật toán ở §5.3 nếu huyết áp vẫn từ 160/110 mmHg trở lên [NGOÀI ABSTRACT].
+&emsp;ISSHP yêu cầu đo lại trong 15 phút, checklist cấp cứu tăng huyết áp của ACOG cập nhật tháng 3/2025 yêu cầu 2 giá trị huyết áp nặng cách nhau 15–60 phút và cho thuốc hàng đầu trong 1 giờ kể từ khi xác nhận huyết áp nặng bền.
 
-&emsp;Dạy thế nào: xác nhận huyết áp nặng bằng đo lại nhanh đúng kỹ thuật rồi cho thuốc ngay trong cửa sổ 30–60 phút, không chờ xét nghiệm xong.
+&emsp;Cửa sổ 30–60 phút của khuyến cáo ACOG năm 2019 vẫn được dạy như mốc càng sớm càng tốt để giảm nguy cơ đột quỵ mẹ, và bài theo mốc hiện hành là điều trị trong 1 giờ, sớm hơn khi có chỉ định lâm sàng.
+
+&emsp;Ba thuốc hàng đầu là labetalol 20 mg tĩnh mạch, hydralazine 5–10 mg tĩnh mạch, hoặc nifedipine tác dụng nhanh 10 mg uống nguyên viên khi chưa có đường tĩnh mạch, đo lại huyết áp sau mỗi liều và tăng liều theo thuật toán ở §5.3 nếu huyết áp vẫn từ 160/110 mmHg trở lên.
+
+&emsp;Dạy thế nào: xác nhận huyết áp nặng bằng đo lại đúng kỹ thuật trong 15 phút theo ISSHP hoặc 2 giá trị cách nhau 15–60 phút theo ACOG, rồi cho thuốc hàng đầu trong 1 giờ và càng sớm càng tốt trong 30–60 phút khi làm được, không chờ xét nghiệm xong.
 
 ### 4.3 Chọn thuốc hạ áp cấp — chẹn kênh calci so với hydralazine
 
-&emsp;Cochrane huyết áp rất cao cho thấy chẹn kênh calci ít để huyết áp cao kéo dài hơn hydralazine, 8% so với 22%, RR 0,37 [ABSTRACT VERIFIED].
+&emsp;Cochrane huyết áp rất cao cho thấy chẹn kênh calci ít để huyết áp cao kéo dài hơn hydralazine, 8% so với 22%, RR 0,37.
 
-&emsp;Lựa chọn thuốc dựa trên kinh nghiệm bác sĩ, tác dụng phụ và mong muốn thai phụ, tránh nimodipine, diazoxide và ketanserin, còn MgSO4 chỉ dùng chống co giật [ABSTRACT VERIFIED].
+&emsp;Lựa chọn thuốc dựa trên kinh nghiệm bác sĩ, tác dụng phụ và mong muốn thai phụ, tránh nimodipine, diazoxide và ketanserin, còn MgSO4 chỉ dùng chống co giật.
 
 &emsp;Dạy thế nào: dùng thuốc hàng đầu mà cơ sở có sẵn và ê-kíp quen thuộc nhất, tránh trì hoãn vì tranh luận thuốc nào tốt nhất.
 
 ### 4.4 Đích huyết áp duy trì ở tăng huyết áp mạn nhẹ — CHAP
 
-&emsp;CHAP tuyển 2.408 thai phụ tăng huyết áp mạn nhẹ, kết cục gộp bất lợi 30,2% ở nhóm điều trị tích cực so với 37,0% ở nhóm chờ đợi, aRR 0,82 [ABSTRACT VERIFIED].
+&emsp;CHAP tuyển 2.408 thai phụ tăng huyết áp mạn nhẹ, kết cục gộp bất lợi 30,2% ở nhóm điều trị tích cực so với 37,0% ở nhóm chờ đợi, aRR 0,82.
 
-&emsp;Đích huyết áp dưới 140/90 mmHg cho kết cục thai kỳ tốt hơn chờ tới huyết áp nặng, không tăng thai nhỏ so với tuổi thai [ABSTRACT VERIFIED].
+&emsp;Đích huyết áp dưới 140/90 mmHg cho kết cục thai kỳ tốt hơn chờ tới huyết áp nặng, không tăng thai nhỏ so với tuổi thai.
 
 &emsp;Dạy thế nào: điều trị tăng huyết áp mạn nhẹ tới đích dưới 140/90 mmHg, nhưng không suy rộng đích này thành đích hạ áp cấp cứu của tiền sản giật nặng.
 
 ### 4.5 Hạ áp nhẹ đến trung bình ngăn tiến triển nặng
 
-&emsp;Cochrane cho thấy thuốc hạ áp ở tăng huyết áp nhẹ đến trung bình giảm một nửa nguy cơ tiến triển thành tăng huyết áp nặng, RR 0,49 [ABSTRACT VERIFIED].
+&emsp;Cochrane cho thấy thuốc hạ áp ở tăng huyết áp nhẹ đến trung bình giảm một nửa nguy cơ tiến triển thành tăng huyết áp nặng, RR 0,49.
 
-&emsp;Chẹn beta và chẹn kênh calci tránh tăng huyết áp nặng tốt hơn methyldopa, RR 0,70 [ABSTRACT VERIFIED].
+&emsp;Chẹn beta và chẹn kênh calci tránh tăng huyết áp nặng tốt hơn methyldopa, RR 0,70.
 
 &emsp;Dạy thế nào: điều trị duy trì bằng labetalol uống hoặc nifedipine phóng thích kéo dài được ưu tiên hơn methyldopa khi không chống chỉ định.
 
 ### 4.6 Aspirin 150 mg — ASPRE
 
-&emsp;ASPRE tuyển 1.776 thai đơn nguy cơ cao tiền sản giật non tháng, aspirin 150 mg mỗi ngày từ 11–14 tuần tới 36 tuần giảm tiền sản giật non tháng 1,6% so với 4,3%, OR 0,38 [ABSTRACT VERIFIED].
+&emsp;ASPRE tuyển 1.776 thai đơn nguy cơ cao tiền sản giật non tháng, aspirin 150 mg mỗi ngày từ 11–14 tuần tới 36 tuần giảm tiền sản giật non tháng 1,6% so với 4,3%, OR 0,38.
 
-&emsp;Dạy thế nào: khi có sàng lọc tam cá nguyệt đầu xác định nguy cơ cao, aspirin 150 mg buổi tối là hệ liều có bằng chứng thử nghiệm mạnh nhất cho tiền sản giật non tháng, thời điểm buổi tối dạy kèm nhãn [NGOÀI ABSTRACT].
+&emsp;Dạy thế nào: khi có sàng lọc tam cá nguyệt đầu xác định nguy cơ cao, aspirin 150 mg buổi tối là hệ liều có bằng chứng thử nghiệm mạnh nhất cho tiền sản giật non tháng, thời điểm uống buổi tối được ISSHP hỗ trợ khi dùng aspirin dự phòng.
 
 ### 4.7 Aspirin 81 mg — ACOG và USPSTF
 
-&emsp;ACOG khuyến cáo aspirin 81 mg mỗi ngày cho nhóm nguy cơ cao, bắt đầu 12–28 tuần, tối ưu trước 16 tuần, dùng tới khi sinh [ABSTRACT VERIFIED].
+&emsp;ACOG khuyến cáo aspirin 81 mg mỗi ngày khi có ít nhất 1 yếu tố nguy cơ cao hoặc hơn 1 yếu tố nguy cơ trung bình, bắt đầu 12–28 tuần, tối ưu trước 16 tuần, dùng tới khi sinh.
 
-&emsp;USPSTF khuyến cáo aspirin 81 mg mỗi ngày sau 12 tuần cho người nguy cơ cao, khuyến cáo mức B với lợi ích ròng đáng kể [ABSTRACT VERIFIED].
+&emsp;USPSTF khuyến cáo aspirin 81 mg mỗi ngày sau 12 tuần cho người nguy cơ cao, khuyến cáo mức B với lợi ích ròng đáng kể; tiêu chí chọn bệnh nhân của ACOG gồm cả hơn 1 yếu tố nguy cơ trung bình như ở trên.
 
-&emsp;Dạy thế nào: trình bày song song hai hệ liều, 150 mg theo ASPRE và 81 mg theo ACOG cùng USPSTF, không trộn thành một liều trung gian tự chế.
+&emsp;ISSHP khuyến cáo aspirin uống lúc đi ngủ, ưu tiên bắt đầu trước 16 tuần và ngừng tới 36 tuần, với liều 150 mg mỗi đêm sau sàng lọc đa biến hoặc 100–162 mg mỗi ngày sau sàng lọc bằng yếu tố lâm sàng và huyết áp.
+
+&emsp;NICE khuyến cáo aspirin 75–150 mg mỗi ngày từ 12 tuần tới khi sinh khi có ít nhất 1 yếu tố nguy cơ cao hoặc hơn 1 yếu tố nguy cơ trung bình.
+
+&emsp;Khuyến cáo SMFM năm 2026 về sàng lọc aspirin vẫn giữ liều 81 mg mỗi ngày bắt đầu 12–28 tuần, tối ưu trước 16 tuần và dùng tới khi sinh, đồng thời nêu liều 162 mg có thể hiệu quả hơn 81 mg nhưng cần nghiên cứu lớn hơn về an toàn.
+
+&emsp;Dạy thế nào: trình bày song song các hệ liều, 150 mg theo ASPRE và ISSHP sau sàng lọc đa biến, 81 mg theo ACOG, USPSTF và SMFM, 75–150 mg theo NICE, không trộn thành một liều trung gian tự chế.
 
 ### 4.8 Calci dự phòng — hiệu quả cần đọc thận trọng
 
-&emsp;Cochrane calci liều cao từ 1 g mỗi ngày trở lên cho thấy giảm tiền sản giật với aRR 0,45 nhưng chất lượng bằng chứng thấp và tính không đồng nhất cao [ABSTRACT VERIFIED].
+&emsp;Cochrane calci liều cao từ 1 g mỗi ngày trở lên cho thấy giảm tiền sản giật với aRR 0,45 nhưng chất lượng bằng chứng thấp và tính không đồng nhất cao.
 
-&emsp;Thử nghiệm lớn nhất chỉ giảm 8% và khoảng tin cậy chứa khả năng không hiệu quả [ABSTRACT VERIFIED].
+&emsp;Thử nghiệm lớn nhất chỉ giảm 8% và khoảng tin cậy chứa khả năng không hiệu quả.
 
-&emsp;Dạy thế nào: bổ sung calci cho dân số ăn ít calci và nhóm nguy cơ, nhưng không dạy hiệu quả giảm hơn một nửa như chắc chắn.
+&emsp;ISSHP khuyến cáo yếu bổ sung calci uống ít nhất 500 mg mỗi ngày khi lượng calci ăn vào dưới 900 mg mỗi ngày.
+
+&emsp;WHO, bản cập nhật ngày 9 tháng 8 năm 2023 thay thế khuyến cáo năm 2013, khuyến cáo 1,5–2,0 g calci nguyên tố mỗi ngày ở nơi ăn ít calci.
+
+&emsp;Dạy thế nào: bổ sung calci cho dân số ăn ít calci và nhóm nguy cơ theo hệ đang áp dụng, nhưng không dạy hiệu quả giảm hơn một nửa như chắc chắn.
 
 ### 4.9 Corticosteroid trước sinh trưởng thành phổi thai
 
-&emsp;Cochrane cho thấy corticosteroid trước sinh giảm tử vong chu sinh RR 0,72, tử vong sơ sinh RR 0,69, hội chứng suy hô hấp RR 0,66 và xuất huyết não thất RR 0,55 [ABSTRACT VERIFIED].
+&emsp;Cochrane cho thấy corticosteroid trước sinh giảm tử vong chu sinh RR 0,72, tử vong sơ sinh RR 0,69, hội chứng suy hô hấp RR 0,66 và xuất huyết não thất RR 0,55.
 
-&emsp;Một liệu trình corticosteroid trước sinh nên là thường quy khi sinh non dự kiến [ABSTRACT VERIFIED].
+&emsp;Một liệu trình corticosteroid trước sinh nên là thường quy khi sinh non dự kiến.
 
 &emsp;Dạy thế nào: cho corticosteroid khi dự kiến sinh non và tình trạng mẹ cho phép chờ tác dụng thuốc, không trì hoãn chấm dứt thai kỳ khẩn vì mẹ hoặc thai xấu đi để đủ liệu trình.
 
 ### 4.10 Corticosteroid điều trị HELLP cho mẹ
 
-&emsp;Cochrane corticosteroid HELLP gồm 11 thử nghiệm và 550 phụ nữ, không khác biệt tử vong mẹ RR 0,95, chỉ rõ cải thiện số lượng tiểu cầu [ABSTRACT VERIFIED].
+&emsp;Cochrane corticosteroid HELLP gồm 11 thử nghiệm và 550 phụ nữ, không khác biệt tử vong mẹ RR 0,95, chỉ rõ cải thiện số lượng tiểu cầu.
 
-&emsp;Chưa đủ bằng chứng dùng corticosteroid thường quy để điều trị HELLP cho mẹ [ABSTRACT VERIFIED].
+&emsp;Chưa đủ bằng chứng dùng corticosteroid thường quy để điều trị HELLP cho mẹ.
 
 &emsp;Dạy thế nào: corticosteroid trong HELLP là cho trưởng thành phổi thai, không phải thuốc chữa HELLP cho mẹ và không thay chấm dứt thai kỳ.
 
 ### 4.11 Khởi phát chuyển dạ bệnh nhẹ sau 37 tuần — HYPITAT
 
-&emsp;HYPITAT ở thai đơn 36–41 tuần tăng huyết áp thai kỳ hoặc tiền sản giật nhẹ cho thấy kết cục mẹ xấu 31% khi khởi phát chuyển dạ so với 44% khi chờ đợi, RR 0,71 [ABSTRACT VERIFIED].
+&emsp;HYPITAT ở thai đơn 36–41 tuần tăng huyết áp thai kỳ hoặc tiền sản giật nhẹ cho thấy kết cục mẹ xấu 31% khi khởi phát chuyển dạ so với 44% khi chờ đợi, RR 0,71.
 
-&emsp;Khởi phát chuyển dạ nên khuyên cho bệnh tăng huyết áp nhẹ vượt 37 tuần [ABSTRACT VERIFIED].
+&emsp;Khởi phát chuyển dạ nên khuyên cho bệnh tăng huyết áp nhẹ vượt 37 tuần.
 
-&emsp;Dạy thế nào: tiền sản giật không dấu hiệu nặng chấm dứt thai kỳ ở 37 tuần, không chờ tới 40 tuần [NGOÀI ABSTRACT].
+&emsp;Dạy thế nào: tiền sản giật không dấu hiệu nặng chấm dứt thai kỳ ở 37 tuần, không chờ tới 40 tuần.
 
 ### 4.12 Chấm dứt chủ động 34 đến dưới 37 tuần — PHOENIX
 
-&emsp;PHOENIX ở tiền sản giật non tháng muộn 34 đến dưới 37 tuần cho thấy kết cục mẹ bất lợi 65% khi chấm dứt chủ động so với 75% khi chờ đợi, aRR 0,86 [ABSTRACT VERIFIED].
+&emsp;PHOENIX ở tiền sản giật non tháng muộn 34 đến dưới 37 tuần cho thấy kết cục mẹ bất lợi 65% khi chấm dứt chủ động so với 75% khi chờ đợi, aRR 0,86.
 
-&emsp;Kết cục chu sinh bất lợi 42% so với 34%, aRR 1,26, chủ yếu tăng nhập đơn vị sơ sinh do non tháng, không dấu hiệu tăng bệnh tật sơ sinh nặng [ABSTRACT VERIFIED].
+&emsp;Kết cục chu sinh bất lợi 42% so với 34%, aRR 1,26, chủ yếu tăng nhập đơn vị sơ sinh do non tháng, không dấu hiệu tăng bệnh tật sơ sinh nặng.
 
-&emsp;Dạy thế nào: ở 34 đến dưới 37 tuần, chấm dứt chủ động bảo vệ mẹ tốt hơn nhưng tăng nhập sơ sinh, quyết định cần tư vấn cân bằng hai phía và nguồn lực sơ sinh.
+&emsp;Dạy thế nào: ở 34 đến dưới 37 tuần, chấm dứt chủ động bảo vệ mẹ tốt hơn nhưng tăng nhập sơ sinh, quyết định cần tư vấn cân bằng hai phía và nguồn lực sơ sinh, đồng thời đối chiếu khác biệt guideline ở §5.5 giữa ACOG, ISSHP và NICE.
 
 ### 4.13 Độc tính MgSO4 hiếm nhưng phải chuẩn bị giải độc
 
-&emsp;Tổng hợp tác dụng phụ MgSO4 cho thấy mất phản xạ bánh chè 1,6%, ức chế hô hấp 1,3%, calcium gluconate dùng dưới 0,2% và 1 tử vong mẹ do MgSO4 trên 9.556 phụ nữ [ABSTRACT VERIFIED].
+&emsp;Tổng hợp tác dụng phụ MgSO4 cho thấy mất phản xạ bánh chè 1,6%, ức chế hô hấp 1,3%, calcium gluconate dùng dưới 0,2% và 1 tử vong mẹ do MgSO4 trên 9.556 phụ nữ.
 
-&emsp;Khi nghi độc tính nặng cần đối kháng ngay, calcium gluconate đối kháng tác dụng magnesium trên khoảng điều trị, còn trì hoãn hoặc bỏ liều thường đủ ở độc tính nhẹ [FULL TEXT VERIFIED].
+&emsp;Khi nghi độc tính nặng cần đối kháng ngay, calcium gluconate đối kháng tác dụng magnesium trên khoảng điều trị, còn trì hoãn hoặc bỏ liều thường đủ ở độc tính nhẹ.
 
 &emsp;Dạy thế nào: MgSO4 an toàn khi theo dõi phản xạ, nhịp thở và nước tiểu, nhưng calcium gluconate phải có sẵn tại giường trước khi truyền.
 
@@ -664,7 +704,8 @@ Cắt chuỗi cơ chế theo tầng:
 > - Bảo vệ thai phụ khỏi chấn thương, nới lỏng quần áo chật, không nhét vật vào miệng, không ghì chặt tay chân.
 > - Đặt nằm nghiêng trái, hút đờm dãi khi cần, cho oxy, bảo vệ đường thở sau cơn co giật.
 > - MgSO4 là thuốc chống co giật chính, cho liều tải ngay khi đường truyền sẵn sàng.
-> - Hạ huyết áp nặng bằng thuốc hàng đầu trong 30–60 phút sau xác nhận.
+> - Hạ huyết áp nặng bằng thuốc hàng đầu trong 1 giờ sau xác nhận, càng sớm càng tốt trong 30–60 phút khi làm được.
+> - MgSO4 chống chỉ định: levetiracetam 500 mg tĩnh mạch hoặc uống khi nuốt an toàn, có thể lặp sau 12 giờ, chỉnh liều khi suy thận, theo checklist tiền sản giật hậu sản cấp cứu của ACOG sửa tháng 3/2025; co giật dai dẳng sau MgSO4 đi nhánh benzodiazepine rồi fosphenytoin ở §5.2 sau khi kiểm tra chống chỉ định từng thuốc, đồng thời gọi gây mê hồi sức và chuẩn bị bảo vệ đường thở.
 > - Ổn định mẹ trước, rồi mới quyết định chấm dứt thai kỳ, không mổ lấy thai trong cơn co giật chưa ổn định.
 > - Theo dõi nhịp tim thai liên tục sau ổn định mẹ, nhịp giảm thoáng qua thường hồi phục.
 
@@ -678,13 +719,23 @@ Cắt chuỗi cơ chế theo tầng:
 
 &emsp;E là bộc lộ và đánh giá toàn thân (Exposure): tìm chấn thương do co giật, ra máu âm đạo, đau bụng rau bong non, phù phổi và tình trạng thai.
 
-&emsp;Cơn co giật sản giật thường tự giới hạn trong 1 đến 2 phút, giai đoạn sau co giật thai phụ hôn mê, thở khò khè, tím tái rồi tỉnh dần và có thể lẫn lộn [NGOÀI ABSTRACT].
+&emsp;Cơn co giật sản giật thường tự giới hạn trong 1 đến 2 phút, giai đoạn sau co giật thai phụ hôn mê, thở khò khè, tím tái rồi tỉnh dần và có thể lẫn lộn.
 
 &emsp;Không cố mở miệng hoặc nhét thìa, khăn vào miệng vì gây gãy răng, rách miệng và tắc đường thở.
 
-&emsp;Không dùng diazepam hoặc phenytoin thay MgSO4 cho sản giật khi có MgSO4, vì MgSO4 hiệu quả chống co giật tái phát tốt hơn và an toàn hơn cho mẹ [NGOÀI ABSTRACT].
+&emsp;Không dùng diazepam hoặc phenytoin thay MgSO4 làm thuốc hàng đầu cho sản giật khi MgSO4 dùng được, vì MgSO4 hiệu quả chống co giật tái phát tốt hơn và an toàn hơn cho mẹ, và NICE ghi rõ không dùng diazepam, phenytoin hoặc thuốc chống co giật khác thay thế MgSO4.
 
-&emsp;Nếu co giật tái phát khi đang dùng MgSO4, cho thêm bolus MgSO4 2–4 g tĩnh mạch trong 5 phút [NGOÀI ABSTRACT], chọn đầu thấp 2 g khi cân nặng thấp, suy thận, thiểu niệu hoặc phản xạ/hô hấp đã giảm, đồng thời bảo vệ đường thở và hội chẩn gây mê hồi sức.
+&emsp;Câu trên chỉ cấm thay thế hàng đầu, không cấm benzodiazepine và fosphenytoin khi co giật tái phát hoặc dai dẳng sau MgSO4, và phenytoin cũ không đồng nghĩa fosphenytoin trong nhánh co giật dai dẳng.
+
+&emsp;Hai guideline lệch nhau ở co giật tái phát khi đang dùng MgSO4, và bài dạy cả hai đường kèm điều kiện chọn đường.
+
+&emsp;Đường NICE là cho thêm bolus MgSO4 2–4 g tĩnh mạch trong 5–15 phút, chọn đầu thấp 2 g khi cân nặng thấp, suy thận, thiểu niệu hoặc phản xạ và hô hấp đã giảm, đồng thời bảo vệ đường thở và hội chẩn gây mê hồi sức.
+
+&emsp;Đường thuật toán sản giật ACOG năm 2023 là tiếp tục MgSO4 duy trì, chuẩn bị đặt nội khí quản, cho benzodiazepine, còn co giật thì cho fosphenytoin sau khi kiểm tra chống chỉ định từng thuốc ở §5.2, vẫn dai dẳng thì cho levetiracetam 60 mg/kg và cân nhắc propofol cùng đặt nội khí quản với hội chẩn thần kinh, gây mê, hồi sức và y học mẹ thai.
+
+&emsp;Bài theo đường NICE khi co giật tái phát ngắn, MgSO4 chưa chống chỉ định, phản xạ và hô hấp còn an toàn và ê-kíp theo dõi được độc tính magnesium.
+
+&emsp;Bài theo đường ACOG khi co giật dai dẳng, co giật tái phát nhiều lần, MgSO4 chống chỉ định hoặc không đáp ứng, hoặc đường thở không an toàn.
 
 &emsp;Còn co giật sau bolus bổ sung thì không tự lặp MgSO4 vô hạn, vì nguy cơ độc tính tăng và nguyên nhân có thể không còn là sản giật đơn thuần; ê-kíp hồi sức quyết định thuốc chống co giật hàng hai, thông khí và chụp sọ tìm xuất huyết não hoặc nguyên nhân khác.
 
@@ -694,35 +745,115 @@ Cắt chuỗi cơ chế theo tầng:
 
 ### 5.2 Magnesium sulfate — liều, theo dõi và độc tính [CỐT LÕI]
 
-&emsp;Phác đồ tĩnh mạch là liều tải 4 g, tiếp theo truyền duy trì 1–2 g mỗi giờ bằng bơm tiêm điện kiểm soát [ABSTRACT VERIFIED].
+&emsp;MgSO4 tĩnh mạch có hai hệ liều tách rõ theo nguồn dưới đây, phải ghi hệ đang dùng vào hồ sơ và truyền duy trì bằng bơm tiêm điện kiểm soát; không lấy liều nạp của hệ này ghép với liều duy trì của hệ kia.
 
-&emsp;Liều tải biến thể 4–6 g tĩnh mạch trong 20–30 phút được nhiều guideline dùng, duy trì 1–2 g mỗi giờ và tiếp tục 24 giờ sau sinh hoặc sau cơn co giật cuối [NGOÀI ABSTRACT].
+&emsp;ACOG dạy nạp MgSO4 4–6 g dung dịch 10% trong 100 mL truyền tĩnh mạch trong 20 phút, thuật toán sản giật ghi 20–30 phút, rồi duy trì 1–2 g mỗi giờ.
 
-&emsp;MgSO4 chống chỉ định ở nhược cơ (myasthenia gravis), tránh dùng khi phù phổi và thận trọng tối đa khi suy thận theo checklist cấp cứu tăng huyết áp của ACOG cập nhật tháng 3/2025 [GUIDELINE VERIFIED].
+&emsp;ISSHP và NICE dạy nạp 4 g tĩnh mạch, ISSHP pha trong 100 mL NaCl truyền 20 phút và NICE theo thử nghiệm Collaborative Eclampsia Trial truyền 5–15 phút, rồi duy trì 1 g mỗi giờ.
 
-&emsp;Phác đồ tiêm bắp Pritchard là 4 g tĩnh mạch tải, ngay sau đó 10 g tiêm bắp, rồi 5 g tiêm bắp mỗi 4 giờ luân phiên hai mông [ABSTRACT VERIFIED].
+&emsp;Bài ghi rõ hai hệ liều trên và yêu cầu ghi hệ đang dùng vào hồ sơ, không trộn liều nạp của hệ này với duy trì của hệ kia mà không có quyết định hội chẩn.
 
-&emsp;Phác đồ tiêm bắp hữu ích khi không có bơm tiêm điện hoặc khi chuyển tuyến, nhưng đau tại chỗ tiêm và hấp thu kém dự báo hơn đường tĩnh mạch.
+&emsp;Thời gian MgSO4 theo ISSHP và NICE là tới 24 giờ sau cơn sản giật cuối hoặc sau sinh, lấy mốc muộn hơn.
 
-&emsp;Nồng độ magnesium gợi ý điều trị co giật sản giật là 1,8–3,0 mmol/L, còn liều và nồng độ dự phòng chính xác chưa từng được ước lượng [ABSTRACT VERIFIED].
+&emsp;Thuật toán sản giật ACOG năm 2023 ghi ít nhất 24–48 giờ sau cơn cuối hoặc sau sinh trong bối cảnh không chuyển ngay được, và tài liệu này là tài liệu giáo dục nên bài theo mốc 24 giờ của ISSHP và NICE, kéo dài hơn chỉ khi hội chẩn chuyên khoa quyết định.
 
-&emsp;Magnesium thải gần như chỉ qua nước tiểu, 90% liều thải trong 24 giờ đầu sau truyền tĩnh mạch [ABSTRACT VERIFIED].
+&emsp;Chống chỉ định MgSO4 phải đọc trước liều: checklist cấp cứu tăng huyết áp của ACOG sửa tháng 3/2025 nêu chống chỉ định nhược cơ (myasthenia gravis), tránh dùng khi phù phổi và thận trọng tối đa khi suy thận; ACOG Practice Bulletin 222 liệt kê thêm các tình trạng MgSO4 chống chỉ định hoặc không dùng được gồm hạ calci máu, suy thận trung bình đến nặng, thiếu máu cơ tim, block tim và viêm cơ tim.
 
-&emsp;Vì vậy suy thận và thiểu niệu làm magnesium tích lũy nhanh và cần giảm liều duy trì, theo dõi nồng độ huyết thanh và hội chẩn hồi sức [NGOÀI ABSTRACT].
+&emsp;Nhãn magnesium sulfate còn ghi chống chỉ định khi block tim hoặc tổn thương cơ tim, khi hôn mê đái tháo đường, và khi nhược cơ; nhược cơ, block tim, tổn thương cơ tim và hôn mê đái tháo đường là chống chỉ định theo nhãn, nghĩa là cấm cho MgSO4; đi ngay nhánh chống co giật thay thế và hội chẩn chuyên khoa.
 
-&emsp;Theo dõi bắt buộc gồm phản xạ gân sâu, nhịp thở, nước tiểu mỗi giờ và nồng độ magnesium huyết thanh khi cần [ABSTRACT VERIFIED].
+&emsp;Hòa giải suy thận: Practice Bulletin 222 xếp suy thận trung bình đến nặng vào nhóm MgSO4 chống chỉ định hoặc không dùng được, nhưng cũng cho liều giảm cụ thể khi suy thận nhẹ hoặc thiểu niệu và nhãn cho trần khi suy thận nặng; bài theo cách sau: creatinin 1,0–1,5 mg/dL hoặc thiểu niệu thì nạp rồi duy trì chỉ 1 g mỗi giờ và đo magnesium mỗi 4 giờ như ở đoạn độc tính dưới đây, suy thận trung bình đến nặng, creatinin tăng nhanh, thiểu niệu kéo dài hoặc không đo được magnesium thì bài theo Practice Bulletin 222: không dùng MgSO4, chuyển thuốc hàng hai ở đoạn dưới và hội chẩn hồi sức, thần kinh; nhãn thuốc lệch ở điểm này vì nhãn vẫn cho liều giảm với trần 20 g trong 48 giờ khi suy thận nặng, con số trần đó không phải chỉ định dùng trong bài này.
 
-&emsp;Dấu hiệu cảnh báo độc tính đầu tiên là mất phản xạ bánh chè ở nồng độ 3,5–5 mmol/L [ABSTRACT VERIFIED].
+&emsp;Phù phổi kèm tiền sản giật nặng chưa co giật: tránh MgSO4 theo ACOG, ưu tiên oxy và thông khí, hạ áp, furosemide, hạn chế dịch và hội chẩn hồi sức để quyết định dự phòng co giật thay thế; phù phổi kèm sản giật: bảo vệ đường thở và hội chẩn gây mê hồi sức ngay, phù phổi là mức tránh dùng theo ACOG, không phải chống chỉ định nhãn tuyệt đối: ưu tiên levetiracetam 500 mg và benzodiazepine ở đoạn dưới cùng thông khí, chỉ cân nhắc MgSO4 khi co giật tái phát hoặc dai dẳng dù đã dùng thuốc thay thế, đường thở và thông khí đã kiểm soát, và ê-kíp hồi sức cùng quyết định.
 
-&emsp;Liệt hô hấp xảy ra ở 5–6,5 mmol/L, dẫn truyền tim thay đổi trên 7,5 mmol/L và ngừng tim khi nồng độ vượt 12,5 mmol/L [ABSTRACT VERIFIED].
+&emsp;Chỉ định MgSO4 dự phòng gồm sản giật để phòng tái phát, tiền sản giật có protein niệu kèm huyết áp nặng, hoặc tăng huyết áp kèm triệu chứng thần kinh theo ISSHP.
 
-&emsp;Bốc hỏa, cảm giác nóng, buồn nôn, yếu cơ và hạ huyết áp nhẹ là tác dụng phụ thường gặp, gặp ở 24% người dùng MgSO4 so với 5% giả dược trong Magpie [ABSTRACT VERIFIED].
+&emsp;NICE yêu cầu cân nhắc MgSO4 khi tiền sản giật nặng và dự kiến sinh trong 24 giờ, hoặc khi có đau đầu nặng dai dẳng hay tái phát, ám điểm, buồn nôn hoặc nôn, đau thượng vị, thiểu niệu kèm huyết áp nặng, hay xét nghiệm xấu đi tiến triển.
 
-&emsp;Ngưỡng dừng hoặc giảm MgSO4 thường dạy là nhịp thở dưới 12 lần mỗi phút, mất phản xạ gân xương, hoặc nước tiểu dưới 25–30 mL mỗi giờ [NGOÀI ABSTRACT].
+&emsp;Khi không có đường tĩnh mạch, phác đồ MgSO4 tiêm bắp theo ACOG là nạp 10 g dung dịch 50% tiêm bắp, chia 5 g mỗi mông, rồi duy trì 5 g tiêm bắp mỗi 4 giờ luân phiên mông; phác đồ này không có liều 4 g tĩnh mạch, có thể trộn lidocaine giảm đau theo thuật toán ACOG, và tiếp tục tới 24 giờ sau sinh hoặc sau cơn co giật cuối, lấy mốc muộn hơn.
+
+&emsp;Trước mỗi liều duy trì 5 g tiêm bắp mỗi 4 giờ phải kiểm tra phản xạ gân sâu còn, nhịp thở và nước tiểu đạt ngưỡng an toàn ở đoạn theo dõi dưới đây và không suy thận hoặc thiểu niệu tiến triển; không đạt thì giữ liều, hội chẩn và đo magnesium huyết thanh, không tiêm tiếp theo lịch mù.
+
+&emsp;Phác đồ phối hợp tĩnh mạch và tiêm bắp kiểu Pritchard theo ISSHP là nạp 4 g tĩnh mạch trong 20 phút và đồng thời 5 g tiêm bắp mỗi mông, tổng 10 g tiêm bắp, rồi duy trì 5 g tiêm bắp một mông mỗi 4 giờ luân phiên mông với cùng kiểm tra phản xạ, nhịp thở, nước tiểu và chức năng thận trước mỗi liều duy trì như trên; phác đồ phối hợp này chỉ dùng khi có đường tĩnh mạch và không được gọi là phác đồ khi không có đường tĩnh mạch.
+
+&emsp;Tiêm bắp hữu ích khi không có bơm tiêm điện, không có đường tĩnh mạch hoặc khi chuyển tuyến, nhưng đau tại chỗ tiêm, hấp thu kém dự báo hơn đường tĩnh mạch và nguy cơ tụ máu tăng khi giảm tiểu cầu hoặc rối loạn đông máu.
+
+&emsp;Nơi không làm được phác đồ tiêm bắp đầy đủ thì cho liều nạp rồi chuyển tuyến ngay kèm nhân viên y tế, oxy và calcium gluconate, không chờ tại cơ sở thiếu hồi sức.
+
+### Khi MgSO4 chống chỉ định hoặc co giật dai dẳng — lối ra bắt buộc
+
+&emsp;Người bị cấm MgSO4 vẫn phải có thuốc chống co giật, bảo vệ đường thở, hạ áp nặng song song và hội chẩn gây mê hồi sức, thần kinh và y học mẹ thai ngay, không để trống nhánh cấp cứu.
+
+&emsp;Hai bối cảnh levetiracetam phải tách rõ, không dùng một liều cho cả hai: checklist cấp cứu tăng huyết áp của ACOG sửa tháng 3/2025 nêu levetiracetam là thuốc hàng hai cần cân nhắc khi MgSO4 chống chỉ định nhưng không cho liều, còn checklist tiền sản giật hậu sản cấp cứu của ACOG sửa tháng 3/2025 cho liều cụ thể cho đúng bối cảnh MgSO4 chống chỉ định.
+
+&emsp;Khi MgSO4 chống chỉ định, liều thay thế dạy trong bài là levetiracetam 500 mg tĩnh mạch hoặc uống, có thể lặp sau 12 giờ, chỉnh liều khi suy thận, theo checklist tiền sản giật hậu sản cấp cứu của ACOG sửa tháng 3/2025, kèm hội chẩn gây mê hồi sức, thần kinh và y học mẹ thai; đường uống chỉ khi người bệnh tỉnh, bảo vệ được đường thở và nuốt an toàn, đang co giật hoặc hôn mê thì không cho uống.
+
+&emsp;Liều levetiracetam 60 mg/kg tĩnh mạch, tối đa 4.500 mg, chỉ thuộc bước co giật dai dẳng vẫn tiếp diễn sau MgSO4, benzodiazepine và fosphenytoin theo thuật toán sản giật ACOG năm 2023; đây là liều ngoài nhãn cho sản giật, gốc từ thực hành trạng thái động kinh, thuật toán ACOG ghi rõ là tài liệu giáo dục, không phải hướng dẫn lâm sàng chính thức hay chuẩn chăm sóc, và không dùng liều này làm liều thay thế thường quy khi MgSO4 chống chỉ định.
+
+&emsp;Pha và truyền levetiracetam tĩnh mạch theo nhãn: pha trong dung môi tương hợp, truyền tĩnh mạch trong 15 phút, nồng độ không vượt 15 mg/mL khi giảm thể tích pha và tính thể tích pha vào tổng dịch hạn chế, ghi rõ ngoại lệ nếu phải vượt; liều 500 mg pha trong 100 mL dung môi tương hợp, còn liều 4.500 mg ở nồng độ tối đa 15 mg/mL cần tối thiểu 300 mL nên phải cân nhắc phù phổi và cân bằng dịch cùng hội chẩn hồi sức trước khi truyền.
+
+&emsp;Thời điểm liều duy trì levetiracetam đầu tiên sau liều thay thế 500 mg hoặc sau liều dai dẳng 60 mg/kg do hội chẩn thần kinh quyết định theo đáp ứng co giật và chức năng thận, không tự cho liều duy trì ngay sau liều nạp để tránh trùng liều sớm; lịch lặp sau 12 giờ ở trên là mốc của checklist ACOG cho liều thay thế 500 mg.
+
+&emsp;Chống chỉ định levetiracetam theo nhãn là quá mẫn với levetiracetam, gồm phản vệ và phù mạch.
+
+&emsp;Duy trì levetiracetam theo nhãn người lớn thường bắt đầu 500 mg mỗi 12 giờ và có thể tăng tới 1.500 mg mỗi 12 giờ, chỉnh theo đáp ứng, chức năng thận và hội chẩn thần kinh.
+
+&emsp;Chỉnh liều duy trì levetiracetam theo độ thanh thải creatinin tính theo mL/phút/1,73 m² gồm trên 80: 500–1.500 mg mỗi 12 giờ; 50–80: 500–1.000 mg mỗi 12 giờ; 30–50: 250–750 mg mỗi 12 giờ; dưới 30: 250–500 mg mỗi 12 giờ; lọc máu: 500–1.000 mg mỗi 24 giờ và bổ sung 250–500 mg sau lọc máu, theo nhãn thuốc.
+
+&emsp;Khi co giật dai dẳng sau MgSO4, thuật toán sản giật ACOG năm 2023 dạy tiếp tục MgSO4 duy trì nếu không chống chỉ định, chuẩn bị đặt nội khí quản, rồi cho lorazepam 4 mg tĩnh mạch trong 3–5 phút hoặc diazepam 5–10 mg tĩnh mạch chậm, với theo dõi hô hấp và huyết áp liên tục vì ức chế hô hấp là rủi ro quan trọng nhất của benzodiazepine trong trạng thái co giật.
+
+&emsp;Chống chỉ định benzodiazepine theo nhãn phải hỏi trước liều: lorazepam tiêm chống chỉ định khi mẫn cảm với benzodiazepine hoặc tá dược, glôcôm góc đóng cấp, hội chứng ngưng thở khi ngủ, suy hô hấp nặng trừ người đang thở máy cần giảm lo âu hoặc mất nhớ, và cấm tiêm động mạch; diazepam chống chỉ định khi quá mẫn với thuốc, glôcôm góc đóng cấp, và glôcôm góc mở chưa được điều trị thích hợp; midazolam chống chỉ định khi quá mẫn với thuốc và glôcôm góc đóng cấp, không tiêm tủy sống hoặc ngoài màng cứng.
+
+&emsp;Khi không có đường tĩnh mạch trong co giật dai dẳng, thuật toán ACOG dạy midazolam 10 mg tiêm bắp trong lúc bảo vệ đường thở và thiết lập đường tĩnh mạch hoặc đường trong xương khẩn cấp; sau midazolam tiêm bắp mà vẫn co giật thì không chờ trống và không tự lặp midazolam tiêm bắp, vì midazolam 10 mg tiêm bắp là liều đơn theo thuật toán sản giật ACOG năm 2023: bảo vệ đường thở, chuẩn bị thông khí, theo dõi hô hấp và huyết áp liên tục, lập đường tĩnh mạch hoặc trong xương khẩn cấp và hội chẩn hồi sức; khi đã có đường tĩnh mạch và còn co giật, lorazepam 4 mg tĩnh mạch chậm, còn hoặc tái co giật sau 10–15 phút quan sát thì chỉ thêm 4 mg tĩnh mạch chậm một lần, kinh nghiệm liều lorazepam tiếp theo rất hạn chế, hoặc diazepam 5–10 mg tĩnh mạch chậm, lặp 5–10 mg tĩnh mạch chậm mỗi 10–15 phút, tối đa 30 mg, theo nhãn từng thuốc; đồng thời chuyển tuyến có hồi sức đi kèm.
+
+&emsp;MgSO4 chống chỉ định đồng thời không có đường tĩnh mạch cũng không để ô trống: bảo vệ đường thở, midazolam 10 mg tiêm bắp liều đơn, không tự lặp tiêm bắp, khi co giật dai dẳng, lập đường tĩnh mạch hoặc trong xương khẩn cấp và chuyển tuyến hoặc hội chẩn chuyên khoa ngay; khi người bệnh tỉnh lại, bảo vệ được đường thở và nuốt an toàn thì levetiracetam 500 mg uống, có thể lặp sau 12 giờ, chỉnh liều khi suy thận, theo checklist tiền sản giật hậu sản cấp cứu của ACOG sửa tháng 3/2025, còn levetiracetam tĩnh mạch và fosphenytoin chỉ cho khi đã có đường tĩnh mạch.
+
+&emsp;Còn co giật sau benzodiazepine thì cho fosphenytoin 20 mg PE/kg tĩnh mạch, tối đa 1.500 mg PE cho một liều nạp, tốc độ 100–150 mg PE/phút và không vượt 150 mg PE/phút; nhãn và thuật toán ACOG không ghi trần tổng liều, trần 1.500 mg PE là trần thực hành trạng thái động kinh bài áp dụng, cân nặng trên 75 kg hội chẩn thần kinh trước khi vượt trần, trong đó PE là đương lượng phenytoin, đồng thời theo dõi liên tục điện tâm đồ, huyết áp và hô hấp vì truyền nhanh gây hạ huyết áp nặng, loạn nhịp, block tim và ngừng tim.
+
+&emsp;Chống chỉ định fosphenytoin theo nhãn gồm quá mẫn với fosphenytoin, thành phần thuốc, phenytoin hoặc hydantoin khác, nhịp chậm xoang, block xoang nhĩ, block nhĩ thất độ II–III, hội chứng Adams-Stokes, tiền sử độc gan cấp do fosphenytoin hoặc phenytoin, và dùng cùng delavirdine; đây là điểm sống còn vì MgSO4 thường bị cấm chính do block tim hoặc tổn thương cơ tim, người đó không được chạy tiếp vào fosphenytoin.
+
+&emsp;Vẫn co giật dai dẳng sau fosphenytoin thì cho levetiracetam 60 mg/kg tĩnh mạch, tối đa 4.500 mg, pha và truyền 15 phút với nồng độ không vượt 15 mg/mL và tính dịch pha như ở trên, cân nhắc propofol và đặt nội khí quản, hội chẩn thần kinh, gây mê, hồi sức và y học mẹ thai, đồng thời chụp sọ tìm xuất huyết não hoặc nguyên nhân khác sau ổn định đường thở.
+
+&emsp;Người bị cấm cả MgSO4 và levetiracetam do quá mẫn vẫn có lối ra benzodiazepine theo liều trên sau khi kiểm tra chống chỉ định benzodiazepine, rồi fosphenytoin chỉ khi không có chống chỉ định fosphenytoin ở trên, kèm chuẩn bị đặt nội khí quản và hội chẩn chuyên khoa ngay.
+
+&emsp;Khi fosphenytoin cũng chống chỉ định, không tự chế liều thay thế: bảo vệ đường thở, chuẩn bị thông khí và đặt nội khí quản, theo dõi hô hấp và huyết áp liên tục, đồng thời lặp đúng thuốc benzodiazepine đã dùng theo nhãn, gồm lorazepam chỉ thêm 4 mg tĩnh mạch chậm một lần khi còn hoặc tái co giật sau 10–15 phút quan sát, kinh nghiệm liều lorazepam tiếp theo rất hạn chế, hoặc diazepam lặp 5–10 mg tĩnh mạch chậm mỗi 10–15 phút, tối đa 30 mg; midazolam 10 mg tiêm bắp là liều đơn theo thuật toán sản giật ACOG năm 2023, không tự lặp tiêm bắp mà lập đường tĩnh mạch hoặc trong xương để cho thuốc tĩnh mạch như trên; hội chẩn thần kinh, gây mê và hồi sức ngay để cân nhắc gây mê như propofol theo thuật toán ACOG và chuyển cơ sở hồi sức chuyên sâu.
+
+&emsp;Người suy thận kèm MgSO4 chống chỉ định dùng levetiracetam 500 mg tĩnh mạch hoặc uống khi nuốt an toàn, có thể lặp sau 12 giờ với chỉnh liều theo độ thanh thải creatinin của nhãn ở trên và hội chẩn thần kinh, theo dõi sát ý thức, hô hấp và huyết áp; liều 60 mg/kg chỉ khi co giật dai dẳng sau benzodiazepine và fosphenytoin như ở trên.
+
+&emsp;Khoảng nồng độ magnesium điều trị còn tranh cãi: ACOG Practice Bulletin 222, bảng 2, ghi khoảng điều trị 2–3,5 mmol/L, tương đương 5–9 mg/dL, đồng thời cảnh báo khoảng điều trị trích trong y văn còn đáng ngờ và nồng độ hiệu quả chính xác cho dự phòng chưa được xác lập, nên không chỉnh liều chỉ để đuổi theo một con số nồng độ khi lâm sàng ổn.
+
+&emsp;Magnesium thải gần như chỉ qua nước tiểu, 90% liều thải trong 24 giờ đầu sau truyền tĩnh mạch.
+
+&emsp;Vì vậy suy thận và thiểu niệu làm magnesium tích lũy nhanh và cần giảm liều duy trì theo số cụ thể, theo dõi nồng độ huyết thanh và hội chẩn hồi sức: suy thận nhẹ với creatinin 1,0–1,5 mg/dL hoặc thiểu niệu dưới 30 mL mỗi giờ trên 4 giờ thì nạp 4–6 g rồi duy trì chỉ 1 g mỗi giờ và đo magnesium huyết thanh mỗi 4 giờ khi có rối loạn thận, theo Practice Bulletin 222.
+
+&emsp;Nhãn magnesium sulfate lệch Practice Bulletin 222 ở suy thận nặng: nhãn cho nạp 4 g, duy trì 1 g mỗi giờ, không vượt 20 g trong 48 giờ khi suy thận nặng hoặc nước tiểu dưới 0,5 mL/kg mỗi giờ, trần chung 30–40 g trong 24 giờ, không truyền kéo dài quá 5–7 ngày; bài theo Practice Bulletin 222, suy thận nhẹ hoặc thiểu niệu dùng liều giảm 1 g mỗi giờ kèm đo nồng độ, suy thận trung bình đến nặng, creatinin tăng nhanh hoặc không đo được magnesium thì không dùng MgSO4, chuyển thuốc hàng hai như ở đoạn chống chỉ định trên, trần nhãn chỉ ghi để biết hai nguồn lệch nhau.
+
+&emsp;Thuật toán ACOG yêu cầu chỉnh liều MgSO4 duy trì khi creatinin từ 1 mg/dL trở lên, còn ISSHP không yêu cầu đo magnesium huyết thanh thường quy trừ khi giảm chức năng thận hoặc có dấu hiệu độc tính; khi chờ đợi trước 34 tuần chưa sinh ngay, ISSHP cho phép dừng MgSO4 và đánh giá lại thay vì truyền liên tục nhiều ngày, quyết định cùng hội chẩn chuyên khoa.
+
+&emsp;Theo dõi bắt buộc gồm phản xạ gân sâu, nhịp thở, nước tiểu mỗi giờ và nồng độ magnesium huyết thanh khi cần.
+
+&emsp;Ngưỡng độc tính theo Practice Bulletin 222, bảng 2, dùng một hệ chuẩn trong bài là mg/dL kèm mmol/L của chính bảng đó: khoảng điều trị 2–3,5 mmol/L tương đương 5–9 mg/dL, mất phản xạ bánh chè trên 3,5 mmol/L, tức trên 9 mg/dL, liệt hô hấp trên 5 mmol/L, tức trên 12 mg/dL, và ngừng tim trên 12,5 mmol/L, tức trên 30 mg/dL; các ngưỡng mg/dL khác trong thuật toán giáo dục ACOG không quy đổi khớp từng mốc với bảng này nên bài không trộn hai hệ thành một thang duy nhất.
+
+&emsp;Dấu hiệu cảnh báo độc tính đầu tiên trên lâm sàng là mất phản xạ bánh chè, tiếp theo là yếu cơ, buồn ngủ, nói líu, nhịp thở chậm và suy hô hấp, rồi rối loạn dẫn truyền tim và ngừng tim khi nồng độ rất cao.
+
+&emsp;Mất phản xạ đơn độc chưa suy hô hấp thì dừng truyền MgSO4, hỗ trợ và theo dõi hô hấp, đo magnesium huyết thanh và hội chẩn hồi sức, chưa nhất thiết cho calcium gluconate ngay; calcium dành cho độc tính nặng kèm suy hô hấp như ở đoạn dưới.
+
+&emsp;Thuật toán ACOG còn ghi dừng truyền khi magnesium trên 9,6 mg/dL và chỉ khởi lại liều thấp hơn khi dưới 8,4 mg/dL, áp dụng cùng đánh giá phản xạ, hô hấp và nước tiểu chứ không thay đánh giá lâm sàng.
+
+&emsp;Bốc hỏa, cảm giác nóng, buồn nôn, yếu cơ và hạ huyết áp nhẹ là tác dụng phụ thường gặp, gặp ở 24% người dùng MgSO4 so với 5% giả dược trong Magpie.
+
+&emsp;Dấu hiệu cảnh báo độc tính MgSO4 theo ISSHP gồm phản xạ giảm hoặc mất, nhịp thở dưới 12 lần mỗi phút trong 15 phút, độ bão hòa oxy dưới 94% trong 15 phút, nước tiểu dưới 30 mL mỗi giờ trong 4 giờ, buồn ngủ quá mức, nói líu hoặc yếu cơ.
+
+&emsp;Khi có các dấu hiệu trên, dừng hoặc giảm MgSO4 theo mức nặng, hỗ trợ hô hấp và hội chẩn hồi sức ngay, không chờ nồng độ magnesium huyết thanh mới hành động.
 
 &emsp;Khi nghi độc tính, dừng truyền MgSO4 ngay, hỗ trợ hô hấp, cho oxy và đánh giá phản xạ cùng nhịp thở trước khi nghĩ tới thuốc giải độc.
 
-&emsp;Calcium gluconate 1 g, tức 10 mL dung dịch 10%, tiêm tĩnh mạch chậm là liều giải độc thường dạy khi độc tính nặng kèm suy hô hấp [NGOÀI ABSTRACT].
+&emsp;Calcium gluconate 1 g, tức 10 mL dung dịch 10%, là liều giải độc khi độc tính magnesium nặng kèm suy hô hấp, sau khi đã dừng MgSO4 và hỗ trợ hô hấp.
+
+&emsp;Bài theo tốc độ chậm của ISSHP và nhãn thuốc: pha 1 g calcium gluconate trong 100 mL NaCl truyền tĩnh mạch trong 10 phút theo ISSHP, và nhãn thuốc yêu cầu bolus pha loãng không vượt 200 mg mỗi phút ở người lớn nên 1 g cần ít nhất 5 phút.
+
+&emsp;Thuật toán sản giật ACOG năm 2023 ghi calcium gluconate 1 g tĩnh mạch trong 3 phút, nhanh hơn ISSHP và nhãn, và tài liệu đó là tài liệu giáo dục nên bài không theo tốc độ 3 phút này.
+
+&emsp;Chống chỉ định calcium gluconate theo nhãn gồm tăng calci máu và trẻ sơ sinh từ 28 ngày tuổi trở xuống đang dùng ceftriaxone, đồng thời tránh dùng cùng glycosid tim như digoxin vì nguy cơ loạn nhịp và ngộ độc digoxin; theo dõi điện tâm đồ, huyết áp và nhịp thở khi truyền theo nhãn, thông khí là ưu tiên và không chờ truyền đủ 10 phút mới hỗ trợ hô hấp khi ngừng thở, lặp liều calcium hoặc đổi calcium chloride chỉ theo hội chẩn hồi sức sau khi đánh giá lại phản xạ, hô hấp, điện tâm đồ và nồng độ magnesium.
 
 ![Truyền magnesium sulfate tĩnh mạch qua bơm tiêm gắn ở tay thai phụ tiền sản giật (máy bơm không nằm trong khung hình) — thuốc chống co giật chính, theo dõi phản xạ gân xương, nhịp thở, nước tiểu. Nguồn: PLOS ONE.](images/16_mgso4_bom_tiem_tinh_mach.jpg)
 
@@ -732,41 +863,65 @@ Cắt chuỗi cơ chế theo tầng:
 
 &emsp;Calcium gluconate phải nằm trong hộp cấp cứu sản giật tại giường, kiểm tra hạn dùng định kỳ cùng MgSO4 và thuốc hạ áp.
 
-&emsp;MgSO4 cũng là thuốc bảo vệ thần kinh thai nhi khi sinh non sớm dự kiến, nhưng chỉ định và liều theo tuổi thai cần theo phác đồ cơ sở [NGOÀI ABSTRACT].
+&emsp;MgSO4 bảo vệ thần kinh thai được ISSHP yêu cầu cân nhắc khi sinh sắp xảy ra ở tuổi thai từ 33 tuần 6 ngày trở xuống nếu chưa có chỉ định chống co giật, trong khi thực hành ACOG và SMFM thường dùng trước 32 tuần khi dự kiến sinh và NICE dẫn tới 34 tuần theo guideline sinh non.
+
+&emsp;Phác đồ bảo vệ thần kinh thai thường dạy là 4 g tĩnh mạch rồi 1 g mỗi giờ tới khi sinh hoặc tối đa 24 giờ, hoặc 6 g rồi 2 g mỗi giờ tối đa 12 giờ theo thử nghiệm, và lựa chọn phác đồ phải cùng hội chẩn sơ sinh và sản khoa theo tuổi thai và thời điểm sinh dự kiến.
 
 &emsp;Không dùng MgSO4 như thuốc hạ áp, vì tác dụng giãn mạch nhẹ và thoáng qua không thay thế labetalol, hydralazine hoặc nifedipine khi huyết áp nặng.
 
 ### 5.3 Hạ huyết áp nặng cấp cứu — ngưỡng 160/110 mmHg [CỐT LÕI]
 
-&emsp;Tăng huyết áp nặng khởi phát cấp là huyết áp tâm thu từ 160 mmHg trở lên hoặc huyết áp tâm trương từ 110 mmHg trở lên, kéo dài và được xác nhận bằng đo lại sau thời gian ngắn [NGOÀI ABSTRACT].
+&emsp;Tăng huyết áp nặng khởi phát cấp là huyết áp tâm thu từ 160 mmHg trở lên hoặc huyết áp tâm trương từ 110 mmHg trở lên, kéo dài và được xác nhận bằng đo lại trong 15 phút theo ISSHP hoặc 2 giá trị nặng cách nhau 15–60 phút theo ACOG.
 
-&emsp;Điều trị thuốc hàng đầu trong 30–60 phút từ khi xác nhận để giảm nguy cơ đột quỵ mẹ [ABSTRACT VERIFIED].
+&emsp;Điều trị thuốc hàng đầu trong 1 giờ từ khi xác nhận huyết áp nặng bền theo checklist ACOG cập nhật tháng 3/2025, càng sớm càng tốt trong 30–60 phút khi làm được, để giảm nguy cơ đột quỵ mẹ.
 
-&emsp;Đích hạ áp cấp khoảng 140–150/90–100 mmHg, tránh hạ quá nhanh và quá thấp gây giảm tưới máu bánh nhau và suy thai [NGOÀI ABSTRACT].
+&emsp;Đích hạ áp cấp theo ACOG Committee Opinion 767 là đưa huyết áp về khoảng 140–150/90–100 mmHg, không phải đưa về bình thường, để tránh phơi nhiễm kéo dài với tăng huyết áp tâm thu nặng làm mất tự điều hòa mạch não; sàn không hạ quá trong đợt cấp là không cố hạ xuống dưới khoảng đích này trong những phút đầu, tránh hạ quá nhanh và quá thấp gây giảm tưới máu bánh nhau và suy thai, đồng thời đo lại sau mỗi liều theo thuật toán thuốc và dừng tăng liều khi đã vào khoảng đích.
 
-&emsp;Labetalol tĩnh mạch liều khởi đầu 20 mg trong 2 phút, tăng dần 40 mg rồi 80 mg mỗi 10 phút khi huyết áp vẫn nặng, trần tích lũy tĩnh mạch 300 mg theo ACOG cập nhật tháng 3/2025 [GUIDELINE VERIFIED].
+&emsp;Đích duy trì khác đích cấp: NICE yêu cầu đích điều trị từ 135/85 mmHg trở xuống khi đang điều trị tăng huyết áp thai kỳ, còn ISSHP yêu cầu đích huyết áp tâm trương 85 mmHg bất kể huyết áp tâm thu.
 
-&emsp;Sau liều labetalol 80 mg mà huyết áp vẫn từ 160/110 mmHg trở lên, thuật toán ACOG đổi sang hydralazine 10 mg tĩnh mạch và hội chẩn chuyên khoa khẩn, không lặp labetalol vượt trần [GUIDELINE VERIFIED].
+&emsp;Không lấy đích duy trì của NICE hay ISSHP làm đích hạ áp từng phút trong cấp cứu, và không hạ huyết áp cấp xuống bình thường ngay trong những phút đầu.
 
-&emsp;Hydralazine tĩnh mạch 5–10 mg trong 2 phút, lặp 10 mg sau 20 phút khi huyết áp vẫn nặng, trần tích lũy tĩnh mạch 20 mg cho đợt cấp theo ACOG cập nhật tháng 3/2025 [GUIDELINE VERIFIED].
+&emsp;Labetalol tĩnh mạch liều khởi đầu 20 mg trong 2 phút, tăng dần 40 mg rồi 80 mg mỗi 10 phút khi huyết áp vẫn nặng, trần tích lũy tĩnh mạch 300 mg trong 24 giờ theo ACOG sửa tháng 3/2025.
 
-&emsp;Sau 2 liều hydralazine mà huyết áp vẫn nặng, đổi sang labetalol 20 mg tĩnh mạch nếu không chống chỉ định và hội chẩn chuyên khoa khẩn, không vượt trần hydralazine [GUIDELINE VERIFIED].
+&emsp;Sau liều labetalol 80 mg mà huyết áp vẫn từ 160/110 mmHg trở lên, thuật toán ACOG đổi sang hydralazine 10 mg tĩnh mạch và hội chẩn chuyên khoa khẩn; đây là đổi thuốc theo thuật toán dù tổng labetalol lúc đó mới 140 mg chưa chạm trần 300 mg trong 24 giờ, không tự lặp labetalol tiếp trong cùng đợt chỉ vì chưa chạm trần.
 
-&emsp;Nifedipine uống tác dụng nhanh 10 mg, lặp 20 mg sau 20 phút và thêm 20 mg sau 20 phút nữa khi huyết áp vẫn nặng, tổng 50 mg cho một đợt thuật toán, trần ngày 180 mg theo ACOG cập nhật tháng 3/2025 [GUIDELINE VERIFIED].
+&emsp;Hydralazine tĩnh mạch 5–10 mg trong 2 phút, lặp 10 mg sau 20 phút khi huyết áp vẫn nặng, trần tích lũy tĩnh mạch 20 mg trong 24 giờ theo ACOG sửa tháng 3/2025.
 
-&emsp;Sau 3 liều nifedipine uống mà huyết áp vẫn nặng, chuyển labetalol 20 mg tĩnh mạch khi có đường truyền và hội chẩn chuyên khoa khẩn; viên nang nuốt nguyên, không chọc thủng và không ngậm dưới lưỡi [GUIDELINE VERIFIED].
+&emsp;Sau 2 liều hydralazine mà huyết áp vẫn nặng, thuật toán ACOG đổi sang labetalol 20 mg tĩnh mạch nếu không chống chỉ định, còn nặng thì labetalol 40 mg tĩnh mạch tiếp theo, rồi hội chẩn chuyên khoa khẩn, không vượt trần hydralazine 20 mg trong 24 giờ và trần labetalol 300 mg trong 24 giờ.
+
+&emsp;Nifedipine uống tác dụng nhanh 10 mg, lặp 20 mg sau 20 phút và thêm 20 mg sau 20 phút nữa khi huyết áp vẫn nặng, tổng 50 mg cho một đợt thuật toán, trần 180 mg trong 24 giờ theo ACOG sửa tháng 3/2025; nifedipine uống chỉ khi người bệnh tỉnh, bảo vệ được đường thở và nuốt an toàn, đang co giật, hôn mê hoặc nguy cơ hít sặc thì không cho uống, ưu tiên bảo vệ đường thở, MgSO4 tiêm bắp khi có chỉ định, thiết lập đường tĩnh mạch hoặc trong xương và chuyển tuyến có hồi sức đi kèm.
+
+&emsp;Sau 3 liều nifedipine uống mà huyết áp vẫn nặng, thuật toán ACOG chuyển labetalol 20 mg tĩnh mạch khi có đường truyền, còn nặng thì labetalol 40 mg tĩnh mạch tiếp theo, và hội chẩn chuyên khoa khẩn; viên nang nuốt nguyên, không chọc thủng và không ngậm dưới lưỡi.
 
 &emsp;Ba thuốc trên là hàng đầu, chọn theo đường truyền sẵn có, chống chỉ định và kinh nghiệm ê-kíp.
 
-&emsp;Labetalol tránh dùng khi hen đang hoạt động, bệnh tim, suy tim sung huyết, block tim, và giữ liều khi mạch mẹ dưới 60 lần/phút theo ACOG cập nhật tháng 3/2025 [GUIDELINE VERIFIED].
+&emsp;Chống chỉ định labetalol phải đọc trước liều: ACOG yêu cầu tránh khi hen đang hoạt động, bệnh tim và suy tim sung huyết, thận trọng khi có tiền sử hen, và giữ liều khi mạch mẹ dưới 60 lần/phút.
 
-&emsp;Hydralazine có thể gây nhịp tim nhanh phản xạ, đau đầu, đỏ bừng và hạ áp khó dự báo hơn, cần theo dõi huyết áp sát sau mỗi liều [NGOÀI ABSTRACT].
+&emsp;Hen đang hoạt động theo ACOG là có triệu chứng ít nhất 1 lần mỗi tuần, dùng thuốc hít hoặc corticosteroid vì hen trong thai kỳ, hoặc từng đặt nội khí quản hay nhập viện vì hen.
 
-&emsp;Nifedipine uống hữu ích khi chưa có đường tĩnh mạch, nhưng tránh dạng ngậm dưới lưỡi vì hạ áp đột ngột không kiểm soát [NGOÀI ABSTRACT].
+&emsp;Nhãn labetalol hiện hành, bản sửa tháng 12 năm 2025 cho viên uống và nhãn tiêm tương tự, ghi chống chỉ định hen phế quản hoặc bệnh đường thở tắc nghẽn, suy tim mất bù hoặc suy tim rõ, block tim trên độ I, sốc tim, nhịp chậm nặng, quá mẫn gồm phản vệ với labetalol, và dùng cùng thuốc chẹn kênh calci non-dihydropyridine như verapamil hoặc diltiazem, đặc biệt đường tĩnh mạch; nhãn cũ ghi thêm các tình trạng hạ huyết áp nặng kéo dài và cảnh báo thuốc chẹn beta không dùng ở người có tiền sử bệnh đường thở tắc nghẽn gồm hen.
 
-&emsp;Khi thuốc hàng đầu liều kế tiếp thích hợp vẫn thất bại, hội chẩn cấp gây mê, y học mẹ thai hoặc hồi sức để bàn can thiệp hàng hai [ABSTRACT VERIFIED].
+&emsp;Bài theo ACOG cho phân biệt hen đang hoạt động và tiền sử hen, đồng thời chép đủ chống chỉ định nhãn còn lại gồm bệnh đường thở tắc nghẽn, sốc tim, hạ huyết áp nặng kéo dài, quá mẫn gồm phản vệ, block tim trên độ I, nhịp chậm nặng và dùng cùng thuốc chẹn kênh calci non-dihydropyridine như verapamil hoặc diltiazem; về suy tim, nhãn cũ ghi suy tim rõ là chống chỉ định, một số nhãn mới ghi suy tim mất bù là chống chỉ định và tránh dùng khi suy tim sung huyết rõ, bài theo bên chặt hơn là tránh labetalol khi suy tim mất bù hoặc suy tim rõ và chọn hydralazine hoặc nifedipine khi không chống chỉ định.
 
-&emsp;Đo huyết áp mỗi 10 phút trong giai đoạn hạ áp cấp, rồi giãn dần khi huyết áp ổn định dưới ngưỡng nặng [NGOÀI ABSTRACT].
+&emsp;Chống chỉ định hydralazine theo nhãn gồm quá mẫn với hydralazine, bệnh mạch vành và bệnh van hai lá thấp tim.
+
+&emsp;Hydralazine còn cần thận trọng khi đau thắt ngực, nhồi máu cơ tim và tăng áp phổi ở bệnh van hai lá, và có thể gây nhịp tim nhanh phản xạ, đau đầu, đỏ bừng và hạ áp khó dự báo hơn nên cần theo dõi huyết áp sát sau mỗi liều.
+
+&emsp;Liều hydralazine nhãn thường 20–40 mg lặp lại lệch rõ phác đồ sản khoa 5–10 mg, lặp 10 mg sau 20 phút, trần 20 mg trong 24 giờ, và bài theo guideline sản khoa cho liều trong tiền sản giật nặng.
+
+&emsp;NICE yêu cầu cân nhắc tối đa 500 mL dịch tinh thể trước hoặc cùng liều hydralazine đầu tiên trước sinh; 500 mL này là ngoại lệ một lần trước hoặc cùng liều đầu, không phải dịch duy trì 80 mL mỗi giờ, chỉ khi phổi trong, không phù phổi và không suy tim mất bù, truyền có theo dõi nhịp thở, độ bão hòa oxy và nghe phổi, dừng ngay khi khó thở, ran ẩm hoặc độ bão hòa oxy giảm, và ghi vào cân bằng dịch tổng.
+
+&emsp;Chống chỉ định nifedipine viên nang tác dụng nhanh theo nhãn duy nhất là quá mẫn với nifedipine.
+
+&emsp;Nhãn nifedipine viên nang cảnh báo thuốc không được phê duyệt để hạ huyết áp cấp, đã có hạ huyết áp sâu, nhồi máu cơ tim và tử vong khi uống hoặc ngậm dưới lưỡi để hạ áp cấp, không dùng trong 1–2 tuần đầu sau nhồi máu cơ tim và tránh khi hội chứng vành cấp.
+
+&emsp;ACOG, ISSHP và NICE vẫn coi nifedipine uống tác dụng nhanh nuốt nguyên viên là thuốc hàng đầu cho tăng huyết áp nặng thai kỳ và hậu sản, nên bài theo guideline sản khoa, ghi rõ đây là dùng ngoài chỉ định nhãn viên nang, nuốt nguyên viên, không chọc thủng và không ngậm dưới lưỡi, theo dõi hạ áp và đau ngực.
+
+&emsp;Khi thuốc hàng đầu liều kế tiếp thích hợp vẫn thất bại, hoặc cả ba thuốc hàng đầu đều chống chỉ định hay đã chạm trần 24 giờ, không tự chế liều hàng hai: gọi gây mê hồi sức và y học mẹ thai ngay, chuyển cơ sở hồi sức, và chỉ dùng thuốc hàng hai theo phác đồ hồi sức của cơ sở kèm theo dõi huyết áp và điện tâm đồ liên tục, đồng thời tiếp tục MgSO4 khi có chỉ định và kế hoạch chấm dứt thai kỳ sau ổn định mẹ.
+
+&emsp;Đo lại huyết áp theo mốc thuật toán của thuốc đang dùng, gồm mỗi 10 phút với labetalol tĩnh mạch và mỗi 20 phút với hydralazine tĩnh mạch hoặc nifedipine uống, rồi giãn dần khi huyết áp ổn định dưới ngưỡng nặng.
+
+&emsp;NICE yêu cầu đo huyết áp mỗi 15–30 phút tới khi xuống dưới 160/110 mmHg ở tiền sản giật có huyết áp nặng, sau đó ít nhất 4 lần mỗi ngày khi nằm viện.
 
 &emsp;Hạ áp thành công không có nghĩa bệnh đã khỏi, vì tổn thương nội mô và nguy cơ co giật vẫn còn cho tới sau sinh.
 
@@ -778,37 +933,64 @@ Cắt chuỗi cơ chế theo tầng:
 
 &emsp;Thai phụ tiền sản giật nặng thường thiếu thể tích trong lòng mạch nhưng thừa dịch khoảng kẽ, nên truyền dịch ồ ạt không sửa được thiểu niệu mà gây phù phổi.
 
-&emsp;Hạn chế tổng dịch vào khoảng 80 mL mỗi giờ hoặc 1 mL/kg mỗi giờ, tính cả dịch pha MgSO4 và thuốc, trừ khi có mất máu hoặc mất dịch rõ ràng [NGOÀI ABSTRACT].
+&emsp;Hạn chế dịch tách nguồn: NICE yêu cầu ở tiền sản giật nặng hạn chế dịch duy trì khoảng 80 mL mỗi giờ trừ khi có mất dịch đang tiếp diễn như băng huyết, còn ISSHP ghi trong chuyển dạ tổng dịch vào thường hạn chế khoảng 80 mL mỗi giờ và không khuyến cáo mở rộng thể tích huyết tương thường quy; tính cả dịch pha MgSO4 và thuốc vào tổng dịch vào.
+
+&emsp;Không mở rộng thể tích huyết tương thường quy và không dùng một công thức dịch theo cân nặng thay cho đánh giá phổi, nước tiểu, cân bằng dịch và hội chẩn hồi sức ở từng người bệnh; mốc dịch dạy trong bài là khoảng 80 mL mỗi giờ với ngữ cảnh NICE và ISSHP như trên.
 
 &emsp;Ghi cân bằng dịch vào ra mỗi giờ, cân nặng hằng ngày, nghe phổi thường xuyên và theo dõi độ bão hòa oxy liên tục ở ca nặng.
 
-&emsp;Thiểu niệu đơn độc ở thai phụ huyết áp cao, phổi trong, không mất máu thường cải thiện sau sinh và không phải chỉ định truyền dịch bolus lặp lại [NGOÀI ABSTRACT].
+&emsp;Thiểu niệu đơn độc ở thai phụ huyết áp cao, phổi trong, không mất máu thường cải thiện sau sinh và không phải chỉ định truyền dịch bolus lặp lại.
 
-&emsp;Khi phù phổi cấp: ngồi dậy, oxy lưu lượng cao, dừng dịch truyền, hạ áp, furosemide tĩnh mạch theo phác đồ cơ sở, hội chẩn hồi sức và cân nhắc thông khí không xâm lấn [NGOÀI ABSTRACT].
+&emsp;Khi phù phổi cấp: ngồi dậy, oxy lưu lượng cao, dừng dịch truyền, hạ áp nặng, furosemide tĩnh mạch, hội chẩn hồi sức và cân nhắc thông khí không xâm lấn; phù phổi kèm tiền sản giật nặng chưa co giật thì tránh MgSO4 theo ACOG và hội chẩn hồi sức quyết định dự phòng co giật thay thế, phù phổi kèm sản giật thì bảo vệ đường thở, hội chẩn gây mê hồi sức ngay và ưu tiên levetiracetam 500 mg và benzodiazepine ở §5.2 cùng thông khí vì phù phổi là mức tránh MgSO4 theo ACOG, chỉ cân nhắc MgSO4 khi co giật tái phát hoặc dai dẳng dù thuốc thay thế, đường thở và thông khí đã kiểm soát, ê-kíp hồi sức cùng quyết định.
 
-&emsp;Furosemide liều thường dạy là 20–40 mg tĩnh mạch, lặp lại theo đáp ứng nước tiểu và huyết động [NGOÀI ABSTRACT].
+&emsp;Furosemide liều dạy là 20–40 mg tĩnh mạch, lặp lại theo đáp ứng nước tiểu, huyết động, điện giải và hội chẩn hồi sức.
+
+&emsp;Liều furosemide này dựa trên tổng quan phù phổi trong tiền sản giật, chuyên luận thuốc phù phổi cấp và hướng dẫn thuốc thiết yếu, gồm 20–40 mg mỗi lần và phù phổi cấp 40 mg tĩnh mạch, không đáp ứng sau 1 giờ thì tăng 80 mg tĩnh mạch chậm; bài ghi rõ mức nguồn này và không trình bày liều furosemide như khuyến cáo guideline sản khoa.
 
 &emsp;Không dùng furosemide thường quy để ép nước tiểu ở ca không phù phổi, vì làm giảm thêm thể tích tuần hoàn và tưới máu bánh nhau.
 
-&emsp;Sau sinh là thời điểm phù phổi dễ bùng phát nhất do dịch khoảng kẽ dồn về tuần hoàn và áp lực keo còn thấp, nên hạn chế dịch tiếp tục ít nhất 24 giờ hậu sản ở ca nặng [NGOÀI ABSTRACT].
+&emsp;Sau sinh là thời điểm phù phổi dễ bùng phát nhất do dịch khoảng kẽ dồn về tuần hoàn và áp lực keo còn thấp, nên tiếp tục hạn chế dịch, ghi cân bằng dịch và nghe phổi sát trong giai đoạn hậu sản sớm ở ca nặng, thời gian cụ thể quyết định theo huyết áp, nước tiểu, phổi và hội chẩn hồi sức từng người bệnh.
 
 ### 5.5 Chấm dứt thai kỳ — thời điểm và đường sinh [CỐT LÕI]
 
 &emsp;Chấm dứt thai kỳ là điều trị triệt để, nhưng thời điểm tối ưu cân bằng nguy cơ mẹ tiếp tục mang thai và nguy cơ trẻ sinh non.
 
-&emsp;Tiền sản giật có dấu hiệu nặng từ 34 tuần trở lên: ổn định mẹ rồi chấm dứt thai kỳ, không chờ đợi kéo dài [NGOÀI ABSTRACT].
+&emsp;Thời điểm sinh phải viết đủ điều kiện tuổi thai, mức nặng và HELLP, và ba guideline quốc tế không hoàn toàn giống nhau ở khoảng 34 tuần đến 36 tuần 6 ngày.
 
-&emsp;Tiền sản giật không dấu hiệu nặng: chấm dứt thai kỳ ở 37 tuần [NGOÀI ABSTRACT].
+&emsp;Theo ACOG, tiền sản giật có dấu hiệu nặng từ 34 tuần trở lên thì ổn định mẹ rồi chấm dứt thai kỳ, không chờ đợi kéo dài, và tiền sản giật không dấu hiệu nặng chấm dứt thai kỳ ở 37 tuần.
 
-&emsp;Tăng huyết áp thai kỳ không dấu hiệu nặng cũng chấm dứt thai kỳ quanh 37 tuần theo cùng logic nguy cơ tiến triển [NGOÀI ABSTRACT].
+&emsp;Theo ISSHP, từ khả năng sống tới 33 tuần 6 ngày có thể chờ đợi nếu không có chỉ định sinh, chỉ tại nơi chăm sóc được trẻ rất non và mẹ bệnh nặng; từ 34 tuần 0 ngày tới 36 tuần 6 ngày cần bàn khởi phát chuyển dạ vì giảm bệnh tật mẹ nhưng tăng nguy cơ sơ sinh, nhất là khi không có corticosteroid; từ 37 tuần 0 ngày trở lên khuyến cáo khởi phát chuyển dạ.
 
-&emsp;Sản giật, HELLP nặng, phù phổi, rau bong non, đông máu nội mạch lan tỏa, suy thận tiến triển hoặc suy thai không hồi phục: ổn định mẹ rồi chấm dứt thai kỳ bất kể tuổi thai [NGOÀI ABSTRACT].
+&emsp;Theo NICE, trước 34 tuần theo dõi trừ khi có chỉ định sinh, kèm MgSO4 và corticosteroid khi phù hợp; từ 34 tuần tới 36 tuần 6 ngày theo dõi trừ khi có chỉ định, cân nhắc tình trạng mẹ, thai, nguy cơ và giường sơ sinh, cân nhắc corticosteroid; từ 37 tuần trở lên khởi phát chuyển dạ trong 24–48 giờ.
 
-&emsp;Trước 34 tuần, tiền sản giật nặng có thể chờ đợi chọn lọc tại trung tâm chuyên sâu khi mẹ và thai ổn định, huyết áp kiểm soát được, xét nghiệm không xấu đi và monitoring thai reassuring [NGOÀI ABSTRACT].
+&emsp;Mặc định của bài tại cơ sở không có hồi sức mẹ và sơ sinh chuyên sâu: tiền sản giật có dấu hiệu nặng từ 34 tuần thì ổn định mẹ rồi chấm dứt thai kỳ theo ACOG; chỉ theo dõi chọn lọc từ 34 tuần tới 36 tuần 6 ngày theo ISSHP và NICE tại trung tâm chuyên sâu, khi không có chỉ định sinh bất kể tuổi thai, mẹ và thai ổn định, có khả năng chấm dứt thai kỳ ngay khi xấu đi, và đã ghi hệ đang áp dụng vào hồ sơ, để cùng một người bệnh 36 tuần không khớp hai nhánh ngược nhau.
 
-&emsp;Chờ đợi trước 34 tuần đòi hỏi MgSO4, hạ áp duy trì, corticosteroid trưởng thành phổi, xét nghiệm lặp lại, monitoring thai thường xuyên và khả năng mổ cấp cứu ngay khi xấu đi [NGOÀI ABSTRACT].
+&emsp;Tăng huyết áp thai kỳ và tăng huyết áp mạn tính có mốc thời điểm sinh riêng theo ISSHP và NICE, không dạy một mốc quanh 37 tuần cho mọi ca; quyết định dựa trên mức huyết áp, tiến triển thành tiền sản giật, tổn thương cơ quan đích, tăng trưởng thai và bệnh kèm của mẹ, cùng hội chẩn sản khoa.
 
-&emsp;Điều kiện dừng chờ đợi gồm huyết áp nặng kháng trị, triệu chứng thần kinh, đau hạ sườn phải dữ dội, tiểu cầu rơi, transaminase leo, creatinin tăng, phù phổi, rau bong non, chuyển dạ hoặc suy thai [NGOÀI ABSTRACT].
+&emsp;HELLP từ 34 tuần trở lên là chấm dứt thai kỳ sau ổn định mẹ, HELLP trước 34 tuần chỉ trì hoãn ngắn để ổn định mẹ và cho corticosteroid khi mẹ và thai thật sự ổn định, và HELLP tiến triển là chống chỉ định chờ đợi kéo dài.
+
+&emsp;Chỉ định chấm dứt thai kỳ bất kể tuổi thai, sau ổn định mẹ, theo ISSHP gồm các chỉ định sau.
+
+- Bất thường thần kinh như sản giật, đau đầu dữ dội khó trị hoặc ám điểm lặp lại.
+- Huyết áp nặng lặp lại dù duy trì 3 nhóm thuốc.
+- Phù phổi.
+- Tiểu cầu giảm tiến triển hoặc dưới 50 × 10⁹/L.
+- Cần truyền bất kỳ chế phẩm máu nào.
+- Creatinin bất thường và đang tăng.
+- Men gan bất thường và đang tăng.
+- Rối loạn chức năng gan với INR trên 2 không do đông máu nội mạch lan tỏa hay warfarin, tụ máu hoặc vỡ gan.
+- Rau bong non kèm ảnh hưởng mẹ hoặc thai.
+- Tình trạng thai không yên tâm, tức monitoring tim thai không reassuring, kể cả thai chết.
+
+&emsp;NICE trước 37 tuần yêu cầu cân nhắc sinh sớm khi không kiểm soát được huyết áp dù dùng từ 3 nhóm thuốc liều phù hợp, độ bão hòa oxy mẹ dưới 90%, chức năng gan, thận, tan máu hoặc tiểu cầu xấu đi tiến triển, triệu chứng thần kinh dai dẳng, rau bong non, Doppler động mạch rốn đảo chiều, monitoring tim thai không yên tâm (không reassuring) hoặc thai chết.
+
+&emsp;Trước khả năng sống, ISSHP yêu cầu bàn chấm dứt thai kỳ với người bệnh và gia đình cùng hội chẩn chuyên khoa, vì tiếp tục thai kỳ khi bệnh nặng đe dọa tính mạng mẹ.
+
+&emsp;Trước 34 tuần, tiền sản giật nặng có thể chờ đợi chọn lọc tại trung tâm chuyên sâu khi mẹ và thai ổn định, huyết áp kiểm soát được, xét nghiệm không xấu đi, monitoring thai yên tâm (reassuring) và không có chỉ định sinh bất kể tuổi thai ở trên.
+
+&emsp;Chờ đợi trước 34 tuần đòi hỏi MgSO4, hạ áp duy trì, corticosteroid trưởng thành phổi, xét nghiệm lặp lại, monitoring thai thường xuyên và khả năng mổ cấp cứu ngay khi xấu đi.
+
+&emsp;Điều kiện dừng chờ đợi gồm huyết áp nặng kháng trị, triệu chứng thần kinh, đau hạ sườn phải dữ dội, tiểu cầu rơi, transaminase leo, creatinin tăng, phù phổi, rau bong non, chuyển dạ hoặc suy thai.
 
 &emsp;PHOENIX và HYPITAT đã dạy ở §4 cho thấy chấm dứt chủ động bảo vệ mẹ ở non tháng muộn và đủ tháng, đánh đổi chủ yếu là nhập đơn vị sơ sinh do non tháng.
 
@@ -816,13 +998,19 @@ Cắt chuỗi cơ chế theo tầng:
 
 &emsp;Mổ lấy thai chỉ định sản khoa thông thường hoặc khi cần chấm dứt thai kỳ nhanh mà cổ tử cung không thuận lợi, suy thai, rau bong non nặng, HELLP xấu đi nhanh hoặc sản giật tái phát.
 
-&emsp;Gây tê tủy sống thường ưu tiên hơn gây mê toàn thân khi tiểu cầu và đông máu cho phép, vì tránh tăng huyết áp khi đặt nội khí quản và giảm nguy cơ hít sặc [NGOÀI ABSTRACT].
+&emsp;Gây tê tủy sống thường ưu tiên hơn gây mê toàn thân khi tiểu cầu và đông máu cho phép, vì tránh tăng huyết áp khi đặt nội khí quản và giảm nguy cơ hít sặc.
 
-&emsp;Ngưỡng tiểu cầu an toàn cho gây tê trục thần kinh cần quyết định cùng bác sĩ gây mê theo xu hướng tiểu cầu và đông máu, không chỉ một con số đơn lẻ [NGOÀI ABSTRACT].
+&emsp;Ngưỡng tiểu cầu cho gây tê trục thần kinh cần quyết định cùng bác sĩ gây mê theo xu hướng tiểu cầu và đông máu, không chỉ một con số đơn lẻ; đồng thuận SOAP năm 2021 cho rằng nguy cơ tụ máu ngoài màng cứng rất thấp khi tiểu cầu từ 70 × 10⁹/L trở lên, tiểu cầu ổn định và không có yếu tố nguy cơ chảy máu khác.
 
-&emsp;Chấm dứt thai kỳ không kết thúc cấp cứu: nếu hậu sản xuất hiện lần đầu huyết áp tâm thu từ 160 mmHg trở lên hoặc huyết áp tâm trương từ 110 mmHg trở lên, hoặc triệu chứng thần kinh như đau đầu dữ dội, nhìn mờ, co giật, vẫn xử trí như tiền sản giật nặng/sản giật — đo lại khẳng định nhanh, MgSO4 chống co giật, và trong 30–60 phút kể từ khi xác nhận huyết áp nặng cho một thuốc hàng đầu gồm labetalol 20 mg tĩnh mạch, hydralazine 5–10 mg tĩnh mạch hoặc nifedipine tác dụng nhanh 10 mg uống nguyên viên khi chưa có đường tĩnh mạch, kèm hạn chế dịch — không quy đau đầu hậu sản cho gây tê hay mệt sau sinh trước khi đo huyết áp [NGOÀI ABSTRACT].
+&emsp;Chấm dứt thai kỳ không kết thúc cấp cứu: nếu hậu sản xuất hiện lần đầu huyết áp tâm thu từ 160 mmHg trở lên hoặc huyết áp tâm trương từ 110 mmHg trở lên, hoặc triệu chứng thần kinh như đau đầu dữ dội, nhìn mờ, co giật, vẫn xử trí như tiền sản giật nặng hoặc sản giật; co giật khởi phát trên 48 giờ sau sinh là chỉ định chụp sọ theo checklist ACOG như ở §3.2, sau khi bảo vệ đường thở và cho thuốc chống co giật, hạ áp.
 
-&emsp;Oxytocin là thuốc co hồi tử cung ưu tiên sau sinh ở tiền sản giật nặng, tránh ergometrine vì co mạch làm tăng huyết áp nguy hiểm [NGOÀI ABSTRACT].
+&emsp;Đo lại khẳng định trong 15 phút theo ISSHP hoặc 2 giá trị nặng cách nhau 15–60 phút theo ACOG, cho MgSO4 chống co giật khi có chỉ định, và trong 1 giờ kể từ khi xác nhận huyết áp nặng, càng sớm càng tốt trong 30–60 phút khi làm được, cho một thuốc hàng đầu gồm labetalol 20 mg tĩnh mạch, hydralazine 5–10 mg tĩnh mạch hoặc nifedipine tác dụng nhanh 10 mg uống nguyên viên khi chưa có đường tĩnh mạch và người bệnh tỉnh, bảo vệ được đường thở, nuốt an toàn, kèm hạn chế dịch khoảng 80 mL mỗi giờ theo NICE.
+
+&emsp;Không quy đau đầu hậu sản cho gây tê hay mệt sau sinh trước khi đo huyết áp.
+
+&emsp;Oxytocin là thuốc co hồi tử cung ưu tiên sau sinh ở tiền sản giật nặng, liều quản lý tích cực giai đoạn 3 là 10 IU tiêm bắp hoặc 5 IU tĩnh mạch chậm trong 3–5 phút ngay sau sinh theo guideline sản khoa.
+
+&emsp;Ergometrine chống chỉ định khi tăng huyết áp nặng, tiền sản giật, sản giật và bệnh tim nặng theo tờ hướng dẫn thuốc, và phối hợp oxytocin với ergometrine còn chống chỉ định khi bệnh gan hoặc bệnh thận nặng; tránh ergometrine vì co mạch làm tăng huyết áp nguy hiểm.
 
 ![Mổ lấy thai cấp cứu tại Bệnh viện Phụ Sản Trung Ương — chấm dứt thai kỳ là điều trị triệt để, thực hiện sau khi ổn định mẹ. Nguồn: Bệnh viện Phụ Sản Trung Ương.](images/19_mo_lay_thai_cap_cuu.jpg)
 
@@ -830,15 +1018,19 @@ Cắt chuỗi cơ chế theo tầng:
 
 ### 5.6 Corticosteroid trưởng thành phổi và bảo vệ thần kinh thai
 
-&emsp;Betamethasone 12 mg tiêm bắp 2 liều cách 24 giờ hoặc dexamethasone 6 mg tiêm bắp mỗi 12 giờ, tổng 4 liều [NGOÀI ABSTRACT], là phác đồ trưởng thành phổi thường dạy trong ngữ cảnh HELLP 24–34 tuần [ABSTRACT VERIFIED].
+&emsp;Betamethasone 12 mg tiêm bắp 2 liều cách 24 giờ hoặc dexamethasone 6 mg tiêm bắp mỗi 12 giờ, tổng 4 liều, là phác đồ corticosteroid trưởng thành phổi thai.
 
-&emsp;Số liều dexamethasone đầy đủ và cửa sổ tuổi thai mở rộng là [NGOÀI ABSTRACT] trong bundle của bài, cần theo phác đồ cơ sở.
+&emsp;ISSHP yêu cầu một liệu trình corticosteroid khi rối loạn tăng huyết áp thai kỳ trước 34 tuần 0 ngày và có nguy cơ sinh trong 7 ngày, và có thể cân nhắc từ 34 tuần 0 ngày tới 36 tuần 6 ngày ở thai đơn chưa dùng corticosteroid, không đái tháo đường và có nguy cơ sinh.
 
-&emsp;Corticosteroid chuẩn cho mẹ HELLP giá trị chưa chắc chắn, tránh liều cao và liều lặp lại [ABSTRACT VERIFIED].
+&emsp;Cửa sổ ACOG dạy kèm là khuyến cáo từ 24 tuần 0 ngày tới 33 tuần 6 ngày khi nguy cơ sinh non trong 7 ngày, cân nhắc từ 22 tuần 0 ngày tới 23 tuần 6 ngày sau tư vấn, và chọn lọc ở non tháng muộn từ 34 tuần 0 ngày tới 36 tuần 6 ngày.
+
+&emsp;Đái tháo đường kèm corticosteroid cần theo dõi đường huyết sát, và corticosteroid non tháng muộn theo ISSHP loại trừ người đái tháo đường.
+
+&emsp;Corticosteroid chuẩn cho mẹ HELLP giá trị chưa chắc chắn, tránh liều cao và liều lặp lại.
 
 &emsp;Không trì hoãn chấm dứt thai kỳ khi mẹ hoặc thai xấu đi chỉ để hoàn thành liệu trình corticosteroid.
 
-&emsp;Magie sulfat bảo vệ thần kinh thai nhi sinh non sớm và kháng sinh dự phòng liên cầu nhóm B khi chuyển dạ non tháng theo phác đồ cơ sở [NGOÀI ABSTRACT].
+&emsp;MgSO4 bảo vệ thần kinh thai dạy ở §5.2 theo cửa sổ tuổi thai của ISSHP, ACOG, SMFM và NICE, và kháng sinh dự phòng liên cầu nhóm B khi chuyển dạ non tháng quyết định cùng hội chẩn sản khoa và sơ sinh theo tuổi thai, vỡ ối và tình trạng nhiễm trùng.
 
 ### 5.7 Dự phòng aspirin và calci — hai hệ liều song song [CỐT LÕI]
 
@@ -849,16 +1041,18 @@ Cắt chuỗi cơ chế theo tầng:
 | Hệ dự phòng | Liều và thời gian | Chọn bệnh nhân |
 |---|---|---|
 | ASPRE | 150 mg mỗi ngày, 11–14 tới 36 tuần | Sàng lọc tam cá nguyệt đầu nguy cơ cao |
-| ACOG và USPSTF | 81 mg mỗi ngày, 12–28 tới khi sinh | Yếu tố nguy cơ lâm sàng cao |
-| Calci bổ sung | Từ 1 g mỗi ngày trở lên trong Cochrane | Ăn ít calci, nguy cơ cao |
+| ACOG và USPSTF | 81 mg mỗi ngày, 12–28 tới khi sinh | Ít nhất 1 yếu tố nguy cơ cao hoặc hơn 1 yếu tố nguy cơ trung bình |
+| Calci bổ sung | ISSHP ít nhất 500 mg mỗi ngày khi ăn dưới 900 mg mỗi ngày; WHO cập nhật 2023: 1,5–2,0 g mỗi ngày nơi ăn ít calci; Cochrane từ 1 g mỗi ngày | Ăn ít calci, nguy cơ cao |
+| Aspirin ISSHP | 150 mg mỗi đêm sau sàng lọc đa biến hoặc 100–162 mg mỗi ngày sau sàng lọc lâm sàng, uống lúc đi ngủ, ưu tiên trước 16 tuần, ngừng tới 36 tuần | Nguy cơ cao theo sàng lọc |
+| Aspirin NICE | 75–150 mg mỗi ngày từ 12 tuần tới khi sinh | Ít nhất 1 nguy cơ cao hoặc hơn 1 nguy cơ trung bình |
 
-&emsp;Aspirin uống buổi tối được dạy kèm nhãn [NGOÀI ABSTRACT] vì abstract ASPRE chỉ ghi liều và thời gian dùng, không ghi thời điểm trong ngày.
+&emsp;Aspirin uống buổi tối hoặc lúc đi ngủ được ISSHP hỗ trợ, và hệ ASPRE dùng 150 mg mỗi ngày từ 11–14 tuần tới 36 tuần sau sàng lọc nguy cơ cao.
 
 &emsp;Dừng aspirin ở 36 tuần theo ASPRE khác với dùng tới khi sinh theo ACOG, cần ghi rõ hệ nào đang áp dụng trong hồ sơ để tránh nhầm lẫn.
 
 &emsp;Aspirin dự phòng không làm tăng rõ rệt chảy máu nặng trong các thử nghiệm, nhưng cần thận trọng khi có loét dạ dày, dị ứng aspirin, rối loạn đông máu hoặc đang dùng thuốc chống đông.
 
-&emsp;WHO calci 1,5–2 g mỗi ngày cho dân số ăn ít calci là [NGOÀI ABSTRACT] trong bundle của bài.
+&emsp;WHO, bản cập nhật ngày 9 tháng 8 năm 2023 thay thế khuyến cáo năm 2013, khuyến cáo calci 1,5–2,0 g calci nguyên tố mỗi ngày cho dân số ăn ít calci, còn ISSHP khuyến cáo yếu bổ sung ít nhất 500 mg mỗi ngày khi ăn dưới 900 mg mỗi ngày.
 
 &emsp;Calci bổ sung chia liều, tránh uống cùng lúc với sắt vì giảm hấp thu cả hai, và tư vấn chế độ ăn giàu calci song song.
 
@@ -866,15 +1060,41 @@ Cắt chuỗi cơ chế theo tầng:
 
 ### 5.8 Điều trị duy trì và hậu sản
 
-&emsp;Thuốc hạ áp duy trì gồm labetalol uống, nifedipine phóng thích kéo dài và methyldopa, liều cụ thể theo phác đồ cơ sở [NGOÀI ABSTRACT].
+&emsp;Tránh thuốc ức chế men chuyển và thuốc chẹn thụ thể angiotensin trong thai kỳ vì gây hại thận thai nhi.
 
-&emsp;Tránh thuốc ức chế men chuyển và thuốc chẹn thụ thể angiotensin trong thai kỳ vì gây hại thận thai nhi [NGOÀI ABSTRACT].
+&emsp;Hậu sản chưa dùng thuốc hạ áp, NICE yêu cầu bắt đầu thuốc khi huyết áp từ 150/100 mmHg trở lên, đo huyết áp ít nhất 4 lần mỗi ngày khi nằm viện, ít nhất 1 lần vào ngày 3–5 sau sinh, và cách ngày tới khi bình thường nếu huyết áp ngày 3–5 bất thường.
 
-&emsp;Sau sinh, thuốc ức chế men chuyển có thể dùng khi không chống chỉ định và cần theo dõi chức năng thận, kali và huyết áp [NGOÀI ABSTRACT].
+&emsp;Hậu sản đang dùng thuốc hạ áp, NICE yêu cầu đo huyết áp 4 lần mỗi ngày khi nằm viện và mỗi 1–2 ngày tới 2 tuần sau chuyển về cộng đồng, cân nhắc giảm liều khi huyết áp dưới 140/90 mmHg và giảm liều khi huyết áp dưới 130/80 mmHg.
 
-&emsp;MgSO4 duy trì 24 giờ sau sinh hoặc sau cơn co giật cuối ở tiền sản giật nặng và sản giật [NGOÀI ABSTRACT].
+&emsp;Methyldopa phải dừng trong 2 ngày sau sinh và đổi sang thuốc khác nếu vẫn cần điều trị, theo NICE.
 
-&emsp;Theo dõi huyết áp sát trong 72 giờ đầu hậu sản và kiểm tra lại trong 7 đến 10 ngày sau sinh, sớm hơn khi huyết áp còn cao hoặc có triệu chứng [NGOÀI ABSTRACT].
+&emsp;Chuyển về cộng đồng khi không triệu chứng, huyết áp từ 150/100 mmHg trở xuống có hoặc không có thuốc, và xét nghiệm ổn định hoặc đang cải thiện, theo NICE.
+
+&emsp;Kiểm tra y tế sau 2 tuần nếu còn dùng thuốc hạ áp, và mọi người tiền sản giật cần kiểm tra 6–8 tuần sau sinh, theo NICE.
+
+&emsp;ISSHP yêu cầu đo huyết áp ít nhất 1 lần vào ngày 3–7 sau sinh, tiếp tục thuốc hạ áp trước sinh khi còn chỉ định và đích huyết áp tâm trương 85 mmHg.
+
+&emsp;Đỉnh huyết áp hậu sản thường vào ngày 3–7 sau sinh, nên hẹn đo huyết áp lại là một phần điều trị chứ không phải thủ tục hành chính.
+
+&emsp;Khi cho con bú, NICE yêu cầu ưu tiên enalapril kèm theo dõi chức năng thận và kali huyết thanh của mẹ, phối hợp nifedipine hoặc amlodipine với enalapril khi một thuốc chưa đủ, rồi thêm hoặc đổi atenolol hoặc labetalol khi cần.
+
+&emsp;ISSHP nêu captopril, enalapril và quinapril chấp nhận được khi cho con bú, và cần tra LactMed cập nhật cho từng thuốc và từng trẻ, nhất là trẻ non tháng hoặc trẻ bệnh.
+
+&emsp;Tránh thuốc chẹn thụ thể angiotensin và lợi tiểu khi cho con bú hoặc vắt sữa nếu có thể, theo NICE, vì phần lớn thuốc hạ áp qua sữa với lượng rất thấp nhưng dữ liệu an toàn của hai nhóm này còn hạn chế.
+
+&emsp;Liều enalapril khởi đầu theo nhãn tăng huyết áp người lớn là 5 mg uống 1 lần mỗi ngày, khoảng thường dùng 10–40 mg mỗi ngày chia 1 lần hoặc 2 lần, tối đa 40 mg mỗi ngày; chống chỉ định quá mẫn với thuốc, tiền sử phù mạch liên quan thuốc ức chế men chuyển trước đó, phù mạch di truyền hoặc vô căn, và phối hợp sacubitril trong 36 giờ; liều đầu 2,5 mg mỗi ngày khi đang dùng lợi tiểu không dừng được hoặc độ thanh thải creatinin từ 30 mL/phút trở xuống, theo dõi y tế ít nhất 2 giờ sau liều đầu và tới khi huyết áp ổn định thêm ít nhất 1 giờ khi đang dùng lợi tiểu, kèm theo dõi creatinin, kali, phù mạch, suy thận và tăng kali.
+
+&emsp;Liều labetalol uống khởi đầu theo nhãn là 100 mg 2 lần mỗi ngày, tăng mỗi 100 mg 2 lần mỗi ngày sau 2–3 ngày, duy trì thường 200–400 mg 2 lần mỗi ngày, và vẫn phải kiểm tra chống chỉ định đầy đủ ở §5.3 gồm hen hoặc bệnh đường thở tắc nghẽn, suy tim mất bù, block tim trên độ I, sốc tim, nhịp chậm nặng, quá mẫn gồm phản vệ và dùng cùng thuốc chẹn kênh calci non-dihydropyridine như verapamil hoặc diltiazem.
+
+&emsp;Liều nifedipine phóng thích kéo dài khởi đầu theo nhãn là 30 mg hoặc 60 mg uống 1 lần mỗi ngày, nuốt nguyên viên, không cắn hoặc chia viên, tăng liều theo đáp ứng, thận trọng khi liều trên 90 mg mỗi ngày vì kinh nghiệm còn hạn chế và không khuyến cáo tăng trên 120 mg mỗi ngày; NICE nêu nifedipine hoặc amlodipine là lựa chọn phối hợp, đặc biệt cân nhắc ở người gốc Black African hoặc Caribbean khi một thuốc chưa đủ.
+
+&emsp;Theo dõi trẻ bú mẹ khi mẹ dùng thuốc hạ áp theo NICE: buồn ngủ bất thường, lừ đừ, xanh, lạnh đầu chi hoặc bú kém, nhất là trẻ non tháng, là dấu hiệu cần đánh giá ngay và tra LactMed cho từng thuốc và từng trẻ.
+
+&emsp;Thuốc 1 lần mỗi ngày được ưu tiên khi có thể ở hậu sản để tăng tuân thủ, theo NICE.
+
+&emsp;Thuốc chống viêm không steroid hậu sản chỉ dùng khi giảm đau khác không hiệu quả và không có tổn thương thận cấp hoặc yếu tố nguy cơ tổn thương thận cấp, theo ISSHP.
+
+&emsp;MgSO4 duy trì tới 24 giờ sau sinh hoặc sau cơn co giật cuối, lấy mốc muộn hơn, ở tiền sản giật nặng và sản giật theo ISSHP và NICE.
 
 &emsp;Tư vấn dấu hiệu cảnh báo hậu sản gồm đau đầu dữ dội, rối loạn thị giác, khó thở, đau hạ sườn phải, phù nhanh và huyết áp đo tại nhà cao.
 
@@ -887,38 +1107,48 @@ Cắt chuỗi cơ chế theo tầng:
 #### Phác đồ 1: Sản giật 36 tuần, huyết áp 172/114 mmHg, chưa sinh
 
 - Gọi hỗ trợ, nghiêng trái, oxy mặt nạ, hút đờm dãi, 2 đường truyền lớn, ống thông tiểu, monitoring mẹ và thai.
-- MgSO4 4 g tĩnh mạch trong 20–30 phút [NGOÀI ABSTRACT], rồi truyền 1 g mỗi giờ bằng bơm tiêm điện [ABSTRACT VERIFIED].
-- Labetalol 20 mg tĩnh mạch, đo huyết áp mỗi 10 phút, tăng liều 40 mg rồi 80 mg khi vẫn từ 160/110 mmHg trở lên [NGOÀI ABSTRACT].
-- Tổng dịch vào hạn chế khoảng 80 mL mỗi giờ tính cả MgSO4 [NGOÀI ABSTRACT], calcium gluconate để sẵn tại giường.
+- MgSO4 4 g tĩnh mạch trong 20–30 phút, rồi truyền 1 g mỗi giờ bằng bơm tiêm điện.
+- Labetalol 20 mg tĩnh mạch, đo huyết áp mỗi 10 phút, tăng liều 40 mg rồi 80 mg khi vẫn từ 160/110 mmHg trở lên.
+- Tổng dịch vào hạn chế khoảng 80 mL mỗi giờ theo NICE tính cả MgSO4, calcium gluconate để sẵn tại giường.
 - Xét nghiệm công thức máu, AST, ALT, LDH, creatinin, đông máu, nhóm máu và dự trù máu.
 - Ổn định mẹ xong: chấm dứt thai kỳ, ưu tiên khởi phát chuyển dạ khi cổ tử cung thuận lợi và thai ổn, mổ lấy thai khi chỉ định sản khoa hoặc suy thai.
-- Oxytocin co hồi tử cung sau sinh, tránh ergometrine, MgSO4 tiếp tục 24 giờ sau sinh [NGOÀI ABSTRACT].
+- Oxytocin co hồi tử cung sau sinh, tránh ergometrine, MgSO4 tiếp tục 24 giờ sau sinh.
 
 #### Phác đồ 2: Tiền sản giật nặng 33 tuần, HELLP, huyết áp 158/104 mmHg, thai ổn
 
 - Nhập viện trung tâm chuyên sâu, monitoring huyết áp và thai, hạn chế dịch, ống thông tiểu theo dõi nước tiểu mỗi giờ.
-- MgSO4 tải 4 g tĩnh mạch [NGOÀI ABSTRACT] rồi duy trì 1 g mỗi giờ [ABSTRACT VERIFIED], theo dõi phản xạ, nhịp thở, nước tiểu.
-- Labetalol uống hoặc nifedipine phóng thích kéo dài duy trì huyết áp dưới ngưỡng nặng, liều theo phác đồ cơ sở [NGOÀI ABSTRACT].
-- Betamethasone 12 mg tiêm bắp, liều thứ hai sau 24 giờ khi tình trạng cho phép [ABSTRACT VERIFIED].
-- Xét nghiệm lặp lại mỗi 6–12 giờ [NGOÀI ABSTRACT], siêu âm tăng trưởng, Doppler và monitoring thai thường xuyên.
+- MgSO4 tải 4 g tĩnh mạch rồi duy trì 1 g mỗi giờ, theo dõi phản xạ, nhịp thở, nước tiểu.
+- Labetalol uống 100 mg 2 lần mỗi ngày theo nhãn hoặc nifedipine phóng thích kéo dài 30 mg 1 lần mỗi ngày theo nhãn để duy trì huyết áp dưới ngưỡng nặng, chỉnh liều theo huyết áp, mạch, chống chỉ định và hội chẩn.
+- Betamethasone 12 mg tiêm bắp, liều thứ hai sau 24 giờ khi tình trạng cho phép.
+- Xét nghiệm lặp lại theo diễn biến và hội chẩn, siêu âm tăng trưởng, Doppler và monitoring thai thường xuyên; HELLP tiến triển thì chấm dứt thai kỳ sau ổn định mẹ, không chờ đợi kéo dài.
 - Chấm dứt thai kỳ ngay khi huyết áp nặng kháng trị, xét nghiệm xấu đi, triệu chứng nặng, rau bong non hoặc suy thai, không chờ đủ corticosteroid.
 - Dự trù máu và tiểu cầu, hội chẩn gây mê, sơ sinh và hồi sức trước chấm dứt thai kỳ.
 
 #### Phác đồ 3: Dự phòng cho thai phụ nguy cơ cao, khám thai 12 tuần
 
 - Đánh giá yếu tố nguy cơ, huyết áp nền, creatinin, protein niệu nền và đường huyết.
-- Chọn một hệ aspirin ghi rõ hồ sơ: 150 mg buổi tối tới 36 tuần theo ASPRE khi sàng lọc nguy cơ cao [NGOÀI ABSTRACT] cho thời điểm buổi tối, hoặc 81 mg mỗi ngày tới khi sinh theo ACOG [ABSTRACT VERIFIED].
-- Bổ sung calci khi ăn ít calci, từ 1 g mỗi ngày trở lên theo Cochrane [ABSTRACT VERIFIED], chia liều tránh uống cùng sắt.
+- Chọn một hệ aspirin ghi rõ hồ sơ: 150 mg buổi tối tới 36 tuần theo ASPRE và ISSHP khi sàng lọc nguy cơ cao, hoặc 81 mg mỗi ngày tới khi sinh theo ACOG, hoặc 75–150 mg mỗi ngày từ 12 tuần tới khi sinh theo NICE.
+- Bổ sung calci khi ăn ít calci theo hệ đang áp dụng, gồm ISSHP ít nhất 500 mg mỗi ngày khi ăn dưới 900 mg mỗi ngày hoặc WHO cập nhật 2023: 1,5–2,0 g mỗi ngày nơi ăn ít calci, chia liều tránh uống cùng sắt.
 - Lịch đo huyết áp tại nhà và khám thai chặt hơn, tư vấn dấu hiệu cảnh báo đau đầu, nhìn mờ, đau hạ sườn phải, phù nhanh, giảm cử động thai.
 - Siêu âm tăng trưởng thai ở tam cá nguyệt cuối và kế hoạch thời điểm sinh theo diễn biến huyết áp.
+
+#### Phác đồ 4: Sản giật nhưng MgSO4 chống chỉ định do nhược cơ
+
+- Gọi hỗ trợ, nghiêng trái, bảo vệ đường thở, oxy, hút đờm dãi, 2 đường truyền lớn, ống thông tiểu, monitoring mẹ và thai, hội chẩn gây mê hồi sức, thần kinh và y học mẹ thai ngay.
+- Không cho MgSO4; cho levetiracetam 500 mg tĩnh mạch pha trong 100 mL dung môi tương hợp truyền 15 phút, hoặc uống khi tỉnh và nuốt an toàn, có thể lặp sau 12 giờ, chỉnh liều khi suy thận, theo checklist tiền sản giật hậu sản cấp cứu của ACOG sửa tháng 3/2025, sau khi kiểm tra quá mẫn levetiracetam gồm phản vệ và phù mạch.
+- Hạ huyết áp nặng song song bằng thuốc hàng đầu không chống chỉ định trong 1 giờ, càng sớm càng tốt trong 30–60 phút khi làm được.
+- Còn co giật dai dẳng thì lorazepam 4 mg tĩnh mạch trong 3–5 phút, còn hoặc tái co giật sau 10–15 phút chỉ thêm 4 mg một lần, hoặc diazepam 5–10 mg tĩnh mạch chậm lặp mỗi 10–15 phút tối đa 30 mg, sau khi kiểm tra chống chỉ định benzodiazepine ở §5.2, không có đường tĩnh mạch thì midazolam 10 mg tiêm bắp liều đơn rồi lập đường tĩnh mạch hoặc trong xương khẩn cấp và chuyển tuyến, còn giật thì fosphenytoin 20 mg PE/kg tĩnh mạch, tối đa 1.500 mg PE một liều nạp, tốc độ 100–150 mg PE/phút không vượt 150 mg PE/phút chỉ khi không có chống chỉ định fosphenytoin ở §5.2, theo dõi điện tâm đồ, huyết áp và hô hấp, chuẩn bị đặt nội khí quản; vẫn dai dẳng sau fosphenytoin mới levetiracetam 60 mg/kg tĩnh mạch tối đa 4.500 mg ngoài nhãn theo thuật toán giáo dục ACOG 2023, fosphenytoin cũng chống chỉ định thì bảo vệ đường thở, chuẩn bị thông khí, đặt nội khí quản, theo dõi hô hấp và huyết áp liên tục và lặp đúng thuốc benzodiazepine đã dùng theo nhãn: lorazepam chỉ thêm 4 mg tĩnh mạch chậm một lần khi còn hoặc tái co giật sau 10–15 phút quan sát, kinh nghiệm liều tiếp theo rất hạn chế, hoặc diazepam lặp 5–10 mg tĩnh mạch chậm mỗi 10–15 phút, tối đa 30 mg; midazolam 10 mg tiêm bắp là liều đơn theo thuật toán ACOG, không tự lặp tiêm bắp mà lập đường tĩnh mạch hoặc trong xương để cho thuốc tĩnh mạch như trên; hội chẩn thần kinh, gây mê hồi sức cân nhắc gây mê.
+- Thời điểm duy trì levetiracetam đầu tiên do hội chẩn thần kinh quyết định, duy trì theo nhãn và độ thanh thải creatinin ở §5.2, hạn chế dịch khoảng 80 mL mỗi giờ theo NICE tính cả dịch pha thuốc, xét nghiệm cơ quan đích và dự trù máu.
+- Ổn định mẹ xong chấm dứt thai kỳ theo tuổi thai và chỉ định sinh ở §5.5, oxytocin co hồi tử cung và tránh ergometrine.
 
 ### 🛑 DỪNG 1 PHÚT — TỰ KIỂM TRA
 
 > 1. Thứ tự đúng khi thai phụ đang co giật sản giật và nhịp tim thai giảm là gì?
 > 2. Kể 3 dấu hiệu độc tính MgSO4 cần dừng truyền.
 > 3. Vì sao tránh ergometrine sau sinh ở tiền sản giật nặng?
+> 4. Sản giật ở người nhược cơ chống chỉ định MgSO4 thì cho thuốc chống co giật gì, liều nào, và liều levetiracetam 60 mg/kg thuộc bối cảnh nào?
 >
-> *(Đáp án: 1. Bảo vệ đường thở, nghiêng trái, oxy, MgSO4, hạ áp nặng, ổn định mẹ rồi mới quyết định chấm dứt thai kỳ, nhịp thai giảm thường hồi phục. 2. Mất phản xạ gân xương, nhịp thở chậm dưới ngưỡng dạy, thiểu niệu kéo dài, kèm yếu cơ và suy hô hấp. 3. Vì ergometrine co mạch làm tăng huyết áp nguy hiểm, ưu tiên oxytocin.)*
+> *(Đáp án: 1. Bảo vệ đường thở, nghiêng trái, oxy, MgSO4, hạ áp nặng, ổn định mẹ rồi mới quyết định chấm dứt thai kỳ, nhịp thai giảm thường hồi phục. 2. Mất phản xạ gân xương, nhịp thở chậm dưới ngưỡng dạy, thiểu niệu kéo dài, kèm yếu cơ và suy hô hấp. 3. Vì ergometrine co mạch làm tăng huyết áp nguy hiểm và chống chỉ định khi tăng huyết áp nặng, tiền sản giật, sản giật, ưu tiên oxytocin 10 IU tiêm bắp hoặc 5 IU tĩnh mạch chậm. 4. Levetiracetam 500 mg tĩnh mạch hoặc uống khi nuốt an toàn, có thể lặp sau 12 giờ, chỉnh liều khi suy thận, theo checklist tiền sản giật hậu sản cấp cứu của ACOG sửa tháng 3/2025, kèm bảo vệ đường thở và hạ áp song song; liều 60 mg/kg tĩnh mạch tối đa 4.500 mg chỉ khi co giật dai dẳng sau benzodiazepine và fosphenytoin theo thuật toán giáo dục ACOG 2023, xem §5.2.)*
 
 ---
 
@@ -926,43 +1156,79 @@ Cắt chuỗi cơ chế theo tầng:
 
 ```text
 Thai phụ từ 20 tuần hoặc hậu sản
-Huyết áp từ 140/90 mmHg trở lên [NGOÀI ABSTRACT]
+Huyết áp từ 140/90 mmHg trở lên
   |
   +-- Đo lại đúng kỹ thuật, hỏi triệu chứng nặng
+  +-- Huyết áp nặng: đo lại 15 phút (ISSHP)
+  |   hoặc 2 giá trị cách 15-60 phút (ACOG)
   +-- Xét nghiệm cơ quan đích, protein niệu, thai
   |
   +-- Có co giật? -- CÓ --> BOX ĐỎ sản giật ABCDE
-  |                         MgSO4 + hạ áp nặng
+  |                         MgSO4 dùng được: MgSO4 + hạ áp
+  |                         MgSO4 chống chỉ định:
+  |                           levetiracetam 500 mg IV/uống
+  |                           lặp sau 12 giờ, chỉnh thận
+  |                         Co giật dai dẳng:
+  |                           benzodiazepine (lặp/trần ở §5.2) -> fosphenytoin
+  |                           20 mg PE/kg tối đa 1.500 mg PE, kiểm chống chỉ định
+  |                           -> levetiracetam 60 mg/kg IV
   |                         Ổn định mẹ -> chấm dứt thai kỳ
   |
   +-- Có dấu hiệu nặng? -- CÓ --> MgSO4 dự phòng
-  |                               Hạ áp nếu từ 160/110
-  |                               Hạn chế dịch, monitoring
+  |                               Hạ áp trong 1 giờ nếu nặng
+  |                               Hạn chế dịch 80 mL/giờ (NICE)
   |                               Tuổi thai quyết định sinh
   |
   +-- Không dấu hiệu nặng --> Theo dõi sát
                               Hạ áp duy trì khi cần
-                              Chấm dứt thai kỳ 37 tuần
+                              Thời điểm sinh theo hệ guideline
+  |
+  +-- Hậu sản huyết áp nặng từ 160/110 mmHg
+      hoặc triệu chứng thần kinh/co giật
+      --> MgSO4 khi có chỉ định + hạ áp cấp
+          trong 1 giờ như tiền sản giật nặng
+  +-- Hậu sản chưa dùng thuốc, huyết áp
+      150/100 tới 159/109 mmHg
+      --> Bắt đầu thuốc duy trì (NICE)
 ```
 
 ```text
 QUYẾT ĐỊNH THỜI ĐIỂM CHẤM DỨT THAI KỲ
-Sản giật / HELLP nặng / phù phổi / bong non / DIC
-  -> Ổn định mẹ -> chấm dứt bất kể tuổi thai
-Tiền sản giật nặng từ 34 tuần
-  -> Ổn định mẹ -> chấm dứt thai kỳ
+Chỉ định sinh bất kể tuổi thai (ISSHP/NICE):
+  sản giật, phù phổi, tiểu cầu giảm tiến triển
+  hoặc dưới 50, truyền chế phẩm máu,
+  creatinin/men gan tăng tiến triển,
+  rau bong non, thai không yên tâm
+  -> Ổn định mẹ rồi chấm dứt thai kỳ ngay
+HELLP từ 34 tuần hoặc HELLP tiến triển
+  -> Ổn định mẹ rồi chấm dứt thai kỳ
+HELLP trước 34 tuần, mẹ thai thật ổn
+  -> Chỉ trì hoãn ngắn ổn định/corticosteroid
+Mặc định bài: tiền sản giật nặng từ 34 tuần
+  -> Ổn định mẹ -> chấm dứt thai kỳ (ACOG)
+Chỉ trung tâm chuyên sâu, mẹ thai ổn,
+không chỉ định sinh, ghi rõ hệ áp dụng:
+  34 tuần 0 ngày tới 36 tuần 6 ngày
+  -> Bàn khởi phát/theo dõi chọn lọc
+     (ISSHP/NICE), chấm dứt ngay khi xấu đi
 Tiền sản giật nặng dưới 34 tuần, mẹ thai ổn
   -> Trung tâm chuyên sâu, chờ đợi chọn lọc
   -> Xấu đi bất kỳ lúc nào -> chấm dứt ngay
-Tiền sản giật không nặng
-  -> Theo dõi -> chấm dứt ở 37 tuần
+Tiền sản giật không nặng từ 37 tuần
+  -> Khởi phát chuyển dạ, NICE trong 24-48 giờ
+Tăng huyết áp thai kỳ/mạn tính
+  -> Mốc riêng theo mức nặng và tiến triển
 ```
 
 &emsp;Plan A khi đủ nguồn lực gồm phòng hồi sức sản khoa, bơm tiêm điện, monitoring liên tục, xét nghiệm nhanh, máu dự trù, gây mê hồi sức, đơn vị sơ sinh và khả năng mổ cấp cứu ngay.
 
 &emsp;Plan A cho phép chờ đợi chọn lọc trước 34 tuần, gây tê trục thần kinh khi an toàn, siêu âm tim khi phù phổi và xét nghiệm sFlt-1 trên PlGF hỗ trợ phân tầng khi phù hợp.
 
-&emsp;Plan B khi thiếu nguồn lực gồm MgSO4 tiêm bắp Pritchard khi không có bơm tiêm điện, nifedipine uống khi không có đường tĩnh mạch, hạn chế dịch nghiêm ngặt và chuyển tuyến sớm sau liều MgSO4 tải và hạ áp đầu tiên.
+&emsp;Plan B khi thiếu nguồn lực gồm MgSO4 tiêm bắp 10 g nạp rồi 5 g mỗi 4 giờ luân phiên mông với kiểm tra phản xạ, nhịp thở, nước tiểu và chức năng thận trước mỗi liều duy trì khi không có đường tĩnh mạch, phác đồ phối hợp 4 g tĩnh mạch và 10 g tiêm bắp rồi 5 g mỗi 4 giờ khi có đường tĩnh mạch nhưng không có bơm tiêm điện, nifedipine uống chỉ khi tỉnh, bảo vệ được đường thở và nuốt an toàn khi không có đường tĩnh mạch, hạn chế dịch khoảng 80 mL mỗi giờ theo NICE và chuyển tuyến sớm sau liều MgSO4 nạp và hạ áp đầu tiên.
+
+&emsp;Plan B khi MgSO4 chống chỉ định là levetiracetam 500 mg tĩnh mạch hoặc uống khi nuốt an toàn, có thể lặp sau 12 giờ, chỉnh liều khi suy thận, theo checklist tiền sản giật hậu sản cấp cứu của ACOG sửa tháng 3/2025; nếu đồng thời không có đường tĩnh mạch và đang co giật dai dẳng thì midazolam 10 mg tiêm bắp là liều đơn theo thuật toán sản giật ACOG năm 2023, không tự lặp tiêm bắp: bảo vệ đường thở, chuẩn bị thông khí, theo dõi hô hấp và huyết áp liên tục, lập đường tĩnh mạch hoặc trong xương khẩn cấp; khi đã có đường tĩnh mạch và còn co giật, lorazepam 4 mg tĩnh mạch chậm, còn hoặc tái co giật sau 10–15 phút quan sát thì chỉ thêm 4 mg tĩnh mạch chậm một lần, kinh nghiệm liều lorazepam tiếp theo rất hạn chế, hoặc diazepam 5–10 mg tĩnh mạch chậm, lặp 5–10 mg tĩnh mạch chậm mỗi 10–15 phút, tối đa 30 mg, theo nhãn từng thuốc.
+
+&emsp;Chuyển tuyến có nhân viên hồi sức đi kèm, levetiracetam uống 500 mg khi tỉnh và nuốt an toàn, levetiracetam tĩnh mạch và fosphenytoin chỉ khi đã có đường tĩnh mạch và đã kiểm tra chống chỉ định từng thuốc ở §5.2.
 
 &emsp;Plan B không bao giờ là chờ đợi tại cơ sở không có khả năng mổ cấp cứu, truyền máu hoặc hồi sức sơ sinh khi bệnh đã nặng.
 
@@ -979,8 +1245,8 @@ Tiền sản giật không nặng
 - Xem đau thượng vị ở thai kỳ muộn là viêm dạ dày mà không xét nghiệm HELLP.
 - Nhét vật vào miệng hoặc ghì chặt thai phụ khi co giật sản giật.
 - Mổ lấy thai ngay trong cơn co giật khi mẹ chưa ổn định đường thở và huyết áp.
-- Dùng MgSO4 thay thuốc hạ áp khi huyết áp từ 160/110 mmHg trở lên [NGOÀI ABSTRACT].
-- Trì hoãn hạ áp nặng quá cửa sổ 30–60 phút vì chờ xét nghiệm hoặc chờ hội chẩn [ABSTRACT VERIFIED].
+- Dùng MgSO4 thay thuốc hạ áp khi huyết áp từ 160/110 mmHg trở lên.
+- Trì hoãn hạ áp nặng quá 1 giờ vì chờ xét nghiệm hoặc chờ hội chẩn, thay vì càng sớm càng tốt trong 30–60 phút khi làm được.
 - Hạ huyết áp quá nhanh xuống bình thường gây giảm tưới máu bánh nhau và suy thai.
 - Truyền dịch bolus lặp lại vì thiểu niệu gây phù phổi cấp.
 - Truyền MgSO4 không theo dõi phản xạ, nhịp thở và nước tiểu, không để calcium gluconate tại giường.
@@ -992,6 +1258,9 @@ Tiền sản giật không nặng
 - Trộn liều aspirin 150 mg và 81 mg thành liều tự chế không thuộc hệ nào.
 - Dạy hiệu quả calci giảm hơn một nửa như chắc chắn dù bằng chứng chất lượng thấp.
 - Dùng tỉ số sFlt-1 trên PlGF cao đơn độc để quyết định chấm dứt thai kỳ.
+- Để trống nhánh chống co giật khi MgSO4 chống chỉ định, hoặc cấm tuyệt đối benzodiazepine và fosphenytoin cả khi co giật dai dẳng sau MgSO4.
+- Gọi phác đồ phối hợp 4 g tĩnh mạch và 10 g tiêm bắp là phác đồ khi không có đường tĩnh mạch.
+- Chờ đợi kéo dài ở HELLP tiến triển trước 34 tuần thay vì chỉ trì hoãn ngắn để ổn định mẹ và cho corticosteroid khi mẹ và thai thật sự ổn định.
 
 &emsp;Mỗi sai lầm trên đều có điểm chung là điều trị con số hoặc triệu chứng đơn lẻ thay vì điều trị bệnh nội mô toàn thân và nguy cơ cơ quan đích.
 
@@ -1001,28 +1270,43 @@ Tiền sản giật không nặng
 
 | Thuốc | Liều dạy trong bài | Cảnh báo chính |
 |---|---|---|
-| MgSO4 tải tĩnh mạch | 4 g, biến thể 4–6 g [NGOÀI ABSTRACT] | Theo dõi phản xạ, nhịp thở, nước tiểu |
-| MgSO4 duy trì | 1–2 g mỗi giờ bơm tiêm điện | Giảm liều khi suy thận [NGOÀI ABSTRACT]; chống chỉ định nhược cơ |
-| MgSO4 bolus tái phát | Thêm 2–4 g tĩnh mạch trong 5 phút [NGOÀI ABSTRACT] | Đầu thấp khi suy thận/thiểu niệu; còn giật thì hồi sức + chụp sọ, không lặp vô hạn |
-| MgSO4 tiêm bắp Pritchard | 4 g tĩnh mạch + 10 g bắp, rồi 5 g mỗi 4 giờ | Đau chỗ tiêm, luân phiên mông |
-| Calcium gluconate | 1 g tĩnh mạch chậm [NGOÀI ABSTRACT] | Chỉ khi độc tính nặng, dừng MgSO4 trước |
-| Labetalol tĩnh mạch | 20 mg, rồi 40 mg, rồi 80 mg mỗi 10 phút; trần tích lũy 300 mg [GUIDELINE VERIFIED] | Tránh hen đang hoạt động/bệnh tim/suy tim; giữ khi mạch dưới 60 lần/phút |
-| Hydralazine tĩnh mạch | 5–10 mg, lặp 10 mg sau 20 phút; trần tích lũy đợt cấp 20 mg [GUIDELINE VERIFIED] | Nhịp nhanh, đau đầu, hạ áp khó đoán; còn nặng thì đổi thuốc + hội chẩn |
-| Nifedipine uống nhanh | 10 mg, rồi 20 mg, rồi 20 mg cách 20 phút; trần ngày 180 mg [GUIDELINE VERIFIED] | Nuốt nguyên viên, không chọc/ngậm dưới lưỡi; còn nặng thì đổi labetalol IV + hội chẩn |
+| MgSO4 nạp tĩnh mạch | ACOG 4–6 g trong 20 phút; ISSHP và NICE 4 g, duy trì theo hệ ở §5.2 | Chống chỉ định nhược cơ, block tim, tổn thương cơ tim, hôn mê đái tháo đường theo nhãn; hạ calci máu, suy thận trung bình đến nặng, thiếu máu cơ tim, viêm cơ tim theo Practice Bulletin 222; tránh phù phổi |
+| MgSO4 duy trì | ACOG 1–2 g mỗi giờ; ISSHP và NICE 1 g mỗi giờ, tới 24 giờ sau sinh hoặc cơn cuối | Creatinin 1,0–1,5 mg/dL hoặc thiểu niệu: duy trì chỉ 1 g mỗi giờ, đo magnesium mỗi 4 giờ; suy thận trung bình đến nặng không dùng MgSO4 theo Practice Bulletin 222, chuyển hàng hai (nhãn lệch: trần 20 g trong 48 giờ); theo dõi phản xạ, nhịp thở, nước tiểu |
+| MgSO4 bolus tái phát theo NICE | Thêm 2–4 g tĩnh mạch trong 5–15 phút | Đầu thấp 2 g khi suy thận, thiểu niệu, phản xạ hoặc hô hấp giảm; co giật dai dẳng đi đường ACOG ở §5.2 |
+| Levetiracetam khi MgSO4 chống chỉ định | 500 mg tĩnh mạch pha 100 mL truyền 15 phút hoặc uống khi nuốt an toàn, lặp sau 12 giờ, chỉnh suy thận, theo checklist hậu sản ACOG sửa tháng 3/2025 | Chống chỉ định quá mẫn gồm phản vệ, phù mạch; hội chẩn thần kinh, gây mê hồi sức |
+| Levetiracetam co giật dai dẳng sau benzodiazepine và fosphenytoin | 60 mg/kg tĩnh mạch, tối đa 4.500 mg, ngoài nhãn, truyền 15 phút, nồng độ tối đa 15 mg/mL, tính dịch pha | Chỉ bối cảnh dai dẳng theo thuật toán giáo dục ACOG 2023, không thay thế thường quy |
+| Benzodiazepine co giật dai dẳng | Lorazepam 4 mg tĩnh mạch trong 3–5 phút, còn hoặc tái co giật sau 10–15 phút chỉ thêm 4 mg một lần; hoặc diazepam 5–10 mg tĩnh mạch chậm, lặp mỗi 10–15 phút tối đa 30 mg; không đường tĩnh mạch midazolam 10 mg tiêm bắp liều đơn, không tự lặp, rồi lập đường tĩnh mạch hoặc trong xương | Chống chỉ định nhãn ở §5.2: quá mẫn, glôcôm góc đóng cấp, lorazepam thêm ngưng thở khi ngủ và suy hô hấp nặng chưa thở máy; chuẩn bị đặt nội khí quản, theo dõi hô hấp |
+| Fosphenytoin co giật dai dẳng | 20 mg PE/kg tĩnh mạch, tối đa 1.500 mg PE một liều nạp, tốc độ 100–150 mg PE/phút, không vượt 150 mg PE/phút | Chống chỉ định quá mẫn hydantoin, nhịp chậm xoang, block xoang nhĩ, block nhĩ thất độ II–III, Adams-Stokes, độc gan cấp trước do phenytoin, delavirdine; theo dõi điện tâm đồ, huyết áp, hô hấp |
+| MgSO4 tiêm bắp khi không có đường tĩnh mạch | Nạp 10 g tiêm bắp chia 5 g mỗi mông, rồi 5 g tiêm bắp mỗi 4 giờ luân phiên mông tới 24 giờ sau sinh hoặc cơn cuối | Kiểm tra phản xạ, nhịp thở, nước tiểu, thận trước mỗi liều duy trì; không có liều tĩnh mạch; đau chỗ tiêm, tụ máu khi giảm tiểu cầu |
+| MgSO4 phối hợp tĩnh mạch và tiêm bắp kiểu Pritchard | Nạp 4 g tĩnh mạch trong 20 phút và 5 g tiêm bắp mỗi mông, rồi 5 g tiêm bắp mỗi 4 giờ luân phiên mông | Chỉ khi có đường tĩnh mạch; kiểm tra trước mỗi liều duy trì như trên; đau chỗ tiêm |
+| Calcium gluconate | 1 g pha 100 mL NaCl truyền tĩnh mạch trong 10 phút theo ISSHP, không vượt 200 mg mỗi phút theo nhãn | Chỉ khi độc tính nặng kèm suy hô hấp, dừng MgSO4, thông khí trước; theo dõi điện tâm đồ, huyết áp; lặp liều chỉ theo hội chẩn hồi sức; chống chỉ định tăng calci máu, tránh cùng digoxin |
+| Labetalol tĩnh mạch | 20 mg, rồi 40 mg, rồi 80 mg mỗi 10 phút; trần tích lũy 300 mg trong 24 giờ; đích cấp 140–150/90–100 mmHg | Chống chỉ định hen đang hoạt động hoặc bệnh đường thở tắc nghẽn, suy tim mất bù hoặc rõ, block tim trên độ I, sốc tim, nhịp chậm nặng, hạ huyết áp nặng kéo dài, quá mẫn gồm phản vệ, dùng cùng verapamil hoặc diltiazem; giữ khi mạch dưới 60 lần/phút |
+| Hydralazine tĩnh mạch | 5–10 mg, lặp 10 mg sau 20 phút; trần tích lũy 20 mg trong 24 giờ, rồi labetalol 20 mg, còn nặng 40 mg theo thuật toán | Chống chỉ định quá mẫn, bệnh mạch vành, bệnh van hai lá thấp tim; 500 mL tinh thể NICE là ngoại lệ một lần, theo dõi phổi; nhịp nhanh, đau đầu, hạ áp khó đoán |
+| Nifedipine uống nhanh | 10 mg, rồi 20 mg, rồi 20 mg cách 20 phút; trần 180 mg trong 24 giờ, rồi labetalol 20 mg, còn nặng 40 mg theo thuật toán | Chỉ khi tỉnh, bảo vệ đường thở, nuốt an toàn; chống chỉ định quá mẫn; ngoài chỉ định nhãn viên nang cho hạ áp cấp, nuốt nguyên viên, không chọc hoặc ngậm dưới lưỡi, tránh hội chứng vành cấp và 1–2 tuần đầu sau nhồi máu cơ tim |
 | Betamethasone | 12 mg bắp, 2 liều cách 24 giờ | Không trì hoãn sinh khẩn vì thuốc |
 | Aspirin ASPRE | 150 mg mỗi ngày tới 36 tuần | Sàng lọc nguy cơ cao tam cá đầu |
-| Aspirin ACOG | 81 mg mỗi ngày tới khi sinh | Yếu tố nguy cơ lâm sàng |
-| Calci bổ sung | Từ 1 g mỗi ngày trở lên | Chia liều, tránh uống cùng sắt |
-| Furosemide phù phổi | 20–40 mg tĩnh mạch [NGOÀI ABSTRACT] | Chỉ khi phù phổi, theo dõi điện giải |
+| Aspirin ACOG | 81 mg mỗi ngày tới khi sinh | Ít nhất 1 yếu tố nguy cơ cao hoặc hơn 1 yếu tố nguy cơ trung bình |
+| Calci bổ sung | ISSHP ít nhất 500 mg mỗi ngày khi ăn dưới 900 mg mỗi ngày; WHO cập nhật 2023: 1,5–2,0 g mỗi ngày nơi ăn ít calci | Chia liều, tránh uống cùng sắt |
+| Enalapril hậu sản cho con bú | Khởi đầu 5 mg uống 1 lần mỗi ngày, thường 10–40 mg mỗi ngày, tối đa 40 mg mỗi ngày theo nhãn | Chống chỉ định quá mẫn, phù mạch do thuốc ức chế men chuyển trước, phù mạch di truyền hoặc vô căn, sacubitril trong 36 giờ; liều đầu 2,5 mg khi dùng lợi tiểu hoặc độ thanh thải creatinin từ 30 mL/phút trở xuống, theo dõi ít nhất 2 giờ và huyết áp ổn định thêm 1 giờ khi dùng lợi tiểu; creatinin, kali, trẻ bú mẹ |
+| Labetalol uống hậu sản | Khởi đầu 100 mg 2 lần mỗi ngày, duy trì thường 200–400 mg 2 lần mỗi ngày theo nhãn | Kiểm tra hen hoặc bệnh đường thở tắc nghẽn, suy tim mất bù, block tim, nhịp chậm, quá mẫn, verapamil hoặc diltiazem; theo dõi trẻ bú mẹ |
+| Nifedipine phóng thích kéo dài hậu sản | Khởi đầu 30 mg hoặc 60 mg 1 lần mỗi ngày, thận trọng trên 90 mg mỗi ngày, không tăng trên 120 mg mỗi ngày theo nhãn | Nuốt nguyên viên, không cắn hoặc chia viên; theo dõi trẻ bú mẹ |
+| Oxytocin sau sinh | 10 IU tiêm bắp hoặc 5 IU tĩnh mạch chậm trong 3–5 phút | Ưu tiên ở tiền sản giật nặng; ergometrine chống chỉ định tăng huyết áp nặng, tiền sản giật, sản giật |
+| Furosemide phù phổi | 20–40 mg tĩnh mạch, lặp theo đáp ứng và hội chẩn hồi sức | Chỉ khi phù phổi, theo dõi điện giải, huyết động và nước tiểu |
 
 ### 8.1 Checklist an toàn trước khi kê đơn [CỐT LÕI]
 
 - Đã đo lại huyết áp đúng kỹ thuật và xác nhận ngưỡng nặng chưa?
-- Đã hỏi hen đang hoạt động, bệnh tim, suy tim và mạch mẹ có từ 60 lần/phút trở lên trước labetalol chưa, tổng liều tích lũy đã chạm trần 300 mg labetalol / 20 mg hydralazine / 180 mg nifedipine trong ngày chưa?
-- Đã kiểm tra phản xạ, nhịp thở, nước tiểu trước MgSO4 duy trì chưa?
+- Đã hỏi hen đang hoạt động theo định nghĩa ACOG, tiền sử hen, bệnh đường thở tắc nghẽn, bệnh tim, suy tim mất bù hoặc rõ, block tim trên độ I, sốc tim, nhịp chậm nặng, hạ huyết áp nặng kéo dài, quá mẫn gồm phản vệ, đang dùng verapamil hoặc diltiazem và mạch mẹ có từ 60 lần/phút trở lên trước labetalol chưa, tổng liều tích lũy đã chạm trần 300 mg labetalol, 20 mg hydralazine hoặc 180 mg nifedipine trong 24 giờ chưa, đích cấp 140–150/90–100 mmHg đã ghi chưa?
+- Đã hỏi bệnh mạch vành, bệnh van hai lá thấp tim, đau thắt ngực, nhồi máu cơ tim và quá mẫn trước hydralazine chưa?
+- Đã hỏi quá mẫn nifedipine, hội chứng vành cấp và nhồi máu cơ tim trong 1–2 tuần qua trước nifedipine uống nhanh chưa, người bệnh có tỉnh, bảo vệ được đường thở và nuốt an toàn không, và viên nang sẽ nuốt nguyên, không chọc hoặc ngậm dưới lưỡi chưa?
+- Đã hỏi nhược cơ, block tim, tổn thương cơ tim, hôn mê đái tháo đường, hạ calci máu, suy thận trung bình đến nặng, thiếu máu cơ tim, viêm cơ tim và phù phổi trước MgSO4 chưa, và nếu MgSO4 chống chỉ định thì levetiracetam 500 mg tĩnh mạch hoặc uống khi nuốt an toàn, lặp sau 12 giờ, chỉnh suy thận đã sẵn sàng chưa?
+- Đã hỏi chống chỉ định benzodiazepine gồm quá mẫn, glôcôm góc đóng cấp, ngưng thở khi ngủ và suy hô hấp nặng chưa thở máy, và chống chỉ định fosphenytoin gồm quá mẫn hydantoin, nhịp chậm xoang, block xoang nhĩ, block nhĩ thất độ II–III, Adams-Stokes, độc gan cấp trước do phenytoin và delavirdine chưa, điện tâm đồ, huyết áp và hô hấp có theo dõi liên tục khi truyền fosphenytoin không, lối ra khi fosphenytoin cũng chống chỉ định đã gọi hội chẩn thần kinh, gây mê hồi sức chưa?
+- Đã hỏi quá mẫn levetiracetam gồm phản vệ và phù mạch, và độ thanh thải creatinin để duy trì levetiracetam theo nhãn chưa?
+- Đã hỏi tăng calci máu và thuốc glycosid tim như digoxin trước calcium gluconate chưa?
+- Đã kiểm tra phản xạ, nhịp thở, nước tiểu và chức năng thận trước mỗi liều MgSO4 duy trì, kể cả mỗi liều tiêm bắp 5 g mỗi 4 giờ, chưa, creatinin 1,0–1,5 mg/dL hoặc thiểu niệu đã giảm duy trì xuống 1 g mỗi giờ và đo magnesium mỗi 4 giờ chưa?
 - Calcium gluconate có sẵn tại giường và còn hạn dùng không?
 - Tổng dịch vào mỗi giờ đã tính cả dịch pha MgSO4 chưa?
-- Tiểu cầu và đông máu đã có trước quyết định gây tê trục thần kinh chưa?
+- Tiểu cầu và đông máu đã có trước quyết định gây tê trục thần kinh chưa, tiểu cầu có từ 70 × 10⁹/L trở lên, ổn định và không yếu tố nguy cơ chảy máu khác không?
 - Nhóm máu và máu dự trù đã sẵn sàng khi HELLP, rau bong non hoặc mổ lấy thai chưa?
 - Ergometrine đã bị loại khỏi đơn co hồi tử cung ở tiền sản giật nặng chưa?
 - Kế hoạch chấm dứt thai kỳ và điều kiện dừng chờ đợi đã ghi rõ hồ sơ chưa?
@@ -1030,17 +1314,21 @@ Tiền sản giật không nặng
 
 ### 8.2 Điều chỉnh liều theo dân số đặc biệt [THAM KHẢO]
 
-&emsp;Suy thận và thiểu niệu cần giảm MgSO4 duy trì, đo magnesium huyết thanh và hội chẩn hồi sức vì magnesium thải qua thận.
+&emsp;Suy thận nhẹ creatinin 1,0–1,5 mg/dL hoặc thiểu niệu dưới 30 mL mỗi giờ trên 4 giờ: MgSO4 nạp rồi duy trì chỉ 1 g mỗi giờ, đo magnesium huyết thanh mỗi 4 giờ; suy thận trung bình đến nặng hoặc creatinin tăng nhanh thì không dùng MgSO4 theo Practice Bulletin 222, chuyển thuốc hàng hai và hội chẩn hồi sức, thần kinh vì magnesium thải qua thận; nhãn lệch ở trần 20 g trong 48 giờ cho suy thận nặng, bài không theo trần đó làm chỉ định dùng.
 
-&emsp;Hen phế quản tránh labetalol, chọn hydralazine hoặc nifedipine theo tình huống.
+&emsp;Hen đang hoạt động tránh labetalol, tiền sử hen thận trọng với labetalol theo ACOG và nhãn thuốc, chọn hydralazine hoặc nifedipine khi không chống chỉ định với các thuốc đó.
 
-&emsp;Suy tim và phù phổi cần hạ áp thận trọng, hạn chế dịch nghiêm ngặt, furosemide khi phù phổi và siêu âm tim phân tầng.
+&emsp;Nhược cơ, block tim, tổn thương cơ tim hoặc hôn mê đái tháo đường thuộc chống chỉ định MgSO4 theo nhãn, hạ calci máu, suy thận trung bình đến nặng, thiếu máu cơ tim và viêm cơ tim thuộc nhóm MgSO4 chống chỉ định hoặc không dùng được theo Practice Bulletin 222; lối ra là levetiracetam 500 mg tĩnh mạch hoặc uống khi nuốt an toàn, lặp sau 12 giờ, chỉnh suy thận, rồi benzodiazepine và fosphenytoin khi co giật dai dẳng sau khi kiểm tra chống chỉ định từng thuốc ở §5.2, kèm hội chẩn chuyên khoa.
+
+&emsp;Suy thận kèm MgSO4 chống chỉ định dùng levetiracetam 500 mg, lặp sau 12 giờ với chỉnh liều theo độ thanh thải creatinin của nhãn ở §5.2 và theo dõi sát ý thức, hô hấp và huyết áp.
+
+&emsp;Suy tim và phù phổi cần hạ áp thận trọng, hạn chế dịch nghiêm ngặt, furosemide khi phù phổi và siêu âm tim phân tầng; phù phổi chưa co giật tránh MgSO4 và hội chẩn quyết định dự phòng thay thế, phù phổi kèm sản giật ưu tiên levetiracetam 500 mg và benzodiazepine cùng thông khí vì phù phổi là mức tránh MgSO4 theo ACOG, chỉ cân nhắc MgSO4 khi co giật tái phát hoặc dai dẳng dù thuốc thay thế, đường thở và thông khí đã kiểm soát, ê-kíp hồi sức cùng quyết định.
 
 &emsp;Giảm tiểu cầu nặng và rối loạn đông máu ảnh hưởng gây tê trục thần kinh, tiêm bắp MgSO4 và truyền chế phẩm máu.
 
 &emsp;Đái tháo đường kèm corticosteroid cần theo dõi đường huyết sát vì thuốc làm tăng đường huyết mẹ.
 
-&emsp;Béo phì cần bao quấn huyết áp đúng cỡ lớn và cân nhắc liều MgSO4 theo phác đồ cơ sở, không tự tăng liều tải theo cân nặng khi chưa có hướng dẫn.
+&emsp;Béo phì cần bao quấn huyết áp đúng cỡ lớn và không tự tăng liều MgSO4 nạp theo cân nặng khi chưa có quyết định hội chẩn chuyên khoa.
 
 ---
 
@@ -1048,7 +1336,7 @@ Tiền sản giật không nặng
 
 &emsp;Việt Nam có mạng lưới khám thai rộng nhưng chất lượng đo huyết áp, xét nghiệm cơ quan đích và khả năng hồi sức sơ sinh khác nhau lớn giữa tuyến xã, huyện, tỉnh và trung ương.
 
-&emsp;Ở tuyến cơ sở, hành động cứu mạng nhất là đo huyết áp đúng kỹ thuật ở mọi lần khám thai, hỏi 4 triệu chứng cảnh báo, thử protein niệu và chuyển tuyến ngay khi huyết áp từ 140/90 mmHg trở lên kèm triệu chứng hoặc từ 160/110 mmHg trở lên [NGOÀI ABSTRACT].
+&emsp;Ở tuyến cơ sở, hành động cứu mạng nhất là đo huyết áp đúng kỹ thuật ở mọi lần khám thai, hỏi 4 triệu chứng cảnh báo, thử protein niệu và chuyển tuyến ngay khi huyết áp từ 140/90 mmHg trở lên kèm triệu chứng hoặc từ 160/110 mmHg trở lên.
 
 &emsp;Trạm y tế và phòng khám không có MgSO4 tĩnh mạch vẫn cần hộp cấp cứu sản giật gồm MgSO4, nifedipine uống, oxy, ống hút, canuyn và quy trình gọi xe chuyển tuyến.
 
@@ -1066,7 +1354,7 @@ Tiền sản giật không nặng
 
 &emsp;Chuyển tuyến đường dài cần liều MgSO4 tải trước đi, hạ áp đầu tiên khi huyết áp nặng, nhân viên đi kèm, oxy, calcium gluconate và báo trước bệnh viện nhận.
 
-&emsp;Hậu sản tại Việt Nam thường xuất viện sớm, nên hẹn đo huyết áp lại trong tuần đầu, cấp sổ theo dõi huyết áp tại nhà và số điện thoại liên hệ khi đau đầu, nhìn mờ, khó thở là bắt buộc.
+&emsp;Hậu sản tại Việt Nam thường xuất viện sớm, nên hẹn đo huyết áp lại ít nhất 1 lần vào ngày 3–5 và ngày 3–7 sau sinh theo NICE và ISSHP, kiểm tra 2 tuần nếu còn thuốc và 6–8 tuần cho mọi tiền sản giật, cấp sổ theo dõi huyết áp tại nhà và số điện thoại liên hệ khi đau đầu, nhìn mờ, khó thở là bắt buộc.
 
 &emsp;Tư vấn bằng tiếng Việt dễ hiểu, tránh thuật ngữ, nhấn mạnh đau đầu dữ dội, nhìn mờ, đau vùng gan, phù mặt tay nhanh và thai ít máy là dấu hiệu đi viện ngay, không chờ lịch khám.
 
@@ -1100,11 +1388,11 @@ Tiền sản giật không nặng
 
 **Bước 1, nhận diện nguy cơ:** Đau vùng gan kèm giảm tiểu cầu, tăng men gan và LDH cao là HELLP, nguy cơ tụ máu dưới bao gan, đông máu nội mạch lan tỏa và rau bong non.
 
-**Bước 2, dữ kiện thay đổi quyết định:** Tiểu cầu dưới ngưỡng nặng và transaminase tăng trên gấp đôi xác lập tiền sản giật có dấu hiệu nặng dù huyết áp chưa tới 160/110 mmHg [NGOÀI ABSTRACT].
+**Bước 2, dữ kiện thay đổi quyết định:** Tiểu cầu dưới ngưỡng nặng và transaminase tăng trên gấp đôi xác lập tiền sản giật có dấu hiệu nặng dù huyết áp chưa tới 160/110 mmHg.
 
-**Bước 3, hành động ngay:** Nhập trung tâm chuyên sâu, MgSO4, hạ áp duy trì, hạn chế dịch, xét nghiệm lặp lại, dự trù máu và tiểu cầu, corticosteroid trưởng thành phổi, monitoring thai và hội chẩn gây mê, sơ sinh, hồi sức.
+**Bước 3, hành động ngay:** Nhập trung tâm chuyên sâu, MgSO4, hạ áp duy trì, hạn chế dịch khoảng 80 mL mỗi giờ theo NICE, xét nghiệm lặp lại theo diễn biến, dự trù máu và tiểu cầu, corticosteroid trưởng thành phổi, monitoring thai và hội chẩn gây mê, sơ sinh, hồi sức; tiểu cầu 68 × 10⁹/L dưới ngưỡng gây tê trục thần kinh thường dạy 70 × 10⁹/L nên quyết định gây mê phải cùng bác sĩ gây mê theo xu hướng tiểu cầu và đông máu.
 
-**Bước 4, hướng xử trí:** Chờ đợi chỉ khi mẹ và thai ổn định hoàn hảo dưới theo dõi sát, chấm dứt thai kỳ ngay khi xét nghiệm xấu đi, đau tăng, huyết áp nặng, rau bong non hoặc suy thai, và không kéo dài chờ đợi qua 34 tuần khi HELLP tiến triển.
+**Bước 4, hướng xử trí:** HELLP ở 33 tuần với tiểu cầu 68 × 10⁹/L, AST 210 U/L và LDH 820 U/L không dạy chờ đợi mặc định; chỉ trì hoãn ngắn để ổn định mẹ và cho corticosteroid khi mẹ và thai thật sự ổn định dưới theo dõi sát tại trung tâm chuyên sâu, còn HELLP tiến triển, xét nghiệm xấu đi, đau tăng, huyết áp nặng, rau bong non hoặc suy thai là chấm dứt thai kỳ sau ổn định mẹ, và từ 34 tuần trở lên chấm dứt thai kỳ.
 
 **Bước 5, vì sao phương án sai không phù hợp:** Điều trị viêm dạ dày bỏ sót HELLP, corticosteroid cho mẹ không chữa HELLP, truyền dịch ồ ạt vì thiểu niệu gây phù phổi.
 
@@ -1118,7 +1406,7 @@ Tiền sản giật không nặng
 
 **Bước 2, dữ kiện thay đổi quyết định:** Dịch truyền nhiều cộng dịch khoảng kẽ dồn về tuần hoàn sau sinh làm tăng áp lực thủy tĩnh trên mao mạch phổi đã rò rỉ.
 
-**Bước 3, hành động ngay:** Ngồi dậy, oxy lưu lượng cao, dừng dịch truyền, hạ áp cấp cứu, furosemide tĩnh mạch [NGOÀI ABSTRACT], MgSO4 khi còn chỉ định, hội chẩn hồi sức, điện tâm đồ, X-quang ngực hoặc siêu âm phổi, khí máu.
+**Bước 3, hành động ngay:** Ngồi dậy, oxy lưu lượng cao, dừng dịch truyền, hạ áp cấp cứu, furosemide 20–40 mg tĩnh mạch, tránh MgSO4 khi phù phổi chưa co giật theo ACOG và hội chẩn hồi sức quyết định dự phòng co giật thay thế, nếu co giật thì bảo vệ đường thở, hội chẩn gây mê hồi sức và ưu tiên levetiracetam 500 mg và benzodiazepine cùng thông khí vì phù phổi là mức tránh MgSO4 theo ACOG, chỉ cân nhắc MgSO4 khi co giật tái phát hoặc dai dẳng dù thuốc thay thế, đường thở và thông khí đã kiểm soát, ê-kíp hồi sức cùng quyết định, điện tâm đồ, X-quang ngực hoặc siêu âm phổi, khí máu.
 
 **Bước 4, hướng xử trí:** Thông khí không xâm lấn hoặc đặt nội khí quản khi suy hô hấp tiến triển, cân bằng dịch âm thận trọng, theo dõi huyết áp và xét nghiệm cơ quan đích tới khi ổn định.
 
@@ -1137,7 +1425,7 @@ Tiền sản giật không nặng
 7. Nhịp tim thai giảm trong cơn sản giật thường hồi phục sau ổn định mẹ, đừng mổ trong cơn co giật.
 8. Tiểu cầu đang rơi nhanh nguy hiểm hơn một giá trị tiểu cầu thấp nhưng ổn định.
 9. Ergometrine và tiền sản giật nặng không bao giờ đi cùng nhau.
-10. Hậu sản ngày thứ 3 đến thứ 6 huyết áp có thể tăng trở lại, hẹn đo lại là một phần điều trị.
+10. Hậu sản ngày thứ 3 đến thứ 7 huyết áp có thể tăng trở lại, hẹn đo lại là một phần điều trị, bắt đầu thuốc khi huyết áp từ 150/100 mmHg trở lên theo NICE.
 11. **Ghi rõ hệ aspirin dự phòng trong hồ sơ,** 150 mg ASPRE hoặc 81 mg ACOG.
 12. Ví dụ hộp cấp cứu đặt sẵn giúp liều MgSO4 đầu tiên không chờ kho dược, bẫy hay nhầm là chờ đủ xét nghiệm mới điều trị.
 13. Ví dụ ghi giờ huyết áp nặng lên bảng phòng cấp cứu giúp cả ê-kíp thấy cửa sổ hạ áp đang trôi.
@@ -1154,8 +1442,10 @@ Tiền sản giật không nặng
 3. Chấm dứt chủ động 34 đến dưới 37 tuần bảo vệ mẹ nhưng tăng nhập đơn vị sơ sinh theo PHOENIX. Dạy thế nào: tư vấn đánh đổi mẹ và trẻ, quyết định theo mức nặng và nguồn lực sơ sinh.
 4. Corticosteroid cải thiện tiểu cầu trong HELLP nhưng không giảm tử vong mẹ theo Cochrane. Dạy thế nào: dùng cho phổi thai, không dùng thay chấm dứt thai kỳ cho mẹ.
 5. Tỉ số sFlt-1 trên PlGF loại trừ bệnh tốt nhưng khẳng định bệnh kém theo PROGNOSIS. Dạy thế nào: dùng hỗ trợ phân tầng ngắn hạn, không quyết định sinh chỉ bằng tỉ số cao.
-6. Đích huyết áp dưới 140/90 mmHg của CHAP thuộc tăng huyết áp mạn nhẹ, khác đích hạ áp cấp khoảng 140–150/90–100 mmHg của tiền sản giật nặng [NGOÀI ABSTRACT]. Dạy thế nào: tách đích duy trì mạn tính khỏi đích cấp cứu, tránh hạ áp cấp quá thấp.
-7. Ngưỡng huyết áp HELLP dưới 155/105 mmHg trong tổng quan năm 2009 cũ hơn thực hành hạ áp cấp hiện hành. Dạy thế nào: dạy kèm năm, ưu tiên cửa sổ hạ áp cấp 30–60 phút khi huyết áp nặng [ABSTRACT VERIFIED].
+6. Đích huyết áp dưới 140/90 mmHg của CHAP thuộc tăng huyết áp mạn nhẹ, khác đích duy trì NICE từ 135/85 mmHg trở xuống, đích tâm trương 85 mmHg của ISSHP và đích hạ áp cấp của ACOG là khoảng 140–150/90–100 mmHg, không đưa về bình thường. Dạy thế nào: tách đích duy trì khỏi đích cấp cứu, dừng tăng liều khi vào khoảng đích cấp, tránh hạ áp cấp quá nhanh và quá thấp.
+7. Ngưỡng huyết áp HELLP dưới 155/105 mmHg trong tổng quan năm 2009 cũ hơn thực hành hạ áp cấp hiện hành. Dạy thế nào: dạy kèm năm, ưu tiên hạ áp hàng đầu trong 1 giờ khi huyết áp nặng, càng sớm càng tốt trong 30–60 phút khi làm được.
+8. Co giật tái phát sau MgSO4 lệch giữa NICE bolus MgSO4 thêm 2–4 g trong 5–15 phút và thuật toán ACOG benzodiazepine, fosphenytoin sau kiểm chống chỉ định rồi levetiracetam 60 mg/kg. Dạy thế nào: chọn đường NICE khi tái phát ngắn và MgSO4 còn an toàn, chọn đường ACOG khi dai dẳng, tái phát nhiều lần, MgSO4 chống chỉ định hoặc đường thở không an toàn.
+9. Thời điểm sinh 34 tuần tới 36 tuần 6 ngày lệch giữa ACOG chấm dứt khi có dấu hiệu nặng từ 34 tuần và ISSHP, NICE bàn hoặc theo dõi chọn lọc khi không chỉ định sinh. Dạy thế nào: mặc định bài là ACOG tại cơ sở không chuyên sâu, chỉ theo dõi chọn lọc tại trung tâm chuyên sâu khi mẹ thai ổn, không chỉ định sinh và ghi rõ hệ đang áp dụng; chỉ định sinh bất kể tuổi thai và HELLP tiến triển luôn thắng chờ đợi.
 
 ### Cơ chế phân tử chuyên sâu
 
@@ -1177,11 +1467,13 @@ Tiền sản giật không nặng
 
 | Tình huống | Hành động ngay | Không làm |
 |---|---|---|
-| Huyết áp từ 160/110 mmHg [NGOÀI ABSTRACT] | Đo lại nhanh, hạ áp trong 30–60 phút | Chờ xét nghiệm xong mới hạ áp |
+| Huyết áp từ 160/110 mmHg | Đo lại 15 phút theo ISSHP hoặc 2 giá trị cách 15–60 phút theo ACOG, hạ áp trong 1 giờ | Chờ xét nghiệm xong mới hạ áp |
+| MgSO4 chống chỉ định, co giật | Levetiracetam 500 mg tĩnh mạch hoặc uống khi nuốt an toàn, lặp sau 12 giờ, chỉnh suy thận, bảo vệ đường thở, hạ áp song song | Dùng liều 60 mg/kg làm thay thế thường quy, để trống thuốc chống co giật |
+| Co giật dai dẳng sau MgSO4 | Benzodiazepine lặp và trần như §5.2, fosphenytoin 20 mg PE/kg tối đa 1.500 mg PE tốc độ 100–150 mg PE/phút sau kiểm chống chỉ định, rồi levetiracetam 60 mg/kg, chuẩn bị đặt nội khí quản | Lặp MgSO4 vô hạn, cho fosphenytoin khi block tim |
 | Co giật thai kỳ muộn | ABCDE, nghiêng trái, MgSO4 | Nhét vật vào miệng, mổ trong cơn giật |
 | Đau thượng vị, men gan tăng | Xét nghiệm HELLP, MgSO4, kế hoạch sinh | Điều trị viêm dạ dày đơn thuần |
 | Khó thở, ran ẩm, giảm oxy | Ngồi dậy, oxy, dừng dịch, furosemide | Truyền dịch bolus vì thiểu niệu |
-| Tiểu cầu dưới 100 × 10⁹/L [NGOÀI ABSTRACT] | Phân loại nặng, dự trù máu, hội chẩn gây mê | Gây tê trục thần kinh không hỏi gây mê |
+| Tiểu cầu dưới 100 × 10⁹/L | Phân loại nặng, dự trù máu, hội chẩn gây mê | Gây tê trục thần kinh không hỏi gây mê |
 | Mất phản xạ khi truyền MgSO4 | Dừng truyền, hỗ trợ hô hấp, calcium khi nặng | Tiếp tục truyền chờ xét nghiệm |
 | Thai phụ nguy cơ cao 12 tuần | Chọn hệ aspirin, calci khi ăn ít | Trộn liều aspirin tự chế |
 | Hậu sản đau đầu, huyết áp cao | Đánh giá tiền sản giật hậu sản ngay | Yên tâm vì đã sinh xong |
@@ -1194,9 +1486,11 @@ Tiền sản giật không nặng
 |---|---|---|
 | Labetalol tĩnh mạch | Khởi phát nhanh, ít nhịp nhanh phản xạ | Tránh hen, nhịp chậm, suy tim |
 | Hydralazine tĩnh mạch | Quen thuộc, sẵn có nhiều cơ sở | Hạ áp khó dự báo, nhịp nhanh, đau đầu |
-| Nifedipine uống nhanh | Không cần đường tĩnh mạch | Tránh ngậm dưới lưỡi, đau đầu, đỏ bừng |
+| Nifedipine uống nhanh | Không cần đường tĩnh mạch khi tỉnh và nuốt an toàn | Cho uống khi co giật hoặc hôn mê, ngậm dưới lưỡi, đau đầu, đỏ bừng |
 | MgSO4 tĩnh mạch bơm điện | Kiểm soát tốc độ, dễ dừng khi độc tính | Cần bơm tiêm điện và theo dõi sát |
-| MgSO4 tiêm bắp Pritchard | Dùng khi thiếu bơm điện, chuyển tuyến | Đau, hấp thu kém dự báo, tụ máu khi giảm tiểu cầu |
+| MgSO4 tiêm bắp khi không có đường tĩnh mạch | Nạp 10 g rồi 5 g mỗi 4 giờ luân phiên mông, kiểm tra trước mỗi liều, chuyển tuyến | Đau, hấp thu kém dự báo, tụ máu khi giảm tiểu cầu |
+| MgSO4 phối hợp tĩnh mạch và tiêm bắp | Dùng khi có đường tĩnh mạch, thiếu bơm điện | Đau, hấp thu kém dự báo, tụ máu khi giảm tiểu cầu |
+| Levetiracetam | 500 mg khi MgSO4 chống chỉ định; 60 mg/kg chỉ khi dai dẳng sau benzodiazepine và fosphenytoin | Trộn hai bối cảnh liều, chỉnh duy trì theo thận |
 | Sinh ngả âm đạo | Ít mất máu, hồi phục nhanh | Cần cổ tử cung thuận lợi, thời gian chờ |
 | Mổ lấy thai | Chấm dứt nhanh khi suy thai hoặc cổ tử cung xấu | Mất máu, gây mê, nhiễm trùng cao hơn |
 
@@ -1252,15 +1546,15 @@ Tiền sản giật không nặng
 ## 12. TÓM TẮT — 10 ĐIỂM CẦN NHỚ
 
 1. Tiền sản giật là bệnh bánh nhau gây tổn thương nội mô toàn thân, chấm dứt thai kỳ là điều trị triệt để.
-2. Chẩn đoán cần tăng huyết áp sau 20 tuần kèm protein niệu hoặc tổn thương cơ quan đích, protein niệu không bắt buộc [NGOÀI ABSTRACT].
-3. Chỉ cần 1 dấu hiệu nặng là đổi cấp độ bệnh: huyết áp nặng, tiểu cầu thấp, creatinin tăng, men gan tăng gấp đôi, phù phổi, đau đầu dữ dội hoặc rối loạn thị giác [NGOÀI ABSTRACT].
+2. Chẩn đoán cần tăng huyết áp sau 20 tuần kèm protein niệu hoặc tổn thương cơ quan đích, protein niệu không bắt buộc.
+3. Chỉ cần 1 dấu hiệu nặng là đổi cấp độ bệnh: huyết áp nặng, tiểu cầu thấp, creatinin tăng, men gan tăng gấp đôi, phù phổi, đau đầu dữ dội hoặc rối loạn thị giác.
 4. Sản giật xử trí ABCDE, nghiêng trái, bảo vệ đường thở, MgSO4 chống co giật, ổn định mẹ trước khi chấm dứt thai kỳ.
-5. MgSO4 tải rồi duy trì bằng bơm tiêm điện, theo dõi phản xạ, nhịp thở, nước tiểu, calcium gluconate sẵn tại giường.
-6. Huyết áp nặng hạ bằng labetalol, hydralazine hoặc nifedipine trong 30–60 phút, đích vừa phải tránh hạ quá nhanh [ABSTRACT VERIFIED].
-7. Hạn chế dịch nghiêm ngặt ở ca nặng, phù phổi điều trị bằng oxy, dừng dịch, hạ áp và furosemide [NGOÀI ABSTRACT].
-8. Chấm dứt thai kỳ sau ổn định mẹ khi nặng từ 34 tuần, không nặng ở 37 tuần, biến chứng nặng bất kể tuổi thai [NGOÀI ABSTRACT].
+5. MgSO4 nạp rồi duy trì bằng bơm tiêm điện, theo dõi phản xạ, nhịp thở, nước tiểu, calcium gluconate sẵn tại giường; MgSO4 chống chỉ định thì levetiracetam 500 mg tĩnh mạch hoặc uống khi nuốt an toàn, lặp sau 12 giờ, chỉnh suy thận, co giật dai dẳng thì benzodiazepine lặp và trần như §5.2 rồi fosphenytoin 20 mg PE/kg tối đa 1.500 mg PE tốc độ 100–150 mg PE/phút sau kiểm chống chỉ định, vẫn dai dẳng mới levetiracetam 60 mg/kg.
+6. Huyết áp nặng hạ bằng labetalol, hydralazine hoặc nifedipine trong 1 giờ, càng sớm càng tốt trong 30–60 phút khi làm được, đích cấp ACOG là khoảng 140–150/90–100 mmHg, không đưa về bình thường, tránh hạ quá nhanh và quá thấp.
+7. Hạn chế dịch nghiêm ngặt ở ca nặng, phù phổi điều trị bằng oxy, dừng dịch, hạ áp và furosemide.
+8. Chấm dứt thai kỳ sau ổn định mẹ theo tuổi thai, mức nặng và HELLP: mặc định bài là ACOG, nặng từ 34 tuần chấm dứt thai kỳ, chỉ trung tâm chuyên sâu mới bàn hoặc theo dõi chọn lọc 34 tuần tới 36 tuần 6 ngày theo ISSHP và NICE khi mẹ thai ổn và không chỉ định sinh, không nặng từ 37 tuần, chỉ định sinh bất kể tuổi thai và HELLP tiến triển luôn thắng chờ đợi.
 9. Dự phòng aspirin trình bày song song 150 mg ASPRE và 81 mg ACOG, calci khi ăn ít calci, không trộn liều.
-10. Hậu sản vẫn nguy hiểm trong tuần đầu, hẹn đo huyết áp lại và tư vấn dấu hiệu cảnh báo là bắt buộc.
+10. Hậu sản vẫn nguy hiểm trong tuần đầu, đỉnh huyết áp ngày 3–7, bắt đầu thuốc khi từ 150/100 mmHg theo NICE, hẹn đo huyết áp lại, kiểm tra 2 tuần nếu còn thuốc và 6–8 tuần cho mọi tiền sản giật.
 
 ---
 
@@ -1270,29 +1564,29 @@ Tiền sản giật không nặng
 > 2. Sản phụ hậu sản ngày thứ 3 đau đầu dữ dội, huyết áp 170/114 mmHg, có loại trừ tiền sản giật vì đã sinh không?
 > 3. Thai phụ nguy cơ cao khám thai 12 tuần, tư vấn aspirin thế nào cho đúng hai hệ liều?
 >
-> *(Đáp án: 1. Đo lại khẳng định nhanh, MgSO4 dự phòng co giật, hạ áp hàng đầu trong 30–60 phút, hạn chế dịch, xét nghiệm cơ quan đích, monitoring thai và kế hoạch chấm dứt thai kỳ sau ổn định mẹ. 2. Không, tiền sản giật và sản giật có thể khởi phát hoặc nặng lên hậu sản, đánh giá và điều trị như cấp cứu. 3. Chọn một hệ ghi rõ hồ sơ, aspirin 150 mg theo ASPRE khi sàng lọc nguy cơ cao tới 36 tuần hoặc 81 mg theo ACOG tới khi sinh, kèm calci khi ăn ít và lịch theo dõi huyết áp.)*
+> *(Đáp án: 1. Đo lại khẳng định nhanh, MgSO4 dự phòng co giật, hạ áp hàng đầu trong 1 giờ, càng sớm càng tốt trong 30–60 phút khi làm được, hạn chế dịch khoảng 80 mL mỗi giờ theo NICE, xét nghiệm cơ quan đích, monitoring thai và kế hoạch chấm dứt thai kỳ sau ổn định mẹ. 2. Không, tiền sản giật và sản giật có thể khởi phát hoặc nặng lên hậu sản, đánh giá và điều trị như cấp cứu; co giật khởi phát trên 48 giờ sau sinh cần chụp sọ sau bảo vệ đường thở và thuốc chống co giật, hạ áp. 3. Chọn một hệ ghi rõ hồ sơ, aspirin 150 mg theo ASPRE khi sàng lọc nguy cơ cao tới 36 tuần hoặc 81 mg theo ACOG tới khi sinh, kèm calci khi ăn ít và lịch theo dõi huyết áp.)*
 
 ---
 
 ## 13. GIỚI HẠN BẰNG CHỨNG VÀ TÀI LIỆU THAM KHẢO
 
-&emsp;Giới hạn thứ nhất là toàn văn guideline đóng của ACOG, ISSHP và NICE chưa được đối chiếu trong bundle của bài, nên ngưỡng chẩn đoán, tiêu chuẩn nặng, liều calcium gluconate, ngưỡng dừng MgSO4, bảng thời điểm chấm dứt thai kỳ và số hạn chế dịch đều dạy kèm nhãn [NGOÀI ABSTRACT] ngay tại chỗ dạy; riêng trần liều hạ áp cấp, điểm đổi thuốc, ngưỡng mạch giữ labetalol và chống chỉ định nhược cơ của MgSO4 đã đối chiếu checklist cấp cứu tăng huyết áp của ACOG cập nhật tháng 3/2025 nên gắn [GUIDELINE VERIFIED], còn bolus MgSO4 tái phát 2–4 g vẫn [NGOÀI ABSTRACT].
+&emsp;Giới hạn thứ nhất là các guideline quốc tế không hoàn toàn giống nhau ở liều MgSO4 nạp và duy trì, thời gian MgSO4, đích huyết áp duy trì, liều aspirin và calci dự phòng, và thời điểm sinh từ 34 tuần tới 36 tuần 6 ngày; bài ghi rõ hệ ACOG, ISSHP và NICE ở từng chỗ lệch và nói rõ đang theo hệ nào.
 
-&emsp;Giới hạn thứ hai là bài tóm tắt NICE trên BMJ không có abstract, nên mọi số NICE trong bài đều mang nhãn [NGOÀI ABSTRACT] và cần đối chiếu toàn văn guideline trước khi chốt phác đồ cơ sở.
+&emsp;Giới hạn thứ hai là hai bối cảnh levetiracetam khác nguồn: liều thay thế khi MgSO4 chống chỉ định theo checklist tiền sản giật hậu sản cấp cứu của ACOG sửa tháng 3/2025, còn liều co giật dai dẳng sau benzodiazepine và fosphenytoin dựa trên thuật toán sản giật ACOG năm 2023, một tài liệu giáo dục không phải hướng dẫn lâm sàng chính thức hay chuẩn chăm sóc, và liều dai dẳng là ngoài nhãn cho sản giật; duy trì và chỉnh suy thận theo nhãn thuốc, quyết định cuối cùng cần hội chẩn thần kinh, gây mê hồi sức và y học mẹ thai.
 
-&emsp;Giới hạn thứ ba là bundle không có nguồn định lượng riêng cho dịch truyền và furosemide trong phù phổi, không có thử nghiệm chờ đợi tiền sản giật nặng trước 34 tuần, và không có so sánh trực tiếp MgSO4 với diazepam hoặc phenytoin trong điều trị sản giật đã xảy ra.
+&emsp;Giới hạn thứ ba là nifedipine viên nang tác dụng nhanh dùng ngoài chỉ định nhãn cho hạ huyết áp cấp theo guideline sản khoa, nhãn thuốc cảnh báo hạ huyết áp sâu, nhồi máu cơ tim và tử vong khi ngậm dưới lưỡi; bài dạy nuốt nguyên viên, không chọc thủng, không ngậm dưới lưỡi và theo dõi hạ áp, đau ngực.
 
-&emsp;Giới hạn thứ tư là một số bằng chứng nền đã cũ, gồm Magpie, Cochrane MgSO4, Cochrane corticosteroid HELLP, Cochrane hạ áp huyết áp rất cao, tổng quan HELLP và dược động học MgSO4, bài dạy kèm năm trong thân bài và §14.
+&emsp;Giới hạn thứ tư là liều furosemide trong phù phổi tiền sản giật dựa trên tổng quan phù phổi, chuyên luận thuốc và hướng dẫn thuốc thiết yếu, không trình bày như khuyến cáo guideline sản khoa; liều lặp lại phải theo đáp ứng nước tiểu, huyết động, điện giải và hội chẩn hồi sức.
 
-&emsp;Giới hạn thứ năm là nghiên cứu PROGNOSIS do hãng sản xuất xét nghiệm tài trợ và ASPRE do quỹ nghiên cứu tài trợ, cần diễn giải thận trọng và đối chiếu guideline độc lập.
+&emsp;Giới hạn thứ năm là một số bằng chứng nền đã cũ, gồm Magpie, Cochrane MgSO4, Cochrane corticosteroid HELLP, Cochrane hạ áp huyết áp rất cao, tổng quan HELLP năm 2009 và dược động học MgSO4 năm 2000, bài dạy kèm năm và ưu tiên guideline hiện hành khi quyết định liều và ngưỡng.
 
-&emsp;Giới hạn thứ sáu là hiệu quả calci dự phòng có thể bị ước lượng quá mức do nghiên cứu nhỏ và chất lượng bằng chứng thấp, thử nghiệm lớn nhất cho hiệu quả khiêm tốn.
+&emsp;Giới hạn thứ sáu là nghiên cứu PROGNOSIS do hãng sản xuất xét nghiệm tài trợ và ASPRE do quỹ nghiên cứu tài trợ, cần diễn giải thận trọng và đối chiếu guideline độc lập.
 
-&emsp;Giới hạn thứ bảy là CHAP nghiên cứu tăng huyết áp mạn nhẹ, không phải tiền sản giật nặng cấp cứu, nên đích huyết áp duy trì của CHAP không thay đích hạ áp cấp cứu.
+&emsp;Giới hạn thứ bảy là hiệu quả calci dự phòng có thể bị ước lượng quá mức do nghiên cứu nhỏ và chất lượng bằng chứng thấp, thử nghiệm lớn nhất cho hiệu quả khiêm tốn.
 
-&emsp;Kiểm tra trích dẫn chính thức cho kết quả 0 BLOCK và 0 WARN trên toàn bộ citation ở §14.
-&emsp;Tạp chí Clinical Pharmacokinetics đã được bổ sung tạm thời vào bản đồ quartile kèm trường impact factor theo tiền lệ, chưa đối chiếu JCR hoặc SJR, và tạp chí Pregnancy Hypertension cũng đang ở trạng thái tạm thời tương tự.
-&emsp;Các giới hạn bằng chứng ở trên vẫn giữ nguyên dù audit không cảnh báo, đặc biệt nhãn [NGOÀI ABSTRACT] cho số guideline chưa đối chiếu toàn văn.
+&emsp;Giới hạn thứ tám là CHAP nghiên cứu tăng huyết áp mạn nhẹ, không phải tiền sản giật nặng cấp cứu, nên đích huyết áp duy trì của CHAP không thay đích hạ áp cấp cứu và không thay đích duy trì của NICE hay ISSHP.
+
+&emsp;Giới hạn thứ chín là đích hạ áp cấp của ACOG và đích duy trì của NICE và ISSHP là hai loại đích khác nhau, không được trộn lẫn: đích cấp để thoát ngưỡng nặng an toàn trong đợt cấp cứu, đích duy trì để kiểm soát huyết áp những ngày sau.
 
 **Tài liệu tham khảo chính, xem §14 theo số thứ tự tương ứng:**
 1. American College of Obstetricians and Gynecologists (2020), Practice Bulletin về tăng huyết áp thai kỳ và tiền sản giật, Obstetrics and Gynecology. Xem §14, mục 1.
@@ -1339,53 +1633,83 @@ Tiền sản giật không nặng
 
 22. Bhorat và cộng sự (2017), tổng quan huyết động tim mẹ trong tiền sản giật nặng biến chứng phù phổi cấp, Journal of Maternal-Fetal and Neonatal Medicine. Xem §14, mục 22.
 
+23. American College of Obstetricians and Gynecologists (2025), Hypertensive Emergency Checklist và Emergency Department Postpartum Preeclampsia Checklist, bản sửa tháng 3/2025, checklist cấp cứu tăng huyết áp nặng, levetiracetam hàng hai và liều thay thế khi MgSO4 chống chỉ định, chỉ định chụp sọ và thuật toán thuốc hạ áp. Xem §14, mục 23.
+
+24. American College of Obstetricians and Gynecologists (2023), Eclampsia Algorithm, thuật toán sản giật giáo dục, nhánh co giật dai dẳng và liều levetiracetam, benzodiazepine, fosphenytoin. Xem §14, mục 24.
+
+25. National Institute for Health and Care Excellence (2019, cập nhật 2023), Hypertension in pregnancy: diagnosis and management, guideline NG133. Xem §14, mục 25.
+
+26. Society for Maternal-Fetal Medicine (2026), Special Statement về sàng lọc aspirin dự phòng tiền sản giật. Xem §14, mục 26.
+
+27. Society for Obstetric Anesthesia and Perinatology (2021), đồng thuận gây tê trục thần kinh khi giảm tiểu cầu. Xem §14, mục 27.
+
+28. Nhãn thuốc DailyMed và FDA của magnesium sulfate tiêm, labetalol tiêm và uống, hydralazine tiêm, nifedipine viên nang và phóng thích kéo dài, levetiracetam tiêm, fosphenytoin tiêm, lorazepam tiêm, diazepam tiêm, midazolam tiêm, calcium gluconate tiêm, enalapril, furosemide tiêm, oxytocin tiêm, methylergonovine tiêm và betamethasone tiêm, dùng cho chống chỉ định đầy đủ, cách pha truyền, liều duy trì và chỉnh suy thận, kèm mã định danh nhãn ở §14. Xem §14, mục 28.
+
+29. World Health Organization (cập nhật 2023), khuyến cáo bổ sung calci trong thai kỳ cho dân số ăn ít calci. Xem §14, mục 29.
+
 ---
 
 ## 14. TÓM TẮT PMID — BẰNG CHỨNG ĐỊNH TÍNH
 
-*Tóm tắt dưới đây viết định tính, không ghi số liệu cụ thể, số liệu đã dạy trong thân bài kèm nhãn verification.*
+*Tóm tắt dưới đây viết định tính, không ghi số liệu cụ thể, số liệu đã dạy trong thân bài kèm nguồn guideline hoặc nhãn thuốc.*
 
-1. **American College of Obstetricians and Gynecologists.** "Gestational Hypertension and Preeclampsia: ACOG Practice Bulletin, Number 222." *Obstetrics and Gynecology*. PMID: 32443079. [NGOÀI ABSTRACT]
+1. **American College of Obstetricians and Gynecologists.** "Gestational Hypertension and Preeclampsia: ACOG Practice Bulletin, Number 222." *Obstetrics and Gynecology*. PMID: 32443079.
 &emsp;Bản tin thực hành về tăng huyết áp thai kỳ và tiền sản giật, nêu gánh nặng bệnh tật toàn cầu và mục đích hướng dẫn chẩn đoán cùng xử trí, tóm tắt không chứa ngưỡng hay liều cụ thể.
-2. **American College of Obstetricians and Gynecologists.** "ACOG Committee Opinion No. 767: Emergent Therapy for Acute-Onset, Severe Hypertension During Pregnancy and the Postpartum Period." *Obstetrics and Gynecology*. PMID: 30575639. [ABSTRACT VERIFIED]
+2. **American College of Obstetricians and Gynecologists.** "ACOG Committee Opinion No. 767: Emergent Therapy for Acute-Onset, Severe Hypertension During Pregnancy and the Postpartum Period." *Obstetrics and Gynecology*. PMID: 30575639.
 &emsp;Ý kiến ủy ban về hạ áp cấp cứu khi tăng huyết áp nặng khởi phát cấp, nhấn mạnh điều trị thuốc hàng đầu khẩn trương để giảm nguy cơ đột quỵ mẹ và hội chẩn chuyên khoa khi thuốc hàng đầu thất bại.
-3. **American College of Obstetricians and Gynecologists.** "ACOG Committee Opinion No. 743: Low-Dose Aspirin Use During Pregnancy." *Obstetrics and Gynecology*. PMID: 29939940. [ABSTRACT VERIFIED]
+3. **American College of Obstetricians and Gynecologists.** "ACOG Committee Opinion No. 743: Low-Dose Aspirin Use During Pregnancy." *Obstetrics and Gynecology*. PMID: 29939940.
 &emsp;Ý kiến ủy ban về aspirin liều thấp dự phòng tiền sản giật ở nhóm nguy cơ cao, bắt đầu sớm trong thai kỳ và tiếp tục tới khi sinh.
-4. **Magee và cộng sự.** "The International Society for the Study of Hypertension in Pregnancy classification, diagnosis and management recommendations for international practice." *Pregnancy Hypertension*. PMID: 35066406. [NGOÀI ABSTRACT]
+4. **Magee và cộng sự.** "The 2021 International Society for the Study of Hypertension in Pregnancy classification, diagnosis & management recommendations for international practice." *Pregnancy Hypertension*. PMID: 35066406.
 &emsp;Khuyến cáo quốc tế về phân loại, chẩn đoán và xử trí rối loạn tăng huyết áp thai kỳ, tóm tắt không chứa ngưỡng hay liều cụ thể.
-5. **Webster và cộng sự.** "Diagnosis and management of hypertension in pregnancy: summary of updated NICE guidance." *BMJ*. PMID: 31501137. [NGOÀI ABSTRACT]
-&emsp;Bài tóm tắt guideline NICE về tăng huyết áp trong thai kỳ, không có abstract để đối chiếu số liệu trong bundle này.
-6. **Magpie Trial Collaborative Group.** "Do women with pre-eclampsia, and their babies, benefit from magnesium sulphate?" *The Lancet*. PMID: 12057549. [ABSTRACT VERIFIED]
+5. **Webster và cộng sự.** "Diagnosis and management of hypertension in pregnancy: summary of updated NICE guidance." *BMJ*. PMID: 31501137.
+&emsp;Bài tóm tắt guideline NICE về tăng huyết áp trong thai kỳ, số liệu NICE trong bài dạy theo guideline NG133 bản cập nhật 2023.
+6. **Magpie Trial Collaborative Group.** "Do women with pre-eclampsia, and their babies, benefit from magnesium sulphate?" *The Lancet*. PMID: 12057549.
 &emsp;Thử nghiệm lớn cho thấy magnesium sulfate giảm rõ rệt nguy cơ sản giật ở tiền sản giật, tác dụng phụ thường gặp nhưng đa số nhẹ.
-7. **Tổng quan Cochrane.** "Magnesium sulphate and other anticonvulsants for women with pre-eclampsia." *Cochrane Database of Systematic Reviews*. PMID: 21069663. [ABSTRACT VERIFIED]
+7. **Tổng quan Cochrane.** "Magnesium sulphate and other anticonvulsants for women with pre-eclampsia." *Cochrane Database of Systematic Reviews*. PMID: 21069663.
 &emsp;Tổng quan cho thấy magnesium sulfate giảm hơn một nửa nguy cơ sản giật và hiệu quả hơn các thuốc chống co giật so sánh.
-8. **Tita và cộng sự.** "Treatment for Mild Chronic Hypertension during Pregnancy." *New England Journal of Medicine*. PMID: 35363951. [ABSTRACT VERIFIED]
+8. **Tita và cộng sự.** "Treatment for Mild Chronic Hypertension during Pregnancy." *New England Journal of Medicine*. PMID: 35363951.
 &emsp;Thử nghiệm CHAP cho thấy điều trị tích cực tăng huyết áp mạn nhẹ tới đích thấp hơn cho kết cục thai kỳ tốt hơn chờ tới huyết áp nặng, không tăng thai nhỏ so với tuổi thai.
-9. **Rolnik và cộng sự.** "Aspirin versus Placebo in Pregnancies at High Risk for Preterm Preeclampsia." *New England Journal of Medicine*. PMID: 28657417. [ABSTRACT VERIFIED]
+9. **Rolnik và cộng sự.** "Aspirin versus Placebo in Pregnancies at High Risk for Preterm Preeclampsia." *New England Journal of Medicine*. PMID: 28657417.
 &emsp;Thử nghiệm ASPRE cho thấy aspirin liều cao hơn hệ ACOG, bắt đầu từ sàng lọc nguy cơ cao đầu thai kỳ, giảm tiền sản giật non tháng.
-10. **US Preventive Services Task Force.** "Aspirin Use to Prevent Preeclampsia and Related Morbidity and Mortality." *JAMA*. PMID: 34581729. [ABSTRACT VERIFIED]
+10. **US Preventive Services Task Force.** "Aspirin Use to Prevent Preeclampsia and Related Morbidity and Mortality." *JAMA*. PMID: 34581729.
 &emsp;Khuyến cáo aspirin liều thấp dự phòng tiền sản giật ở người nguy cơ cao với lợi ích ròng đáng kể và độ chắc chắn trung bình.
-11. **Zeisler và cộng sự.** "Predictive Value of the sFlt-1:PlGF Ratio in Women with Suspected Preeclampsia." *New England Journal of Medicine*. PMID: 26735990. [ABSTRACT VERIFIED]
+11. **Zeisler và cộng sự.** "Predictive Value of the sFlt-1:PlGF Ratio in Women with Suspected Preeclampsia." *New England Journal of Medicine*. PMID: 26735990.
 &emsp;Nghiên cứu PROGNOSIS cho thấy tỉ số yếu tố kháng tạo mạch trên yếu tố tăng trưởng bánh nhau mạnh để loại trừ tiền sản giật sắp xảy ra, yếu để khẳng định chẩn đoán.
-12. **Haram và cộng sự.** "The HELLP syndrome: clinical issues and management. A Review." *BMC Pregnancy and Childbirth*. PMID: 19245695. [FULL TEXT VERIFIED]
+12. **Haram và cộng sự.** "The HELLP syndrome: clinical issues and management. A Review." *BMC Pregnancy and Childbirth*. PMID: 19245695.
 &emsp;Tổng quan về hội chứng HELLP gồm tiêu chuẩn chẩn đoán theo các hệ phân loại, thời điểm chấm dứt thai kỳ và theo dõi sát sau sinh.
-13. **Tổng quan Cochrane.** "Corticosteroids for HELLP syndrome in pregnancy." *Cochrane Database of Systematic Reviews*. PMID: 20824872. [ABSTRACT VERIFIED]
+13. **Tổng quan Cochrane.** "Corticosteroids for HELLP syndrome in pregnancy." *Cochrane Database of Systematic Reviews*. PMID: 20824872.
 &emsp;Tổng quan cho thấy corticosteroid cải thiện số lượng tiểu cầu trong HELLP nhưng chưa đủ bằng chứng giảm kết cục lâm sàng quan trọng cho mẹ.
-14. **Tổng quan Cochrane.** "Antenatal corticosteroids for accelerating fetal lung maturation for women at risk of preterm birth." *Cochrane Database of Systematic Reviews*. PMID: 28321847. [ABSTRACT VERIFIED]
+14. **Tổng quan Cochrane.** "Antenatal corticosteroids for accelerating fetal lung maturation for women at risk of preterm birth." *Cochrane Database of Systematic Reviews*. PMID: 28321847.
 &emsp;Tổng quan ủng hộ một liệu trình corticosteroid trước sinh thường quy khi sinh non dự kiến để giảm tử vong và bệnh tật sơ sinh.
-15. **Tổng quan Cochrane.** "Calcium supplementation during pregnancy for preventing hypertensive disorders and related problems." *Cochrane Database of Systematic Reviews*. PMID: 30277579. [ABSTRACT VERIFIED]
+15. **Tổng quan Cochrane.** "Calcium supplementation during pregnancy for preventing hypertensive disorders and related problems." *Cochrane Database of Systematic Reviews*. PMID: 30277579.
 &emsp;Tổng quan cho thấy bổ sung calci liều cao giảm tiền sản giật nhưng chất lượng bằng chứng thấp và hiệu quả có thể bị ước lượng quá mức.
-16. **Koopmans và cộng sự.** "Induction of labour versus expectant monitoring for gestational hypertension or mild pre-eclampsia after 36 weeks' gestation (HYPITAT): a multicentre, open-label randomised controlled trial." *The Lancet*. PMID: 19656558. [ABSTRACT VERIFIED]
+16. **Koopmans và cộng sự.** "Induction of labour versus expectant monitoring for gestational hypertension or mild pre-eclampsia after 36 weeks' gestation (HYPITAT): a multicentre, open-label randomised controlled trial." *The Lancet*. PMID: 19656558.
 &emsp;Thử nghiệm HYPITAT cho thấy khởi phát chuyển dạ ở bệnh tăng huyết áp nhẹ gần đủ tháng cải thiện kết cục mẹ so với chờ đợi.
-17. **Chappell và cộng sự.** "Planned early delivery or expectant management for late preterm pre-eclampsia." *The Lancet*. PMID: 31472930. [ABSTRACT VERIFIED]
+17. **Chappell và cộng sự.** "Planned early delivery or expectant management for late preterm pre-eclampsia." *The Lancet*. PMID: 31472930.
 &emsp;Thử nghiệm PHOENIX cho thấy chấm dứt chủ động ở tiền sản giật non tháng muộn giảm bệnh tật mẹ nhưng tăng nhập đơn vị sơ sinh do non tháng.
-18. **Tổng quan Cochrane.** "Drugs for treatment of very high blood pressure during pregnancy." *Cochrane Database of Systematic Reviews*. PMID: 23900968. [ABSTRACT VERIFIED]
+18. **Tổng quan Cochrane.** "Drugs for treatment of very high blood pressure during pregnancy." *Cochrane Database of Systematic Reviews*. PMID: 23900968.
 &emsp;Tổng quan so sánh thuốc hạ áp huyết áp rất cao, lựa chọn thuốc dựa trên kinh nghiệm, tác dụng phụ và mong muốn thai phụ, tránh một số thuốc không phù hợp.
-19. **Tổng quan Cochrane.** "Antihypertensive drug therapy for mild to moderate hypertension during pregnancy." *Cochrane Database of Systematic Reviews*. PMID: 30277556. [ABSTRACT VERIFIED]
+19. **Tổng quan Cochrane.** "Antihypertensive drug therapy for mild to moderate hypertension during pregnancy." *Cochrane Database of Systematic Reviews*. PMID: 30277556.
 &emsp;Tổng quan cho thấy thuốc hạ áp ở tăng huyết áp nhẹ đến trung bình giảm tiến triển thành tăng huyết áp nặng.
-20. **Smith và cộng sự.** "An integrative review of the side effects related to the use of magnesium sulfate for pre-eclampsia and eclampsia management." *BMC Pregnancy and Childbirth*. PMID: 23383864. [ABSTRACT VERIFIED]
+20. **Smith và cộng sự.** "An integrative review of the side effects related to the use of magnesium sulfate for pre-eclampsia and eclampsia management." *BMC Pregnancy and Childbirth*. PMID: 23383864.
 &emsp;Tổng quan tác dụng phụ magnesium sulfate cho thấy biến cố nặng hiếm gặp khi theo dõi đúng, calcium gluconate dùng rất ít.
-21. **Lu và Nightingale.** "Magnesium sulfate in eclampsia and pre-eclampsia: pharmacokinetic principles." *Clinical Pharmacokinetics*. PMID: 10803454. [ABSTRACT VERIFIED]
+21. **Lu và Nightingale.** "Magnesium sulfate in eclampsia and pre-eclampsia: pharmacokinetic principles." *Clinical Pharmacokinetics*. PMID: 10803454.
 &emsp;Bài dược động học mô tả phác đồ tĩnh mạch và tiêm bắp, khoảng nồng độ điều trị, ngưỡng độc tính theo nồng độ và thải trừ qua thận.
-22. **Bhorat và cộng sự.** "Maternal cardiac haemodynamics in severe pre-eclampsia complicated by acute pulmonary oedema: A review." *Journal of Maternal-Fetal and Neonatal Medicine*. PMID: 27866432. [ABSTRACT VERIFIED]
+22. **Bhorat và cộng sự.** "Maternal cardiac haemodynamics in severe pre-eclampsia complicated by acute pulmonary oedema: A review." *Journal of Maternal-Fetal and Neonatal Medicine*. PMID: 27866432.
 &emsp;Tổng quan cơ chế phù phổi trong tiền sản giật nặng qua tăng sức cản mạch, tổn thương nội mô, tăng hậu tải và rối loạn chức năng tâm trương thất trái.
+23. **American College of Obstetricians and Gynecologists.** "Hypertensive Emergency Checklist." *ACOG, revised March 2025*. https://dam.acog.org/download/assets/severe+hypertension+bundle_emergency+checklist.pdf/bcf0403a64b211f18eb9c28f91d5610e
+&emsp;Checklist cấp cứu tăng huyết áp nặng hiện hành về xác nhận huyết áp nặng, cửa sổ điều trị, thuật toán thuốc hạ áp, MgSO4, levetiracetam hàng hai khi MgSO4 chống chỉ định và chỉ định chụp sọ.
+&emsp;**American College of Obstetricians and Gynecologists.** "Emergency Department Postpartum Preeclampsia Checklist." *ACOG, revised March 2025*. https://dam.acog.org/download/assets/severe+hypertension+bundle_postpartum+preeclampsia+checklist.pdf/b7cf037a64b211f1beabfa5343807a36
+&emsp;Checklist tiền sản giật hậu sản cấp cứu, nguồn liều levetiracetam thay thế khi MgSO4 chống chỉ định và chỉnh liều khi suy thận.
+24. **American College of Obstetricians and Gynecologists.** "Eclampsia Algorithm." *ACOG, 2023*. https://dam.acog.org/download/assets/eclampsia_algorithm.pdf/0996e7b264cd11f1b87d969563514075
+&emsp;Thuật toán sản giật giáo dục về MgSO4 tiêm bắp khi không có đường tĩnh mạch, co giật dai dẳng, benzodiazepine, fosphenytoin, levetiracetam và chuẩn bị đặt nội khí quản, ghi rõ không phải hướng dẫn lâm sàng chính thức hay chuẩn chăm sóc.
+25. **National Institute for Health and Care Excellence.** "Hypertension in pregnancy: diagnosis and management." *NICE Guideline NG133, 2019, updated 2023*. https://www.nice.org.uk/guidance/NG133/chapter/Recommendations
+&emsp;Guideline về chẩn đoán, đích huyết áp duy trì, MgSO4, bolus MgSO4 khi co giật tái phát, dịch truyền, thời điểm sinh, hậu sản và thuốc khi cho con bú.
+26. **Society for Maternal-Fetal Medicine.** "Society for Maternal-Fetal Medicine Special Statement: Updated checklists for preeclampsia risk-factor screening to guide recommendations for prophylactic low-dose aspirin." *Pregnancy, 2026;2(2):e70212*. DOI: 10.1002/pmf2.70212. PMID: 42596964. https://pmc.ncbi.nlm.nih.gov/articles/PMC13344198/
+&emsp;Tuyên bố đặc biệt cập nhật danh sách sàng lọc yếu tố nguy cơ tiền sản giật để hướng dẫn aspirin liều thấp dự phòng, dẫn khuyến cáo ACOG và SMFM về liều, thời điểm bắt đầu và dùng tới khi sinh.
+27. **Bauer và cộng sự, Society for Obstetric Anesthesia and Perinatology.** "The Society for Obstetric Anesthesia and Perinatology Interdisciplinary Consensus Statement on Neuraxial Procedures in Obstetric Patients With Thrombocytopenia." *Anesthesia and Analgesia, 2021;132(6):1531–1544*. PMID: 33861047. DOI: 10.1213/ANE.0000000000005355.
+&emsp;Đồng thuận về ngưỡng tiểu cầu cho gây tê trục thần kinh ở giảm tiểu cầu thai kỳ, giảm tiểu cầu miễn dịch và rối loạn tăng huyết áp thai kỳ.
+28. **DailyMed, U.S. National Library of Medicine và FDA.** Nhãn thuốc, mã định danh nhãn (setid) và dạng thuốc đã đối chiếu: magnesium sulfate tiêm ea05b8f9-6e11-45c3-824a-4a78818019df; labetalol tiêm b17a7b3a-e7a5-4987-ae85-ad970e7540c7 và labetalol uống bản sửa tháng 12 năm 2025 733d6e32-ac90-4796-bf25-9d5887c897a5; hydralazine tiêm 602d9775-61f3-5ef4-e063-6394a90a9aff; nifedipine viên nang 51cdb22b-035f-47d7-8048-38006e2589f2 và nifedipine phóng thích kéo dài 8ebcb33c-f43b-4b36-9f94-9774b2a59e06; levetiracetam tiêm 47cfe577-b4cb-d35e-e063-6394a90ad8c4; fosphenytoin tiêm e1dab8ad-cbf6-4273-92fa-02629de2abde; lorazepam tiêm 5140798d-8571-41fb-84a4-e182aac3f64c; diazepam tiêm dcf7bc20-6c57-491a-b9e3-f42bacff8b99; midazolam tiêm 880cac48-5c0f-49a9-8aef-3c9770bf5d84; calcium gluconate tiêm 0522051a-d044-4cee-acbc-378a607b4855; enalapril maleate b1df1832-dce4-443f-87fc-e4177d069035; furosemide tiêm 39fd32f2-6bb7-4a65-d298-e48d26bc80c7; oxytocin tiêm 6e5a66fc-e507-497c-b5ce-44a8c95898ad; methylergonovine tiêm 8bccff44-2a39-400a-b8a4-2eb5249fdbc8; betamethasone tiêm 225d0d8e-964d-4539-9157-33e9feeb10bc. Tra từng nhãn tại https://dailymed.nlm.nih.gov/dailymed/ theo mã setid trên; ergometrine không có nhãn DailyMed riêng nên bài chỉ dạy methylergonovine theo nhãn đã đối chiếu.
+&emsp;Nhãn thuốc dùng cho chống chỉ định đầy đủ, cảnh báo lệch guideline, cách pha và truyền, liều duy trì hậu sản, theo dõi trẻ bú mẹ và chỉnh liều theo chức năng thận.
+29. **World Health Organization.** "Calcium supplementation during pregnancy to reduce the risk of pre-eclampsia." *WHO eLENA, cập nhật ngày 9 tháng 8 năm 2023*. https://www.who.int/tools/elena/interventions/calcium-pregnancy
+&emsp;Khuyến cáo hiện hành về bổ sung calci nguyên tố mỗi ngày cho thai phụ ở dân số ăn ít calci, nhất quán với khuyến cáo chăm sóc trước sinh năm 2016 và thay thế khuyến cáo năm 2013.
