@@ -2,6 +2,18 @@
 
 **Ngày:** 2026-12-30 | **Chuyên khoa:** Sản phụ khoa | **Đối tượng:** Bác sĩ điều trị chính, học viên sau đại học và người học cần cầm tay chỉ việc
 
+### BOX ĐỎ — DỪNG TƯ VẤN THƯỜNG QUY, ĐÁNH GIÁ KHẨN
+1. Trẻ li bì khó đánh thức, bú yếu hoặc bỏ bú: cân ngay, đánh giá nhi khẩn, không chỉ sửa tư thế rồi cho về.
+2. Trẻ ít hay không tiểu, miệng khô, thóp lõm: đánh giá mất nước và kế hoạch bổ sung sữa ngay.
+3. Vàng da trong 24 giờ đầu, lan nhanh, phân bạc màu hoặc nước tiểu sẫm: đo bilirubin theo tuổi giờ, chuyển nhi.
+4. Sụt từ 10% cân lúc sinh hoặc còn sụt sau những ngày đầu: đánh giá bú, cân lại gần, bổ sung sữa chỉ sau đánh giá nếu cần.
+5. Mẹ sốt kèm rét run, mạch nhanh, vùng đỏ lan rộng: đánh giá viêm vú nhiễm khuẩn trong ngày, hẹn lại 24 đến 48 giờ.
+6. Đỏ và sưng vú nặng lên kéo dài hơn 24 giờ dù tự chăm sóc đúng: đi khám ngay, không chờ đủ 48 giờ.
+7. Khối vú mềm dao động, đau tăng nhanh: siêu âm, chọc hút dẫn lưu, nuôi cấy, chuyên khoa vú.
+8. Tụt huyết áp, lơ mơ, khó thở, da tím hay hoại tử: cấp cứu, cấy máu, kháng sinh tĩnh mạch theo phác đồ nhiễm khuẩn.
+9. Tổn thương herpes trên vú: không bú trực tiếp và không dùng sữa vắt bên tổn thương, bỏ sữa bên đó đến khi lành.
+10. Mẹ HIV chưa điều trị hoặc chưa ức chế virus, trẻ galactosemia cổ điển: không cho bú và không dùng sữa vắt, hội chẩn chuyên khoa ngay.
+
 ---
 
 ## 0. TỔNG QUAN — VÌ SAO BÀI NÀY QUAN TRỌNG?
@@ -89,25 +101,17 @@
 
 &emsp;Câu nói mẫu: “Mình xem bé ngậm và cân bé trước, rồi hẹn kiểm tra lại gần thay vì kết luận thiếu sữa ngay.”
 
-### BOX ĐỎ — DỪNG TƯ VẤN THƯỜNG QUY, ĐÁNH GIÁ KHẨN
+### Điểm dừng an toàn trước khi dạy tư thế
 
-&emsp;BOX ĐỎ ở trẻ: li bì khó đánh thức, bú yếu hoặc bỏ bú, ít hay không tiểu, miệng khô, thóp lõm.
-&emsp;BOX ĐỎ ở trẻ còn gồm vàng da trong ngày đầu, vàng da lan nhanh, phân bạc màu hoặc nước tiểu sẫm.
-&emsp;Khi gặp các dấu trên, cân trẻ ngay, đo bilirubin theo tuổi giờ và chuyển đánh giá nhi, không chỉ sửa tư thế rồi cho về.
-
-&emsp;BOX ĐỎ ở mẹ: sốt kèm rét run, mạch nhanh, vùng đỏ lan rộng, đau tăng nhanh hoặc khối mềm dao động.
-&emsp;Tụt huyết áp, lơ mơ, khó thở, da tím hay hoại tử là điểm dừng cấp cứu, không chờ hẹn ngoại trú.
-&emsp;Câu nói mẫu khi chuyển tuyến: “Mình ưu tiên kiểm tra an toàn cho bé và cho chị trước, phần tập bú mình tiếp tục sau khi đã loại trừ dấu báo.”
+&emsp;BOX ĐỎ 10 dòng ở đầu bài là danh sách việc phải làm ngay, chi tiết từng nhánh ở mục 5.4, 5.5, 5.7 và 5.8.
 
 &emsp;Bẫy nguy hiểm là trấn an bằng câu “sữa mẹ là tốt nhất” rồi bỏ qua cân nặng, tã và bilirubin của trẻ.
-&emsp;Ví dụ: trẻ vàng da kèm bú kém không còn là bài toán ngậm bắt đơn thuần, mà là bài toán nhi khoa cần đo bilirubin.
+
+&emsp;Câu nói mẫu khi chuyển tuyến: “Mình ưu tiên kiểm tra an toàn cho bé và cho chị trước, phần tập bú mình tiếp tục sau khi đã loại trừ dấu báo.”
+
 &emsp;Checkpoint an toàn: trước khi dạy tư thế, người khám đã trả lời được trẻ có tỉnh, có tiểu, cân ra sao và vàng da mức nào chưa?
 
 &emsp;Đáp án phải là đã rõ, nếu chưa thì đánh giá các mục đó trước.
-
-
-
-
 
 ## 1. ĐỊNH NGHĨA VÀ PHÂN LOẠI [CỐT LÕI]
 
@@ -449,13 +453,23 @@
 
 &emsp;ACOG 2018 nhấn mạnh hỗ trợ bú mẹ là một phần chăm sóc sản khoa, không chỉ việc của khoa nhi. PMID: 30247365
 
-&emsp;ACOG 2021 về thách thức khi cho bú yêu cầu đánh giá đau, cương sữa, viêm vú và nguồn sữa thay vì khuyên ngừng bú mặc định. PMID: 33481531
+&emsp;ACOG 2021 về thách thức khi cho bú nhấn mạnh đau hoặc tổn thương đầu vú kéo dài gây cai sữa sớm không mong muốn, cần hỏi và khám tập trung để phân biệt nguyên nhân đau, sàng lọc trầm cảm sau sinh và tư vấn thuốc dựa trên LactMed. PMID: 33481531
+
+&emsp;Đánh giá cương sữa, viêm vú và nguồn sữa thay vì khuyên ngừng bú mặc định là áp dụng lâm sàng của bài này [NGOÀI ABSTRACT].
 
 &emsp;ABM 2022 đổi cách xử trí phổ viêm vú: giảm viêm và phù, bú sinh lý, tránh hút kiệt và xoa bóp sâu. PMID: 35576513
 
 &emsp;Hiệp hội Nhi khoa Hoa Kỳ ủng hộ bú mẹ hoàn toàn khoảng 6 tháng và tiếp tục 2 năm hoặc hơn cùng ăn bổ sung. PMID: 35921640
 
 &emsp;Vàng da sơ sinh phải đánh giá theo tuổi giờ, yếu tố nguy cơ và bilirubin, không chỉ nhìn màu da. PMID: 35927462
+
+&emsp;NICE NG194 về chăm sóc sau sinh dặn mẹ đi khám ngay khi đỏ và sưng vú nặng lên kéo dài hơn 24 giờ dù đã tự chăm sóc, vì có thể là viêm vú.
+
+&emsp;ABM đặt mốc chuyển kháng sinh ở triệu chứng toàn thân kéo dài hơn 24 giờ, vùng đỏ lan, đau tăng hoặc không cải thiện sau 24 đến 48 giờ chăm sóc đúng.
+
+&emsp;Hai mốc không mâu thuẫn nếu dạy đúng việc: hơn 24 giờ đỏ nặng lên thì đi khám ngay theo NICE, kháng sinh theo nấc viêm nhiễm khuẩn của ABM, không chờ đủ 48 giờ mới đi khám.
+
+&emsp;ACOG nhấn mạnh tư vấn thuốc khi cho bú phải dựa trên thông tin cập nhật từ nguồn chuyên dụng như LactMed, không dựa trên nỗi sợ chung chung làm mẹ ngừng bú hoặc bỏ dở thuốc cần thiết [NGOÀI ABSTRACT cho chi tiết từng thuốc, tra tại mục 5.9].
 
 
 
@@ -539,15 +553,84 @@
 
 &emsp;Khi đó cần kháng sinh phủ tụ cầu theo phác đồ cơ sở, tiền sử dị ứng và kháng sinh đồ địa phương.
 
-&emsp;Theo ABM Clinical Protocol số 36, hàng đầu là dicloxacillin 500 mg uống 4 lần mỗi ngày trong 10 đến 14 ngày, hoặc cephalexin 500 mg uống 4 lần mỗi ngày trong 10 đến 14 ngày.
+&emsp;Cấm thuốc đứng trước liều: hỏi dị ứng penicillin, cephalosporin, clindamycin, sulfonamide, erythromycin hoặc macrolide khác và kiểu phản ứng trước khi kê bất kỳ kháng sinh nào dưới đây.
 
-&emsp;Cephalexin phủ rộng hơn gồm cả trực khuẩn Gram âm và không cần uống tách bữa ăn; nơi không có dicloxacillin, cloxacillin là lựa chọn thay thế nhưng sinh khả dụng đường uống biến thiên hơn.
+&emsp;Câu chuẩn kháng sinh hàng đầu: Viêm vú nhiễm khuẩn ở mẹ cho bú: dicloxacillin hoặc flucloxacillin 500 mg uống 4 lần mỗi ngày trong 10 đến 14 ngày, hoặc cephalexin 500 mg uống 4 lần mỗi ngày trong 10 đến 14 ngày, tiếp tục cho bú và hẹn đánh giá lại trong 24 đến 48 giờ.
 
-&emsp;Hàng hai theo ABM là clindamycin 300 mg uống 4 lần mỗi ngày trong 10 đến 14 ngày, hoặc trimethoprim-sulfamethoxazole dạng DS 160/800 mg uống 2 lần mỗi ngày trong 10 đến 14 ngày, với điều kiện chọn thuốc theo tình trạng trẻ ở cảnh báo ngay dưới đây.
+&emsp;Cephalexin phủ rộng hơn gồm cả trực khuẩn Gram âm và không cần uống tách bữa ăn; nơi không có dicloxacillin và flucloxacillin, cloxacillin là lựa chọn thay thế nhưng sinh khả dụng đường uống biến thiên hơn.
+
+&emsp;Hàng hai theo ABM là clindamycin 300 mg uống 4 lần mỗi ngày trong 10 đến 14 ngày, hoặc trimethoprim-sulfamethoxazole dạng DS, với điều kiện chọn thuốc theo tình trạng trẻ ở câu chuẩn ngay dưới đây.
+
+&emsp;Câu chuẩn trimethoprim-sulfamethoxazole: Trimethoprim-sulfamethoxazole DS 160/800 mg uống 2 lần mỗi ngày trong 10 đến 14 ngày không dùng cho mẹ của trẻ thiếu men G6PD; trẻ sinh non, vàng da, đang bệnh hoặc dưới 30 ngày tuổi thì ưu tiên thuốc thay thế và hội chẩn nhi, dược lâm sàng.
+
+### Chống chỉ định và tương tác từng kháng sinh, hỏi trước khi kê
+
+&emsp;Dicloxacillin và flucloxacillin chống chỉ định khi quá mẫn với bất kỳ penicillin nào; dicloxacillin có thể làm giảm đáp ứng chống đông của warfarin nên theo dõi thời gian prothrombin và chỉnh liều chống đông khi dùng cùng.
+
+&emsp;Riêng flucloxacillin còn chống chỉ định khi từng vàng da hoặc rối loạn gan liên quan flucloxacillin, nên phải hỏi đích danh tiền sử vàng da sau flucloxacillin trước khi kê.
+
+&emsp;Viêm gan ứ mật do flucloxacillin hiếm nhưng có thể khởi phát muộn tới 2 tháng sau khi ngừng thuốc, nguy cơ tăng khi đợt điều trị dài hơn 14 ngày, nên không tự kéo dài đợt thuốc và dặn mẹ quay lại khi vàng da, ngứa hoặc nước tiểu sẫm.
+
+&emsp;Flucloxacillin có thể làm thay đổi INR ở mẹ dùng warfarin nên theo dõi INR và chỉnh liều warfarin, làm giảm thanh thải methotrexate nên tránh phối hợp hoặc hội chẩn khi mẹ đang dùng methotrexate.
+
+&emsp;Flucloxacillin dùng cùng paracetamol, nhất là liều paracetamol tối đa ở mẹ suy thận nặng, nhiễm khuẩn huyết hoặc suy dinh dưỡng, làm tăng nguy cơ toan chuyển hóa khoảng trống anion cao, nên hỏi tổng liều paracetamol từ mọi thuốc và cảnh giác thở nhanh, buồn nôn, mệt bất thường.
+
+&emsp;Tetracycline đối kháng tác dụng diệt khuẩn của penicillin, tránh dùng cùng dicloxacillin; probenecid làm tăng và kéo dài nồng độ penicillin trong máu.
+
+&emsp;Cephalexin chống chỉ định khi quá mẫn với cephalexin hoặc cephalosporin khác; dùng cùng metformin làm tăng nồng độ metformin và giảm thanh thải thận của metformin do cạnh tranh bài tiết qua ống thận.
+
+&emsp;Khi dùng cephalexin cùng metformin phải theo dõi tích lũy metformin, chức năng thận và dấu hiệu toan lactic như mệt bất thường, đau cơ, buồn nôn hoặc thở nhanh, nhất là khi suy thận, đồng thời chỉnh liều metformin; metformin đơn độc hiếm gây hạ đường huyết nên không chỉ canh hạ đường huyết.
+
+&emsp;Không phối hợp cephalexin với probenecid vì probenecid ức chế thải trừ cephalexin qua thận.
+
+&emsp;Clindamycin chống chỉ định khi quá mẫn với clindamycin hoặc lincomycin; cảnh báo hộp đen là tiêu chảy do Clostridioides difficile từ nhẹ đến viêm đại tràng tử vong, nên dặn mẹ quay lại ngay khi tiêu chảy nhiều, đau bụng quặn hoặc phân máu.
+
+&emsp;Thuốc ức chế CYP3A4 mạnh làm tăng nồng độ clindamycin, thuốc cảm ứng CYP3A4 mạnh như rifampicin làm giảm hiệu quả clindamycin; clindamycin còn tăng tác dụng thuốc chẹn thần kinh cơ.
+
+&emsp;Trimethoprim-sulfamethoxazole chống chỉ định khi quá mẫn trimethoprim hoặc sulfonamide, tiền sử giảm tiểu cầu miễn dịch do thuốc này, thiếu máu nguyên hồng cầu khổng lồ do thiếu folate, tổn thương gan rõ hoặc suy thận nặng không theo dõi được chức năng thận.
+
+&emsp;Trimethoprim-sulfamethoxazole kéo dài thời gian prothrombin ở người dùng warfarin và ức chế chuyển hóa phenytoin làm tăng nửa đời phenytoin, nên mẹ đang dùng warfarin hoặc phenytoin phải được rà soát liều và xét nghiệm khi kê thuốc này.
+
+&emsp;Trimethoprim gây tăng kali máu, nguy cơ tăng khi suy thận, rối loạn kali hoặc dùng thuốc tăng kali như thuốc ức chế men chuyển, nên tránh phối hợp với thuốc ức chế men chuyển khi có lựa chọn khác và theo dõi kali, chức năng thận khi kê trimethoprim-sulfamethoxazole.
+
+&emsp;Sulfonamide đẩy methotrexate khỏi protein huyết tương và cạnh tranh thải trừ methotrexate qua thận làm tăng methotrexate tự do, nên tránh phối hợp trimethoprim-sulfamethoxazole với methotrexate hoặc hội chẩn chuyên khoa.
+
+&emsp;Trimethoprim-sulfamethoxazole tăng tác dụng thuốc hạ đường huyết uống và có thể tăng giảm tiểu cầu khi dùng cùng thiazide ở người già, nên theo dõi đường huyết và công thức máu khi mẹ đang dùng các thuốc này.
+
+&emsp;Nhãn thuốc ghi chống chỉ định cho trẻ dưới 2 tháng tuổi uống trực tiếp, khác cảnh báo qua sữa mẹ ở câu chuẩn trên; không trộn hai mốc này thành một.
+
+&emsp;Erythromycin là lối ra khi dị ứng penicillin theo một số phác đồ cơ sở, nhưng chống chỉ định khi quá mẫn với erythromycin hoặc macrolide khác, và khi đang dùng pimozide, cisapride, ergotamine hoặc dihydroergotamine.
+
+&emsp;Không dùng erythromycin cùng simvastatin hay lovastatin vì nguy cơ bệnh cơ và tiêu cơ vân; tránh khi kéo dài QT, hạ kali hoặc hạ magie chưa sửa, nhịp chậm đáng kể, đang dùng thuốc kéo dài QT, và thận trọng khi bệnh gan hoặc vàng da vì erythromycin thải trừ chủ yếu qua gan.
+
+&emsp;Theo LactMed, erythromycin qua sữa mẹ chấp nhận được và cần theo dõi trẻ kích thích, tiêu chảy hoặc nấm; bằng chứng chưa khẳng định nhưng gợi ý hẹp môn vị phì đại khi mẹ dùng erythromycin trong 2 tuần đầu cho bú, tần suất rất thấp nếu có.
+
+&emsp;Vì vậy erythromycin chỉ cân nhắc sau hội chẩn khi trẻ dưới 2 tuần tuổi, dặn mẹ quay lại khi trẻ nôn vọt không có mật, bú kém hoặc sụt cân; liều cụ thể theo phác đồ cơ sở và chuyên khoa, bài này không tự chốt liều erythromycin.
+
+### Lối ra khi bị cấm một hoặc hai đường kháng sinh
+
+&emsp;Dị ứng penicillin nặng hoặc phản vệ: không tự thay bằng cephalexin, chuyển hàng hai clindamycin hoặc trimethoprim-sulfamethoxazole theo tình trạng trẻ, kèm nuôi cấy sữa khi không cải thiện.
+
+&emsp;Cấm hai đường cùng lúc, ví dụ dị ứng penicillin nặng và trẻ thiếu men G6PD hoặc dưới 30 ngày tuổi vàng da: lối ra là clindamycin 300 mg uống 4 lần mỗi ngày trong 10 đến 14 ngày nếu mẹ không quá mẫn clindamycin, kèm nuôi cấy sữa và hẹn đánh giá lại 24 đến 48 giờ.
+
+&emsp;Cấm cả clindamycin, ví dụ quá mẫn clindamycin kèm dị ứng penicillin nặng và trẻ thiếu men G6PD: không tự kê tại phòng khám thường, nuôi cấy sữa vô khuẩn và hội chẩn chuyên khoa vú, dược lâm sàng, nhi để chọn thuốc theo kháng sinh đồ, cân nhắc erythromycin chỉ khi không quá mẫn macrolide, không có chống chỉ định tương tác, QT hoặc gan ở trên và đã xét tuổi trẻ dưới 2 tuần.
+
+&emsp;Mẹ đang dùng warfarin: dicloxacillin, flucloxacillin và trimethoprim-sulfamethoxazole đều đổi đáp ứng chống đông, nên ưu tiên cephalexin khi mẹ không quá mẫn cephalosporin và không dị ứng penicillin nặng, vẫn kiểm tra INR nền và lặp lại INR sau khi bắt đầu, đổi hoặc ngừng kháng sinh.
+
+&emsp;Nếu cấm beta-lactam, chọn hàng hai theo dị ứng và tình trạng trẻ kèm hội chẩn dược lâm sàng; nếu buộc dùng trimethoprim-sulfamethoxazole thì theo dõi INR sát, chỉnh liều warfarin theo INR, hỏi dấu hiệu chảy máu và không tự ngừng warfarin để kê kháng sinh.
+
+&emsp;Giảm đau và chống viêm đi kèm: ibuprofen 800 mg uống mỗi 8 giờ và paracetamol 1.000 mg uống mỗi 8 giờ trong giai đoạn cấp theo ABM, chỉ khi không có chống chỉ định cá nhân ở đoạn dưới.
+
+&emsp;Ibuprofen không dùng khi mẹ từng hen, mày đay hoặc phản ứng dị ứng sau aspirin hay thuốc chống viêm không steroid khác; thận trọng và hỏi kỹ khi loét hoặc xuất huyết tiêu hóa, suy thận, tăng huyết áp, suy tim hoặc bệnh tim mạch.
+
+&emsp;Ibuprofen còn tương tác với thuốc chống đông, thuốc kháng kết tập tiểu cầu, thuốc ức chế men chuyển, lợi tiểu, lithium và methotrexate; ibuprofen dùng trước aspirin liều thấp có thể giảm tác dụng kháng kết tập của aspirin, nên cân nhắc paracetamol hoặc hỏi dược lâm sàng về thời điểm dùng và không tự ngừng aspirin.
+
+&emsp;Paracetamol thận trọng khi bệnh gan, uống rượu nhiều hoặc đang dùng thuốc phối hợp chứa paracetamol, tránh trùng liều từ nhiều thuốc cảm cúm.
+
+&emsp;Lối ra khi cấm ibuprofen là paracetamol đơn độc, chườm lạnh và bú sinh lý; cấm cả hai thì hội chẩn dược lâm sàng thay vì tự thêm thuốc giảm đau khác chưa tra cho bú.
 
 &emsp;Dị ứng penicillin phải hỏi rõ kiểu phản ứng: dị ứng nặng hoặc phản vệ với penicillin thì không tự thay bằng cephalexin, mà chọn hàng hai và hỏi chuyên khoa, dược lâm sàng theo phác đồ cơ sở.
 
-&emsp;Trimethoprim-sulfamethoxazole tránh dùng cho mẹ của trẻ thiếu men G6PD; khi trẻ sinh non, trẻ vàng da hoặc trẻ đang bệnh, đang stress, nhất là trẻ dưới 30 ngày tuổi, ưu tiên thuốc thay thế theo LactMed chứ không chỉ ghi “thận trọng” rồi vẫn kê như thường, và chỉ cân nhắc dùng khi không có lựa chọn phù hợp sau hội chẩn nhi và dược lâm sàng.
 
 &emsp;Nghi MRSA khi không cải thiện sau 48 giờ kháng sinh hàng đầu, viêm tái phát, mẹ là nhân viên y tế ở nơi MRSA lưu hành cao hoặc trẻ suy giảm miễn dịch đang nằm hồi sức sơ sinh.
 
@@ -619,6 +702,8 @@ Bước đúng là gì?
 
 &emsp;Sụt hơn 10% cân lúc sinh, tiếp tục sụt sau những ngày đầu hoặc chưa lấy lại cân sinh vào khoảng 10 đến 14 ngày cần đánh giá khẩn.
 
+&emsp;Sụt đúng 10% cân lúc sinh dù chưa kèm bú kém, ít tã hoặc vàng da vẫn cần quan sát cữ bú, đánh giá mẹ và trẻ, hẹn cân lại gần theo tuổi giờ; bổ sung sữa quyết định sau đánh giá, không tự động bổ sung chỉ vì chạm mốc 10%.
+
 
 &emsp;Dấu báo gồm ngủ li bì khó đánh thức, bú yếu, ít hoặc không tiểu, phân vẫn đen kéo dài, miệng khô, thóp lõm và vàng da lan nhanh.
 
@@ -643,7 +728,12 @@ Bước đúng là gì?
 | Mẹ nhiễm HTLV-1 hoặc HTLV-2 | Không cho bú theo khuyến cáo CDC, tư vấn chuyên khoa |
 | Brucellosis chưa điều trị | Tạm ngừng bú và sữa vắt cho đến khi điều trị đủ theo chuyên khoa |
 | Herpes simplex có tổn thương trên vú | Không cho bú trực tiếp bên tổn thương và không cho uống sữa vắt từ bên tổn thương; có thể vắt bên tổn thương để duy trì nguồn sữa nhưng bỏ sữa đó đến khi tổn thương lành; bên lành có thể bú hoặc vắt cho uống khi che kín tổn thương bên bệnh và vệ sinh tay, dụng cụ theo CDC |
-| Lao hoạt động chưa điều trị | Tạm cách ly bú trực tiếp theo chuyên khoa, sữa vắt có thể dùng khi được hướng dẫn |
+| Lao hoạt động chưa điều trị | Tạm không bú trực tiếp nhưng dùng sữa vắt được; bú trực tiếp lại khi điều trị thích hợp đủ 2 tuần và bác sĩ ghi nhận không còn lây |
+| Thủy đậu khởi phát 5 ngày trước đến 2 ngày sau sinh | Tạm không bú trực tiếp, dùng sữa vắt được, cách ly theo chuyên khoa nhi và truyền nhiễm |
+| Ebola nghi ngờ hoặc xác định, đậu mùa khỉ chưa hết tổn thương | Không bú và không dùng sữa vắt đến khi chuyên khoa xác nhận hết tiêu chuẩn cách ly |
+| Hóa trị, thuốc phóng xạ chẩn đoán hoặc điều trị, một số thuốc đặc biệt | Tạm không bú và không dùng sữa vắt theo từng thuốc và thời gian thải trừ, hội chẩn chuyên khoa và dược lâm sàng |
+| Dùng chất gây nghiện bất hợp pháp như opioid bất hợp pháp, PCP, cocaine | Không cho bú và không cho uống sữa vắt khi đang dùng; mẹ ổn định trên methadone hoặc buprenorphine duy trì thì khuyến khích cho bú |
+| HIV không điều trị hoặc chưa ức chế virus bền vững | Không cho bú theo CDC; HIV ức chế bền vững vẫn cần tư vấn cá thể như mục 5.11 |
 | Mẹ sốt, cảm, tiêu chảy thông thường | Thường tiếp tục bú, rửa tay, đeo khẩu trang khi bệnh hô hấp |
 | Viêm vú, áp xe đã dẫn lưu | Thường tiếp tục bú, không tự ngừng |
 | Mẹ uống thuốc thường gặp | Tra từng thuốc, đa số không cần ngừng bú |
@@ -651,6 +741,12 @@ Bước đúng là gì?
 | Vú nhỏ, đầu vú phẳng | Không phải chống chỉ định, cần hỗ trợ kỹ thuật |
 | Mẹ ăn uống chưa hoàn hảo | Sữa vẫn có giá trị, tư vấn dinh dưỡng thay vì cấm bú |
 
+
+&emsp;Câu chuẩn chống chỉ định thật: Chống chỉ định thật với sữa mẹ rất ít — không cho bú và không cho uống sữa vắt: trẻ galactosemia cổ điển, mẹ nhiễm HTLV-1 hoặc HTLV-2, mẹ đang dùng chất gây nghiện bất hợp pháp như opioid bất hợp pháp, PCP hoặc cocaine, Ebola nghi ngờ hoặc xác định, HIV không điều trị hoặc chưa ức chế virus; còn lại phân biệt tạm ngừng bú trực tiếp, tạm không dùng sữa vắt, hay vẫn bú được.
+
+&emsp;Lối ra khi tạm ngừng bú: sữa mẹ hiến tặng thanh trùng, sữa mẹ đã vắt trước đó nếu phù hợp, hoặc sữa công thức, đồng thời hỗ trợ mẹ vắt sữa duy trì nguồn sữa và hẹn mốc bú lại cụ thể.
+
+&emsp;Lối ra khi không bú được lâu dài: tư vấn dinh dưỡng thay thế an toàn, giảm cương đau cho mẹ và theo dõi viêm vú, không để mẹ tự băng ép chặt hoặc tự mua thuốc ức chế sữa.
 
 &emsp;Cầm tay HSV trên vú theo CDC: che kín hoàn toàn tổn thương bên bệnh trước khi bế trẻ hoặc cho bú bên lành, rửa tay trước khi chạm trẻ và trước khi vắt sữa, vệ sinh kỹ dụng cụ vắt và trữ sữa, ghi nhãn riêng sữa bên lành; sữa vắt từ bên tổn thương phải bỏ, không trữ để dùng sau, và chỉ cho bú hoặc dùng sữa vắt bên đó trở lại khi tổn thương đã lành, hỏi nhân viên y tế xác nhận nếu chưa chắc đã lành.
 
@@ -670,6 +766,46 @@ Bước đúng là gì?
 
 
 &emsp;Domperidone và metoclopramide có nguy cơ tim mạch, thần kinh và cần chỉ định chuyên khoa, không tự mua.
+
+### 5.9b. Thuốc ức chế sữa và thuốc tăng sữa — hỏi đích danh
+
+&emsp;Pseudoephedrine trong thuốc cảm cúm làm giảm sản xuất sữa: một liều 60 mg duy nhất giảm trung bình 24% lượng sữa trong 24 giờ tiếp theo theo LactMed, dùng lặp lại cản trở tiết sữa.
+
+&emsp;Mẹ có trẻ mới sinh chưa thiết lập tiết sữa ổn định hoặc đang khó đủ sữa không nên dùng pseudoephedrine; lối ra là nước muối sinh lý nhỏ mũi, xông ẩm và tra thuốc cảm thay thế không chứa pseudoephedrine.
+
+&emsp;Pseudoephedrine còn chống chỉ định ở mẹ khi tăng huyết áp nặng hoặc không kiểm soát, bệnh mạch vành nặng, quá mẫn với pseudoephedrine, đang dùng thuốc ức chế monoamine oxidase hoặc trong 14 ngày sau khi ngừng thuốc đó, nên mẹ tăng huyết áp hoặc tiền sản giật không tự mua thuốc cảm chứa pseudoephedrine.
+
+&emsp;Thuốc tránh thai phối hợp chứa estrogen ức chế sữa và tăng nguy cơ huyết khối sau sinh: dưới 21 ngày sau sinh không dùng ở mẹ cho bú, 21 đến dưới 30 ngày thường không dùng dù có hay không yếu tố nguy cơ huyết khối tĩnh mạch.
+
+&emsp;Khoảng 30 đến 42 ngày sau sinh gồm cả ngày đúng 30 và ngày đúng 42: có yếu tố nguy cơ huyết khối tĩnh mạch thì thường không dùng, không có yếu tố nguy cơ thì lợi ích thường vượt nguy cơ; trên 42 ngày vẫn phải xét chống chỉ định estrogen cá nhân và nguy cơ giảm sữa.
+
+&emsp;Trước khi dùng estrogen phải hỏi và phân tầng tiền sử huyết khối, migraine có aura, hút thuốc từ 35 tuổi, tăng huyết áp không kiểm soát, ung thư vú hiện tại và bệnh gan nặng, vì các tình trạng này có thể cấm hoặc làm estrogen bất lợi vượt lợi ích.
+
+&emsp;WHO chặt hơn CDC: không dùng tránh thai phối hợp chứa estrogen trước 42 ngày sau sinh ở mẹ cho bú, và từ 6 tuần đến 6 tháng bất lợi thường vượt lợi ích, nên quyết định theo tư vấn tránh thai tại cơ sở chứ không tự bắt đầu chỉ vì đã qua mốc CDC.
+
+&emsp;Lối ra tránh thai khi đang cho bú là biện pháp chỉ chứa progestin hoặc biện pháp không hormone theo tư vấn tránh thai, không tự uống lại viên phối hợp cũ trong những tuần đầu.
+
+&emsp;Cabergoline ức chế tiết sữa chỉ dùng khi mẹ thật sự muốn ngừng tiết sữa sau tư vấn, ví dụ thai lưu hoặc chống chỉ định bú lâu dài; không dùng thường quy chỉ vì mẹ chọn không bú khi chưa tư vấn nguy cơ, và nếu đổi ý thì khôi phục sữa rất khó.
+
+&emsp;Phòng tiết sữa ngay sau sinh: cabergoline 1 mg uống một liều duy nhất trong ngày đầu sau sinh.
+
+&emsp;Ức chế tiết sữa đã thành lập, ví dụ chống chỉ định bú được phát hiện khi sữa đã về: cabergoline 0,25 mg uống mỗi 12 giờ trong 2 ngày, tổng liều 1 mg, và không dùng một liều đơn lớn hơn 0,25 mg ở mẹ đang tiết sữa để tránh hạ huyết áp tư thế.
+
+&emsp;Cabergoline không dùng khi tiền sản giật, tăng huyết áp sau sinh hoặc tăng huyết áp không kiểm soát, tiền sử loạn thần sau sinh, suy gan nặng, quá mẫn với cabergoline hoặc dẫn xuất ergot, tiền sử bệnh van tim, hoặc bệnh xơ hóa phổi, màng ngoài tim, sau phúc mạc.
+
+&emsp;Không phối hợp cabergoline với methylergometrine vì nguy cơ co mạch và cơn tăng huyết áp; macrolide làm tăng tác dụng của cabergoline nên tránh phối hợp hoặc hội chẩn dược lâm sàng.
+
+&emsp;Thuốc đối kháng dopamin D2 như metoclopramide, phenothiazine, butyrophenone làm giảm hiệu quả ức chế sữa của cabergoline nên tránh dùng cùng và hội chẩn nếu mẹ đang dùng thuốc tâm thần, không tự ngừng thuốc tâm thần để dùng cabergoline.
+
+&emsp;Bromocriptine không dùng để ức chế sữa vì tăng nguy cơ đột quỵ, co giật, bệnh tim mạch, tử vong và có thể loạn thần ở mẹ; chỉ định ức chế sữa đã bị rút tại Hoa Kỳ.
+
+&emsp;Lối ra khi cấm cabergoline hoặc mẹ chưa chắc muốn ngừng sữa là biện pháp không thuốc: áo ngực nâng đỡ, chườm lạnh, giảm đau phù hợp, vắt lượng nhỏ khi cương đau và theo dõi viêm vú, không băng ép chặt.
+
+&emsp;Metoclopramide tăng sữa ngoài chỉ định có hộp cảnh báo loạn động muộn, tránh dùng dài hơn 12 tuần trừ trường hợp hiếm lợi ích vượt nguy cơ.
+
+&emsp;Metoclopramide chống chỉ định khi tiền sử loạn động muộn hoặc phản ứng loạn trương lực với metoclopramide, quá mẫn với metoclopramide, tắc, thủng hoặc xuất huyết tiêu hóa, u tủy thượng thận hoặc u cận hạch tiết catecholamine, và động kinh; tránh dùng cùng thuốc gây triệu chứng ngoại tháp và thận trọng ở mẹ bệnh Parkinson.
+
+&emsp;Domperidone bài này không dạy liều vì nguy cơ tim mạch và cần chỉ định chuyên khoa; thuốc tăng sữa không thay quan sát cữ bú, sửa ngậm bắt và cân trẻ.
 
 ### 5.10. Vắt và trữ sữa
 
@@ -731,6 +867,7 @@ Bước đúng là gì?
 
 &emsp;Bước một: ghi đúng tên thuốc, liều mẹ đang dùng, thời điểm uống và tuổi, cân nặng, tình trạng sinh non hay bệnh của trẻ.
 &emsp;Bước hai: tra nguồn chuyên dụng như LactMed cho từng thuốc, không suy từ nhóm thuốc chung chung; tình trạng trẻ như sinh non, vàng da, đang bệnh hoặc thiếu men G6PD có thể đổi lựa chọn thuốc, như với trimethoprim-sulfamethoxazole.
+
 &emsp;Bước ba: cân nhắc thuốc thay thế an toàn hơn, thời điểm uống so với cữ bú và dấu hiệu cần theo dõi ở trẻ.
 &emsp;Bước bốn: chỉ tạm ngừng bú khi nguồn tra cứu hoặc chuyên khoa nói rõ, đồng thời lập kế hoạch vắt sữa duy trì nguồn sữa trong thời gian ngừng.
 
@@ -819,6 +956,42 @@ Bước đúng là gì?
 &emsp;Bẫy đọc phổ là gọi mọi vùng cứng là tắc tia rồi day ấn, bỏ qua sốt và vùng đỏ lan.
 &emsp;Checkpoint phổ viêm: nấc hiện tại là gì, điểm dừng đổi nhánh là gì và hẹn đánh giá lại khi nào? Ba câu này phải ghi trong hồ sơ.
 
+### 5.18. Ca biên — đúng mốc, cấm hai đường, tự chọn bước kế tiếp
+
+&emsp;Ca biên đúng 24 giờ: đúng 24 giờ chưa qua mốc kéo dài hơn 24 giờ của NICE NG194, nhưng nếu tại đúng mốc đỏ và sưng vú đang nặng lên hoặc có triệu chứng toàn thân thì đi khám ngay, không chờ qua mốc mới khám.
+
+&emsp;Nếu tại đúng 24 giờ triệu chứng chưa nặng lên, tiếp tục tự chăm sóc đúng, hẹn đánh giá lại gần và dặn quay lại ngay khi đỏ, sưng nặng lên kéo dài hơn 24 giờ; kháng sinh vẫn theo nấc viêm nhiễm khuẩn của ABM, không tự động kê kháng sinh chỉ vì đủ 24 giờ.
+
+&emsp;Ca biên đúng 48 giờ kháng sinh: không cải thiện sau đúng 48 giờ điều trị hàng đầu thì khám lại ngay, siêu âm tìm ổ viêm phlegmon hoặc áp xe, nuôi cấy sữa và nghĩ MRSA, không chờ hết 10 đến 14 ngày thuốc.
+
+&emsp;Ca biên sụt đúng 10% cân sinh: mốc dạy là sụt hơn 10% cần đánh giá khẩn, đúng 10% kèm bú kém, ít tã hoặc vàng da đánh giá như nhóm nguy cơ và hẹn cân lại gần, không trấn an bằng con số tròn.
+
+&emsp;Đúng 10% dù chưa có dấu hiệu kèm vẫn quan sát cữ bú, đánh giá mẹ và trẻ, hẹn cân lại gần theo tuổi giờ; bổ sung sữa quyết định sau đánh giá, không tự động bổ sung và không trấn an về nhà theo lịch thường.
+
+&emsp;Ca biên trẻ đúng 30 ngày tuổi: câu chuẩn trimethoprim-sulfamethoxazole nói dưới 30 ngày ưu tiên thay thế, trẻ đúng 30 ngày nhưng sinh non, vàng da hoặc đang bệnh vẫn ưu tiên thuốc thay thế và hội chẩn, vì tuổi chỉ là một trong các điều kiện.
+
+&emsp;Nhắc lại nguyên văn câu chuẩn ở mục 5.4: Trimethoprim-sulfamethoxazole DS 160/800 mg uống 2 lần mỗi ngày trong 10 đến 14 ngày không dùng cho mẹ của trẻ thiếu men G6PD; trẻ sinh non, vàng da, đang bệnh hoặc dưới 30 ngày tuổi thì ưu tiên thuốc thay thế và hội chẩn nhi, dược lâm sàng.
+
+&emsp;Ca biên tránh thai đúng 21 ngày, đúng 30 ngày và đúng 42 ngày: dưới 21 ngày không dùng tránh thai phối hợp chứa estrogen ở mẹ cho bú, đúng 21 ngày thuộc khoảng 21 đến dưới 30 ngày thường không dùng.
+
+&emsp;Đúng 30 ngày và đúng 42 ngày đều thuộc khoảng 30 đến 42 ngày: có yếu tố nguy cơ huyết khối tĩnh mạch thì thường không dùng, không có yếu tố nguy cơ thì lợi ích thường vượt nguy cơ; trên 42 ngày vẫn xét chống chỉ định estrogen cá nhân, nguy cơ giảm sữa và lệch WHO chặt hơn CDC ở mục 5.9b.
+
+&emsp;Ca cấm hai đường: mẹ dị ứng penicillin nặng, trẻ 20 ngày tuổi vàng da và thiếu men G6PD, viêm vú nhiễm khuẩn không cải thiện sau chăm sóc bảo tồn.
+
+**Tự chọn ca biên — bước kế tiếp đúng nhất là gì?**
+- A. Cephalexin 500 mg uống 4 lần mỗi ngày vì khác penicillin.
+- B. Trimethoprim-sulfamethoxazole DS 160/800 mg uống 2 lần mỗi ngày vì phủ MRSA.
+- C. Clindamycin 300 mg uống 4 lần mỗi ngày trong 10 đến 14 ngày nếu không quá mẫn clindamycin, tiếp tục cho bú, nuôi cấy sữa khi cần và hẹn đánh giá lại 24 đến 48 giờ.
+- D. Ngừng bú bên viêm và chờ thêm 1 tuần.
+
+&emsp;Lời giải ca biên: C.
+
+&emsp;Dị ứng penicillin nặng cấm tự thay cephalexin, trẻ thiếu men G6PD và dưới 30 ngày vàng da cấm trimethoprim-sulfamethoxazole theo câu chuẩn, lối ra còn lại là clindamycin kèm theo dõi tiêu chảy do Clostridioides difficile.
+
+&emsp;Lỗi hay mắc là chọn thuốc theo phổ khuẩn mà quên điều kiện của trẻ và kiểu dị ứng của mẹ, hoặc ngừng bú làm ứ sữa nặng hơn.
+
+&emsp;Nếu mẹ còn quá mẫn clindamycin, đáp án C cũng đóng, lối ra là nuôi cấy sữa vô khuẩn và hội chẩn chuyên khoa vú, dược lâm sàng, nhi ngay, không tự ghép kháng sinh tại nhà.
+
 ## 6. LƯU ĐỒ QUYẾT ĐỊNH LÂM SÀNG [CỐT LÕI]
 
 ```text
@@ -829,7 +1002,7 @@ Mẹ hoặc trẻ có vấn đề khi bú
     → Ngậm nông hoặc đau đầu vú: sửa tư thế, tháo ngậm an toàn, đặt lại sâu, hẹn kiểm tra
     → Vú căng 2 bên, không sốt rõ: cương sữa, bú sinh lý, ấn ngược quầng vú, chườm lạnh
     → Vùng cứng đau khu trú: hẹp ống dẫn, giảm viêm, không xoa bóp mạnh, đánh giá lại 24-48 giờ
-    → Đỏ nóng một bên: sốt những giờ đầu chưa đủ kết luận nhiễm khuẩn; triệu chứng toàn thân >24 giờ, đỏ lan, đau tăng hoặc không cải thiện sau 24–48 giờ chăm sóc đúng: viêm vú nhiễm khuẩn, kháng sinh, tiếp tục bú, hẹn gần
+    → Đỏ nóng một bên: đỏ nặng lên hơn 24 giờ đi khám ngay; triệu chứng toàn thân hơn 24 giờ, đỏ lan, đau tăng hoặc không cải thiện sau 24 đến 48 giờ chăm sóc đúng: Viêm vú nhiễm khuẩn ở mẹ cho bú: dicloxacillin hoặc flucloxacillin 500 mg uống 4 lần mỗi ngày trong 10 đến 14 ngày, hoặc cephalexin 500 mg uống 4 lần mỗi ngày trong 10 đến 14 ngày, tiếp tục cho bú và hẹn đánh giá lại trong 24 đến 48 giờ.
     → Khối dao động, sốt kéo dài: siêu âm, chọc hút dẫn lưu, nuôi cấy, chuyên khoa vú
     → Thuốc hoặc bệnh mẹ: tra chống chỉ định thật, không ngừng bú mặc định
 ```
@@ -862,13 +1035,18 @@ Mẹ hoặc trẻ có vấn đề khi bú
 | Mốc | Hành động | Điểm dừng |
 |---|---|---|
 | Bú 8 đến 12 cữ trong 24 giờ | Bú theo dấu hiệu đói, quan sát nuốt | Trẻ li bì, ít tã, sụt cân nhiều |
-| Sụt hơn 10% cân sinh | Đánh giá bú, cân lại gần, kế hoạch bổ sung nếu cần | Mất nước, vàng da nặng, bú yếu |
+| Sụt từ 10% cân sinh | Đánh giá bú, cân lại gần, bổ sung sữa chỉ sau đánh giá nếu cần | Mất nước, vàng da nặng, bú yếu |
 | Cương sữa ngày 2 đến ngày 5 | Bú sinh lý, ấn ngược quầng vú, chườm lạnh | Sốt, đỏ một bên, đau tăng |
 | Vùng cứng đau | Giảm viêm, không xoa mạnh, đánh giá 24 đến 48 giờ | Đỏ lan, sốt, khối dao động |
-| Viêm nhiễm khuẩn | Dicloxacillin 500 mg 4 lần/ngày hoặc cephalexin 500 mg 4 lần/ngày, 10 đến 14 ngày, tiếp tục bú | Không cải thiện sau 48 giờ: nuôi cấy sữa, nghĩ MRSA, siêu âm phlegmon, áp xe |
+| Viêm nhiễm khuẩn | Viêm vú nhiễm khuẩn ở mẹ cho bú: dicloxacillin hoặc flucloxacillin 500 mg uống 4 lần mỗi ngày trong 10 đến 14 ngày, hoặc cephalexin 500 mg uống 4 lần mỗi ngày trong 10 đến 14 ngày, tiếp tục cho bú và hẹn đánh giá lại trong 24 đến 48 giờ. | Không cải thiện sau 48 giờ: nuôi cấy sữa, nghĩ MRSA, siêu âm phlegmon, áp xe |
+| Hàng hai viêm nhiễm khuẩn | Clindamycin 300 mg uống 4 lần mỗi ngày trong 10 đến 14 ngày; Trimethoprim-sulfamethoxazole DS 160/800 mg uống 2 lần mỗi ngày trong 10 đến 14 ngày không dùng cho mẹ của trẻ thiếu men G6PD; trẻ sinh non, vàng da, đang bệnh hoặc dưới 30 ngày tuổi thì ưu tiên thuốc thay thế và hội chẩn nhi, dược lâm sàng. | Tiêu chảy do Clostridioides difficile, dị ứng, trẻ thiếu G6PD |
+| Giảm đau viêm cấp | Ibuprofen 800 mg uống mỗi 8 giờ, paracetamol 1.000 mg uống mỗi 8 giờ khi không chống chỉ định | Hen hoặc dị ứng aspirin, loét xuất huyết, suy thận, tăng huyết áp, suy tim, aspirin liều thấp, bệnh gan, trùng liều paracetamol |
+| Thuốc ức chế sữa | Pseudoephedrine giảm sữa, tránh thai estrogen theo mốc 21, 30 và 42 ngày kèm yếu tố huyết khối, cabergoline ngày đầu 1 mg một liều hoặc sữa đã thành lập 0,25 mg mỗi 12 giờ trong 2 ngày, không liều đơn trên 0,25 mg | Pseudoephedrine cấm tăng huyết áp nặng, mạch vành nặng, thuốc ức chế monoamine oxidase; cabergoline cấm tiền sản giật, tăng huyết áp sau sinh, loạn thần sau sinh, bệnh van tim, xơ hóa, đổi ý muốn bú lại |
 | Sữa phòng 4 giờ, lạnh 4 ngày, đông 6 đến 12 tháng | Ghi nhãn, để trong tủ, không rã đông vi sóng | Quá hạn, mùi chua bất thường, trẻ sinh non bệnh nặng |
 
-&emsp;Liều kháng sinh trên là liều ABM cho viêm vú nhiễm khuẩn ở người cho bú; vẫn phải cá thể hóa theo dị ứng, bệnh kèm, kháng sinh đồ địa phương và phác đồ cơ sở, nhất là khi đổi sang hàng hai clindamycin hoặc trimethoprim-sulfamethoxazole; tránh trimethoprim-sulfamethoxazole khi trẻ thiếu men G6PD và ưu tiên thuốc thay thế khi trẻ sinh non, vàng da hoặc đang bệnh theo LactMed.
+&emsp;Liều kháng sinh trên là liều ABM cho viêm vú nhiễm khuẩn ở người cho bú; vẫn phải cá thể hóa theo dị ứng, bệnh kèm, tương tác đích danh ở mục 5.4, kháng sinh đồ địa phương và phác đồ cơ sở.
+
+&emsp;Trimethoprim-sulfamethoxazole DS 160/800 mg uống 2 lần mỗi ngày trong 10 đến 14 ngày không dùng cho mẹ của trẻ thiếu men G6PD; trẻ sinh non, vàng da, đang bệnh hoặc dưới 30 ngày tuổi thì ưu tiên thuốc thay thế và hội chẩn nhi, dược lâm sàng.
 
 &emsp;Không chép liều từ bài học thành đơn thuốc khi chưa khám.
 
@@ -955,6 +1133,8 @@ Mẹ hoặc trẻ có vấn đề khi bú
 
 &emsp;Không cải thiện sau chăm sóc bảo tồn và có triệu chứng toàn thân làm thay đổi quyết định sang kháng sinh.
 
+&emsp;Viêm vú nhiễm khuẩn ở mẹ cho bú: dicloxacillin hoặc flucloxacillin 500 mg uống 4 lần mỗi ngày trong 10 đến 14 ngày, hoặc cephalexin 500 mg uống 4 lần mỗi ngày trong 10 đến 14 ngày, tiếp tục cho bú và hẹn đánh giá lại trong 24 đến 48 giờ.
+
 &emsp;Lỗi hay mắc là ngừng bú bên viêm, khiến ứ sữa nặng hơn.
 
 ### 10.3. Case 3 — Diễn tiến xấu thành áp xe
@@ -1007,6 +1187,8 @@ Mẹ hoặc trẻ có vấn đề khi bú
 - Tiếp tục bú trong viêm vú thường giúp dẫn lưu.
 - Mọi bổ sung sữa cần kế hoạch quay lại bú mẹ và cân lại.
 - Tra thuốc trước khi cấm bú.
+- Viêm vú nhiễm khuẩn ở mẹ cho bú: dicloxacillin hoặc flucloxacillin 500 mg uống 4 lần mỗi ngày trong 10 đến 14 ngày, hoặc cephalexin 500 mg uống 4 lần mỗi ngày trong 10 đến 14 ngày, tiếp tục cho bú và hẹn đánh giá lại trong 24 đến 48 giờ.
+- Chống chỉ định thật với sữa mẹ rất ít — không cho bú và không cho uống sữa vắt: trẻ galactosemia cổ điển, mẹ nhiễm HTLV-1 hoặc HTLV-2, mẹ đang dùng chất gây nghiện bất hợp pháp như opioid bất hợp pháp, PCP hoặc cocaine, Ebola nghi ngờ hoặc xác định, HIV không điều trị hoặc chưa ức chế virus; còn lại phân biệt tạm ngừng bú trực tiếp, tạm không dùng sữa vắt, hay vẫn bú được.
 - Ghi nhãn sữa trữ ngay khi vắt.
 - Hẹn lại gần là một phần điều trị, không phải lời dặn phụ.
 
@@ -1027,7 +1209,7 @@ Mẹ hoặc trẻ có vấn đề khi bú
 7. Áp xe cần siêu âm và dẫn lưu, kháng sinh không thay dẫn lưu.
 
 8. Sụt cân nhiều, ít tã, li bì và vàng da dấu báo cần đánh giá nhi và bilirubin.
-9. Chống chỉ định thật ít, thuốc phải tra từng loại trước khi ngừng bú; herpes simplex trên vú thì không bú trực tiếp và không dùng sữa vắt bên tổn thương, bỏ sữa bên đó đến khi lành, bên lành bú hoặc vắt khi che kín tổn thương và vệ sinh tay, dụng cụ.
+9. Chống chỉ định thật rất ít, xem câu chuẩn ở mục 5.8; thuốc phải tra từng loại trước khi ngừng bú; herpes simplex trên vú thì không bú trực tiếp và không dùng sữa vắt bên tổn thương, bỏ sữa bên đó đến khi lành, bên lành bú hoặc vắt khi che kín tổn thương và vệ sinh tay, dụng cụ.
 10. Trữ sữa đúng thời gian, ghi nhãn và HIV cần hội chẩn cá thể, bảo mật.
 
 ### 12.1. Checklist trước khi mẹ rời phòng khám
@@ -1053,9 +1235,7 @@ Mẹ hoặc trẻ có vấn đề khi bú
 
 ## 13. GIỚI HẠN BẰNG CHỨNG
 
-&emsp;Kết quả citation_audit: tổng 10 lượt trích dẫn, 5 đạt, 5 WARN, 0 BLOCK.
-
-&emsp;WARN lượt 2 — ACOG Breastfeeding Challenges, Obstetrics and Gynecology, 2021, xem §14 mục 2: tạp chí hạng cao kèm nhận định cụ thể, cần đối chiếu toàn văn.
+&emsp;Kết quả kiểm tra trích dẫn: tổng 10 lượt trích dẫn, 6 đạt, 4 WARN, 0 BLOCK.
 
 &emsp;WARN lượt 3 — Academy of Breastfeeding Medicine Clinical Protocol số 36, Breastfeeding Medicine, 2022, xem §14 mục 3: tạp chí chưa có trong bản đồ phân hạng kèm nhận định cụ thể, cần kiểm chứng mức liên quan chủ đề.
 
@@ -1069,7 +1249,7 @@ Mẹ hoặc trẻ có vấn đề khi bú
 
 &emsp;Bài chưa đối chiếu kháng sinh đồ MRSA tại Việt Nam và tình trạng sẵn có dicloxacillin tại từng cơ sở.
 
-&emsp;Abstract của ABM trong evidence bundle chỉ nêu phạm vi giao thức, chi tiết liều nằm ngoài abstract và đã ghi rõ tại chỗ dạy ở mục 5.4 và bảng mục 8.
+&emsp;Abstract công bố của ABM chỉ nêu phạm vi giao thức, chi tiết liều nằm ngoài abstract và đã ghi rõ tại chỗ dạy ở mục 5.4 và bảng mục 8.
 
 &emsp;Giới hạn trữ sữa và chống chỉ định: thời gian trữ sữa và chống chỉ định theo CDC cho trẻ đủ tháng khỏe mạnh tại Hoa Kỳ; riêng herpes simplex trên vú theo hướng dẫn CDC về HSV và cho bú, quyết định bú lại bên tổn thương dựa trên tổn thương đã lành hay chưa.
 
@@ -1087,14 +1267,26 @@ Mẹ hoặc trẻ có vấn đề khi bú
 
 &emsp;Ảnh ngậm bắt và viêm vú là ảnh giáo dục y tế, không chứng minh mọi trường hợp tương tự đều cùng chẩn đoán.
 
+&emsp;Giới hạn NICE và ACOG: mốc đi khám hơn 24 giờ lấy từ NICE NG194 bản web chính thức, bản tóm tắt kiến thức lâm sàng NICE về viêm vú chưa mở được toàn văn nên bài không dạy liều erythromycin như khuyến cáo NICE; ACOG 2021 mới đối chiếu abstract chính thức, chi tiết từng thuốc ngoài abstract đã gắn nhãn tại mục 4 và tra LactMed, nhãn thuốc tại mục 5.4 và 5.9b.
+
+&emsp;Giới hạn thuốc ức chế sữa: liều cabergoline phân hai nhánh phòng tiết sữa ngày đầu và ức chế tiết sữa đã thành lập lấy từ SmPC Dostinex và hướng dẫn MSF, không phải thử nghiệm tại Việt Nam; quyết định ức chế sữa cần tư vấn cá nhân vì khôi phục sữa sau cabergoline rất khó.
+
+&emsp;Giới hạn tương tác ibuprofen: bài nêu đích danh nhóm thuốc cần hỏi và tra, chưa trích nguyên văn từng tương tác, không dạy số mức tăng nguy cơ.
+
 ## 14. TÀI LIỆU THAM KHẢO
 
 1. American College of Obstetricians and Gynecologists. Optimizing Support for Breastfeeding as Part of Obstetric Practice. Obstetrics and Gynecology, 2018. PMID: 30247365 — Tóm tắt: hỗ trợ nuôi con bằng sữa mẹ là một phần chăm sóc sản khoa và cần tư vấn, theo dõi sau sinh.
-2. American College of Obstetricians and Gynecologists. Breastfeeding Challenges. Obstetrics and Gynecology, 2021. PMID: 33481531 — Tóm tắt: đánh giá và xử trí đau, cương sữa, viêm vú và các thách thức khi cho bú.
+2. American College of Obstetricians and Gynecologists. Breastfeeding Challenges. Obstetrics and Gynecology, 2021. PMID: 33481531 — Tóm tắt: đau hoặc tổn thương đầu vú kéo dài, khám tập trung phân biệt nguyên nhân đau, sàng lọc trầm cảm sau sinh và tư vấn thuốc dựa trên nguồn chuyên dụng; chi tiết cương sữa, viêm vú và nguồn sữa trong bài là áp dụng ngoài abstract.
 3. Mitchell KB và cộng sự, Academy of Breastfeeding Medicine. Academy of Breastfeeding Medicine Clinical Protocol #36: The Mastitis Spectrum, Revised 2022. Breastfeeding Medicine, 2022. PMID: 35576513 — Toàn văn: https://journals.sagepub.com/doi/full/10.1089/bfm.2022.29207.kbm — Tóm tắt: viêm vú là một phổ viêm và phù gồm cương sữa, hẹp ống dẫn, viêm thể viêm, viêm nhiễm khuẩn, ổ viêm phlegmon và áp xe; ưu tiên bú sinh lý, giảm viêm, tránh xoa bóp sâu, hút kiệt và dùng kháng sinh đúng nấc nhiễm khuẩn.
 4. Meek JY, Noble L, American Academy of Pediatrics. Breastfeeding and the Use of Human Milk. Pediatrics, 2022. PMID: 35921640 — Tóm tắt: ủng hộ bú mẹ hoàn toàn giai đoạn đầu và tiếp tục cùng ăn bổ sung.
 5. Kemper AR và cộng sự, American Academy of Pediatrics. Management of Hyperbilirubinemia in the Newborn Infant. Pediatrics, 2022. PMID: 35927462 — Tóm tắt: đánh giá vàng da sơ sinh theo tuổi, nguy cơ và bilirubin để quyết định điều trị.
 6. World Health Organization và UNICEF. Infant and young child feeding. Tài liệu hướng dẫn hiện hành — Tóm tắt: bú sớm, bú hoàn toàn giai đoạn đầu và tiếp tục cùng ăn bổ sung.
 7. Centers for Disease Control and Prevention. Herpes Simplex Virus and Breastfeeding. Hướng dẫn hiện hành — Tóm tắt: tổn thương herpes trên vú thì tạm ngừng bú bên tổn thương, không cho uống và bỏ sữa vắt từ bên đó đến khi lành, bên lành có thể bú hoặc dùng sữa vắt khi che kín tổn thương và vệ sinh tay, dụng cụ.
 8. Drugs and Lactation Database (LactMed). Trimethoprim-Sulfamethoxazole. https://www.ncbi.nlm.nih.gov/books/NBK501289/ — Tài liệu tra cứu hiện hành — Tóm tắt: cân nhắc thuốc thay thế khi trẻ sinh non, vàng da hoặc đang bệnh và tránh khi trẻ thiếu men G6PD.
-9. Centers for Disease Control and Prevention. Breast Milk Storage and Preparation; Contraindications to Breastfeeding. Tài liệu hiện hành — Tóm tắt: thời gian trữ sữa, chống chỉ định và tình huống tạm ngừng bú.
+9. Centers for Disease Control and Prevention. Breast Milk Storage and Preparation; Contraindications to Breastfeeding, cập nhật 08/12/2025. https://www.cdc.gov/breastfeeding-special-circumstances/hcp/contraindications/ — Tóm tắt: chống chỉ định thật, tạm ngừng bú trực tiếp, tạm không dùng sữa vắt và lối ra khi tạm ngừng.
+10. National Institute for Health and Care Excellence. Postnatal care, NICE guideline NG194, 2021. https://www.nice.org.uk/guidance/ng194/chapter/Recommendations — Tóm tắt: đỏ và sưng vú nặng lên kéo dài hơn 24 giờ dù tự chăm sóc thì đi khám ngay.
+11. Drugs and Lactation Database (LactMed). Pseudoephedrine, sửa 20/04/2026, https://www.ncbi.nlm.nih.gov/sites/books/NBK501085/; Erythromycin, Contraceptives Oral Combined, Cabergoline và Bromocriptine, tài liệu tra cứu hiện hành — Tóm tắt: pseudoephedrine giảm sản xuất sữa, erythromycin qua sữa cần theo dõi trẻ, tránh thai phối hợp chứa estrogen có lệch khuyến cáo giữa các hệ thống, bromocriptine không dùng ức chế sữa.
+12. Centers for Disease Control and Prevention. U.S. Medical Eligibility Criteria for Contraceptive Use, 2024, appendix. https://www.cdc.gov/mmwr/volumes/73/rr/rr7304a1_appendix.htm — Tóm tắt: tránh thai phối hợp chứa estrogen khi cho bú phân tầng theo mốc 21, 30 và 42 ngày sau sinh.
+13. Nhãn thuốc FDA qua DailyMed và openFDA: dicloxacillin, cephalexin, clindamycin hydrochloride uống, sulfamethoxazole-trimethoprim, ibuprofen, erythromycin uống, metoclopramide, pseudoephedrine, bản hiện hành truy cập 02/01/2027 — Tóm tắt: chống chỉ định và tương tác đích danh tại mục 5.4 và 5.9b.
+14. Dostinex Tablets Summary of Product Characteristics, electronic Medicines Compendium, https://www.medicines.org.uk/emc/medicine/10003; Médecins Sans Frontières Medical Guidelines, Cabergoline oral, https://medicalguidelines.msf.org/en/viewport/EssDr/english/cabergoline-oral-16685428.html — Tóm tắt: phân biệt phòng tiết sữa ngay sau sinh với ức chế tiết sữa đã thành lập, chống chỉ định và tương tác đích danh.
+15. Flucloxacillin prescribing information, National Institute for Health and Care Excellence Clinical Knowledge Summaries, https://cks.nice.org.uk/topics/leg-ulcer-venous/prescribing-information/flucloxacillin/ — Tóm tắt: chống chỉ định tiền sử vàng da hoặc rối loạn gan liên quan flucloxacillin và tương tác đích danh.
