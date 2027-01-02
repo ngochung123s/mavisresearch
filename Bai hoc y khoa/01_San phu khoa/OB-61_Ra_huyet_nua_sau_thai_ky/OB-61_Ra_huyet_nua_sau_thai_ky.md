@@ -2,6 +2,20 @@
 
 **Ngày:** 2026-12-29 | **Chuyên khoa:** Sản phụ khoa | **Đối tượng:** Bác sĩ, học viên sau đại học và người học mất gốc cần học từ nền tảng
 
+> 🚨 **BOX ĐỎ — RA HUYẾT NỬA SAU THAI KỲ, LÀM NGAY:**
+> 1. Gọi sản cấp cao, gây mê, ngân hàng máu, phòng mổ và sơ sinh ngay.
+> 2. Hai đường truyền tĩnh mạch lớn, lấy máu, nhóm máu, fibrinogen và dự trù máu.
+> 3. Không khám âm đạo bằng tay khi chưa loại trừ rau tiền đạo.
+> 4. Mẹ sốc hoặc chảy máu không kiểm soát: hồi sức truyền máu và sinh cấp cứu.
+> 5. Đau co cứng kèm tim thai chậm: rau bong non hoặc vỡ tử cung, mổ cấp cứu ngay.
+> 6. Ối vỡ ra huyết kèm tim thai chậm: mạch máu tiền đạo rách, mổ cấp cứu cứu thai.
+> 7. Đau đột ngột trên sẹo mổ cũ, mất ngôi thai: vỡ tử cung, không chờ siêu âm khẳng định.
+> 8. Đo máu mất bằng dụng cụ, theo dõi chỉ số sốc, nước tiểu và fibrinogen lặp lại.
+> 9. Corticoid và magie không trì hoãn sinh cấp cứu khi mẹ hoặc thai suy.
+> 10. Tuyến cơ sở: hồi sức, giữ đường truyền, chuyển tuyến khẩn có nhân viên đi kèm.
+
+**Hệ thuốc bài này theo:** thuốc co hồi và đích truyền máu theo WHO 2025, acid tranexamic theo bảng nhãn cho DIC và thận, anti-D hệ 300 microgam; mốc sinh theo SMFM và ACOG, hệ RCOG lệch ghi ngay cạnh, không trộn hai hệ trong cùng y lệnh. Chống chỉ định đứng trước liều ở §8, người bị cấm thuốc đầu tay luôn có lối ra ghi sẵn.
+
 ---
 
 ## 0. TỔNG QUAN — VÌ SAO BÀI NÀY QUAN TRỌNG?
@@ -111,7 +125,7 @@
 
 &emsp;Tim thai chậm gợi ý rau bong non dù máu ra ngoài ít.
 
-&emsp;Chỉ số sốc (shock index) là mạch chia huyết áp tâm thu, tăng là cảnh báo mất máu đáng kể cần đánh giá lại ngay
+&emsp;Chỉ số sốc (shock index) là mạch chia huyết áp tâm thu, tăng là cảnh báo mất máu đáng kể cần đánh giá lại ngay; chỉ số sốc trên 1 là một dấu hiệu huyết động bất thường trong tiêu chí băng huyết sau sinh của WHO 2025 khi máu mất đo được từ 300 mL trở lên, không phải ngưỡng độc lập trước sinh
 
 &emsp;Tăng sớm trước khi huyết áp tụt rõ
 
@@ -125,11 +139,11 @@
 
 &emsp;Nhưng không trì hoãn sinh cấp cứu khi mẹ hoặc thai suy.
 
-&emsp;Anti-D 300 microgam trong 72 giờ cho mẹ RhD âm chưa đồng miễn dịch sau ra huyết nửa sau thai kỳ khi thai RhD dương hoặc chưa biết (theo nhãn DailyMed RhoGAM (xem §14, mục 12))
+&emsp;Anti-D 300 microgam, tương đương 1.500 IU, tiêm bắp trong 72 giờ cho mẹ RhD âm chưa đồng miễn dịch sau ra huyết nửa sau thai kỳ khi thai RhD dương hoặc chưa biết, lấy mẫu định lượng truyền máu thai mẹ trước tiêm khi được, bổ sung liều khi phơi nhiễm trên 15 mL hồng cầu thai (theo nhãn DailyMed RhoGAM (xem §14, mục 12) và §8)
 
 &emsp;Vì máu thai vào tuần hoàn mẹ gây đồng miễn dịch cho thai kỳ sau.
 
-&emsp;Thuốc giảm co chỉ dùng ngắn hạn chọn lọc khi chuyển dạ sinh non và không có chống chỉ định như rau bong non
+&emsp;Thuốc giảm co chỉ cân nhắc tối đa 48 giờ ở rau tiền đạo có triệu chứng để đủ corticoid khi mẹ thai ổn định, không khâu vòng cổ tử cung; cấm khi rau bong non, chảy máu nặng, nhiễm trùng ối hoặc suy thai, liều và chống chỉ định ở §8
 
 &emsp;Nhiễm trùng ối hoặc suy thai
 
@@ -209,7 +223,7 @@
 
 > 1. Mốc sinh rau tiền đạo, cài răng lược, mạch máu tiền đạo ổn định?
 >
-> *(Đáp án: Rau tiền đạo ổn định sinh 36 đến 37 tuần 6 ngày theo abstract SMFM; bánh nhau cài răng lược ổn định sinh 34 đến 37 tuần theo abstract SMFM, thời điểm cụ thể tại trung tâm đa chuyên khoa; mạch máu tiền đạo ổn định sinh 34 đến 37 tuần theo abstract SMFM.)*
+> *(Đáp án: rau tiền đạo ổn định sinh 36 tuần 0 ngày đến 37 tuần 6 ngày; bánh nhau cài răng lược hệ chính ACOG/SMFM sinh 34 tuần 0 ngày đến 35 tuần 6 ngày tại trung tâm đa chuyên khoa, RCOG 2026 chỉ cân nhắc 36 tuần 1 ngày đến 37 tuần 0 ngày khi không có nguy cơ sinh non và không ra huyết trước sinh, ca đã ra huyết theo hệ ACOG/SMFM; mạch máu tiền đạo ổn định sinh 34 đến 37 tuần.)*
 
 ## 2. CƠ CHẾ — TỪ SINH LÝ BÌNH THƯỜNG ĐẾN BIẾN CHỨNG
 
@@ -240,7 +254,7 @@ Bánh nhau bám đoạn dưới tử cung che cổ tử cung
 ```text
 Ra huyết không đau, tử cung mềm, bánh nhau che lỗ trong cổ tử cung
 → Rau tiền đạo, cấm khám âm đạo bằng tay trước khi biết vị trí bánh nhau
-→ Ổn định thì mổ chủ động 36 đến 37 tuần 6 ngày theo abstract SMFM
+→ Ổn định thì mổ chủ động 36 tuần 0 ngày đến 37 tuần 6 ngày
 → Chảy máu lại, chuyển dạ hoặc suy thai thì mổ cấp cứu bất kể mốc chủ động
 ```
 
@@ -264,7 +278,7 @@ Mạch máu giường bánh nhau vỡ, bánh nhau bong khỏi thành tử cung
 Đau co cứng, máu ra ít, fibrinogen thấp, siêu âm không thấy máu tụ
 → Rau bong non máu ẩn, siêu âm âm tính không loại trừ chẩn đoán
 → Hồi sức, đo máu mất, lặp lại fibrinogen và hemoglobin, dự trù máu lớn
-→ Khi chảy máu giữ hemoglobin trên 8,0 g/dL và fibrinogen trên 2 g/L, sinh nhanh (theo toàn văn RCOG GTG52 (xem §14, mục 6))
+→ Khi chảy máu, đang chảy máu lớn theo hệ WHO 2025: fibrinogen giữ từ 2,0 g/L trở lên, hemoglobin duy trì trên 7,0 g/dL, tiểu cầu truyền 5–10 mL/kg khi dưới 50.000 mỗi microlit kèm chảy máu vi mạch hoặc dưới 50.000 kèm DIC rõ, đang chảy hoặc sắp sinh–mổ, khoảng 50.000–74.000 chỉ truyền sớm khi DIC rõ kèm chảy máu vi mạch và sắp sinh–mổ theo hội chẩn huyết học; hệ RCOG lệch hemoglobin trên 8,0 g/dL và truyền tiểu cầu khi dưới 75.000 mỗi microlit để duy trì trên 50.000 mỗi microlit ghi để nhận diện, không trộn trong cùng y lệnh (xem §8), sinh nhanh
 ```
 
 &emsp;Chốt cơ chế ra huyết nửa sau: máu có thể của mẹ hoặc của thai, và lượng máu ra ngoài không đo được lượng máu ẩn.
@@ -289,7 +303,7 @@ Mạch máu thai chạy trong màng ối trước cổ tử cung
 Ối vỡ kèm ra huyết đỏ và tim thai chậm đột ngột, huyết áp mẹ bình thường
 → Mạch máu tiền đạo rách, máu mất là máu thai nên mẹ chưa sốc
 → Mổ lấy thai cấp cứu ngay, báo sơ sinh chuẩn bị truyền máu cho trẻ
-→ Ổn định chưa vỡ thì mổ chủ động 34 đến 37 tuần theo abstract SMFM
+→ Ổn định chưa vỡ thì mổ chủ động 34 đến 37 tuần
 ```
 
 ### 2.4. Chuỗi cơ chế 4: sẹo tử cung, cơn co và vỡ tử cung
@@ -340,7 +354,7 @@ Sẹo tử cung và rau tiền đạo, bánh nhau bám sâu vào cơ tử cung
 ```text
 Rau tiền đạo trên sẹo mổ cũ kèm lacunae và mất vùng sáng sau bánh nhau
 → Bánh nhau cài răng lược, chuyển trung tâm đa chuyên khoa trước chuyển dạ
-→ Mổ chủ động trong khoảng 34 đến 37 tuần theo abstract SMFM tại trung tâm
+→ Mổ chủ động 34 tuần 0 ngày đến 35 tuần 6 ngày theo hệ ACOG/SMFM tại trung tâm; RCOG 2026 chỉ cân nhắc 36 tuần 1 ngày đến 37 tuần 0 ngày khi không nguy cơ sinh non và không ra huyết trước sinh
 → Không cố bóc bánh nhau, kế hoạch cắt tử cung và truyền máu lớn đã bàn trước
 ```
 
@@ -349,7 +363,7 @@ Rau tiền đạo trên sẹo mổ cũ kèm lacunae và mất vùng sáng sau b�
 
 > 1. Corticoid và magie mốc nào, khi nào không chờ?
 >
-> *(Đáp án: Corticoid 24 tuần 0 ngày đến 33 tuần 6 ngày khi sinh non nguy cơ (theo abstract ACOG corticoid (xem §14, mục 8) và theo toàn văn WHO corticoid (xem §14, mục 9)); corticoid muộn chỉ betamethasone 34 tuần 0 ngày đến 36 tuần 6 ngày khi chưa từng dùng, sinh dự kiến trong 7 ngày và theo dõi bảo tồn, điều kiện theo abstract SMFM và thuốc theo abstract ACOG corticoid (xem §14, mục 8); magie bảo vệ não theo ACOG trước 32 tuần (xem §14, mục 10), còn NICE NG25 đề nghị 24 tuần 0 ngày đến 29 tuần 6 ngày và cân nhắc 30 tuần 0 ngày đến 33 tuần 6 ngày khi chuyển dạ non tháng đã xác lập hoặc sinh non chủ động trong 24 giờ, liều 4 g trong 15 phút rồi 1 g mỗi giờ tới sinh hoặc 24 giờ (xem §14, mục 11); chảy máu hoạt động không trì hoãn sinh để đủ corticoid theo abstract SMFM.)*
+> *(Đáp án: Corticoid 24 tuần 0 ngày đến 33 tuần 6 ngày khi sinh non nguy cơ (theo abstract ACOG corticoid (xem §14, mục 8) và theo toàn văn WHO corticoid (xem §14, mục 9)); corticoid muộn chỉ betamethasone 12 mg tiêm bắp 2 liều cách 24 giờ, 34 tuần 0 ngày đến 36 tuần 6 ngày khi thai đơn, chưa từng dùng, nguy cơ cao sinh trong 7 ngày và trước 37 tuần, không đái tháo đường trước thai, không viêm màng ối, không đa thai ngoài điều kiện ALPS, theo dõi hạ đường huyết sơ sinh và đường huyết mẹ (xem §14, mục 8); magie bảo vệ não theo ACOG trước 32 tuần (xem §14, mục 10), còn NICE NG25 đề nghị 24 tuần 0 ngày đến 29 tuần 6 ngày và cân nhắc 30 tuần 0 ngày đến 33 tuần 6 ngày khi chuyển dạ non tháng đã xác lập hoặc sinh non chủ động trong 24 giờ, liều 4 g trong 15 phút rồi 1 g mỗi giờ tới sinh hoặc 24 giờ (xem §14, mục 11); chảy máu hoạt động không trì hoãn sinh để đủ corticoid theo abstract SMFM.)*
 
 ## 3. CHẨN ĐOÁN VÀ PHÂN LUỒNG
 
@@ -385,7 +399,7 @@ Rau tiền đạo trên sẹo mổ cũ kèm lacunae và mất vùng sáng sau b�
 
 &emsp;Siêu âm chỉ hỗ trợ và không trì hoãn sinh cấp cứu để chờ hình ảnh đẹp.
 
-> 🚨 **BOX ĐỎ — MỔ CẤP CỨU VÀ HỒI SỨC NGAY:** chảy máu nhiều, mạch nhanh huyết áp tụt, chỉ số sốc tăng → sốc mất máu → hồi sức truyền máu và sinh cấp cứu. Đau bụng co cứng, tim thai chậm → rau bong non hoặc vỡ tử cung → mổ cấp cứu ngay. Ối vỡ ra huyết tim thai chậm → mạch máu tiền đạo rách → mổ cấp cứu cứu thai, chuẩn bị truyền máu cho trẻ sơ sinh. Đau đột ngột trên sẹo mổ cũ, mất ngôi thai → vỡ tử cung → mổ cấp cứu, không chờ siêu âm khẳng định.
+> 🚨 **BOX ĐỎ — xem BOX ĐỎ đầu bài:** sốc, đau co cứng kèm tim thai chậm, ối vỡ ra huyết kèm tim thai chậm, hoặc đau đột ngột trên sẹo cũ đều là sinh cấp cứu kèm hồi sức, không chờ chẩn đoán hoàn chỉnh.
 
 ### 3.3. Xét nghiệm và chuẩn bị máu
 
@@ -427,7 +441,7 @@ Rau tiền đạo trên sẹo mổ cũ kèm lacunae và mất vùng sáng sau b�
 
 > 1. TXA và fibrinogen ngưỡng nào?
 >
-> *(Đáp án: TXA 1 g tĩnh mạch trong 10 phút, trong 3 giờ sau sinh, lặp lại 1 lần sau 30 phút nếu còn chảy (theo toàn văn FIGO băng huyết (xem §14, mục 5)); fibrinogen giữ trên 200 mg/dL, tức trên 2 g/L khi chảy máu lớn (theo toàn văn RCOG GTG52 (xem §14, mục 6)); FIGO đặt đích fibrinogen ít nhất 150 đến 200 mg/dL trong băng huyết sau sinh (theo toàn văn FIGO băng huyết (xem §14, mục 5)).)*
+> *(Đáp án: TXA chỉ sau sinh khi băng huyết và đủ điều kiện: creatinin dưới 120 µmol/L và không DIC thì 1 g tĩnh mạch truyền trong 10 phút trong 3 giờ sau sinh, liều hai 1 g chỉ tự động khi còn chảy sau 30 phút hoặc tái chảy trong 24 giờ sau liều đầu; DIC giữ cả liều đầu, chỉ cho khi tiêu sợi huyết chiếm ưu thế kèm chảy máu nặng cấp và có xét nghiệm cùng chuyên môn huyết học, hội chẩn song song, liều đơn; creatinin 120–249 µmol/L cho 10 mg/kg tĩnh mạch truyền trong 10 phút, trần 1 g, không tự cho 1 g cố định, không liều hai tự động; từ 250 µmol/L trở lên, lọc máu hoặc thiểu niệu–vô niệu kéo dài không tự cho, hội chẩn ngay, nếu cho thì liều đơn 10 mg/kg trần 1 g (250–500 µmol/L) hoặc 5 mg/kg trần 1 g (trên 500 µmol/L); thuyên tắc đã biết, tiền sử co giật, xuất huyết dưới nhện và quá mẫn là chống chỉ định, cấm tiêm dưới nhện hoặc ngoài màng cứng, tránh đồng thời yếu tố IX hoặc phức hợp prothrombin (xem §8); fibrinogen giữ từ 2,0 g/L trở lên khi đang chảy máu theo hệ WHO 2025, dưới 2,0 g/L bù ngay cryoprecipitate 2 pool, khoảng 8–10 đơn vị, đo lại (xem §8).)*
 
 ## 4. BẰNG CHỨNG & GUIDELINES — CHỈ GIỮ ĐIỂM ĐỔI QUYẾT ĐỊNH
 
@@ -450,9 +464,9 @@ Rau tiền đạo trên sẹo mổ cũ kèm lacunae và mất vùng sáng sau b�
 
 &emsp;Corticoid muộn và mốc sinh theo nguyên nhân là hai quyết định riêng, không để chờ corticoid làm chậm sinh cấp cứu.
 
-&emsp;Ngưỡng sinh theo abstract SMFM cho ra huyết non tháng muộn ổn định: rau tiền đạo không chảy máu sinh 36 tuần đến 37 tuần 6 ngày, bánh nhau cài răng lược và mạch máu tiền đạo sinh trong khoảng 34 đến 37 tuần, corticoid muộn chỉ betamethasone khi 34 tuần 0 ngày đến 36 tuần 6 ngày, chưa từng dùng và sinh dự kiến trong 7 ngày (thuốc theo abstract ACOG corticoid (xem §14, mục 8)), nhưng không trì hoãn sinh cấp cứu để chờ corticoid (late preterm vaginal bleeding, placenta previa, placenta accreta, vasa previa, antenatal corticosteroids, delivery not delayed in active hemorrhage). theo abstract (PMID: 29079144).
+&emsp;Ngưỡng sinh khi ổn định: rau tiền đạo ổn định sinh 36 tuần 0 ngày đến 37 tuần 6 ngày; bánh nhau cài răng lược hệ chính ACOG/SMFM sinh 34 tuần 0 ngày đến 35 tuần 6 ngày tại trung tâm đa chuyên khoa, RCOG 2026 chỉ cân nhắc 36 tuần 1 ngày đến 37 tuần 0 ngày khi không có nguy cơ sinh non và không ra huyết trước sinh, ca đã ra huyết theo hệ ACOG/SMFM; mạch máu tiền đạo ổn định sinh 34 đến 37 tuần (SMFM Consult #44 năm 2018 (xem §14, mục 2), ACOG/SMFM Obstetric Care Consensus No. 7 năm 2018 (xem §14, mục 19), RCOG Green-top Guideline 27a năm 2026 (xem §14, mục 20)); corticoid muộn chỉ betamethasone 12 mg tiêm bắp 2 liều cách 24 giờ khi 34 tuần 0 ngày đến 36 tuần 6 ngày, thai đơn, chưa từng dùng, nguy cơ cao sinh trong 7 ngày và trước 37 tuần, không đái tháo đường trước thai, không viêm màng ối, không đa thai ngoài điều kiện ALPS, nhưng không trì hoãn sinh cấp cứu để chờ corticoid (PMID: 29079144).
 
-&emsp;Corticoid muộn trong cửa sổ non tháng muộn là betamethasone theo abstract ACOG corticoid (xem §14, mục 8); SMFM nêu điều kiện tuổi thai, chưa từng dùng corticoid, sinh dự kiến trong 7 ngày và theo dõi bảo tồn, không trì hoãn sinh khi chảy máu hoạt động.
+&emsp;Corticoid muộn trong cửa sổ non tháng muộn là betamethasone 12 mg tiêm bắp 2 liều cách 24 giờ theo SMFM Consult #58 năm 2021 (xem §14, mục 22), trích nguyên văn: "we recommend offering a single course of antenatal corticosteroids (2 doses of 12 mg of intramuscular betamethasone 24 hours apart) to patients who meet the inclusion criteria of the Antenatal Late Preterm Steroids trial, ie, those with a singleton pregnancy between 34 0/7 and 36 6/7 weeks of gestation who are at high risk of preterm birth within the next 7 days and before 37 weeks of gestation"; SMFM Consult #44 nêu theo dõi bảo tồn và không trì hoãn sinh khi chảy máu hoạt động.
 
 &emsp;Dạy thế nào: bảo tồn chỉ khi mẹ thai ổn định và có khả năng sinh cấp cứu ngay.
 
@@ -462,7 +476,7 @@ Rau tiền đạo trên sẹo mổ cũ kèm lacunae và mất vùng sáng sau b�
 
 &emsp;Truyền máu sớm
 
-&emsp;Băng huyết sau sinh (postpartum hemorrhage) theo abstract là máu mất tích lũy từ 1.000 mL trở lên hoặc máu mất kèm dấu hiệu giảm thể tích trong 24 giờ sau sinh; bulletin nhấn mạnh yếu tố nguy cơ, đánh giá, dự phòng, quản lý và gói chuẩn hóa (PMID: 28937571). Liều TXA và oxytocin lấy từ FIGO, ngưỡng chảy máu lớn lấy từ RCOG, không gán cho abstract bulletin này.
+&emsp;Băng huyết sau sinh (postpartum hemorrhage) theo abstract là máu mất tích lũy từ 1.000 mL trở lên hoặc máu mất kèm dấu hiệu giảm thể tích trong 24 giờ sau sinh; bulletin nhấn mạnh yếu tố nguy cơ, đánh giá, dự phòng, quản lý và gói chuẩn hóa (PMID: 28937571). Thuốc co hồi và đích truyền máu khi đang chảy máu lớn theo hệ chính WHO 2025, hệ RCOG lệch ghi cạnh để nhận diện, AABB chỉ cho hemoglobin người lớn ổn định, TXA theo bảng nhãn cho DIC và thận, không gán các liều và ngưỡng này cho abstract bulletin.
 
 &emsp;Dạy thế nào: chuẩn bị máu và chế phẩm trước sinh ở mọi ca ra huyết nặng, không chờ sốc rõ.
 
@@ -477,6 +491,10 @@ Rau tiền đạo trên sẹo mổ cũ kèm lacunae và mất vùng sáng sau b�
 &emsp;Phạm vi dự phòng đồng miễn dịch RhD theo abstract ACOG (xem §14, mục 13); cập nhật ACOG dưới 12 tuần không áp cho ra huyết nửa sau thai kỳ hay sau sinh và không làm căn cứ liều cho các quần thể này.
 
 &emsp;Quá 72 giờ vẫn tiêm sớm nhất có thể, vì hướng dẫn BCSH ghi còn một phần bảo vệ nếu tiêm tới 10 ngày sau sự kiện nhạy cảm, đồng thời hỏi ngân hàng máu (theo hướng dẫn BCSH anti-D (xem §14, mục 16)).
+
+&emsp;Chống chỉ định anti-D theo nhãn: phản vệ hoặc phản ứng hệ thống nặng với globulin miễn dịch, thiếu IgA kèm kháng thể kháng IgA và tiền sử quá mẫn với chế phẩm liên quan; mẹ RhD dương hoặc đã đồng miễn dịch thì không ích, không tiêm cho trẻ sơ sinh, chế phẩm RhoGAM chỉ tiêm bắp, không tiêm tĩnh mạch.
+
+&emsp;Rối loạn đông máu hoặc tiểu cầu thấp làm tiêm bắp nguy cơ tụ máu: hội chẩn huyết học và ngân hàng máu trước tiêm, cân nhắc chế phẩm anti-D tiêm tĩnh mạch nếu cơ sở có, không tự đổi đường tiêm của chế phẩm chỉ tiêm bắp; lấy mẫu định lượng truyền máu thai mẹ trước tiêm khi được và hoãn vaccine sống, gồm sởi–quai bị–rubella, theo nhãn và ngân hàng máu.
 
 &emsp;Dạy thế nào: anti-D là dự phòng đồng miễn dịch cho thai kỳ sau, không điều trị chảy máu hiện tại và không trì hoãn hồi sức hay sinh cấp cứu.
 
@@ -493,17 +511,19 @@ Rau tiền đạo trên sẹo mổ cũ kèm lacunae và mất vùng sáng sau b�
 
 ### 4.5. Nguồn đối chiếu: TXA, oxytocin, corticoid, magie và truyền máu.
 
-&emsp;TXA 1 g tĩnh mạch trong 10 phút, trong 3 giờ sau sinh và oxytocin dự phòng 10 IU tĩnh mạch hoặc tiêm bắp theo toàn văn FIGO (xem §14, mục 5); các liều này không gán cho Practice Bulletin băng huyết sau sinh khi abstract của bulletin không chứa liều.
+&emsp;TXA chỉ sau sinh khi băng huyết và đủ điều kiện DIC và thận theo câu chuẩn §8, không dùng dự phòng, không dùng trước sinh thay cầm máu gốc; oxytocin dự phòng 10 IU tiêm bắp hoặc tĩnh mạch chậm, tránh bolus tĩnh mạch nhanh, rồi duy trì theo §8 khi băng huyết; carbetocin 100 microgam một liều duy nhất chỉ dự phòng thay thế, sau khi trẻ đã sinh tiêm bắp hoặc tĩnh mạch chậm trong 1 phút, mổ lấy thai chỉ tĩnh mạch chậm trong 1 phút theo nhãn, không lặp liều, không điều trị đờ tử cung ngang hàng; chống chỉ định dùng trước khi trẻ sinh hoặc để khởi phát chuyển dạ, quá mẫn carbetocin hoặc oxytocin, bệnh gan hoặc thận, bệnh tim mạch nặng và động kinh (xem §14, mục 23).
 
-&emsp;Corticoid thường quy 24 tuần 0 ngày đến 33 tuần 6 ngày khi sinh non nguy cơ trong 7 ngày; non tháng muộn 34 tuần 0 ngày đến 36 tuần 6 ngày chỉ betamethasone, chỉ khi chưa từng dùng và sinh dự kiến trong 7 ngày, theo abstract ACOG (xem §14, mục 8); liều thường quy theo WHO (xem §14, mục 9), không tự thay dexamethasone cho cửa sổ muộn.
+&emsp;Corticoid thường quy 24 tuần 0 ngày đến 33 tuần 6 ngày khi sinh non nguy cơ trong 7 ngày; non tháng muộn 34 tuần 0 ngày đến 36 tuần 6 ngày chỉ betamethasone 12 mg tiêm bắp 2 liều cách 24 giờ, thai đơn, chưa từng dùng, nguy cơ cao sinh trong 7 ngày và trước 37 tuần, không đái tháo đường trước thai, không viêm màng ối, không đa thai ngoài điều kiện ALPS, theo dõi hạ đường huyết sơ sinh và đường huyết mẹ theo SMFM Consult #58 (xem §14, mục 22); liều thường quy theo WHO (xem §14, mục 9), không tự thay dexamethasone cho cửa sổ muộn.
 
 &emsp;Magie bảo vệ não thai: ACOG nêu trước 32 tuần theo abstract (xem §14, mục 10); NICE NG25 phân tầng riêng, thảo luận lúc 23 tuần 0 ngày đến 23 tuần 6 ngày, đề nghị lúc 24 tuần 0 ngày đến 29 tuần 6 ngày, cân nhắc lúc 30 tuần 0 ngày đến 33 tuần 6 ngày, khi chuyển dạ non tháng đã xác lập hoặc sinh non chủ động trong 24 giờ (theo toàn văn NICE NG25 (xem §14, mục 11)).
 
-&emsp;Liều magie NICE 4 g trong 15 phút rồi 1 g mỗi giờ tới sinh hoặc 24 giờ, theo dõi độc tính, giảm hoặc ngừng khi thiểu niệu hoặc suy thận (theo toàn văn NICE NG25 (xem §14, mục 11)).
+&emsp;Liều magie NICE 4 g trong 15 phút rồi 1 g mỗi giờ tới sinh hoặc 24 giờ; hệ ACOG nạp 4 g trong 20–30 phút rồi 1 g mỗi giờ tối đa 24 giờ, chọn một hệ và ghi tên hệ. Chống chỉ định và thận trọng: nhược cơ, blốc tim hoặc tổn thương cơ tim, hôn mê đái tháo đường, hạ calci máu, suy thận hoặc thiểu niệu; tương tác nifedipine gây hạ huyết áp và phù phổi, aminoglycoside và thuốc chẹn thần kinh cơ tăng chẹn thần kinh cơ. Mất phản xạ, thở chậm hoặc thiểu niệu là độc tính: ngừng truyền, hỗ trợ thở và cho calcium gluconate 10% 10 mL, tương đương 1 g, tĩnh mạch trong 10 phút (xem §14, mục 11).
 
 &emsp;Hai hệ cửa sổ magie ghi tên riêng, không gộp thành một mốc.
 
-&emsp;Chảy máu lớn mục tiêu Hb trên 8,0 g/dL, tiểu cầu trên 50.000 mỗi microL, PT và APTT dưới 1,5 lần bình thường, fibrinogen trên 2 g/L; truyền tiểu cầu khi dưới 75.000 mỗi microL để duy trì trên 50.000 theo RCOG (xem §14, mục 6); mẹ ổn định huyết động, không chảy máu tiếp, cân nhắc truyền hồng cầu khi Hb dưới 7,0 g/dL theo abstract AABB ở người lớn ổn định (xem §14, mục 7); AABB không phải ngưỡng riêng cho sản khoa và không áp khi đang chảy máu lớn.
+&emsp;Chảy máu lớn, đang chảy máu lớn theo hệ WHO 2025: fibrinogen giữ từ 2,0 g/L trở lên, hemoglobin duy trì trên 7,0 g/dL, tiểu cầu truyền 5–10 mL/kg khi dưới 50.000 mỗi microlit kèm chảy máu vi mạch hoặc dưới 50.000 kèm DIC rõ, đang chảy hoặc sắp sinh–mổ, khoảng 50.000–74.000 chỉ truyền sớm khi DIC rõ kèm chảy máu vi mạch và sắp sinh–mổ theo hội chẩn huyết học; hệ RCOG lệch hemoglobin trên 8,0 g/dL và truyền tiểu cầu khi dưới 75.000 mỗi microlit để duy trì trên 50.000 mỗi microlit ghi để nhận diện, không trộn trong cùng y lệnh (xem §8).
+
+&emsp;Fibrinogen dưới 2,0 g/L khi đang chảy bù ngay cryoprecipitate 2 pool, khoảng 8–10 đơn vị, hoặc fibrinogen concentrate 25–50 mg/kg tĩnh mạch nếu cơ sở dùng, đo lại sau mỗi đợt; huyết tương 1 đơn vị cho 2 đơn vị hồng cầu khi đông máu chậm và chảy tiếp sau 4 đơn vị hồng cầu, PT hoặc APTT trên 1,5 lần chứng kèm đang chảy hoặc DIC rõ thì huyết tương 12–15 mL/kg theo hội chẩn huyết học, không chờ đủ 4 đơn vị hồng cầu; canxi ion hóa giữ 1,1–1,3 mmol/L, dưới 1,1 mmol/L cho calcium chloride 10% 10 mL tĩnh mạch chậm qua đường truyền lớn rồi đo lại, thận trọng digoxin và không trộn ceftriaxone cùng đường truyền. Mẹ ổn định huyết động, không chảy máu tiếp, cân nhắc truyền hồng cầu khi hemoglobin dưới 7,0 g/dL theo AABB ở người lớn ổn định (xem §14, mục 7); AABB không phải ngưỡng riêng cho sản khoa và không áp khi đang chảy máu lớn.
 
 &emsp;Dạy thế nào: tách ngưỡng đang chảy máu lớn khỏi ngưỡng mẹ ổn định, tách trigger truyền tiểu cầu khỏi mục tiêu duy trì.
 
@@ -545,7 +565,13 @@ Rau tiền đạo trên sẹo mổ cũ kèm lacunae và mất vùng sáng sau b�
 
   - **Vỡ tử cung:** mổ cấp cứu, hồi sức truyền máu, sửa tử cung hoặc cắt tử cung theo tổn thương và ổn định mẹ.
 
-  - **Bánh nhau cài răng lược:** sinh tại trung tâm đa chuyên khoa, kế hoạch mổ và cắt tử cung, truyền máu lớn, không cố bóc bánh nhau.
+  - **Bánh nhau cài răng lược:** sinh tại trung tâm đa chuyên khoa, kế hoạch mổ và cắt tử cung, truyền máu lớn, không cố bóc bánh nhau, không methotrexate bổ trợ khi để bánh nhau tại chỗ, stent niệu quản và can thiệp mạch không thường quy.
+
+  - **Thai chết kèm rau bong non:** mẹ đáp ứng hồi sức thì ưu tiên sinh đường âm đạo và sửa đông máu song song, mổ chỉ vì chỉ định mẹ như chảy không kiểm soát, sụp huyết động dù hồi sức, nghi vỡ tử cung hoặc ngôi không sinh được; không corticoid và magie bảo vệ thai.
+
+  - **Mạch máu tiền đạo đã chẩn đoán:** corticoid cân nhắc lúc 28–32 tuần, cân nhắc nhập viện lúc 30–34 tuần theo triệu chứng, nguy cơ sinh non và khoảng cách tới phòng mổ, kiêng giao hợp và khám âm đạo bằng tay (xem §14, mục 21).
+
+  - **Cực non hoặc thai chưa khả thi:** ưu tiên tính mạng mẹ, bảo tồn chỉ khi mẹ ổn định và hội chẩn sơ sinh cấp cao, chảy đe dọa tính mạng hoặc không đáp ứng hồi sức thì sinh để kiểm soát nguồn chảy bất kể tuổi thai.
 
 ### 5.2b. Hemoglobin khi chảy máu cấp, bảo tồn và hậu sản
 
@@ -555,9 +581,9 @@ Rau tiền đạo trên sẹo mổ cũ kèm lacunae và mất vùng sáng sau b�
 
 &emsp;Ba bối cảnh hemoglobin không dùng chung một ngưỡng: đang chảy máu lớn thì mục tiêu duy trì, ổn định không chảy máu thì ngưỡng cân nhắc truyền cá thể, và trước sinh thì tối ưu sắt và dự trù máu.
 
-&emsp;Ra huyết cấp hoặc băng huyết lớn: không chờ hemoglobin tụt, kích hoạt truyền máu theo lượng máu mất, chỉ số sốc, fibrinogen và đáp ứng hồi sức; mục tiêu duy trì hemoglobin trên 8,0 g/dL khi còn chảy máu (theo toàn văn RCOG GTG52 (xem §14, mục 6)).
+&emsp;Ra huyết cấp hoặc băng huyết lớn: không chờ hemoglobin tụt, kích hoạt truyền máu theo lượng máu mất, chỉ số sốc, fibrinogen và đáp ứng hồi sức; đang chảy máu lớn theo hệ WHO 2025: fibrinogen giữ từ 2,0 g/L trở lên, hemoglobin duy trì trên 7,0 g/dL, tiểu cầu truyền 5–10 mL/kg khi dưới 50.000 mỗi microlit kèm chảy máu vi mạch hoặc dưới 50.000 kèm DIC rõ, đang chảy hoặc sắp sinh–mổ, khoảng 50.000–74.000 chỉ truyền sớm khi DIC rõ kèm chảy máu vi mạch và sắp sinh–mổ theo hội chẩn huyết học; hệ RCOG lệch hemoglobin trên 8,0 g/dL và truyền tiểu cầu khi dưới 75.000 mỗi microlit để duy trì trên 50.000 mỗi microlit ghi để nhận diện, không trộn trong cùng y lệnh (xem §8).
 
-&emsp;Cùng lúc giữ fibrinogen trên 2 g/L, truyền tiểu cầu khi dưới 75.000 mỗi microlit để duy trì trên 50.000 mỗi microlit khi đang chảy máu lớn, PT và APTT dưới 1,5 lần bình thường khi chảy máu lớn (theo toàn văn RCOG GTG52 (xem §14, mục 6)).
+&emsp;Cùng lúc fibrinogen dưới 2,0 g/L khi đang chảy bù ngay cryoprecipitate 2 pool, khoảng 8–10 đơn vị, hoặc fibrinogen concentrate 25–50 mg/kg tĩnh mạch nếu cơ sở dùng, đo lại; huyết tương và canxi ion hóa theo §8, xét nghiệm lặp lại 30–60 phút khi chảy lớn hoặc đang truyền.
 
 &emsp;Bảo tồn rau tiền đạo hoặc mạch máu tiền đạo, mẹ ổn định không chảy máu: tối ưu sắt trước mổ chủ động, hemoglobin dưới 7,0 g/dL hoặc triệu chứng thì hội chẩn truyền cá thể và dự trù máu chéo (theo abstract AABB ở người lớn ổn định huyết động, không phải ngưỡng riêng sản khoa (xem §14, mục 7)).
 
@@ -573,12 +599,12 @@ Rau tiền đạo trên sẹo mổ cũ kèm lacunae và mất vùng sáng sau b�
 
 2. Corticoid theo cửa sổ tuổi thai, hai cửa sổ không thay thuốc cho nhau:
   - Cửa sổ thường quy 24 tuần 0 ngày đến 33 tuần 6 ngày khi sinh non nguy cơ: betamethasone 12 mg tiêm bắp 2 liều cách 24 giờ hoặc dexamethasone 6 mg tiêm bắp 4 liều cách 12 giờ (theo abstract ACOG corticoid (xem §14, mục 8) và theo toàn văn WHO corticoid (xem §14, mục 9)).
-  - Cửa sổ muộn 34 tuần 0 ngày đến 36 tuần 6 ngày, đúng tuổi thai của phác đồ này: chỉ betamethasone, chỉ khi chưa từng dùng corticoid, sinh dự kiến trong 7 ngày và theo dõi bảo tồn, điều kiện theo abstract SMFM và thuốc theo abstract ACOG corticoid (xem §14, mục 8); không thay dexamethasone ở cửa sổ muộn.
+  - Cửa sổ muộn 34 tuần 0 ngày đến 36 tuần 6 ngày, đúng tuổi thai của phác đồ này: chỉ betamethasone 12 mg tiêm bắp 2 liều cách 24 giờ, thai đơn, chưa từng dùng corticoid, nguy cơ cao sinh trong 7 ngày và trước 37 tuần, không đái tháo đường trước thai, không viêm màng ối, không đa thai ngoài điều kiện ALPS, theo dõi hạ đường huyết sơ sinh và đường huyết mẹ (xem §14, mục 8); không thay dexamethasone ở cửa sổ muộn.
  - Anti-D 300 microgam trong 72 giờ nếu mẹ RhD âm chưa đồng miễn dịch và thai RhD dương hoặc chưa biết, định lượng truyền máu thai mẹ khi nghi lượng lớn (theo nhãn DailyMed RhoGAM (xem §14, mục 12))
   - Kiêng giao hợp và khám âm đạo
   - Tư vấn dấu hiệu chảy máu tái phát.
 
-3. Kế hoạch mổ lấy thai chủ động rau tiền đạo ổn định 36 đến 37 tuần 6 ngày theo abstract SMFM; nếu cài răng lược ổn định thì 34 đến 37 tuần theo abstract SMFM, thời điểm cụ thể tại trung tâm đa chuyên khoa
+3. Kế hoạch sinh chủ động khi ổn định: rau tiền đạo ổn định sinh 36 tuần 0 ngày đến 37 tuần 6 ngày; bánh nhau cài răng lược hệ chính ACOG/SMFM sinh 34 tuần 0 ngày đến 35 tuần 6 ngày tại trung tâm đa chuyên khoa, RCOG 2026 chỉ cân nhắc 36 tuần 1 ngày đến 37 tuần 0 ngày khi không có nguy cơ sinh non và không ra huyết trước sinh, ca đã ra huyết theo hệ ACOG/SMFM; mạch máu tiền đạo ổn định sinh 34 đến 37 tuần
   - Mổ cấp cứu ngay nếu chảy máu nặng
   - Chuyển dạ hoặc suy thai.
 
@@ -629,7 +655,7 @@ Rau tiền đạo trên sẹo mổ cũ kèm lacunae và mất vùng sáng sau b�
 
 &emsp;Corticoid và magie khi sinh non nguy cơ
 
-&emsp;Kháng sinh khi ối vỡ non theo phác đồ.
+&emsp;Ối vỡ non kèm ra huyết: kháng sinh và thời điểm sinh theo bài Ối vỡ và phác đồ cơ sở, viêm màng ối là sinh ngay kèm kháng sinh, không trì hoãn sinh để đủ corticoid; bài này không tự kê phác đồ kháng sinh ối vỡ.
 
 &emsp;Mọi ca ra huyết nặng cần ghi lượng máu mất đo được
 
@@ -644,7 +670,7 @@ Rau tiền đạo trên sẹo mổ cũ kèm lacunae và mất vùng sáng sau b�
 
 > 1. Anti-D liều và quần thể nào?
 >
-> *(Đáp án: 300 microgam trong 72 giờ cho mẹ RhD âm chưa đồng miễn dịch, thai RhD dương hoặc chưa biết, biến chứng sản khoa sau 13 tuần theo nhãn DailyMed RhoGAM (xem §14, mục 12); quá 72 giờ vẫn tiêm sớm nhất có thể tới 10 ngày theo BCSH (xem §14, mục 16).)*
+> *(Đáp án: 300 microgam, tương đương 1.500 IU, tiêm bắp trong 72 giờ cho mẹ RhD âm chưa đồng miễn dịch, thai RhD dương hoặc chưa biết, biến chứng sản khoa sau 13 tuần, lấy mẫu định lượng trước tiêm khi được, bổ sung khi phơi nhiễm trên 15 mL hồng cầu thai (xem §14, mục 12); quá 72 giờ vẫn tiêm sớm nhất có thể tới 10 ngày và hỏi ngân hàng máu (xem §14, mục 16); chống chỉ định và lối ra khi rối loạn đông máu ở §8.)*
 
 ### 5.6. Tình huống đổi kế hoạch và mốc đánh giá lại — ra huyết nửa sau thai kỳ
 
@@ -662,15 +688,28 @@ Rau tiền đạo trên sẹo mổ cũ kèm lacunae và mất vùng sáng sau b�
 | Mốc | Việc phải làm | Ngưỡng đổi quyết định |
 |---|---|---|
 | Ngay ra huyết | Hồi sức, siêu âm bánh nhau, máu dự trù | Không khám tay khi chưa loại trừ tiền đạo |
-| 34 đến 37 tuần theo abstract SMFM | Mổ chủ động cài răng lược ổn định, thời điểm cụ thể tại trung tâm đa chuyên khoa | Chảy máu mổ sớm hơn |
-| 34 đến 37 tuần theo abstract SMFM | Mổ mạch máu tiền đạo ổn định | Ối vỡ ra huyết mổ cấp cứu |
-| 36 đến 37 tuần 6 ngày theo abstract SMFM | Mổ rau tiền đạo ổn định | Chuyển dạ hoặc chảy máu lại mổ ngay |
-| 24 tuần 0 ngày đến 33 tuần 6 ngày | Corticoid khi sinh non nguy cơ trong 7 ngày; corticoid muộn chỉ betamethasone 34 tuần 0 ngày đến 36 tuần 6 ngày khi chưa từng dùng và sinh dự kiến trong 7 ngày, điều kiện SMFM và thuốc theo ACOG (xem §14, mục 8) | Không chờ đủ liều khi cấp cứu (theo abstract ACOG corticoid (xem §14, mục 8) và theo toàn văn WHO corticoid (xem §14, mục 9)) |
+| 34 tuần 0 ngày đến 35 tuần 6 ngày hệ ACOG/SMFM | Mổ chủ động cài răng lược ổn định tại trung tâm đa chuyên khoa; RCOG 2026 chỉ cân nhắc 36 tuần 1 ngày đến 37 tuần 0 ngày khi không nguy cơ sinh non và không ra huyết | Đã ra huyết hoặc chảy máu lại mổ sớm hơn theo hệ ACOG/SMFM |
+| 34 đến 37 tuần | Mổ mạch máu tiền đạo ổn định, corticoid cân nhắc 28–32 tuần, nhập viện cân nhắc 30–34 tuần | Ối vỡ ra huyết mổ cấp cứu |
+| 36 tuần 0 ngày đến 37 tuần 6 ngày | Mổ rau tiền đạo ổn định | Chuyển dạ hoặc chảy máu lại mổ ngay |
+| 24 tuần 0 ngày đến 33 tuần 6 ngày | Corticoid khi sinh non nguy cơ trong 7 ngày; corticoid muộn chỉ betamethasone 12 mg tiêm bắp 2 liều cách 24 giờ, 34 tuần 0 ngày đến 36 tuần 6 ngày khi chưa từng dùng và sinh dự kiến trong 7 ngày, điều kiện SMFM và thuốc theo ACOG (xem §14, mục 8) | Không chờ đủ liều khi cấp cứu (theo abstract ACOG corticoid (xem §14, mục 8) và theo toàn văn WHO corticoid (xem §14, mục 9)) |
 | Magie bảo vệ não | ACOG trước 32 tuần (xem §14, mục 10); NICE đề nghị 24 tuần 0 ngày đến 29 tuần 6 ngày, cân nhắc 30 tuần 0 ngày đến 33 tuần 6 ngày khi chuyển dạ non tháng đã xác lập hoặc sinh non chủ động trong 24 giờ (xem §14, mục 11) | Theo dõi độc tính, giảm hoặc ngừng khi thiểu niệu hoặc suy thận theo NICE NG25 (xem §14, mục 11) |
-| Khi chảy máu | Fibrinogen, tiểu cầu, đông máu lặp lại | Fibrinogen giữ trên 200 mg/dL (theo toàn văn RCOG GTG52 (xem §14, mục 6)) |
-| Trong 3 giờ sau sinh | TXA 1 g tĩnh mạch trong 10 phút, lặp lại 1 lần sau 30 phút nếu còn chảy (theo toàn văn FIGO băng huyết (xem §14, mục 5)) | Quá 3 giờ không dùng thường quy (theo toàn văn FIGO băng huyết (xem §14, mục 5)) |
+| Khi chảy máu | Fibrinogen, tiểu cầu, đông máu lặp lại 30–60 phút | đang chảy máu lớn theo hệ WHO 2025: fibrinogen giữ từ 2,0 g/L trở lên, hemoglobin duy trì trên 7,0 g/dL, tiểu cầu truyền 5–10 mL/kg khi dưới 50.000 mỗi microlit kèm chảy máu vi mạch hoặc dưới 50.000 kèm DIC rõ, đang chảy hoặc sắp sinh–mổ, khoảng 50.000–74.000 chỉ truyền sớm khi DIC rõ kèm chảy máu vi mạch và sắp sinh–mổ theo hội chẩn huyết học; hệ RCOG lệch hemoglobin trên 8,0 g/dL và truyền tiểu cầu khi dưới 75.000 mỗi microlit để duy trì trên 50.000 mỗi microlit ghi để nhận diện, không trộn trong cùng y lệnh (xem §8) |
+| Trong 3 giờ sau sinh | TXA chỉ sau sinh khi băng huyết và đủ điều kiện: creatinin dưới 120 µmol/L và không DIC thì 1 g tĩnh mạch truyền trong 10 phút trong 3 giờ sau sinh, liều hai 1 g chỉ tự động khi còn chảy sau 30 phút hoặc tái chảy trong 24 giờ sau liều đầu; DIC giữ cả liều đầu, chỉ cho khi tiêu sợi huyết chiếm ưu thế kèm chảy máu nặng cấp và có xét nghiệm cùng chuyên môn huyết học, hội chẩn song song, liều đơn; creatinin 120–249 µmol/L cho 10 mg/kg tĩnh mạch truyền trong 10 phút, trần 1 g, không tự cho 1 g cố định, không liều hai tự động; từ 250 µmol/L trở lên, lọc máu hoặc thiểu niệu–vô niệu kéo dài không tự cho, hội chẩn ngay, nếu cho thì liều đơn 10 mg/kg trần 1 g (250–500 µmol/L) hoặc 5 mg/kg trần 1 g (trên 500 µmol/L); thuyên tắc đã biết, tiền sử co giật, xuất huyết dưới nhện và quá mẫn là chống chỉ định, cấm tiêm dưới nhện hoặc ngoài màng cứng, tránh đồng thời yếu tố IX hoặc phức hợp prothrombin (xem §8) | Quá 3 giờ không khởi đầu, không dự phòng, không dùng trước sinh thay cầm máu gốc |
 | Trong 72 giờ sau sự kiện | Anti-D 300 microgam cho mẹ RhD âm chưa đồng miễn dịch, thai RhD dương hoặc chưa biết (theo nhãn DailyMed RhoGAM (xem §14, mục 12)) | Quá 72 giờ vẫn tiêm sớm nhất có thể tới 10 ngày và hỏi ngân hàng máu (theo hướng dẫn BCSH anti-D (xem §14, mục 16)) |
 
+
+
+### 5.6b. Ca biên chạy từng chữ và tự chọn bước kế tiếp
+
+- Đúng 34 tuần 0 ngày, rau tiền đạo chảy máu đã ngừng, thai đơn, chưa từng corticoid, nguy cơ cao sinh trong 7 ngày, không đái tháo đường trước thai và không viêm màng ối: đủ cửa sổ corticoid muộn chỉ betamethasone 12 mg tiêm bắp 2 liều cách 24 giờ; đúng 36 tuần 6 ngày vẫn trong cửa sổ, 37 tuần 0 ngày thì ngoài cửa sổ muộn.
+- Đúng 36 tuần 0 ngày, rau tiền đạo ổn định không chảy máu: vào cửa sổ sinh chủ động 36 tuần 0 ngày đến 37 tuần 6 ngày; chảy máu lại hoặc chuyển dạ trước mốc thì mổ cấp cứu, không chờ đủ cửa sổ.
+- Bánh nhau cài răng lược 35 tuần 6 ngày đã ra huyết: vẫn hệ ACOG/SMFM 34 tuần 0 ngày đến 35 tuần 6 ngày, không chuyển sang cửa sổ RCOG 2026 vì cửa sổ đó chỉ khi không ra huyết trước sinh và không nguy cơ sinh non.
+- Mép bánh nhau đúng 20 mm từ lỗ trong: bình thường theo RCOG 2026; 19 mm là bám thấp; 11–20 mm sau 36 tuần bàn thử chuyển dạ, 1–10 mm cá thể hóa tại nơi có máu và mổ cấp cứu.
+- Fibrinogen đúng 2,0 g/L khi đang chảy: đạt đích hệ WHO, đo lại 30–60 phút và chuẩn bị cryoprecipitate; dưới 2,0 g/L bù ngay 2 pool. Tiểu cầu đúng 50.000 mỗi microlit kèm chảy máu vi mạch nhưng chưa DIC và chưa sắp mổ: chuẩn bị, hội chẩn huyết học và đo lại, không tự truyền theo ngưỡng dưới 50.000; dưới 50.000 kèm DIC rõ hoặc sắp mổ thì truyền 5–10 mL/kg.
+- Creatinin đúng 120 µmol/L sau sinh băng huyết: không cho TXA 1 g cố định, cho 10 mg/kg trần 1 g và không liều hai tự động; đúng 250 µmol/L: không tự cho, hội chẩn ngay. Đúng 3 giờ sau sinh là mốc cuối cửa sổ TXA, quá 3 giờ không khởi đầu.
+- Anti-D đúng 72 giờ: tiêm ngay; quá 72 giờ vẫn tiêm sớm nhất có thể tới 10 ngày và hỏi ngân hàng máu, không bỏ chỉ vì quá hạn.
+- Tăng huyết áp kèm hen sau sinh đờ tử cung: cấm cả ergometrine và carboprost, lối ra là oxytocin duy trì cộng misoprostol 800 microgam ngậm dưới lưỡi cộng TXA đủ điều kiện, kèm cầm máu cơ học hoặc phẫu thuật sớm.
+- **Tự chọn bước kế tiếp:** thai phụ 35 tuần rau tiền đạo, chảy máu đã ngừng, huyết áp 165/110 mmHg, hen phế quản, sau mổ đờ tử cung còn chảy. Chọn: A. Ergometrine 200 microgam tiêm bắp. B. Carboprost 250 microgam tiêm bắp sâu. C. Oxytocin duy trì cộng misoprostol 800 microgam ngậm dưới lưỡi, TXA đủ điều kiện và chuẩn bị cầm máu phẫu thuật. D. Chờ đủ corticoid rồi mới cầm máu. **Đáp án đúng là C.** Lời giải: tăng huyết áp cấm ergometrine, hen cấm carboprost, corticoid không trì hoãn cầm máu. Lỗi hay mắc: chọn thuốc co hồi theo thói quen mà không rà chống chỉ định trước liều.
 
 ## 6. LƯU ĐỒ QUYẾT ĐỊNH LÂM SÀNG
 
@@ -711,29 +750,32 @@ Rau tiền đạo trên sẹo mổ cũ kèm lacunae và mất vùng sáng sau b�
 
 ## 8. BẢNG THUỐC, LIỀU, MỐC TUẦN VÀ ĐIỂM DỪNG [THAM KHẢO]
 
-
-  - **Mốc sinh chủ động khi ổn định:**
-  - *Rau tiền đạo ổn định:* 36 đến 37 tuần 6 ngày theo abstract SMFM.
-  - *Cài răng lược:* 34 đến 37 tuần theo abstract SMFM, thời điểm cụ thể tại trung tâm đa chuyên khoa.
-  - *Mạch máu tiền đạo:* 34 đến 37 tuần theo abstract SMFM, mổ lấy thai trước chuyển dạ và ối vỡ.
-  - *Bánh nhau bám thấp (low-lying placenta):* mép bánh nhau gần lỗ trong nhưng không che lỗ trong, siêu âm lại cuối thai kỳ nếu còn thấp; xa lỗ trong đủ an toàn thì cân nhắc sinh âm đạo, gần lỗ trong thì cá thể hóa, che lỗ trong thì mổ lấy thai.
-  - **Corticoid và magie:**
-  - *Corticoid:* betamethasone 12 mg tiêm bắp 2 liều cách 24 giờ hoặc dexamethasone 6 mg tiêm bắp 4 liều cách 12 giờ, 24 tuần 0 ngày đến 33 tuần 6 ngày khi sinh non nguy cơ (theo abstract ACOG corticoid (xem §14, mục 8) và theo toàn văn WHO corticoid (xem §14, mục 9)).
-  - *Corticoid muộn:* chỉ betamethasone 34 tuần 0 ngày đến 36 tuần 6 ngày, chưa từng dùng corticoid và sinh dự kiến trong 7 ngày thì dùng khi theo dõi bảo tồn, điều kiện theo abstract SMFM và thuốc theo abstract ACOG corticoid (xem §14, mục 8), không tự thay dexamethasone; chảy máu hoạt động không trì hoãn sinh để đủ liều, cũng theo abstract SMFM.
-  - *Magie:* ACOG nêu bảo vệ não trước 32 tuần (xem §14, mục 10); NICE NG25 đề nghị 24 tuần 0 ngày đến 29 tuần 6 ngày, cân nhắc 30 tuần 0 ngày đến 33 tuần 6 ngày, thảo luận 23 tuần 0 ngày đến 23 tuần 6 ngày, khi chuyển dạ non tháng đã xác lập hoặc sinh non chủ động trong 24 giờ (theo toàn văn NICE NG25 (xem §14, mục 11)).
-
-  - *Truyền magie theo NICE:* bolus 4 g trong 15 phút, sau đó duy trì 1 g mỗi giờ cho tới sinh hoặc tối đa 24 giờ; theo dõi độc tính và giảm hoặc ngừng khi thiểu niệu hoặc suy thận (theo toàn văn NICE NG25 (xem §14, mục 11)).
-  - *Điểm dừng:* chảy máu hoạt động hoặc suy thai không trì hoãn sinh để đủ liều.
-  - **Cầm máu và truyền máu:**
-  - *Oxytocin:* 10 IU tiêm bắp hoặc tĩnh mạch dự phòng băng huyết sau sinh theo toàn văn FIGO (xem §14, mục 5); đường tĩnh mạch tiêm chậm, tránh bolus nhanh vì lo ngại an toàn huyết động theo WHO (xem §14, mục 18), rồi truyền theo phác đồ băng huyết tại cơ sở.
-  - *Acid tranexamic (TXA):* 1 g tĩnh mạch trong 10 phút, trong 3 giờ sau sinh, lặp lại 1 lần sau 30 phút nếu còn chảy (theo toàn văn FIGO băng huyết (xem §14, mục 5)).
-  - *Đang chảy máu lớn:* hemoglobin duy trì trên 8,0 g/dL, fibrinogen trên 2 g/L, truyền tiểu cầu khi dưới 75.000 mỗi microlit để duy trì trên 50.000 mỗi microlit khi đang chảy máu lớn, PT và APTT dưới 1,5 lần bình thường (theo toàn văn RCOG GTG52 (xem §14, mục 6)).
-  - *Ổn định không chảy máu:* hemoglobin dưới 7,0 g/dL cân nhắc truyền cá thể theo triệu chứng và nguy cơ chảy tiếp, áp dụng phạm vi người lớn ổn định huyết động của abstract AABB, không phải ngưỡng riêng sản khoa (xem §14, mục 7); sắt và theo dõi cá thể hóa.
+  - **Mốc sinh chủ động khi ổn định:** rau tiền đạo ổn định sinh 36 tuần 0 ngày đến 37 tuần 6 ngày; bánh nhau cài răng lược hệ chính ACOG/SMFM sinh 34 tuần 0 ngày đến 35 tuần 6 ngày tại trung tâm đa chuyên khoa, RCOG 2026 chỉ cân nhắc 36 tuần 1 ngày đến 37 tuần 0 ngày khi không có nguy cơ sinh non và không ra huyết trước sinh, ca đã ra huyết theo hệ ACOG/SMFM; mạch máu tiền đạo ổn định sinh 34 đến 37 tuần, mổ lấy thai trước chuyển dạ và ối vỡ ở mạch máu tiền đạo; corticoid mạch máu tiền đạo cân nhắc 28–32 tuần, nhập viện cân nhắc 30–34 tuần (xem §14, mục 21).
+  - *Bánh nhau bám thấp (low-lying placenta):* mép bánh nhau dưới 20 mm từ lỗ trong cổ tử cung nhưng không che, từ 20 mm trở lên là bình thường theo RCOG 2026 (xem §14, mục 20); siêu âm qua âm đạo lại lúc 32 tuần và khoảng 36 tuần nếu còn thấp, khoảng 11–20 mm sau 36 tuần bàn thử chuyển dạ, 1–10 mm khả năng sinh âm đạo thấp hơn nhiều và cá thể hóa tại nơi có máu và mổ cấp cứu, che lỗ trong thì mổ lấy thai.
+  - **Corticoid, chống chỉ định và điều kiện trước liều:** non muộn không dùng khi đái tháo đường trước thai, viêm màng ối, đa thai ngoài điều kiện ALPS hoặc đã dùng đợt trước; theo dõi hạ đường huyết sơ sinh và đường huyết mẹ.
+  - *Corticoid thường quy:* betamethasone 12 mg tiêm bắp 2 liều cách 24 giờ hoặc dexamethasone 6 mg tiêm bắp 4 liều cách 12 giờ, 24 tuần 0 ngày đến 33 tuần 6 ngày khi sinh non nguy cơ trong 7 ngày (xem §14, mục 8 và mục 9).
+  - *Corticoid muộn:* chỉ betamethasone 12 mg tiêm bắp 2 liều cách 24 giờ, 34 tuần 0 ngày đến 36 tuần 6 ngày, thai đơn, chưa từng dùng, nguy cơ cao sinh trong 7 ngày và trước 37 tuần, không thay dexamethasone, theo SMFM Consult #58 năm 2021 trích nguyên văn "2 doses of 12 mg of intramuscular betamethasone 24 hours apart" (xem §14, mục 22); chảy máu hoạt động không trì hoãn sinh để đủ liều.
+  - **Magie bảo vệ não, chống chỉ định trước liều:** nhược cơ, blốc tim hoặc tổn thương cơ tim, hôn mê đái tháo đường, hạ calci máu, suy thận hoặc thiểu niệu; tương tác nifedipine gây hạ huyết áp và phù phổi, aminoglycoside và thuốc chẹn thần kinh cơ tăng chẹn thần kinh cơ.
+  - *Cửa sổ magie:* ACOG bảo vệ não trước 32 tuần (xem §14, mục 10); NICE NG25 đề nghị 24 tuần 0 ngày đến 29 tuần 6 ngày, cân nhắc 30 tuần 0 ngày đến 33 tuần 6 ngày, thảo luận 23 tuần 0 ngày đến 23 tuần 6 ngày, khi chuyển dạ non tháng đã xác lập hoặc sinh non chủ động trong 24 giờ (xem §14, mục 11); hai hệ ghi tên riêng, không gộp.
+  - *Liều magie, chọn một hệ:* NICE 4 g tĩnh mạch trong 15 phút rồi 1 g mỗi giờ tới sinh hoặc tối đa 24 giờ; ACOG nạp 4 g trong 20–30 phút rồi 1 g mỗi giờ tối đa 24 giờ. Thiểu niệu hoặc suy thận giảm hoặc ngừng và đo nồng độ magie; mất phản xạ, thở chậm hoặc thiểu niệu là độc tính: ngừng truyền, hỗ trợ thở, calcium gluconate 10% 10 mL, tương đương 1 g, tĩnh mạch trong 10 phút.
+  - **Giảm co, chống chỉ định trước liều:** cấm khi rau bong non, chảy máu nặng, nhiễm trùng ối, suy thai, hạ huyết áp hoặc bệnh tim; không khâu vòng cổ tử cung để giảm chảy máu rau tiền đạo.
+  - *Giảm co chọn lọc:* chỉ cân nhắc tối đa 48 giờ ở rau tiền đạo có triệu chứng, mẹ thai ổn định, để đủ corticoid; nếu cơ sở chọn nifedipine phóng thích ngay thì 20 mg uống liều đầu rồi 10 mg uống mỗi 6 giờ ngắn hạn ở 24 tuần 0 ngày đến 33 tuần 6 ngày, không dùng cùng magie hoặc thuốc chẹn kênh calci khác, ngừng khi huyết áp tụt, đau tăng, chảy máu tăng hoặc tim thai xấu.
+  - **Thuốc co hồi sau sinh, chống chỉ định trước liều, hệ WHO 2025:**
+  - *Oxytocin:* quá mẫn là chống chỉ định, bolus tĩnh mạch nhanh gây hạ huyết áp và nhịp nhanh, truyền dài liều cao kèm dịch nhược trương gây hạ natri; liều dự phòng 10 IU tiêm bắp hoặc tĩnh mạch chậm trong 1–2 phút, băng huyết thì duy trì 10–20 IU trong 4 giờ, trần 60 IU trong 24 giờ và tối đa 3 L dịch chứa oxytocin. Carbetocin 100 microgam một liều duy nhất chỉ dự phòng thay thế, sau khi trẻ đã sinh tiêm bắp hoặc tĩnh mạch chậm trong 1 phút, mổ lấy thai chỉ tĩnh mạch chậm trong 1 phút theo nhãn, không lặp liều, không điều trị đờ tử cung ngang hàng; chống chỉ định dùng trước khi trẻ sinh hoặc để khởi phát chuyển dạ, quá mẫn carbetocin hoặc oxytocin, bệnh gan hoặc thận, bệnh tim mạch nặng và động kinh (xem §14, mục 23).
+  - *Ergometrine (hệ WHO IMPAC):* cấm khi tăng huyết áp bất kỳ mức, tiền sản giật, bệnh tim mạch hoặc mạch vành, quá mẫn. Liều điều trị 200 microgam tiêm bắp, lặp một lần 200 microgam tiêm bắp sau 15 phút nếu còn đờ, sau đó nếu cần mới lặp 200 microgam tiêm bắp mỗi 4 giờ, trần tổng 5 liều, tương đương 1 mg, trong 24 giờ, không lặp mỗi 15 phút; không dùng dự phòng, không tự quy đổi với ergometrine 0,5 mg hệ RCOG. Phân biệt tên thuốc: tương tác ức chế CYP3A4 mạnh hoặc trung bình, thuốc co mạch, triptan và không cho con bú trong điều trị cùng ít nhất 12 giờ sau liều cuối là ghi của nhãn methylergonovine (methylergometrine), không tự gán nguyên văn cho ergometrine nếu chế phẩm tại cơ sở là ergometrine, phải đối chiếu nhãn chế phẩm thực dùng (xem §14, mục 24).
+  - *Carboprost:* cấm khi hen, bệnh tim, phổi, thận hoặc gan đang hoạt động, viêm tiểu khung cấp, quá mẫn; liều 250 microgam tiêm bắp sâu mỗi 15–90 phút, tối đa 8 liều, tương đương 2 mg, không tiêm tĩnh mạch.
+  - *Misoprostol:* quá mẫn là chống chỉ định, sốt và rét run thường gặp; liều điều trị băng huyết 800 microgam ngậm dưới lưỡi một liều, liều dự phòng 400–600 microgam uống là chỉ định khác, không trộn.
+  - *Lối ra cấm cả ergometrine và carboprost, ví dụ tăng huyết áp kèm hen:* oxytocin duy trì cộng misoprostol 800 microgam ngậm dưới lưỡi cộng TXA đủ điều kiện, kèm bóng chèn, khâu ép, thắt mạch hoặc cắt tử cung sớm khi thuốc không kiểm soát.
+  - **Acid tranexamic (TXA), chống chỉ định trước liều:** TXA chỉ sau sinh khi băng huyết và đủ điều kiện: creatinin dưới 120 µmol/L và không DIC thì 1 g tĩnh mạch truyền trong 10 phút trong 3 giờ sau sinh, liều hai 1 g chỉ tự động khi còn chảy sau 30 phút hoặc tái chảy trong 24 giờ sau liều đầu; DIC giữ cả liều đầu, chỉ cho khi tiêu sợi huyết chiếm ưu thế kèm chảy máu nặng cấp và có xét nghiệm cùng chuyên môn huyết học, hội chẩn song song, liều đơn; creatinin 120–249 µmol/L cho 10 mg/kg tĩnh mạch truyền trong 10 phút, trần 1 g, không tự cho 1 g cố định, không liều hai tự động; từ 250 µmol/L trở lên, lọc máu hoặc thiểu niệu–vô niệu kéo dài không tự cho, hội chẩn ngay, nếu cho thì liều đơn 10 mg/kg trần 1 g (250–500 µmol/L) hoặc 5 mg/kg trần 1 g (trên 500 µmol/L); thuyên tắc đã biết, tiền sử co giật, xuất huyết dưới nhện và quá mẫn là chống chỉ định, cấm tiêm dưới nhện hoặc ngoài màng cứng, tránh đồng thời yếu tố IX hoặc phức hợp prothrombin.
+  - *Lối ra khi bị cấm hoặc giữ TXA:* thuốc co hồi theo chống chỉ định, truyền máu và sửa fibrinogen theo đích, cầm máu cơ học hoặc phẫu thuật sớm, hội chẩn huyết học và gây mê song song.
+  - **Truyền máu:** đang chảy máu lớn theo hệ WHO 2025: fibrinogen giữ từ 2,0 g/L trở lên, hemoglobin duy trì trên 7,0 g/dL, tiểu cầu truyền 5–10 mL/kg khi dưới 50.000 mỗi microlit kèm chảy máu vi mạch hoặc dưới 50.000 kèm DIC rõ, đang chảy hoặc sắp sinh–mổ, khoảng 50.000–74.000 chỉ truyền sớm khi DIC rõ kèm chảy máu vi mạch và sắp sinh–mổ theo hội chẩn huyết học; hệ RCOG lệch hemoglobin trên 8,0 g/dL và truyền tiểu cầu khi dưới 75.000 mỗi microlit để duy trì trên 50.000 mỗi microlit ghi để nhận diện, không trộn trong cùng y lệnh.
+  - *Chế phẩm:* fibrinogen dưới 2,0 g/L khi đang chảy bù ngay cryoprecipitate 2 pool, khoảng 8–10 đơn vị, hoặc fibrinogen concentrate 25–50 mg/kg tĩnh mạch nếu cơ sở dùng, đo lại sau mỗi đợt; huyết tương 1 đơn vị cho 2 đơn vị hồng cầu khi đông máu chậm và chảy tiếp sau 4 đơn vị hồng cầu, PT hoặc APTT trên 1,5 lần chứng kèm đang chảy hoặc DIC rõ thì huyết tương 12–15 mL/kg theo hội chẩn huyết học, không chờ đủ 4 đơn vị hồng cầu; canxi ion hóa giữ 1,1–1,3 mmol/L, dưới 1,1 mmol/L cho calcium chloride 10% 10 mL tĩnh mạch chậm qua đường truyền lớn rồi đo lại, thận trọng digoxin, không trộn ceftriaxone cùng đường truyền, thoát mạch gây hoại tử mô. Thu hồi máu tự thân trong mổ cân nhắc ở rau tiền đạo, nhất là người từ chối truyền máu.
+  - *Ổn định không chảy máu:* hemoglobin dưới 7,0 g/dL cân nhắc truyền cá thể theo triệu chứng và nguy cơ chảy tiếp, phạm vi người lớn ổn định huyết động của AABB, không phải ngưỡng riêng sản khoa (xem §14, mục 7); sắt và theo dõi cá thể hóa.
   - *Trước mổ chủ động:* tối ưu sắt khi thiếu sắt và còn thời gian, dự trù máu chéo cho tiền đạo, cài răng lược và mạch máu tiền đạo.
-  - **Anti-D immunoglobulin:**
-  - *Liều và quần thể:* 300 microgam, tương đương 1.500 IU, tiêm bắp trong 72 giờ cho mẹ RhD âm chưa đồng miễn dịch khi thai RhD dương hoặc chưa biết, biến chứng sản khoa sau 13 tuần hoặc sau sinh trẻ RhD dương (theo nhãn DailyMed RhoGAM (xem §14, mục 12)).
-  - *Truyền máu thai mẹ lớn:* bổ sung liều khi phơi nhiễm trên 15 mL hồng cầu RhD dương theo nhãn DailyMed RhoGAM (xem §14, mục 12); định lượng truyền máu thai mẹ bằng Kleihauer-Betke hoặc đếm tế bào dòng chảy khi bong non, chấn thương hoặc nghi lượng lớn, số liều bổ sung tính cùng ngân hàng máu (theo Mayo Clinic Laboratories (xem §14, mục 17)).
-  - *Quá hạn và liều sau sinh:* quá 72 giờ vẫn tiêm sớm nhất có thể tới 10 ngày sau sự kiện và hỏi ngân hàng máu (theo hướng dẫn BCSH anti-D (xem §14, mục 16)); liều trước sinh 26 đến 28 tuần hoặc liều lúc ra huyết không thay liều sau sinh nếu trẻ RhD dương (theo nhãn DailyMed RhoGAM (xem §14, mục 12)).
+  - **Anti-D immunoglobulin, chống chỉ định trước liều:** phản vệ hoặc phản ứng hệ thống nặng với globulin miễn dịch, thiếu IgA kèm kháng thể kháng IgA và tiền sử quá mẫn với chế phẩm liên quan; mẹ RhD dương hoặc đã đồng miễn dịch không ích, không tiêm cho trẻ sơ sinh, RhoGAM chỉ tiêm bắp không tĩnh mạch. Rối loạn đông máu hoặc tiểu cầu thấp: hội chẩn huyết học và ngân hàng máu, cân nhắc chế phẩm tiêm tĩnh mạch nếu cơ sở có, không tự đổi đường tiêm.
+  - *Liều và quần thể:* 300 microgam, tương đương 1.500 IU, tiêm bắp trong 72 giờ cho mẹ RhD âm chưa đồng miễn dịch khi thai RhD dương hoặc chưa biết, biến chứng sản khoa sau 13 tuần hoặc sau sinh trẻ RhD dương, lấy mẫu định lượng truyền máu thai mẹ trước tiêm khi được (xem §14, mục 12); hệ RCOG 500 IU là hệ lệch, không trộn.
+  - *Truyền máu thai mẹ lớn:* một liều phủ 15 mL hồng cầu thai hoặc 30 mL máu toàn phần thai, bổ sung liều khi phơi nhiễm trên mức này, định lượng bằng Kleihauer-Betke hoặc đếm tế bào dòng chảy khi bong non, chấn thương hoặc nghi lượng lớn, số liều bổ sung tính cùng ngân hàng máu (xem §14, mục 17).
+  - *Quá hạn và liều sau sinh:* quá 72 giờ vẫn tiêm sớm nhất có thể tới 10 ngày sau sự kiện và hỏi ngân hàng máu (xem §14, mục 16); liều trước sinh 26 đến 28 tuần hoặc liều lúc ra huyết không thay liều sau sinh nếu trẻ RhD dương; hoãn vaccine sống, gồm sởi–quai bị–rubella, theo nhãn và ngân hàng máu.
 
 ### 8.1. Checklist an toàn trước khi kê đơn
 
@@ -747,10 +789,10 @@ Rau tiền đạo trên sẹo mổ cũ kèm lacunae và mất vùng sáng sau b�
 
 | Tầng | Quyết định, liều, mốc và ngưỡng | Điểm dừng hoặc leo thang |
 |---|---|---|
-| R1 mốc sinh | Rau tiền đạo ổn định 36 đến 37 tuần 6 ngày theo abstract SMFM; cài răng lược ổn định 34 đến 37 tuần theo abstract SMFM; mạch máu tiền đạo ổn định 34 đến 37 tuần theo abstract SMFM | Chảy máu lại hoặc chuyển dạ mổ sớm hơn |
-| R1 corticoid | Betamethasone 12 mg tiêm bắp 2 liều cách 24 giờ hoặc dexamethasone 6 mg tiêm bắp 4 liều cách 12 giờ, 24 tuần 0 ngày đến 33 tuần 6 ngày khi sinh non nguy cơ trong 7 ngày (theo abstract ACOG corticoid (xem §14, mục 8) và theo toàn văn WHO corticoid (xem §14, mục 9)); corticoid muộn chỉ betamethasone 34 tuần 0 ngày đến 36 tuần 6 ngày khi chưa từng dùng và sinh dự kiến trong 7 ngày, điều kiện SMFM và thuốc theo ACOG (xem §14, mục 8) | Không chờ đủ liều khi cấp cứu, chảy máu hoạt động không trì hoãn sinh theo abstract SMFM |
-| R1 TXA | 1 g tĩnh mạch trong 10 phút, trong 3 giờ sau sinh, lặp lại 1 lần sau 30 phút nếu còn chảy (theo toàn văn FIGO băng huyết (xem §14, mục 5)) | Quá 3 giờ không dùng cho băng huyết sau sinh thường quy (theo toàn văn FIGO băng huyết (xem §14, mục 5)) |
-| R0 bong non và DIC | Hemoglobin trên 8,0 g/dL và fibrinogen trên 2 g/L khi chảy máu, sinh nhanh khi mẹ thai suy | Kích hoạt truyền máu lớn sớm (theo toàn văn RCOG GTG52 (xem §14, mục 6)) |
+| R1 mốc sinh | rau tiền đạo ổn định sinh 36 tuần 0 ngày đến 37 tuần 6 ngày; bánh nhau cài răng lược hệ chính ACOG/SMFM sinh 34 tuần 0 ngày đến 35 tuần 6 ngày tại trung tâm đa chuyên khoa, RCOG 2026 chỉ cân nhắc 36 tuần 1 ngày đến 37 tuần 0 ngày khi không có nguy cơ sinh non và không ra huyết trước sinh, ca đã ra huyết theo hệ ACOG/SMFM; mạch máu tiền đạo ổn định sinh 34 đến 37 tuần | Chảy máu lại hoặc chuyển dạ mổ sớm hơn |
+| R1 corticoid | Betamethasone 12 mg tiêm bắp 2 liều cách 24 giờ hoặc dexamethasone 6 mg tiêm bắp 4 liều cách 12 giờ, 24 tuần 0 ngày đến 33 tuần 6 ngày khi sinh non nguy cơ trong 7 ngày (theo abstract ACOG corticoid (xem §14, mục 8) và theo toàn văn WHO corticoid (xem §14, mục 9)); corticoid muộn chỉ betamethasone 12 mg tiêm bắp 2 liều cách 24 giờ, 34 tuần 0 ngày đến 36 tuần 6 ngày khi chưa từng dùng và sinh dự kiến trong 7 ngày, điều kiện SMFM và thuốc theo ACOG (xem §14, mục 8) | Không chờ đủ liều khi cấp cứu, chảy máu hoạt động không trì hoãn sinh theo abstract SMFM |
+| R1 TXA | TXA chỉ sau sinh khi băng huyết và đủ điều kiện: creatinin dưới 120 µmol/L và không DIC thì 1 g tĩnh mạch truyền trong 10 phút trong 3 giờ sau sinh, liều hai 1 g chỉ tự động khi còn chảy sau 30 phút hoặc tái chảy trong 24 giờ sau liều đầu; DIC giữ cả liều đầu, chỉ cho khi tiêu sợi huyết chiếm ưu thế kèm chảy máu nặng cấp và có xét nghiệm cùng chuyên môn huyết học, hội chẩn song song, liều đơn; creatinin 120–249 µmol/L cho 10 mg/kg tĩnh mạch truyền trong 10 phút, trần 1 g, không tự cho 1 g cố định, không liều hai tự động; từ 250 µmol/L trở lên, lọc máu hoặc thiểu niệu–vô niệu kéo dài không tự cho, hội chẩn ngay, nếu cho thì liều đơn 10 mg/kg trần 1 g (250–500 µmol/L) hoặc 5 mg/kg trần 1 g (trên 500 µmol/L); thuyên tắc đã biết, tiền sử co giật, xuất huyết dưới nhện và quá mẫn là chống chỉ định, cấm tiêm dưới nhện hoặc ngoài màng cứng, tránh đồng thời yếu tố IX hoặc phức hợp prothrombin | Quá 3 giờ không khởi đầu, không dự phòng, không trước sinh |
+| R0 bong non và DIC | đang chảy máu lớn theo hệ WHO 2025: fibrinogen giữ từ 2,0 g/L trở lên, hemoglobin duy trì trên 7,0 g/dL, tiểu cầu truyền 5–10 mL/kg khi dưới 50.000 mỗi microlit kèm chảy máu vi mạch hoặc dưới 50.000 kèm DIC rõ, đang chảy hoặc sắp sinh–mổ, khoảng 50.000–74.000 chỉ truyền sớm khi DIC rõ kèm chảy máu vi mạch và sắp sinh–mổ theo hội chẩn huyết học; hệ RCOG lệch hemoglobin trên 8,0 g/dL và truyền tiểu cầu khi dưới 75.000 mỗi microlit để duy trì trên 50.000 mỗi microlit ghi để nhận diện, không trộn trong cùng y lệnh | Kích hoạt truyền máu lớn sớm, sinh nhanh khi mẹ thai suy |
 | R1 hemoglobin ổn định | Dưới 7,0 g/dL cân nhắc truyền cá thể ở người lớn ổn định huyết động theo AABB, không phải ngưỡng riêng sản khoa (xem §14, mục 7), tối ưu sắt trước mổ chủ động | Chảy máu lại chuyển sang mục tiêu duy trì khi chảy máu lớn (theo toàn văn RCOG GTG52 (xem §14, mục 6)) |
 | R0 vỡ tử cung, mạch máu rách | Mổ cấp cứu ngay bất kể tuổi thai | Không siêu âm trì hoãn |
 
@@ -822,9 +864,9 @@ Rau tiền đạo trên sẹo mổ cũ kèm lacunae và mất vùng sáng sau b�
 
 &emsp;Nhập viện trung tâm phẫu thuật
 
-&emsp;Corticoid muộn chỉ betamethasone 34 tuần 0 ngày đến 36 tuần 6 ngày khi chưa từng dùng, sinh dự kiến trong 7 ngày và theo dõi bảo tồn, điều kiện theo abstract SMFM và thuốc theo abstract ACOG corticoid (xem §14, mục 8), dự trù máu, anti-D 300 microgam trong 72 giờ (theo nhãn DailyMed RhoGAM (xem §14, mục 12)) nếu mẹ RhD âm chưa đồng miễn dịch và thai RhD dương hoặc chưa biết
+&emsp;Corticoid muộn chỉ betamethasone 12 mg tiêm bắp 2 liều cách 24 giờ, 34 tuần 0 ngày đến 36 tuần 6 ngày khi thai đơn, chưa từng dùng, nguy cơ cao sinh trong 7 ngày và trước 37 tuần, không đái tháo đường trước thai, không viêm màng ối, không đa thai ngoài điều kiện ALPS (xem §14, mục 8), dự trù máu, anti-D 300 microgam, tương đương 1.500 IU, tiêm bắp trong 72 giờ, lấy mẫu định lượng trước tiêm khi được, nếu mẹ RhD âm chưa đồng miễn dịch và thai RhD dương hoặc chưa biết (xem §8)
 
-&emsp;Ở 35 tuần kèm dấu hiệu cài răng lược, kế hoạch mổ chủ động tại trung tâm đa chuyên khoa trong cửa sổ cài răng lược ổn định 34 đến 37 tuần theo abstract SMFM, không chờ tới mốc rau tiền đạo đơn thuần
+&emsp;Ở 35 tuần kèm dấu hiệu cài răng lược và đã ra huyết, kế hoạch mổ chủ động tại trung tâm đa chuyên khoa trong cửa sổ hệ ACOG/SMFM 34 tuần 0 ngày đến 35 tuần 6 ngày, không dùng cửa sổ RCOG 2026 dành cho ca không ra huyết, không chờ tới mốc rau tiền đạo đơn thuần
 
 &emsp;Tư vấn khả năng cắt tử cung và truyền máu lớn
 
@@ -886,9 +928,13 @@ Rau tiền đạo trên sẹo mổ cũ kèm lacunae và mất vùng sáng sau b�
 
 **Mốc 3 — hành động ngay — bong non đau co cứng tim thai chậm**
 
-&emsp;Hồi sức truyền máu, giữ hemoglobin trên 8,0 g/dL, fibrinogen trên 2 g/L, truyền tiểu cầu khi dưới 75.000 mỗi microlit để duy trì trên 50.000 mỗi microlit khi đang chảy máu lớn (theo toàn văn RCOG GTG52 (xem §14, mục 6))
+&emsp;Hồi sức truyền máu, đang chảy máu lớn theo hệ WHO 2025: fibrinogen giữ từ 2,0 g/L trở lên, hemoglobin duy trì trên 7,0 g/dL, tiểu cầu truyền 5–10 mL/kg khi dưới 50.000 mỗi microlit kèm chảy máu vi mạch hoặc dưới 50.000 kèm DIC rõ, đang chảy hoặc sắp sinh–mổ, khoảng 50.000–74.000 chỉ truyền sớm khi DIC rõ kèm chảy máu vi mạch và sắp sinh–mổ theo hội chẩn huyết học; hệ RCOG lệch hemoglobin trên 8,0 g/dL và truyền tiểu cầu khi dưới 75.000 mỗi microlit để duy trì trên 50.000 mỗi microlit ghi để nhận diện, không trộn trong cùng y lệnh (xem §8); fibrinogen thấp dưới 2,0 g/L bù ngay cryoprecipitate 2 pool, khoảng 8–10 đơn vị, đo lại
 
-&emsp;Kích hoạt quy trình băng huyết, oxytocin 10 IU tiêm bắp hoặc tĩnh mạch chậm sau sinh, tránh bolus tĩnh mạch nhanh theo WHO (xem §14, mục 18), và TXA 1 g tĩnh mạch trong 10 phút trong 3 giờ sau sinh, lặp lại 1 lần sau 30 phút nếu còn chảy (theo toàn văn FIGO băng huyết (xem §14, mục 5))
+&emsp;Kích hoạt quy trình băng huyết, oxytocin 10 IU tiêm bắp hoặc tĩnh mạch chậm trong 1–2 phút sau sinh rồi duy trì 10–20 IU trong 4 giờ, trần 60 IU trong 24 giờ, thuốc co hồi tiếp theo theo chống chỉ định ở §8;
+
+&emsp;TXA chỉ sau sinh khi băng huyết và đủ điều kiện: creatinin dưới 120 µmol/L và không DIC thì 1 g tĩnh mạch truyền trong 10 phút trong 3 giờ sau sinh, liều hai 1 g chỉ tự động khi còn chảy sau 30 phút hoặc tái chảy trong 24 giờ sau liều đầu.
+
+&emsp;DIC giữ cả liều đầu, chỉ cho khi tiêu sợi huyết chiếm ưu thế kèm chảy máu nặng cấp và có xét nghiệm cùng chuyên môn huyết học, hội chẩn song song, liều đơn; creatinin 120–249 µmol/L cho 10 mg/kg tĩnh mạch truyền trong 10 phút, trần 1 g, không tự cho 1 g cố định, không liều hai tự động; từ 250 µmol/L trở lên, lọc máu hoặc thiểu niệu–vô niệu kéo dài không tự cho, hội chẩn ngay, nếu cho thì liều đơn 10 mg/kg trần 1 g (250–500 µmol/L) hoặc 5 mg/kg trần 1 g (trên 500 µmol/L); thuyên tắc đã biết, tiền sử co giật, xuất huyết dưới nhện và quá mẫn là chống chỉ định, cấm tiêm dưới nhện hoặc ngoài màng cứng, tránh đồng thời yếu tố IX hoặc phức hợp prothrombin (xem §8). Ca này fibrinogen thấp kèm nghi DIC nên giữ TXA trừ khi xác định tiêu sợi huyết chiếm ưu thế kèm chảy máu nặng cấp và có xét nghiệm cùng chuyên môn huyết học
 
 &emsp;Mổ lấy thai cấp cứu ngay, không chờ corticoid
 
@@ -934,7 +980,7 @@ Rau tiền đạo trên sẹo mổ cũ kèm lacunae và mất vùng sáng sau b�
 
 **Mốc 4 — theo dõi và điểm dừng: — mạch máu tiền đạo ối vỡ ra huyết**
 
-&emsp;Hồi sức sơ sinh, hemoglobin trẻ, anti-D 300 microgam trong 72 giờ cho mẹ RhD âm chưa đồng miễn dịch khi thai RhD dương hoặc chưa biết và đo máu mất mẹ định lượng (theo nhãn DailyMed RhoGAM (xem §14, mục 12)).
+&emsp;Hồi sức sơ sinh, hemoglobin trẻ, anti-D 300 microgam, tương đương 1.500 IU, tiêm bắp trong 72 giờ cho mẹ RhD âm chưa đồng miễn dịch khi thai RhD dương hoặc chưa biết, lấy mẫu định lượng trước tiêm khi được, và đo máu mất mẹ định lượng (xem §8).
 
 **Mốc 5 — vì sao phương án sai không phù hợp: — mạch máu tiền đạo ối vỡ ra huyết**
 
@@ -955,16 +1001,16 @@ Rau tiền đạo trên sẹo mổ cũ kèm lacunae và mất vùng sáng sau b�
 9. **Corticoid không trì hoãn sinh cấp cứu.**
 10. **Chuẩn bị máu và ê kíp phẫu thuật trước khi chảy máu nặng.**
 11. **Hemoglobin đầu bình thường không loại trừ mất máu cấp vì chưa kịp pha loãng.**
-12. **Tiểu cầu: truyền khi dưới 75.000 mỗi microlit để duy trì trên 50.000 mỗi microlit khi đang chảy máu lớn (theo toàn văn RCOG GTG52 (xem §14, mục 6)).**
+12. **Đích truyền máu hệ WHO 2025: đang chảy máu lớn theo hệ WHO 2025: fibrinogen giữ từ 2,0 g/L trở lên, hemoglobin duy trì trên 7,0 g/dL, tiểu cầu truyền 5–10 mL/kg khi dưới 50.000 mỗi microlit kèm chảy máu vi mạch hoặc dưới 50.000 kèm DIC rõ, đang chảy hoặc sắp sinh–mổ, khoảng 50.000–74.000 chỉ truyền sớm khi DIC rõ kèm chảy máu vi mạch và sắp sinh–mổ theo hội chẩn huyết học; hệ RCOG lệch hemoglobin trên 8,0 g/dL và truyền tiểu cầu khi dưới 75.000 mỗi microlit để duy trì trên 50.000 mỗi microlit ghi để nhận diện, không trộn trong cùng y lệnh (xem §8).**
 
 ### 11b. MÂU THUẪN VÀ GIỚI HẠN THỰC HÀNH [NÂNG CAO]
 
 - Tuổi thai mổ chủ động rau tiền đạo và mạch máu tiền đạo cân bằng sinh non với chảy máu không dự báo, hướng dẫn có khoảng khác nhau.
-  - Chốt áp dụng: rau tiền đạo ổn định 36 đến 37 tuần 6 ngày theo abstract SMFM, cài răng lược ổn định 34 đến 37 tuần theo abstract SMFM, thời điểm cụ thể tại trung tâm đa chuyên khoa, mạch máu tiền đạo ổn định 34 đến 37 tuần theo abstract SMFM.
+  - Chốt áp dụng: rau tiền đạo ổn định sinh 36 tuần 0 ngày đến 37 tuần 6 ngày; bánh nhau cài răng lược hệ chính ACOG/SMFM sinh 34 tuần 0 ngày đến 35 tuần 6 ngày tại trung tâm đa chuyên khoa, RCOG 2026 chỉ cân nhắc 36 tuần 1 ngày đến 37 tuần 0 ngày khi không có nguy cơ sinh non và không ra huyết trước sinh, ca đã ra huyết theo hệ ACOG/SMFM; mạch máu tiền đạo ổn định sinh 34 đến 37 tuần.
 - Theo dõi bảo tồn tại nhà rau tiền đạo chọn lọc còn tranh luận, phụ thuộc khoảng cách bệnh viện và khả năng cấp cứu.
   - Chốt áp dụng: chỉ chọn lọc khi hết chảy máu, gần bệnh viện có máu và mổ cấp cứu, có người lớn đi kèm và kế hoạch quay lại ngay.
 - Thuốc giảm co trong ra huyết sinh non chỉ chọn lọc ngắn hạn, không dùng khi bong non hoặc suy thai.
-  - Chốt áp dụng: giảm co chỉ ngắn hạn để corticoid và chuyển tuyến khi mẹ thai ổn định, cấm khi bong non, nhiễm trùng hoặc suy thai.
+  - Chốt áp dụng: giảm co chỉ cân nhắc tối đa 48 giờ ở rau tiền đạo có triệu chứng, mẹ thai ổn định, để đủ corticoid, liều nifedipine và chống chỉ định ở §8, cấm khi bong non, chảy máu nặng, nhiễm trùng, suy thai hoặc hạ huyết áp.
 
 ### 11c. BẢNG TRA NHANH — 1 PHÚT TẠI PHÒNG KHÁM [THAM KHẢO]
 
@@ -1023,20 +1069,22 @@ Rau tiền đạo trên sẹo mổ cũ kèm lacunae và mất vùng sáng sau b�
 
 ## 13. GIỚI HẠN BẰNG CHỨNG
 
-- Nguồn đối chiếu: FIGO cho TXA và oxytocin dự phòng, WHO cho tốc độ tiêm tĩnh mạch oxytocin, RCOG cho mục tiêu chảy máu lớn, AABB cho Hb người lớn ổn định, ACOG và WHO cho corticoid, ACOG và NICE cho magie với hai cửa sổ ghi tên riêng, nhãn RhoGAM cho liều anti-D, BCSH cho tiêm muộn tới 10 ngày và Mayo Clinic Laboratories cho định lượng truyền máu thai mẹ.
-- Corticoid thường quy và non tháng muộn là hai cửa sổ khác nhau, cửa sổ muộn chỉ betamethasone; magie ACOG trước 32 tuần khác phân tầng NICE NG25, bài ghi tên hệ tại chỗ và không trộn hai hệ.
+- Nguồn đối chiếu: WHO 2025 cho thuốc co hồi và đích truyền máu, bảng nhãn cho TXA trong DIC và suy thận, RCOG ghi hệ lệch, AABB cho hemoglobin người lớn ổn định, ACOG và WHO cho corticoid, ACOG và NICE cho magie với hai cửa sổ ghi tên riêng, nhãn RhoGAM cho liều và chống chỉ định anti-D, BCSH cho tiêm muộn tới 10 ngày và Mayo Clinic Laboratories cho định lượng truyền máu thai mẹ.
+- Corticoid thường quy và non tháng muộn là hai cửa sổ khác nhau, cửa sổ muộn chỉ betamethasone 12 mg tiêm bắp 2 liều cách 24 giờ theo SMFM Consult #58 (xem §14, mục 22); magie ACOG trước 32 tuần khác phân tầng NICE NG25, bài ghi tên hệ tại chỗ và không trộn hai hệ.
 - Trigger truyền tiểu cầu và mục tiêu duy trì tiểu cầu là hai số khác nhau; Hb đang chảy máu lớn khác Hb mẹ ổn định.
-- Cài răng lược ổn định giữ khoảng SMFM; mốc hẹp hơn tại trung tâm đã hạ xuống định tính.
-- Bánh nhau bám thấp theo khoảng cách, lịch siêu âm lại, shock index và tần suất lặp xét nghiệm dạy định tính, không dạy ngưỡng số đơn độc; định nghĩa thiếu máu theo abstract James và ferritin theo abstract Breymann tại §14 mục 14 và mục 15. Thân bài không còn nhãn ngoài abstract.
+- Cài răng lược: hệ chính ACOG/SMFM 34 tuần 0 ngày đến 35 tuần 6 ngày, RCOG 2026 cân nhắc 36 tuần 1 ngày đến 37 tuần 0 ngày chỉ khi không nguy cơ sinh non và không ra huyết trước sinh, ghi cả hai và nói rõ theo hệ nào theo từng ca.
+- Bánh nhau bám thấp theo ngưỡng 20 mm của RCOG 2026, lịch siêu âm lại 32 tuần và khoảng 36 tuần; chỉ số sốc trên 1 chỉ là dấu hiệu trong tiêu chí băng huyết sau sinh của WHO, không phải ngưỡng độc lập trước sinh; định nghĩa thiếu máu và ferritin tại §14 mục 14 và mục 15.
 - Siêu âm cài răng lược và mạch máu tiền đạo phụ thuộc kinh nghiệm người làm; nghi ngờ ở tuyến cơ sở là lý do chuyển siêu âm chuyên sâu.
-- WARN citation audit: 6 WARN, 0 BLOCK, liệt kê từng occurrence dưới đây.
+- WARN citation audit: 8 WARN, 0 BLOCK, liệt kê từng occurrence dưới đây.
+- Occurrence 4, SMFM Consult chảy máu non tháng muộn, American Journal of Obstetrics and Gynecology 2018 (xem §14, mục 2), verdict claim_abstract và numeric_full_text, liều corticoid muộn trong cùng đoạn lấy từ SMFM Consult #58 (xem §14, mục 22).
 - Occurrence 5, ACOG Practice Bulletin băng huyết sau sinh, Obstetrics and Gynecology 2017 (xem §14, mục 4), verdict numeric_full_text.
-- Occurrence 10, khuyến cáo FIGO băng huyết sau sinh, International Journal of Gynaecology and Obstetrics 2022 (xem §14, mục 5), verdict claim_abstract vì abstract PubMed trống, số dạy đối chiếu toàn văn lưu raw.
-- Occurrence 11, RCOG Green-top Guideline băng huyết sau sinh, BJOG 2017 (xem §14, mục 6), verdict claim_abstract vì abstract PubMed trống, số dạy đối chiếu toàn văn lưu raw.
+- Occurrence 10, khuyến cáo FIGO băng huyết sau sinh, International Journal of Gynaecology and Obstetrics 2022 (xem §14, mục 5), verdict claim_abstract vì abstract PubMed trống, số dạy đối chiếu toàn văn.
+- Occurrence 11, RCOG Green-top Guideline băng huyết sau sinh, BJOG 2017 (xem §14, mục 6), verdict claim_abstract vì abstract PubMed trống, số dạy đối chiếu toàn văn.
 - Occurrence 13, ACOG Committee Opinion corticoid trước sinh, Obstetrics and Gynecology 2017 (xem §14, mục 8), verdict claim_abstract.
 - Occurrence 15, ACOG Practice Bulletin dự phòng đồng miễn dịch RhD, Obstetrics and Gynecology 2017 (xem §14, mục 13), verdict claim_abstract.
-- Occurrence 18, hướng dẫn BCSH anti-D, Transfusion Medicine 2014 (xem §14, mục 16), verdict claim_abstract vì abstract PubMed trống, excerpt khuyến cáo qua nguồn thứ cấp lưu raw.
-- Liều TXA, oxytocin và ngưỡng truyền máu trong bài lấy từ FIGO, RCOG và AABB, không gán cho abstract bulletin.
+- Occurrence 18, hướng dẫn BCSH anti-D, Transfusion Medicine 2014 (xem §14, mục 16), verdict claim_abstract vì abstract PubMed trống, excerpt khuyến cáo qua nguồn thứ cấp.
+- Occurrence 20, RCOG Green-top Guideline rau tiền đạo và bánh nhau cài răng lược, BJOG 2026 (xem §14, mục 20), verdict claim_abstract vì abstract PubMed trống, số dạy đối chiếu toàn văn PMC.
+- Hệ nguồn bài này: thuốc co hồi và đích truyền máu khi đang chảy máu lớn theo WHO 2025 là hệ chính, RCOG là hệ lệch ghi cạnh, AABB chỉ cho hemoglobin người lớn ổn định, TXA theo bảng nhãn cho DIC và thận; không gán các liều và ngưỡng này cho abstract bulletin băng huyết.
 
 ## 14. TÀI LIỆU THAM KHẢO
 
@@ -1056,13 +1104,13 @@ Rau tiền đạo trên sẹo mổ cũ kèm lacunae và mất vùng sáng sau b�
 
 4. **American College of Obstetricians and Gynecologists (2017)** "Practice Bulletin No. 183: Postpartum Hemorrhage." *Obstetrics and gynecology.* PMID: 28937571. [ABSTRACT VERIFIED — abstract PubMed, chưa đọc toàn văn]
 
-&emsp;Tóm tắt định tính: băng huyết sau sinh cần đánh giá nguy cơ, dự phòng và quản lý theo gói chuẩn hóa; liều thuốc và ngưỡng truyền máu trong bài lấy từ nguồn FIGO, RCOG và AABB đã bổ.
+&emsp;Tóm tắt định tính: băng huyết sau sinh cần đánh giá nguy cơ, dự phòng và quản lý theo gói chuẩn hóa; liều thuốc co hồi và đích truyền máu trong bài theo hệ chính WHO 2025, RCOG là hệ lệch, AABB chỉ cho hemoglobin người lớn ổn định và TXA theo bảng nhãn DIC/thận đã bổ.
 
 5. **Escobar MF và cộng sự, FIGO (2022)** "FIGO recommendations on the management of postpartum hemorrhage 2022." *International journal of gynaecology and obstetrics: the official organ of the International Federation of Gynaecology and Obstetrics.* PMID: 35297039. [FULL TEXT VERIFIED — toàn văn PMC của khuyến cáo FIGO về băng huyết sau sinh]
 
 &emsp;Tóm tắt định tính: Băng huyết sau sinh cần thuốc co tử cung dự phòng và điều trị, acid tranexamic sớm khi chảy máu và hồi sức theo đáp ứng.
 
-6. **Royal College of Obstetricians and Gynaecologists (2017)** "Prevention and Management of Postpartum Haemorrhage: Green-top Guideline No. 52." *BJOG : an international journal of obstetrics and gynaecology.* PMID: 27981719. [FULL TEXT VERIFIED — toàn văn Green-top Guideline lưu raw, bản copy host ghi rõ trong raw và ledger]
+6. **Royal College of Obstetricians and Gynaecologists (2017)** "Prevention and Management of Postpartum Haemorrhage: Green-top Guideline No. 52." *BJOG : an international journal of obstetrics and gynaecology.* PMID: 27981719. [FULL TEXT VERIFIED — toàn văn Green-top Guideline đã đối chiếu, ]
 
 &emsp;Tóm tắt định tính: Chảy máu sản khoa lớn cần mục tiêu huyết học rõ ràng, truyền chế phẩm theo xét nghiệm và huyết động, không chờ một ngưỡng đơn độc.
 
@@ -1074,7 +1122,7 @@ Rau tiền đạo trên sẹo mổ cũ kèm lacunae và mất vùng sáng sau b�
 
 &emsp;Tóm tắt định tính: Corticoid trước sinh dùng khi nguy cơ sinh non gần, với cửa sổ thường quy và cân nhắc riêng ở giai đoạn non tháng muộn nếu chưa từng dùng.
 
-9. **World Health Organization (2022)** "WHO recommendations on antenatal corticosteroids for improving preterm birth outcomes" *WHO.* URL: https://iris.who.int/handle/10665/363131 [FULL TEXT VERIFIED — toàn văn WHO PDF đã fetch, quote lưu raw]
+9. **World Health Organization (2022)** "WHO recommendations on antenatal corticosteroids for improving preterm birth outcomes" *WHO.* URL: https://iris.who.int/handle/10665/363131 [FULL TEXT VERIFIED — toàn văn WHO PDF đã fetch, quote đã đối chiếu]
 
 &emsp;Tóm tắt định tính: Corticoid trước sinh dùng dexamethasone hoặc betamethasone tiêm bắp theo tổng liều chuẩn khi nguy cơ sinh non và đủ điều kiện.
 
@@ -1082,11 +1130,11 @@ Rau tiền đạo trên sẹo mổ cũ kèm lacunae và mất vùng sáng sau b�
 
 &emsp;Tóm tắt định tính: Magie sulfat bảo vệ não thai dùng trước sinh non sớm theo phác đồ cơ sở, không kéo dài không mục tiêu.
 
-11. **National Institute for Health and Care Excellence (cập nhật 2022)** "Preterm labour and birth, NICE guideline NG25" *NICE.* URL: https://www.nice.org.uk/guidance/ng25 [FULL TEXT VERIFIED — toàn văn HTML NICE đã fetch, quote lưu raw]
+11. **National Institute for Health and Care Excellence (cập nhật 2022)** "Preterm labour and birth, NICE guideline NG25" *NICE.* URL: https://www.nice.org.uk/guidance/ng25 [FULL TEXT VERIFIED — toàn văn HTML NICE đã fetch, quote đã đối chiếu]
 
 &emsp;Tóm tắt định tính: Sinh non cần corticoid và magie bảo vệ não theo cửa sổ tuổi thai, liều truyền magie rõ ràng và theo dõi độc tính.
 
-12. **DailyMed, RhoGAM label (sửa đổi 7/2025)** "RhoGAM RhD Immune Globulin label" *DailyMed.* URL: https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=d87e4d0b-2442-4135-b3f9-5c4f74845b87&type=pdf [FULL TEXT VERIFIED — nhãn thuốc DailyMed đã fetch, quote lưu raw]
+12. **DailyMed, RhoGAM label (sửa đổi 7/2025)** "RhoGAM RhD Immune Globulin label" *DailyMed.* URL: https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=d87e4d0b-2442-4135-b3f9-5c4f74845b87&type=pdf [FULL TEXT VERIFIED — nhãn thuốc DailyMed đã fetch, quote đã đối chiếu]
 
 &emsp;Tóm tắt định tính: Anti-D dự phòng dùng cho mẹ RhD âm chưa đồng miễn dịch trước sinh, sau sinh trẻ RhD dương và sau sự kiện phơi nhiễm máu RhD dương, bổ sung theo thể tích hồng cầu thai.
 
@@ -1102,14 +1150,38 @@ Rau tiền đạo trên sẹo mổ cũ kèm lacunae và mất vùng sáng sau b�
 
 &emsp;Tóm tắt định tính: thiếu sắt trong thai và hậu sản cần chẩn đoán bằng dự trữ sắt và điều trị theo dung nạp, đáp ứng.
 
-16. **Qureshi H và cộng sự, British Society for Haematology (2014)** "BCSH guideline for the use of anti-D immunoglobulin for the prevention of haemolytic disease of the fetus and newborn." *Transfusion medicine (Oxford, England).* PMID: 25121158. [EXCERPT VERIFIED — excerpt khuyến cáo BCSH qua trang tóm tắt thứ cấp reproducing recommendations, lưu raw; abstract PubMed trống, chưa đọc toàn văn chính thức]
+16. **Qureshi H và cộng sự, British Society for Haematology (2014)** "BCSH guideline for the use of anti-D immunoglobulin for the prevention of haemolytic disease of the fetus and newborn." *Transfusion medicine (Oxford, England).* PMID: 25121158. [EXCERPT VERIFIED — excerpt khuyến cáo BCSH qua trang tóm tắt thứ cấp reproducing recommendations, đã đối chiếu; abstract PubMed trống, chưa đọc toàn văn chính thức]
 
 &emsp;Tóm tắt định tính: anti-D tiêm càng sớm càng tốt sau sự kiện nhạy cảm, quá hạn vẫn còn một phần bảo vệ trong giới hạn hướng dẫn nêu, và truyền máu thai mẹ cần xét nghiệm định lượng để bổ liều.
 
-17. **Mayo Clinic Laboratories (truy cập 2026)** "Fetomaternal Bleed, Flow Cytometry, Blood." *Mayo Clinic Laboratories.* URL: https://www.mayocliniclabs.com/test-catalog/Overview/88841 [EXCERPT VERIFIED — excerpt trang xét nghiệm Mayo Clinic Laboratories đã fetch, lưu raw]
+17. **Mayo Clinic Laboratories (truy cập 2026)** "Fetomaternal Bleed, Flow Cytometry, Blood." *Mayo Clinic Laboratories.* URL: https://www.mayocliniclabs.com/test-catalog/Overview/88841 [EXCERPT VERIFIED — excerpt trang xét nghiệm Mayo Clinic Laboratories đã fetch, đã đối chiếu]
 
 &emsp;Tóm tắt định tính: định lượng thể tích truyền máu thai mẹ bằng đếm tế bào dòng chảy, Kleihauer-Betke là tên xét nghiệm liên quan, kết quả quyết định liều anti-D bổ sung.
 
-18. **World Health Organization (2020)** "WHO recommendation on routes of oxytocin administration for the prevention of postpartum haemorrhage after vaginal birth." *WHO.* URL: https://www.who.int/publications/i/item/9789240013926 [EXCERPT VERIFIED — excerpt khuyến cáo WHO đã fetch, lưu raw]
+18. **World Health Organization (2020)** "WHO recommendation on routes of oxytocin administration for the prevention of postpartum haemorrhage after vaginal birth." *WHO.* URL: https://www.who.int/publications/i/item/9789240013926 [EXCERPT VERIFIED — excerpt khuyến cáo WHO đã fetch, đã đối chiếu]
 
 &emsp;Tóm tắt định tính: oxytocin dự phòng băng huyết sau sinh đường tiêm bắp hoặc tĩnh mạch, đường tĩnh mạch tiêm chậm và tránh bolus nhanh vì an toàn huyết động.
+
+19. **American College of Obstetricians and Gynecologists, Society for Maternal-Fetal Medicine (2018)** "Obstetric Care Consensus No. 7: Placenta Accreta Spectrum." *Obstetrics and gynecology.* PMID: 30461695. [ABSTRACT VERIFIED — abstract PubMed, chưa đọc toàn văn]
+
+&emsp;Tóm tắt định tính: bánh nhau cài răng lược cần chẩn đoán trước sinh, sinh tại trung tâm đa chuyên khoa và không cố bóc bánh nhau.
+
+20. **Jauniaux E và cộng sự, Royal College of Obstetricians and Gynaecologists (2026)** "Placenta Praevia and Placenta Accreta Spectrum: Diagnosis and Management: Green-Top Guideline No. 27a." *BJOG.* PMID: 42374711. [FULL TEXT VERIFIED — toàn văn PMC]
+
+&emsp;Tóm tắt định tính: rau tiền đạo và bánh nhau bám thấp phân loại theo khoảng cách tới lỗ trong cổ tử cung, thời điểm sinh cá thể hóa theo triệu chứng và nguy cơ chảy máu.
+
+21. **Society for Maternal-Fetal Medicine, Sinkey RG, Odibo AO, Dashe JS (2015)** "#37: Diagnosis and management of vasa previa." *American journal of obstetrics and gynecology.* PMID: 26292048. [ABSTRACT VERIFIED — abstract PubMed, chưa đọc toàn văn]
+
+&emsp;Tóm tắt định tính: mạch máu tiền đạo chẩn đoán trước sinh cần corticoid, cân nhắc nhập viện và mổ chủ động trước chuyển dạ.
+
+22. **Society for Maternal-Fetal Medicine, Reddy UM, Deshmukh U, Dude A, Harper L, Osmundson SS (2021)** "Society for Maternal-Fetal Medicine Consult Series #58: Use of antenatal corticosteroids for individuals at risk for late preterm delivery." *American journal of obstetrics and gynecology.* PMID: 34363784. [ABSTRACT VERIFIED — abstract PubMed chứa khuyến cáo liều corticoid non tháng muộn, đã đối chiếu toàn văn AJOG]
+
+&emsp;Tóm tắt định tính: corticoid non tháng muộn chỉ cho thai đơn đủ điều kiện nguy cơ sinh non gần, cân nhắc chọn lọc ngoài tiêu chí gốc và tránh khi khả năng sinh trước đủ tháng thấp hoặc đái tháo đường trước thai.
+
+23. **Health Products Regulatory Authority, Carbetocin EVER Pharma SmPC (truy cập 2027)** "Carbetocin 100 micrograms/ml solution for injection, Summary of Product Characteristics." *HPRA.* URL: https://assets.hpra.ie/products/Human/42631/Licence_PA1774-012-001_21082026160508.pdf [FULL TEXT VERIFIED — toàn văn SmPC đã đối chiếu đường dùng và chống chỉ định]
+
+&emsp;Tóm tắt định tính: carbetocin chỉ dự phòng băng huyết do đờ tử cung sau khi trẻ đã sinh, một liều duy nhất, đường dùng khác nhau theo sinh thường và mổ lấy thai, kèm chống chỉ định riêng.
+
+24. **DailyMed, Methylergonovine Maleate Injection label (truy cập 2027)** "Methylergonovine Maleate Injection, USP." *DailyMed.* URL: https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=8bccff44-2a39-400a-b8a4-2eb5249fdbc8 [FULL TEXT VERIFIED — nhãn DailyMed đã đối chiếu tương tác và cho con bú]
+
+&emsp;Tóm tắt định tính: nhãn methylergonovine ghi chống chỉ định tăng huyết áp và tiền sản giật, tương tác ức chế CYP3A4 và tạm ngưng cho con bú sau liều cuối.
