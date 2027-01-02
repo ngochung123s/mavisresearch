@@ -121,7 +121,12 @@
 
 &emsp;Loét sinh dục cần nghĩ giang mai, herpes và bệnh lây truyền khác, không chỉ điều trị khí hư.
 
-> 🚨 **BOX ĐỎ — KHÍ HƯ CÓ CỜ ĐỎ:** Khí hư kèm sốt và đau chậu → nghi viêm vùng chậu hoặc áp xe → khám, lấy mẫu, điều trị trong ngày theo OB-46. Khí hư kèm loét sinh dục → nghi giang mai hoặc herpes → xét nghiệm và điều trị theo CDC [NGOÀI ABSTRACT], tư vấn bạn tình. Ra huyết sau quan hệ kèm tổn thương cổ tử cung → nghi tổn thương cổ tử cung → lấy mẫu, tầm soát và chuyển soi cổ tử cung khi cần. Test thai dương tính kèm đau hoặc ra huyết → nghi thai ngoài tử cung → siêu âm và hội chẩn ngay.
+> 🚨 **BOX ĐỎ — KHÍ HƯ CÓ CỜ ĐỎ**
+> 1. Sốt + đau chậu → nghi viêm vùng chậu/áp xe → khám, lấy mẫu, điều trị trong ngày theo OB-46.
+> 2. Loét sinh dục → nghi giang mai/herpes → xét nghiệm loét, HIV, điều trị mục 5.6, tư vấn bạn tình.
+> 3. Ra huyết sau quan hệ + tổn thương cổ tử cung → lấy mẫu, tầm soát, chuyển soi cổ tử cung khi cần.
+> 4. Test thai dương tính + đau/ra huyết → nghi thai ngoài tử cung → siêu âm và hội chẩn ngay.
+> 5. Dị ứng nặng thuốc đầu tay → không tự thay thuốc cùng nhóm, đi lối ra dị ứng mục 5.2 đến 5.6.
 
 ---
 
@@ -304,11 +309,15 @@ Không triệu chứng không đồng nghĩa không nhiễm
 
 &emsp;Người nữ hoạt động tình dục dưới 25 tuổi cần tầm soát chlamydia và lậu hằng năm theo CDC, từ 25 tuổi trở lên tầm soát khi nguy cơ tăng như bạn tình mới hoặc nhiều bạn tình, bạn tình có bệnh lây truyền qua đường tình dục hoặc quan hệ đồng thời, tiền sử bệnh lây truyền qua đường tình dục, quan hệ trao đổi tiền hoặc chất [NGOÀI ABSTRACT].
 
-&emsp;Mẫu âm đạo tự lấy được chấp nhận cho NAAT, vị trí họng và trực tràng lấy theo phơi nhiễm, và có thể cân nhắc tầm soát chọn không tham gia ở vị thành niên hoặc phụ nữ trẻ trong lần khám khi khai báo hoạt động tình dục có thể chưa đầy đủ [NGOÀI ABSTRACT].
+&emsp;Mẫu âm đạo tự lấy được chấp nhận cho NAAT, và có thể cân nhắc tầm soát chọn không tham gia ở vị thành niên hoặc phụ nữ trẻ trong lần khám khi khai báo hoạt động tình dục có thể chưa đầy đủ [NGOÀI ABSTRACT].
 
-&emsp;Lấy mẫu cổ tử cung, âm đạo tự lấy hoặc nước tiểu theo quy trình, thêm vị trí họng và trực tràng khi phơi nhiễm tương ứng.
+&emsp;Mẫu ngoài sinh dục tách theo tác nhân: lậu lấy họng và trực tràng theo phơi nhiễm, chlamydia trực tràng cân nhắc theo hành vi phơi nhiễm qua quyết định chung, còn chlamydia họng không tầm soát thường quy vì ý nghĩa lâm sàng chưa rõ và tỉ lệ thấp; nếu NAAT gộp tại họng báo chlamydia thì vẫn điều trị [NGOÀI ABSTRACT].
+
+&emsp;Lấy mẫu cổ tử cung, âm đạo tự lấy hoặc nước tiểu theo quy trình, thêm họng hoặc trực tràng cho lậu khi phơi nhiễm tương ứng và trực tràng cho chlamydia khi quyết định chung cho thấy cần thiết [NGOÀI ABSTRACT].
 
 &emsp;Tầm soát HIV, giang mai, viêm gan B và C theo nguy cơ, triệu chứng và quy định cơ sở.
+
+&emsp;Phụ nữ nhiễm HIV cần tầm soát trichomonas thường quy hằng năm kể cả không triệu chứng theo CDC, vì trichomonas tăng nguy cơ viêm vùng chậu và lây HIV [NGOÀI ABSTRACT].
 
 &emsp;Tầm soát cổ tử cung theo tuổi và tiền sử, không thay NAAT khi có viêm cổ tử cung.
 
@@ -330,10 +339,10 @@ Không triệu chứng không đồng nghĩa không nhiễm
 
 ### 🛑 DỪNG 1 PHÚT — TỰ KIỂM TRA (checkpoint 3)
 
-> 1. pH tăng gợi ý nhóm nào, pH bình thường gợi ý nhóm nào?
+> 1. pH trên 4,5 gợi ý nhóm nào, pH từ 4,5 trở xuống kết luận được gì?
 > 2. Soi tươi âm tính có loại trừ trichomonas không?
 >
-> *(Đáp án: 1. pH tăng gợi ý BV hoặc trichomonas, pH bình thường hướng Candida. 2. Không, NAAT nhạy hơn soi tươi.)*
+> *(Đáp án: 1. pH trên 4,5 hỗ trợ BV hoặc trichomonas; pH từ 4,5 trở xuống không loại trừ BV hoặc trichomonas và không tự chẩn đoán Candida. 2. Không, NAAT nhạy hơn soi tươi.)*
 
 ---
 
@@ -415,6 +424,8 @@ Không triệu chứng không đồng nghĩa không nhiễm
 
 ### 5.2. Viêm âm đạo do vi khuẩn
 
+&emsp;Chỉ điều trị BV khi có triệu chứng theo CDC; BV không triệu chứng không tự kê kháng sinh chỉ vì xét nghiệm dương tính [NGOÀI ABSTRACT].
+
 &emsp;Metronidazole 500 mg uống 2 lần mỗi ngày trong 7 ngày là phác đồ CDC cho BV [NGOÀI ABSTRACT].
 
 &emsp;Metronidazole gel 0,75% đặt âm đạo 1 lần mỗi ngày trong 5 ngày là lựa chọn tại chỗ theo CDC [NGOÀI ABSTRACT].
@@ -429,25 +440,53 @@ Không triệu chứng không đồng nghĩa không nhiễm
 
 &emsp;Đồng thời tư vấn bao cao su trong lúc điều trị và khả năng tái phát vẫn còn.
 
-&emsp;BV tái phát nhiều lần sau phác đồ chuẩn có thể dùng metronidazole gel 0,75% đặt âm đạo 2 lần mỗi tuần trên 3 tháng để ức chế, lợi ích giảm khi ngừng thuốc, và phác đồ boric acid phối hợp chỉ là lựa chọn bằng chứng hạn chế tại chuyên khoa, không dùng boric acid khi thai [NGOÀI ABSTRACT].
+&emsp;BV tái phát nhiều lần sau phác đồ chuẩn có thể dùng metronidazole gel 0,75% đặt âm đạo 2 lần mỗi tuần trên 3 tháng để ức chế, lợi ích giảm khi ngừng thuốc; lựa chọn bằng chứng hạn chế tại chuyên khoa cho người không thai là nitroimidazole uống 500 mg 2 lần mỗi ngày trong 7 ngày sau rà câu chuẩn nitroimidazole dưới đây, rồi boric acid 600 mg đặt âm đạo mỗi ngày trong 21 ngày, rồi metronidazole gel 0,75% 2 lần mỗi tuần trong 4 đến 6 tháng, không dùng boric acid khi thai [NGOÀI ABSTRACT].
 
 &emsp;Clindamycin cream đặt âm đạo là gốc dầu và có thể làm yếu bao cao su latex hoặc màng ngăn trong 5 ngày sau dùng, cần dặn rõ khi chọn phác đồ này [NGOÀI ABSTRACT].
 
-&emsp;BV trong thai kỳ có triệu chứng cần điều trị bằng phác đồ uống hoặc tại chỗ theo CDC [NGOÀI ABSTRACT] và theo dõi sản khoa, không dùng phác đồ ức chế boric acid trong thai kỳ.
+&emsp;Phác đồ thay thế BV theo CDC gồm clindamycin 300 mg uống 2 lần mỗi ngày trong 7 ngày, clindamycin ovules 100 mg đặt âm đạo lúc ngủ trong 3 ngày, secnidazole 2 g uống 1 liều, tinidazole 2 g uống mỗi ngày trong 2 ngày hoặc tinidazole 1 g uống mỗi ngày trong 5 ngày [NGOÀI ABSTRACT].
+
+&emsp;Clindamycin ovules có gốc dầu làm yếu bao cao su latex và màng ngăn, không dùng các sản phẩm này trong 72 giờ sau điều trị [NGOÀI ABSTRACT].
+
+&emsp;Secnidazole chống chỉ định khi quá mẫn secnidazole hoặc nitroimidazole khác và khi hội chứng Cockayne; tránh rượu và chế phẩm chứa ethanol hoặc propylene glycol trong lúc dùng và ít nhất 2 ngày sau liều, đồng thời rà câu chuẩn nitroimidazole ngay dưới [NGOÀI ABSTRACT].
+
+&emsp;Tinidazole tại mọi câu liều trong bài đều phải rà câu chuẩn nitroimidazole ngay dưới, không kê chỉ theo liều thay thế [NGOÀI ABSTRACT].
+
+&emsp;Dị ứng nitroimidazole thật hoặc Cockayne thì BV chuyển clindamycin theo CDC [NGOÀI ABSTRACT]; dị ứng thêm clindamycin hoặc tiền sử viêm đại tràng liên quan kháng sinh thì hội chẩn chuyên khoa, không tự quay lại metronidazole, tinidazole hay secnidazole [NGOÀI ABSTRACT].
+
+&emsp;**Câu chuẩn nitroimidazole:** metronidazole, tinidazole và secnidazole đều chống chỉ định khi quá mẫn nitroimidazole và khi hội chứng Cockayne; dạng gel hoặc đặt cũng không tự dùng thay thế khi Cockayne hoặc quá mẫn nitroimidazole mà phải hội chẩn chuyên khoa [NGOÀI ABSTRACT].
+
+&emsp;Không dùng metronidazole hoặc tinidazole khi đã dùng disulfiram trong 2 tuần trước; nhãn dặn tránh rượu trong lúc dùng và ít nhất 3 ngày sau liều cuối với metronidazole và tinidazole, riêng secnidazole ít nhất 2 ngày sau liều [NGOÀI ABSTRACT].
+
+&emsp;Rà warfarin và thuốc chống đông coumarin để kiểm INR và chỉnh liều, với tinidazole việc chỉnh liều có thể cần trong lúc dùng và tới 8 ngày sau liều cuối [NGOÀI ABSTRACT].
+
+&emsp;CDC ghi bằng chứng phản ứng kiểu disulfiram giữa rượu và metronidazole không thuyết phục, nhưng bài theo nhãn nên đơn ghi rõ mốc tránh rượu đang áp dụng [NGOÀI ABSTRACT].
+
+&emsp;BV trong thai kỳ có triệu chứng dùng phác đồ khuyến cáo như người không thai cộng lựa chọn clindamycin uống hoặc ovules theo CDC [NGOÀI ABSTRACT] và theo dõi sản khoa; tránh tinidazole, secnidazole, clindamycin cream 2% liều đơn, metronidazole gel 1,3% liều đơn, metronidazole đặt 750 mg và boric acid trong thai kỳ [NGOÀI ABSTRACT].
 
 ### 5.3. Viêm âm hộ âm đạo do Candida
+
+&emsp;Chỉ điều trị Candida khi có triệu chứng hoặc dấu hiệu viêm âm hộ âm đạo; nuôi cấy thấy Candida mà không triệu chứng và không dấu hiệu thì không phải chỉ định điều trị [NGOÀI ABSTRACT].
 
 &emsp;Thuốc kháng nấm tại chỗ nhóm azole dùng 1 đến 7 ngày tùy chế phẩm cho Candida không biến chứng [NGOÀI ABSTRACT].
 
 &emsp;Fluconazole 150 mg uống 1 liều dùng cho người không thai, không chống chỉ định và không tương tác thuốc quan trọng [NGOÀI ABSTRACT].
 
-&emsp;Candida nặng với đỏ, phù, trầy xước hoặc nứt âm hộ rộng cần azole tại chỗ 7 đến 14 ngày hoặc fluconazole 150 mg uống 2 liều cách nhau 72 giờ khi không thai [NGOÀI ABSTRACT].
+&emsp;Candida nặng với đỏ, phù, trầy xước hoặc nứt âm hộ rộng cần azole tại chỗ 7 đến 14 ngày hoặc fluconazole 150 mg uống 2 liều cách nhau 72 giờ khi không thai và không cấm tương tác mục dưới, fluconazole bị cấm tương tác thì azole tại chỗ 7 đến 14 ngày [NGOÀI ABSTRACT].
 
-&emsp;Candida tái phát từ 3 đợt có triệu chứng mỗi năm trở lên cần xác nhận nấm và loài; tấn công bằng fluconazole 150 mg uống mỗi 72 giờ, tổng 3 liều, hoặc azole dài hơn, rồi duy trì fluconazole 150 mg uống mỗi tuần trong 6 tháng khi không thai và không chống chỉ định, đồng thời đánh giá đái tháo đường, suy giảm miễn dịch và bệnh da âm hộ [NGOÀI ABSTRACT].
+&emsp;Candida tái phát là từ 3 đợt có triệu chứng trong dưới 1 năm, cần xác nhận nấm và loài; tấn công bằng fluconazole 150 mg uống mỗi 72 giờ, tổng 3 liều, hoặc azole dài hơn, rồi duy trì fluconazole 150 mg uống mỗi tuần trong 6 tháng khi không thai và không chống chỉ định tương tác mục dưới, fluconazole bị cấm tương tác thì azole tại chỗ theo chuyên khoa, đồng thời đánh giá đái tháo đường, suy giảm miễn dịch và bệnh da âm hộ [NGOÀI ABSTRACT].
 
-&emsp;Không dùng fluconazole uống thường quy trong thai kỳ, chỉ dùng azole tại chỗ trong 7 ngày khi thai [NGOÀI ABSTRACT].
+&emsp;Không dùng fluconazole uống thường quy trong thai kỳ, chỉ dùng azole tại chỗ trong 7 ngày khi thai; Candida nặng kèm thai kỳ thì hàng thai kỳ thắng, vẫn azole tại chỗ 7 ngày, không mượn hàng nặng azole 7 đến 14 ngày hay fluconazole 2 liều của người không thai [NGOÀI ABSTRACT].
 
-&emsp;Candida không phải albicans, đặc biệt khi soi tươi và nuôi cấy không khớp đáp ứng azole, cần chuyển chuyên khoa vì bài này không chốt liều boric acid, nystatin hay thuốc mới cho mọi loài và mọi tình trạng thai.
+&emsp;Fluconazole chống chỉ định khi quá mẫn fluconazole và khi dùng đồng thời thuốc kéo dài QT chuyển hóa qua CYP3A4 như erythromycin, pimozide, quinidine; phải rà warfarin, sulfonylurea hạ đường huyết, phenytoin, cyclosporine, tacrolimus và thuốc kéo dài QT khác như amiodarone trước khi kê, kể cả liều đơn 150 mg [NGOÀI ABSTRACT].
+
+&emsp;Khi fluconazole bị cấm vì tương tác trên, chuyển hẳn sang azole tại chỗ đủ ngày theo mức độ ở người không thai, nặng dùng 7 đến 14 ngày, không giữ fluconazole liều thấp hơn [NGOÀI ABSTRACT].
+
+&emsp;Candida không phải albicans cần xác nhận loài và loại trừ nguyên nhân khác; phác đồ azole không phải fluconazole dài hơn 7 đến 14 ngày theo CDC, tái phát ở người không thai dùng boric acid 600 mg đặt âm đạo mỗi ngày trong 3 tuần [NGOÀI ABSTRACT].
+
+&emsp;Dị ứng azole ở người không thai, kể cả đợt đầu không biến chứng và đợt nặng, phải hội chẩn chuyên khoa trước khi kê; boric acid chỉ đúng điều kiện non-albicans tái phát không thai ở câu trên, không tự dùng cho Candida albicans đợt đầu [NGOÀI ABSTRACT].
+
+&emsp;Có thai cấm boric acid và fluconazole uống nên dị ứng azole trong thai phải hội chẩn chuyên khoa, không tự thay boric acid [NGOÀI ABSTRACT].
 
 &emsp;Ngứa tái phát cần soi tươi, nuôi cấy chọn lọc và khám bệnh da âm hộ.
 
@@ -458,19 +497,25 @@ Không triệu chứng không đồng nghĩa không nhiễm
 ![Cổ tử cung dâu tây trong nhiễm Trichomonas vaginalis: niêm mạc cổ tử cung đỏ với chấm xuất huyết nhỏ và mụn nước hoặc sẩn kèm theo — điểm dạy: cổ tử cung dâu tây gợi ý trichomonas nhưng không có dấu hiệu này không loại trừ bệnh, chẩn đoán chắc bằng xét nghiệm, đồng thời điều trị bạn tình và xét nghiệm lại. Nguồn: CDC PHIL 5240, tổ chức y tế công cộng Hoa Kỳ.](images/09_cdc_trichomonas_co_tu_cung.jpg) [NGOÀI ABSTRACT]
 
 
-&emsp;Nam giới nhiễm trichomonas hoặc là bạn tình của người bệnh trichomonas dùng metronidazole 2 g uống 1 liều theo CDC, tinidazole 2 g uống 1 liều là lựa chọn thay thế cho cả nữ và nam [NGOÀI ABSTRACT].
+&emsp;Nam giới nhiễm trichomonas hoặc là bạn tình của người bệnh trichomonas dùng metronidazole 2 g uống 1 liều theo CDC, tinidazole 2 g uống 1 liều là lựa chọn thay thế cho cả nữ và nam khi không thai và đã rà câu chuẩn nitroimidazole mục 5.2 gồm quá mẫn nitroimidazole, Cockayne, disulfiram 2 tuần, rượu 3 ngày và warfarin tới 8 ngày sau tinidazole [NGOÀI ABSTRACT].
 
 &emsp;Bạn tình hiện tại điều trị đồng thời theo phác đồ giả định và kiêng quan hệ đến khi cả hai điều trị đủ và hết triệu chứng.
 
-&emsp;Xét nghiệm lại phụ nữ có hoạt động tình dục khoảng 3 tháng sau điều trị trichomonas để phát hiện tái nhiễm, NAAT có thể làm sớm nhất 2 tuần sau điều trị khi cần kiểm tra tồn lưu [NGOÀI ABSTRACT].
+&emsp;Xét nghiệm lại phụ nữ có hoạt động tình dục khoảng 3 tháng sau điều trị trichomonas để phát hiện tái nhiễm, NAAT không làm trước 3 tuần sau khi hoàn thành điều trị khi kiểm tra tồn lưu vì còn acid nucleic từ tác nhân chết [NGOÀI ABSTRACT].
 
 &emsp;Metronidazole dùng được trong thai kỳ cho trichomonas, tinidazole tránh trong thai kỳ và hoãn cho bú 72 giờ sau liều đơn 2 g [NGOÀI ABSTRACT].
 
 &emsp;Tầm soát HIV, giang mai, chlamydia và lậu đi kèm.
 
-&emsp;CDC 2021 ghi bằng chứng phản ứng kiểu disulfiram giữa rượu và metronidazole không thuyết phục [NGOÀI ABSTRACT].
+&emsp;CDC 2021 ghi bằng chứng phản ứng kiểu disulfiram giữa rượu và metronidazole không thuyết phục [NGOÀI ABSTRACT], nhưng nhãn metronidazole và tinidazole dặn tránh rượu trong lúc dùng và ít nhất 3 ngày sau liều cuối, nên bài theo nhãn và đơn ghi rõ mốc này [NGOÀI ABSTRACT].
 
-&emsp;Tuy nhiên nhãn thuốc và quy trình cơ sở có thể vẫn dặn tránh rượu trong lúc dùng và sau liều cuối, vì vậy đơn phải ghi rõ hướng dẫn đang áp dụng thay vì dạy một mốc giờ duy nhất cho mọi chế phẩm.
+&emsp;Nhãn metronidazole ghi chống chỉ định trichomonas trong 3 tháng đầu thai kỳ, nhưng CDC dạy phụ nữ có thai có triệu chứng ở mọi giai đoạn thai cần xét nghiệm và điều trị vì nguy cơ thai thấp; bài theo CDC cho trichomonas có triệu chứng trong thai và ghi lệch nhãn này trong hồ sơ [NGOÀI ABSTRACT].
+
+&emsp;Trichomonas dai dẳng do tái phơi nhiễm với bạn tình chưa điều trị: phụ nữ lặp lại đúng phác đồ cũ metronidazole 500 mg uống 2 lần mỗi ngày trong 7 ngày, nam giới điều trị lại metronidazole 2 g uống 1 liều, đồng thời điều trị bạn tình, không nhảy thẳng liều cao [NGOÀI ABSTRACT].
+
+&emsp;Trichomonas dai dẳng không do tái phơi nhiễm: phụ nữ dùng metronidazole hoặc tinidazole 2 g uống mỗi ngày trong 7 ngày, nam giới dùng metronidazole 500 mg uống 2 lần mỗi ngày trong 7 ngày, đã rà câu chuẩn nitroimidazole mục 5.2, kèm hội chẩn chuyên khoa và xét nghiệm kháng thuốc khi thất bại tiếp [NGOÀI ABSTRACT].
+
+&emsp;Dị ứng kiểu IgE với nitroimidazole trong trichomonas không tự thay tinidazole cho metronidazole; lối ra là giải mẫn cảm metronidazole theo phác đồ đã công bố cùng chuyên khoa dị ứng, không giải mẫn cảm được thì hội chẩn nhiễm trùng [NGOÀI ABSTRACT].
 
 ### 5.5. Viêm cổ tử cung, chlamydia và lậu
 
@@ -488,7 +533,35 @@ Không triệu chứng không đồng nghĩa không nhiễm
 
 &emsp;Người bệnh lậu có thai mà chưa loại trừ chlamydia dùng azithromycin 1 g uống 1 liều theo phác đồ chlamydia thai kỳ, không dùng doxycycline [NGOÀI ABSTRACT].
 
-&emsp;Dị ứng cephalosporin, thai kỳ, lậu họng và thất bại điều trị cần hội chẩn và nuôi cấy kháng thuốc theo cơ sở.
+&emsp;Lậu họng và thất bại điều trị cần nuôi cấy kháng thuốc theo cơ sở; dị ứng cephalosporin đi lối ra gentamicin cộng azithromycin khi không thai sau rà aminoglycoside, thận, tai, macrolide, cấm thêm 1 trong 2 thuốc hoặc lậu họng dị ứng nặng thì hội chẩn nhiễm trùng, và hội chẩn trước liều khi có thai ở các câu dưới [NGOÀI ABSTRACT].
+
+&emsp;Điều trị giả định viêm cổ tử cung cho cả chlamydia và lậu khi nguy cơ tăng như dưới 25 tuổi, bạn tình mới, bạn tình có quan hệ đồng thời hoặc có bệnh lây truyền qua đường tình dục, không bảo đảm theo dõi, hoặc không làm được NAAT; nguy cơ thấp và theo dõi được thì chờ kết quả NAAT là lựa chọn theo CDC [NGOÀI ABSTRACT].
+
+&emsp;Dị ứng doxycycline hoặc tetracycline ở người không thai chuyển azithromycin 1 g uống 1 liều, dị ứng thêm macrolide chuyển levofloxacin 500 mg uống mỗi ngày trong 7 ngày theo CDC [NGOÀI ABSTRACT]; doxycycline phải tách antacid chứa nhôm, calci, magnesi và chế phẩm sắt, đồng thời rà warfarin, carbamazepine và phenytoin [NGOÀI ABSTRACT].
+
+&emsp;Trước levofloxacin phải rà chống chỉ định quá mẫn levofloxacin hoặc quinolone khác, tiền sử viêm hoặc đứt gân, bệnh thần kinh ngoại biên, tác dụng thần kinh trung ương, nhược cơ, QT kéo dài, hạ kali, thuốc kéo dài QT và suy thận cần chỉnh liều khi độ thanh thải creatinin dưới 50 mL mỗi phút [NGOÀI ABSTRACT].
+
+&emsp;Không thai mà cấm cả doxycycline, macrolide và fluoroquinolone, hoặc levofloxacin bị cấm vì QT, gân, thần kinh hay nhược cơ, thì hội chẩn nhiễm trùng trước liều, không tự kê thuốc thay thế ngoài CDC [NGOÀI ABSTRACT].
+
+&emsp;Azithromycin chống chỉ định khi quá mẫn macrolide hoặc ketolide và tiền sử vàng da ứ mật hoặc rối loạn gan do azithromycin trước đó; phải rà thuốc kéo dài QT và warfarin trước liều 1 g hay 2 g [NGOÀI ABSTRACT].
+
+&emsp;Người có thai dị ứng hoặc chống chỉ định azithromycin cho chlamydia dùng amoxicillin 500 mg uống 3 lần mỗi ngày trong 7 ngày theo CDC kèm hội chẩn sản khoa và nhiễm trùng, không dùng doxycycline và không dùng erythromycin thường quy vì tác dụng phụ tiêu hóa làm giảm tuân thủ [NGOÀI ABSTRACT].
+
+&emsp;Amoxicillin chống chỉ định khi tiền sử phản ứng quá mẫn nặng như phản vệ hoặc hội chứng Stevens-Johnson với amoxicillin hoặc beta-lactam khác gồm penicillin và cephalosporin [NGOÀI ABSTRACT].
+
+&emsp;Thai kỳ cấm cả azithromycin lẫn penicillin hoặc beta-lactam thì hội chẩn nhiễm trùng và sản khoa trước liều, không tự dùng doxycycline, fluoroquinolone hay erythromycin thường quy [NGOÀI ABSTRACT].
+
+&emsp;Lậu ở người không thai dị ứng cephalosporin dùng gentamicin 240 mg tiêm bắp 1 liều cộng azithromycin 2 g uống 1 liều theo CDC, dặn nôn trong 1 giờ sau liều phải quay lại ngay để đánh giá điều trị lại [NGOÀI ABSTRACT].
+
+&emsp;Trước gentamicin phải rà chống chỉ định quá mẫn gentamicin, tiền sử quá mẫn hoặc phản ứng độc nặng với aminoglycoside khác, suy thận và nguy cơ độc tai, đồng thời rà azithromycin theo câu chống chỉ định macrolide và vàng da ứ mật ở trên [NGOÀI ABSTRACT].
+
+&emsp;Không thai dị ứng cephalosporin mà cấm thêm azithromycin hoặc gentamicin hay aminoglycoside, hoặc suy thận và độc tai làm gentamicin không an toàn, thì hội chẩn nhiễm trùng trước liều và nuôi cấy kháng thuốc, không tự kê gentamicin đơn độc hay azithromycin đơn độc [NGOÀI ABSTRACT].
+
+&emsp;Lậu họng không có phác đồ thay thế đáng tin cậy; phản vệ hoặc phản ứng nặng khác như hội chứng Stevens-Johnson với ceftriaxone thì hội chẩn nhiễm trùng trước liều, không tự áp gentamicin cộng azithromycin cho lậu họng, và lậu họng vẫn xét nghiệm khỏi bệnh 7 đến 14 ngày sau điều trị được hội chẩn chọn [NGOÀI ABSTRACT].
+
+&emsp;Lậu ở người có thai dị ứng cephalosporin nặng phải khám trực tiếp và hội chẩn nhiễm trùng cùng sản khoa trước liều đầu, không tự áp gentamicin vì nguy cơ độc thận, độc tai và dị tật sơ sinh, không cấp thuốc qua EPT [NGOÀI ABSTRACT].
+
+&emsp;Dị ứng penicillin không tự động cấm ceftriaxone vì phản ứng chéo với cephalosporin thế hệ 3 hiếm dưới 1%, nhưng nghi dị ứng penicillin qua IgE mạnh thì đi lối ra gentamicin cộng azithromycin ở người không thai sau rà aminoglycoside, thận, tai, macrolide, cấm thêm 1 trong 2 thuốc hoặc lậu họng dị ứng nặng thì hội chẩn nhiễm trùng, hoặc hội chẩn khi có thai [NGOÀI ABSTRACT].
 
 &emsp;Bạn tình trong 60 ngày trước khởi phát hoặc chẩn đoán, hoặc bạn tình gần nhất nếu không có bạn tình trong khoảng này, cần xét nghiệm và điều trị giả định cho chlamydia và lậu theo CDC [NGOÀI ABSTRACT].
 
@@ -498,9 +571,11 @@ Không triệu chứng không đồng nghĩa không nhiễm
 
 &emsp;Điều trị bạn tình qua người bệnh (EPT) khi bạn tình khó đến khám chỉ dùng cefixime 800 mg uống 1 liều cho lậu, cộng doxycycline 100 mg uống 2 lần mỗi ngày trong 7 ngày khi chưa loại trừ chlamydia **và bạn tình không thai**, chỉ ở nơi quy định cho phép và vẫn ưu tiên bạn tình đến xét nghiệm trực tiếp [NGOÀI ABSTRACT].
 
-&emsp;Bạn tình có thai hoặc chưa rõ có thai không nhận doxycycline qua EPT, phải mời đến khám trực tiếp để xét nghiệm, điều trị lậu bằng ceftriaxone theo cân nặng và chlamydia chưa loại trừ bằng azithromycin 1 g uống 1 liều theo phác đồ thai kỳ [NGOÀI ABSTRACT].
+&emsp;Cefixime chống chỉ định khi dị ứng cefixime hoặc cephalosporin khác, phải thận trọng khi dị ứng penicillin nặng và rà carbamazepine cùng warfarin; bạn tình có dị ứng cephalosporin hoặc penicillin nặng, hoặc dị ứng không rõ, thì khám trực tiếp, không EPT cefixime [NGOÀI ABSTRACT].
 
-&emsp;Trước khi cấp thuốc qua EPT phải chốt với SOP cơ sở: quy định địa phương có cho phép không, bạn tình có triệu chứng, dị ứng, có thai hoặc chưa rõ thai kỳ không; một trong các điều kiện này không rõ thì đường khám trực tiếp thắng EPT.
+&emsp;Bạn tình có thai hoặc chưa rõ có thai không nhận doxycycline qua EPT, phải mời đến khám trực tiếp để xét nghiệm, điều trị lậu bằng ceftriaxone 500 mg khi dưới 150 kg, 1 g khi từ 150 kg trở lên và chlamydia chưa loại trừ bằng azithromycin 1 g uống 1 liều theo phác đồ thai kỳ [NGOÀI ABSTRACT].
+
+&emsp;Trước khi cấp thuốc qua EPT phải chốt với SOP cơ sở: quy định địa phương có cho phép không, bạn tình có triệu chứng, có dị ứng hoặc dị ứng không rõ, có thai hoặc chưa rõ thai kỳ không; có bất kỳ điều kiện nào trong các điều kiện này hoặc không rõ thì đường khám trực tiếp thắng EPT [NGOÀI ABSTRACT].
 
 &emsp;Kiêng quan hệ ít nhất 7 ngày sau liều đơn hoặc đến khi hết phác đồ nhiều ngày, hết triệu chứng và bạn tình đã điều trị [NGOÀI ABSTRACT].
 
@@ -508,9 +583,9 @@ Không triệu chứng không đồng nghĩa không nhiễm
 
 &emsp;Lậu họng cần xét nghiệm khỏi bệnh 7 đến 14 ngày sau điều trị, còn lậu sinh dục và trực tràng không xét nghiệm khỏi bệnh thường quy nếu triệu chứng hết, nhưng mọi người bệnh lậu và chlamydia vẫn xét nghiệm lại khoảng 3 tháng [NGOÀI ABSTRACT].
 
-&emsp;NAAT chlamydia làm quá sớm sau điều trị có thể còn dương tính từ vật liệu chết.
+&emsp;Không dùng NAAT chlamydia dưới 4 tuần sau khi hoàn thành điều trị để kết luận thất bại vì vật liệu không còn sống vẫn gây dương tính giả [NGOÀI ABSTRACT].
 
-&emsp;Vì vậy không kết luận thất bại chỉ bằng NAAT trong vài tuần đầu khi triệu chứng đã hết và bạn tình đã điều trị.
+&emsp;Người không thai không xét nghiệm khỏi bệnh thường quy sau phác đồ khuyến cáo hoặc thay thế, trừ khi tuân thủ bị nghi ngờ, triệu chứng còn, hoặc nghi tái nhiễm; xét nghiệm lại tìm tái nhiễm vẫn khoảng 3 tháng [NGOÀI ABSTRACT].
 
 &emsp;Viêm cổ tử cung tái phát hoặc dai dẳng dù đã điều trị chlamydia và lậu, bạn tình đã điều trị và tuân thủ tốt cần xét nghiệm Mycoplasma genitalium kèm xét nghiệm kháng macrolide nếu có, đồng thời đánh giá lại mẫu, trichomonas, bệnh da và tổn thương cổ tử cung tại chuyên khoa; không tầm soát thường quy người không triệu chứng và không xét nghiệm ngoài sinh dục thường quy theo CDC [NGOÀI ABSTRACT].
 
@@ -520,11 +595,15 @@ Không triệu chứng không đồng nghĩa không nhiễm
 
 &emsp;Trước phác đồ Mycoplasma genitalium phải hỏi thai kỳ, dị ứng, thuốc kéo dài QT, nguy cơ gân và thần kinh với fluoroquinolone; thất bại điều trị, nghi kháng fluoroquinolone hoặc thai kỳ cần hội chẩn chuyên khoa, không tự đổi liều [NGOÀI ABSTRACT].
 
+&emsp;Bạn tình của người bệnh Mycoplasma genitalium có triệu chứng nên xét nghiệm, dương tính thì điều trị; không xét nghiệm bạn tình được thì có thể cấp cùng phác đồ đã cấp cho người bệnh sau khi rà thai kỳ, dị ứng và QT của bạn tình, bạn tình có thai hoặc dị ứng thuốc trong phác đồ thì hội chẩn thay vì cấp qua người bệnh [NGOÀI ABSTRACT].
+
+&emsp;Kiêng quan hệ đến khi người bệnh hoàn thành phác đồ hai giai đoạn, hết triệu chứng và bạn tình đã xét nghiệm hoặc điều trị theo câu trên [NGOÀI ABSTRACT].
+
 &emsp;**Tự chọn bước kế tiếp:** Người bệnh lậu có thai, NAAT chlamydia chưa có kết quả, bạn tình nữ cũng đang có thai và khó đến khám.
 
 &emsp;A. Ceftriaxone cho người bệnh cộng doxycycline, và gửi doxycycline qua EPT cho bạn tình.
 
-&emsp;B. Ceftriaxone theo cân nặng cho người bệnh cộng azithromycin 1 g uống 1 liều vì chlamydia chưa loại trừ trong thai kỳ, mời bạn tình có thai đến khám trực tiếp để xét nghiệm và điều trị theo phác đồ thai kỳ.
+&emsp;B. Ceftriaxone 500 mg khi dưới 150 kg, 1 g khi từ 150 kg trở lên cho người bệnh cộng azithromycin 1 g uống 1 liều vì chlamydia chưa loại trừ trong thai kỳ, mời bạn tình có thai đến khám trực tiếp để xét nghiệm và điều trị theo phác đồ thai kỳ [NGOÀI ABSTRACT].
 
 &emsp;C. Chờ NAAT chlamydia rồi mới điều trị cả hai.
 
@@ -532,7 +611,37 @@ Không triệu chứng không đồng nghĩa không nhiễm
 
 &emsp;Lỗi hay mắc là mang nguyên hàng bảng không thai sang thai kỳ, và cấp doxycycline qua EPT cho bạn tình chưa rõ thai kỳ.
 
-### 5.6. Nhánh dự phòng sau phơi nhiễm và xâm hại tình dục [CỐT LÕI]
+### 5.6. Loét sinh dục: giang mai sớm và herpes đợt đầu
+
+&emsp;Giang mai nguyên phát hoặc thứ phát ở người lớn dùng benzathine penicillin G 2,4 triệu đơn vị tiêm bắp sâu 1 liều theo CDC, kèm xét nghiệm HIV, tư vấn bạn tình và đánh giá lâm sàng cùng huyết thanh ở 6 và 12 tháng sau điều trị [NGOÀI ABSTRACT].
+
+&emsp;Benzathine penicillin G chống chỉ định khi tiền sử quá mẫn với bất kỳ penicillin nào, chỉ tiêm bắp sâu, tuyệt đối không tiêm tĩnh mạch và không trộn với dung dịch tĩnh mạch [NGOÀI ABSTRACT].
+
+&emsp;Cờ thần kinh, mắt hoặc tai đi đường khác: rối loạn thần kinh sọ, viêm màng não, đột quỵ, thay đổi ý thức, mờ mắt, viêm màng bồ đào, ù tai hoặc giảm thính lực cần đánh giá dịch não tủy, nhãn khoa hoặc tai theo chuyên khoa, không chốt bằng benzathine penicillin G 1 liều của giang mai sớm không biến chứng [NGOÀI ABSTRACT].
+
+&emsp;Bạn tình quan hệ với người bệnh giang mai nguyên phát, thứ phát hoặc tiềm ẩn sớm trong dưới 90 ngày trước chẩn đoán phải điều trị giả định giang mai sớm kể cả huyết thanh âm tính [NGOÀI ABSTRACT].
+
+&emsp;Bạn tình quan hệ trên 90 ngày trước chẩn đoán chỉ điều trị giả định khi huyết thanh chưa có ngay và theo dõi không chắc; huyết thanh âm tính thì không điều trị, dương tính thì điều trị theo đánh giá lâm sàng, huyết thanh và giai đoạn [NGOÀI ABSTRACT].
+
+&emsp;Người không thai dị ứng penicillin mắc giang mai sớm có thể dùng doxycycline 100 mg uống 2 lần mỗi ngày trong 14 ngày theo CDC khi tuân thủ và theo dõi huyết thanh bảo đảm; không dùng azithromycin điều trị giang mai vì kháng macrolide và thất bại đã ghi nhận [NGOÀI ABSTRACT].
+
+&emsp;Không thai dị ứng penicillin mà cấm thêm tetracycline hoặc doxycycline thì CDC ghi ceftriaxone 1 g mỗi ngày tiêm bắp hoặc tĩnh mạch trong 10 ngày có hiệu quả cho giang mai nguyên phát và thứ phát, nhưng dữ kiện hạn chế và liều cùng thời lượng tối ưu chưa được định, nên chỉ dùng kèm hội chẩn nhiễm trùng và theo dõi huyết thanh chặt [NGOÀI ABSTRACT].
+
+&emsp;Không thai dị ứng penicillin mà tuân thủ điều trị hoặc theo dõi không bảo đảm, hoặc cấm cả doxycycline lẫn ceftriaxone, thì giải mẫn cảm rồi điều trị benzathine penicillin G thay vì cấp phác đồ uống không theo dõi được [NGOÀI ABSTRACT].
+
+&emsp;Người có thai mắc giang mai không có thuốc thay thế penicillin đã chứng minh; dị ứng penicillin phải giải mẫn cảm rồi dùng penicillin G theo giai đoạn, cân nhắc liều benzathine penicillin G 2,4 triệu đơn vị thứ hai sau 1 tuần cho giang mai sớm, và không thay bằng doxycycline hay azithromycin [NGOÀI ABSTRACT].
+
+&emsp;Điều trị giang mai ở nửa sau thai kỳ có nguy cơ phản ứng Jarisch-Herxheimer gây sốt, co tử cung hoặc giảm cử động thai; dặn khám sản ngay khi có các dấu hiệu này, nhưng không trì hoãn điều trị vì nguy cơ phản ứng [NGOÀI ABSTRACT].
+
+&emsp;Herpes sinh dục đợt đầu dùng valacyclovir 1 g uống 2 lần mỗi ngày trong 7 đến 10 ngày hoặc acyclovir 400 mg uống 3 lần mỗi ngày trong 7 đến 10 ngày theo CDC, kéo dài khi tổn thương chưa lành và chỉnh liều khi suy thận [NGOÀI ABSTRACT].
+
+&emsp;Valacyclovir chống chỉ định khi tiền sử phản ứng quá mẫn có ý nghĩa lâm sàng như phản vệ hoặc phản ứng da nặng với valacyclovir, acyclovir hoặc thành phần thuốc; phải rà suy thận, mất nước, thuốc độc thận và tuổi cao trước liều, dị ứng valacyclovir hoặc acyclovir thì hội chẩn chuyên khoa, không tự thay thuốc còn lại [NGOÀI ABSTRACT].
+
+&emsp;Mục này chỉ dạy herpes đợt đầu và herpes nặng; herpes trong thai kỳ và ức chế từ 36 tuần nằm ngoài phạm vi mục 5.6, phải đi phác đồ sản khoa và chuyên khoa riêng, không suy liều từ mục này [NGOÀI ABSTRACT].
+
+&emsp;Herpes nặng, viêm màng não, viêm gan hoặc lan tỏa phải nhập viện dùng acyclovir tĩnh mạch 5 đến 10 mg mỗi kg mỗi 8 giờ theo CDC và hội chẩn chuyên khoa, không điều trị ngoại trú bằng thuốc uống [NGOÀI ABSTRACT].
+
+### 5.7. Nhánh dự phòng sau phơi nhiễm và xâm hại tình dục [CỐT LÕI]
 
 &emsp;Doxy-PEP là doxycycline 200 mg uống 1 liều trong 72 giờ sau quan hệ qua miệng, âm đạo hoặc hậu môn, tối đa 200 mg trong 24 giờ, CDC chỉ khuyến cáo tư vấn và đề nghị cho nam quan hệ với nam và phụ nữ chuyển giới đã có bệnh lây truyền qua đường tình dục do vi khuẩn trong 12 tháng trước (doxycycline postexposure prophylaxis CDC guideline, PMID: 38833414) [ABSTRACT VERIFIED].
 
@@ -542,9 +651,15 @@ Không triệu chứng không đồng nghĩa không nhiễm
 
 &emsp;Người dùng doxy-PEP vẫn xét nghiệm bệnh lây truyền qua đường tình dục do vi khuẩn tại vị trí phơi nhiễm ban đầu và mỗi 3 đến 6 tháng, đánh giá nhu cầu tiếp tục mỗi 3 đến 6 tháng và sàng lọc HIV theo khuyến cáo (doxycycline postexposure prophylaxis CDC guideline, PMID: 38833414) [ABSTRACT VERIFIED], vì dự phòng giảm nguy cơ chứ không xóa nguy cơ và còn câu hỏi kháng thuốc [NGOÀI ABSTRACT].
 
-&emsp;Sau xâm hại tình dục, ưu tiên an toàn, đồng thuận từng bước, khám pháp y theo lựa chọn và quy định cơ sở, đồng thời không trì hoãn các mốc giờ: dự phòng HIV sau phơi nhiễm bắt đầu càng sớm càng tốt và không quá 72 giờ khi có chỉ định, tránh thai khẩn cấp trong 120 giờ khi có nguy cơ thai và test thai âm tính [NGOÀI ABSTRACT].
+&emsp;Sau xâm hại tình dục, ưu tiên an toàn, đồng thuận từng bước, khám pháp y theo lựa chọn và quy định cơ sở, đồng thời không trì hoãn các mốc giờ: dự phòng HIV sau phơi nhiễm bắt đầu càng sớm càng tốt và không quá 72 giờ khi có chỉ định, tránh thai khẩn cấp trong 120 giờ khi có nguy cơ thai và test thai âm tính, lựa chọn và tương tác theo OB-37, nôn trong 3 giờ sau thuốc uống phải uống lại ngay theo CDC và thử thai lại nếu không ra máu rút thuốc trong 3 tuần [NGOÀI ABSTRACT].
 
-&emsp;Dự phòng kháng sinh kinh nghiệm sau xâm hại ở nữ vị thành niên và trưởng thành theo CDC là ceftriaxone 500 mg tiêm bắp 1 liều, 1 g khi từ 150 kg trở lên, cộng doxycycline 100 mg uống 2 lần mỗi ngày trong 7 ngày, cộng metronidazole 500 mg uống 2 lần mỗi ngày trong 7 ngày, thai kỳ thay doxycycline bằng azithromycin 1 g uống 1 liều [NGOÀI ABSTRACT].
+&emsp;Dự phòng kháng sinh kinh nghiệm sau xâm hại ở nữ vị thành niên và trưởng thành theo CDC là ceftriaxone 500 mg tiêm bắp 1 liều, 1 g khi từ 150 kg trở lên, cộng doxycycline 100 mg uống 2 lần mỗi ngày trong 7 ngày, cộng metronidazole 500 mg uống 2 lần mỗi ngày trong 7 ngày sau rà nitroimidazole, Cockayne, disulfiram, rượu, warfarin mục 5.2, thai kỳ thay doxycycline bằng azithromycin 1 g uống 1 liều [NGOÀI ABSTRACT].
+
+&emsp;Tiêm viêm gan B sau phơi nhiễm ngay lần khám đầu khi người bị xâm hại chưa tiêm và tình trạng viêm gan của người gây hại không rõ, không kèm HBIG, liều tiếp theo sau liều đầu 1 đến 2 tháng và 4 đến 6 tháng; người gây hại biết HBsAg dương tính và người bị xâm hại chưa tiêm thì tiêm vaccine cộng HBIG, đã tiêm trước nhưng chưa xét nghiệm sau tiêm thì tiêm nhắc 1 liều [NGOÀI ABSTRACT].
+
+&emsp;Tiêm HPV ngay lần khám đầu cho người bị xâm hại 9 đến 26 tuổi chưa tiêm hoặc tiêm chưa đủ, liều tiếp theo sau liều đầu 1 đến 2 tháng và 6 tháng, bắt đầu tiêm trước 15 tuổi dùng lịch 2 liều ở 0 và 6 đến 12 tháng [NGOÀI ABSTRACT].
+
+&emsp;Đánh giá lại sau xâm hại trong dưới 1 tuần khi đã xét nghiệm ban đầu để bàn kết quả và hoàn tất vaccine viêm gan B, HPV, tư vấn và theo dõi dự phòng HIV; xét nghiệm ban đầu âm tính và chưa điều trị dự phòng thì khám hoặc xét nghiệm lại bệnh lây truyền qua đường tình dục sau xâm hại 1 đến 2 tuần [NGOÀI ABSTRACT].
 
 &emsp;Vị thành niên bị xâm hại hoặc có khí hư cần phỏng vấn riêng, đánh giá bảo mật và nghĩa vụ báo cáo theo pháp luật Việt Nam, lấy mẫu tự lấy hoặc nước tiểu khi khám trong không cần thiết.
 
@@ -555,14 +670,14 @@ Không triệu chứng không đồng nghĩa không nhiễm
 
 &emsp;Bạn tình nữ của người bệnh trichomonas là bạn tình hiện tại nên điều trị đồng thời theo phác đồ nữ và xét nghiệm lại như người bệnh, còn bạn tình nữ của người bệnh BV cần hỏi triệu chứng và khám, điều trị khi có BV, không suy rộng phác đồ StepUp uống cộng bôi da dương vật cho bạn tình nữ vì thử nghiệm chỉ nghiên cứu cặp một bạn tình nam [NGOÀI ABSTRACT].
 
-&emsp;Dị ứng metronidazole thật thì BV chuyển clindamycin theo CDC [NGOÀI ABSTRACT], trichomonas cần hội chẩn chuyên khoa vì tinidazole cùng nhóm nitroimidazole, đồng thời rà warfarin và thuốc chống đông khi kê metronidazole để hẹn kiểm INR theo quy trình cơ sở.
+&emsp;Dị ứng nitroimidazole thật hoặc Cockayne thì BV chuyển clindamycin theo CDC [NGOÀI ABSTRACT], trichomonas cần giải mẫn cảm hoặc hội chẩn chuyên khoa vì tinidazole và secnidazole cùng nhóm nitroimidazole, đồng thời rà disulfiram, rượu, warfarin và thuốc chống đông theo câu chuẩn nitroimidazole mục 5.2 [NGOÀI ABSTRACT].
 
-### 5.7. Phác đồ mẫu
+### 5.8. Phác đồ mẫu
 
 #### Phác đồ 1: BV không thai, không đau chậu
 
 **Đơn thuốc:**
-1. Metronidazole 500 mg — uống — 2 lần mỗi ngày — 7 ngày [NGOÀI ABSTRACT].
+1. Metronidazole 500 mg — uống — 2 lần mỗi ngày — 7 ngày — BV có triệu chứng, đã rà quá mẫn nitroimidazole, Cockayne, disulfiram trong 2 tuần, rượu và warfarin theo mục 5.2 [NGOÀI ABSTRACT].
 2. Không thụt rửa âm đạo, dùng bao cao su khi quan hệ trong lúc điều trị.
 3. Nếu BV tái phát và quan hệ ổn định một bạn tình nam, bàn điều trị đồng thời bạn tình theo StepUp sau kiểm tra dị ứng.
 
@@ -575,18 +690,20 @@ Không triệu chứng không đồng nghĩa không nhiễm
 #### Phác đồ 2: Viêm cổ tử cung nghi chlamydia và lậu
 
 **Đơn thuốc:**
-1. Ceftriaxone 500 mg — tiêm bắp — 1 liều — khi nguy cơ lậu cao hoặc chưa loại trừ lậu [NGOÀI ABSTRACT].
+
+1. Ceftriaxone 500 mg khi dưới 150 kg, 1 g khi từ 150 kg trở lên — tiêm bắp — 1 liều — khi nguy cơ lậu cao hoặc chưa loại trừ lậu, đã rà dị ứng cephalosporin theo mục 5.5 [NGOÀI ABSTRACT].
 2. Doxycycline 100 mg — uống — 2 lần mỗi ngày — 7 ngày — khi không thai [NGOÀI ABSTRACT].
+
 3. NAAT đã lấy trước kháng sinh, xét nghiệm HIV và giang mai theo nguy cơ.
-4. Bạn tình đến khám, xét nghiệm và điều trị giả định cùng phác đồ chlamydia và lậu theo cân nặng và thai kỳ, kiêng quan hệ đến khi điều trị đủ và hết triệu chứng.
+4. Bạn tình đến khám, xét nghiệm và điều trị giả định cùng phác đồ chlamydia và lậu, ceftriaxone 500 mg khi dưới 150 kg, 1 g khi từ 150 kg trở lên, theo thai kỳ và dị ứng mục 5.5, kiêng quan hệ đến khi điều trị đủ và hết triệu chứng [NGOÀI ABSTRACT].
 
 **Giải thích đơn:**
-- **Tại sao ceftriaxone:** Lậu cần cephalosporin tiêm theo CDC [NGOÀI ABSTRACT] do kháng thuốc.
+- **Tại sao ceftriaxone:** Lậu cần cephalosporin tiêm theo CDC [NGOÀI ABSTRACT] do kháng thuốc, liều theo mốc 150 kg ở dòng đơn trên, đúng 150 kg dùng 1 g [NGOÀI ABSTRACT].
 - **Tại sao doxycycline:** Chlamydia thường đồng nhiễm và gây viêm cổ tử cung; doxycycline chỉ khi không thai, có thai thay bằng azithromycin 1 g uống 1 liều [NGOÀI ABSTRACT].
 - **Dặn người bệnh:** Quay lại ngay khi sốt, đau chậu tăng hoặc nôn không uống được thuốc.
 - **Mốc đánh giá lại:** Sớm khi triệu chứng không giảm, xét nghiệm lại theo CDC [NGOÀI ABSTRACT].
 
-### 5.8. Theo dõi, tái phát và chuyển tuyến
+### 5.9. Theo dõi, tái phát và chuyển tuyến
 
 &emsp;Triệu chứng không giảm sau điều trị cần xem lại chẩn đoán, tuân thủ, bạn tình, dị vật và tác nhân khác.
 
@@ -611,6 +728,9 @@ Khí hư bất thường
 → âm đạo: pH, soi tươi, phân loại BV, Candida, trichomonas
 → cổ tử cung: NAAT chlamydia và lậu, tầm soát đồng nhiễm
 → điều trị theo CDC [NGOÀI ABSTRACT], bạn tình, kiêng quan hệ
+→ thai kỳ hoặc dị ứng thuốc đầu tay? đi lối ra thai và dị ứng mục 5.2 đến 5.6, không tự thay thuốc cùng nhóm
+→ loét sinh dục? xét nghiệm giang mai, herpes, HIV và điều trị mục 5.6
+→ xâm hại tình dục? dự phòng HIV không quá 72 giờ, tránh thai khẩn cấp trong 120 giờ, kháng sinh kinh nghiệm, vaccine viêm gan B và HPV theo mục 5.7 [NGOÀI ABSTRACT]
 → hẹn đánh giá lại và xét nghiệm lại khi có chỉ định
 ```
 
@@ -655,22 +775,26 @@ Nhánh tái phát: xem lại chẩn đoán, dị vật, bệnh da, tuân thủ v
 
 | Bệnh | Phác đồ CDC chính | Điểm cần nhớ |
 |---|---|---|
-| BV | Metronidazole 500 mg uống 2 lần mỗi ngày, 7 ngày [NGOÀI ABSTRACT] | Tránh thụt rửa, tái phát thường gặp |
-| Candida | Azole tại chỗ hoặc fluconazole 150 mg uống 1 liều [NGOÀI ABSTRACT] | Không fluconazole uống thường quy khi thai |
-| BV, bạn tình nam StepUp | Metronidazole 400 mg uống 2 lần mỗi ngày, 7 ngày, cộng clindamycin cream 2% bôi da dương vật 2 lần mỗi ngày, 7 ngày [ABSTRACT VERIFIED] | Cặp ổn định một bạn tình, đặc biệt tái phát, quyết định chung |
-| Trichomonas nữ | Metronidazole 500 mg uống 2 lần mỗi ngày, 7 ngày [NGOÀI ABSTRACT] | Điều trị bạn tình, xét nghiệm lại |
-| Trichomonas nam | Metronidazole 2 g uống 1 liều [NGOÀI ABSTRACT] | Bạn tình hiện tại điều trị đồng thời |
-| Chlamydia | Doxycycline 100 mg uống 2 lần mỗi ngày, 7 ngày, chỉ khi không thai [NGOÀI ABSTRACT] | Thai kỳ dùng azithromycin 1 g uống 1 liều theo CDC [NGOÀI ABSTRACT] |
-| Lậu | Ceftriaxone 500 mg tiêm bắp 1 liều [NGOÀI ABSTRACT] | Tăng liều theo cân nặng; chưa loại trừ chlamydia thì thêm doxycycline khi không thai, có thai thêm azithromycin 1 g uống 1 liều [NGOÀI ABSTRACT] |
-| Viêm cổ tử cung | Doxycycline khi không thai và cân nhắc ceftriaxone theo hàng chlamydia và lậu ở trên; có thai dùng azithromycin 1 g uống 1 liều cho chlamydia chưa loại trừ [NGOÀI ABSTRACT] | Lấy NAAT trước kháng sinh, hỏi thai kỳ trước doxycycline |
-| Bạn tình chlamydia và lậu | Bạn tình không thai: doxycycline 100 mg uống 2 lần mỗi ngày, 7 ngày, và ceftriaxone tiêm bắp theo cân nặng khi lậu; bạn tình có thai đến khám trực tiếp, azithromycin 1 g uống 1 liều cho chlamydia và ceftriaxone theo cân nặng khi lậu [NGOÀI ABSTRACT] | Xét nghiệm trực tiếp ưu tiên, kiêng quan hệ đủ mốc, không cấp doxycycline qua EPT cho bạn tình có thai hoặc chưa rõ thai kỳ |
-| BV thay thế và tái phát | Metronidazole gel 0,75% 1 lần mỗi ngày 5 ngày hoặc clindamycin cream 2% lúc ngủ 7 ngày, tái phát nhiều lần gel 0,75% 2 lần mỗi tuần trên 3 tháng [NGOÀI ABSTRACT] | Clindamycin gốc dầu yếu bao cao su latex 5 ngày [NGOÀI ABSTRACT], boric acid không dùng khi thai |
-| Candida nặng và tái phát | Nặng: azole tại chỗ 7 đến 14 ngày hoặc fluconazole 150 mg 2 liều cách 72 giờ; tái phát từ 3 đợt mỗi năm: tấn công fluconazole 150 mg mỗi 72 giờ tổng 3 liều hoặc azole dài hơn, rồi fluconazole 150 mg mỗi tuần 6 tháng khi không thai [NGOÀI ABSTRACT] | Thai kỳ chỉ azole tại chỗ 7 ngày [NGOÀI ABSTRACT], loài không albicans chuyển chuyên khoa |
-| Trichomonas thay thế và theo dõi | Tinidazole 2 g uống 1 liều cho nữ và nam khi không thai, xét nghiệm lại nữ khoảng 3 tháng [NGOÀI ABSTRACT] | Bạn tình hiện tại điều trị đồng thời, tinidazole tránh khi thai |
-| Chlamydia thai kỳ và lậu theo cân nặng | Azithromycin 1 g uống 1 liều khi thai, ceftriaxone 500 mg tiêm bắp khi dưới 150 kg và 1 g khi từ 150 kg trở lên [NGOÀI ABSTRACT] | Xét nghiệm khỏi bệnh chlamydia thai kỳ khoảng 4 tuần, lậu họng 7 đến 14 ngày [NGOÀI ABSTRACT] |
-| Doxy-PEP | Doxycycline 200 mg uống 1 liều trong 72 giờ sau quan hệ, tối đa 200 mg trong 24 giờ, chỉ nhóm CDC khuyến cáo [NGOÀI ABSTRACT] | Không suy rộng cho phụ nữ cis, xét nghiệm lại mỗi 3 đến 6 tháng [NGOÀI ABSTRACT] |
-| Xâm hại tình dục, nữ | Ceftriaxone theo cân nặng cộng doxycycline 100 mg uống 2 lần mỗi ngày 7 ngày khi không thai, thai kỳ thay doxycycline bằng azithromycin 1 g uống 1 liều, cộng metronidazole 500 mg uống 2 lần mỗi ngày 7 ngày [NGOÀI ABSTRACT] | Dự phòng HIV không quá 72 giờ, tránh thai khẩn cấp trong 120 giờ [NGOÀI ABSTRACT] |
-| Điều trị bạn tình qua người bệnh (EPT) | Cefixime 800 mg uống 1 liều cho lậu cộng doxycycline 100 mg uống 2 lần mỗi ngày 7 ngày khi chưa loại trừ chlamydia và bạn tình không thai, chỉ nơi quy định cho phép và đã chốt điều kiện EPT với SOP cơ sở [NGOÀI ABSTRACT] | Bạn tình có thai hoặc chưa rõ thai kỳ, có triệu chứng hoặc dị ứng không rõ thì khám trực tiếp, không EPT doxycycline; bạn tình 60 ngày [NGOÀI ABSTRACT] |
+| BV có triệu chứng | Metronidazole 500 mg uống 2 lần mỗi ngày, 7 ngày [NGOÀI ABSTRACT] | Chỉ điều trị khi có triệu chứng, rà nitroimidazole, Cockayne, disulfiram, rượu, warfarin mục 5.2, tránh thụt rửa |
+| Candida có triệu chứng hoặc dấu hiệu | Azole tại chỗ hoặc fluconazole 150 mg uống 1 liều khi không thai [NGOÀI ABSTRACT] | Nuôi cấy dương tính không triệu chứng không điều trị, fluconazole cấm tương tác thì azole tại chỗ, dị ứng azole xem mục 5.3 |
+| BV, bạn tình nam StepUp | Metronidazole 400 mg uống 2 lần mỗi ngày, 7 ngày, cộng clindamycin cream 2% bôi da dương vật 2 lần mỗi ngày, 7 ngày [ABSTRACT VERIFIED] | Cặp ổn định một bạn tình, đặc biệt tái phát, quyết định chung, rà nitroimidazole, Cockayne, disulfiram, rượu, warfarin mục 5.2 |
+| Trichomonas nữ | Metronidazole 500 mg uống 2 lần mỗi ngày, 7 ngày [NGOÀI ABSTRACT] | Điều trị bạn tình, xét nghiệm lại, rà nitroimidazole, Cockayne, disulfiram, rượu, warfarin mục 5.2 và 5.4 |
+| Trichomonas nam | Metronidazole 2 g uống 1 liều [NGOÀI ABSTRACT] | Bạn tình hiện tại điều trị đồng thời, rà nitroimidazole, Cockayne, disulfiram, rượu, warfarin mục 5.2 và 5.4 |
+| Chlamydia | Doxycycline 100 mg uống 2 lần mỗi ngày, 7 ngày, chỉ khi không thai [NGOÀI ABSTRACT] | Thai kỳ dùng azithromycin 1 g uống 1 liều theo CDC [NGOÀI ABSTRACT], dị ứng thuốc đầu tay và cấm hai hoặc ba đường xem mục 5.5 |
+| Lậu | Ceftriaxone 500 mg tiêm bắp 1 liều khi dưới 150 kg, 1 g khi từ 150 kg trở lên [NGOÀI ABSTRACT] | Chưa loại trừ chlamydia thì thêm doxycycline khi không thai, có thai thêm azithromycin 1 g uống 1 liều, dị ứng cephalosporin xem mục 5.5 [NGOÀI ABSTRACT] |
+| Viêm cổ tử cung | Điều trị giả định cả chlamydia và lậu khi dưới 25 tuổi, bạn tình mới hoặc đồng thời hoặc có STI, không bảo đảm theo dõi hoặc không NAAT được; nguy cơ thấp theo dõi được thì chờ NAAT [NGOÀI ABSTRACT] | Lấy NAAT trước kháng sinh, hỏi thai kỳ và dị ứng trước doxycycline, ceftriaxone 500 mg dưới 150 kg và 1 g từ 150 kg trở lên, dị ứng xem mục 5.5 [NGOÀI ABSTRACT] |
+| Bạn tình chlamydia và lậu | Bạn tình không thai: doxycycline 100 mg uống 2 lần mỗi ngày, 7 ngày, và ceftriaxone 500 mg tiêm bắp khi dưới 150 kg hoặc 1 g khi từ 150 kg trở lên khi lậu; bạn tình có thai đến khám trực tiếp, azithromycin 1 g uống 1 liều cho chlamydia và ceftriaxone theo mốc 150 kg khi lậu [NGOÀI ABSTRACT] | Xét nghiệm trực tiếp ưu tiên, kiêng quan hệ đủ mốc, không cấp doxycycline qua EPT cho bạn tình có thai hoặc chưa rõ thai kỳ, dị ứng xem mục 5.5 |
+| BV thay thế và tái phát | Metronidazole gel 0,75% 1 lần mỗi ngày 5 ngày hoặc clindamycin cream 2% lúc ngủ 7 ngày, tái phát nhiều lần gel 0,75% 2 lần mỗi tuần trên 3 tháng [NGOÀI ABSTRACT] | Clindamycin cream gốc dầu yếu bao cao su latex 5 ngày, clindamycin ovules yếu latex 72 giờ, thuốc thay thế uống secnidazole và tinidazole rà mục 5.2, boric acid không dùng khi thai [NGOÀI ABSTRACT] |
+| Candida nặng và tái phát | Nặng không thai: azole tại chỗ 7 đến 14 ngày hoặc fluconazole 150 mg 2 liều cách 72 giờ; tái phát từ 3 đợt có triệu chứng trong dưới 1 năm: tấn công fluconazole 150 mg mỗi 72 giờ tổng 3 liều hoặc azole dài hơn, rồi fluconazole 150 mg mỗi tuần 6 tháng khi không thai [NGOÀI ABSTRACT] | Nặng kèm thai kỳ vẫn chỉ azole tại chỗ 7 ngày, fluconazole cấm tương tác chuyển azole tại chỗ, dị ứng azole và non-albicans xem mục 5.3 [NGOÀI ABSTRACT] |
+| Trichomonas thay thế và theo dõi | Tinidazole 2 g uống 1 liều cho nữ và nam khi không thai, xét nghiệm lại nữ khoảng 3 tháng [NGOÀI ABSTRACT] | Bạn tình hiện tại điều trị đồng thời, tinidazole tránh khi thai, rà nitroimidazole, Cockayne, disulfiram, rượu 3 ngày, warfarin tới 8 ngày mục 5.2 |
+| Chlamydia thai kỳ và lậu theo cân nặng | Azithromycin 1 g uống 1 liều khi thai, ceftriaxone 500 mg tiêm bắp khi dưới 150 kg và 1 g khi từ 150 kg trở lên [NGOÀI ABSTRACT] | Xét nghiệm khỏi bệnh chlamydia thai kỳ khoảng 4 tuần, lậu họng 7 đến 14 ngày, thai cấm azithromycin và penicillin xem mục 5.5 [NGOÀI ABSTRACT] |
+| Lậu dị ứng cephalosporin | Không thai: gentamicin 240 mg tiêm bắp 1 liều cộng azithromycin 2 g uống 1 liều sau rà aminoglycoside, thận, tai và macrolide; có thai: hội chẩn trước liều, không tự áp gentamicin [NGOÀI ABSTRACT] | Cấm thêm azithromycin hoặc gentamicin thì hội chẩn, lậu họng dị ứng ceftriaxone nặng hội chẩn nhiễm trùng không tự gentamicin, nôn trong 1 giờ quay lại, lậu họng xét nghiệm khỏi bệnh 7 đến 14 ngày, xem mục 5.5 [NGOÀI ABSTRACT] |
+| Chlamydia dị ứng thuốc đầu tay | Không thai dị ứng doxycycline: azithromycin 1 g uống 1 liều, dị ứng thêm macrolide: levofloxacin 500 mg mỗi ngày 7 ngày sau rà quinolone, gân, thần kinh, nhược cơ, QT, thận; có thai dị ứng azithromycin: amoxicillin 500 mg uống 3 lần mỗi ngày 7 ngày kèm hội chẩn sau rà beta-lactam [NGOÀI ABSTRACT] | Không thai cấm cả doxycycline, macrolide, fluoroquinolone hoặc thai cấm azithromycin và penicillin thì hội chẩn, không doxycycline khi thai, xem mục 5.5 [NGOÀI ABSTRACT] |
+| Giang mai sớm và herpes đợt đầu | Benzathine penicillin G 2,4 triệu đơn vị tiêm bắp sâu 1 liều, không tiêm tĩnh mạch; không thai dị ứng penicillin doxycycline 100 mg uống 2 lần mỗi ngày 14 ngày khi tuân thủ và theo dõi bảo đảm, cấm tetracycline xem ceftriaxone 1 g mỗi ngày 10 ngày kèm hội chẩn mục 5.6, không bảo đảm tuân thủ hoặc theo dõi thì giải mẫn cảm, có thai giải mẫn cảm penicillin; herpes valacyclovir 1 g uống 2 lần mỗi ngày 7 đến 10 ngày sau rà acyclovir và thận [NGOÀI ABSTRACT] | Bạn tình dưới 90 ngày điều trị giả định, huyết thanh 6 và 12 tháng, cờ thần kinh, mắt, tai đi chuyên khoa, Jarisch-Herxheimer thai kỳ xem mục 5.6, không azithromycin cho giang mai, herpes nặng acyclovir tĩnh mạch nhập viện [NGOÀI ABSTRACT] |
+| Trichomonas dai dẳng và dị ứng nitroimidazole | Tái phơi nhiễm nữ lặp lại metronidazole 500 mg 2 lần mỗi ngày 7 ngày, nam metronidazole 2 g 1 liều; không tái phơi nhiễm nữ metronidazole hoặc tinidazole 2 g mỗi ngày 7 ngày, nam metronidazole 500 mg 2 lần mỗi ngày 7 ngày; dị ứng IgE nitroimidazole giải mẫn cảm metronidazole cùng chuyên khoa dị ứng [NGOÀI ABSTRACT] | Rà nitroimidazole, Cockayne, disulfiram, rượu, warfarin mục 5.2, NAAT không trước 3 tuần sau hoàn thành điều trị [NGOÀI ABSTRACT] |
+| Doxy-PEP | Doxycycline 200 mg uống 1 liều trong 72 giờ sau quan hệ, tối đa 200 mg trong 24 giờ, chỉ nhóm CDC khuyến cáo, rà dị ứng tetracycline mục 5.7 [NGOÀI ABSTRACT] | Không suy rộng cho phụ nữ cis, xét nghiệm lại mỗi 3 đến 6 tháng [NGOÀI ABSTRACT] |
+| Xâm hại tình dục, nữ | Ceftriaxone 500 mg tiêm bắp khi dưới 150 kg, 1 g khi từ 150 kg trở lên, cộng doxycycline 100 mg uống 2 lần mỗi ngày 7 ngày khi không thai, thai kỳ thay doxycycline bằng azithromycin 1 g uống 1 liều, cộng metronidazole 500 mg uống 2 lần mỗi ngày 7 ngày sau rà nitroimidazole mục 5.2 [NGOÀI ABSTRACT] | Dự phòng HIV không quá 72 giờ, tránh thai khẩn cấp trong 120 giờ, vaccine viêm gan B và HPV cùng đánh giá lại dưới 1 tuần hoặc 1 đến 2 tuần theo mục 5.7 [NGOÀI ABSTRACT] |
+| Điều trị bạn tình qua người bệnh (EPT) | Cefixime 800 mg uống 1 liều cho lậu cộng doxycycline 100 mg uống 2 lần mỗi ngày 7 ngày khi chưa loại trừ chlamydia và bạn tình không thai, chỉ nơi quy định cho phép và đã chốt điều kiện EPT với SOP cơ sở [NGOÀI ABSTRACT] | Bạn tình có thai hoặc chưa rõ thai kỳ, có triệu chứng, có dị ứng hoặc dị ứng không rõ thì khám trực tiếp, không EPT; cefixime chống chỉ định dị ứng cephalosporin, rà penicillin nặng, carbamazepine, warfarin mục 5.5, bạn tình 60 ngày [NGOÀI ABSTRACT] |
 
 &emsp;Liều trong bảng theo CDC 2021 [NGOÀI ABSTRACT], riêng hàng bạn tình nam BV theo StepUp [ABSTRACT VERIFIED], và liều CDC đã gắn nhãn ngoài abstract tại từng hàng vì abstract guideline không ghi chi tiết liều.
 
@@ -736,7 +860,7 @@ Nhánh tái phát: xem lại chẩn đoán, dị vật, bệnh da, tuân thủ v
 
 &emsp;Diễn tiến là phát hiện bệnh da âm hộ, điều trị da làm ngứa giảm và fluconazole lặp lại được dừng.
 
-&emsp;Bước 3 là nếu nuôi cấy xác nhận Candida tái phát từ 3 đợt mỗi năm trở lên và không có bệnh da, mới dùng phác đồ tấn công rồi fluconazole mỗi tuần trong 6 tháng khi không thai, đồng thời kiểm soát đái tháo đường [NGOÀI ABSTRACT].
+&emsp;Bước 3 là nếu nuôi cấy xác nhận Candida tái phát từ 3 đợt có triệu chứng trong dưới 1 năm và không có bệnh da, mới dùng phác đồ tấn công rồi fluconazole mỗi tuần trong 6 tháng khi không thai và không chống chỉ định tương tác mục 5.3, đồng thời kiểm soát đái tháo đường [NGOÀI ABSTRACT].
 
 &emsp;Lời giải: ngứa tái phát không mặc định là nấm kháng thuốc.
 
@@ -773,6 +897,13 @@ Nhánh tái phát: xem lại chẩn đoán, dị vật, bệnh da, tuân thủ v
 - Dừng thụt rửa âm đạo trong BV.
 - Tầm soát HIV và giang mai khi có STI.
 - Hẹn xét nghiệm lại và ghi người chịu trách nhiệm kết quả.
+- Dị ứng cephalosporin không thai: gentamicin cộng azithromycin theo mục 5.5 sau rà aminoglycoside, thận, tai, macrolide; cấm thêm 1 trong 2 thuốc hoặc lậu họng dị ứng nặng thì hội chẩn nhiễm trùng, có thai hội chẩn trước liều [NGOÀI ABSTRACT].
+- Dị ứng nitroimidazole hoặc Cockayne: không metronidazole, tinidazole, secnidazole, BV dùng clindamycin khi không cấm, trichomonas giải mẫn cảm, xem mục 5.2 [NGOÀI ABSTRACT].
+- Candida: fluconazole cấm tương tác thì azole tại chỗ, dị ứng azole không thai hội chẩn chuyên khoa, boric acid chỉ non-albicans tái phát không thai mục 5.3 [NGOÀI ABSTRACT].
+- Chlamydia: không thai cấm doxycycline, macrolide và fluoroquinolone hoặc thai cấm azithromycin và penicillin thì hội chẩn mục 5.5 [NGOÀI ABSTRACT].
+- Giang mai: bạn tình dưới 90 ngày điều trị giả định, huyết thanh 6 và 12 tháng, cờ thần kinh, mắt, tai đi chuyên khoa mục 5.6 [NGOÀI ABSTRACT].
+- Giang mai thai kỳ dị ứng penicillin: giải mẫn cảm, không doxycycline hay azithromycin thay thế, dặn Jarisch-Herxheimer mục 5.6 [NGOÀI ABSTRACT].
+- Mycoplasma genitalium: bạn tình xét nghiệm, dương tính điều trị, không xét nghiệm được cấp cùng phác đồ sau rà thai và dị ứng, kiêng quan hệ đủ mốc mục 5.5 [NGOÀI ABSTRACT].
 
 ### 11.1. Mâu thuẫn và giới hạn bằng chứng thực hành
 
@@ -796,12 +927,13 @@ Nhánh tái phát: xem lại chẩn đoán, dị vật, bệnh da, tuân thủ v
 
 | Dấu hiệu | Nghĩ tới | Làm ngay |
 |---|---|---|
-| Mùi tanh, clue cell | BV | Metronidazole, dừng thụt rửa [NGOÀI ABSTRACT] |
-| Ngứa, khí hư vón | Candida | Kháng nấm, hỏi thai kỳ [NGOÀI ABSTRACT] |
-| Vàng xanh, bạn tình triệu chứng | Trichomonas hoặc STI | NAAT, điều trị bạn tình [NGOÀI ABSTRACT] |
-| Dịch nhầy mủ cổ tử cung | Chlamydia hoặc lậu | NAAT, doxycycline khi không thai hoặc azithromycin 1 g uống 1 liều khi có thai, ceftriaxone khi cần [NGOÀI ABSTRACT] |
+| Mùi tanh, clue cell, có triệu chứng | BV | Metronidazole sau rà nitroimidazole, Cockayne, disulfiram, rượu, warfarin, dừng thụt rửa, xem mục 5.2 [NGOÀI ABSTRACT] |
+| Ngứa, khí hư vón, có triệu chứng hoặc dấu hiệu | Candida | Azole tại chỗ, fluconazole chỉ không thai và không cấm tương tác, dị ứng azole xem mục 5.3 [NGOÀI ABSTRACT] |
+| Vàng xanh, bạn tình triệu chứng | Trichomonas hoặc STI | NAAT, điều trị bạn tình, rà nitroimidazole mục 5.2, phác đồ mục 5.4 và 5.5 [NGOÀI ABSTRACT] |
+| Dịch nhầy mủ cổ tử cung | Chlamydia hoặc lậu | NAAT; điều trị giả định khi nguy cơ tăng, không bảo đảm theo dõi hoặc không NAAT được, nguy cơ thấp chờ kết quả, ceftriaxone 500 mg dưới 150 kg và 1 g từ 150 kg trở lên, doxycycline chỉ không thai, dị ứng xem mục 5.5 [NGOÀI ABSTRACT] |
 | Đau chậu, sốt | Viêm vùng chậu | OB-46, khám trong ngày [NGOÀI ABSTRACT] |
-| Loét sinh dục | Giang mai hoặc herpes | Xét nghiệm loét và HIV [NGOÀI ABSTRACT] |
+| Loét sinh dục | Giang mai hoặc herpes | Xét nghiệm loét và HIV, bạn tình giang mai dưới 90 ngày điều trị giả định, cờ thần kinh, mắt, tai đi chuyên khoa, xem mục 5.6 [NGOÀI ABSTRACT] |
+| Xâm hại tình dục | Nguy cơ STI, HIV, thai | Dự phòng HIV không quá 72 giờ, tránh thai khẩn cấp trong 120 giờ, kháng sinh kinh nghiệm, vaccine viêm gan B và HPV, xem mục 5.7 [NGOÀI ABSTRACT] |
 
 ### 11.3. Câu hỏi người bệnh thường hỏi
 
@@ -908,9 +1040,11 @@ Nhánh tái phát: xem lại chẩn đoán, dị vật, bệnh da, tuân thủ v
 &emsp;Khi các hàng chồng nhau, hàng viêm vùng chậu và thai kỳ thắng hàng viêm âm đạo đơn thuần, và điều trị bạn tình đi kèm mọi hàng bệnh lây truyền qua đường tình dục.
 
 - Khí hư mùi tanh kèm đau bụng dưới và đau khi lay cổ tử cung: xử trí theo viêm vùng chậu và lấy NAAT trước kháng sinh, không dừng ở phác đồ viêm âm đạo do vi khuẩn.
-- Ngứa do Candida ở người đang thai: chỉ dùng azole tại chỗ theo hàng thai kỳ, không mượn hàng fluconazole uống của người không thai.
+- Ngứa do Candida nặng ở người đang thai: chỉ dùng azole tại chỗ 7 ngày theo hàng thai kỳ, không mượn hàng nặng azole 7 đến 14 ngày hay fluconazole uống của người không thai [NGOÀI ABSTRACT].
 - Trichomonas kèm bạn tình chưa liên lạc được: điều trị người bệnh ngay, hẹn xét nghiệm lại và ghi kế hoạch liên lạc bạn tình, không hoãn điều trị chờ bạn tình đến.
 - Khí hư tái phát sau nhiều đợt thuốc đặt: dừng lặp lại phác đồ cũ, xét nghiệm lại tác nhân, loài nấm và khám da âm hộ trước khi kê đợt tiếp theo.
+- Thai kỳ cộng lậu cộng dị ứng cephalosporin nặng: hàng hội chẩn trước liều thắng hàng gentamicin của người không thai và thắng EPT, xem mục 5.5 [NGOÀI ABSTRACT].
+- Trichomonas cộng dị ứng nitroimidazole hoặc Cockayne cộng warfarin: hàng giải mẫn cảm và kiểm INR thắng phác đồ thường, không tự thay tinidazole hay secnidazole, xem mục 5.2 và 5.4 [NGOÀI ABSTRACT].
 
 ---
 
@@ -923,7 +1057,7 @@ Nhánh tái phát: xem lại chẩn đoán, dị vật, bệnh da, tuân thủ v
 5. Trichomonas là STI, điều trị bạn tình và xét nghiệm lại.
 6. Chlamydia và lậu thường ít triệu chứng nhưng gây vô sinh.
 7. NAAT là xét nghiệm chính cho chlamydia và lậu.
-8. Liều CDC cần nối thai kỳ, dị ứng và kháng thuốc địa phương [NGOÀI ABSTRACT].
+8. Liều CDC cần nối thai kỳ, dị ứng và kháng thuốc địa phương; người bị cấm thuốc đầu tay phải có lối ra ở mục 5.2 đến 5.6 [NGOÀI ABSTRACT].
 9. Tầm soát HIV, giang mai và viêm gan đi kèm STI.
 10. Đau chậu và sốt chuyển đường viêm vùng chậu.
 
@@ -932,7 +1066,7 @@ Nhánh tái phát: xem lại chẩn đoán, dị vật, bệnh da, tuân thủ v
 > 1. Phụ nữ trichomonas dùng metronidazole thế nào theo CDC?
 > 2. Viêm cổ tử cung nghi lậu và chlamydia, phác đồ chính là gì?
 >
-> *(Đáp án: 1. Metronidazole 500 mg uống 2 lần mỗi ngày trong 7 ngày [NGOÀI ABSTRACT], điều trị bạn tình. 2. Ceftriaxone tiêm bắp 1 liều [NGOÀI ABSTRACT] và doxycycline 100 mg uống 2 lần mỗi ngày trong 7 ngày [NGOÀI ABSTRACT] khi không thai, sau lấy NAAT; nếu có thai thay doxycycline bằng azithromycin 1 g uống 1 liều [NGOÀI ABSTRACT].)*
+> *(Đáp án: 1. Metronidazole 500 mg uống 2 lần mỗi ngày trong 7 ngày [NGOÀI ABSTRACT] sau rà nitroimidazole, Cockayne, disulfiram, rượu, warfarin mục 5.2, điều trị bạn tình. 2. Ceftriaxone 500 mg tiêm bắp 1 liều khi dưới 150 kg, 1 g khi từ 150 kg trở lên [NGOÀI ABSTRACT] và doxycycline 100 mg uống 2 lần mỗi ngày trong 7 ngày [NGOÀI ABSTRACT] khi không thai, sau lấy NAAT và rà dị ứng mục 5.5; nếu có thai thay doxycycline bằng azithromycin 1 g uống 1 liều [NGOÀI ABSTRACT].)*
 
 ### 🛑 DỪNG 1 PHÚT — TỰ KIỂM TRA (checkpoint 5)
 
@@ -974,23 +1108,24 @@ Nhánh tái phát: xem lại chẩn đoán, dị vật, bệnh da, tuân thủ v
 | Tầng | Ngưỡng, liều và điều kiện áp dụng | Trạng thái nguồn |
 |---|---|---|
 | R1 Amsel | Ít nhất 3 trong 4, pH trên 4,5, KOH 10%, clue cell trên 20% tế bào biểu mô [NGOÀI ABSTRACT] | CDC 2021 |
-| R1 BV | Metronidazole 500 mg uống 2 lần mỗi ngày 7 ngày, hoặc gel 0,75% 5 ngày, hoặc clindamycin cream 2% 7 ngày [NGOÀI ABSTRACT] | CDC 2021 |
-| R1 Candida | Azole tại chỗ 1 đến 7 ngày hoặc fluconazole 150 mg uống 1 liều khi không thai và không chống chỉ định [NGOÀI ABSTRACT] | CDC 2021 |
+| R1 BV có triệu chứng | Metronidazole 500 mg uống 2 lần mỗi ngày 7 ngày, hoặc gel 0,75% 5 ngày, hoặc clindamycin cream 2% 7 ngày, chỉ khi có triệu chứng và đã rà nitroimidazole, Cockayne, disulfiram, rượu, warfarin mục 5.2 [NGOÀI ABSTRACT] | CDC 2021 và nhãn FDA |
+| R1 Candida có triệu chứng hoặc dấu hiệu | Azole tại chỗ 1 đến 7 ngày hoặc fluconazole 150 mg uống 1 liều khi không thai và không chống chỉ định, nuôi cấy dương tính không triệu chứng không điều trị, fluconazole cấm tương tác chuyển azole tại chỗ, dị ứng azole hội chẩn mục 5.3 [NGOÀI ABSTRACT] | CDC 2021 và nhãn FDA |
 | R1 BV bạn tình nam StepUp | Metronidazole 400 mg uống 2 lần mỗi ngày 7 ngày cộng clindamycin cream 2% bôi da dương vật 2 lần mỗi ngày 7 ngày, tái phát 12 tuần thấp hơn chỉ điều trị phụ nữ [ABSTRACT VERIFIED] | StepUp abstract, [ABSTRACT VERIFIED], CDC 2021 chưa cập nhật khuyến cáo này |
-| R1 trichomonas nữ và nam | Nữ metronidazole 500 mg uống 2 lần mỗi ngày 7 ngày, nam metronidazole 2 g uống 1 liều, bạn tình hiện tại điều trị đồng thời, xét nghiệm lại phụ nữ khoảng 3 tháng [NGOÀI ABSTRACT] | CDC 2021 và thử nghiệm trichomonas |
-| R1 chlamydia | Doxycycline 100 mg uống 2 lần mỗi ngày 7 ngày chỉ khi không thai, thai kỳ azithromycin 1 g uống 1 liều [NGOÀI ABSTRACT] | CDC 2021 |
-| R1 lậu | Ceftriaxone 500 mg tiêm bắp 1 liều khi dưới 150 kg, 1 g khi từ 150 kg trở lên, thêm doxycycline khi chưa loại trừ chlamydia và không thai, có thai thêm azithromycin 1 g uống 1 liều [NGOÀI ABSTRACT] | CDC 2021 |
-| R1 bạn tình chlamydia và lậu | Bạn tình 60 ngày hoặc gần nhất xét nghiệm và điều trị giả định, doxycycline 100 mg uống 2 lần mỗi ngày 7 ngày khi không thai, ceftriaxone theo cân nặng khi lậu, cefixime 800 mg uống 1 liều chỉ khi EPT được phép và bạn tình không thai; bạn tình có thai hoặc chưa rõ thai kỳ khám trực tiếp, azithromycin 1 g uống 1 liều cho chlamydia [NGOÀI ABSTRACT] | CDC 2021, điều kiện EPT chốt với SOP cơ sở |
+| R1 trichomonas nữ và nam | Nữ metronidazole 500 mg uống 2 lần mỗi ngày 7 ngày, nam metronidazole 2 g uống 1 liều, bạn tình hiện tại điều trị đồng thời, xét nghiệm lại phụ nữ khoảng 3 tháng, tái phơi nhiễm lặp lại phác đồ cũ, rà nitroimidazole, Cockayne, disulfiram, rượu, warfarin mục 5.2 [NGOÀI ABSTRACT] | CDC 2021, nhãn FDA và thử nghiệm trichomonas |
+| R1 chlamydia | Doxycycline 100 mg uống 2 lần mỗi ngày 7 ngày chỉ khi không thai, thai kỳ azithromycin 1 g uống 1 liều, không thai cấm doxycycline, macrolide, fluoroquinolone hoặc thai cấm azithromycin, penicillin thì hội chẩn mục 5.5 [NGOÀI ABSTRACT] | CDC 2021 và nhãn FDA |
+| R1 lậu | Ceftriaxone 500 mg tiêm bắp 1 liều khi dưới 150 kg, 1 g khi từ 150 kg trở lên, thêm doxycycline khi chưa loại trừ chlamydia và không thai, có thai thêm azithromycin 1 g uống 1 liều, dị ứng cephalosporin cấm thêm azithromycin hoặc gentamicin và lậu họng dị ứng nặng hội chẩn mục 5.5 [NGOÀI ABSTRACT] | CDC 2021 và nhãn FDA |
+| R1 bạn tình chlamydia và lậu | Bạn tình 60 ngày hoặc gần nhất xét nghiệm và điều trị giả định, doxycycline 100 mg uống 2 lần mỗi ngày 7 ngày khi không thai, ceftriaxone 500 mg khi dưới 150 kg, 1 g khi từ 150 kg trở lên khi lậu, cefixime 800 mg uống 1 liều chỉ khi EPT được phép, bạn tình không thai và không dị ứng cephalosporin; bạn tình có thai, chưa rõ thai kỳ, có dị ứng hoặc dị ứng không rõ khám trực tiếp, azithromycin 1 g uống 1 liều cho chlamydia [NGOÀI ABSTRACT] | CDC 2021, nhãn FDA, điều kiện EPT chốt với SOP cơ sở |
 | R1 theo dõi | Xét nghiệm lại chlamydia, lậu, trichomonas khoảng 3 tháng, kiêng quan hệ ít nhất 7 ngày và đến khi hết triệu chứng, bạn tình đã điều trị [NGOÀI ABSTRACT] | CDC 2021 |
-| R0 kháng thuốc và dị ứng | Lậu họng, thất bại điều trị, dị ứng cephalosporin và kháng thuốc tại Việt Nam cần nuôi cấy, hội chẩn và phác đồ cơ sở | Không tự đổi liều trong bài |
-| R1 Candida nặng, tái phát, thai kỳ | Nặng azole tại chỗ 7 đến 14 ngày hoặc fluconazole 150 mg 2 liều cách 72 giờ; tái phát từ 3 đợt mỗi năm tấn công fluconazole 150 mg mỗi 72 giờ tổng 3 liều hoặc azole dài hơn rồi fluconazole 150 mg mỗi tuần 6 tháng; thai kỳ azole tại chỗ 7 ngày [NGOÀI ABSTRACT] | CDC 2021 |
-| R1 BV tái phát | Metronidazole gel 0,75% 2 lần mỗi tuần trên 3 tháng sau phác đồ chuẩn, clindamycin cream gốc dầu yếu bao cao su latex 5 ngày [NGOÀI ABSTRACT] | CDC 2021 |
-| R1 xét nghiệm khỏi bệnh | Chlamydia thai kỳ khoảng 4 tuần, lậu họng 7 đến 14 ngày, xét nghiệm lại tái nhiễm khoảng 3 tháng cho chlamydia, lậu và trichomonas nữ [NGOÀI ABSTRACT] | CDC 2021 |
-| R1 Mycoplasma genitalium kháng macrolide | Viêm cổ tử cung tái phát hoặc dai dẳng xét nghiệm kèm kháng macrolide nếu có; phác đồ sau chỉ cho người không thai, nhạy macrolide doxycycline 100 mg uống 2 lần mỗi ngày 7 ngày rồi azithromycin 1 g 1 liều và 500 mg mỗi ngày 3 ngày; kháng hoặc không có xét nghiệm kháng doxycycline 100 mg uống 2 lần mỗi ngày 7 ngày rồi moxifloxacin 400 mg mỗi ngày 7 ngày [NGOÀI ABSTRACT] | CDC 2021, thai kỳ và thất bại cần chuyên khoa |
-| R0 Candida không albicans | Candida không albicans cần xác định loài, kháng thuốc và chuyên khoa, bài không chốt liều duy nhất | Không tự kê khi chưa có kết quả |
-| R1 tầm soát chlamydia và lậu | Người nữ hoạt động tình dục dưới 25 tuổi tầm soát hằng năm, từ 25 tuổi trở lên khi nguy cơ tăng, mẫu âm đạo tự lấy được chấp nhận và vị trí ngoài sinh dục theo phơi nhiễm [NGOÀI ABSTRACT] | CDC 2021 |
-| R1 bạn tình nữ và dị ứng nitroimidazole | Bạn tình nữ trichomonas điều trị đồng thời như phác đồ nữ, bạn tình nữ BV khám và điều trị khi có BV, dị ứng metronidazole thì BV dùng clindamycin còn trichomonas hội chẩn, rà warfarin khi kê metronidazole [NGOÀI ABSTRACT] | CDC 2021, tại chỗ trong thân bài |
-| R1 doxy-PEP và xâm hại | Doxy-PEP 200 mg trong 72 giờ, tối đa 200 mg mỗi 24 giờ, chỉ nhóm CDC khuyến cáo và xét nghiệm định kỳ mỗi 3 đến 6 tháng [ABSTRACT VERIFIED]; dự phòng HIV không quá 72 giờ, tránh thai khẩn cấp trong 120 giờ, kháng sinh kinh nghiệm theo cân nặng [NGOÀI ABSTRACT] | CDC doxy-PEP 2024 xem §14 mục 9 và CDC xâm hại tại chỗ trong thân bài |
+| R1 dị ứng thuốc đầu tay | Lậu không thai dị ứng cephalosporin gentamicin 240 mg tiêm bắp cộng azithromycin 2 g uống sau rà aminoglycoside, thận, tai, macrolide, cấm thêm 1 trong 2 thuốc hoặc lậu họng dị ứng nặng hội chẩn, có thai hội chẩn trước liều; chlamydia không thai levofloxacin 500 mg mỗi ngày 7 ngày sau rà quinolone, gân, thần kinh, nhược cơ, QT, thận, cấm cả ba đường hội chẩn, thai dị ứng azithromycin amoxicillin 500 mg 3 lần mỗi ngày 7 ngày sau rà beta-lactam, cấm thêm penicillin hội chẩn; trichomonas dị ứng nitroimidazole hoặc Cockayne giải mẫn cảm hoặc chuyên khoa; Candida dị ứng azole chuyên khoa; giang mai không thai cấm penicillin và tetracycline xem ceftriaxone 1 g mỗi ngày 10 ngày kèm hội chẩn, không bảo đảm tuân thủ hoặc theo dõi giải mẫn cảm, thai dị ứng penicillin giải mẫn cảm [NGOÀI ABSTRACT] | CDC 2021 và nhãn FDA tại chỗ mục 5.2 đến 5.6 |
+| R1 giang mai sớm và herpes đợt đầu | Benzathine penicillin G 2,4 triệu đơn vị tiêm bắp sâu 1 liều, không tiêm tĩnh mạch, bạn tình dưới 90 ngày điều trị giả định kể cả huyết thanh âm tính, huyết thanh 6 và 12 tháng, cờ thần kinh, mắt, tai đi chuyên khoa, Jarisch-Herxheimer nửa sau thai kỳ khám sản ngay khi sốt, co tử cung, giảm cử động thai; herpes valacyclovir 1 g uống 2 lần mỗi ngày 7 đến 10 ngày sau rà quá mẫn valacyclovir, acyclovir và suy thận, herpes thai kỳ và ức chế từ 36 tuần ngoài phạm vi mục 5.6 [NGOÀI ABSTRACT] | CDC 2021 và nhãn FDA |
+| R1 Candida nặng, tái phát, thai kỳ | Nặng không thai azole tại chỗ 7 đến 14 ngày hoặc fluconazole 150 mg 2 liều cách 72 giờ, fluconazole cấm tương tác chuyển azole tại chỗ; tái phát từ 3 đợt có triệu chứng trong dưới 1 năm tấn công fluconazole 150 mg mỗi 72 giờ tổng 3 liều hoặc azole dài hơn rồi fluconazole 150 mg mỗi tuần 6 tháng khi không thai; nặng kèm thai kỳ vẫn azole tại chỗ 7 ngày [NGOÀI ABSTRACT] | CDC 2021 và nhãn FDA |
+| R1 BV tái phát | Metronidazole gel 0,75% 2 lần mỗi tuần trên 3 tháng sau phác đồ chuẩn, clindamycin cream gốc dầu yếu bao cao su latex 5 ngày, clindamycin ovules yếu latex 72 giờ, secnidazole và tinidazole rà nitroimidazole, Cockayne, disulfiram, rượu, warfarin mục 5.2 [NGOÀI ABSTRACT] | CDC 2021 và nhãn FDA |
+| R1 xét nghiệm khỏi bệnh | Chlamydia thai kỳ khoảng 4 tuần, không thai không xét nghiệm khỏi bệnh thường quy trừ tuân thủ nghi ngờ, triệu chứng còn hoặc nghi tái nhiễm, không NAAT chlamydia dưới 4 tuần sau điều trị, lậu họng 7 đến 14 ngày, xét nghiệm lại tái nhiễm khoảng 3 tháng cho chlamydia, lậu và trichomonas nữ [NGOÀI ABSTRACT] | CDC 2021 |
+| R1 Mycoplasma genitalium kháng macrolide | Viêm cổ tử cung tái phát hoặc dai dẳng xét nghiệm kèm kháng macrolide nếu có; phác đồ sau chỉ cho người không thai, nhạy macrolide doxycycline 100 mg uống 2 lần mỗi ngày 7 ngày rồi azithromycin 1 g 1 liều và 500 mg mỗi ngày 3 ngày; kháng hoặc không có xét nghiệm kháng doxycycline 100 mg uống 2 lần mỗi ngày 7 ngày rồi moxifloxacin 400 mg mỗi ngày 7 ngày, bạn tình xét nghiệm, dương tính điều trị, không xét nghiệm được cấp cùng phác đồ sau rà thai, dị ứng, QT, kiêng quan hệ đến khi hết phác đồ, hết triệu chứng, bạn tình đã xử trí [NGOÀI ABSTRACT] | CDC 2021, thai kỳ và thất bại cần chuyên khoa |
+| R1 Candida không albicans | Xác định loài và loại trừ nguyên nhân khác, azole không phải fluconazole 7 đến 14 ngày, tái phát không thai boric acid 600 mg đặt âm đạo mỗi ngày 3 tuần, dị ứng azole hoặc thai kỳ hội chẩn chuyên khoa, cấm boric acid khi thai [NGOÀI ABSTRACT] | CDC 2021 |
+| R1 tầm soát chlamydia và lậu | Người nữ hoạt động tình dục dưới 25 tuổi tầm soát hằng năm, từ 25 tuổi trở lên khi nguy cơ tăng, mẫu âm đạo tự lấy được chấp nhận, lậu họng và trực tràng theo phơi nhiễm, chlamydia trực tràng theo quyết định chung, chlamydia họng không tầm soát thường quy nhưng NAAT gộp dương tính thì điều trị [NGOÀI ABSTRACT] | CDC 2021 |
+| R1 bạn tình nữ và dị ứng nitroimidazole | Bạn tình nữ trichomonas điều trị đồng thời như phác đồ nữ, bạn tình nữ BV khám và điều trị khi có BV có triệu chứng, dị ứng nitroimidazole hoặc Cockayne thì không metronidazole, tinidazole, secnidazole, BV dùng clindamycin khi không cấm còn trichomonas giải mẫn cảm hoặc hội chẩn, rà disulfiram, rượu, warfarin mục 5.2 [NGOÀI ABSTRACT] | CDC 2021 và nhãn FDA, tại chỗ trong thân bài |
+| R1 doxy-PEP và xâm hại | Doxy-PEP 200 mg trong 72 giờ, tối đa 200 mg mỗi 24 giờ, chỉ nhóm CDC khuyến cáo và xét nghiệm định kỳ mỗi 3 đến 6 tháng [ABSTRACT VERIFIED]; dự phòng HIV không quá 72 giờ, tránh thai khẩn cấp trong 120 giờ, kháng sinh kinh nghiệm ceftriaxone 500 mg dưới 150 kg và 1 g từ 150 kg trở lên, vaccine viêm gan B và HPV 9 đến 26 tuổi theo lịch mục 5.7, đánh giá lại dưới 1 tuần khi đã xét nghiệm hoặc 1 đến 2 tuần khi âm tính và chưa dự phòng [NGOÀI ABSTRACT] | CDC doxy-PEP 2024 xem §14 mục 9 và CDC xâm hại tại chỗ trong thân bài |
 
 ## 14. TÀI LIỆU THAM KHẢO
 
