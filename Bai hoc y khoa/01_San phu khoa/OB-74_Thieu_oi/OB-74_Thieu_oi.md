@@ -34,7 +34,9 @@
 
 &emsp;Ối mất ra ngoài khi màng ối vỡ cũng làm khoang ối xẹp dù thận thai bình thường.
 
-&emsp;Thiểu ối được định nghĩa bằng siêu âm: DVP dưới 2 cm hoặc AFI từ 5 cm trở xuống.
+&emsp;Câu chuẩn ngưỡng: DVP dưới 2 cm hoặc AFI từ 5 cm trở xuống là thiểu ối, trong đó mỗi khoang đo phải sạch, rộng ít nhất 1 cm, không dây rốn và không chi thai, AFI là tổng khoang sâu nhất của 4 góc; DVP đúng 2,0 cm chưa đạt tiêu chí dưới 2 cm của mốc sinh thiểu ối đơn độc; về BPP phải ghi hệ đang dùng vì khoang đúng 2,0 cm được điểm ở BPP Manning khi khoang đạt ít nhất 2 cm ở hai mặt phẳng vuông góc, nhưng bất thường ở modified BPP khi tiêu chuẩn yên tâm là khoang lớn hơn 2 cm, nên không đổi hệ giữa các lần khám, đo lại khoang sạch, tìm nguyên nhân và giám sát, không gọi bình thường chỉ vì đúng 2,0 cm và không tự sinh chỉ vì đúng 2,0 cm.
+
+&emsp;Tiếp câu chuẩn ngưỡng, AFI đúng 5,0 cm đạt tiêu chí từ 5 cm trở xuống nên tính thiểu ối, nhưng ở thai một khi DVP từ 2,0 cm trở lên, kể cả ca gộp DVP đúng 2,0 cm với AFI đúng 5,0 cm, ưu tiên DVP cho quyết định sinh đơn độc: chưa sinh theo mốc đơn độc chỉ vì AFI, vẫn tìm nguyên nhân và giám sát sát.
 
 &emsp;DVP là một khoang ối sâu nhất đo theo chiều dọc.
 
@@ -74,6 +76,8 @@
 - Sa dây rốn: nâng phần trình diện, gọi hỗ trợ và mổ cấp cứu theo quy trình cơ sở.
 - Tiền sản giật nặng hoặc bệnh mẹ mất ổn định: xử trí bệnh mẹ song song, không chờ mốc thiểu ối đơn độc.
 - Hết ối sớm kèm dị tật thận nặng: hội chẩn y học bào thai, không kết luận đơn độc tại tuyến thiếu điều kiện.
+- Vỡ ối non: nhập viện, kháng sinh, corticosteroid và magnesium bảo vệ thần kinh theo đúng tuổi thai ở mục 5.3, không chờ mốc thiểu ối đơn độc.
+- Magnesium: nhược cơ, block tim hoặc tổn thương cơ tim, hôn mê đái tháo đường là chống chỉ định theo nhãn, không cho và hội chẩn ngay; mất phản xạ gân sâu, nhịp thở giảm hoặc ức chế hô hấp, hoặc nghi độc tính rõ thì dừng truyền ngay, gọi hỗ trợ và gây mê, hỗ trợ hô hấp, calcium gluconate 1 g (10 mL dung dịch 10%) tĩnh mạch trong 3 phút khi sắp ức chế hô hấp, xét nghiệm magnesium máu ngay, không chờ mốc 4 giờ; suy thận hoặc thiểu niệu giảm hoặc ngừng duy trì, theo dõi sát hơn và hội chẩn, không trì hoãn sinh hoặc chuyển tuyến.
 - Điểm dừng chung: dấu hiệu cấp cứu quyết định tốc độ, con số DVP chỉ quyết định phân luồng sau khi đã ổn định.
 
 ### 0.2. Cách dùng bài này tại phòng khám
@@ -98,9 +102,11 @@
 
 ### 1.1. Ngưỡng chẩn đoán
 
-&emsp;DVP dưới 2 cm là thiểu ối.
+&emsp;Áp dụng tại nhánh này: Câu chuẩn ngưỡng: DVP dưới 2 cm hoặc AFI từ 5 cm trở xuống là thiểu ối, trong đó mỗi khoang đo phải sạch, rộng ít nhất 1 cm, không dây rốn và không chi thai, AFI là tổng khoang sâu nhất của 4 góc; DVP đúng 2,0 cm chưa đạt tiêu chí dưới 2 cm của mốc sinh thiểu ối đơn độc; về BPP phải ghi hệ đang dùng vì khoang đúng 2,0 cm được điểm ở BPP Manning khi khoang đạt ít nhất 2 cm ở hai mặt phẳng vuông góc, nhưng bất thường ở modified BPP khi tiêu chuẩn yên tâm là khoang lớn hơn 2 cm, nên không đổi hệ giữa các lần khám, đo lại khoang sạch, tìm nguyên nhân và giám sát, không gọi bình thường chỉ vì đúng 2,0 cm và không tự sinh chỉ vì đúng 2,0 cm.
 
-&emsp;AFI từ 5 cm trở xuống là thiểu ối theo định nghĩa thường dùng trong bài này.
+&emsp;Ở mục này, tiếp câu chuẩn ngưỡng, AFI đúng 5,0 cm đạt tiêu chí từ 5 cm trở xuống nên tính thiểu ối, nhưng ở thai một khi DVP từ 2,0 cm trở lên, kể cả ca gộp DVP đúng 2,0 cm với AFI đúng 5,0 cm, ưu tiên DVP cho quyết định sinh đơn độc: chưa sinh theo mốc đơn độc chỉ vì AFI, vẫn tìm nguyên nhân và giám sát sát.
+
+&emsp;Một số nguồn ghi AFI dưới 5 cm, bài này theo AFI từ 5 cm trở xuống của ACOG và tổng quan thiểu ối, nên ca biên đúng 5,0 cm không được làm tròn thành bình thường (xem mục 14, mục 1 và 7).
 
 
 &emsp;Ối ít sát ngưỡng phải đo lại cẩn thận vì tư thế thai, cơn co, áp lực đầu dò và túi chứa dây rốn làm số đo dao động.
@@ -138,9 +144,17 @@
 
 ### 1.4. Ca ranh giới — đọc con số cùng bối cảnh
 
-&emsp;Ví dụ 1: DVP đúng sát ngưỡng dưới 2 cm nhưng khoang chứa dây rốn thì chưa kết luận được, phải đo lại khoang sạch.
+&emsp;Y lệnh ghi theo câu chuẩn sau: Câu chuẩn ngưỡng: DVP dưới 2 cm hoặc AFI từ 5 cm trở xuống là thiểu ối, trong đó mỗi khoang đo phải sạch, rộng ít nhất 1 cm, không dây rốn và không chi thai, AFI là tổng khoang sâu nhất của 4 góc; DVP đúng 2,0 cm chưa đạt tiêu chí dưới 2 cm của mốc sinh thiểu ối đơn độc; về BPP phải ghi hệ đang dùng vì khoang đúng 2,0 cm được điểm ở BPP Manning khi khoang đạt ít nhất 2 cm ở hai mặt phẳng vuông góc, nhưng bất thường ở modified BPP khi tiêu chuẩn yên tâm là khoang lớn hơn 2 cm, nên không đổi hệ giữa các lần khám, đo lại khoang sạch, tìm nguyên nhân và giám sát, không gọi bình thường chỉ vì đúng 2,0 cm và không tự sinh chỉ vì đúng 2,0 cm.
 
-&emsp;Ví dụ 2: AFI từ 5 cm trở xuống nhưng DVP còn từ 2 cm trở lên ở thai một thì ghi cả hai số và phương pháp, ưu tiên DVP cho quyết định, đồng thời vẫn tìm nguyên nhân.
+&emsp;Y lệnh ghi tiếp câu chuẩn ngưỡng, AFI đúng 5,0 cm đạt tiêu chí từ 5 cm trở xuống nên tính thiểu ối, nhưng ở thai một khi DVP từ 2,0 cm trở lên, kể cả ca gộp DVP đúng 2,0 cm với AFI đúng 5,0 cm, ưu tiên DVP cho quyết định sinh đơn độc: chưa sinh theo mốc đơn độc chỉ vì AFI, vẫn tìm nguyên nhân và giám sát sát.
+
+&emsp;Ví dụ 1: DVP đúng 2,0 cm ở khoang sạch, thai 37 tuần, tăng trưởng và NST bình thường thì chưa vào mốc sinh thiểu ối đơn độc, nhưng phải ghi hệ BPP đang dùng vì khoang đúng 2,0 cm được điểm ở BPP Manning khi đạt ít nhất 2 cm ở hai mặt phẳng vuông góc, còn modified BPP lấy khoang lớn hơn 2 cm làm tiêu chuẩn yên tâm nên đúng 2,0 cm là bất thường ở hệ modified; giám sát sát, đo lại bằng cùng phương pháp và tìm nguyên nhân; DVP lần sau dưới 2 cm mới vào mốc sinh đơn độc.
+
+&emsp;Ví dụ 2: AFI đúng 5,0 cm nhưng DVP 2,4 cm ở thai một thì ghi cả hai số và phương pháp, ưu tiên DVP cho quyết định sinh đơn độc, đồng thời vẫn tìm nguyên nhân và giám sát vì AFI đã đạt tiêu chí thiểu ối.
+
+&emsp;Ví dụ ca gộp: DVP đúng 2,0 cm kèm AFI đúng 5,0 cm ở 36+0 tuần, thai một, đơn độc, NST đáp ứng thì chưa sinh theo mốc đơn độc chỉ vì AFI, vì mốc sinh đơn độc gắn với DVP dưới 2 cm và DVP được ưu tiên ở thai một; đo lại khoang sạch, tìm nguyên nhân, giám sát sát, DVP lần sau dưới 2 cm mới vào mốc sinh 36+0 đến 37+6 tuần.
+
+&emsp;Ví dụ khoang bẩn: DVP 1,8 cm nhưng khoang chứa dây rốn thì chưa kết luận được, phải đo lại khoang sạch.
 
 &emsp;Ví dụ 3: DVP dưới 2 cm kèm rỉ nước là vỡ ối cho tới khi chứng minh ngược lại, không gọi đơn độc.
 
@@ -345,7 +359,7 @@
 | Vỡ ối non, sốt hoặc CTG xấu | Cấp cứu | Nhập viện, đường OB-10, kháng sinh và sinh theo chỉ định |
 | Thai nhỏ, Doppler mất hoặc đảo ngược tâm trương | Cao | Nhập viện hoặc giám sát dày, mốc sinh OB-51 |
 | Thiểu ối đơn độc dưới 36+0 tuần, thai ổn | Trung bình | Giám sát 1 đến 2 lần mỗi tuần, đo lại ối và tăng trưởng |
-| Thiểu ối đơn độc 36+0 đến 37+6 tuần | Cần sinh theo mốc | Lên kế hoạch sinh trong mốc này, không chờ quá 37+6 tuần |
+| Thiểu ối đơn độc với DVP dưới 2 cm ở 36+0 đến 37+6 tuần | Cần sinh theo mốc | Lên kế hoạch sinh trong mốc này, không chờ quá 37+6 tuần; ca gộp DVP đúng 2,0 cm với AFI đúng 5,0 cm chưa vào mốc này |
 | Sát ngưỡng, đo chưa sạch | Chưa kết luận | Đo lại đúng kỹ thuật, kiểm tra dây rốn bằng Doppler màu |
 
 ### 🛑 DỪNG 1 PHÚT — TỰ KIỂM TRA
@@ -463,9 +477,9 @@
 
 ### 4.3. Truyền ối khi chuyển dạ
 
-&emsp;Excerpt định nghĩa tại chỗ: tổng quan thiểu ối ghi AFI từ 5 cm trở xuống hoặc DVP dưới 2 cm là thiểu ối, và đánh giá bằng siêu âm qua bụng bằng AFI hoặc DVP (xem mục 14, mục 7).
+&emsp;Trích nguồn tại chỗ về định nghĩa: tổng quan thiểu ối ghi AFI từ 5 cm trở xuống hoặc DVP dưới 2 cm là thiểu ối, và đánh giá bằng siêu âm qua bụng bằng AFI hoặc DVP (xem mục 14, mục 7).
 
-&emsp;Excerpt truyền ối tại chỗ: tổng quan Cochrane ghi truyền ối qua cổ tử cung khi nghi chèn ép dây rốn làm giảm mổ lấy thai và nhịp giảm tim thai trong các thử nghiệm đã gồm (xem mục 14, mục 6).
+&emsp;Trích nguồn tại chỗ về truyền ối: tổng quan Cochrane ghi truyền ối qua cổ tử cung khi nghi chèn ép dây rốn làm giảm mổ lấy thai và nhịp giảm tim thai trong các thử nghiệm đã gồm (xem mục 14, mục 6).
 
 &emsp;Ví dụ áp dụng bằng chứng: nhịp giảm biến đổi lặp lại trong chuyển dạ là tình huống truyền ối chọn lọc, còn thiểu ối yên ổn ngoài chuyển dạ không phải chỉ định truyền dự phòng.
 
@@ -488,7 +502,7 @@
 
 &emsp;Truyền ối có bằng chứng chủ yếu ở nhịp giảm biến đổi lặp lại trong chuyển dạ, không phải truyền dự phòng mọi thiểu ối, và hai guideline lớn không thống nhất: ACOG Clinical Practice Guideline No. 10 cho phép cân nhắc truyền ối chọn lọc cho nhịp giảm biến đổi lặp lại, trong khi NICE NG229 không khuyến cáo truyền ối cho hồi sức trong tử cung; đây là khác biệt giữa hai guideline, phải theo phác đồ cơ sở và ghi rõ nguồn đang theo, không dạy như thể hai nguồn đồng thuận.
 
-&emsp;Dạy thế nào: dừng và đánh giá lại nguyên nhân giảm tốc trước, đặc biệt dừng oxytocin khi tăng co quá mức kèm CTG bất thường, rồi mới cân nhắc truyền chọn lọc nếu phác đồ cơ sở theo hướng ACOG, dừng khi không cải thiện.
+&emsp;Dạy thế nào: dừng và đánh giá lại nguyên nhân giảm tốc trước, đặc biệt dừng oxytocin khi tăng co quá mức kèm CTG bất thường; tăng co hoặc trương lực nền vẫn còn kèm CTG bất thường sau khi đã dừng oxytocin thì giảm co cấp bằng terbutaline 250 microgam tiêm dưới da một liều theo phác đồ cơ sở, tránh khi bệnh tim mẹ hoặc nhịp tim mẹ nhanh rõ; nếu đang truyền magnesium, nhãn cảnh báo không phối hợp terbutaline giảm co chưa phê duyệt vì phù phổi và hạ huyết áp, nên hội chẩn sản và gây mê, cân nhắc lợi ích cấp cứu, theo dõi huyết áp và hô hấp sát, không trì hoãn sinh nhanh, đồng thời hồi sức trong tử cung và chuẩn bị sinh nhanh nếu CTG không hồi phục, rồi mới cân nhắc truyền chọn lọc nếu cơn co đã giãn và phác đồ cơ sở theo hướng ACOG, dừng khi không cải thiện.
 
 &emsp;Thể tích, tốc độ và giới hạn tổng lượng truyền ối không ghi số trong bài này.
 
@@ -501,6 +515,58 @@
 &emsp;Mốc sinh đơn độc dựa trên cân bằng nguy cơ sinh sớm với nguy cơ tiếp tục thai kỳ trong bảng toàn văn hướng dẫn.
 
 &emsp;Dạy thế nào: gắn nhãn [NGOÀI ABSTRACT] tại chỗ và không áp mốc này cho vỡ ối, thai nhỏ hay dị tật thận.
+
+### 4.5. Corticosteroid, magnesium bảo vệ thần kinh và kháng sinh vỡ ối — ba thuốc theo tuổi thai, không theo con số ối
+
+&emsp;Thiểu ối đơn độc tự nó không phải chỉ định corticosteroid, magnesium hay kháng sinh; ba thuốc này đi theo nguy cơ sinh non, vỡ ối non và tuổi thai.
+
+&emsp;Câu chuẩn corticosteroid trước sinh: ở 24+0 đến 33+6 tuần nguy cơ sinh non trong 7 ngày, kể cả vỡ ối và đa thai, cho 1 đợt betamethasone 12 mg tiêm bắp, 2 liều cách 24 giờ, hoặc dexamethasone 6 mg tiêm bắp mỗi 12 giờ, 4 liều; đái tháo đường, kể cả đái tháo đường trước thai kỳ, ở cửa sổ này không tự nó cấm corticosteroid nhưng phải theo dõi và kiểm soát đường huyết;
+
+&emsp;Tiếp câu chuẩn, ở 34+0 đến 36+6 tuần chỉ cân nhắc betamethasone 12 mg tiêm bắp, 2 liều cách 24 giờ, cho thai một chưa từng dùng corticosteroid, nguy cơ cao sinh trong 7 ngày và trước 37+0 tuần theo tiêu chuẩn ALPS, trong khi NICE chỉ cân nhắc tới 35+6 tuần ở chuyển dạ non nghi ngờ, đã chẩn đoán hoặc đã thành lập, sinh non theo kế hoạch hoặc vỡ ối non, nên ghi rõ nguồn đang theo; SMFM khuyến cáo chống corticosteroid non muộn ở đái tháo đường trước thai kỳ vì nguy cơ hạ đường huyết sơ sinh nặng hơn (GRADE 1C), đa thai và đái tháo đường trước thai kỳ là nhóm ALPS không nghiên cứu; đái tháo đường thai kỳ ở non muộn không tự nó cấm như đái tháo đường trước thai kỳ nhưng phải theo dõi đường huyết mẹ sau liều, chỉnh điều trị đường huyết và bàn giao sơ sinh theo dõi hạ đường huyết; nhiễm trùng ối lâm sàng ở non muộn là không chỉ định corticosteroid, không dùng giảm co và không trì hoãn sinh cấp cứu hay sinh có chỉ định để đủ đợt.
+
+&emsp;Tiếp câu chuẩn corticosteroid, đợt lặp: ACOG CO713 cân nhắc 1 đợt lặp duy nhất khi dưới 34+0 tuần, nguy cơ sinh trong 7 ngày và đợt trước hơn 14 ngày, đợt cứu hộ có thể sớm nhất 7 ngày từ liều trước tùy hoàn cảnh lâm sàng, không lặp đều đặn hay nối tiếp, và vỡ ối non đợt lặp còn tranh cãi; trần tối đa 2 đợt là của NICE mục 1.9.5, không gán cho ACOG, cụ thể NICE chỉ cân nhắc 1 đợt lặp trước 34+0 tuần khi đợt trước hơn 7 ngày và nguy cơ sinh rất cao trong 48 giờ, cân nhắc ảnh hưởng tăng trưởng khi dưới 30+0 tuần hoặc nghi thai chậm tăng trưởng, tối đa 2 đợt, nên ghi nguồn đang theo và hội chẩn khi hai phía cho hành động khác nhau.
+
+&emsp;Tiếp câu chuẩn corticosteroid, nhiễm trùng ối lâm sàng trước 34+0 tuần tách khỏi non muộn: WHO 2022 không khuyến cáo khởi trị corticosteroid khi viêm màng ối (chorioamnionitis) và ưu tiên sinh kịp thời, ACOG thận trọng và không trì hoãn sinh có chỉ định để đủ đợt; bài theo WHO cho quyết định khởi trị mới khi đã rõ nhiễm trùng ối, còn nếu đã cho liều đầu trước khi nhiễm trùng rõ thì kháng sinh điều trị và sinh không chờ liều sau, mặc định không cho thêm chỉ để đủ đợt, liều sau chỉ hội chẩn sản và sơ sinh quyết định khi sinh chưa thể thực hiện ngay vì lý do khác và ghi rõ lý do đó.
+
+&emsp;Dạy thế nào: ghi tuổi thai, nguy cơ sinh trong 7 ngày, đợt corticosteroid đã dùng trước đây, thai một hay đa thai, đái tháo đường trước thai kỳ hay đái tháo đường thai kỳ, nhiễm trùng ối và đường huyết vào y lệnh; sinh cấp cứu không chờ liều thứ hai.
+
+&emsp;Quanh ngưỡng sống và đợt lặp: khung chính của bài bắt đầu ở 24+0 tuần; ở 22+0 đến 23+6 tuần NICE bàn corticosteroid với người bệnh và đội đa chuyên khoa theo hoàn cảnh cá thể, ACOG cân nhắc từ 23+0 tuần khi có kế hoạch hồi sức, magnesium NICE bàn ở 23+0 đến 23+6 tuần, kháng sinh latency quanh 20+0 đến 23+6 tuần là lựa chọn hội chẩn riêng theo kế hoạch hồi sức, không tự áp khung 24+0 tuần xuống. Đợt lặp và nhiễm trùng ối trước 34+0 tuần theo đúng câu chuẩn corticosteroid ở trên, ghi nguồn đang theo.
+
+&emsp;Ca biên đợt lặp: 33+6 tuần, đợt trước cách 10 ngày, nguy cơ sinh trong 5 ngày nhưng chưa nguy cơ rất cao trong 48 giờ thì theo NICE chưa lặp vì thiếu điều kiện nguy cơ rất cao trong 48 giờ dù đã hơn 7 ngày, theo dõi và đánh giá lại ngay khi nguy cơ trong 48 giờ tăng và còn trước 34+0 tuần; theo ACOG chưa đạt mốc đợt lặp thường hơn 14 ngày nhưng đợt cứu hộ có thể sớm nhất 7 ngày tùy hoàn cảnh nên hội chẩn sản và sơ sinh có thể cân nhắc cứu hộ ngay nếu nguy cơ sinh trong 5 ngày đáng tin, đặc biệt ghi rõ vỡ ối non đợt lặp còn tranh cãi; hành động tại chỗ là nhập viện hoặc giám sát sát, hội chẩn chốt một phía và ghi lý do, không tự lặp thường quy, không trì hoãn sinh, magnesium hay kháng sinh để chờ corticosteroid, và nếu sinh tiến triển thì sinh theo chỉ định dù chưa lặp.
+
+&emsp;Câu chuẩn magnesium bảo vệ thần kinh thai: NICE bàn ở 23+0 đến 23+6 tuần, mời ở 24+0 đến 29+6 tuần và cân nhắc ở 30+0 đến 33+6 tuần, cả ba mức bàn, mời và cân nhắc đều chỉ khi chuyển dạ non đã thành lập hoặc sinh non theo kế hoạch trong 24 giờ; ACOG và SMFM cân nhắc khi sinh dự kiến trước 32 tuần; liều NICE là 4 g tĩnh mạch trong 15 phút rồi 1 g mỗi giờ tới sinh hoặc tối đa 24 giờ, theo dõi độc tính ít nhất 4 giờ một lần gồm mạch, huyết áp, nhịp thở và phản xạ gân sâu, calcium gluconate sẵn tại giường.
+
+&emsp;Tiếp câu chuẩn, magnesium tiền sản giật và eclampsia phòng và điều trị co giật cho mẹ khác chỉ định: nạp 4 đến 6 g tĩnh mạch trong 20 phút rồi duy trì 1 đến 2 g mỗi giờ, tiếp tục 24 giờ sau sinh [NGOÀI ABSTRACT]; khi cả hai chỉ định cùng có, chạy một đường truyền duy nhất theo phác đồ mẹ, không nạp liều thứ hai cho thần kinh thai và không dừng lúc sinh theo luật bảo vệ thần kinh.
+
+&emsp;Tiếp câu chuẩn, chống chỉ định theo nhãn magnesium sulfate gồm nhược cơ, block tim hoặc tổn thương cơ tim và hôn mê đái tháo đường; ACOG PB222 còn xếp hạ calci máu, thiếu máu cơ tim, viêm cơ tim và suy thận vừa đến nặng vào chống chỉ định magnesium phòng co giật, nên các tình trạng này phải hội chẩn sản, gây mê và chuyên khoa liên quan để chọn đường khác hoặc phác đồ thận nặng có giám sát, tránh phù phổi và theo dõi hô hấp sát.
+
+&emsp;Tiếp câu chuẩn magnesium, suy thận hoặc thiểu niệu đơn thuần không tự nó cấm tuyệt đối liều nạp theo phân xử của bài, nhưng là tầng thận nặng khi creatinin trên 1,5 mg/dL, thiểu niệu hoặc vô niệu, hoặc creatinin tăng nhanh: theo NICE 1.10.6 theo dõi độc tính thường xuyên hơn, giảm hoặc ngừng duy trì và hội chẩn, ở tầng thận nặng của phác đồ mẹ vẫn nạp 4 g tĩnh mạch, giữ duy trì khi nước tiểu dưới 100 mL trong 4 giờ hoặc creatinin tăng, duy trì không quá 1 g mỗi giờ khi nước tiểu từ 100 mL trong 4 giờ trở lên và creatinin không tăng, xét nghiệm magnesium huyết thanh mỗi 4 giờ và ngay khi có dấu độc tính, tổng nạp cộng duy trì chạm 20 g trong 48 giờ thì ngừng magnesium dù chưa đủ 24 giờ sau sinh và hội chẩn ngay, không tự vượt trần để đủ thời gian.
+
+&emsp;Tiếp câu chuẩn magnesium, tần suất NICE bảo vệ thần kinh là theo dõi dấu độc tính ít nhất 4 giờ một lần gồm mạch, huyết áp, nhịp thở và phản xạ gân sâu, thiểu niệu hoặc suy thận thì thường xuyên hơn và giảm hoặc ngừng duy trì; magnesium huyết thanh mỗi 4 giờ ở tầng thận nặng của phác đồ mẹ là xét nghiệm thêm, không thay theo dõi dấu độc tính.
+
+&emsp;Tiếp câu chuẩn magnesium, độc tính magnesium: mất phản xạ gân sâu, nhịp thở giảm hoặc ức chế hô hấp, hoặc nghi độc tính rõ thì dừng truyền ngay, gọi hỗ trợ và gây mê, hỗ trợ hô hấp, xét nghiệm magnesium máu ngay, không chờ mốc theo dõi 4 giờ; calcium gluconate 1 g (10 mL dung dịch 10%) tĩnh mạch trong 3 phút khi sắp ức chế hô hấp theo ACOG Eclampsia Algorithm 2023, đồng thời tiếp tục hỗ trợ hô hấp.
+
+&emsp;Tiếp câu chuẩn magnesium, tương tác đích danh: nhãn cảnh báo không dùng magnesium với thuốc giảm co chưa phê duyệt như terbutaline hoặc thuốc chẹn kênh calci như nifedipine vì đã có phù phổi và hạ huyết áp nặng; nếu cơ sở vẫn dùng nifedipine hạ áp cùng magnesium cho tiền sản giật nặng thì ghi nguồn phác đồ đang theo, theo dõi huyết áp và hô hấp sát, dừng và gọi hỗ trợ khi hạ huyết áp hoặc khó thở, không dùng nifedipine giảm co chồng magnesium thường quy; báo gây mê magnesium đang truyền vì succinylcholine, rocuronium và vecuronium có thể tăng và kéo dài phong bế thần kinh cơ, narcotics và propofol có thể tăng và kéo dài an thần, giảm đau nên phải chỉnh liều và theo dõi hô hấp cùng độ phong bế; không trì hoãn sinh.
+
+&emsp;Dạy thế nào: ghi rõ trong hồ sơ là magnesium bảo vệ thần kinh thai hay magnesium phòng co giật tiền sản giật, vì mục tiêu, trần tuổi thai và thời điểm ngừng khác nhau.
+
+&emsp;Câu chuẩn kháng sinh vỡ ối non: kháng sinh kéo dài thai kỳ (latency) khác dự phòng liên cầu nhóm B (GBS) trong chuyển dạ. Theo ACOG và SMFM, vỡ ối non kỳ vọng trước 34+0 tuần cho một phác đồ latency duy nhất gồm ampicillin 2 g tĩnh mạch mỗi 6 giờ cộng erythromycin 250 mg tĩnh mạch mỗi 6 giờ trong 48 giờ, rồi amoxicillin 250 mg uống mỗi 8 giờ cộng erythromycin 333 mg uống mỗi 8 giờ trong 5 ngày [NGOÀI ABSTRACT]; erythromycin không có hoặc không dung nạp thì azithromycin 1 g uống một liều thay erythromycin trong phác đồ này [NGOÀI ABSTRACT], nhưng azithromycin không phải lối ra khi macrolide bị cấm vì QT kéo dài.
+
+&emsp;Tiếp câu chuẩn, theo NICE, vỡ ối non là vỡ ối trước 37+0 tuần chưa chuyển dạ thành lập và erythromycin 250 mg uống 4 lần mỗi ngày tối đa 10 ngày hoặc tới chuyển dạ thành lập được mời mà không đặt trần 34+0 tuần, nên từ 34+0 đến 36+6 tuần ACOG không latency thường quy ngoài tình huống chưa rõ GBS còn cơ sở theo NICE vẫn có thể mời erythromycin nếu không bị cấm, ghi rõ nguồn đang theo; không co-amoxiclav dự phòng.
+
+&emsp;Tiếp câu chuẩn, lối ra dị ứng phải ghi thành y lệnh: dị ứng penicillin nặng thì không ampicillin và amoxicillin, latency bằng macrolide đơn độc nếu không bị cấm, cụ thể erythromycin 250 mg uống 4 lần mỗi ngày tối đa 10 ngày hoặc tới chuyển dạ thành lập theo NICE hoặc azithromycin 1 g uống một liều theo phác đồ cơ sở ACOG, chọn một, ghi tên phác đồ và hội chẩn vi sinh xác nhận vì ACOG không ấn định một phác đồ thay thế duy nhất cho dị ứng penicillin nặng.
+
+&emsp;Tiếp câu chuẩn kháng sinh, erythromycin bị cấm hoặc không dung nạp và không dị ứng penicillin thì bài chốt amoxicillin 500 mg uống 3 lần mỗi ngày, tối đa 10 ngày hoặc tới chuyển dạ thành lập, theo phác đồ vỡ ối non của University Hospital Wishaw, NHS, 2021 cho đúng chỉ định erythromycin bị chống chỉ định; NICE NG25 chỉ nói cân nhắc penicillin uống tối đa 10 ngày hoặc tới chuyển dạ thành lập mà không ấn định thuốc và liều, một phác đồ NHS khác của Aneurin Bevan University Health Board 2024 dùng phenoxymethylpenicillin 250 mg uống mỗi 6 giờ trong 10 ngày, và phác đồ Wishaw 2021 đã qua ngày rà soát 12/2024 nên hội chẩn vi sinh xác nhận thuốc cơ sở đang theo và ghi nguồn vào y lệnh, không tự đổi liều và không ghi trống là penicillin uống; amoxicillin ở đây là đơn độc, không phải co-amoxiclav.
+
+&emsp;Tiếp câu chuẩn, erythromycin bị cấm hoặc thận trọng cao khi quá mẫn macrolide, QT kéo dài, hạ kali hoặc hạ magnesium chưa sửa, và cấm phối hợp đích danh theo mục 4.3 SmPC Erythrocin sửa 10/10/2024 với astemizole, terfenadine, domperidone, cisapride, pimozide, tolterodine, mizolastine, amisulpride, simvastatin, ergotamine, dihydroergotamine và lomitapide; riêng lovastatin không nằm trong danh sách cấm mục 4.3 của bản SmPC này mà ở tương tác mục 4.5: erythromycin tăng nồng độ thuốc ức chế HMG-CoA reductase (HMG-CoA reductase inhibitors), hiếm báo cáo tiêu cơ vân khi dùng cùng, nên tránh phối hợp hoặc tạm ngưng lovastatin theo phác đồ cơ sở; cấm cả penicillin lẫn macrolide thì hội chẩn vi sinh và sản, nhiễm trùng ối thì kháng sinh điều trị cộng sinh.
+
+&emsp;Tiếp câu chuẩn, dù đã latency hay không, khi chuyển dạ vẫn đánh giá GBS và dự phòng trong chuyển dạ riêng khi có chỉ định theo ACOG 797: không dị ứng thì penicillin G 5 triệu đơn vị tĩnh mạch rồi 2,5 đến 3 triệu đơn vị mỗi 4 giờ tới sinh, hoặc ampicillin 2 g tĩnh mạch rồi 1 g mỗi 4 giờ; dị ứng penicillin nguy cơ sốc phản vệ thấp (xem định nghĩa ở mục 4.5) thì cefazolin 2 g tĩnh mạch rồi 1 g mỗi 8 giờ; nguy cơ cao (xem định nghĩa ở mục 4.5) và chủng nhạy clindamycin kèm D-test âm tính với kháng cảm ứng thì clindamycin 900 mg tĩnh mạch mỗi 8 giờ tới sinh, chủng kháng clindamycin, D-test dương tính, không nhạy hoặc chưa rõ nhạy cảm thì vancomycin 20 mg/kg tĩnh mạch mỗi 8 giờ, tối đa 2 g mỗi liều, truyền mỗi liều tối thiểu 1 giờ hoặc 500 mg trong 30 phút nếu liều trên 1 g, chỉnh theo chức năng thận [NGOÀI ABSTRACT].
+
+&emsp;Dạy thế nào: chọn một phác đồ kháng sinh của cơ sở và ghi tên phác đồ, không ghép nửa phác đồ ACOG với nửa phác đồ NICE; trần latency lệch nhau, ACOG trước 34+0 tuần còn NICE theo định nghĩa vỡ ối non trước 37+0 tuần, phải ghi nguồn đang theo cho ca 34+0 đến 36+6 tuần.
+
+&emsp;Chỉ định dự phòng GBS trong chuyển dạ phải xét riêng khỏi latency: sàng lọc âm đạo trực tràng ở 36+0 đến 37+6 tuần, dự phòng khi kết quả dương tính, khuẩn niệu GBS trong thai kỳ này, con trước mắc bệnh GBS xâm lấn, hoặc chưa rõ kết quả kèm sinh trước 37+0 tuần, vỡ ối từ 18 giờ trở lên hay sốt trong chuyển dạ từ 38 độ C trở lên; mổ lấy thai chủ động trước chuyển dạ với màng còn nguyên thì không dự phòng GBS. Lấy mẫu GBS và ghi dị ứng penicillin cùng độ nhạy clindamycin và D-test vào hồ sơ ngay khi nhập viện vỡ ối non, để lúc chuyển dạ không mất nhánh dự phòng.
+
+&emsp;Định nghĩa phân tầng dị ứng penicillin cho dự phòng GBS theo CDC và ACOG 797: nguy cơ cao gồm ngứa phát ban, mày đay, đỏ bừng ngay, hạ huyết áp, phù mạch, suy hô hấp hoặc sốc phản vệ, phản ứng tái diễn, phản ứng với nhiều beta-lactam, test dị ứng penicillin dương tính, hoặc phản ứng da và toàn thân muộn nặng như DRESS, hội chứng Stevens-Johnson và hoại tử thượng bì nhiễm độc; nguy cơ thấp là không có các dấu hiệu trên, ví dụ triệu chứng tiêu hóa hoặc đau đầu không đặc hiệu, phát ban dát sẩn không mày đay và không triệu chứng toàn thân, ngứa không phát ban, tiền sử gia đình, hoặc không nhớ triệu chứng. Chỉ nhóm nguy cơ thấp mới đi cefazolin; nhóm nguy cơ cao chỉ dùng clindamycin khi chủng nhạy clindamycin và D-test âm tính với kháng cảm ứng, còn lại vancomycin truyền tối thiểu 1 giờ mỗi liều hoặc 500 mg trong 30 phút nếu liều trên 1 g.
 
 ## 5. ĐIỀU TRỊ, QUẢN LÝ VÀ THEO DÕI [CỐT LÕI]
 
@@ -521,7 +587,9 @@
 
 &emsp;Giám sát NST và nước ối 1 đến 2 lần mỗi tuần, tăng trưởng theo khoảng cách đủ để thấy tốc độ, thường không đo tăng trưởng quá dày làm nhiễu quyết định.
 
-&emsp;Corticosteroid, magnesium bảo vệ thần kinh, kháng sinh và thuốc giảm co chỉ dùng theo chỉ định sinh non, vỡ ối non hoặc tiền sản giật đi kèm, không dùng vì thiểu ối đơn độc.
+&emsp;Corticosteroid, magnesium bảo vệ thần kinh và kháng sinh không dùng vì thiểu ối đơn độc; chỉ khi có nguy cơ sinh non, vỡ ối non hoặc chỉ định riêng đi kèm mới dùng theo câu chuẩn ở mục 4.5 và 5.3, ghi rõ tuổi thai và điều kiện cấm của từng thuốc.
+
+&emsp;Kháng sinh chỉ dùng theo chỉ định vỡ ối non, nhiễm trùng hoặc sinh non đi kèm ở mục 5.3, không dùng vì thiểu ối đơn độc. Giảm co không dùng vì thiểu ối đơn độc và không dùng khi nhiễm trùng ối: theo NICE chỉ cân nhắc khi màng còn nguyên ở 24+0 đến 33+6 tuần, cụ thể cân nhắc nifedipine 24+0 đến 25+6 tuần khi nghi chuyển dạ non, mời nifedipine 26+0 đến 33+6 tuần khi nghi hoặc đã chẩn đoán chuyển dạ non, nifedipine bị cấm thì thuốc đối kháng thụ thể oxytocin, không dùng betamimetic để giảm co; vỡ ối non theo ACOG giảm co phải thận trọng, tránh khi nhiễm trùng hoặc nhau bong, không dùng ở 34+0 đến 36+6 tuần, chỉ cân nhắc ngắn ở tuổi thai sớm để chuyển tuyến hoặc đủ corticosteroid theo nguồn đang theo, ghi rõ mục đích và điểm dừng, không trì hoãn sinh có chỉ định; đường đầy đủ ở OB-10, hành động tại chỗ trong bài này là không giảm co khi nhiễm trùng, nhau bong hoặc 34+0 đến 36+6 tuần vỡ ối non, và hội chẩn sản trước mọi giảm co vỡ ối non.
 
 
 &emsp;Điểm dừng kỳ vọng là nhiễm trùng ối, CTG không yên tâm, Doppler xấu đi, thai ngừng tăng trưởng, nhau bong hoặc bệnh mẹ nặng.
@@ -529,6 +597,44 @@
 ### 5.3. Thiểu ối do vỡ ối, suy bánh nhau và quá ngày
 
 &emsp;Vỡ ối non đi đường OB-10: khẳng định vỡ ối, tuổi thai, nhiễm trùng, ngôi thai, kháng sinh, corticosteroid và mốc sinh theo tuổi thai.
+
+&emsp;Áp dụng tại nhánh này: Câu chuẩn kháng sinh vỡ ối non: kháng sinh kéo dài thai kỳ (latency) khác dự phòng liên cầu nhóm B (GBS) trong chuyển dạ. Theo ACOG và SMFM, vỡ ối non kỳ vọng trước 34+0 tuần cho một phác đồ latency duy nhất gồm ampicillin 2 g tĩnh mạch mỗi 6 giờ cộng erythromycin 250 mg tĩnh mạch mỗi 6 giờ trong 48 giờ, rồi amoxicillin 250 mg uống mỗi 8 giờ cộng erythromycin 333 mg uống mỗi 8 giờ trong 5 ngày [NGOÀI ABSTRACT]; erythromycin không có hoặc không dung nạp thì azithromycin 1 g uống một liều thay erythromycin trong phác đồ này [NGOÀI ABSTRACT], nhưng azithromycin không phải lối ra khi macrolide bị cấm vì QT kéo dài.
+
+&emsp;Ở nhánh này, theo NICE, vỡ ối non là vỡ ối trước 37+0 tuần chưa chuyển dạ thành lập và erythromycin 250 mg uống 4 lần mỗi ngày tối đa 10 ngày hoặc tới chuyển dạ thành lập được mời mà không đặt trần 34+0 tuần, nên từ 34+0 đến 36+6 tuần ACOG không latency thường quy ngoài tình huống chưa rõ GBS còn cơ sở theo NICE vẫn có thể mời erythromycin nếu không bị cấm, ghi rõ nguồn đang theo; không co-amoxiclav dự phòng.
+
+&emsp;Ở nhánh này, lối ra dị ứng phải ghi thành y lệnh: dị ứng penicillin nặng thì không ampicillin và amoxicillin, latency bằng macrolide đơn độc nếu không bị cấm, cụ thể erythromycin 250 mg uống 4 lần mỗi ngày tối đa 10 ngày hoặc tới chuyển dạ thành lập theo NICE hoặc azithromycin 1 g uống một liều theo phác đồ cơ sở ACOG, chọn một, ghi tên phác đồ và hội chẩn vi sinh xác nhận vì ACOG không ấn định một phác đồ thay thế duy nhất cho dị ứng penicillin nặng.
+
+&emsp;Ở nhánh này, tiếp câu chuẩn kháng sinh, erythromycin bị cấm hoặc không dung nạp và không dị ứng penicillin thì bài chốt amoxicillin 500 mg uống 3 lần mỗi ngày, tối đa 10 ngày hoặc tới chuyển dạ thành lập, theo phác đồ vỡ ối non của University Hospital Wishaw, NHS, 2021 cho đúng chỉ định erythromycin bị chống chỉ định; NICE NG25 chỉ nói cân nhắc penicillin uống tối đa 10 ngày hoặc tới chuyển dạ thành lập mà không ấn định thuốc và liều, một phác đồ NHS khác của Aneurin Bevan University Health Board 2024 dùng phenoxymethylpenicillin 250 mg uống mỗi 6 giờ trong 10 ngày, và phác đồ Wishaw 2021 đã qua ngày rà soát 12/2024 nên hội chẩn vi sinh xác nhận thuốc cơ sở đang theo và ghi nguồn vào y lệnh, không tự đổi liều và không ghi trống là penicillin uống; amoxicillin ở đây là đơn độc, không phải co-amoxiclav.
+
+&emsp;Ở nhánh này, erythromycin bị cấm hoặc thận trọng cao khi quá mẫn macrolide, QT kéo dài, hạ kali hoặc hạ magnesium chưa sửa, và cấm phối hợp đích danh theo mục 4.3 SmPC Erythrocin sửa 10/10/2024 với astemizole, terfenadine, domperidone, cisapride, pimozide, tolterodine, mizolastine, amisulpride, simvastatin, ergotamine, dihydroergotamine và lomitapide; riêng lovastatin không nằm trong danh sách cấm mục 4.3 của bản SmPC này mà ở tương tác mục 4.5: erythromycin tăng nồng độ thuốc ức chế HMG-CoA reductase (HMG-CoA reductase inhibitors), hiếm báo cáo tiêu cơ vân khi dùng cùng, nên tránh phối hợp hoặc tạm ngưng lovastatin theo phác đồ cơ sở; cấm cả penicillin lẫn macrolide thì hội chẩn vi sinh và sản, nhiễm trùng ối thì kháng sinh điều trị cộng sinh.
+
+&emsp;Ở nhánh này, dù đã latency hay không, khi chuyển dạ vẫn đánh giá GBS và dự phòng trong chuyển dạ riêng khi có chỉ định theo ACOG 797: không dị ứng thì penicillin G 5 triệu đơn vị tĩnh mạch rồi 2,5 đến 3 triệu đơn vị mỗi 4 giờ tới sinh, hoặc ampicillin 2 g tĩnh mạch rồi 1 g mỗi 4 giờ; dị ứng penicillin nguy cơ sốc phản vệ thấp (xem định nghĩa ở mục 4.5) thì cefazolin 2 g tĩnh mạch rồi 1 g mỗi 8 giờ; nguy cơ cao (xem định nghĩa ở mục 4.5) và chủng nhạy clindamycin kèm D-test âm tính với kháng cảm ứng thì clindamycin 900 mg tĩnh mạch mỗi 8 giờ tới sinh, chủng kháng clindamycin, D-test dương tính, không nhạy hoặc chưa rõ nhạy cảm thì vancomycin 20 mg/kg tĩnh mạch mỗi 8 giờ, tối đa 2 g mỗi liều, truyền mỗi liều tối thiểu 1 giờ hoặc 500 mg trong 30 phút nếu liều trên 1 g, chỉnh theo chức năng thận [NGOÀI ABSTRACT].
+
+&emsp;Y lệnh ghi theo câu chuẩn sau: Câu chuẩn corticosteroid trước sinh: ở 24+0 đến 33+6 tuần nguy cơ sinh non trong 7 ngày, kể cả vỡ ối và đa thai, cho 1 đợt betamethasone 12 mg tiêm bắp, 2 liều cách 24 giờ, hoặc dexamethasone 6 mg tiêm bắp mỗi 12 giờ, 4 liều; đái tháo đường, kể cả đái tháo đường trước thai kỳ, ở cửa sổ này không tự nó cấm corticosteroid nhưng phải theo dõi và kiểm soát đường huyết;
+
+&emsp;Ở nhánh này, ở 34+0 đến 36+6 tuần chỉ cân nhắc betamethasone 12 mg tiêm bắp, 2 liều cách 24 giờ, cho thai một chưa từng dùng corticosteroid, nguy cơ cao sinh trong 7 ngày và trước 37+0 tuần theo tiêu chuẩn ALPS, trong khi NICE chỉ cân nhắc tới 35+6 tuần ở chuyển dạ non nghi ngờ, đã chẩn đoán hoặc đã thành lập, sinh non theo kế hoạch hoặc vỡ ối non, nên ghi rõ nguồn đang theo; SMFM khuyến cáo chống corticosteroid non muộn ở đái tháo đường trước thai kỳ vì nguy cơ hạ đường huyết sơ sinh nặng hơn (GRADE 1C), đa thai và đái tháo đường trước thai kỳ là nhóm ALPS không nghiên cứu; đái tháo đường thai kỳ ở non muộn không tự nó cấm như đái tháo đường trước thai kỳ nhưng phải theo dõi đường huyết mẹ sau liều, chỉnh điều trị đường huyết và bàn giao sơ sinh theo dõi hạ đường huyết; nhiễm trùng ối lâm sàng ở non muộn là không chỉ định corticosteroid, không dùng giảm co và không trì hoãn sinh cấp cứu hay sinh có chỉ định để đủ đợt.
+
+&emsp;Ở nhánh này, tiếp câu chuẩn corticosteroid, đợt lặp: ACOG CO713 cân nhắc 1 đợt lặp duy nhất khi dưới 34+0 tuần, nguy cơ sinh trong 7 ngày và đợt trước hơn 14 ngày, đợt cứu hộ có thể sớm nhất 7 ngày từ liều trước tùy hoàn cảnh lâm sàng, không lặp đều đặn hay nối tiếp, và vỡ ối non đợt lặp còn tranh cãi; trần tối đa 2 đợt là của NICE mục 1.9.5, không gán cho ACOG, cụ thể NICE chỉ cân nhắc 1 đợt lặp trước 34+0 tuần khi đợt trước hơn 7 ngày và nguy cơ sinh rất cao trong 48 giờ, cân nhắc ảnh hưởng tăng trưởng khi dưới 30+0 tuần hoặc nghi thai chậm tăng trưởng, tối đa 2 đợt, nên ghi nguồn đang theo và hội chẩn khi hai phía cho hành động khác nhau.
+
+&emsp;Ở nhánh này, tiếp câu chuẩn corticosteroid, nhiễm trùng ối lâm sàng trước 34+0 tuần tách khỏi non muộn: WHO 2022 không khuyến cáo khởi trị corticosteroid khi viêm màng ối (chorioamnionitis) và ưu tiên sinh kịp thời, ACOG thận trọng và không trì hoãn sinh có chỉ định để đủ đợt; bài theo WHO cho quyết định khởi trị mới khi đã rõ nhiễm trùng ối, còn nếu đã cho liều đầu trước khi nhiễm trùng rõ thì kháng sinh điều trị và sinh không chờ liều sau, mặc định không cho thêm chỉ để đủ đợt, liều sau chỉ hội chẩn sản và sơ sinh quyết định khi sinh chưa thể thực hiện ngay vì lý do khác và ghi rõ lý do đó.
+
+&emsp;Y lệnh ghi theo câu chuẩn sau: Câu chuẩn magnesium bảo vệ thần kinh thai: NICE bàn ở 23+0 đến 23+6 tuần, mời ở 24+0 đến 29+6 tuần và cân nhắc ở 30+0 đến 33+6 tuần, cả ba mức bàn, mời và cân nhắc đều chỉ khi chuyển dạ non đã thành lập hoặc sinh non theo kế hoạch trong 24 giờ; ACOG và SMFM cân nhắc khi sinh dự kiến trước 32 tuần; liều NICE là 4 g tĩnh mạch trong 15 phút rồi 1 g mỗi giờ tới sinh hoặc tối đa 24 giờ, theo dõi độc tính ít nhất 4 giờ một lần gồm mạch, huyết áp, nhịp thở và phản xạ gân sâu, calcium gluconate sẵn tại giường.
+
+&emsp;Ở nhánh này, magnesium tiền sản giật và eclampsia phòng và điều trị co giật cho mẹ khác chỉ định: nạp 4 đến 6 g tĩnh mạch trong 20 phút rồi duy trì 1 đến 2 g mỗi giờ, tiếp tục 24 giờ sau sinh [NGOÀI ABSTRACT]; khi cả hai chỉ định cùng có, chạy một đường truyền duy nhất theo phác đồ mẹ, không nạp liều thứ hai cho thần kinh thai và không dừng lúc sinh theo luật bảo vệ thần kinh.
+
+&emsp;Ở nhánh này, chống chỉ định theo nhãn magnesium sulfate gồm nhược cơ, block tim hoặc tổn thương cơ tim và hôn mê đái tháo đường; ACOG PB222 còn xếp hạ calci máu, thiếu máu cơ tim, viêm cơ tim và suy thận vừa đến nặng vào chống chỉ định magnesium phòng co giật, nên các tình trạng này phải hội chẩn sản, gây mê và chuyên khoa liên quan để chọn đường khác hoặc phác đồ thận nặng có giám sát, tránh phù phổi và theo dõi hô hấp sát.
+
+&emsp;Ở nhánh này, tiếp câu chuẩn magnesium, suy thận hoặc thiểu niệu đơn thuần không tự nó cấm tuyệt đối liều nạp theo phân xử của bài, nhưng là tầng thận nặng khi creatinin trên 1,5 mg/dL, thiểu niệu hoặc vô niệu, hoặc creatinin tăng nhanh: theo NICE 1.10.6 theo dõi độc tính thường xuyên hơn, giảm hoặc ngừng duy trì và hội chẩn, ở tầng thận nặng của phác đồ mẹ vẫn nạp 4 g tĩnh mạch, giữ duy trì khi nước tiểu dưới 100 mL trong 4 giờ hoặc creatinin tăng, duy trì không quá 1 g mỗi giờ khi nước tiểu từ 100 mL trong 4 giờ trở lên và creatinin không tăng, xét nghiệm magnesium huyết thanh mỗi 4 giờ và ngay khi có dấu độc tính, tổng nạp cộng duy trì chạm 20 g trong 48 giờ thì ngừng magnesium dù chưa đủ 24 giờ sau sinh và hội chẩn ngay, không tự vượt trần để đủ thời gian.
+
+&emsp;Ở nhánh này, tiếp câu chuẩn magnesium, tần suất NICE bảo vệ thần kinh là theo dõi dấu độc tính ít nhất 4 giờ một lần gồm mạch, huyết áp, nhịp thở và phản xạ gân sâu, thiểu niệu hoặc suy thận thì thường xuyên hơn và giảm hoặc ngừng duy trì; magnesium huyết thanh mỗi 4 giờ ở tầng thận nặng của phác đồ mẹ là xét nghiệm thêm, không thay theo dõi dấu độc tính.
+
+&emsp;Ở nhánh này, tiếp câu chuẩn magnesium, độc tính magnesium: mất phản xạ gân sâu, nhịp thở giảm hoặc ức chế hô hấp, hoặc nghi độc tính rõ thì dừng truyền ngay, gọi hỗ trợ và gây mê, hỗ trợ hô hấp, xét nghiệm magnesium máu ngay, không chờ mốc theo dõi 4 giờ; calcium gluconate 1 g (10 mL dung dịch 10%) tĩnh mạch trong 3 phút khi sắp ức chế hô hấp theo ACOG Eclampsia Algorithm 2023, đồng thời tiếp tục hỗ trợ hô hấp.
+
+&emsp;Ở nhánh này, tiếp câu chuẩn magnesium, tương tác đích danh: nhãn cảnh báo không dùng magnesium với thuốc giảm co chưa phê duyệt như terbutaline hoặc thuốc chẹn kênh calci như nifedipine vì đã có phù phổi và hạ huyết áp nặng; nếu cơ sở vẫn dùng nifedipine hạ áp cùng magnesium cho tiền sản giật nặng thì ghi nguồn phác đồ đang theo, theo dõi huyết áp và hô hấp sát, dừng và gọi hỗ trợ khi hạ huyết áp hoặc khó thở, không dùng nifedipine giảm co chồng magnesium thường quy; báo gây mê magnesium đang truyền vì succinylcholine, rocuronium và vecuronium có thể tăng và kéo dài phong bế thần kinh cơ, narcotics và propofol có thể tăng và kéo dài an thần, giảm đau nên phải chỉnh liều và theo dõi hô hấp cùng độ phong bế; không trì hoãn sinh.
+
+&emsp;Chống chỉ định và lối ra phải hỏi trước liều đầu: dị ứng penicillin và macrolide, QT kéo dài và thuốc kéo dài QT, nhược cơ, block tim hoặc tổn thương cơ tim, hôn mê đái tháo đường, hạ calci máu, thiếu máu cơ tim, viêm cơ tim, suy thận, thiểu niệu hoặc vô niệu, creatinin và tốc độ tăng creatinin, phù phổi hoặc khó thở, đái tháo đường, nhiễm trùng ối, thuốc đang dùng gồm nifedipine, terbutaline, thuốc giãn cơ succinylcholine, rocuronium, vecuronium, narcotics và propofol; đang truyền magnesium thì báo gây mê trước mọi thuốc giãn cơ, an thần hoặc giảm đau.
+
+&emsp;Cấm cả penicillin lẫn macrolide, hoặc cấm magnesium vì nhược cơ, thì hội chẩn vi sinh, sản, sơ sinh và gây mê ngay trong ca trực, đồng thời vẫn giám sát thai, chuẩn bị sinh hoặc chuyển tuyến, không để trống nhánh điều trị; suy thận hoặc thiểu niệu đơn thuần không cấm tuyệt đối magnesium mà giảm hoặc ngừng duy trì, theo dõi độc tính sát hơn và hội chẩn theo câu chuẩn. Khi chuyển dạ, dự phòng GBS xét riêng theo câu chuẩn kháng sinh, kể cả khi latency bị cấm cả hai đường: dị ứng penicillin nguy cơ cao thì clindamycin 900 mg tĩnh mạch mỗi 8 giờ nếu chủng nhạy clindamycin và D-test âm tính với kháng cảm ứng, kháng, D-test dương tính, không nhạy hoặc chưa rõ thì vancomycin 20 mg/kg tĩnh mạch mỗi 8 giờ tối đa 2 g mỗi liều, truyền tối thiểu 1 giờ mỗi liều hoặc 500 mg trong 30 phút nếu liều trên 1 g. Đường GBS đầy đủ ở OB-10, bài này giữ cầu nối liều tại chỗ để ca vỡ ối không mất nhánh dự phòng.
 
 &emsp;Thai chậm tăng trưởng đi đường OB-51: Doppler quyết định tần suất giám sát và mốc sinh, thiểu ối làm tăng mức cảnh giác.
 
@@ -558,7 +664,11 @@
 
 &emsp;Truyền ối trong chuyển dạ chỉ cân nhắc chọn lọc khi nhịp giảm biến đổi lặp lại nghi chèn ép dây rốn, màng đã vỡ, cổ tử cung đủ để đặt ống thông trong buồng tử cung và không có chống chỉ định, với điều kiện phác đồ cơ sở theo hướng cho phép của ACOG; ACOG Clinical Practice Guideline No. 10 cho phép cân nhắc truyền ối chọn lọc cho nhịp giảm biến đổi lặp lại, trong khi NICE NG229 không khuyến cáo truyền ối cho hồi sức trong tử cung; đây là khác biệt giữa hai guideline, phải theo phác đồ cơ sở và ghi rõ nguồn đang theo, không dạy như thể hai nguồn đồng thuận.
 
-&emsp;Trước khi cân nhắc truyền ối phải dừng và đánh giá lại nguyên nhân giảm tốc trước: đếm cơn co và đọc CTG, đổi tư thế, kiểm tra huyết áp mẹ, loại trừ sa dây rốn, nhau bong và vỡ tử cung. Tăng co quá mức là hơn 5 cơn co trong 10 phút tính trung bình trong 30 phút theo định nghĩa ACOG ở OB-78; khi tăng co quá mức kèm CTG bất thường hoặc giảm tốc lặp lại thì dừng oxytocin ngay, không chỉ giảm liều, gọi hỗ trợ và hồi sức trong tử cung, rồi đánh giá lại cơn co, trương lực nền và CTG. Chỉ khi cơn co và trương lực đã giãn, nguyên nhân nguy hiểm đã loại trừ mà nhịp giảm biến đổi vẫn lặp lại nghi chèn ép dây rốn mới cân nhắc truyền ối chọn lọc; CTG không hồi phục thì sinh nhanh, không chờ truyền ối.
+&emsp;Trước khi cân nhắc truyền ối phải dừng và đánh giá lại nguyên nhân giảm tốc trước: đếm cơn co và đọc CTG, đổi tư thế, kiểm tra huyết áp mẹ, loại trừ sa dây rốn, nhau bong và vỡ tử cung.
+
+&emsp;Tăng co quá mức là hơn 5 cơn co trong 10 phút tính trung bình trong 30 phút theo định nghĩa ACOG ở OB-78; khi tăng co quá mức kèm CTG bất thường hoặc giảm tốc lặp lại thì dừng oxytocin ngay, không chỉ giảm liều, gọi hỗ trợ và hồi sức trong tử cung, rồi đánh giá lại cơn co, trương lực nền và CTG. Tăng co quá mức hoặc trương lực nền vẫn còn kèm CTG bất thường sau khi đã dừng oxytocin thì giảm co cấp bằng terbutaline 250 microgam tiêm dưới da một liều theo phác đồ cơ sở, tránh khi bệnh tim mẹ hoặc nhịp tim mẹ nhanh rõ; nếu đang truyền magnesium, nhãn cảnh báo không phối hợp terbutaline giảm co chưa phê duyệt vì phù phổi và hạ huyết áp, nên hội chẩn sản và gây mê, cân nhắc lợi ích cấp cứu, theo dõi huyết áp và hô hấp sát, không trì hoãn sinh nhanh, đồng thời chuẩn bị sinh nhanh.
+
+&emsp;Chỉ khi cơn co và trương lực đã giãn, nguyên nhân nguy hiểm đã loại trừ mà nhịp giảm biến đổi vẫn lặp lại nghi chèn ép dây rốn mới cân nhắc truyền ối chọn lọc; CTG không hồi phục thì sinh nhanh, không chờ truyền ối và không chờ terbutaline phát huy tác dụng.
 
 **Chống chỉ định và tình huống không truyền, đi đường khác ngay:**
 
@@ -611,6 +721,18 @@
 
 &emsp;Nhánh vỡ ối: đi đường OB-10 theo tuổi thai, nhiễm trùng và tình trạng thai, không dùng y lệnh đơn độc.
 
+&emsp;Y lệnh: Câu chuẩn kháng sinh vỡ ối non: kháng sinh kéo dài thai kỳ (latency) khác dự phòng liên cầu nhóm B (GBS) trong chuyển dạ. Theo ACOG và SMFM, vỡ ối non kỳ vọng trước 34+0 tuần cho một phác đồ latency duy nhất gồm ampicillin 2 g tĩnh mạch mỗi 6 giờ cộng erythromycin 250 mg tĩnh mạch mỗi 6 giờ trong 48 giờ, rồi amoxicillin 250 mg uống mỗi 8 giờ cộng erythromycin 333 mg uống mỗi 8 giờ trong 5 ngày [NGOÀI ABSTRACT]; erythromycin không có hoặc không dung nạp thì azithromycin 1 g uống một liều thay erythromycin trong phác đồ này [NGOÀI ABSTRACT], nhưng azithromycin không phải lối ra khi macrolide bị cấm vì QT kéo dài.
+
+&emsp;Y lệnh ghi tiếp, theo NICE, vỡ ối non là vỡ ối trước 37+0 tuần chưa chuyển dạ thành lập và erythromycin 250 mg uống 4 lần mỗi ngày tối đa 10 ngày hoặc tới chuyển dạ thành lập được mời mà không đặt trần 34+0 tuần, nên từ 34+0 đến 36+6 tuần ACOG không latency thường quy ngoài tình huống chưa rõ GBS còn cơ sở theo NICE vẫn có thể mời erythromycin nếu không bị cấm, ghi rõ nguồn đang theo; không co-amoxiclav dự phòng.
+
+&emsp;Y lệnh ghi tiếp, lối ra dị ứng phải ghi thành y lệnh: dị ứng penicillin nặng thì không ampicillin và amoxicillin, latency bằng macrolide đơn độc nếu không bị cấm, cụ thể erythromycin 250 mg uống 4 lần mỗi ngày tối đa 10 ngày hoặc tới chuyển dạ thành lập theo NICE hoặc azithromycin 1 g uống một liều theo phác đồ cơ sở ACOG, chọn một, ghi tên phác đồ và hội chẩn vi sinh xác nhận vì ACOG không ấn định một phác đồ thay thế duy nhất cho dị ứng penicillin nặng.
+
+&emsp;Y lệnh ghi tiếp câu chuẩn kháng sinh, erythromycin bị cấm hoặc không dung nạp và không dị ứng penicillin thì bài chốt amoxicillin 500 mg uống 3 lần mỗi ngày, tối đa 10 ngày hoặc tới chuyển dạ thành lập, theo phác đồ vỡ ối non của University Hospital Wishaw, NHS, 2021 cho đúng chỉ định erythromycin bị chống chỉ định; NICE NG25 chỉ nói cân nhắc penicillin uống tối đa 10 ngày hoặc tới chuyển dạ thành lập mà không ấn định thuốc và liều, một phác đồ NHS khác của Aneurin Bevan University Health Board 2024 dùng phenoxymethylpenicillin 250 mg uống mỗi 6 giờ trong 10 ngày, và phác đồ Wishaw 2021 đã qua ngày rà soát 12/2024 nên hội chẩn vi sinh xác nhận thuốc cơ sở đang theo và ghi nguồn vào y lệnh, không tự đổi liều và không ghi trống là penicillin uống; amoxicillin ở đây là đơn độc, không phải co-amoxiclav.
+
+&emsp;Y lệnh ghi tiếp, erythromycin bị cấm hoặc thận trọng cao khi quá mẫn macrolide, QT kéo dài, hạ kali hoặc hạ magnesium chưa sửa, và cấm phối hợp đích danh theo mục 4.3 SmPC Erythrocin sửa 10/10/2024 với astemizole, terfenadine, domperidone, cisapride, pimozide, tolterodine, mizolastine, amisulpride, simvastatin, ergotamine, dihydroergotamine và lomitapide; riêng lovastatin không nằm trong danh sách cấm mục 4.3 của bản SmPC này mà ở tương tác mục 4.5: erythromycin tăng nồng độ thuốc ức chế HMG-CoA reductase (HMG-CoA reductase inhibitors), hiếm báo cáo tiêu cơ vân khi dùng cùng, nên tránh phối hợp hoặc tạm ngưng lovastatin theo phác đồ cơ sở; cấm cả penicillin lẫn macrolide thì hội chẩn vi sinh và sản, nhiễm trùng ối thì kháng sinh điều trị cộng sinh.
+
+&emsp;Y lệnh ghi tiếp, dù đã latency hay không, khi chuyển dạ vẫn đánh giá GBS và dự phòng trong chuyển dạ riêng khi có chỉ định theo ACOG 797: không dị ứng thì penicillin G 5 triệu đơn vị tĩnh mạch rồi 2,5 đến 3 triệu đơn vị mỗi 4 giờ tới sinh, hoặc ampicillin 2 g tĩnh mạch rồi 1 g mỗi 4 giờ; dị ứng penicillin nguy cơ sốc phản vệ thấp (xem định nghĩa ở mục 4.5) thì cefazolin 2 g tĩnh mạch rồi 1 g mỗi 8 giờ; nguy cơ cao (xem định nghĩa ở mục 4.5) và chủng nhạy clindamycin kèm D-test âm tính với kháng cảm ứng thì clindamycin 900 mg tĩnh mạch mỗi 8 giờ tới sinh, chủng kháng clindamycin, D-test dương tính, không nhạy hoặc chưa rõ nhạy cảm thì vancomycin 20 mg/kg tĩnh mạch mỗi 8 giờ, tối đa 2 g mỗi liều, truyền mỗi liều tối thiểu 1 giờ hoặc 500 mg trong 30 phút nếu liều trên 1 g, chỉnh theo chức năng thận [NGOÀI ABSTRACT].
+
 &emsp;Nhánh thai nhỏ hoặc Doppler xấu: đi đường OB-51, tần suất giám sát và mốc sinh theo Doppler cùng tình trạng mẹ.
 
 &emsp;Nhánh dị tật thận tiết niệu: hội chẩn y học bào thai, di truyền, thận nhi và sơ sinh, kế hoạch nơi sinh theo tiên lượng.
@@ -623,7 +745,7 @@
 
 ### 5.8. Truyền ối từng động tác — chỉ khi đủ điều kiện ở mục 5.6
 
-&emsp;Bước 1: khẳng định nhịp giảm biến đổi lặp lại, đếm cơn co và đọc CTG; nếu tăng co quá mức kèm CTG bất thường hoặc giảm tốc lặp lại thì đã dừng oxytocin ngay, gọi hỗ trợ, hồi sức trong tử cung và đánh giá lại cơn co, trương lực nền và CTG trước khi nghĩ tới truyền ối.
+&emsp;Bước 1: khẳng định nhịp giảm biến đổi lặp lại, đếm cơn co và đọc CTG; nếu tăng co quá mức kèm CTG bất thường hoặc giảm tốc lặp lại thì đã dừng oxytocin ngay, gọi hỗ trợ, hồi sức trong tử cung và đánh giá lại cơn co, trương lực nền và CTG trước khi nghĩ tới truyền ối; tăng co hoặc trương lực vẫn còn kèm CTG bất thường sau khi dừng oxytocin thì terbutaline 250 microgam tiêm dưới da một liều theo phác đồ cơ sở nếu không có bệnh tim mẹ hoặc nhịp tim mẹ nhanh rõ; nếu đang truyền magnesium, nhãn cảnh báo không phối hợp terbutaline giảm co chưa phê duyệt vì phù phổi và hạ huyết áp, nên hội chẩn sản và gây mê, cân nhắc lợi ích cấp cứu, theo dõi huyết áp và hô hấp sát, không trì hoãn sinh nhanh, đồng thời chuẩn bị sinh nhanh nếu CTG không hồi phục.
 
 &emsp;Bước 2: loại trừ sa dây rốn, nhau bong, vỡ tử cung, nhau tiền đạo và nhiễm trùng ối.
 
@@ -685,11 +807,41 @@
 
 &emsp;Thai nhỏ kèm suy bánh nhau: báo tăng trưởng, Doppler và diễn tiến chuyển dạ để sơ sinh theo dõi đường huyết và thân nhiệt theo quy trình cơ sở.
 
+&emsp;Đái tháo đường thai kỳ ở non muộn đã dùng corticosteroid: bàn giao giờ từng liều corticosteroid, đường huyết mẹ sau liều và điều trị đường huyết đã dùng, để sơ sinh theo dõi hạ đường huyết ngay sau sinh theo quy trình cơ sở; đái tháo đường trước thai kỳ ở non muộn là nhóm SMFM khuyến cáo chống corticosteroid nên nếu đã cho vì lý do hội chẩn riêng phải ghi rõ lý do trong bàn giao.
+
 &emsp;Truyền ối trong chuyển dạ: ghi lượng dịch đã truyền và đáp ứng CTG trong hồ sơ sinh.
 
 &emsp;Ví dụ bàn giao: “Thai 37 tuần, thiểu ối đơn độc đã tới mốc sinh, nhịp giảm biến đổi lặp lại đã truyền ối chọn lọc theo SOP của cơ sở, CTG cải thiện, sinh thường, trẻ khóc tốt.”
 
 &emsp;Bẫy hay nhầm: chỉ bàn giao “ối ít” mà không nói nguyên nhân, tuổi thai và diễn tiến CTG.
+
+### 5.11. Ca biên đúng ngưỡng và cấm hai đường — chạy từng ca qua thân bài, bảng và đáp án
+
+&emsp;Đối chiếu ca này với câu chuẩn sau: Câu chuẩn ngưỡng: DVP dưới 2 cm hoặc AFI từ 5 cm trở xuống là thiểu ối, trong đó mỗi khoang đo phải sạch, rộng ít nhất 1 cm, không dây rốn và không chi thai, AFI là tổng khoang sâu nhất của 4 góc; DVP đúng 2,0 cm chưa đạt tiêu chí dưới 2 cm của mốc sinh thiểu ối đơn độc; về BPP phải ghi hệ đang dùng vì khoang đúng 2,0 cm được điểm ở BPP Manning khi khoang đạt ít nhất 2 cm ở hai mặt phẳng vuông góc, nhưng bất thường ở modified BPP khi tiêu chuẩn yên tâm là khoang lớn hơn 2 cm, nên không đổi hệ giữa các lần khám, đo lại khoang sạch, tìm nguyên nhân và giám sát, không gọi bình thường chỉ vì đúng 2,0 cm và không tự sinh chỉ vì đúng 2,0 cm.
+
+&emsp;Đối chiếu ca biên, tiếp câu chuẩn ngưỡng, AFI đúng 5,0 cm đạt tiêu chí từ 5 cm trở xuống nên tính thiểu ối, nhưng ở thai một khi DVP từ 2,0 cm trở lên, kể cả ca gộp DVP đúng 2,0 cm với AFI đúng 5,0 cm, ưu tiên DVP cho quyết định sinh đơn độc: chưa sinh theo mốc đơn độc chỉ vì AFI, vẫn tìm nguyên nhân và giám sát sát.
+
+- DVP đúng 2,0 cm ở 36+0 tuần, đơn độc, NST đáp ứng: chưa sinh theo mốc đơn độc, giám sát sát và đo lại, ghi hệ BPP đang dùng vì Manning ít nhất 2 cm ở hai mặt phẳng vuông góc được điểm còn modified BPP lớn hơn 2 cm mới yên tâm; DVP dưới 2 cm lần sau mới sinh trong mốc 36+0 đến 37+6 tuần.
+- AFI đúng 5,0 cm ở 37 tuần, DVP dưới 2 cm, đơn độc: đã thiểu ối và đã trong mốc sinh, nhập viện bàn sinh.
+- Ca gộp DVP đúng 2,0 cm kèm AFI đúng 5,0 cm ở 36+0 tuần, thai một, đơn độc, NST đáp ứng: chưa sinh theo mốc đơn độc chỉ vì AFI, ưu tiên DVP, đo lại khoang sạch, tìm nguyên nhân và giám sát sát; DVP dưới 2 cm lần sau mới sinh trong mốc 36+0 đến 37+6 tuần.
+- Vỡ ối đúng 34+0 tuần, không nhiễm trùng: theo ACOG không latency thường quy ngoài tình huống chưa rõ GBS, cơ sở theo NICE vẫn có thể mời erythromycin 250 mg uống 4 lần mỗi ngày tối đa 10 ngày hoặc tới chuyển dạ thành lập nếu không bị cấm vì NICE không đặt trần 34+0 tuần, ghi rõ nguồn đang theo; cân nhắc corticosteroid non muộn theo câu chuẩn chỉ cho thai một chưa từng dùng, không đái tháo đường trước thai kỳ và không nhiễm trùng ối; không magnesium bảo vệ thần kinh vì đã qua trần cân nhắc của NICE và ACOG; kỳ vọng hay sinh cá thể hóa, khi chuyển dạ dự phòng GBS riêng khi có chỉ định.
+- Vỡ ối 33+6 tuần, không nhiễm trùng: kháng sinh kéo dài thai kỳ, corticosteroid 1 đợt, magnesium bảo vệ thần kinh cân nhắc theo NICE vì còn trong 30+0 đến 33+6 tuần nếu sinh trong 24 giờ.
+- Đợt corticosteroid lặp ca biên 33+6 tuần, đợt trước cách 10 ngày, nguy cơ sinh trong 5 ngày chưa nguy cơ rất cao trong 48 giờ: NICE chưa lặp, ACOG hội chẩn cân nhắc cứu hộ sớm nhất 7 ngày tùy hoàn cảnh dù chưa hơn 14 ngày, chốt một phía, giám sát sát và không trì hoãn sinh, magnesium hay kháng sinh để chờ corticosteroid.
+- Sinh non dự kiến đúng 29+6 tuần: NICE mời magnesium bảo vệ thần kinh; đúng 30+0 tuần: NICE chuyển sang cân nhắc, ACOG vẫn cân nhắc vì trước 32 tuần.
+- Cấm hai đường 1: dị ứng penicillin sốc phản vệ cộng QT kéo dài đang dùng thuốc kéo dài QT, vỡ ối 30 tuần: không ampicillin, không erythromycin và không tự thay azithromycin vì macrolide cũng kéo dài QT, hội chẩn vi sinh và sản ngay, corticosteroid và magnesium theo tuổi thai nếu không bị cấm, giám sát và chuẩn bị sinh hoặc chuyển tuyến; latency bị cấm không xóa dự phòng GBS trong chuyển dạ, khi chuyển dạ và có chỉ định thì clindamycin 900 mg tĩnh mạch mỗi 8 giờ nếu chủng nhạy clindamycin và D-test âm tính với kháng cảm ứng, kháng, D-test dương tính, không nhạy hoặc chưa rõ nhạy cảm thì vancomycin 20 mg/kg tĩnh mạch mỗi 8 giờ tối đa 2 g mỗi liều, truyền tối thiểu 1 giờ mỗi liều hoặc 500 mg trong 30 phút nếu liều trên 1 g.
+- Cấm hai đường 2: nhược cơ cộng suy thận thiểu niệu, sinh non dự kiến 28 tuần: không magnesium bảo vệ thần kinh vì nhược cơ đã đủ cấm, hội chẩn nội thần kinh, gây mê, sản và sơ sinh, corticosteroid theo câu chuẩn, không trì hoãn sinh hoặc chuyển tuyến để chờ magnesium; suy thận thiểu niệu đơn thuần, không kèm nhược cơ, block tim hoặc tổn thương cơ tim hay hôn mê đái tháo đường, thì không cấm tuyệt đối liều nạp theo phân xử của bài mà giảm hoặc ngừng duy trì, theo dõi độc tính sát hơn và hội chẩn; tầng thận nặng khi creatinin trên 1,5 mg/dL, thiểu niệu hoặc vô niệu, hoặc creatinin tăng nhanh thì magnesium huyết thanh mỗi 4 giờ và chạm 20 g trong 48 giờ ngừng dù chưa đủ 24 giờ sau sinh.
+- Cấm hai đường 3: đái tháo đường cộng nhiễm trùng ối lâm sàng ở 32 tuần: kháng sinh điều trị và sinh trước, không giảm co và không trì hoãn sinh để đủ corticosteroid, theo dõi đường huyết mẹ sát; WHO 2022 không khuyến cáo khởi trị corticosteroid khi viêm màng ối, ACOG thận trọng và không trì hoãn sinh có chỉ định để đủ đợt, bài theo WHO nên chưa cho liều nào thì không khởi trị mới khi đã rõ nhiễm trùng ối, đã cho liều đầu trước khi nhiễm trùng rõ thì mặc định không cho thêm chỉ để đủ đợt và không chờ liều sau mới kháng sinh hay sinh, liều sau chỉ hội chẩn sản và sơ sinh quyết định khi sinh chưa thể thực hiện ngay vì lý do khác và ghi rõ lý do; cùng tình huống ở 34+0 đến 36+6 tuần thì nhiễm trùng ối lâm sàng là không chỉ định corticosteroid non muộn, đái tháo đường trước thai kỳ SMFM khuyến cáo chống, đái tháo đường thai kỳ nếu đã cho corticosteroid thì theo dõi đường huyết mẹ và bàn giao sơ sinh theo dõi hạ đường huyết, không áp câu đái tháo đường không cấm của cửa sổ dưới 34+0 tuần lên non muộn.
+
+&emsp;Tự chọn bước kế tiếp: thai 34+0 tuần vỡ ối, không sốt, chưa dùng corticosteroid, DVP 1,6 cm, NST đáp ứng, dị ứng penicillin sốc phản vệ và QT kéo dài. Bước đúng nhất là gì?
+
+- A. Ampicillin cộng erythromycin kéo dài thai kỳ 7 ngày.
+- B. Erythromycin uống 10 ngày theo NICE và magnesium bảo vệ thần kinh.
+- C. Co-amoxiclav dự phòng và chờ đủ 37 tuần.
+- D. Nhập viện đi đường vỡ ối, không latency thường quy theo ACOG ở đúng 34+0 tuần và erythromycin theo NICE cũng bị cấm vì QT nên không penicillin và không macrolide, hội chẩn vi sinh và sản, cân nhắc corticosteroid non muộn theo điều kiện thai một, chưa từng dùng, không đái tháo đường trước thai kỳ và không nhiễm trùng ối, không magnesium bảo vệ thần kinh, kỳ vọng hay sinh cá thể hóa kèm giám sát nhiễm trùng và thai, khi chuyển dạ dự phòng GBS riêng bằng clindamycin nếu chủng nhạy và D-test âm tính, hoặc vancomycin truyền tối thiểu 1 giờ mỗi liều hoặc 500 mg trong 30 phút nếu liều trên 1 g khi kháng, D-test dương tính, không nhạy hay chưa rõ; định nghĩa nguy cơ cao và thấp xem mục 4.5.
+
+&emsp;Lời giải: D. Đúng 34+0 tuần đã qua trần latency thường quy của ACOG và qua trần magnesium; NICE không đặt trần 34+0 tuần cho erythromycin vỡ ối non nhưng ca này QT kéo dài cấm erythromycin và azithromycin không phải lối ra an toàn, dị ứng penicillin nặng cấm ampicillin, co-amoxiclav bị NICE cấm dự phòng. Không latency không có nghĩa là không kháng sinh gì nữa: dự phòng GBS trong chuyển dạ xét riêng theo ACOG 797, nguy cơ dị ứng cao thì clindamycin 900 mg tĩnh mạch mỗi 8 giờ nếu chủng nhạy clindamycin và D-test âm tính với kháng cảm ứng, kháng, D-test dương tính, không nhạy hoặc chưa rõ thì vancomycin 20 mg/kg tĩnh mạch mỗi 8 giờ tối đa 2 g mỗi liều, truyền tối thiểu 1 giờ mỗi liều hoặc 500 mg trong 30 phút nếu liều trên 1 g.
+
+&emsp;Lỗi hay mắc: chọn B vì nhớ erythromycin là thuốc vỡ ối mà quên QT và trần tuổi thai magnesium, hoặc chọn A vì nhớ phác đồ latency mà quên dị ứng và đúng 34+0 tuần.
 
 ## 6. LƯU ĐỒ QUYẾT ĐỊNH LÂM SÀNG [CỐT LÕI]
 
@@ -703,15 +855,21 @@ DVP < 2 cm hoặc AFI ≤ 5 cm
         +-- Thận bàng quang bất thường --> y học bào thai
         +-- Thuốc nghi ngờ --> dừng/thay thuốc, đo lại
         +-- Quá ngày --> đường OB-55, bàn sinh
-        +-- Đơn độc
+        +-- Đơn độc (ưu tiên DVP ở thai một)
               |
-              +-- Dưới 36+0 tuần, thai ổn --> giám sát 1-2 lần/tuần
-              +-- 36+0 đến 37+6 tuần --> sinh trong mốc này
-              +-- Chẩn đoán sau 37+6 tuần --> sinh khi chẩn đoán
+              +-- DVP từ 2,0 cm trở lên, kể cả AFI đúng 5,0 cm
+              |     --> chưa vào mốc sinh đơn độc, tìm nguyên nhân, giám sát sát
+              +-- DVP dưới 2 cm, dưới 36+0 tuần, thai ổn --> giám sát 1-2 lần/tuần
+              +-- DVP dưới 2 cm, 36+0 đến 37+6 tuần --> sinh trong mốc này
+              +-- DVP dưới 2 cm, chẩn đoán sau 37+6 tuần --> sinh khi chẩn đoán
         |
 CTG xấu / nhiễm trùng / nhau bong / bệnh mẹ nặng
         --> xử trí cấp cứu, không chờ mốc đơn độc
 ```
+
+&emsp;Bảng thuốc chép lại câu chuẩn sau: Câu chuẩn ngưỡng: DVP dưới 2 cm hoặc AFI từ 5 cm trở xuống là thiểu ối, trong đó mỗi khoang đo phải sạch, rộng ít nhất 1 cm, không dây rốn và không chi thai, AFI là tổng khoang sâu nhất của 4 góc; DVP đúng 2,0 cm chưa đạt tiêu chí dưới 2 cm của mốc sinh thiểu ối đơn độc; về BPP phải ghi hệ đang dùng vì khoang đúng 2,0 cm được điểm ở BPP Manning khi khoang đạt ít nhất 2 cm ở hai mặt phẳng vuông góc, nhưng bất thường ở modified BPP khi tiêu chuẩn yên tâm là khoang lớn hơn 2 cm, nên không đổi hệ giữa các lần khám, đo lại khoang sạch, tìm nguyên nhân và giám sát, không gọi bình thường chỉ vì đúng 2,0 cm và không tự sinh chỉ vì đúng 2,0 cm.
+
+&emsp;Sau lưu đồ, tiếp câu chuẩn ngưỡng, AFI đúng 5,0 cm đạt tiêu chí từ 5 cm trở xuống nên tính thiểu ối, nhưng ở thai một khi DVP từ 2,0 cm trở lên, kể cả ca gộp DVP đúng 2,0 cm với AFI đúng 5,0 cm, ưu tiên DVP cho quyết định sinh đơn độc: chưa sinh theo mốc đơn độc chỉ vì AFI, vẫn tìm nguyên nhân và giám sát sát.
 
 ### 6.1. Đọc lưu đồ từng nhánh — hỏi, khám, kết quả, nhánh, đánh giá lại
 
@@ -727,7 +885,7 @@ CTG xấu / nhiễm trùng / nhau bong / bệnh mẹ nặng
 
 &emsp;Nhánh đơn độc dưới 36+0 tuần: giám sát 1 đến 2 lần mỗi tuần, đánh giá lại cử động thai, NST và nước ối mỗi lần; không gọi nhánh này chung là non tháng vì 36+0 đến 37+6 tuần đã là mốc sinh.
 
-&emsp;Nhánh đơn độc tới mốc: sinh trong 36+0 đến 37+6 tuần, chẩn đoán sau 37+6 tuần thì sinh khi chẩn đoán.
+&emsp;Nhánh đơn độc tới mốc: chỉ khi DVP dưới 2 cm mới sinh trong 36+0 đến 37+6 tuần, chẩn đoán sau 37+6 tuần thì sinh khi chẩn đoán; ca gộp DVP đúng 2,0 cm với AFI đúng 5,0 cm ở thai một chưa vào mốc này, ưu tiên DVP, tìm nguyên nhân và giám sát sát.
 
 &emsp;Nhánh cấp cứu: CTG xấu, nhiễm trùng, nhau bong hoặc bệnh mẹ nặng thì xử trí cấp cứu, không chờ mốc đơn độc.
 
@@ -761,9 +919,13 @@ CTG xấu / nhiễm trùng / nhau bong / bệnh mẹ nặng
 | AFI | Từ 5 cm trở xuống là thiểu ối | Ghi 4 góc, ưu tiên DVP ở thai một |
 | Bề ngang khoang | Ít nhất 1 cm mới đo | Khe hẹp không tính |
 | Giám sát đơn độc | 1 đến 2 lần mỗi tuần | NST hoặc BPP bất thường thì đánh giá ngay |
-| Sinh đơn độc | 36 tuần 0 ngày đến 37 tuần 6 ngày | Chẩn đoán muộn hơn thì sinh khi chẩn đoán |
-| Truyền ối chuyển dạ | Nhịp giảm biến đổi lặp lại chọn lọc theo phác đồ cơ sở; ACOG Clinical Practice Guideline No. 10 cho phép chọn lọc, NICE NG229 không khuyến cáo cho hồi sức trong tử cung; thể tích, tốc độ và giới hạn tổng lượng chỉ theo SOP hiện hành của cơ sở, bài không ghi số | Tăng co quá mức kèm CTG bất thường thì dừng oxytocin và đánh giá lại trước khi cân nhắc truyền; không truyền khi sa dây, nhau tiền đạo hoặc bong nhau, nhiễm trùng ối, ngôi không phải ngôi đầu, tử cung tăng trương lực nền hoặc CTG cần sinh ngay; dừng khi tử cung căng, dịch không thoát, sốt, ra huyết, CTG xấu hoặc không cải thiện |
+| Sinh đơn độc | DVP dưới 2 cm ở 36 tuần 0 ngày đến 37 tuần 6 ngày | Chẩn đoán muộn hơn thì sinh khi chẩn đoán; ca gộp DVP đúng 2,0 cm với AFI đúng 5,0 cm ở thai một chưa vào mốc này, ưu tiên DVP, giám sát sát |
+| Truyền ối chuyển dạ | Nhịp giảm biến đổi lặp lại chọn lọc theo phác đồ cơ sở; ACOG Clinical Practice Guideline No. 10 cho phép chọn lọc, NICE NG229 không khuyến cáo cho hồi sức trong tử cung; thể tích, tốc độ và giới hạn tổng lượng chỉ theo SOP hiện hành của cơ sở, bài không ghi số | Tăng co quá mức kèm CTG bất thường thì dừng oxytocin và đánh giá lại trước khi cân nhắc truyền, tăng co hoặc trương lực vẫn còn kèm CTG bất thường sau khi dừng oxytocin thì terbutaline 250 microgam tiêm dưới da một liều theo phác đồ cơ sở nếu không có bệnh tim mẹ hoặc nhịp tim mẹ nhanh rõ; nếu đang truyền magnesium, nhãn cảnh báo không phối hợp terbutaline giảm co chưa phê duyệt vì phù phổi và hạ huyết áp, nên hội chẩn sản và gây mê, cân nhắc lợi ích cấp cứu, theo dõi huyết áp và hô hấp sát, không trì hoãn sinh nhanh; không truyền khi sa dây, nhau tiền đạo hoặc bong nhau, nhiễm trùng ối, ngôi không phải ngôi đầu, tử cung tăng trương lực nền hoặc CTG cần sinh ngay; dừng khi tử cung căng, dịch không thoát, sốt, ra huyết, CTG xấu hoặc không cải thiện |
 
+
+| Corticosteroid trước sinh | Câu chuẩn corticosteroid trước sinh: ở 24+0 đến 33+6 tuần nguy cơ sinh non trong 7 ngày, kể cả vỡ ối và đa thai, cho 1 đợt betamethasone 12 mg tiêm bắp, 2 liều cách 24 giờ, hoặc dexamethasone 6 mg tiêm bắp mỗi 12 giờ, 4 liều; đái tháo đường, kể cả đái tháo đường trước thai kỳ, ở cửa sổ này không tự nó cấm corticosteroid nhưng phải theo dõi và kiểm soát đường huyết; ở 34+0 đến 36+6 tuần chỉ cân nhắc betamethasone 12 mg tiêm bắp, 2 liều cách 24 giờ, cho thai một chưa từng dùng corticosteroid, nguy cơ cao sinh trong 7 ngày và trước 37+0 tuần theo tiêu chuẩn ALPS, trong khi NICE chỉ cân nhắc tới 35+6 tuần ở chuyển dạ non nghi ngờ, đã chẩn đoán hoặc đã thành lập, sinh non theo kế hoạch hoặc vỡ ối non, nên ghi rõ nguồn đang theo; SMFM khuyến cáo chống corticosteroid non muộn ở đái tháo đường trước thai kỳ vì nguy cơ hạ đường huyết sơ sinh nặng hơn (GRADE 1C), đa thai và đái tháo đường trước thai kỳ là nhóm ALPS không nghiên cứu; đái tháo đường thai kỳ ở non muộn không tự nó cấm như đái tháo đường trước thai kỳ nhưng phải theo dõi đường huyết mẹ sau liều, chỉnh điều trị đường huyết và bàn giao sơ sinh theo dõi hạ đường huyết; nhiễm trùng ối lâm sàng ở non muộn là không chỉ định corticosteroid, không dùng giảm co và không trì hoãn sinh cấp cứu hay sinh có chỉ định để đủ đợt. Đợt lặp: ACOG CO713 cân nhắc 1 đợt lặp duy nhất khi dưới 34+0 tuần, nguy cơ sinh trong 7 ngày và đợt trước hơn 14 ngày, đợt cứu hộ có thể sớm nhất 7 ngày từ liều trước tùy hoàn cảnh lâm sàng, không lặp đều đặn hay nối tiếp, và vỡ ối non đợt lặp còn tranh cãi; trần tối đa 2 đợt là của NICE mục 1.9.5, không gán cho ACOG, cụ thể NICE chỉ cân nhắc 1 đợt lặp trước 34+0 tuần khi đợt trước hơn 7 ngày và nguy cơ sinh rất cao trong 48 giờ, cân nhắc ảnh hưởng tăng trưởng khi dưới 30+0 tuần hoặc nghi thai chậm tăng trưởng, tối đa 2 đợt, nên ghi nguồn đang theo và hội chẩn khi hai phía cho hành động khác nhau. Nhiễm trùng ối lâm sàng trước 34+0 tuần tách khỏi non muộn: WHO 2022 không khuyến cáo khởi trị corticosteroid khi viêm màng ối (chorioamnionitis) và ưu tiên sinh kịp thời, ACOG thận trọng và không trì hoãn sinh có chỉ định để đủ đợt; bài theo WHO cho quyết định khởi trị mới khi đã rõ nhiễm trùng ối, còn nếu đã cho liều đầu trước khi nhiễm trùng rõ thì kháng sinh điều trị và sinh không chờ liều sau, mặc định không cho thêm chỉ để đủ đợt, liều sau chỉ hội chẩn sản và sơ sinh quyết định khi sinh chưa thể thực hiện ngay vì lý do khác và ghi rõ lý do đó. | Sinh cấp cứu không chờ đủ đợt; đợt lặp ACOG hơn 14 ngày hoặc cứu hộ sớm nhất 7 ngày tùy hoàn cảnh, NICE hơn 7 ngày kèm nguy cơ rất cao 48 giờ, tối đa 2 đợt theo NICE mục 1.9.5; nhiễm trùng ối trước 34+0 tuần bài theo WHO không khởi trị mới, đã cho liều đầu thì không chờ liều sau; non muộn nhiễm trùng ối không chỉ định, đái tháo đường trước thai kỳ SMFM khuyến cáo chống (GRADE 1C), đái tháo đường thai kỳ theo dõi đường huyết mẹ và hạ đường huyết sơ sinh, chỉ thai một theo ALPS |
+| Magnesium bảo vệ thần kinh thai | Câu chuẩn magnesium bảo vệ thần kinh thai: NICE bàn ở 23+0 đến 23+6 tuần, mời ở 24+0 đến 29+6 tuần và cân nhắc ở 30+0 đến 33+6 tuần, cả ba mức bàn, mời và cân nhắc đều chỉ khi chuyển dạ non đã thành lập hoặc sinh non theo kế hoạch trong 24 giờ; ACOG và SMFM cân nhắc khi sinh dự kiến trước 32 tuần; liều NICE là 4 g tĩnh mạch trong 15 phút rồi 1 g mỗi giờ tới sinh hoặc tối đa 24 giờ, theo dõi độc tính ít nhất 4 giờ một lần gồm mạch, huyết áp, nhịp thở và phản xạ gân sâu, calcium gluconate sẵn tại giường. Magnesium tiền sản giật và eclampsia phòng và điều trị co giật cho mẹ khác chỉ định: nạp 4 đến 6 g tĩnh mạch trong 20 phút rồi duy trì 1 đến 2 g mỗi giờ, tiếp tục 24 giờ sau sinh [NGOÀI ABSTRACT]; khi cả hai chỉ định cùng có, chạy một đường truyền duy nhất theo phác đồ mẹ, không nạp liều thứ hai cho thần kinh thai và không dừng lúc sinh theo luật bảo vệ thần kinh. Chống chỉ định theo nhãn magnesium sulfate gồm nhược cơ, block tim hoặc tổn thương cơ tim và hôn mê đái tháo đường; ACOG PB222 còn xếp hạ calci máu, thiếu máu cơ tim, viêm cơ tim và suy thận vừa đến nặng vào chống chỉ định magnesium phòng co giật, nên các tình trạng này phải hội chẩn sản, gây mê và chuyên khoa liên quan để chọn đường khác hoặc phác đồ thận nặng có giám sát, tránh phù phổi và theo dõi hô hấp sát. Suy thận hoặc thiểu niệu đơn thuần không tự nó cấm tuyệt đối liều nạp theo phân xử của bài, nhưng là tầng thận nặng khi creatinin trên 1,5 mg/dL, thiểu niệu hoặc vô niệu, hoặc creatinin tăng nhanh: theo NICE 1.10.6 theo dõi độc tính thường xuyên hơn, giảm hoặc ngừng duy trì và hội chẩn, ở tầng thận nặng của phác đồ mẹ vẫn nạp 4 g tĩnh mạch, giữ duy trì khi nước tiểu dưới 100 mL trong 4 giờ hoặc creatinin tăng, duy trì không quá 1 g mỗi giờ khi nước tiểu từ 100 mL trong 4 giờ trở lên và creatinin không tăng, xét nghiệm magnesium huyết thanh mỗi 4 giờ và ngay khi có dấu độc tính, tổng nạp cộng duy trì chạm 20 g trong 48 giờ thì ngừng magnesium dù chưa đủ 24 giờ sau sinh và hội chẩn ngay, không tự vượt trần để đủ thời gian. Tần suất NICE bảo vệ thần kinh là theo dõi dấu độc tính ít nhất 4 giờ một lần gồm mạch, huyết áp, nhịp thở và phản xạ gân sâu, thiểu niệu hoặc suy thận thì thường xuyên hơn và giảm hoặc ngừng duy trì; magnesium huyết thanh mỗi 4 giờ ở tầng thận nặng của phác đồ mẹ là xét nghiệm thêm, không thay theo dõi dấu độc tính. Độc tính magnesium: mất phản xạ gân sâu, nhịp thở giảm hoặc ức chế hô hấp, hoặc nghi độc tính rõ thì dừng truyền ngay, gọi hỗ trợ và gây mê, hỗ trợ hô hấp, xét nghiệm magnesium máu ngay, không chờ mốc theo dõi 4 giờ; calcium gluconate 1 g (10 mL dung dịch 10%) tĩnh mạch trong 3 phút khi sắp ức chế hô hấp theo ACOG Eclampsia Algorithm 2023, đồng thời tiếp tục hỗ trợ hô hấp. Tương tác đích danh: nhãn cảnh báo không dùng magnesium với thuốc giảm co chưa phê duyệt như terbutaline hoặc thuốc chẹn kênh calci như nifedipine vì đã có phù phổi và hạ huyết áp nặng; nếu cơ sở vẫn dùng nifedipine hạ áp cùng magnesium cho tiền sản giật nặng thì ghi nguồn phác đồ đang theo, theo dõi huyết áp và hô hấp sát, dừng và gọi hỗ trợ khi hạ huyết áp hoặc khó thở, không dùng nifedipine giảm co chồng magnesium thường quy; báo gây mê magnesium đang truyền vì succinylcholine, rocuronium và vecuronium có thể tăng và kéo dài phong bế thần kinh cơ, narcotics và propofol có thể tăng và kéo dài an thần, giảm đau nên phải chỉnh liều và theo dõi hô hấp cùng độ phong bế; không trì hoãn sinh. | Nhược cơ, block tim hoặc tổn thương cơ tim, hôn mê đái tháo đường: không cho theo nhãn; hạ calci, thiếu máu cơ tim, viêm cơ tim, suy thận vừa đến nặng theo ACOG PB222 hội chẩn chọn đường khác hoặc phác đồ thận nặng; mất phản xạ gân sâu, nhịp thở giảm hoặc ức chế hô hấp thì dừng truyền ngay, gọi hỗ trợ và gây mê, hỗ trợ hô hấp, calcium gluconate 1 g (10 mL 10%) tĩnh mạch trong 3 phút khi sắp ức chế hô hấp, xét nghiệm magnesium máu; tầng thận nặng creatinin trên 1,5 mg/dL, thiểu niệu hoặc vô niệu, hoặc creatinin tăng nhanh: magnesium huyết thanh mỗi 4 giờ, chạm 20 g trong 48 giờ ngừng dù chưa đủ 24 giờ sau sinh và hội chẩn; không trì hoãn sinh |
+| Kháng sinh vỡ ối non | Câu chuẩn kháng sinh vỡ ối non: kháng sinh kéo dài thai kỳ (latency) khác dự phòng liên cầu nhóm B (GBS) trong chuyển dạ. Theo ACOG và SMFM, vỡ ối non kỳ vọng trước 34+0 tuần cho một phác đồ latency duy nhất gồm ampicillin 2 g tĩnh mạch mỗi 6 giờ cộng erythromycin 250 mg tĩnh mạch mỗi 6 giờ trong 48 giờ, rồi amoxicillin 250 mg uống mỗi 8 giờ cộng erythromycin 333 mg uống mỗi 8 giờ trong 5 ngày [NGOÀI ABSTRACT]; erythromycin không có hoặc không dung nạp thì azithromycin 1 g uống một liều thay erythromycin trong phác đồ này [NGOÀI ABSTRACT], nhưng azithromycin không phải lối ra khi macrolide bị cấm vì QT kéo dài. Theo NICE, vỡ ối non là vỡ ối trước 37+0 tuần chưa chuyển dạ thành lập và erythromycin 250 mg uống 4 lần mỗi ngày tối đa 10 ngày hoặc tới chuyển dạ thành lập được mời mà không đặt trần 34+0 tuần, nên từ 34+0 đến 36+6 tuần ACOG không latency thường quy ngoài tình huống chưa rõ GBS còn cơ sở theo NICE vẫn có thể mời erythromycin nếu không bị cấm, ghi rõ nguồn đang theo; không co-amoxiclav dự phòng. Lối ra dị ứng phải ghi thành y lệnh: dị ứng penicillin nặng thì không ampicillin và amoxicillin, latency bằng macrolide đơn độc nếu không bị cấm, cụ thể erythromycin 250 mg uống 4 lần mỗi ngày tối đa 10 ngày hoặc tới chuyển dạ thành lập theo NICE hoặc azithromycin 1 g uống một liều theo phác đồ cơ sở ACOG, chọn một, ghi tên phác đồ và hội chẩn vi sinh xác nhận vì ACOG không ấn định một phác đồ thay thế duy nhất cho dị ứng penicillin nặng; erythromycin bị cấm hoặc không dung nạp và không dị ứng penicillin thì bài chốt amoxicillin 500 mg uống 3 lần mỗi ngày, tối đa 10 ngày hoặc tới chuyển dạ thành lập, theo phác đồ vỡ ối non của University Hospital Wishaw, NHS, 2021 cho đúng chỉ định erythromycin bị chống chỉ định; NICE NG25 chỉ nói cân nhắc penicillin uống tối đa 10 ngày hoặc tới chuyển dạ thành lập mà không ấn định thuốc và liều, một phác đồ NHS khác của Aneurin Bevan University Health Board 2024 dùng phenoxymethylpenicillin 250 mg uống mỗi 6 giờ trong 10 ngày, và phác đồ Wishaw 2021 đã qua ngày rà soát 12/2024 nên hội chẩn vi sinh xác nhận thuốc cơ sở đang theo và ghi nguồn vào y lệnh, không tự đổi liều và không ghi trống là penicillin uống; amoxicillin ở đây là đơn độc, không phải co-amoxiclav. Erythromycin bị cấm hoặc thận trọng cao khi quá mẫn macrolide, QT kéo dài, hạ kali hoặc hạ magnesium chưa sửa, và cấm phối hợp đích danh theo mục 4.3 SmPC Erythrocin sửa 10/10/2024 với astemizole, terfenadine, domperidone, cisapride, pimozide, tolterodine, mizolastine, amisulpride, simvastatin, ergotamine, dihydroergotamine và lomitapide; riêng lovastatin không nằm trong danh sách cấm mục 4.3 của bản SmPC này mà ở tương tác mục 4.5: erythromycin tăng nồng độ thuốc ức chế HMG-CoA reductase (HMG-CoA reductase inhibitors), hiếm báo cáo tiêu cơ vân khi dùng cùng, nên tránh phối hợp hoặc tạm ngưng lovastatin theo phác đồ cơ sở; cấm cả penicillin lẫn macrolide thì hội chẩn vi sinh và sản, nhiễm trùng ối thì kháng sinh điều trị cộng sinh. Dù đã latency hay không, khi chuyển dạ vẫn đánh giá GBS và dự phòng trong chuyển dạ riêng khi có chỉ định theo ACOG 797: không dị ứng thì penicillin G 5 triệu đơn vị tĩnh mạch rồi 2,5 đến 3 triệu đơn vị mỗi 4 giờ tới sinh, hoặc ampicillin 2 g tĩnh mạch rồi 1 g mỗi 4 giờ; dị ứng penicillin nguy cơ sốc phản vệ thấp (xem định nghĩa ở mục 4.5) thì cefazolin 2 g tĩnh mạch rồi 1 g mỗi 8 giờ; nguy cơ cao (xem định nghĩa ở mục 4.5) và chủng nhạy clindamycin kèm D-test âm tính với kháng cảm ứng thì clindamycin 900 mg tĩnh mạch mỗi 8 giờ tới sinh, chủng kháng clindamycin, D-test dương tính, không nhạy hoặc chưa rõ nhạy cảm thì vancomycin 20 mg/kg tĩnh mạch mỗi 8 giờ, tối đa 2 g mỗi liều, truyền mỗi liều tối thiểu 1 giờ hoặc 500 mg trong 30 phút nếu liều trên 1 g, chỉnh theo chức năng thận [NGOÀI ABSTRACT]. | Cấm cả penicillin lẫn macrolide: hội chẩn vi sinh và sản, không co-amoxiclav dự phòng; latency khác dự phòng GBS trong chuyển dạ, trần latency ACOG trước 34+0 tuần, NICE trước 37+0 tuần |
 
 ### 8.1. Checklist an toàn trước khi cho về
 
@@ -858,7 +1020,7 @@ CTG xấu / nhiễm trùng / nhau bong / bệnh mẹ nặng
 
 &emsp;Đánh giá lại trong chuyển dạ: mỗi lần nhịp giảm lặp lại đều đếm cơn co, kiểm tra oxytocin, huyết áp mẹ, sa dây rốn và trương lực tử cung trước khi nghĩ tới truyền ối; tăng co quá mức kèm CTG bất thường thì dừng oxytocin ngay, không chỉ giảm liều.
 
-&emsp;Nhánh đổi: CTG không cải thiện sau hồi sức trong tử cung và truyền ối chọn lọc thì chuẩn bị mổ lấy thai, không truyền thêm vô hạn.
+&emsp;Nhánh đổi: tăng co hoặc trương lực nền vẫn còn kèm CTG bất thường sau khi đã dừng oxytocin thì terbutaline 250 microgam tiêm dưới da một liều theo phác đồ cơ sở nếu không có bệnh tim mẹ hoặc nhịp tim mẹ nhanh rõ; nếu đang truyền magnesium, nhãn cảnh báo không phối hợp terbutaline giảm co chưa phê duyệt vì phù phổi và hạ huyết áp, nên hội chẩn sản và gây mê, cân nhắc lợi ích cấp cứu, theo dõi huyết áp và hô hấp sát, không trì hoãn sinh nhanh, đồng thời chuẩn bị sinh nhanh; CTG không cải thiện sau hồi sức trong tử cung, giảm co cấp và truyền ối chọn lọc thì chuẩn bị mổ lấy thai, không truyền thêm vô hạn và không chờ thuốc giảm co để trì hoãn sinh khi CTG không hồi phục.
 
 &emsp;Bàn giao: tuổi thai, DVP và phương pháp đo, nhánh đơn độc, diễn tiến CTG, lượng dịch truyền ối nếu đã truyền và điểm dừng sinh nhanh.
 
@@ -870,7 +1032,31 @@ CTG xấu / nhiễm trùng / nhau bong / bệnh mẹ nặng
 
 &emsp;Đây không phải thiểu ối đơn độc mà là suy bánh nhau kèm tiền sản giật.
 
-&emsp;Đường đi là nhập viện, đánh giá mẹ, corticosteroid theo chỉ định sinh non, giám sát thai dày và mốc sinh theo OB-51 cùng tình trạng mẹ.
+&emsp;Đường đi là nhập viện, đánh giá mẹ, giám sát thai dày và mốc sinh theo OB-51 cùng tình trạng mẹ.
+
+&emsp;Đối chiếu ca này với câu chuẩn sau: Câu chuẩn corticosteroid trước sinh: ở 24+0 đến 33+6 tuần nguy cơ sinh non trong 7 ngày, kể cả vỡ ối và đa thai, cho 1 đợt betamethasone 12 mg tiêm bắp, 2 liều cách 24 giờ, hoặc dexamethasone 6 mg tiêm bắp mỗi 12 giờ, 4 liều; đái tháo đường, kể cả đái tháo đường trước thai kỳ, ở cửa sổ này không tự nó cấm corticosteroid nhưng phải theo dõi và kiểm soát đường huyết;
+
+&emsp;Y lệnh ghi tiếp, ở 34+0 đến 36+6 tuần chỉ cân nhắc betamethasone 12 mg tiêm bắp, 2 liều cách 24 giờ, cho thai một chưa từng dùng corticosteroid, nguy cơ cao sinh trong 7 ngày và trước 37+0 tuần theo tiêu chuẩn ALPS, trong khi NICE chỉ cân nhắc tới 35+6 tuần ở chuyển dạ non nghi ngờ, đã chẩn đoán hoặc đã thành lập, sinh non theo kế hoạch hoặc vỡ ối non, nên ghi rõ nguồn đang theo; SMFM khuyến cáo chống corticosteroid non muộn ở đái tháo đường trước thai kỳ vì nguy cơ hạ đường huyết sơ sinh nặng hơn (GRADE 1C), đa thai và đái tháo đường trước thai kỳ là nhóm ALPS không nghiên cứu; đái tháo đường thai kỳ ở non muộn không tự nó cấm như đái tháo đường trước thai kỳ nhưng phải theo dõi đường huyết mẹ sau liều, chỉnh điều trị đường huyết và bàn giao sơ sinh theo dõi hạ đường huyết; nhiễm trùng ối lâm sàng ở non muộn là không chỉ định corticosteroid, không dùng giảm co và không trì hoãn sinh cấp cứu hay sinh có chỉ định để đủ đợt.
+
+&emsp;Đối chiếu ca này, tiếp câu chuẩn corticosteroid, đợt lặp: ACOG CO713 cân nhắc 1 đợt lặp duy nhất khi dưới 34+0 tuần, nguy cơ sinh trong 7 ngày và đợt trước hơn 14 ngày, đợt cứu hộ có thể sớm nhất 7 ngày từ liều trước tùy hoàn cảnh lâm sàng, không lặp đều đặn hay nối tiếp, và vỡ ối non đợt lặp còn tranh cãi; trần tối đa 2 đợt là của NICE mục 1.9.5, không gán cho ACOG, cụ thể NICE chỉ cân nhắc 1 đợt lặp trước 34+0 tuần khi đợt trước hơn 7 ngày và nguy cơ sinh rất cao trong 48 giờ, cân nhắc ảnh hưởng tăng trưởng khi dưới 30+0 tuần hoặc nghi thai chậm tăng trưởng, tối đa 2 đợt, nên ghi nguồn đang theo và hội chẩn khi hai phía cho hành động khác nhau.
+
+&emsp;Đối chiếu ca này, tiếp câu chuẩn corticosteroid, nhiễm trùng ối lâm sàng trước 34+0 tuần tách khỏi non muộn: WHO 2022 không khuyến cáo khởi trị corticosteroid khi viêm màng ối (chorioamnionitis) và ưu tiên sinh kịp thời, ACOG thận trọng và không trì hoãn sinh có chỉ định để đủ đợt; bài theo WHO cho quyết định khởi trị mới khi đã rõ nhiễm trùng ối, còn nếu đã cho liều đầu trước khi nhiễm trùng rõ thì kháng sinh điều trị và sinh không chờ liều sau, mặc định không cho thêm chỉ để đủ đợt, liều sau chỉ hội chẩn sản và sơ sinh quyết định khi sinh chưa thể thực hiện ngay vì lý do khác và ghi rõ lý do đó.
+
+&emsp;Đối chiếu ca này với câu chuẩn sau: Câu chuẩn magnesium bảo vệ thần kinh thai: NICE bàn ở 23+0 đến 23+6 tuần, mời ở 24+0 đến 29+6 tuần và cân nhắc ở 30+0 đến 33+6 tuần, cả ba mức bàn, mời và cân nhắc đều chỉ khi chuyển dạ non đã thành lập hoặc sinh non theo kế hoạch trong 24 giờ; ACOG và SMFM cân nhắc khi sinh dự kiến trước 32 tuần; liều NICE là 4 g tĩnh mạch trong 15 phút rồi 1 g mỗi giờ tới sinh hoặc tối đa 24 giờ, theo dõi độc tính ít nhất 4 giờ một lần gồm mạch, huyết áp, nhịp thở và phản xạ gân sâu, calcium gluconate sẵn tại giường.
+
+&emsp;Y lệnh ghi tiếp, magnesium tiền sản giật và eclampsia phòng và điều trị co giật cho mẹ khác chỉ định: nạp 4 đến 6 g tĩnh mạch trong 20 phút rồi duy trì 1 đến 2 g mỗi giờ, tiếp tục 24 giờ sau sinh [NGOÀI ABSTRACT]; khi cả hai chỉ định cùng có, chạy một đường truyền duy nhất theo phác đồ mẹ, không nạp liều thứ hai cho thần kinh thai và không dừng lúc sinh theo luật bảo vệ thần kinh.
+
+&emsp;Y lệnh ghi tiếp, chống chỉ định theo nhãn magnesium sulfate gồm nhược cơ, block tim hoặc tổn thương cơ tim và hôn mê đái tháo đường; ACOG PB222 còn xếp hạ calci máu, thiếu máu cơ tim, viêm cơ tim và suy thận vừa đến nặng vào chống chỉ định magnesium phòng co giật, nên các tình trạng này phải hội chẩn sản, gây mê và chuyên khoa liên quan để chọn đường khác hoặc phác đồ thận nặng có giám sát, tránh phù phổi và theo dõi hô hấp sát.
+
+&emsp;Đối chiếu ca này, tiếp câu chuẩn magnesium, suy thận hoặc thiểu niệu đơn thuần không tự nó cấm tuyệt đối liều nạp theo phân xử của bài, nhưng là tầng thận nặng khi creatinin trên 1,5 mg/dL, thiểu niệu hoặc vô niệu, hoặc creatinin tăng nhanh: theo NICE 1.10.6 theo dõi độc tính thường xuyên hơn, giảm hoặc ngừng duy trì và hội chẩn, ở tầng thận nặng của phác đồ mẹ vẫn nạp 4 g tĩnh mạch, giữ duy trì khi nước tiểu dưới 100 mL trong 4 giờ hoặc creatinin tăng, duy trì không quá 1 g mỗi giờ khi nước tiểu từ 100 mL trong 4 giờ trở lên và creatinin không tăng, xét nghiệm magnesium huyết thanh mỗi 4 giờ và ngay khi có dấu độc tính, tổng nạp cộng duy trì chạm 20 g trong 48 giờ thì ngừng magnesium dù chưa đủ 24 giờ sau sinh và hội chẩn ngay, không tự vượt trần để đủ thời gian.
+
+&emsp;Đối chiếu ca này, tiếp câu chuẩn magnesium, tần suất NICE bảo vệ thần kinh là theo dõi dấu độc tính ít nhất 4 giờ một lần gồm mạch, huyết áp, nhịp thở và phản xạ gân sâu, thiểu niệu hoặc suy thận thì thường xuyên hơn và giảm hoặc ngừng duy trì; magnesium huyết thanh mỗi 4 giờ ở tầng thận nặng của phác đồ mẹ là xét nghiệm thêm, không thay theo dõi dấu độc tính.
+
+&emsp;Đối chiếu ca này, tiếp câu chuẩn magnesium, độc tính magnesium: mất phản xạ gân sâu, nhịp thở giảm hoặc ức chế hô hấp, hoặc nghi độc tính rõ thì dừng truyền ngay, gọi hỗ trợ và gây mê, hỗ trợ hô hấp, xét nghiệm magnesium máu ngay, không chờ mốc theo dõi 4 giờ; calcium gluconate 1 g (10 mL dung dịch 10%) tĩnh mạch trong 3 phút khi sắp ức chế hô hấp theo ACOG Eclampsia Algorithm 2023, đồng thời tiếp tục hỗ trợ hô hấp.
+
+&emsp;Đối chiếu ca này, tiếp câu chuẩn magnesium, tương tác đích danh: nhãn cảnh báo không dùng magnesium với thuốc giảm co chưa phê duyệt như terbutaline hoặc thuốc chẹn kênh calci như nifedipine vì đã có phù phổi và hạ huyết áp nặng; nếu cơ sở vẫn dùng nifedipine hạ áp cùng magnesium cho tiền sản giật nặng thì ghi nguồn phác đồ đang theo, theo dõi huyết áp và hô hấp sát, dừng và gọi hỗ trợ khi hạ huyết áp hoặc khó thở, không dùng nifedipine giảm co chồng magnesium thường quy; báo gây mê magnesium đang truyền vì succinylcholine, rocuronium và vecuronium có thể tăng và kéo dài phong bế thần kinh cơ, narcotics và propofol có thể tăng và kéo dài an thần, giảm đau nên phải chỉnh liều và theo dõi hô hấp cùng độ phong bế; không trì hoãn sinh.
+
+&emsp;Ca này 30 tuần nên magnesium bảo vệ thần kinh thuộc nhóm NICE cân nhắc và ACOG cân nhắc trước 32 tuần khi sinh dự kiến trong 24 giờ; nếu tiền sản giật có dấu hiệu nặng và sinh dự kiến trong 24 giờ thì cả hai chỉ định cùng có: chạy một đường truyền duy nhất theo phác đồ mẹ, nạp 4 đến 6 g tĩnh mạch trong 20 phút rồi duy trì 1 đến 2 g mỗi giờ và tiếp tục 24 giờ sau sinh, không nạp liều thứ hai cho thần kinh thai và không dừng lúc sinh theo luật bảo vệ thần kinh tới sinh hoặc tối đa 24 giờ của NICE.
 
 &emsp;Lời giải từng bước: hỏi rỉ nước, đau đầu, nhìn mờ, đau thượng vị và cử động thai; khám huyết áp và protein niệu; đọc tăng trưởng, Doppler rốn và NST; chốt nhánh suy bánh nhau kèm tiền sản giật.
 
@@ -896,9 +1082,9 @@ CTG xấu / nhiễm trùng / nhau bong / bệnh mẹ nặng
 
 &emsp;Lỗi hay mắc: chọn A vì sợ con số, hoặc chọn C vì NST hôm nay tốt; cả hai đều quên nguyên nhân đơn độc và mốc tuổi thai.
 
-### Case 3: 34 tuần, rỉ nước 2 ngày, DVP dưới 2 cm
+### Case 3: 34+0 tuần, rỉ nước 2 ngày, DVP dưới 2 cm
 
-&emsp;Người bệnh thai 34 tuần, rỉ nước từng đợt 2 ngày, ướt quần lót khi đứng dậy.
+&emsp;Người bệnh thai 34+0 tuần, rỉ nước từng đợt 2 ngày, ướt quần lót khi đứng dậy.
 
 &emsp;Không sốt, không đau bụng, cử động thai còn, huyết áp bình thường.
 
@@ -912,7 +1098,29 @@ CTG xấu / nhiễm trùng / nhau bong / bệnh mẹ nặng
 
 &emsp;Lời giải: nhập viện đi đường OB-10, khẳng định vỡ ối theo cơ sở, đánh giá nhiễm trùng, ngôi thai và tình trạng thai.
 
-&emsp;Làm trước: tránh khám âm đạo bằng tay khi chưa có kế hoạch sinh, dùng kháng sinh và corticosteroid theo chỉ định vỡ ối non.
+&emsp;Làm trước: tránh khám âm đạo bằng tay khi chưa có kế hoạch sinh.
+
+&emsp;Ca này: Câu chuẩn kháng sinh vỡ ối non: kháng sinh kéo dài thai kỳ (latency) khác dự phòng liên cầu nhóm B (GBS) trong chuyển dạ. Theo ACOG và SMFM, vỡ ối non kỳ vọng trước 34+0 tuần cho một phác đồ latency duy nhất gồm ampicillin 2 g tĩnh mạch mỗi 6 giờ cộng erythromycin 250 mg tĩnh mạch mỗi 6 giờ trong 48 giờ, rồi amoxicillin 250 mg uống mỗi 8 giờ cộng erythromycin 333 mg uống mỗi 8 giờ trong 5 ngày [NGOÀI ABSTRACT]; erythromycin không có hoặc không dung nạp thì azithromycin 1 g uống một liều thay erythromycin trong phác đồ này [NGOÀI ABSTRACT], nhưng azithromycin không phải lối ra khi macrolide bị cấm vì QT kéo dài.
+
+&emsp;Đối chiếu ca này, theo NICE, vỡ ối non là vỡ ối trước 37+0 tuần chưa chuyển dạ thành lập và erythromycin 250 mg uống 4 lần mỗi ngày tối đa 10 ngày hoặc tới chuyển dạ thành lập được mời mà không đặt trần 34+0 tuần, nên từ 34+0 đến 36+6 tuần ACOG không latency thường quy ngoài tình huống chưa rõ GBS còn cơ sở theo NICE vẫn có thể mời erythromycin nếu không bị cấm, ghi rõ nguồn đang theo; không co-amoxiclav dự phòng.
+
+&emsp;Đối chiếu ca này, lối ra dị ứng phải ghi thành y lệnh: dị ứng penicillin nặng thì không ampicillin và amoxicillin, latency bằng macrolide đơn độc nếu không bị cấm, cụ thể erythromycin 250 mg uống 4 lần mỗi ngày tối đa 10 ngày hoặc tới chuyển dạ thành lập theo NICE hoặc azithromycin 1 g uống một liều theo phác đồ cơ sở ACOG, chọn một, ghi tên phác đồ và hội chẩn vi sinh xác nhận vì ACOG không ấn định một phác đồ thay thế duy nhất cho dị ứng penicillin nặng.
+
+&emsp;Đối chiếu ca này, tiếp câu chuẩn kháng sinh, erythromycin bị cấm hoặc không dung nạp và không dị ứng penicillin thì bài chốt amoxicillin 500 mg uống 3 lần mỗi ngày, tối đa 10 ngày hoặc tới chuyển dạ thành lập, theo phác đồ vỡ ối non của University Hospital Wishaw, NHS, 2021 cho đúng chỉ định erythromycin bị chống chỉ định; NICE NG25 chỉ nói cân nhắc penicillin uống tối đa 10 ngày hoặc tới chuyển dạ thành lập mà không ấn định thuốc và liều, một phác đồ NHS khác của Aneurin Bevan University Health Board 2024 dùng phenoxymethylpenicillin 250 mg uống mỗi 6 giờ trong 10 ngày, và phác đồ Wishaw 2021 đã qua ngày rà soát 12/2024 nên hội chẩn vi sinh xác nhận thuốc cơ sở đang theo và ghi nguồn vào y lệnh, không tự đổi liều và không ghi trống là penicillin uống; amoxicillin ở đây là đơn độc, không phải co-amoxiclav.
+
+&emsp;Đối chiếu ca này, erythromycin bị cấm hoặc thận trọng cao khi quá mẫn macrolide, QT kéo dài, hạ kali hoặc hạ magnesium chưa sửa, và cấm phối hợp đích danh theo mục 4.3 SmPC Erythrocin sửa 10/10/2024 với astemizole, terfenadine, domperidone, cisapride, pimozide, tolterodine, mizolastine, amisulpride, simvastatin, ergotamine, dihydroergotamine và lomitapide; riêng lovastatin không nằm trong danh sách cấm mục 4.3 của bản SmPC này mà ở tương tác mục 4.5: erythromycin tăng nồng độ thuốc ức chế HMG-CoA reductase (HMG-CoA reductase inhibitors), hiếm báo cáo tiêu cơ vân khi dùng cùng, nên tránh phối hợp hoặc tạm ngưng lovastatin theo phác đồ cơ sở; cấm cả penicillin lẫn macrolide thì hội chẩn vi sinh và sản, nhiễm trùng ối thì kháng sinh điều trị cộng sinh.
+
+&emsp;Đối chiếu ca này, dù đã latency hay không, khi chuyển dạ vẫn đánh giá GBS và dự phòng trong chuyển dạ riêng khi có chỉ định theo ACOG 797: không dị ứng thì penicillin G 5 triệu đơn vị tĩnh mạch rồi 2,5 đến 3 triệu đơn vị mỗi 4 giờ tới sinh, hoặc ampicillin 2 g tĩnh mạch rồi 1 g mỗi 4 giờ; dị ứng penicillin nguy cơ sốc phản vệ thấp (xem định nghĩa ở mục 4.5) thì cefazolin 2 g tĩnh mạch rồi 1 g mỗi 8 giờ; nguy cơ cao (xem định nghĩa ở mục 4.5) và chủng nhạy clindamycin kèm D-test âm tính với kháng cảm ứng thì clindamycin 900 mg tĩnh mạch mỗi 8 giờ tới sinh, chủng kháng clindamycin, D-test dương tính, không nhạy hoặc chưa rõ nhạy cảm thì vancomycin 20 mg/kg tĩnh mạch mỗi 8 giờ, tối đa 2 g mỗi liều, truyền mỗi liều tối thiểu 1 giờ hoặc 500 mg trong 30 phút nếu liều trên 1 g, chỉnh theo chức năng thận [NGOÀI ABSTRACT].
+
+&emsp;Bảng thuốc chép lại câu chuẩn sau: Câu chuẩn corticosteroid trước sinh: ở 24+0 đến 33+6 tuần nguy cơ sinh non trong 7 ngày, kể cả vỡ ối và đa thai, cho 1 đợt betamethasone 12 mg tiêm bắp, 2 liều cách 24 giờ, hoặc dexamethasone 6 mg tiêm bắp mỗi 12 giờ, 4 liều; đái tháo đường, kể cả đái tháo đường trước thai kỳ, ở cửa sổ này không tự nó cấm corticosteroid nhưng phải theo dõi và kiểm soát đường huyết;
+
+&emsp;Đối chiếu ca này, ở 34+0 đến 36+6 tuần chỉ cân nhắc betamethasone 12 mg tiêm bắp, 2 liều cách 24 giờ, cho thai một chưa từng dùng corticosteroid, nguy cơ cao sinh trong 7 ngày và trước 37+0 tuần theo tiêu chuẩn ALPS, trong khi NICE chỉ cân nhắc tới 35+6 tuần ở chuyển dạ non nghi ngờ, đã chẩn đoán hoặc đã thành lập, sinh non theo kế hoạch hoặc vỡ ối non, nên ghi rõ nguồn đang theo; SMFM khuyến cáo chống corticosteroid non muộn ở đái tháo đường trước thai kỳ vì nguy cơ hạ đường huyết sơ sinh nặng hơn (GRADE 1C), đa thai và đái tháo đường trước thai kỳ là nhóm ALPS không nghiên cứu; đái tháo đường thai kỳ ở non muộn không tự nó cấm như đái tháo đường trước thai kỳ nhưng phải theo dõi đường huyết mẹ sau liều, chỉnh điều trị đường huyết và bàn giao sơ sinh theo dõi hạ đường huyết; nhiễm trùng ối lâm sàng ở non muộn là không chỉ định corticosteroid, không dùng giảm co và không trì hoãn sinh cấp cứu hay sinh có chỉ định để đủ đợt.
+
+&emsp;Đối chiếu ca vỡ ối này, tiếp câu chuẩn corticosteroid, đợt lặp: ACOG CO713 cân nhắc 1 đợt lặp duy nhất khi dưới 34+0 tuần, nguy cơ sinh trong 7 ngày và đợt trước hơn 14 ngày, đợt cứu hộ có thể sớm nhất 7 ngày từ liều trước tùy hoàn cảnh lâm sàng, không lặp đều đặn hay nối tiếp, và vỡ ối non đợt lặp còn tranh cãi; trần tối đa 2 đợt là của NICE mục 1.9.5, không gán cho ACOG, cụ thể NICE chỉ cân nhắc 1 đợt lặp trước 34+0 tuần khi đợt trước hơn 7 ngày và nguy cơ sinh rất cao trong 48 giờ, cân nhắc ảnh hưởng tăng trưởng khi dưới 30+0 tuần hoặc nghi thai chậm tăng trưởng, tối đa 2 đợt, nên ghi nguồn đang theo và hội chẩn khi hai phía cho hành động khác nhau.
+
+&emsp;Đối chiếu ca vỡ ối này, tiếp câu chuẩn corticosteroid, nhiễm trùng ối lâm sàng trước 34+0 tuần tách khỏi non muộn: WHO 2022 không khuyến cáo khởi trị corticosteroid khi viêm màng ối (chorioamnionitis) và ưu tiên sinh kịp thời, ACOG thận trọng và không trì hoãn sinh có chỉ định để đủ đợt; bài theo WHO cho quyết định khởi trị mới khi đã rõ nhiễm trùng ối, còn nếu đã cho liều đầu trước khi nhiễm trùng rõ thì kháng sinh điều trị và sinh không chờ liều sau, mặc định không cho thêm chỉ để đủ đợt, liều sau chỉ hội chẩn sản và sơ sinh quyết định khi sinh chưa thể thực hiện ngay vì lý do khác và ghi rõ lý do đó.
+
+&emsp;Ca này đúng 34+0 tuần nên theo ACOG không latency thường quy ngoài tình huống chưa rõ GBS, cơ sở theo NICE vẫn có thể mời erythromycin 250 mg uống 4 lần mỗi ngày tối đa 10 ngày hoặc tới chuyển dạ thành lập nếu không bị cấm vì NICE không đặt trần 34+0 tuần, ghi rõ nguồn đang theo và không ghép hai phác đồ; không magnesium bảo vệ thần kinh, corticosteroid non muộn chỉ cân nhắc cho thai một chưa từng dùng, nguy cơ cao sinh trong 7 ngày và trước 37+0 tuần, không đái tháo đường trước thai kỳ và không nhiễm trùng ối, kỳ vọng hay sinh cá thể hóa kèm giám sát nhiễm trùng, lấy mẫu GBS và khi chuyển dạ dự phòng GBS riêng khi có chỉ định.
 
 &emsp;Đánh giá lại: nhiệt độ, đau tử cung, dịch hôi, cơn co và CTG quyết định tiếp tục kỳ vọng hay sinh.
 
@@ -980,8 +1188,12 @@ CTG xấu / nhiễm trùng / nhau bong / bệnh mẹ nặng
 - Rỉ ối đổi toàn bộ đường đi sang vỡ ối.
 - Bàng quang không thấy hoặc to không vơi là dấu hiệu thận tiết niệu, không phải chi tiết phụ.
 - NST tốt hôm nay không xóa mốc sinh 36+0 đến 37+6 tuần của thiểu ối đơn độc.
+- Câu chuẩn ngưỡng: DVP dưới 2 cm hoặc AFI từ 5 cm trở xuống là thiểu ối, trong đó mỗi khoang đo phải sạch, rộng ít nhất 1 cm, không dây rốn và không chi thai, AFI là tổng khoang sâu nhất của 4 góc; DVP đúng 2,0 cm chưa đạt tiêu chí dưới 2 cm của mốc sinh thiểu ối đơn độc; về BPP phải ghi hệ đang dùng vì khoang đúng 2,0 cm được điểm ở BPP Manning khi khoang đạt ít nhất 2 cm ở hai mặt phẳng vuông góc, nhưng bất thường ở modified BPP khi tiêu chuẩn yên tâm là khoang lớn hơn 2 cm, nên không đổi hệ giữa các lần khám, đo lại khoang sạch, tìm nguyên nhân và giám sát, không gọi bình thường chỉ vì đúng 2,0 cm và không tự sinh chỉ vì đúng 2,0 cm.
+
+&emsp;Mẹo tra nhanh, tiếp câu chuẩn ngưỡng, AFI đúng 5,0 cm đạt tiêu chí từ 5 cm trở xuống nên tính thiểu ối, nhưng ở thai một khi DVP từ 2,0 cm trở lên, kể cả ca gộp DVP đúng 2,0 cm với AFI đúng 5,0 cm, ưu tiên DVP cho quyết định sinh đơn độc: chưa sinh theo mốc đơn độc chỉ vì AFI, vẫn tìm nguyên nhân và giám sát sát.
+
 - Truyền ối là công cụ chọn lọc trong chuyển dạ theo phác đồ cơ sở, không phải nghi thức cho mọi thiểu ối: ACOG Clinical Practice Guideline No. 10 cho phép chọn lọc, NICE NG229 không khuyến cáo cho hồi sức trong tử cung.
-- Tăng co quá mức kèm CTG bất thường thì dừng oxytocin và đánh giá lại trước khi cân nhắc truyền ối, không chỉ giảm liều rồi truyền ngay.
+- Tăng co quá mức kèm CTG bất thường thì dừng oxytocin và đánh giá lại trước khi cân nhắc truyền ối, không chỉ giảm liều rồi truyền ngay; tăng co quá mức hoặc trương lực nền vẫn còn kèm CTG bất thường sau khi dừng oxytocin thì terbutaline 250 microgam tiêm dưới da một liều theo phác đồ cơ sở nếu không có bệnh tim mẹ hoặc nhịp tim mẹ nhanh rõ; nếu đang truyền magnesium, nhãn cảnh báo không phối hợp terbutaline giảm co chưa phê duyệt vì phù phổi và hạ huyết áp, nên hội chẩn sản và gây mê, cân nhắc lợi ích cấp cứu, theo dõi huyết áp và hô hấp sát, không trì hoãn sinh nhanh, đồng thời chuẩn bị sinh nhanh và không trì hoãn sinh nhanh để chờ terbutaline.
 
 - Ghi phương pháp đo cạnh con số, đổi phương pháp thì ghi rõ lý do.
 - Hỏi thuốc giảm đau mua tự do ở mọi ca ối giảm không rõ nguyên nhân.
@@ -999,7 +1211,12 @@ CTG xấu / nhiễm trùng / nhau bong / bệnh mẹ nặng
 | Thai nhỏ | Doppler, NST/BPP, OB-51 |
 | Thận bàng quang bất thường | Y học bào thai |
 | Đơn độc dưới 36+0 tuần, thai ổn | Giám sát 1 đến 2 lần mỗi tuần |
-| Đơn độc 36+0 đến 37+6 tuần | Sinh trong mốc này |
+| Đơn độc DVP dưới 2 cm ở 36+0 đến 37+6 tuần | Sinh trong mốc này |
+| DVP đúng 2,0 cm | Đo lại khoang sạch, tìm nguyên nhân, giám sát; chưa vào mốc sinh đơn độc; BPP Manning khoang ít nhất 2 cm ở hai mặt phẳng vuông góc được điểm, modified BPP khoang lớn hơn 2 cm mới yên tâm nên đúng 2,0 cm bất thường ở hệ modified, ghi hệ đang dùng |
+| AFI đúng 5,0 cm | Đã thiểu ối; ở thai một ưu tiên DVP cho quyết định sinh đơn độc |
+| Ca gộp DVP đúng 2,0 cm với AFI đúng 5,0 cm ở 36+0 tuần | Chưa sinh theo mốc đơn độc chỉ vì AFI, tìm nguyên nhân, giám sát sát, DVP dưới 2 cm lần sau mới vào mốc sinh |
+| Vỡ ối non trước 34+0 tuần | Latency một phác đồ theo ACOG, corticosteroid và magnesium theo tuổi thai ở mục 5.3; dự phòng GBS trong chuyển dạ xét riêng |
+| Vỡ ối 34+0 đến 36+6 tuần | ACOG không latency thường quy ngoài chưa rõ GBS, NICE vẫn có thể mời erythromycin nếu không bị cấm, ghi nguồn đang theo; dự phòng GBS khi chuyển dạ xét riêng |
 | Nhịp giảm biến đổi lặp lại | Đếm cơn co, hồi sức trong tử cung; tăng co quá mức kèm CTG bất thường thì dừng oxytocin và đánh giá lại trước, rồi mới cân nhắc truyền ối chọn lọc theo phác đồ cơ sở |
 
 ### 11d. OSCE — trạm đo ối và phân luồng trong 1 lượt khám
@@ -1024,14 +1241,17 @@ CTG xấu / nhiễm trùng / nhau bong / bệnh mẹ nặng
 
 ## 12. TÓM TẮT — 10 ĐIỂM CẦN NHỚ [CỐT LÕI]
 
-1. DVP dưới 2 cm hoặc AFI từ 5 cm trở xuống là thiểu ối.
+1. Câu chuẩn ngưỡng: DVP dưới 2 cm hoặc AFI từ 5 cm trở xuống là thiểu ối, trong đó mỗi khoang đo phải sạch, rộng ít nhất 1 cm, không dây rốn và không chi thai, AFI là tổng khoang sâu nhất của 4 góc; DVP đúng 2,0 cm chưa đạt tiêu chí dưới 2 cm của mốc sinh thiểu ối đơn độc; về BPP phải ghi hệ đang dùng vì khoang đúng 2,0 cm được điểm ở BPP Manning khi khoang đạt ít nhất 2 cm ở hai mặt phẳng vuông góc, nhưng bất thường ở modified BPP khi tiêu chuẩn yên tâm là khoang lớn hơn 2 cm, nên không đổi hệ giữa các lần khám, đo lại khoang sạch, tìm nguyên nhân và giám sát, không gọi bình thường chỉ vì đúng 2,0 cm và không tự sinh chỉ vì đúng 2,0 cm.
+
+&emsp;Tóm tắt ghi tiếp câu chuẩn ngưỡng, AFI đúng 5,0 cm đạt tiêu chí từ 5 cm trở xuống nên tính thiểu ối, nhưng ở thai một khi DVP từ 2,0 cm trở lên, kể cả ca gộp DVP đúng 2,0 cm với AFI đúng 5,0 cm, ưu tiên DVP cho quyết định sinh đơn độc: chưa sinh theo mốc đơn độc chỉ vì AFI, vẫn tìm nguyên nhân và giám sát sát.
+
 2. Chỉ đo khoang rộng ít nhất 1 cm, không dây rốn, không chi thai.
 3. Ưu tiên DVP ở thai một và ghi phương pháp đo.
 4. Nguyên nhân chính là vỡ ối, suy bánh nhau, thận tiết niệu, quá ngày và thuốc.
 5. Đánh giá giải phẫu, tăng trưởng, Doppler, NST và BPP.
 6. Thiểu ối đơn độc chỉ kết luận sau khi loại trừ nguyên nhân đi kèm.
 7. Đơn độc dưới 36+0 tuần và thai ổn thì giám sát 1 đến 2 lần mỗi tuần.
-8. Thiểu ối đơn độc sinh ở 36 tuần 0 ngày đến 37 tuần 6 ngày, hoặc khi chẩn đoán nếu muộn hơn.
+8. Thiểu ối đơn độc với DVP dưới 2 cm sinh ở 36 tuần 0 ngày đến 37 tuần 6 ngày, hoặc khi chẩn đoán nếu muộn hơn; ca gộp DVP đúng 2,0 cm với AFI đúng 5,0 cm ở thai một chưa vào mốc này.
 9. Truyền ối trong chuyển dạ chỉ chọn lọc khi nhịp giảm biến đổi lặp lại và phác đồ cơ sở cho phép; tăng co quá mức kèm CTG bất thường thì dừng oxytocin, đánh giá lại trước khi cân nhắc truyền.
 10. Giảm cử động, rỉ ối, ra huyết, sốt, đau bụng hoặc CTG xấu là điểm dừng chuyển cấp cứu.
 
@@ -1043,21 +1263,21 @@ CTG xấu / nhiễm trùng / nhau bong / bệnh mẹ nặng
 
 ### 12.1. Tự kiểm tra cuối bài — trả lời thành tiếng trước khi đóng bài
 
-- Đo DVP đúng khoang sạch gồm những điều kiện nào?
-- Vì sao AFI và DVP không thay nhau giữa các lần khám mà không ghi phương pháp?
-- Năm nhóm nguyên nhân chính của thiểu ối là gì?
-- Dấu hiệu nào biến ca thành vỡ ối thay vì đơn độc?
-- Dấu hiệu nào biến ca thành suy bánh nhau thay vì đơn độc?
-- Bàng quang to không vơi gợi ý điều gì và cần hội chẩn ai?
-- Thuốc nào cần hỏi ở mọi ca ối giảm không rõ nguyên nhân?
-- Giám sát thiểu ối đơn độc dưới 36+0 tuần theo tần suất nào?
-- Mốc sinh của thiểu ối đơn độc là khi nào?
-- Chẩn đoán đơn độc sau mốc sinh thì làm gì?
-- Truyền ối trong chuyển dạ chỉ cân nhắc khi nào?
-- Chống chỉ định nào buộc không truyền ối?
-- Điểm dừng nào buộc dừng truyền ối ngay?
-- Dấu hiệu nào dặn người bệnh quay lại ngay?
-- Hồ sơ chuyển tuyến phải ghi những mục nào?
+- Đo DVP đúng khoang sạch gồm những điều kiện nào? (Đáp án: mục 0.1 và 3.1, khoang sạch, rộng ít nhất 1 cm, không dây rốn, không chi thai.)
+- Vì sao AFI và DVP không thay nhau giữa các lần khám mà không ghi phương pháp? (Đáp án: mục 0.1, 3.1, 3.2 và 5.9, đổi phương pháp làm mất so sánh diễn tiến.)
+- Năm nhóm nguyên nhân chính của thiểu ối là gì? (Đáp án: mục 1.2, vỡ ối, suy bánh nhau, thận tiết niệu, quá ngày và thuốc.)
+- Dấu hiệu nào biến ca thành vỡ ối thay vì đơn độc? (Đáp án: mục 1.2, 3.3 và 5.3, rỉ nước, đọng dịch và dịch chảy từ cổ tử cung.)
+- Dấu hiệu nào biến ca thành suy bánh nhau thay vì đơn độc? (Đáp án: mục 1.2, 3.4 và 5.3, thai nhỏ, Doppler bất thường, tiền sản giật.)
+- Bàng quang to không vơi gợi ý điều gì và cần hội chẩn ai? (Đáp án: mục 5.4, tắc nghẽn đường tiết niệu thai, hội chẩn y học bào thai, di truyền, thận nhi và sơ sinh.)
+- Thuốc nào cần hỏi ở mọi ca ối giảm không rõ nguyên nhân? (Đáp án: mục 5.5, NSAID và thuốc tác động hệ renin angiotensin.)
+- Giám sát thiểu ối đơn độc dưới 36+0 tuần theo tần suất nào? (Đáp án: mục 5.2, NST và nước ối 1 đến 2 lần mỗi tuần.)
+- Mốc sinh của thiểu ối đơn độc là khi nào? (Đáp án: mục 4.2 và 8, DVP dưới 2 cm ở 36+0 đến 37+6 tuần.)
+- Chẩn đoán đơn độc sau mốc sinh thì làm gì? (Đáp án: mục 4.2, 5.2 và 12, sinh khi chẩn đoán sau khi khẳng định đo đúng.)
+- Truyền ối trong chuyển dạ chỉ cân nhắc khi nào? (Đáp án: mục 5.6, nhịp giảm biến đổi lặp lại chọn lọc, đã dừng oxytocin và đánh giá lại nếu tăng co, không chống chỉ định, phác đồ cơ sở cho phép.)
+- Chống chỉ định nào buộc không truyền ối? (Đáp án: mục 5.6, CTG cần sinh ngay, sa dây rốn, nhau tiền đạo hoặc bong nhau, nhiễm trùng ối, ngôi không phải ngôi đầu, tử cung tăng trương lực nền.)
+- Điểm dừng nào buộc dừng truyền ối ngay? (Đáp án: mục 5.6, tử cung căng, dịch không thoát, ra huyết, sốt, CTG xấu hoặc không cải thiện.)
+- Dấu hiệu nào dặn người bệnh quay lại ngay? (Đáp án: BOX ĐỎ và mục 12.2, giảm cử động, rỉ nước, ra huyết, đau bụng, sốt.)
+- Hồ sơ chuyển tuyến phải ghi những mục nào? (Đáp án: mục 9.1 và 9.3.)
 
 &emsp;Câu nào trả lời ngập ngừng, quay lại đúng mục tương ứng trong bài và đọc lại ví dụ cùng bẫy hay nhầm của mục đó.
 
@@ -1075,37 +1295,81 @@ CTG xấu / nhiễm trùng / nhau bong / bệnh mẹ nặng
 
 - Số đo, ngưỡng và mốc sinh đối chiếu nguồn guideline và tổng quan ghi ở mục tài liệu; tóm tắt tài liệu viết định tính, không ghi số lâm sàng.
 - Guideline ACOG toàn văn có thể bị giới hạn quyền truy cập; bài không lách paywall và ghi rõ nguồn đã dùng.
-- Ảnh đã soi mắt từng ảnh, caption mô tả nội dung trong khung và điểm dạy; URL trang gốc và file gốc ghi trong images/SOURCES.md.
-- Citation audit vòng hậu kiểm này: 0 BLOCK, 1 WARN — WARN số 1 là ACOG giám sát thai trước sinh, Obstetrics and Gynecology, xem mục 14 số 1, verdict WARN Q1 kèm nhận định cụ thể cần đối chiếu toàn văn; mục 14 số 5 đã sửa đúng định danh Practice Bulletin vỡ ối trước chuyển dạ và abstract gốc, không còn WARN claim_abstract.
+- Ảnh trong bài đều có chú thích mô tả nội dung trong khung và điểm dạy; nguồn ảnh ghi ngay trong chú thích từng ảnh.
+- Các tài liệu ghi ở mục tài liệu đã đối chiếu trực tiếp khuyến cáo, nhãn thuốc hoặc tóm tắt công bố tùy mức truy cập; tài liệu không có PMID gồm tổng quan thiểu ối, NICE NG229, NICE NG25, nhãn magnesium sulfate và SmPC erythromycin. Các mốc và liều nằm ngoài abstract của guideline ACOG đã gắn nhãn [NGOÀI ABSTRACT] ngay tại chỗ dạy ở mục 4, 5 và 8, người học không tự suy thêm số ngoài các câu đã ghi điều kiện.
 - Mốc sinh thiểu ối đơn độc và tần suất giám sát nằm trong toàn văn hướng dẫn, abstract không ghi các con số này; bài gắn nhãn [NGOÀI ABSTRACT] ngay tại chỗ dạy ở mục bằng chứng.
 - Bài không ghi số bolus, tốc độ duy trì hay giới hạn tổng lượng truyền ối vì chưa gắn được một SOP cụ thể truy được cho toàn bộ khung; chỉ thực thi theo SOP truyền ối hiện hành của cơ sở và ghi tên hoặc mã SOP.
-- ACOG Clinical Practice Guideline No. 10 và NICE NG229 khác nhau về truyền ối cho hồi sức trong tử cung như đã tách ở mục 4.3 và 5.6; hai nguồn này bổ sung ở lượt hậu kiểm 2026-12-30, chưa vào evidence bundle và chưa chạy lại citation gate trong lượt sửa Markdown này.
+- ACOG Clinical Practice Guideline No. 10 và NICE NG229 khác nhau về truyền ối cho hồi sức trong tử cung như đã tách ở mục 4.3 và 5.6; theo phác đồ cơ sở và ghi rõ nguồn đang theo.
+- Toàn văn ACOG về giám sát thai, thời điểm sinh, vỡ ối và tiền sản giật chưa mở được; các liều và mốc nằm ngoài abstract đã gắn nhãn [NGOÀI ABSTRACT] ngay tại chỗ dạy và đối chiếu NICE NG25 toàn văn, WHO và tổng quan thiểu ối.
+- Trần tuổi thai corticosteroid non muộn, đợt corticosteroid lặp, magnesium bảo vệ thần kinh, giảm co và kháng sinh latency vỡ ối non lệch giữa ACOG, NICE và WHO như đã ghi các phía ở mục 4.5, 5.2 và 5.3, latency ACOG trước 34+0 tuần còn NICE theo vỡ ối non trước 37+0 tuần, nhiễm trùng ối trước 34+0 tuần bài theo WHO cho khởi trị corticosteroid mới; cơ sở phải chốt một nguồn trong phác đồ của mình và ghi nguồn đang theo cho từng ca. Lối ra penicillin uống khi erythromycin bị cấm không do NICE ấn định thuốc và liều, bài chốt amoxicillin theo phác đồ Wishaw 2021 và ghi lệch phenoxymethylpenicillin của Aneurin Bevan 2024, hội chẩn vi sinh xác nhận trước khi dùng.
 
 ## 14. TÀI LIỆU THAM KHẢO
 
-1. **American College of Obstetricians and Gynecologists** "Antepartum Fetal Surveillance: ACOG Practice Bulletin, Number 229." *Obstetrics and Gynecology.* PMID: 34011889
+1. **American College of Obstetricians and Gynecologists** "Antepartum Fetal Surveillance: ACOG Practice Bulletin, Number 229." *Obstetrics and Gynecology.* 2021. PMID: 34011889. https://pubmed.ncbi.nlm.nih.gov/34011889/
 &emsp;Tóm tắt định tính: Hướng dẫn giám sát thai trước sinh, gồm vai trò NST, BPP, Doppler và nước ối trong phân tầng nguy cơ.
 
-2. **American College of Obstetricians and Gynecologists** "Medically Indicated Late-Preterm and Early-Term Deliveries: ACOG Committee Opinion, Number 831." *Obstetrics and Gynecology.* PMID: 34259491
+2. **American College of Obstetricians and Gynecologists** "Medically Indicated Late-Preterm and Early-Term Deliveries: ACOG Committee Opinion, Number 831." *Obstetrics and Gynecology.* 2021. PMID: 34259491. https://pubmed.ncbi.nlm.nih.gov/34259491/
 &emsp;Tóm tắt định tính: Bảng thời điểm sinh có chỉ định y khoa, gồm thiểu ối đơn độc và các tình trạng bánh nhau đi kèm.
 
-3. **American College of Obstetricians and Gynecologists** "Practice Bulletin No. 175: Ultrasound in Pregnancy." *Obstetrics and Gynecology.* PMID: 27875472
+3. **American College of Obstetricians and Gynecologists** "Practice Bulletin No. 175: Ultrasound in Pregnancy." *Obstetrics and Gynecology.* 2016. PMID: 27875472. https://pubmed.ncbi.nlm.nih.gov/27875472/
 &emsp;Tóm tắt định tính: Nguyên tắc siêu âm thai, đo nước ối và đánh giá giải phẫu, tăng trưởng.
 
-4. **American College of Obstetricians and Gynecologists** "Fetal Growth Restriction: ACOG Practice Bulletin, Number 227." *Obstetrics and Gynecology.* PMID: 33481528
+4. **American College of Obstetricians and Gynecologists** "Fetal Growth Restriction: ACOG Practice Bulletin, Number 227." *Obstetrics and Gynecology.* 2021. PMID: 33481528. https://pubmed.ncbi.nlm.nih.gov/33481528/
 &emsp;Tóm tắt định tính: Đánh giá thai chậm tăng trưởng bằng tăng trưởng, Doppler và giám sát, mốc sinh theo mức độ suy bánh nhau.
 
 5. **American College of Obstetricians and Gynecologists** "Prelabor Rupture of Membranes: ACOG Practice Bulletin, Number 217." *Obstetrics and Gynecology.* PMID: 32080050 — ACOG: https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2020/03/prelabor-rupture-of-membranes
 &emsp;Tóm tắt định tính: Chẩn đoán và xử trí vỡ ối trước chuyển dạ (prelabor rupture of membranes) theo tuổi thai, nhiễm trùng và tình trạng thai.
 
-6. **Hofmeyr GJ, Lawrie TA** "Amnioinfusion for potential or suspected umbilical cord compression in labour." *Cochrane Database of Systematic Reviews.* PMID: 22258939
+6. **Hofmeyr GJ, Lawrie TA** "Amnioinfusion for potential or suspected umbilical cord compression in labour." *Cochrane Database of Systematic Reviews.* 2012. PMID: 22258939. https://pubmed.ncbi.nlm.nih.gov/22258939/
 &emsp;Tóm tắt định tính: Tổng quan truyền ối khi nghi chèn ép dây rốn trong chuyển dạ và giới hạn bằng chứng.
 
-7. **Bynarowicz T, Jenkins SM** "Oligohydramnios." *StatPearls.* PMID: 32965997
+7. **Bynarowicz T, Jenkins SM** "Oligohydramnios." *StatPearls.* Cập nhật 2025. https://www.ncbi.nlm.nih.gov/books/NBK562326/
 &emsp;Tóm tắt định tính: Tổng quan thiểu ối (oligohydramnios), chỉ số ối (amniotic fluid index), khoang ối sâu nhất (deepest vertical pocket), nguyên nhân, đánh giá và xử trí theo nguyên nhân và tuổi thai.
 
-8. **American College of Obstetricians and Gynecologists** "Intrapartum Fetal Heart Rate Monitoring: Interpretation and Management." ACOG Clinical Practice Guideline No. 10. [NGUỒN BỔ SUNG HẬU KIỂM — chưa vào evidence bundle]
+8. **American College of Obstetricians and Gynecologists** "ACOG Clinical Practice Guideline No. 10: Intrapartum Fetal Heart Rate Monitoring: Interpretation and Management." *Obstetrics and Gynecology.* 2025. PMID: 40966736
 &emsp;Tóm tắt định tính: Diễn giải và xử trí tim thai trong chuyển dạ, gồm lựa chọn truyền ối chọn lọc cho nhịp giảm biến đổi lặp lại.
 
-9. **National Institute for Health and Care Excellence** "Fetal monitoring in labour." NICE guideline NG229. [NGUỒN BỔ SUNG HẬU KIỂM — chưa vào evidence bundle]
+9. **National Institute for Health and Care Excellence** "Fetal monitoring in labour." NICE guideline NG229, 2022.
 &emsp;Tóm tắt định tính: Theo dõi thai trong chuyển dạ, trong đó truyền ối không được khuyến cáo cho hồi sức trong tử cung.
+
+10. **American College of Obstetricians and Gynecologists** "Antenatal Corticosteroid Therapy for Fetal Maturation: ACOG Committee Opinion, Number 713." *Obstetrics and Gynecology.* 2017, tái khẳng định 2024. PMID: 28742678. https://pubmed.ncbi.nlm.nih.gov/28742678/
+&emsp;Tóm tắt định tính: Corticosteroid trước sinh non dự kiến theo tuổi thai, vỡ ối và đợt lặp lại.
+
+11. **American College of Obstetricians and Gynecologists** "Magnesium sulfate before anticipated preterm birth for neuroprotection: ACOG Committee Opinion, Number 455." *Obstetrics and Gynecology.* 2010. PMID: 20177305. https://pubmed.ncbi.nlm.nih.gov/20177305/
+&emsp;Tóm tắt định tính: Magnesium trước sinh non sớm dự kiến để bảo vệ thần kinh thai và nhu cầu phác đồ cơ sở.
+
+12. **American College of Obstetricians and Gynecologists** "Gestational Hypertension and Preeclampsia: ACOG Practice Bulletin, Number 222." *Obstetrics and Gynecology.* 2020. PMID: 32443079. https://pubmed.ncbi.nlm.nih.gov/32443079/
+&emsp;Tóm tắt định tính: Tăng huyết áp thai kỳ và tiền sản giật, gồm chỉ định magnesium phòng và điều trị co giật cho mẹ, khác chỉ định bảo vệ thần kinh thai.
+
+13. **National Institute for Health and Care Excellence** "Preterm labour and birth." NICE guideline NG25, cập nhật 2022. https://www.nice.org.uk/guidance/ng25/chapter/recommendations
+&emsp;Tóm tắt định tính: Kháng sinh dự phòng vỡ ối non, corticosteroid cho mẹ và magnesium bảo vệ thần kinh theo tuổi thai.
+
+14. **Vogel JP, Ramson J, Darmstadt GL, Qureshi ZP, Chou D, Bahl R, Oladapo OT** "Updated WHO recommendations on antenatal corticosteroids and tocolytic therapy for improving preterm birth outcomes." *Lancet Global Health.* 2022. PMID: 36400080
+&emsp;Tóm tắt định tính: Khuyến cáo corticosteroid trước sinh và thuốc giảm co để cải thiện kết cục sinh non.
+
+15. **Society for Maternal-Fetal Medicine** "Society for Maternal-Fetal Medicine Consult Series #58: Use of antenatal corticosteroids for individuals at risk for late preterm delivery." *American Journal of Obstetrics and Gynecology.* 2021. PMID: 34363784
+&emsp;Tóm tắt định tính: Corticosteroid non muộn cho thai một đủ tiêu chuẩn ALPS và khuyến cáo chống ở đái tháo đường trước thai kỳ.
+
+16. **American College of Obstetricians and Gynecologists** "Prevention of Group B Streptococcal Early-Onset Disease in Newborns: ACOG Committee Opinion Summary, Number 797." *Obstetrics and Gynecology.* 2020. PMID: 31977793
+&emsp;Tóm tắt định tính: Sàng lọc và dự phòng liên cầu nhóm B trong chuyển dạ, gồm nhánh dị ứng penicillin và liều clindamycin, vancomycin ngoài abstract.
+
+17. **Pfizer, Hospira** "Magnesium sulfate in dextrose injection, prescribing information." Nhãn thuốc hiện hành truy cập 2027, mã nhãn LAB-1086-6.0. https://labeling.pfizer.com/ShowLabeling.aspx?id=4510
+&emsp;Tóm tắt định tính: Chống chỉ định nhược cơ, block tim hoặc tổn thương cơ tim và hôn mê đái tháo đường, khung suy thận nặng với trần tổng liều, cảnh báo phối hợp terbutaline và nifedipine, tương tác thuốc giãn cơ, narcotics và propofol, theo dõi độc tính.
+
+18. **Amdipharm UK** "Erythrocin 250 Tablets, Summary of Product Characteristics." Sửa 10/10/2024. https://www.medicines.org.uk/emc/product/403/smp
+&emsp;Tóm tắt định tính: Mục 4.3 chống chỉ định phối hợp đích danh gồm astemizole, terfenadine, domperidone, cisapride, pimozide, tolterodine, mizolastine, amisulpride, simvastatin, ergotamine, dihydroergotamine và lomitapide, thận trọng QT, hạ kali và hạ magnesium; lovastatin ở tương tác mục 4.5, erythromycin tăng nồng độ thuốc ức chế HMG-CoA reductase và hiếm báo cáo tiêu cơ vân khi dùng cùng, tránh phối hợp hoặc tạm ngưng theo phác đồ cơ sở.
+
+19. **University Hospital Wishaw, NHS Lanarkshire** "Preterm prelabour rupture of membranes guideline." Phê duyệt 12/2021. https://rightdecisions.scot.nhs.uk/m/1953/pprom-guideline-december-2021.pdf
+&emsp;Tóm tắt định tính: Phác đồ cơ sở vỡ ối non, gồm lối ra amoxicillin uống khi erythromycin bị chống chỉ định; ngày rà soát của bản này đã qua nên bài ghi rõ nguồn và yêu cầu hội chẩn vi sinh xác nhận thuốc cơ sở đang theo.
+
+20. **Aneurin Bevan University Health Board, NHS Wales** "Preterm prelabour rupture of membranes guidance." Issue 4, 24/07/2024. https://wisdom.nhs.wales/health-board-guidelines/aneurin-bevan-file/pprom-guidance/
+&emsp;Tóm tắt định tính: Phác đồ cơ sở vỡ ối non dùng phenoxymethylpenicillin uống khi erythromycin bị chống chỉ định, ghi để thấy lệch thuốc và liều giữa các phác đồ cơ sở khi NICE không ấn định.
+
+21. **American College of Obstetricians and Gynecologists** "Eclampsia Algorithm." 2023. https://dam.acog.org/download/assets/eclampsia_algorithm.pdf/0996e7b264cd11f1b87d969563514075
+&emsp;Tóm tắt định tính: Thuật toán eclampsia, gồm dừng truyền khi độc tính magnesium và calcium gluconate khi sắp ức chế hô hấp.
+
+22. **Centers for Disease Control and Prevention** "Group B Streptococcus antibiotic prophylaxis tool." Truy cập 02/01/2027. https://www2.cdc.gov/vaccines/m/gbs3/Antibiotics.html
+&emsp;Tóm tắt định tính: Phân tầng dị ứng penicillin nguy cơ cao và thấp, điều kiện clindamycin theo nhạy cảm và kháng cảm ứng, tốc độ truyền vancomycin; đối chiếu cùng ACOG 797 ở mục 16.
+
+23. **World Health Organization** "WHO recommendations on antenatal corticosteroids for improving preterm birth outcomes." Geneva, 2022. https://apps.who.int/iris/bitstream/handle/10665/363132/9789240057319-eng.pdf
+&emsp;Tóm tắt định tính: Khuyến cáo corticosteroid trước sinh, gồm không khuyến cáo khi viêm màng ối và ưu tiên sinh kịp thời.
