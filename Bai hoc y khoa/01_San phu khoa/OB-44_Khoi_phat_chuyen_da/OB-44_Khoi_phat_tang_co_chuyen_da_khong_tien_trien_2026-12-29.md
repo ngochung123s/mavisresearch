@@ -2,7 +2,7 @@
 **Ngày cập nhật:** 2027-01-02 | **Chuyên khoa:** Sản phụ khoa | **Đối tượng:** Bác sĩ điều trị chính tại phòng sinh, học viên sau đại học và người học cần học từ nền tảng
 
 > 🛑 **BOX ĐỎ — DỪNG THUỐC GÂY CO TRƯỚC SINH VÀ GỌI HỖ TRỢ NGAY, TRỪ OXYTOCIN CẦM MÁU SAU SỔ THAI Ở DÒNG 4**
-> 1. Từ 5 cơn trong 10 phút kèm nhịp tim thai bất thường hoặc nhịp giảm muộn lặp lại, hoặc tăng trương lực hay thai suy dù cơn co không dày: dừng oxytocin ngay, rút dụng cụ đặt dinoprostone và kiểm tra miếng chứa thuốc đã ra đủ, nghiêng trái, hồi sức trong tử cung, gọi cấp cao, còn bất thường sau khi dừng thuốc thì terbutaline 0,25 mg tiêm dưới da nếu không chống chỉ định theo mục 5.8 và chuẩn bị mổ nếu không hồi phục.
+> 1. Từ 5 cơn trong 10 phút kèm nhịp tim thai bất thường hoặc nhịp giảm muộn lặp lại, nhịp tim thai dưới 100 hay trên 180 lần mỗi phút, hoặc tăng trương lực hay thai suy dù cơn co không dày: dừng oxytocin ngay ở cả 2 khung, rút dụng cụ đặt dinoprostone và kiểm tra miếng chứa thuốc đã ra đủ, nghiêng trái, hồi sức trong tử cung, gọi cấp cao, còn bất thường sau khi dừng thuốc thì terbutaline 0,25 mg tiêm dưới da nếu không chống chỉ định theo mục 5.8 và chuẩn bị mổ nếu không hồi phục; khung nhãn WHO-PQ 2025 còn dừng hẳn ngay khi trên 5 cơn trong 10 phút hoặc cơn dài hơn 60 giây dù nhịp tim thai bình thường, giảm liều hoặc tạm dừng chỉ thuộc khung ACOG/bài khi nhịp tim thai bình thường — trên 5 cơn thì giảm liều hoặc tạm dừng và rút dụng cụ đặt ngay, đúng 5 cơn thì giữ nguyên liều, không tăng và đánh giá sát, cơn dài hơn 60 giây tới 2 phút (từ 61 giây) nhịp bình thường thì không tăng liều, đánh giá sát ngay, cơn lặp lại, kéo dài thêm hoặc tử cung không giãn hết mới giảm liều hoặc tạm dừng và rút dụng cụ đặt dinoprostone ngay, thai thứ hai theo cùng điều kiện này, không giảm liều ngay chỉ vì 1 cơn dài hơn 60 giây nhịp bình thường — theo câu chuẩn điểm dừng ở mục 5.7 và đơn phải ghi khung đang theo.
 > 2. Đau liên tục giữa cơn co, cơn co không giãn, ra máu bất thường, nhất là có sẹo tử cung: nghĩ vỡ tử cung, dừng thuốc gây co, hồi sức mẹ, gọi cấp cứu sản khoa, chuẩn bị mổ và truyền máu.
 > 3. Sa dây rốn: dừng thuốc gây co, gọi cấp cao, tay nâng ngôi thai khỏi dây rốn và giữ tới khi sổ thai, mẹ gối ngực hoặc đầu thấp, không đẩy dây rốn vào lại, khó giữ tay thì làm đầy bàng quang 500 mL nước muối sinh lý, mổ cấp cứu trừ khi mở hết và lấy thai đường âm đạo nhanh hơn an toàn.
 > 4. Băng huyết: gọi hỗ trợ, 2 đường truyền lớn, lấy máu, truyền dịch và máu, tìm nguyên nhân và chuẩn bị mổ; đã sổ thai thì xoa tử cung, oxytocin 10 IU tĩnh mạch chậm pha loãng trong 1 đến 2 phút, acid tranexamic 1 g tĩnh mạch trong 10 phút càng sớm càng tốt trong 3 giờ sau sinh.
@@ -43,13 +43,13 @@
 
 &emsp;Phạm vi liều chính của bài là thai đủ tháng, đơn thai, ngôi đầu, thai còn sống, và riêng làm chín cổ tử cung theo ACOG 2025 là ối còn nguyên.
 
-&emsp;Vỡ ối trước chuyển dạ, thai non tháng, đa thai, thai chết lưu hoặc dị tật nặng và sẹo không rõ loại có nhánh riêng ở mục 3.3, không tự áp liều của thai đủ tháng còn sống cho các nhóm này.
+&emsp;Vỡ ối trước chuyển dạ, thai non tháng, thai chết lưu hoặc dị tật nặng và sẹo không rõ loại có nhánh riêng ở mục 3.3; riêng đa thai, đa ối và sinh nhiều lần theo trần 15 miliđơn vị mỗi phút và hòa giải khung nhãn chặt với khung MSF/thực hành thận trọng ở mục 5.7, không tự áp liều của thai đủ tháng còn sống cho các nhóm này.
 
 **Mục tiêu của bài:**
 
 - Phân biệt rõ khởi phát, tăng co và chuyển dạ không tiến triển theo điểm xuất phát và mục tiêu.
 - Chấm điểm Bishop, giải thích từng thành phần và chọn phương pháp làm chín cổ tử cung hoặc khởi phát phù hợp.
-- Kê được phác đồ oxytocin liều thấp và liều cao, nêu ngưỡng giảm liều, dừng thuốc và xử trí cơn co quá mức.
+- Kê được phác đồ oxytocin liều thấp và liều cao, nêu ngưỡng giảm liều hoặc tạm dừng theo khung ACOG/bài, dừng hẳn theo khung nhãn WHO-PQ 2025 và xử trí cơn co quá mức.
 - Áp dụng định nghĩa pha hoạt động, ngừng tiến triển pha hoạt động và giai đoạn 2 kéo dài theo ACOG 2024, đối chiếu dữ liệu Zhang.
 - Quyết định khi nào tiếp tục chờ, khi nào đổi phương pháp, khi nào đẻ thủ thuật và khi nào mổ lấy thai.
 - Theo dõi một ca diễn tiến qua nhiều mốc thời gian và sửa kế hoạch khi dữ kiện thay đổi.
@@ -247,11 +247,11 @@ Oxytocin truyền tĩnh mạch
 
 ```text
 Liều thấp: cơn co thưa, yếu
-Liều vừa: 3 đến 5 cơn trong 10 phút, có khoảng nghỉ
+Liều vừa theo khung ACOG/bài: 3 đến 5 cơn trong 10 phút, có khoảng nghỉ (nhãn WHO-PQ nhắm 3 cơn, mỗi cơn 40 giây)
 Liều quá: cơn co quá dày, mất khoảng nghỉ, thai thiếu oxy
 ```
 
-&emsp;Oxytocin truyền tĩnh mạch có thời gian bán thải ngắn, nên giảm hoặc dừng truyền thì tác dụng giảm tương đối nhanh.
+&emsp;Oxytocin truyền tĩnh mạch có thời gian bán thải ngắn, nên khi dừng hẳn truyền theo khung nhãn WHO-PQ 2025 hoặc giảm liều hay tạm dừng theo khung ACOG/bài thì tác dụng giảm tương đối nhanh.
 
 &emsp;Tính chất này làm oxytocin dễ chỉnh liều và dễ dừng khi cơn co quá mức, khác với prostaglandin đặt âm đạo không lấy ra được hết sau khi đã hấp thu.
 
@@ -267,7 +267,7 @@ Liều quá: cơn co quá dày, mất khoảng nghỉ, thai thiếu oxy
 
 &emsp;**Tầng 4 — Đáp ứng tim thai:** Thiếu oxy làm nhịp tim thai giảm, ban đầu là nhịp giảm muộn hoặc biến đổi, nặng hơn là mất dao động và nhịp chậm kéo dài.
 
-&emsp;**Tầng 5 — Hệ quả lâm sàng:** Dừng ngay thuốc gây co khi nhịp tim thai bất thường, giảm liều khi cơn co dày nhưng nhịp tim thai còn bình thường; đổi tư thế mẹ, truyền dịch và xử trí hạ huyết áp là cách khôi phục tưới máu, trước khi nghĩ tới mổ cấp cứu nếu nhịp tim thai không hồi phục.
+&emsp;**Tầng 5 — Hệ quả lâm sàng:** Dừng ngay thuốc gây co khi nhịp tim thai bất thường ở cả 2 khung; cơn co dày nhưng nhịp tim thai còn bình thường thì khung nhãn WHO-PQ 2025 dừng hẳn ngay khi trên 5 cơn trong 10 phút hoặc cơn dài hơn 60 giây, còn theo khung ACOG/bài, trên 5 cơn nhịp bình thường thì giảm liều hoặc tạm dừng và rút dụng cụ đặt dinoprostone ngay, đúng 5 cơn thì giữ nguyên liều, không tăng và đánh giá sát, cơn dài hơn 60 giây tới 2 phút (từ 61 giây) nhịp bình thường thì không tăng liều, đánh giá sát ngay, cơn lặp lại, kéo dài thêm hoặc tử cung không giãn hết mới giảm liều hoặc tạm dừng và rút dụng cụ đặt dinoprostone ngay, thai thứ hai theo cùng điều kiện này, theo câu chuẩn ở mục 5.7; đổi tư thế mẹ, truyền dịch và xử trí hạ huyết áp là cách khôi phục tưới máu, trước khi nghĩ tới mổ cấp cứu nếu nhịp tim thai không hồi phục.
 
 ```text
 Cơn co ép mạch máu tử cung
@@ -278,7 +278,7 @@ Cơn co ép mạch máu tử cung
 ```
 
 ```text
-Dừng hoặc giảm thuốc gây co
+Dừng hẳn thuốc gây co (khung WHO-PQ, hoặc nhịp tim thai bất thường ở cả 2 khung) hoặc giảm liều/tạm dừng (chỉ khung ACOG/bài, nhịp tim thai bình thường; cơn dài 61 giây tới 2 phút nhịp bình thường thì không tăng liều, đánh giá sát ngay, lặp lại, kéo dài thêm hoặc tử cung không giãn hết mới giảm liều/tạm dừng và rút dụng cụ đặt)
 → khoảng nghỉ dài ra
 → tưới máu nhau thai hồi phục
 → nhịp tim thai cải thiện nếu chưa tổn thương nặng
@@ -294,13 +294,13 @@ Dừng hoặc giảm thuốc gây co
 
 &emsp;NICE NG207, cập nhật tháng 5 năm 2026, mô tả tăng co tử cung là từ 5 cơn trong 10 phút kéo dài ít nhất 20 phút, nên ngưỡng hành động của NICE thấp hơn định nghĩa FIGO và ACOG ở đúng 5 cơn.
 
-&emsp;Bài này theo FIGO và ACOG cho tên gọi tachysystole, nhưng theo ngưỡng hành động sớm hơn: đúng 5 cơn trong 10 phút kèm nhịp tim thai bình thường thì giữ nguyên liều, không tăng liều nữa và đánh giá sát, còn từ 5 cơn trở lên kèm nhịp tim thai bất thường hoặc nhịp giảm muộn lặp lại thì dừng thuốc gây co ngay, không chỉ giảm liều và không chờ đủ cửa sổ trung bình 30 phút mới xử trí.
+&emsp;Bài này theo FIGO và ACOG cho tên gọi tachysystole, nhưng ngưỡng hành động sớm dưới đây là của khung ACOG/bài, khác điểm dừng của khung nhãn WHO-PQ 2025 ở mục 5.7, và đơn phải ghi rõ cơ sở đang theo khung nào: theo khung ACOG/bài, đúng 5 cơn trong 10 phút kèm nhịp tim thai bình thường thì giữ nguyên liều, không tăng liều nữa và đánh giá sát; ở cả 2 khung, từ 5 cơn trở lên kèm nhịp tim thai bất thường hoặc nhịp giảm muộn lặp lại, hoặc nhịp tim thai dưới 100 hay trên 180 lần mỗi phút, thì dừng thuốc gây co ngay, không chỉ giảm liều và không chờ đủ cửa sổ trung bình 30 phút mới xử trí.
 
-&emsp;Trên 5 cơn trong 10 phút mà nhịp tim thai còn bình thường thì giảm liều hoặc tạm dừng thuốc gây co và rút dụng cụ đặt dinoprostone ngay bất kể nhịp tim thai, khác với đúng 5 cơn nhịp bình thường là giữ nguyên liều.
+&emsp;Trên 5 cơn trong 10 phút mà nhịp tim thai còn bình thường thì hành động tách theo khung: khung nhãn WHO-PQ 2025 dừng hẳn truyền oxytocin ngay, không giảm liều thay dừng; chỉ khung ACOG/bài mới giảm liều hoặc tạm dừng thuốc gây co, và ở cả 2 khung đều rút dụng cụ đặt dinoprostone ngay và đánh giá sát, khác với đúng 5 cơn nhịp bình thường theo khung ACOG/bài là giữ nguyên liều, không tăng và đánh giá sát. Cơn dài hơn 60 giây tới 2 phút nhịp bình thường cũng tách theo khung: khung nhãn WHO-PQ 2025 dừng hẳn ngay và rút dụng cụ đặt nếu có, còn khung ACOG/bài thì không tăng liều, đánh giá sát ngay, cơn lặp lại, kéo dài thêm hoặc tử cung không giãn hết mới giảm liều hoặc tạm dừng và rút dụng cụ đặt dinoprostone ngay; nhịp tim thai bất thường kèm cơn dài này thì dừng ngay ở cả 2 khung, và thai thứ hai theo cùng điều kiện này (mục 5.7).
 
-&emsp;Đúng 5 cơn nhịp bình thường không được giữ liều vô hạn: đánh giá sát liên tục, và nếu vẫn từ 5 cơn trong 10 phút kéo dài đủ 20 phút theo ngưỡng tăng co tử cung của NICE NG207 thì giảm hoặc dừng oxytocin, rút dụng cụ đặt dinoprostone, hội chẩn cấp cao và chỉ khởi động lại liều thấp hơn khi cơn co và nhịp tim thai đã bình thường.
+&emsp;Đúng 5 cơn nhịp bình thường không được giữ liều vô hạn: đánh giá sát liên tục, và nếu vẫn từ 5 cơn trong 10 phút kéo dài đủ 20 phút theo ngưỡng tăng co tử cung của NICE NG207 thì chỉ theo khung ACOG/bài mới giảm hoặc dừng oxytocin và rút dụng cụ đặt dinoprostone, hội chẩn cấp cao; cơ sở theo khung nhãn WHO-PQ 2025 thì không tăng liều, đánh giá sát và dừng hẳn ngay khi chạm trên 5 cơn trong 10 phút, cơn dài hơn 60 giây hoặc nhịp tim thai dưới 100 hay trên 180 lần mỗi phút và chỉ khởi động lại ở liều giảm ít nhất một nửa so với liều gây biến cố khi cơn co và nhịp tim thai đã bình thường và cấp cao đã khám lại, trừ ngoại lệ thai thứ hai ở mục 5.9.
 
-&emsp;Nhãn oxytocin và MSF nhắm 3 đến 4 cơn trong 10 phút, còn khung bài này cho mục tiêu 3 đến 5 cơn và lấy đúng 5 cơn làm trần không tăng liều, nên khi khởi động lại sau biến cố hoặc ở nhóm nguy cơ vỡ tử cung cao thì nhắm 3 đến 4 cơn.
+&emsp;MSF nhắm 3 đến 4 cơn trong 10 phút, nhãn WHO-PQ tháng 3 năm 2025 nhắm 3 cơn trong 10 phút, mỗi cơn 40 giây, còn khung bài này cho mục tiêu 3 đến 5 cơn và lấy đúng 5 cơn làm trần không tăng liều, nên khi khởi động lại sau biến cố, chỉ khi cơn co và nhịp tim thai đã bình thường, cấp cao đã khám lại và liều giảm ít nhất một nửa so với liều gây biến cố, trừ ngoại lệ thai thứ hai ở mục 5.9, hoặc ở nhóm nguy cơ vỡ tử cung cao thì nhắm 3 đến 4 cơn.
 
 &emsp;Định nghĩa này chỉ nói về tần số cơn co, và phải ghi kèm có hay không có thay đổi nhịp tim thai.
 
@@ -496,7 +496,7 @@ ACOG 2024: pha hoạt động bắt đầu ở 6 cm
 
 &emsp;Cơn co được coi là đủ mạnh theo quy ước khi đạt trên 200 MVU, dù ngưỡng này dựa trên bằng chứng hạn chế và phải xét cùng tiến triển thật [NGOÀI ABSTRACT].
 
-&emsp;Mục tiêu thực hành thường là 3 đến 5 cơn co trong 10 phút, mỗi cơn kéo dài khoảng 40 đến 60 giây, có khoảng nghỉ rõ.
+&emsp;Mục tiêu thực hành của khung ACOG/bài thường là 3 đến 5 cơn co trong 10 phút, mỗi cơn kéo dài khoảng 40 đến 60 giây, có khoảng nghỉ rõ; nhãn WHO-PQ 2025 nhắm 3 cơn trong 10 phút, mỗi cơn 40 giây và dừng hẳn khi cơn dài hơn 60 giây theo câu chuẩn ở mục 5.7.
 
 &emsp;Đạt mục tiêu cơn co mà cổ tử cung vẫn không mở đủ lâu mới đặt câu hỏi ngừng tiến triển thật.
 
@@ -553,7 +553,7 @@ ACOG 2024: pha hoạt động bắt đầu ở 6 cm
 
 &emsp;Phối hợp thuốc và cơ học rút ngắn thời gian từ nhập viện tới đẻ ở người phù hợp, và 2 phối hợp ACOG nêu là bóng kèm misoprostol hoặc bóng kèm oxytocin [NGOÀI ABSTRACT]; phối hợp với prostaglandin trong bài này chỉ áp cho bóng đơn Foley khi ối còn nguyên, vì hướng dẫn dụng cụ bóng đôi Cook chống chỉ định ở người đang hoặc sắp dùng prostaglandin ngoại sinh.
 
-&emsp;Phối hợp không đổi liều từng thành phần: misoprostol vẫn 25 microgam theo khoảng liều ở mục 5.4, oxytocin vẫn liều thấp ở mục 5.7, và khoảng chờ oxytocin sau liều misoprostol cuối vẫn ít nhất 4 giờ dù bóng đang đặt hay đã tháo.
+&emsp;Phối hợp không đổi liều từng thành phần: misoprostol vẫn 25 microgam theo khoảng liều ở mục 5.4, oxytocin vẫn liều thấp ở mục 5.7, và khoảng chờ oxytocin sau liều misoprostol cuối vẫn theo đường dùng và khung cơ sở đã chốt, misoprostol uống chờ ít nhất 4 giờ theo khung MSF và nhiều phác đồ, misoprostol đặt âm đạo chờ ít nhất 6 giờ theo nhãn oxytocin WHO-PQ 2025, dù bóng đang đặt hay đã tháo.
 
 &emsp;Có sẹo tử cung thì không phối hợp bóng với misoprostol hay dinoprostone vì prostaglandin chống chỉ định, và bóng trên sẹo là bóng đơn Foley khi ối còn nguyên theo mục 3.3, vì an toàn của bóng đôi Cook trên sẹo đoạn dưới chưa được thiết lập theo hướng dẫn dụng cụ.
 
@@ -738,7 +738,7 @@ ACOG 2024: pha hoạt động bắt đầu ở 6 cm
 
 &emsp;Không dùng misoprostol làm chín cổ tử cung khi có sẹo tử cung, vì nguy cơ vỡ tử cung tăng rõ [NGOÀI ABSTRACT].
 
-&emsp;Không bắt đầu oxytocin ngay sau misoprostol, mà chờ ít nhất 4 giờ sau liều misoprostol cuối theo nhiều phác đồ [NGOÀI ABSTRACT].
+&emsp;Không bắt đầu oxytocin ngay sau misoprostol: misoprostol uống chờ ít nhất 4 giờ sau liều cuối theo khung MSF và nhiều phác đồ, misoprostol đặt âm đạo chờ ít nhất 6 giờ sau liều cuối theo nhãn oxytocin WHO-PQ 2025 vì nhãn ghi bắt đầu oxytocin ít nhất 6 giờ sau bất kỳ prostaglandin đặt âm đạo nào, và mốc 4 giờ của đường uống không thay được mốc 6 giờ của đường đặt âm đạo ở cơ sở theo nhãn WHO-PQ, đơn phải ghi rõ đường dùng, giờ liều cuối và khung đang theo [NGOÀI ABSTRACT].
 
 &emsp;Trước mỗi liều tiếp theo phải đánh giá lại cơn co, nhịp tim thai và độ mở cổ tử cung.
 
@@ -796,7 +796,7 @@ ACOG 2024: pha hoạt động bắt đầu ở 6 cm
 
 &emsp;Gel đã đặt thì không lấy bỏ hoàn toàn được như dụng cụ có dây rút, nên cơn co quá mức sau gel phải dừng mọi thuốc gây co khác và xử trí như mục 5.8.
 
-&emsp;Sau khi rút dụng cụ đặt giải phóng chậm, chờ ít nhất 30 phút mới bắt đầu oxytocin theo nhãn dụng cụ đặt, còn gel cổ tử cung thì chờ 6 đến 12 giờ sau liều cuối trước oxytocin tĩnh mạch theo nhãn [NGOÀI ABSTRACT]; nhãn oxytocin WHO-PQ ghi chung bắt đầu oxytocin ít nhất 6 giờ sau prostaglandin đặt âm đạo, nên cơ sở theo nhãn WHO-PQ phải chờ đủ 6 giờ kể cả sau dụng cụ đặt, cơ sở theo nhãn dụng cụ đặt mới dùng mốc 30 phút, và đơn phải ghi rõ khung đang theo, không tự rút ngắn.
+&emsp;Sau khi rút dụng cụ đặt giải phóng chậm, chờ ít nhất 30 phút mới bắt đầu oxytocin theo nhãn dụng cụ đặt, còn gel cổ tử cung thì chờ 6 đến 12 giờ sau liều cuối trước oxytocin tĩnh mạch theo nhãn [NGOÀI ABSTRACT]; nhãn oxytocin WHO-PQ tháng 3 năm 2025 ghi bắt đầu oxytocin ít nhất 6 giờ sau bất kỳ prostaglandin đặt âm đạo nào, gồm cả misoprostol đặt âm đạo, nên cơ sở theo nhãn WHO-PQ phải chờ đủ 6 giờ kể cả sau dụng cụ đặt hay misoprostol đặt âm đạo, cơ sở theo nhãn dụng cụ đặt mới dùng mốc 30 phút, và đơn phải ghi rõ khung đang theo, không tự rút ngắn.
 
 &emsp;Khoảng chờ gel âm đạo đã gắn với từng nhãn ở trên, Canada 12 đến 24 giờ và Anh ít nhất 6 giờ, nên phải theo nhãn của đúng sản phẩm đang dùng và không mặc định 6 giờ cho mọi gel.
 
@@ -846,25 +846,55 @@ ACOG 2024: pha hoạt động bắt đầu ở 6 cm
 
 &emsp;Sinh nhiều lần trong lệnh cấm liều cao này lấy ngưỡng MSF là từ 5 lần đẻ trở lên, khác ngưỡng dinoprostone là từ 6 lần mang thai đủ tháng trước ở mục 5.5.
 
-&emsp;Nhóm 1 sẹo đoạn dưới, sẹo không rõ loại nghi ngờ thấp, đúng 2 sẹo đoạn dưới đã được cấp cao duyệt kế hoạch, sinh nhiều lần từ 5 lần đẻ trở lên và tử cung căng quá mức do đa thai hoặc đa ối tối đa 15 miliđơn vị mỗi phút, tăng liều cách ít nhất 30 phút, đánh giá mẹ và thai trước mỗi lần tăng, và không tăng thêm khi cơn co và mở cổ tử cung đã đạt yêu cầu; ngoại lệ duy nhất về khoảng tăng là thai thứ hai sau sổ thai thứ nhất ở mục 5.9, trần 15 miliđơn vị mỗi phút vẫn giữ.
+&emsp;Nhóm 1 sẹo đoạn dưới, sẹo không rõ loại nghi ngờ thấp, đúng 2 sẹo đoạn dưới đã được cấp cao duyệt kế hoạch, sinh nhiều lần từ 5 lần đẻ trở lên và tử cung căng quá mức do đa thai hoặc đa ối tối đa 15 miliđơn vị mỗi phút, tăng liều cách ít nhất 30 phút, đánh giá mẹ và thai trước mỗi lần tăng, và không tăng thêm khi cơn co và mở cổ tử cung đã đạt yêu cầu; ngoại lệ thai thứ hai sau sổ thai thứ nhất ở mục 5.9 về khoảng tăng và liều bắt đầu hoặc khởi động lại cố định 2,5 miliđơn vị mỗi phút, không áp máy móc quy tắc giảm ít nhất một nửa của khởi động lại thường quy, trần 15 miliđơn vị mỗi phút vẫn giữ.
 
 &emsp;Nhiều cơ sở chọn phác đồ trung gian bắt đầu 1 đến 2 miliđơn vị mỗi phút, tăng mỗi 30 phút, vì trạng thái ổn định của oxytocin cần khoảng 40 phút [NGOÀI ABSTRACT].
 
 &emsp;Tăng liều quá nhanh trước khi liều trước đạt tác dụng đầy đủ là nguyên nhân kinh điển của cơn co quá mức.
 
-&emsp;Mục tiêu chỉnh liều của bài là 3 đến 5 cơn co trong 10 phút, mỗi cơn khoảng 40 đến 60 giây, cổ tử cung tiến triển và nhịp tim thai bình thường, trong đó đúng 5 cơn là trần của mục tiêu, giữ nguyên liều và không tăng liều thêm.
+&emsp;Mục tiêu chỉnh liều của khung ACOG/bài là 3 đến 5 cơn co trong 10 phút, mỗi cơn khoảng 40 đến 60 giây, cổ tử cung tiến triển và nhịp tim thai bình thường, trong đó đúng 5 cơn là trần của mục tiêu, giữ nguyên liều và không tăng liều thêm; mục tiêu này không thay điểm dừng của khung nhãn WHO-PQ 2025 ở câu chuẩn dưới đây.
 
-&emsp;Nhãn oxytocin và MSF nhắm 3 đến 4 cơn trong 10 phút, nên nhóm nguy cơ vỡ tử cung cao và ca khởi động lại sau cơn co quá mức nhắm 3 đến 4 cơn, còn đúng 5 cơn nhịp bình thường ở ca thường quy vẫn là giữ nguyên liều chứ không giảm liều tự động.
+&emsp;MSF nhắm 3 đến 4 cơn trong 10 phút, nhãn WHO-PQ tháng 3 năm 2025 nhắm 3 cơn trong 10 phút, mỗi cơn 40 giây, nên nhóm nguy cơ vỡ tử cung cao và ca khởi động lại sau cơn co quá mức, chỉ khi cơn co và nhịp tim thai đã bình thường, cấp cao đã khám lại và liều giảm ít nhất một nửa so với liều gây biến cố, trừ ngoại lệ thai thứ hai ở mục 5.9, nhắm 3 đến 4 cơn, còn đúng 5 cơn nhịp bình thường ở ca thường quy theo khung ACOG/bài vẫn là giữ nguyên liều chứ không giảm liều tự động, và cơ sở theo khung nhãn WHO-PQ 2025 thì dừng hẳn ngay khi trên 5 cơn trong 10 phút hoặc cơn dài hơn 60 giây.
 
 &emsp;Đạt mục tiêu cơn co rồi thì giữ nguyên tốc độ, không tăng tiếp chỉ vì chưa tới liều tối đa trên giấy.
 
-&emsp;Trần oxytocin có 2 khung phải ghi rõ cơ sở theo khung nào: nhãn WHO-PQ bắt đầu 1 đến 4 miliđơn vị mỗi phút, tăng không quá 1 đến 2 miliđơn vị mỗi phút sau ít nhất 20 phút, và liều tối đa khuyến cáo là 20 miliđơn vị mỗi phút [NGOÀI ABSTRACT].
+&emsp;CÂU CHUẨN KHUNG NHÃN WHO-PQ THÁNG 3 NĂM 2025, ghi rõ cơ sở theo khung ACOG ở trên hay khung nhãn này, không trộn liều bắt đầu của khung này với khoảng tăng của khung kia: pha 2,5 đơn vị oxytocin trong 500 mL glucose 5% hoặc natri clorid 0,9%, bắt đầu 2,5 miliđơn vị mỗi phút, tăng bước 2,5 miliđơn vị mỗi phút mỗi 30 phút tới khi đạt 3 cơn co trong 10 phút, mỗi cơn 40 giây, đạt cơn co tốt rồi thì giữ nguyên tốc độ [NGOÀI ABSTRACT].
 
-&emsp;Khung thực hành ACOG ở trên tăng liều mỗi 15 đến 40 phút và một số phác đồ cho phép vượt 20 tới khoảng 30 miliđơn vị mỗi phút sau đánh giá, nhưng bài này chốt mốc chạy được là vượt 20 miliđơn vị mỗi phút thì bắt buộc bác sĩ cấp cao khám lại và quyết định, không chờ tới 30 mới gọi.
+&emsp;Chưa đạt cơn co tốt ở 15 miliđơn vị mỗi phút thì đổi nồng độ lên 5 đơn vị trong 500 mL, chỉnh lại tốc độ về 15 miliđơn vị mỗi phút, rồi tăng bước 5 miliđơn vị mỗi phút mỗi 30 phút tới 30 miliđơn vị mỗi phút [NGOÀI ABSTRACT].
 
-&emsp;Cơ sở theo nhãn thì không vượt 20 miliđơn vị mỗi phút; cơ sở theo khung ACOG mà cấp cao cho tiếp tục trên 20 thì ghi rõ lý do, cơn co, nhịp tim thai và mốc đánh giá lại trong hồ sơ.
+&emsp;Mang thai từ lần thứ 2 trở lên (multigravida), chưa đạt cơn co tốt ở 30 miliđơn vị mỗi phút thì sắp xếp mổ lấy thai theo nhãn, không leo lên 40 hay 60 miliđơn vị mỗi phút; mang thai lần đầu (primigravida) sau 30 phút ở 30 miliđơn vị mỗi phút vẫn chưa đạt cơn co tốt thì đổi nồng độ lên 10 đơn vị trong 500 mL, chỉnh tốc độ 40 miliđơn vị mỗi phút, tăng sau 30 phút tới tối đa 60 miliđơn vị mỗi phút, và sau 1 giờ ở liều tối đa vẫn chưa đạt cơn co tốt thì sắp xếp mổ lấy thai [NGOÀI ABSTRACT].
 
-&emsp;Vượt 20 miliđơn vị mỗi phút mà không khám lại ngôi, độ lọt, cơn co và nhịp tim thai là lỗi quản lý, dù liều chưa gây biến chứng.
+&emsp;Thuật ngữ của nhãn WHO-PQ tính theo lần mang thai, không đồng nghĩa con so hay con rạ vốn tính theo lần sinh, nên không dịch primigravida thành con so và không dịch multigravida thành con rạ khi xếp trần liều.
+
+&emsp;Người G2P0, tức đã mang thai 1 lần trước bị sảy và chưa đẻ lần nào, thuộc nhóm mang thai từ lần thứ 2 trở lên (multigravida), chưa đạt cơn co tốt ở 30 miliđơn vị mỗi phút thì sắp xếp mổ lấy thai theo nhãn, không leo 60 miliđơn vị mỗi phút như nhóm mang thai lần đầu (primigravida).
+
+&emsp;Phân nhóm lần mang thai này cũng không ghi đè trần 15 miliđơn vị mỗi phút của nhóm sẹo được xét, đa thai và đa ối ở trên, đa thai không lấy trần 30 của nhóm multigravida.
+
+&emsp;Nhãn còn ghi nhánh tăng nhanh mỗi 15 phút tới 60 miliđơn vị mỗi phút chỉ cho mang thai lần đầu (primigravida), nhánh này chỉ dùng khi phác đồ cơ sở và bác sĩ cấp cao đã chốt, không phải mặc định của bài, và không áp cho nhóm sẹo, đa thai, đa ối, sinh nhiều lần hoặc thai dự trữ kém.
+
+&emsp;Điểm dừng của nhãn 2025: trên 5 cơn co trong 10 phút, hoặc bất kỳ cơn co nào dài hơn 60 giây, hoặc nhịp tim thai dưới 100 lần mỗi phút hay trên 180 lần mỗi phút, thì dừng truyền oxytocin ngay, hồi sức trong tử cung và gọi cấp cao, chỉ khởi động lại ở liều giảm ít nhất một nửa so với liều gây biến cố khi cơn co và nhịp tim thai đã bình thường và cấp cao đã khám lại, trừ ngoại lệ thai thứ hai ở mục 5.9.
+
+&emsp;**CÂU CHUẨN ĐIỂM DỪNG THEO KHUNG**, áp cho mọi bảng, đơn mẫu, lưu đồ, tips, bảng tra nhanh, tóm tắt và ca trong bài: đơn phải ghi rõ cơ sở đang theo khung nhãn WHO-PQ 2025 hay khung ACOG/bài này và không trộn điểm dừng của 2 khung.
+
+&emsp;Theo khung nhãn WHO-PQ 2025, trên 5 cơn co trong 10 phút, bất kỳ cơn co nào dài hơn 60 giây, hoặc nhịp tim thai dưới 100 hay trên 180 lần mỗi phút thì dừng hẳn truyền oxytocin ngay, không giảm liều thay dừng.
+
+&emsp;Khi dừng hẳn, rút dụng cụ đặt dinoprostone nếu có và kiểm tra miếng chứa thuốc đã ra đủ, hồi sức trong tử cung và gọi cấp cao.
+
+&emsp;Giảm liều hoặc tạm dừng chỉ được dùng khi cơ sở theo khung ACOG/bài này, chỉ khi nhịp tim thai bình thường; khi đã giảm liều hoặc tạm dừng thì luôn rút dụng cụ đặt dinoprostone ngay và đánh giá sát.
+
+&emsp;Cụ thể theo khung ACOG/bài, trên 5 cơn trong 10 phút nhịp bình thường thì giảm liều hoặc tạm dừng và rút dụng cụ đặt dinoprostone ngay; đúng 5 cơn nhịp bình thường thì giữ nguyên liều, không tăng liều, đánh giá sát và kéo dài đủ 20 phút thì giảm hoặc dừng và rút dụng cụ đặt; cơn dài hơn 60 giây tới 2 phút (từ 61 giây) nhịp bình thường thì không tăng liều, đánh giá sát ngay, cơn lặp lại, kéo dài thêm hoặc tử cung không giãn hết mới giảm liều hoặc tạm dừng và rút dụng cụ đặt dinoprostone ngay; thai thứ hai theo cùng điều kiện này, không giảm liều ngay chỉ vì 1 cơn dài hơn 60 giây nhịp bình thường.
+
+&emsp;Ở cả 2 khung, từ 5 cơn trong 10 phút trở lên kèm nhịp tim thai bất thường hoặc nhịp giảm muộn lặp lại, nhịp tim thai dưới 100 hay trên 180 lần mỗi phút, tăng trương lực hoặc thai suy — kể cả khi cơn dài hơn 60 giây tới 2 phút kèm nhịp tim thai bất thường — thì dừng thuốc gây co ngay và rút dụng cụ đặt dinoprostone, không chỉ giảm liều.
+
+&emsp;Excerpt nguyên văn nhãn WHO-PQ oxytocin RH083, bản tháng 3 năm 2025: "The initial infusion rate of oxytocin should be set at 2.5 milliunits/minute" và "3 contractions in 10 minutes, each lasting 40 seconds" và "If there are more than 5 contractions in 10 minutes or if any contraction lasts longer than 60 seconds, the infusion must be stopped" và "If the fetal heart rate is less than 100 beats/minute or more than 180 beats/minute, the infusion must be stopped" và "In multigravida women, if a good contraction pattern has not been established with oxytocin infusion rate of 30 milliunits/minute a caesarean section should be arranged" và "In primigravida women, if a good contraction pattern has not been established after 30 minutes with oxytocin infusion rate of 30 milliunits/minute" và "If a good contraction pattern has not been established after 1 hour at the maximum rate, a caesarean section should be arranged" và "For rapid escalation of labour in primigravida women only, the infusion rate may be increased at 15-minute intervals until the infusion rate is 60 milliunits/minute" và "Oxytocin should be started at least 6 hours after use of any vaginal prostaglandins" (https://extranet.who.int/prequal/sites/default/files/whopar_files/RH083part4v2_1.pdf), xem mục 15 số 20.
+
+&emsp;Nhãn 2025 không còn trần 20 miliđơn vị mỗi phút và không còn mốc ngừng cố khởi phát sau tổng 5 đơn vị của bản cũ, nên không dạy 2 mốc đó nữa; trần chạy được của nhãn là 30 miliđơn vị mỗi phút ở mang thai từ lần thứ 2 trở lên (multigravida) và 60 miliđơn vị mỗi phút ở mang thai lần đầu (primigravida) theo nhánh trên, còn nhóm sẹo được xét, đa thai, đa ối và sinh nhiều lần vẫn tối đa 15 miliđơn vị mỗi phút theo câu chuẩn ở trên, không đi theo nhánh 30 hay 60 của nhãn.
+
+&emsp;Khung thực hành ACOG ở trên tăng liều mỗi 15 đến 40 phút và một số phác đồ cho phép tăng qua 20 tới khoảng 30 miliđơn vị mỗi phút sau đánh giá, nhưng bài này chốt mốc chạy được là bác sĩ cấp cao phải khám và quyết định trước khi tăng qua 20 miliđơn vị mỗi phút, không tăng qua 20 rồi mới khám và không chờ tới 30 mới gọi; đang ở 20 miliđơn vị mỗi phút mà chưa đủ cơn co và chưa có cấp cao khám thì không được tăng qua 20; mốc 20 này là mốc vận hành của bài, không phải trần nhãn WHO-PQ.
+
+&emsp;Chỉ khi cấp cao đã khám và quyết định trước khi tăng qua 20 miliđơn vị mỗi phút mới tiếp tục trên 20 miliđơn vị mỗi phút, theo khung ACOG hay khung nhãn 2025, và ghi rõ lý do, cơn co, nhịp tim thai và mốc đánh giá lại trong hồ sơ.
+
+&emsp;Tăng qua 20 miliđơn vị mỗi phút mà cấp cao chưa khám lại ngôi, độ lọt, cơn co và nhịp tim thai và chưa quyết định trước đó là lỗi quản lý, dù liều chưa gây biến chứng.
 
 &emsp;Chống chỉ định tuyệt đối của oxytocin trong chuyển dạ gồm quá mẫn với thuốc, cơn co cường tính hoặc tăng trương lực, bế tắc cơ học đường sinh, thai suy khi đẻ chưa cận kề, bất tương xứng đầu chậu rõ, ngôi thai bất thường không đẻ đường âm đạo được, rau tiền đạo và mạch máu tiền đạo, bong rau, sa hoặc trình diện dây rốn, và trên 2 lần mổ lấy thai, sẹo dọc thân, hoặc sẹo không rõ loại nghi ngờ cao hay không phân tầng được sau truy hồ sơ theo câu chuẩn ở mục 3.3 [NGOÀI ABSTRACT].
 
@@ -876,9 +906,9 @@ ACOG 2024: pha hoạt động bắt đầu ở 6 cm
 
 &emsp;Tiền sản giật nặng vẫn là chỉ định kết thúc thai kỳ, nên câu nhãn trên không cấm oxytocin khi cổ tử cung thuận lợi, mà buộc cấp cao và gây mê cùng quyết định, dùng liều thấp nhất hiệu quả, hạn chế dịch, theo dõi huyết áp, nước tiểu và nhịp tim thai, và đổi sang mổ khi mẹ hoặc thai xấu đi hoặc không tiến triển.
 
-&emsp;Mốc vận hành cho chữ kéo dài là nhãn khuyên ngừng cố khởi phát khi thai đủ tháng hoặc gần đủ tháng mà chưa thiết lập được cơn co đều sau tổng 5 đơn vị oxytocin, hôm sau mới thử lại từ liều đầu, nên chạm tổng 5 đơn vị mà chưa có cơn co đều thì cấp cao khám lại và quyết định ngừng, nghỉ hoặc mổ, không truyền tiếp im lặng.
+&emsp;Mốc vận hành cho chữ kéo dài theo nhãn 2025 là nhánh liều ở trên: mang thai từ lần thứ 2 trở lên (multigravida) chưa đạt cơn co tốt ở 30 miliđơn vị mỗi phút, mang thai lần đầu (primigravida) sau 1 giờ ở liều tối đa 60 miliđơn vị mỗi phút vẫn chưa đạt cơn co tốt, thì sắp xếp mổ lấy thai, không truyền tiếp im lặng; nhãn 2025 không còn mốc ngừng cố khởi phát sau tổng 5 đơn vị của bản cũ.
 
-&emsp;Mốc tổng 5 đơn vị của nhãn khác mốc ACOG 2024 tiếp tục ít nhất 12 đến 18 giờ sau vỡ ối: mốc nhãn xét ca chưa thiết lập cơn co đều, mốc ACOG xét thời gian oxytocin sau vỡ ối khi mẹ và thai cho phép, và cơ sở phải chốt khung nào chi phối ca chưa có cơn co đều.
+&emsp;Nhánh liều của nhãn khác mốc ACOG 2024 tiếp tục ít nhất 12 đến 18 giờ sau vỡ ối: nhánh nhãn xét ca chưa thiết lập được cơn co tốt ở liều trần theo mang thai lần đầu (primigravida) hay mang thai từ lần thứ 2 trở lên (multigravida), mốc ACOG xét thời gian oxytocin sau vỡ ối khi mẹ và thai cho phép, và cơ sở phải chốt khung nào chi phối ca chưa có cơn co đều, cấp cao khám lại và quyết định ngừng, nghỉ hoặc mổ tại mốc đã chốt.
 
 &emsp;Tương tác quan trọng là prostaglandin hiệp đồng gây co nên phải chờ đủ khoảng cách theo dạng thuốc ở mục 5.4 và 5.5, thuốc co mạch kèm gây tê đuôi có thể gây tăng huyết áp nặng, và thuốc kéo dài khoảng QT cần thận trọng vì oxytocin có thể gây loạn nhịp.
 
@@ -888,8 +918,8 @@ ACOG 2024: pha hoạt động bắt đầu ở 6 cm
 |---|---|---|
 | Liều thấp | 0,5 đến 2 miliđơn vị/phút | 1 đến 2 miliđơn vị/phút |
 | Liều cao | Khoảng 6 miliđơn vị/phút | 3 đến 6 miliđơn vị/phút |
-| Khoảng tăng liều | 15 đến 40 phút theo ACOG, ít nhất 20 phút theo nhãn WHO-PQ | Đánh giá cơn co và tim thai trước mỗi lần tăng |
-| Trần và mốc cấp cao | Nhãn tối đa 20 miliđơn vị/phút; vượt 20 là bắt buộc cấp cao khám lại | Sẹo, đa thai, đa ối, sinh nhiều lần từ 5 lần đẻ và thai dự trữ kém không dùng liều cao; 1 sẹo đoạn dưới, sẹo không rõ loại nghi ngờ thấp, đúng 2 sẹo đoạn dưới đã duyệt, sinh nhiều lần, tử cung căng quá mức tối đa 15 miliđơn vị/phút, tăng cách ít nhất 30 phút, ngoại lệ khoảng tăng thai thứ hai ở mục 5.9 vẫn giữ trần 15 |
+| Khoảng tăng liều | 15 đến 40 phút theo ACOG; nhãn WHO-PQ 2025 tăng bước 2,5 miliđơn vị/phút mỗi 30 phút, sau đổi nồng độ ở 15 miliđơn vị/phút tăng bước 5 miliđơn vị/phút mỗi 30 phút | Đánh giá cơn co và tim thai trước mỗi lần tăng |
+| Trần và mốc cấp cao | Nhãn WHO-PQ 2025: mang thai từ lần thứ 2 trở lên (multigravida) tới 30 miliđơn vị/phút chưa đạt cơn co tốt thì sắp xếp mổ, mang thai lần đầu (primigravida) sau 30 phút ở 30 miliđơn vị/phút chưa đạt cơn co tốt thì đổi nồng độ lên 10 đơn vị trong 500 mL, chỉnh tốc độ 40 miliđơn vị/phút, tăng sau 30 phút tới tối đa 60 miliđơn vị/phút và sau 1 giờ ở liều tối đa chưa đạt cơn co tốt thì sắp xếp mổ, không còn trần nhãn 20 hay mốc tổng 5 đơn vị; cấp cao khám và quyết định trước khi tăng qua 20 miliđơn vị/phút, mốc vận hành của bài, không phải trần nhãn WHO-PQ, chưa có cấp cao khám thì không tăng qua 20 | Sẹo, đa thai, đa ối, sinh nhiều lần từ 5 lần đẻ và thai dự trữ kém không dùng liều cao; 1 sẹo đoạn dưới, sẹo không rõ loại nghi ngờ thấp, đúng 2 sẹo đoạn dưới đã duyệt, sinh nhiều lần, tử cung căng quá mức tối đa 15 miliđơn vị/phút, tăng cách ít nhất 30 phút, ngoại lệ thai thứ hai ở mục 5.9 về khoảng tăng và liều bắt đầu/khởi động lại cố định 2,5 miliđơn vị/phút, không áp máy móc giảm ít nhất một nửa, vẫn giữ trần 15 và đủ 3 điều kiện nếu trước đó quá mức |
 
 &emsp;Ví dụ tính tốc độ bơm, pha 10 đơn vị oxytocin trong 1.000 mL cho nồng độ 10 miliđơn vị mỗi mL.
 
@@ -905,16 +935,18 @@ ACOG 2024: pha hoạt động bắt đầu ở 6 cm
 
 ### 5.8 Cơn co quá mức — nhận diện và xử trí [CỐT LÕI]
 
-&emsp;Tachysystole chỉ nói tần số hơn 5 cơn trong 10 phút theo cửa sổ FIGO hoặc ACOG ở mục 2.3, còn cơn co kéo dài trên 2 phút hoặc trương lực nền cao không giãn hết giữa các cơn là tăng trương lực tử cung, không gọi là tachysystole.
+&emsp;Tachysystole chỉ nói tần số hơn 5 cơn trong 10 phút theo cửa sổ FIGO hoặc ACOG ở mục 2.3, cơn co dài hơn 60 giây tới 2 phút là điểm dừng hẳn của khung nhãn WHO-PQ 2025 và là hàng riêng trong bảng dưới đây theo khung ACOG/bài, còn cơn co kéo dài trên 2 phút hoặc trương lực nền cao không giãn hết giữa các cơn là tăng trương lực tử cung, không gọi là tachysystole; nhịp tim thai dưới 100 hay trên 180 lần mỗi phút là điểm dừng ngay ở cả 2 khung theo câu chuẩn ở mục 5.7.
 
 &emsp;Hai tình trạng khác tên nhưng cùng hành động khi kèm nhịp tim thai bất thường là dừng thuốc gây co ngay.
 
-&emsp;Đúng 5 cơn trong 10 phút là trần của mục tiêu, không phải tín hiệu tăng liều; đúng 5 cơn kèm nhịp tim thai bình thường thì giữ nguyên liều, không tăng liều và đánh giá sát, còn từ 5 cơn trở lên kèm nhịp giảm muộn lặp lại hoặc nhịp tim thai bất thường thì dừng thuốc ngay dù chưa đủ cửa sổ trung bình.
+&emsp;Đúng 5 cơn trong 10 phút là trần của mục tiêu khung ACOG/bài, không phải tín hiệu tăng liều; theo khung ACOG/bài, đúng 5 cơn kèm nhịp tim thai bình thường thì giữ nguyên liều, không tăng liều và đánh giá sát, còn ở cả 2 khung, từ 5 cơn trở lên kèm nhịp giảm muộn lặp lại hoặc nhịp tim thai bất thường, hoặc nhịp tim thai dưới 100 hay trên 180 lần mỗi phút, thì dừng thuốc ngay dù chưa đủ cửa sổ trung bình; cơ sở theo khung nhãn WHO-PQ 2025 dừng hẳn ngay khi trên 5 cơn trong 10 phút hoặc cơn dài hơn 60 giây dù nhịp tim thai bình thường, không giảm liều thay dừng.
 
 | Tình huống | Nhịp tim thai bình thường | Nhịp tim thai bất thường hoặc thai suy |
 |---|---|---|
-| Đúng 5 cơn trong 10 phút | Giữ nguyên liều, không tăng, đánh giá sát; kéo dài đủ 20 phút thì giảm hoặc dừng oxytocin, rút dụng cụ đặt, hội chẩn cấp cao | Dừng oxytocin ngay, rút dụng cụ đặt dinoprostone, hồi sức trong tử cung |
-| Trên 5 cơn trong 10 phút | Giảm liều hoặc tạm dừng thuốc gây co và rút dụng cụ đặt dinoprostone ngay bất kể nhịp tim thai, đánh giá lại sát | Dừng oxytocin ngay, rút dụng cụ đặt dinoprostone, hồi sức trong tử cung, chuẩn bị mổ nếu không hồi phục |
+| Đúng 5 cơn trong 10 phút | Khung ACOG/bài: giữ nguyên liều, không tăng, đánh giá sát; kéo dài đủ 20 phút thì giảm hoặc dừng oxytocin, rút dụng cụ đặt, hội chẩn cấp cao. Khung WHO-PQ: không tăng liều, đánh giá sát, dừng hẳn ngay khi chạm trên 5 cơn, cơn trên 60 giây hoặc tim thai dưới 100 hay trên 180 lần mỗi phút | Dừng oxytocin ngay ở cả 2 khung, rút dụng cụ đặt dinoprostone, hồi sức trong tử cung |
+| Trên 5 cơn trong 10 phút | Khung WHO-PQ: dừng hẳn truyền oxytocin ngay, không giảm liều thay dừng. Chỉ khung ACOG/bài mới giảm liều hoặc tạm dừng thuốc gây co. Cả 2 khung đều rút dụng cụ đặt dinoprostone ngay và đánh giá lại sát | Dừng oxytocin ngay ở cả 2 khung, rút dụng cụ đặt dinoprostone, hồi sức trong tử cung, chuẩn bị mổ nếu không hồi phục |
+| Cơn co dài hơn 60 giây tới 2 phút | Khung WHO-PQ: dừng hẳn truyền oxytocin ngay, rút dụng cụ đặt dinoprostone nếu có, hồi sức trong tử cung và gọi cấp cao. Khung ACOG/bài: không tăng liều, đánh giá sát ngay; cơn lặp lại, kéo dài thêm hoặc tử cung không giãn hết thì giảm liều hoặc tạm dừng và rút dụng cụ đặt dinoprostone ngay | Dừng oxytocin ngay ở cả 2 khung, rút dụng cụ đặt dinoprostone, hồi sức trong tử cung, chuẩn bị mổ nếu không hồi phục |
+| Nhịp tim thai dưới 100 hay trên 180 lần mỗi phút | Không áp cột này, vì đây là nhịp tim thai bất thường: dừng oxytocin ngay ở cả 2 khung theo câu chuẩn ở mục 5.7 | Dừng oxytocin ngay, rút dụng cụ đặt dinoprostone và kiểm tra miếng chứa thuốc đã ra đủ, nghiêng trái, hồi sức trong tử cung, gọi cấp cao, chuẩn bị mổ nếu không hồi phục |
 | Cơn co trên 2 phút hoặc tăng trương lực không giãn hết | Dừng oxytocin và rút dụng cụ đặt dinoprostone ngay, đánh giá lại sau khi tử cung giãn | Dừng oxytocin và rút dụng cụ đặt dinoprostone ngay, hồi sức trong tử cung, chuẩn bị mổ nếu không hồi phục |
 | Cơn co không dày | Tiếp tục kế hoạch và theo dõi | Dừng thuốc gây co, rút dụng cụ đặt dinoprostone vì thai suy là điểm rút của nhãn, hồi sức và tìm nguyên nhân khác như sa dây rốn, bong rau, vỡ tử cung |
 
@@ -942,13 +974,13 @@ ACOG 2024: pha hoạt động bắt đầu ở 6 cm
 
 &emsp;Thuốc giảm co chỉ là cầu nối hồi sức trong tử cung, không thay thế mổ khi thai không hồi phục.
 
-&emsp;Sau khi nhịp tim thai hồi phục và cơn co trở về bình thường, khởi động lại oxytocin ở liều thấp hơn liều gây cơn co quá mức, thường giảm ít nhất một nửa [NGOÀI ABSTRACT].
+&emsp;Chỉ khởi động lại oxytocin thường quy khi cơn co và nhịp tim thai đã bình thường và cấp cao đã khám lại, ở liều giảm ít nhất một nửa so với liều gây cơn co quá mức [NGOÀI ABSTRACT]; ngoại lệ duy nhất là thai thứ hai ở mục 5.9 với liều bắt đầu hoặc khởi động lại cố định 2,5 miliđơn vị mỗi phút, tăng 2,5 miliđơn vị mỗi phút mỗi 5 phút, trần 15 miliđơn vị mỗi phút theo MSF 7.4, không áp máy móc quy tắc giảm ít nhất một nửa này, nhưng nếu trước đó đã quá mức thì vẫn phải đủ 3 điều kiện là cơn co đã bình thường, nhịp tim thai đã bình thường và cấp cao đã khám lại.
 
 &emsp;Khởi động lại ngay ở liều cũ là lặp lại nguyên nhân gây biến cố.
 
 &emsp;Ghi hồ sơ phải ghi thời điểm nhận diện, liều oxytocin lúc đó, nhịp tim thai kèm theo, hành động đã làm và đáp ứng.
 
-![Biểu đồ nhịp tim thai giảm kèm cơn co tử cung ở hàng dưới, điểm dạy là đọc cơn co và nhịp tim thai cùng nhau, từ 5 cơn kèm nhịp bất thường là dừng thuốc gây co ngay, nguồn LibreTexts, sách giáo khoa mở Maternal-Newborn Nursing](images/libretexts_ctg_deceleration.jpg)
+![Biểu đồ nhịp tim thai giảm kèm cơn co tử cung ở hàng dưới, điểm dạy là đọc cơn co và nhịp tim thai cùng nhau, từ 5 cơn kèm nhịp bất thường là dừng thuốc gây co ngay ở cả 2 khung, nguồn LibreTexts, sách giáo khoa mở Maternal-Newborn Nursing](images/libretexts_ctg_deceleration.jpg)
 
 ### 5.9 Tăng co trong chuyển dạ tự nhiên
 
@@ -964,11 +996,11 @@ ACOG 2024: pha hoạt động bắt đầu ở 6 cm
 
 &emsp;Tăng co bằng oxytocin dùng cùng nguyên tắc liều thấp, tăng chậm, mục tiêu cơn co đủ và điểm dừng rõ như trong khởi phát.
 
-&emsp;Đa thai sau khi thai thứ nhất đã sổ, nếu cơn co không trở lại sau 15 phút thì MSF cho bắt đầu hoặc khởi động lại oxytocin như khởi phát nhưng tăng liều nhanh hơn, với điều kiện cấp cao đã kiểm tra thai thứ hai nằm dọc, không phải ngôi ngang, dây rốn không sa, nhịp tim thai và tình trạng mẹ cho phép; ngôi ngang thì không truyền oxytocin mà hội chẩn cấp cao xoay thai, lấy thai ngôi mông hoặc mổ theo điều kiện.
+&emsp;Đa thai sau khi thai thứ nhất đã sổ, nếu cơn co không trở lại sau 15 phút thì MSF cho bắt đầu hoặc khởi động lại oxytocin như khởi phát nhưng tăng liều nhanh hơn, với điều kiện cấp cao đã kiểm tra thai thứ hai nằm dọc, không phải ngôi ngang, dây rốn không sa, nhịp tim thai và tình trạng mẹ cho phép; ngôi ngang thì không truyền oxytocin mà hội chẩn cấp cao xoay thai, lấy thai ngôi mông hoặc mổ theo điều kiện; liều dùng theo ngoại lệ cố định của thai thứ hai ngay dưới đây.
 
-&emsp;Liều thai thứ hai quy đổi từ phác đồ MSF pha 5 đơn vị trong 500 mL, tức 10 miliđơn vị mỗi mL, là bắt đầu hoặc khởi động lại ở 2,5 miliđơn vị mỗi phút, tăng thêm 2,5 miliđơn vị mỗi phút mỗi 5 phút tới mục tiêu 3 đến 4 cơn trong 10 phút, và trần vẫn là 15 miliđơn vị mỗi phút của nhóm tử cung căng quá mức ở mục 5.7, vì ngoại lệ thai thứ hai chỉ rút ngắn khoảng tăng liều chứ không nâng trần.
+&emsp;Liều thai thứ hai là ngoại lệ đích danh theo MSF 7.4, excerpt nguyên văn: "Start or resume oxytocin infusion. As for labour induction, but increase more rapidly: by 5 drops every 5 minutes", quy đổi từ phác đồ MSF pha 5 đơn vị trong 500 mL, tức 10 miliđơn vị mỗi mL, là bắt đầu hoặc khởi động lại ở liều cố định 2,5 miliđơn vị mỗi phút, tăng thêm 2,5 miliđơn vị mỗi phút mỗi 5 phút tới mục tiêu 3 đến 4 cơn trong 10 phút, và trần vẫn là 15 miliđơn vị mỗi phút của nhóm tử cung căng quá mức ở mục 5.7; ngoại lệ này rút ngắn khoảng tăng liều và cố định liều bắt đầu hoặc khởi động lại, không nâng trần và không áp máy móc quy tắc giảm ít nhất một nửa của khởi động lại thường quy ở mục 5.8, nhưng nếu trước đó đã có cơn co quá mức thì vẫn phải đủ 3 điều kiện mới khởi động lại là cơn co đã bình thường, nhịp tim thai đã bình thường và cấp cao đã khám lại.
 
-&emsp;Đang truyền cho thai thứ hai mà từ 5 cơn kèm nhịp tim thai bất thường, tăng trương lực hoặc thai suy thì dừng oxytocin ngay và xử trí như mục 5.8, đồng thời không cho oxytocin cầm máu giai đoạn 3 trước khi thai thứ hai đã sổ.
+&emsp;Đang truyền cho thai thứ hai mà từ 5 cơn kèm nhịp tim thai bất thường, nhịp tim thai dưới 100 hay trên 180 lần mỗi phút, tăng trương lực hoặc thai suy thì dừng oxytocin ngay ở cả 2 khung và xử trí như mục 5.8; trên 5 cơn hoặc cơn dài hơn 60 giây nhịp bình thường thì theo khung đã ghi trong đơn: khung WHO-PQ dừng hẳn ngay ở cả 2 tình huống; chỉ khung ACOG/bài mới giảm liều hoặc tạm dừng và rút dụng cụ đặt ngay khi trên 5 cơn, còn cơn dài hơn 60 giây tới 2 phút (từ 61 giây) nhịp bình thường thì không tăng liều, đánh giá sát ngay, cơn lặp lại, kéo dài thêm hoặc tử cung không giãn hết mới giảm liều hoặc tạm dừng và rút dụng cụ đặt dinoprostone ngay, đúng như câu chuẩn ở mục 5.7 và bảng ở mục 5.8, không có ngoại lệ thai thứ hai chặt hơn bảng này, đồng thời không cho oxytocin cầm máu giai đoạn 3 trước khi thai thứ hai đã sổ.
 
 &emsp;Khác biệt là đồng hồ đánh giá lại tính từ lúc cơn co đạt đủ, không tính từ lúc bắt đầu truyền liều rất thấp.
 
@@ -1000,28 +1032,30 @@ ACOG 2024: pha hoạt động bắt đầu ở 6 cm
 
 ### 5.11 Đơn thuốc mẫu 1 — Khởi phát cổ tử cung chưa chín, không sẹo tử cung
 
-&emsp;Ví dụ, con so 41 tuần 2 ngày, Bishop 4 điểm, ngôi đầu, ối nguyên, nhịp tim thai bình thường, không sẹo tử cung.
+&emsp;Ví dụ, mang thai lần đầu (primigravida) 41 tuần 2 ngày, Bishop 4 điểm, ngôi đầu, ối nguyên, nhịp tim thai bình thường, không sẹo tử cung.
 
 1. Tư vấn và đồng ý khởi phát, ghi chỉ định thai quá ngày.
 2. Misoprostol 25 microgam uống mỗi 2 giờ, đánh giá cơn co và nhịp tim thai trước mỗi liều, tối đa 8 liều hoặc 200 microgam trong 24 giờ theo WHO.
 3. Hoặc bóng đơn Foley bơm 30 đến 50 mL khi ối còn nguyên, để tới khi rơi, thường khoảng 12 giờ và không quá 24 giờ; bóng đôi Cook không phối hợp prostaglandin và chống chỉ định theo mục 5.3.
-4. Khi cổ tử cung thuận lợi, bấm ối nếu đầu áp sát; nhánh misoprostol thì chờ ít nhất 4 giờ sau liều cuối rồi oxytocin liều thấp, nhánh chỉ đặt bóng thì không chờ 4 giờ của misoprostol mà đi oxytocin liều thấp sau khi bóng rơi hoặc tháo.
-5. Oxytocin bắt đầu 1 đến 2 miliđơn vị mỗi phút, tăng 1 đến 2 miliđơn vị mỗi phút mỗi 30 phút tới cơn co mục tiêu, vượt 20 miliđơn vị mỗi phút thì bác sĩ cấp cao khám lại và không vượt trần nhãn 20 nếu cơ sở theo nhãn.
-6. **Dừng oxytocin ngay** nếu từ 5 cơn trong 10 phút trở lên kèm nhịp tim thai bất thường hoặc nhịp giảm muộn lặp lại; đúng 5 cơn mà nhịp tim thai bình thường thì giữ nguyên liều, không tăng liều và đánh giá sát, kéo dài đủ 20 phút thì giảm hoặc dừng và rút dụng cụ đặt; trên 5 cơn nhịp bình thường thì giảm liều hoặc tạm dừng và rút dụng cụ đặt ngay.
-7. Giảm đau theo nhu cầu, theo dõi nhịp tim thai liên tục khi dùng thuốc gây co.
+4. Khi cổ tử cung thuận lợi, bấm ối nếu đầu áp sát; nhánh misoprostol uống trong đơn mẫu này thì chờ ít nhất 4 giờ sau liều cuối theo khung MSF và nhiều phác đồ rồi oxytocin liều thấp, nếu dùng misoprostol đặt âm đạo ở cơ sở theo nhãn WHO-PQ 2025 thì chờ ít nhất 6 giờ sau liều cuối, nhánh chỉ đặt bóng thì không chờ khoảng chờ của misoprostol mà đi oxytocin liều thấp sau khi bóng rơi hoặc tháo.
+5. Khung ACOG/bài: oxytocin bắt đầu 1 đến 2 miliđơn vị mỗi phút, tăng 1 đến 2 miliđơn vị mỗi phút mỗi 30 phút tới cơn co mục tiêu 3 đến 5 cơn trong 10 phút, bác sĩ cấp cao khám và quyết định trước khi tăng qua 20 miliđơn vị mỗi phút theo mốc vận hành của bài, không phải trần nhãn WHO-PQ, chưa có cấp cao khám thì không tăng qua 20.
+6. Cơ sở theo nhãn WHO-PQ 2025 thì bắt đầu 2,5 miliđơn vị mỗi phút, tăng bước 2,5 mỗi 30 phút tới 3 cơn trong 10 phút, mỗi cơn 40 giây, đổi nồng độ ở 15 miliđơn vị mỗi phút rồi tăng bước 5 mỗi 30 phút, bác sĩ cấp cao khám và quyết định trước khi tăng qua 20 miliđơn vị mỗi phút theo mốc vận hành của bài, không phải trần nhãn WHO-PQ, chưa có cấp cao khám thì không tăng qua 20, cổng này áp cả 2 khung, rồi mới tăng tiếp tới 30, mang thai lần đầu (primigravida) sau 30 phút ở 30 miliđơn vị mỗi phút chưa đạt cơn co tốt thì đổi nồng độ lên 10 đơn vị trong 500 mL, chỉnh tốc độ 40 miliđơn vị mỗi phút, tăng sau 30 phút tới tối đa 60 miliđơn vị mỗi phút và sau 1 giờ ở liều tối đa chưa đạt cơn co tốt thì sắp xếp mổ, không trộn 2 khung.
+7. Ghi trong đơn khung đang theo, khung ACOG/bài hay khung nhãn WHO-PQ 2025, và điểm dừng của khung đó theo câu chuẩn ở mục 5.7: **dừng oxytocin ngay ở cả 2 khung** nếu từ 5 cơn trong 10 phút trở lên kèm nhịp tim thai bất thường hoặc nhịp giảm muộn lặp lại, nhịp tim thai dưới 100 hay trên 180 lần mỗi phút, tăng trương lực hoặc thai suy, và rút dụng cụ đặt dinoprostone ngay; khung nhãn WHO-PQ 2025 còn dừng hẳn ngay khi trên 5 cơn trong 10 phút hoặc cơn dài hơn 60 giây dù nhịp tim thai bình thường; chỉ khung ACOG/bài, khi nhịp tim thai bình thường, mới giữ nguyên liều ở đúng 5 cơn, không tăng liều và đánh giá sát, kéo dài đủ 20 phút thì giảm hoặc dừng và rút dụng cụ đặt, trên 5 cơn nhịp bình thường thì giảm liều hoặc tạm dừng và rút dụng cụ đặt ngay, và cơn dài hơn 60 giây tới 2 phút (từ 61 giây) nhịp bình thường thì không tăng liều, đánh giá sát ngay, cơn lặp lại, kéo dài thêm hoặc tử cung không giãn hết mới giảm liều hoặc tạm dừng và rút dụng cụ đặt dinoprostone ngay, thai thứ hai theo cùng điều kiện này.
+8. Giảm đau theo nhu cầu, theo dõi nhịp tim thai liên tục khi dùng thuốc gây co.
 
 &emsp;Đơn mẫu này là khung học tập, liều tối đa và số liều phải theo phác đồ cơ sở điều trị.
 
 ### 5.12 Đơn thuốc mẫu 2 — Tăng co pha hoạt động, cơn co yếu
 
-&emsp;Ví dụ, con rạ chuyển dạ tự nhiên, không sẹo tử cung, mở 7 cm, ối đã vỡ, cơn co 2 cơn trong 10 phút, nhịp tim thai bình thường, đầu lọt 0.
+&emsp;Ví dụ, mang thai từ lần thứ 2 trở lên (multigravida) chuyển dạ tự nhiên, không sẹo tử cung, mở 7 cm, ối đã vỡ, cơn co 2 cơn trong 10 phút, nhịp tim thai bình thường, đầu lọt 0.
 
 1. Hỏi sẹo tử cung và khám lại ngôi, thế, độ lọt, bàng quang và giảm đau trước khi truyền thuốc.
 2. Sẹo theo câu chuẩn ở mục 3.3: 1 sẹo đoạn dưới, sẹo không rõ loại nghi ngờ thấp, hoặc đúng 2 sẹo đoạn dưới đã được cấp cao duyệt kế hoạch thì chỉ liều thấp tăng chậm tối đa 15 miliđơn vị mỗi phút, tăng cách ít nhất 30 phút, không dùng khung liều cao, theo dõi liên tục và mổ cấp cứu sẵn sàng; trên 2 lần mổ, sẹo dọc thân, hoặc sẹo không rõ loại nghi ngờ cao hay không phân tầng được thì không tăng co bằng oxytocin mà hội chẩn cấp cao bàn mổ hoặc chuyển tuyến.
-3. Oxytocin pha chuẩn, bắt đầu 1 đến 2 miliđơn vị mỗi phút qua bơm tiêm điện, tăng 1 đến 2 miliđơn vị mỗi phút mỗi 30 phút tới 3 đến 5 cơn trong 10 phút, vượt 20 miliđơn vị mỗi phút thì bác sĩ cấp cao khám lại và không vượt trần nhãn 20 nếu cơ sở theo nhãn.
-4. Đánh giá lại cổ tử cung sau khi cơn co đủ, thường sau 2 đến 4 giờ tùy diễn tiến.
-5. **Dừng oxytocin ngay** nếu từ 5 cơn trong 10 phút trở lên kèm nhịp tim thai bất thường hoặc nhịp giảm muộn lặp lại; đúng 5 cơn mà nhịp tim thai bình thường thì giữ nguyên liều, không tăng liều và đánh giá sát, kéo dài đủ 20 phút thì giảm hoặc dừng và rút dụng cụ đặt; trên 5 cơn nhịp bình thường thì giảm liều hoặc tạm dừng và rút dụng cụ đặt ngay.
-6. Nếu mở không đổi đủ 4 giờ cơn co đủ, chẩn đoán ngừng tiến triển và chuẩn bị mổ.
+3. Khung ACOG/bài: oxytocin pha chuẩn, bắt đầu 1 đến 2 miliđơn vị mỗi phút qua bơm tiêm điện, tăng 1 đến 2 miliđơn vị mỗi phút mỗi 30 phút tới 3 đến 5 cơn trong 10 phút, bác sĩ cấp cao khám và quyết định trước khi tăng qua 20 miliđơn vị mỗi phút theo mốc vận hành của bài, không phải trần nhãn WHO-PQ, chưa có cấp cao khám thì không tăng qua 20.
+4. Cơ sở theo nhãn WHO-PQ 2025 thì bắt đầu 2,5 miliđơn vị mỗi phút, tăng bước 2,5 mỗi 30 phút tới 3 cơn trong 10 phút, mỗi cơn 40 giây, đổi nồng độ ở 15 miliđơn vị mỗi phút rồi tăng bước 5 mỗi 30 phút, bác sĩ cấp cao khám và quyết định trước khi tăng qua 20 miliđơn vị mỗi phút theo mốc vận hành của bài, không phải trần nhãn WHO-PQ, chưa có cấp cao khám thì không tăng qua 20, cổng này áp cả 2 khung, rồi mới tăng tiếp tới 30, mang thai từ lần thứ 2 trở lên (multigravida) chưa đạt cơn co tốt ở 30 thì sắp xếp mổ, không trộn 2 khung.
+5. Đánh giá lại cổ tử cung sau khi cơn co đủ, thường sau 2 đến 4 giờ tùy diễn tiến.
+6. Ghi trong đơn khung đang theo, khung ACOG/bài hay khung nhãn WHO-PQ 2025, và điểm dừng của khung đó theo câu chuẩn ở mục 5.7: **dừng oxytocin ngay ở cả 2 khung** nếu từ 5 cơn trong 10 phút trở lên kèm nhịp tim thai bất thường hoặc nhịp giảm muộn lặp lại, nhịp tim thai dưới 100 hay trên 180 lần mỗi phút, tăng trương lực hoặc thai suy, và rút dụng cụ đặt dinoprostone ngay; khung nhãn WHO-PQ 2025 còn dừng hẳn ngay khi trên 5 cơn trong 10 phút hoặc cơn dài hơn 60 giây dù nhịp tim thai bình thường; chỉ khung ACOG/bài, khi nhịp tim thai bình thường, mới giữ nguyên liều ở đúng 5 cơn, không tăng liều và đánh giá sát, kéo dài đủ 20 phút thì giảm hoặc dừng và rút dụng cụ đặt, trên 5 cơn nhịp bình thường thì giảm liều hoặc tạm dừng và rút dụng cụ đặt ngay, và cơn dài hơn 60 giây tới 2 phút (từ 61 giây) nhịp bình thường thì không tăng liều, đánh giá sát ngay, cơn lặp lại, kéo dài thêm hoặc tử cung không giãn hết mới giảm liều hoặc tạm dừng và rút dụng cụ đặt dinoprostone ngay, thai thứ hai theo cùng điều kiện này.
+7. Nếu mở không đổi đủ 4 giờ cơn co đủ, chẩn đoán ngừng tiến triển và chuẩn bị mổ.
 
 &emsp;Đơn mẫu này nhấn mạnh điểm dừng và đồng hồ đánh giá lại, không chỉ liều bắt đầu.
 
@@ -1030,7 +1064,7 @@ ACOG 2024: pha hoạt động bắt đầu ở 6 cm
 > 1. Đang truyền oxytocin 12 miliđơn vị mỗi phút, cơn co 7 cơn trong 10 phút, nhịp giảm muộn lặp lại. Hành động đầu tiên là gì?
 > 2. Sẹo mổ lấy thai đoạn dưới, Bishop 3 điểm, ối còn nguyên, cần khởi phát. Phương pháp làm chín nào ưu tiên?
 >
-> **Đáp án:** 1 là dừng oxytocin ngay, đổi tư thế, hồi sức trong tử cung và đánh giá lại nhịp tim thai. 2 là bóng đơn Foley, prostaglandin chống chỉ định và không thay bằng bóng đôi Cook.
+> **Đáp án:** 1 là dừng oxytocin ngay ở cả 2 khung, không giảm liều thay dừng, đổi tư thế, hồi sức trong tử cung và đánh giá lại nhịp tim thai. 2 là bóng đơn Foley, prostaglandin chống chỉ định và không thay bằng bóng đôi Cook.
 
 ---
 
@@ -1067,9 +1101,11 @@ Có chỉ định kết thúc thai kỳ?
 ```text
 Chuyển dạ đã bắt đầu, tiến triển chậm
 → Khám lại mở, lọt, ngôi, thế, ối, bàng quang, giảm đau
-→ Nhịp tim thai bất thường? Có: hồi sức, DỪNG thuốc gây co ngay (không chỉ giảm liều), chuẩn bị mổ
-→ Đúng 5 cơn, nhịp tim thai bình thường? Có: giữ nguyên liều, không tăng, đánh giá sát
-→ Trên 5 cơn hoặc tăng trương lực, nhịp tim thai bình thường? Có: trên 5 cơn thì giảm liều/tạm dừng và rút dụng cụ đặt ngay, tăng trương lực thì dừng thuốc và rút dụng cụ đặt, đánh giá lại sát; đúng 5 cơn kéo dài đủ 20 phút thì giảm/dừng và rút dụng cụ đặt
+→ Nhịp tim thai bất thường, dưới 100 hay trên 180 lần mỗi phút, hoặc từ 5 cơn kèm nhịp giảm muộn lặp lại? Có: hồi sức, DỪNG thuốc gây co ngay ở cả 2 khung (không chỉ giảm liều), rút dụng cụ đặt, chuẩn bị mổ nếu không hồi phục
+→ Khung WHO-PQ và trên 5 cơn trong 10 phút hoặc cơn dài hơn 60 giây? Có: DỪNG HẲN truyền oxytocin ngay, rút dụng cụ đặt, hồi sức, gọi cấp cao
+→ Đúng 5 cơn, nhịp tim thai bình thường? Có: khung ACOG/bài giữ nguyên liều, không tăng, đánh giá sát, kéo dài đủ 20 phút thì giảm/dừng và rút dụng cụ đặt; ca gộp đúng 5 cơn kèm cơn dài hơn 60 giây tới 2 phút lặp lại, kéo dài thêm hoặc tử cung không giãn hết thì nhánh cơn dài lặp lại thắng, giảm liều/tạm dừng và rút dụng cụ đặt ngay dù chưa đủ 20 phút, không giữ liều chờ đủ 20 phút; khung WHO-PQ không tăng, đánh giá sát, chạm điểm dừng trên thì dừng hẳn
+→ Chỉ khung ACOG/bài, trên 5 cơn, nhịp tim thai bình thường? Có: giảm liều/tạm dừng và rút dụng cụ đặt ngay, đánh giá lại sát; ca gộp trên 5 cơn kèm 1 cơn dài 75 giây nhịp tim thai bình thường cũng giảm liều/tạm dừng và rút dụng cụ đặt ngay theo nhánh tần số trên 5 cơn, không chờ cơn dài lặp lại; tăng trương lực hoặc cơn trên 2 phút thì dừng thuốc và rút dụng cụ đặt ở cả 2 khung
+→ Chỉ khung ACOG/bài, cơn dài hơn 60 giây tới 2 phút (từ 61 giây), nhịp tim thai bình thường và tần số không trên 5 cơn? Có: không tăng liều, đánh giá sát ngay; cơn lặp lại, kéo dài thêm hoặc tử cung không giãn hết mới giảm liều/tạm dừng và rút dụng cụ đặt ngay
 → Cơn co chưa đủ và không bế tắc? Có: tăng co oxytocin liều thấp
 → Cơn co đã đủ: tính đồng hồ từ lúc cơn co đủ
    → Pha tiềm thời: hỗ trợ, chờ, không mổ chỉ vì chậm
@@ -1095,7 +1131,7 @@ Chuyển dạ đã bắt đầu, tiến triển chậm
 
 &emsp;Ngưỡng cảnh báo in trên Labour Care Guide gồm cơn co từ 2 trở xuống hoặc trên 5 cơn trong 10 phút, và thời gian không tiến triển theo từng độ mở.
 
-&emsp;Ngưỡng cảnh báo của biểu đồ không thay hành động sớm của bài: đúng 5 cơn kèm nhịp giảm muộn lặp lại đã dừng thuốc gây co ngay, đúng 5 cơn nhịp tim thai bình thường thì giữ nguyên liều, không tăng liều và đánh giá sát, kéo dài đủ 20 phút thì giảm hoặc dừng và rút dụng cụ đặt, trên 5 cơn nhịp bình thường thì giảm liều hoặc tạm dừng và rút dụng cụ đặt ngay.
+&emsp;Ngưỡng cảnh báo của biểu đồ không thay câu chuẩn điểm dừng theo khung ở mục 5.7: đúng 5 cơn kèm nhịp giảm muộn lặp lại, hoặc nhịp tim thai dưới 100 hay trên 180 lần mỗi phút, đã dừng thuốc gây co ngay ở cả 2 khung; khung nhãn WHO-PQ 2025 dừng hẳn ngay khi trên 5 cơn trong 10 phút hoặc cơn dài hơn 60 giây dù nhịp tim thai bình thường; chỉ khung ACOG/bài, khi nhịp tim thai bình thường, mới giữ nguyên liều ở đúng 5 cơn, không tăng liều và đánh giá sát, kéo dài đủ 20 phút thì giảm hoặc dừng và rút dụng cụ đặt, trên 5 cơn nhịp bình thường thì giảm liều hoặc tạm dừng và rút dụng cụ đặt ngay, và cơn dài hơn 60 giây tới 2 phút (từ 61 giây) nhịp bình thường thì không tăng liều, đánh giá sát ngay, cơn lặp lại, kéo dài thêm hoặc tử cung không giãn hết mới giảm liều hoặc tạm dừng và rút dụng cụ đặt dinoprostone ngay, thai thứ hai theo cùng điều kiện này.
 
 ![WHO Labour Care Guide với cột cảnh báo, tiến triển cổ tử cung và độ lọt, ngưỡng cảnh báo in trên biểu đồ là cơn co từ 2 trở xuống hoặc trên 5 cơn trong 10 phút, điểm dạy là theo dõi mẹ, thai, cơn co và quyết định chung trên cùng một biểu đồ, nguồn WHO (World Health Organization) Labour Care Guide 2021](images/who_labour_care_guide.png)
 
@@ -1150,12 +1186,13 @@ Chuyển dạ đã bắt đầu, tiến triển chậm
 - Xếp sẹo không rõ loại vào nghi ngờ thấp khi chưa truy hồ sơ và chưa xét chỉ định mổ cũ.
 - Tăng oxytocin mỗi 10 phút trước khi liều trước đạt tác dụng ổn định.
 - Ghi liều bằng giọt mỗi phút mà không ghi nồng độ và miliđơn vị mỗi phút.
-- Bắt đầu oxytocin quá sớm sau misoprostol hoặc dinoprostone.
+- Bắt đầu oxytocin quá sớm sau misoprostol hoặc dinoprostone, hoặc lấy mốc chờ 4 giờ của misoprostol uống áp cho misoprostol đặt âm đạo ở cơ sở theo nhãn WHO-PQ 2025 vốn phải chờ ít nhất 6 giờ.
 - Tiếp tục tăng liều khi cơn co đã đạt mục tiêu, chỉ vì cổ tử cung chưa mở ngay.
-- Khởi động lại oxytocin ở liều cũ sau cơn co quá mức kèm nhịp tim thai bất thường.
+- Khởi động lại oxytocin thường quy ở liều cũ sau cơn co quá mức kèm nhịp tim thai bất thường, hoặc khởi động lại trước khi cơn co và nhịp tim thai đã bình thường và cấp cao đã khám lại, thay vì giảm ít nhất một nửa so với liều gây biến cố; ngoại lệ thai thứ hai ở mục 5.9 khởi động lại cố định 2,5 miliđơn vị mỗi phút, tăng 2,5 mỗi 5 phút, trần 15, không áp máy móc giảm ít nhất một nửa, nhưng vẫn đủ 3 điều kiện trên nếu trước đó quá mức.
 - Chờ hơn 5 cơn mới dừng thuốc dù đúng 5 cơn đã kèm nhịp giảm muộn lặp lại.
 - Dùng khung oxytocin liều cao cho sẹo tử cung, đa thai, đa ối, sinh nhiều lần từ 5 lần đẻ trở lên hoặc thai dự trữ kém.
-- Vượt 20 miliđơn vị mỗi phút mà không gọi bác sĩ cấp cao khám lại.
+- Tăng qua 20 miliđơn vị mỗi phút mà bác sĩ cấp cao chưa khám và quyết định trước đó theo mốc vận hành của bài, không phải trần nhãn WHO-PQ, hoặc dạy trần nhãn 20 và mốc tổng 5 đơn vị của nhãn WHO-PQ bản cũ.
+- Dịch primigravida thành con so và multigravida thành con rạ khi xếp trần oxytocin của nhãn WHO-PQ, vì nhãn tính theo lần mang thai còn con so và con rạ tính theo lần sinh; người G2P0 đã sảy 1 lần và chưa đẻ thuộc nhóm mang thai từ lần thứ 2 trở lên (multigravida) với trần 30 miliđơn vị mỗi phút rồi sắp xếp mổ, không leo 60 miliđơn vị mỗi phút.
 
 ### 7.3 Sai lầm về đánh giá đường sinh và thai
 
@@ -1181,9 +1218,9 @@ Chuyển dạ đã bắt đầu, tiến triển chậm
 
 | Thuốc hoặc phương pháp | Liều hoặc cách dùng | Điểm dừng chính |
 |---|---|---|
-| Misoprostol uống | 25 microgam mỗi 2 giờ, tối đa 8 liều hoặc 200 microgam trong 24 giờ; nhánh dùng được khi ối đã vỡ nếu không sẹo và phác đồ cơ sở cho phép | Cơn co đều, cơn co quá mức, nhịp tim thai bất thường; không dùng khi sẹo tử cung; chờ ít nhất 4 giờ sau liều cuối mới oxytocin |
-| Misoprostol đặt âm đạo | Chỉ khi ối còn nguyên: 25 microgam mỗi 6 giờ theo WHO, hoặc mỗi 3 đến 6 giờ theo ACOG; hội chẩn cấp cao trước liều thứ 5 trong 24 giờ hoặc khi chưa có cơn co đều sau 24 giờ | Như trên, không dùng khi sẹo tử cung, không đặt mới sau vỡ ối; chờ ít nhất 4 giờ sau liều cuối mới oxytocin |
-| Dinoprostone dụng cụ đặt âm đạo | Chỉ đặt khi ối còn nguyên: 10 mg giải phóng khoảng 0,3 mg/giờ, nằm nghỉ 2 giờ sau đặt, tối đa 12 giờ, chờ ít nhất 30 phút sau rút mới oxytocin theo nhãn dụng cụ, cơ sở theo nhãn oxytocin WHO-PQ chờ ít nhất 6 giờ sau prostaglandin âm đạo | Rút ngay khi đủ 12 giờ, vào pha hoạt động, trước bấm ối, ối vỡ tự nhiên, cơn co quá mức, cơn co kéo dài hoặc tăng trương lực, hoặc thai suy, rồi kiểm tra miếng chứa thuốc đã ra đủ; không dùng khi sẹo tử cung hoặc từ 6 lần mang thai đủ tháng trước |
+| Misoprostol uống | 25 microgam mỗi 2 giờ, tối đa 8 liều hoặc 200 microgam trong 24 giờ; nhánh dùng được khi ối đã vỡ nếu không sẹo và phác đồ cơ sở cho phép | Cơn co đều, cơn co quá mức, nhịp tim thai bất thường; không dùng khi sẹo tử cung; chờ ít nhất 4 giờ sau liều uống cuối mới oxytocin theo khung MSF và nhiều phác đồ |
+| Misoprostol đặt âm đạo | Chỉ khi ối còn nguyên: 25 microgam mỗi 6 giờ theo WHO, hoặc mỗi 3 đến 6 giờ theo ACOG; hội chẩn cấp cao trước liều thứ 5 trong 24 giờ hoặc khi chưa có cơn co đều sau 24 giờ | Như trên, không dùng khi sẹo tử cung, không đặt mới sau vỡ ối; chờ ít nhất 6 giờ sau liều đặt âm đạo cuối mới oxytocin theo nhãn WHO-PQ 2025, mốc 4 giờ chỉ là khung misoprostol uống |
+| Dinoprostone dụng cụ đặt âm đạo | Chỉ đặt khi ối còn nguyên: 10 mg giải phóng khoảng 0,3 mg/giờ, nằm nghỉ 2 giờ sau đặt, tối đa 12 giờ, chờ ít nhất 30 phút sau rút mới oxytocin theo nhãn dụng cụ, cơ sở theo nhãn oxytocin WHO-PQ tháng 3 năm 2025 chờ ít nhất 6 giờ sau bất kỳ prostaglandin âm đạo nào | Rút ngay khi đủ 12 giờ, vào pha hoạt động, trước bấm ối, ối vỡ tự nhiên, cơn co quá mức, cơn co kéo dài hoặc tăng trương lực, hoặc thai suy, rồi kiểm tra miếng chứa thuốc đã ra đủ; không dùng khi sẹo tử cung hoặc từ 6 lần mang thai đủ tháng trước |
 | Dinoprostone gel cổ tử cung | Chỉ khi phác đồ cơ sở theo nhãn đã chốt, NICE không ủng hộ dạng trong ống cổ tử cung: 0,5 mg, nằm ngửa 15 đến 30 phút, lặp 0,5 mg sau 6 giờ nếu chưa đáp ứng, tối đa 1,5 mg trong 24 giờ, chờ 6 đến 12 giờ sau liều cuối mới oxytocin | Không lấy bỏ hoàn toàn được; không dùng khi sẹo tử cung, từ 6 lần mang thai đủ tháng trước, cơn co cường tính hoặc tăng trương lực, tiền sử đẻ khó hoặc đẻ chấn thương |
 | Dinoprostone gel âm đạo, nhãn tại Anh | Chỉ đặt khi ối còn nguyên theo khung bài: mang thai lần đầu Bishop từ 4 điểm trở xuống liều đầu 2 mg, người khác 1 mg; sau 6 giờ lặp 1 mg nếu cơn co chưa đủ hoặc 2 mg nếu đáp ứng rất ít; tối đa 4 mg ở nhóm đầu, 3 mg ở người khác; nằm nghỉ ít nhất 30 phút; chờ oxytocin ít nhất 6 giờ | Không lấy bỏ hoàn toàn được; không khuyến cáo khi sẹo hoặc phẫu thuật tử cung lớn, bất tương xứng đầu chậu, ngôi bất thường, thai suy từ trước, đẻ khó hoặc đẻ chấn thương trước, viêm vùng chậu chưa điều trị đủ, rau tiền đạo hoặc ra máu không rõ, bệnh tim, phổi, thận hoặc gan đang hoạt động |
 | Dinoprostone gel âm đạo, nhãn tại Canada | Thai đủ tháng hoặc gần đủ tháng, cổ tử cung thuận lợi, đơn thai, ngôi đầu, ối còn nguyên; liều đầu 1 mg, sau 6 giờ lặp 1 lần 1 hoặc 2 mg tùy đáp ứng; nằm 30 phút; chờ oxytocin 12 đến 24 giờ | Không lấy bỏ hoàn toàn được; chống chỉ định khi quá mẫn, sẹo hoặc phẫu thuật tử cung lớn, bất tương xứng đầu chậu, đẻ khó hoặc đẻ chấn thương trước, từ 6 lần mang thai đủ tháng trước, thai suy từ trước, tử cung căng quá mức, tăng trương lực, không có bác sĩ chịu trách nhiệm hiện diện, ối vỡ hoặc nghi nhiễm trùng, đầu chưa lọt, ra máu không rõ, ngôi bất thường, bệnh lý cản đẻ đường âm đạo, bất thường bánh rau hoặc dây rốn, viêm vùng chậu chưa điều trị đủ, bệnh tim, phổi, thận hoặc gan đang hoạt động; không dùng đồng thời thuốc gây co khác |
@@ -1191,8 +1228,8 @@ Chuyển dạ đã bắt đầu, tiến triển chậm
 | Phương pháp cơ học và thuốc truyền | Cách dùng tóm tắt | Khi nào dừng |
 |---|---|---|
 | Bóng cổ tử cung | Chỉ đặt khi ối còn nguyên: bóng đơn Foley thường bơm 30 đến 50 mL, thường khoảng 12 giờ, không quá 24 giờ, phối hợp prostaglandin chỉ với bóng đơn khi không sẹo; bóng đôi Cook 40 mL bóng tử cung rồi 20 mL bóng âm đạo, thêm tới tối đa 80 mL mỗi bóng, không quá 12 giờ, không phối hợp prostaglandin | Bóng rơi, ối vỡ thì xì và tháo bóng đôi, nhiễm trùng, nhịp tim thai bất thường; Cook chống chỉ định khi đang hoặc sắp dùng prostaglandin, rau tiền đạo, mạch máu tiền đạo, rau xuyên thành, ngôi ngang hoặc mông, sa dây rốn, rạch tử cung xuyên thành, bất thường khung chậu, herpes hoạt động, ung thư cổ xâm lấn, nhịp thai bất thường, bệnh tim mẹ, đa thai, đa ối, ngôi trên eo khung chậu, tăng huyết áp nặng, chống chỉ định khởi phát hoặc ối vỡ; an toàn Cook trên sẹo đoạn dưới chưa thiết lập nên sẹo ưu tiên bóng đơn Foley |
-| Oxytocin liều thấp | Bắt đầu 0,5 đến 2, tăng 1 đến 2 miliđơn vị/phút mỗi 15 đến 40 phút theo ACOG hoặc ít nhất 20 phút theo nhãn; nhãn tối đa 20 miliđơn vị/phút, vượt 20 bắt buộc cấp cao khám lại; 1 sẹo đoạn dưới, sẹo không rõ loại nghi ngờ thấp, đúng 2 sẹo đoạn dưới đã duyệt, sinh nhiều lần từ 5 lần đẻ, đa thai hoặc đa ối tối đa 15 miliđơn vị/phút và tăng cách ít nhất 30 phút, ngoại lệ thai thứ hai tăng 2,5 miliđơn vị/phút mỗi 5 phút vẫn trần 15 theo mục 5.9, cơ sở theo nhãn chặt thì không dùng cho đa thai, đa ối, sinh nhiều lần | Từ 5 cơn kèm nhịp bất thường, tăng trương lực hoặc thai suy là dừng ngay và rút dụng cụ đặt; đúng 5 cơn nhịp bình thường giữ nguyên liều, không tăng, kéo dài đủ 20 phút thì giảm hoặc dừng và rút dụng cụ đặt; trên 5 cơn nhịp bình thường giảm liều hoặc tạm dừng và rút dụng cụ đặt ngay; trên 2 lần mổ, sẹo dọc thân, hoặc sẹo không rõ loại nghi ngờ cao hay không phân tầng được thì không dùng trong chuyển dạ theo mục 3.3 |
-| Oxytocin liều cao | Bắt đầu khoảng 6, tăng 3 đến 6 miliđơn vị/phút mỗi 15 đến 40 phút; vượt 20 bắt buộc cấp cao khám lại | Không dùng khi sẹo tử cung, đa thai, đa ối, sinh nhiều lần từ 5 lần đẻ trở lên hoặc thai dự trữ kém |
+| Oxytocin liều thấp | Bắt đầu 0,5 đến 2, tăng 1 đến 2 miliđơn vị/phút mỗi 15 đến 40 phút theo ACOG; khung nhãn WHO-PQ 2025 bắt đầu 2,5 miliđơn vị/phút, tăng bước 2,5 mỗi 30 phút tới 3 cơn trong 10 phút, mỗi cơn 40 giây, đổi nồng độ ở 15 miliđơn vị/phút rồi tăng bước 5 mỗi 30 phút tới 30, mang thai từ lần thứ 2 trở lên (multigravida) chưa đạt cơn co tốt ở 30 thì sắp xếp mổ, mang thai lần đầu (primigravida) sau 30 phút ở 30 miliđơn vị/phút chưa đạt cơn co tốt thì đổi nồng độ lên 10 đơn vị trong 500 mL, chỉnh tốc độ 40 miliđơn vị/phút, tăng sau 30 phút tới tối đa 60 miliđơn vị/phút và sau 1 giờ ở liều tối đa chưa đạt cơn co tốt thì sắp xếp mổ, không còn trần nhãn 20 hay mốc tổng 5 đơn vị; cấp cao khám và quyết định trước khi tăng qua 20 miliđơn vị/phút, mốc vận hành của bài, không phải trần nhãn WHO-PQ, chưa có cấp cao khám thì không tăng qua 20; 1 sẹo đoạn dưới, sẹo không rõ loại nghi ngờ thấp, đúng 2 sẹo đoạn dưới đã duyệt, sinh nhiều lần từ 5 lần đẻ, đa thai hoặc đa ối tối đa 15 miliđơn vị/phút và tăng cách ít nhất 30 phút, ngoại lệ thai thứ hai bắt đầu/khởi động lại cố định 2,5 miliđơn vị/phút, tăng 2,5 mỗi 5 phút, vẫn trần 15 theo mục 5.9, không áp máy móc giảm ít nhất một nửa nhưng đủ 3 điều kiện nếu trước đó quá mức, cơ sở theo nhãn chặt thì không dùng cho đa thai, đa ối, sinh nhiều lần | Đơn ghi khung đang theo theo câu chuẩn ở mục 5.7: từ 5 cơn kèm nhịp bất thường, nhịp tim thai dưới 100 hay trên 180 lần mỗi phút, tăng trương lực hoặc thai suy là dừng ngay ở cả 2 khung và rút dụng cụ đặt; khung nhãn WHO-PQ 2025 dừng hẳn ngay khi trên 5 cơn trong 10 phút, cơn dài hơn 60 giây, hoặc nhịp tim thai dưới 100 hay trên 180 lần mỗi phút, và bắt đầu ít nhất 6 giờ sau bất kỳ prostaglandin âm đạo nào; chỉ khung ACOG/bài, khi nhịp tim thai bình thường, mới giữ nguyên liều ở đúng 5 cơn, không tăng, kéo dài đủ 20 phút thì giảm hoặc dừng và rút dụng cụ đặt, trên 5 cơn nhịp bình thường thì giảm liều hoặc tạm dừng và rút dụng cụ đặt ngay, và cơn dài hơn 60 giây tới 2 phút (từ 61 giây) nhịp bình thường thì không tăng liều, đánh giá sát ngay, cơn lặp lại, kéo dài thêm hoặc tử cung không giãn hết mới giảm liều hoặc tạm dừng và rút dụng cụ đặt dinoprostone ngay, thai thứ hai theo cùng điều kiện này; trên 2 lần mổ, sẹo dọc thân, hoặc sẹo không rõ loại nghi ngờ cao hay không phân tầng được thì không dùng trong chuyển dạ theo mục 3.3 |
+| Oxytocin liều cao | Bắt đầu khoảng 6, tăng 3 đến 6 miliđơn vị/phút mỗi 15 đến 40 phút; cấp cao khám và quyết định trước khi tăng qua 20 miliđơn vị/phút, mốc vận hành của bài, không phải trần nhãn WHO-PQ, chưa có cấp cao khám thì không tăng qua 20 | Không dùng khi sẹo tử cung, đa thai, đa ối, sinh nhiều lần từ 5 lần đẻ trở lên hoặc thai dự trữ kém |
 | Terbutaline giảm co cấp | 0,25 mg tiêm dưới da khi nhịp tim thai bất thường còn tồn tại sau khi dừng thuốc gây co, lặp 1 lần duy nhất sau 15 phút nếu còn lo ngại sức khỏe thai, tổng 0,5 mg trong đợt cấp; chống chỉ định quá mẫn amin cường giao cảm, khi bị cấm thì glyceryl trinitrat 200 microgam tĩnh mạch bolus hoặc 400 microgam xịt dưới lưỡi theo NHS | Không trì hoãn mổ khi băng huyết, nghi bong rau, vỡ tử cung hoặc sa dây rốn; thận trọng bệnh tim, loạn nhịp, tăng huyết áp nặng, cường giáp, đái tháo đường; không dùng đồng thời thuốc cường giao cảm khác; theo dõi mạch, huyết áp, đau ngực, khó thở, phù phổi, đường huyết, kali khi có nguy cơ |
 
 &emsp;Bảng này là khung học tập rút từ ACOG và WHO, không thay phác đồ cơ sở điều trị [NGOÀI ABSTRACT].
@@ -1285,13 +1322,13 @@ Chuyển dạ đã bắt đầu, tiến triển chậm
 
 &emsp;**Phân tích mốc 2:** Đây là cơn co quá mức kèm nhịp tim thai bất thường, nguy cơ thai thiếu oxy do mất khoảng nghỉ.
 
-&emsp;**Xử trí mốc 2:** Dừng oxytocin ngay, nghiêng trái, truyền dịch, gọi bác sĩ cấp cao, chuẩn bị phòng mổ trong lúc đánh giá hồi phục.
+&emsp;**Xử trí mốc 2:** Dừng oxytocin ngay ở cả 2 khung, vì trên 5 cơn kèm nhịp giảm muộn lặp lại không được giảm liều thay dừng, nghiêng trái, truyền dịch, gọi bác sĩ cấp cao, chuẩn bị phòng mổ trong lúc đánh giá hồi phục; nếu nhịp tim thai dưới 100 hay trên 180 lần mỗi phút, hoặc cơ sở theo khung nhãn WHO-PQ 2025 mà cơn dài hơn 60 giây, cũng dừng hẳn ngay theo câu chuẩn ở mục 5.7. Nếu thay vào đó chỉ có 1 cơn 75 giây nhịp bình thường thì khung WHO-PQ vẫn dừng hẳn ngay, còn khung ACOG/bài không tăng liều, đánh giá sát ngay và chỉ giảm liều hoặc tạm dừng kèm rút dụng cụ đặt khi cơn lặp lại, kéo dài thêm hoặc tử cung không giãn hết; cơn 75 giây kèm nhịp bất thường thì dừng ngay ở cả 2 khung.
 
 &emsp;**Mốc 3:** Sau 15 phút dừng thuốc, cơn co còn 3 cơn trong 10 phút, nhịp tim thai trở về bình thường, cổ tử cung mở 8 cm.
 
 &emsp;**Phân tích mốc 3:** Thai hồi phục khi khoảng nghỉ trở lại, và cổ tử cung vẫn đang tiến, nên chưa cần mổ cấp cứu.
 
-&emsp;**Xử trí mốc 3:** Khởi động lại oxytocin ở 6 miliđơn vị mỗi phút, thấp hơn rõ liều gây biến cố, theo dõi liên tục và đánh giá lại thường xuyên.
+&emsp;**Xử trí mốc 3:** Sau khi cấp cao khám lại và cơn co cùng nhịp tim thai đã bình thường, khởi động lại oxytocin ở 6 miliđơn vị mỗi phút, giảm hơn một nửa so với liều 14 miliđơn vị mỗi phút gây biến cố, ghi lại khung đang theo trong đơn, theo dõi liên tục và đánh giá lại thường xuyên.
 
 &emsp;**Mốc 4:** Sau 2 giờ, cổ tử cung mở hết, đầu lọt +2, rặn 40 phút đẻ thường, trẻ khóc tốt.
 
@@ -1347,9 +1384,9 @@ Chuyển dạ đã bắt đầu, tiến triển chậm
 - Tăng oxytocin chậm, vì trạng thái ổn định cần khoảng 40 phút.
 - Đạt cơn co mục tiêu rồi thì giữ liều, không tăng vì sốt ruột.
 - Tính đồng hồ ngừng tiến triển từ lúc cơn co đủ, không từ lúc bắt đầu truyền.
-- Từ 5 cơn trong 10 phút trở lên kèm nhịp tim thai bất thường, hoặc tăng trương lực hay thai suy, là dừng thuốc và rút dụng cụ đặt trước, bàn luận sau; đúng 5 cơn nhịp bình thường thì giữ nguyên liều, không tăng, kéo dài đủ 20 phút thì giảm hoặc dừng và rút dụng cụ đặt; trên 5 cơn nhịp bình thường thì giảm liều hoặc tạm dừng và rút dụng cụ đặt ngay.
-- Vượt 20 miliđơn vị oxytocin mỗi phút là gọi bác sĩ cấp cao khám lại, không chờ tới 30.
-- Khởi động lại oxytocin sau cơn co quá mức ở liều thấp hơn rõ rệt.
+- Ghi khung đang theo trong đơn và theo câu chuẩn điểm dừng ở mục 5.7: từ 5 cơn trong 10 phút trở lên kèm nhịp tim thai bất thường, nhịp tim thai dưới 100 hay trên 180 lần mỗi phút, hoặc tăng trương lực hay thai suy, là dừng thuốc ngay ở cả 2 khung và rút dụng cụ đặt trước, bàn luận sau; khung nhãn WHO-PQ 2025 dừng hẳn ngay khi trên 5 cơn trong 10 phút hoặc cơn dài hơn 60 giây dù nhịp tim thai bình thường; chỉ khung ACOG/bài, khi nhịp tim thai bình thường, mới giữ nguyên liều ở đúng 5 cơn, không tăng, kéo dài đủ 20 phút thì giảm hoặc dừng và rút dụng cụ đặt, trên 5 cơn nhịp bình thường thì giảm liều hoặc tạm dừng và rút dụng cụ đặt ngay, và cơn dài hơn 60 giây tới 2 phút (từ 61 giây) nhịp bình thường thì không tăng liều, đánh giá sát ngay, cơn lặp lại, kéo dài thêm hoặc tử cung không giãn hết mới giảm liều hoặc tạm dừng và rút dụng cụ đặt dinoprostone ngay, thai thứ hai theo cùng điều kiện này.
+- Đang ở 20 miliđơn vị oxytocin mỗi phút mà chưa đủ cơn co và chưa có cấp cao khám thì không tăng qua 20; gọi bác sĩ cấp cao khám và quyết định trước khi tăng qua 20 theo mốc vận hành của bài, không phải trần nhãn WHO-PQ, không chờ tới 30; nhãn WHO-PQ 2025 không còn trần 20 hay mốc tổng 5 đơn vị, trần nhãn là 30 ở mang thai từ lần thứ 2 trở lên (multigravida) và 60 ở mang thai lần đầu (primigravida), nhóm sẹo được xét vẫn tối đa 15.
+- Chỉ khởi động lại oxytocin thường quy sau cơn co quá mức khi cơn co và nhịp tim thai đã bình thường và cấp cao đã khám lại, ở liều giảm ít nhất một nửa so với liều gây biến cố; ngoại lệ thai thứ hai ở mục 5.9 khởi động lại cố định 2,5 miliđơn vị mỗi phút, tăng 2,5 mỗi 5 phút, trần 15, không áp máy móc giảm ít nhất một nửa, nhưng vẫn đủ 3 điều kiện trên nếu trước đó quá mức.
 - Khám lại ngôi, thế, độ lọt và bàng quang trước mỗi lần tăng liều lớn.
 - Pha tiềm thời chậm không phải chỉ định mổ nếu mẹ con ổn định.
 - Giai đoạn 2 cần khám trực tiếp bởi người có kinh nghiệm trước khi quyết định thủ thuật hay mổ.
@@ -1388,7 +1425,7 @@ Chuyển dạ đã bắt đầu, tiến triển chậm
 
 | Biến cố cần nhớ | Mốc cảnh báo | Việc làm ngay |
 |---|---|---|
-| Cơn co quá mức | Từ 5 cơn trong 10 phút trở lên kèm nhịp bất thường, hoặc hơn 5 cơn theo cửa sổ FIGO và ACOG | **Nhịp bất thường hoặc giảm muộn lặp lại: dừng thuốc ngay và rút dụng cụ đặt**; đúng 5 cơn nhịp bình thường: giữ nguyên liều, không tăng, kéo dài đủ 20 phút thì giảm hoặc dừng và rút dụng cụ đặt; trên 5 cơn nhịp bình thường: giảm liều hoặc tạm dừng và rút dụng cụ đặt ngay; tăng trương lực hoặc thai suy: dừng thuốc và rút dụng cụ đặt; hồi sức và đánh giá lại nhịp tim thai |
+| Cơn co quá mức | Từ 5 cơn trong 10 phút trở lên kèm nhịp bất thường, hơn 5 cơn theo cửa sổ FIGO và ACOG, cơn dài hơn 60 giây, hoặc nhịp tim thai dưới 100 hay trên 180 lần mỗi phút | **Nhịp bất thường, giảm muộn lặp lại, tim thai dưới 100 hay trên 180, tăng trương lực hoặc thai suy: dừng thuốc ngay ở cả 2 khung và rút dụng cụ đặt**; **khung WHO-PQ: trên 5 cơn hoặc cơn trên 60 giây là dừng hẳn ngay**; chỉ khung ACOG/bài, nhịp bình thường: đúng 5 cơn giữ nguyên liều, không tăng, kéo dài đủ 20 phút thì giảm hoặc dừng và rút dụng cụ đặt, trên 5 cơn giảm liều hoặc tạm dừng và rút dụng cụ đặt ngay, cơn dài hơn 60 giây tới 2 phút (từ 61 giây) nhịp bình thường thì không tăng liều, đánh giá sát ngay, cơn lặp lại, kéo dài thêm hoặc tử cung không giãn hết mới giảm liều hoặc tạm dừng và rút dụng cụ đặt ngay, thai thứ hai theo cùng điều kiện này; đơn ghi khung đang theo, hồi sức và đánh giá lại nhịp tim thai, xem câu chuẩn ở mục 5.7 |
 | Giai đoạn 2 kéo dài | Rặn hơn 3 giờ con so, hơn 2 giờ con rạ | Khám cấp cao, xét thủ thuật hoặc mổ |
 | Bishop chưa thuận lợi | Từ 6 điểm trở xuống | Làm chín cổ tử cung trước |
 | Bishop vùng quyết định | 7 đến 8 điểm, đúng 8 vẫn thuộc vùng này | Theo khung cơ sở đã chốt: NICE trên 6 điểm bấm ối kèm oxytocin, ACOG chưa trên 8 điểm nên cân nhắc làm chín |
@@ -1406,7 +1443,7 @@ Chuyển dạ đã bắt đầu, tiến triển chậm
 
 &emsp;Bấm ối mạnh về tăng hiệu quả cơn co và đánh giá nước ối, yếu về nguy cơ sa dây rốn và nhiễm trùng nếu làm quá sớm.
 
-&emsp;Phối hợp bóng đơn Foley với misoprostol hoặc oxytocin khi ối còn nguyên mạnh về rút ngắn thời gian tới đẻ, yếu về phức tạp theo dõi và chồng tác dụng gây cơn co quá mức; liều thuốc không đổi, chờ oxytocin ít nhất 4 giờ sau misoprostol cuối, có sẹo tử cung thì không phối hợp bóng với prostaglandin, và bóng đôi Cook không phối hợp prostaglandin trong mọi trường hợp.
+&emsp;Phối hợp bóng đơn Foley với misoprostol hoặc oxytocin khi ối còn nguyên mạnh về rút ngắn thời gian tới đẻ, yếu về phức tạp theo dõi và chồng tác dụng gây cơn co quá mức; liều thuốc không đổi, chờ oxytocin theo đường dùng, ít nhất 4 giờ sau misoprostol uống cuối theo khung MSF và nhiều phác đồ hoặc ít nhất 6 giờ sau misoprostol đặt âm đạo cuối theo nhãn WHO-PQ 2025, có sẹo tử cung thì không phối hợp bóng với prostaglandin, và bóng đôi Cook không phối hợp prostaglandin trong mọi trường hợp.
 
 &emsp;Không phương pháp nào thắng mọi tiêu chí, nên bảng so sánh này dùng để cá thể hóa, không dùng để xếp hạng tuyệt đối.
 
@@ -1414,7 +1451,7 @@ Chuyển dạ đã bắt đầu, tiến triển chậm
 
 &emsp;Đáp ứng tốt của làm chín cổ tử cung là Bishop tăng, nhất là độ mở và độ xóa tăng, đầu lọt thêm.
 
-&emsp;Đáp ứng tốt của oxytocin là cơn co đạt 3 đến 5 cơn trong 10 phút, cổ tử cung mở thêm và đầu lọt thêm, nhịp tim thai vẫn bình thường.
+&emsp;Đáp ứng tốt của oxytocin theo khung ACOG/bài là cơn co đạt 3 đến 5 cơn trong 10 phút, còn khung nhãn WHO-PQ 2025 nhắm 3 cơn trong 10 phút, mỗi cơn 40 giây, cổ tử cung mở thêm và đầu lọt thêm, nhịp tim thai vẫn bình thường.
 
 &emsp;Đáp ứng xấu là cơn co quá mức, nhịp tim thai bất thường, đau liên tục, ra máu, sốt, hoặc cổ tử cung không đổi dù cơn co đủ đủ lâu.
 
@@ -1438,7 +1475,9 @@ Chuyển dạ đã bắt đầu, tiến triển chậm
 
 &emsp;**Vì sao đang truyền thuốc lại phải dừng thuốc?**
 
-&emsp;Dừng thuốc khi cơn co quá dày giúp thai hồi phục oxy giữa các cơn co, sau đó có thể truyền lại liều thấp hơn nếu an toàn.
+&emsp;Dừng hoặc giảm thuốc khi cơn co quá dày hay quá dài giúp thai hồi phục oxy giữa các cơn co. Nhịp tim thai bất thường thì dừng ngay ở cả 2 khung; khung nhãn WHO-PQ 2025 còn dừng hẳn ngay khi trên 5 cơn trong 10 phút hoặc cơn dài hơn 60 giây dù nhịp bình thường, còn khung ACOG/bài khi nhịp bình thường thì trên 5 cơn giảm liều hoặc tạm dừng và rút dụng cụ đặt ngay, đúng 5 cơn giữ nguyên liều, không tăng và đánh giá sát, nhưng đúng 5 cơn kéo dài đủ 20 phút thì giảm hoặc dừng thuốc và rút dụng cụ đặt, cơn dài 61 giây tới 2 phút không tăng liều, đánh giá sát ngay và chỉ giảm liều hoặc tạm dừng kèm rút dụng cụ đặt khi cơn lặp lại, kéo dài thêm hoặc tử cung không giãn hết; thai thứ hai theo cùng điều kiện này.
+
+&emsp;Sau đó chỉ truyền lại thường quy ở liều giảm ít nhất một nửa so với liều gây biến cố khi cơn co và nhịp tim thai đã bình thường, cấp cao đã khám lại và việc truyền lại an toàn; ngoại lệ thai thứ hai ở mục 5.9 khởi động lại cố định 2,5 miliđơn vị mỗi phút, tăng 2,5 mỗi 5 phút, trần 15, không áp máy móc giảm ít nhất một nửa, nhưng vẫn đủ 3 điều kiện là cơn co bình thường, nhịp tim thai bình thường và cấp cao đã khám lại nếu trước đó quá mức.
 
 &emsp;**Khi nào phải chuyển sang mổ?**
 
@@ -1452,8 +1491,10 @@ Chuyển dạ đã bắt đầu, tiến triển chậm
 2. Chỉ khởi phát khi lợi ích kết thúc thai kỳ lớn hơn nguy cơ chờ tiếp.
 3. Bishop từ 6 điểm trở xuống cần làm chín, 7 đến 8 điểm là vùng quyết định theo khung cơ sở, trên 8 điểm đi thẳng gây cơn co; ối đã vỡ thì không đặt mới bóng, dụng cụ đặt, gel hay misoprostol âm đạo mà đi oxytocin hoặc misoprostol uống khi không sẹo và phác đồ cơ sở cho phép.
 4. Sẹo tử cung thì prostaglandin chống chỉ định; cổ chưa thuận lợi và ối nguyên ưu tiên bóng đơn Foley, ối vỡ không đặt bóng mới, và oxytocin trên sẹo theo câu chuẩn ở mục 3.3 với trần 15 miliđơn vị mỗi phút ở nhóm được xét, không dùng khung liều cao cho nhóm nguy cơ.
-5. Oxytocin chỉnh liều chậm, mục tiêu 3 đến 5 cơn trong 10 phút, vượt 20 miliđơn vị mỗi phút thì cấp cao khám lại.
-6. Từ 5 cơn trong 10 phút trở lên kèm nhịp tim thai bất thường, hoặc tăng trương lực hay thai suy, là dừng thuốc ngay và rút dụng cụ đặt, đúng 5 cơn nhịp bình thường thì giữ nguyên liều và kéo dài đủ 20 phút thì giảm hoặc dừng và rút dụng cụ đặt, trên 5 cơn nhịp bình thường thì giảm liều hoặc tạm dừng và rút dụng cụ đặt ngay.
+5. Oxytocin chỉnh liều chậm, mục tiêu khung ACOG/bài 3 đến 5 cơn trong 10 phút, cấp cao khám và quyết định trước khi tăng qua 20 miliđơn vị/phút theo mốc vận hành của bài, không phải trần nhãn WHO-PQ, chưa có cấp cao khám thì không tăng qua 20.
+   - Nhãn WHO-PQ 2025: bắt đầu 2,5, bước 2,5 mỗi 30 phút tới 3 cơn 40 giây, đổi nồng độ ở 15, bước 5 tới 30, mang thai từ lần thứ 2 trở lên (multigravida) chưa đạt ở 30 thì mổ, mang thai lần đầu (primigravida) sau 30 phút ở 30 chưa đạt cơn co tốt thì đổi nồng độ lên 10 đơn vị trong 500 mL, chỉnh tốc độ 40, tăng sau 30 phút tới tối đa 60 miliđơn vị/phút, 1 giờ ở liều tối đa chưa đạt cơn co tốt thì mổ.
+   - Khung nhãn WHO-PQ 2025 dừng hẳn ngay khi trên 5 cơn trong 10 phút, cơn dài hơn 60 giây, hoặc nhịp tim thai dưới 100 hay trên 180 lần mỗi phút, không giảm liều thay dừng; chờ prostaglandin âm đạo ít nhất 6 giờ.
+6. Đơn ghi khung đang theo theo câu chuẩn điểm dừng ở mục 5.7: từ 5 cơn trong 10 phút trở lên kèm nhịp tim thai bất thường, nhịp tim thai dưới 100 hay trên 180 lần mỗi phút, hoặc tăng trương lực hay thai suy, là dừng thuốc ngay ở cả 2 khung và rút dụng cụ đặt; khung nhãn WHO-PQ 2025 dừng hẳn ngay khi trên 5 cơn hoặc cơn dài hơn 60 giây dù nhịp bình thường; chỉ khung ACOG/bài, khi nhịp bình thường, mới giữ nguyên liều ở đúng 5 cơn, không tăng liều và đánh giá sát, kéo dài đủ 20 phút thì giảm hoặc dừng và rút dụng cụ đặt, trên 5 cơn thì giảm liều hoặc tạm dừng và rút dụng cụ đặt ngay, và cơn dài hơn 60 giây tới 2 phút (từ 61 giây) nhịp bình thường thì không tăng liều, đánh giá sát ngay, cơn lặp lại, kéo dài thêm hoặc tử cung không giãn hết mới giảm liều hoặc tạm dừng và rút dụng cụ đặt dinoprostone ngay, thai thứ hai theo cùng điều kiện này.
 7. Pha hoạt động bắt đầu ở 6 cm theo ACOG và dữ liệu Zhang.
 8. Ngừng tiến triển pha hoạt động cần 4 giờ cơn co đủ hoặc 6 giờ tăng co chưa đủ, ối đã vỡ, từ 6 cm.
 9. Khởi phát không thành công theo NICE là chuyển dạ không bắt đầu sau 1 chu trình điều trị, theo định nghĩa nghiên cứu là mổ dưới 6 cm sau ít nhất 12 giờ oxytocin từ khi ối vỡ, còn ACOG 2024 là tiếp tục ít nhất 12 đến 18 giờ sau vỡ ối khi mẹ và thai cho phép và cá thể hóa qua 18 giờ, không phải mốc mổ bắt buộc ở 12 giờ hay trần cứng ở 18 giờ.
@@ -1473,7 +1514,7 @@ Chuyển dạ đã bắt đầu, tiến triển chậm
 
 &emsp;Ảnh hiệp hội trong bài là ảnh WHO, các ảnh còn lại lấy từ tạp chí, bệnh viện, trường đại học, tổ chức y tế và tài liệu giáo dục mở, caption ghi nguồn từng ảnh, ảnh bóng đúng nội dung nằm ở mục phương pháp cơ học.
 
-&emsp;Liều gel dinoprostone theo từng dạng, khoảng chờ oxytocin theo nhãn sản phẩm, trần nhãn oxytocin và liều lặp terbutaline được dạy theo nhãn thuốc và phác đồ cấp cứu đã đối chiếu, nhưng sản phẩm tại từng cơ sở có thể khác nhãn nên đơn phải ghi đúng dạng thuốc và khoảng chờ của sản phẩm đang dùng.
+&emsp;Liều gel dinoprostone theo từng dạng, khoảng chờ oxytocin theo nhãn sản phẩm, khung nhãn oxytocin WHO-PQ tháng 3 năm 2025 và liều lặp terbutaline được dạy theo nhãn thuốc và phác đồ cấp cứu đã đối chiếu, nhưng sản phẩm tại từng cơ sở có thể khác nhãn nên đơn phải ghi đúng dạng thuốc và khoảng chờ của sản phẩm đang dùng; riêng trần liều của nhãn WHO-PQ phân nhóm theo lần mang thai, primigravida và multigravida, không đồng nghĩa con so và con rạ theo lần sinh, ví dụ G2P0 thuộc nhóm multigravida với trần 30 miliđơn vị mỗi phút.
 
 &emsp;Kiểm tra trích dẫn tự động cho 20 cảnh báo và 0 lỗi chặn, liệt kê đầy đủ theo số thứ tự dưới đây để người học biết nguồn nào chưa đối chiếu toàn văn.
 
@@ -1535,9 +1576,9 @@ Chuyển dạ đã bắt đầu, tiến triển chậm
 
 16. **NICE NG207, Inducing labour, cập nhật 05/2026, ngưỡng Bishop và tăng co tử cung.** https://www.nice.org.uk/guidance/ng207/chapter/Recommendations
 17. **WHO Labour Care Guide 2021, biểu đồ bắt đầu ghi từ 5 cm và ngưỡng cảnh báo cơn co.** http://who.int/docs/default-source/reproductive-health/maternal-health/who-labour-care-guide.pdf
-18. **Médecins Sans Frontières, Medical Guidelines mục 7.3 Labour induction, 7.4 The use of oxytocin during labour, 6.2 Twin pregnancy và 5.4 Prolapsed cord, liều misoprostol, bóng, trần oxytocin nhóm đặc biệt, chống chỉ định từ 2 lần mổ hoặc sẹo dọc thân đã biết, thai thứ hai và xử trí sa dây rốn.** https://medicalguidelines.msf.org/en/viewport/ONC/english/7-3-labour-induction-51417509.html
+18. **Médecins Sans Frontières, Medical Guidelines mục 7.3 Labour induction, 7.4 The use of oxytocin during labour, 6.2 Twin pregnancy và 5.4 Prolapsed cord, liều misoprostol, bóng, trần oxytocin nhóm đặc biệt, chống chỉ định từ 2 lần mổ hoặc sẹo dọc thân đã biết, thai thứ hai và xử trí sa dây rốn.** https://medicalguidelines.msf.org/en/viewport/ONC/english/7-3-labour-induction-51417509.html và mục 7.4 https://medicalguidelines.msf.org/en/viewport/ONC/english/7-4-the-use-of-oxytocin-during-labour-51417519.html
 19. **NHS Swansea Bay, Protocol for management of Hyperstimulation of uterus, duyệt 04/2024, terbutaline lặp sau 15 phút và glyceryl trinitrat thay thế.** https://wisdom.nhs.wales/health-board-guidelines/swansea-bay-maternity-file/hyperstimulation-uterine-management-of/
-20. **Nhãn WHO-PQ oxytocin RH083, liều bắt đầu, trần 20 miliđơn vị mỗi phút, mục tiêu 3 đến 4 cơn, điều kiện chống chỉ định và mốc tổng 5 đơn vị.** https://extranet.who.int/prequal/sites/default/files/whopar_files/RH083part4.pdf
+20. **Nhãn WHO-PQ oxytocin RH083, bản tháng 3 năm 2025, liều bắt đầu 2,5 miliđơn vị mỗi phút, tăng bước 2,5 mỗi 30 phút, mục tiêu 3 cơn mỗi cơn 40 giây, đổi nồng độ ở 15, trần mang thai từ lần thứ 2 trở lên (multigravida) 30 và mang thai lần đầu (primigravida) 60, điểm dừng cơn co và nhịp tim thai, chờ ít nhất 6 giờ sau prostaglandin âm đạo, chống chỉ định.** https://extranet.who.int/prequal/sites/default/files/whopar_files/RH083part4v2_1.pdf
 21. **Nhãn Cervidil dinoprostone dụng cụ đặt, FDA sửa 01/2020, điểm rút dụng cụ và nằm nghỉ 2 giờ.** https://www.accessdata.fda.gov/drugsatfda_docs/label/2020/020411Orig1s031lbl.pdf
 22. **Nhãn Prepidil Gel dinoprostone gel cổ tử cung, liều, chống chỉ định theo dạng và khoảng chờ oxytocin.** https://labeling.pfizer.com/ShowLabeling.aspx?id=675
 23. **SmPC Prostin E2 Vaginal Gel tại Anh, sửa 21/06/2024, liều theo mang thai lần đầu và khoảng chờ oxytocin.** https://www.medicines.org.uk/emc/product/5356/smpc/print
