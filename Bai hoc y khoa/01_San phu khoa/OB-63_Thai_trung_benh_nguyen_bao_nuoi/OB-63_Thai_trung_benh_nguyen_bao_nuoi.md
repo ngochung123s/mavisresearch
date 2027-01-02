@@ -4,6 +4,16 @@
 
 ---
 
+> 🚨 **BOX ĐỎ — CẤP CỨU THAI TRỨNG VÀ GTN (chi tiết thuốc ở mục 8)**
+> 1. Chảy máu nhiều, mạch nhanh, huyết áp tụt: 2 đường truyền lớn, dự trù máu, hút nạo cấp cứu tại phòng mổ, không chờ đủ xét nghiệm.
+> 2. Khó thở, đau ngực, SpO2 giảm sau hút: oxy, ngừng dịch thừa, hồi sức, chụp phổi, nghĩ thuyên tắc nguyên bào nuôi hoặc phù phổi.
+> 3. Huyết áp từ 160/110 mmHg kéo dài, đau đầu, mờ mắt hoặc co giật trước 20 tuần: magie sulfat và hạ áp cấp ở mục 8, rồi lấy thai trứng nhanh.
+> 4. Mạch nhanh, run, sốt, suy tim: cường giáp do hCG, hội chẩn gây mê và nội tiết, propranolol hoặc esmolol ở mục 8 khi không cấm, không trì hoãn hút nạo để chờ bình giáp.
+> 5. Ra huyết bất thường kèm hCG dương tính sau sinh, sảy thai hoặc thai ngoài tử cung, ho ra máu, nhân âm đạo tím: nghĩ choriocarcinoma di căn, không sinh thiết nhân âm đạo.
+> 6. Đau đầu, yếu liệt, co giật ở GTN: chụp não khẩn, chuyển trung tâm nguyên bào nuôi, không tự hóa trị tại cơ sở thiếu hồi sức.
+> 7. hCG bình nguyên hoặc tăng đủ tiêu chuẩn FIGO ở mục 1.2: chẩn đoán GTN, phân giai đoạn và chấm điểm trước hóa trị tại trung tâm.
+> 8. Sốt, chảy máu hoặc viêm niêm mạc nặng trong hóa trị: công thức máu, gan, thận khẩn, giữ chu kỳ và hội chẩn trung tâm ngay.
+
 ## 0. TỔNG QUAN — VÌ SAO BÀI NÀY QUAN TRỌNG?
 
 &emsp;Thai trứng (hydatidiform mole) là thai kỳ bất thường do nguyên bào nuôi tăng sinh và gai nhau phù nề
@@ -51,6 +61,8 @@
 - Chuẩn bị hút nạo an toàn: máu, tuyến giáp, tiền sản giật, dự phòng băng huyết và thuyên tắc nguyên bào nuôi.
 - Theo dõi hCG sau hút nạo, tránh thai và nhận diện GTN theo tiêu chuẩn FIGO.
 - Phân tầng nguy cơ GTN và nguyên tắc hóa trị, chuyển trung tâm nguyên bào nuôi.
+
+**Hệ thuốc bài này theo:** thời điểm oxytocin, lịch hCG và hóa trị theo FIGO 2025; RCOG GTG38 lệch ở oxytocin và lịch toàn phần, hệ Anh lệch liều anti-D thì ghi ngay cạnh, không trộn hai hệ trong cùng y lệnh. Chống chỉ định đứng trước liều ở mục 8, người bị cấm thuốc đầu tay luôn có lối ra ghi sẵn.
 
 ### 0.1. Nền tảng tối thiểu cần dùng ngay
 
@@ -205,6 +217,29 @@
 
 &emsp;Ngưỡng điều trị theo FIGO: giai đoạn I đến III điểm dưới 7 là nguy cơ thấp, đơn hóa trị, điểm 5 đến 6 kháng thuốc nhiều hơn; **điểm từ 7 trở lên ở bất kỳ giai đoạn I, II hay III nào** (kể cả giai đoạn I điểm ≥7) và mọi giai đoạn IV là nguy cơ cao, đa hóa trị tại trung tâm nguyên bào nuôi. Không để trống giai đoạn I điểm ≥7: nhóm này đi nhánh nguy cơ cao như điểm ≥7 chung.
 
+| Yếu tố FIGO/WHO | 0 điểm | 1 điểm | 2 điểm | 4 điểm |
+|---|---|---|---|---|
+| Tuổi | Dưới 40 | Từ 40 trở lên |  |  |
+| Thai kỳ trước | Thai trứng | Sảy thai hoặc thai ngoài tử cung | Sinh đủ tháng |  |
+| Khoảng cách từ thai kỳ chỉ số, tháng | Dưới 4 | 4–6 | 7–12 | Trên 12 |
+| hCG trước điều trị, IU/L | Dưới 1.000 | Trên 1.000–10.000 | Trên 10.000–100.000 | Trên 100.000 |
+| U lớn nhất gồm tử cung, cm | Dưới 3 | 3 đến dưới 5 | Từ 5 trở lên |  |
+| Vị trí di căn | Phổi, âm đạo | Lách, thận | Đường tiêu hóa | Não, gan |
+| Số di căn | 0 | 1–4 | 5–8 | Trên 8 |
+| Hóa trị thất bại trước | Không |  | 1 thuốc | Từ 2 thuốc trở lên |
+
+&emsp;Ca biên đúng ngưỡng: tuổi đúng 40 tính 1 điểm, khoảng cách đúng 4, 7 hoặc 12 tháng tính theo cột chứa mốc đó, u đúng 3 cm tính 1 điểm, u trên 4 cm đến dưới 5 cm vẫn tính 1 điểm và đúng 5 cm tính 2 điểm, số di căn đúng 4 tính 1 điểm và đúng 8 tính 2 điểm.
+
+&emsp;Ba ô bảng FIGO 2025 in trống hoặc thiếu được làm rõ theo FIGO 2026: u 3 đến dưới 5 cm tính 1 điểm, di căn âm đạo tính 0 điểm vị trí như phổi nhưng vẫn là giai đoạn II và vẫn đếm vào số di căn, thai kỳ trước là thai ngoài tử cung tính cùng cột sảy thai 1 điểm; ghi giá trị gốc để trung tâm đối chiếu khi chấm.
+
+&emsp;Chỉ số hCG đúng 1.000, 10.000 hoặc 100.000 IU/L nằm ở ranh giới bảng FIGO ghi dạng trên ngưỡng, ghi nguyên giá trị gốc và để trung tâm chốt điểm, không tự làm tròn xuống để hạ nhóm nguy cơ.
+
+&emsp;Điểm đúng 6 vẫn là nguy cơ thấp, điểm đúng 7 là nguy cơ cao, điểm đúng 13 là siêu nguy cơ cao; PSTT và ETT không chấm điểm này.
+
+&emsp;Điểm 5–6 thì FIGO 2025 khuyên bắt đầu đa hóa trị thay vì đơn chất khi có di căn, mô bệnh học choriocarcinoma hoặc hCG trước điều trị rất cao, với ngưỡng hCG từ 411.000 IU/L trở lên khi không di căn và từ 149.000 IU/L trở lên khi có di căn hoặc choriocarcinoma; điểm 5–6 còn lại vẫn đơn chất tuần tự tại trung tâm, không tự áp đa hóa trị cho mọi điểm 5–6.
+
+&emsp;Chuyển trung tâm ngay, không tự hóa trị, khi chảy máu nặng, di căn não, gan hoặc đường tiêu hóa, tổn thương phổi trên 2 cm trên X-quang, hoặc hCG từ 20.000 IU/L trở lên sau hút nạo trên 4 tuần theo RCOG GTG38; các mốc này là chỉ định chuyển và cân nhắc hóa trị tại trung tâm, không thay tiêu chuẩn chẩn đoán GTN FIGO ở trên.
+
 ### 1.3. Thai trứng xâm lấn và choriocarcinoma
 
 &emsp;Thai trứng xâm lấn là gai nhau xâm lấn cơ tử cung
@@ -234,6 +269,12 @@
 &emsp;Chỉ số hCG âm tính liên tiếp theo lịch theo dõi mới kết luận khỏi và cho phép mang thai lại
 
 &emsp;Một giá trị hCG thấp đơn độc chưa đủ.
+
+### 1.6. Thai trứng kèm thai sống và hCG giả
+
+&emsp;Thai trứng toàn phần kèm thai sống là song thai hiếm, không phải thai trứng bán phần; thai có thể tiếp tục khi không biến chứng và tư vấn đủ nguy cơ sảy thai, tiền sản giật, sinh non và GTN cao hơn, theo FIGO 2025.
+
+&emsp;Chỉ số hCG thấp kéo dài không tăng không tự nó là GTN cần hóa trị; loại trừ thai mới, hCG tuyến yên, hCG ngoại sinh và dương tính giả bằng xét nghiệm lại, hCG nước tiểu hoặc phương pháp khác tại trung tâm trước khi hóa trị.
 
 ![Siêu âm 2 ô A và B buồng tử cung chứa nhiều nang nhỏ, ngôi sao xanh chỉ vùng nang nước — điểm dạy: hình chùm nho gợi ý thai trứng, mô bệnh học khẳng định. Nguồn: Healthcare, MDPI.](images/01_molar_us_mdpi.jpg)
 
@@ -307,7 +348,7 @@ Nguyên bào nuôi tiết hCG rất cao
 → hCG kích thích thụ thể TSH và hoàng thể buồng trứng
 → Cường giáp, nhịp nhanh, run, nang hoàng tuyến lớn
 → Suy tim, bão giáp khi gây mê hút nạo, tiền sản giật trước 20 tuần
-→ Đánh giá tuyến giáp, chẹn beta khi cần, gây mê và hồi sức chuẩn bị trước hút nạo
+→ Đánh giá tuyến giáp, propranolol hoặc esmolol khi cần ở mục 8, gây mê và hồi sức chuẩn bị trước hút nạo
 ```
 
 &emsp;Tiền sản giật trước 20 tuần và cường giáp trong thai kỳ gợi ý thai trứng
@@ -413,6 +454,12 @@ Tế bào nguyên bào nuôi phân chia nhanh, nhạy methotrexate và actinomyc
 
 &emsp;Gây mê đánh giá cường giáp và nguy cơ băng huyết.
 
+&emsp;Trước hút nạo ghi hCG định lượng nền, công thức máu, nhóm máu và kháng thể bất thường, đông máu, gan, thận, điện giải, chức năng tuyến giáp khi có triệu chứng, huyết áp, đạm niệu và dự trù máu khi tử cung lớn hoặc đang chảy máu.
+
+&emsp;Chụp ngực trước hút khi khó thở, ho ra máu hoặc nghi di căn; không trì hoãn hút nạo cấp cứu vì chờ hình ảnh khi mẹ đang sốc mất máu.
+
+&emsp;Nang hoàng tuyến thường tự thoái triển sau hút nạo, không cắt buồng trứng thường quy; đau bụng cấp, xoắn hoặc vỡ nang thì phẫu thuật cấp cứu và bảo tồn buồng trứng tối đa.
+
 &emsp;Tư vấn hút nạo
 
 &emsp;Mô bệnh học
@@ -425,7 +472,6 @@ Tế bào nguyên bào nuôi phân chia nhanh, nhạy methotrexate và actinomyc
 
 &emsp;Khả năng cắt tử cung hiếm khi chảy máu không kiểm soát hoặc đủ con và nguy cơ cao chọn lọc.
 
-> 🚨 **BOX ĐỎ — CẤP CỨU THAI TRỨNG VÀ GTN:** chảy máu nhiều, mạch nhanh huyết áp tụt → sốc mất máu → hồi sức truyền máu, hút nạo cấp cứu tại phòng mổ. Khó thở, đau ngực, nhịp nhanh sau hút nạo → thuyên tắc nguyên bào nuôi hoặc phù phổi → oxy, hồi sức, hình ảnh phổi. Huyết áp nặng, đau đầu mờ mắt trước 20 tuần → tiền sản giật do thai trứng → điều trị và lấy thai trứng nhanh. Ra huyết bất thường hCG dương tính sau sinh hoặc sảy thai, ho ra máu, nhân âm đạo tím → choriocarcinoma di căn → không sinh thiết nhân âm đạo, chuyển trung tâm nguyên bào nuôi ngay.
 
 ### 3.3. Mô bệnh học và di truyền
 
@@ -498,6 +544,24 @@ Tế bào nguyên bào nuôi phân chia nhanh, nhạy methotrexate và actinomyc
 
 &emsp;Điểm đổi quyết định: chuẩn bị trước hút nạo quyết định an toàn thủ thuật.
 
+### 4.4. Management of Gestational Trophoblastic Disease: Green-top Guideline No. 38.
+
+&emsp;RCOG GTG38 nhấn mạnh hút chân không, gửi mô bệnh học, đăng ký theo dõi hCG tại trung tâm và tránh thai tới khi theo dõi xong. (PMID: 32996207).
+
+&emsp;Điểm đổi quyết định: RCOG không khuyên truyền oxytocin trước khi hút xong; anti-D thì FIGO 2025 chỉ chốt chỉ định lúc hút nạo, không cho liều, liều 300 microgam là theo chế phẩm còn 250 IU trước 20 tuần là hệ Anh, bài này ghi cả hai hệ liều ở mục 8 và chọn một hệ cho từng y lệnh.
+
+### 4.5. Practical Guidelines for the Treatment of Gestational Trophoblastic Disease.
+
+&emsp;Hướng dẫn đồng thuận EOTTD, ESGO, GCIG và ISSTD chuẩn hóa định nghĩa, yêu cầu tối thiểu của trung tâm nguyên bào nuôi và lưu đồ điều trị GTD. (PMID: 40359461).
+
+&emsp;Điểm đổi quyết định: GTN nguy cơ cao, siêu nguy cơ cao, PSTT và ETT điều trị tại trung tâm chuyên sâu, không hóa trị lẻ tại cơ sở thiếu hCG chuẩn và hồi sức.
+
+### 4.6. Gestational trophoblastic disease: ESMO Clinical Practice Guidelines.
+
+&emsp;ESMO phân tầng GTN bằng giai đoạn và điểm FIGO, đơn chất cho nguy cơ thấp và đa hóa trị cho nguy cơ cao. (PMID: 23999759).
+
+&emsp;Điểm đổi quyết định: điểm FIGO quyết định cường độ hóa trị, trừ PSTT và ETT là thể riêng ít nhạy hóa trị.
+
 ## 5. ĐIỀU TRỊ, QUẢN LÝ VÀ THEO DÕI [CỐT LÕI]
 
 ### 5.1. Hút nạo thai trứng an toàn [CỐT LÕI]
@@ -526,6 +590,16 @@ Tế bào nguyên bào nuôi phân chia nhanh, nhạy methotrexate và actinomyc
 
 &emsp;Cắt tử cung không loại bỏ nhu cầu theo dõi hCG vì di căn vẫn có thể xảy ra.
 
+&emsp;Ống hút 7–12 mm dưới hướng dẫn siêu âm khi có, người làm có kinh nghiệm, máu sẵn trong phòng khi tử cung lớn; chuẩn bị cổ tử cung ngay trước hút được coi là an toàn theo RCOG, nhưng không khởi phát lấy thai trứng toàn phần bằng thuốc.
+
+&emsp;Bán phần có phần thai lớn cản hút chân không thì trung tâm cân nhắc lấy bằng thuốc; toàn phần không dùng cách này thường quy vì tăng chảy máu, sót mô và GTN sau thai trứng.
+
+&emsp;Hút lại lần hai không thường quy, chỉ cân nhắc chọn lọc khi còn chảy máu và siêu âm gợi ý sót mô trong buồng tử cung, sau hội chẩn trung tâm.
+
+&emsp;Oxytocin xem câu chuẩn ở mục 8: FIGO 2025 cho bắt đầu truyền khi hút bắt đầu, RCOG GTG38 không khuyên truyền trước khi hút xong; chảy máu đáng kể trước hoặc trong hút thì đẩy nhanh hút mô và cân nhắc oxytocin sớm hơn, ghi rõ hệ đã chọn.
+
+&emsp;Acid tranexamic không dùng thường quy cho hút nạo thai trứng và không tự áp cửa sổ sau sinh của băng huyết sau sinh; chảy máu lớn thì hồi sức, truyền máu, hoàn tất hút mô và hội chẩn gây mê, huyết học song song trước khi quyết định.
+
 ### 5.2. Theo dõi hCG và tránh thai sau hút nạo
 
 &emsp;Chỉ số hCG định lượng mỗi 1 đến 2 tuần đến khi bình thường, cùng một phương pháp xét nghiệm, theo toàn văn FIGO 2025.
@@ -534,7 +608,7 @@ Tế bào nguyên bào nuôi phân chia nhanh, nhạy methotrexate và actinomyc
 
 &emsp;Thai trứng bán phần chưa hóa trị: một lần hCG khẳng định 1 tháng sau khi hCG bình thường, tránh thai tới khi lần khẳng định bình thường, theo toàn văn FIGO 2025.
 
-&emsp;Tránh thai nội tiết được coi là an toàn trong thời gian theo dõi sau thai trứng theo toàn văn FIGO 2025; chọn phương pháp theo mong muốn và bệnh kèm, không đặt vòng trong tử cung khi còn chảy máu hoặc nghi mô tồn lưu tại cơ sở chưa đánh giá [NGOÀI ABSTRACT].
+&emsp;Tránh thai nội tiết được coi là an toàn trong thời gian theo dõi sau thai trứng theo toàn văn FIGO 2025; thuốc phối hợp, thuốc chỉ progestin, que cấy, thuốc tiêm và bao cao su chọn theo chống chỉ định của từng người, không đặt vòng trong tử cung, kể cả vòng nội tiết, cho tới khi hCG bình thường vì nguy cơ thủng và chảy máu.
 
 &emsp;GTN đã điều trị, nguy cơ thấp hay nguy cơ cao: hCG hàng tháng ít nhất 12 tháng sau điều trị GTN và tránh thai tin cậy suốt 12 tháng đó, theo toàn văn FIGO 2025.
 
@@ -543,6 +617,12 @@ Tế bào nguyên bào nuôi phân chia nhanh, nhạy methotrexate và actinomyc
 &emsp;FIGO 2025 không rút ngắn mốc 12 tháng cho GTN nguy cơ thấp và không đặt mốc dài hơn riêng cho giai đoạn IV; PSTT và ETT theo dõi tại trung tâm chuyên sâu vì ít nhạy hóa trị và phẫu thuật giữ vai trò lớn.
 
 &emsp;Quay lại ngay khi ra huyết bất thường, ho ra máu, đau đầu, yếu liệt hoặc khó thở, kể cả khi hCG lần trước đã bình thường.
+
+&emsp;Cấm thuốc tránh thai phối hợp khi đau nửa đầu có aura, tiền sử huyết khối, tăng huyết áp chưa kiểm soát hoặc hút thuốc từ 35 tuổi trở lên thì dùng thuốc chỉ progestin, que cấy, thuốc tiêm hoặc bao cao su; cấm mọi nội tiết thì bao cao su mỗi lần và hội chẩn kế hoạch hóa gia đình, không để trống tránh thai.
+
+&emsp;Thai kỳ sau thai trứng: siêu âm sớm quý đầu, gửi bánh nhau làm mô bệnh học khi có thể, và đo hCG 6–8 tuần sau khi thai kỳ kết thúc nếu đã hóa trị GTN; nguy cơ tái phát sau một lần thai trứng thấp nhưng tăng rõ sau thai trứng liên tiếp.
+
+&emsp;Hóa trị dự phòng lúc hoặc ngay sau hút nạo chỉ giới hạn tình huống nguy cơ GTN cao hơn hẳn hoặc không thể theo dõi hCG đầy đủ theo FIGO 2025, không thay theo dõi hCG và không tự cho tại tuyến cơ sở.
 
 &emsp;Chỉ số hCG bình nguyên dưới 10% thay đổi qua 4 lần đo trong 3 tuần, hoặc tăng trên 10% qua 3 lần đo trong 2 tuần, là GTN theo FIGO [NGOÀI ABSTRACT].
 
@@ -588,6 +668,8 @@ Tế bào nguyên bào nuôi phân chia nhanh, nhạy methotrexate và actinomyc
 
 2. Đơn hóa trị methotrexate hoặc actinomycin D tại trung tâm nguyên bào nuôi
   - Theo dõi hCG mỗi chu kỳ và độc tính.
+  - Trước hóa trị: công thức máu, đông máu, điện giải, gan, thận, nhóm máu, viêm gan B, viêm gan C, HIV theo trung tâm, siêu âm chậu và X-quang ngực để chấm điểm.
+  - Tổn thương phổi từ 1 cm trở lên, choriocarcinoma, PSTT, ETT hoặc nghi di căn xa thì chụp cắt lớp ngực bụng và cộng hưởng từ não, chậu theo FIGO 2025.
 
 3. Đổi phác đồ khi hCG bình nguyên kháng thuốc
   - Củng cố thêm 2 đến 3 chu kỳ sau hCG bình thường ở nguy cơ thấp theo toàn văn FIGO 2025
@@ -600,6 +682,8 @@ Tế bào nguyên bào nuôi phân chia nhanh, nhạy methotrexate và actinomyc
 - **Theo dõi đặc biệt:** công thức máu, gan thận, viêm niêm mạc, hCG xu hướng sau mỗi chu kỳ.
 
 - **Tiêu chí đổi phác đồ:** hCG không giảm đủ, tăng, di căn mới hoặc độc tính không chấp nhận được.
+- **Kháng thuốc:** kháng nguyên phát là hCG tăng hoặc bình nguyên, giảm dưới 10%, trong 2 chu kỳ đầu; kháng thứ phát là bình nguyên hoặc tăng sau khi đã đáp ứng, theo FIGO 2025.
+- **Đổi thuốc:** kháng methotrexate thì trung tâm đổi actinomycin D khi hCG còn thấp theo ngưỡng của trung tâm, hoặc đa hóa trị khi hCG cao, di căn mới hoặc độc tính cấm liều đủ; không tự chốt một ngưỡng hCG đổi thuốc cho mọi cơ sở.
 
 ### 5.5. GTN nguy cơ cao và PSTT
 
@@ -620,6 +704,14 @@ Tế bào nguyên bào nuôi phân chia nhanh, nhạy methotrexate và actinomyc
 &emsp;Cắt tử cung thường là điều trị chính khi bệnh khu trú
 
 &emsp;Đánh giá di căn và theo dõi hCG lâu dài tại trung tâm nguyên bào nuôi.
+
+&emsp;Siêu nguy cơ cao là điểm từ 13 trở lên, thường kèm di căn gan, não hoặc lan rộng; bắt đầu bằng cảm ứng nhẹ etoposide và cisplatin ở mục 8 trong 1–3 tuần trước phác đồ đủ liều để tránh sụp khối u, chảy máu và tử vong sớm, theo FIGO 2025.
+
+&emsp;Di căn gan, kèm hoặc không kèm não, hoặc điểm rất cao thì trung tâm cân nhắc EP-EMA thay EMA-CO và củng cố dài hơn; di căn não thì tăng methotrexate truyền và cân nhắc methotrexate nội tủy tại trung tâm, xạ trị toàn não thường quy không được khuyên trong hướng dẫn quốc tế mới.
+
+&emsp;PSTT và ETT ít nhạy hóa trị, cắt tử cung là điều trị chính và vẫn có vai trò khi di căn đơn độc cắt được; bệnh tiến triển thì EP-EMA hoặc TE/TP tại trung tâm, khoảng cách từ thai kỳ trước trên 48 tháng và giai đoạn IV là yếu tố tiên lượng xấu chính.
+
+&emsp;Khối tồn lưu trên hình ảnh khi hCG đã bình thường không tự nó là chỉ định cắt bỏ hoặc hóa trị tiếp; chụp lại vùng bệnh ban đầu làm mốc so sánh và theo dõi hCG tại trung tâm.
 
 ![Vi thể choriocarcinoma độ phóng đại cao: tế bào nguyên bào nuôi ác tính hai dạng kèm xuất huyết — điểm dạy: mô bệnh học choriocarcinoma là GTN cần hóa trị theo giai đoạn và điểm FIGO. Nguồn: Wikimedia Commons.](images/04_choriocarcinoma.jpg)
 
@@ -697,7 +789,7 @@ Tế bào nguyên bào nuôi phân chia nhanh, nhạy methotrexate và actinomyc
 
 ## 8. BẢNG THUỐC, LIỀU, MỐC VÀ ĐIỂM DỪNG [THAM KHẢO]
 
-&emsp;Quy ước nhãn: liều và lịch đối chiếu toàn văn FIGO 2025 ghi rõ nguồn đó; số còn lại chưa có trong abstract đã fetch gắn [NGOÀI ABSTRACT] ngay tại chỗ, hóa trị chỉ tại trung tâm nguyên bào nuôi.
+&emsp;Quy ước nhãn: liều và lịch đối chiếu toàn văn FIGO 2025, RCOG GTG38 và đồng thuận quốc tế 2025; chống chỉ định và tương tác đối chiếu nhãn thuốc, hóa trị chỉ tại trung tâm nguyên bào nuôi.
 
 - **Chẩn đoán GTN bằng hCG:**
   - *Bình nguyên:* 4 lần đo ngày 1, 7, 14, 21 trong ít nhất 3 tuần theo toàn văn FIGO 2025; vận hành thường là thay đổi trong khoảng 10% [NGOÀI ABSTRACT].
@@ -705,22 +797,64 @@ Tế bào nguyên bào nuôi phân chia nhanh, nhạy methotrexate và actinomyc
   - *Mô bệnh học:* choriocarcinoma là tiêu chuẩn GTN theo FIGO; PSTT và ETT là thể riêng không chấm điểm như GTN thường; mốc 6 tháng không còn tiêu chuẩn độc lập [NGOÀI ABSTRACT].
 - **Theo dõi sau hút nạo:**
   - *Lịch:* hCG mỗi 1 đến 2 tuần tới bình thường; toàn phần hàng tháng 6 tháng sau bình thường, bán phần 1 lần khẳng định sau 1 tháng, theo toàn văn FIGO 2025.
+  - *Lệch RCOG:* toàn phần hCG bình thường trong 56 ngày thì theo dõi 6 tháng từ hút nạo, muộn hơn thì 6 tháng từ bình thường; bài này theo FIGO 6 tháng sau bình thường, ghi hệ đã chọn.
   - *Tránh thai thai trứng chưa hóa trị:* toàn phần suốt 6 tháng hCG hàng tháng sau bình thường, bán phần tới lần khẳng định sau 1 tháng, theo toàn văn FIGO 2025.
   - *Tránh thai sau GTN:* tránh thai tin cậy trong hóa trị và suốt ít nhất 12 tháng hCG hàng tháng sau điều trị GTN, nguy cơ thấp và nguy cơ cao cùng mốc tối thiểu, theo toàn văn FIGO 2025.
-  - *Cách tính mốc:* 12 tháng tính sau điều trị GTN gồm củng cố, không tính từ lần hCG âm tính đầu tiên; PSTT và ETT do trung tâm nguyên bào nuôi chốt lịch.
-  - *Anti-D:* mẹ RhD âm chưa đồng miễn dịch nhận anti-D ngay lúc hút nạo thai trứng theo toàn văn FIGO 2025, không áp mốc bỏ qua dưới 12 tuần của phá thai hoặc mất thai thường và không chờ mô bệnh học toàn phần hay bán phần.
-  - *Liều anti-D:* 300 microgam, tương đương 1.500 IU, trong 72 giờ là liều chuẩn tại nhiều cơ sở; một số hệ thống dùng 250 IU trước 20 tuần, dùng đúng chế phẩm và phác đồ máu tại cơ sở [NGOÀI ABSTRACT].
-- **Methotrexate nguy cơ thấp, điểm dưới 7:**
-  - *Liều:* 50 mg tiêm bắp ngày 1, 3, 5, 7 xen folinic acid 15 mg uống ngày 2, 4, 6, 8, lặp mỗi 2 tuần, theo toàn văn FIGO 2025.
+  - *Cách tính mốc:* 12 tháng tính sau điều trị GTN gồm củng cố, không tính từ lần hCG âm tính đầu tiên; PSTT và ETT do trung tâm nguyên bào nuôi chốt lịch, một số trung tâm kéo dài hơn ở giai đoạn IV.
+- **Oxytocin, chống chỉ định và thận trọng trước liều:** quá mẫn oxytocin; thận trọng bệnh tim, tăng huyết áp nặng, quá tải dịch và hạ natri do truyền kéo dài dung dịch nhược trương.
+  - *Câu chuẩn:* khi hút chân không thai trứng đã bắt đầu lấy được mô, truyền oxytocin 10–20 IU pha trong 1.000 mL dịch tinh thể tĩnh mạch với tốc độ 250 mL mỗi giờ, tương đương 2,5–5 IU mỗi giờ, truyền hết trong 4 giờ và tiếp tục vài giờ sau hút theo đáp ứng, theo FIGO 2025 về thời điểm còn nồng độ pha và tốc độ là hệ băng huyết cơ sở.
+  - *Giảm hoặc ngừng oxytocin:* tử cung co tốt và chảy máu đã kiểm soát thì giảm tốc độ rồi ngừng theo gây mê và sản khoa; quá tải dịch, hạ natri, tụt huyết áp hoặc mạch nhanh bất thường thì chậm hoặc ngừng truyền và hội chẩn ngay.
+  - *Lệch RCOG và nhánh chảy máu:* RCOG GTG38 không khuyên truyền oxytocin trước khi hút xong, nhưng chảy máu đáng kể trước hoặc trong hút thì đẩy nhanh hút mô và cân nhắc truyền sớm hơn thay vì chờ hút xong; hệ FIGO 2025 bắt đầu ngay khi hút bắt đầu lấy được mô, hai hệ đều không cấm tuyệt đối oxytocin khi đang chảy máu, ghi hệ đã chọn trong hồ sơ.
+  - *Cấm trước hút:* không dùng oxytocin, ergometrine, misoprostol hoặc carboprost để khởi phát hoặc gây co lấy thai trứng toàn phần trước khi cổ tử cung mở và hút được mô, vì nguy cơ thuyên tắc nguyên bào nuôi; cấm này không áp cho truyền oxytocin đã bắt đầu khi đang hút được mô theo hệ FIGO, cũng không áp cho nhánh chảy máu đáng kể ở trên.
+  - *Lối ra cấm oxytocin hoặc còn chảy:* hoàn tất hút mô, xoa tử cung, truyền máu, hội chẩn gây mê và sản khoa khẩn về bóng chèn, thuyên tắc mạch hoặc cắt tử cung.
+  - *Tương tác:* thuốc gây mê và thuốc co mạch có thể làm huyết áp dao động; theo dõi mạch, huyết áp, lượng dịch vào, nước tiểu và natri khi truyền kéo dài.
+- **Anti-D, chống chỉ định trước liều:** đã đồng miễn dịch anti-D, quá mẫn globulin miễn dịch người, thiếu IgA kèm kháng thể kháng IgA và tiền sử quá mẫn chế phẩm.
+  - *Câu chuẩn:* mẹ RhD âm chưa đồng miễn dịch nhận anti-D 300 microgam, tương đương 1.500 IU, tiêm bắp hoặc tĩnh mạch theo chế phẩm, ngay lúc hút nạo thai trứng và trong 72 giờ, không chờ mô bệnh học; FIGO 2025 chỉ chốt chỉ định lúc hút nạo, liều 300 microgam này là liều chế phẩm Rhophylac và phác đồ máu cơ sở, không phải liều FIGO.
+  - *Lệch hệ Anh:* hệ Anh dùng anti-D 250 IU trước 20 tuần sau hút thai trứng, RCOG GTG38 chốt chỉ định anti-D sau lấy thai trứng; không trộn liều 250 IU và 300 microgam trong cùng y lệnh, ghi hệ, chế phẩm và liều đã dùng.
+  - *Lối ra cấm tiêm bắp:* tiểu cầu thấp, đông máu nội mạch lan tỏa hoặc rối loạn chảy máu thì dùng chế phẩm tĩnh mạch nếu có và hội chẩn huyết học, không bỏ qua chỉ vì cấm đường bắp.
+  - *Đã đồng miễn dịch:* anti-D không còn lợi ích dự phòng, ghi hồ sơ và hội chẩn huyết học cho thai kỳ sau; quá 72 giờ vẫn hội chẩn huyết học thay vì tự bỏ.
+  - *Lối ra cấm anti-D vì quá mẫn hoặc thiếu IgA:* quá mẫn globulin miễn dịch người hoặc thiếu IgA kèm kháng thể kháng IgA và tiền sử quá mẫn thì không cho anti-D, không tự thử liều hay đổi sang chế phẩm globulin khác, hội chẩn huyết học và dị ứng, ghi cảnh báo vào hồ sơ, tư vấn nguy cơ đồng miễn dịch và kế hoạch xét nghiệm kháng thể ở thai kỳ sau.
+- **Tiền sản giật nặng do thai trứng, chống chỉ định magie trước liều:** nhược cơ là chống chỉ định magie sulfat; blốc tim, tổn thương cơ tim, hạ calci máu, phù phổi hoặc suy hô hấp là điểm dừng hội chẩn hồi sức trước liều; suy thận hoặc thiểu niệu không phải cấm tuyệt đối mà là thận trọng chỉnh liều ở dưới.
+  - *Magie sulfat:* 4 g tĩnh mạch trong 5 đến 15 phút, rồi 1 g mỗi giờ tới 24 giờ sau lấy thai trứng hoặc sau cơn co giật cuối, lấy mốc muộn hơn, theo hệ tiền sản giật nặng.
+  - *Suy thận, thiểu niệu và độc tính:* creatinin tăng hoặc nước tiểu giảm thì không mặc định bỏ magie, hội chẩn hồi sức và thận giảm liều duy trì xuống không quá 1 g mỗi giờ hoặc ngừng duy trì theo magie huyết thanh, phản xạ, hô hấp và nước tiểu, đo magie huyết thanh mỗi 4 giờ; mất phản xạ, thở chậm thì ngừng truyền, hỗ trợ thở, calcium gluconate 10% 10 mL tĩnh mạch trong 10 phút.
+  - *Lối ra cấm magie:* cấm magie sulfat thì levetiracetam 500 mg tĩnh mạch, hoặc uống khi nuốt an toàn, lặp lại sau 12 giờ và chỉnh liều theo suy thận, cấm khi quá mẫn levetiracetam, hội chẩn hồi sức và thần kinh song song, đang co giật dai dẳng thì bảo vệ đường thở, cho oxy, hội chẩn gây mê ngay và lấy thai trứng nhanh, không để trống dự phòng co giật.
+  - *Labetalol:* cấm khi hen, suy tim mất bù, blốc tim trên độ I, sốc tim, nhịp chậm nặng hoặc đang dùng verapamil, diltiazem tĩnh mạch; giữ liều khi mạch dưới 60 lần mỗi phút.
+  - *Liều labetalol:* huyết áp từ 160/110 mmHg kéo dài thì 20 mg tĩnh mạch, tăng 40 mg rồi 80 mg mỗi 10 phút theo đáp ứng, trần tích lũy 300 mg cho đợt xử trí cấp, không phải trần 24 giờ.
+  - *Chuyển thuốc khi chạm trần labetalol:* chạm trần tích lũy hoặc đã cho liều 80 mg mà huyết áp vẫn từ 160/110 mmHg thì chuyển sang hydralazine nếu không cấm và hội chẩn hồi sức, không tự lặp labetalol tiếp trong cùng đợt chỉ vì chưa hết 24 giờ.
+  - *Hydralazine:* cấm khi quá mẫn, bệnh mạch vành, hẹp van hai lá do thấp tim; liều 5 đến 10 mg tĩnh mạch, lặp lại mỗi 20 phút theo đáp ứng, trần tích lũy 20 mg cho đợt xử trí cấp, không phải trần 24 giờ; chạm trần tích lũy mà huyết áp vẫn từ 160/110 mmHg thì chuyển sang labetalol nếu không cấm và hội chẩn hồi sức, không tự lặp hydralazine tiếp trong cùng đợt.
+  - *Lối ra cấm cả hai hoặc chạm trần cả hai:* hội chẩn hồi sức và sản khoa khẩn chọn thuốc hạ áp khác và lấy thai trứng nhanh, không tự lặp thuốc đã cấm hoặc đã chạm trần tích lũy và không trì hoãn hút nạo chỉ để chờ huyết áp đẹp.
+  - *Tương tác:* magie với thuốc chẹn kênh calci gây hạ huyết áp và phù phổi, với aminoglycoside và thuốc giãn cơ tăng chẹn thần kinh cơ; labetalol cũng là chẹn beta nên không cộng chẹn beta khác khi mạch chậm hoặc huyết áp đã tụt.
+- **Cường giáp do hCG, chống chỉ định chẹn beta trước liều:** hen hoặc co thắt phế quản, suy tim mất bù cấp, nhịp chậm, blốc tim, hạ huyết áp hoặc sốc, quá mẫn thuốc chẹn beta; suy tim tăng cung lượng do chính cường giáp không tự suy ra cấm mọi chẹn beta, hội chẩn gây mê, nội tiết và tim mạch chốt trước liều.
+  - *Câu chuẩn:* mạch nhanh, run, sốt do cường giáp thai trứng mà không cấm thì propranolol 10–40 mg uống mỗi 6–8 giờ theo khung triệu chứng adrenergic, chuyên khoa chỉnh theo mạch và huyết áp, giảm hoặc ngừng khi triệu chứng đã kiểm soát và sau hút nạo hCG giảm; không trì hoãn hút nạo để chờ bình giáp.
+  - *Nặng hoặc bão giáp:* hồi sức và gây mê chốt esmolol nạp 250–500 microgam/kg tĩnh mạch trong 30 giây rồi truyền 50–100 microgam/kg mỗi phút, chỉnh theo mạch và huyết áp, thay cho propranolol uống khi cần kiểm soát nhanh hoặc suy tim kèm theo.
+  - *Lối ra cấm chẹn beta:* không tự thay atenolol, hội chẩn gây mê, nội tiết và tim mạch chọn thuốc kiểm soát nhịp và triệu chứng khác, cho oxy, điều trị suy tim theo hồi sức và hút nạo nhanh để loại nguồn hCG, theo dõi sát bão giáp trong và sau thủ thuật; đã dùng labetalol hạ áp thì không cộng propranolol hoặc esmolol khi mạch chậm hoặc huyết áp tụt.
+- **Methotrexate nguy cơ thấp điểm dưới 7, chống chỉ định trước liều:** thai sống không phải GTN, cho con bú, suy thận hoặc gan nặng, ức chế tủy, suy giảm miễn dịch, nhiễm trùng hoạt động, tràn dịch màng phổi hoặc cổ trướng lớn, quá mẫn methotrexate.
+  - *Câu chuẩn:* methotrexate 50 mg tiêm bắp ngày 1, 3, 5, 7 xen folinic acid 15 mg uống ngày 2, 4, 6, 8, lặp mỗi 2 tuần, theo toàn văn FIGO 2025.
   - *Thay thế:* 0,4 mg/kg, tối đa 25 mg, tiêm bắp hoặc tĩnh mạch mỗi ngày trong 5 ngày, lặp mỗi 2 tuần, theo toàn văn FIGO 2025.
-  - *Điểm dừng:* độc tính gan, tủy, niêm mạc hoặc hCG bình nguyên tăng qua 2 đến 3 chu kỳ thì đổi phác đồ [NGOÀI ABSTRACT].
-- **Actinomycin D:**
-  - *Liều:* 1,25 mg/m2 tĩnh mạch mỗi 2 tuần hoặc 0,5 mg tĩnh mạch mỗi ngày trong 5 ngày, lặp mỗi 2 tuần, theo toàn văn FIGO 2025.
-  - *Điểm dừng:* thoát mạch hoại tử mô, ức chế tủy và gan cần theo dõi sát.
-- **EMA-CO nguy cơ cao, điểm từ 7 hoặc giai đoạn IV:**
-  - *Liều:* ngày 1 và 2 etoposide 100 mg/m2 và actinomycin D 0,5 mg; ngày 1 methotrexate 100 mg/m2 tiêm tĩnh mạch rồi 200 mg/m2 truyền 12 giờ, folinic acid cứu 15 mg mỗi 12 giờ 4 liều từ 24 giờ sau bắt đầu truyền; ngày 8 cyclophosphamide 600 mg/m2 và vincristine 1 mg/m2 tối đa 2 mg, theo toàn văn FIGO 2025.
-  - *Củng cố:* nguy cơ thấp thêm 2 đến 3 chu kỳ sau hCG bình thường theo toàn văn FIGO 2025; nguy cơ cao củng cố theo trung tâm nguyên bào nuôi [NGOÀI ABSTRACT].
-  - *R0:* di căn não gan hoặc điểm từ 13 cân nhắc cảm ứng etoposide cisplatin liều thấp trước EMA-CO.
+  - *Tương tác đích danh:* thuốc kháng viêm không steroid, aspirin, trimethoprim-sulfamethoxazole, penicillin, thuốc ức chế bơm proton, probenecid, phenytoin, sulfonamide, rượu và thuốc độc thận làm tăng độc tính methotrexate.
+  - *Lối ra cấm methotrexate:* đổi actinomycin D đơn chất nếu không cấm; cấm cả hai hoặc suy thận gan nặng thì chuyển trung tâm cân nhắc đa hóa trị không chứa thuốc bị cấm, không tự giảm liều tại cơ sở.
+  - *Điểm dừng:* viêm niêm mạc, độc gan, tủy, phổi, thận hoặc kháng thuốc ở mục 5.4 thì giữ hoặc đổi phác đồ tại trung tâm; tránh thai và không cho con bú trong hóa trị.
+- **Actinomycin D, chống chỉ định và thận trọng trước liều:** nhãn ghi không chống chỉ định tuyệt đối; thận trọng quá mẫn, thủy đậu hoặc zona hoạt động, suy gan, ức chế tủy, thai sống không phải GTN và cho con bú.
+  - *Câu chuẩn:* actinomycin D 1,25 mg/m2 tĩnh mạch mỗi 2 tuần hoặc 0,5 mg tĩnh mạch mỗi ngày trong 5 ngày, lặp mỗi 2 tuần, theo toàn văn FIGO 2025.
+  - *Thoát mạch:* ngừng truyền ngay, chườm đá ngắt quãng 15 phút, 4 lần mỗi ngày trong 3 ngày và hội chẩn chuyên khoa, vì hoại tử mô có thể cần cắt lọc và ghép da.
+  - *Tương tác:* thuốc ức chế tủy khác và xạ trị làm tăng độc tính, xạ trị đồng thời có thể cần giảm liều theo nhãn; vắc xin sống không khuyên trước hoặc trong điều trị.
+  - *Lối ra cấm actinomycin D:* dùng methotrexate nếu không cấm; cấm cả hai thì trung tâm cân nhắc phác đồ cứu hộ, không tự thay thuốc ngoài phác đồ GTN.
+  - *Điểm dừng:* bệnh tắc tĩnh mạch gan, tăng men gan, bilirubin, gan to, tăng cân, cổ trướng, ức chế tủy nặng hoặc viêm niêm mạc da nặng thì giữ liều và hội chẩn trung tâm.
+- **EMA-CO nguy cơ cao điểm từ 7 hoặc giai đoạn IV, chống chỉ định thành phần trước liều:** xem methotrexate và actinomycin D ở trên, cộng các cấm riêng dưới đây, trung tâm chốt đủ điều kiện từng thuốc.
+  - *Etoposide:* thận trọng ức chế tủy, suy gan, suy thận và quá mẫn; tương tác cyclosporin liều cao, thuốc ức chế CYP3A và warfarin, nguy cơ ung thư thứ phát cần tư vấn.
+  - *Cyclophosphamide:* thận trọng ức chế tủy, nhiễm trùng, tắc đường tiểu, viêm bàng quang xuất huyết; truyền dịch đủ, đi tiểu thường xuyên, mesna theo trung tâm khi chỉ định.
+  - *Vincristine:* cấm bệnh Charcot-Marie-Tooth dạng hủy myelin, suy gan nặng, táo bón nặng hoặc sắp tắc ruột; chỉ tĩnh mạch, tiêm nội tủy gây tử vong.
+  - *Tương tác vincristine:* thuốc kháng nấm azole như itraconazole, voriconazole, posaconazole, fluconazole và thuốc ức chế CYP3A hoặc P-glycoprotein làm tăng độc thần kinh và tắc ruột, tránh dùng cùng.
+  - *Câu chuẩn EMA-CO:* ngày 1 và 2 etoposide 100 mg/m2 truyền tĩnh mạch 30 phút và actinomycin D 0,5 mg tĩnh mạch; ngày 1 methotrexate 100 mg/m2 tĩnh mạch rồi 200 mg/m2 truyền 12 giờ.
+  - *Cứu folinic acid:* 15 mg uống hoặc tiêm bắp mỗi 12 giờ, 4 liều, bắt đầu 24 giờ sau khi bắt đầu truyền methotrexate, theo toàn văn FIGO 2025.
+  - *Ngày 8:* cyclophosphamide 600 mg/m2 truyền tĩnh mạch 30 phút và vincristine 1 mg/m2 tĩnh mạch, tối đa 2 mg; chu kỳ lặp mỗi 2 tuần tại trung tâm.
+  - *Củng cố:* nguy cơ thấp thêm 2 đến 3 chu kỳ sau hCG bình thường theo FIGO 2025; nguy cơ cao củng cố theo trung tâm, di căn gan, não hoặc siêu nguy cơ cao cân nhắc 4 chu kỳ.
+  - *Lối ra cấm một thành phần:* không tự bỏ thuốc khỏi EMA-CO tại cơ sở; trung tâm đổi EP-EMA, TE/TP hoặc phác đồ cứu hộ khác theo thuốc bị cấm và cơ quan suy.
+- **Cảm ứng siêu nguy cơ cao điểm từ 13, chống chỉ định cisplatin trước liều:** suy thận sẵn có, ức chế tủy, giảm thính lực, quá mẫn cisplatin hoặc hợp chất platin.
+  - *Câu chuẩn:* etoposide 100 mg/m2 và cisplatin 20 mg/m2 tĩnh mạch ngày 1 và 2, lặp hàng tuần 1 đến 3 tuần trước phác đồ đủ liều, theo toàn văn FIGO 2025.
+  - *Tương tác cisplatin:* aminoglycoside, thuốc lợi tiểu quai và thuốc độc thận khác tăng độc thận và độc tai; bù dịch, điện giải và chống nôn theo trung tâm.
+  - *Lối ra cấm cisplatin:* trung tâm cân nhắc EMA-CO thận trọng hoặc phác đồ cứu hộ không platin, đồng thời hồi sức và kiểm soát chảy máu, không tự cảm ứng tại cơ sở thiếu hồi sức.
+  - *Di căn não:* trung tâm tăng methotrexate truyền tới 1 g/m2 và cân nhắc methotrexate nội tủy 12,5 mg; vincristine tuyệt đối không nội tủy, hai thuốc không được nhầm đường dùng.
 
 ### 8.1. Checklist an toàn trước khi kê đơn
 
@@ -735,9 +869,9 @@ Tế bào nguyên bào nuôi phân chia nhanh, nhạy methotrexate và actinomyc
 |---|---|---|
 | R1 theo dõi hCG | Mỗi 1 đến 2 tuần tới bình thường; toàn phần hàng tháng 6 tháng, bán phần khẳng định sau 1 tháng theo FIGO 2025 | Bình nguyên hoặc tăng theo FIGO chẩn đoán GTN |
 | R1 sau điều trị GTN | hCG hàng tháng ít nhất 12 tháng sau điều trị và tránh thai suốt kỳ theo FIGO 2025 | Mang thai trong kỳ làm hCG thai mới che tái phát |
-| R1 methotrexate | 50 mg tiêm bắp ngày 1, 3, 5, 7 xen folinic acid theo FIGO 2025 | Kháng thuốc đổi actinomycin D hoặc EMA-CO |
-| R1 actinomycin D | 1,25 mg/m2 tĩnh mạch mỗi 2 tuần theo FIGO 2025 | Độc tính tủy gan trì hoãn chu kỳ |
-| R0 EMA-CO | Điểm từ 7 hoặc giai đoạn IV theo abstract và toàn văn FIGO 2025 | Di căn não gan hội chẩn cảm ứng liều thấp |
+| R1 methotrexate | Xem câu chuẩn và chống chỉ định methotrexate ở mục 8 | Kháng hoặc cấm thuốc thì trung tâm đổi actinomycin D hoặc đa hóa trị |
+| R1 actinomycin D | Xem câu chuẩn và thận trọng actinomycin D ở mục 8 | Thoát mạch, độc gan hoặc tủy thì giữ liều, hội chẩn trung tâm |
+| R0 EMA-CO | Điểm từ 7 hoặc giai đoạn IV, xem câu chuẩn EMA-CO ở mục 8 | Điểm từ 13, di căn não gan hội chẩn cảm ứng và EP-EMA |
 | R0 PSTT và ETT | hCG thấp, hóa trị kém nhạy hơn, phẫu thuật giữ vai trò lớn | Chuyển trung tâm chuyên sâu ngay |
 
 ## 9. ÁP DỤNG TẠI VIỆT NAM [CỐT LÕI]
@@ -815,6 +949,8 @@ Tế bào nguyên bào nuôi phân chia nhanh, nhạy methotrexate và actinomyc
 &emsp;Đạm niệu dương tính
 
 &emsp;Hemoglobin giảm do ra huyết.
+
+&emsp;Huyết áp 158/102 mmHg chưa chạm ngưỡng hạ áp cấp 160/110 mmHg kéo dài ở mục 8, nhưng tiền sản giật do thai trứng vẫn cần magie sulfat theo đánh giá dấu hiệu nặng và lấy thai trứng nhanh, theo dõi huyết áp sát.
 
 **Mốc 3 — hành động ngay — thai trứng toàn phần**
 
@@ -906,7 +1042,7 @@ Tế bào nguyên bào nuôi phân chia nhanh, nhạy methotrexate và actinomyc
 
 **Mốc 3 — hành động ngay: — GTN nguy cơ cao**
 
-&emsp;Chuyển trung tâm nguyên bào nuôi khẩn, chụp CT ngực bụng chậu và MRI não, cân nhắc hóa trị cảm ứng liều thấp etoposide cisplatin trước EMA-CO khi nguy cơ chảy máu cao.
+&emsp;Chuyển trung tâm nguyên bào nuôi khẩn, chụp CT ngực bụng chậu và MRI não, điểm 9 chưa phải siêu nguy cơ cao từ 13, cảm ứng etoposide cisplatin chỉ khi trung tâm đánh giá gánh nặng bệnh, di căn não gan hoặc nguy cơ chảy máu cao, không tự áp cho mọi điểm từ 7.
 
 **Mốc 4 — theo dõi và điểm dừng: — GTN nguy cơ cao**
 
@@ -943,6 +1079,12 @@ Tế bào nguyên bào nuôi phân chia nhanh, nhạy methotrexate và actinomyc
   - Chốt áp dụng: không hóa trị dự phòng thường quy thay theo dõi hCG, chỉ cân nhắc chọn lọc nguy cơ cao không theo dõi được.
 - Methotrexate so actinomycin D nguy cơ thấp cân bằng hiệu quả độc tính và khả năng theo dõi.
   - Chốt áp dụng: methotrexate ít độc hơn nhưng kháng nhiều hơn ở điểm 5 đến 6, actinomycin D cân nhắc khi kháng hoặc chống chỉ định.
+- Oxytocin khi hút thai trứng lệch giữa FIGO 2025 và RCOG GTG38.
+  - Chốt áp dụng: bài này theo FIGO bắt đầu truyền khi hút đã bắt đầu lấy được mô, RCOG chờ hút xong; chảy máu đáng kể thì cả hai hệ đều đẩy nhanh hút mô và cân nhắc oxytocin sớm hơn thay vì cấm tuyệt đối, ghi hệ đã chọn, chỉ cấm khởi phát hoặc gây co trước khi cổ tử cung mở và hút được mô.
+- Anti-D và lịch toàn phần lệch giữa liều chế phẩm 300 microgam và hệ Anh 250 IU, FIGO 2025 chỉ chốt chỉ định anti-D lúc hút nạo chứ không cho liều.
+  - Chốt áp dụng: một y lệnh chỉ một hệ liều, ghi hệ, chế phẩm, liều, đường và giờ, cấm anti-D vì quá mẫn hoặc thiếu IgA thì đi lối ra huyết học ở mục 8; lịch theo dõi ghi rõ FIGO 6 tháng sau bình thường hay RCOG mốc 56 ngày.
+- Ngưỡng hCG đổi methotrexate sang actinomycin D khác nhau giữa trung tâm.
+  - Chốt áp dụng: không dạy một ngưỡng duy nhất cho mọi cơ sở, trung tâm nguyên bào nuôi chốt theo hCG, điểm, mô bệnh học và độc tính.
 
 ### 11c. BẢNG TRA NHANH — 1 PHÚT TẠI PHÒNG KHÁM [THAM KHẢO]
 
@@ -1000,17 +1142,19 @@ Tế bào nguyên bào nuôi phân chia nhanh, nhạy methotrexate và actinomyc
 
 > 1. Khi nào đổi phác đồ vì kháng thuốc?
 >
-> *(Đáp án: hCG bình nguyên hoặc tăng qua 2 đến 3 chu kỳ điều trị, đánh giá lại giai đoạn và điểm tại trung tâm nguyên bào nuôi [NGOÀI ABSTRACT].)*
+> *(Đáp án: kháng nguyên phát là hCG tăng hoặc bình nguyên, giảm dưới 10%, trong 2 chu kỳ đầu, kháng thứ phát là bình nguyên hoặc tăng sau khi đã đáp ứng, theo FIGO 2025; đổi phác đồ tại trung tâm ngay khi đủ định nghĩa, không chờ chu kỳ thứ 3 thường quy.)*
 
 ## 13. GIỚI HẠN BẰNG CHỨNG
 
 - Lịch theo dõi hCG và hóa trị dự phòng còn khác nhau giữa hướng dẫn, đối chiếu FIGO hiện hành.
 - Mô bệnh học và p57 cần trung tâm có kinh nghiệm phân biệt toàn phần bán phần.
 - GTN nguy cơ cao và PSTT cần trung tâm nguyên bào nuôi chuyên sâu.
-- Liều hóa trị, lịch hCG và chỉ định anti-D lúc hút nạo đã đối chiếu toàn văn FIGO cập nhật mới nhất; các nguồn còn lại chỉ đọc abstract và metadata, liều anti-D cụ thể theo chế phẩm và phác đồ máu tại cơ sở.
-- WARN citation audit của bài này: 0 WARN, 0 BLOCK (gate lại sau sửa, xem audit_report.md kèm bài). Journal Hematology/Oncology Clinics of North America là provisional Q3 chưa đối chiếu JCR/SJR.
+- Liều hóa trị, lịch hCG và chỉ định anti-D lúc hút nạo theo FIGO cập nhật mới nhất; liều anti-D cụ thể theo chế phẩm và phác đồ máu tại cơ sở, FIGO không cho liều anti-D.
 - FIGO 2025 yêu cầu hCG hàng tháng ít nhất 12 tháng sau điều trị GTN và tránh thai suốt kỳ, không phân biệt nguy cơ thấp hay cao cho mốc tối thiểu này; PSTT và ETT theo dõi tại trung tâm chuyên sâu.
 - Lịch thai trứng chưa hóa trị ngắn hơn lịch GTN: toàn phần 6 tháng sau hCG bình thường, bán phần một lần khẳng định sau 1 tháng theo toàn văn FIGO 2025.
+- Liều pha oxytocin 10–20 IU trong 1.000 mL truyền 250 mL mỗi giờ trong 4 giờ là hệ băng huyết cơ sở, FIGO 2025 chỉ chốt thời điểm bắt đầu khi hút bắt đầu và tiếp tục vài giờ, RCOG GTG38 chờ hút xong nhưng chảy máu đáng kể thì cân nhắc sớm hơn; hai hệ lệch đã ghi ở mục 5.1, 8 và 11b.
+- Bảng điểm giữ khung FIGO 2025, ba ô u 3 đến dưới 5 cm, di căn âm đạo và thai kỳ trước ngoài tử cung làm rõ theo FIGO 2026 ở mục 1.2; trung tâm nguyên bào nuôi chốt điểm cuối cùng trước hóa trị.
+- Chống chỉ định hóa chất chép từ nhãn thuốc và áp cho GTN tại trung tâm; suy thận, suy gan, ức chế tủy và cấm hai thuốc cùng lúc cần trung tâm chốt phác đồ thay thế, bài này không tự giảm liều.
 
 ## 14. TÀI LIỆU THAM KHẢO
 
@@ -1022,3 +1166,33 @@ Tế bào nguyên bào nuôi phân chia nhanh, nhạy methotrexate và actinomyc
 
 3. **Braga A, Paiva G, Barcellos M (2024)** "Diagnosis and Management of Molar Pregnancies." *Hematology/oncology clinics of North America.* PMID: 39242292. [FETCHED — chỉ abstract/metadata PubMed, chưa đọc toàn văn]
 &emsp;Tóm tắt định tính: Diagnosis and Management of Molar Pregnancies.
+
+4. **Tidy J, Seckl M, Hancock BW (2020)** "Management of Gestational Trophoblastic Disease: Green-top Guideline No. 38 - June 2020." *BJOG : an international journal of obstetrics and gynaecology.* PMID: 32996207. [FETCHED — tóm tắt và khuyến cáo chính đã đối chiếu]
+&emsp;Tóm tắt định tính: hút chân không, mô bệnh học, theo dõi hCG, tránh thai và chuyển trung tâm nguyên bào nuôi.
+
+5. **Lok C, van Trommel N, Braicu EI (2025)** "Practical Guidelines for the Treatment of Gestational Trophoblastic Disease: Collaboration of the European Organisation for the Treatment of Trophoblastic Disease (EOTTD)-European Society of Gynaecologic Oncology (ESGO)-Gynecologic Cancer InterGroup (GCIG)-International Society for the Study of Trophoblastic Diseases (ISSTD)." *Journal of clinical oncology : official journal of the American Society of Clinical Oncology.* PMID: 40359461. [FETCHED — tóm tắt và lưu đồ chính đã đối chiếu]
+&emsp;Tóm tắt định tính: đồng thuận quốc tế về định nghĩa, trung tâm chuyên sâu và điều trị bệnh nguyên bào nuôi.
+
+6. **Seckl MJ, Sebire NJ, Fisher RA (2013)** "Gestational trophoblastic disease: ESMO Clinical Practice Guidelines for diagnosis, treatment and follow-up." *Annals of oncology : official journal of the European Society for Medical Oncology.* PMID: 23999759. [FETCHED — tóm tắt đã đối chiếu]
+&emsp;Tóm tắt định tính: phân tầng nguy cơ và hóa trị bệnh nguyên bào nuôi theo giai đoạn và điểm FIGO.
+
+7. **DailyMed, methotrexate injection label** "Methotrexate Injection label." *DailyMed.* URL: https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3f81eccf-2b20-4bdc-aab0-b0428fdf0856 [FULL TEXT VERIFIED — nhãn thuốc đã đối chiếu]
+&emsp;Tóm tắt định tính: chống chỉ định, thận trọng thận, gan, tủy, tràn dịch và tương tác methotrexate.
+
+8. **DailyMed, dactinomycin label (2023)** "Dactinomycin for injection label." *DailyMed.* URL: https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=95d5c152-aa00-41e6-83e8-8df374a56447&type=display [FULL TEXT VERIFIED — nhãn thuốc đã đối chiếu]
+&emsp;Tóm tắt định tính: thoát mạch, bệnh tắc tĩnh mạch gan, ức chế tủy và thận trọng actinomycin D.
+
+9. **DailyMed, vincristine sulfate label** "Vincristine Sulfate Injection label." *DailyMed.* URL: https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=49596de6-ab18-49d1-9e5b-30968fc21c36 [FULL TEXT VERIFIED — nhãn thuốc đã đối chiếu]
+&emsp;Tóm tắt định tính: chỉ dùng tĩnh mạch, chống chỉ định Charcot-Marie-Tooth và tương tác thuốc kháng nấm azole.
+
+10. **DailyMed, Rhophylac label** "Rh0(D) Immune Globulin Intravenous label." *DailyMed.* URL: https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c1b5d801-336f-4541-a7d9-a8d4a110a4cc&version=14 [FULL TEXT VERIFIED — nhãn thuốc đã đối chiếu]
+&emsp;Tóm tắt định tính: chống chỉ định anti-D, thiếu IgA kèm kháng thể kháng IgA và liều chế phẩm.
+
+11. **Ngan HYS và cộng sự (2026)** "FIGO staging for gestational trophoblastic neoplasia: 2026." *International Journal of Gynecology & Obstetrics.* URL: https://obgyn.onlinelibrary.wiley.com/doi/10.1002/ijgo.71229
+&emsp;Tóm tắt định tính: làm rõ ô kích thước u, di căn âm đạo và thai kỳ trước ngoài tử cung trong bảng điểm.
+
+12. **American College of Obstetricians and Gynecologists (2025)** "Hypertensive Emergency Checklist." *ACOG.* URL: https://dam.acog.org/download/assets/severe+hypertension+bundle_emergency+checklist.pdf/bcf0403a64b211f18eb9c28f91d5610e
+&emsp;Tóm tắt định tính: trần tích lũy labetalol và hydralazine trong đợt xử trí tăng huyết áp nặng và chuyển thuốc khi chưa kiểm soát.
+
+13. **Thyroid storm in pregnancy: a review (2024)** *Thyroid Research.* URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC10792856/
+&emsp;Tóm tắt định tính: chẹn beta trong bão giáp thai kỳ, esmolol truyền và propranolol, tránh atenolol.
