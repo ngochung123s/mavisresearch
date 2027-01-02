@@ -4,6 +4,18 @@
 
 ---
 
+> **BOX ĐỎ — 10 việc phút đầu:**
+> 1. Khó thở khi nghỉ, không nằm phẳng, ran phổi, SpO2 giảm: ngồi dậy, oxy, gọi cấp cứu tim mạch sản khoa và hồi sức, không truyền dịch thường quy.
+> 2. Đau ngực, ngất, tím, hồi hộp kéo dài: điện tâm đồ, monitor, hội chẩn tim mạch ngay, đánh giá thai sau khi mẹ ổn định bước đầu.
+> 3. Huyết áp nặng là SBP ≥160 mmHg HOẶC DBP ≥110 mmHg, chỉ cần một trong hai, kéo dài từ 15 phút: hạ áp cấp trong 30–60 phút bằng một thuốc hàng đầu — labetalol 20 mg tĩnh mạch, hoặc hydralazine 5–10 mg tĩnh mạch, hoặc nifedipine tác dụng nhanh 10 mg uống nguyên viên khi chưa có đường tĩnh mạch và người bệnh tỉnh, bảo vệ được đường thở, nuốt an toàn — đo lại sau mỗi liều, trần và bước đổi thuốc ở §8, không dùng liều duy trì uống để xử trí cấp.
+> 4. Đau đầu nặng, mờ mắt, đau thượng vị, co giật sau 20 tuần: đường tiền sản giật nặng hoặc sản giật, MgSO4 theo thận ở §8, bàn sinh sớm.
+> 5. Tiểu ít, phù tăng nhanh, cân nặng tăng nhanh: dừng dịch không chỉ định, khám phổi và tĩnh mạch cổ, creatinine, điện giải, cân bằng dịch vào ra.
+> 6. Van cơ học bỏ liều kháng đông, khó thở hoặc dấu tắc mạch: cấp cứu huyết khối van, không tự đổi thuốc, tim mạch và huyết học ngay.
+> 7. Đang dùng thuốc cấm thai ở §8: liên hệ chuyên khoa trong ngày để đổi có kiểm soát, không tự ngừng mọi thuốc tim thận.
+> 8. Chảy máu, thai giảm cử động, vỡ ối ở ca nguy cơ cao: đến cơ sở có tim mạch hoặc thận, hồi sức, gây mê và sơ sinh, chuyển khi còn ổn định.
+> 9. Sau sinh khó thở tăng, phù tăng, huyết áp tăng muộn: cấp cứu phù phổi do dồn dịch hoặc tiền sản giật sau sinh, không quy cho mệt sau sinh.
+> 10. Mọi ca nguy cơ cao: ghi nền huyết áp, creatinine, protein niệu, thuốc và phân tầng vào hồ sơ cầm tay trước khi rời phòng khám.
+
 ## 0. TỔNG QUAN — VÌ SAO BÀI NÀY QUAN TRỌNG?
 
 &emsp;Bệnh tim và bệnh thận trong thai kỳ là hai đường bệnh mạn cùng cần phân tầng đa chuyên khoa
@@ -94,6 +106,8 @@
 
 &emsp;Không trấn an là bệnh nền cũ.
 
+&emsp;Thuốc không dùng trong thai ở bệnh tim thận: ức chế men chuyển, chẹn thụ thể angiotensin, ức chế thụ thể-neprilysin, đối kháng mineralocorticoid, ức chế SGLT2, ivabradine, atenolol, amiodarone, DOAC, mycophenolate, methotrexate, cyclophosphamide, sirolimus và everolimus; lối ra là đổi có kiểm soát qua hội chẩn — tăng huyết áp dùng labetalol, nifedipine phóng thích kéo dài hoặc methyldopa, suy tim dùng metoprolol hoặc bisoprolol, furosemide khi ứ huyết và hydralazine hoặc nitrate theo tim mạch, ghép thận dùng prednisolone, azathioprine, tacrolimus hoặc ciclosporin kèm đo nồng độ — không tự ngừng thuốc thiết yếu còn lại vì có thai.
+
 &emsp;Thuốc ức chế men chuyển và chẹn thụ thể angiotensin gây hại thận thai nên đổi trước hoặc ngay khi có thai
 
 &emsp;Nhưng ngừng mọi thuốc hạ áp và thuốc tim vì sợ thuốc lại gây mất bù nguy hiểm hơn
@@ -111,6 +125,12 @@
 &emsp;Nhưng gây tê vùng gây tụt huyết áp cần gây mê có kinh nghiệm bệnh tim
 
 &emsp;Kế hoạch gây mê thuộc về chuẩn bị sinh chứ không quyết định lúc đau dữ.
+
+&emsp;Van cơ học: không tự ngừng kháng đông và không dùng thuốc chống đông đường uống trực tiếp (DOAC) trong thai; warfarin cần liều 5 mg mỗi ngày hoặc thấp hơn để đạt INR đích thì tiếp tục warfarin quý một là lựa chọn hợp lý sau tư vấn đầy đủ, liều trên 5 mg mỗi ngày thì chuyển heparin trọng lượng phân tử thấp ít nhất 2 lần mỗi ngày chỉnh theo anti-Xa đỉnh 0,8–1,2 U/mL đo 4–6 giờ sau liều.
+
+&emsp;Tuần 13–36, nguy cơ huyết khối cao cân nhắc tiếp tục warfarin, nguy cơ thấp hơn dùng heparin trọng lượng phân tử thấp kèm anti-Xa, khi dùng warfarin đo INR mỗi tuần hoặc ít nhất 2 tuần một lần; bài chốt một lịch anti-Xa chặt hơn sau đối chiếu nguồn: đo anti-Xa đỉnh mỗi tuần suốt thời gian dùng heparin trọng lượng phân tử thấp, kể cả sau khi đã đạt đích, không nới thành 2–4 tuần một lần, ê kíp cân nhắc thêm anti-Xa đáy trên 0,6 U/mL và đích đỉnh 1,0–1,2 U/mL cho van hai lá hoặc van phải, và không dùng heparin trọng lượng phân tử thấp nếu không đo được anti-Xa.
+
+&emsp;Kế hoạch chuyển thuốc quanh sinh viết trước, thường chuyển khỏi warfarin ở tuần 36 hoặc 2 tuần trước sinh chương trình, mọi bước do tim mạch, sản khoa, huyết học và gây mê cùng quyết định.
 
 &emsp;Kháng đông ở van tim cơ học là bài toán cân bằng huyết khối van và chảy máu
 
@@ -138,27 +158,27 @@
 
 ### 1.1. Phân tầng nguy cơ tim quyết định nơi theo dõi và nơi sinh [CỐT LÕI]
 
-&emsp;Hệ phân tầng nguy cơ tim thai kỳ của ESC và ACOG xếp bệnh tim theo khả năng mất bù và tử vong mẹ
+&emsp;ESC 2025 phân tầng bằng mWHO 2.0 (modified World Health Organization, phân loại Tổ chức Y tế Thế giới sửa đổi) lớp I tới IV: I không tăng nguy cơ tử vong nhận biết được, II tăng nhẹ, II–III tăng trung gian, III tăng đáng kể, IV nguy cơ tử vong hoặc bệnh nặng cực cao như tăng áp động mạch phổi, hẹp van hai lá hoặc van động mạch chủ nặng có triệu chứng, chức năng thất trái giảm nặng, bệnh tim tím phức tạp chưa sửa hoặc động mạch chủ giãn nặng (PMID: 40878294).
 
-&emsp;Nhóm nguy cơ cao theo dõi và sinh tại trung tâm có tim mạch
+&emsp;Từ lớp II–III trở lên, thai phụ được ê kíp tim thai kỳ (Pregnancy Heart Team: tim mạch, sản khoa, gây mê, hộ sinh và sơ sinh) đánh giá và quản lý từ trước thai, suốt thai kỳ, lúc sinh và ít nhất 6 tuần sau sinh; lớp IV là quyết định chung sau tư vấn đầy đủ về nguy cơ mẹ và thai, không còn dạy máy móc là cấm mang thai, và nếu đã mang thai thì theo dõi tại trung tâm chuyên sâu.
 
-&emsp;Hồi sức
-
-&emsp;Gây mê và sơ sinh (PMID: 40878294). [FETCHED — chỉ abstract/metadata PubMed, chưa đọc toàn văn]
+&emsp;Sinh đường âm đạo được khuyến khích ở đa số bệnh tim mạch vì biến chứng thường thấp hơn mổ lấy thai; mổ lấy thai khi chỉ định sản khoa hoặc tình huống tim mạch cụ thể do ê kíp quyết định, không mổ tự động vì bệnh tim.
 
 ### 1.2. Bệnh thận mạn trong thai kỳ phân tầng theo chức năng và protein niệu
 
 ![Sơ đồ giải phẫu thận ghi nhãn tiếng Anh gồm vỏ thận, tủy thận, bể thận, niệu quản và mạch thận — điểm dạy: thận bệnh lý giảm khả năng điều hòa huyết áp, dịch và điện giải trong thai kỳ; nguồn ảnh giáo dục y tế Wikimedia Commons](images/03_kidney.png)
 
-&emsp;Creatinine nền
+&emsp;Chức năng thận trong thai đọc bằng creatinine huyết thanh vì mức lọc cầu thận ước tính (eGFR) không hợp lệ trong thai kỳ; protein niệu định lượng bằng tỉ số protein/creatinine niệu (uPCR) hoặc albumin/creatinine niệu (uACR), không cần nước tiểu 24 giờ (PMID: 31672135).
 
-&emsp;Mức lọc cầu thận
+&emsp;Protein niệu có ý nghĩa khi uPCR trên 30 mg/mmol hoặc uACR trên 8 mg/mmol; protein niệu ngưỡng thận hư là uPCR trên 300 mg/mmol hoặc uACR trên 250 mg/mmol và là chỉ định dự phòng huyết khối bằng heparin trọng lượng phân tử thấp trong thai và sau sinh trừ khi chống chỉ định như nguy cơ chuyển dạ hoặc chảy máu đang hoạt động, liều theo cân nặng và thận của cơ sở.
 
-&emsp;Protein niệu và huyết áp quyết định nguy cơ tiền sản giật
+&emsp;Trước thai, eGFR dưới 60 mL/phút/1,73 m², bệnh thận tiến triển, huyết áp trên 140/90 mmHg chưa kiểm soát, protein niệu ngưỡng thận hư, lupus thận, ghép thận hoặc tiền sử kết cục sản khoa xấu là chỉ định tư vấn đa chuyên khoa; bệnh thận giai đoạn 4–5 được giáo dục tiền lọc máu và bàn lựa chọn trì hoãn thai tới ghép thận khi khả thi.
 
-&emsp;Thai chậm tăng trưởng và thận xấu đi sau sinh
+&emsp;Lọc máu theo UKKA 5.2: đã lọc máu trước thai thì tư vấn trước thai gồm trì hoãn thai tới ghép thận khi khả thi và chạy thận nhân tạo dài, thường xuyên trước và trong thai (UKKA 5.2.1–5.2.2), chỉnh liều lọc theo chức năng thận tồn dư, đích urea trước lọc dưới 12,5 mmol/L (UKKA 5.2.3); đang lọc màng bụng trước thai thì chuyển sang chạy thận nhân tạo trong thai (UKKA 5.2.4); chưa lọc máu mà urea mẹ 17–20 mmol/L thì cân nhắc khởi đầu chạy thận nhân tạo trong thai khi nguy cơ sinh non vượt nguy cơ khởi đầu lọc, quyết định kèm tuổi thai, quỹ đạo chức năng thận, cân bằng dịch, sinh hóa, huyết áp và triệu chứng urê huyết, không chỉ một con số urea (UKKA 5.2.5); đánh giá lại urea trước lọc, huyết áp, cân bằng dịch, điện giải và tăng trưởng thai sau mỗi thay đổi lịch lọc, hội chẩn thận và sản khoa ngay từ đầu thai.
 
-&emsp;Giá trị nền phải ghi từ lần khám đầu.
+&emsp;Ở bệnh thận mạn trong thai, đích huyết áp của bài là 135/85 mmHg hoặc thấp hơn theo UKKA/NICE khi dung nạp và thai tăng trưởng tốt; ngưỡng bắt đầu hoặc tăng thuốc hạ áp duy trì là huyết áp từ 140/90 mmHg trở lên lặp lại, không trộn ngưỡng này thành đích.
+
+&emsp;Creatinine nền, protein niệu và huyết áp ghi từ lần khám đầu quyết định nguy cơ tiền sản giật, thai chậm tăng trưởng và thận xấu đi sau sinh.
 
 ### 1.3. Tăng huyết áp mạn là cầu nối của cả hai đường bệnh
 
@@ -166,7 +186,7 @@
 
 &emsp;Tăng huyết áp mạn vừa là hậu quả bệnh thận vừa làm nặng bệnh tim
 
-&emsp;Kiểm soát huyết áp và nhận diện tiền sản giật chồng thêm là nhiệm vụ chung của mọi lần khám (PMID: 30575676). [FETCHED — chỉ abstract/metadata PubMed, chưa đọc toàn văn]
+&emsp;Kiểm soát huyết áp và nhận diện tiền sản giật chồng thêm là nhiệm vụ chung của mọi lần khám (PMID: 30575676).
 
 ### 1.4. Mất bù là chẩn đoán xu hướng, không phải một lần khám
 
@@ -186,7 +206,13 @@
 
 &emsp;Một số bệnh tim nguy cơ rất cao cần tư vấn nguy cơ tử vong mẹ và lựa chọn tránh thai hoặc trì hoãn mang thai
 
-&emsp;Quyết định này thuộc về hội chẩn chuyên sâu và người phụ nữ có đầy đủ thông tin (PMID: 31022123). [FETCHED — chỉ abstract/metadata PubMed, chưa đọc toàn văn]
+&emsp;Quyết định này thuộc về hội chẩn chuyên sâu và người phụ nữ có đầy đủ thông tin (PMID: 31022123).
+
+&emsp;Ghép thận: chờ chức năng thận ổn định trên thuốc dùng được trong thai, thường trên 1 năm sau ghép, mới thụ thai; đường sinh theo chỉ định sản khoa và nguyện vọng, mổ lấy thai do sản khoa cao cấp nhất thực hiện và bàn trước với ê kíp ghép.
+
+&emsp;Lupus hoặc viêm mạch: chờ bệnh yên ít nhất 6 tháng mới thụ thai, tiếp tục hydroxychloroquine trừ chống chỉ định, theo dõi hoạt tính bệnh, anti-Ro hoặc anti-La dương tính thì siêu âm tim thai quý hai; hội chứng kháng phospholipid có huyết khối hoặc kết cục sản khoa xấu trước đây dùng heparin trọng lượng phân tử thấp trong thai và 6 tuần sau sinh theo chuyên khoa.
+
+&emsp;Mycophenolate ngừng trước thai với khoảng 3 tháng theo UKKA để chuyển thuốc thay thế dùng được trong thai và bảo đảm bệnh, chức năng thận ổn định; nhãn thuốc yêu cầu tránh thai trong lúc dùng và ít nhất 6 tuần sau ngừng, 6 tuần là sàn tối thiểu chứ không thay khoảng 3 tháng của UKKA. Lỡ phơi nhiễm thuốc gây quái thai quý một thì chuyển y học thai nhi chuyên sâu, không tự quyết định chấm dứt thai chỉ vì phơi nhiễm.
 
 
 ### 🛑 DỪNG 1 PHÚT — TỰ KIỂM TRA
@@ -259,7 +285,7 @@ Thận bệnh lý giảm điều hòa huyết áp, dịch, điện giải
 
 &emsp;Protein niệu nền làm mất mốc chẩn đoán đơn giản
 
-&emsp;Vì vậy xu hướng huyết áp và xét nghiệm cơ quan đích là ngôn ngữ phân biệt tiền sản giật chồng thêm (PMID: 32443079). [FETCHED — chỉ abstract/metadata PubMed, chưa đọc toàn văn]
+&emsp;Vì vậy xu hướng huyết áp và xét nghiệm cơ quan đích là ngôn ngữ phân biệt tiền sản giật chồng thêm (PMID: 32443079).
 
 &emsp;Thận bệnh lý giảm khả năng thải muối nước và điều hòa huyết áp, nhau thai lại nhạy với huyết áp và tưới máu, tiền sản giật chồng thêm vì vậy vừa đe dọa mẹ vừa làm thai chậm tăng trưởng.
 
@@ -384,7 +410,7 @@ Sổ nhau xong, dịch dồn về tuần hoàn trong những ngày đầu
 
 &emsp;Đường sinh và theo dõi sau sinh.
 
-> 🚨 **BOX ĐỎ — CẤP CỨU NGAY:** khó thở khi nghỉ, không nằm phẳng được, đau ngực, ngất, tím hoặc oxy máu thấp → suy tim hoặc bệnh tim mất bù → cấp cứu tim mạch sản khoa. Huyết áp tăng nhanh kèm đau đầu, mờ mắt, đau thượng vị → tiền sản giật nặng → đánh giá cấp cứu cùng ngày. Tiểu ít, phù tăng nhanh, khó thở nghi quá tải dịch → đánh giá thận và phổi khẩn. Rối loạn nhịp, giảm ý thức, thai giảm cử động → hồi sức và đánh giá mẹ thai ngay.
+> Cờ đỏ cấp cứu: xem BOX ĐỎ 10 việc phút đầu ở đầu bài; khó thở khi nằm, huyết áp nặng, tiểu ít và rối loạn nhịp không chờ tái khám thường.
 
 ### 3.4. Chẩn đoán phân biệt khó thở thai kỳ
 
@@ -401,8 +427,8 @@ Sổ nhau xong, dịch dồn về tuần hoàn trong những ngày đầu
 | Tình huống | Ngưỡng hoặc xu hướng quyết định | Hành động | Điểm dừng |
 |---|---|---|---|
 | Khó thở tăng khi gắng sức | Khả năng gắng sức giảm theo tuần, khó thở khi nằm hoặc thức giấc vì khó thở | Phân tầng lại, siêu âm tim, tìm yếu tố khởi phát, đổi nơi sinh | Phù phổi, oxy máu giảm là cấp cứu |
-| Huyết áp vượt mục tiêu lặp lại | Từ 140/90 mmHg lặp lại ở tăng huyết áp mạn | Chỉnh thuốc hạ áp thai kỳ, xét nghiệm cơ quan đích, tăng trưởng thai | SBP ≥160 mmHg HOẶC DBP ≥110 mmHg kéo dài là hạ áp cấp |
-| Rối loạn cơ quan mới sau 20 tuần trên nền thận/tăng huyết áp mạn | Một dấu mới là đủ để nghi: tiểu cầu giảm, men gan tăng, triệu chứng nặng, huyết áp tăng rõ so nền, creatinine tăng, protein niệu tăng rõ hoặc thai chậm tăng trưởng — không cần tất cả cùng xấu đi, creatinine ổn định không loại trừ | Đánh giá tiền sản giật chồng thêm ngay, hội chẩn thận và sản khoa | Tiểu ít, phù tăng nhanh, SBP ≥160 mmHg HOẶC DBP ≥110 mmHg là nhập viện/cấp cứu |
+| Huyết áp vượt đích | Ở bệnh thận mạn trong thai, đích huyết áp của bài là 135/85 mmHg hoặc thấp hơn theo UKKA/NICE khi dung nạp và thai tăng trưởng tốt; ngưỡng bắt đầu hoặc tăng thuốc hạ áp duy trì là huyết áp từ 140/90 mmHg trở lên lặp lại, không trộn ngưỡng này thành đích. | Chỉnh thuốc hạ áp thai kỳ, xét nghiệm cơ quan đích, tăng trưởng thai | Huyết áp nặng là SBP ≥160 mmHg HOẶC DBP ≥110 mmHg, chỉ cần một trong hai, kéo dài từ 15 phút: hạ áp cấp trong 30–60 phút bằng một thuốc hàng đầu — labetalol 20 mg tĩnh mạch, hoặc hydralazine 5–10 mg tĩnh mạch, hoặc nifedipine tác dụng nhanh 10 mg uống nguyên viên khi chưa có đường tĩnh mạch và người bệnh tỉnh, bảo vệ được đường thở, nuốt an toàn — đo lại sau mỗi liều, trần và bước đổi thuốc ở §8, không dùng liều duy trì uống để xử trí cấp. |
+| Rối loạn cơ quan mới sau 20 tuần trên nền thận/tăng huyết áp mạn | Một dấu mới là đủ để nghi: tiểu cầu giảm, men gan tăng, triệu chứng nặng, huyết áp tăng rõ so nền, creatinine tăng, protein niệu tăng rõ hoặc thai chậm tăng trưởng — không cần tất cả cùng xấu đi, creatinine ổn định không loại trừ | Đánh giá tiền sản giật chồng thêm ngay, hội chẩn thận và sản khoa | Tiểu ít, phù tăng nhanh hoặc huyết áp nặng như câu chuẩn ở §8 là nhập viện/cấp cứu |
 | Hồi hộp, nhịp không đều | Nhịp nhanh kéo dài, ngất, đau ngực | Điện tâm đồ, điện giải, tuyến giáp, hội chẩn tim mạch | Huyết động không ổn là cấp cứu nhịp |
 | Van cơ học đang kháng đông | Chưa có kế hoạch chuyển thuốc quanh sinh | Tim mạch, sản khoa, huyết học viết kế hoạch trước mốc sinh dự kiến | Không tự ngừng kháng đông vì có thai |
 
@@ -416,19 +442,15 @@ Sổ nhau xong, dịch dồn về tuần hoàn trong những ngày đầu
 
 ### 4.1. 2025 ESC Guidelines for the management of cardiovascular disease and pregnancy.
 
-&emsp;ESC 2025 hướng dẫn bệnh tim mạch và thai kỳ cập nhật phân tầng nguy cơ và quản lý đa chuyên khoa. (PMID: 40878294). [FETCHED — chỉ abstract/metadata PubMed, chưa đọc toàn văn]
+&emsp;ESC 2025 hướng dẫn bệnh tim mạch và thai kỳ cập nhật phân tầng nguy cơ và quản lý đa chuyên khoa. (PMID: 40878294).
 
-&emsp;Phân tầng bằng hệ hiện hành
-
-&emsp;Nơi sinh tương xứng mức nguy cơ
-
-&emsp;Đối chiếu toàn văn khi áp dụng.
+&emsp;Phân tầng mWHO 2.0, ê kíp tim thai kỳ từ lớp II–III trở lên, lớp IV quyết định chung, sinh đường âm đạo khuyến khích ở đa số, thuốc cấm thai và van cơ học như câu chuẩn ở §0.1 và §8.
 
 ### 4.2. ACOG Practice Bulletin No. 212: Pregnancy and Heart Disease.
 
 &emsp;ACOG Practice Bulletin bệnh tim thai kỳ dạy nhận diện
 
-&emsp;Phân tầng và kế hoạch sinh. (PMID: 31022123). [FETCHED — chỉ abstract/metadata PubMed, chưa đọc toàn văn]
+&emsp;Phân tầng và kế hoạch sinh. (PMID: 31022123).
 
 &emsp;Khó thở khi nằm
 
@@ -440,29 +462,37 @@ Sổ nhau xong, dịch dồn về tuần hoàn trong những ngày đầu
 
 ### 4.3. ACOG Practice Bulletin No. 203: Chronic Hypertension in Pregnancy.
 
-&emsp;ACOG tăng huyết áp mạn thai kỳ dạy kiểm soát huyết áp và nhận diện tiền sản giật chồng thêm. (PMID: 30575676). [FETCHED — chỉ abstract/metadata PubMed, chưa đọc toàn văn]
+&emsp;ACOG tăng huyết áp mạn thai kỳ dạy kiểm soát huyết áp và nhận diện tiền sản giật chồng thêm. (PMID: 30575676).
 
 &emsp;Ghi huyết áp nền và protein niệu nền từ lần khám đầu.
 
 ### 4.4. Gestational Hypertension and Preeclampsia: ACOG Practice Bulletin, Number 222.
 
-&emsp;ACOG tiền sản giật dạy dấu nặng và xử trí cấp cứu tăng huyết áp thai kỳ. (PMID: 32443079). [FETCHED — chỉ abstract/metadata PubMed, chưa đọc toàn văn]
+&emsp;ACOG tiền sản giật dạy dấu nặng và xử trí cấp cứu tăng huyết áp thai kỳ. (PMID: 32443079).
 
 &emsp;Huyết áp tăng so nền kèm triệu chứng nặng là tiền sản giật chồng thêm đến khi chứng minh ngược lại.
 
 ### 4.5. Interconception Care for Primary Care Providers: Consensus Recommendations on Preconception and Postpartum Management of Reproductive-Age Patients With Medical Comorbidities.
 
-&emsp;Đồng thuận chăm sóc giữa các thai kỳ cho bệnh mạn nhấn mạnh tối ưu hóa trước và sau thai kỳ. (PMID: 34585084). [FETCHED — chỉ abstract/metadata PubMed, chưa đọc toàn văn]
+&emsp;Đồng thuận chăm sóc giữa các thai kỳ cho bệnh mạn nhấn mạnh tối ưu hóa trước và sau thai kỳ. (PMID: 34585084).
 
 &emsp;Sau sinh là lúc lập kế hoạch tiền thai lần sau và tối ưu bệnh nền.
 
 ### 4.6. Anemia in Pregnancy: ACOG Practice Bulletin, Number 233.
 
-&emsp;ACOG thiếu máu thai kỳ dạy điều trị thiếu máu làm giảm gánh nặng tim mạch. (PMID: 34293770). [FETCHED — chỉ abstract/metadata PubMed, chưa đọc toàn văn]
+&emsp;ACOG thiếu máu thai kỳ dạy điều trị thiếu máu làm giảm gánh nặng tim mạch. (PMID: 34293770).
 
 &emsp;Thiếu máu là yếu tố khởi phát mất bù tim
 
 &emsp;Điều trị nguyên nhân song song.
+
+### 4.7. UK Kidney Association Pregnancy and Renal Disease 2019 và NICE NG133.
+
+&emsp;UKKA dạy thuốc dùng được trong thai gồm aspirin liều thấp, heparin trọng lượng phân tử thấp, labetalol, nifedipine, methyldopa, prednisolone, azathioprine, ciclosporin, tacrolimus và hydroxychloroquine; đo nồng độ tacrolimus hoặc ciclosporin suốt thai và ngay sau sinh, tránh erythromycin và clarithromycin vì tương tác chuyển hóa thuốc ức chế calcineurin khi có thể (PMID: 31672135).
+
+&emsp;Ở bệnh thận mạn trong thai, đích huyết áp của bài là 135/85 mmHg hoặc thấp hơn theo UKKA/NICE khi dung nạp và thai tăng trưởng tốt; ngưỡng bắt đầu hoặc tăng thuốc hạ áp duy trì là huyết áp từ 140/90 mmHg trở lên lặp lại, không trộn ngưỡng này thành đích. Aspirin 81 mg uống buổi tối mỗi ngày từ 12 tuần tới lúc sinh cho bệnh thận mạn hoặc tăng huyết áp mạn nguy cơ cao nếu không chống chỉ định; khoảng NICE/UKKA là 75–150 mg mỗi ngày từ 12 tuần tới lúc sinh và 81 mg nằm trong khoảng này.
+
+&emsp;Tiêu chuẩn tiền sản giật chồng thêm UKKA: bệnh thận mạn không protein niệu mà sau 20 tuần xuất hiện tăng huyết áp mới trên 140 mmHg tâm thu và/hoặc trên 90 mmHg tâm trương kèm protein niệu uPCR trên 30 mg/mmol hoặc uACR trên 8 mg/mmol, hoặc rối loạn cơ quan mẹ; bệnh thận mạn có protein niệu mà tăng huyết áp mới hoặc rối loạn cơ quan; tăng huyết áp mạn kèm protein niệu mà rối loạn cơ quan, hoặc huyết áp nặng bền trên 160 mmHg tâm thu và/hoặc trên 110 mmHg tâm trương hay phải gấp đôi thuốc hạ áp, và/hoặc protein niệu gấp đôi so đầu thai, đều phải đánh giá chồng thêm ngay.
 
 ## 5. ĐIỀU TRỊ, QUẢN LÝ VÀ THEO DÕI [CỐT LÕI]
 
@@ -494,7 +524,7 @@ Sổ nhau xong, dịch dồn về tuần hoàn trong những ngày đầu
 
 - **Thận:** huyết áp tại nhà khi phù hợp, creatinine, điện giải, protein niệu xu hướng, tăng trưởng thai nối tiếp.
 
-- **Chung:** dự phòng tiền sản giật theo nguy cơ, tiêm chủng, kế hoạch thời điểm sinh cập nhật theo xu hướng mẹ thai.
+- **Chung:** Aspirin 81 mg uống buổi tối mỗi ngày từ 12 tuần tới lúc sinh cho bệnh thận mạn hoặc tăng huyết áp mạn nguy cơ cao nếu không chống chỉ định; khoảng NICE/UKKA là 75–150 mg mỗi ngày từ 12 tuần tới lúc sinh và 81 mg nằm trong khoảng này. Protein niệu ngưỡng thận hư dự phòng huyết khối như §1.2. Prednisolone hoặc thuốc ức chế calcineurin thì sàng lọc đái tháo đường thai kỳ. Tiêm chủng và kế hoạch thời điểm sinh cập nhật theo xu hướng mẹ thai.
 
 ### 5.3. Phác đồ mẫu 1: bệnh van tim, thai 28 tuần khó thở tăng khi gắng sức
 
@@ -556,6 +586,8 @@ Sổ nhau xong, dịch dồn về tuần hoàn trong những ngày đầu
 
 &emsp;Dịch, thuốc co tử cung và theo dõi huyết động phải viết trước cho cả hai đường sinh.
 
+&emsp;Thuốc co tử cung ở bệnh tim và tăng huyết áp: oxytocin truyền chậm hoặc tiêm bắp theo kế hoạch gây mê là lựa chọn đầu, tránh bolus tĩnh mạch nhanh gây tụt huyết áp và nhịp nhanh phản xạ; ergometrine chống chỉ định khi tăng huyết áp, tiền sản giật, bệnh tim, suy thận hoặc suy gan; carboprost chống chỉ định khi bệnh tim, phổi, thận hoặc gan đang hoạt động theo nhãn Hemabate, tránh hoặc thận trọng khi hen hoặc tăng áp phổi; cấm cả ergometrine và carboprost thì dùng oxytocin chậm cộng misoprostol theo phác đồ băng huyết của cơ sở và cầm máu cơ học hoặc phẫu thuật sớm, không chờ thuốc cấm.
+
 &emsp;Sau sinh theo dõi hô hấp
 
 &emsp;Huyết áp
@@ -576,17 +608,16 @@ Sổ nhau xong, dịch dồn về tuần hoàn trong những ngày đầu
 - **Phân tầng tim:** triệu chứng, chức năng thất, van hẹp hoặc hở nặng, áp lực phổi, tím và tiền sử biến cố tim quyết định nơi theo dõi và nơi sinh;
   - Nguy cơ cao sinh ở trung tâm có tim mạch, hồi sức, gây mê và sơ sinh.
 - **Nền thận:** creatinine, protein niệu và huyết áp ghi từ lần khám đầu để phân biệt bệnh thận mạn, tăng huyết áp mạn và tiền sản giật chồng thêm khi các chỉ số xấu đi cuối thai.
-- **Huyết áp:** mục tiêu dưới 140/90 mmHg ở tăng huyết áp mạn trong thai bằng labetalol, methyldopa hoặc nifedipine phóng thích kéo dài; huyết áp nặng — SBP ≥160 mmHg HOẶC DBP ≥110 mmHg, chỉ cần một trong hai — kéo dài là cấp cứu điều trị hạ áp cấp bằng labetalol tĩnh mạch, hydralazine tĩnh mạch hoặc nifedipine uống tác dụng nhanh theo phác đồ tiền sản giật của cơ sở, không dùng liều duy trì uống để xử trí cấp;
+- **Huyết áp:** Ở bệnh thận mạn trong thai, đích huyết áp của bài là 135/85 mmHg hoặc thấp hơn theo UKKA/NICE khi dung nạp và thai tăng trưởng tốt; ngưỡng bắt đầu hoặc tăng thuốc hạ áp duy trì là huyết áp từ 140/90 mmHg trở lên lặp lại, không trộn ngưỡng này thành đích. Thuốc duy trì labetalol, nifedipine phóng thích kéo dài hoặc methyldopa, chống chỉ định trước liều ở §8. Huyết áp nặng là SBP ≥160 mmHg HOẶC DBP ≥110 mmHg, chỉ cần một trong hai, kéo dài từ 15 phút: hạ áp cấp trong 30–60 phút bằng một thuốc hàng đầu — labetalol 20 mg tĩnh mạch, hoặc hydralazine 5–10 mg tĩnh mạch, hoặc nifedipine tác dụng nhanh 10 mg uống nguyên viên khi chưa có đường tĩnh mạch và người bệnh tỉnh, bảo vệ được đường thở, nuốt an toàn — đo lại sau mỗi liều, trần và bước đổi thuốc ở §8, không dùng liều duy trì uống để xử trí cấp.
   - Thuốc ức chế men chuyển và chẹn thụ thể angiotensin ngừng trong thai.
-- **Aspirin:** cân nhắc dự phòng tiền sản giật khi bệnh thận mạn hoặc nguy cơ cao, aspirin 81 mg mỗi ngày sau 12 tuần ở người nguy cơ cao nếu không chống chỉ định.
+- **Aspirin:** Aspirin 81 mg uống buổi tối mỗi ngày từ 12 tuần tới lúc sinh cho bệnh thận mạn hoặc tăng huyết áp mạn nguy cơ cao nếu không chống chỉ định; khoảng NICE/UKKA là 75–150 mg mỗi ngày từ 12 tuần tới lúc sinh và 81 mg nằm trong khoảng này.
 - **Theo dõi:** huyết áp tại nhà, cân nặng, dịch vào ra, điện giải và creatinine định kỳ tùy mức nặng, siêu âm tim và tăng trưởng thai theo nguy cơ.
-- **Kháng đông van cơ học:** không tự ngừng và không ghi liều cố định trong bài;
-  - Tim mạch, sản khoa và huyết học viết kế hoạch chuyển thuốc, ngừng và nối lại quanh sinh trước sinh chương trình hoặc sớm hơn khi nguy cơ sinh non.
+- **Kháng đông van cơ học:** Van cơ học: không tự ngừng kháng đông và không dùng thuốc chống đông đường uống trực tiếp (DOAC) trong thai; warfarin cần liều 5 mg mỗi ngày hoặc thấp hơn để đạt INR đích thì tiếp tục warfarin quý một là lựa chọn hợp lý sau tư vấn đầy đủ, liều trên 5 mg mỗi ngày thì chuyển heparin trọng lượng phân tử thấp ít nhất 2 lần mỗi ngày chỉnh theo anti-Xa đỉnh 0,8–1,2 U/mL đo 4–6 giờ sau liều; tuần 13–36, nguy cơ huyết khối cao cân nhắc tiếp tục warfarin, nguy cơ thấp hơn dùng heparin trọng lượng phân tử thấp kèm anti-Xa, khi dùng warfarin đo INR mỗi tuần hoặc ít nhất 2 tuần một lần; bài chốt một lịch anti-Xa chặt hơn sau đối chiếu nguồn: đo anti-Xa đỉnh mỗi tuần suốt thời gian dùng heparin trọng lượng phân tử thấp, kể cả sau khi đã đạt đích, không nới thành 2–4 tuần một lần, ê kíp cân nhắc thêm anti-Xa đáy trên 0,6 U/mL và đích đỉnh 1,0–1,2 U/mL cho van hai lá hoặc van phải, và không dùng heparin trọng lượng phân tử thấp nếu không đo được anti-Xa; kế hoạch chuyển thuốc quanh sinh viết trước, thường chuyển khỏi warfarin ở tuần 36 hoặc 2 tuần trước sinh chương trình, mọi bước do tim mạch, sản khoa, huyết học và gây mê cùng quyết định.
 - **Sinh và sau sinh:** giảm đau tốt, tránh rặn kéo dài khi tim nguy cơ cao, kế hoạch dịch viết trước, theo dõi sát những ngày đầu sau sinh ở ca nguy cơ cao vì dồn dịch gây phù phổi muộn.
 
-**Điểm dừng R1:** khó thở tăng khi gắng sức, phù tăng nhanh, huyết áp vượt mục tiêu lặp lại, creatinine hoặc protein niệu tăng kèm huyết áp, thai chậm tăng trưởng là hội chẩn đa chuyên khoa trong ngày.
+**Hội chẩn trong ngày khi:** khó thở tăng khi gắng sức, phù tăng nhanh, huyết áp vượt mục tiêu lặp lại, creatinine hoặc protein niệu tăng kèm huyết áp, thai chậm tăng trưởng là hội chẩn đa chuyên khoa trong ngày.
 
-**Điểm dừng R0:** khó thở khi nằm, phù phổi, đau ngực, rối loạn nhịp, SpO2 giảm, huyết áp SBP ≥160 mmHg HOẶC DBP ≥110 mmHg, hoặc nước tiểu giảm rõ là cấp cứu và chuyển tuyến khi còn ổn định.
+**Cấp cứu ngay khi:** khó thở khi nằm, phù phổi, đau ngực, rối loạn nhịp, SpO2 giảm, huyết áp nặng như câu chuẩn §8, hoặc nước tiểu giảm rõ; chuyển tuyến khi còn ổn định.
 
 
 **Ví dụ quyết định tại giường bệnh:**
@@ -606,13 +637,26 @@ Sổ nhau xong, dịch dồn về tuần hoàn trong những ngày đầu
 
 ### 5.7. Leo thang, hạ bậc và điểm dừng quanh sinh
 
-- **Huyết áp nặng cấp:** SBP ≥160 mmHg HOẶC DBP ≥110 mmHg (một trong hai là đủ, không cần cả hai) kéo dài là điều trị hạ áp cấp tại cơ sở cấp cứu theo phác đồ tiền sản giật, không dùng liều duy trì uống để xử trí cấp.
-- **Thuốc hạ áp duy trì:** labetalol, methyldopa hoặc nifedipine phóng thích kéo dài chỉnh theo huyết áp tại nhà và triệu chứng, mục tiêu dưới 140/90 mmHg ở tăng huyết áp mạn.
+- **Huyết áp nặng cấp:** Huyết áp nặng là SBP ≥160 mmHg HOẶC DBP ≥110 mmHg, chỉ cần một trong hai, kéo dài từ 15 phút: hạ áp cấp trong 30–60 phút bằng một thuốc hàng đầu — labetalol 20 mg tĩnh mạch, hoặc hydralazine 5–10 mg tĩnh mạch, hoặc nifedipine tác dụng nhanh 10 mg uống nguyên viên khi chưa có đường tĩnh mạch và người bệnh tỉnh, bảo vệ được đường thở, nuốt an toàn — đo lại sau mỗi liều, trần và bước đổi thuốc ở §8, không dùng liều duy trì uống để xử trí cấp.
+- **Thuốc hạ áp duy trì:** labetalol, nifedipine phóng thích kéo dài hoặc methyldopa chỉnh theo huyết áp tại nhà và triệu chứng. Ở bệnh thận mạn trong thai, đích huyết áp của bài là 135/85 mmHg hoặc thấp hơn theo UKKA/NICE khi dung nạp và thai tăng trưởng tốt; ngưỡng bắt đầu hoặc tăng thuốc hạ áp duy trì là huyết áp từ 140/90 mmHg trở lên lặp lại, không trộn ngưỡng này thành đích.
 - **Quá tải dịch:** lợi tiểu chỉ khi ứ huyết, phù phổi hoặc suy tim mất bù, liều theo cân nặng, nước tiểu, điện giải và thận, đánh giá lại phổi và creatinine sau mỗi thay đổi.
 - **Yếu tố khởi phát mất bù:** điều trị thiếu máu, nhiễm trùng, sốt, đau và rối loạn nhịp song song điều trị tim, vì các yếu tố này tăng nhu cầu cung lượng và nhịp.
 - **Kế hoạch sinh:** đường sinh theo chỉ định sản khoa là chính, giảm đau tốt, tránh rặn kéo dài khi tim nguy cơ cao, kế hoạch dịch và thuốc co tử cung viết trước cho cả hai đường sinh.
 - **Sau sinh:** theo dõi sát những ngày đầu sau sinh ở ca nguy cơ cao, cân nặng, dịch vào ra, huyết áp và nước tiểu theo xu hướng trước khi ra viện.
 - **Điểm dừng leo thang:** khó thở khi nằm, phù phổi, đau ngực, ngất, rối loạn nhịp hoặc nước tiểu giảm rõ là chuyển tuyến khi còn ổn định, không chờ hẹn chuyên khoa thường.
+
+### 5.8. Ca biên và tự chọn bước kế tiếp
+
+- **Đúng 135/85 mmHg ở bệnh thận mạn, thai tăng trưởng tốt:** đã đạt đích, không tăng thuốc chỉ để đuổi số thấp hơn; đúng 140/90 mmHg lặp lại là ngưỡng bắt đầu hoặc tăng thuốc duy trì.
+- **uPCR đúng 30 mg/mmol:** chưa trên ngưỡng protein niệu có ý nghĩa của UKKA (trên 30 mg/mmol), trong khi NICE coi từ 30 mg/mmol đã là protein niệu có ý nghĩa, ghi cả hai ngưỡng khi đối chiếu; nhưng xu hướng tăng, huyết áp mới hoặc rối loạn cơ quan sau 20 tuần vẫn đi đường chồng thêm; uPCR đúng 300 mg/mmol chưa trên ngưỡng thận hư, trên 300 mới là ngưỡng dự phòng huyết khối.
+- **Warfarin đúng 5 mg mỗi ngày:** thuộc nhóm 5 mg hoặc thấp hơn; trên 5 mg mỗi ngày thuộc nhóm chuyển heparin trọng lượng phân tử thấp quý một như câu chuẩn van cơ học.
+- **Creatinine đúng 1,5 mg/dL khi cần MgSO4:** thuộc tầng nhẹ của câu chuẩn MgSO4; trên 1,5 mg/dL thuộc tầng nặng: vẫn nạp 4 g tĩnh mạch, không nạp 10 g tiêm bắp, giữ duy trì khi nước tiểu dưới 100 mL mỗi 4 giờ hoặc creatinin đang tăng, trần tổng 20 g trong 48 giờ như câu chuẩn ở §8.
+- **Cấm hai đường hạ áp cấp — hen phế quản và nhịp nhanh:** không labetalol vì hen, tránh nifedipine nhanh vì nhịp nhanh, lối ra là hydralazine 5–10 mg tĩnh mạch nếu không bệnh mạch vành hoặc hẹp van hai lá thấp tim, kèm hội chẩn; cấm thêm hydralazine thì hồi sức và chuyên khoa quyết định thuốc thay thế, không tự lặp thuốc cấm.
+- **Cấm hai đường co tử cung — tăng huyết áp và hen, hoặc bệnh tim/thận đang hoạt động:** không ergometrine vì tăng huyết áp, không carboprost khi hen hoặc bệnh tim, phổi, thận, gan đang hoạt động, lối ra oxytocin chậm cộng misoprostol và cầm máu cơ học hoặc phẫu thuật sớm như câu chuẩn thuốc co tử cung.
+
+**Tự chọn bước kế tiếp:** Thai 30 tuần bệnh thận mạn, huyết áp nền 128/82 mmHg, nay 142/92 mmHg lặp lại, uPCR gấp đôi đầu thai, creatinine ổn định, tiểu cầu bình thường. Bước đúng là gì: (A) trấn an bệnh nền vì creatinine ổn định; (B) đánh giá tiền sản giật chồng thêm ngay, xét nghiệm cơ quan đích, tăng trưởng thai, chỉnh thuốc hạ áp và hội chẩn thận sản khoa; (C) chờ huyết áp nặng mới hành động?
+
+*Lời giải: B. Huyết áp nền 128/82 mmHg chưa phải tăng huyết áp mạn, nên ca này thuộc nhóm bệnh thận mạn có protein niệu kèm tăng huyết áp mới trên 140 mmHg và/hoặc trên 90 mmHg sau 20 tuần theo UKKA 4.4.5, đã đủ đánh giá tiền sản giật chồng thêm; uPCR gấp đôi là xu hướng xấu đi hỗ trợ, không phải tiêu chuẩn gấp đôi protein niệu của nhóm tăng huyết áp mạn kèm protein niệu ở UKKA 4.4.6, và creatinine ổn định không loại trừ. Lỗi hay mắc là chờ mọi chỉ số cùng xấu đi, chờ huyết áp nặng, hoặc gán ca vào sai nhóm tiêu chuẩn.*
 
 ### 🛑 DỪNG 1 PHÚT — TỰ KIỂM TRA
 
@@ -675,7 +719,7 @@ Sổ nhau xong, dịch dồn về tuần hoàn trong những ngày đầu
 
 - **Bẫy quên aspirin dự phòng khi bệnh thận mạn nguy cơ cao:**
   Hậu quả: Mất cửa sổ dự phòng tiền sản giật sớm trong thai kỳ.
-  Cách tránh: Rà aspirin buổi tối từ đầu quý hai và chống chỉ định ở lần khám đầu.
+  Cách tránh: Rà aspirin 81 mg buổi tối từ 12 tuần và chống chỉ định ở lần khám đầu như câu chuẩn §8.
 | Bẫy: khó thở khi nằm là mệt thai kỳ | Bỏ sót suy tim mất bù và phù phổi | Xu hướng gắng sức, khó thở khi nằm là phân tầng lại ngay |
 | Bẫy: protein niệu sẵn có, creatinine ổn nên chờ mọi chỉ số cùng xấu đi | Bỏ sót tiền sản giật chồng thêm khi mới có một rối loạn cơ quan | Một dấu cơ quan mới sau 20 tuần (tiểu cầu giảm, men gan tăng, triệu chứng nặng...) là đánh giá chồng thêm ngay so nền |
 | Bẫy: dịch truyền ca sinh thường áp cho tim thận | Phù phổi hoặc suy thận tùy hướng lệch | Y lệnh dịch ghi lượng, tốc độ, mốc đánh giá lại, ví dụ phổi và nước tiểu |
@@ -683,38 +727,42 @@ Sổ nhau xong, dịch dồn về tuần hoàn trong những ngày đầu
 
 ## 8. BẢNG THUỐC, LIỀU, MỐC VÀ ĐIỂM DỪNG
 
-&emsp;Quy ước nguồn: liều, ngưỡng và mốc số trong bảng này đối chiếu toàn văn hoặc abstract chứa đúng số ghi ở §14 và ledger; số không có nguồn chứa đúng số đã hạ định tính đồng bộ mọi chỗ lặp, đối chiếu hướng dẫn hiện hành cùng phác đồ cơ sở trước khi kê.
+&emsp;Quy ước nguồn: liều, ngưỡng và mốc số trong bảng này đối chiếu toàn văn hoặc abstract chứa đúng số ghi ở §14; số không có nguồn chứa đúng số đã hạ định tính đồng bộ mọi chỗ lặp, đối chiếu hướng dẫn hiện hành cùng phác đồ cơ sở trước khi kê.
 
-- **Thuốc hạ áp thai kỳ:**
-  - *Liều và mốc:* labetalol 100 đến 200 mg uống 2 lần mỗi ngày, methyldopa 250 mg uống 2 đến 3 lần mỗi ngày, hoặc nifedipine phóng thích kéo dài 30 đến 60 mg mỗi ngày.
-  - *Mục tiêu và điểm dừng:* huyết áp dưới 140/90 mmHg ở tăng huyết áp mạn;
-    - SBP ≥160 mmHg HOẶC DBP ≥110 mmHg là cấp cứu hạ áp.
-  - *Cấm trong thai kỳ:* ức chế men chuyển và chẹn thụ thể angiotensin phải ngừng, đổi thuốc hạ áp dùng được trong thai.
-- **Aspirin dự phòng tiền sản giật:**
-  - *Liều và mốc:* aspirin 81 mg uống mỗi ngày sau 12 tuần khi bệnh thận mạn hoặc nguy cơ cao và không chống chỉ định.
-  - *Điểm dừng:* chảy máu, dị ứng hoặc đang kháng đông thì hội chẩn trước khi bắt đầu.
+- **Thuốc hạ áp duy trì — chống chỉ định trước liều:** labetalol tránh khi hen, nhịp chậm, block tim, suy tim mất bù hoặc bệnh cơ tim sẵn có; nifedipine tránh khi nhịp nhanh, không ngậm dưới lưỡi và không dùng dạng tác dụng nhanh cho duy trì; methyldopa thận trọng bệnh gan, trầm cảm, có thể gây Coombs dương tính và buồn ngủ. Cấm labetalol và nifedipine thì methyldopa; cấm labetalol và methyldopa thì nifedipine phóng thích kéo dài; cấm cả ba thì hội chẩn chuyên khoa chọn thuốc thay thế, không quay lại ức chế men chuyển hoặc chẹn thụ thể angiotensin trong thai.
+  - *Liều và mốc:* labetalol khởi đầu 100–200 mg uống 2 lần mỗi ngày, khoảng 200–2.400 mg mỗi ngày chia 2–3 lần; nifedipine phóng thích kéo dài khởi đầu 30–60 mg uống mỗi ngày, khoảng 30–120 mg mỗi ngày; methyldopa khởi đầu 250 mg uống 2–3 lần mỗi ngày, khoảng 500–3.000 mg mỗi ngày chia 2–4 lần.
+  - *Đích và ngưỡng:* Ở bệnh thận mạn trong thai, đích huyết áp của bài là 135/85 mmHg hoặc thấp hơn theo UKKA/NICE khi dung nạp và thai tăng trưởng tốt; ngưỡng bắt đầu hoặc tăng thuốc hạ áp duy trì là huyết áp từ 140/90 mmHg trở lên lặp lại, không trộn ngưỡng này thành đích.
+  - *Tương tác:* labetalol cộng thuốc chẹn beta hoặc chẹn kênh calci khác làm nhịp chậm và tụt huyết áp; nifedipine cộng MgSO4 hoặc thuốc giãn mạch làm tụt huyết áp, theo dõi huyết áp và phản xạ khi dùng chung; methyldopa cộng thuốc an thần làm buồn ngủ, sắt uống giảm hấp thu methyldopa nên tách giờ uống theo dược sĩ.
+- **Aspirin dự phòng tiền sản giật — chống chỉ định trước liều:** dị ứng aspirin hoặc thuốc chống viêm không steroid, hen nhạy aspirin, chảy máu đang hoạt động, loét chảy máu; đang kháng đông điều trị hoặc sắp thủ thuật thì hội chẩn trước khi bắt đầu, không tự cộng aspirin vào kháng đông van cơ học ngoài kế hoạch tim mạch.
+  - *Liều và mốc:* Aspirin 81 mg uống buổi tối mỗi ngày từ 12 tuần tới lúc sinh cho bệnh thận mạn hoặc tăng huyết áp mạn nguy cơ cao nếu không chống chỉ định; khoảng NICE/UKKA là 75–150 mg mỗi ngày từ 12 tuần tới lúc sinh và 81 mg nằm trong khoảng này.
+  - *Tương tác:* thuốc chống viêm không steroid làm tăng chảy máu và hại thận, tránh ở bệnh thận mạn; kháng đông và thuốc chống kết tập tiểu cầu khác cộng dồn nguy cơ chảy máu.
 - **Lợi tiểu và suy tim:**
   - *Quyết định:* lợi tiểu chỉ khi quá tải dịch, phù phổi hoặc suy tim mất bù, liều theo cân nặng, nước tiểu, điện giải và thận.
   - *Điểm dừng:* khó thở tăng, SpO2 giảm, đau ngực, phù phổi hoặc nước tiểu giảm là cấp cứu.
-- **Nhịp và kháng đông:**
-  - *Quyết định:* thuốc nhịp, chống đông van cơ học và huyết khối do tim mạch, sản khoa và huyết học cùng quyết định;
-    - Không ghi liều kháng đông cố định cho van cơ học.
-  - *Mốc:* kế hoạch ngừng, chuyển và nối lại kháng đông quanh sinh ghi trước sinh chương trình hoặc sớm hơn khi nguy cơ sinh non.
+- **Nhịp và kháng đông:** thuốc nhịp và kháng đông do tim mạch, sản khoa và huyết học cùng quyết định; amiodarone và atenolol tránh trong thai, lối ra kiểm soát nhịp bằng metoprolol hoặc bisoprolol, digoxin hoặc thuốc chẹn kênh calci theo tim mạch, sốc điện đồng bộ khi huyết động không ổn không trì hoãn vì thai.
+  - *Van cơ học:* Van cơ học: không tự ngừng kháng đông và không dùng thuốc chống đông đường uống trực tiếp (DOAC) trong thai; warfarin cần liều 5 mg mỗi ngày hoặc thấp hơn để đạt INR đích thì tiếp tục warfarin quý một là lựa chọn hợp lý sau tư vấn đầy đủ, liều trên 5 mg mỗi ngày thì chuyển heparin trọng lượng phân tử thấp ít nhất 2 lần mỗi ngày chỉnh theo anti-Xa đỉnh 0,8–1,2 U/mL đo 4–6 giờ sau liều; tuần 13–36, nguy cơ huyết khối cao cân nhắc tiếp tục warfarin, nguy cơ thấp hơn dùng heparin trọng lượng phân tử thấp kèm anti-Xa, khi dùng warfarin đo INR mỗi tuần hoặc ít nhất 2 tuần một lần; bài chốt một lịch anti-Xa chặt hơn sau đối chiếu nguồn: đo anti-Xa đỉnh mỗi tuần suốt thời gian dùng heparin trọng lượng phân tử thấp, kể cả sau khi đã đạt đích, không nới thành 2–4 tuần một lần, ê kíp cân nhắc thêm anti-Xa đáy trên 0,6 U/mL và đích đỉnh 1,0–1,2 U/mL cho van hai lá hoặc van phải, và không dùng heparin trọng lượng phân tử thấp nếu không đo được anti-Xa; kế hoạch chuyển thuốc quanh sinh viết trước, thường chuyển khỏi warfarin ở tuần 36 hoặc 2 tuần trước sinh chương trình, mọi bước do tim mạch, sản khoa, huyết học và gây mê cùng quyết định.
+  - *Protein niệu ngưỡng thận hư:* uPCR trên 300 mg/mmol hoặc uACR trên 250 mg/mmol dự phòng huyết khối bằng heparin trọng lượng phân tử thấp trong thai và sau sinh trừ chống chỉ định chuyển dạ hoặc chảy máu; suy thận nặng chỉnh liều và anti-Xa theo thận, huyết học.
   - *Điểm dừng:* huyết khối van, đột quỵ, chảy máu hoặc rối loạn nhịp không ổn định là cấp cứu.
 - **Mốc theo dõi:**
   - *Mốc:* huyết áp tại nhà, dịch vào ra, điện giải và creatinine định kỳ tùy mức nặng;
     - Siêu âm tim và tăng trưởng thai theo nguy cơ.
   - *Điểm dừng:* một rối loạn cơ quan mới sau 20 tuần — tiểu cầu giảm, men gan tăng, triệu chứng nặng, creatinine tăng nhanh, protein niệu tăng rõ, huyết áp tăng rõ so nền hoặc thai chậm tăng trưởng — phải đánh giá tiền sản giật chồng thêm ngay, không chờ tất cả cùng xấu đi.
 
-- **Hạ áp cấp khi huyết áp nặng:**
-  - *Quyết định:* labetalol tĩnh mạch, hydralazine tĩnh mạch hoặc nifedipine uống tác dụng nhanh theo phác đồ tiền sản giật của cơ sở, đo huyết áp lặp lại và theo dõi thai trong lúc hạ áp.
-  - *Điểm dừng:* hạ huyết áp quá nhanh hoặc thai suy là giảm tốc độ hạ áp và hội chẩn ngay, mục tiêu là đưa huyết áp ra khỏi vùng nặng chứ không về bình thường trong ít phút.
-- **Lợi tiểu khi ứ huyết:**
-  - *Quyết định:* furosemide theo cân nặng, nước tiểu, điện giải và chức năng thận do tim mạch và sản khoa cùng quyết định, ghi mốc đánh giá lại phổi và nước tiểu.
-  - *Điểm dừng:* tụt huyết áp, creatinine tăng nhanh hoặc điện giải rối loạn là dừng và đánh giá lại thể tích.
-- **Thuốc cấm và thuốc không tự ngừng:**
-  - *Cấm:* thuốc ức chế men chuyển và chẹn thụ thể angiotensin trong thai.
+- **Lọc máu trong thai:** Lọc máu theo UKKA 5.2: đã lọc máu trước thai thì tư vấn trước thai gồm trì hoãn thai tới ghép thận khi khả thi và chạy thận nhân tạo dài, thường xuyên trước và trong thai (UKKA 5.2.1–5.2.2), chỉnh liều lọc theo chức năng thận tồn dư, đích urea trước lọc dưới 12,5 mmol/L (UKKA 5.2.3); đang lọc màng bụng trước thai thì chuyển sang chạy thận nhân tạo trong thai (UKKA 5.2.4); chưa lọc máu mà urea mẹ 17–20 mmol/L thì cân nhắc khởi đầu chạy thận nhân tạo trong thai khi nguy cơ sinh non vượt nguy cơ khởi đầu lọc, quyết định kèm tuổi thai, quỹ đạo chức năng thận, cân bằng dịch, sinh hóa, huyết áp và triệu chứng urê huyết, không chỉ một con số urea (UKKA 5.2.5); đánh giá lại urea trước lọc, huyết áp, cân bằng dịch, điện giải và tăng trưởng thai sau mỗi thay đổi lịch lọc, hội chẩn thận và sản khoa ngay từ đầu thai.
+- **Hạ áp cấp — chống chỉ định trước liều:** labetalol tránh hen, nhịp chậm, block tim, suy tim mất bù; hydralazine tránh bệnh mạch vành và hẹp van hai lá thấp tim; nifedipine nhanh tránh nhịp nhanh, chỉ uống nguyên viên khi tỉnh và nuốt an toàn, không ngậm dưới lưỡi. Hen cộng nhịp nhanh thì hydralazine nếu không chống chỉ định; cấm cả ba thuốc hàng đầu thì hồi sức và hội chẩn chuyên khoa ngay.
+  - *Quyết định:* Huyết áp nặng là SBP ≥160 mmHg HOẶC DBP ≥110 mmHg, chỉ cần một trong hai, kéo dài từ 15 phút: hạ áp cấp trong 30–60 phút bằng một thuốc hàng đầu — labetalol 20 mg tĩnh mạch, hoặc hydralazine 5–10 mg tĩnh mạch, hoặc nifedipine tác dụng nhanh 10 mg uống nguyên viên khi chưa có đường tĩnh mạch và người bệnh tỉnh, bảo vệ được đường thở, nuốt an toàn — đo lại sau mỗi liều, trần và bước đổi thuốc ở §8, không dùng liều duy trì uống để xử trí cấp. Thuật toán lặp lại, đo huyết áp lại trước mỗi bậc: labetalol 20 mg tĩnh mạch, còn nặng sau 10 phút thì 40 mg tĩnh mạch, còn nặng sau 10 phút nữa thì 80 mg tĩnh mạch, rồi đổi hydralazine hoặc hội chẩn, trần tích lũy thuật toán labetalol 300 mg; hydralazine 5–10 mg tĩnh mạch, còn nặng sau 20 phút thì lặp 10 mg tĩnh mạch một lần, còn nặng nữa thì đổi labetalol hoặc hội chẩn, trần tích lũy thuật toán hydralazine 20 mg; nifedipine nhanh 10 mg uống nguyên viên, còn nặng sau 20 phút thì 20 mg, còn nặng sau 20 phút nữa thì 20 mg, tích lũy 50 mg trong thuật toán rồi đổi labetalol tĩnh mạch hoặc hội chẩn, không lặp nifedipine tới trần ngày mới đổi, và 180 mg mỗi ngày là trần ngày riêng của nifedipine, không phải trần tích lũy thuật toán. Còn nặng sau điểm đổi hoặc trần tích lũy thuật toán thì đổi thuốc hàng đầu khác nếu không chống chỉ định và hội chẩn khẩn, không lặp vô hạn.
+  - *Điểm dừng:* hạ huyết áp quá nhanh hoặc thai suy là giảm tốc độ hạ áp và hội chẩn ngay, mục tiêu đưa huyết áp ra khỏi vùng nặng chứ không về bình thường trong ít phút.
+- **Lợi tiểu khi ứ huyết — chống chỉ định và tương tác trước liều:** không dùng lợi tiểu để điều trị tăng huyết áp mạn trong thai và không dùng khi kiệt thể tích, tụt huyết áp hoặc vô niệu chưa đánh giá; furosemide chỉ khi ứ huyết, phù phổi hoặc suy tim mất bù. Thuốc chống viêm không steroid làm giảm tác dụng lợi tiểu và hại thận nên tránh ở bệnh thận mạn; aminoglycoside cộng furosemide tăng độc tai và độc thận; hạ kali và hạ magnesium do lợi tiểu làm tăng độc tính digoxin và rối loạn nhịp.
+  - *Quyết định:* furosemide liều theo cân nặng, nước tiểu, điện giải và chức năng thận do tim mạch và sản khoa cùng quyết định, ghi mốc đánh giá lại phổi, nước tiểu, creatinine và điện giải sau mỗi thay đổi; bài không ghi liều cố định vì liều đổi theo mức ứ huyết và thận, thiếu mốc đánh giá lại thì chưa kê.
+  - *Điểm dừng:* tụt huyết áp, creatinine tăng nhanh, kali hoặc magnesium rối loạn là dừng và đánh giá lại thể tích.
+- **Thuốc cấm thai và lối ra:** Thuốc không dùng trong thai ở bệnh tim thận: ức chế men chuyển, chẹn thụ thể angiotensin, ức chế thụ thể-neprilysin, đối kháng mineralocorticoid, ức chế SGLT2, ivabradine, atenolol, amiodarone, DOAC, mycophenolate, methotrexate, cyclophosphamide, sirolimus và everolimus; lối ra là đổi có kiểm soát qua hội chẩn — tăng huyết áp dùng labetalol, nifedipine phóng thích kéo dài hoặc methyldopa, suy tim dùng metoprolol hoặc bisoprolol, furosemide khi ứ huyết và hydralazine hoặc nitrate theo tim mạch, ghép thận dùng prednisolone, azathioprine, tacrolimus hoặc ciclosporin kèm đo nồng độ — không tự ngừng thuốc thiết yếu còn lại vì có thai.
+  - *Ghép thận và lupus:* prednisolone, azathioprine, tacrolimus, ciclosporin và hydroxychloroquine dùng được trong thai theo UKKA, đo nồng độ tacrolimus hoặc ciclosporin suốt thai và ngay sau sinh, tránh erythromycin và clarithromycin vì tăng nồng độ thuốc ức chế calcineurin; rituximab tránh khi còn lựa chọn khác.
+  - *Sau sinh và cho con bú:* thuốc chống viêm không steroid không dùng ở bệnh thận mạn sau sinh theo UKKA, giảm đau bằng paracetamol và thuốc theo thận, gây mê; enalapril, captopril, amlodipine, labetalol, nifedipine, prednisolone, azathioprine, ciclosporin, tacrolimus, hydroxychloroquine và heparin trọng lượng phân tử thấp là lựa chọn tương thích cho con bú theo UKKA, methyldopa ngừng trong 2 ngày sau sinh và đổi thuốc theo NICE thay vì kéo dài hậu sản, atenolol chỉ là lựa chọn cho con bú sau sinh theo chuyên khoa chứ không dùng trong thai như câu thuốc cấm thai, ức chế men chuyển chỉ khởi lại sau sinh khi không còn thai và theo dõi creatinine, kali.
   - *Điểm dừng:* kháng đông van cơ học, thuốc nhịp và ức chế miễn dịch ghép thận không tự ngừng vì có thai, mọi thay đổi do chuyên khoa viết kế hoạch.
+
+- **MgSO4 khi tiền sản giật nặng hoặc sản giật kèm suy thận — chống chỉ định trước liều:** nhược cơ, block tim hoặc tổn thương cơ tim, hôn mê đái tháo đường theo nhãn; hạ calci huyết, thiếu máu cơ tim, viêm cơ tim theo ACOG Practice Bulletin 222; tránh khi phù phổi, suy hô hấp là điểm dừng hội chẩn; suy thận nặng không tự nó cấm liều nạp tĩnh mạch như câu chuẩn dưới đây, cấm thật thì bảo vệ đường thở, benzodiazepine khi co giật dai dẳng, levetiracetam hàng hai theo checklist ACOG 2025 do hồi sức và thần kinh chốt liều theo thận tại giường, hội chẩn gây mê và hồi sức ngay; tương tác nifedipine và thuốc chẹn kênh calci làm tụt huyết áp, thuốc giãn cơ và aminoglycoside tăng ức chế thần kinh cơ, theo dõi phản xạ, nhịp thở, nước tiểu.
+  - *Quyết định:* MgSO4 ở suy thận khi tiền sản giật nặng hoặc sản giật: creatinin 1,0–1,5 mg/dL hoặc nước tiểu dưới 30 mL mỗi giờ kéo dài trên 4 giờ thì nạp 4–6 g tĩnh mạch trong 20–30 phút rồi duy trì chỉ 1 g mỗi giờ, đo magnesium huyết thanh mỗi 4 giờ, theo dõi phản xạ bánh chè, nhịp thở và nước tiểu mỗi giờ; creatinin trên 1,5 mg/dL (mốc vận hành suy ra, ACOG Practice Bulletin 222 không định nghĩa tầng trung bình–nặng bằng số), nước tiểu dưới 100 mL mỗi 4 giờ, creatinin tăng nhanh hoặc thiểu niệu kéo dài thì vẫn nạp 4 g tĩnh mạch, không nạp 10 g tiêm bắp và không duy trì tiêm bắp ở tầng này, giữ duy trì khi nước tiểu còn dưới 100 mL mỗi 4 giờ hoặc creatinin đang tăng, chỉ chạy duy trì không quá 1 g mỗi giờ khi nước tiểu từ 100 mL mỗi 4 giờ trở lên và creatinin không tăng tiếp, chỉnh theo magnesium huyết thanh đo mỗi 4 giờ, phản xạ bánh chè, nhịp thở và nước tiểu; tổng liều nạp cộng duy trì cộng bổ sung không vượt 20 g trong 48 giờ, trần này thắng mốc duy trì 24 giờ; ngừng truyền khi magnesium huyết thanh trên 9,6 mg/dL, mất phản xạ hoặc ức chế hô hấp, đo lại magnesium mỗi 2 giờ và chỉ khởi lại liều thấp hơn khi dưới 8,4 mg/dL; co giật tái phát chỉ bổ sung 2 g tĩnh mạch sau khi đã kiểm tra magnesium huyết thanh và dấu độc, tính vào trần 20 g, hội chẩn hồi sức, thận, sản khoa song song; ghi rõ mâu thuẫn nguồn: nhãn FDA ở suy thận nặng và checklist cấp cứu tăng huyết áp ACOG 2025 chỉ thận trọng khi suy thận đỡ vế vẫn nạp 4 g tĩnh mạch, còn ACOG Practice Bulletin 222 xếp suy thận trung bình–nặng vào chống chỉ định; không có đường tĩnh mạch ở tầng thận nặng thì lập đường tĩnh mạch hoặc trong xương và chuyển tuyến khẩn, không thay bằng nạp 10 g tiêm bắp; calcium gluconate 10% 10 mL (1 g) tĩnh mạch trong 3 phút sẵn sàng khi độc tính magnesium hoặc ức chế hô hấp.
+- **Thuốc co tử cung quanh sinh:** Thuốc co tử cung ở bệnh tim và tăng huyết áp: oxytocin truyền chậm hoặc tiêm bắp theo kế hoạch gây mê là lựa chọn đầu, tránh bolus tĩnh mạch nhanh gây tụt huyết áp và nhịp nhanh phản xạ; ergometrine chống chỉ định khi tăng huyết áp, tiền sản giật, bệnh tim, suy thận hoặc suy gan; carboprost chống chỉ định khi bệnh tim, phổi, thận hoặc gan đang hoạt động theo nhãn Hemabate, tránh hoặc thận trọng khi hen hoặc tăng áp phổi; cấm cả ergometrine và carboprost thì dùng oxytocin chậm cộng misoprostol theo phác đồ băng huyết của cơ sở và cầm máu cơ học hoặc phẫu thuật sớm, không chờ thuốc cấm. Liều oxytocin và misoprostol theo phác đồ băng huyết của cơ sở và kế hoạch gây mê cho bệnh tim, ghi tốc độ truyền và mốc đánh giá huyết áp, nhịp tim; tranexamic acid khi băng huyết và suy thận chỉnh theo nhãn, tiền sử co giật hoặc huyết khối đang hoạt động thì hội chẩn trước khi dùng.
 
 ### 8.1. Checklist an toàn trước khi kê đơn
 
@@ -725,14 +773,14 @@ Sổ nhau xong, dịch dồn về tuần hoàn trong những ngày đầu
 - [ ] Dấu hiệu phù phổi và đau ngực đã dặn đến viện ngay chưa?
 - [ ] Ê kíp tim mạch, thận, gây mê và sơ sinh đã biết ca chưa?
 
-### 8.2. Bảng quyết định R1 và R0
+### 8.2. Bảng quyết định trong ngày và cấp cứu
 
 | Tầng | Quyết định, liều, mốc và ngưỡng | Điểm dừng hoặc leo thang |
 |---|---|---|
-| R1 huyết áp | Mục tiêu dưới 140/90 mmHg | SBP ≥160 mmHg HOẶC DBP ≥110 mmHg xử trí cấp cứu |
-| R1 theo dõi | Điện giải, creatinine định kỳ tùy mức nặng | Thận xấu nhanh hoặc thai chậm tăng trưởng thì leo thang |
-| R0 tim phổi | Khó thở, phù phổi, đau ngực, rối loạn nhịp | Cấp cứu, chuyển tuyến khi còn ổn định |
-| R0 kháng đông | Van cơ học hoặc huyết khối cần đa chuyên khoa | Không tự ngừng kháng đông |
+| Trong ngày, huyết áp | Ở bệnh thận mạn trong thai, đích huyết áp của bài là 135/85 mmHg hoặc thấp hơn theo UKKA/NICE khi dung nạp và thai tăng trưởng tốt; ngưỡng bắt đầu hoặc tăng thuốc hạ áp duy trì là huyết áp từ 140/90 mmHg trở lên lặp lại, không trộn ngưỡng này thành đích. | Huyết áp nặng như câu chuẩn §8 xử trí cấp cứu |
+| Trong ngày, theo dõi | Điện giải, creatinine định kỳ tùy mức nặng | Thận xấu nhanh hoặc thai chậm tăng trưởng thì leo thang |
+| Cấp cứu tim phổi | Khó thở, phù phổi, đau ngực, rối loạn nhịp | Cấp cứu, chuyển tuyến khi còn ổn định |
+| Cấp cứu kháng đông | Van cơ học hoặc huyết khối cần đa chuyên khoa | Không tự ngừng kháng đông |
 ## 9. ÁP DỤNG TẠI VIỆT NAM [CỐT LÕI]
 
 &emsp;Tại Việt Nam
@@ -881,6 +929,14 @@ Sổ nhau xong, dịch dồn về tuần hoàn trong những ngày đầu
 
 **Bước 3: Kế hoạch sinh sớm khi cần — Lời giải, phân tích và xử trí:**
 
+&emsp;MgSO4 ở suy thận khi tiền sản giật nặng hoặc sản giật: creatinin 1,0–1,5 mg/dL hoặc nước tiểu dưới 30 mL mỗi giờ kéo dài trên 4 giờ thì nạp 4–6 g tĩnh mạch trong 20–30 phút rồi duy trì chỉ 1 g mỗi giờ, đo magnesium huyết thanh mỗi 4 giờ, theo dõi phản xạ bánh chè, nhịp thở và nước tiểu mỗi giờ.
+
+&emsp;Creatinin trên 1,5 mg/dL (mốc vận hành suy ra, ACOG Practice Bulletin 222 không định nghĩa tầng trung bình–nặng bằng số), nước tiểu dưới 100 mL mỗi 4 giờ, creatinin tăng nhanh hoặc thiểu niệu kéo dài thì vẫn nạp 4 g tĩnh mạch, không nạp 10 g tiêm bắp và không duy trì tiêm bắp ở tầng này, giữ duy trì khi nước tiểu còn dưới 100 mL mỗi 4 giờ hoặc creatinin đang tăng, chỉ chạy duy trì không quá 1 g mỗi giờ khi nước tiểu từ 100 mL mỗi 4 giờ trở lên và creatinin không tăng tiếp, chỉnh theo magnesium huyết thanh đo mỗi 4 giờ, phản xạ bánh chè, nhịp thở và nước tiểu.
+
+&emsp;Tổng liều nạp cộng duy trì cộng bổ sung không vượt 20 g trong 48 giờ, trần này thắng mốc duy trì 24 giờ; ngừng truyền khi magnesium huyết thanh trên 9,6 mg/dL, mất phản xạ hoặc ức chế hô hấp, đo lại magnesium mỗi 2 giờ và chỉ khởi lại liều thấp hơn khi dưới 8,4 mg/dL; co giật tái phát chỉ bổ sung 2 g tĩnh mạch sau khi đã kiểm tra magnesium huyết thanh và dấu độc, tính vào trần 20 g, hội chẩn hồi sức, thận, sản khoa song song.
+
+&emsp;Ghi rõ mâu thuẫn nguồn: nhãn FDA ở suy thận nặng và checklist cấp cứu tăng huyết áp ACOG 2025 chỉ thận trọng khi suy thận đỡ vế vẫn nạp 4 g tĩnh mạch, còn ACOG Practice Bulletin 222 xếp suy thận trung bình–nặng vào chống chỉ định; không có đường tĩnh mạch ở tầng thận nặng thì lập đường tĩnh mạch hoặc trong xương và chuyển tuyến khẩn, không thay bằng nạp 10 g tiêm bắp; calcium gluconate 10% 10 mL (1 g) tĩnh mạch trong 3 phút sẵn sàng khi độc tính magnesium hoặc ức chế hô hấp.
+
 &emsp;Corticoid trưởng thành phổi theo tuổi thai và phác đồ
 
 &emsp;Kiểm soát huyết áp
@@ -1005,32 +1061,35 @@ Sổ nhau xong, dịch dồn về tuần hoàn trong những ngày đầu
 
 ## 13. GIỚI HẠN BẰNG CHỨNG
 
-- Citation audit WARN: 1 WARN: mục 18, Pharmacotherapeutic options for the treatment of hypertension in pregnancy. verdict WARN (Unknown journal - verify relevance), xem §14. Không có BLOCK. Toàn văn hoặc abstract chứa đúng số đã đối chiếu và ghi locator trong ledger, WARN là cảnh báo cơ học của audit.
-- Liều, ngưỡng và mốc số trong bài đối chiếu toàn văn hoặc abstract chứa đúng số ghi ở §14, evidence bundle và ledger mục dose_claims kèm locator; số không có nguồn chứa đúng số đã hạ định tính đồng bộ mọi chỗ lặp thay vì gắn nhãn tại chỗ.
-- Guideline ACOG toàn văn là quyền lợi thành viên và không lách paywall; khi ACOG chỉ có abstract, bài dùng nguồn toàn văn chính thức khác chứa đúng số hoặc hạ định tính, ghi rõ ở §14 từng mục.
-- Kháng sinh, thuốc và ngưỡng còn phụ thuộc kháng thuốc địa phương, chức năng cơ quan, chống chỉ định từng người và phác đồ cơ sở hiện hành trước khi áp dụng.
-- Ảnh đã soi mắt từng ảnh, caption chỉ mô tả nội dung trong khung và ghi điểm dạy riêng; 1 ảnh hiệp hội/tổ chức và 3 ảnh fallback khoa học/giáo dục trên tổng 4 ảnh, URL trang gốc và file gốc từng ảnh ghi trong images/SOURCES.md; ảnh generic lặp giữa bài đã gỡ hoặc thay bằng ảnh đúng điểm dạy.
+- Toàn văn ESC 2025 và ACOG Practice Bulletin 212, 203, 222, 233 chưa mở được; bài dùng abstract của các guideline đó đối chiếu toàn văn mở UKKA 2019, NICE NG133, trang chính thức ESC 2025 và nhãn thuốc, nên chi tiết khuyến cáo chỉ có trong toàn văn ESC hoặc ACOG chưa được dạy như số chốt.
+- Liều enoxaparin theo cân nặng ở van cơ học và liều furosemide, oxytocin, misoprostol quanh sinh không ghi cố định trong bài vì đổi theo anti-Xa, mức ứ huyết, thận và kế hoạch gây mê; bài ghi đích anti-Xa, chống chỉ định, mốc đánh giá lại và hội chẩn bắt buộc thay cho liều cố định.
+- Đích huyết áp bệnh thận mạn 135/85 mmHg hoặc thấp hơn theo UKKA/NICE khác đích vận hành dưới 140/90 mmHg của tăng huyết áp mạn nói chung theo ACOG/CHAP; bài phân biệt ngưỡng tăng thuốc 140/90 mmHg với đích 135/85 mmHg và theo UKKA/NICE cho bệnh thận mạn.
+- Aspirin 81 mg nằm trong khoảng 75–150 mg của NICE/UKKA; cơ sở dùng viên 75 mg hoặc 100 mg thì giữ trong khoảng này và ghi rõ liều thật trong hồ sơ.
+- Kiểm tra trích dẫn còn cảnh báo cơ học ở hướng dẫn thận Anh và một tổng quan thuốc tăng huyết áp vì số liệu nằm trong toàn văn chứ không nằm trong tóm tắt, và một cảnh báo khẳng định cụ thể ở hướng dẫn bệnh tim ACOG chưa mở toàn văn; không có trích dẫn bị chặn, chi tiết từng cảnh báo ghi trong hồ sơ bàn giao kèm bài.
+- Magie sulfat ở suy thận nặng là tổng hợp có mâu thuẫn nguồn: hướng dẫn sản khoa cũ xếp suy thận trung bình–nặng vào chống chỉ định, trong khi nhãn thuốc và checklist cấp cứu mới hơn chỉ thận trọng và cho liều nạp tĩnh mạch giảm duy trì; bài chốt hướng vẫn nạp tĩnh mạch, cắt ở duy trì và trần tổng, ghi mâu thuẫn ngay tại câu chuẩn ở §8, không viết thành một nguồn duy nhất.
+- Lịch anti-Xa van cơ học bài chốt đo mỗi tuần suốt thời gian dùng heparin trọng lượng phân tử thấp, chặt hơn lịch nới sau đạt đích của một số hướng dẫn, vì lịch mỗi tuần suốt quá trình là mốc an toàn chống huyết khối van được một hướng dẫn tim mạch yêu cầu; ê kíp vẫn cá thể hóa đích theo vị trí van.
+- Ảnh giữ nguyên 4 ảnh cũ, chú thích chỉ mô tả nội dung trong khung; số máy in trên ảnh siêu âm tim không dùng làm ngưỡng chẩn đoán.
 
 ## 14. TÀI LIỆU THAM KHẢO
 
-1. **De Backer J, Haugaa KH, Hasselberg NE, de Hosson M, Brida M, Castelletti S (2025)** "2025 ESC Guidelines for the management of cardiovascular disease and pregnancy." *European heart journal.* PMID: 40878294. [FETCHED — chỉ abstract/metadata PubMed, chưa đọc toàn văn]
+1. **De Backer J, Haugaa KH, Hasselberg NE, de Hosson M, Brida M, Castelletti S (2025)** "2025 ESC Guidelines for the management of cardiovascular disease and pregnancy." *European heart journal.* PMID: 40878294.
 &emsp;Tóm tắt định tính: Hướng dẫn ESC về bệnh tim mạch trong thai kỳ, phân tầng nguy cơ, thuốc, kế hoạch sinh và theo dõi sau sinh.
 
-2. **American College of Obstetricians and Gynecologists (2019)** "ACOG Practice Bulletin No. 212: Pregnancy and Heart Disease." *Obstetrics and gynecology.* PMID: 31022123. [FETCHED — chỉ abstract/metadata PubMed, chưa đọc toàn văn]
+2. **American College of Obstetricians and Gynecologists (2019)** "ACOG Practice Bulletin No. 212: Pregnancy and Heart Disease." *Obstetrics and gynecology.* PMID: 31022123.
 &emsp;Tóm tắt định tính: Hướng dẫn ACOG về thai kỳ và bệnh tim, phân tầng nguy cơ và quản lý đa chuyên khoa.
 
 
-3. **American College of Obstetricians and Gynecologists (2019)** "ACOG Practice Bulletin No. 203: Chronic Hypertension in Pregnancy." *Obstetrics and gynecology.* PMID: 30575676. [FETCHED — chỉ abstract/metadata PubMed, chưa đọc toàn văn]
+3. **American College of Obstetricians and Gynecologists (2019)** "ACOG Practice Bulletin No. 203: Chronic Hypertension in Pregnancy." *Obstetrics and gynecology.* PMID: 30575676.
 
 
-4. **American College of Obstetricians and Gynecologists (2020)** "Gestational Hypertension and Preeclampsia: ACOG Practice Bulletin, Number 222." *Obstetrics and gynecology.* PMID: 32443079. [FETCHED — chỉ abstract/metadata PubMed, chưa đọc toàn văn guideline]
+4. **American College of Obstetricians and Gynecologists (2020)** "Gestational Hypertension and Preeclampsia: ACOG Practice Bulletin, Number 222." *Obstetrics and gynecology.* PMID: 32443079.
 &emsp;Tóm tắt định tính: Hướng dẫn ACOG về tăng huyết áp thai kỳ và tiền sản giật, phân biệt mạn tính với mới khởi phát và xử trí dấu nặng.
 
 
 5. **Ogunwole SM, Chen X, Mitta S, Minhas A, Sharma G, Zakaria S (2021)** "Interconception Care for Primary Care Providers: Consensus Recommendations on Preconception and Postpartum Management of Reproductive-Age Patients With Medical Comorbidities." *Mayo Clinic proceedings. Innovations, quality & outcomes.* PMID: 34585084. [TOÀN VĂN ĐÃ ĐỌC — PMC8452893]
 &emsp;Tóm tắt định tính: Đồng thuận chăm sóc giữa các thai kỳ cho người có bệnh mạn, tối ưu trước thụ thai và sau sinh ở tuyến chăm sóc ban đầu.
 
-6. **American College of Obstetricians and Gynecologists (2021)** "Anemia in Pregnancy: ACOG Practice Bulletin, Number 233." *Obstetrics and gynecology.* PMID: 34293770. [FETCHED — chỉ abstract/metadata PubMed, chưa đọc toàn văn]
+6. **American College of Obstetricians and Gynecologists (2021)** "Anemia in Pregnancy: ACOG Practice Bulletin, Number 233." *Obstetrics and gynecology.* PMID: 34293770.
 &emsp;Tóm tắt định tính: Hướng dẫn ACOG về thiếu máu thai kỳ, sàng lọc, tìm nguyên nhân, bổ sung sắt và chỉ định truyền máu.
 
 7. **Tita AT, Szychowski JM, Boggess K (2022)** "Treatment for Mild Chronic Hypertension during Pregnancy." *The New England journal of medicine.* PMID: 35363951. [TOÀN VĂN ĐÃ ĐỌC — PMC9575330]
@@ -1044,3 +1103,18 @@ Sổ nhau xong, dịch dồn về tuần hoàn trong những ngày đầu
 
 10. **National Institute for Health and Care Excellence (2023)** "Hypertension in pregnancy: diagnosis and management." NICE guideline NG133. [TOÀN VĂN CHÍNH THỨC ĐÃ ĐỌC — NICE guideline NG133]
 &emsp;Tóm tắt định tính: Hướng dẫn NICE về tăng huyết áp trong thai kỳ, gồm lựa chọn labetalol, nifedipine và methyldopa theo phù hợp từng người.
+
+11. **Wiles K, Chappell L, Clark K, và cộng sự (2019)** "Clinical practice guideline on pregnancy and renal disease." *BMC nephrology.* PMID: 31672135.
+&emsp;Tóm tắt định tính: Hướng dẫn UK Kidney Association về bệnh thận và thai kỳ, thuốc dùng được và thuốc gây quái thai, aspirin, đích huyết áp, tiền sản giật chồng thêm, ghép thận, lọc máu và lupus.
+
+12. **American College of Obstetricians and Gynecologists (2025)** "Hypertensive Emergency Checklist" (sửa 03/2025). https://dam.acog.org/download/assets/severe+hypertension+bundle_emergency+checklist.pdf/bcf0403a64b211f18eb9c28f91d5610e
+&emsp;Tóm tắt định tính: Checklist cấp cứu tăng huyết áp nặng, bậc lặp liều hạ áp, trần thuật toán, trần ngày nifedipine và thận trọng magie sulfat khi suy thận.
+
+13. **Nhãn FDA Magnesium Sulfate in Dextrose (sửa 07/2024)** DailyMed. https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=4876dcd9-5e8f-47ed-af4f-6a4009ccffd1&type=pdf
+&emsp;Tóm tắt định tính: Nhãn thuốc magie sulfat, liều khởi đầu ở suy thận nặng, trần tổng và lệnh giữ truyền khi nước tiểu thấp hoặc creatinin tăng.
+
+14. **Nhãn carboprost tromethamine (Hemabate)** https://labeling.pfizer.com/showlabeling.aspx?id=598
+&emsp;Tóm tắt định tính: Nhãn thuốc co tử cung, chống chỉ định bệnh tim, phổi, thận, gan đang hoạt động và thận trọng hen.
+
+15. **Bảng đối chiếu kháng đông van cơ học ACC/AHA và ESC** https://pmc.ncbi.nlm.nih.gov/articles/PMC9214436/table/tbl2/
+&emsp;Tóm tắt định tính: Đối chiếu lịch anti-Xa, đích đỉnh và đáy theo vị trí van giữa các hướng dẫn tim mạch.
