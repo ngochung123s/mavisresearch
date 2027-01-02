@@ -111,6 +111,14 @@
 
 &emsp;Có vú, có tử cung và đường ra thông thì đánh giá như vô kinh thứ phát, gồm PCOS, tăng prolactin, bệnh tuyến giáp, vô kinh vùng dưới đồi và suy buồng trứng sớm.
 
+&emsp;Nhiễm sắc thể đồ có vật liệu nhiễm sắc thể Y trong loạn sản tuyến sinh dục hoặc Turner thể khảm cần chuyển di truyền, nội tiết và phụ khoa vì nguy cơ u nguyên bào tuyến sinh dục, bài này không tự chốt cắt tuyến sinh dục hay tuổi cắt [NGOÀI ABSTRACT].
+
+&emsp;Kháng androgen hoàn toàn cần tư vấn di truyền, nội tiết và phụ khoa về tuyến sinh dục, xương và hormone sau bất kỳ quyết định cắt tuyến sinh dục nào, không quyết định thay người bệnh chỉ từ kết quả nhiễm sắc thể đồ [NGOÀI ABSTRACT].
+
+&emsp;Bất sản Müller cần đánh giá thận và cột sống kèm theo, giãn âm đạo là lựa chọn đầu tay khi người bệnh sẵn sàng và được hướng dẫn, phẫu thuật tạo âm đạo không làm vội ở thanh thiếu niên chưa sẵn sàng [NGOÀI ABSTRACT].
+
+&emsp;Tắc đường ra kèm đau cấp, bí tiểu hoặc nhiễm trùng là điểm chuyển phụ khoa khẩn, không tự rạch màng trinh hay vách ngăn khi chưa xác định đúng giải phẫu bằng khám và hình ảnh [NGOÀI ABSTRACT].
+
 &emsp;Phân loại giúp chọn xét nghiệm thay vì làm mọi hormone cho mọi người.
 
 &emsp;Estrogen thấp kéo dài hại xương và niêm mạc sinh dục, estrogen đủ nhưng không phóng noãn hại nội mạc do không có progesterone đối kháng.
@@ -119,7 +127,15 @@
 
 ![Nội soi buồng tử cung cho thấy khoang tử cung bị thu hẹp bởi mô dính màu hồng đỏ và các bọt nhỏ trên bề mặt, không nhìn rõ hai lỗ vòi trong khung hình — điểm dạy: dính buồng tử cung sau nạo, mổ hoặc nhiễm trùng làm kinh ít hoặc vô kinh dù trục nội tiết có thể bình thường, nội soi buồng tử cung vừa xác nhận vừa là đường điều trị chuyên khoa. Nguồn: PMC, ảnh nội soi trong bài báo y khoa.](images/12_dinh_buong_tu_cung.jpg) [NGOÀI ABSTRACT]
 
-> 🚨 **BOX ĐỎ — VÔ KINH CÓ CỜ ĐỎ:** Nam hóa nhanh → nghi u tiết androgen → androgen máu, hình ảnh và chuyển nội tiết khẩn. Vô kinh kèm đau đầu, nhìn mờ, tiết sữa → nghi u tuyến yên → prolactin, thị trường và MRI tuyến yên. Ra huyết bất thường kèm vô kinh kéo dài → nghi tăng sản nội mạc → siêu âm và đánh giá nội mạc. Test thai dương tính → đường thai kỳ, không điều trị vô kinh.
+> 🚨 **BOX ĐỎ — VÔ KINH CÓ CỜ ĐỎ, VIỆC PHÚT ĐẦU:**
+> 1. Test thai dương tính kèm đau bụng hoặc ra huyết: đi đường thai kỳ cấp cứu, không điều trị vô kinh.
+> 2. Đau đầu dữ dội đột ngột, nhìn mờ, liệt vận nhãn: cấp cứu nghi xuất huyết tuyến yên, không chờ prolactin.
+> 3. Nam hóa nhanh: androgen máu, hình ảnh và chuyển nội tiết khẩn tìm u tiết androgen.
+> 4. Đau bụng chu kỳ, bí tiểu, sốt hoặc khối vùng chậu: chuyển phụ khoa khẩn tìm tắc đường ra, ứ máu hoặc nhiễm trùng.
+> 5. Vô kinh kèm đau đầu, nhìn mờ, tiết sữa: prolactin, thị trường và MRI tuyến yên chọn lọc.
+> 6. Ra huyết bất thường sau vô kinh kéo dài: siêu âm và đánh giá nội mạc, không chỉ gây ra huyết rút thuốc.
+> 7. Đau ngực, khó thở, đau chân một bên khi dùng nội tiết phối hợp: cấp cứu huyết khối và ngừng estrogen đến khi được đánh giá.
+> 8. Sụt cân nhanh, nôn, nhịp chậm, hạ huyết áp hoặc ý nghĩ tự hại: cấp cứu dinh dưỡng và tâm thần song song nội tiết.
 
 ### 1.3. Định nghĩa PCOS hiện đại
 
@@ -314,7 +330,13 @@ Thiếu năng lượng, stress, vận động quá mức
 
 &emsp;TSH và prolactin làm thường quy trong vô kinh thứ phát sau loại trừ thai.
 
-&emsp;Androgen máu làm khi rậm lông, mụn nặng, rụng tóc hoặc nam hóa, gồm testosterone toàn phần và DHEAS hoặc 17-hydroxyprogesterone theo chỉ định.
+&emsp;Androgen máu làm khi rậm lông, mụn nặng, rụng tóc hoặc nam hóa, xét nghiệm đầu tiên là testosterone toàn phần và testosterone tự do, ưu tiên định lượng testosterone toàn phần bằng sắc ký lỏng ghép khối phổ tandem vì xét nghiệm miễn dịch trực tiếp kém chính xác ở khoảng nữ [NGOÀI ABSTRACT].
+
+&emsp;Chỉ khi testosterone toàn phần và tự do không tăng mới cân nhắc androstenedione và DHEAS vì độ đặc hiệu kém hơn, còn 17-hydroxyprogesterone buổi sáng, cortisol và đánh giá Cushing làm chọn lọc khi nghi tăng sản thượng thận bẩm sinh muộn hoặc Cushing [NGOÀI ABSTRACT].
+
+&emsp;Thang Ferriman-Gallwey sửa đổi từ 4 đến 6 tùy chủng tộc dùng để phát hiện rậm lông, mụn hoặc rụng tóc đơn độc là dấu thừa androgen yếu hơn rậm lông và không tự đủ kết luận [NGOÀI ABSTRACT].
+
+&emsp;Đang dùng thuốc tránh thai phối hợp rất khó đánh giá androgen sinh hóa, nếu bắt buộc phải đo thì ngừng thuốc tối thiểu 3 tháng và dùng biện pháp tránh thai khác trong thời gian rửa thuốc [NGOÀI ABSTRACT].
 
 &emsp;FSH và estradiol làm khi nghi suy buồng trứng, vô kinh vùng dưới đồi, mãn kinh sớm hoặc vô kinh kéo dài không rõ.
 
@@ -326,7 +348,13 @@ Thiếu năng lượng, stress, vận động quá mức
 
 &emsp;Trước MRI cần loại trừ thai, thuốc gây tăng prolactin, suy giáp và suy thận, đồng thời nghĩ macroprolactin khi prolactin tăng mà không có triệu chứng và nghĩ hiệu ứng hook khi khối tuyến yên lớn nhưng prolactin chỉ tăng nhẹ, hai tình huống này cần xét nghiệm chuyên biệt hoặc pha loãng mẫu theo phòng xét nghiệm [NGOÀI ABSTRACT].
 
-&emsp;Bài này không chốt một ngưỡng prolactin bằng số duy nhất để chụp MRI hay bắt đầu thuốc, vì đơn vị, khoảng tham chiếu, thuốc và kích thước khối phải đọc cùng nhau, điểm dừng là prolactin được xác nhận đúng điều kiện và nguyên nhân sinh lý, thuốc, giáp đã được rà soát [NGOÀI ABSTRACT].
+&emsp;Một prolactin trên giới hạn trên bình thường, lấy máu tránh stress và đã loại trừ thai, thuốc, suy giáp và suy thận, xác nhận tăng prolactin, nhưng con số không tự quyết định MRI hay thuốc nếu chưa đọc cùng triệu chứng và kích thước khối [NGOÀI ABSTRACT].
+
+&emsp;Prolactin trên 250 µg/L thường gặp ở u tiết prolactin và trên 500 µg/L gợi ý mạnh u lớn tiết prolactin, nhưng u vẫn có thể có prolactin thấp hơn và thuốc hoặc suy thận vẫn phải loại trừ trước khi kết luận [NGOÀI ABSTRACT].
+
+&emsp;Prolactin tăng mà không có triệu chứng cần kiểm macroprolactin, khối tuyến yên lớn mà prolactin chỉ tăng nhẹ cần pha loãng nối tiếp mẫu để loại hiệu ứng hook trước khi gọi là u không tiết [NGOÀI ABSTRACT].
+
+&emsp;Thuốc gây tăng prolactin phải hỏi đích danh gồm risperidone, paliperidone và thuốc chống loạn thần khác, metoclopramide, prochlorperazine, methyldopa, verapamil, opioid và estrogen, và không tự ngừng thuốc chống loạn thần mà hội chẩn người kê [NGOÀI ABSTRACT].
 
 &emsp;Không làm AMH để chẩn đoán vô kinh chung chung, AMH chỉ hỗ trợ PCOS người lớn thay siêu âm theo guideline [NGOÀI ABSTRACT] và đánh giá dự trữ buồng trứng chọn lọc.
 
@@ -348,7 +376,7 @@ Thiếu năng lượng, stress, vận động quá mức
 
 &emsp;Bước 4 là loại trừ bệnh tuyến giáp, tăng prolactin, tăng sản thượng thận bẩm sinh muộn, Cushing, u tiết androgen và thuốc.
 
-&emsp;Hình thái buồng trứng đa nang ở người lớn trên siêu âm đầu dò âm đạo với đầu dò có băng tần gồm 8 MHz là số nang mỗi buồng trứng từ 20 nang đường kính 2 đến 9 mm trở lên ở ít nhất 1 buồng trứng, tránh đếm nang trội từ 10 mm, hoàng thể và nang bệnh lý.
+&emsp;Hình thái buồng trứng đa nang ở người lớn trên siêu âm đầu dò âm đạo chất lượng đủ là số nang mỗi buồng trứng từ 20 nang đường kính 2 đến 9 mm trở lên ở ít nhất 1 buồng trứng, đúng 20 nang vẫn đạt ngưỡng, tránh đếm nang trội từ 10 mm, hoàng thể và nang bệnh lý [NGOÀI ABSTRACT].
 
 &emsp;Thể tích buồng trứng từ 10 mL trở lên hoặc số nang mỗi mặt cắt từ 10 trở lên chỉ là ngưỡng thay thế khi công nghệ cũ, chất lượng hình ảnh không đủ để đếm toàn bộ buồng trứng hoặc siêu âm qua bụng, và thể tích không tính nang trội, hoàng thể hay nang bệnh lý, còn AMH chỉ thay siêu âm ở người lớn và không dùng đồng thời cả hai để tránh chẩn đoán quá mức [NGOÀI ABSTRACT].
 
@@ -498,6 +526,24 @@ Thiếu năng lượng, stress, vận động quá mức
 
 &emsp;Chọn chế phẩm theo nguy cơ huyết khối, migraine, tăng huyết áp, hút thuốc, tuổi và sở thích người bệnh.
 
+&emsp;Câu chuẩn chống chỉ định thuốc tránh thai phối hợp chứa estrogen gồm các nhóm dưới đây.
+
+&emsp;Không dùng khi hút thuốc từ 35 tuổi trở lên, huyết khối tĩnh mạch sâu hoặc thuyên tắc phổi hiện tại hay tiền sử, nguy cơ huyết khối cao gồm thrombophilia, bệnh tim thiếu máu, đột quỵ, van tim biến chứng hoặc rung nhĩ gây huyết khối, tăng huyết áp không kiểm soát hoặc có bệnh mạch, đái tháo đường kèm tăng huyết áp, bệnh mạch, tổn thương cơ quan đích, trên 20 năm hoặc trên 35 tuổi theo nhãn, migraine có aura hoặc dấu thần kinh khu trú hoặc mọi migraine trên 35 tuổi theo nhãn, ung thư vú hiện tại hay tiền sử.
+
+&emsp;Không dùng tiếp khi có u gan, viêm gan virus cấp hoặc xơ gan mất bù, ra huyết tử cung chưa chẩn đoán, hậu sản dưới 21 ngày, mổ lớn kèm bất động kéo dài, lupus có kháng thể kháng phospholipid dương tính hoặc chưa biết, bệnh hồng cầu hình liềm, hoặc đang dùng ombitasvir, paritaprevir, ritonavir có hay không dasabuvir trị viêm gan C [NGOÀI ABSTRACT].
+
+&emsp;Tăng huyết áp đã kiểm soát ở khoảng 140 đến 159 trên 90 đến 99 mmHg và bệnh túi mật là vùng thận trọng cao, chỉ dùng khi lợi ích vượt nguy cơ và có kế hoạch theo dõi [NGOÀI ABSTRACT].
+
+&emsp;Hút thuốc ở bất kỳ mức nào từ 35 tuổi trở lên, kể cả dưới 15 điếu mỗi ngày, và ung thư vú hiện tại hay tiền sử, kể cả đã qua trên 5 năm, đều là không dùng thuốc tránh thai phối hợp theo phía chặt hơn của nhãn thuốc, không xếp vào vùng thận trọng dùng được dù tiêu chuẩn y khoa tránh thai có phân tầng nhẹ hơn, và khi nhãn thuốc và tiêu chuẩn y khoa tránh thai lệch nhau thì theo phía chặt hơn và hội chẩn [NGOÀI ABSTRACT].
+
+&emsp;Tương tác làm giảm hiệu quả thuốc tránh thai phối hợp phải hỏi đích danh carbamazepine, phenytoin, oxcarbazepine, barbiturate, bosentan, efavirenz, felbamate, griseofulvin, rifampin, rifabutin, rufinamide, topiramate, St John's wort và một số thuốc ức chế protease, khi dùng các thuốc cảm ứng enzyme này phải dùng biện pháp thay thế hoặc dự phòng và tiếp tục dự phòng 28 ngày sau ngừng thuốc cảm ứng [NGOÀI ABSTRACT].
+
+&emsp;Thuốc tránh thai phối hợp làm giảm nồng độ lamotrigine và tăng nguy cơ co giật, colesevelam phải cách thuốc tránh thai phối hợp ít nhất 4 giờ, hai tương tác này cần hỏi đích danh trước khi kê [NGOÀI ABSTRACT].
+
+&emsp;Lối ra khi thuốc tránh thai phối hợp bị cấm là thuốc chỉ progestin, dụng cụ tử cung levonorgestrel, cấy que hoặc tiêm progestin theo tiêu chuẩn y khoa tránh thai, metformin cho chu kỳ khi thuốc phối hợp chống chỉ định, không chấp nhận hoặc không dung nạp, triệt lông và laser cho rậm lông, và kháng androgen chỉ kèm biện pháp tránh thai hiệu quả khác [NGOÀI ABSTRACT].
+
+&emsp;Dụng cụ tử cung đồng tránh thai được nhưng không bảo vệ nội mạc, vì vậy người bị cấm estrogen vẫn cần progestogen chu kỳ, thuốc chỉ progestin hoặc dụng cụ tử cung levonorgestrel cho nội mạc [NGOÀI ABSTRACT].
+
 &emsp;Guideline PCOS 2023 không khuyến cáo một loại progestin hay một liều estrogen duy nhất, nguyên tắc là estrogen liều hiệu quả thấp nhất như ethinylestradiol 20 đến 30 microgram hoặc tương đương, cân bằng hiệu quả, nguy cơ chuyển hóa, tác dụng phụ, chi phí và sẵn có [NGOÀI ABSTRACT].
 
 &emsp;Chế phẩm ethinylestradiol 35 microgram phối hợp cyproterone acetate là lựa chọn tuyến hai, không phải lựa chọn đầu tay thường quy cho rậm lông hay mụn [NGOÀI ABSTRACT].
@@ -510,17 +556,29 @@ Thiếu năng lượng, stress, vận động quá mức
 
 &emsp;Các lựa chọn bảo vệ nội mạc gồm thuốc tránh thai phối hợp khi không chống chỉ định, progestogen chu kỳ, thuốc tránh thai chỉ progestin cân nhắc theo guideline PCOS 2023 [NGOÀI ABSTRACT], hoặc dụng cụ tử cung levonorgestrel khi phù hợp và người bệnh chấp nhận.
 
-&emsp;Ví dụ liều gây ra huyết rút thuốc khi đã loại trừ thai và không có bệnh lý thực thể là medroxyprogesterone acetate 10 mg uống mỗi ngày trong 10 ngày, ra huyết thường xuất hiện 3 đến 7 ngày sau khi ngừng thuốc theo nhãn thuốc [NGOÀI ABSTRACT].
+&emsp;Câu chuẩn medroxyprogesterone acetate: chống chỉ định khi ra huyết sinh dục chưa chẩn đoán, ung thư vú đã biết, nghi ngờ hoặc tiền sử, u nhạy estrogen hoặc progesterone, huyết khối tĩnh mạch sâu hoặc thuyên tắc phổi đang hoạt động hay tiền sử, bệnh huyết khối động mạch đang hoạt động hay tiền sử, bệnh hoặc suy gan, sảy thai lưu, dùng làm test thai, quá mẫn gồm phản vệ hoặc phù mạch, và có thai hoặc nghi có thai [NGOÀI ABSTRACT].
+
+&emsp;Liều nhãn cho vô kinh thứ phát là medroxyprogesterone acetate 5 hoặc 10 mg uống mỗi ngày trong 5 đến 10 ngày, khi nội mạc đã được estrogen mồi đủ thì 10 mg mỗi ngày trong 10 ngày là liều biến đổi tiết tối ưu, ra huyết thường xuất hiện 3 đến 7 ngày sau khi ngừng thuốc [NGOÀI ABSTRACT].
+
+&emsp;Liều 5 mg mỗi ngày trong 10 ngày trong thử nghiệm PPCOS II là để gây ra huyết rút thuốc trước kích thích phóng noãn, không gộp thành liều bảo vệ nội mạc dài hạn cho mọi người [NGOÀI ABSTRACT].
+
+&emsp;Lối ra khi medroxyprogesterone acetate bị cấm là dụng cụ tử cung levonorgestrel, thuốc chỉ progestin hoặc thuốc tránh thai phối hợp nếu không bị cấm, và sinh thiết nội mạc khi ra huyết chưa chẩn đoán thay vì gây ra huyết rút thuốc mù [NGOÀI ABSTRACT].
 
 &emsp;Progestogen chu kỳ để bảo vệ nội mạc không phải biện pháp tránh thai, và không ra huyết sau một đợt thuốc cần đánh giá lại thai, estrogen, đường ra và nội mạc thay vì lặp lại thuốc mù.
 
 &emsp;Ra huyết bất thường, nội mạc dày dai dẳng, vô kinh không điều trị kéo dài, thừa cân và đái tháo đường type 2 làm tăng nguy cơ nội mạc và hạ ngưỡng siêu âm, sinh thiết và chuyển phụ khoa.
 
-&emsp;Kháng androgen trị rậm lông chỉ cân nhắc khi đáp ứng chưa tối ưu sau tối thiểu 6 tháng thuốc tránh thai phối hợp và hoặc điều trị thẩm mỹ, đồng thời có tránh thai hiệu quả [NGOÀI ABSTRACT].
+&emsp;Kháng androgen trị rậm lông chỉ cân nhắc khi đáp ứng chưa tối ưu sau tối thiểu 6 tháng thuốc tránh thai phối hợp và hoặc điều trị thẩm mỹ, hoặc khi thuốc tránh thai phối hợp chống chỉ định hay không dung nạp thì sau điều trị thẩm mỹ chưa tối ưu kèm một biện pháp tránh thai hiệu quả khác, đồng thời luôn có tránh thai hiệu quả [NGOÀI ABSTRACT].
 
 &emsp;Khi thuốc tránh thai phối hợp chống chỉ định hoặc không dung nạp, kháng androgen vẫn chỉ cân nhắc kèm một biện pháp tránh thai hiệu quả khác ở người còn khả năng mang thai.
 
-&emsp;Spironolactone 25 đến 100 mg uống mỗi ngày là lựa chọn kháng androgen có vẻ nguy cơ tác dụng phụ thấp hơn trong các lựa chọn guideline nêu, vẫn cần đo huyết áp, kali và creatinin trước dùng và kiểm lại sau khi bắt đầu hoặc đổi liều, guideline PCOS 2023 không chốt khoảng tuần kiểm lại duy nhất nên khoảng kiểm lại theo chức năng thận, thuốc kèm theo và quy trình cơ sở [NGOÀI ABSTRACT].
+&emsp;Câu chuẩn spironolactone: liều 25 đến 100 mg uống mỗi ngày chỉ sau tối thiểu 6 tháng thuốc tránh thai phối hợp và hoặc thẩm mỹ chưa tối ưu, hoặc khi thuốc tránh thai phối hợp chống chỉ định hay không dung nạp thì sau thẩm mỹ chưa tối ưu kèm một biện pháp tránh thai hiệu quả khác, luôn kèm tránh thai hiệu quả, chống chỉ định khi tăng kali máu, bệnh Addison hoặc dùng đồng thời eplerenone [NGOÀI ABSTRACT].
+
+&emsp;Đo huyết áp, kali và creatinin trước spironolactone, đo lại kali trong 1 tuần sau bắt đầu hoặc chỉnh liều rồi định kỳ sau đó, sớm hơn và thường xuyên hơn khi suy thận, đái tháo đường hoặc thuốc kèm làm tăng kali [NGOÀI ABSTRACT].
+
+&emsp;Tương tác tăng kali với spironolactone gồm bổ sung kali, muối thay thế chứa kali, thuốc ức chế men chuyển, thuốc chẹn thụ thể angiotensin, thuốc chống viêm không steroid, heparin hoặc heparin trọng lượng phân tử thấp và trimethoprim, ngoài ra spironolactone làm tăng độc tính lithium, thuốc chống viêm không steroid làm giảm tác dụng lợi tiểu, digoxin có thể bị nhiễu xét nghiệm và cholestyramine làm tăng nguy cơ toan chuyển hóa tăng kali [NGOÀI ABSTRACT].
+
+&emsp;Suy thận là yếu tố nguy cơ tăng kali cần giảm liều, kiểm kali chặt hoặc tránh dùng tùy mức suy và thuốc kèm, không tự nâng thành chống chỉ định tuyệt đối nếu nhãn hiện hành không liệt kê, và lối ra khi spironolactone bị cấm là triệt lông, laser, thuốc tránh thai phối hợp nếu dùng được và da liễu chuyên khoa [NGOÀI ABSTRACT].
 
 &emsp;Cyproterone acetate liều từ 10 mg trở lên không được khuyên dùng vì tăng nguy cơ gồm u màng não, finasteride tăng nguy cơ độc gan và flutamide hay bicalutamide tăng nguy cơ độc gan nặng [NGOÀI ABSTRACT].
 
@@ -539,6 +597,16 @@ Thiếu năng lượng, stress, vận động quá mức
 &emsp;Bắt đầu metformin liều thấp rồi tăng 500 mg mỗi 1 đến 2 tuần, dạng phóng thích kéo dài có thể giảm tác dụng phụ tiêu hóa và tăng tuân thủ [NGOÀI ABSTRACT].
 
 &emsp;Liều tối đa gợi ý là 2,5 g mỗi ngày ở người lớn và 2 g mỗi ngày ở thanh thiếu niên, liều thực tế hạ theo dung nạp, chức năng thận và bệnh kèm theo [NGOÀI ABSTRACT].
+
+&emsp;Câu chuẩn metformin và thận: chống chỉ định khi eGFR dưới 30 mL/min/1,73 m², quá mẫn metformin, hoặc toan chuyển hóa cấp hay mạn gồm nhiễm toan ceton đái tháo đường, không khuyến cáo khởi trị khi eGFR 30 đến 45 mL/min/1,73 m², ngừng nếu eGFR xuống dưới 30 và cân nhắc lợi hại tiếp tục nếu eGFR xuống dưới 45 [NGOÀI ABSTRACT].
+
+&emsp;Ngừng metformin khi chụp cản quang iod nếu eGFR 30 đến 60 mL/min/1,73 m², tiền sử bệnh gan, nghiện rượu hoặc suy tim, hoặc cản quang đường động mạch, đánh giá lại eGFR sau 48 giờ và chỉ khởi lại khi chức năng thận ổn định [NGOÀI ABSTRACT].
+
+&emsp;Nguy cơ nhiễm toan lactic tăng khi suy thận, tuổi trên 65, cản quang, phẫu thuật, thiếu oxy, rượu nhiều, suy gan, bệnh ty thể và bệnh cấp gây mất nước hoặc giảm tưới máu, khi đó ngừng metformin và cấp cứu nếu nôn, đau bụng, thở nhanh, lơ mơ [NGOÀI ABSTRACT].
+
+&emsp;Tương tác metformin phải hỏi đích danh rượu, thuốc ức chế anhydrase carbonic như acetazolamide và topiramate, cimetidine, dolutegravir và ranolazine làm tăng nồng độ metformin, cùng insulin hoặc sulfonylurea làm tăng nguy cơ hạ đường huyết [NGOÀI ABSTRACT].
+
+&emsp;Lối ra khi metformin bị cấm là lối sống, điều trị đái tháo đường theo chuyên khoa nội tiết, thuốc chống béo phì đủ điều kiện và bảo vệ nội mạc bằng đường khác, không dùng inositol thay metformin cho chuyển hóa [NGOÀI ABSTRACT].
 
 &emsp;Metformin có thể liên quan vitamin B12 thấp, nhất là khi đái tháo đường, sau phẫu thuật chuyển hóa, thiếu máu ác tính hoặc ăn chay, nên cân nhắc theo dõi B12 ở người có yếu tố nguy cơ.
 
@@ -564,6 +632,16 @@ Thiếu năng lượng, stress, vận động quá mức
 
 &emsp;Clomiphene là lựa chọn thay thế, trong cùng thử nghiệm bắt đầu 50 mg uống mỗi ngày trong 5 ngày từ ngày 3 và tăng khi không đáp ứng, tối đa 150 mg mỗi ngày trong 5 ngày [NGOÀI ABSTRACT].
 
+&emsp;Không đáp ứng trong PPCOS II gồm progesterone giữa pha hoàng thể dưới 3 ng/mL hoặc đáp ứng phóng noãn kém, tăng liều letrozole thêm 2,5 mg hoặc clomiphene thêm 50 mg ở chu kỳ sau trong trần thử nghiệm [NGOÀI ABSTRACT].
+
+&emsp;Câu chuẩn letrozole: chống chỉ định khi có thai và quá mẫn letrozole hoặc tá dược, loại trừ thai trước mỗi chu kỳ, không phối hợp tamoxifen vì làm giảm nồng độ letrozole, estrogen đối kháng tác dụng letrozole, và thuốc ức chế mạnh CYP3A4 như ketoconazole, itraconazole, voriconazole, ritonavir, clarithromycin hoặc ức chế CYP2A6 như methoxsalen có thể tăng phơi nhiễm letrozole [NGOÀI ABSTRACT].
+
+&emsp;Câu chuẩn clomiphene: chống chỉ định khi quá mẫn clomiphene hoặc tá dược, bệnh gan hoặc tiền sử rối loạn gan, ra huyết tử cung bất thường chưa rõ nguyên nhân, nang hoặc phì đại buồng trứng không do PCOS, rối loạn giáp hoặc thượng thận chưa kiểm soát, tổn thương nội sọ thực thể như u tuyến yên, và có thai [NGOÀI ABSTRACT].
+
+&emsp;Triệu chứng thị giác khi dùng clomiphene gồm nhìn mờ, thấy vệt sáng, vật trôi, sóng, sợ sáng, nhìn đôi hoặc ám điểm là điểm ngừng thuốc và đánh giá mắt, đồng thời cảnh báo đa thai, phì đại buồng trứng, quá kích buồng trứng và mỏng nội mạc [NGOÀI ABSTRACT].
+
+&emsp;Lối ra khi letrozole và clomiphene đều bị cấm hoặc thất bại là chuyển chuyên khoa sinh sản bàn gonadotropin liều thấp tăng dần, phẫu thuật buồng trứng nội soi hoặc IVF, không tự phối hợp nhiều thuốc phóng noãn ngoài chuyên khoa [NGOÀI ABSTRACT].
+
 &emsp;PPCOS II điều trị tối đa 5 chu kỳ, vì vậy mốc đánh giá lại thực hành là sau mỗi chu kỳ không phóng noãn thì cân nhắc tăng liều trong trần thử nghiệm, còn khi đã phóng noãn nhưng chưa có thai sau nhiều chu kỳ hoặc hết 5 chu kỳ thử nghiệm thì chuyển chuyên khoa sinh sản bàn gonadotropin, IVF hoặc nguyên nhân khác, không tự kéo dài vô hạn [NGOÀI ABSTRACT].
 
 &emsp;Clomiphene làm tăng đa thai và có thể cần siêu âm theo dõi nang, số chu kỳ tối đa ngoài khung thử nghiệm và điểm chuyển gonadotropin hay IVF do chuyên khoa sinh sản chốt theo tuổi, đáp ứng phóng noãn và yếu tố vô sinh khác.
@@ -584,15 +662,25 @@ Thiếu năng lượng, stress, vận động quá mức
 
 &emsp;Trước cabergoline phải đánh giá bệnh van tim gồm siêu âm tim theo nhãn thuốc, không dùng khi có bệnh van tim, và trong điều trị siêu âm tim lặp lại mỗi 6 đến 12 tháng hoặc sớm hơn khi phù, âm thổi mới, khó thở hay suy tim [NGOÀI ABSTRACT].
 
+&emsp;Câu chuẩn cabergoline: chống chỉ định khi tăng huyết áp không kiểm soát, quá mẫn thuốc nhóm ergot, tiền sử bệnh van tim hoặc xơ màng ngoài tim, và xơ màng phổi, phổi hoặc sau phúc mạc [NGOÀI ABSTRACT].
+
+&emsp;Tương tác cabergoline gồm thuốc đối kháng dopamine như thuốc chống loạn thần và metoclopramide làm giảm tác dụng hạ prolactin, thuốc hạ huyết áp làm tăng hạ huyết áp tư thế, và thuốc ức chế CYP3A4 mạnh làm tăng phơi nhiễm cabergoline [NGOÀI ABSTRACT].
+
+&emsp;Lối ra khi cabergoline bị cấm là bromocriptine nếu không có chống chỉ định riêng, phẫu thuật hoặc xạ trị tuyến yên và hội chẩn nội tiết cùng ngoại thần kinh, kèm estrogen hoặc progestogen bảo vệ xương khi không mong con và phù hợp [NGOÀI ABSTRACT].
+
 &emsp;U tiết prolactin dưới 10 mm là vi u và từ 10 mm trở lên là u lớn, u lớn cần đánh giá thị trường khi chạm hoặc ép giao thoa thị giác, rà các trục tuyến yên còn lại và theo dõi kích thước bằng MRI, đau đầu dữ dội đột ngột kèm nhìn mờ hoặc liệt vận nhãn là cấp cứu nghi xuất huyết tuyến yên [NGOÀI ABSTRACT].
 
-&emsp;Khi xác nhận có thai, chủ vận dopamine thường được ngừng ở u nhỏ và u lớn trong hố yên, chỉ tiếp tục khi u lớn xâm lấn hoặc sát giao thoa thị giác và chuyên khoa nội tiết cân nhắc nguy cơ mẹ và thai, đồng thời không đo prolactin thường quy trong thai kỳ để quyết định liều.
+&emsp;Khi xác nhận có thai, chủ vận dopamine thường được ngừng ở u nhỏ và u lớn trong hố yên, chỉ tiếp tục khi u lớn xâm lấn hoặc sát giao thoa thị giác và chuyên khoa nội tiết cân nhắc nguy cơ mẹ và thai, đồng thời không đo prolactin hoặc MRI thường quy trong thai kỳ, chỉ đo thị trường và MRI không gadolinium khi đau đầu dữ dội hoặc thay đổi thị giác, và bromocriptine là lựa chọn khi u lớn có triệu chứng trong thai theo chuyên khoa [NGOÀI ABSTRACT].
 
-&emsp;Chỉ cân nhắc giảm hoặc ngừng chủ vận dopamine sau thời gian dài prolactin bình thường và MRI không còn u, việc ngừng phải có kế hoạch đo lại prolactin và chụp lại khi triệu chứng hoặc prolactin tăng trở lại, bài này không tự chốt tháng ngừng thuốc cho từng kích thước u.
+&emsp;Chỉ cân nhắc giảm hoặc ngừng chủ vận dopamine sau ít nhất 2 năm prolactin bình thường và MRI không còn u nhìn thấy, việc ngừng phải có kế hoạch đo lại prolactin và chụp lại khi triệu chứng hoặc prolactin tăng trở lại [NGOÀI ABSTRACT].
 
 &emsp;Suy giáp điều trị hormone giáp và đánh giá lại kinh nguyệt cùng prolactin, bài này không chốt liều levothyroxine vì liều theo cân nặng, tuổi, bệnh tim và TSH, điểm dừng là TSH về khoảng đích của cơ sở rồi mới kết luận prolactin còn tăng do nguyên nhân khác.
 
 &emsp;Vô kinh vùng dưới đồi điều trị gốc bằng phục hồi năng lượng, giảm vận động quá mức, hỗ trợ tâm lý và bảo vệ xương.
+
+&emsp;Đánh giá vô kinh vùng dưới đồi khi khoảng cách chu kỳ dai dẳng trên 45 ngày và hoặc vô kinh từ 3 tháng trở lên, xét nghiệm nền gồm β-hCG, công thức máu, điện giải, glucose, bicarbonate, urê, creatinin, men gan và ESR hoặc CRP khi phù hợp, cùng TSH, free T4, prolactin, LH, FSH, estradiol và AMH [NGOÀI ABSTRACT].
+
+&emsp;Không dùng thường quy bisphosphonate, denosumab, testosterone, DHEA hoặc leptin để cải thiện mật độ xương trong vô kinh vùng dưới đồi, teriparatide ngắn hạn chỉ là lựa chọn hiếm ở người lớn mật độ xương rất thấp hoặc gãy chậm lành tại chuyên khoa xương [NGOÀI ABSTRACT].
 
 &emsp;Đo mật độ xương bằng DXA khi vô kinh vùng dưới đồi từ 6 tháng trở lên, sớm hơn khi thiếu dinh dưỡng nặng, thiếu năng lượng rõ hoặc gãy xương do yếu xương [NGOÀI ABSTRACT].
 
@@ -606,9 +694,19 @@ Thiếu năng lượng, stress, vận động quá mức
 
 &emsp;Liều hormone thay thế gợi ý để tối ưu mật độ xương là ít nhất 2 mg estradiol uống mỗi ngày hoặc 100 microgram estradiol qua da mỗi ngày hoặc tương đương, kèm progestogen bảo vệ nội mạc khi còn tử cung [NGOÀI ABSTRACT].
 
+&emsp;Hormone thay thế suy buồng trứng sớm không phải biện pháp tránh thai, hoạt động buồng trứng và rụng trứng tự nhiên vẫn có thể xảy ra, người không mong con phải dùng tránh thai riêng và thuốc tránh thai phối hợp liên tục hoặc kéo dài là lựa chọn khi cần tránh thai để tránh khoảng không hormone hại xương [NGOÀI ABSTRACT].
+
+&emsp;Progestogen phải kèm estrogen khi còn tử cung, tăng liều progestogen khi tăng liều estrogen, và ra huyết không theo lịch khi dùng hormone thay thế phải được đánh giá nội mạc [NGOÀI ABSTRACT].
+
+&emsp;Hormone thay thế thường không khuyến cáo khi tiền sử ung thư vú, nhưng người mang BRCA1 hoặc BRCA2 không tiền sử ung thư vú sau cắt vòi và buồng trứng giảm nguy cơ thì hormone thay thế là lựa chọn cần bàn chuyên khoa [NGOÀI ABSTRACT].
+
+&emsp;Câu chuẩn chống chỉ định estrogen thay thế: ra huyết sinh dục chưa chẩn đoán, ung thư nhạy estrogen đã biết hoặc nghi ngờ, huyết khối tĩnh mạch, đột quỵ hoặc nhồi máu cơ tim đang hoạt động hay tiền sử theo nhãn chế phẩm, bệnh hoặc suy gan, có thai, quá mẫn estrogen và thrombophilia nguy cơ cao theo nhãn chế phẩm [NGOÀI ABSTRACT].
+
+&emsp;Lối ra khi estrogen bị cấm là hội chẩn nội tiết và phụ khoa, canxi và vitamin D đủ, vận động chịu lực, DXA theo dõi, bisphosphonate chỉ cân nhắc với chuyên khoa xương và thận trọng đặc biệt nếu mong con, cùng điều trị triệu chứng không hormone [NGOÀI ABSTRACT].
+
 &emsp;DXA làm khi chẩn đoán suy buồng trứng sớm nếu sẵn có, nếu mật độ xương bình thường và hormone thay thế đủ liều cùng tuân thủ tốt thì lặp lại trong 5 năm ít giá trị, mật độ xương thấp thì đánh giá lại mỗi 1 đến 3 năm theo nguy cơ [NGOÀI ABSTRACT].
 
-&emsp;Suy buồng trứng sớm không do điều trị y khoa cần nhiễm sắc thể đồ, xét nghiệm tiền đột biến FMR1 bằng test chuyên biệt, kháng thể 21-hydroxylase khi chưa rõ nguyên nhân và TSH khi chẩn đoán rồi lặp lại mỗi 5 năm hoặc khi có triệu chứng, kèm tư vấn di truyền trước xét nghiệm [NGOÀI ABSTRACT].
+&emsp;Suy buồng trứng sớm không do điều trị y khoa cần phân tích nhiễm sắc thể và xét nghiệm tiền đột biến FMR1 bằng test chuyên biệt vì panel gen và giải trình tự thế hệ mới không phát hiện tiền đột biến FMR1, kháng thể 21-hydroxylase khi chưa rõ nguyên nhân và TSH khi chẩn đoán rồi lặp lại mỗi 5 năm hoặc khi có triệu chứng, kèm tư vấn di truyền trước xét nghiệm [NGOÀI ABSTRACT].
 
 &emsp;Dính buồng tử cung cần nội soi buồng tử cung tại chuyên khoa và phòng tái dính.
 
@@ -617,6 +715,18 @@ Thiếu năng lượng, stress, vận động quá mức
 &emsp;Thuốc chống béo phì gồm đồng vận thụ thể GLP-1 như liraglutide và semaglutide cùng orlistat có thể cân nhắc kèm can thiệp lối sống ở người lớn PCOS thừa cân theo hướng dẫn quần thể chung, bài này không chốt liều vì liều theo nhãn thuốc, bệnh kèm và dung nạp tiêu hóa.
 
 &emsp;Khi còn khả năng có thai, dùng đồng vận GLP-1 phải kèm tránh thai hiệu quả và dừng trước thai kỳ dự định theo nhãn thuốc và chuyên khoa, vì dữ liệu an toàn thai kỳ còn thiếu và giảm cân nhanh không phải mục tiêu khi đang mong con ngay.
+
+&emsp;Câu chuẩn đồng vận GLP-1: semaglutide và liraglutide chống chỉ định khi tiền sử cá nhân hoặc gia đình ung thư tuyến giáp thể tủy, hội chứng đa u nội tiết type 2, hoặc quá mẫn nghiêm trọng với thuốc, liraglutide giảm cân còn chống chỉ định khi có thai [NGOÀI ABSTRACT].
+
+&emsp;Semaglutide giảm cân phải ngừng ít nhất 2 tháng trước thai dự định và ngừng khi nhận biết có thai, đồng vận GLP-1 làm chậm rỗng dạ dày nên ảnh hưởng hấp thu thuốc uống, tăng hạ đường huyết khi kèm insulin hoặc sulfonylurea, và không phối hợp hai đồng vận GLP-1 [NGOÀI ABSTRACT].
+
+&emsp;Câu chuẩn orlistat: chống chỉ định khi kém hấp thu mạn, ứ mật hoặc quá mẫn orlistat, ngừng khi nhận biết có thai vì giảm cân không có lợi trong thai kỳ, cyclosporine uống cách orlistat ít nhất 3 giờ, levothyroxine cách ít nhất 4 giờ, vitamin tan trong dầu cách ít nhất 2 giờ hoặc uống lúc đi ngủ, và theo dõi mất tác dụng warfarin, amiodarone, thuốc chống động kinh, thuốc kháng virus và vitamin tan trong dầu [NGOÀI ABSTRACT].
+
+&emsp;Tiêu chảy nặng khi dùng orlistat có thể làm giảm hấp thu thuốc tránh thai uống, khi đó dùng biện pháp dự phòng và bàn biện pháp tránh thai không phụ thuộc hấp thu ruột [NGOÀI ABSTRACT].
+
+&emsp;Sau phẫu thuật chuyển hóa, khả năng sinh sản có thể trở lại nhanh nên phải tránh thai hiệu quả và tiếp tục tránh thai đến khi cân nặng ổn định, thường sau 1 năm, kể cả khi mong con [NGOÀI ABSTRACT].
+
+&emsp;Lối ra khi đồng vận GLP-1 và orlistat đều bị cấm là lối sống có hỗ trợ, điều trị bệnh kèm theo và bàn phẫu thuật chuyển hóa theo tiêu chuẩn quần thể chung tại chuyên khoa, không trì hoãn bảo vệ nội mạc hay tầm soát chuyển hóa [NGOÀI ABSTRACT].
 
 &emsp;Tăng liều GLP-1 phải từ từ để giảm tác dụng phụ tiêu hóa và phải bàn trước nguy cơ tăng cân lại sau ngừng cùng nhu cầu dùng dài hạn, nếu không người bệnh tưởng đây là đợt điều trị ngắn chữa khỏi PCOS.
 
@@ -641,8 +751,9 @@ Thiếu năng lượng, stress, vận động quá mức
 **Giải thích kế hoạch:**
 - **Tại sao thuốc tránh thai phối hợp:** Thuốc điều hòa kinh, bảo vệ nội mạc và giảm androgen tự do.
 - **Tại sao tầm soát chuyển hóa:** PCOS tăng nguy cơ đái tháo đường và tim mạch.
+
 - **Dặn người bệnh:** Quay lại khi đau đầu dữ dội, đau ngực, khó thở, đau chân hoặc ra huyết bất thường.
-- **Mốc đánh giá lại:** Kinh và mụn sau vài chu kỳ, rậm lông chỉ bàn thêm kháng androgen khi chưa tối ưu sau tối thiểu 6 tháng thuốc tránh thai phối hợp và hoặc thẩm mỹ kèm tránh thai hiệu quả [NGOÀI ABSTRACT].
+- **Mốc đánh giá lại:** Kinh và mụn sau vài chu kỳ, rậm lông chỉ bàn thêm kháng androgen khi chưa tối ưu sau tối thiểu 6 tháng thuốc tránh thai phối hợp và hoặc thẩm mỹ, hoặc khi thuốc tránh thai phối hợp chống chỉ định hay không dung nạp thì sau thẩm mỹ chưa tối ưu kèm tránh thai hiệu quả khác, luôn kèm tránh thai hiệu quả [NGOÀI ABSTRACT].
 
 #### Phác đồ 2: PCOS mong con, không phóng noãn
 
@@ -726,7 +837,7 @@ Nhánh cờ đỏ: nam hóa nhanh, nhìn mờ, đau đầu, ra huyết bất th�
 
 &emsp;Liều trong bảng là liều khởi đầu, khoảng tăng và trần đã đối chiếu guideline, thử nghiệm gốc hoặc nhãn thuốc, vẫn phải cá nhân hóa theo chống chỉ định, thai kỳ và chuyên khoa [NGOÀI ABSTRACT].
 
-&emsp;Liều medroxyprogesterone acetate trong bảng là ví dụ theo nhãn thuốc cho vô kinh thứ phát có estrogen mồi, không phải liều duy nhất guideline PCOS 2023 chốt cho mọi người bệnh [NGOÀI ABSTRACT].
+&emsp;Liều medroxyprogesterone acetate trong bảng là khoảng liều nhãn thuốc cho vô kinh thứ phát, trong đó 10 mg mỗi ngày trong 10 ngày là liều tối ưu khi nội mạc đã được estrogen mồi đủ, không phải liều duy nhất guideline PCOS 2023 chốt cho mọi người bệnh [NGOÀI ABSTRACT].
 
 &emsp;Bài này chốt nhóm thuốc và mục tiêu, không thay đơn thuốc cá nhân hóa.
 
@@ -742,19 +853,19 @@ Nhánh cờ đỏ: nam hóa nhanh, nhìn mờ, đau đầu, ra huyết bất th�
 
 | Nhóm | Mục tiêu | Điểm dừng |
 |---|---|---|
-| Tránh thai phối hợp | Ethinylestradiol 20 đến 30 microgram hoặc tương đương, liều hiệu quả thấp nhất [NGOÀI ABSTRACT] | Huyết khối, migraine aura, tăng huyết áp |
-| Medroxyprogesterone acetate chu kỳ | 10 mg uống mỗi ngày, 10 ngày, gây ra huyết rút thuốc sau loại trừ thai [NGOÀI ABSTRACT] | Không ra huyết, ra huyết bất thường kéo dài |
-| Spironolactone | 25 đến 100 mg uống mỗi ngày, chỉ sau tối thiểu 6 tháng thuốc tránh thai phối hợp và hoặc thẩm mỹ chưa tối ưu và có tránh thai hiệu quả, kiểm huyết áp, kali, creatinin trước và sau đổi liều [NGOÀI ABSTRACT] | Có thai, hạ huyết áp, tăng kali, suy thận |
-| Metformin | Bắt đầu liều thấp, tăng 500 mg mỗi 1 đến 2 tuần, tối đa 2,5 g mỗi ngày người lớn và 2 g mỗi ngày thanh thiếu niên, cân nhắc B12 khi có yếu tố nguy cơ [NGOÀI ABSTRACT] | Suy thận, bệnh cấp gây mất nước, không dung nạp, B12 thấp |
-| Letrozole | 2,5 mg mỗi ngày trong 5 ngày từ ngày 3, tăng khi không phóng noãn, tối đa 7,5 mg mỗi ngày trong 5 ngày, khung PPCOS II tối đa 5 chu kỳ [NGOÀI ABSTRACT] | Thai kỳ, yếu tố vô sinh khác, hết khung chu kỳ cần đánh giá lại |
-| Clomiphene | 50 mg mỗi ngày trong 5 ngày từ ngày 3, tăng khi không đáp ứng, tối đa 150 mg mỗi ngày trong 5 ngày theo PPCOS II [NGOÀI ABSTRACT] | Đa thai, thai kỳ |
-| Cabergoline | 0,25 mg uống 2 lần mỗi tuần, tăng cách ít nhất 4 tuần, tối đa 1 mg uống 2 lần mỗi tuần, siêu âm tim trước dùng và mỗi 6 đến 12 tháng theo nhãn thuốc [NGOÀI ABSTRACT] | Bệnh van tim, có thai cần hội chẩn theo kích thước u |
-| Hormone thay thế suy buồng trứng sớm | Ít nhất 2 mg estradiol uống mỗi ngày hoặc 100 microgram qua da mỗi ngày, kèm progestogen khi còn tử cung, đến tuổi mãn kinh tự nhiên [NGOÀI ABSTRACT] | Chống chỉ định estrogen |
+| Tránh thai phối hợp | Ethinylestradiol 20 đến 30 microgram hoặc tương đương, liều hiệu quả thấp nhất [NGOÀI ABSTRACT] | Xem câu chuẩn chống chỉ định và tương tác ở mục 5.2 |
+| Medroxyprogesterone acetate chu kỳ | 5 hoặc 10 mg uống mỗi ngày trong 5 đến 10 ngày, gây ra huyết rút thuốc sau loại trừ thai, 10 mg mỗi ngày trong 10 ngày khi nội mạc đã được estrogen mồi đủ [NGOÀI ABSTRACT] | Xem câu chuẩn chống chỉ định ở mục 5.2, không ra huyết hoặc ra huyết bất thường phải đánh giá lại |
+| Spironolactone | 25 đến 100 mg uống mỗi ngày, chỉ sau tối thiểu 6 tháng thuốc tránh thai phối hợp và hoặc thẩm mỹ chưa tối ưu, hoặc khi thuốc tránh thai phối hợp chống chỉ định hay không dung nạp thì sau thẩm mỹ chưa tối ưu kèm tránh thai hiệu quả khác, luôn có tránh thai hiệu quả, kiểm huyết áp, kali, creatinin trước và sau đổi liều [NGOÀI ABSTRACT] | Xem câu chuẩn chống chỉ định, tương tác và kiểm kali ở mục 5.2 |
+| Metformin | Bắt đầu liều thấp, tăng 500 mg mỗi 1 đến 2 tuần, tối đa 2,5 g mỗi ngày người lớn và 2 g mỗi ngày thanh thiếu niên, cân nhắc B12 khi có yếu tố nguy cơ [NGOÀI ABSTRACT] | Xem câu chuẩn thận, cản quang và tương tác ở mục 5.3 |
+| Letrozole | 2,5 mg mỗi ngày trong 5 ngày từ ngày 3, tăng khi không phóng noãn, tối đa 7,5 mg mỗi ngày trong 5 ngày, khung PPCOS II tối đa 5 chu kỳ [NGOÀI ABSTRACT] | Xem câu chuẩn chống chỉ định và tương tác ở mục 5.4 |
+| Clomiphene | 50 mg mỗi ngày trong 5 ngày từ ngày 3, tăng khi không đáp ứng, tối đa 150 mg mỗi ngày trong 5 ngày theo PPCOS II [NGOÀI ABSTRACT] | Xem câu chuẩn chống chỉ định và điểm ngừng thị giác ở mục 5.4 |
+| Cabergoline | 0,25 mg uống 2 lần mỗi tuần, tăng cách ít nhất 4 tuần, tối đa 1 mg uống 2 lần mỗi tuần, siêu âm tim trước dùng và mỗi 6 đến 12 tháng theo nhãn thuốc [NGOÀI ABSTRACT] | Xem câu chuẩn chống chỉ định và tương tác ở mục 5.5 |
+| Hormone thay thế suy buồng trứng sớm | Ít nhất 2 mg estradiol uống mỗi ngày hoặc 100 microgram qua da mỗi ngày, kèm progestogen khi còn tử cung, đến tuổi mãn kinh tự nhiên [NGOÀI ABSTRACT] | Xem câu chuẩn chống chỉ định estrogen và lối ra ở mục 5.5 |
 | Ethinylestradiol phối hợp cyproterone | Ethinylestradiol 35 microgram phối hợp cyproterone acetate chỉ là tuyến hai, cyproterone từ 10 mg trở lên không khuyên dùng [NGOÀI ABSTRACT] | Huyết khối, u màng não, bệnh gan |
 | Kháng androgen khác | Finasteride, flutamide và bicalutamide không phải lựa chọn thường quy, bài không chốt liều vì nguy cơ độc gan và bằng chứng hạn chế [NGOÀI ABSTRACT] | Có thai, bệnh gan, không tránh thai hiệu quả |
 | Estradiol qua da vô kinh vùng dưới đồi | Chuyên khoa cân nhắc ngắn hạn kèm progestogen chu kỳ khi phục hồi năng lượng chưa làm kinh trở lại, bài không chốt liều duy nhất [NGOÀI ABSTRACT] | Chưa phục hồi năng lượng, mật độ xương thấp |
 | Levothyroxine, acid folic, progestogen kèm hormone thay thế | Bài không chốt liều duy nhất, liều theo cân nặng, TSH, BMI, tử cung, đường dùng estrogen và quy trình cơ sở [NGOÀI ABSTRACT] | TSH chưa về đích, ra huyết bất thường, thai kỳ |
-| Đồng vận GLP-1 và thuốc chống béo phì | Cân nhắc kèm lối sống ở người lớn PCOS thừa cân, bài không chốt liều duy nhất [NGOÀI ABSTRACT] | Có thai hoặc dự định thai, không tránh thai hiệu quả, tác dụng phụ tiêu hóa |
+| Đồng vận GLP-1, orlistat và thuốc chống béo phì | Cân nhắc kèm lối sống ở người lớn PCOS thừa cân, bài không chốt liều duy nhất [NGOÀI ABSTRACT] | Xem câu chuẩn GLP-1 và orlistat ở mục 5.6 |
 | Inositol | Chỉ theo sở thích cá nhân, không chốt loại hay liều, không thay metformin [NGOÀI ABSTRACT] | Mong con cần điều trị phóng noãn đã chứng minh |
 | Gonadotropin, GnRH theo nhịp, IVF | Tuyến sau tại chuyên khoa sinh sản, bài không chốt liều hay số chu kỳ ngoài khung PPCOS II tối đa 5 chu kỳ [NGOÀI ABSTRACT] | Đa thai, quá kích buồng trứng, yếu tố nam hoặc vòi |
 
@@ -792,7 +903,7 @@ Nhánh cờ đỏ: nam hóa nhanh, nhìn mờ, đau đầu, ra huyết bất th�
 
 &emsp;Diễn tiến là sau vài chu kỳ kinh đều hơn và mụn giảm chậm, nhưng rậm lông vẫn cần nhiều tháng và huyết áp, đường huyết vẫn phải theo dõi dù kinh đã đều.
 
-&emsp;Bước 4 là nếu sau tối thiểu 6 tháng thuốc tránh thai phối hợp và hoặc thẩm mỹ mà rậm lông chưa tối ưu, mới bàn kháng androgen kèm tránh thai hiệu quả, còn nếu ra huyết bất thường hoặc trên 3 tháng không ra huyết khi không dùng thuốc bảo vệ nội mạc thì đánh giá lại nội mạc thay vì chỉ tăng liều thuốc tránh thai [NGOÀI ABSTRACT].
+&emsp;Bước 4 là nếu sau tối thiểu 6 tháng thuốc tránh thai phối hợp và hoặc thẩm mỹ mà rậm lông chưa tối ưu, hoặc thuốc tránh thai phối hợp chống chỉ định hay không dung nạp và thẩm mỹ chưa tối ưu, mới bàn kháng androgen kèm tránh thai hiệu quả khác khi cần, còn nếu ra huyết bất thường hoặc trên 3 tháng không ra huyết khi không dùng thuốc bảo vệ nội mạc thì đánh giá lại nội mạc thay vì chỉ tăng liều thuốc tránh thai [NGOÀI ABSTRACT].
 
 &emsp;Lời giải: PCOS điều trị theo kinh, da lông, chuyển hóa và tâm lý cùng lúc.
 
@@ -843,6 +954,24 @@ Nhánh cờ đỏ: nam hóa nhanh, nhìn mờ, đau đầu, ra huyết bất th�
 &emsp;Bước 4 là nếu mật độ xương thấp, ra huyết bất thường khi dùng hormone, chống chỉ định estrogen xuất hiện hoặc mong con thì chuyển nội tiết, phụ khoa và sinh sản, đồng thời không hứa khả năng có thai tự nhiên chỉ vì kinh trở lại từng đợt.
 
 &emsp;Lời giải: suy buồng trứng sớm là thiếu estrogen dài hạn, không chờ tuổi mãn kinh mới điều trị.
+
+### Case 5 — Ca biên: Nhiều đường điều trị cùng bị cấm
+
+&emsp;Người bệnh 31 tuổi PCOS kinh thưa, rậm lông, migraine có aura, đang dùng thuốc ức chế men chuyển, eGFR 38 mL/min/1,73 m² và muốn có thai sau 1 tháng, đang cân nhắc semaglutide giảm cân [NGOÀI ABSTRACT].
+
+&emsp;Bước 1 là ngừng hoặc đổi thuốc ức chế men chuyển trước thụ thai sang thuốc huyết áp an toàn cho thai, hội chẩn thận, nội tiết và sản vì eGFR 38 mL/min/1,73 m², không tự ngừng đột ngột và chỉ thụ thai sau khi đã đổi xong, vì thuốc ức chế men chuyển chống chỉ định trong thai kỳ và gây độc thai gồm thiểu ối, suy thận thai, khuyết sọ và tử vong thai [NGOÀI ABSTRACT].
+
+&emsp;Medsafe Prescriber Update tháng 9 năm 2024 ghi nguyên văn: "If a patient is planning pregnancy or becomes pregnant, discontinue the ACEi/ARB and swap to an alternative antihypertensive medicine" và "consider switching them to an alternative antihypertensive before conception" (https://medsafe.govt.nz/profs/PUArticles/September2024/ACEi-and-ARBs-contraindicated-in-pregnancy.html) [NGOÀI ABSTRACT].
+
+&emsp;Bước 2 là không dùng thuốc tránh thai phối hợp vì migraine có aura theo câu chuẩn ở mục 5.2, bảo vệ nội mạc bằng progestogen chu kỳ medroxyprogesterone acetate 5 hoặc 10 mg uống mỗi ngày trong 5 đến 10 ngày sau loại trừ thai và rà chống chỉ định ở mục 5.2 để gây ra huyết rút thuốc trong lúc chờ đánh giá phóng noãn, không đặt dụng cụ tử cung levonorgestrel hay dùng thuốc chỉ progestin vì đó là biện pháp tránh thai ngược mục tiêu có thai sau 1 tháng, nếu người bệnh chọn các biện pháp tránh thai đó thì phải nói rõ là hoãn kế hoạch thai [NGOÀI ABSTRACT].
+
+&emsp;Rậm lông trong lúc chờ thai xử trí bằng triệt lông, không dùng kháng androgen khi đang mong con gần [NGOÀI ABSTRACT].
+
+&emsp;Bước 3 là không khởi trị metformin ở eGFR 38 mL/min/1,73 m² theo câu chuẩn ở mục 5.3 và không dùng spironolactone khi đang mong con gần, đồng thời thuốc ức chế men chuyển làm tăng nguy cơ tăng kali nếu sau này cân nhắc spironolactone [NGOÀI ABSTRACT].
+
+&emsp;Bước 4 là không bắt đầu semaglutide khi dự định thai sau 1 tháng vì semaglutide giảm cân phải ngừng ít nhất 2 tháng trước thai dự định theo câu chuẩn ở mục 5.6 [NGOÀI ABSTRACT].
+
+&emsp;Lời giải: khi estrogen, metformin, kháng androgen và GLP-1 cùng không dùng được, lối ra là đổi thuốc ức chế men chuyển sang thuốc an toàn cho thai trước thụ thai, bảo vệ nội mạc bằng progestogen chu kỳ không tránh thai dài hạn thay vì dụng cụ tử cung levonorgestrel hay thuốc chỉ progestin trừ khi chấp nhận hoãn thai, triệt lông, lối sống, tối ưu trước thai và chuyển nội tiết cùng sinh sản, không ép một thuốc bị cấm [NGOÀI ABSTRACT].
 
 ---
 
@@ -1009,13 +1138,13 @@ Nhánh cờ đỏ: nam hóa nhanh, nhìn mờ, đau đầu, ra huyết bất th�
 
 &emsp;Nhãn gắn tại chỗ ở từng câu, bullet, hàng bảng, caption, tips, bảng tra, đáp án checkpoint và tóm tắt tài liệu chứa liều, ngưỡng, mốc số hoặc claim định tính nêu tên guideline hay mã bài báo, khớp abstract ghi abstract verified, chưa nằm trong abstract ghi ngoài abstract. Câu cơ chế giáo trình không nêu guideline, số liệu đề ca và tên gọi hoặc năm nguồn không gắn nhãn; nhãn caption nằm ngay sau link ảnh để không vỡ markdown, số in trên ảnh chép nguyên văn trong caption và điểm dạy của caption gắn nhãn tại chỗ đó.
 
-&emsp;Liều hoặc ngưỡng lặp lại độc lập ở tips, bảng tra nhanh, đáp án checkpoint hoặc caption ảnh vẫn gắn nhãn tại chỗ như thân bài, bảng rà R0 và R1 ở mục này cũng lặp nhãn tại chỗ ở từng hàng có liều, ngưỡng, mốc số hoặc quyết định nêu tên guideline, chỉ hàng R0 không chốt số và không dạy claim mới mới không gắn nhãn, hàng R0 nào dạy quyết định thì chuyển thành R1 và gắn nhãn, đoạn đã đối chiếu abstract ghi rõ ở cột nguồn.
+&emsp;Liều hoặc ngưỡng lặp lại độc lập ở tips, bảng tra nhanh, đáp án checkpoint hoặc caption ảnh vẫn gắn nhãn tại chỗ như thân bài, bảng ngưỡng và điều kiện áp dụng ở mục này cũng lặp nhãn tại chỗ ở từng hàng có liều, ngưỡng, mốc số hoặc quyết định nêu tên guideline, hàng không chốt số và không dạy claim mới không gắn nhãn, đoạn đã đối chiếu abstract ghi rõ ở cột nguồn.
 
 &emsp;Liều thuốc nội tiết, letrozole, metformin và cabergoline trong bài đã chốt khởi đầu, khoảng tăng và trần theo guideline, thử nghiệm gốc hoặc nhãn thuốc, vẫn cần cá nhân hóa theo chống chỉ định và chuyên khoa.
 
 &emsp;PCOS ở thanh thiếu niên dễ chẩn đoán quá mức, cần theo dõi chu kỳ và thừa androgen rõ.
 
-&emsp;Ảnh gồm 10 ảnh: hiệp hội RCOG và ESHRE 2 ảnh; fallback PMC hoặc Wikimedia Commons 8 ảnh gồm mô học, chu kỳ kinh, rậm lông, gai đen, mụn, rụng tóc, MRI tuyến yên và nội soi dính buồng tử cung, tất cả đã soi mắt, caption sửa khớp nội dung nhìn thấy và ghi nguồn trong images/SOURCES.md.
+&emsp;Ảnh gồm 10 ảnh: hiệp hội RCOG và ESHRE 2 ảnh; fallback PMC hoặc Wikimedia Commons 8 ảnh gồm mô học, chu kỳ kinh, rậm lông, gai đen, mụn, rụng tóc, MRI tuyến yên và nội soi dính buồng tử cung, tất cả đã soi mắt và caption sửa khớp nội dung nhìn thấy.
 
 &emsp;WARN citation audit của bài này là 3 WARN, liệt kê tại đây không ghi số PMID để tránh đếm trùng citation, chi tiết số thứ tự và verdict nằm trong báo cáo audit kèm bài.
 
@@ -1023,34 +1152,34 @@ Nhánh cờ đỏ: nam hóa nhanh, nhìn mờ, đau đầu, ra huyết bất th�
 - WARN occurrence 9: Panay và cộng sự, Human Reproduction Open, verdict specific claim cần verify full text, cùng ngưỡng FSH được audit đếm ở lần trích dẫn kề tiếp và đã đối chiếu abstract guideline.
 - WARN occurrence 20: Legro và cộng sự, New England Journal of Medicine, verdict numeric_full_text, liều letrozole và clomiphene của PPCOS II trong thân bài đã đối chiếu toàn văn thử nghiệm gốc và gắn nhãn ngoài abstract tại chỗ.
 
-### Bảng rà R0 và R1 trước phát hành
+### Bảng ngưỡng và điều kiện áp dụng
 
-&emsp;Bảng dưới đây lặp nhãn tại chỗ ở từng hàng có claim, không dựa vào nhãn ở thân bài; hàng R0 không chốt số và không dạy claim mới không gắn nhãn.
+&emsp;Bảng dưới đây lặp nhãn tại chỗ ở từng hàng có claim, không dựa vào nhãn ở thân bài; hàng không chốt số và không dạy claim mới không gắn nhãn.
 
 | Tầng | Ngưỡng và điều kiện áp dụng | Trạng thái nguồn |
 |---|---|---|
-| R1 vô kinh nguyên phát | Chưa có kinh ở 15 tuổi dù có đặc điểm sinh dục thứ phát, chưa phát triển vú ở 13 tuổi, hoặc 5 năm sau vú phát triển trước 10 tuổi [NGOÀI ABSTRACT] | ASRM |
-| R1 vô kinh thứ phát | Mất kinh 3 tháng khi chu kỳ đều trước đó hoặc 6 tháng khi chu kỳ không đều trước đó, sau loại trừ thai [NGOÀI ABSTRACT] | ASRM |
-| R1 chu kỳ không đều PCOS | Trên 1 đến dưới 3 năm sau có kinh là dưới 21 hoặc trên 45 ngày, từ 3 năm trở lên là dưới 21 hoặc trên 35 ngày hay dưới 8 chu kỳ mỗi năm, chu kỳ trên 90 ngày sau 1 năm đầu [NGOÀI ABSTRACT] | Guideline PCOS 2023 |
-| R1 hình thái đa nang | Đầu dò âm đạo băng tần gồm 8 MHz: từ 20 nang đường kính 2 đến 9 mm ở ít nhất 1 buồng trứng; thể tích từ 10 mL hoặc số nang mỗi mặt cắt từ 10 chỉ khi công nghệ cũ, hình ảnh không đủ đếm toàn bộ buồng trứng hoặc siêu âm qua bụng, không tính nang trội, hoàng thể, nang bệnh lý vào thể tích; AMH thay siêu âm chỉ ở người lớn, không dùng cả hai [NGOÀI ABSTRACT] | Guideline PCOS quốc tế 2023 toàn văn |
-| R1 thanh thiếu niên PCOS | Cần cả rối loạn phóng noãn và thừa androgen, không dùng siêu âm hoặc AMH để chẩn đoán [NGOÀI ABSTRACT] | Guideline PCOS 2023 |
-| R1 đường huyết PCOS | Nghiệm pháp dung nạp glucose 75 g, đánh giá khi chẩn đoán và lặp lại mỗi 1 đến 3 năm tùy nguy cơ [NGOÀI ABSTRACT] | Guideline PCOS 2023 |
-| R1 suy buồng trứng sớm | Trước 40 tuổi, kinh thưa hoặc vô kinh ít nhất 4 tháng, FSH trên 25 IU/L 1 lần trong bối cảnh phù hợp, AMH hoặc đo lại FSH khi chưa chắc chắn, TSH lặp lại mỗi 5 năm [NGOÀI ABSTRACT] | ESHRE 2024: FSH và nguyên tắc 1 lần đo trong abstract; tuổi, thời gian vô kinh, AMH hoặc đo lại và TSH ngoài abstract, đối chiếu toàn văn |
-| R0 hormone khác | Bài không chốt một ngưỡng prolactin, FSH, androgen hay AMH duy nhất vì đơn vị, xét nghiệm, tuổi và thuốc làm thay đổi diễn giải | Đọc theo khoảng tham chiếu và chuyên khoa |
-| R1 vô kinh nguyên phát bẩm sinh | Có vú không tử cung thì nhiễm sắc thể đồ và testosterone để tách bất sản Müller khỏi kháng androgen hoàn toàn, đau chu kỳ và âm đạo mù thì tìm tắc đường ra, không vú có tử cung thì FSH và nhiễm sắc thể đồ khi FSH tăng [NGOÀI ABSTRACT] | ASRM toàn văn |
-| R1 bảo vệ nội mạc PCOS | Dưới 4 lần kinh mỗi năm hoặc trên 3 tháng không ra huyết và chưa có biện pháp bảo vệ khác thì bàn gây ra huyết rút thuốc ít nhất mỗi 3 đến 4 tháng, ví dụ medroxyprogesterone acetate 10 mg mỗi ngày trong 10 ngày sau loại trừ thai [NGOÀI ABSTRACT] | RCOG mốc thực hành và nhãn thuốc, guideline PCOS 2023 không chốt khoảng tháng hay liều |
-| R1 PCOS chuyển hóa và tâm lý | Huyết áp hằng năm, lipid khi chẩn đoán rồi theo nguy cơ, đường huyết mỗi 1 đến 3 năm, sàng lọc trầm cảm và lo âu khi chẩn đoán rồi theo nguy cơ [NGOÀI ABSTRACT] | Guideline PCOS 2023 toàn văn |
-| R1 kháng androgen | Chỉ sau tối thiểu 6 tháng thuốc tránh thai phối hợp và hoặc thẩm mỹ chưa tối ưu, có tránh thai hiệu quả, spironolactone 25 đến 100 mg mỗi ngày, tránh cyproterone từ 10 mg [NGOÀI ABSTRACT] | Guideline PCOS 2023 toàn văn |
-| R1 metformin | Tăng 500 mg mỗi 1 đến 2 tuần, tối đa 2,5 g mỗi ngày người lớn và 2 g mỗi ngày thanh thiếu niên, cân nhắc B12 khi nguy cơ [NGOÀI ABSTRACT] | Guideline PCOS 2023 toàn văn |
-| R1 phóng noãn PCOS | Letrozole 2,5 đến 7,5 mg mỗi ngày trong 5 ngày từ ngày 3, clomiphene 50 đến 150 mg mỗi ngày trong 5 ngày từ ngày 3, guideline PCOS 2023 không tự chốt liều [NGOÀI ABSTRACT] | PPCOS II toàn văn |
-| R1 cabergoline | 0,25 mg uống 2 lần mỗi tuần, tăng cách ít nhất 4 tuần, tối đa 1 mg uống 2 lần mỗi tuần, siêu âm tim trước dùng và mỗi 6 đến 12 tháng [NGOÀI ABSTRACT] | Nhãn thuốc DailyMed |
-| R1 suy buồng trứng sớm và vùng dưới đồi | Estradiol ít nhất 2 mg uống hoặc 100 microgram qua da mỗi ngày đến tuổi mãn kinh tự nhiên, DXA khi chẩn đoán suy buồng trứng sớm và khi vô kinh vùng dưới đồi từ 6 tháng [NGOÀI ABSTRACT] | ESHRE POI 2024 và Endocrine Society FHA 2017 toàn văn |
-| R0 liều còn lại | Không chốt liều levothyroxine, acid folic theo miligam, estradiol qua da cho vô kinh vùng dưới đồi, progestogen kèm hormone thay thế, finasteride, gonadotropin hay GnRH vì guideline bài dùng không chốt một liều duy nhất | Theo cân nặng, TSH, BMI, tử cung, đáp ứng nang và chuyên khoa |
-| R0 ngưỡng prolactin và khoảng kiểm spironolactone | Không chốt ngưỡng prolactin duy nhất để MRI hay bắt đầu thuốc và không chốt khoảng tuần kiểm kali, creatinin khi dùng spironolactone | Theo khoảng tham chiếu, thuốc, thận, huyết áp và quy trình cơ sở |
-| R1 thanh thiếu niên nguy cơ PCOS | Chưa đủ tiêu chuẩn thì gọi nguy cơ tăng và đánh giá lại chậm nhất 8 năm sau có kinh lần đầu [NGOÀI ABSTRACT] | Guideline PCOS 2023 toàn văn |
-| R1 chu kỳ PPCOS II | Khung thử nghiệm tối đa 5 chu kỳ letrozole hoặc clomiphene, hết khung hoặc phóng noãn mà chưa có thai thì đánh giá lại chuyên khoa [ABSTRACT VERIFIED] | Abstract PPCOS II cho khung chu kỳ, liều đối chiếu toàn văn |
-| R1 u tiết prolactin | Dưới 10 mm là vi u, từ 10 mm trở lên là u lớn cần thị trường khi chạm giao thoa, rà trục tuyến yên và MRI theo dõi, đau đầu dữ dội kèm nhìn mờ là cấp cứu [NGOÀI ABSTRACT] | Guideline tăng prolactin, tại chỗ trong thân bài |
-| R1 GLP-1 và inositol | GLP-1 cân nhắc kèm lối sống, tránh thai hiệu quả, dừng trước thai dự định, không chốt liều; inositol không chốt loại hay liều [NGOÀI ABSTRACT] | Guideline PCOS quốc tế, tại chỗ trong thân bài |
+| vô kinh nguyên phát | Chưa có kinh ở 15 tuổi dù có đặc điểm sinh dục thứ phát, chưa phát triển vú ở 13 tuổi, hoặc 5 năm sau vú phát triển trước 10 tuổi [NGOÀI ABSTRACT] | ASRM |
+| vô kinh thứ phát | Mất kinh 3 tháng khi chu kỳ đều trước đó hoặc 6 tháng khi chu kỳ không đều trước đó, sau loại trừ thai [NGOÀI ABSTRACT] | ASRM |
+| chu kỳ không đều PCOS | Trên 1 đến dưới 3 năm sau có kinh là dưới 21 hoặc trên 45 ngày, từ 3 năm trở lên là dưới 21 hoặc trên 35 ngày hay dưới 8 chu kỳ mỗi năm, chu kỳ trên 90 ngày sau 1 năm đầu [NGOÀI ABSTRACT] | Guideline PCOS 2023 |
+| hình thái đa nang | Siêu âm đầu dò âm đạo chất lượng đủ: từ 20 nang đường kính 2 đến 9 mm ở ít nhất 1 buồng trứng; thể tích từ 10 mL hoặc số nang mỗi mặt cắt từ 10 chỉ khi công nghệ cũ, hình ảnh không đủ đếm toàn bộ buồng trứng hoặc siêu âm qua bụng, không tính nang trội, hoàng thể, nang bệnh lý vào thể tích; AMH thay siêu âm chỉ ở người lớn, không dùng cả hai [NGOÀI ABSTRACT] | Guideline PCOS quốc tế 2023 toàn văn |
+| thanh thiếu niên PCOS | Cần cả rối loạn phóng noãn và thừa androgen, không dùng siêu âm hoặc AMH để chẩn đoán [NGOÀI ABSTRACT] | Guideline PCOS 2023 |
+| đường huyết PCOS | Nghiệm pháp dung nạp glucose 75 g, đánh giá khi chẩn đoán và lặp lại mỗi 1 đến 3 năm tùy nguy cơ [NGOÀI ABSTRACT] | Guideline PCOS 2023 |
+| suy buồng trứng sớm | Trước 40 tuổi, kinh thưa hoặc vô kinh ít nhất 4 tháng, FSH trên 25 IU/L 1 lần trong bối cảnh phù hợp, AMH hoặc đo lại FSH khi chưa chắc chắn, TSH lặp lại mỗi 5 năm [NGOÀI ABSTRACT] | ESHRE 2024: FSH và nguyên tắc 1 lần đo trong abstract; tuổi, thời gian vô kinh, AMH hoặc đo lại và TSH ngoài abstract, đối chiếu toàn văn |
+| Prolactin | Trên 250 µg/L thường gặp ở u tiết prolactin, trên 500 µg/L gợi ý mạnh u lớn, nhưng vẫn loại trừ thai, thuốc, suy giáp, suy thận, macroprolactin và hiệu ứng hook theo triệu chứng cùng kích thước khối [NGOÀI ABSTRACT] | Guideline tăng prolactin toàn văn |
+| vô kinh nguyên phát bẩm sinh | Có vú không tử cung thì nhiễm sắc thể đồ và testosterone để tách bất sản Müller khỏi kháng androgen hoàn toàn, đau chu kỳ và âm đạo mù thì tìm tắc đường ra, không vú có tử cung thì FSH và nhiễm sắc thể đồ khi FSH tăng [NGOÀI ABSTRACT] | ASRM toàn văn |
+| bảo vệ nội mạc PCOS | Dưới 4 lần kinh mỗi năm hoặc trên 3 tháng không ra huyết và chưa có biện pháp bảo vệ khác thì bàn gây ra huyết rút thuốc ít nhất mỗi 3 đến 4 tháng, medroxyprogesterone acetate 5 hoặc 10 mg mỗi ngày trong 5 đến 10 ngày sau loại trừ thai và rà chống chỉ định ở mục 5.2 [NGOÀI ABSTRACT] | RCOG mốc thực hành và nhãn thuốc, guideline PCOS 2023 không chốt khoảng tháng hay liều |
+| PCOS chuyển hóa và tâm lý | Huyết áp hằng năm, lipid khi chẩn đoán rồi theo nguy cơ, đường huyết mỗi 1 đến 3 năm, sàng lọc trầm cảm và lo âu khi chẩn đoán rồi theo nguy cơ [NGOÀI ABSTRACT] | Guideline PCOS 2023 toàn văn |
+| kháng androgen | Chỉ sau tối thiểu 6 tháng thuốc tránh thai phối hợp và hoặc thẩm mỹ chưa tối ưu, hoặc khi thuốc tránh thai phối hợp chống chỉ định hay không dung nạp thì sau thẩm mỹ chưa tối ưu kèm tránh thai hiệu quả khác, luôn có tránh thai hiệu quả, spironolactone 25 đến 100 mg mỗi ngày, đo kali trong 1 tuần sau bắt đầu hoặc chỉnh liều, tránh cyproterone từ 10 mg [NGOÀI ABSTRACT] | Guideline PCOS 2023 toàn văn |
+| metformin | Tăng 500 mg mỗi 1 đến 2 tuần, tối đa 2,5 g mỗi ngày người lớn và 2 g mỗi ngày thanh thiếu niên, chống chỉ định eGFR dưới 30 mL/min/1,73 m², không khởi trị eGFR 30 đến 45, cân nhắc B12 khi nguy cơ [NGOÀI ABSTRACT] | Guideline PCOS 2023 toàn văn |
+| phóng noãn PCOS | Letrozole 2,5 đến 7,5 mg mỗi ngày trong 5 ngày từ ngày 3, clomiphene 50 đến 150 mg mỗi ngày trong 5 ngày từ ngày 3, guideline PCOS 2023 không tự chốt liều [NGOÀI ABSTRACT] | PPCOS II toàn văn |
+| cabergoline | 0,25 mg uống 2 lần mỗi tuần, tăng cách ít nhất 4 tuần, tối đa 1 mg uống 2 lần mỗi tuần, siêu âm tim trước dùng và mỗi 6 đến 12 tháng [NGOÀI ABSTRACT] | Nhãn thuốc DailyMed |
+| suy buồng trứng sớm và vùng dưới đồi | Estradiol ít nhất 2 mg uống hoặc 100 microgram qua da mỗi ngày đến tuổi mãn kinh tự nhiên, DXA khi chẩn đoán suy buồng trứng sớm và khi vô kinh vùng dưới đồi từ 6 tháng [NGOÀI ABSTRACT] | ESHRE POI 2024 và Endocrine Society FHA 2017 toàn văn |
+| liều còn lại | Không chốt liều levothyroxine, acid folic theo miligam, estradiol qua da cho vô kinh vùng dưới đồi, progestogen kèm hormone thay thế, finasteride, gonadotropin hay GnRH vì guideline bài dùng không chốt một liều duy nhất | Theo cân nặng, TSH, BMI, tử cung, đáp ứng nang và chuyên khoa |
+| Ngưỡng FSH, androgen và AMH | Bài không chốt một ngưỡng FSH, androgen hay AMH duy nhất ngoài ngưỡng suy buồng trứng sớm đã nêu vì đơn vị, xét nghiệm, tuổi và thuốc làm thay đổi diễn giải | Đọc theo khoảng tham chiếu và chuyên khoa |
+| thanh thiếu niên nguy cơ PCOS | Chưa đủ tiêu chuẩn thì gọi nguy cơ tăng và đánh giá lại chậm nhất 8 năm sau có kinh lần đầu [NGOÀI ABSTRACT] | Guideline PCOS 2023 toàn văn |
+| chu kỳ PPCOS II | Khung thử nghiệm tối đa 5 chu kỳ letrozole hoặc clomiphene, hết khung hoặc phóng noãn mà chưa có thai thì đánh giá lại chuyên khoa [ABSTRACT VERIFIED] | Abstract PPCOS II cho khung chu kỳ, liều đối chiếu toàn văn |
+| u tiết prolactin | Dưới 10 mm là vi u, từ 10 mm trở lên là u lớn cần thị trường khi chạm giao thoa, rà trục tuyến yên và MRI theo dõi, đau đầu dữ dội kèm nhìn mờ là cấp cứu [NGOÀI ABSTRACT] | Guideline tăng prolactin, tại chỗ trong thân bài |
+| GLP-1, orlistat và inositol | GLP-1 cân nhắc kèm lối sống và tránh thai hiệu quả, semaglutide ngừng ít nhất 2 tháng trước thai dự định, orlistat chống chỉ định kém hấp thu mạn và ứ mật, bài không chốt liều thuốc chống béo phì, inositol không chốt loại hay liều [NGOÀI ABSTRACT] | Guideline PCOS quốc tế, tại chỗ trong thân bài |
 
 ## 14. TÀI LIỆU THAM KHẢO
 
@@ -1066,6 +1195,12 @@ Nhánh cờ đỏ: nam hóa nhanh, nhìn mờ, đau đầu, ra huyết bất th�
 10. DailyMed. Medroxyprogesterone Acetate Tablets, nhãn thuốc hiện hành truy cập 2026 [NGOÀI ABSTRACT]. Tóm tắt định tính: liều vô kinh thứ phát và thời điểm ra huyết rút thuốc sau ngừng thuốc.
 11. Legro RS và cộng sự. Letrozole Versus Clomiphene for Infertility in the Polycystic Ovary Syndrome, 2014. New England Journal of Medicine. PMID: 25006718 [ABSTRACT VERIFIED]. Tóm tắt định tính: letrozole cho phóng noãn và sinh sống cao hơn clomiphene ở vô sinh không phóng noãn do PCOS.
 12. DailyMed. Cabergoline Tablets, nhãn thuốc hiện hành truy cập 2026 [NGOÀI ABSTRACT]. Tóm tắt định tính: liều khởi đầu, khoảng tăng liều, trần liều và đánh giá van tim trước dùng cho tăng prolactin.
+
+13. DailyMed. Combined Oral Contraceptive, Spironolactone, Metformin, Letrozole, Clomiphene, Semaglutide, Liraglutide, Orlistat và Estradiol, nhãn thuốc hiện hành truy cập 2026 [NGOÀI ABSTRACT]. Tóm tắt định tính: chống chỉ định, tương tác đích danh, thận, thai kỳ và điểm ngừng thuốc theo từng chế phẩm.
+
+14. Centers for Disease Control and Prevention. U.S. Medical Eligibility Criteria for Contraceptive Use, 2024 [NGOÀI ABSTRACT]. Tóm tắt định tính: phân tầng nguy cơ thuốc tránh thai phối hợp và lối ra tránh thai không estrogen.
+
+15. Medsafe. Reminder: Angiotensin Converting Enzyme Inhibitors and Angiotensin Receptor Blockers Are Contraindicated in Pregnancy, Prescriber Update, 2024 [NGOÀI ABSTRACT]. Tóm tắt định tính: người dự định có thai cần ngừng hoặc đổi thuốc ức chế men chuyển và thuốc chẹn thụ thể angiotensin sang thuốc huyết áp thay thế trước thụ thai vì nguy cơ độc thai.
 
 ---
 
